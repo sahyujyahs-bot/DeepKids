@@ -63,165 +63,389 @@
 - **Mineral**: A solid natural material that forms in rocks and the ground, such as salt, quartz or mica. *e.g.* Some scientists think the first chemical cycles of life may have run on mineral surfaces at hot vents in the sea floor.
 
 ## Explanations
-### DNA is a very long molecule found in nearly every cell · *defined*
+### DNA · *defined*
+**In short:** DNA is a very long thread inside your cells. It holds the information to build a body.
+
 **Definition:** DNA is a long, thin molecule that carries the information living cells use to build and maintain a body. The letters stand for deoxyribonucleic acid.
 
-Your body is made of cells, about 30 lakh crore of them. A cell is the smallest living unit of a body, far too small to see without a microscope. Most cells have a compartment inside called the nucleus. In the nucleus is DNA. DNA is a molecule, which means a group of atoms joined together. Most molecules are tiny. A water molecule has 3 atoms. DNA is different. One DNA molecule can hold many crores of atoms in a long thread. A neem tree, a house crow, a mushroom and a bacterium all have DNA. In this lesson DNA, RNA, cells and viruses are spoken of as 'they', because they do the work of life.
+Every living being must keep the information it needs to build and run a body. Where is it kept? The answer is inside the cells.
+
+Your body is made of cells, about 30 lakh crore of them. A cell is the smallest living unit of a body, far too small to see without a microscope. Most cells have a compartment inside called the nucleus.
+
+In the nucleus is DNA. DNA is a molecule, which means a group of atoms joined together. Most molecules are tiny. A water molecule has 3 atoms. One DNA molecule can hold many crores of atoms in a long thread.
+
+A neem tree, a house crow, a mushroom and a bacterium all have DNA. In this lesson DNA, RNA, cells and viruses are spoken of as 'they', because they do the work of life.
 - e.g. A skin cell, a bone cell and a nerve cell in your body each carry a full set of your DNA.
 - e.g. Your red blood cells are an exception. They push out their nucleus as they mature, to make room for carrying oxygen.
 - e.g. A bacterium has no nucleus. The DNA of a bacterium floats in the cell as a closed loop.
-### DNA has the shape of a twisted ladder, called a double helix · *defined*
+### Proteins · *defined*
+**In short:** Proteins are the workers of the cell. DNA holds the information to make them.
+
+**Definition:** A protein is a molecule made of a chain of smaller units called amino acids, folded into a particular shape. Living beings use 20 kinds of amino acid. Proteins build, move, carry, signal and speed up the chemistry of the cell.
+
+DNA holds information. Proteins do most of the work with it, so we meet them first.
+
+Picture a string of beads in 20 colours. Drop it and it folds into a knot. A different order of colours folds into a different knot. A protein is like this, and its shape decides its job.
+
+The beads are amino acids. A chain may have a few dozen or several thousand of them.
+
+Proteins have many jobs. Keratin builds hair, nails, feathers and horns. Haemoglobin carries oxygen in red blood cells. Enzymes are proteins that speed up chemical changes: amylase in your saliva starts breaking down the starch in rice as you chew. Muscles pull because protein strands slide past each other. A human body makes many thousands of kinds of protein.
+- e.g. Chew plain cooked rice or a piece of chapati for a full minute without swallowing. It usually begins to taste slightly sweet, because amylase is breaking starch into sugars.
+- e.g. Silk is a protein made by silkworms. Spider web is a protein too.
+### The double helix · *defined*
+**In short:** DNA is shaped like a twisted ladder. Its name is the double helix.
+
 **Definition:** A DNA molecule is made of two long strands wound round each other and joined by cross-pieces, like a ladder twisted along its length. This shape is called a double helix.
 
-Picture a rope ladder. Hold the top and twist the bottom. That is the shape of DNA. The two long side ropes are called strands. Each strand is a chain of two small units repeated over and over: a sugar and a group of atoms called a phosphate. The rungs join the two strands. A shape that winds round like the thread of a screw is called a helix. DNA has two strands winding together, so the shape is a double helix. The ladder is extremely narrow, about 2 nanometres wide. A nanometre is a millionth of a millimetre. The ladder makes one full turn about every 10 rungs.
+Proteins are made by following the information in DNA. Before we see how, let us see what DNA looks like.
+
+Picture a rope ladder. Hold the top and twist the bottom. That is the shape of DNA. The two long side ropes are called strands, and the rungs join them.
+
+Each strand is a chain of two small units repeated over and over: a sugar and a group of atoms called a phosphate. A shape that winds round like the thread of a screw is a helix. DNA has two strands winding together, so it is a double helix.
+
+The ladder is extremely narrow, about 2 nanometres wide. A nanometre is a millionth of a millimetre. The ladder makes one full turn about every 10 rungs.
 - e.g. A spiral staircase is a helix. DNA is like two spiral staircases winding round the same pole.
 - e.g. About 40,000 DNA ladders laid side by side would be as wide as one human hair.
-### The rungs are made of four bases, which we write as A, T, G and C · *defined*
+### The four bases · *defined*
+**In short:** The rungs are made of four kinds of base: A, T, G and C.
+
 **Definition:** A base is a small flat group of atoms attached to each sugar on a DNA strand. DNA has four kinds of base: adenine, thymine, guanine and cytosine, written A, T, G and C.
 
-Each sugar on a strand holds one small flat group of atoms that points inward, towards the other strand. These groups are called bases. DNA uses only four kinds. Their names are adenine, thymine, guanine and cytosine. Scientists write them as A, T, G and C. Along one strand the bases come in a particular order, for example A, A, T, G, C, T. The order differs from one stretch of DNA to another, and the order is where the information is. People often call the four bases the 'letters' of DNA. That is a helpful comparison. Remember that a base is a real group of atoms with a real shape. Nobody wrote the bases, and they are not marks on a page.
+We said the rungs hold the information. Let us see what a rung is made of.
+
+Each sugar on a strand has one small flat group of atoms pointing inward, towards the other strand. These are the bases. They come in a particular order along a strand, for example A, A, T, G, C, T.
+
+The order differs from one stretch of DNA to another, and the order is where the information is. With 4 choices at each place, just 2 places can be filled in 4 × 4 = 16 ways.
+
+People often call the four bases the 'letters' of DNA. That is a helpful comparison. But a base is a real group of atoms with a real shape. Nobody wrote the bases, and they are not marks on a page.
 - e.g. With only two signals, a dot and a dash, Morse code can send any message. With four bases in different orders, DNA can hold a vast amount of information.
 - e.g. A stretch of only 10 bases can be arranged in more than 10 lakh different orders.
-### The pairing rule: A always pairs with T, and G always pairs with C · *defined*
+### The pairing rule · *defined*
+**In short:** A always pairs with T. G always pairs with C.
+
 **Definition:** Each rung of the DNA ladder is a pair of bases, one from each strand. A pairs only with T. G pairs only with C. These are called base pairs.
 
-A rung of the ladder is two bases meeting in the middle, one from each strand. They do not pair at random. A pairs only with T. G pairs only with C. The reason is shape. A and G are larger bases, and T and C are smaller. A large one always meets a small one, so every rung is the same width and the ladder stays even. Within that, A fits T and G fits C, like matching pieces of a jigsaw. The two bases of a pair are held together by weak attractions, strong enough to hold and easy enough to undo. So if one strand reads A, T, G, G, C, the other strand must read T, A, C, C, G.
+Now we know the four bases. Next, how do the bases on the two strands fit together?
+
+Each rung is made where two bases meet in the middle, one from each strand. They do not pair at random. The reason is shape. A and G are larger bases, and T and C are smaller. A large one always meets a small one, so every rung is the same width and the ladder stays even.
+
+Within that, A fits T and G fits C, like matching pieces of a jigsaw. The two bases of a pair are held together by weak attractions, strong enough to hold and easy enough to undo.
+
+Try it. If one strand reads A, T, G, G, C, the other strand must read T, A, C, C, G.
 - e.g. If you know one strand reads G, A, T, the partner strand can only be C, T, A.
 - e.g. In 1950 the chemist Erwin Chargaff measured the bases in DNA from many living beings. The amount of A always equalled the amount of T, and G equalled C. He did not know why. The pairing rule explained it three years later.
-### Copying: the ladder unzips, and each half rebuilds the other half · *defined*
+### Copying DNA · *defined*
+**In short:** The ladder unzips, and each half builds a new partner.
+
 **Definition:** To copy DNA, a cell separates the two strands and builds a new partner strand on each, using the pairing rule. Each of the two resulting molecules has one old strand and one new strand.
 
-Because of the pairing rule, each strand holds all the information needed to make the other. That is how a cell copies DNA. First the ladder is opened down the middle, like a zip. Each rung splits into its two bases. Then, along each single strand, loose bases floating in the cell are matched in: a T opposite every A, a C opposite every G. Protein machines called enzymes do the opening and the matching. When they finish, there are two ladders where there was one. They are the same as each other and the same as the first. Each has one strand from the old ladder and one newly made strand. Two scientists in the United States, Matthew Meselson and Franklin Stahl, proved this half-old, half-new copying in 1958.
+The pairing rule has a big use. It means each strand holds all the information needed to make the other.
+
+Picture a zip. First the ladder is opened down the middle, and each rung splits into its two bases. Then, along each single strand, loose bases floating in the cell are matched in: a T opposite every A, a C opposite every G. Enzymes do the opening and the matching.
+
+When they finish, there are two ladders where there was one. They are the same as each other and the same as the first. Two scientists in the United States, Matthew Meselson and Franklin Stahl, proved this half-old, half-new copying in 1958.
 - e.g. In a bacterium, the copying machines add hundreds of bases every second.
 - e.g. In your body, DNA is copied every time a cell divides, such as when skin heals or a bone grows.
-### The DNA in one human cell is about two metres long and holds roughly 600 crore base pairs · *defined*
+### The genome · *defined*
+**In short:** One cell holds about 2 metres of DNA, roughly 600 crore base pairs.
+
 **Definition:** A genome is one complete set of a living being's DNA. One set of human DNA has roughly 300 crore base pairs. Most human cells carry two sets.
 
-One full set of a living being's DNA is called a genome. In a human, one set holds roughly 300 crore base pairs. Most of your cells hold two sets, so roughly 600 crore pairs. Stretched out, the DNA from a single cell would be about 2 metres long. It fits in a nucleus less than a hundredth of a millimetre wide, because the thread is so thin and is wound up tightly. Now think of all your cells together. The DNA in your whole body, laid end to end, would reach to the Sun and back many times. If you read out one base every second without stopping, one set would take about 95 years.
+Copying means copying everything. So how much DNA is there to copy?
+
+Picture a thread two metres long, about as tall as a door. The DNA from a single cell, stretched out, is that long. It fits in a nucleus less than a hundredth of a millimetre wide, because the thread is so thin and is wound up tightly.
+
+One full set of DNA is called a genome. Count the base pairs. A human set holds roughly 300 crore of them, and most cells hold two sets, so roughly 600 crore.
+
+Now think of all your cells together. The DNA in your whole body, laid end to end, would reach to the Sun and back many times. If you read out one base every second without stopping, one set would take about 95 years.
 - e.g. The first full reading of human DNA was a project by scientists in many countries. Most of it was finished in 2003, and the last gaps were filled in 2022.
 - e.g. A bacterium that lives in the human gut has about 46 lakh base pairs.
-### DNA is packed into chromosomes, and having more DNA does not make a being 'higher' · *defined*
+### Chromosomes · *defined*
+**In short:** DNA is wound into chromosomes. More DNA does not make a being 'higher'.
+
 **Definition:** A chromosome is one long DNA molecule wound round proteins into a compact package. Humans have 46 chromosomes in most cells, in 23 pairs.
 
-Two metres of thread in a tiny space would tangle. So the cell winds DNA round small protein spools, then coils the string of spools again and again. Each long DNA molecule packed this way is a chromosome. You have 46 in most cells, in 23 pairs. Other beings have other numbers. A rice plant has 24. A fruit fly has 8. The amount of DNA also varies widely, and not in the way people expect. A rare mountain plant of Japan, Paris japonica, has roughly 50 times as much DNA as a human. An onion has several times as much as we do. So neither the number of chromosomes nor the amount of DNA measures how complex or how 'advanced' a being is. No such ranking exists in the DNA.
-- e.g. A rice plant has more genes than a human by most counts.
+Two metres of thread in a tiny space would tangle. So how is DNA kept tidy?
+
+The cell winds DNA round small spools made of protein, then coils the string of spools again and again. Each long DNA molecule packed this way is a chromosome.
+
+You have 46 in most cells, in 23 pairs. Other beings have other numbers. A rice plant has 24. A fruit fly has 8.
+
+The amount of DNA also varies widely, and not as people expect. A rare mountain plant of Japan, Paris japonica, has roughly 50 times as much DNA as a human. An onion has several times as much as we do. So neither the number of chromosomes nor the amount of DNA measures how complex or 'advanced' a being is. No such ranking exists in the DNA.
 - e.g. The common banana plant has 33 chromosomes, in sets of three, which is one reason the fruits have no working seeds.
 - **Biologists of the mid-1900s:** They expected that 'more complex' beings would have more DNA. When measurements showed onions and some single-celled beings far ahead of humans, the surprise was given a name, the C-value paradox.
 - **Biologists today:** Most hold that much of the difference is DNA that has been copied and re-copied within the genome over time. They also point out that 'more complex' was never a clear measure. Every living kind has been evolving for the same length of time.
-### What is a gene? A useful word with no single agreed definition · *debated*
+### The gene · *debated*
+**In short:** A gene is a stretch of DNA that cells use to make a molecule.
+
 **Definition:** A gene is often defined as a stretch of DNA with the information to make one protein or one working RNA molecule. Scientists use several definitions, and none covers every case.
 
-Along the DNA there are stretches that cells use to make particular molecules. Such a stretch is called a gene. Humans have about 20,000 genes that carry information for proteins. This working meaning lets scientists find genes, count them and study what happens when one changes. But look closely and the edges blur. One stretch of DNA can be used to make several different proteins. Some genes overlap. Many stretches make RNA that is never turned into protein and still does a job. Switches that control a gene can lie far away along the DNA. And only about 1 or 2 bases in every 100 of human DNA lie in protein-making stretches at all. So 'gene' is a tool-word. It works well, and scientists still argue about what exactly it names.
+Chromosomes hold useful pieces, so scientists name them.
+
+Along the DNA there are stretches that cells use to make particular molecules. Such a stretch is called a gene. Humans have about 20,000 genes that carry information for proteins.
+
+This working meaning lets scientists find genes, count them and study what happens when one changes. Genes differ greatly in size, as the examples show.
+
+The word has a short history. Gregor Mendel gave us the idea in the 1860s, and Wilhelm Johannsen gave us the name in 1909.
 - e.g. The gene for the protein that carries oxygen in your blood is about 1,600 base pairs long. Some genes are over 20 lakh base pairs long.
-- e.g. A water flea, a tiny animal of ponds, has about 31,000 genes, many more than a human.
+- e.g. A rice plant has more genes than a human by most counts.
 - **Gregor Mendel, a monk who bred pea plants in the 1860s in what is now the Czech Republic:** He showed that traits such as flower colour are passed on by separate 'factors' that do not blend. He never saw one and did not know what they were made of. His work was little noticed for about 35 years.
 - **Wilhelm Johannsen, a Danish plant scientist, in 1909:** He made up the word 'gene' for Mendel's factors. He said plainly that the word was free of any theory about what a gene is. It was a label for something not yet understood.
+### Where 'gene' gets blurry · *debated*
+**In short:** Scientists use 'gene' as a tool-word. They still argue about what it names.
+
+**Definition:** A gene is often defined as a stretch of DNA with the information to make one protein or one working RNA molecule. Scientists use several definitions, and none covers every case.
+
+Now look closely at that working meaning. The edges blur.
+
+One stretch of DNA can be used to make several different proteins. Some genes overlap. Many stretches make RNA, a close relative of DNA, that is never turned into protein and still does a job. Switches that control a gene can lie far away along the DNA.
+
+Only about 1 or 2 bases in every 100 of human DNA lie in protein-making stretches at all.
+
+So 'gene' is a tool-word. It works well, and scientists still argue about what exactly it names.
+- e.g. A water flea, a tiny animal of ponds, has about 31,000 genes, many more than a human.
 - **Molecular biologists from the 1960s:** They defined a gene as a stretch of DNA that codes for one protein. This was clear and useful, and later findings showed many cases that do not fit.
 - **Philosophers and historians of biology, such as Evelyn Fox Keller:** She argued that the word 'gene' has done so many different jobs that it hides as much as it shows. She said the cell as a whole, and not the gene, should be at the centre of the picture.
-### Proteins do most of the work in a cell, and each is a chain folded into a shape · *defined*
-**Definition:** A protein is a molecule made of a chain of smaller units called amino acids, folded into a particular shape. Living beings use 20 kinds of amino acid. Proteins build, move, carry, signal and speed up the chemistry of the cell.
+### RNA, the messenger · *defined*
+**In short:** RNA is a working copy of a gene. It carries the information out of the nucleus.
 
-DNA holds information. Proteins do most of the work. A protein is a chain of small units called amino acids. There are 20 kinds, and a chain may have a few dozen or several thousand. The order of the amino acids makes the chain fold up into a particular shape, and the shape decides the job. Some proteins are building material, such as keratin in hair, nails, feathers and horns. Some carry things, such as haemoglobin, which carries oxygen in red blood cells. Some are enzymes, which are proteins that speed up chemical changes. The enzyme amylase in your saliva starts breaking down the starch in rice as you chew. Muscles pull because protein strands slide past each other. A human body makes many thousands of kinds of protein.
-- e.g. Chew plain cooked rice or a piece of chapati for a full minute without swallowing. It usually begins to taste slightly sweet, because amylase is breaking starch into sugars.
-- e.g. Silk is a protein made by silkworms. Spider web is a protein too.
-### RNA carries a working copy of a gene out of the nucleus · *defined*
 **Definition:** RNA is a molecule similar to DNA but usually with a single strand. RNA uses the base uracil, written U, where DNA uses T. Messenger RNA is a copy of one gene that carries the gene's information from the DNA to the place where proteins are made.
 
-DNA stays in the nucleus. Proteins are made outside it. So the cell needs a go-between, and that is RNA. RNA is built like one strand of DNA, with two differences. The sugar is slightly different. And where DNA has the base T, RNA has a base called uracil, written U. When a cell needs a protein, the DNA ladder is opened at that gene only. An enzyme builds an RNA strand along one side, using the pairing rule. This RNA is called messenger RNA. The messenger RNA leaves the nucleus, and the DNA closes again, unchanged. A cell can make thousands of messenger RNA copies of a gene when much protein is needed, and none when no protein is needed. Messenger RNA molecules last minutes to hours and are then taken apart.
+A gene sits in the nucleus, and proteins are made outside it. So the information must travel while the DNA stays.
+
+The go-between is RNA. RNA is built like one strand of DNA, with two differences. The sugar is slightly different. And in place of the base T, RNA has a base called uracil, written U.
+
+When a cell needs a protein, the DNA ladder is opened at that gene only. An enzyme builds an RNA strand along one side, using the pairing rule. This RNA is called messenger RNA. It leaves the nucleus, and the DNA closes again, unchanged.
+
+A cell can make thousands of messenger RNA copies of a gene when much protein is needed, and none when no protein is needed. The copies last minutes to hours and are then taken apart.
 - e.g. A cook copies one recipe from a big family recipe book onto a slip of paper and takes the slip to the stove. The book stays safe on the shelf. This comparison is useful and limited, as a later card explains.
-- e.g. Cells in your pancreas make great numbers of messenger RNA copies of the insulin gene after a meal.
-### Three bases stand for one amino acid: the genetic code, and Har Gobind Khorana's part in reading it · *defined*
+- e.g. Cells in your pancreas make great numbers of messenger RNA copies of the insulin gene after a meal. Insulin is the substance that controls the sugar in your blood.
+### Codons and the genetic code · *defined*
+**In short:** Three bases in a row stand for one amino acid.
+
 **Definition:** A codon is a group of three bases in a row on messenger RNA. Each codon stands for one amino acid, or for 'stop'. The table that says which codon stands for which amino acid is called the genetic code.
 
-How does an order of four kinds of base become an order of 20 kinds of amino acid? The cell reads the messenger RNA three bases at a time. Each group of three is called a codon. Four bases taken three at a time give 64 possible codons. Of these, 61 stand for amino acids, and 3 mean 'stop'. So most amino acids have more than one codon. In 1961 Marshall Nirenberg and Heinrich Matthaei in the United States made an RNA of only U bases. It gave a protein of only one amino acid. That was the first codon read. Har Gobind Khorana was born in a village in Punjab and studied in Lahore. He then built RNA molecules with exact repeating orders and worked out many more codons. He shared the Nobel Prize in 1968.
+Messenger RNA carries an order of four bases. A protein needs an order of 20 kinds of amino acid. How does one become the other?
+
+The cell reads the messenger RNA three bases at a time. Each group of three is a codon. Four bases taken three at a time give 4 × 4 × 4 = 64 possible codons. Of these, 61 stand for amino acids, and 3 mean 'stop'. So most amino acids have more than one codon.
+
+How did anyone find which codon means what? In 1961 Marshall Nirenberg and Heinrich Matthaei in the United States made an RNA of only U bases. It gave a protein of only one amino acid. That was the first codon read.
 - e.g. The codon A, U, G stands for the amino acid methionine and also means 'start here'.
+### Khorana and the code · *defined*
+**In short:** An Indian-born scientist helped work out the rest of the code.
+
+**Definition:** Har Gobind Khorana built RNA molecules with exact repeating orders of bases and used them to work out many of the codons.
+
+Only one codon was known so far. Many more were still to be found.
+
+Har Gobind Khorana was born in a village in Punjab and studied in Lahore. He then built RNA molecules with exact repeating orders of bases and worked out many more codons. He shared the Nobel Prize in 1968.
 - e.g. In the 1970s Khorana's team built the first working gene made wholly in a laboratory.
-### The ribosome builds the protein, and Venki Ramakrishnan helped show how · *defined*
+### The ribosome · *defined*
+**In short:** A ribosome reads messenger RNA and builds the protein.
+
 **Definition:** A ribosome is a machine in the cell, made of RNA and protein. It reads messenger RNA and joins amino acids in the right order to make a protein.
 
-The reading is done by a ribosome, a large cluster of RNA and proteins. Every cell has many thousands. The messenger RNA threads through the ribosome. Small RNA molecules called transfer RNAs bring in the amino acids. Each transfer RNA carries one amino acid and has three bases that pair with one codon. So the pairing rule is at work again. The ribosome joins each new amino acid to the growing chain and moves on three bases. At a 'stop' codon the finished chain is let go and folds into shape. The exact shape of the ribosome was worked out about the year 2000. The work was done by Ada Yonath of Israel, Thomas Steitz of the United States and Venkatraman Ramakrishnan. Ramakrishnan was born in Chidambaram in Tamil Nadu. They shared the Nobel Prize in 2009.
+The codons are read, but where? In a machine called the ribosome.
+
+The messenger RNA threads through a ribosome, a large cluster of RNA and proteins. Every cell has many thousands. Small RNA molecules called transfer RNAs bring in the amino acids. Each transfer RNA carries one amino acid and has three bases that pair with one codon. So the pairing rule is at work again.
+
+The ribosome joins each new amino acid to the growing chain and moves on three bases. At a 'stop' codon the finished chain is let go and folds into shape.
 - e.g. A ribosome in a bacterium adds roughly 15 to 20 amino acids each second.
+### Seeing the ribosome · *defined*
+**In short:** Three scientists worked out the ribosome's shape. One was born in Tamil Nadu.
+
+**Definition:** The exact shape of the ribosome was worked out about the year 2000 by Ada Yonath, Thomas Steitz and Venkatraman Ramakrishnan.
+
+We know what the ribosome does. Who showed what it looks like?
+
+Its exact shape was worked out about the year 2000. The work was done by Ada Yonath of Israel, Thomas Steitz of the United States and Venkatraman Ramakrishnan. Ramakrishnan was born in Chidambaram in Tamil Nadu. They shared the Nobel Prize in 2009.
+
+Knowing the shape helps doctors. Many antibiotics work by jamming the ribosomes of bacteria.
 - e.g. Many antibiotics, the medicines that act against bacteria, work by jamming the ribosomes of bacteria while mostly leaving human ribosomes alone.
-### Nearly all life on Earth uses the same genetic code · *defined*
+### One code for all life · *defined*
+**In short:** Nearly all life on Earth reads DNA with the same code.
+
 **Definition:** The same codons stand for the same amino acids in almost every living being, from bacteria to banyan trees to humans.
 
-Here is one of the most striking facts in biology. The codon table is nearly the same in every living being ever tested. A codon that means a certain amino acid in a bacterium means the same in a tiger, a mushroom, a paddy plant and you. There is no chemical reason the table had to be this one. Many other tables would work. The simplest explanation is that all life on Earth descends from the same early ancestors, who already used this table. The shared code has a practical result. A gene moved from one being to another can still be read. Since about 1980, the human gene for insulin has been placed in bacteria or yeast, who then make human insulin. Most people with diabetes who need insulin now use insulin made this way.
+Is this code the same in every being? Nearly, and that is striking.
+
+The codon table is nearly the same in every living being ever tested. A codon that means a certain amino acid in a bacterium means the same in a tiger, a mushroom, a paddy plant and you.
+
+There is no chemical reason the table had to be this one. Many other tables would work. The simplest explanation is that all life on Earth descends from the same early ancestors, who already used this table.
+
+The shared code has a practical result. A gene moved from one being to another can still be read. Since about 1980, the human gene for insulin has been placed in bacteria or yeast, who then make human insulin. Most people with diabetes who need insulin now use this kind.
 - e.g. Human DNA and chimpanzee DNA match at about 98 to 99 bases in every 100.
 - e.g. You share many genes with yeast, the tiny fungus that makes bread dough rise. Some jobs inside a cell have stayed the same for a very long time.
 - e.g. A few small exceptions exist. The tiny energy-producing parts inside our cells, called mitochondria, read a few codons differently.
-### 'Code', 'letters', 'instructions' and 'blueprint' are comparisons, and each one breaks somewhere · *idea*
-**Definition:** A metaphor is a way of describing one thing by comparing it with another. The words used for DNA, such as code, letters, instructions and blueprint, are metaphors borrowed from human writing and building.
+### Switching genes on and off · *defined*
+**In short:** Every cell has the same DNA. Each kind of cell uses different genes.
 
-This lesson has used the words letters, code, read and information. All are borrowed from human writing. They help, and they can mislead. Nobody wrote DNA, and nobody reads DNA. Molecules fit together by shape and electric attraction, and the result is as if a message were read. 'Blueprint' is worse. A blueprint is a small picture of the finished house. DNA holds no picture of a body. No stretch of DNA matches your nose. 'Recipe' is closer, because a recipe lists steps and not the finished dish. Even that fails, because a recipe needs a cook, and DNA has no cook outside the cell. The cell that uses the DNA was itself built using DNA. Every picture we have is partial. Scientists have no single agreed way to say what DNA is to a living being.
-- e.g. DNA by itself in a test tube does nothing at all. Only inside a living cell is DNA copied and used.
-- e.g. The same DNA in a caterpillar and in the butterfly that the caterpillar becomes is used in very different ways.
-- **Erwin Schrödinger, a physicist, in his 1944 book 'What Is Life?':** Before anyone knew DNA's structure, he suggested that heredity is carried by a molecule holding a 'code-script'. The idea inspired many physicists to enter biology. The code picture has shaped the field ever since.
-- **Barbara McClintock, an American geneticist, in her Nobel lecture of 1983:** She described the genome as a highly sensitive organ of the cell, which senses unusual events and responds to them. In her picture DNA is not a fixed script. DNA is a part of the cell that the cell reworks.
-- **Denis Noble, a British biologist who studies the heart:** He argues that DNA is more like a set of organ pipes than a program. The pipes do nothing until the whole organism plays them, and which are played depends on the organism and the surroundings.
-- **Many working molecular biologists:** They answer that the code and information words are more than loose talk. The codon table really is a code in the exact sense of the word, and treating DNA as information has led to real medicines.
-### Every cell in a body has the same DNA and uses different parts of it · *defined*
 **Definition:** Gene regulation is the way a cell controls which genes are in use, when, and how strongly. Different kinds of cell use different sets of genes from the same DNA.
 
-A nerve cell and a skin cell in your body look and act nothing alike. Yet both hold the same DNA. The difference is in which genes each cell uses. A skin cell makes a lot of keratin and no haemoglobin. A cell that will become a red blood cell does the opposite. Cells switch genes on and off using proteins that attach to DNA near a gene. They also use small chemical tags placed on the DNA and on its spools. The switching responds to signals from neighbouring cells, to food, to light, to stress. In 1961 two French scientists, François Jacob and Jacques Monod, showed the first such switch in a bacterium. The bacterium makes the enzymes for digesting milk sugar only when milk sugar is present. A bacterium senses the food around them and responds.
+Same DNA, different cells. How?
+
+A nerve cell and a skin cell look and act nothing alike. The difference is in which genes each cell uses. A skin cell makes a lot of keratin and no haemoglobin. A cell that will become a red blood cell does the opposite.
+
+Cells switch genes on and off using proteins that attach to DNA near a gene. They also use small chemical tags placed on the DNA and on its spools. The switching responds to signals from neighbouring cells, to food, to light, to stress.
+
+In 1961 two French scientists, François Jacob and Jacques Monod, showed the first such switch in a bacterium. The bacterium senses the food around them and responds: it makes the enzymes for digesting milk sugar only when milk sugar is present.
 - e.g. In the 1940s Barbara McClintock found, in maize plants, pieces of DNA that move from place to place and switch nearby genes on or off. Many scientists doubted her for years. She won the Nobel Prize in 1983.
 - e.g. Worker bees and a queen bee can have the same DNA. A larva fed royal jelly throughout uses her genes differently and grows into a queen.
-### Heredity: DNA is passed on, and DNA alone does not settle who anyone becomes · *defined*
+### Code and letters · *idea*
+**In short:** 'Code' and 'letters' are comparisons. Nobody wrote or reads DNA.
+
+**Definition:** A metaphor is a way of describing one thing by comparing it with another. The words used for DNA, such as code, letters, instructions and blueprint, are metaphors borrowed from human writing and building.
+
+We have used words like letters, code, read and information. All are borrowed from human writing. They help, and they can mislead.
+
+Nobody wrote DNA, and nobody reads DNA. Molecules fit together by shape and electric attraction, and the result is as if a message were read.
+
+Every picture we have is partial. Scientists have no single agreed way to say what DNA is to a living being.
+- e.g. DNA by itself in a test tube does nothing at all. Only inside a living cell is DNA copied and used.
+- **Erwin Schrödinger, a physicist, in his 1944 book 'What Is Life?':** Before anyone knew DNA's structure, he suggested that heredity is carried by a molecule holding a 'code-script'. The idea inspired many physicists to enter biology. The code picture has shaped the field ever since.
+- **Many working molecular biologists:** They answer that the code and information words are more than loose talk. The codon table really is a code in the exact sense of the word, and treating DNA as information has led to real medicines.
+### Blueprint and recipe · *idea*
+**In short:** A blueprint or a recipe is a comparison too, and each one breaks.
+
+**Definition:** A blueprint is a small picture of a finished house, and a recipe is a list of steps. DNA is neither.
+
+'Blueprint' is a worse word than 'letters'. A blueprint is a small picture of the finished house. DNA holds no picture of a body. No stretch of DNA matches your nose.
+
+'Recipe' is closer, because a recipe lists steps and not the finished dish. Even that fails, because a recipe needs a cook, and DNA has no cook outside the cell. The cell that uses the DNA was itself built using DNA.
+- e.g. The same DNA in a caterpillar and in the butterfly that the caterpillar becomes is used in very different ways.
+- **Barbara McClintock, an American geneticist, in her Nobel lecture of 1983:** She described the genome as a highly sensitive organ of the cell, which senses unusual events and responds to them. In her picture DNA is not a fixed script. DNA is a part of the cell that the cell reworks.
+- **Denis Noble, a British biologist who studies the heart:** He argues that DNA is more like a set of organ pipes than a program. The pipes do nothing until the whole organism plays them, and which are played depends on the organism and the surroundings.
+### Heredity · *defined*
+**In short:** DNA is passed on, and DNA alone does not decide who anyone becomes.
+
 **Definition:** Heredity is the passing of DNA from one generation to the next. A trait is a feature of a living being, such as height or eye colour. Most traits result from many genes acting together with the surroundings in which the being grows.
 
-A new human starts when an egg cell and a sperm cell join. Each brings one set of DNA. The two people those cells came from are called the biological parents. The people who raise a child are that child's family, whether or not they share DNA. Families are made in many ways. Shared DNA is why relatives by birth often look alike. But DNA does not fix an outcome. Height depends on thousands of small differences in DNA and also on food, illness and sleep in childhood. Identical twins begin with the same DNA and still differ in fingerprints, handwriting, tastes and health. The language you speak, the songs you know and what you care about are not in DNA at all. Almost no trait has a single gene 'for' it.
+Your DNA came from somewhere. Where?
+
+A new human starts when an egg cell and a sperm cell join. Each brings one set of DNA. The two people those cells came from are the biological parents. The people who raise a child are that child's family, whether or not they share DNA. Families are made in many ways.
+
+Shared DNA is why relatives by birth often look alike. But DNA does not fix an outcome. Height depends on thousands of small differences in DNA and also on food, illness and sleep in childhood. Identical twins begin with the same DNA and still differ in fingerprints, handwriting, tastes and health.
+
+The language you speak, the songs you know and what you care about are not in DNA at all. Almost no trait has a single gene 'for' it.
 - e.g. Children in many countries today are taller than children were about a hundred years ago. DNA did not change that fast. Food and health did.
 - e.g. A hydrangea bush grows blue flowers in one kind of soil and pink in another, from the same DNA.
 - e.g. In some turtles and crocodiles, the temperature of the nest decides if an egg hatches as a female or a male.
 - **Francis Galton, in England in the late 1800s:** He made the pair 'nature' and 'nurture' famous, set them against each other as two rival causes and held that nature mattered far more. He founded eugenics, a movement to control who could have children. It led to great cruelty in many countries and is now rejected as both bad science and a moral wrong.
 - **Most geneticists today:** They hold that asking 'is it genes or surroundings?' is like asking if a rectangle's area comes from its length or its width. Every trait needs both, working together all through life.
-### Copying mistakes happen, and most do nothing · *defined*
+### Mutations · *defined*
+**In short:** Copying mistakes happen. Most do nothing.
+
 **Definition:** A mutation is a change in the order of bases in DNA. Mutations happen through copying mistakes and through damage, for example from ultraviolet light.
 
-The copying machines of the cell are very accurate, and they check their own work. Even so, roughly one wrong base is left for every 10 to 100 crore copied. A change in the order of bases is called a mutation. Each of us is born with about sixty or seventy new ones that neither biological parent had. Most do nothing, because they fall where a change makes no difference. A few cause harm. A few help. One example is well known in India. A change of a single base in the haemoglobin gene makes red blood cells that can bend into a curved shape. A person with two copies of the changed gene has sickle cell disease, which causes pain and needs medical care. A person with one copy is usually healthy and is partly protected against malaria.
-- e.g. Sickle cell disease is more common among communities whose ancestors lived for long in places with malaria. These include many Adivasi communities in central India and in the Nilgiris.
+DNA is copied very accurately. Is it ever copied wrongly?
+
+The copying machines of the cell are very accurate, and they check their own work. Even so, roughly one wrong base is left for every 10 to 100 crore copied. Biologists call each such change a mutation.
+
+Each of us is born with about sixty or seventy new ones that neither biological parent had. Most do nothing, because they fall where a change makes no difference. A few cause harm. A few help.
 - e.g. Mutations are also the source of all the variety that evolution works with. Without copying mistakes, life could not have changed over time.
-### All humans share almost all their DNA, and DNA gives no ground for ranking people · *defined*
+### Sickle cell disease · *defined*
+**In short:** One changed base can change a protein, and a person's health.
+
+**Definition:** One changed base in the haemoglobin gene can bend red blood cells into a curved shape. Two copies of the changed gene cause sickle cell disease.
+
+Here is a change of one base that matters to many families in India.
+
+A change of a single base in the haemoglobin gene makes red blood cells that can bend into a curved shape. A person with two copies of the changed gene has sickle cell disease, which causes pain and needs medical care. A person with one copy is usually healthy and is partly protected against malaria.
+- e.g. Sickle cell disease is more common among communities whose ancestors lived for long in places with malaria. These include many Adivasi communities in central India and in the Nilgiris.
+### We share nearly all our DNA · *defined*
+**In short:** All humans share almost all their DNA. It gives no ground for ranking people.
+
 **Definition:** Any two humans match at about 99.6 to 99.9 bases in every 100. Most of the small variation that exists is found within every population, not between populations.
 
-Any two people on Earth have DNA that matches at about 99.6 to 99.9 bases in every 100. In 1972 the geneticist Richard Lewontin showed that about 85 parts in every 100 of all human variation is found between individuals inside any one population. Only a small part separates populations from different regions. Two neighbours can differ more from each other than either does from someone across the world. Skin colour depends on a small number of genes and changed many times as people moved to sunnier or cloudier places. It says nothing about other traits. There is no gene for a race, a caste, a religion or a nation. These are groupings made by people. In the past, false claims about heredity were used to treat some people as lesser. The DNA gives no support to any such ranking.
+How alike are people?
+
+Nearly every base is the same in any two people. In 1972 the geneticist Richard Lewontin showed that about 85 parts in every 100 of all human variation is found between individuals inside any one population. Only a small part separates populations from different regions. Two neighbours can differ more from each other than either does from someone across the world.
+
+Skin colour depends on a small number of genes and changed many times as people moved to sunnier or cloudier places. It says nothing about other traits. There is no gene for a race, a caste, a religion or a nation. These are groupings made by people. In the past, false claims about heredity were used to treat some people as lesser. The DNA gives no support to any such ranking.
 - e.g. A study in 2009 found that most groups in India descend from a mixture of the same ancient populations. It was done by scientists from Hyderabad and the United States. Kumarasamy Thangaraj and Lalji Singh were among them.
 - e.g. The DNA of living people shows that all humans descend from ancestors who lived in Africa.
-### Photo 51: how Rosalind Franklin and Raymond Gosling caught the shape of DNA · *defined*
+### Seeing DNA with X-rays · *defined*
+**In short:** DNA is too thin to see, so Franklin and Gosling used X-rays.
+
+**Definition:** X-rays are light with waves short enough to bounce off rows of atoms. Rosalind Franklin and Raymond Gosling shone a narrow X-ray beam through fine DNA fibres at King's College London.
+
+We have drawn the DNA ladder as if we could see it. In fact DNA is far too thin to see with a light microscope. In the early 1950s the best tool was X-rays.
+
+Rosalind Franklin was an expert in this method. At King's College London, she and her student Raymond Gosling pulled DNA into fine fibres. They kept the air around the fibres damp and shone a narrow X-ray beam through them for many hours.
+- e.g. Franklin had also shown that the phosphate parts of DNA must be on the outside of the molecule, where water can reach them. An earlier model by others had put them in the middle.
+### Photo 51 · *defined*
+**In short:** The picture's pattern of smudges showed that DNA is a helix.
+
 **Definition:** Photo 51 is an X-ray picture of DNA fibres taken in May 1952 at King's College London by Raymond Gosling, working under Rosalind Franklin. Its pattern showed that DNA is a helix.
 
-DNA is far too thin to see with a light microscope. In the early 1950s the best tool was X-rays. X-rays are light with waves short enough to bounce off rows of atoms. Rosalind Franklin was an expert in this method. At King's College London, she and her student Raymond Gosling pulled DNA into fine fibres. They kept the air around the fibres damp and shone a narrow X-ray beam through them for many hours. In May 1952 they got an unusually clear picture, numbered 51. It is not a picture of a ladder. It is a pattern of dark smudges in the form of an X, with gaps in a regular order. A helix scatters X-rays into exactly such an X. From the spacing, Franklin worked out the width of the helix and the distance for one full turn.
-- e.g. Franklin had also shown that the phosphate parts of DNA must be on the outside of the molecule, where water can reach them. An earlier model by others had put them in the middle.
+So what did the X-rays show?
+
+In May 1952 Franklin and Gosling got an unusually clear picture, numbered 51. It is not a picture of a ladder. It is a pattern of dark smudges in the form of an X, with gaps in a regular order.
+
+A helix scatters X-rays into exactly such an X. From the spacing, Franklin worked out the width of the helix and the distance for one full turn.
 - e.g. Shine a laser pointer through the coiled spring of a ball pen, and the pattern on a far wall is an X much like Photo 51. This is a demonstration for a science centre or school, because laser light must never reach anyone's eyes.
-### Who found the double helix? Four names, one prize and a long argument about credit · *debated*
+### Who found the double helix? · *debated*
+**In short:** Four names, one prize and a long argument about credit.
+
 **Definition:** James Watson and Francis Crick proposed the double helix model in 1953. They used X-ray results from Rosalind Franklin, Raymond Gosling and Maurice Wilkins. Historians disagree about how to describe Franklin's part and how she was treated.
 
-In Cambridge, James Watson and Francis Crick were trying to build a model of DNA from card and metal. They did no X-ray work themselves. In January 1953 Maurice Wilkins, Franklin's colleague at King's, showed Watson Photo 51. Historians report that Franklin was not told, though accounts differ on this. Crick was also shown a report with Franklin's measurements, passed on by a senior scientist. With these and with Chargaff's base amounts, Watson and Crick found the pairing rule and built the correct model. In April 1953 the journal Nature printed three papers together: Watson and Crick's, one from Wilkins's group, and one by Franklin and Gosling. Franklin went on to do important work on viruses. She died of cancer in 1958, aged 37. In 1962 Watson, Crick and Wilkins received the Nobel Prize, which is not awarded after death.
+Photo 51 led towards the model. Who built it?
+
+In Cambridge, Watson and Crick were building a model of DNA from card and metal. They did no X-ray work themselves. In January 1953 Maurice Wilkins, Franklin's colleague at King's, showed Watson Photo 51. Historians report that Franklin was not told, though accounts differ. Crick was also shown a report with Franklin's measurements, passed on by a senior scientist.
+
+With these and with Chargaff's base amounts, they found the pairing rule and built the correct model. In April 1953 the journal Nature printed three papers together: theirs, one from Wilkins's group, and one by Franklin and Gosling.
+
+Franklin went on to do important work on viruses. She died of cancer in 1958, aged 37. In 1962 Watson, Crick and Wilkins received the Nobel Prize, which is not awarded after death.
 - e.g. Watson's 1968 book described Franklin in a belittling way. Many who knew her said the picture was unfair.
 - e.g. Raymond Gosling, the student who took the photograph, is left out of most tellings.
 - **The view made widely known by Anne Sayre's 1975 biography of Franklin:** Franklin's data were used without her knowledge or consent and without proper credit. She worked in a place where women scientists were not treated as equals. She was denied recognition that was hers.
 - **The historians Matthew Cobb and Nathaniel Comfort, writing in 2023 after studying old letters and a draft news article:** They argue Franklin was not a victim who failed to understand her own photograph. She was an equal contributor, close to the answer herself, and the four were seen at the time as two teams reaching one result. They say this honours her more.
 - **James Watson and Francis Crick in later years:** Both are reported to have said later that her data were important to their model. Crick is reported to have said that she was only two steps from the structure herself.
-### RNA can do work as well as carry information, which may be a clue to how life began · *idea*
+### The RNA world · *idea*
+**In short:** RNA can carry information and also do work. It may be a clue to how life began.
+
 **Definition:** The RNA world is the idea that early life used RNA both to store information and to speed up chemical changes. DNA and proteins took over those jobs later.
 
-Life today has a chicken-and-egg problem. DNA is copied by proteins. Proteins are made using DNA. Which came first? In the early 1980s Thomas Cech and Sidney Altman each found RNA molecules that act like enzymes. They speed up chemical changes with no protein involved. Later the very centre of the ribosome, where amino acids are joined, was found to be made of RNA and not protein. So RNA can hold information, like DNA, and do work, like a protein. That suggests an answer. Perhaps the earliest life used RNA for both jobs. This idea is called the RNA world. It is a serious hypothesis and not a settled fact. Nobody has yet made RNA that fully copies itself in a laboratory, and how the first RNA formed is unknown.
+RNA may have had a bigger role long ago.
+
+Life today has a chicken-and-egg problem. DNA is copied by proteins. Proteins are made using DNA. Which came first?
+
+In the early 1980s Thomas Cech and Sidney Altman each found RNA molecules that act like enzymes. They speed up chemical changes with no protein involved. Later the very centre of the ribosome, where amino acids are joined, was found to be made of RNA and not protein.
+
+So RNA can hold information, like DNA, and do work, like a protein. Perhaps the earliest life used RNA for both jobs. This idea is called the RNA world. It is a serious hypothesis and not a settled fact. Nobody has yet made RNA that fully copies itself in a laboratory, and how the first RNA formed is unknown.
 - e.g. Cech and Altman shared the Nobel Prize in 1989.
 - e.g. Vaccines made of messenger RNA were first widely used in 2020. They rest on decades of work by Katalin Karikó, a Hungarian-born scientist whose research was long refused funding, and Drew Weissman. The two shared a Nobel Prize in 2023.
 - **Supporters of the RNA world, a name given by Walter Gilbert in 1986:** RNA is the only molecule known that can both carry hereditary information and act as an enzyme. The RNA at the heart of the ribosome looks like a leftover from that time.
 - **Supporters of 'metabolism first', such as Günter Wächtershäuser:** RNA is too delicate and too hard to make without living cells. They propose that cycles of simple chemical reactions came first, on mineral surfaces, perhaps at hot vents in the sea floor. Information molecules came later.
-### Viruses carry DNA or RNA, and whether they are alive is an open question · *debated*
+### Viruses · *debated*
+**In short:** Viruses carry DNA or RNA. Whether they are alive is an open question.
+
 **Definition:** A virus is a very small package of DNA or RNA inside a coat of protein. A virus can be copied only inside a living cell.
 
-A virus is DNA or RNA wrapped in protein, sometimes with an outer skin of fat. Viruses are far smaller than cells. A virus has no ribosomes and cannot make proteins alone. When a virus enters a cell, the cell's own machinery reads the virus's DNA or RNA and builds new viruses. The viruses that cause influenza, measles and COVID-19 carry RNA. The coronavirus has about 30,000 bases, compared with our 300 crore pairs. Are viruses alive? They carry hereditary information, they evolve and they multiply. But outside a cell they do nothing at all. Scientists use the word 'life' every day, and there is no agreed definition of it. Viruses sit right on the edge of every definition that has been offered.
+DNA and RNA turn up in one more place: viruses.
+
+Think of a virus as a small parcel of DNA or RNA. Some have an outer skin of fat. Viruses are far smaller than cells. A virus has no ribosomes and cannot make proteins alone. When a virus enters a cell, the cell's own machinery reads the virus's DNA or RNA and builds new viruses.
+
+The viruses that cause influenza, measles and COVID-19 carry RNA. The coronavirus has about 30,000 bases, compared with our 300 crore pairs.
+
+Are viruses alive? They carry hereditary information, they evolve and they multiply. But outside a cell they do nothing at all. Scientists use the word 'life' every day, and there is no agreed definition of it. Viruses sit right on the edge of every definition that has been offered.
 - e.g. Most viruses on Earth infect bacteria. A spoonful of sea water holds many lakhs of them.
 - e.g. A small part of human DNA, about 8 parts in every 100, is the remains of viruses that entered our ancestors' DNA long ago. One such piece is now used by our bodies to help form the placenta.
 - **Biologists who say viruses are not alive:** A living being carries out their own chemistry and makes their own proteins. Viruses do neither. They are better described as travelling pieces of genetic information.
 - **Biologists who say viruses are alive, such as Patrick Forterre in France:** A virus should be judged while active inside a cell, where the infected cell becomes a virus-making being. Some giant viruses, found from 2003 onward, carry more genes than some bacteria.
 - **Biologists who see 'alive' as a matter of degree:** They say the question shows that 'alive' is not a yes-or-no matter. Nature has no sharp line there, and the line is one we draw.
-### People can now read and change DNA, and must decide how far to go · *debated*
+### Reading and changing DNA · *debated*
+**In short:** People can now read DNA and change it. They must decide how far to go.
+
 **Definition:** DNA sequencing is reading the order of bases in DNA. Gene editing is changing chosen bases in the DNA of a living cell. A widely used editing tool is called CRISPR.
 
-Reading DNA is now quick. The first human genome took over ten years and a huge budget. Today a machine can read one in a day or less. Reading DNA helps doctors find the cause of some illnesses. In India, the scientist Lalji Singh brought DNA fingerprinting into use in the late 1980s, in Hyderabad. It can identify a person, or a tiger from a dropping. In 2012 Jennifer Doudna and Emmanuelle Charpentier showed how to change DNA at a chosen place. They used CRISPR, a tool bacteria themselves use to cut the DNA of invading viruses. They won the Nobel Prize in 2020. The first treatment made with it for sickle cell disease was approved in the UK in 2023. Changing the DNA of a human embryo is different, because the change would pass to all later generations.
+What can people do with DNA?
+
+Reading DNA is quick now. The first human genome took over ten years and a huge budget. Today a machine reads one in a day or less. It helps doctors find the cause of some illnesses. In India, the scientist Lalji Singh brought DNA fingerprinting into use in the late 1980s, in Hyderabad. It can identify a person, or a tiger from a dropping.
+
+In 2012 Jennifer Doudna and Emmanuelle Charpentier showed how to change DNA at a chosen place. They used CRISPR, a tool bacteria themselves use to cut the DNA of invading viruses. They won the Nobel Prize in 2020. The UK approved the first treatment made with it, for sickle cell disease, in 2023.
+
+A change to a human embryo is different: it would pass to all later generations.
 - e.g. In 2018 a scientist in China, He Jiankui, announced the birth of babies whose DNA he had edited as embryos. Scientists around the world condemned it as unsafe and wrong, and a court sent him to prison.
 - e.g. Wildlife scientists in India identify individual tigers and elephants from DNA in their droppings, without disturbing the animals.
 - **Many doctors and families living with inherited illnesses:** If a serious disease can be prevented safely, it would be wrong not to. Editing body cells of one patient, with consent, is already helping people.
