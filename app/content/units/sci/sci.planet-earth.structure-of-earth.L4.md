@@ -74,160 +74,337 @@
 - **Evidence**: Facts you can check that help to show if an idea is true. *e.g.* The missing S waves are evidence that the outer core is liquid.
 
 ## Explanations
-### Nobody has seen deeper than about 12 kilometres into the Earth · *defined*
+### Deepest hole · *defined*
+**In short:** Nobody has dug deeper than about 12 kilometres, and the Earth is 6,400 kilometres deep.
+
 **Definition:** The Earth is a ball about 6,400 kilometres from surface to centre. The deepest hole ever drilled reaches about 12 kilometres.
 
-The deepest hole in the world is the Kola Superdeep Borehole in the far north of Russia. Soviet engineers drilled there for about twenty years and stopped in 1989 at a little over 12 kilometres. The hole is only about as wide as a dinner plate. Twelve kilometres sounds deep. Now compare it with the distance to the centre of the Earth, about 6,400 kilometres. The hole goes about one five-hundredth of the way. If the Earth were an apple, the hole would not get through the skin. So everything we know about the deep Earth comes from clues, because nobody has been there to look.
+Start with a question: what is inside the Earth? Nobody has gone to look, and here is why.
+
+The deepest hole in the world is the Kola Superdeep Borehole in the far north of Russia. Soviet engineers drilled there for about twenty years and stopped in 1989 at a little over 12 kilometres. The hole is only about as wide as a dinner plate.
+
+Twelve kilometres sounds deep. Now compare it with the distance to the centre of the Earth, about 6,400 kilometres. The hole goes about one five-hundredth of the way. If the Earth were an apple, the hole would not get through the skin.
+
+So everything we know about the deep Earth comes from clues, because nobody has been there to look.
 - e.g. The deepest mines are gold mines in South Africa, which go about 4 kilometres down.
 - e.g. The Kolar Gold Fields in Karnataka were among the deepest mines of their time. Miners there worked more than 3 kilometres below the ground.
 - e.g. Scientists in India have drilled a research hole about 3 kilometres deep near Koyna in Maharashtra, to study the rock where earthquakes begin.
-### The rock gets hotter the deeper you go · *defined*
+### Heat inside the Earth · *defined*
+**In short:** The deeper you go, the hotter the rock.
+
 **Definition:** In the upper part of the Earth, the temperature of the rock rises by about 25 to 30 degrees Celsius for each kilometre of depth.
 
-Miners were the first to notice that deep rock is hot. In the deep levels of the Kolar Gold Fields, the rock was hot enough to burn a hand, and cool air had to be pumped down. At the bottom of the Kola hole the rock was reported to be at least 180 degrees Celsius, much hotter than the drillers had planned for. Reports say the heat and pressure made the rock there behave like a soft paste, and the hole kept closing. That is one reason the drilling stopped. So there is a great deal of heat inside the Earth. It leaks out slowly through the ground everywhere, and quickly through hot springs and volcanoes.
+Our first clue is heat. Miners were the first to notice that deep rock is hot.
+
+In the deep levels of the Kolar Gold Fields, the rock was hot enough to burn a hand, and cool air had to be pumped down. At the bottom of the Kola hole the rock was reported to be at least 180 degrees Celsius, much hotter than the drillers had planned for.
+
+Reports say the heat and pressure made the rock there behave like a soft paste, and the hole kept closing. That is one reason the drilling stopped.
+
+So there is a great deal of heat inside the Earth. It leaks out slowly through the ground everywhere, and quickly through hot springs and volcanoes.
 - e.g. At Manikaran in Himachal Pradesh, spring water comes out of the ground so hot that pilgrims cook rice in it. The water was heated by hot rock below.
 - e.g. Bakreshwar in West Bengal and the Puga valley in Ladakh also have hot springs.
 - e.g. If the temperature kept rising at 25 degrees for each kilometre all the way down, the centre would be far hotter than it is. The rise slows down in the deep Earth.
-### The whole Earth is much heavier than its surface rocks can explain · *defined*
+### Density of the Earth · *defined*
+**In short:** The Earth is heavier inside than its surface rocks can explain.
+
 **Definition:** Density is how much mass is packed into a given space. The Earth's average density is about 5.5 times that of water, while the rocks at the surface are only about 3 times that of water.
 
-Fill a one-litre bottle with water and the water has a mass of 1 kilogram. A litre of granite, the rock of many hills in south India, has a mass of about 2.7 kilograms. In 1798 the English scientist Henry Cavendish measured how strongly two metal balls attract each other. From that he could work out the mass of the whole Earth. The answer was a surprise. A litre of Earth, on average, has a mass of about 5.5 kilograms. The rocks we can pick up are far too light to give that average. So something much denser than rock must lie deep inside.
+Our second clue is weight. Fill a one-litre bottle with water and the water has a mass of 1 kilogram. A litre of granite, the rock of many hills in south India, has a mass of about 2.7 kilograms.
+
+In 1798 the English scientist Henry Cavendish measured how strongly two metal balls attract each other. From that he could work out the mass of the whole Earth.
+
+The answer was a surprise. A litre of Earth, on average, has a mass of about 5.5 kilograms. The rocks we can pick up are far too light to give that average.
+
+So something much denser than rock must lie deep inside.
 - e.g. A box feels heavier than it should for a box of cotton. Without opening it, you know something denser is packed inside.
 - e.g. A litre of iron has a mass of about 7.9 kilograms, nearly three times that of a litre of granite.
 - e.g. This clue also rules out a hollow Earth. A hollow ball would be lighter than its shell, and the Earth is heavier.
-### People in many lands pictured worlds inside the Earth long before anyone could test the idea · *idea*
+### Old pictures of the inside · *idea*
+**In short:** People pictured worlds inside the Earth long before anyone could test the idea.
+
 **Definition:** Before there were instruments to study the deep Earth, people explained it with stories and with reasoned guesses. Some of the guesses came from scientists.
 
-What lies below the ground is an old question. Since nobody could go and look, people answered it in different ways. Many traditions told of worlds under the ground where other beings live. Some early scientists reasoned from what they saw. Hot springs and lava suggested fire or melted rock below. The compass suggested something magnetic. Today we can test these pictures against the weight of the Earth and against earthquake waves. Those tests rule out a hollow Earth. They show that the old guess of great heat below was right.
+We are not the first to ask what lies below the ground. It is an old question.
+
+Since nobody could go and look, people answered it in different ways. Many traditions told of worlds under the ground where other beings live.
+
+Some early scientists reasoned from what they saw. Hot springs and lava suggested fire or melted rock below. The compass suggested something magnetic.
+
+Today we can test these pictures against the weight of the Earth and against earthquake waves. Those tests rule out a hollow Earth. They show that the old guess of great heat below was right.
 - e.g. Lava pouring from a volcano made it reasonable to think the whole inside was molten.
 - e.g. In 1864 the French writer Jules Verne wrote a novel in which travellers climb down a volcano to the centre of the Earth. It was a story, and the real heat and pressure would make the trip impossible.
 - **The Puranas, old Sanskrit books of India:** The Puranas describe seven lower worlds beneath the Earth, the lowest often called Patala, with their own cities and beings. These accounts belong to sacred story. They were not offered as measurements.
 - **Varahamihira of Ujjain, in the Brihat Samhita, 6th century CE:** In his chapter on earthquakes he set down several explanations given by earlier teachers. Some said great animals in the waters shake the Earth. Others said winds clash and strike the ground. He recorded more than one view and did not claim the matter was closed.
 - **Edmond Halley, an English astronomer, in 1692:** Halley was puzzled that compass needles slowly change direction over the years. He proposed that the Earth is made of hollow shells, one inside another, each turning at its own speed. It was a careful guess that fitted his data. Later measurements of the Earth's mass ruled it out.
 - **Lord Kelvin, a physicist in Scotland, in the 1860s:** Many geologists then thought the inside was a sea of melted rock under a thin crust. Kelvin answered that a liquid Earth would bulge with the tides, as the sea does. The Earth hardly bulges, so most of it must be solid and very stiff, as stiff as glass or steel.
-### An earthquake sends waves right through the Earth, and instruments far away record them · *defined*
+### Seismic waves · *defined*
+**In short:** An earthquake sends waves through the whole Earth, and instruments far away record them.
+
 **Definition:** Seismic waves are shakings that travel through rock from an earthquake. A seismograph is an instrument that records them as a wavy line.
 
-When rock breaks deep in the ground, the shaking spreads out in all directions, the way ripples spread on a pond. These travelling shakings are called seismic waves. They do not stop at the edge of a country. A strong earthquake in Indonesia is recorded a few minutes later in Hyderabad, and about twenty minutes later on the far side of the world. The waves have passed through the deep Earth on the way. A seismograph writes down exactly when each wave arrives. From the arrival times at many stations, scientists work out how fast the waves went. Speed matters, because waves go faster in stiff, dense rock and slower in soft or hot rock.
+Now we need a way to look inside without digging. The way is an earthquake.
+
+When rock breaks deep in the ground, the shaking spreads out in all directions, the way ripples spread on a pond. These travelling shakings are called seismic waves.
+
+They do not stop at the edge of a country. A strong earthquake in Indonesia is recorded a few minutes later in Hyderabad, and about twenty minutes later on the far side of the world. The waves have passed through the deep Earth on the way.
+
+A seismograph writes down exactly when each wave arrives. From the arrival times at many stations, scientists work out how fast the waves went. Speed matters, because waves go faster in stiff, dense rock and slower in soft or hot rock.
 - e.g. Put your ear on a long table while a friend taps the far end. You hear the tap through the wood, and it reaches you sooner and louder than through the air.
 - e.g. In 132 CE the Chinese scientist Zhang Heng built an instrument that showed the direction of a distant earthquake. It is the earliest earthquake instrument known.
 - e.g. Today thousands of seismographs around the world record every large earthquake.
-### There are two main kinds of wave, and only one of them can pass through a liquid · *defined*
-**Definition:** P waves push and squeeze the rock along the direction they travel. S waves shake the rock from side to side. P waves pass through solids and liquids. S waves pass only through solids.
+### P waves · *defined*
+**In short:** The first wave to arrive is the P wave. It squeezes the rock, and it passes through solids and liquids.
 
-The first wave to arrive is called the P wave. It squeezes and stretches the rock, the way a push travels down a row of people standing close together. The second is the S wave, which travels at a little more than half the speed. It shakes the rock sideways, like a wiggle sent along a rope. A liquid can be squeezed, so a P wave passes through it. A liquid cannot pass on a sideways shake, because its parts slide past each other and do not spring back. So an S wave stops where a liquid begins. This one difference lets scientists find liquid deep inside the Earth without ever seeing it.
+**Definition:** P waves push and squeeze the rock along the direction they travel. P waves pass through solids and liquids.
+
+Earthquakes send out two main kinds of wave. We take them one at a time, starting with the faster one.
+
+Picture a push travelling down a row of people standing close together. Each person bumps the next. The first wave to arrive from an earthquake works like this. It squeezes and stretches the rock along its path. It is called the P wave.
+
+A liquid can be squeezed, so a P wave passes through a liquid as well as through a solid.
+- e.g. Near the surface, P waves travel at about 6 kilometres per second, against about 3.5 for S waves.
+### S waves · *defined*
+**In short:** The second wave is the S wave. It shakes sideways, and it cannot cross a liquid.
+
+**Definition:** S waves shake the rock from side to side. S waves pass only through solids.
+
+The second kind of wave is the S wave. It arrives after the P wave, because it travels at a little more than half the speed.
+
+Picture a wiggle sent along a rope. The S wave shakes the rock sideways in the same way.
+
+A liquid cannot pass on a sideways shake, because its parts slide past each other and do not spring back. So an S wave stops where a liquid begins.
+
+This one difference lets scientists find liquid deep inside the Earth without ever seeing it.
 - e.g. Wiggle one end of a rope and the wiggle runs to the other end. Try to send a sideways wiggle through a bucket of water with a spoon, and the water just flows round the spoon.
-- e.g. Near the surface, P waves travel at about 6 kilometres per second and S waves at about 3.5.
 - e.g. R. D. Oldham of the Geological Survey of India studied the great Assam earthquake of 1897. In his report he picked out the separate kinds of wave on the records.
-### The crust is the thin outer layer of rock, and it comes in two kinds · *defined*
+- e.g. Near the surface, S waves travel at about 3.5 kilometres per second, against about 6 for P waves.
+### The crust · *defined*
+**In short:** The crust is the thin outer layer of rock, thick under land and thin under the sea.
+
 **Definition:** The crust is the outermost layer of the Earth. It is about 30 to 50 kilometres thick under the continents and about 7 kilometres thick under the oceans.
 
-In 1909 an earthquake shook the Kupa valley in Croatia. The scientist Andrija Mohorovičić studied the records and saw two sets of waves from the same earthquake. One set had travelled slowly near the surface. The other had dived deeper, speeded up, and arrived first at far stations. So there had to be a boundary with stiffer, denser rock below. Above that boundary is the crust. It has two kinds. Continental crust is thick, light in weight and often very old. Oceanic crust, under the sea floor, is thin, darker, denser and much younger. Under the Himalayas the crust is about 70 kilometres thick, among the thickest on Earth.
+Now we use the waves to find the layers, starting at the top. In 1909 an earthquake shook the Kupa valley in Croatia.
+
+The scientist Andrija Mohorovičić studied the records and saw two sets of waves from the same earthquake. One set had travelled slowly near the surface. The other had dived deeper, speeded up, and arrived first at far stations. So there had to be a boundary with stiffer, denser rock below.
+
+Above that boundary is the crust. It has two kinds. Continental crust is thick, light in weight and often very old. Oceanic crust, under the sea floor, is thin, darker, denser and much younger.
+
+Under the Himalayas the crust is about 70 kilometres thick, among the thickest on Earth.
 - e.g. The grey rock of Lalbagh hill in Bengaluru is about 3 billion years old. It is part of the old continental crust of south India.
 - e.g. The black rock of the Deccan, seen around Pune and Mumbai, is basalt. It is the same kind of rock that makes up the ocean floor.
 - e.g. No rock of the ocean floor is older than about 200 million years. Old ocean floor sinks back into the Earth.
-### The mantle is the thick layer of hot rock that makes up most of the Earth · *defined*
-**Definition:** The mantle is the layer of hot, dense rock between the crust and the core. It is about 2,900 kilometres thick and makes up more than four-fifths of the Earth's volume.
+### The mantle · *defined*
+**In short:** The mantle is the thick layer of hot rock under the crust. It is most of the Earth.
 
-Below the crust lies the mantle. It reaches down to about 2,900 kilometres, so it holds most of the rock of the planet. Mantle rock is denser than crust rock and rich in a green mineral called olivine. We know this partly because pieces of the mantle sometimes come up to us. Some volcanoes tear off lumps of mantle rock on the way up and carry them to the surface. Diamonds are another messenger. A diamond forms only under very great pressure, about 150 kilometres down or more. Rare, fast eruptions carried diamonds up in a rock called kimberlite. So the diamonds of Golconda and Panna are samples from the mantle.
+**Definition:** The mantle is the layer of hot, dense rock between the crust and the centre of the Earth. It is about 2,900 kilometres thick and makes up more than four-fifths of the Earth's volume.
+
+Below the crust lies the next layer, the mantle. It reaches down to about 2,900 kilometres, so it holds most of the rock of the planet.
+
+Mantle rock is denser than crust rock and rich in a green mineral called olivine.
+
+How do we know, when nobody has been there? Pieces of the mantle sometimes come up to us. Some volcanoes tear off lumps of mantle rock on the way up and carry them to the surface.
+
+Diamonds are another messenger. A diamond forms only under very great pressure, about 150 kilometres down or more. Rare, fast eruptions carried diamonds up in a rock called kimberlite. So the diamonds of Golconda and Panna are samples from the mantle.
 - e.g. For a very long time, until the 1700s, India was the world's main source of diamonds. Most came from river gravels in the Krishna valley.
 - e.g. Kimberlite, the rock that brings diamonds up, is found at Wajrakarur in Andhra Pradesh.
 - e.g. In 2014 a team led by Graham Pearson found a speck of a deep-mantle mineral called ringwoodite inside a diamond from Brazil. The speck held some water. This hints that mantle rock a few hundred kilometres down may store a lot of water inside its crystals.
-### Mantle rock is solid, and it still flows, very slowly · *defined*
+### Flowing mantle · *defined*
+**In short:** Mantle rock is solid, and still it flows, very slowly.
+
 **Definition:** Convection is the slow turning-over of a material when the hot part rises and the cooler part sinks. The solid rock of the mantle moves this way at a few centimetres a year.
 
-S waves pass through the mantle, so the mantle is solid. Yet over a very long time, the same rock flows. It is hot, and under steady pressure a hot solid can creep, one tiny shift at a time. The rock near the core is hotter and a little lighter, so it slowly rises. The rock near the top cools, becomes a little denser and slowly sinks. This turning-over is called convection. It moves at a few centimetres a year, about as fast as your fingernails grow. In a second, mantle rock behaves like a solid. Over a million years, it moves tens of kilometres.
+The mantle holds a surprise. S waves pass through it, so the mantle is solid. Yet over a very long time, the same rock flows.
+
+Think of how a glacier is solid ice that you can stand on, and still slides down the valley. Mantle rock is hot, and under steady pressure a hot solid can creep, one tiny shift at a time.
+
+Deep in the mantle the rock is hotter and a little lighter, so it slowly rises. The rock near the top cools, becomes a little denser and slowly sinks. This turning-over is called convection.
+
+It moves at a few centimetres a year, about as fast as your fingernails grow. In a second, mantle rock behaves like a solid. Over a million years, it moves tens of kilometres.
 - e.g. A glacier is solid ice that you can stand on. It still flows down the valley, a few centimetres to a few metres each day.
 - e.g. Lands that were pressed down by thick ice long ago, such as Sweden and Finland, are still rising by a few millimetres a year. The mantle below is slowly flowing back.
 - e.g. A mix of cornflour and water cracks when you hit it and runs when you leave it alone. It is only a model. The mantle flows for a different reason, which is heat and pressure.
 - **Arthur Holmes, a geologist in Britain, in about 1930:** Holmes proposed that heat from radioactive rock makes the solid mantle turn over slowly. He said this could carry the continents. Few scientists took the idea up for about thirty years, because nobody could show that solid rock flows.
 - **Geologists who study rock under pressure in laboratories today:** They squeeze small pieces of hot mantle rock for weeks and measure the creep. The results show that the rock does flow, as Holmes proposed. How the flow is arranged, in one deep layer or in two, is still argued about.
-### S waves vanish on the far side of the Earth, which shows that the outer core is liquid · *defined*
+### The liquid outer core · *defined*
+**In short:** S waves vanish on the far side of the Earth, so the outer core is liquid.
+
 **Definition:** The outer core is a layer of liquid metal that begins about 2,900 kilometres down and is about 2,200 kilometres thick.
 
-After a large earthquake, stations on the same side of the Earth record both P waves and S waves. Stations on the far side record no direct S waves at all. Something in the middle stops them. Only a liquid does that. In 1906 R. D. Oldham showed from the records that the Earth has a central core that slows the waves. In 1913 Beno Gutenberg, in Germany, worked out that the core begins about 2,900 kilometres down. In 1926 Harold Jeffreys, in England, showed that it must be liquid. So below the solid mantle lies an ocean of liquid metal, far larger than all the seas.
+Now we go below the mantle. After a large earthquake, stations on the same side of the Earth record both P waves and S waves. Stations on the far side record no direct S waves at all.
+
+Something in the middle stops them. Only a liquid does that, as we saw with S waves.
+
+In 1906 R. D. Oldham showed from the records that the Earth has a central core that slows the waves. In 1913 Beno Gutenberg, in Germany, worked out that the core begins about 2,900 kilometres down. In 1926 Harold Jeffreys, in England, showed that it must be liquid.
+
+So below the solid mantle lies an ocean of liquid metal, far larger than all the seas.
 - e.g. Shine a torch at a ball and a shadow falls behind it. The core casts a shadow of the same kind, in S waves, over a big part of the far side of the Earth.
 - e.g. The liquid outer core is roughly 4,000 to 5,000 degrees Celsius.
 - e.g. P waves do cross the liquid core, but they bend and slow down as they enter it.
-### Inge Lehmann found a solid inner core inside the liquid one · *defined*
+### The solid inner core · *defined*
+**In short:** Inge Lehmann found a solid ball inside the liquid core.
+
 **Definition:** The inner core is a solid ball of metal at the centre of the Earth, about 1,220 kilometres from its centre to its edge.
 
-If the whole core were liquid, P waves would bend in such a way that a wide band of the Earth's surface got none. Yet faint P waves did turn up in that band. Inge Lehmann, a Danish scientist, studied them after an earthquake in New Zealand in 1929. In 1936 she showed that the waves must have bounced off something hard in the middle of the core. That was the inner core. It is as hot as the surface of the Sun, about 5,000 to 6,000 degrees Celsius. It stays solid because the weight of the whole planet presses on it. That pressure squeezes the atoms of metal so tightly together that they cannot flow.
+One more layer hides in the middle. If the whole core were liquid, P waves would bend in such a way that a wide band of the Earth's surface got none. Yet faint P waves did turn up in that band.
+
+Inge Lehmann, a Danish scientist, studied them after an earthquake in New Zealand in 1929. In 1936 she showed that the waves must have bounced off something hard in the middle of the core. That was the inner core.
+
+It is as hot as the surface of the Sun, about 5,000 to 6,000 degrees Celsius. Even so, it stays solid, because the weight of the whole planet presses on it. That pressure squeezes the atoms of metal so tightly together that they cannot flow.
 - e.g. Lehmann kept her earthquake records on cardboard cards filed in empty oatmeal boxes, and worked through them by hand.
 - e.g. The pressure at the centre of the Earth is more than three million times the pressure of the air around you.
 - e.g. The inner core is about seven-tenths as wide as the Moon.
-### Three separate clues say the core is mostly iron · *defined*
+### What the core is made of · *defined*
+**In short:** Three clues say the core is mostly iron.
+
 **Definition:** The core is made mostly of iron, mixed with some nickel and a small share of lighter substances that are not yet known for certain.
 
-Nobody has a sample of the core, so how do we name its metal? The first clue is density. The core must be dense enough to bring the Earth's average up to 5.5, and iron under great pressure fits. The second clue comes from space. Some meteorites, which are stones that fall from space, are lumps of iron and nickel. Scientists think they are pieces of the cores of small worlds that broke apart long ago. The third clue is the compass, which needs moving metal inside the Earth. The speed of the waves adds one more detail. The core is slightly less dense than pure iron would be. So some of it, perhaps 5 to 10 parts in every 100, must be something lighter, and scientists still argue about what.
+Nobody has a sample of the core, so how do we name its metal? Scientists use three clues.
+
+The first clue is density. The core must be dense enough to bring the Earth's average up to 5.5, and iron under great pressure fits.
+
+The second clue comes from space. Some meteorites, which are stones that fall from space, are lumps of iron and nickel. Scientists think they are pieces of the cores of small worlds that broke apart long ago.
+
+The third clue is the compass, which needs moving metal inside the Earth.
+
+The speed of the waves adds one detail. The core is slightly less dense than pure iron would be. So some of it, perhaps 5 to 10 parts in every 100, must be something lighter, and scientists still argue about what.
 - e.g. Iron is one of the most common heavy substances made in stars, so a planet has plenty of it to collect at its centre.
 - e.g. Sulphur, oxygen, silicon and hydrogen have each been proposed as the lighter part of the core.
 - **Scientists who squeeze iron between two diamond tips:** They press a speck of iron between diamonds and heat it with a laser, to reach the pressure and heat of the core. They then measure its density and how fast sound travels in it, and compare these with the seismic waves.
 - **Scientists who study meteorites:** They start from the mix of substances in the stony meteorites that built the Earth, and take away what is found in the crust and mantle. What is left over must be in the core. The two methods give lists of light substances that do not fully agree.
-### The layers formed when the young Earth was hot enough for heavy metal to sink · *defined*
+### How the layers formed · *defined*
+**In short:** The young Earth was hot enough for heavy iron to sink and light rock to rise.
+
 **Definition:** When the young Earth was partly molten, dense iron sank to the centre and lighter rock rose to the outside. This sorting made the core, the mantle and the crust.
 
-The Earth formed about 4.5 billion years ago, as rock and metal from space crashed together. The crashes gave out so much heat that much of the young planet melted. In a liquid, dense material sinks and light material rises. So the iron sank to the middle, and the lighter rock floated above it. The lightest rock of all gathered at the top and later cooled into the first crust. The planet has been cooling ever since. Two things keep it hot inside. One is heat left over from those early crashes. The other is heat given out by a few kinds of atoms in the rock, such as uranium, as they slowly break down.
+We have found the layers. Now ask why the Earth has layers at all.
+
+The Earth formed about 4.5 billion years ago, as rock and metal from space crashed together. The crashes gave out so much heat that much of the young planet melted.
+
+In a liquid, dense material sinks and light material rises. So the iron sank to the middle, and the lighter rock floated above it. The lightest rock of all gathered at the top and later cooled into the first crust.
+
+The planet has been cooling ever since. Two things keep it hot inside. One is heat left over from those early crashes. The other is heat given out by a few kinds of atoms in the rock, such as uranium, as they slowly break down.
 - e.g. Pour cooking oil, water and honey into a clear plastic bottle. They settle into three layers, with the densest at the bottom.
 - e.g. Detectors deep underground in Japan and Italy have caught tiny particles that come from the breaking-down atoms inside the Earth. The counts suggest that roughly half of the Earth's heat comes from this source, but the share is not yet known well.
 - e.g. The inner core is still growing, by up to about a millimetre a year, as the liquid iron slowly freezes onto it.
-### Liquid iron moving in the outer core makes the Earth a magnet · *defined*
+### Earth's magnetic field · *defined*
+**In short:** Moving liquid iron in the outer core makes the Earth a magnet.
+
 **Definition:** The Earth's magnetic field is the region around the Earth where a compass needle is turned. It is made by electric currents in the moving liquid iron of the outer core.
 
-A compass needle points roughly north anywhere on Earth. The needle is being turned by the Earth's own magnetic field. The inside of the Earth is far too hot to hold an ordinary magnet, because heat destroys the magnetism of iron. The field comes from movement. The liquid iron of the outer core churns as heat escapes from it, and the Earth's spin twists the flow. Moving metal carries electric currents, and electric currents make magnetism. So a needle in your hand is turned by liquid metal about 3,000 kilometres below your feet. The field also reaches far out into space. There it turns aside most of a stream of fast particles that comes from the Sun.
+The liquid outer core does more than stop S waves. It reaches up to your hand.
+
+A compass needle points roughly north anywhere on Earth. The needle is being turned by the Earth's own magnetic field.
+
+The inside of the Earth is far too hot to hold an ordinary magnet, because heat destroys the magnetism of iron. So the field comes from movement. The liquid iron of the outer core churns as heat escapes from it, and the Earth's spin twists the flow. Moving metal carries electric currents, and electric currents make magnetism.
+
+So a needle in your hand is turned by liquid metal about 3,000 kilometres below your feet.
+
+The field also reaches far out into space. There it turns aside most of a stream of fast particles that comes from the Sun.
 - e.g. The magnetic north pole is not fixed. In recent years it has been moving by tens of kilometres a year.
 - e.g. Lava records the direction of the field as it cools. Old lavas show that the field has flipped many times, so that a compass would have pointed south. The last flip was roughly three-quarters of a million years ago.
 - e.g. The glowing lights seen in the sky near the poles appear where particles from the Sun are guided down by the field.
 - **Shen Kuo, a scientist in China, in about 1088 CE:** He described a magnetised needle that points south, and noted that it points slightly away from true south. This is one of the earliest written accounts of the compass and of that small error.
 - **William Gilbert, a doctor in England, in 1600:** Gilbert tested a compass needle around a ball of magnetic stone and found it behaved as needles do around the Earth. He concluded that the Earth is itself a great magnet. He pictured a solid magnet, which we now know the heat inside would not allow.
 - **Physicists who model the core on computers, since the 1990s:** Their models of churning liquid iron produce a field like the Earth's, and it even flips now and then. Nobody can yet predict when the real field will next flip, or say exactly why a flip begins.
-### Many living beings sense the Earth's magnetic field and steer by it · *defined*
+### Life and the magnetic field · *defined*
+**In short:** Many living beings sense the magnetic field and steer by it.
+
 **Definition:** Some animals and bacteria can sense the direction or the strength of the Earth's magnetic field and use it to find their way.
 
-The field that turns a compass also guides living beings. Many birds who fly thousands of kilometres between summer and winter homes can sense the field. Experiments show that they lose their way when a magnet or a magnetic coil disturbs it. Young sea turtles sense the field as they cross the ocean, and many return years later to the coast where they hatched. Some bacteria that live in mud grow a chain of tiny magnetic crystals inside their bodies. The chain lines them up with the field as they swim, and this helps them find the depth they prefer. So the liquid iron of the core helps to steer beings who have never heard of a core.
+The field that turns a compass also guides living beings.
+
+Many birds fly thousands of kilometres between summer and winter homes, and they can sense the field. Experiments show that they lose their way when a magnet or a magnetic coil disturbs it.
+
+Young sea turtles sense the field as they cross the ocean, and many return years later to the coast where they hatched.
+
+Some bacteria that live in mud grow a chain of tiny magnetic crystals inside their bodies. The chain lines them up with the field as they swim, and this helps them find the depth they prefer.
+
+So the liquid iron of the core helps to steer beings who have never heard of a core.
 - e.g. In 1975 Richard Blakemore, a student in the United States, saw bacteria all swimming towards one side of a drop of water. They were the first magnetic bacteria found.
 - e.g. Bar-headed geese cross the Himalayas twice a year between India and Central Asia.
 - e.g. Olive ridley turtles gather in great numbers to nest on the coast of Odisha.
 - **Biologists who hold that birds sense the field with their eyes:** They point to a substance in the eye that reacts to light in a way that depends on the direction of the magnetic field. In this view a bird may see the field as a pattern laid over the view.
 - **Biologists who hold that birds sense the field with magnetic grains:** They point to tiny grains of iron-rich mineral found in the bodies of some animals, which could act like compass needles. The evidence for each idea is incomplete, and a bird may use both.
-### The outer shell of the Earth is broken into stiff plates that ride on softer rock · *defined*
+### Plates · *defined*
+**In short:** The outer shell of the Earth is broken into stiff plates that ride on softer rock.
+
 **Definition:** A plate is a large, stiff slab made of the crust together with the top of the mantle. The plates rest on a hotter, softer layer of the mantle and move over it.
 
-There are two ways to slice the Earth into layers. One way sorts by what the rock is made of, and gives the crust, the mantle and the core. The other way sorts by how the rock behaves. By this second way, the crust and the cold top of the mantle together form one stiff shell, about 100 kilometres thick. Below it, the mantle is hotter and softer, and it flows more easily. The stiff shell is not in one piece. It is broken into a few large plates, seven or eight by one count, and many small ones. The plates move over the softer layer by a few centimetres a year. Most earthquakes and volcanoes happen where two plates meet.
+Now we come back up to the surface, and to a new way of slicing the Earth.
+
+The first way sorts by what the rock is made of, and gives the crust, the mantle and the core. The other way sorts by how the rock behaves. By this second way, the crust and the cold top of the mantle together form one stiff shell, about 100 kilometres thick. Below it, the mantle is hotter and softer, and it flows more easily.
+
+The stiff shell is not in one piece. Picture the cracked shell of a boiled egg. It is broken into a few large plates, seven or eight by one count, and many small ones.
+
+The plates move over the softer layer by a few centimetres a year. Most earthquakes and volcanoes happen where two plates meet.
 - e.g. A cracked shell on a boiled egg stays in pieces that can slide a little over the soft white below.
 - e.g. India and Australia ride on plates that were long counted as one. Many scientists now think the plate is slowly splitting in two under the Indian Ocean.
 - e.g. Satellites measure the movement of the plates directly. Chennai and Hyderabad shift a few centimetres northeast each year.
-### What moves the plates? Scientists give more than one answer · *debated*
+### What moves the plates · *debated*
+**In short:** Scientists give more than one answer for what moves the plates.
+
 **Definition:** The plates are moved by the slow turning-over of the mantle and by the weight of the plates themselves. Scientists disagree about which matters more.
 
-For a long time the usual picture was that the flowing mantle carries the plates along, like boxes on a moving belt. Measurements have made the picture less simple. Where two plates meet, the cold, dense edge of one often bends and sinks into the mantle. The sinking edge drags the rest of the plate after it, like a cloth sliding off a table once enough of it hangs over the edge. The plates with long sinking edges are the ones that move fastest. So many scientists now think the plates largely pull themselves along. In that case the plates are part of the mantle's turning-over, and not riders on top of it.
+If plates move, something must push or pull them. Scientists do not all agree on what.
+
+For a long time the usual picture was that the flowing mantle carries the plates along, like boxes on a moving belt. Measurements have made the picture less simple.
+
+Where two plates meet, the cold, dense edge of one often bends and sinks into the mantle. The sinking edge drags the rest of the plate after it, like a cloth sliding off a table once enough of it hangs over the edge.
+
+The plates with long sinking edges are the ones that move fastest. So many scientists now think the plates largely pull themselves along. In that case the plates are part of the mantle's turning-over, and not riders on top of it.
 - e.g. The Pacific plate has sinking edges along much of its rim and moves about 7 to 10 centimetres a year.
 - e.g. Plates with little or no sinking edge, such as the African plate, move more slowly.
 - **Arthur Holmes and the geologists who followed him:** In this view, rising and sinking currents in the mantle drag on the underside of the plates and carry them. It explains why hot rock wells up where plates move apart.
 - **Donald Forsyth and Seiya Uyeda, in 1975:** They compared the speed of each plate with its shape and edges. They found that speed goes with the length of the sinking edge, and not with the size of the plate. So they argued that the pull of sinking plate edges is the main force.
 - **Scientists who study columns of hot rock, following W. Jason Morgan in 1971:** Morgan proposed that narrow columns of hot rock rise from near the core and push up under the plates. Some scientists think these columns help to break continents apart. Others, among them Gillian Foulger, doubt that such deep columns exist at all.
-### India is a plate that broke away from a southern land and is still pushing into Asia · *defined*
+### India on the move · *defined*
+**In short:** India broke from a southern land and is still pushing into Asia.
+
 **Definition:** India was once joined to Africa, Antarctica and Australia in a great southern continent called Gondwana. It moved north for tens of millions of years and then met Asia.
 
-The rocks and fossils of India match those of Africa, Antarctica and Australia. They were once one land, which geologists named Gondwana, after a region of central India. More than 100 million years ago, India broke away and moved north across an ocean. For a time it moved at about 15 centimetres a year, which is very fast for a plate. Roughly 50 million years ago India met Asia. The sea floor between them was squeezed and pushed up, and it became the Himalayas. India is still moving northeast at about 5 centimetres a year, and the mountains are still rising by a few millimetres a year. On the way north, huge floods of lava poured out and built the Deccan plateau.
+The moving plates explain the land under our feet. Take India.
+
+The rocks and fossils of India match those of Africa, Antarctica and Australia. They were once one land, which geologists named Gondwana, after a region of central India.
+
+More than 100 million years ago, India broke away and moved north across an ocean. For a time it moved at about 15 centimetres a year, which is very fast for a plate. On the way, huge floods of lava poured out and built the Deccan plateau.
+
+Roughly 50 million years ago India met Asia. The sea floor between them was squeezed and pushed up, and it became the Himalayas.
+
+India is still moving northeast at about 5 centimetres a year, and the mountains are still rising by a few millimetres a year.
 - e.g. Fossils of sea animals called ammonites are found high in the Himalayas, in places such as Spiti. The rock was once mud on a sea floor.
 - e.g. The Deccan lavas erupted about 66 million years ago. They still cover an area larger than Maharashtra.
 - e.g. Mount Everest stands about 8,849 metres high, and its top is made of rock that formed under the sea.
 - **Most geologists, from the ages of rocks and the magnetism frozen in old lavas:** Lava records the direction of the magnetic field where it cooled, and that shows how far south the lava then was. Indian lavas of different ages trace a path from far south of the Equator to where India is now.
 - **Geologists who question the date of the collision:** Some think India first hit a chain of islands and reached Asia itself only later, perhaps 35 to 40 million years ago. Others think the land of India once reached much farther north than it does today. The evidence does not yet settle the date.
-### Living beings have been found kilometres down in solid rock · *defined*
+### Life deep underground · *defined*
+**In short:** Living beings have been found kilometres down in solid rock.
+
 **Definition:** Microbes, which are living beings too small to see without a microscope, live in tiny cracks and pores of rock several kilometres below the surface.
 
-For a long time people assumed that the deep rock held no life, because no sunlight or food reaches there. Then drillers and miners began to find microbes in water that seeps from deep rock. In a gold mine in South Africa, nearly 3 kilometres down, scientists found a kind of bacterium living with no help from sunlight at all. These bacteria get their energy from substances made when atoms in the rock break down and split the water. They grow very slowly, and one may take a year or far longer to divide into two. Scientists now think a large share of all the microbes on Earth live underground. How deep they go is not known. Heat is the likely limit.
+The inside of the Earth is not empty of life. For a long time people assumed that the deep rock held none, because no sunlight or food reaches there.
+
+Then drillers and miners began to find microbes in water that seeps from deep rock. In a gold mine in South Africa, nearly 3 kilometres down, scientists found a kind of bacterium living with no help from sunlight at all.
+
+These bacteria get their energy from substances made when atoms in the rock break down and split the water. They grow very slowly, and one may take a year or far longer to divide into two.
+
+Scientists now think a large share of all the microbes on Earth live underground. How deep they go is not known. Heat is the likely limit.
 - e.g. Scientists named the bacterium from the South African mine Desulforudis audaxviator. The second word means 'bold traveller'. The name comes from a phrase in Jules Verne's novel about a journey to the centre of the Earth.
 - e.g. Microbes have also been found in mud and rock far below the sea floor.
 - e.g. The hottest temperature at which any known microbe can grow is about 120 degrees Celsius. At the usual rate of heating, that is reached a few kilometres down.
 - **Thomas Gold, an astrophysicist, in 1992:** Gold proposed a 'deep, hot biosphere': that the life inside the rocks may equal or outweigh all the life on the surface. At the time many biologists doubted it. Later drilling found far more underground life than they had expected, though estimates of the total still differ widely.
 - **Scientists who search for life on other worlds:** If microbes can live in deep rock without sunlight, the same might be true below the surface of Mars or of icy moons. For them, the deep Earth is a place to learn what to look for.
-### Much about the deep Earth is still unknown, and scientists say so · *debated*
+### What we do not know · *debated*
+**In short:** Much about the deep Earth is still unknown, and scientists say so.
+
 **Definition:** Seismic waves show features in the deep Earth that nobody can yet explain, and scientists hold different ideas about them.
 
-With thousands of seismographs, scientists can now make rough pictures of the deep mantle, a little like a hospital scan of a body. The pictures show two huge regions at the bottom of the mantle, one under Africa and one under the Pacific Ocean. Each is as wide as a continent. Waves slow down inside them, so their rock is different in some way, but nobody knows what they are. The inner core holds puzzles too. Some studies suggest that it turns at a slightly different speed from the rest of the planet, and that this speed changes. Other studies disagree. These are open questions, and the people who study them say so.
+We end where the clues run out. With thousands of seismographs, scientists can now make rough pictures of the deep mantle, a little like a hospital scan of a body.
+
+The pictures show two huge regions at the bottom of the mantle, one under Africa and one under the Pacific Ocean. Each is as wide as a continent. Waves slow down inside them, so their rock is different in some way, but nobody knows what they are.
+
+The inner core holds puzzles too. Some studies suggest that it turns at a slightly different speed from the rest of the planet, and that this speed changes. Other studies disagree.
+
+These are open questions, and the people who study them say so.
 - e.g. A scan of a body uses many beams from many directions. A scan of the Earth uses waves from many earthquakes to many stations.
 - e.g. There are few earthquakes and few stations in some parts of the world, so parts of the deep Earth are still poorly covered.
 - **Scientists who think the two regions are piles of unusually dense, hot rock:** In this view the regions are made of different material that has lain at the bottom of the mantle for billions of years. In 2023 a team led by Qian Yuan proposed that they are the remains of another young planet. They think it struck the early Earth in the crash that made the Moon.
