@@ -86,60 +86,139 @@
 - **complaint**: A report to the food authority that a food looks or tests wrong. *e.g.* A family keeps the packet and the bill and sends a complaint through the Food Safety Connect app.
 
 ## Explanations
-### Adulteration is secretly making food worse in order to make money · *defined*
+### Adulteration · *defined*
+**In short:** Adulteration is secretly making food worse so the seller earns more.
+
 **Definition:** Food adulteration is secretly changing a food so that it is worth less or does harm. The seller adds something cheap or harmful, takes out a valuable part, or swaps in a cheaper food. The seller gains and the buyer does not know.
 
-There are three ways to adulterate a food. The first is to add something cheaper, such as water to milk. The second is to take something valuable out, such as the cream from milk, and sell what is left as whole milk. The third is to swap, such as selling dried papaya seeds as black pepper, because the two look alike. In each case two things are true. The food is worth less than the buyer paid for. And the buyer is not told. The secrecy is the heart of it. A shop that sells milk mixed with water and says so on the label is selling a different product. A shop that does the same and says nothing is adulterating.
+How can a seller cheat with food? There are three ways.
+
+The first is to add something cheaper, such as water to milk. The second is to take something valuable out, such as the cream from milk, and sell what is left as whole milk. The third is to swap, such as selling dried papaya seeds as black pepper, because the two look alike.
+
+The cheaper or harmful thing put in is called an adulterant. In each case the food is worth less than the buyer paid for, and the buyer is not told.
+
+The secrecy is the heart of it. A shop that sells milk mixed with water and says so on the label is selling a different product. A shop that does the same and says nothing is adulterating.
 - e.g. Adding: chalk powder in sugar, brick powder in chilli powder, water in milk.
 - e.g. Removing: tea leaves that have already been used once, dried, coloured and sold again.
 - e.g. Swapping: a cheaper oil sold as coconut oil or as mustard oil.
-### Why it is done: food is sold by weight and by looks · *defined*
+### Profit and looks · *defined*
+**In short:** A cheap filler pays: it adds weight or a better look to a food that sells for more.
+
 **Definition:** Adulteration pays when a cheap substance can add weight, volume or an attractive look to a food that sells for more.
 
-Follow the money with a sum. A seller has 100 litres of milk and sells it at 60 rupees a litre. That brings 6,000 rupees. If the seller adds 25 litres of water, there are 125 litres to sell, which brings 7,500 rupees. The water cost almost nothing, so the extra 1,500 rupees is profit. The same sum works for anything sold by weight. Looks pay too. Buyers pick the reddest chilli powder and the yellowest turmeric, so a little dye makes poor spices sell as good ones. The more costly the food, the more a cheat gains. That is why saffron, honey, ghee, spices and oils have been adulterated more than rice or potatoes.
+Now ask why a seller would do it. Follow the money with a sum.
+
+A seller has 100 litres of milk and sells it at 60 rupees a litre. That brings 6,000 rupees. Add 25 litres of water, and there are 125 litres to sell, which brings 7,500 rupees. The water cost almost nothing, so the extra 1,500 rupees is profit. The same sum works for anything sold by weight.
+
+Looks pay too. Buyers pick the reddest chilli powder and the yellowest turmeric, so a little dye makes poor spices sell as good ones.
+
+The more costly the food, the more a cheat gains. That is why saffron, honey, ghee, spices and oils have been adulterated more than rice or potatoes.
 - e.g. Saffron is among the costliest foods by weight, and dyed threads of other plants have been sold as saffron for centuries.
 - e.g. A kilogram of chilli powder with 100 grams of brick powder in it has only 900 grams of chilli.
-### The buyer cannot see inside the packet, and the chain from farm to kitchen is long · *defined*
+### Hidden knowledge · *defined*
+**In short:** You cannot see inside a packet, and many hands touch food before it reaches you.
+
 **Definition:** A seller knows more about a food than a buyer does. When buyers cannot tell good from bad, cheating is hard to punish and honest sellers are undercut.
 
-You can judge a brinjal by looking. You cannot judge a spoon of ghee, a packet of turmeric or a bottle of honey that way. The seller, or someone further back, knows what went in. You do not. In 1970 the American economist George Akerlof showed what follows from this. If buyers cannot tell good from bad, they will not pay extra for good. Then the honest seller, whose costs are higher, loses customers to the cheat. Food also passes through many hands: farmer, trader, grinder, packer, wholesaler, shop. Each hand is a place where something can be added, and each can blame the hand before.
+Why do buyers not simply notice? You can judge a brinjal by looking. You cannot judge a spoon of ghee, a packet of turmeric or a bottle of honey that way.
+
+The seller, or someone further back, knows what went in. You do not. In 1970 the American economist George Akerlof showed what follows. If buyers cannot tell good from bad, they will not pay extra for good. Then the honest seller, whose costs are higher, loses customers to the cheat.
+
+Food also passes through many hands: farmer, trader, grinder, packer, wholesaler, shop. Each hand is a place where something can be added, and each can blame the hand before.
 - e.g. A pale, honest turmeric powder sits unsold beside a bright one, and the shopkeeper learns which to stock.
 - e.g. A milk seller who buys from twenty farms cannot easily know which can was watered.
 - **George Akerlof, in his paper 'The Market for Lemons' in 1970:** The trouble starts with hidden knowledge, not with bad people. Where quality cannot be seen, even a market full of mostly honest sellers drifts towards the worst goods. Labels, brands, testing and guarantees are all ways to let the buyer see.
 - **Small traders and vendors:** They are the ones the inspector can reach, so they are the ones fined. Often they sold exactly what the wholesaler gave them. They ask that testing be done further up the chain, where the mixing is done in bulk.
 - **Public-interest groups, such as the Centre for Science and Environment in Delhi:** Buyers have power when they act together. A food sells only if someone buys it. When test results are made public, informed buyers can change what shops stock, often faster than fines do.
-### Two kinds of harm: some adulterants cheat you, and some poison you · *defined*
+### Lead in turmeric · *defined*
+**In short:** Lead painted onto turmeric stays in the body and harms a child's brain.
+
+**Definition:** Lead chromate is a bright yellow paint pigment that has been added to turmeric to improve its colour. Lead builds up in the body and harms the growing brain.
+
+Some adulterants harm slowly. Take turmeric. Old or poorly dried roots give a dull powder. Some processors in South Asia have polished roots with lead chromate, a yellow pigment made for paint, to make them glow.
+
+Lead is a metal that the body mistakes for calcium. So the body stores lead in bones, where it stays for years, and leaks back into the blood.
+
+In a growing child, lead harms the brain and lowers the ability to learn. The World Health Organization says that no level of lead in the blood is known to be safe.
+- e.g. India's limit for lead in turmeric is 10 parts in a million by weight.
+### Lead found in Bangladesh · *defined*
+**In short:** Blood tests on village women led to their turmeric, and a clean-up followed.
+
+**Definition:** In 2019 Jenna Forsyth and colleagues traced high lead in the blood of village women in Bangladesh to the turmeric they ate.
+
+How did anyone find out? In 2019 Jenna Forsyth and colleagues in Bangladesh found high lead in the blood of village women.
+
+They worked with the health research centre icddr,b, and they traced the lead to the women's turmeric. Some turmeric samples held lead far above the legal limit.
+
+A limit is a number the law sets for how much of a thing a food may hold. Once the cause was known, the authorities could act.
+- e.g. After the findings, Bangladesh's food authority warned traders and fined sellers. It checked markets with a hand-held scanner. A study in 2023 found that lead in market turmeric had fallen sharply.
+- e.g. A study published in 2024 found some turmeric samples from Patna, Karachi and Peshawar far above the limit.
+### Argemone oil · *defined*
+**In short:** A poison seed mixed into mustard oil made thousands ill in Delhi in 1998.
+
+**Definition:** Epidemic dropsy is an illness caused by eating oil that contains oil from the seeds of the Mexican prickly poppy, Argemone mexicana.
+
+Some poisons strike fast. The Mexican prickly poppy, called argemone, is a thorny plant with yellow flowers that grows wild on roadsides across India. Its seeds are small, round and dark, and look very like mustard seeds. Their oil contains a poison called sanguinarine.
+
+When the seeds are pressed together with mustard, by accident or on purpose, the oil looks and smells normal. People who cook with it for some days get swollen legs, breathlessness and heart trouble. The illness is called epidemic dropsy.
+
+In August 1998 it struck Delhi. About 3,000 people fell ill and about 60 died. The city banned the sale of loose mustard oil for a time. The illness had been described in Kolkata as early as 1877, and Indian doctors in the 1920s and 1930s traced it to argemone.
+- e.g. Food officers can tell the two seeds apart with a hand lens. A mustard seed is smooth. An argemone seed is rough and pitted, with a tiny point at one end. Crushed, mustard is yellow inside and argemone is white. A family should not collect or crush wild seeds to try this. The plant is poisonous, and a laboratory is the safe way to be sure.
+- e.g. Outbreaks have also been recorded in Gwalior, Lucknow and Kolkata.
+### Cheating and poisoning · *defined*
+**In short:** Some adulterants cheat you out of food. Others poison you.
+
 **Definition:** An adulterant may be harmless in itself and still rob the eater of money and nourishment. Another may be a poison. The law treats both as offences, and the second as far more serious.
 
-Water added to milk is not a poison, if the water is clean. But a child who drinks that milk gets less protein, less fat and less calcium from each tumbler than the family paid for. Over months, that is a real loss. This is harm by cheating. Other adulterants harm by what they are. A dye made for cloth or paint may damage the body. A seed that looks like mustard may carry a poison. So for any adulterant, ask two questions. What is the eater losing? And what is the eater getting that should not be in food at all? The worst cases answer both.
+Look back at the last two cards. Lead and argemone oil poison. Not every adulterant does.
+
+Water added to milk is not a poison, if the water is clean. Yet a child who drinks that milk gets less protein, less fat and less calcium from each tumbler than the family paid for. Over months, that is a real loss. This is harm by cheating.
+
+Other adulterants harm by what they are. A dye made for cloth or paint may damage the body. A seed that looks like mustard may carry a poison.
+
+So for any adulterant, ask two questions. What is the eater losing? And what is the eater getting that should not be in food at all? The worst cases answer both.
 - e.g. Cheats: water in milk, starch in paneer, used tea leaves.
 - e.g. Poisons: lead chromate, a paint pigment, in turmeric. Metanil yellow, a cloth dye, in sweets and dal. Argemone oil in mustard oil.
 - e.g. Both at once: milk that is watered, and then thickened and whitened again with detergent or urea.
-### A slow poison: lead in turmeric, stored in a child's bones · *defined*
-**Definition:** Lead chromate is a bright yellow paint pigment that has been added to turmeric to improve its colour. Lead builds up in the body and harms the growing brain.
+### Fortification · *debated*
+**In short:** Adding a nutrient to food openly, and saying so, is fortification.
 
-Turmeric roots that are old or poorly dried give a dull powder. Some processors in South Asia have polished roots with lead chromate, a yellow pigment made for paint, to make them glow. Lead is a metal that the body mistakes for calcium. So the body stores lead in bones, where it stays for years, and leaks back into the blood. In a growing child, lead harms the brain and lowers the ability to learn. The World Health Organization says that no level of lead in the blood is known to be safe. In 2019 Jenna Forsyth and colleagues in Bangladesh traced high lead in the blood of village women to their turmeric. They worked with the health research centre icddr,b. Some turmeric samples held lead far above the legal limit.
-- e.g. After the findings, Bangladesh's food authority warned traders and fined sellers. It checked markets with a hand-held scanner. A study in 2023 found that lead in market turmeric had fallen sharply.
-- e.g. A study published in 2024 found some turmeric samples from Patna, Karachi and Peshawar far above the limit. India's limit for lead in turmeric is 10 parts in a million by weight.
-### A fast poison: argemone oil in mustard oil, Delhi, 1998 · *defined*
-**Definition:** Epidemic dropsy is an illness caused by eating oil that contains oil from the seeds of the Mexican prickly poppy, Argemone mexicana.
+**Definition:** Fortification is the open adding of a nutrient to a food. It appears on the label. An adulterant is hidden.
 
-The Mexican prickly poppy is a thorny plant with yellow flowers who grows wild on roadsides across India. Their seeds are small, round and dark, and look very like mustard seeds. Their oil contains a poison called sanguinarine. When the seeds are pressed together with mustard, by accident or on purpose, the oil looks and smells normal. People who cook with it for some days get swollen legs, breathlessness and heart trouble. The illness is called epidemic dropsy. In August 1998 it struck Delhi. About 3,000 people fell ill and about 60 died. The city banned the sale of loose mustard oil for a time. The illness had been described in Kolkata as early as 1877, and Indian doctors in the 1920s and 1930s traced it to argemone.
-- e.g. Food officers can tell the two seeds apart with a hand lens. A mustard seed is smooth. An argemone seed is rough and pitted, with a tiny point at one end. Crushed, mustard is yellow inside and argemone is white. A family should not collect or crush wild seeds to try this. The plant is poisonous, and a laboratory is the safe way to be sure.
-- e.g. Outbreaks have also been recorded in Gwalior, Lucknow and Kolkata.
-### Not every addition is adulteration: additives and fortified foods are declared on the label · *debated*
-**Definition:** A food additive is a substance added openly, within legal limits, for a stated purpose. Fortification is the open adding of a nutrient. Both appear on the label. An adulterant is hidden.
+Not every addition is a cheat. If adding things to food were always wrong, salt would be in trouble.
 
-If adding things to food were always wrong, salt would be in trouble. Since 2006, all salt sold for eating in India must have iodine added, because iodine protects the thyroid gland and the growing brain. Adding a nutrient in this way is called fortification. Fortified packets carry a blue '+F' mark. Many foods also contain permitted additives. India allows eight artificial colours in certain foods, each within a set limit. A preservative slows spoiling. What separates these from adulteration? Three things. The substance has been tested and is allowed. The amount is within the limit. And the label says so. A permitted colour used secretly to hide stale food breaks the third rule and becomes adulteration.
-- e.g. Allowed and declared: iodine in salt, vitamin A and D in fortified oil and milk, a permitted yellow colour named on a sweet packet.
+Since 2006, all salt sold for eating in India must have iodine added, because iodine protects the thyroid gland and the growing brain. Adding a nutrient in this way is called fortification.
+
+Fortified packets carry a blue '+F' mark, so the buyer can see it. The adding is open, and the amount is planned.
+- e.g. Allowed and declared: iodine in salt, vitamin A and D in fortified oil and milk.
+- **Critics of fortification, such as India's Right to Food Campaign:** Adding a nutrient to everyone's salt, rice or oil treats everyone alike, though needs differ. They prefer that families be able to afford varied food.
+- **Supporters of fortification:** Fortified salt has sharply reduced goitre and has cost very little.
+### Additives · *debated*
+**In short:** An additive is allowed, kept within a limit, and named on the label.
+
+**Definition:** A food additive is a substance added openly, within legal limits, for a stated purpose. It appears on the label. An adulterant is hidden.
+
+Fortification is one open addition. There are others. Many foods contain permitted additives. India allows eight artificial colours in certain foods, each within a set limit. A preservative slows spoiling.
+
+What separates these from adulteration? Three things. The substance has been tested and is allowed. The amount is within the limit. And the label says so.
+
+A permitted colour used secretly to hide stale food breaks the third rule and becomes adulteration. Some things are never allowed in food at all.
+- e.g. Allowed and declared: a permitted yellow colour named on a sweet packet.
 - e.g. Never allowed in food: rhodamine B, a pink dye for cloth. In 2024 Tamil Nadu and Karnataka banned cotton candy coloured with rhodamine B after tests found the dye in samples.
 - **Food regulators such as the Food Safety and Standards Authority of India:** An additive is acceptable when tests show it is safe at the amount used, when it serves a purpose, and when it is declared. The dose decides the safety.
 - **Some doctors, parents and consumer groups:** Artificial colours add nothing to nourishment. They make food look better than it is, most of all food aimed at children. They ask why any risk, however small, should be accepted for looks alone.
-- **Critics of fortification, such as India's Right to Food Campaign:** Adding a nutrient to everyone's salt, rice or oil treats everyone alike, though needs differ. They prefer that families be able to afford varied food. Supporters answer that fortified salt has sharply reduced goitre and has cost very little.
-### 'Pure' has no single meaning: even pure milk is a mixture · *debated*
+### What 'pure' means · *debated*
+**In short:** 'Pure' means one thing to a chemist, another to the law and another to a shopper.
+
 **Definition:** In chemistry, pure means one substance only. In food law, pure means meeting a written standard with nothing hidden. In everyday talk it often means natural or untouched. These meanings do not agree.
 
-A packet says 'pure milk'. Ask a chemist, and she will say that milk is not pure at all. In every 100 grams of cow's milk, about 87 grams are water. The rest is fat, protein, milk sugar and minerals such as calcium, many hundreds of substances in all. Turmeric, honey and ghee are mixtures too. So the chemist's meaning, one substance only, fits almost no food. The law uses a different meaning. Milk is pure if it meets a standard, such as a minimum amount of fat, and has nothing added. Many shoppers mean a third thing: natural, as it came from the cow, the bee or the plant. Yet the cow's own milk changes with her feed and the season, and some natural things are poisons.
+A packet says 'pure milk'. Ask a chemist, and she will say that milk is not pure at all.
+
+In every 100 grams of cow's milk, about 87 grams are water. The rest is fat, protein, milk sugar and minerals such as calcium, many hundreds of substances in all. Turmeric, honey and ghee are mixtures too. So the chemist's meaning, one substance only, fits almost no food.
+
+The law uses a different meaning. Milk is pure if it meets a standard, such as a minimum amount of fat, and has nothing added.
+
+Many shoppers mean a third thing: natural. Yet the cow's own milk changes with her feed and the season, and some natural things are poisons.
 - e.g. Buffalo milk has about twice the fat of cow's milk. Both are 'pure milk', and they are different mixtures.
 - e.g. The argemone seed is completely natural.
 - e.g. 'Toned' milk has had some fat removed and is sold openly under that name, so it is not adulterated.
@@ -147,102 +226,265 @@ A packet says 'pure milk'. Ask a chemist, and she will say that milk is not pure
 - **Food law in India and most countries:** Pure is a promise, not a property. A food is pure if it is what the label says, meets the written standard for that food, and hides nothing.
 - **Chandogya Upanishad, chapter 7, section 26, verse 2:** 'When the food is pure, the being becomes pure. When the being is pure, memory becomes firm.' The commentator Shankara lived in about the 8th century CE. He read 'food' here as everything taken in through all the senses, not only what is eaten. Others read it as the food on the plate.
 - **The Buddha, in the Amagandha Sutta, Sutta Nipata 2.2:** What makes a person impure is cruelty, lying and cheating, not the kind of food that is eaten. On this view purity lies in conduct and not in substances.
-### How any simple test works: find one way the food and the adulterant behave differently · *defined*
+### Properties and tests · *defined*
+**In short:** A test finds one way the food and the cheat behave differently.
+
 **Definition:** A test uses one property in which the adulterant differs from the food. A property is a way a thing behaves. Sinking, floating, dissolving, being pulled by a magnet and changing colour with a chemical are all properties.
 
-An adulterant is chosen because it looks like the food. So looking will not find it. A test works by finding some other way in which the two differ. Does one dissolve in water and the other not? Sugar dissolves and chalk does not. Does one sink and the other float? Does a magnet attract one? Iron filings jump to a magnet and tea leaves do not. Does one change colour with a certain chemical? Iodine turns starch blue-black and leaves pure milk alone. Every test in this lesson, and every test in a laboratory, is built on one such difference. Before you run any test, say aloud which difference it uses. Then you will know what it can find, and what it cannot.
+How do we find a cheat we cannot see? An adulterant is chosen because it looks like the food. So looking will not find it.
+
+A test works by finding some other way in which the two differ. Such a way is called a property. Does one dissolve in water and the other not? Sugar dissolves and chalk does not. Does one sink and the other float? Does a magnet attract one? Iron filings jump to a magnet and tea leaves do not. Does one change colour with a chemical? Iodine turns starch blue-black and leaves pure milk alone.
+
+Every test in this lesson is built on one such difference. Before you run any test, say aloud which difference it uses. Then you will know what it can find, and what it cannot.
 - e.g. Sugar and chalk: the difference is dissolving in water.
 - e.g. Tea leaves and iron filings: the difference is attraction to a magnet.
 - e.g. Milk and added starch: the difference is the colour with iodine.
-### Tests with a glass of water: turmeric, chilli powder, sugar and tea · *defined*
+### Density and the lactometer · *defined*
+**In short:** Density is how heavy a thing is for its size. Thin milk is lighter than rich milk.
+
+**Definition:** Density is how much a thing weighs for its size.
+
+One property needs a card of its own: sinking and floating depend on density.
+
+A story from Sicily, about 250 BCE, says that Archimedes checked a gold crown for hidden silver. He compared its weight with the water it pushed aside. The Roman writer Vitruvius told the story more than 200 years later, and historians doubt its details.
+
+The principle is sound, and a lactometer uses it. The example below shows how.
+- e.g. A lactometer is a weighted glass float. It sinks deeper in thin milk, because thin milk weighs less for its size.
+### Water tests for powders · *defined*
+**In short:** Powders can show their cheats in plain water: they sink, dissolve or leave colour.
+
 **Definition:** Many powdered adulterants can be shown up in plain water, because they dissolve, settle or release colour differently from the food.
 
-The Food Safety and Standards Authority of India publishes a booklet of home tests called DART, which stands for Detect Adulteration with Rapid Test. Several need only a clear glass of water. Turmeric: add a teaspoon of powder and do not stir. Turmeric's own yellow substance, curcumin, hardly dissolves in water, so natural powder sinks and leaves the water pale. An added dye dissolves and colours the water strongly at once. Chilli powder: sprinkle some on the water. Artificial colour runs down in streaks. Brick powder sinks fast and feels gritty at the bottom. Sugar: stir a spoonful until it dissolves. Chalk powder stays as a white layer. Tea: spread a pinch of leaves on wet white paper. Added colour stains the paper within a minute.
+Now we put properties to work. The Food Safety and Standards Authority of India publishes a booklet of home tests called DART, which stands for Detect Adulteration with Rapid Test. Several need only a clear glass of water.
+
+Turmeric: add a teaspoon of powder and do not stir. Turmeric's own yellow substance, curcumin, hardly dissolves in water, so natural powder sinks and leaves the water pale. An added dye dissolves and colours the water strongly at once.
+
+Chilli powder: sprinkle some on the water. Artificial colour runs down in streaks. Brick powder sinks fast and feels gritty at the bottom.
 - e.g. Black pepper in water: the booklet says pepper sinks and papaya seeds float.
 - e.g. Coffee powder in water: coffee floats for a while, and chicory, the roasted root of a plant, sinks quickly and leaves brown trails.
-- e.g. Tea leaves and a magnet: iron filings cling to the magnet.
-### Tests for milk: a slanting plate, a shake, and a drop of iodine · *defined*
-**Definition:** Added water, detergent and starch each change one thing about milk that can be seen at home. Water changes how a drop flows, detergent changes how the milk froths, and starch changes its colour with iodine.
+### Sugar, tea and a magnet · *defined*
+**In short:** Chalk will not dissolve, and added colour stains wet paper.
 
-Milk is a costly food bought every day, so it has a long list of adulterants. Three can be looked for at home. Water: put one drop of milk on a polished plate held at a slant. Whole milk moves slowly and leaves a white trail. Watered milk runs down fast and leaves little or no trail. Detergent: shake a little milk with the same amount of water in a closed bottle. Milk gives a thin layer of froth. Milk with detergent gives a thick, lasting lather. Starch: a grown-up boils a few spoons of milk, cools it, and adds two or three drops of tincture of iodine from a medical shop. A blue-black colour means starch was added to thicken watered milk.
-- e.g. The same iodine test works on paneer and khoya, which are sometimes bulked out with starch.
+**Definition:** Sugar dissolves in water and chalk does not. Added colour in tea stains wet paper, and iron filings cling to a magnet.
+
+The same glass of water tests more foods.
+
+Sugar: stir a spoonful until it dissolves. Chalk powder stays as a white layer.
+
+Tea: spread a pinch of leaves on wet white paper. Added colour stains the paper within a minute.
+
+A magnet is a second helper. Pulled through tea leaves, it picks out iron filings.
+- e.g. Tea leaves and a magnet: iron filings cling to the magnet.
+### Milk: water and detergent · *defined*
+**In short:** Watered milk runs fast down a plate. Milk with detergent froths thick.
+
+**Definition:** Added water and detergent each change one thing about milk that can be seen at home. Water changes how a drop flows, and detergent changes how the milk froths.
+
+Milk is a costly food bought every day, so it has a long list of adulterants. Two can be looked for at home.
+
+Water: put one drop of milk on a polished plate held at a slant. Whole milk moves slowly and leaves a white trail. Watered milk runs down fast and leaves little or no trail.
+
+Detergent: shake a little milk with the same amount of water in a closed bottle. Milk gives a thin layer of froth. Milk with detergent gives a thick, lasting lather.
 - e.g. Dairies measure added water with a lactometer, a weighted glass float that sinks deeper in thinner milk.
-### Colours that run: separating a dye from a food on wet paper · *defined*
+### Starch and iodine · *defined*
+**In short:** A drop of iodine turns starch blue-black, so it shows added starch.
+
+**Definition:** Starch is added to thicken watered milk, and iodine turns starch blue-black.
+
+Water makes milk thin, so cheats thicken it again with starch. Starch has a colour test.
+
+A grown-up boils a few spoons of milk, cools it, and adds two or three drops of tincture of iodine from a medical shop. A blue-black colour means starch was added to thicken watered milk.
+
+The iodine and starch reaction has been known since 1814.
+- e.g. The same iodine test works on paneer and khoya, which are sometimes bulked out with starch.
+### Chromatography · *defined*
+**In short:** Water creeping through paper pulls colours apart so you can see each one.
+
 **Definition:** Chromatography is a way of separating mixed substances by letting a liquid carry them along paper or another material. Substances that cling less to the paper travel farther.
 
-The tea test on wet paper is a small case of a powerful method. When water creeps through paper, it carries along anything that dissolves in it. Different dyes cling to paper by different amounts, so they travel different distances and spread into separate bands. The method is called chromatography, which means 'colour writing'. The Russian-Italian botanist Mikhail Tsvet invented it in the early 1900s to separate the green and yellow colours in leaves. Food laboratories use far finer versions today to name the exact dye in a sweet. At home it shows two things. A natural colour that will not dissolve in water stays put. And a single 'green' colouring often turns out to be a blue dye and a yellow dye mixed.
+The tea test on wet paper is a small case of a powerful method.
+
+When water creeps through paper, it carries along anything that dissolves in it. Different dyes cling to paper by different amounts, so they travel different distances and spread into separate bands. The method is called chromatography, which means 'colour writing'.
+
+The Russian-Italian botanist Mikhail Tsvet invented it in the early 1900s to separate the green and yellow colours in leaves. Food laboratories use far finer versions today to name the exact dye in a sweet.
+
+At home it shows two things. A natural colour that will not dissolve in water stays put. And a single 'green' colouring often turns out to be a blue dye and a yellow dye mixed.
 - e.g. Rub green peas or green chillies with a piece of wet white cotton. A green stain on the cotton suggests added colour.
 - e.g. Put a dot of green food colouring near the bottom of a strip of filter paper or tissue and stand the strip in a little water. In some minutes the dot may separate into blue and yellow.
-### What a home test cannot tell: passing a test is not proof of purity · *defined*
+### What tests cannot tell · *defined*
+**In short:** A test can find a cheat. It can never prove there is none.
+
 **Definition:** Each test detects one kind of adulterant, above a certain amount. A food that passes may still contain a different adulterant, or the same one in a smaller amount.
 
-A test can say 'I found this.' It can never say 'There is nothing here.' There are two reasons. First, each test looks for one difference only. The magnet finds iron and is blind to dye. Second, every test has a smallest amount it can notice. A little added water will not change how a drop of milk runs. The next card shows the same limit with honey.
+Now the warning that goes with every test. A test can say 'I found this.' It can never say 'There is nothing here.' There are two reasons.
+
+First, each test looks for one difference only. The magnet finds iron and is blind to dye. Second, every test has a smallest amount it can notice. A little added water will not change how a drop of milk runs.
+
+Laboratories look further than a kitchen can. The next cards show how, and a later card shows the same limit with honey.
 - e.g. A turmeric sample that leaves the water pale has passed the dye test. That test says nothing about lead chromate, which does not dissolve in water.
 - e.g. A magnet pulled through a packet of turmeric finds no iron. It tells you nothing about dye, chalk or lead.
-### Honey: a test for thickness lets a thick syrup pass · *debated*
+### The microscope · *defined*
+**In short:** Under a microscope, starch grains show the shape of the plant they came from.
+
+**Definition:** A microscope shows tiny grains that the eye cannot see. A trained eye can tell what a grain came from by its shape.
+
+Home tests use water and a magnet. A laboratory can look closer.
+
+The microscope came after the old density methods. Starch grains from potato, rice and wheat each have their own shape. So a trained eye can name a hidden flour.
+
+This works when the cheat is a flour or a powder of another plant, which a water test may miss.
+- e.g. Under a microscope, starch grains from potato and rice have different shapes.
+### Molecular fingerprints · *defined*
+**In short:** Machines read each mixture's own pattern, like a fingerprint.
+
+**Definition:** Modern machines shine light on a sample, or hold it inside a very strong magnet, and read a pattern from how it answers. Each mixture of molecules has its own pattern, like a fingerprint.
+
+Modern machines go far beyond the microscope.
+
+They shine light on a sample, or hold it inside a very strong magnet, and read how it answers. Each mixture of molecules answers in its own pattern, a kind of fingerprint.
+
+The honey test called NMR works this way. A laboratory can compare a sample's pattern with that of honest food.
+- e.g. Hand-held scanners that read metals by X-rays can find lead in turmeric in under a minute, in the market itself.
+### DNA tests · *defined*
+**In short:** Every species has its own DNA, so a laboratory can tell one from another.
+
+**Definition:** DNA is the molecule that holds a living being's inherited instructions. Laboratories read it to name a species.
+
+One more laboratory tool reads the instructions inside living things.
+
+DNA is the molecule in every cell that carries a living being's inherited instructions. Each species has its own DNA, so a laboratory can tell one species from another, for example beef from horse.
+
+This helps when a cheat swaps one food for a look-alike.
+- e.g. In January 2013 food inspectors in Ireland used DNA tests on beef burgers and found horse meat. The finding led to checks and recalls across Europe.
+- e.g. Scientists at the Centre for DNA Fingerprinting and Diagnostics in Hyderabad developed a DNA test that tells true basmati rice from look-alike long-grain varieties.
+### Honey · *debated*
+**In short:** A thick syrup can pass home tests that only check for thickness.
+
 **Definition:** Home tests for honey check only that it is thick, and a thick sugar syrup passes them too. In 2020 an advanced laboratory test marked ten of thirteen brands as failing, and what that proves is still argued over.
 
-Honeybees make honey from nectar by drying it until it is too thick for microbes to live in. Home tests for honey, such as a drop holding together in water, check only that thickness. A thick sugar syrup passes just as well. In December 2020 the Centre for Science and Environment in Delhi, led by Sunita Narain, sent honey of 13 brands to a laboratory in Germany. The laboratory used an advanced test called NMR. Ten of the 13 brands failed it, though most had passed India's standard tests.
+Honey shows why tests need to keep improving.
+
+Honeybees make honey from nectar by drying it until it is too thick for microbes to live in. Home tests for honey, such as a drop holding together in water, check only that thickness. A thick sugar syrup passes just as well.
+
+In December 2020 the Centre for Science and Environment in Delhi, led by Sunita Narain, sent honey of 13 brands to a laboratory in Germany. The laboratory used NMR. Ten of the 13 brands failed it, though most had passed India's standard tests.
 - e.g. A drop of honey that stays together in water has shown only that it is thick. A thick syrup of sugar and water also stays together.
 - e.g. Adulterated honey also undercuts beekeepers, whose bees pollinate crops and wild plants.
 - **The Centre for Science and Environment, in its 2020 honey report:** Syrups were being designed and sold specially to pass the official tests. So standards must keep moving to newer methods, and results must be made public.
 - **Some honey companies and food scientists, in reply:** The advanced method, called NMR, was not then part of India's legal standard. It also depends on a library of known honeys, which had few Indian samples. A failure on it, they said, is a reason to look closer and not a proof of fraud.
-### Cheats aim at the test: the lactometer, and the melamine milk of 2008 · *defined*
+### Cheats aim at the test · *defined*
+**In short:** When a test checks one easy thing, cheats supply that one thing.
+
 **Definition:** A test often checks one easy property as a stand-in for quality. A cheat can then add something that restores that property, while the food stays poor or becomes dangerous.
 
-Each new test changes the cheating. Water makes milk thinner, and a lactometer detects thin milk. So cheats learned to add sugar, starch or salt, which bring the thickness back. Then came tests for sugar, starch and salt. The most terrible case came in China in 2008. Dairies there tested milk for protein by measuring nitrogen, an element that proteins contain. Some suppliers watered the milk and then added melamine, a chemical used to make plastics, which is rich in nitrogen. The test read 'plenty of protein'. Melamine forms stones in the kidneys. Some 300,000 babies fed on formula made from this milk fell ill, and six died. The test had measured something easy that usually goes along with protein, and the cheats supplied that thing alone.
+Each new test changes the cheating. Water makes milk thinner, and a lactometer detects thin milk. So cheats learned to add sugar, starch or salt, which bring the thickness back. Then came tests for sugar, starch and salt.
+
+The most terrible case came in China in 2008. Dairies there tested milk for protein by measuring nitrogen, an element that proteins contain. Some suppliers watered the milk and then added melamine, a chemical used to make plastics, which is rich in nitrogen. The test read 'plenty of protein'.
+
+Melamine forms stones in the kidneys. Some 300,000 babies fed on formula made from this milk fell ill, and six died. The test had measured something easy that usually goes along with protein, and the cheats supplied that thing alone.
 - e.g. The nitrogen test was invented by the Danish chemist Johan Kjeldahl in 1883 and is still used. Laboratories now also test for melamine directly.
 - e.g. In a school, marks stand in for learning. A student who copies supplies the marks without the learning. It is the same pattern.
-### Density and the microscope: two old ways to tell one thing from another · *defined*
-**Definition:** A laboratory can tell foods apart by density and by looking at tiny grains under a microscope. Density is how much a thing weighs for its size.
+### Contaminants · *defined*
+**In short:** A contaminant gets into food by accident. Nobody put it there on purpose.
 
-A story from Sicily, about 250 BCE, says that Archimedes checked a gold crown for hidden silver. He compared its weight with the water it pushed aside. The Roman writer Vitruvius told the story more than 200 years later, and historians doubt its details. The principle is sound, and a lactometer uses it. The microscope came next. Starch grains from potato, rice and wheat each have their own shape, so a trained eye can name a hidden flour.
-- e.g. A lactometer is a weighted glass float. It sinks deeper in thin milk, because thin milk weighs less for its size.
-- e.g. Under a microscope, starch grains from potato and rice have different shapes.
-### Fingerprints of molecules and DNA: how modern laboratories name an adulterant · *defined*
-**Definition:** Modern machines read a pattern from a sample, like a fingerprint. Laboratories also read DNA, which carries a living being's inherited instructions.
+**Definition:** A contaminant is a substance that gets into food without anyone intending it. An adulterant is put in on purpose.
 
-Modern machines shine light on a sample, or hold it inside a very strong magnet, and read how it answers. Each mixture of molecules answers in its own pattern, a kind of fingerprint. The honey test called NMR works this way. DNA is the molecule in every cell that carries a living being's inherited instructions. Each species has its own DNA, so a laboratory can tell one species from another, for example beef from horse.
-- e.g. In January 2013 food inspectors in Ireland used DNA tests on beef burgers and found horse meat. The finding led to checks and recalls across Europe.
-- e.g. Scientists at the Centre for DNA Fingerprinting and Diagnostics in Hyderabad developed a DNA test that tells true basmati rice from look-alike long-grain varieties.
-- e.g. Hand-held scanners that read metals by X-rays can find lead in turmeric in under a minute, in the market itself.
-### How common is adulteration? The answer depends on what is counted · *debated*
-**Definition:** A survey tests many samples of a food and counts how many fail. The count depends on what counts as failing: a quality standard, an accidental contaminant, or a harmful adulterant.
+Before we count how much food is cheated, we need one more word.
 
-Is most Indian milk adulterated? Two national surveys by the food authority seem to disagree. In 2011, a quick survey of 1,791 samples reported that about 68 in every 100 did not meet the standard. In 2018, a larger survey of 6,432 samples reported that 93 in every 100 were safe to drink. Both can be true. The 2011 number counted every sample that fell short in any way, and most fell short through added water or low fat. The 2018 number asked a narrower question: is anything harmful in it? Only 12 samples held a harmful adulterant. About 6 in every 100 held traces of a mould poison that had come through the cattle's feed, which nobody had added on purpose. About 4 in 10 were safe but below the standard for fat or other solids.
+Sometimes something harmful gets into food although no seller added it. Cattle may eat feed that carries mould, and a trace of the mould poison comes through into their milk. A pesticide trace on a crop is another case.
+
+Such a substance is called a contaminant, not an adulterant. The difference matters when we count.
+- e.g. A mould poison that comes through cattle feed into milk.
+- e.g. A pesticide trace left on a crop.
+### Counting adulteration · *debated*
+**In short:** How common adulteration seems depends on what the survey counts as failing.
+
+**Definition:** A survey tests many samples of a food and counts how many fail. The count depends on what counts as failing: a quality standard, a contaminant, or a harmful adulterant.
+
+Is most Indian milk adulterated? Two national surveys by the food authority seem to disagree.
+
+In 2011, a quick survey of 1,791 samples reported that about 68 in every 100 did not meet the standard. In 2018, a larger survey of 6,432 samples reported that 93 in every 100 were safe to drink.
+
+Both can be true. The 2011 number counted every sample that fell short in any way, and most fell short through added water or low fat. The 2018 number asked a narrower question: is anything harmful in it? Only 12 samples held a harmful adulterant. About 6 in every 100 held traces of a mould poison from the cattle's feed. About 4 in 10 were safe but below the standard for fat or other solids.
 - e.g. In 2018 and 2019 a message passed round on phones. It claimed that the World Health Organization had warned that 87 out of every 100 Indians would get cancer by 2025 from adulterated milk. The World Health Organization said it had issued no such warning.
-- e.g. A substance that gets into food without anyone intending it, such as a mould poison or a pesticide trace, is called a contaminant, not an adulterant.
 - **The Food Safety and Standards Authority of India, on its 2018 survey:** Milk in India is largely safe. The main problems are quality, meaning thin milk, and contamination from feed. Frightening claims do harm by making families give up a nourishing food.
 - **Consumer groups and some dairy scientists:** A child given thin milk every day is being cheated of food, and that deserves to be counted as a serious failure. Surveys also sample on chosen days. They may miss the festival seasons, when demand is high and adulteration is said to rise.
-### Ripening fruit: a banned shortcut that copies the fruit's own signal · *defined*
-**Definition:** Mangoes and bananas make a gas called ethylene, and the gas tells them to ripen. Calcium carbide gives off a similar gas along with poisonous impurities. India bans it for ripening fruit.
+### Ethylene and ripening · *defined*
+**In short:** Fruit ripens on a gas it makes itself. Ripening rooms use the same gas.
 
-A mango picked hard and green can still ripen, because the mango makes a gas called ethylene. Ethylene is a signal. When fruits sense it, they soften, sweeten, change colour and make more ethylene, which sets off the fruits nearby. That is why one ripe banana in a bag ripens the rest. Traders want fruit that travels hard and ripens on arrival. India allows ripening rooms that release small, measured amounts of ethylene gas, which is the fruit's own signal. The banned shortcut is calcium carbide, a grey stone used in welding. With moisture, carbide gives off acetylene, a gas that acts on fruit much as ethylene does. Industrial carbide also carries traces of arsenic and phosphorus, which are poisons, and the workers who handle it are harmed first.
-- e.g. A carbide-ripened mango is often evenly yellow outside while still pale, sour and hard near the seed.
+**Definition:** Mangoes and bananas make a gas called ethylene, and the gas tells them to ripen.
+
+Now a different kind of cheat: fruit made to look ripe. A mango picked hard and green can still ripen, because the mango makes a gas called ethylene.
+
+Ethylene is a signal. When fruits sense it, they soften, sweeten, change colour and make more ethylene, which sets off the fruits nearby. That is why one ripe banana in a bag ripens the rest.
+
+Traders want fruit that travels hard and ripens on arrival. India allows ripening rooms that release small, measured amounts of ethylene gas, which is the fruit's own signal.
 - e.g. At home, raw mangoes ripen in a few days wrapped in paper or buried in rice or hay, which holds their own ethylene close.
 - e.g. In 1934 the British scientist Richard Gane showed that ripening apples themselves give off ethylene.
-### Kesari dal: a banned adulterant, or a drought food wrongly blamed? · *debated*
+### Calcium carbide · *defined*
+**In short:** Carbide ripens fruit with a gas like ethylene, but it carries poisons.
+
+**Definition:** Calcium carbide gives off a gas like ethylene along with poisonous impurities. India bans it for ripening fruit.
+
+The banned shortcut is calcium carbide, a grey stone used in welding.
+
+With moisture, carbide gives off acetylene, a gas that acts on fruit much as ethylene does. Industrial carbide also carries traces of arsenic and phosphorus, which are poisons.
+
+The workers who handle it are harmed first.
+- e.g. A carbide-ripened mango is often evenly yellow outside while still pale, sour and hard near the seed.
+### Kesari dal · *debated*
+**In short:** A cheap dal that can harm the legs, banned since 1961 and still argued over.
+
 **Definition:** Kesari dal is the split seed of the grass pea, Lathyrus sativus. Eaten as the main food for months, it can cause lathyrism, a lasting paralysis of the legs. Its sale has been banned in most of India since 1961, and scientists disagree on whether the ban should stay.
 
-Grass peas are tough plants. They grow in drought and in flooded fields where other pulses die. Their dal looks like toor dal and costs much less, so it has long been mixed into toor dal and besan. The seeds contain a substance that harms nerves. In famines, when people ate little else for two or three months, many were left unable to walk properly. The illness is called lathyrism. In 1961 India banned the sale of kesari dal, and it became a classic adulterant. Yet the plant is still grown and eaten in parts of Chhattisgarh, Madhya Pradesh, Bihar and West Bengal, and lathyrism has become very rare.
+Some cases are not simple. Grass peas are tough plants. They grow in drought and in flooded fields where other pulses die. Their dal, called kesari dal, looks like toor dal and costs much less, so it has long been mixed into toor dal and besan.
+
+The seeds contain a substance that harms nerves. In famines, when people ate little else for two or three months, many were left unable to walk properly. The illness is called lathyrism.
+
+In 1961 India banned the sale of kesari dal, and it became a classic adulterant. Yet the plant is still grown and eaten in parts of Chhattisgarh, Madhya Pradesh, Bihar and West Bengal, and lathyrism has become very rare.
 - e.g. Under a lens, kesari dal is wedge-shaped with one slanting side, while toor dal is rounded.
 - e.g. Plant breeders in India have developed grass pea varieties with much less of the harmful substance.
 - **An expert panel of the Indian Council of Medical Research, in 2016:** The panel advised lifting the ban. It reasoned that harm came only when the dal was nearly the whole diet for months. With a mixed diet and the new low-toxin varieties, the risk is very small. A hardy, protein-rich crop is valuable to poor farmers in dry years.
 - **Doctors and consumer groups who want the ban kept:** If sale were legal, nobody could stop cheap kesari dal being mixed secretly into costlier dals. The poorest people are the most likely to eat a lot of the cheapest dal. They are also the least able to keep their diet mixed.
 - **Farmers who grow and eat it:** Their families have eaten it for generations, soaked and cooked in ways that wash out part of the harmful substance. To them the ban punished a food of the poor, while the fault lay with famine.
-### Rules against adulteration are ancient, and India's present law dates from 2006 · *defined*
-**Definition:** The Food Safety and Standards Act, 2006, is India's food law. It created the Food Safety and Standards Authority of India, which sets standards, licenses food businesses and tests food.
+### Old rules · *defined*
+**In short:** Rules against food fraud are as old as markets.
 
-Wherever markets grew, rules against food fraud followed. India's present law is the Food Safety and Standards Act of 2006, which replaced the Prevention of Food Adulteration Act of 1954. It set up the Food Safety and Standards Authority of India, known as FSSAI. Every food business must hold an FSSAI licence or registration, and its 14-digit number is printed on the packet. The law sorts bad food into three kinds. Sub-standard food falls short of the standard. Misbranded food has a false label. Unsafe food can injure health. Fines run up to 5 lakh rupees for sub-standard food. If unsafe food causes a death, the punishment can be prison for life.
+**Definition:** Wherever markets grew, rulers and thinkers wrote rules against food fraud. Views on who should check food have changed over time.
+
+We have met many cheats. Who has tried to stop them?
+
+Wherever markets grew, rules against food fraud followed. In ancient India a king's handbook set fines for it. In Arab and Persian cities, inspectors walked the market.
+
+In 19th-century Britain, some held that the state should leave trade alone. The views below show how people have disagreed about it.
 - e.g. AGMARK, a mark under a law of 1937, certifies that a farm product such as ghee, honey or spices was graded and tested.
-- e.g. A licence number on a packet tells you that the business is registered and can be traced. It does not tell you that this packet was tested.
 - **Kautilya's Arthashastra, book 4, chapter 2, composed between about the 2nd century BCE and the 3rd century CE:** The chapter is about protecting people against merchants. It sets a fine of 12 panas for adulterating grains, oils, alkalis, salts, scents and medicines with similar articles of no quality. It also sets penalties for false weights and measures.
 - **The market inspectors, called muhtasib, of Arab and Persian cities, as described by Ibn al-Ukhuwwa of Egypt in the early 14th century CE:** His handbook tells the inspector how to check each trade in turn, such as bakers, milk sellers and spice sellers. It lists the tricks to look for. The inspector's duty came from a religious command to promote what is right in public life.
 - **Lawmakers in 19th-century Britain before 1860:** They held that the state should not interfere in trade, and that buyers must look after themselves. This view lost ground once chemists and microscopists showed adulterants that no buyer could ever detect.
-### What a family can do: buy whole, look closely, test, keep the packet, and report · *defined*
+### India's food law · *defined*
+**In short:** India's food law sets standards, licences food businesses and fines cheats.
+
+**Definition:** The Food Safety and Standards Act, 2006, is India's food law. It created the Food Safety and Standards Authority of India, which sets standards, licenses food businesses and tests food.
+
+Now the law we live under. India's present law is the Food Safety and Standards Act of 2006, which replaced the Prevention of Food Adulteration Act of 1954. It set up the Food Safety and Standards Authority of India, known as FSSAI.
+
+Every food business must hold an FSSAI licence or registration, and its 14-digit number is printed on the packet.
+
+The law sorts bad food into three kinds. Sub-standard food falls short of the standard. Misbranded food has a false label. Unsafe food can injure health.
+
+Fines run up to 5 lakh rupees for sub-standard food. If unsafe food causes a death, the punishment can be prison for life.
+- e.g. A licence number on a packet tells you that the business is registered and can be traced. It does not tell you that this packet was tested.
+### What a family can do · *defined*
+**In short:** Buy whole, look closely, test now and then, keep the packet, and report.
+
 **Definition:** A household lowers its risk by choosing foods that are hard to adulterate and by checking labels and samples. It reports suspected cases to the food safety authority.
 
-No family can test everything, and none needs to. A few habits cover most of the risk. Buy spices whole where you can, and grind them at home or at a mill you can watch. A whole turmeric root or peppercorn is far harder to fake than a powder. Be a little wary of the brightest colour on the shelf. Check a packet for its FSSAI number, the maker's address, and the batch number, which lets a bad lot be traced. Now and then, run the water tests on powders bought loose. If a test shows something, keep the packet and the bill. India's food authority takes complaints through its Food Safety Connect app and through each state's food safety office. Mobile testing vans called Food Safety on Wheels visit markets and test samples that people bring.
+To close the loop: what can one family do? No family can test everything, and none needs to. A few habits cover most of the risk.
+
+Buy spices whole where you can, and grind them at home or at a mill you can watch. A whole turmeric root or peppercorn is far harder to fake than a powder. Be a little wary of the brightest colour on the shelf.
+
+Check a packet for its FSSAI number, the maker's address, and the batch number, which lets a bad lot be traced. Now and then, run the water tests on powders bought loose.
+
+If a test shows something, keep the packet and the bill. Food Safety Connect, an app, and each state's food safety office take complaints. Food Safety on Wheels vans visit markets and test samples that people bring.
 - e.g. A housing society or a school class that tests ten samples together and shares the results has more effect than one family alone.
 - e.g. The National Consumer Helpline can be reached by dialling 1915.
 

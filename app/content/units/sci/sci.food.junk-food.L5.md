@@ -62,180 +62,388 @@
 - **Portion**: The amount of food that you take or are given at one time. *e.g.* People eat more from a bigger packet or plate.
 
 ## Explanations
-### Junk food is an everyday name for food with a lot of sugar, salt or fat and little else · *defined*
+### Junk food · *defined*
+**In short:** Junk food has a lot of sugar, salt or fat and little else.
+
 **Definition:** Junk food is food that gives much energy, sugar, salt or fat and few of the other things a body needs. India's food authority, FSSAI, uses the measured term 'food high in fat, sugar or salt', or HFSS.
 
-A nutrient is a substance in food that the body needs. Bodies need energy, and they also need protein, fibre, vitamins and minerals. Fibre is the part of plants that the gut cannot break down, and it slows eating and digestion. Some foods bring a great deal of energy with almost none of the rest. A packet of cream biscuits, a bag of crisps, a bottle of cola and a bar of sweets are examples. People call these junk food. The word 'junk' is not a scientific word, and no law defines it. So scientists and governments use terms that can be measured, like HFSS. A food is a mixture, and the name is a judgement about the mixture.
+Let us start with foods you already know. A packet of cream biscuits, a bag of crisps, a bottle of cola and a bar of sweets are examples.
+
+Bodies need energy. They also need protein, fibre, vitamins and minerals. A nutrient is a substance in food that the body needs. Fibre is the part of plants that the gut cannot break down, and it slows eating and digestion.
+
+The foods above bring a great deal of energy with almost none of the rest. People call them junk food. The word 'junk' is not a scientific word, and no law defines it.
+
+So scientists and governments use terms that can be measured, like HFSS, short for food high in fat, sugar or salt. A food is a mixture, and the name is a judgement about the mixture.
 - e.g. A 600 millilitre bottle of cola holds about 60 grams of sugar and no protein, fibre, vitamins or minerals to speak of.
 - e.g. A glass of buttermilk with salt and curry leaves has some salt too. It also brings protein, calcium and water.
 - e.g. FSSAI's school rules of 2020 say that HFSS foods may not be sold or advertised in school canteens. The same holds within 50 metres of a school gate.
-### What 'little else' means: a potato and a packet of crisps compared · *defined*
+### Kilocalories · *defined*
+**In short:** Food energy is counted in kilocalories. A boiled potato holds about 85 per 100 grams.
+
+**Definition:** A kilocalorie is the unit of food energy printed on packets.
+
+Junk food brings a lot of energy. So how do we count it?
+
+A body uses energy all day to move, think and keep warm, and food is where it comes from. Look at any packet and you will find a number marked in kilocalories. That is the energy the food holds.
+
+A boiled potato is a good thing to compare with. About four-fifths of it is water, so it fills the stomach.
+
+Keep its number in mind. Next we see what a factory does to it.
+- e.g. A boiled potato holds roughly 80 to 90 kilocalories in every 100 grams, with almost no fat and some fibre, vitamin C and potassium.
+### Energy density · *defined*
+**In short:** Frying a potato into crisps packs six times the energy into the same weight.
+
 **Definition:** Energy density is the amount of energy in each gram of a food. Taking water out of a food and putting fat in raises its energy density.
 
-A boiled potato is about four-fifths water. Every 100 grams holds roughly 80 to 90 kilocalories of energy, almost no fat, and some fibre, vitamin C and potassium. A kilocalorie is the unit of food energy printed on packets. To make crisps, a factory slices the potato thin and fries the slices. The water boils away and oil soaks in. Then salt is added. Now 100 grams hold roughly 540 kilocalories, and about a third of the weight is fat. So the same potato has become six times as rich in energy, bite for bite. Much of the vitamin C has been lost to the heat. A small bag disappears fast, because there is little water or fibre to fill the stomach.
+Now we can see what a factory does to the potato.
+
+To make crisps, it slices the potato thin and fries the slices. The water boils away and oil soaks in. Then salt is added.
+
+Now 100 grams hold roughly 540 kilocalories, and about a third of the weight is fat. So the same potato has become six times as rich in energy, bite for bite. We say the crisp has a high energy density. Much of the vitamin C has been lost to the heat.
+
+A small bag disappears fast, because there is little water or fibre to fill the stomach.
 - e.g. A 50 gram bag of crisps holds about as much energy as two or three small boiled potatoes, which few people could eat in one go.
 - e.g. An orange has about 9 grams of sugar per 100 grams, packed inside fibre and water. Orange-flavoured drink has a similar amount of sugar with the fibre left out.
 - e.g. Roasted chana has more energy per gram than a boiled potato too, and brings protein and fibre with it. Energy density alone does not make a food junk.
-### How much sugar is a lot: counting in teaspoons · *defined*
+### Free sugars · *defined*
+**In short:** Divide the grams of sugar on a label by 4 to get teaspoons.
+
 **Definition:** Free sugars are sugars added to food and drink, together with the sugars in honey, syrups and fruit juice. The sugar held inside whole fruit, vegetables and plain milk is not counted as free sugar.
 
-One level teaspoon of sugar weighs about 4 grams. So you can turn any label into teaspoons by dividing the grams of sugar by 4. A cola with 10 to 11 grams of sugar in every 100 millilitres has about 63 grams in a 600 millilitre bottle. That is about 15 teaspoons. The World Health Organization advises that free sugars should give less than a tenth of a person's daily energy. Half of that is better still. For a child of your age, the lower mark comes to about 5 or 6 teaspoons in a whole day. One bottle goes well past it.
+Now let us count the sugar and the salt, one at a time. Sugar first.
+
+Picture one level teaspoon of sugar. It weighs about 4 grams. So you can turn any label into teaspoons by dividing the grams of sugar by 4.
+
+Take a cola with 10 to 11 grams of sugar in every 100 millilitres. A 600 millilitre bottle holds about 63 grams. That is about 15 teaspoons.
+
+The World Health Organization advises that free sugars should give less than a tenth of a person's daily energy. Half of that is better still. For a child of your age, the lower mark comes to about 5 or 6 teaspoons in a whole day. One bottle goes well past it.
 - e.g. Two cream biscuits hold about 2 teaspoons of sugar.
 - e.g. A tablespoon of tomato ketchup holds about 1 teaspoon of sugar, though ketchup tastes sour and salty.
 - e.g. The sugar in a whole guava comes wrapped in fibre, so it enters the blood slowly and is not counted as free sugar.
 - **The World Health Organization, in its sugar guideline of 2015:** It set the limit mainly from studies of tooth decay and weight gain. It counts fruit juice as free sugar, because juicing breaks the fruit's cells and leaves the fibre behind.
 - **Sugar makers and some food scientists:** They answer that the body handles a sugar molecule in the same way wherever it came from. They hold that total energy eaten matters, and not sugar in particular. Most nutrition scientists reply that the form matters, because fibre slows the sugar down.
-### How much salt is a lot: sodium on the label, and salt hidden in sweet foods · *defined*
-**Definition:** Salt is made of two elements, sodium and chlorine. Labels print sodium. Multiply the sodium by 2.5 to get the amount of salt.
+### Salt and sodium · *defined*
+**In short:** Labels print sodium. Multiply it by 2.5 to get the salt.
 
-The World Health Organization advises grown-ups to eat less than 5 grams of salt a day, which is about one level teaspoon. Children need less. Labels do not usually say 'salt'. They print sodium, in milligrams, and 1,000 milligrams make 1 gram. A packet of instant noodles may show 800 to 1,000 milligrams of sodium. Multiply by 2.5 and you have 2 to 2.5 grams of salt, close to half a grown-up's day in one bowl. Salt is also in foods that do not taste salty. Biscuits, bread, breakfast flakes and sauces all hold some, because salt makes flavours stronger and helps food keep.
+**Definition:** Salt is made of two elements, sodium and chlorine. Multiply the sodium on a label by 2.5 to get the amount of salt.
+
+Now salt, the other thing that junk food is full of.
+
+The World Health Organization advises grown-ups to eat less than 5 grams of salt a day, which is about one level teaspoon. Children need less.
+
+But labels do not usually say 'salt'. Look for sodium instead, in milligrams. 1,000 milligrams make 1 gram.
+
+Take a packet of instant noodles that shows 800 to 1,000 milligrams of sodium. Multiply by 2.5 and you have 2 to 2.5 grams of salt. That is close to half a grown-up's day in one bowl.
 - e.g. A 50 gram bag of salted crisps holds roughly half a gram to one gram of salt.
-- e.g. Baking soda and many additives that keep packet food fresh contain sodium too. So a sweet biscuit can add to your sodium for the day.
 - e.g. A lemon pickle is very salty by weight, and a person eats a fingertip of it. How much you eat matters as much as what the food is.
-### Fats are needed, and one factory-made kind turned out to be harmful · *defined*
+### Hidden salt · *defined*
+**In short:** Salt is also in foods that do not taste salty.
+
+**Definition:** Hidden salt is salt in foods that do not taste salty, such as biscuits, bread, breakfast flakes and sauces.
+
+Now we can read the salt on a label. Look again at foods that do not taste salty.
+
+Pick up a sweet biscuit, a slice of bread, a bowl of breakfast flakes or a bottle of sauce. Read the sodium line on each. You will usually find some.
+
+Why? Salt makes flavours stronger and helps food keep. So makers put it in many foods.
+
+This is why a day's salt comes from many foods, and not only the salty ones. Check the sodium line before you decide that a food has none.
+- e.g. Baking soda and many additives that keep packet food fresh contain sodium too. So a sweet biscuit can add to your sodium for the day.
+### Fats and trans fats · *defined*
+**In short:** Fat is needed. One factory-made kind, trans fat, turned out to be harmful.
+
 **Definition:** Fats are nutrients that store energy and build parts of every cell. Trans fats are a kind made when liquid oil is hardened in a factory, and they raise the risk of heart disease.
 
-Your body needs fat. Groundnuts, coconut, sesame, ghee, fish and seeds all carry fat. The trouble with junk food is the amount, and for many years it was also the kind. About a hundred years ago factories learnt to harden cheap liquid oil into a solid fat, sold in India as vanaspati. It was cheap, it kept for months, and it made biscuits crisp. The hardening made trans fats. In 1957 Fred Kummerow, a scientist in the United States, looked at the blocked blood vessels of people who had died of heart disease. He reported trans fats in them. For decades few listened. He kept at it until governments acted. India limited trans fats to 2 percent of any oil or fat from January 2022.
+Sugar and salt are not the only worry. Fat comes next.
+
+Your body needs fat. Groundnuts, coconut, sesame, ghee, fish and seeds all carry fat. The trouble with junk food is the amount, and for many years it was also the kind.
+
+About a hundred years ago factories learnt to harden cheap liquid oil into a solid fat, sold in India as vanaspati. It was cheap, it kept for months, and it made biscuits crisp. The hardening made trans fats.
+
+In 1957 Fred Kummerow, a scientist in the United States, looked at the blocked blood vessels of people who had died of heart disease. He reported trans fats in them. For decades few listened. He kept at it until governments acted. India limited trans fats to 2 percent of any oil or fat from January 2022.
 - e.g. Fred Kummerow went to court against his own country's food authority in 2013, when he was 98 years old. Two years later it ruled against trans fats.
 - e.g. Look for the words 'partially hydrogenated' in old ingredient lists. That phrase means hardened oil.
 - e.g. Oil that is heated again and again for frying also forms harmful substances. So reused oil, at a stall or at home, is best avoided.
 - **Food makers from the 1950s to the 1990s:** They held that hardened vegetable fat was a safer choice than butter or ghee, because it came from plants. Many doctors agreed at the time, and people were advised to switch to it.
 - **Fred Kummerow, and later Walter Willett and colleagues at Harvard University in 1993:** Kummerow's early findings were followed by a study of about 85,000 nurses, which found more heart disease among women who ate more trans fat. After that the earlier advice was withdrawn.
-### How packet food is made: foods are taken apart and built again · *defined*
+### Heavy processing · *defined*
+**In short:** Factories take food apart into parts and build it again.
+
 **Definition:** Processing means changing a food from its raw state. In heavy processing, a factory separates foods into parts such as starch, sugar, oil and protein, and joins the parts in new ways.
 
-A puffed corn snack does not begin as a piece of corn. Corn is milled to a fine meal. The meal is mixed with water and pushed by a turning screw through a hot, narrow hole. As the paste shoots out, the water in it flashes to steam and the paste puffs up. This is called extrusion. The puffs are dried, sprayed with oil and tumbled in a powder of salt, flavour and colour. The packet is then filled with nitrogen gas in place of air. Nitrogen stops the oil from going stale and cushions the puffs. That is why a packet seems half empty.
+Now let us look inside a factory, to see how a packet snack comes to be.
+
+A puffed corn snack does not begin as a piece of corn. Corn is milled to a fine meal. The meal is mixed with water and pushed by a turning screw through a hot, narrow hole.
+
+As the paste shoots out, the water in it flashes to steam and the paste puffs up. This is called extrusion. The puffs are dried, sprayed with oil and tumbled in a powder of salt, flavour and colour.
+
+The packet is then filled with nitrogen gas in place of air. Nitrogen stops the oil from going stale and cushions the puffs. That is why a packet seems half empty.
 - e.g. Instant noodles are made from maida dough that is steamed and then usually fried in palm oil. The frying dries the noodles, so that they cook in two minutes.
 - e.g. A flavourist is a chemist who mixes flavours. A 'tomato' or 'cheese' taste in a snack is often a blend of flavour chemicals and need not contain much of the food itself.
 - e.g. With very little water left in the food, microbes cannot grow, so a packet keeps for six months or more without a fridge.
-### Processing is old and often good: idli batter, curd and pickle are processed foods · *defined*
+### Good processing · *defined*
+**In short:** Processing is old, and much of it makes food safer or better.
+
 **Definition:** Fermenting, drying, pickling, milling and cooking are all kinds of processing. Many of them make food safer, longer lasting or more nourishing.
 
-It would be a mistake to think that changed food is bad food. People have processed food for thousands of years. Idli and dosa batter is rice and urad dal, soaked, ground and left for microbes to ferment. The fermenting makes the batter rise and makes some of its nutrients easier to absorb. Curd is milk changed by bacteria. Pickles are kept by salt, oil and acid. Parboiling paddy before milling moves vitamins from the husk into the grain. Sun-drying fish, vegetables and vadam stores food for the lean months. So the useful question is what was done to the food, what was added and what was taken away.
+Do not blame all changed food. Every Indian kitchen processes food too.
+
+Idli and dosa batter is rice and urad dal, soaked, ground and left for microbes to ferment. The fermenting makes the batter rise and makes some of its nutrients easier to absorb. Curd is milk changed by bacteria. Pickles are kept by salt, oil and acid.
+
+Parboiling paddy before milling moves vitamins from the husk into the grain. Sun-drying fish, vegetables and vadam stores food for the lean months. People have processed food for thousands of years.
+
+So the useful question is what was done to the food, what was added and what was taken away.
 - e.g. Pasteurising milk, which means heating it briefly to kill harmful microbes, has saved many lives.
 - e.g. Iodine added to salt in a factory prevents goitre, a swelling of a gland in the neck.
 - e.g. Frozen peas and packed plain curd come in packets and are close to the fresh food.
-### 'Ultra-processed food': a useful group, or too wide a net? Scientists disagree · *debated*
+### Ultra-processed food · *debated*
+**In short:** Ultra-processed foods are made mostly from food parts plus additives. Scientists disagree about the group.
+
 **Definition:** Ultra-processed foods are factory products made mostly from parts taken out of foods. They have added flavours, colours and other substances that home kitchens do not use. The term comes from a system of sorting called NOVA.
 
-In 2009 Carlos Monteiro, a doctor in Brazil, noticed something odd. Families in Brazil were buying less sugar, salt and oil than before, and yet more people were becoming very heavy and ill. They were buying ready-made products with the sugar, salt and oil already inside. He proposed sorting foods by how they are made into four groups, and named the fourth 'ultra-processed'. In 2019 Kevin Hall tested the idea in the United States. Twenty grown-ups lived in a research centre for a month. For two weeks they were offered ultra-processed meals, and for two weeks unprocessed meals, matched for sugar, fat, salt and fibre. They could eat as much as they liked. On the ultra-processed meals they ate roughly 500 kilocalories more each day.
+Some factory foods go further than puffed corn.
+
+In 2009 Carlos Monteiro, a doctor in Brazil, noticed something odd. Families in Brazil were buying less sugar, salt and oil than before, and yet more people were becoming very heavy and ill. They were buying ready-made products with the sugar, salt and oil already inside.
+
+He proposed sorting foods by how they are made into four groups, and named the fourth 'ultra-processed'.
+
+In 2019 Kevin Hall tested the idea in the United States. Twenty grown-ups lived in a research centre for a month. For two weeks they were offered ultra-processed meals, and for two weeks unprocessed meals, matched for sugar, fat, salt and fibre. They could eat as much as they liked. On the ultra-processed meals they ate roughly 500 kilocalories more each day.
 - e.g. In Hall's study people gained about 1 kilogram in the two ultra-processed weeks and lost about the same in the other two.
 - e.g. They also ate faster on the ultra-processed meals, which were softer and needed less chewing.
 - e.g. By the NOVA rules, a packaged wholemeal bread with an added softener falls in the same group as a cola.
 - **Carlos Monteiro and colleagues at the University of São Paulo, from 2009:** They hold that the kind of processing matters, beyond the nutrients. Foods rebuilt from parts are soft, quick to eat and made to be over-eaten. They push fresh foods and shared meals out of people's lives.
 - **Critics such as Michael Gibney, a nutrition scientist in Ireland:** They hold that the group is too wide and loosely defined. Fortified cereals and wholemeal bread are lumped with sweets. They argue that sugar, salt, fat and softness explain the harm, and that the label 'ultra-processed' adds nothing that can be measured.
 - **Kevin Hall, whose team ran the 2019 trial:** Hall began the trial doubting Monteiro's idea, and the result surprised him. He says the effect is real, and that nobody yet knows which feature of these foods causes it. His later trials are testing softness and energy density.
-### Why these foods are hard to stop eating: they are tested on people until they are · *defined*
+### Bliss point · *defined*
+**In short:** Makers test a food on many people until it is hard to stop eating.
+
 **Definition:** The bliss point is the amount of sugar, salt or fat in a product at which the most people say they like it best.
 
-A new snack is not released on a guess. A company makes dozens of versions with slightly different sweetness, saltiness, crunch and colour. Panels of ordinary people taste them and give scores. The version that scores highest goes on sale. In the 1970s and 1980s Howard Moskowitz, an American researcher, turned this into a method and named the top of the curve the bliss point. Makers also learnt that sugar or salt together with fat pleases people more than either alone. Foods rich in both sugar and fat are rare in nature. And they learnt that a puff which melts on the tongue leaves the mouth feeling that hardly anything was eaten.
-- e.g. In one study of 2018, people were offered real money to buy snacks. They paid most for snacks that mixed fat and carbohydrate, more than for either kind alone with the same energy.
+Now think about why a packet is hard to put down. The food was adjusted until it was.
+
+A new snack is not released on a guess. A company makes dozens of versions with slightly different sweetness, saltiness, crunch and colour. Panels of ordinary people taste them and give scores. The version that scores highest goes on sale.
+
+In the 1970s and 1980s Howard Moskowitz, an American researcher, turned this into a method and named the top of the curve the bliss point.
+
+Makers also learnt that sugar or salt together with fat pleases people more than either alone. Foods rich in both sugar and fat are rare in nature. And they learnt that a puff which melts on the tongue leaves the mouth feeling that hardly anything was eaten.
+- e.g. In one study of 2018, people were offered real money to buy snacks. They paid most for snacks that mixed fat and carbohydrate (starch or sugar), more than for either kind alone with the same energy.
 - e.g. The loud crunch of a crisp is designed too. People rate the same crisp as fresher when the crunch they hear is louder.
 - e.g. A masala coating mixes sweet, sour, salt and chilli. With several tastes at once, the tongue does not tire of any one of them, and the hand keeps reaching.
 - **Food companies and their product developers:** They say they are doing what every good cook does: finding what people enjoy. Nobody is forced to buy. A snack that people did not like would be a failure for the company and of no use to the buyer.
 - **Niko Tinbergen, a Dutch scientist who studied animal behaviour in the 1950s:** Tinbergen found that a bird will leave her own egg to sit on a far larger painted dummy. A sign that once guided the bird well can be exaggerated until the sign misleads her. Many scientists see heavily designed food as the same trick played on our own old liking for sweet, salt and fat.
 - **The journalist Michael Moss, in 'Salt Sugar Fat' in 2013:** Moss gathered company papers and interviews. He argues that makers knew their products were being over-eaten and designed for that, and that the buyer's choice is less free than it seems.
-### Is junk food addictive? Scientists do not agree · *debated*
+### Food addiction · *debated*
+**In short:** Some scientists say junk food can be addictive. Others do not agree.
+
 **Definition:** An addiction is a condition in which a person keeps taking something despite harm and finds it very hard to stop. Whether any food fits this meaning is argued.
 
-Many people say they are 'addicted' to crisps or chocolate. Is that only a way of speaking? In 2009 Ashley Gearhardt, a psychologist in the United States, wrote a set of questions. They were based on the signs doctors use for addiction to tobacco and alcohol. Some people's answers about food matched those signs: strong craving, eating more than they meant to, and failing when they tried to cut down. The foods named were nearly always sweet and fatty packet foods, and hardly ever plain rice or fruit. Other scientists accept that the craving is real and doubt that 'addiction' is the right word for it.
+If a food is made hard to stop eating, is that an addiction? Many people say they are 'addicted' to crisps or chocolate. Is that only a way of speaking?
+
+In 2009 Ashley Gearhardt, a psychologist in the United States, wrote a set of questions. They were based on the signs doctors use for addiction to tobacco and alcohol.
+
+Some people's answers about food matched those signs: strong craving, eating more than they meant to, and failing when they tried to cut down. The foods named were nearly always sweet and fatty packet foods, and hardly ever plain rice or fruit.
+
+Other scientists accept that the craving is real and doubt that 'addiction' is the right word for it.
 - e.g. Brain scans show that the sight of a liked food and the sight of a drug both raise activity in the same reward areas. So do music, play and a friend's smile.
 - e.g. Nobody has found one substance in junk food that hooks people in the way nicotine does in tobacco.
 - e.g. Food cannot be given up altogether, as tobacco can. Any helpful answer has to work with eating, not against it.
 - **Ashley Gearhardt and colleagues, with the Yale Food Addiction Scale, from 2009:** They hold that some heavily processed foods can produce true addiction in some people. Saying so, they add, would shift blame from the eater to the product, as happened with tobacco.
 - **Johannes Hebebrand and colleagues in Germany, in 2014:** They hold that no addictive chemical has been shown in food. They prefer to speak of an 'eating addiction', a pattern of behaviour, and they warn that the word addiction may make people feel helpless.
-### How junk food is sold: adverts, characters, heroes, shelves and five-rupee packs · *defined*
+### Marketing · *defined*
+**In short:** Packets are made to be noticed, wanted and afforded by children.
+
 **Definition:** Marketing is everything a company does to make people want and buy its product, beyond making the product itself.
 
-A snack must be noticed before it can be bought. So packets are printed in bright reds and yellows, colours that draw the eye. Cartoon animals smile from the front. Cricketers and film stars are paid to be seen eating and drinking the product. Free toys and cards are tucked inside. In shops, children's snacks hang at a child's eye height and beside the till, where people wait. Adverts appear in children's shows, in games and in videos. And in India, small packs priced at 5 or 10 rupees put the product within reach of a child's pocket money in almost every village.
+Making a food hard to stop is half the job. The other half is getting you to pick it up first. Marketing does that.
+
+A snack must be noticed before it can be bought. So packets are printed in bright reds and yellows, colours that draw the eye. Cartoon animals smile from the front. Cricketers and film stars are paid to be seen eating and drinking the product. Free toys and cards are tucked inside.
+
+In shops, children's snacks hang at a child's eye height and beside the till, where people wait. Adverts appear in children's shows, in games and in videos.
+
+And in India, small packs priced at 5 or 10 rupees put the product within reach of a child's pocket money in almost every village.
 - e.g. In 2016 Chile banned cartoon characters on foods high in sugar, salt or fat, and banned adverts for them in children's programmes.
 - e.g. Count the snack and sweet-drink adverts in half an hour of a children's channel or a cricket match, and compare with the adverts for fruit.
 - e.g. Most people say that adverts work on others and not on themselves. Researchers call this the third-person effect. It is one reason adverts work.
 - **Advertisers and food companies:** They hold that adverts inform people about products and help them choose between brands, and that families, not companies, decide what children eat.
 - **The World Health Organization and many child health groups:** They say that a very large share of food adverts aimed at children are for foods high in sugar, salt or fat. They hold that children should be protected from these by law, as they are from tobacco adverts.
-### Reading the front of a packet: what the claims leave out · *defined*
+### Front of the packet · *defined*
+**In short:** The front is an advertisement. A claim can be true and still leave things out.
+
 **Definition:** A claim is a statement a maker prints on a packet to make the food seem good for you. A claim can be true and still leave out what matters.
 
-The front of a packet is the maker's advertisement. The words there are chosen with care. 'No added sugar' can sit on a juice that is naturally full of sugar. 'Baked, not fried' can sit on a snack that still has plenty of oil. 'Made with real fruit' may mean two or three parts of fruit in a hundred. 'Multigrain' biscuits may be mostly maida with a pinch of other flours. 'Rich in vitamins' can be printed on a drink powder that is nearly half sugar. None of these need be false. Each one points your eyes at one good thing and away from the rest.
+Now you know how packets are sold, so let us read one. Start with the front.
+
+The front of a packet is the maker's advertisement. The words there are chosen with care. 'No added sugar' can sit on a juice that is naturally full of sugar. 'Baked, not fried' can sit on a snack that still has plenty of oil.
+
+'Made with real fruit' may mean two or three parts of fruit in a hundred. 'Multigrain' biscuits may be mostly maida with a pinch of other flours. 'Rich in vitamins' can be printed on a drink powder that is nearly half sugar.
+
+None of these need be false. Each one points your eyes at one good thing and away from the rest.
 - e.g. In April 2024 the Government of India told shopping websites to stop listing malt drink powders under 'health drinks'. The food law has no such category.
 - e.g. A picture of mangoes on a drink box tells you the flavour. The ingredient list tells you the amount of mango pulp.
 - e.g. A green dot on an Indian packet means only that the food is vegetarian. It says nothing about sugar, salt or fat.
-### Reading the back of a packet: ingredient order, per 100 grams, serving size and sugar's other names · *defined*
-**Definition:** The ingredient list names everything in the food, starting with what there is most of. The nutrition table gives measured amounts, per 100 grams and per serving.
+### Ingredient list · *defined*
+**In short:** Ingredients come from most to least. Sugar may hide under other names.
 
-The back of the packet is required by law. Start with the ingredient list. By India's rules, ingredients are listed from the most to the least by weight. If sugar or maida comes first or second, the food is mostly that. Next, look for sugar under other names: glucose syrup, invert syrup, dextrose, fructose, maltodextrin, honey, jaggery and fruit juice concentrate. A maker can use three kinds so that none comes first on the list. Then read the table. Use the 'per 100 grams' column to compare two foods fairly. Use the 'per serving' column with care, because a serving may be far smaller than what a person eats.
+**Definition:** The ingredient list names everything in the food, starting with what there is most of.
+
+The front shows what the maker wants you to see. Turn the packet over for the rest. The back is required by law.
+
+Start with the ingredient list. By India's rules, ingredients are listed from the most to the least by weight. If sugar or maida comes first or second, the food is mostly that.
+
+Next, look for sugar under other names: glucose syrup, invert syrup, dextrose, fructose, maltodextrin, honey, jaggery and fruit juice concentrate. A maker can use three kinds so that none comes first on the list.
+- e.g. A long list with many names you would not find in a kitchen is a sign of heavy processing.
+### Nutrition table · *defined*
+**In short:** Compare foods with the 'per 100 grams' column, and check the serving size.
+
+**Definition:** The nutrition table gives measured amounts, per 100 grams and per serving.
+
+The ingredient list says what is in the food. The nutrition table says how much.
+
+The table has two columns. Use the 'per 100 grams' column to compare two foods fairly, because the weight is the same for both. Use the 'per serving' column with care, because a serving may be far smaller than what a person eats.
+
+So read the serving size first. Then work out how many servings you will really eat.
 - e.g. A rule of thumb from the United Kingdom's colour labels: more than 22.5 grams of sugar per 100 grams is high. Five grams or less is low. For salt, more than 1.5 grams per 100 grams is high.
 - e.g. A packet may call 30 grams one serving when the packet holds 90 grams. Then every number in the serving column must be multiplied by 3.
-- e.g. A long list with many names you would not find in a kitchen is a sign of heavy processing.
-### Stars or warning signs on the front? Countries are still arguing over how to label · *debated*
+### Front-of-pack labels · *debated*
+**In short:** Countries argue whether the front should show stars or warning signs.
+
 **Definition:** A front-of-pack label is a simple sign on the front of a packet. It tells buyers at a glance whether the food is high in sugar, salt or fat.
 
-Few shoppers turn a packet over. So many countries now want a sign on the front. Which sign is the argument. In 2016 Chile began printing black eight-sided warning signs, 'high in sugar', 'high in salt', on every packet over the limit. Studies in the following years found that families bought fewer sugary drinks, by about a quarter. India has been debating its own label since about 2022. FSSAI proposed a rating of half a star to five stars. Many doctors and consumer groups in India asked for warning signs like Chile's. The matter has reached the courts.
+You have read a packet, but few shoppers turn one over. So many countries now want a sign on the front. Which sign is the argument.
+
+In 2016 Chile began printing black eight-sided warning signs, 'high in sugar', 'high in salt', on every packet over the limit. Studies in the following years found that families bought fewer sugary drinks, by about a quarter.
+
+India has been debating its own label since about 2022. FSSAI proposed a rating of half a star to five stars. Many doctors and consumer groups in India asked for warning signs like Chile's. The matter has reached the courts.
 - e.g. With stars, a sweet breakfast flake with added vitamins might earn two or three stars. With warning signs, it would carry 'high in sugar'.
 - e.g. The United Kingdom uses red, amber and green colours for each of fat, sugar and salt.
 - e.g. After Chile's law, several makers changed their recipes to get under the limits and avoid the black sign.
 - **FSSAI's proposal of 2022 and many food makers:** They favour stars. A star rating can count the good things in a food, like protein and fibre, together with the sugar, salt and fat. They say warning signs would unfairly mark traditional sweets and savouries too.
 - **Public health groups in India, and researchers in India who tested labels with shoppers:** They favour warning signs. In their tests, shoppers understood a plain warning fastest. They argue that added vitamins can lift a sugary product's stars and hide what matters.
-### Teeth: every sweet snack starts an acid attack, so how often matters more than how much · *defined*
+### Tooth decay · *defined*
+**In short:** Each sugary snack starts an acid attack on teeth. How often matters more than how much.
+
 **Definition:** Tooth decay is the slow dissolving of a tooth by acid. The acid is made by bacteria in the mouth when they feed on sugar.
 
-Bacteria live in a soft film on your teeth. When sugar arrives, they feed on it and give off acid within minutes. Enamel, the hard outer layer of a tooth, begins to lose mineral in that acid. Over the next half hour or so, saliva washes the acid away and puts some mineral back. So each sugary snack or sip is one attack followed by one repair. Three sweets eaten together make one attack. The same three sweets spread through an afternoon make three. Sticky sweets and slowly sipped drinks keep the acid going longest. When attacks outrun repairs, a hole forms.
+Sugar also acts on your teeth. Follow what happens in the mouth.
+
+Bacteria live in a soft film on your teeth. When sugar arrives, they feed on it and give off acid within minutes. Enamel, the hard outer layer of a tooth, begins to lose mineral in that acid.
+
+Over the next half hour or so, saliva washes the acid away and puts some mineral back. So each sugary snack or sip is one attack followed by one repair.
+
+Three sweets eaten together make one attack. The same three sweets spread through an afternoon make three. Sticky sweets and slowly sipped drinks keep the acid going longest. When attacks outrun repairs, a hole forms.
 - e.g. In the 1940s the American dentist Robert Stephan measured the acid on teeth after a sugar rinse. It rose within minutes and took about half an hour to fall back.
 - e.g. Fizzy drinks carry acid of their own as well as sugar, so even a sugar-free cola can wear enamel.
 - e.g. Water after a snack, sweets kept to mealtimes, and brushing at night all cut the number and length of attacks.
-### Energy: quick sugar, and the 'sugar rush' that careful tests cannot find · *defined*
+### Blood sugar · *defined*
+**In short:** Quick sugar raises blood sugar fast. Tests find no 'sugar rush' in behaviour.
+
 **Definition:** Blood sugar is the amount of glucose, a simple sugar, carried in the blood. Foods differ in how fast they raise it.
 
-A sweet drink has no fibre and needs no chewing, so its sugar reaches the blood within minutes. The body answers by moving the sugar out of the blood and into cells. After a large, fast rise, the level can dip, and some people feel tired or hungry again an hour or two later. Foods with fibre, protein or fat, like sundal or a banana with groundnuts, raise blood sugar more slowly and for longer. Now for a surprise. Many grown-ups hold that sugar makes children wild. In 1995 Mark Wolraich and colleagues gathered 23 careful trials in which neither children nor parents knew who had been given sugar. Sugar made no difference to behaviour.
+Sugar also works on how you feel through the day. Start with the blood.
+
+A sweet drink has no fibre and needs no chewing, so its sugar reaches the blood within minutes. The body answers by moving the sugar out of the blood and into cells. After a large, fast rise, the level can dip, and some people feel tired or hungry again an hour or two later.
+
+Foods with fibre, protein or fat, like sundal or a banana with groundnuts, raise blood sugar more slowly and for longer.
+
+Now for a surprise. Many grown-ups hold that sugar makes children wild. In 1995 Mark Wolraich and colleagues gathered 23 careful trials in which neither children nor parents knew who had been given sugar. Sugar made no difference to behaviour.
 - e.g. In a study of 1994, mothers were told their sons had just been given a sugary drink. The drink in fact had no sugar. The mothers still rated their sons as more restless.
 - e.g. Birthday parties have noise, friends, games and late hours as well as cake, which may be where the idea comes from.
 - e.g. In 1981 David Jenkins in Canada began ranking foods by how fast they raise blood sugar. Whole dals and most whole fruits rank low, and white bread and sweet drinks rank high.
 - **Many parents and teachers:** They have watched children grow noisy after sweets many times, and they trust what they have seen.
 - **Mark Wolraich and colleagues, in their review of trials in 1995:** When the watchers do not know who had sugar, the effect vanishes. They conclude that people see what they expect to see. Sugar still matters for teeth and for the day's energy, for the reasons on this card.
-### Body weight: easy energy, sugar in drinks, and why bodies differ · *defined*
+### Body weight · *defined*
+**In short:** Easy-to-eat junk food adds energy that the body stores. Bodies also differ for other reasons.
+
 **Definition:** A body stores energy it has taken in and not used, mostly as fat. Foods that are easy to over-eat make storing more likely.
 
-Junk foods pack much energy into little space, are eaten fast and do not fill the stomach for long. So it is easy to take in more energy than the body uses, and the extra is stored. Sweet drinks do this most of all. In tests, people who drink their energy feel less full than people who eat the same energy as solid food. They do not eat less later to make up. Over years, the stored energy adds weight, and in some people that raises the risk of illnesses in later life. Bodies also differ for reasons that have nothing to do with food. Genes, sleep, illness and medicines all shape a person's size.
+Energy that the body does not use has to go somewhere. Here is where junk food matters.
+
+Junk foods pack much energy into little space, are eaten fast and do not fill the stomach for long. So it is easy to take in more energy than the body uses, and the extra is stored.
+
+Sweet drinks do this most of all. In tests, people who drink their energy feel less full than people who eat the same energy as solid food. They do not eat less later to make up.
+
+Over years, the stored energy adds weight, and in some people that raises the risk of illnesses in later life. Bodies also differ for reasons that have nothing to do with food. Genes, sleep, illness and medicines all shape a person's size.
 - e.g. A 250 millilitre glass of sweet drink a day adds roughly 100 kilocalories, which the body does not notice as food.
 - e.g. Two children can eat the same meals and have different body shapes, because bodies inherit different builds.
 - e.g. Teasing a person about body size has been shown to harm health and never to help. A body's size is not a measure of a person's worth or effort.
 - **Researchers who study weight stigma, such as A. Janet Tomiyama in the United States:** They find that people who are shamed about weight eat more under stress, avoid exercise and doctors, and end with worse health. They hold that the talk should be about the food around us, and never about anyone's looks.
 - **Many public health doctors:** They agree about shaming. They add that body weight has risen across whole countries in forty years. That is too fast for genes to explain. It must come from changes in food and movement, which can be changed back.
-### Fat or sugar? A fifty-year argument among scientists, and who paid for one side · *debated*
+### Fat or sugar · *debated*
+**In short:** Scientists argued for decades over fat or sugar, and sugar money bent the argument.
+
 **Definition:** For decades scientists disagreed about which part of modern food does more harm to the heart: fat or sugar.
 
-In the 1950s and 1960s heart disease was rising in rich countries. Ancel Keys, an American scientist, compared seven countries and blamed saturated fat, the kind in butter and fatty meat. John Yudkin, a British scientist, compared sugar intake and blamed sugar. In 1972 he set out his case in a book. Keys's view won, Yudkin was pushed aside, and for thirty years people were told to cut fat. Many low-fat products were then made tasty with extra sugar. In 2016 Cristin Kearns, a dentist turned researcher, found old letters in a library. They showed that in 1967 a sugar industry group had paid three Harvard scientists to write a review. The review played down sugar and pointed at fat. The payment was not mentioned in the review.
+We have counted both sugar and fat. Which one harms the heart more?
+
+In the 1950s and 1960s heart disease was rising in rich countries. Ancel Keys, an American scientist, compared seven countries and blamed saturated fat, the kind in butter and fatty meat. John Yudkin, a British scientist, compared sugar intake and blamed sugar. In 1972 he set out his case in a book.
+
+Keys's view won, Yudkin was pushed aside, and for thirty years people were told to cut fat. Many low-fat products were then made tasty with extra sugar.
+
+In 2016 Cristin Kearns, a dentist turned researcher, found old letters in a library. They showed that in 1967 a sugar industry group had paid three Harvard scientists to write a review. It played down sugar and pointed at fat. The payment was not mentioned.
 - e.g. Today's guides advise limits on both: free sugars, and saturated and trans fats.
 - e.g. Many journals now require authors to state who paid for a study, partly because of cases like this one.
 - e.g. When you read 'studies show' on a packet or an advert, a fair question is who paid for the studies.
 - **Ancel Keys, with his Seven Countries Study from 1958:** In his data, countries eating more saturated fat had more heart disease, and blood cholesterol rose with fat intake. Later trials confirmed part of this. Replacing saturated fat with oils from seeds and fish does lower heart disease.
 - **John Yudkin, in 'Pure, White and Deadly' in 1972:** In his data, sugar tracked heart disease as well as fat did, and sugar was the newer food in the human diet. His view was dismissed for decades. Since about 2010 many scientists have taken his warnings about sugar more seriously, as one cause among several.
 - **Cristin Kearns, Laura Schmidt and Stanton Glantz, in 2016:** They do not say that Keys was wrong about fat. They show that the argument was not decided by evidence alone, because one side quietly paid for science that suited it.
-### Traditional snacks and packet snacks: the same nutrients, a different place in life · *defined*
+### Traditional snacks · *defined*
+**In short:** Traditional snacks can be as rich as packet ones. They differ in what they hold and when they are eaten.
+
 **Definition:** A traditional snack is one made in homes or by local makers from kitchen ingredients. It may be as high in sugar, salt or fat as a packet snack.
 
-A murukku is fried. A Mysore pak is mostly ghee, sugar and besan. A jalebi is fried and soaked in syrup. By the numbers, these are high in fat, sugar or both, just as packet snacks are. Jaggery and honey are free sugars too, and the body treats them much as it treats white sugar. So tradition alone does not make a snack light. There are real differences, though, and they can be named. Many traditional snacks are built on dal, besan, groundnut, sesame or coconut, which bring protein and fibre. They take hours to make, so they belonged to festivals and guests, a few times a year. And nobody adjusted them in a laboratory so that a person cannot stop.
+Now compare packet snacks with the snacks of your own kitchen and festivals. Are they any lighter?
+
+A murukku is fried. A Mysore pak is mostly ghee, sugar and besan. A jalebi is fried and soaked in syrup. By the numbers, these are high in fat, sugar or both, just as packet snacks are. Jaggery and honey are free sugars too, and the body treats them much as it treats white sugar. So tradition alone does not make a snack light.
+
+There are real differences, though. Many traditional snacks are built on dal, besan, groundnut, sesame or coconut, which bring protein and fibre. They take hours to make, so they belonged to festivals and guests, a few times a year. And nobody adjusted them in a laboratory so that a person cannot stop.
 - e.g. A groundnut chikki has jaggery and also the protein and fat of groundnuts. A boiled sweet has only the sugar.
 - e.g. Steamed snacks like idli, kozhukattai, puttu and dhokla are neither fried nor sweet. Neither are roasted or boiled ones like sundal, corn on the cob and roasted chana.
 - e.g. A packet of murukku from a factory, eaten daily, has lost the thing that made murukku a festival food: being rare.
 - **Bhagavad Gita 17.8 to 17.10:** These verses sort food by its effect on the eater. Foods that are juicy, wholesome and pleasing give life and strength. Foods that are too salty, sour, hot or burning bring pain. Food that is stale, tasteless or left over dulls a person. The sorting is by effect on body and mind, and not by nutrients.
 - **ICMR-National Institute of Nutrition, 'Dietary Guidelines for Indians', 2024:** The guide asks families to limit all foods high in fat, sugar and salt. It counts fried savouries and sweets made at home among them. It also asks for fewer ultra-processed foods. It asks for more freshly cooked meals too.
 - **Food historians such as K. T. Achaya, in 'Indian Food: A Historical Companion' in 1994:** Achaya recorded how sweets and fried foods were tied to seasons, harvests and festivals across India. On this view a food is part of a way of living. The same laddu means something different on Deepavali and from a packet every afternoon.
-### How to choose: often foods and sometimes foods, and no forbidden foods · *defined*
+### Often and sometimes foods · *defined*
+**In short:** What counts is the pattern over weeks. Sort foods into often and sometimes.
+
 **Definition:** A food's effect depends on how much is eaten, how often, and what else is eaten with it. So choosing well is about patterns over weeks, and not about any single bite.
 
-A child who has a samosa at a fair once a month eats about 12 in a year. A child who has crisps and a cola every afternoon eats that kind of food 365 times. One samosa or one packet of crisps does nothing to a healthy body. What counts is the pattern. A useful sorting is 'often foods' and 'sometimes foods'. Often foods are the ones a body is built from day after day: grains, dals, vegetables, fruit, curd, eggs, fish and nuts. Sometimes foods are enjoyed for taste and company. Three questions help with any snack. What is in it? Read the back. How much of it will I eat? Pour it into a bowl and close the packet. How often do I eat it? Calling a food forbidden tends to make people want it more.
+We have looked at many foods. How do you choose among them? Look at weeks, and not at single bites.
+
+A child who has a samosa at a fair once a month eats about 12 in a year. A child who has crisps and a cola every afternoon eats that kind of food 365 times. One samosa or one packet of crisps does nothing to a healthy body. What counts is the pattern.
+
+A useful sorting is 'often foods' and 'sometimes foods'. Often foods are the ones a body is built from day after day: grains, dals, vegetables, fruit, curd, eggs, fish and nuts. Sometimes foods are enjoyed for taste and company.
+
+Calling a food forbidden tends to make people want it more.
 - e.g. Nobody needs to count bites. Look at the week instead: which foods came up on most days?
 - e.g. A sweet drink swapped for water, buttermilk or tender coconut water on most days is the single change with the most effect on free sugar.
+- **Researchers on children's eating, such as Leann Birch in the United States in the 1990s:** In her studies, children who were strictly kept from a snack ate more of it when they finally got the chance. She concluded that firm routines work better than bans.
+- **Tirukkural, chapter 95, 'Medicine', kural 942, by Tiruvalluvar:** The kural says that the body needs no medicine if a person eats only after the earlier meal has been digested. The advice is to wait for true hunger, which a packet at hand makes easy to forget.
+### Three questions · *defined*
+**In short:** Ask what is in it, how much of it, and how often.
+
+**Definition:** A food's effect depends on how much is eaten, how often, and what else is eaten with it. So choosing well is about patterns over weeks, and not about any single bite.
+
+Now a way to use the pattern at the shop or at home. Three questions help with any snack.
+
+First: what is in it? Read the back, as you have learned. Second: how much of it will I eat? Pour it into a bowl and close the packet. Third: how often do I eat it?
+
+With these questions, no food needs to be forbidden. You can enjoy a snack and still choose well.
 - e.g. People eat crisps from a bowl at the table more slowly, and in smaller amounts, than crisps from the bag in front of a screen.
 - e.g. A snack with some protein or fibre, like roasted chana, a boiled egg or a fruit with groundnuts, keeps hunger away for longer.
 - **Tirukkural, chapter 95, 'Medicine', kural 942, by Tiruvalluvar:** The kural says that the body needs no medicine if a person eats only after the earlier meal has been digested. The advice is to wait for true hunger, which a packet at hand makes easy to forget.
 - **The people of Okinawa in Japan, with the saying 'hara hachi bu':** The saying means 'eat until you are eight parts full out of ten'. It treats the amount as the thing to watch, whatever the food.
-- **Researchers on children's eating, such as Leann Birch in the United States in the 1990s:** In her studies, children who were strictly kept from a snack ate more of it when they finally got the chance. She concluded that firm routines work better than bans.
-### Who should decide what is sold? Taxes, school rules and personal choice · *debated*
+### Who decides · *debated*
+**In short:** Governments can change what is sold, but not everyone agrees that they should.
+
 **Definition:** Governments can change what people eat through taxes, labels, advertising rules and rules for schools. People disagree about how far governments should go.
 
-If junk food is partly a matter of design and selling, then choosing well is harder for one family acting alone. So some governments act on the food instead. In 2014 Mexico put a tax of one peso on each litre of sugary drink. Purchases fell by about 6 percent in the first year and further in the second, most of all in poorer homes. In 2016 Kerala placed a 'fat tax' of 14.5 percent on burgers, pizzas and similar foods sold in branded restaurants. India's school rules keep HFSS foods away from school gates. Others object that such rules treat grown-ups like children and cost poor families the most.
+Last, a bigger question. If junk food is partly a matter of design and selling, then choosing well is harder for one family acting alone. So some governments act on the food instead.
+
+In 2014 Mexico put a tax of one peso on each litre of sugary drink. Purchases fell by about 6 percent in the first year and further in the second, most of all in poorer homes. In 2016 Kerala placed a 'fat tax' of 14.5 percent on burgers, pizzas and similar foods sold in branded restaurants. India's school rules keep HFSS foods away from school gates.
+
+Others object that such rules treat grown-ups like children and cost poor families the most.
+
+So who should decide what is sold: each person, or the whole society? That brings us back to where we began.
 - e.g. The United Kingdom's tax of 2018 was set by sugar content, and many drink makers cut the sugar in their recipes before the tax began.
 - e.g. India taxes sweet fizzy drinks at the highest rate of its goods and services tax.
 - e.g. A school that fills its water coolers and sells fruit and sundal changes what children eat without any rule about what they may not eat.

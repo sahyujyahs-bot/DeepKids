@@ -65,138 +65,345 @@
 - **Nutrient**: Something in food that the body uses to grow, repair itself and have energy. *e.g.* Dal gives protein, and rice gives starch. Both are nutrients.
 
 ## Explanations
-### A grain of rice or wheat is a seed: a young plant asleep, with food packed beside them · *defined*
+### Grain and seed · *defined*
+**In short:** A grain of rice or wheat is a seed: a young plant asleep, with food packed beside them.
+
 **Definition:** A grain is the seed of a grass plant. Inside are a tiny young plant, called the embryo, and a store of starch for that young plant to use when they sprout.
 
-Rice and wheat are grasses. Each grain they make is a seed. At one end of the seed sits the embryo, the young plant. The rest of the seed is mostly starch, which is the food the parent plant packed for the embryo. When we eat rice or roti, we eat that packed food. A grain with the husk on, kept dry, can wait for a year or more. Give them water and the right temperature, and the embryo wakes and grows a root and a shoot. The rice in your kitchen has been milled, so most of these grains have lost their embryo and will not sprout.
-- e.g. Look at a grain of raw rice. One end often has a small dent. That is where the embryo sat before milling.
+This lesson follows a grain from the field to your plate, so first we must know what a grain is.
+
+Rice and wheat are grasses, and each grain is the seed of the plant. Rice grows inside a hard outer cover called the husk. Rice still in its husk is called paddy.
+
+At one end of the seed sits the embryo, the young plant. The rest is mostly starch, the food the parent plant packed beside the embryo. So when we eat rice or roti, we eat that packed food.
+
+Kept dry, a grain can wait for a year or more. Give the grain water and warmth, and the embryo wakes and grows a root and a shoot. Kitchen rice has had its outer layers rubbed off, so most grains have lost their embryo and will not sprout.
+- e.g. Look at a grain of raw rice. One end often has a small dent. That is where the embryo sat before the outer layers were rubbed off.
 - e.g. Whole green gram and whole wheat still have their embryos, which is why they sprout when you soak them and white rice does not.
 - e.g. A farmer keeps part of each harvest unmilled as seed for the next sowing.
 - **Botanists, who study plants:** A seed is a living young plant in a resting state. The starch around the embryo is the parent plant's gift to the next generation.
 - **Home cooks across India:** A grain is food: the part that swells, softens and fills a stomach. Both descriptions are true of the same grain.
-### Rice and wheat were once wild grasses, and farmers changed them over thousands of years · *defined*
+### Wild to farmed · *defined*
+**In short:** People turned wild grasses into rice and wheat by sowing the best grains again and again.
+
 **Definition:** Domestication is the slow change of a wild plant or animal into a farmed one, as people sow, choose and sow again over many generations.
 
-Wild rice and wild wheat drop their ripe grains on the ground. That suits the plant, because the seeds scatter. It does not suit a person who wants to gather grain. Now and then a plant is born whose grains stay on the stalk. Early farmers harvested these plants more easily and sowed their seed again. After many hundreds of harvests, most plants in the field held their grain. People began growing wheat in West Asia about 10,000 years ago. People were growing rice in China about 9,000 years ago. People in West Africa separately domesticated another kind of rice about 3,000 years ago.
+Now we know a grain is a seed, we can ask where farmed grain came from.
+
+Picture wild rice or wild wheat. When the grains ripen, they drop to the ground. That suits the plant, because the seeds scatter. It does not suit a person who wants to gather grain.
+
+Now and then a plant is born whose grains stay on the stalk. Early farmers harvested these plants more easily and sowed their seed again. After many hundreds of harvests, most plants in the field held their grain. Scientists call this slow change domestication.
+
+People began growing wheat in West Asia about 10,000 years ago. People were growing rice in China about 9,000 years ago. People in West Africa separately domesticated another kind of rice about 3,000 years ago.
 - e.g. At Mehrgarh, in present-day Pakistan, people were growing wheat and barley by about 7000 BCE.
 - e.g. Wild rice still grows at the edges of ponds and fields in parts of eastern India, and the grains fall as soon as they ripen.
 - e.g. Maize was domesticated in Mexico from a wild grass called teosinte, by the first farmers of the Americas.
-- **Archaeobotanists such as Dorian Fuller, who study old plant remains:** They look at the tiny scar where a grain joined the stalk. A smooth scar means the grain fell by itself. A torn scar means a person had to thresh it. Counting scars in old village sites shows the change took one or two thousand years.
+- **Archaeobotanists such as Dorian Fuller, who study old plant remains:** They look at the tiny scar where a grain joined the stalk. A smooth scar means the grain fell by itself. A torn scar means a person had to beat it off. Counting scars in old village sites shows the change took one or two thousand years.
 - **Some plant scientists, looking from the grass's side:** Rice and wheat also gained. People now sow them, water them and guard them across the world. Each side changed the other.
-### Step 1, sowing: paddy seeds start in a small nursery and are moved to the field by hand · *defined*
+### Seed keepers · *defined*
+**In short:** Farmers are seed keepers: each saved seed holds what a community learnt over centuries.
+
+**Definition:** A variety is one kind of a crop, with its own height, taste, season and strengths. A landrace is a variety shaped by farmers in one region over many generations.
+
+Farmers did more than farm the grass. They also kept many kinds of it alive.
+
+After each harvest, farmers choose grain from the best plants and keep it for sowing. Over centuries this choosing made thousands of kinds of rice in India. Some stand in deep flood water. Some grow in salty soil near the sea. Some ripen with little rain. Some are scented, red or black.
+
+This knowledge lives with farmers, and much of it with women and with Adivasi communities. In the 1970s the rice scientist R. H. Richharia collected many thousands of kinds from farmers in central India.
+
+A seed kept in a jar for some years often stops being able to sprout. To keep a variety, somebody has to grow it.
+- e.g. Kamala Pujari, a farmer of the Paraja community in Koraput, Odisha, saved many local kinds of paddy and received the Padma Shri in 2019.
+- e.g. Rahibai Popere, of the Mahadev Koli community in Maharashtra, keeps a bank of local seeds and is called the Seed Mother. She received the Padma Shri in 2020.
+- e.g. Nel Jayaraman of Tamil Nadu collected more than a hundred traditional paddy kinds and gave seed to farmers at a yearly seed festival.
+- e.g. Debal Deb grows more than a thousand folk rice kinds each year on a small farm in Odisha, so that the seeds stay alive.
+- **Seed keepers such as Rahibai Popere:** A seed belongs in the field and with the community that shaped it. Seeds shared freely stay alive and keep changing with the weather.
+- **Scientists at seed banks, such as India's National Gene Bank in New Delhi:** Cold stores keep lakhs of seed samples safe from floods, wars and neglect. Banks and farmers' fields are both needed, because each protects against a different danger.
+### Sowing and transplanting · *defined*
+**In short:** Paddy seeds start in a small nursery and are moved to the field by hand.
+
 **Definition:** Sowing is putting seeds into soil so that they can grow. Transplanting is moving young plants, called seedlings, from a nursery bed to the main field.
 
-Rice still in the husk is called paddy. In much of India, the farmer first soaks paddy seeds and sows them close together in a small wet bed, the nursery. After about three to four weeks, the seedlings are as long as your hand. Workers pull them up in bunches and push them into the soft mud of the flooded field, a few at a time, in rows. In many places most of this bending work is done by women. A team may plant many thousands of seedlings in a day. The sowing is timed to the rain, because young rice needs standing water.
+With the seeds kept, the farm year begins. Step 1 is sowing.
+
+In much of India, the farmer first soaks paddy seeds and sows them close together in a small wet bed, the nursery. After about three to four weeks, the seedlings are as long as your hand.
+
+Workers pull them up in bunches. They push them into the soft mud of the flooded field, a few at a time, in rows. In many places most of this bending work is done by women.
+
+A team may plant many thousands of seedlings in a day. The sowing is timed to the rain, because young rice needs standing water.
 - e.g. In the Kaveri delta of Tamil Nadu, the long samba crop is planted when the rains and the river water arrive, and harvested around January.
 - e.g. In Kuttanad in Kerala, farmers grow paddy on land that lies below the level of the sea, behind mud walls.
 - e.g. In Assam and West Bengal, transplanting songs are sung in the fields to keep the rows moving together.
 - **Farmers who transplant:** Transplanted seedlings get a head start over other plants in the field, and the rows make weeding easier.
 - **Farmers who sow straight into the field, called direct seeding:** This skips the nursery and saves many days of hard labour and some water. The crop then needs more care against other plants that come up with the rice.
 - **Henri de Laulanié, who worked with farmers in Madagascar in the 1980s, and farmers in Tamil Nadu and Tripura who use his method:** Plant very young seedlings one at a time, wide apart, and keep the soil moist but not flooded. Many farmers report more grain with less seed and water. Some scientists say the gains depend on the field and the care given.
-### Step 2, growing: for about four months the plant turns sunlight, air and water into grain · *defined*
+### Growing the crop · *defined*
+**In short:** For about four months the plants turn sunlight, air and water into grain.
+
 **Definition:** A rice crop takes about 3 to 5 months from sowing to harvest, depending on the variety. In that time one seed can return a few hundred grains.
 
-After transplanting, each seedling grows side shoots called tillers. Each tiller can carry one head of grain, and one head holds between 100 and 200 grains. So a single seed may give back a few hundred seeds. This takes months of daily attention. The farmer keeps the right depth of water in the field. Workers pull out other plants that crowd the rice. Someone watches for insects, fungi, rats and birds who also want the crop. If the rain fails or comes at the wrong time, the work of the whole season can be lost.
+The seedlings stand in the mud. Step 2 is the long wait while they grow.
+
+After transplanting, each seedling grows side shoots called tillers. Each tiller can carry one head of grain, and one head holds between 100 and 200 grains. So a single seed may give back a few hundred seeds.
+
+This takes months of daily attention. The farmer keeps the right depth of water in the field. Workers pull out other plants that crowd the rice. Someone watches for insects, fungi, rats and birds who also want the crop.
+
+If the rain fails or comes at the wrong time, the work of the whole season can be lost.
 - e.g. A short variety may be ready in about 100 days. A tall traditional samba variety may take 150 days or more.
 - e.g. Rice flowers are small and green, and each flower mostly pollinates itself before a breeze can carry the pollen away.
 - e.g. When the grain is filling, flocks of munias and parakeets visit the field, and farmers take turns to keep watch.
-### Step 3, harvesting: the stalks are cut, the grain is beaten free and dried · *defined*
-**Definition:** Harvesting is cutting the ripe crop. Threshing is separating the grain from the stalk. Winnowing is using moving air to carry away the light husk and dust.
+### Harvesting · *defined*
+**In short:** When the heads turn golden and bend, the stalks are cut.
 
-When the heads turn golden and bend, the crop is cut. On small fields, workers cut the stalks with sickles and tie them in bundles. On large fields, a machine called a combine harvester cuts and threshes in one pass. Threshing knocks the grain off the stalk. Winnowing lets the wind blow away the light bits while the heavy grain falls straight down. Then the grain is spread in the sun to dry. Dry grain keeps for months. Damp grain grows mould within days. The stalks left behind are straw, which feeds cattle and covers roofs.
+**Definition:** Harvesting is cutting the ripe crop.
+
+The grain has filled, so Step 3 is the harvest.
+
+When the heads turn golden and bend, the crop is ready. On small fields, workers cut the stalks with sickles and tie them in bundles. On large fields, a machine called a combine harvester cuts the crop and frees the grain in one pass.
+
+The stalks left behind are straw. Straw feeds cattle and covers roofs.
 - e.g. At Pongal in Tamil Nadu, the first new rice of the harvest is cooked in a pot until it boils over.
-- e.g. In many villages, paddy is dried on a clean patch of road or on a threshing floor plastered with mud and dung.
-- e.g. A woman winnowing with a flat cane tray tosses the grain so that the breeze takes the chaff. The tray is a muram in Tamil and a soop in Hindi.
 - **Farm workers who harvest by hand:** Hand harvest gives weeks of paid work to many families, and the long straw is kept whole for cattle.
 - **Farmers who hire a combine harvester:** The machine finishes in hours, which matters when rain is coming and workers are hard to find. It leaves short stubble, and it replaces many people's wages.
-### Step 4, milling: a mill takes off the husk and the bran to turn paddy into rice · *defined*
+### Threshing and winnowing · *defined*
+**In short:** Beating frees the grain from the stalk, and moving air blows away the light bits.
+
+**Definition:** Threshing is separating the grain from the stalk. Winnowing is using moving air to carry away the light husk and dust.
+
+The stalks are cut, but the grain still sits on them. Next the grain must be freed and cleaned.
+
+Beat a bundle on a board, and the grain jumps off the stalk. That is threshing. Then toss the mix up in a flat tray. The breeze carries away the light husk and dust, and the heavy grain falls straight down. That is winnowing.
+
+Then the grain is spread in the sun to dry. Dry grain keeps for months. Damp grain grows mould within days.
+- e.g. In many villages, paddy is dried on a clean patch of road or on a threshing floor plastered with mud and dung.
+- e.g. A woman winnowing with a flat cane tray tosses the grain so that the breeze takes the chaff. The tray is a muram in Tamil and a soop in Hindi.
+### Milling · *defined*
+**In short:** A mill rubs off the husk and the bran to turn paddy into rice.
+
 **Definition:** Milling is removing the outer layers of a grain. Taking off the hard husk gives brown rice. Rubbing off the brown bran layer gives white rice.
 
-Nobody can eat the husk of paddy. A rice mill rubs the husk off. What is left is brown rice, covered by a thin layer called bran. Most mills then polish off the bran too, and the embryo goes with it. That leaves white rice. From 100 kilograms of paddy, a mill gets about 65 to 70 kilograms of white rice. In South and East India, much paddy is first soaked, steamed and dried before milling. This is called parboiling, and the rice is sold as boiled rice. The steaming pushes some vitamins from the bran into the grain.
+Dry paddy is clean, but nobody can eat the husk. So Step 4 is milling.
+
+A rice mill rubs the husk off. What is left is brown rice, covered by a thin layer called bran. Most mills then polish off the bran too, and the embryo goes with it. That leaves white rice.
+
+Now a sum. From 100 kilograms of paddy, a mill gets about 65 to 70 kilograms of white rice.
 - e.g. The husk is burnt as fuel in the mill's own boiler, and the ash is used in bricks.
 - e.g. Rice bran is pressed to make rice bran oil.
+### Parboiled rice · *defined*
+**In short:** Soaking and steaming paddy before milling pushes some vitamins into the grain.
+
+**Definition:** Parboiling is soaking, steaming and drying paddy before it is milled.
+
+White rice loses its bran, and with the bran go some vitamins. Many mills have a way to save part of them.
+
+In South and East India, much paddy is first soaked, steamed and dried, and only then milled. The steaming pushes some vitamins from the bran into the grain. The rice is sold as boiled rice.
+
+So boiled rice keeps more of those vitamins than plain white rice.
 - e.g. Idli rice is a parboiled rice. That is one reason idli batter behaves differently from batter made with raw rice.
 - **Nutrition scientists at the National Institute of Nutrition, Hyderabad:** The bran and the embryo hold much of the grain's fibre, B vitamins and minerals. Polishing removes them, so brown, hand-pounded or parboiled rice gives more than highly polished white rice.
 - **Millers and shopkeepers:** White rice keeps longer, because the oil in bran turns stale. White rice also cooks faster, and many buyers prefer its look and taste.
-### A wheat grain makes the same journey in a different season and ends as flour · *defined*
+### Wheat and atta · *defined*
+**In short:** Wheat makes the same journey in a different season and ends as flour.
+
 **Definition:** Wheat is a grass grown in the cool season. The whole grain is ground into flour called atta. Flour with the bran sieved out is called maida.
 
-Wheat goes through the same steps as rice, and three things differ. First, the season. In North India wheat is sown as the cool weather begins, about October to December, and harvested about March and April. Second, the field. Wheat is sown as dry seed in rows and never stands in water. Third, the mill. Wheat is not eaten as whole boiled grains very often. A flour mill, called a chakki, grinds the whole grain into atta. So a roti holds thousands of grains that you cannot see any more.
+Rice is not the only grain. Wheat goes through the same steps, and three things differ.
+
+First, the season. In North India wheat is sown as the cool weather begins, about October to December, and harvested about March and April.
+
+Second, the field. Wheat is sown as dry seed in rows and never stands in water.
+
+Third, the mill. Wheat is not eaten as whole boiled grains very often. A flour mill, called a chakki, grinds the whole grain into atta. So a roti holds thousands of grains that you cannot see any more.
 - e.g. Baisakhi in Punjab, in the middle of April, comes at the wheat harvest.
 - e.g. Rava, also called sooji, is wheat broken into coarse bits and not ground fine.
 - e.g. Ragi and jowar are millets. They follow the same steps and need much less water than rice.
-### Step 5, storing and transport: sacks, godowns, lorries and trains carry grain across India · *defined*
-**Definition:** A godown is a large building for storing sacks of grain. Transport is the moving of goods from one place to another.
+### Godowns and sacks · *defined*
+**In short:** Grain is stored in sacks in godowns, because a harvest comes only once or twice a year.
 
-A harvest comes once or twice a year, and people eat every day. So grain must be stored. It is filled into sacks, usually of 50 kilograms, and stacked in godowns that keep out rain, rats and insects. Loaders carry each sack on their backs or heads. Lorries and goods trains then move the sacks, often for hundreds of kilometres. Rice from Punjab, Andhra Pradesh and Chhattisgarh is eaten in many other states. Grain travels well because it is dry. That is one reason grains, more than fruit or leaves, became the main food of large cities.
+**Definition:** A godown is a large building for storing sacks of grain.
+
+The grain is cleaned and milled, but the harvest came once. Step 5 is keeping the grain until people need it.
+
+A harvest comes once or twice a year, and people eat every day. So grain must be stored. It is filled into sacks, usually of 50 kilograms, and stacked in godowns that keep out rain, rats and insects. Loaders carry each sack on their backs or heads.
 - e.g. The Food Corporation of India, set up in 1965, buys grain from farmers and stores it in godowns across the country.
-- e.g. A goods train can carry more than 2,000 tonnes of grain in one trip.
 - e.g. In Tamil Nadu, homes once stored paddy in tall mud bins called kulukkai. In Kerala, a wooden grain store built into the house is called a pathayam.
-### Step 6, selling: the grain is sold several times, and each seller keeps a part of the price · *defined*
-**Definition:** A mandi is a market where farmers sell their crop in bulk. A ration shop is a shop where the government sells grain at a low price to families who hold a ration card.
+### Keeping grain safe · *defined*
+**In short:** Mould and insects need water and air, so a good store takes one of them away.
 
-A farmer usually sells paddy at a mandi or to a government buying centre. The government announces a lowest price for some crops, including paddy and wheat, and buys part of the harvest at that price. Traders buy the rest. From the miller the rice goes to a wholesaler, who sells by the sack, and then to a shop near you, which sells by the kilogram. Each person in this chain adds their costs and takes a share. So the farmer receives only a part of the money you pay at the shop.
-- e.g. Ration shops across India give or sell rice and wheat cheaply to crores of families.
+**Definition:** Grain storage is any method that keeps grain dry, cool and away from insects, rats and mould until the grain is needed.
+
+A godown must keep rain, rats and insects out. Here is why that matters, and how stores do it.
+
+Mould and insects need water and air. So every good store works by taking one of these away. Sun-drying takes the water out of the grain. Farmers test dryness by biting a grain: a dry one cracks.
+
+A mud bin with thick walls keeps the grain cool and the damp out. Dried neem leaves mixed into the grain keep many insects away. A newer method is a thick airtight bag. The insects sealed inside use up the oxygen and stop breeding, with no chemical added.
+
+For fruit, milk and vegetables, cold stores and cooled lorries slow down the microbes, the living things too small to see, that spoil them.
+- e.g. A steel drum with a tight lid in a kitchen is a small grain store. A bay leaf or dried neem leaves are often put inside.
+- e.g. Airtight grain bags were developed with farmers in West Africa for cowpeas, and are now used for grain in India too.
+- e.g. Solar dryers, which are boxes with a clear cover, dry chillies and fish faster and cleaner than open ground.
+### Moving grain · *defined*
+**In short:** Lorries and goods trains carry dry grain for hundreds of kilometres.
+
+**Definition:** Transport is the moving of goods from one place to another.
+
+The grain is safe in the godown, but the people who eat it live far away. So the sacks must travel.
+
+Lorries and goods trains move the sacks, often for hundreds of kilometres. Rice from Punjab, Andhra Pradesh and Chhattisgarh is eaten in many other states.
+
+Grain travels well because it is dry. That is one reason grains, more than fruit or leaves, became the main food of large cities.
+- e.g. A goods train can carry more than 2,000 tonnes of grain in one trip.
+### The mandi · *defined*
+**In short:** Farmers sell their crop at a mandi, and the government promises a lowest price for some crops.
+
+**Definition:** A mandi is a market where farmers sell their crop in bulk.
+
+The grain is stored, and now it must be sold. Step 6 is selling, and the first sale is the farmer's.
+
+A farmer usually sells paddy at a mandi or to a government buying centre. The government announces a lowest price for some crops, including paddy and wheat. It buys part of the harvest at that price. Traders buy the rest.
 - e.g. A weekly market lets some farmers sell straight to the people who eat the food. It is a santhe in Karnataka and a haat in the East and North.
-- e.g. Many schools cook a midday meal from grain supplied by the government.
 - **Many farmers' unions:** A promised lowest price protects farmers when the market price falls below what the crop cost to grow.
 - **Many economists who study markets:** A fixed price for rice and wheat pushes farmers to keep growing those two crops, even where water is short. They suggest paying farmers in other ways. This debate is not settled.
-### Step 7, cooking: water and heat swell the starch so that a body can use it · *defined*
+### The price chain · *defined*
+**In short:** Each seller adds a cost and takes a share, so the farmer gets only part of what you pay.
+
+**Definition:** A ration shop is a shop where the government sells grain at a low price to families who hold a ration card.
+
+The farmer has sold the paddy, but the rice is still far from your plate. Its price grows at every hand.
+
+From the miller the rice goes to a wholesaler, who sells by the sack, and then to a shop near you, which sells by the kilogram. Each person in this chain adds their costs and takes a share. So the farmer receives only a part of the money you pay at the shop.
+
+There is another road. A ration shop sells rice and wheat cheaply to families who hold a ration card.
+- e.g. Ration shops across India give or sell rice and wheat cheaply to crores of families.
+- e.g. Many schools cook a midday meal from grain supplied by the government.
+### Cooking · *defined*
+**In short:** Water and heat swell the starch so that a body can use it.
+
 **Definition:** Cooking uses heat, and usually water, to change food so that it is softer, safer and easier to digest.
 
-Raw rice is hard, and a human stomach gets little from it. In boiling water, each grain soaks up water. The heat makes the tightly packed starch inside swell and loosen. The grain grows to about three times its raw weight and turns soft. Now the juices in your mouth and gut can break the starch into sugar. Cooking is the last job in the journey, and somebody does it every day. Cooking is also the step with fire and boiling water, so a grown-up handles the stove and the hot pot.
+The grain has reached a home. Step 7 is the last, and somebody does it every day: cooking.
+
+Raw rice is hard, and a human stomach gets little from it. Put it in boiling water, and each grain soaks up water. The heat makes the tightly packed starch inside swell and loosen. The grain grows to about three times its raw weight and turns soft.
+
+Now the juices in your mouth and gut can break the starch into sugar. Cooking is the step with fire and boiling water, so a grown-up handles the stove and the hot pot.
 - e.g. One tumbler of raw rice gives about three tumblers of cooked rice.
 - e.g. Atta is mixed with water, rolled and cooked on a hot tava to make a roti or chapati.
 - e.g. Rice and urad dal are soaked, ground and left overnight. Microbes in the batter make the gas that makes an idli soft.
 - **Richard Wrangham, a scientist who studies human origins, in 2009:** He argues that cooking, begun by our ancestors long before farming, gave people more energy from the same food and shaped the human body. Other scientists think regular cooking began much later. The evidence of very old fires is thin.
 - **Nutrition scientists:** Cooking makes starch easier to digest and kills many germs. Long boiling can also destroy some vitamins, such as vitamin C. That is why some foods, such as fruit, are often eaten raw.
-### Count the people: a plate of rice has passed through at least a dozen kinds of work · *defined*
+### Counting the people · *defined*
+**In short:** A plate of rice has passed through at least a dozen kinds of work.
+
 **Definition:** A supply chain is the line of people and jobs that brings a thing from where it is made to where it is used.
 
-Follow the grain once more and count the workers. The seed keeper. The person who ploughs. The women and men who transplant, weed and harvest. The thresher. The lorry driver. The miller. The loader. The godown keeper. The wholesaler. The shopkeeper. The cook. That is eleven kinds of work, and the list leaves out those who made the sickle, the sack and the stove. Most of these people will never meet the person who eats the rice. In India, women do a large part of the field work, and their names are seldom on the land papers.
+The journey is done. Now look back and count who did the work.
+
+Follow the grain once more. The seed keeper. The person who ploughs. The women and men who transplant, weed and harvest. The thresher. The lorry driver. The miller. The loader. The godown keeper. The wholesaler. The shopkeeper. The cook.
+
+That is eleven kinds of work, and the list leaves out those who made the sickle, the sack and the stove. Most of these people will never meet the person who eats the rice.
+
+In India, women do a large part of the field work, and their names are seldom on the land papers.
 - e.g. A katori of cooked rice holds a few thousand grains. Each one was sown, cut, milled and carried.
 - e.g. The salt in the same meal was raked by salt workers on the coast of Gujarat or Tamil Nadu.
 - e.g. Mumbai's dabbawalas add one more link, carrying cooked lunches from homes to offices.
 - **Tiruvalluvar, in the Tirukkural, kural 1033, written in Tamil about 2,000 years ago:** He wrote that those who live by the plough truly live, and that everyone else follows behind them and eats what they grow.
 - **Bina Agarwal, an economist who has studied women farmers in India since the 1980s:** She showed that women do much of India's farm work but own little of the land. She argues that farms and families do better when women hold land in their own names.
-### Count the other beings: soil life, cattle, insects and the weather do work no person can do · *defined*
+### Counting other beings · *defined*
+**In short:** Soil life, cattle, insects and the weather do work no person can do.
+
 **Definition:** An ecosystem is a community of living beings together with the soil, water, air and sunlight they share.
 
-People are only some of the workers. Earthworms and soil microbes break dead plants into the minerals a rice root takes in. In a flooded paddy field, tiny blue-green bacteria take nitrogen from the air and leave the nitrogen in the water for the crop. Spiders, dragonflies and frogs eat many of the insects who feed on rice. Bullocks and buffaloes still pull ploughs on many small farms, and their dung feeds the soil. Bees carry pollen for the vegetables, mustard and fruit that sit beside the rice on a plate. Above them all, the monsoon decides how much water there is.
+People are only some of the workers. Look at the field again, and count the other beings.
+
+Earthworms and soil microbes break dead plants into the minerals a rice root takes in. In a flooded paddy field, tiny blue-green bacteria take nitrogen from the air and leave the nitrogen in the water for the crop. Spiders, dragonflies and frogs eat many of the insects who feed on rice.
+
+Bullocks and buffaloes still pull ploughs on many small farms, and their dung feeds the soil. Bees carry pollen for the vegetables, mustard and fruit that sit beside the rice on a plate. Above them all, the monsoon decides how much water there is.
 - e.g. A small water fern called azolla, grown in paddy fields in South India, China and Vietnam, shelters bacteria who feed the crop with nitrogen.
 - e.g. At Mattu Pongal in Tamil Nadu, cattle are washed, decorated and thanked for their work.
 - e.g. The Apatani people of Arunachal Pradesh raise fish in their rice fields. The fish eat insects, and their droppings feed the rice.
 - **Ecologists, who study how living beings depend on each other:** A crop is the product of a whole community. Count only the human work, and you miss most of what happened in the field.
 - **Economists who study farm accounts:** The work of worms and rain does not appear in any bill. Some economists now try to put a value on it. Others say that pricing it misses the point.
-### What one kilogram of rice holds: months of growing, a patch of land and thousands of litres of water · *defined*
+### Water footprint · *defined*
+**In short:** One kilogram of rice holds months of growing, a patch of land and thousands of litres of water.
+
 **Definition:** The water footprint of a food is the total water used to grow and prepare it.
 
-A kilogram of rice costs some rupees at the shop. The price does not show what went in. Growing that kilogram took a patch of field about as big as a small room for four months. By common estimates, the crop used a few thousand litres of water, counting the rain. The number is far lower in some places and higher in others. It also took seed, manure or fertiliser, diesel for the pump and the lorry, and many hours of people's work. When food is thrown away, all of these are thrown away with it.
+We have counted the workers. Now count what was used up.
+
+A kilogram of rice costs some rupees at the shop. The price does not show what went in. Growing that kilogram took a patch of field about as big as a small room for four months.
+
+By common estimates, the crop used a few thousand litres of water, counting the rain. The number is far lower in some places and higher in others. It also took seed, manure or fertiliser, diesel for the pump and the lorry, and many hours of people's work.
+
+When food is thrown away, all of these are thrown away with it.
 - e.g. A few thousand litres is more than a hundred buckets, for one kilogram of rice.
 - e.g. Millets such as ragi and bajra give a kilogram of grain with much less water than rice.
 - e.g. A flooded paddy field also gives off methane, a gas that heats the air, made by microbes living in the mud.
 - **Arjen Hoekstra, the Dutch scientist who introduced the water footprint in 2002:** Adding up all the water behind a food shows people the hidden cost of what they eat and waste.
 - **Water scientists who question the single number:** Rain that falls on a field would have fallen anyway. Water pumped from a sinking well is a different matter. One total hides that difference, so the place matters more than the number.
-### Food is lost at every step before it reaches a home, and wasted after it arrives · *defined*
-**Definition:** Food loss is food that spoils or spills between the field and the shop. Food waste is food thrown away in shops, eating places and homes.
+### The Green Revolution · *debated*
+**In short:** New high-yield seeds grew far more grain, and people still argue about the cost.
 
-Not every grain finishes the journey. Some falls in the field at harvest. Some is eaten by rats and insects in store. Some gets wet and grows mould. Some spills from torn sacks. The United Nations estimates that about 13 out of every 100 kilograms of the world's food are lost this way before reaching a shop. Then, of the food that does reach shops and homes, about 19 out of every 100 kilograms are thrown away. More than half of that is thrown away in homes. At the same time, hundreds of millions of people do not get enough to eat.
+**Definition:** The Green Revolution was the change in farming from the 1960s, when new seed varieties, fertiliser and irrigation greatly raised harvests of wheat and rice.
+
+All that water and fertiliser links to a big change in farming in the 1960s.
+
+In those years, India did not grow enough grain and depended on shiploads from other countries. Plant breeders made short, strong wheat and rice plants that could carry heavy heads of grain when given fertiliser and plenty of water.
+
+Norman Borlaug bred such wheat in Mexico. M. S. Swaminathan, born in Kumbakonam in 1925, led the work with farmers and scientists in India. Within a few years, wheat harvests in Punjab and Haryana rose steeply. India began to grow enough grain for itself.
+
+The new seeds also changed farming in ways people did not plan for.
+- e.g. A rice named IR8, released in 1966, gave several times the grain of older kinds when well fed and watered.
+- e.g. In many districts, a few new kinds replaced hundreds of local ones.
+- e.g. Wells in parts of Punjab now have to be dug much deeper than fifty years ago.
+- **M. S. Swaminathan and many agricultural scientists:** The new seeds prevented hunger for crores of people and saved forests from being cleared for fields. Swaminathan himself warned in 1968 that careless use of fertiliser, pesticide and groundwater would harm the land. Later he asked for an 'evergreen revolution' that does no such harm.
+- **Vandana Shiva and many farmers' groups:** The gains went with heavy costs: falling groundwater, tired and salty soils, debt for seed and chemicals, and the loss of local varieties and millets. They argue that mixed farming with local seeds can feed people at lower cost to the land.
+- **Historians of farming such as Glenn Davis Stone:** They ask how much of the rise came from the seeds, and how much from new canals, tube wells, prices and good monsoons. The credit is harder to divide than the usual story says.
+### Food loss · *defined*
+**In short:** Some food is lost on the way, before it reaches a shop.
+
+**Definition:** Food loss is food that spoils or spills between the field and the shop.
+
+Not every grain finishes the journey. Some of the work and water we counted is lost on the way.
+
+Some grain falls in the field at harvest. Some is eaten by rats and insects in store. Some gets wet and grows mould. Some spills from torn sacks.
+
+The United Nations estimates that about 13 out of every 100 kilograms of the world's food are lost this way before reaching a shop.
 - e.g. Tomatoes and leafy vegetables are lost far more easily than dry grain, because they are full of water and bruise in transport.
+### Food waste · *defined*
+**In short:** Food that reaches shops and homes is still thrown away, and homes throw away the most.
+
+**Definition:** Food waste is food thrown away in shops, eating places and homes.
+
+Food that survives the journey can still be thrown away. This is waste, and it happens at the end of the chain.
+
+Of the food that does reach shops and homes, about 19 out of every 100 kilograms are thrown away. More than half of that is thrown away in homes.
+
+At the same time, hundreds of millions of people do not get enough to eat.
 - e.g. A wedding feast or a hotel buffet often cooks for more guests than come.
 - e.g. In a home, the usual losses are small: a spoon on each plate, a forgotten vegetable, a packet past its date.
 - **The United Nations Environment Programme, in its Food Waste Index Report of 2024:** Homes in poorer and richer countries throw away similar amounts per person. So food waste is not only a habit of the rich.
 - **Researchers who doubt the home figures:** Few countries have weighed household waste carefully, and the reports count peels and bones together with food that could have been eaten. So the true amount of eatable food wasted is still uncertain.
-### A week's food record shows where the waste in one home really comes from · *defined*
+### A food record · *defined*
+**In short:** A week's food record shows where the waste in one home really comes from.
+
 **Definition:** A food record is a daily note of what food was cooked or bought, and how much was left uneaten and thrown away.
 
-People guess badly about their own waste. A record replaces the guess with a count. For seven days, after each meal, measure what is thrown away in level tablespoons and write down the food and the reason. Leave out peels, seeds and bones, because nobody could have eaten those. At the end, add up the spoons for each reason. Usually one or two reasons explain most of the waste. No home has a zero. The record only looks for a pattern and never blames anyone, because feeding a family every day is hard work.
+Numbers for the whole world are far away. Now we measure one home.
+
+People guess badly about their own waste. A record replaces the guess with a count. For seven days, after each meal, measure what is thrown away in level tablespoons and write down the food and the reason. Leave out peels, seeds and bones, because nobody could have eaten those.
+
+At the end, add up the spoons for each reason. Usually one or two reasons explain most of the waste. No home has a zero. The record only looks for a pattern and never blames anyone, because feeding a family every day is hard work.
 - e.g. Reason 'too much served': the fix is a smaller first helping and a second one if wanted.
 - e.g. Reason 'too much cooked': the fix is to measure raw rice by the tumbler for the number of people eating.
 - e.g. Reason 'forgotten': the fix is to put older vegetables at the front of the shelf or basket.
-### Respecting food has meant different things: finishing, sharing, giving back, and taking only what you need · *defined*
+### Respecting food · *defined*
+**In short:** Respecting food has meant finishing it, sharing it, giving back, and taking only what you need.
+
 **Definition:** To respect food is to treat it as valuable because of the lives and work inside it.
 
-Across India, people show care for food in many ways, and the ways do not always agree. Many families teach children to finish every grain on the plate. Many also teach that food must be shared before it is eaten. In a gurdwara, the langar kitchen feeds anyone who walks in, all seated together on the floor. Many temples, dargahs and churches also give free meals. In many homes, the first handful goes to a crow or a cow. Yesterday's rice becomes today's breakfast. A grown-up decides which leftover food is still safe to eat.
+The record shows what we throw away. What we do about it depends on what we think food is. People across India answer in different ways, and the answers do not always agree.
+
+Many families teach children to finish every grain on the plate. Many also teach that food must be shared before it is eaten. In a gurdwara, the langar kitchen feeds anyone who walks in, all seated together on the floor. Many temples, dargahs and churches also give free meals.
+
+In many homes, the first handful goes to a crow or a cow. Yesterday's rice becomes today's breakfast. A grown-up decides which leftover food is still safe to eat.
 - e.g. Many homes eat rice soaked overnight the next morning. Each region has its own name for this rice, and the names are in the activity on leftovers.
 - e.g. Leftover rice becomes lemon rice, curd rice or phodnicha bhat. Leftover roti becomes a crumbled sweet or a spiced snack.
 - e.g. Vegetable peels and tea leaves go into a compost pot and become food for soil life.
@@ -204,43 +411,24 @@ Across India, people show care for food in many ways, and the ways do not always
 - **Guru Nanak, who began the langar in Punjab in about 1500 CE:** Food is honoured by sharing it. Everyone sits in one row and eats the same meal, whoever they are.
 - **Child-feeding specialists such as Ellyn Satter, since the 1980s:** Pressing a child to finish the plate teaches the child to ignore the feeling of being full. Serve a small amount, and let the child ask for more. Less is wasted, and the body is respected too.
 - **Jain teachers:** Every meal costs other beings something. So the deepest respect is restraint: take only what you need, and eat with attention.
-### Farmers are seed keepers: each saved seed holds what a community learnt over centuries · *defined*
-**Definition:** A variety is one kind of a crop, with its own height, taste, season and strengths. A landrace is a variety shaped by farmers in one region over many generations.
+### Is a seed alive? · *idea*
+**In short:** A dry seed waits, and science has no final definition of life.
 
-After each harvest, farmers choose grain from the best plants and keep it for sowing. Over centuries this choosing made thousands of kinds of rice in India. Some stand in deep flood water. Some grow in salty soil near the sea. Some ripen with little rain. Some are scented, red or black. This knowledge lives with farmers, and much of it with women and with Adivasi communities. In the 1970s the rice scientist R. H. Richharia collected many thousands of kinds from farmers in central India. A seed kept in a jar for some years often stops being able to sprout. To keep a variety, somebody has to grow it.
-- e.g. Kamala Pujari, a farmer of the Paraja community in Koraput, Odisha, saved many local kinds of paddy and received the Padma Shri in 2019.
-- e.g. Rahibai Popere, of the Mahadev Koli community in Maharashtra, keeps a bank of local seeds and is called the Seed Mother. She received the Padma Shri in 2020.
-- e.g. Nel Jayaraman of Tamil Nadu collected more than a hundred traditional paddy kinds and gave seed to farmers at a yearly seed festival.
-- e.g. Debal Deb grows more than a thousand folk rice kinds each year on a small farm in Odisha, so that the seeds stay alive.
-- **Seed keepers such as Rahibai Popere:** A seed belongs in the field and with the community that shaped it. Seeds shared freely stay alive and keep changing with the weather.
-- **Scientists at seed banks, such as India's National Gene Bank in New Delhi:** Cold stores keep lakhs of seed samples safe from floods, wars and neglect. Banks and farmers' fields are both needed, because each protects against a different danger.
-### New high-yield seeds grew far more grain, and people still argue about the cost · *debated*
-**Definition:** The Green Revolution was the change in farming from the 1960s, when new seed varieties, fertiliser and irrigation greatly raised harvests of wheat and rice.
-
-In the 1960s, India did not grow enough grain and depended on shiploads from other countries. Plant breeders made short, strong wheat and rice plants that could carry heavy heads of grain when given fertiliser and plenty of water. Norman Borlaug bred such wheat in Mexico. M. S. Swaminathan, born in Kumbakonam in 1925, led the work with farmers and scientists in India. Within a few years, wheat harvests in Punjab and Haryana rose steeply. India began to grow enough grain for itself. The new seeds also changed farming in ways people did not plan for.
-- e.g. A rice named IR8, released in 1966, gave several times the grain of older kinds when well fed and watered.
-- e.g. In many districts, a few new kinds replaced hundreds of local ones.
-- e.g. Wells in parts of Punjab now have to be dug much deeper than fifty years ago.
-- **M. S. Swaminathan and many agricultural scientists:** The new seeds prevented hunger for crores of people and saved forests from being cleared for fields. Swaminathan himself warned in 1968 that careless use of fertiliser, pesticide and groundwater would harm the land. Later he asked for an 'evergreen revolution' that does no such harm.
-- **Vandana Shiva and many farmers' groups:** The gains went with heavy costs: falling groundwater, tired and salty soils, debt for seed and chemicals, and the loss of local varieties and millets. They argue that mixed farming with local seeds can feed people at lower cost to the land.
-- **Historians of farming such as Glenn Davis Stone:** They ask how much of the rise came from the seeds, and how much from new canals, tube wells, prices and good monsoons. The credit is harder to divide than the usual story says.
-### Is a dry seed alive? Science has no final definition of life · *idea*
 **Definition:** Dormancy is the resting state of a seed, in which growth stops and the seed can wait for water.
 
-A dry grain does not grow, move or feed. Careful measurements find almost no breathing in a very dry seed. Yet after months or years, water wakes the seed. So was the seed alive while waiting? Biologists use the word 'life' every day, and they have no agreed definition of it. One working definition says a living thing takes in energy, keeps itself going and makes more of its kind. A dormant seed is doing almost none of these at the moment, and can do all of them later. What do you think a seed is doing while they wait? How would you test your idea?
+We began with a grain in your hand. Let us end with it, and with a question.
+
+A dry grain does not grow, move or feed. Careful measurements find almost no breathing in a very dry seed. Yet after months or years, water wakes the seed. So was the seed alive while waiting?
+
+Biologists use the word 'life' every day, and they have no agreed definition of it. One working definition says a living thing takes in energy, keeps itself going and makes more of its kind. A dormant seed does almost none of these at the moment, and can do all of them later.
+
+What do you think a seed is doing while they wait? How would you test your idea?
 - e.g. In 2005, a date palm seed about 2,000 years old, found at Masada in Israel, was sprouted by the scientists Sarah Sallon and Elaine Solowey.
 - e.g. Lotus seeds about 1,300 years old from a dry lake bed in China sprouted for the botanist Jane Shen-Miller in the 1990s.
 - e.g. Most rice seed kept in an ordinary room loses the power to sprout within a few years.
 - **Most seed biologists:** A dormant seed is alive, with living kept at a very low level. The proof is that some seeds in a batch die in storage and others do not.
 - **Scientists who study life's definition, such as Carol Cleland:** We know only one family of life, the kind on Earth. Until we understand life more generally, any definition is a guess, and cases at the edge, such as dormant seeds and viruses, will not fit neatly.
 - **The Chandogya Upanishad, 6.12:** A teacher asks his son to break open a banyan seed and say what he sees inside. The son sees nothing. The teacher says that from this unseen fineness the whole great tree arises.
-### Engineers and farmers keep grain safe by controlling water, air and heat · *defined*
-**Definition:** Grain storage is any method that keeps grain dry, cool and away from insects, rats and mould until the grain is needed.
-
-Mould and insects need water and air. So every good store works by taking one of these away. Sun-drying takes the water out of the grain. Farmers test dryness by biting a grain: a dry one cracks. A mud bin with thick walls keeps the grain cool and the damp out. Dried neem leaves mixed into the grain keep many insects away. A newer method is a thick airtight bag. The insects sealed inside use up the oxygen and stop breeding, with no chemical added. For fruit, milk and vegetables, cold stores and cooled lorries slow the microbes down.
-- e.g. A steel drum with a tight lid in a kitchen is a small grain store. A bay leaf or dried neem leaves are often put inside.
-- e.g. Airtight grain bags were developed with farmers in West Africa for cowpeas, and are now used for grain in India too.
-- e.g. Solar dryers, which are boxes with a clear cover, dry chillies and fish faster and cleaner than open ground.
 
 ## Mostly agreed
 - All the many thousands of kinds of Asian rice, from basmati to black rice, belong to one species. *How we know:* Any two kinds can be crossed to give seed that grows, and their DNA has been read and compared. In 2018 an international team published the DNA of about 3,000 kinds of rice from 89 countries. They found that all of them are branches of one species, Oryza sativa.

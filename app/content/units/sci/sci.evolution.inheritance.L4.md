@@ -58,10 +58,18 @@
 - **Evolution**: Change in the kinds of living beings over many generations. *e.g.* Dogs today differ from their wolf ancestors because of changes over thousands of years.
 
 ## Explanations
-### A species is one kind of living being, and scientists do not fully agree on where one kind ends · *debated*
+### Species · *debated*
+**In short:** A species is one kind of living being, and scientists do not fully agree where one kind ends.
+
 **Definition:** A species is a kind of living being. The most used test is this: members of one species can have young together, and those young can have young of their own.
 
-A Rajapalayam hound and a small Pomeranian look very different. They can still have puppies together, and those puppies can grow up and have puppies. So all dogs are one species. A horse and a donkey can also have a young one together, called a mule. But a mule almost never has young. So horses and donkeys are counted as two species. This test works well for many animals. For other living beings the test is hard to use, and scientists use other tests beside it.
+This lesson is about the differences inside one kind of living being. So we first need to say what a kind is.
+
+Picture a tall Rajapalayam hound beside a small Pomeranian. They look very different. Yet they can have puppies together, and those puppies can grow up and have puppies. So all dogs are one species.
+
+Now take a horse and a donkey. They can also have a young one together, called a mule. But a mule almost never has young. So horses and donkeys are counted as two species.
+
+This test works well for many animals. For other living beings the test is hard to use, and scientists use other tests beside it.
 - e.g. All mango trees are one species, whether they bear Banganapalli, Alphonso or Neelam fruit.
 - e.g. A house crow and a jungle crow live in the same city and do not have young together. They are two species.
 - e.g. Lions and tigers have had cubs together in zoos. In forests they keep apart.
@@ -69,34 +77,79 @@ A Rajapalayam hound and a small Pomeranian look very different. They can still h
 - **Botanists, who study plants:** Many plant species cross with their neighbours and have healthy young. Bread wheat arose long ago from crosses between three kinds of wild grass. So for plants, the line between two species is often a wide blur.
 - **Microbiologists, who study bacteria:** A bacterium makes young by dividing in two, with no partner. So the test of having young together cannot be used. Microbiologists group bacteria by how alike their DNA is, and they agree that the cut-off they use is a choice.
 - **The mountain people of New Guinea whom Ernst Mayr met in 1928:** Mayr counted 137 species of birds in their forest. The people who lived there already had 136 names for them. People who live closely with other beings sort the kinds by look, call and habit, and their sorting often matches the scientists' sorting.
-### Variation: no two members of a species are exactly alike · *defined*
+### Variation · *defined*
+**In short:** No two members of a species are exactly alike.
+
 **Definition:** Variation means the differences among members of the same species.
 
-Look closely at any group of one kind and you find differences. Thirty rajma beans from one packet differ in length, in weight and in the pattern of their skin. The leaves on one neem tree differ in size. Street dogs of one lane differ in colour, ear shape and how bold they are. Variation is in every feature that anyone has measured: size, colour, shape, the chemicals inside the body and the way a being behaves. Some of it is easy to see. Much of it is hidden and needs a test to find, like a blood group.
+Now that we know what a kind is, look closely inside one kind.
+
+Pour out a packet of rajma beans and look at them. They differ in length, in weight and in the pattern of their skin. The leaves on one neem tree differ in size. Street dogs of one lane differ in colour, ear shape and how bold they are.
+
+Variation is in every feature that anyone has measured: size, colour, shape, the chemicals inside the body and the way a being behaves.
+
+Some of it is easy to see. Much of it is hidden and needs a test to find, like a blood group.
 - e.g. No two tigers have the same stripes. Forest staff in India tell tigers apart in camera photographs by matching stripe patterns.
 - e.g. The ridges on your fingertips match nobody else's, and your ten fingers differ from one another too.
 - e.g. In one row of marigold plants grown from one packet of seed, some plants flower days before the others.
-### Measured variation makes a hump: most members are near the middle and few are at the ends · *defined*
-**Definition:** Measure one feature in many members of a species and count how many fall at each size. The counts usually pile up near the middle value and thin out on both sides.
+### Average · *defined*
+**In short:** The average is the middle value, worked out from many measurements.
 
-Measure the length of thirty rajma beans in millimetres. Make a tally with one column for each length. You will probably find one or two beans of 12 millimetres, one or two of 18, and a tall pile at 14, 15 and 16. Drawn as a picture, the tally looks like a hill. The same hill appears when a class of children is measured for height. Very short and very tall children are few, and most stand near the middle. The middle value is called the average. Notice that the average is something you work out. A bean does not have to exist at that exact length.
+**Definition:** The average of a feature is the total of all the measurements divided by the number of members measured. It tells where the middle of the group lies.
+
+Variation can be measured, so we can give it numbers.
+
+Measure the length of some rajma beans in millimetres. To find the average, add up all the lengths and divide by the number of beans.
+
+Try it with three beans of 14, 15 and 16 millimetres. Their total is 45, and 45 divided by 3 is 15. So the average is 15 millimetres.
+
+Notice that the average is something you work out. A bean does not have to exist at that exact length. We use the average to say where the middle of a group lies.
+- e.g. A class of children is measured for height. Adding all the heights and dividing by the number of children gives the average height of the class.
+### The hump · *defined*
+**In short:** Measured variation makes a hump: most members are near the middle, and few are at the ends.
+
+**Definition:** Measure one feature in many members of a species and count how many fall at each size. The counts usually pile up near the middle value, which is near the average, and thin out on both sides.
+
+Now count how many beans fall at each length.
+
+Make a tally, which is a count marked down as you go, with one column for each length. You will probably find one or two beans of 12 millimetres, one or two of 18, and a tall pile at 14, 15 and 16.
+
+Drawn as a picture, the tally looks like a hill. The same hill appears when a class of children is measured for height. Very short and very tall children are few, and most stand near the middle.
+
+Look for this hill whenever you measure a feature, as you will in the Thirty Beans Test.
 - e.g. In the 1840s Adolphe Quetelet, a Belgian mathematician, studied the chest sizes of about 5,700 Scottish soldiers. The counts made a smooth hill around the middle size.
 - e.g. Shoe shops stock many pairs in the middle sizes and only a few pairs in the smallest and largest sizes.
 - e.g. The weights of 50 groundnut pods from one field also make a hill.
 - **Adolphe Quetelet, in his writings of the 1830s and 1840s:** Quetelet thought the average showed nature's true plan for a kind, which he called the 'average man'. He saw every difference from the average as a small error. It was as if nature aimed at one target and missed a little each time.
 - **Charles Darwin, in 'On the Origin of Species' in 1859:** Darwin turned this around. For him the differences were the real thing. He argued that small differences among members are what allow a species to change over many generations. Without them nothing could change.
 - **Ernst Mayr, writing in 1959:** Mayr gave the two views names. Thinking of a kind as one ideal type with flawed copies is 'type thinking'. Thinking of a kind as a crowd of members who all differ is 'population thinking'. He said biology made sense only after it moved to the second.
-### Some variation comes in separate kinds with nothing in between · *defined*
+### Separate kinds · *defined*
+**In short:** Some features come in separate kinds, with nothing in between.
+
 **Definition:** A feature that falls into a few clear groups, with no members in between, is said to vary in separate kinds. A feature that can take any value along a range, like height, varies smoothly.
 
-Bean length varies smoothly. A bean can be 14 millimetres, or 14 and a half, or anything between. Blood groups are different. Every person's blood belongs to one of four main groups, named A, B, AB and O. Nobody is halfway between A and B. A garden pea seed is either round or wrinkled. So variation comes in two styles. Keep both styles in mind, because for about twenty years scientists argued over which style was the real one. You will meet that argument later in this lesson.
+The bean hill shows smooth variation. Some features vary in a different way.
+
+Bean length varies smoothly. A bean can be 14 millimetres, or 14 and a half, or anything between.
+
+Blood groups are different. Every person's blood belongs to one of four main groups, named A, B, AB and O. Nobody is halfway between A and B. A garden pea seed is either round or wrinkled.
+
+So variation comes in two styles. Keep both in mind, because for about twenty years scientists argued over which style was the real one. You will meet that argument later in this lesson.
 - e.g. Karl Landsteiner, a doctor in Vienna, found the first three blood groups in 1901. He mixed drops of blood from the people in his laboratory and saw which mixtures clumped.
 - e.g. A hospital must know your blood group before giving you blood, because the wrong group can clump inside the body.
 - e.g. Pea flowers on one kind of garden pea are either purple or white.
-### Inheritance: young are like their birth parents, and people have explained this in many ways · *defined*
+### Inheritance · *defined*
+**In short:** Young are like their birth parents, and people have explained this in many ways.
+
 **Definition:** Inheritance is the passing of features from birth parents to their young.
 
-A rajma seed grows into a rajma plant and never into a mango tree. A kitten grows up with a cat's body. So something must pass from parents to young that carries the plan for the whole body. Every animal and plant that has two birth parents begins as one cell. That cell forms when an egg cell from the birth mother joins a sperm cell from the birth father (in plants, a pollen cell). Whatever is passed on must fit inside that one cell. For most of history nobody could see inside the cell, so people reasoned from what they could see: children resemble both sides of their family.
+So far we have looked at differences. Now ask why young are so like their parents.
+
+A rajma seed grows into a rajma plant and never into a mango tree. A kitten grows up with a cat's body. So something must pass from parents to young that carries the plan for the whole body.
+
+Every animal and plant that has two birth parents begins as one cell, a tiny living unit. That cell forms when an egg cell from the birth mother joins a sperm cell from the birth father (in plants, a pollen cell). Whatever is passed on must fit inside that one cell.
+
+For most of history nobody could see inside the cell. So people reasoned from what they could see: children resemble both sides of their family.
 - e.g. A child may have the chin of one birth parent and the hair of the other.
 - e.g. A child who is adopted has features from birth parents, and habits, language and love from the family who brings them up. Both are real, and they are different kinds of passing on.
 - e.g. A calf can have a coat pattern that neither the cow nor the bull shows.
@@ -104,130 +157,287 @@ A rajma seed grows into a rajma plant and never into a mango tree. A kitten grow
 - **Aristotle, in 'Generation of Animals', about 350 BCE:** Aristotle found holes in that idea. Children sometimes resemble a grandparent more than a parent. A young father passes on grey hair before his own hair has turned grey. So the seed cannot be made of little pieces of the parents' present bodies.
 - **The Charaka Samhita, Sharira Sthana, chapter 3, an Ayurveda text of about two thousand years ago:** This text says an unborn child is formed from several sources together. Some parts come from the mother and some from the father. Others come from food, from habits, from the mind and from the self. No single source is enough.
 - **Most European naturalists of the early 1800s:** They held that the features of two parents blend in the child, the way red and white paint blend into pink. It fitted what they saw: a tall parent and a short parent often have a child of middle height.
-### Gregor Mendel's pea count showed that features do not blend: a hidden feature can come back whole · *defined*
+### Mendel's peas · *defined*
+**In short:** Features do not blend: a hidden feature can come back whole.
+
 **Definition:** Mendel found that each feature of a pea plant is controlled by a pair of 'factors', one from each parent. The factors stay whole and separate. One can hide the other without changing it.
 
-Gregor Mendel was a monk and teacher in Brno, in what is now the Czech Republic. From 1856 to 1863 he grew thousands of pea plants in the monastery garden. He crossed plants with round seeds and plants with wrinkled seeds. Every seed in the next generation was round. Wrinkled seemed to have vanished. Then he let those round-seeded plants make seeds of their own, and he counted. He found 5,474 round seeds and 1,850 wrinkled seeds. That is close to 3 round for every 1 wrinkled. The wrinkled feature had not blended away. It had been carried, hidden and unchanged, inside plants with round seeds.
+The blending idea can be tested. Gregor Mendel tested it with peas.
+
+Mendel was a monk and teacher in Brno, in what is now the Czech Republic. From 1856 to 1863 he grew thousands of pea plants in the monastery garden.
+
+He crossed plants with round seeds and plants with wrinkled seeds. Every seed in the next generation was round. Wrinkled seemed to have vanished.
+
+Then he let those round-seeded plants make seeds of their own, and he counted. He found 5,474 round seeds and 1,850 wrinkled seeds. That is close to 3 round for every 1 wrinkled.
+
+The wrinkled feature had not blended away. It had been carried, hidden and unchanged, inside plants with round seeds.
 - e.g. Mendel followed seven features of peas, such as seed shape, seed colour and flower colour. Each gave nearly the same 3 to 1 count.
 - e.g. If features blended like paint, a wrinkled seed could never come back from two round-seeded parents.
 - e.g. Mendel published his results in 1866. Almost nobody noticed for 34 years.
 - **Ronald Fisher, an English statistician, in 1936:** Fisher checked Mendel's numbers and found them closer to a perfect 3 to 1 than chance should allow. He admired Mendel, and he suspected that the counts had been tidied by someone, perhaps a helper who knew what result was expected.
 - **Allan Franklin and four other scholars, in a book of 2008 on this argument:** They went through the evidence again and found no good reason to think that Mendel cheated. Peas can be re-counted until a doubtful seed is settled, and that alone can make numbers look neater. The argument is quieter now and not fully closed.
-### A gene is an instruction passed on from birth parents, and you carry two copies of most genes · *defined*
+### Gene · *defined*
+**In short:** A gene is an instruction passed on from birth parents. You carry two copies of most genes.
+
 **Definition:** A gene is an inherited instruction that affects how a living body is built and how the body works. Genes are written along very long molecules called DNA, which sit inside cells.
 
-Mendel's 'factors' are now called genes. A cell is the tiny living unit that every body is made of. Nearly every cell of your body carries a full set of your genes. A human set holds about 20,000 genes that carry instructions for building proteins. Proteins are explained two cards from now. You have two copies of most genes. One copy came in the egg cell of your birth mother, and one came in the sperm cell of your birth father. When a person grows up and makes egg cells or sperm cells, each of those cells gets only one copy of each gene. Chance decides which of the two copies goes in.
+Mendel's 'factors' now have a modern name: genes.
+
+Every body is made of cells, and nearly every cell of your body carries a full set of your genes. A human set holds about 20,000 genes that carry instructions for building the working parts of the body. The next card names those parts.
+
+You have two copies of most genes. One copy came in the egg cell of your birth mother, and one came in the sperm cell of your birth father.
+
+When a person grows up and makes egg cells or sperm cells, each of those cells gets only one copy of each gene. Chance decides which of the two copies goes in.
 - e.g. One gene carries the instruction for keratin, the tough material of hair and nails.
 - e.g. A pea plant has two copies of the gene for seed shape, one from the pollen and one from the egg cell inside the flower.
 - e.g. The word 'gene' was made up in 1909 by Wilhelm Johannsen, a Danish plant scientist, long before anyone knew what genes were made of.
-### A gene comes in versions, and one version can hide another · *defined*
-**Definition:** Different versions of the same gene are called alleles. A version that shows even when only one copy is present is called dominant. A version that shows only when both copies are the same is called recessive.
+### Protein · *defined*
+**In short:** A gene's instruction says how to build a protein.
 
-The gene for your main blood group comes in three versions, called A, B and O. You hold two copies, so you might hold A with A, or A with O, or B with O, or B with B. A person with A and O has blood group A, because A hides O. Here A is dominant and O is recessive. A person has group O only with two O copies. A and B do not hide each other, so a person with both has group AB. This explains a puzzle. Two birth parents who both have group A can have a child with group O. Each parent carried a hidden O and passed that copy on.
-- e.g. In peas, the round version of the seed-shape gene is dominant and the wrinkled version is recessive. That is why wrinkled vanished for one generation in Mendel's garden.
-- e.g. Dominant does not mean stronger, better or more common. Blood group O is recessive, yet O is among the most common groups in India and in the world.
-- e.g. The gene version for an extra finger is dominant in many families, and extra fingers are still rare, because that version is rare.
-### What a gene's instruction says: how to build a protein · *defined*
 **Definition:** Most genes carry the instruction for building one protein. A protein is a large molecule that does a job in the body, such as cutting up food, carrying oxygen or forming hair.
 
-DNA is written in an alphabet of four chemical letters, called A, T, C and G. One human set of DNA is about 3 billion letters long. A gene is a stretch of these letters. The cell reads the stretch and joins small building blocks in the order the letters give. The chain that results folds up into a protein. Proteins do most of the work of living. So a gene does not say 'be tall' or 'have curly hair'. A gene says 'build this protein'. Features appear later, from thousands of proteins working together as a body grows.
+Now we can ask what a gene's instruction actually says.
+
+DNA is written in an alphabet of four chemical letters, called A, T, C and G. One human set of DNA is about 3 billion letters long. A gene is a stretch of these letters.
+
+The cell reads the stretch and joins small building blocks in the order the letters give. The chain that results folds up into a protein. About 20,000 human genes carry instructions of this kind.
+
+Proteins do most of the work of living. So a gene does not say 'be tall' or 'have curly hair'. A gene says 'build this protein'. Features appear later, from thousands of proteins working together as a body grows.
 - e.g. One gene tells cells in the gut how to build lactase, the protein that cuts milk sugar. In most mammals this gene is switched off after babyhood. In many people a small change in DNA keeps the gene switched on for life. More people in north-western India have it than in the south and east.
 - e.g. Other genes guide the making of melanin, the dark colour in skin, hair and eyes.
 - e.g. A rice plant has more than 30,000 genes for proteins, which is more than a human has. The number of genes does not tell you how a being lives or thinks.
-### Most features come from many genes together, and many small effects make the hump · *defined*
+### Gene versions · *defined*
+**In short:** A gene comes in versions, called alleles. You hold two copies, which may differ.
+
+**Definition:** Different versions of the same gene are called alleles.
+
+The two copies of a gene need not be the same. Each can be a different version.
+
+Take the gene for your main blood group. It comes in three versions, called A, B and O. You hold two copies, so you might hold A with A, or A with O, or B with O, or B with B.
+
+Peas show the same thing. The gene for seed shape has a round version and a wrinkled version, and a pea plant holds two copies.
+- e.g. The seed-shape gene of peas has a round version and a wrinkled version.
+### Dominant and recessive · *defined*
+**In short:** One version can hide another. The hidden one is still carried.
+
+**Definition:** A version that shows even when only one copy is present is called dominant. A version that shows only when both copies are the same is called recessive.
+
+Now we can see why one version can hide another.
+
+A person with A and O has blood group A, because A hides O. Here A is dominant and O is recessive. A person has group O only with two O copies.
+
+A and B do not hide each other, so a person with both has group AB.
+
+This explains a puzzle. Two birth parents who both have group A can have a child with group O. Each parent carried a hidden O and passed that copy on.
+
+It is the same hiding Mendel saw: round hides wrinkled for one generation, then wrinkled comes back.
+- e.g. In peas, the round version of the seed-shape gene is dominant and the wrinkled version is recessive. That is why wrinkled vanished for one generation in Mendel's garden.
+- e.g. Dominant does not mean stronger, better or more common. Blood group O is recessive, yet O is among the most common groups in India and in the world.
+- e.g. The gene version for an extra finger is dominant in many families, and extra fingers are still rare, because that version is rare.
+### Many genes together · *defined*
+**In short:** Most features come from many genes together, and many small effects make the hump.
+
 **Definition:** A feature that is shaped by many genes, each adding a small effect, varies smoothly and makes a hill-shaped tally.
 
-After Mendel's work was found again in 1900, a quarrel began. One group said: Mendel's factors give separate kinds, like round or wrinkled, yet height varies smoothly, so genes cannot explain height. In 1918 Ronald Fisher showed with mathematics that there was no clash. Suppose height is shaped by many genes, and each gene version adds or takes away a few millimetres. You can copy this with coins. Toss six coins and count the heads. Do it thirty times. Three heads comes up often, and zero or six heads comes up rarely. The tally makes the same hill as your beans.
+We now have two styles of variation, the smooth hump and the separate kinds. Genes can explain both.
+
+After Mendel's work was found again in 1900, a quarrel began. One group said: Mendel's factors give separate kinds, like round or wrinkled, yet height varies smoothly, so genes cannot explain height.
+
+In 1918 Ronald Fisher showed with mathematics that there was no clash. Suppose height is shaped by many genes, and each gene version adds or takes away a few millimetres.
+
+You can copy this with coins. Toss six coins and count the heads. Do it thirty times. Three heads comes up often, and zero or six heads comes up rarely. The tally makes the same hill as your beans.
 - e.g. In 2022 a study of the DNA of more than 5 million people found about 12,000 places in human DNA that each affect height a little.
 - e.g. Skin colour, hair texture and the length of a rice grain are each shaped by many genes.
 - e.g. Eye colour was once taught as the work of one gene. Several genes are now known to share that work.
 - **Karl Pearson and Raphael Weldon in London, from about 1900:** They measured thousands of living beings and saw smooth variation everywhere. They held that Mendel's sharp either-or rules were a special case, true for a few features of peas and of little use elsewhere.
 - **William Bateson in Cambridge, in the same years:** Bateson translated Mendel into English and held that Mendel's rules were the key to all inheritance. He thought the measurers were hiding real units under their averages. Edith Saunders worked with him on many of the plant crosses that supported the rules.
 - **Ronald Fisher, in a paper of 1918:** Fisher showed that both groups were right about what they saw. Many Mendel-style genes, each with a small effect, add up to exactly the smooth hill that the measurers found.
-### Tongue rolling is not a one-gene feature, though many school books said so · *defined*
+### Tongue rolling · *defined*
+**In short:** Tongue rolling is not a one-gene feature, though many school books said so.
+
 **Definition:** A one-gene feature is decided by the versions of a single gene. Very few easily seen human features are like this.
 
-Many books still tell children that rolling the tongue into a tube is decided by one gene, with 'roller' dominant. The idea came from Alfred Sturtevant, an American geneticist, in 1940. In 1952 Philip Matlock tested it with identical twins. Identical twins grow from one fertilised egg cell and so start with the same genes. If one gene decided tongue rolling, both twins would always match. Matlock found pairs in which one twin could roll and the other could not. Sturtevant accepted the result. Some children also learn to roll the tongue with practice. The one-gene story lived on in books because it made a neat classroom example.
+Be careful, because few easily seen features are decided by one gene. Tongue rolling is a famous case.
+
+Many books still tell children that rolling the tongue into a tube is decided by one gene, with 'roller' dominant. The idea came from Alfred Sturtevant, an American geneticist, in 1940.
+
+In 1952 Philip Matlock tested it with identical twins. Identical twins grow from one fertilised egg cell and so start with the same genes. If one gene decided tongue rolling, both twins would always match.
+
+Matlock found pairs in which one twin could roll and the other could not. Sturtevant accepted the result. Some children also learn to roll the tongue with practice.
+
+The one-gene story lived on in books because it made a neat classroom example.
 - e.g. Earlobes are also taught as 'attached or free'. Looked at closely, earlobes vary smoothly from one to the other.
 - e.g. Clear one-gene features do exist. The ABO blood group is one, and the condition called sickle cell disease is another.
 - e.g. A good test for any 'one gene' claim: do identical twins always match, and do the family counts fit Mendel's 3 to 1?
-### The same genes can build different bodies in different surroundings · *defined*
+### Genes and surroundings · *defined*
+**In short:** The same genes can build different bodies in different surroundings.
+
 **Definition:** A feature grows out of genes and surroundings acting together. Surroundings include food, light, warmth, illness and everything a being does.
 
-Cut two pieces from one money plant and root both in water. They have the same genes, because both came from one plant. Keep one near a bright window and one in a dim corner. After some weeks their leaves differ in size and colour. The genes did not change. The surroundings did. The same holds for people. Genes barely change in a hundred years. Yet people in many countries are taller than their great-grandparents were. The reasons are better food and less illness in childhood. So for most features, asking 'genes or surroundings?' is the wrong question. Both act, always.
+If genes do not fix everything, something else must also act. That something is surroundings.
+
+Cut two pieces from one money plant and root both in water. They have the same genes, because both came from one plant. Keep one near a bright window and one in a dim corner. After some weeks their leaves differ in size and colour. The genes did not change. The surroundings did.
+
+The same holds for people. Genes barely change in a hundred years. Yet people in many countries are taller than their great-grandparents were. The reasons are better food and less illness in childhood.
+
+So for most features, asking 'genes or surroundings?' is the wrong question. Both act, always.
 - e.g. Women in South Korea grew about 20 centimetres taller on average between 1914 and 2014, by one large study.
 - e.g. A flamingo's feathers are pink from the colour in the tiny water animals and algae the flamingo eats. A flamingo fed without them grows pale feathers.
 - e.g. For crocodiles, including the mugger of Indian rivers, the warmth of the nest decides which eggs hatch as males and which as females.
 - **Francis Galton, an English scientist, in 1874:** Galton set the two against each other with the phrase 'nature and nurture', and he argued that nature mostly wins. He went on to propose that only some people should have children. That idea, called eugenics, did great harm in many countries and is rejected today.
 - **Most geneticists today:** They hold that the two cannot be pulled apart for one person. A saying often credited to the psychologist Donald Hebb puts it this way. Asking which matters more is like asking whether a field's area comes more from its length or from its width. The area needs both.
-### New gene versions begin as copying changes, called mutations · *defined*
+### Mutation · *defined*
+**In short:** New gene versions begin as copying changes, called mutations.
+
 **Definition:** A mutation is a change in the letters of DNA. Mutations are the source of every new gene version.
 
-Each time a cell divides, all 3 billion letters of DNA are copied. The copying is very exact, and now and then a letter is still changed, dropped or added. Such a change is a mutation. Studies that compare children with both birth parents find a few dozen new changes in each child that neither parent had. So you carry some DNA spellings that are yours alone. Most mutations do nothing that anyone can notice. A few cause harm. A few help. Every version of every gene, in every species, began this way at some time in the past.
+So where do new gene versions come from?
+
+Each time a cell divides, all 3 billion letters of DNA are copied. The copying is very exact, and now and then a letter is still changed, dropped or added. Such a change is a mutation.
+
+Studies that compare children with both birth parents find a few dozen new changes in each child that neither parent had. So you carry some DNA spellings that are yours alone.
+
+Most mutations do nothing that anyone can notice. A few cause harm. A few help. Every version of every gene, in every species, began this way at some time in the past.
 - e.g. In several parts of the world, a single changed letter keeps the lactase gene switched on in adults. Scientists think these changes arose within the last ten thousand years or so, in different groups of people.
 - e.g. A seedless fruit, such as some oranges, began as a mutation on one branch that a farmer noticed and kept by grafting.
 - e.g. Sunlight's ultraviolet rays and some chemicals raise the number of mutations, which is one reason for sun protection.
 - **Salvador Luria and Max Delbrück in 1943, and Esther and Joshua Lederberg in 1952:** Their tests on bacteria showed that helpful mutations arise before the need for them comes, and not because of the need. Mutation is blind to what would be useful. Esther Lederberg invented the velvet-stamp method that made the second test possible.
 - **Grey Monroe and colleagues, in a study of a small weed in 2022:** They reported fewer mutations in the genes this plant most needs than in the rest of the DNA. They suggest that cells guard some stretches better than others. Other scientists question the method, and the matter is being tested.
-### One gene version can protect in one place and harm in another: sickle cell and malaria · *defined*
+### Sickle cell and malaria · *defined*
+**In short:** One gene version can protect in one place and harm in another.
+
 **Definition:** Whether a gene version helps or harms depends on how many copies a being holds and on where that being lives.
 
-Haemoglobin is the protein in red blood cells that carries oxygen. One version of the haemoglobin gene differs by a single letter. A person with two copies of this version has sickle cell disease. Their red blood cells can bend into a curved shape and block small blood vessels. This causes pain and tiredness, and they need care all their life. A person with one copy is usually well. In 1954 Anthony Allison, working in East Africa, showed that people with one copy fall less seriously ill with malaria. So in places with much malaria, this version was passed on more often.
+A new gene version can help or harm. Sickle cell disease shows both, in a real condition found in India.
+
+Haemoglobin is the protein in red blood cells that carries oxygen. One version of the haemoglobin gene differs by a single letter. A person with two copies of this version has sickle cell disease. Their red blood cells can bend into a curved shape and block small blood vessels. This causes pain and tiredness, and they need care all their life.
+
+A person with one copy is usually well. In 1954 Anthony Allison, working in East Africa, showed that people with one copy fall less seriously ill with malaria. So in places with much malaria, this version was passed on more often.
 - e.g. In India this gene version is found most often in central India and in parts of the Nilgiri hills. Malaria was once very common in these places.
 - e.g. India began a national programme in 2023 to test for sickle cell disease and to care for people who have the condition.
 - e.g. A gene version that helps a plant survive drought may slow the same plant's growth in a wet year.
-### Variation keeps a species safe, and a crop of look-alikes is in danger · *defined*
+### Variation and safety · *defined*
+**In short:** Variation keeps a species safe, and a crop of look-alikes is in danger.
+
 **Definition:** When the members of a group differ, a new disease or a change in weather is less likely to harm all of them at once.
 
-Most bananas are grown from cuttings and not from seed. So every plant of one variety has the same genes. Until the 1950s the world's export banana was a variety called Gros Michel. A fungus in the soil could kill a Gros Michel plant, and so the fungus could kill every one. Plantations were lost across whole countries. Farmers changed to another variety, Cavendish, and a new form of the fungus now threatens Cavendish in the same way. India is safer than most places here, because Indian farmers grow many varieties.
+Variation also matters for survival. Bananas show how.
+
+Most bananas are grown from cuttings and not from seed. So every plant of one variety has the same genes. Until the 1950s the world's export banana was a variety called Gros Michel.
+
+A fungus in the soil could kill a Gros Michel plant, and so the fungus could kill every one. Plantations were lost across whole countries. Farmers changed to another variety, Cavendish, and a new form of the fungus now threatens Cavendish in the same way.
+
+India is safer than most places here, because Indian farmers grow many varieties.
 - e.g. Nendran, Poovan, Rasthali, the red banana and the hill banana of the Palani hills are a few of India's many banana varieties.
 - e.g. From 1845 to 1849 a disease destroyed the potato crop of Ireland, where most farmers grew a single variety. About one million people died of hunger and illness.
 - e.g. In the 1970s a virus was destroying rice across Asia. Scientists tested thousands of kinds of rice. One wild rice, collected in Uttar Pradesh, could resist the virus, and that gene version was bred into new varieties.
 - **Seed keepers such as the women farmers of the Deccan Development Society in Telangana, and Debal Deb in Odisha:** They grow and store hundreds of old varieties of millets and rice. They hold that each variety suits some soil, flood, drought or illness. Farmers who lose their own seed, they say, lose their safety and their freedom to choose.
 - **M. S. Swaminathan and the plant breeders of the Green Revolution in the 1960s:** They spread a few high-yield varieties of wheat and rice across India. Harvests rose greatly and the fear of famine fell. Swaminathan himself later warned that planting too few varieties was a danger, and he asked that old varieties be saved.
-### Both birth parents give half the genes, and the egg cell gives something more · *defined*
-**Definition:** A child receives one set of genes from each birth parent. The egg cell also supplies the first cell's whole body, including mitochondria, which carry a few genes of their own.
+### Half from each parent · *defined*
+**In short:** Each birth parent gives half of a child's main set of genes.
 
-The egg cell and the sperm cell each bring one full set of genes. So each birth parent gives half of the main set, and neither parent's share is the stronger one. The egg cell brings more besides. The egg is a large cell full of working parts, and the sperm is tiny. Among the egg's parts are mitochondria, small units that release energy from food. Mitochondria carry 37 genes of their own, kept apart from the main set. In humans and most other animals, a child's mitochondria come from the egg. So this small extra piece of inheritance passes down the mother's line.
-- e.g. You have the same mitochondrial genes as your birth mother, and as her birth mother before her, unless a mutation has come in.
-- e.g. Scientists use mitochondrial DNA to trace mother-lines of people, tigers and elephants back over thousands of years.
-- e.g. In a flowering plant, the egg cell inside the flower plays the same double part, and the pollen brings the other set of genes.
+**Definition:** A child receives one set of genes from each birth parent.
+
+Back to inheritance: since you hold two copies, who gave more?
+
+The egg cell and the sperm cell each bring one full set of genes. So each birth parent gives half of the main set, and neither parent's share is the stronger one.
+
+Some old pictures said otherwise, as the boxes below show. What microscopes and measurements found is that the two shares are equal.
+- e.g. A child who gets one set from each birth parent holds two copies of most genes, as the gene card said.
 - **The seed-and-field picture, found in the Greek play 'Eumenides' by Aeschylus of 458 BCE and discussed in the Manusmriti, chapter 9:** In this old picture the father gives the seed and the mother is the field where the seed grows. In the Greek play a god argues that the mother is not a true parent. Many societies used this picture to give fathers more rights over children.
 - **The Charaka Samhita, Sharira Sthana, chapter 3:** This Ayurveda text lists parts of the child that come from the mother and parts that come from the father. It treats both as sources of the child's body, which is closer to what was found later.
 - **Biologists since the 1870s and 1880s, when Oscar Hertwig and others watched egg and sperm join under the microscope:** They saw two cells meet and their contents combine. Later work showed that the gene sets are equal and that the egg adds the mitochondria. The seed-and-field picture does not fit what is seen.
-### Genes also move sideways: bacteria share them, and viruses have left genes in us · *defined*
+### Mitochondria · *defined*
+**In short:** The egg cell also gives its mitochondria, which carry a few genes of their own.
+
+**Definition:** The egg cell supplies the first cell's whole body, including mitochondria, which carry a few genes of their own.
+
+The egg cell brings more than its half of the genes.
+
+The egg is a large cell full of working parts, and the sperm is tiny. Among the egg's parts are mitochondria, small units that release energy from food.
+
+Mitochondria carry 37 genes of their own, kept apart from the main set. In humans and most other animals, a child's mitochondria come from the egg.
+
+So this small extra piece of inheritance passes down the mother's line.
+- e.g. You have the same mitochondrial genes as your birth mother, and as her birth mother before her, unless a mutation has come in.
+- e.g. Scientists use mitochondrial DNA to trace mother-lines of people, tigers and elephants back over thousands of years.
+- e.g. In a flowering plant, the egg cell inside the flower plays the same double part, and the pollen brings the other set of genes.
+### Genes moving sideways · *defined*
+**In short:** Genes also move sideways: bacteria share them, and viruses have left genes in us.
+
 **Definition:** Passing genes to a neighbour who is not one's offspring is called horizontal gene transfer.
 
-So far, genes have passed downwards, from parents to young. Bacteria can also pass genes sideways. One bacterium can join to a neighbour by a thin tube and hand over a copy of some genes. In 1946 Joshua Lederberg and Edward Tatum showed this in the laboratory. Around 1959 scientists in Japan found that bacteria were passing one another the genes for surviving medicines. That is why a medicine that once cured an infection can stop working in a whole hospital. Sideways movement has happened in our own line too. About 8 percent of human DNA is made of the remains of viruses that entered our ancestors' cells long ago.
+So far, genes have passed downwards, from parents to young. Some also pass sideways.
+
+One bacterium can join to a neighbour by a thin tube and hand over a copy of some genes. In 1946 Joshua Lederberg and Edward Tatum showed this in the laboratory.
+
+Around 1959 scientists in Japan found that bacteria were passing one another the genes for surviving medicines. That is why a medicine that once cured an infection can stop working in a whole hospital.
+
+Sideways movement has happened in our own line too. About 8 percent of human DNA is made of the remains of viruses that entered our ancestors' cells long ago.
 - e.g. One gene that came from a virus now helps to build the placenta, the organ that feeds a baby in the womb.
 - e.g. Doctors ask patients to finish a course of antibiotic medicine and never to take one without need. Then fewer bacteria survive to share their resistance genes.
 - e.g. Some sea slugs who eat algae keep the algae's green food-making parts working inside their own bodies for months.
 - **Charles Darwin, in 1859:** Darwin drew the history of life as a tree. Each branch splits from an older branch and never joins another again. Genes flow only down the branches.
 - **W. Ford Doolittle, a Canadian biologist, in 1999:** Doolittle argued that so many genes have moved sideways among microbes that the base of the tree is better drawn as a web. For animals and plants the tree still fits well. For bacteria, scientists still argue over how much of a tree is left.
-### Can what happens to a parent be inherited? An old idea that has partly come back · *debated*
+### Epigenetics · *debated*
+**In short:** Marks on DNA switch genes up or down, and a parent's life may reach the young.
+
 **Definition:** Cells put small chemical marks on DNA that switch genes up or down without changing the letters. The study of these marks is called epigenetics.
 
-In 1809 Jean-Baptiste Lamarck proposed that changes a being earns in life pass to the young. In the 1880s August Weismann cut the tails off mice for several generations. Every new litter had full tails. So injuries and training are not inherited. Then something subtler was found. In 2003 Robert Waterland and Randy Jirtle fed pregnant mice extra vitamins. Their pups, who carried the same genes as other pups, were born brown and lean where the others were yellow and fat. The food had changed the marks on one gene. So a mother's life can reach her young. Scientists still argue over how far this goes.
+Genes pass on letters. Can a parent's life also change what the young receive?
+
+In 1809 Jean-Baptiste Lamarck proposed that changes a being earns in life pass to the young. In the 1880s August Weismann cut the tails off mice for several generations. Every new litter had full tails. So injuries and training are not inherited.
+
+Then something subtler was found. In 2003 Robert Waterland and Randy Jirtle fed pregnant mice extra vitamins. Their pups, who carried the same genes as other pups, were born brown and lean where the others were yellow and fat. The food had changed the marks on one gene.
+
+So a mother's life can reach her young. Scientists still argue over how far this goes.
 - e.g. In the Netherlands, babies who were in the womb during the hunger winter of 1944 and 1945 had more illness in later life. Sixty years on, some marks on their DNA still differed from those of their sisters and brothers.
 - e.g. In some plants, marks on a gene have been followed through many generations.
 - e.g. A weightlifter's child is not born with large muscles, and a child does not inherit a parent's scar.
 - **Lars Olov Bygren and Marcus Pembrey, studying old village records from Överkalix in Sweden, from 2001:** They found that how much food a grandfather had as a boy was linked to how long his grandsons lived. They suggest that marks made by food can pass through two generations in humans.
 - **Edith Heard and Robert Martienssen, in a review of the evidence in 2014:** They point out that in mammals nearly all marks are wiped clean when egg cells and sperm cells form. The human studies are small, and families also pass on habits, food and money. They hold that inheritance of marks in humans is not yet shown.
 - **Plant scientists:** In plants the wiping is less complete, and inherited marks are well shown. So the answer to Lamarck's question may be 'sometimes, in some beings', and not a plain yes or no.
-### What exactly is a gene? Science has a working meaning and no final definition · *idea*
+### What is a gene? · *idea*
+**In short:** Science has a working meaning of gene and no final definition.
+
 **Definition:** Scientists use the word gene for a stretch of DNA that is inherited and does something. They have no single definition that covers every case.
 
-When Johannsen made up the word in 1909, a gene was only a unit you could count in crosses. In the 1940s George Beadle and Edward Tatum proposed 'one gene, one protein'. Then the picture grew untidy. One stretch of DNA can be read in several ways and give several proteins. Two genes can overlap. Some genes never make a protein and do their work as RNA, a close relative of DNA. Long stretches between genes act as switches. So a biologist asked 'how many genes does a human have?' must first ask 'what do you count as a gene?' This is normal in science. A word can be useful for a hundred years while its edges stay unsettled.
+Now we can ask the hardest question of this lesson: what exactly is a gene?
+
+When Johannsen made up the word in 1909, a gene was only a unit you could count in crosses. In the 1940s George Beadle and Edward Tatum proposed 'one gene, one protein'.
+
+Then the picture grew untidy. One stretch of DNA can be read in several ways and give several proteins. Two genes can overlap. Some genes never make a protein and do their work as RNA, a close relative of DNA. Long stretches between genes act as switches.
+
+So a biologist asked 'how many genes does a human have?' must first ask 'what do you count as a gene?' This is normal in science. A word can be useful for a hundred years while its edges stay unsettled.
 - e.g. Only about 1 or 2 percent of human DNA spells out proteins.
 - e.g. An onion has about five times as much DNA in each cell as a human has. Nobody thinks an onion needs five times as many instructions.
 - e.g. What would you count as one instruction in a recipe book where some lines are used in three different dishes?
 - **The ENCODE project, a team of more than 400 scientists, in 2012:** They tested human DNA stretch by stretch and reported that about 80 percent of human DNA shows some chemical activity. They concluded that very little of our DNA is idle.
 - **Dan Graur and other evolutionary biologists, in 2013:** They answered that activity is not the same as usefulness. If most of our DNA mattered, mutations would harm us far more than they do. They hold that most human DNA has no job, and they point to the onion.
 - **Evelyn Fox Keller, a physicist and historian of science, in 'The Century of the Gene' in 2000:** Keller argued that the word gene had been asked to mean too many things at once. She thought biology might need new words for the different jobs.
-### People use variation and genes: breeding, DNA matching and gene editing · *defined*
-**Definition:** Breeding means choosing which plants or animals become parents, so that chosen features become more common. Gene editing means changing chosen letters of DNA directly.
+### Breeding · *defined*
+**In short:** Breeding means choosing which plants or animals become parents.
 
-Farmers have used variation for about ten thousand years, long before the word gene. Each season they saved seed from the plants they liked best. That slow choosing made rice, wheat, mangoes and every breed of dog. In the 1930s E. K. Janaki Ammal, a botanist from Thalassery in Kerala, worked at Coimbatore on crosses between sugarcane and other grasses. Her work helped to give India sweeter canes that suited Indian fields. Today DNA can be read letter by letter. Courts use DNA matching to settle who is related to whom. Since 2012 a tool named CRISPR has let scientists change a chosen letter in a living cell.
+**Definition:** Breeding means choosing which plants or animals become parents, so that chosen features become more common.
+
+Now we can see how people put variation to use.
+
+Farmers have used variation for about ten thousand years, long before the word gene. Each season they saved seed from the plants they liked best. That slow choosing made rice, wheat, mangoes and every breed of dog.
+
+In the 1930s E. K. Janaki Ammal, a botanist from Thalassery in Kerala, worked at Coimbatore on crosses between sugarcane and other grasses. Her work helped to give India sweeter canes that suited Indian fields.
+- e.g. Rice, wheat, mangoes and every breed of dog came from seed or young saved, season after season, from those that people liked best.
+### Reading and editing DNA · *defined*
+**In short:** Today DNA can be read letter by letter, and a chosen letter can be changed.
+
+**Definition:** DNA matching compares the letters of two people's DNA to show who is related. Gene editing means changing chosen letters of DNA directly.
+
+Breeding works by choosing parents. Today we can also work on DNA itself, which closes the story of this lesson.
+
+DNA can be read letter by letter. Courts use DNA matching to settle who is related to whom.
+
+Since 2012 a tool named CRISPR has let scientists change a chosen letter in a living cell.
+
+All of it rests on the first thing this lesson showed: no two members of a species are exactly alike.
 - e.g. Alec Jeffreys in England invented DNA matching in 1984. Lalji Singh in Hyderabad developed a method for India, and Indian courts have used DNA evidence since about 1990.
 - e.g. Since the early 1980s the insulin that many people with diabetes inject has been made by bacteria or yeast who were given the human insulin gene.
 - e.g. Jennifer Doudna and Emmanuelle Charpentier described CRISPR gene editing in 2012 and shared a Nobel Prize for the work in 2020.

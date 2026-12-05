@@ -22,10 +22,11 @@
  ],
  "explanations": [
   {
-   "concept": "Adulteration is secretly making food worse in order to make money",
+   "term": "Adulteration",
+   "concept": "Adulteration is secretly making food worse so the seller earns more.",
    "status": "defined",
    "definition": "Food adulteration is secretly changing a food so that it is worth less or does harm. The seller adds something cheap or harmful, takes out a valuable part, or swaps in a cheaper food. The seller gains and the buyer does not know.",
-   "description": "There are three ways to adulterate a food. The first is to add something cheaper, such as water to milk. The second is to take something valuable out, such as the cream from milk, and sell what is left as whole milk. The third is to swap, such as selling dried papaya seeds as black pepper, because the two look alike. In each case two things are true. The food is worth less than the buyer paid for. And the buyer is not told. The secrecy is the heart of it. A shop that sells milk mixed with water and says so on the label is selling a different product. A shop that does the same and says nothing is adulterating.",
+   "description": "How can a seller cheat with food? There are three ways.\n\nThe first is to add something cheaper, such as water to milk. The second is to take something valuable out, such as the cream from milk, and sell what is left as whole milk. The third is to swap, such as selling dried papaya seeds as black pepper, because the two look alike.\n\nThe cheaper or harmful thing put in is called an adulterant. In each case the food is worth less than the buyer paid for, and the buyer is not told.\n\nThe secrecy is the heart of it. A shop that sells milk mixed with water and says so on the label is selling a different product. A shop that does the same and says nothing is adulterating.",
    "examples": [
     "Adding: chalk powder in sugar, brick powder in chilli powder, water in milk.",
     "Removing: tea leaves that have already been used once, dried, coloured and sold again.",
@@ -37,10 +38,11 @@
    "context": "This card says what adulteration is and names its three forms."
   },
   {
-   "concept": "Why it is done: food is sold by weight and by looks",
+   "term": "Profit and looks",
+   "concept": "A cheap filler pays: it adds weight or a better look to a food that sells for more.",
    "status": "defined",
    "definition": "Adulteration pays when a cheap substance can add weight, volume or an attractive look to a food that sells for more.",
-   "description": "Follow the money with a sum. A seller has 100 litres of milk and sells it at 60 rupees a litre. That brings 6,000 rupees. If the seller adds 25 litres of water, there are 125 litres to sell, which brings 7,500 rupees. The water cost almost nothing, so the extra 1,500 rupees is profit. The same sum works for anything sold by weight. Looks pay too. Buyers pick the reddest chilli powder and the yellowest turmeric, so a little dye makes poor spices sell as good ones. The more costly the food, the more a cheat gains. That is why saffron, honey, ghee, spices and oils have been adulterated more than rice or potatoes.",
+   "description": "Now ask why a seller would do it. Follow the money with a sum.\n\nA seller has 100 litres of milk and sells it at 60 rupees a litre. That brings 6,000 rupees. Add 25 litres of water, and there are 125 litres to sell, which brings 7,500 rupees. The water cost almost nothing, so the extra 1,500 rupees is profit. The same sum works for anything sold by weight.\n\nLooks pay too. Buyers pick the reddest chilli powder and the yellowest turmeric, so a little dye makes poor spices sell as good ones.\n\nThe more costly the food, the more a cheat gains. That is why saffron, honey, ghee, spices and oils have been adulterated more than rice or potatoes.",
    "examples": [
     "Saffron is among the costliest foods by weight, and dyed threads of other plants have been sold as saffron for centuries.",
     "A kilogram of chilli powder with 100 grams of brick powder in it has only 900 grams of chilli."
@@ -51,10 +53,11 @@
    "context": "This card shows with one sum why adulteration is tempting, and which foods it strikes most."
   },
   {
-   "concept": "The buyer cannot see inside the packet, and the chain from farm to kitchen is long",
+   "term": "Hidden knowledge",
+   "concept": "You cannot see inside a packet, and many hands touch food before it reaches you.",
    "status": "defined",
    "definition": "A seller knows more about a food than a buyer does. When buyers cannot tell good from bad, cheating is hard to punish and honest sellers are undercut.",
-   "description": "You can judge a brinjal by looking. You cannot judge a spoon of ghee, a packet of turmeric or a bottle of honey that way. The seller, or someone further back, knows what went in. You do not. In 1970 the American economist George Akerlof showed what follows from this. If buyers cannot tell good from bad, they will not pay extra for good. Then the honest seller, whose costs are higher, loses customers to the cheat. Food also passes through many hands: farmer, trader, grinder, packer, wholesaler, shop. Each hand is a place where something can be added, and each can blame the hand before.",
+   "description": "Why do buyers not simply notice? You can judge a brinjal by looking. You cannot judge a spoon of ghee, a packet of turmeric or a bottle of honey that way.\n\nThe seller, or someone further back, knows what went in. You do not. In 1970 the American economist George Akerlof showed what follows. If buyers cannot tell good from bad, they will not pay extra for good. Then the honest seller, whose costs are higher, loses customers to the cheat.\n\nFood also passes through many hands: farmer, trader, grinder, packer, wholesaler, shop. Each hand is a place where something can be added, and each can blame the hand before.",
    "examples": [
     "A pale, honest turmeric powder sits unsold beside a bright one, and the shopkeeper learns which to stock.",
     "A milk seller who buys from twenty farms cannot easily know which can was watered."
@@ -77,10 +80,55 @@
    "context": "This card explains why adulteration is so hard to see and to stop: knowledge is hidden, and the chain is long."
   },
   {
-   "concept": "Two kinds of harm: some adulterants cheat you, and some poison you",
+   "term": "Lead in turmeric",
+   "concept": "Lead painted onto turmeric stays in the body and harms a child's brain.",
+   "status": "defined",
+   "definition": "Lead chromate is a bright yellow paint pigment that has been added to turmeric to improve its colour. Lead builds up in the body and harms the growing brain.",
+   "description": "Some adulterants harm slowly. Take turmeric. Old or poorly dried roots give a dull powder. Some processors in South Asia have polished roots with lead chromate, a yellow pigment made for paint, to make them glow.\n\nLead is a metal that the body mistakes for calcium. So the body stores lead in bones, where it stays for years, and leaks back into the blood.\n\nIn a growing child, lead harms the brain and lowers the ability to learn. The World Health Organization says that no level of lead in the blood is known to be safe.",
+   "examples": [
+    "India's limit for lead in turmeric is 10 parts in a million by weight."
+   ],
+   "perspectives": [],
+   "one_view": "The harm done by lead and its storage in bone are among the best-established facts in medicine.",
+   "art": "A turmeric root with a shiny yellow coat, and a child's bone drawn beside it with grey specks inside.",
+   "context": "This card shows how a paint pigment in turmeric harms the body slowly."
+  },
+  {
+   "term": "Lead found in Bangladesh",
+   "concept": "Blood tests on village women led to their turmeric, and a clean-up followed.",
+   "status": "defined",
+   "definition": "In 2019 Jenna Forsyth and colleagues traced high lead in the blood of village women in Bangladesh to the turmeric they ate.",
+   "description": "How did anyone find out? In 2019 Jenna Forsyth and colleagues in Bangladesh found high lead in the blood of village women.\n\nThey worked with the health research centre icddr,b, and they traced the lead to the women's turmeric. Some turmeric samples held lead far above the legal limit.\n\nA limit is a number the law sets for how much of a thing a food may hold. Once the cause was known, the authorities could act.",
+   "examples": [
+    "After the findings, Bangladesh's food authority warned traders and fined sellers. It checked markets with a hand-held scanner. A study in 2023 found that lead in market turmeric had fallen sharply.",
+    "A study published in 2024 found some turmeric samples from Patna, Karachi and Peshawar far above the limit."
+   ],
+   "perspectives": [],
+   "one_view": "How common the adulteration is in each region is still being measured.",
+   "art": "Village women with a test tube of blood beside a packet of turmeric, joined by a line.",
+   "context": "This card shows how lead in turmeric was traced and what was done about it."
+  },
+  {
+   "term": "Argemone oil",
+   "concept": "A poison seed mixed into mustard oil made thousands ill in Delhi in 1998.",
+   "status": "defined",
+   "definition": "Epidemic dropsy is an illness caused by eating oil that contains oil from the seeds of the Mexican prickly poppy, Argemone mexicana.",
+   "description": "Some poisons strike fast. The Mexican prickly poppy, called argemone, is a thorny plant with yellow flowers that grows wild on roadsides across India. Its seeds are small, round and dark, and look very like mustard seeds. Their oil contains a poison called sanguinarine.\n\nWhen the seeds are pressed together with mustard, by accident or on purpose, the oil looks and smells normal. People who cook with it for some days get swollen legs, breathlessness and heart trouble. The illness is called epidemic dropsy.\n\nIn August 1998 it struck Delhi. About 3,000 people fell ill and about 60 died. The city banned the sale of loose mustard oil for a time. The illness had been described in Kolkata as early as 1877, and Indian doctors in the 1920s and 1930s traced it to argemone.",
+   "examples": [
+    "Food officers can tell the two seeds apart with a hand lens. A mustard seed is smooth. An argemone seed is rough and pitted, with a tiny point at one end. Crushed, mustard is yellow inside and argemone is white. A family should not collect or crush wild seeds to try this. The plant is poisonous, and a laboratory is the safe way to be sure.",
+    "Outbreaks have also been recorded in Gwalior, Lucknow and Kolkata."
+   ],
+   "perspectives": [],
+   "one_view": "The cause of epidemic dropsy was established by Indian medical researchers and has been confirmed in every outbreak since.",
+   "art": "A thorny plant with yellow poppy flowers and a seed pod, and a magnified circle comparing a smooth mustard seed with a rough, pitted argemone seed.",
+   "context": "This card tells how one look-alike seed poisoned a city, and how the seeds can be told apart."
+  },
+  {
+   "term": "Cheating and poisoning",
+   "concept": "Some adulterants cheat you out of food. Others poison you.",
    "status": "defined",
    "definition": "An adulterant may be harmless in itself and still rob the eater of money and nourishment. Another may be a poison. The law treats both as offences, and the second as far more serious.",
-   "description": "Water added to milk is not a poison, if the water is clean. But a child who drinks that milk gets less protein, less fat and less calcium from each tumbler than the family paid for. Over months, that is a real loss. This is harm by cheating. Other adulterants harm by what they are. A dye made for cloth or paint may damage the body. A seed that looks like mustard may carry a poison. So for any adulterant, ask two questions. What is the eater losing? And what is the eater getting that should not be in food at all? The worst cases answer both.",
+   "description": "Look back at the last two cards. Lead and argemone oil poison. Not every adulterant does.\n\nWater added to milk is not a poison, if the water is clean. Yet a child who drinks that milk gets less protein, less fat and less calcium from each tumbler than the family paid for. Over months, that is a real loss. This is harm by cheating.\n\nOther adulterants harm by what they are. A dye made for cloth or paint may damage the body. A seed that looks like mustard may carry a poison.\n\nSo for any adulterant, ask two questions. What is the eater losing? And what is the eater getting that should not be in food at all? The worst cases answer both.",
    "examples": [
     "Cheats: water in milk, starch in paneer, used tea leaves.",
     "Poisons: lead chromate, a paint pigment, in turmeric. Metanil yellow, a cloth dye, in sweets and dal. Argemone oil in mustard oil.",
@@ -92,40 +140,35 @@
    "context": "This card sorts adulterants by the kind of harm they do."
   },
   {
-   "concept": "A slow poison: lead in turmeric, stored in a child's bones",
-   "status": "defined",
-   "definition": "Lead chromate is a bright yellow paint pigment that has been added to turmeric to improve its colour. Lead builds up in the body and harms the growing brain.",
-   "description": "Turmeric roots that are old or poorly dried give a dull powder. Some processors in South Asia have polished roots with lead chromate, a yellow pigment made for paint, to make them glow. Lead is a metal that the body mistakes for calcium. So the body stores lead in bones, where it stays for years, and leaks back into the blood. In a growing child, lead harms the brain and lowers the ability to learn. The World Health Organization says that no level of lead in the blood is known to be safe. In 2019 Jenna Forsyth and colleagues in Bangladesh traced high lead in the blood of village women to their turmeric. They worked with the health research centre icddr,b. Some turmeric samples held lead far above the legal limit.",
-   "examples": [
-    "After the findings, Bangladesh's food authority warned traders and fined sellers. It checked markets with a hand-held scanner. A study in 2023 found that lead in market turmeric had fallen sharply.",
-    "A study published in 2024 found some turmeric samples from Patna, Karachi and Peshawar far above the limit. India's limit for lead in turmeric is 10 parts in a million by weight."
-   ],
-   "perspectives": [],
-   "one_view": "The harm done by lead and its storage in bone are among the best-established facts in medicine. How common the adulteration is in each region is still being measured.",
-   "art": "A turmeric root being rubbed with bright yellow powder, and beside it an outline of a child with small dots gathered in the bones.",
-   "context": "This card follows one poisonous adulterant, lead chromate, from the spice mill into the body."
-  },
-  {
-   "concept": "A fast poison: argemone oil in mustard oil, Delhi, 1998",
-   "status": "defined",
-   "definition": "Epidemic dropsy is an illness caused by eating oil that contains oil from the seeds of the Mexican prickly poppy, Argemone mexicana.",
-   "description": "The Mexican prickly poppy is a thorny plant with yellow flowers who grows wild on roadsides across India. Their seeds are small, round and dark, and look very like mustard seeds. Their oil contains a poison called sanguinarine. When the seeds are pressed together with mustard, by accident or on purpose, the oil looks and smells normal. People who cook with it for some days get swollen legs, breathlessness and heart trouble. The illness is called epidemic dropsy. In August 1998 it struck Delhi. About 3,000 people fell ill and about 60 died. The city banned the sale of loose mustard oil for a time. The illness had been described in Kolkata as early as 1877, and Indian doctors in the 1920s and 1930s traced it to argemone.",
-   "examples": [
-    "Food officers can tell the two seeds apart with a hand lens. A mustard seed is smooth. An argemone seed is rough and pitted, with a tiny point at one end. Crushed, mustard is yellow inside and argemone is white. A family should not collect or crush wild seeds to try this. The plant is poisonous, and a laboratory is the safe way to be sure.",
-    "Outbreaks have also been recorded in Gwalior, Lucknow and Kolkata."
-   ],
-   "perspectives": [],
-   "one_view": "The cause of epidemic dropsy was established by Indian medical researchers and has been confirmed in every outbreak since.",
-   "art": "A thorny plant with yellow poppy flowers and a seed pod, and a magnified circle comparing a smooth mustard seed with a rough, pitted argemone seed.",
-   "context": "This card tells how one look-alike seed poisoned a city, and how the seeds can be told apart."
-  },
-  {
-   "concept": "Not every addition is adulteration: additives and fortified foods are declared on the label",
+   "term": "Fortification",
+   "concept": "Adding a nutrient to food openly, and saying so, is fortification.",
    "status": "debated",
-   "definition": "A food additive is a substance added openly, within legal limits, for a stated purpose. Fortification is the open adding of a nutrient. Both appear on the label. An adulterant is hidden.",
-   "description": "If adding things to food were always wrong, salt would be in trouble. Since 2006, all salt sold for eating in India must have iodine added, because iodine protects the thyroid gland and the growing brain. Adding a nutrient in this way is called fortification. Fortified packets carry a blue '+F' mark. Many foods also contain permitted additives. India allows eight artificial colours in certain foods, each within a set limit. A preservative slows spoiling. What separates these from adulteration? Three things. The substance has been tested and is allowed. The amount is within the limit. And the label says so. A permitted colour used secretly to hide stale food breaks the third rule and becomes adulteration.",
+   "definition": "Fortification is the open adding of a nutrient to a food. It appears on the label. An adulterant is hidden.",
+   "description": "Not every addition is a cheat. If adding things to food were always wrong, salt would be in trouble.\n\nSince 2006, all salt sold for eating in India must have iodine added, because iodine protects the thyroid gland and the growing brain. Adding a nutrient in this way is called fortification.\n\nFortified packets carry a blue '+F' mark, so the buyer can see it. The adding is open, and the amount is planned.",
    "examples": [
-    "Allowed and declared: iodine in salt, vitamin A and D in fortified oil and milk, a permitted yellow colour named on a sweet packet.",
+    "Allowed and declared: iodine in salt, vitamin A and D in fortified oil and milk."
+   ],
+   "perspectives": [
+    {
+     "who": "Critics of fortification, such as India's Right to Food Campaign",
+     "explanation": "Adding a nutrient to everyone's salt, rice or oil treats everyone alike, though needs differ. They prefer that families be able to afford varied food."
+    },
+    {
+     "who": "Supporters of fortification",
+     "explanation": "Fortified salt has sharply reduced goitre and has cost very little."
+    }
+   ],
+   "art": "A packet of salt with a blue '+F' mark and a thyroid gland drawn glowing beside it.",
+   "context": "This card separates open fortification from secret adulteration."
+  },
+  {
+   "term": "Additives",
+   "concept": "An additive is allowed, kept within a limit, and named on the label.",
+   "status": "debated",
+   "definition": "A food additive is a substance added openly, within legal limits, for a stated purpose. It appears on the label. An adulterant is hidden.",
+   "description": "Fortification is one open addition. There are others. Many foods contain permitted additives. India allows eight artificial colours in certain foods, each within a set limit. A preservative slows spoiling.\n\nWhat separates these from adulteration? Three things. The substance has been tested and is allowed. The amount is within the limit. And the label says so.\n\nA permitted colour used secretly to hide stale food breaks the third rule and becomes adulteration. Some things are never allowed in food at all.",
+   "examples": [
+    "Allowed and declared: a permitted yellow colour named on a sweet packet.",
     "Never allowed in food: rhodamine B, a pink dye for cloth. In 2024 Tamil Nadu and Karnataka banned cotton candy coloured with rhodamine B after tests found the dye in samples."
    ],
    "perspectives": [
@@ -136,20 +179,17 @@
     {
      "who": "Some doctors, parents and consumer groups",
      "explanation": "Artificial colours add nothing to nourishment. They make food look better than it is, most of all food aimed at children. They ask why any risk, however small, should be accepted for looks alone."
-    },
-    {
-     "who": "Critics of fortification, such as India's Right to Food Campaign",
-     "explanation": "Adding a nutrient to everyone's salt, rice or oil treats everyone alike, though needs differ. They prefer that families be able to afford varied food. Supporters answer that fortified salt has sharply reduced goitre and has cost very little."
     }
    ],
-   "art": "A salt packet with a blue '+F' mark and an ingredient list, beside a stick of bright pink cotton candy with a crossed-out dye bottle.",
-   "context": "This card draws the line between open, permitted additions and hidden ones."
+   "art": "A sweet packet with its label showing a permitted colour, beside a pink cloth dye crossed out.",
+   "context": "This card shows what makes an additive different from an adulterant."
   },
   {
-   "concept": "'Pure' has no single meaning: even pure milk is a mixture",
+   "term": "What 'pure' means",
+   "concept": "'Pure' means one thing to a chemist, another to the law and another to a shopper.",
    "status": "debated",
    "definition": "In chemistry, pure means one substance only. In food law, pure means meeting a written standard with nothing hidden. In everyday talk it often means natural or untouched. These meanings do not agree.",
-   "description": "A packet says 'pure milk'. Ask a chemist, and she will say that milk is not pure at all. In every 100 grams of cow's milk, about 87 grams are water. The rest is fat, protein, milk sugar and minerals such as calcium, many hundreds of substances in all. Turmeric, honey and ghee are mixtures too. So the chemist's meaning, one substance only, fits almost no food. The law uses a different meaning. Milk is pure if it meets a standard, such as a minimum amount of fat, and has nothing added. Many shoppers mean a third thing: natural, as it came from the cow, the bee or the plant. Yet the cow's own milk changes with her feed and the season, and some natural things are poisons.",
+   "description": "A packet says 'pure milk'. Ask a chemist, and she will say that milk is not pure at all.\n\nIn every 100 grams of cow's milk, about 87 grams are water. The rest is fat, protein, milk sugar and minerals such as calcium, many hundreds of substances in all. Turmeric, honey and ghee are mixtures too. So the chemist's meaning, one substance only, fits almost no food.\n\nThe law uses a different meaning. Milk is pure if it meets a standard, such as a minimum amount of fat, and has nothing added.\n\nMany shoppers mean a third thing: natural. Yet the cow's own milk changes with her feed and the season, and some natural things are poisons.",
    "examples": [
     "Buffalo milk has about twice the fat of cow's milk. Both are 'pure milk', and they are different mixtures.",
     "The argemone seed is completely natural.",
@@ -177,10 +217,11 @@
    "context": "This card shows that the main word of the lesson, 'pure', means different things to a chemist, the law and a shopper."
   },
   {
-   "concept": "How any simple test works: find one way the food and the adulterant behave differently",
+   "term": "Properties and tests",
+   "concept": "A test finds one way the food and the cheat behave differently.",
    "status": "defined",
    "definition": "A test uses one property in which the adulterant differs from the food. A property is a way a thing behaves. Sinking, floating, dissolving, being pulled by a magnet and changing colour with a chemical are all properties.",
-   "description": "An adulterant is chosen because it looks like the food. So looking will not find it. A test works by finding some other way in which the two differ. Does one dissolve in water and the other not? Sugar dissolves and chalk does not. Does one sink and the other float? Does a magnet attract one? Iron filings jump to a magnet and tea leaves do not. Does one change colour with a certain chemical? Iodine turns starch blue-black and leaves pure milk alone. Every test in this lesson, and every test in a laboratory, is built on one such difference. Before you run any test, say aloud which difference it uses. Then you will know what it can find, and what it cannot.",
+   "description": "How do we find a cheat we cannot see? An adulterant is chosen because it looks like the food. So looking will not find it.\n\nA test works by finding some other way in which the two differ. Such a way is called a property. Does one dissolve in water and the other not? Sugar dissolves and chalk does not. Does one sink and the other float? Does a magnet attract one? Iron filings jump to a magnet and tea leaves do not. Does one change colour with a chemical? Iodine turns starch blue-black and leaves pure milk alone.\n\nEvery test in this lesson is built on one such difference. Before you run any test, say aloud which difference it uses. Then you will know what it can find, and what it cannot.",
    "examples": [
     "Sugar and chalk: the difference is dissolving in water.",
     "Tea leaves and iron filings: the difference is attraction to a magnet.",
@@ -192,14 +233,28 @@
    "context": "This card gives the one idea behind every purity test, before the tests themselves."
   },
   {
-   "concept": "Tests with a glass of water: turmeric, chilli powder, sugar and tea",
+   "term": "Density and the lactometer",
+   "concept": "Density is how heavy a thing is for its size. Thin milk is lighter than rich milk.",
+   "status": "defined",
+   "definition": "Density is how much a thing weighs for its size.",
+   "description": "One property needs a card of its own: sinking and floating depend on density.\n\nA story from Sicily, about 250 BCE, says that Archimedes checked a gold crown for hidden silver. He compared its weight with the water it pushed aside. The Roman writer Vitruvius told the story more than 200 years later, and historians doubt its details.\n\nThe principle is sound, and a lactometer uses it. The example below shows how.",
+   "examples": [
+    "A lactometer is a weighted glass float. It sinks deeper in thin milk, because thin milk weighs less for its size."
+   ],
+   "perspectives": [],
+   "one_view": "These are old, established methods, and nobody disputes how they work.",
+   "art": "A lactometer, a weighted glass float, bobbing deep in thin milk and high in rich milk.",
+   "context": "This card teaches density, which the lactometer in the milk tests uses."
+  },
+  {
+   "term": "Water tests for powders",
+   "concept": "Powders can show their cheats in plain water: they sink, dissolve or leave colour.",
    "status": "defined",
    "definition": "Many powdered adulterants can be shown up in plain water, because they dissolve, settle or release colour differently from the food.",
-   "description": "The Food Safety and Standards Authority of India publishes a booklet of home tests called DART, which stands for Detect Adulteration with Rapid Test. Several need only a clear glass of water. Turmeric: add a teaspoon of powder and do not stir. Turmeric's own yellow substance, curcumin, hardly dissolves in water, so natural powder sinks and leaves the water pale. An added dye dissolves and colours the water strongly at once. Chilli powder: sprinkle some on the water. Artificial colour runs down in streaks. Brick powder sinks fast and feels gritty at the bottom. Sugar: stir a spoonful until it dissolves. Chalk powder stays as a white layer. Tea: spread a pinch of leaves on wet white paper. Added colour stains the paper within a minute.",
+   "description": "Now we put properties to work. The Food Safety and Standards Authority of India publishes a booklet of home tests called DART, which stands for Detect Adulteration with Rapid Test. Several need only a clear glass of water.\n\nTurmeric: add a teaspoon of powder and do not stir. Turmeric's own yellow substance, curcumin, hardly dissolves in water, so natural powder sinks and leaves the water pale. An added dye dissolves and colours the water strongly at once.\n\nChilli powder: sprinkle some on the water. Artificial colour runs down in streaks. Brick powder sinks fast and feels gritty at the bottom.",
    "examples": [
     "Black pepper in water: the booklet says pepper sinks and papaya seeds float.",
-    "Coffee powder in water: coffee floats for a while, and chicory, the roasted root of a plant, sinks quickly and leaves brown trails.",
-    "Tea leaves and a magnet: iron filings cling to the magnet."
+    "Coffee powder in water: coffee floats for a while, and chicory, the roasted root of a plant, sinks quickly and leaves brown trails."
    ],
    "perspectives": [],
    "one_view": "These tests come from the food authority's own booklet. Their limits are real and are the subject of a later card.",
@@ -207,24 +262,53 @@
    "context": "This card gives four tests a family can do with a glass of water, and says why each one works."
   },
   {
-   "concept": "Tests for milk: a slanting plate, a shake, and a drop of iodine",
+   "term": "Sugar, tea and a magnet",
+   "concept": "Chalk will not dissolve, and added colour stains wet paper.",
    "status": "defined",
-   "definition": "Added water, detergent and starch each change one thing about milk that can be seen at home. Water changes how a drop flows, detergent changes how the milk froths, and starch changes its colour with iodine.",
-   "description": "Milk is a costly food bought every day, so it has a long list of adulterants. Three can be looked for at home. Water: put one drop of milk on a polished plate held at a slant. Whole milk moves slowly and leaves a white trail. Watered milk runs down fast and leaves little or no trail. Detergent: shake a little milk with the same amount of water in a closed bottle. Milk gives a thin layer of froth. Milk with detergent gives a thick, lasting lather. Starch: a grown-up boils a few spoons of milk, cools it, and adds two or three drops of tincture of iodine from a medical shop. A blue-black colour means starch was added to thicken watered milk.",
+   "definition": "Sugar dissolves in water and chalk does not. Added colour in tea stains wet paper, and iron filings cling to a magnet.",
+   "description": "The same glass of water tests more foods.\n\nSugar: stir a spoonful until it dissolves. Chalk powder stays as a white layer.\n\nTea: spread a pinch of leaves on wet white paper. Added colour stains the paper within a minute.\n\nA magnet is a second helper. Pulled through tea leaves, it picks out iron filings.",
    "examples": [
-    "The same iodine test works on paneer and khoya, which are sometimes bulked out with starch.",
+    "Tea leaves and a magnet: iron filings cling to the magnet."
+   ],
+   "perspectives": [],
+   "one_view": "These tests come from the food authority's own booklet. Their limits are real and are the subject of a later card.",
+   "art": "A glass of water with a white layer at the bottom, and a magnet lifting iron filings from tea leaves.",
+   "context": "This card adds the sugar, tea and magnet tests."
+  },
+  {
+   "term": "Milk: water and detergent",
+   "concept": "Watered milk runs fast down a plate. Milk with detergent froths thick.",
+   "status": "defined",
+   "definition": "Added water and detergent each change one thing about milk that can be seen at home. Water changes how a drop flows, and detergent changes how the milk froths.",
+   "description": "Milk is a costly food bought every day, so it has a long list of adulterants. Two can be looked for at home.\n\nWater: put one drop of milk on a polished plate held at a slant. Whole milk moves slowly and leaves a white trail. Watered milk runs down fast and leaves little or no trail.\n\nDetergent: shake a little milk with the same amount of water in a closed bottle. Milk gives a thin layer of froth. Milk with detergent gives a thick, lasting lather.",
+   "examples": [
     "Dairies measure added water with a lactometer, a weighted glass float that sinks deeper in thinner milk."
    ],
    "perspectives": [],
-   "one_view": "These tests are in the food authority's booklet and rest on simple properties. The iodine and starch reaction has been known since 1814.",
-   "art": "A steel plate held at a slant with two drops running down, one slow with a white trail and one fast with none, beside a small bottle of frothy milk.",
-   "context": "This card gives three home tests for the food most often named when people talk of adulteration: milk."
+   "one_view": "These tests are in the food authority's booklet and rest on simple properties of milk.",
+   "art": "A drop of milk on a slanting plate leaving a white trail, beside a shaken bottle with a thin froth.",
+   "context": "This card gives the water and detergent tests for milk."
   },
   {
-   "concept": "Colours that run: separating a dye from a food on wet paper",
+   "term": "Starch and iodine",
+   "concept": "A drop of iodine turns starch blue-black, so it shows added starch.",
+   "status": "defined",
+   "definition": "Starch is added to thicken watered milk, and iodine turns starch blue-black.",
+   "description": "Water makes milk thin, so cheats thicken it again with starch. Starch has a colour test.\n\nA grown-up boils a few spoons of milk, cools it, and adds two or three drops of tincture of iodine from a medical shop. A blue-black colour means starch was added to thicken watered milk.\n\nThe iodine and starch reaction has been known since 1814.",
+   "examples": [
+    "The same iodine test works on paneer and khoya, which are sometimes bulked out with starch."
+   ],
+   "perspectives": [],
+   "one_view": "The iodine and starch test is in the food authority's booklet and rests on a simple property.",
+   "art": "A small pan of milk with a drop of iodine turning part of it blue-black.",
+   "context": "This card gives the starch test for milk and for paneer and khoya."
+  },
+  {
+   "term": "Chromatography",
+   "concept": "Water creeping through paper pulls colours apart so you can see each one.",
    "status": "defined",
    "definition": "Chromatography is a way of separating mixed substances by letting a liquid carry them along paper or another material. Substances that cling less to the paper travel farther.",
-   "description": "The tea test on wet paper is a small case of a powerful method. When water creeps through paper, it carries along anything that dissolves in it. Different dyes cling to paper by different amounts, so they travel different distances and spread into separate bands. The method is called chromatography, which means 'colour writing'. The Russian-Italian botanist Mikhail Tsvet invented it in the early 1900s to separate the green and yellow colours in leaves. Food laboratories use far finer versions today to name the exact dye in a sweet. At home it shows two things. A natural colour that will not dissolve in water stays put. And a single 'green' colouring often turns out to be a blue dye and a yellow dye mixed.",
+   "description": "The tea test on wet paper is a small case of a powerful method.\n\nWhen water creeps through paper, it carries along anything that dissolves in it. Different dyes cling to paper by different amounts, so they travel different distances and spread into separate bands. The method is called chromatography, which means 'colour writing'.\n\nThe Russian-Italian botanist Mikhail Tsvet invented it in the early 1900s to separate the green and yellow colours in leaves. Food laboratories use far finer versions today to name the exact dye in a sweet.\n\nAt home it shows two things. A natural colour that will not dissolve in water stays put. And a single 'green' colouring often turns out to be a blue dye and a yellow dye mixed.",
    "examples": [
     "Rub green peas or green chillies with a piece of wet white cotton. A green stain on the cotton suggests added colour.",
     "Put a dot of green food colouring near the bottom of a strip of filter paper or tissue and stand the strip in a little water. In some minutes the dot may separate into blue and yellow."
@@ -235,24 +319,69 @@
    "context": "This card names the method behind the colour tests and shows how a dye can be pulled apart on paper."
   },
   {
-   "concept": "What a home test cannot tell: passing a test is not proof of purity",
+   "term": "What tests cannot tell",
+   "concept": "A test can find a cheat. It can never prove there is none.",
    "status": "defined",
    "definition": "Each test detects one kind of adulterant, above a certain amount. A food that passes may still contain a different adulterant, or the same one in a smaller amount.",
-   "description": "A test can say 'I found this.' It can never say 'There is nothing here.' There are two reasons. First, each test looks for one difference only. The magnet finds iron and is blind to dye. Second, every test has a smallest amount it can notice. A little added water will not change how a drop of milk runs. The next card shows the same limit with honey.",
+   "description": "Now the warning that goes with every test. A test can say 'I found this.' It can never say 'There is nothing here.' There are two reasons.\n\nFirst, each test looks for one difference only. The magnet finds iron and is blind to dye. Second, every test has a smallest amount it can notice. A little added water will not change how a drop of milk runs.\n\nLaboratories look further than a kitchen can. The next cards show how, and a later card shows the same limit with honey.",
    "examples": [
     "A turmeric sample that leaves the water pale has passed the dye test. That test says nothing about lead chromate, which does not dissolve in water.",
     "A magnet pulled through a packet of turmeric finds no iron. It tells you nothing about dye, chalk or lead."
    ],
    "perspectives": [],
+   "one_view": "No serious view disagrees with this, because it follows from how a test works. The argument is about which tests the law should require, and the honey card shows it.",
    "art": "Three test gates in a row: a magnet gate that holds back only iron filings while a dye, a chalk powder and a little added water slip through, and a lab gate at the end that catches more.",
-   "context": "This card gives the most important limit of all testing: a pass means 'not found', which is weaker than 'not there'.",
-   "one_view": "No serious view disagrees with this, because it follows from how a test works. The argument is about which tests the law should require, and the next card shows it."
+   "context": "This card gives the most important limit of all testing: a pass means 'not found', which is weaker than 'not there'."
   },
   {
-   "concept": "Honey: a test for thickness lets a thick syrup pass",
+   "term": "The microscope",
+   "concept": "Under a microscope, starch grains show the shape of the plant they came from.",
+   "status": "defined",
+   "definition": "A microscope shows tiny grains that the eye cannot see. A trained eye can tell what a grain came from by its shape.",
+   "description": "Home tests use water and a magnet. A laboratory can look closer.\n\nThe microscope came after the old density methods. Starch grains from potato, rice and wheat each have their own shape. So a trained eye can name a hidden flour.\n\nThis works when the cheat is a flour or a powder of another plant, which a water test may miss.",
+   "examples": [
+    "Under a microscope, starch grains from potato and rice have different shapes."
+   ],
+   "perspectives": [],
+   "one_view": "These are old, established methods, and nobody disputes how they work.",
+   "art": "Three starch grains under a microscope, one round, one oval and one with flat sides, labelled potato, rice and wheat.",
+   "context": "This card shows how a microscope names a hidden flour."
+  },
+  {
+   "term": "Molecular fingerprints",
+   "concept": "Machines read each mixture's own pattern, like a fingerprint.",
+   "status": "defined",
+   "definition": "Modern machines shine light on a sample, or hold it inside a very strong magnet, and read a pattern from how it answers. Each mixture of molecules has its own pattern, like a fingerprint.",
+   "description": "Modern machines go far beyond the microscope.\n\nThey shine light on a sample, or hold it inside a very strong magnet, and read how it answers. Each mixture of molecules answers in its own pattern, a kind of fingerprint.\n\nThe honey test called NMR works this way. A laboratory can compare a sample's pattern with that of honest food.",
+   "examples": [
+    "Hand-held scanners that read metals by X-rays can find lead in turmeric in under a minute, in the market itself."
+   ],
+   "perspectives": [],
+   "one_view": "These are established methods. Which of them should be written into legal standards, and how fast, is argued over, as the honey card shows.",
+   "art": "A jar of honey beside a printed wavy pattern like a fingerprint.",
+   "context": "This card shows how machines name a food by its pattern."
+  },
+  {
+   "term": "DNA tests",
+   "concept": "Every species has its own DNA, so a laboratory can tell one from another.",
+   "status": "defined",
+   "definition": "DNA is the molecule that holds a living being's inherited instructions. Laboratories read it to name a species.",
+   "description": "One more laboratory tool reads the instructions inside living things.\n\nDNA is the molecule in every cell that carries a living being's inherited instructions. Each species has its own DNA, so a laboratory can tell one species from another, for example beef from horse.\n\nThis helps when a cheat swaps one food for a look-alike.",
+   "examples": [
+    "In January 2013 food inspectors in Ireland used DNA tests on beef burgers and found horse meat. The finding led to checks and recalls across Europe.",
+    "Scientists at the Centre for DNA Fingerprinting and Diagnostics in Hyderabad developed a DNA test that tells true basmati rice from look-alike long-grain varieties."
+   ],
+   "perspectives": [],
+   "one_view": "These are established methods. Which of them should be written into legal standards, and how fast, is argued over, as the honey card shows.",
+   "art": "A strand of DNA beside a cow and a horse, with a magnifying glass on it.",
+   "context": "This card shows how DNA tests tell one species from another."
+  },
+  {
+   "term": "Honey",
+   "concept": "A thick syrup can pass home tests that only check for thickness.",
    "status": "debated",
    "definition": "Home tests for honey check only that it is thick, and a thick sugar syrup passes them too. In 2020 an advanced laboratory test marked ten of thirteen brands as failing, and what that proves is still argued over.",
-   "description": "Honeybees make honey from nectar by drying it until it is too thick for microbes to live in. Home tests for honey, such as a drop holding together in water, check only that thickness. A thick sugar syrup passes just as well. In December 2020 the Centre for Science and Environment in Delhi, led by Sunita Narain, sent honey of 13 brands to a laboratory in Germany. The laboratory used an advanced test called NMR. Ten of the 13 brands failed it, though most had passed India's standard tests.",
+   "description": "Honey shows why tests need to keep improving.\n\nHoneybees make honey from nectar by drying it until it is too thick for microbes to live in. Home tests for honey, such as a drop holding together in water, check only that thickness. A thick sugar syrup passes just as well.\n\nIn December 2020 the Centre for Science and Environment in Delhi, led by Sunita Narain, sent honey of 13 brands to a laboratory in Germany. The laboratory used NMR. Ten of the 13 brands failed it, though most had passed India's standard tests.",
    "examples": [
     "A drop of honey that stays together in water has shown only that it is thick. A thick syrup of sugar and water also stays together.",
     "Adulterated honey also undercuts beekeepers, whose bees pollinate crops and wild plants."
@@ -271,10 +400,11 @@
    "context": "Honey shows the limit of a test most clearly. A cheat can design a syrup to pass the usual tests."
   },
   {
-   "concept": "Cheats aim at the test: the lactometer, and the melamine milk of 2008",
+   "term": "Cheats aim at the test",
+   "concept": "When a test checks one easy thing, cheats supply that one thing.",
    "status": "defined",
    "definition": "A test often checks one easy property as a stand-in for quality. A cheat can then add something that restores that property, while the food stays poor or becomes dangerous.",
-   "description": "Each new test changes the cheating. Water makes milk thinner, and a lactometer detects thin milk. So cheats learned to add sugar, starch or salt, which bring the thickness back. Then came tests for sugar, starch and salt. The most terrible case came in China in 2008. Dairies there tested milk for protein by measuring nitrogen, an element that proteins contain. Some suppliers watered the milk and then added melamine, a chemical used to make plastics, which is rich in nitrogen. The test read 'plenty of protein'. Melamine forms stones in the kidneys. Some 300,000 babies fed on formula made from this milk fell ill, and six died. The test had measured something easy that usually goes along with protein, and the cheats supplied that thing alone.",
+   "description": "Each new test changes the cheating. Water makes milk thinner, and a lactometer detects thin milk. So cheats learned to add sugar, starch or salt, which bring the thickness back. Then came tests for sugar, starch and salt.\n\nThe most terrible case came in China in 2008. Dairies there tested milk for protein by measuring nitrogen, an element that proteins contain. Some suppliers watered the milk and then added melamine, a chemical used to make plastics, which is rich in nitrogen. The test read 'plenty of protein'.\n\nMelamine forms stones in the kidneys. Some 300,000 babies fed on formula made from this milk fell ill, and six died. The test had measured something easy that usually goes along with protein, and the cheats supplied that thing alone.",
    "examples": [
     "The nitrogen test was invented by the Danish chemist Johan Kjeldahl in 1883 and is still used. Laboratories now also test for melamine directly.",
     "In a school, marks stand in for learning. A student who copies supplies the marks without the learning. It is the same pattern."
@@ -285,42 +415,28 @@
    "context": "This card shows that testing is a contest, and tells the worst known case of a test being fooled."
   },
   {
-   "concept": "Density and the microscope: two old ways to tell one thing from another",
+   "term": "Contaminants",
+   "concept": "A contaminant gets into food by accident. Nobody put it there on purpose.",
    "status": "defined",
-   "definition": "A laboratory can tell foods apart by density and by looking at tiny grains under a microscope. Density is how much a thing weighs for its size.",
-   "description": "A story from Sicily, about 250 BCE, says that Archimedes checked a gold crown for hidden silver. He compared its weight with the water it pushed aside. The Roman writer Vitruvius told the story more than 200 years later, and historians doubt its details. The principle is sound, and a lactometer uses it. The microscope came next. Starch grains from potato, rice and wheat each have their own shape, so a trained eye can name a hidden flour.",
+   "definition": "A contaminant is a substance that gets into food without anyone intending it. An adulterant is put in on purpose.",
+   "description": "Before we count how much food is cheated, we need one more word.\n\nSometimes something harmful gets into food although no seller added it. Cattle may eat feed that carries mould, and a trace of the mould poison comes through into their milk. A pesticide trace on a crop is another case.\n\nSuch a substance is called a contaminant, not an adulterant. The difference matters when we count.",
    "examples": [
-    "A lactometer is a weighted glass float. It sinks deeper in thin milk, because thin milk weighs less for its size.",
-    "Under a microscope, starch grains from potato and rice have different shapes."
+    "A mould poison that comes through cattle feed into milk.",
+    "A pesticide trace left on a crop."
    ],
    "perspectives": [],
-   "one_view": "These are old, established methods, and nobody disputes how they work.",
-   "art": "Two panels: a crown on a balance beside a tub of water, and starch grains of three shapes under a microscope.",
-   "context": "This card follows testing from the kitchen into the laboratory, with two methods that need no big machine."
+   "one_view": "This is how food law uses the two words, and a count of failed samples has to keep them apart.",
+   "art": "A cow eating grey-spotted feed, with a drop of milk marked 'trace' below the cow.",
+   "context": "This card names a contaminant before the survey card counts failures."
   },
   {
-   "concept": "Fingerprints of molecules and DNA: how modern laboratories name an adulterant",
-   "status": "defined",
-   "definition": "Modern machines read a pattern from a sample, like a fingerprint. Laboratories also read DNA, which carries a living being's inherited instructions.",
-   "description": "Modern machines shine light on a sample, or hold it inside a very strong magnet, and read how it answers. Each mixture of molecules answers in its own pattern, a kind of fingerprint. The honey test called NMR works this way. DNA is the molecule in every cell that carries a living being's inherited instructions. Each species has its own DNA, so a laboratory can tell one species from another, for example beef from horse.",
-   "examples": [
-    "In January 2013 food inspectors in Ireland used DNA tests on beef burgers and found horse meat. The finding led to checks and recalls across Europe.",
-    "Scientists at the Centre for DNA Fingerprinting and Diagnostics in Hyderabad developed a DNA test that tells true basmati rice from look-alike long-grain varieties.",
-    "Hand-held scanners that read metals by X-rays can find lead in turmeric in under a minute, in the market itself."
-   ],
-   "perspectives": [],
-   "one_view": "These are established methods. Which of them should be written into legal standards, and how fast, is argued over, as the honey card showed.",
-   "art": "Two panels: a wavy fingerprint graph beside a jar of honey, and a short DNA ladder beside two rice grains.",
-   "context": "This card follows testing from a kitchen to the most powerful laboratory methods, and ends with how DNA names a species."
-  },
-  {
-   "concept": "How common is adulteration? The answer depends on what is counted",
+   "term": "Counting adulteration",
+   "concept": "How common adulteration seems depends on what the survey counts as failing.",
    "status": "debated",
-   "definition": "A survey tests many samples of a food and counts how many fail. The count depends on what counts as failing: a quality standard, an accidental contaminant, or a harmful adulterant.",
-   "description": "Is most Indian milk adulterated? Two national surveys by the food authority seem to disagree. In 2011, a quick survey of 1,791 samples reported that about 68 in every 100 did not meet the standard. In 2018, a larger survey of 6,432 samples reported that 93 in every 100 were safe to drink. Both can be true. The 2011 number counted every sample that fell short in any way, and most fell short through added water or low fat. The 2018 number asked a narrower question: is anything harmful in it? Only 12 samples held a harmful adulterant. About 6 in every 100 held traces of a mould poison that had come through the cattle's feed, which nobody had added on purpose. About 4 in 10 were safe but below the standard for fat or other solids.",
+   "definition": "A survey tests many samples of a food and counts how many fail. The count depends on what counts as failing: a quality standard, a contaminant, or a harmful adulterant.",
+   "description": "Is most Indian milk adulterated? Two national surveys by the food authority seem to disagree.\n\nIn 2011, a quick survey of 1,791 samples reported that about 68 in every 100 did not meet the standard. In 2018, a larger survey of 6,432 samples reported that 93 in every 100 were safe to drink.\n\nBoth can be true. The 2011 number counted every sample that fell short in any way, and most fell short through added water or low fat. The 2018 number asked a narrower question: is anything harmful in it? Only 12 samples held a harmful adulterant. About 6 in every 100 held traces of a mould poison from the cattle's feed. About 4 in 10 were safe but below the standard for fat or other solids.",
    "examples": [
-    "In 2018 and 2019 a message passed round on phones. It claimed that the World Health Organization had warned that 87 out of every 100 Indians would get cancer by 2025 from adulterated milk. The World Health Organization said it had issued no such warning.",
-    "A substance that gets into food without anyone intending it, such as a mould poison or a pesticide trace, is called a contaminant, not an adulterant."
+    "In 2018 and 2019 a message passed round on phones. It claimed that the World Health Organization had warned that 87 out of every 100 Indians would get cancer by 2025 from adulterated milk. The World Health Organization said it had issued no such warning."
    ],
    "perspectives": [
     {
@@ -336,25 +452,40 @@
    "context": "This card shows how two honest surveys can give opposite-sounding answers, and how to read such numbers."
   },
   {
-   "concept": "Ripening fruit: a banned shortcut that copies the fruit's own signal",
+   "term": "Ethylene and ripening",
+   "concept": "Fruit ripens on a gas it makes itself. Ripening rooms use the same gas.",
    "status": "defined",
-   "definition": "Mangoes and bananas make a gas called ethylene, and the gas tells them to ripen. Calcium carbide gives off a similar gas along with poisonous impurities. India bans it for ripening fruit.",
-   "description": "A mango picked hard and green can still ripen, because the mango makes a gas called ethylene. Ethylene is a signal. When fruits sense it, they soften, sweeten, change colour and make more ethylene, which sets off the fruits nearby. That is why one ripe banana in a bag ripens the rest. Traders want fruit that travels hard and ripens on arrival. India allows ripening rooms that release small, measured amounts of ethylene gas, which is the fruit's own signal. The banned shortcut is calcium carbide, a grey stone used in welding. With moisture, carbide gives off acetylene, a gas that acts on fruit much as ethylene does. Industrial carbide also carries traces of arsenic and phosphorus, which are poisons, and the workers who handle it are harmed first.",
+   "definition": "Mangoes and bananas make a gas called ethylene, and the gas tells them to ripen.",
+   "description": "Now a different kind of cheat: fruit made to look ripe. A mango picked hard and green can still ripen, because the mango makes a gas called ethylene.\n\nEthylene is a signal. When fruits sense it, they soften, sweeten, change colour and make more ethylene, which sets off the fruits nearby. That is why one ripe banana in a bag ripens the rest.\n\nTraders want fruit that travels hard and ripens on arrival. India allows ripening rooms that release small, measured amounts of ethylene gas, which is the fruit's own signal.",
    "examples": [
-    "A carbide-ripened mango is often evenly yellow outside while still pale, sour and hard near the seed.",
     "At home, raw mangoes ripen in a few days wrapped in paper or buried in rice or hay, which holds their own ethylene close.",
     "In 1934 the British scientist Richard Gane showed that ripening apples themselves give off ethylene."
    ],
    "perspectives": [],
-   "one_view": "The role of ethylene in ripening and the hazards of industrial carbide are established. Enforcement of the ban varies from market to market.",
-   "art": "A crate of green mangoes with one ripe mango in the middle giving off small wavy lines labelled 'ethylene', and a crossed-out paper packet of grey stones tucked in a corner.",
-   "context": "This card shows adulteration by a process and not by an ingredient: forcing fruit to ripen with a banned chemical."
+   "one_view": "The role of ethylene in ripening is established.",
+   "art": "A banana beside green mangoes in a bag, with small arrows showing a gas passing between them.",
+   "context": "This card teaches ripening by ethylene before the banned shortcut."
   },
   {
-   "concept": "Kesari dal: a banned adulterant, or a drought food wrongly blamed?",
+   "term": "Calcium carbide",
+   "concept": "Carbide ripens fruit with a gas like ethylene, but it carries poisons.",
+   "status": "defined",
+   "definition": "Calcium carbide gives off a gas like ethylene along with poisonous impurities. India bans it for ripening fruit.",
+   "description": "The banned shortcut is calcium carbide, a grey stone used in welding.\n\nWith moisture, carbide gives off acetylene, a gas that acts on fruit much as ethylene does. Industrial carbide also carries traces of arsenic and phosphorus, which are poisons.\n\nThe workers who handle it are harmed first.",
+   "examples": [
+    "A carbide-ripened mango is often evenly yellow outside while still pale, sour and hard near the seed."
+   ],
+   "perspectives": [],
+   "one_view": "The hazards of industrial carbide are established. Enforcement of the ban varies from market to market.",
+   "art": "A grey stone in a crate of mangoes, with a warning mark.",
+   "context": "This card names the banned ripening shortcut."
+  },
+  {
+   "term": "Kesari dal",
+   "concept": "A cheap dal that can harm the legs, banned since 1961 and still argued over.",
    "status": "debated",
    "definition": "Kesari dal is the split seed of the grass pea, Lathyrus sativus. Eaten as the main food for months, it can cause lathyrism, a lasting paralysis of the legs. Its sale has been banned in most of India since 1961, and scientists disagree on whether the ban should stay.",
-   "description": "Grass peas are tough plants. They grow in drought and in flooded fields where other pulses die. Their dal looks like toor dal and costs much less, so it has long been mixed into toor dal and besan. The seeds contain a substance that harms nerves. In famines, when people ate little else for two or three months, many were left unable to walk properly. The illness is called lathyrism. In 1961 India banned the sale of kesari dal, and it became a classic adulterant. Yet the plant is still grown and eaten in parts of Chhattisgarh, Madhya Pradesh, Bihar and West Bengal, and lathyrism has become very rare.",
+   "description": "Some cases are not simple. Grass peas are tough plants. They grow in drought and in flooded fields where other pulses die. Their dal, called kesari dal, looks like toor dal and costs much less, so it has long been mixed into toor dal and besan.\n\nThe seeds contain a substance that harms nerves. In famines, when people ate little else for two or three months, many were left unable to walk properly. The illness is called lathyrism.\n\nIn 1961 India banned the sale of kesari dal, and it became a classic adulterant. Yet the plant is still grown and eaten in parts of Chhattisgarh, Madhya Pradesh, Bihar and West Bengal, and lathyrism has become very rare.",
    "examples": [
     "Under a lens, kesari dal is wedge-shaped with one slanting side, while toor dal is rounded.",
     "Plant breeders in India have developed grass pea varieties with much less of the harmful substance."
@@ -377,13 +508,13 @@
    "context": "This card presents a case where science and fairness pull in different directions, and the question is still open."
   },
   {
-   "concept": "Rules against adulteration are ancient, and India's present law dates from 2006",
+   "term": "Old rules",
+   "concept": "Rules against food fraud are as old as markets.",
    "status": "defined",
-   "definition": "The Food Safety and Standards Act, 2006, is India's food law. It created the Food Safety and Standards Authority of India, which sets standards, licenses food businesses and tests food.",
-   "description": "Wherever markets grew, rules against food fraud followed. India's present law is the Food Safety and Standards Act of 2006, which replaced the Prevention of Food Adulteration Act of 1954. It set up the Food Safety and Standards Authority of India, known as FSSAI. Every food business must hold an FSSAI licence or registration, and its 14-digit number is printed on the packet. The law sorts bad food into three kinds. Sub-standard food falls short of the standard. Misbranded food has a false label. Unsafe food can injure health. Fines run up to 5 lakh rupees for sub-standard food. If unsafe food causes a death, the punishment can be prison for life.",
+   "definition": "Wherever markets grew, rulers and thinkers wrote rules against food fraud. Views on who should check food have changed over time.",
+   "description": "We have met many cheats. Who has tried to stop them?\n\nWherever markets grew, rules against food fraud followed. In ancient India a king's handbook set fines for it. In Arab and Persian cities, inspectors walked the market.\n\nIn 19th-century Britain, some held that the state should leave trade alone. The views below show how people have disagreed about it.",
    "examples": [
-    "AGMARK, a mark under a law of 1937, certifies that a farm product such as ghee, honey or spices was graded and tested.",
-    "A licence number on a packet tells you that the business is registered and can be traced. It does not tell you that this packet was tested."
+    "AGMARK, a mark under a law of 1937, certifies that a farm product such as ghee, honey or spices was graded and tested."
    ],
    "perspectives": [
     {
@@ -399,14 +530,29 @@
      "explanation": "They held that the state should not interfere in trade, and that buyers must look after themselves. This view lost ground once chemists and microscopists showed adulterants that no buyer could ever detect."
     }
    ],
-   "art": "A timeline with an ancient market scene and a balance at one end, a medieval inspector in the middle, and a modern food packet with a 14-digit licence number at the other end.",
-   "context": "This card gives India's present food law and shows that rules against food fraud are as old as markets."
+   "art": "Three market scenes: a king's clerk with a ledger, an inspector at a bread stall, and a British chemist at a microscope.",
+   "context": "This card shows that rules against adulteration are old, and that views on them differ."
   },
   {
-   "concept": "What a family can do: buy whole, look closely, test, keep the packet, and report",
+   "term": "India's food law",
+   "concept": "India's food law sets standards, licences food businesses and fines cheats.",
+   "status": "defined",
+   "definition": "The Food Safety and Standards Act, 2006, is India's food law. It created the Food Safety and Standards Authority of India, which sets standards, licenses food businesses and tests food.",
+   "description": "Now the law we live under. India's present law is the Food Safety and Standards Act of 2006, which replaced the Prevention of Food Adulteration Act of 1954. It set up the Food Safety and Standards Authority of India, known as FSSAI.\n\nEvery food business must hold an FSSAI licence or registration, and its 14-digit number is printed on the packet.\n\nThe law sorts bad food into three kinds. Sub-standard food falls short of the standard. Misbranded food has a false label. Unsafe food can injure health.\n\nFines run up to 5 lakh rupees for sub-standard food. If unsafe food causes a death, the punishment can be prison for life.",
+   "examples": [
+    "A licence number on a packet tells you that the business is registered and can be traced. It does not tell you that this packet was tested."
+   ],
+   "perspectives": [],
+   "one_view": "This is the law as it stands. How well it is enforced varies, and the lesson's challenging views take that up.",
+   "art": "A packet with its 14-digit licence number circled, and a ledger of three headings: sub-standard, misbranded, unsafe.",
+   "context": "This card sets out the present law and what a licence number means."
+  },
+  {
+   "term": "What a family can do",
+   "concept": "Buy whole, look closely, test now and then, keep the packet, and report.",
    "status": "defined",
    "definition": "A household lowers its risk by choosing foods that are hard to adulterate and by checking labels and samples. It reports suspected cases to the food safety authority.",
-   "description": "No family can test everything, and none needs to. A few habits cover most of the risk. Buy spices whole where you can, and grind them at home or at a mill you can watch. A whole turmeric root or peppercorn is far harder to fake than a powder. Be a little wary of the brightest colour on the shelf. Check a packet for its FSSAI number, the maker's address, and the batch number, which lets a bad lot be traced. Now and then, run the water tests on powders bought loose. If a test shows something, keep the packet and the bill. India's food authority takes complaints through its Food Safety Connect app and through each state's food safety office. Mobile testing vans called Food Safety on Wheels visit markets and test samples that people bring.",
+   "description": "To close the loop: what can one family do? No family can test everything, and none needs to. A few habits cover most of the risk.\n\nBuy spices whole where you can, and grind them at home or at a mill you can watch. A whole turmeric root or peppercorn is far harder to fake than a powder. Be a little wary of the brightest colour on the shelf.\n\nCheck a packet for its FSSAI number, the maker's address, and the batch number, which lets a bad lot be traced. Now and then, run the water tests on powders bought loose.\n\nIf a test shows something, keep the packet and the bill. Food Safety Connect, an app, and each state's food safety office take complaints. Food Safety on Wheels vans visit markets and test samples that people bring.",
    "examples": [
     "A housing society or a school class that tests ten samples together and shares the results has more effect than one family alone.",
     "The National Consumer Helpline can be reached by dialling 1915."
