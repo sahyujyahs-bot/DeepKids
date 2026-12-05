@@ -54,153 +54,359 @@
 - **Disease**: A condition that harms the body or mind in a recognisable way. Science has no final definition of disease, and the line has moved many times. *e.g.* Doctors have added conditions to the list of diseases and taken them off it as understanding changed.
 
 ## Explanations
-### An infectious disease is caused by a living germ who grows inside another living being · *defined*
+### Infectious disease · *defined*
+**In short:** An infectious disease is an illness that a germ causes and that can pass from one body to another.
+
 **Definition:** An infectious disease is an illness caused by a germ, a tiny living being or a virus, who enters a body, multiplies there and can pass to another body.
 
-A scraped knee and a cold are both troubles of the body, but only one can be passed on. A cold is infectious. It begins when a virus enters the nose and starts to multiply in the cells there. The being who is entered is called the host. Germs are a small minority among microbes. In 2001 a team in Edinburgh counted the kinds of microbes and parasites known to make humans ill and found about 1,400. Soil and sea hold millions of kinds who never trouble anyone. Many illnesses are not infectious at all, such as a broken bone or an illness from too little iron.
+Let us begin with something you have seen. A scraped knee and a cold are both troubles of the body, but only one of them can be passed on.
+
+A cold begins when a tiny germ called a virus gets into the nose and starts to multiply in the cells there. The being who is entered is called the host. Here the host is you.
+
+So we can sort illnesses into two kinds. A cold, chickenpox and malaria spread. A broken bone or an illness from too little iron does not, because no germ is involved.
+
+Knowing the difference helps a family decide what to do. An infectious illness calls for care so that it does not reach others.
 - e.g. Infectious: a cold, chickenpox, malaria, ringworm, typhoid.
 - e.g. Not infectious: a sprain, asthma, a toothache from a cracked tooth, low iron.
+### Germs and microbes · *defined*
+**In short:** Most microbes are harmless. A germ is a microbe who can make a host ill.
+
+**Definition:** A microbe is a living being too small to see. A germ is one of the few microbes who can make a host ill.
+
+Now we know what an infectious illness is, so we can ask what causes it. The answer is a germ.
+
+Picture a handful of soil. Soil and sea hold millions of kinds of microbes, living beings too small to see, and almost none of them trouble anyone.
+
+A germ is a microbe who makes a host ill. Germs are a small minority. In 2001 a team in Edinburgh counted the kinds of living beings known to make humans ill and found about 1,400.
+
+So meeting a microbe is normal, and meeting a germ is rare. Next we meet the germs themselves.
 - e.g. Plants and other animals have infectious diseases too. Coconut palms in Kerala suffer from root wilt, and cattle can catch foot-and-mouth disease.
-### Between catching a germ and feeling ill there is a quiet time, while the germs multiply · *defined*
+### Four kinds of germ · *defined*
+**In short:** Germs come in four kinds: bacteria, viruses, fungi and parasites.
+
+**Definition:** Bacteria, viruses, fungi and parasites are the four kinds of germ, and each is built differently.
+
+Now that we know what a germ is, let us meet the four kinds.
+
+Bacteria are single tiny cells, with cell walls and protein-making machines unlike ours. Viruses are far smaller and multiply inside our own cells, using our own machinery. Fungi have cells much like ours. The one who causes ringworm is a fungus. Parasites are larger beings, such as the malaria parasite or worms.
+
+So there are four different builds: a walled cell, a tiny being inside our cells, a cell like ours, and a larger being.
+
+The next cards show why the build matters, because a medicine is made to fit one build.
+- e.g. The medicine given to children on India's National Deworming Day acts on worms in the gut and not on bacteria.
+- e.g. In 1947 a team at the Lederle laboratories in the United States produced a medicine against the worms that cause filaria, a disease of swollen limbs. Yellapragada Subbarow, an Indian-born scientist, was a research leader there. That medicine is still used in India.
+### Incubation period · *defined*
+**In short:** After a germ gets in, you feel well for a while. The germs are multiplying.
+
 **Definition:** The incubation period is the time from a germ entering the body to the first sign of illness.
 
-A few germs do not make anyone feel ill. They must first multiply. Suppose one bacterium divides every 30 minutes. After 5 hours there are about a thousand, and after 10 hours about a million. During this time the person feels well. The quiet time is different for each disease. For a cold it is about one to three days. For chickenpox it is about two weeks. Some people never feel ill at all, and yet carry the germ and can pass it on. This is why an illness can spread through a class before anyone knows it has arrived.
+Once a germ is inside a host, you might expect to feel ill at once. You do not.
+
+Picture one bacterium that divides every 30 minutes. After 5 hours there are about a thousand, and after 10 hours about a million. All this time the person feels well, because the germs must multiply first.
+
+The name for this quiet time is the incubation period. It is different for each disease. Cold germs need about one to three days. Chickenpox germs need about two weeks.
+
+Some people never feel ill at all, and yet carry the germ and can pass it on. This is why an illness can spread through a class before anyone knows it has arrived.
 - e.g. A child visits a cousin on Sunday and starts sneezing on Tuesday. The cold was caught on Sunday.
 - e.g. With chickenpox, a child can pass the virus on for a day or two before the first spot appears.
 - e.g. A mango with one bruise looks fine for two days and is soft all through on the fourth. The mould was growing from the first day.
-### Whose idea is the cough? Some signs of illness help the body, and some help the germ · *debated*
+### Symptoms · *debated*
+**In short:** A symptom is a sign of illness. Some help the body and some help the germ.
+
 **Definition:** A symptom is a sign of illness that the ill person feels or shows. Some symptoms are the body's defences, some are damage done by the germ, and some may help the germ to spread.
 
-When you have a cold, the virus does not make your nose run directly. Your own body sends extra fluid to wash the virus out. A cough clears the airways. But a cough also throws virus into the air, which carries the germ to the next person. So is the cough your body's defence, or the germ's way of travelling? In the 1980s the American biologist Paul Ewald argued that each symptom must be examined separately. This matters for medicines. A medicine that stops a symptom may be easing your suffering, or switching off a defence, and doctors weigh this for each illness.
-- e.g. Cholera bacteria release a substance that makes the gut pour out water. The flood carries huge numbers of the bacteria out of the body and into water that others may drink.
+When the quiet time ends, the first signs of illness appear. These signs have a name: symptoms.
+
+Take a cold. The virus does not make your nose run directly. Your own body sends extra fluid to wash the virus out. A cough clears the airways.
+
+But a cough also throws virus into the air, which carries the germ to the next person. So is the cough your body's defence, or the germ's way of travelling? In the 1980s the American biologist Paul Ewald argued that each symptom must be examined separately.
+
+This matters for medicines. A medicine that stops a symptom may be easing your suffering, or switching off a defence. Doctors weigh this for each illness.
+- e.g. Cholera, an illness of severe diarrhoea, comes from bacteria who release a substance that makes the gut pour out water. The flood carries huge numbers of the bacteria out of the body and into water that others may drink.
 - e.g. Sneezing in a cold clears the nose and also sprays virus over a metre or more.
 - e.g. Feeling tired and wanting to lie down may save energy for the body's defences. It also keeps an ill person at home, away from others.
 - **Paul Ewald and biologists who study how germs and hosts change together:** Ask of every symptom who benefits. Some are defences, some are damage, and some are the germ steering the host.
 - **Many practising doctors:** For most everyday illnesses nobody has tested which symptoms help. The practical aim is that the ill person is comfortable and safe, and a doctor decides case by case.
-### Four kinds of germ need four kinds of medicine · *defined*
-**Definition:** Bacteria, viruses, fungi and parasites are built differently. A medicine against one kind works by attacking a part that the kind has and the host does not, so it usually does nothing to the other kinds.
+### Medicine for each germ · *defined*
+**In short:** A medicine made for one kind of germ usually does nothing to the other kinds.
 
-A medicine against a germ must harm the germ and spare the host. Bacteria have cell walls and protein-making machines unlike ours, so antibiotics can aim at those. Viruses are far smaller and multiply inside our own cells, using our own machinery. That leaves few places to aim, so there are fewer antiviral medicines and none for the common cold. Fungi, such as the one who causes ringworm, have cells much like ours, which makes safe antifungal medicines hard to design. Parasites are larger beings such as the malaria parasite or worms, and each needs a medicine of their own. This is why a doctor must first find out which kind of germ is there.
+**Definition:** A medicine against one kind of germ works by attacking a part that the kind has and the host does not, so it usually does nothing to the other kinds.
+
+We have met the four kinds of germ and their different builds. That difference decides which medicine can work.
+
+A medicine must harm the germ and spare the host, like a key that fits only one lock. Bacteria have walls and machines unlike ours, so antibiotics, the medicines against bacteria, can aim at those.
+
+Viruses use our own machinery, which leaves few places to aim. So there are fewer antiviral medicines, and none for the common cold. Fungi have cells much like ours, which makes safe antifungal medicines hard to design. Each parasite needs a medicine of its own.
+
+This is why a doctor must first find out which kind of germ is there.
 - e.g. An antibiotic does nothing against a cold or the flu, because both are caused by viruses.
-- e.g. The medicine given to children on India's National Deworming Day acts on worms in the gut and not on bacteria.
-- e.g. In 1947 a team at the Lederle laboratories in the United States, where the Indian-born scientist Yellapragada Subbarow was a research leader, produced a medicine against the worms that cause filaria, a disease of swollen limbs. That medicine is still used in India.
-### Some medicines remove the cause, and others ease the illness while the body does the rest · *defined*
+### Cause or symptom · *defined*
+**In short:** Some medicines remove the germ. Others ease the illness while the body does the rest.
+
 **Definition:** A medicine may act on the germ itself, or on a symptom such as fever, pain or loss of water. Both kinds are real medicines with different jobs.
 
-Think of a house with a leaking roof in the rain. One person mends the roof. Another mops the floor so that nobody slips. Both help, in different ways. An antibiotic for typhoid acts on the bacteria, which is like mending the roof. A fever medicine such as paracetamol does not touch any germ. It lowers the body's temperature setting for some hours so that the person can rest and drink. For most colds and many fevers caused by viruses there is no medicine that acts on the cause. The body's own defences clear the virus in some days, and the medicines only ease the wait.
+So some medicines aim at the germ. But medicines do a second job too.
+
+Think of a house with a leaking roof in the rain. One person mends the roof. Another mops the floor so that nobody slips. Both help, in different ways.
+
+An antibiotic for typhoid acts on the bacteria, which is like mending the roof. A fever medicine such as paracetamol touches no germ. It lowers the body's temperature setting for some hours so that the person can rest and drink.
+
+For most colds and many fevers caused by viruses there is no medicine for the cause. The body's own defences clear the virus in some days, and the medicines only ease the wait.
 - e.g. A cough syrup may soothe the throat. It does not shorten the cold.
 - e.g. A cream for ringworm acts on the fungus, so the cause is removed and the itch then stops.
 - e.g. Because a fever medicine hides the fever without ending the infection, a fever that keeps returning needs a doctor.
-### The medicine that is sugar, salt and water: how oral rehydration solution was found in Bengal · *defined*
+### Oral rehydration solution · *defined*
+**In short:** ORS is clean water with sugar and salts. It replaces what diarrhoea washes out.
+
 **Definition:** Oral rehydration solution, or ORS, is clean water with measured amounts of sugar and salts. It replaces the water and salts a body loses in severe diarrhoea.
 
-In cholera and other severe diarrhoea, the danger comes from losing water and salts faster than they can be replaced. Until the 1960s the only treatment was salt water dripped into a vein, which needs a hospital. Then scientists learned something about the gut wall. It takes in salt and sugar together, as a pair, and water follows them. This still works during cholera. In 1971, war sent millions of refugees into camps in West Bengal, and cholera broke out. The drip bottles ran out. Dr Dilip Mahalanabis had his team mix sugar and salt in drums of water and teach families to give it by the cup. In his camp, about 4 in 100 cholera patients died, while in camps that used only drips the figure was reported as about 20 to 30 in 100.
+Now a medicine that is not aimed at a germ at all. It is sugar, salt and water.
+
+In cholera and other severe diarrhoea, the danger comes from losing water and salts faster than they can be replaced. Until the 1960s the only treatment was salt water dripped into a vein, which needs a hospital.
+
+Then scientists learned how the gut wall works. It takes in salt and sugar together, as a pair, and water follows them. This still works during cholera.
+
+So a drink can do the work of a drip. That is why ORS is made with the amounts measured exactly.
 - e.g. ORS packets from a chemist or health centre have the amounts measured exactly, which is why families are told to use the packet and the right amount of clean water.
-- e.g. The medical journal The Lancet wrote in 1978 that this discovery was possibly the most important medical advance of the century.
 - e.g. A person with severe diarrhoea or vomiting needs a doctor or health worker quickly, and in an emergency a call to 112.
+### ORS in Bengal · *defined*
+**In short:** In 1971 a drink of sugar and salt saved many lives in refugee camps in Bengal.
+
+**Definition:** In 1971 Dr Dilip Mahalanabis used oral rehydration solution in refugee camps in West Bengal, and showed that it saved lives where drips had run out.
+
+Here is the story of how the drink was shown to work.
+
+In 1971, war sent millions of refugees into camps in West Bengal, and cholera broke out. The drip bottles ran out.
+
+Dr Dilip Mahalanabis had his team mix sugar and salt in drums of water and teach families to give it by the cup.
+
+Now the numbers. In his camp, about 4 out of every 100 cholera patients died. In camps that used only drips the figure was reported as about 20 to 30 out of every 100.
+
+Who is told in the story of ORS is a question for the two views below.
+- e.g. The medical journal The Lancet wrote in 1978 that this discovery was possibly the most important medical advance of the century.
 - **The usual account in many textbooks:** ORS was developed in the 1960s at research centres in Dhaka and Calcutta. The teams included the Americans David Nalin and Richard Cash, and Bangladeshi colleagues such as Rafiqul Islam.
 - **Indian medical historians:** Dr Hemendra Nath Chatterjee of Calcutta treated cholera patients by mouth with a sugar and salt drink. He published it in The Lancet in 1953, and his work was largely ignored abroad. Dilip Mahalanabis proved it on a huge scale in 1971. He received India's Padma Vibhushan only after his death in 2022.
-### Upendranath Brahmachari and kala-azar: a medicine made in a small Calcutta laboratory · *defined*
+### Kala-azar · *defined*
+**In short:** In Calcutta, around 1920, Brahmachari made the first widely successful medicine for kala-azar.
+
 **Definition:** Kala-azar is a serious disease caused by a parasite that the bite of a sandfly passes on. Urea stibamine, made by Upendranath Brahmachari around 1920, was the first widely successful medicine for it.
 
-A hundred years ago kala-azar emptied villages in Assam, Bengal and Bihar. The name means 'black fever'. The parasite lives inside the body's own defence cells, and without treatment most patients died. The medicines of the time were harsh and often failed. Dr Upendranath Brahmachari worked at the Campbell Medical School in Calcutta, by his own account in a small room with poor equipment. Around 1920 he made a new compound of the metal antimony, called urea stibamine, which the body could bear far better. Within a few years it was in use across eastern India, and death rates in treated patients fell steeply. He was put forward for the Nobel Prize in 1929 and did not receive it.
-- e.g. Kala-azar still occurs in parts of Bihar, Jharkhand, West Bengal and Uttar Pradesh, India reached its target for ending it as a public health problem in 2023, and keeps working to hold it there.
+ORS came from a camp in Bengal. Another life-saving medicine came from a small room in Calcutta.
+
+A hundred years ago kala-azar emptied villages in Assam, Bengal and Bihar. The name means 'black fever'. The parasite lives inside the body's own defence cells, and without treatment most patients died. The medicines of the time were harsh and often failed.
+
+Dr Upendranath Brahmachari worked at the Campbell Medical School in Calcutta, by his own account in a small room with poor equipment. He made a new compound of the metal antimony, which the body could bear far better.
+
+Within a few years it was in use across eastern India, and death rates in treated patients fell steeply. He was put forward for the Nobel Prize in 1929 and did not receive it.
+- e.g. Kala-azar still occurs in parts of Bihar, Jharkhand, West Bengal and Uttar Pradesh. India reached its target for ending it as a public health problem in 2023, and keeps working to hold it there.
 - e.g. Sandflies are much smaller than mosquitoes and rest in cracks in mud walls, so better housing is part of the cure.
-### Tu Youyou read a 1,600-year-old book, kept the heat away, and found a malaria medicine · *defined*
+### Artemisinin · *defined*
+**In short:** Tu Youyou found a malaria medicine by going back to an old book.
+
 **Definition:** Artemisinin is a malaria medicine from the sweet wormwood plant. Tu Youyou's team in China found it in the early 1970s by following a clue in an ancient Chinese text.
 
-In 1969 the Chinese scientist Tu Youyou was asked to find a new malaria medicine. Her team tested hundreds of traditional herbal recipes. An extract of sweet wormwood sometimes worked and sometimes did nothing. She went back to a handbook by the physician Ge Hong, written about 340 CE. The book said to soak the plant in cold water, wring it out and drink the juice. Her team had been boiling it. She guessed that heat was destroying the part that worked. In 1971 they used a cold method, and the extract cleared the parasites from mice and monkeys. She and two colleagues took it themselves first to check safety. She received a Nobel Prize in 2015.
+Medicines can also come from old remedies.
+
+In 1969 the Chinese scientist Tu Youyou was asked to find a new medicine for malaria, an illness caused by a parasite. Her team tested hundreds of traditional herbal recipes. An extract of sweet wormwood sometimes worked and sometimes did nothing.
+
+She went back to a handbook by the physician Ge Hong, written about 340 CE. The book said to soak the plant in cold water, wring it out and drink the juice. Her team had been boiling it. She guessed that heat was destroying the part that worked.
+
+In 1971 they used a cold method, and the extract cleared the parasites from mice and monkeys. She and two colleagues took it themselves first to check safety. She received a Nobel Prize in 2015.
 - e.g. Artemisinin medicines are now the main treatment for the most dangerous kind of malaria around the world.
 - e.g. The same lesson holds in a kitchen: boiling destroys some of the vitamin C in lemon juice.
 - **People who value traditional medicine:** Old texts hold real knowledge gathered over centuries by healers. This discovery shows what careful reading of them can give.
 - **Scientists who urge caution:** Of the hundreds of recipes tested, almost all failed. The old book gave a clue, and laboratory testing was still needed to find the one that worked and the dose that was safe.
 - **Tu Youyou herself:** She called artemisinin a gift from traditional Chinese medicine to the world, and also insisted that every step be tested by modern methods.
-### Penicillin needed many hands, and the best-known name did only the first step · *defined*
+### Penicillin · *defined*
+**In short:** A medicine can need many hands. Penicillin took a whole team.
+
 **Definition:** Penicillin, the first widely used antibiotic, was noticed in 1928 and turned into a usable medicine between 1939 and 1945 by a large group of people.
 
-In 1928 Alexander Fleming in London saw that a mould on a dish had stopped bacteria from growing nearby. He named the substance penicillin, could not purify it, and moved on. Eleven years later a team at Oxford took it up. Howard Florey led it. Ernst Chain worked out the chemistry. Norman Heatley built the equipment to extract the drug, using bedpans, milk churns and bathtubs. In 1943 a laboratory worker in the United States, Mary Hunt, brought in a mouldy melon from a market. That mould made many times more penicillin and became the ancestor of the world's supply. In 1945 Dorothy Hodgkin found the shape of the molecule.
+Artemisinin shows one finder. Penicillin shows how many hands a medicine can need.
+
+In 1928 Alexander Fleming in London saw that a mould on a dish had stopped bacteria from growing nearby. He named the substance penicillin, could not purify it, and moved on.
+
+Eleven years later a team at Oxford took it up. Howard Florey led it. Ernst Chain worked out the chemistry. Norman Heatley built the equipment to extract the drug, using bedpans, milk churns and bathtubs.
+
+In 1943 a laboratory worker in the United States, Mary Hunt, brought in a mouldy melon from a market. That mould made many times more penicillin and became the ancestor of the world's supply. In 1945 Dorothy Hodgkin found the shape of the molecule.
 - e.g. The 1945 Nobel Prize went to Fleming, Florey and Chain. Heatley and Hunt were not included.
 - e.g. Six women hired to run the equipment at Oxford were known as the 'penicillin girls'. Their names were seldom printed.
 - **Many school textbooks and films:** Fleming discovered penicillin by a lucky accident in 1928.
 - **Historians of medicine:** Fleming made an observation. The medicine was made by the Oxford team and by factory workers and laboratory staff in Britain and the United States. Without Heatley's equipment and Hunt's melon there would have been nothing to give a patient.
-### Who gets a medicine made for them? Diseases of poor regions are studied least · *debated*
+### Who gets medicines · *debated*
+**In short:** Diseases of poor people get far fewer new medicines.
+
 **Definition:** Developing a new medicine takes about ten or more years and a great deal of money. Diseases that mainly affect poor people attract far less research than their numbers deserve.
 
-Out of thousands of chemicals tested, about one becomes a medicine. Most of that work is paid for by companies, and companies earn back the cost by selling the medicine. So where few people can pay, few medicines are made. A count published in 2002 found that of 1,393 new medicines approved between 1975 and 1999, only 16 were for tropical diseases and tuberculosis. Later recounts found a few more, but still only a few in every hundred. India plays a special part in this story. Indian companies make low-cost copies, called generics, of medicines whose patents have ended or do not apply. In 2001 the company Cipla, led by Yusuf Hamied, offered a year's HIV medicines for about 350 dollars. The price elsewhere was over 10,000 dollars.
-- e.g. A patent is a legal right that lets only the inventor sell an invention for about 20 years.
-- e.g. India supplies a large share of the world's generic medicines and vaccines, which is why it is often called the pharmacy of the developing world.
+So far we have seen how medicines are found. Now ask who they are found for.
+
+Out of thousands of chemicals tested, about one becomes a medicine. Most of that work is paid for by companies, and companies earn back the cost by selling the medicine. So where few people can pay, few medicines are made.
+
+Now a count. A study published in 2002 found that of 1,393 new medicines approved between 1975 and 1999, only 16 were for tropical diseases and tuberculosis. Later recounts found a few more, but still only a few in every hundred.
+
+The next card shows one way that India has changed this.
 - e.g. Groups such as the Drugs for Neglected Diseases initiative, set up in 2003, develop medicines without aiming for profit.
 - **Research-based medicine companies, in their public statements:** Finding a medicine is costly and most attempts fail. Without patents and good prices, nobody would pay for the research, and there would be fewer new medicines for anyone.
-- **Yusuf Hamied, and groups such as Médecins Sans Frontières:** A medicine that people cannot afford saves nobody. Lives come before patents, and the same medicine can be made for a small part of the price.
 - **Public health researchers:** Both points hold. So governments and charities should pay for research on diseases that the market ignores.
-### Every line on a medicine label has a job · *defined*
+### Generics and patents · *defined*
+**In short:** Indian companies make low-cost copies of medicines, so more people can afford them.
+
+**Definition:** A generic medicine is a low-cost copy of a medicine whose patent has ended or does not apply. Indian companies make many of them.
+
+One answer to a high price is a copy.
+
+While a patent lasts, only the inventor may sell the medicine. Where a patent has ended or does not apply, other companies may make the same medicine and sell it more cheaply. These low-cost copies are called generics.
+
+India plays a special part here. In 2001 the company Cipla, led by Yusuf Hamied, offered a year's HIV medicines for roughly 350 US dollars. The price elsewhere was over 10,000 US dollars.
+
+That is a price more than 28 times lower, and it put the medicines within reach of many more families.
+- e.g. A patent is a legal right that lets only the inventor sell an invention for about 20 years.
+- e.g. India supplies a large share of the world's generic medicines and vaccines, which is why it is often called the pharmacy of the developing world.
+- **Yusuf Hamied, and groups such as Médecins Sans Frontières:** A medicine that people cannot afford saves nobody. Lives come before patents, and the same medicine can be made for a small part of the price.
+### Reading a medicine label · *defined*
+**In short:** A label tells what is inside, how strong it is, and when it expires.
+
 **Definition:** A medicine label tells you what is inside, how strong it is, which batch it came from, and when it was made and expires. It also gives the storage rule and any warnings.
 
-Look at a strip with a grown-up. The generic name is the name of the chemical that does the work, such as paracetamol. The brand name is what one company calls its product, so two strips with different brand names may hold the same medicine. The strength, such as 500 mg, says how much of the chemical is in one tablet. A milligram, mg, is a thousandth of a gram. The batch number lets a company call back every strip made on one day if a fault is found. 'Mfg' is the date of making and 'Exp' is the expiry date. In India, a red line down the back of a strip means the medicine must be given only on a doctor's prescription.
+Next, how to read the strip in your hand. Look at one with a grown-up.
+
+The generic name is the name of the chemical that does the work, such as paracetamol. The brand name is what one company calls its product, so two strips with different brand names may hold the same medicine.
+
+The strength, such as 500 mg, says how much of the chemical is in one tablet. A milligram, mg, is a thousandth of a gram. The batch number lets a company call back every strip made on one day if a fault is found.
+
+'Mfg' is the date of making and 'Exp' is the expiry date. In India, a red line down the back of a strip means the medicine must be given only on a doctor's prescription.
 - e.g. The same medicine comes as 250 mg and 500 mg tablets that look alike. Reading the strength prevents a double dose.
 - e.g. The letters Rx on a pack mean 'prescription only'.
 - e.g. India's health ministry began the Red Line campaign in 2016 so that people would not take antibiotics without a prescription.
-### Why medicines expire: light, heat and damp break the molecules · *defined*
+### Why medicines expire · *defined*
+**In short:** Light, heat and damp slowly break a medicine's molecules.
+
 **Definition:** A medicine's active chemical slowly changes into other chemicals. Heat, light and moisture speed this up. The expiry date is the last date to which the maker guarantees full strength and safety when stored as the label says.
 
-A medicine is made of molecules, and molecules can break. Light carries energy that snaps certain chemical bonds. Heat makes every chemical change go faster. Water lets a tablet's ingredients react with each other. Makers test this. They keep samples in warm, humid chambers for months, measure how much of the medicine is left, and set the date from the results. This is also why packaging looks the way it does. Brown bottles block much of the light. Foil strips keep out damp. A small sachet in a bottle soaks up moisture. The shelf above a stove and a steamy bathroom are poor places for medicines.
-- e.g. Many vaccines and insulin must stay between 2 and 8 degrees Celsius from the factory to the patient. This unbroken chain of cold boxes and fridges is called the cold chain.
+The label gives an expiry date. Why does a medicine run out?
+
+A medicine is made of molecules, and molecules can break. Light carries energy that snaps certain chemical bonds. Heat makes every chemical change go faster. Water lets a tablet's ingredients react with each other.
+
+Makers test this. They keep samples in warm, humid chambers for months, measure how much of the medicine is left, and set the date from the results.
+
+This is also why packaging looks the way it does. Brown bottles block much of the light. Foil strips keep out damp. A small sachet in a bottle soaks up moisture. The shelf above a stove and a steamy bathroom are poor places for medicines.
+- e.g. Many vaccines and insulin must stay between 2 and 8 degrees Celsius from the factory to the patient. A vaccine is a medicine given before an illness to prepare the body, and insulin is a medicine for diabetes. This unbroken chain of cold boxes and fridges is called the cold chain.
 - e.g. Vaccine vials carry a small square that darkens with heat. If the square is as dark as the ring around it, the vial has been too hot and is not used.
 - e.g. A turmeric stain on a cotton cloth fades when the cloth is dried in strong sun, because light breaks the yellow molecule, curcumin.
 - **Medicine regulators and the makers:** The date is the limit of what has been tested and guaranteed. After that date the strength may be lower, and nobody has checked. The rule at home is not to use a medicine after its expiry date.
 - **Researchers who studied stored stocks, such as a long-running programme of the United States military:** Many tablets kept in ideal storage were found to hold their strength for years past the date. They argue that dates are often set too cautiously and good medicine is thrown away. This applies to sealed stocks in controlled stores, and not to a strip in a hot kitchen.
-### Rules for using medicines safely, with the reason for each · *defined*
+### Using medicines safely · *defined*
+**In short:** Every rule for using a medicine has a reason.
+
 **Definition:** Safe use means the right medicine, for the right person, in the right amount, at the right time, given by a grown-up and stored out of children's reach.
 
-Each rule exists because of a known way of going wrong. A grown-up gives the medicine, because doses for children are worked out from body weight. A medicine is only for the person it was prescribed for, because another person may have a different illness or an allergy. Liquid medicine is measured with the cap or syringe that came with it, because kitchen spoons vary a great deal in size. Nobody calls a medicine a sweet, because a small child may then eat a handful. Medicines stay in their own packs, so the name and date are never lost. And the doctor is told about every other medicine being taken, because some medicines change how others act.
+Now we can read a label and store a medicine well. Next, how to use it.
+
+Each rule exists because of a known way of going wrong. A grown-up gives the medicine, because doses for children are worked out from body weight. A medicine is only for the person it was prescribed for, because another person may have a different illness or an allergy.
+
+Liquid medicine is measured with the cap or syringe that came with it, because kitchen spoons vary a great deal in size. Nobody calls a medicine a sweet, because a small child may then eat a handful.
+
+Medicines stay in their own packs, so the name and date are never lost. And the doctor is told about every other medicine being taken, because some medicines change how others act.
 - e.g. Studies of home spoons have found 'teaspoons' holding anything from about 2.5 to more than 7 millilitres.
 - e.g. Leftover antibiotic from last year is not for this year's fever. The illness may be different, and the leftover amount is not a full course.
 - e.g. If someone has swallowed a medicine by mistake or taken too much, tell a grown-up at once and call a doctor or 112.
-### A medicine can be fake or poorly made, and the system that checks them can fail · *defined*
+### Fake and poor medicines · *defined*
+**In short:** A tablet can look right and still be fake or badly made.
+
 **Definition:** A falsified medicine is a deliberate fake. A substandard medicine is a real one that was badly made or badly stored. Both may contain too little of the active chemical, none of it, or something harmful.
 
-A tablet looks the same whether it holds the right chemical or chalk. In 2017 the World Health Organization estimated that about one in ten medical products in low- and middle-income countries is substandard or falsified. Checking is the job of government drug inspectors and testing laboratories. One person who took this on was Dora Akunyili, a pharmacist who led Nigeria's medicine agency from 2001. Her sister had died after being given fake insulin. Akunyili closed markets that sold fakes and survived an attack on her life. Families can do their part too. Buy from a licensed chemist, ask for a bill, check that the pack is sealed, and read the dates.
+Safe use assumes the tablet is what it says. That is not always so.
+
+A tablet looks the same whether it holds the right chemical or chalk. In 2017 the World Health Organization estimated that about one in ten medical products in low- and middle-income countries is substandard or falsified.
+
+Checking is the job of government drug inspectors and testing laboratories. One person who took this on was Dora Akunyili, a pharmacist who led Nigeria's medicine agency from 2001. Her sister had died after being given fake insulin. Akunyili closed markets that sold fakes and survived an attack on her life.
+
+Families can do their part too. Buy from a licensed chemist, ask for a bill, check that the pack is sealed, and read the dates.
 - e.g. Many medicine packs in India now carry a code that can be scanned to check the maker and batch.
 - e.g. Since 2022, health agencies in several countries have recalled cough syrups that were found to contain an industrial chemical that should never be in medicine. The recalls led to stricter testing rules.
-### Some infectious diseases have been ended for good, and only certain diseases can be · *defined*
+### Ending a disease · *defined*
+**In short:** Only two diseases have been ended for good, and only some others can be.
+
 **Definition:** Eradication means that a disease no longer occurs anywhere in the world. So far it has been achieved for two diseases: smallpox in humans and rinderpest in cattle.
 
-Smallpox killed people for thousands of years. A worldwide vaccination campaign ended it, and the World Health Organization declared the world free of it in 1980. India's last case was in 1975. Rinderpest, a disease of cattle and buffalo that once ruined herds across Asia and Africa, was declared ended in 2011. Why these two? Each virus lived in only a narrow range of hosts, each illness was easy to recognise, and each had a good vaccine. A disease whose germ also lives in wild animals or in soil cannot be ended this way. Polio is close. India's last case was a two-year-old girl in Howrah in January 2011.
+Medicines treat one ill person. Some of the greatest wins came from stopping a germ across the whole world.
+
+Smallpox killed people for thousands of years. A worldwide vaccination campaign ended it, and the World Health Organization declared the world free of it in 1980. India's last case was in 1975. Rinderpest, a disease of cattle and buffalo that once ruined herds across Asia and Africa, was declared ended in 2011.
+
+Why these two? Each virus lived in only a narrow range of hosts, each illness was easy to recognise, and each had a good vaccine. A disease whose germ also lives in wild animals or in soil cannot be ended this way.
+
+Polio is close. India's last case was a two-year-old girl in Howrah in January 2011.
 - e.g. In India's smallpox campaign, thousands of health workers went house to house, and rewards were offered for reporting a case.
 - e.g. Guinea worm disease, which spreads through drinking water, was ended in India by 2000 with water filters and safe wells, without any medicine or vaccine.
 - e.g. Malaria is much harder to end, because the parasite spends part of life inside mosquitoes.
-### Germs cross between animals, including humans, in both directions · *defined*
+### One Health · *defined*
+**In short:** Germs cross between humans and other animals in both directions.
+
 **Definition:** Many infectious diseases are shared between humans and other animals. The health of people, other animals and the places they live is linked, an approach called One Health.
 
-The same 2001 count that found about 1,400 kinds of germs in humans found that about six in ten are shared with other animals. Germs move both ways. Mountain gorillas catch colds and coughs from humans, so visitors must keep several metres away and wear masks. In 1957, in the forests of Shivamogga district in Karnataka, villagers reported that monkeys were dying. Soon people who went into the forest fell ill too. Scientists traced it to a virus carried by ticks, now called Kyasanur Forest Disease. The dying monkeys had been the first warning. When forests are cut and animals are crowded together, such crossings become more likely.
+Ending a disease means knowing where its germ lives, and often that includes other animals.
+
+The same 2001 count that found about 1,400 kinds of germs in humans found that about six in ten are shared with other animals. Germs move both ways. Mountain gorillas catch colds and coughs from humans, so visitors must keep several metres away and wear masks.
+
+In 1957, in the forests of Shivamogga district in Karnataka, villagers reported that monkeys were dying. Soon people who went into the forest fell ill too. Scientists traced it to a virus carried by ticks, now called Kyasanur Forest Disease. The dying monkeys had been the first warning.
+
+When forests are cut and animals are crowded together, such crossings become more likely.
 - e.g. Rabies passes through the bite of an infected mammal, most often a dog, so vaccinating dogs protects dogs and people together.
 - e.g. Vets, doctors and forest staff in Kerala now work together to watch for viruses in bats, pigs and people.
 - e.g. Bird flu passes among wild birds, poultry and sometimes other animals, including humans.
 - **The World Health Organization and India's health and animal husbandry ministries, who follow a One Health approach:** Human medicine, animal medicine and care of forests and water must be planned together, because germs do not respect the line between species.
 - **Wildlife conservation scientists who study disease:** One Health in practice still mostly protects humans. Other animals are treated as sources of risk, and their own health and their right to their forests get little attention or money.
-### Is the germ the whole cause? A scientist drank cholera germs to argue that it is not · *debated*
+### Germ theory · *debated*
+**In short:** Is the germ the whole cause? A scientist drank cholera germs to say it is not.
+
 **Definition:** Germ theory says specific germs cause specific diseases. Critics, then and now, add that a germ causes disease only in a host and in conditions that allow it.
 
-In the 1880s Robert Koch showed that a particular bacterium is found in every cholera patient. Max von Pettenkofer, a German pioneer of public health, did not accept that the germ alone was enough. In 1892, aged 73, he asked Koch's laboratory for a flask of live cholera bacteria and drank it. He had some diarrhoea and recovered. Koch's supporters said he was lucky, or had some protection from an earlier bout. Pettenkofer was wrong to doubt the germ. But he had a point that still stands. Many people meet a germ and do not fall ill. Food, clean water, crowding, rest and the body's past all help to decide. Drinking cholera germs was reckless, and nobody should ever try such a thing.
+Is the germ the whole cause? A famous argument says not quite.
+
+In the 1880s Robert Koch showed that a particular bacterium is found in every cholera patient. Max von Pettenkofer, a German pioneer of public health, did not accept that the germ alone was enough.
+
+In 1892, aged 73, he asked Koch's laboratory for a flask of live cholera bacteria and drank the flask. He had some diarrhoea and recovered. Koch's supporters said he was lucky, or protected by an earlier bout.
+
+Pettenkofer was wrong to doubt the germ. But he had a point that still stands. Many people meet a germ and do not fall ill. Food, clean water, crowding, rest and the body's past all help to decide.
+
+Drinking cholera germs was reckless, and nobody should ever try such a thing.
 - e.g. About a quarter of the world's people are thought to carry tuberculosis bacteria, and most never become ill with tuberculosis.
 - e.g. Deaths from tuberculosis in England fell for many decades before any medicine for it existed, as housing and food improved. The doctor Thomas McKeown pointed this out in the 1970s, and historians still argue over the causes.
 - **Louis Pasteur and Robert Koch:** Find the germ and you have found the cause. Remove the germ, by clean water, a vaccine or a medicine, and the disease goes.
 - **Max von Pettenkofer and Rudolf Virchow:** The germ is a seed, and the seed needs soil. Poverty, bad water and crowding are causes of disease as truly as the germ, and medicine alone will not end them.
 - **Most scientists today:** Both are right. A disease needs the germ, a host who can be infected and conditions that bring them together.
-### Before germs were seen: bad air, the balance of the body, and old Indian ideas about catching illness · *defined*
+### Before germs were seen · *defined*
+**In short:** Before microscopes, people blamed bad air, bad water and the balance of the body.
+
 **Definition:** Before microscopes showed germs, healers explained epidemics by spoiled air, water and seasons, and explained illness in one person by an imbalance inside the body.
 
-For two thousand years, most physicians in Europe, West Asia and India held that epidemics came from bad air rising from rotting matter. It fitted what they saw, because disease was worst where the smell was worst. The Charaka Samhita, a founding text of Ayurveda, says that when many people fall ill together the cause is something they share: spoiled air, water, land or season. The Sushruta Samhita lists certain illnesses, including some fevers and skin and eye diseases, as passing from person to person through touch, shared breath, shared meals and shared clothes and beds. Ibn Sina, writing in Persia in the early 1000s CE, also listed some illnesses, such as smallpox and leprosy, as spreading by contact. None of them had seen a germ.
+How did people explain illness before germs could be seen?
+
+For two thousand years, most physicians in Europe, West Asia and India held that epidemics came from bad air rising from rotting matter. An epidemic is when many people fall ill together. The idea fitted what they saw, because disease was worst where the smell was worst.
+
+The Charaka Samhita, a founding text of Ayurveda, says the cause is something the people share: spoiled air, water, land or season.
+
+The Sushruta Samhita lists some illnesses as passing from person to person. These include some fevers and skin and eye diseases. They pass through touch, shared breath, shared meals and shared clothes and beds.
+
+Ibn Sina, in Persia in the early 1000s CE, listed smallpox and leprosy as spreading by contact. None of them had seen a germ.
 - e.g. The word malaria comes from Italian words meaning 'bad air'.
 - e.g. Clearing rubbish and draining swamps to remove bad smells did reduce disease, so the wrong theory led to some right actions.
 - e.g. Siddha medicine in Tamil Nadu, Ayurveda and Unani all teach that the season, the food and the person's own make-up shape an illness.
 - **Ayurveda, Siddha and Unani physicians:** Illness arises when the body's balance is upset by wrong food, season or habit. Treat the whole person, and not only the sign of illness.
 - **Germ theory, since the 1860s:** Specific germs cause specific diseases, and they can be seen, grown and tested. This gave vaccines and antibiotics, which the older ideas could not.
 - **Historians of medicine:** The old physicians watched carefully and got the routes of spread largely right. They lacked the microscope, not the intelligence.
-### What counts as 'health' or 'disease'? Science has no final definition of either word · *idea*
+### Health and disease · *idea*
+**In short:** Science has no final meaning of 'health' or 'disease'.
+
 **Definition:** Doctors use 'disease' for a condition that harms the body or mind in a recognisable way. Science has no final definition of 'health' or 'disease', and the line between them has moved many times.
 
-It seems obvious what being ill means, until you look at the edges. In 1948 the World Health Organization defined health as complete physical, mental and social well-being, and not merely the absence of disease. Critics point out that by this rule almost nobody is ever healthy. A person may carry a germ and feel perfectly well. A person may feel unwell and no test finds a cause. Conditions have been added to the list of diseases and taken off it as understanding and attitudes changed. So 'disease' is partly a fact about bodies and partly a line that people draw. This is a place to think for yourself.
+Our whole lesson has used two big words, ill and disease. Are they as clear as they seem?
+
+It seems obvious what being ill means, until you look at the edges. In 1948 the World Health Organization defined health as complete physical, mental and social well-being, and not merely the absence of disease. Critics point out that by this rule almost nobody is ever healthy.
+
+A person may carry a germ and feel perfectly well. A person may feel unwell and no test finds a cause. Conditions have been added to the list of diseases and taken off it as understanding and attitudes changed.
+
+So 'disease' is partly a fact about bodies and partly a line that people draw. This is a place to think for yourself.
 - e.g. A person who wears spectacles sees poorly without them. Few people would call that person ill.
 - e.g. Carrying one copy of the sickle cell gene causes no illness in most people and gives some protection against malaria. Is that a disorder or an advantage?
 - **The philosopher Christopher Boorse, in the 1970s:** Disease is a body part working below what is normal for that species and age. It can be decided by biology alone.

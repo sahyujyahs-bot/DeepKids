@@ -58,7 +58,7 @@
    "description": "Now that we know what a germ is, let us meet the four kinds.\n\nBacteria are single tiny cells, with cell walls and protein-making machines unlike ours. Viruses are far smaller and multiply inside our own cells, using our own machinery. Fungi have cells much like ours. The one who causes ringworm is a fungus. Parasites are larger beings, such as the malaria parasite or worms.\n\nSo there are four different builds: a walled cell, a tiny being inside our cells, a cell like ours, and a larger being.\n\nThe next cards show why the build matters, because a medicine is made to fit one build.",
    "examples": [
     "The medicine given to children on India's National Deworming Day acts on worms in the gut and not on bacteria.",
-    "In 1947 a team at the Lederle laboratories in the United States, where the Indian-born scientist Yellapragada Subbarow was a research leader, produced a medicine against the worms that cause filaria, a disease of swollen limbs. That medicine is still used in India."
+    "In 1947 a team at the Lederle laboratories in the United States produced a medicine against the worms that cause filaria, a disease of swollen limbs. Yellapragada Subbarow, an Indian-born scientist, was a research leader there. That medicine is still used in India."
    ],
    "perspectives": [],
    "one_view": "Biologists everywhere agree on these four kinds of germ.",
@@ -70,7 +70,7 @@
    "concept": "After a germ gets in, you feel well for a while. The germs are multiplying.",
    "status": "defined",
    "definition": "The incubation period is the time from a germ entering the body to the first sign of illness.",
-   "description": "Once a germ is inside a host, you might expect to feel ill at once. You do not.\n\nPicture one bacterium that divides every 30 minutes. After 5 hours there are about a thousand, and after 10 hours about a million. All this time the person feels well, because the germs must multiply first.\n\nThe name for this quiet time is the incubation period. It is different for each disease. For a cold it is about one to three days, and for chickenpox about two weeks.\n\nSome people never feel ill at all, and yet carry the germ and can pass it on. This is why an illness can spread through a class before anyone knows it has arrived.",
+   "description": "Once a germ is inside a host, you might expect to feel ill at once. You do not.\n\nPicture one bacterium that divides every 30 minutes. After 5 hours there are about a thousand, and after 10 hours about a million. All this time the person feels well, because the germs must multiply first.\n\nThe name for this quiet time is the incubation period. It is different for each disease. Cold germs need about one to three days. Chickenpox germs need about two weeks.\n\nSome people never feel ill at all, and yet carry the germ and can pass it on. This is why an illness can spread through a class before anyone knows it has arrived.",
    "examples": [
     "A child visits a cousin on Sunday and starts sneezing on Tuesday. The cold was caught on Sunday.",
     "With chickenpox, a child can pass the virus on for a day or two before the first spot appears.",
@@ -140,7 +140,7 @@
    "concept": "ORS is clean water with sugar and salts. It replaces what diarrhoea washes out.",
    "status": "defined",
    "definition": "Oral rehydration solution, or ORS, is clean water with measured amounts of sugar and salts. It replaces the water and salts a body loses in severe diarrhoea.",
-   "description": "Now a medicine that is not aimed at a germ at all. It is sugar, salt and water.\n\nIn cholera and other severe diarrhoea, the danger comes from losing water and salts faster than they can be replaced. Until the 1960s the only treatment was salt water dripped into a vein, which needs a hospital.\n\nThen scientists learned something about the gut wall. It takes in salt and sugar together, as a pair, and water follows them. This still works during cholera.\n\nSo a drink can do the work of a drip. That is why ORS is made with the amounts measured exactly.",
+   "description": "Now a medicine that is not aimed at a germ at all. It is sugar, salt and water.\n\nIn cholera and other severe diarrhoea, the danger comes from losing water and salts faster than they can be replaced. Until the 1960s the only treatment was salt water dripped into a vein, which needs a hospital.\n\nThen scientists learned how the gut wall works. It takes in salt and sugar together, as a pair, and water follows them. This still works during cholera.\n\nSo a drink can do the work of a drip. That is why ORS is made with the amounts measured exactly.",
    "examples": [
     "ORS packets from a chemist or health centre have the amounts measured exactly, which is why families are told to use the packet and the right amount of clean water.",
     "A person with severe diarrhoea or vomiting needs a doctor or health worker quickly, and in an emergency a call to 112."
@@ -155,7 +155,7 @@
    "concept": "In 1971 a drink of sugar and salt saved many lives in refugee camps in Bengal.",
    "status": "defined",
    "definition": "In 1971 Dr Dilip Mahalanabis used oral rehydration solution in refugee camps in West Bengal, and showed that it saved lives where drips had run out.",
-   "description": "Here is the story of how the drink was shown to work.\n\nIn 1971, war sent millions of refugees into camps in West Bengal, and cholera broke out. The drip bottles ran out.\n\nDr Dilip Mahalanabis had his team mix sugar and salt in drums of water and teach families to give it by the cup.\n\nNow the numbers. In his camp, about 4 in 100 cholera patients died. In camps that used only drips the figure was reported as about 20 to 30 in 100.\n\nWho is told in the story of ORS is a question for the two views below.",
+   "description": "Here is the story of how the drink was shown to work.\n\nIn 1971, war sent millions of refugees into camps in West Bengal, and cholera broke out. The drip bottles ran out.\n\nDr Dilip Mahalanabis had his team mix sugar and salt in drums of water and teach families to give it by the cup.\n\nNow the numbers. In his camp, about 4 out of every 100 cholera patients died. In camps that used only drips the figure was reported as about 20 to 30 out of every 100.\n\nWho is told in the story of ORS is a question for the two views below.",
    "examples": [
     "The medical journal The Lancet wrote in 1978 that this discovery was possibly the most important medical advance of the century."
    ],
@@ -179,7 +179,7 @@
    "definition": "Kala-azar is a serious disease caused by a parasite that the bite of a sandfly passes on. Urea stibamine, made by Upendranath Brahmachari around 1920, was the first widely successful medicine for it.",
    "description": "ORS came from a camp in Bengal. Another life-saving medicine came from a small room in Calcutta.\n\nA hundred years ago kala-azar emptied villages in Assam, Bengal and Bihar. The name means 'black fever'. The parasite lives inside the body's own defence cells, and without treatment most patients died. The medicines of the time were harsh and often failed.\n\nDr Upendranath Brahmachari worked at the Campbell Medical School in Calcutta, by his own account in a small room with poor equipment. He made a new compound of the metal antimony, which the body could bear far better.\n\nWithin a few years it was in use across eastern India, and death rates in treated patients fell steeply. He was put forward for the Nobel Prize in 1929 and did not receive it.",
    "examples": [
-    "Kala-azar still occurs in parts of Bihar, Jharkhand, West Bengal and Uttar Pradesh, India reached its target for ending it as a public health problem in 2023, and keeps working to hold it there.",
+    "Kala-azar still occurs in parts of Bihar, Jharkhand, West Bengal and Uttar Pradesh. India reached its target for ending it as a public health problem in 2023, and keeps working to hold it there.",
     "Sandflies are much smaller than mosquitoes and rest in cracks in mud walls, so better housing is part of the cure."
    ],
    "perspectives": [],
@@ -262,9 +262,9 @@
   {
    "term": "Generics and patents",
    "concept": "Indian companies make low-cost copies of medicines, so more people can afford them.",
-   "status": "debated",
+   "status": "defined",
    "definition": "A generic medicine is a low-cost copy of a medicine whose patent has ended or does not apply. Indian companies make many of them.",
-   "description": "One answer to a high price is a copy.\n\nWhile a patent lasts, only the inventor may sell the medicine. Where a patent has ended or does not apply, other companies may make the same medicine and sell it more cheaply. These low-cost copies are called generics.\n\nIndia plays a special part here. In 2001 the company Cipla, led by Yusuf Hamied, offered a year's HIV medicines for about 350 dollars. The price elsewhere was over 10,000 dollars.\n\nThat is a price more than 28 times lower, and it put the medicines within reach of many more families.",
+   "description": "One answer to a high price is a copy.\n\nWhile a patent lasts, only the inventor may sell the medicine. Where a patent has ended or does not apply, other companies may make the same medicine and sell it more cheaply. These low-cost copies are called generics.\n\nIndia plays a special part here. In 2001 the company Cipla, led by Yusuf Hamied, offered a year's HIV medicines for roughly 350 US dollars. The price elsewhere was over 10,000 US dollars.\n\nThat is a price more than 28 times lower, and it put the medicines within reach of many more families.",
    "examples": [
     "A patent is a legal right that lets only the inventor sell an invention for about 20 years.",
     "India supplies a large share of the world's generic medicines and vaccines, which is why it is often called the pharmacy of the developing world."
@@ -302,7 +302,7 @@
    "definition": "A medicine's active chemical slowly changes into other chemicals. Heat, light and moisture speed this up. The expiry date is the last date to which the maker guarantees full strength and safety when stored as the label says.",
    "description": "The label gives an expiry date. Why does a medicine run out?\n\nA medicine is made of molecules, and molecules can break. Light carries energy that snaps certain chemical bonds. Heat makes every chemical change go faster. Water lets a tablet's ingredients react with each other.\n\nMakers test this. They keep samples in warm, humid chambers for months, measure how much of the medicine is left, and set the date from the results.\n\nThis is also why packaging looks the way it does. Brown bottles block much of the light. Foil strips keep out damp. A small sachet in a bottle soaks up moisture. The shelf above a stove and a steamy bathroom are poor places for medicines.",
    "examples": [
-    "Many vaccines (medicines given before an illness, to prepare the body against a germ) and insulin (a medicine for diabetes) must stay between 2 and 8 degrees Celsius from the factory to the patient. This unbroken chain of cold boxes and fridges is called the cold chain.",
+    "Many vaccines and insulin must stay between 2 and 8 degrees Celsius from the factory to the patient. A vaccine is a medicine given before an illness to prepare the body, and insulin is a medicine for diabetes. This unbroken chain of cold boxes and fridges is called the cold chain.",
     "Vaccine vials carry a small square that darkens with heat. If the square is as dark as the ring around it, the vial has been too hot and is not used.",
     "A turmeric stain on a cotton cloth fades when the cloth is dried in strong sun, because light breaks the yellow molecule, curcumin."
    ],
@@ -368,7 +368,7 @@
   },
   {
    "term": "One Health",
-   "concept": "Germs cross between animals and people in both directions.",
+   "concept": "Germs cross between humans and other animals in both directions.",
    "status": "defined",
    "definition": "Many infectious diseases are shared between humans and other animals. The health of people, other animals and the places they live is linked, an approach called One Health.",
    "description": "Ending a disease means knowing where its germ lives, and often that includes other animals.\n\nThe same 2001 count that found about 1,400 kinds of germs in humans found that about six in ten are shared with other animals. Germs move both ways. Mountain gorillas catch colds and coughs from humans, so visitors must keep several metres away and wear masks.\n\nIn 1957, in the forests of Shivamogga district in Karnataka, villagers reported that monkeys were dying. Soon people who went into the forest fell ill too. Scientists traced it to a virus carried by ticks, now called Kyasanur Forest Disease. The dying monkeys had been the first warning.\n\nWhen forests are cut and animals are crowded together, such crossings become more likely.",
@@ -395,7 +395,7 @@
    "concept": "Is the germ the whole cause? A scientist drank cholera germs to say it is not.",
    "status": "debated",
    "definition": "Germ theory says specific germs cause specific diseases. Critics, then and now, add that a germ causes disease only in a host and in conditions that allow it.",
-   "description": "Is the germ the whole cause? A famous argument says not quite.\n\nIn the 1880s Robert Koch showed that a particular bacterium is found in every cholera patient. Max von Pettenkofer, a German pioneer of public health, did not accept that the germ alone was enough.\n\nIn 1892, aged 73, he asked Koch's laboratory for a flask of live cholera bacteria and drank it. He had some diarrhoea and recovered. Koch's supporters said he was lucky, or protected by an earlier bout.\n\nPettenkofer was wrong to doubt the germ. But he had a point that still stands. Many people meet a germ and do not fall ill. Food, clean water, crowding, rest and the body's past all help to decide.\n\nDrinking cholera germs was reckless, and nobody should ever try such a thing.",
+   "description": "Is the germ the whole cause? A famous argument says not quite.\n\nIn the 1880s Robert Koch showed that a particular bacterium is found in every cholera patient. Max von Pettenkofer, a German pioneer of public health, did not accept that the germ alone was enough.\n\nIn 1892, aged 73, he asked Koch's laboratory for a flask of live cholera bacteria and drank the flask. He had some diarrhoea and recovered. Koch's supporters said he was lucky, or protected by an earlier bout.\n\nPettenkofer was wrong to doubt the germ. But he had a point that still stands. Many people meet a germ and do not fall ill. Food, clean water, crowding, rest and the body's past all help to decide.\n\nDrinking cholera germs was reckless, and nobody should ever try such a thing.",
    "examples": [
     "About a quarter of the world's people are thought to carry tuberculosis bacteria, and most never become ill with tuberculosis.",
     "Deaths from tuberculosis in England fell for many decades before any medicine for it existed, as housing and food improved. The doctor Thomas McKeown pointed this out in the 1970s, and historians still argue over the causes."
