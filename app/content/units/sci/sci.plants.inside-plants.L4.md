@@ -23,13 +23,13 @@
 - **Nucleus**: A rounded body in a cell that holds the cell's instructions. *e.g.* Every cell of an orchid leaf has a nucleus.
 - **DNA**: A long molecule that carries the instructions for building and running a living cell. *e.g.* DNA in the nucleus of a root cell tells the cell how to grow.
 - **Molecule**: A tiny piece of matter made of atoms joined together, far too small to see. *e.g.* A molecule of water is made of three atoms joined together.
-- **Cell wall**: A stiff layer that a plant cell builds round the outside of the cell membrane. *e.g.* A raw carrot snaps because its cell walls break.
+- **Cell wall**: A stiff layer that a plant cell builds round the outside of the cell membrane. *e.g.* A raw carrot snaps because the cell walls break.
 - **Cellulose**: A tough material that plants build from sugar into long threads. Most plant cell walls are made of it. *e.g.* Cotton is almost pure cellulose.
 - **Lignin**: A hard material that fills the walls of wood cells and makes them stiff and waterproof. *e.g.* Lignin makes the trunk of a tree hard.
 - **Fibre**: A long, thick-walled plant cell, or a bundle of them, used for making rope, cloth or paper. *e.g.* Jute and coir are plant fibres.
 - **Vacuole**: A large sac of watery sap inside a grown plant cell. *e.g.* When a plant has enough water, each vacuole is full and presses on the wall.
 - **Turgor**: The pressing of the full vacuole against the cell wall, which makes the cell tight and firm. *e.g.* Turgor keeps a fresh coriander stalk standing up.
-- **Wilting**: Drooping of a plant when its cells lose water and go slack. *e.g.* A coriander bunch left on the counter wilts by evening.
+- **Wilting**: Drooping of a plant when the cells lose water and go slack. *e.g.* A coriander bunch left on the counter wilts by evening.
 - **Chloroplast**: A small green body inside a leaf cell where sunlight is used to make sugar. *e.g.* Chloroplasts make a leaf green.
 - **Carbon dioxide**: A gas in the air that plants use, with water and sunlight, to make sugar. People and other animals breathe it out. *e.g.* A leaf takes in carbon dioxide through its pores.
 - **Bacteria**: Tiny living beings, each a single cell, found almost everywhere. *e.g.* Bacteria in curd turn milk into curd.
@@ -42,7 +42,7 @@
 - **Mineral**: A solid natural material found in rock and soil, such as salt or potassium compounds. Plants take up minerals in water. *e.g.* Salt is a mineral, and plants take up other minerals through their roots.
 - **Vapour**: A substance in the form of a gas, such as water vapour. *e.g.* Steam above a pot is water vapour that has cooled into tiny drops.
 - **Evaporate**: To change from a liquid into a gas. *e.g.* Wet clothes dry on a line because the water evaporates.
-- **Transpiration**: The loss of water as vapour from a plant, mostly through open stomata. *e.g.* A large tree gives off many litres of water through its leaves on a hot day.
+- **Transpiration**: The loss of water as vapour from a plant, mostly through open stomata. *e.g.* A large tree gives off many litres of water through the leaves on a hot day.
 - **Xylem**: The tissue that carries water and minerals up from the roots. Its pipes are the empty walls of dead cells. *e.g.* The wood of a tree is xylem.
 - **Phloem**: The tissue that carries sugar from the leaves to the parts that need it. Its pipe cells stay alive. *e.g.* Phloem carries sugar to a ripening mango.
 - **Sap**: The watery liquid inside a plant. *e.g.* Clear sap wells up from a cut banana stump.
@@ -59,7 +59,7 @@
 - **Fossil**: A trace of old life kept in rock, such as a leaf, a shell or a bone. *e.g.* A leaf pressed into stone shows a plant who lived long ago.
 - **Energy**: A word for what lets anything move, grow or change. Science uses it all the time, but has no final definition of what energy is. *e.g.* A leaf uses the energy of sunlight to make sugar.
 - **Pressure**: A push on a surface or on the inside of something, spread over its area. *e.g.* Air pressure keeps a balloon firm, and water pressure keeps a plant cell firm.
-- **Sugar**: A sweet substance that plants make in their leaves from carbon dioxide and water, using sunlight. *e.g.* Cane juice is rich in sugar, which the plant made in its leaves.
+- **Sugar**: A sweet substance that plants make in their leaves from carbon dioxide and water, using sunlight. *e.g.* Cane juice is rich in sugar, which the plant made in the leaves.
 
 ## Explanations
 ### Cells · *defined*
@@ -682,7 +682,7 @@ Aleena tied the fibre round her finger. Above them the palm went on lifting wate
   *Parent says:* What did the bags show? Where did the water come from? What do you think happened inside the leaf?  
   *Child mode:* Compare all your bags. Write what I thought, what I saw, why.
   - Note: This test shows that water leaves the plant as vapour, but not exactly where. The Four Leaves Test shows the side. It cannot say how much water a whole plant loses.
-  - Think: A leaf loses water every time it opens to take in air. What would happen to a plant in a hot dry place if it kept its pores open all day?
+  - Think: A leaf loses water every time it opens to take in air. What would happen to a plant in a hot dry place if the pores stayed open all day?
 
 ## Challenges
 ### ch1 · A leaf that lets air in but keeps water: design a paper-towel leaf (30 min)
@@ -729,7 +729,7 @@ Aleena tied the fibre round her finger. Above them the palm went on lifting wate
    **Answer:** carries water up from the roots → Xylem; carries sugar from the leaves → Phloem; is made of the walls of dead cells → Xylem; has pipe cells that stay alive → Phloem; forms the wood of a tree → Xylem; lies in the soft inner bark → Phloem. *Why:* Xylem carries water and minerals up, and is made of dead cell walls. Phloem carries sugar, and its cells stay alive.
 6. (order) Put the journey of water in order, from the soil to the air.  
    **Answer:** ['Root hair', 'Xylem in the stem', 'Leaf vein', 'Stoma', 'Air']. *Why:* Water enters at the root hairs, climbs the xylem and reaches the leaf veins. It leaves as vapour through the stomata into the air.
-7. (write) Explain why a plant droops when it is short of water. Use the word vacuole.  
+7. (write) Explain why a plant droops when water is short. Use the word vacuole.  
    **Answer:** A good answer says that the vacuoles shrink when there is little water, so the cells press less on their walls and go slack. Many slack cells make the leaves and stem droop.. *Why:* A strong answer links water in the vacuole to pressure on the wall, and the pressure to firmness.
 8. (draw) Draw a stoma: two bean-shaped cells with a gap between them. Label a guard cell and the pore.  
    **Answer:** Two bean-shaped cells facing each other, with a gap in the middle labelled pore. One cell is labelled guard cell.. *Why:* The two guard cells curve away from each other, so that the gap between them is open.
@@ -757,7 +757,7 @@ Aleena tied the fibre round her finger. Above them the palm went on lifting wate
    **Answer:** False. *Why:* False. Wood cells have walls filled with lignin, which holds the trunk stiff. Water pressure holds up soft stems and leaves.
 3. (write) Design a fair test of whether shade leaves lose water faster than sun leaves. What do you keep the same?  
    **Answer:** Two sets of leaves from the same kind of plant: one set from sun and one from shade. Pick them at the same time, and of the same size. Hang them in the same room and score how limp they are at set times. Keep the plant, the size, the room and the time the same. Repeat with several leaves.. *Why:* A strong answer changes only the place the leaves came from, keeps the rest the same, and repeats the test.
-4. (match) Match each plant to the way its stomata are placed or timed.  
+4. (match) Match each plant to the way the stomata are placed or timed.  
    **Answer:** lotus leaf floating on water → stomata on the upper side; rice leaf held upright → stomata on both sides; cactus → stomata open in the cool night; most broad land leaves → more stomata underneath. *Why:* Each arrangement suits where the plant lives. Pores on the shaded underside, or open at night, lose less water. A floating leaf has its underside on water, so its pores are on top.
 5. (order) Put these steps in order, from light falling on a leaf to the pore being open.  
    **Answer:** ['Guard cells take in potassium', 'Water follows into the guard cells', 'The guard cells swell and bend apart', 'The pore opens']. *Why:* Potassium moves in first. Water follows it into the guard cells, which swell and bend apart, and so the pore opens.
@@ -778,7 +778,7 @@ Aleena tied the fibre round her finger. Above them the palm went on lifting wate
    **Answer:** False. *Why:* False. The main pull comes from water leaving the leaves. Without leaves, the pull falls, and the roots' small push cannot lift water to the top of a tall tree.
 13. (mcq) Why can cows live on grass, but people cannot get energy from cellulose?  
    Options: Microbes in a cow's gut break cellulose down / Cows have stronger teeth / Grass has no cellulose  
-   **Answer:** Microbes in a cow's gut break cellulose down. *Why:* People cannot digest cellulose, so it passes through as fibre. Cows have microbes in their guts that break it down. Grass is mostly cellulose in its cell walls.
+   **Answer:** Microbes in a cow's gut break cellulose down. *Why:* People cannot digest cellulose, so it passes through as fibre. Cows have microbes in their guts that break it down. Grass is mostly cellulose in the cell walls.
 14. (write) A mint cutting grows roots and becomes a new plant. Does this fit 'crowd of cells', 'one body', or both? Why?  
    **Answer:** It fits both. For the crowd of cells: ordinary cells in the cutting each hold the full instructions and can start new growth. For one body: the new roots and shoots grow as one working whole, with signals passing between the cells.. *Why:* A strong answer uses a fact for each view and does not claim that the cutting settles the matter.
 15. (count) Suppose a plant takes up 200 litres of water in a season. 195 litres leave through its leaves. How many litres stay?  
@@ -800,7 +800,7 @@ Aleena tied the fibre round her finger. Above them the palm went on lifting wate
    **Answer:** ['transpiration']. *Why:* Transpiration is the loss of water as vapour from a plant, mostly through open stomata.
 7. (write) A cactus opens its stomata at night. What does this change about water loss, and what might it cost the plant?  
    **Answer:** The night air is cooler, so less water is lost for each bit of carbon dioxide taken in. The plant stores the gas and makes sugar by day with the pores shut. A likely cost is slower growth.. *Why:* A strong answer says why night helps and names a cost, even if only a likely one.
-8. (draw) Graph stomata openness from 6 am to 6 pm for a plant that shuts its pores at hot noon.  
+8. (draw) Graph stomata openness from 6 am to 6 pm for a plant that shuts the pores at hot noon.  
    **Answer:** A line that rises in the morning, dips around noon and rises again in the late afternoon, before falling towards evening.. *Why:* In hot dry weather, many plants close their pores for a while around noon to save water.
 9. (perspective) Does a living pump in the stem lift sap, or do the leaves pull it?  
    **Answer:** No single answer. A strong answer suggests a test such as killing the stem cells and seeing whether water still rises, and notes that dead stems still lift water.. *Why:* Most scientists judged the pump idea wrong, since dead stems lift water. Bose's instruments and his claim that plants signal electrically were later supported.
@@ -832,7 +832,7 @@ Aleena tied the fibre round her finger. Above them the palm went on lifting wate
    Options: The cell membrane / The cell wall / The chloroplast  
    **Answer:** The cell membrane. *Why:* The membrane is the thin skin that chooses what goes in and out. The wall is stiff and lets most things through. The chloroplast makes sugar and does not guard the cell.
 3. (mcq) A raw carrot snaps, but a boiled carrot bends. What has changed?  
-   Options: The carrot has grown new walls / The carrot has lost all its cells / Boiling softens the glue between the cell walls  
+   Options: The carrot has grown new walls / The carrot has lost every cell / Boiling softens the glue between the cell walls  
    **Answer:** Boiling softens the glue between the cell walls. *Why:* A raw carrot snaps as its stiff cell walls break. Boiling loosens the glue that holds the walls together, so the carrot bends and mashes. The cells and walls are still there.
 4. (mcq) What do a cotton shirt and a sheet of paper have in common?  
    Options: Both are made of living cells / Both are made mostly of plant cell walls / Both are made of wax  
@@ -847,11 +847,11 @@ Aleena tied the fibre round her finger. Above them the palm went on lifting wate
    Options: A pore, which the cells open and close / A tear, which the cells repair / A nucleus, which the cells share  
    **Answer:** A pore, which the cells open and close. *Why:* The gap is a stoma, and the two cells are guard cells that open and close it. A nucleus is inside a cell, not between two cells, and a leaf's skin is not torn.
 8. (mcq) Why does a swelling guard cell bend, and not just get fatter?  
-   Options: Water pushes the cell towards the sun / Its thick, hooped inner wall makes the cell lengthen and curve / Its wall breaks open on one side  
-   **Answer:** Its thick, hooped inner wall makes the cell lengthen and curve. *Why:* A guard cell has a thicker inner wall and hoops of cellulose, so it cannot swell sideways much. It lengthens and bends instead, like a taped balloon, and the pore opens. The other options are not what happens.
-9. (mcq) A plant in hot dry air keeps all its pores wide open all day. What is the likeliest result?  
+   Options: Water pushes the cell towards the sun / The thick, hooped inner wall makes the cell lengthen and curve / Its wall breaks open on one side  
+   **Answer:** The thick, hooped inner wall makes the cell lengthen and curve. *Why:* A guard cell has a thicker inner wall and hoops of cellulose, so the cell cannot swell sideways much. It lengthens and bends instead, like a taped balloon, and the pore opens. The other options are not what happens.
+9. (mcq) A plant in hot dry air keeps every pore wide open all day. What is the likeliest result?  
    Options: The plant makes no sugar / The plant stops taking in air / The plant loses water fast and may wilt  
-   **Answer:** The plant loses water fast and may wilt. *Why:* Open pores let carbon dioxide in, which the plant needs, but they also let water out. In hot dry air the plant loses water fast and may wilt. It still makes sugar, and it does not stop taking in air.
+   **Answer:** The plant loses water fast and may wilt. *Why:* Open pores let carbon dioxide in, which the plant needs, but they also let water out. In hot dry air the plant loses water fast and may wilt. The plant still makes sugar, and does not stop taking in air.
 10. (mcq) A student greases the top of one leaf and the bottom of another leaf of the same size. After two days, the leaf greased on the bottom is fresher. What does she conclude?  
    Options: The top has more pores / The bottom has more pores, so more water leaves that side / Grease feeds the leaf  
    **Answer:** The bottom has more pores, so more water leaves that side. *Why:* Grease blocks whatever pores it covers. The bottom-greased leaf lost less water, so more water was leaving through the bottom. If you chose the top, you read the result the wrong way round.
@@ -868,16 +868,16 @@ Aleena tied the fibre round her finger. Above them the palm went on lifting wate
    Options: Whether water enters through the roots / Whether leaves give off water / Whether and how plants refill xylem pipes blocked by air  
    **Answer:** Whether and how plants refill xylem pipes blocked by air. *Why:* Scientists disagree about whether plants refill pipes blocked by air and how. Water taken in through the roots and given off by leaves is measured and agreed.
 15. (mcq) Which fact best fits the view that a plant is one body divided into rooms?  
-   Options: Fine channels join the living contents of neighbouring cells / Every cell has its own wall / Every cell has a nucleus  
+   Options: Fine channels join the living contents of neighbouring cells / Every cell has a separate wall / Every cell has a nucleus  
    **Answer:** Fine channels join the living contents of neighbouring cells. *Why:* If the living jelly of one cell runs through the wall into the next, the plant is joined up, as the 'one body' view says. Walls and nuclei per cell fit the 'crowd of cells' view better.
 16. (mcq) Which fact best fits the view that a plant is a crowd of cells?  
-   Options: Fine channels join all the cells into one body / Each cell has its own nucleus, membrane and wall / A plant can form with no cells at all  
-   **Answer:** Each cell has its own nucleus, membrane and wall. *Why:* Each cell has its own parts and does its own work, and that fits the idea that cells are the units. Fine channels fit the other view. Some seaweeds have no cross-walls, but that is a different case.
+   Options: Fine channels join all the cells into one body / Each cell has a separate nucleus, membrane and wall / A plant can form with no cells at all  
+   **Answer:** Each cell has a separate nucleus, membrane and wall. *Why:* Each cell has separate parts and does separate work, and that fits the idea that cells are the units. Fine channels fit the other view. Some seaweeds have no cross-walls, but that is a different case.
 
 ## Applications
 - Paper, cotton cloth, jute bags and coir mats are all made of plant cell walls. The cells that built the walls are no longer alive. Look at the label on a cloth or a rope in your home, and see which plant fibre it is made from.
 - A cook who soaks limp spinach or coriander in cold water for a while is putting turgor to work. The cells take up water, the vacuoles fill, and the leaves firm up again.
-- Farmers who use drip irrigation give water in small amounts straight at the roots of the plant. This helps the plant to keep its leaves firm and wastes less water that would otherwise evaporate from the soil surface.
+- Farmers who use drip irrigation give water in small amounts straight at the roots of the plant. This helps the plant to keep the leaves firm and wastes less water that would otherwise evaporate from the soil surface.
 - Scientists count the stomata on old leaves kept in museum collections, and on fossil leaves. This helps them estimate how much carbon dioxide was in the air long ago. Many plants made fewer pores when the air held more of the gas.
 - Gardeners water a wilting plant in the early morning or evening, when the air is cooler. The plant loses less water in cool air, so the cells can refill and the leaves rise.
 - Engineers have built a small model tree from a soft gel that pulls water up under tension, as a leaf does. They hope to use ideas from plants to design new ways to move liquids without a pump.
@@ -942,7 +942,7 @@ Plants of India (sci.plants.L4): Topic-level song
 - Which part of a plant cell is stiff and made of cellulose? → The cell wall.
 - What are the two bean-shaped cells around a pore called? → Guard cells.
 - Which pipes carry water up from the roots, xylem or phloem? → Xylem.
-- Why does a plant droop when it is short of water? → The vacuoles shrink and the cells go slack.
+- Why does a plant droop when water is short? → The vacuoles shrink and the cells go slack.
 - Which gas does a leaf take in through open stomata? → Carbon dioxide.
 
 ## Plan

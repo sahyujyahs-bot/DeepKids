@@ -99,7 +99,7 @@
    ],
    "perspectives": [],
    "one_view": "Turgor is measured directly with fine glass probes pushed into single cells, and is agreed. How a root takes water in from the soil is taught in another lesson.",
-   "art": "Two rows of cells: in the first each cell has a fat blue sac pressing against its wall and the leaf above stands flat, and in the second the sacs are shrunken and the leaf hangs down.",
+   "art": "Two rows of cells: in the first each cell has a fat blue sac pressing against the wall and the leaf above stands flat, and in the second the sacs are shrunken and the leaf hangs down.",
    "context": "This card explains why a watered plant is firm and a dry plant droops, using water pressure inside each cell."
   },
   {
@@ -332,7 +332,7 @@
      "explanation": "Using a fine probe pushed into single xylem pipes, they measured much weaker pulls than Scholander's chamber showed. They argued that water under so great a pull should break, and that several forces must share the work. In 2004 a letter signed by 45 scientists replied that the probe itself lets in air and that the theory stands."
     }
    ],
-   "art": "A tall cut tree standing in a tub of poison, with its leaves still drawing liquid upward, and a small heart-like pump crossed out in the stem.",
+   "art": "A tall cut tree standing in a tub of poison, with the leaves still drawing liquid upward, and a small heart-like pump crossed out in the stem.",
    "context": "This card tells who questioned the pull from the leaves, including J. C. Bose."
   },
   {
@@ -816,7 +816,7 @@
   {
    "term": "Cell wall",
    "meaning": "A stiff layer that a plant cell builds round the outside of the cell membrane.",
-   "example": "A raw carrot snaps because its cell walls break.",
+   "example": "A raw carrot snaps because the cell walls break.",
    "art": "A cell like a balloon inside a cardboard box, with the box labelled wall."
   },
   {
@@ -847,11 +847,11 @@
    "term": "Turgor",
    "meaning": "The pressing of the full vacuole against the cell wall, which makes the cell tight and firm.",
    "example": "Turgor keeps a fresh coriander stalk standing up.",
-   "art": "A tight cell pressing outwards on its wall, with small arrows."
+   "art": "A tight cell pressing outwards on the wall, with small arrows."
   },
   {
    "term": "Wilting",
-   "meaning": "Drooping of a plant when its cells lose water and go slack.",
+   "meaning": "Drooping of a plant when the cells lose water and go slack.",
    "example": "A coriander bunch left on the counter wilts by evening.",
    "art": "Two coriander bunches, one standing and one drooping."
   },
@@ -930,7 +930,7 @@
   {
    "term": "Transpiration",
    "meaning": "The loss of water as vapour from a plant, mostly through open stomata.",
-   "example": "A large tree gives off many litres of water through its leaves on a hot day.",
+   "example": "A large tree gives off many litres of water through the leaves on a hot day.",
    "art": "A tree with small arrows rising from every leaf."
   },
   {
@@ -1032,7 +1032,7 @@
   {
    "term": "Sugar",
    "meaning": "A sweet substance that plants make in their leaves from carbon dioxide and water, using sunlight.",
-   "example": "Cane juice is rich in sugar, which the plant made in its leaves.",
+   "example": "Cane juice is rich in sugar, which the plant made in the leaves.",
    "art": "A leaf with an arrow to a sugarcane stalk."
   }
  ],
@@ -1443,7 +1443,7 @@
    "title": "Firm or floppy: potato strips in plain and salty water",
    "mins": 25,
    "days": 1,
-   "context": "In this activity you put potato strips in plain water and in very salty water, and feel which strips go limp. The strips show what happens to a plant when water leaves its cells.",
+   "context": "In this activity you put potato strips in plain water and in very salty water, and feel which strips go limp. The strips show what happens to a plant when water leaves the cells.",
    "materials": [
     {
      "item": "a raw potato or a raw carrot, cut by a grown-up",
@@ -1936,7 +1936,7 @@
      "kid": "Compare all your bags. Write what I thought, what I saw, why.",
      "adult": false,
      "parent": "This test shows that water leaves the plant as vapour, but not exactly where. The Four Leaves Test shows the side. It cannot say how much water a whole plant loses.",
-     "think": "A leaf loses water every time it opens to take in air. What would happen to a plant in a hot dry place if it kept its pores open all day?"
+     "think": "A leaf loses water every time it opens to take in air. What would happen to a plant in a hot dry place if the pores stayed open all day?"
     }
    ]
   }
@@ -2181,7 +2181,7 @@
    "p": "A raw carrot snaps, but a boiled carrot bends. What has changed?",
    "opts": [
     "The carrot has grown new walls",
-    "The carrot has lost all its cells",
+    "The carrot has lost every cell",
     "Boiling softens the glue between the cell walls"
    ],
    "a": 2,
@@ -2241,23 +2241,23 @@
    "p": "Why does a swelling guard cell bend, and not just get fatter?",
    "opts": [
     "Water pushes the cell towards the sun",
-    "Its thick, hooped inner wall makes the cell lengthen and curve",
+    "The thick, hooped inner wall makes the cell lengthen and curve",
     "Its wall breaks open on one side"
    ],
    "a": 1,
-   "why": "A guard cell has a thicker inner wall and hoops of cellulose, so it cannot swell sideways much. It lengthens and bends instead, like a taped balloon, and the pore opens. The other options are not what happens.",
+   "why": "A guard cell has a thicker inner wall and hoops of cellulose, so the cell cannot swell sideways much. It lengthens and bends instead, like a taped balloon, and the pore opens. The other options are not what happens.",
    "outcome": 3
   },
   {
    "t": "mcq",
-   "p": "A plant in hot dry air keeps all its pores wide open all day. What is the likeliest result?",
+   "p": "A plant in hot dry air keeps every pore wide open all day. What is the likeliest result?",
    "opts": [
     "The plant makes no sugar",
     "The plant stops taking in air",
     "The plant loses water fast and may wilt"
    ],
    "a": 2,
-   "why": "Open pores let carbon dioxide in, which the plant needs, but they also let water out. In hot dry air the plant loses water fast and may wilt. It still makes sugar, and it does not stop taking in air.",
+   "why": "Open pores let carbon dioxide in, which the plant needs, but they also let water out. In hot dry air the plant loses water fast and may wilt. The plant still makes sugar, and does not stop taking in air.",
    "outcome": 4
   },
   {
@@ -2325,7 +2325,7 @@
    "p": "Which fact best fits the view that a plant is one body divided into rooms?",
    "opts": [
     "Fine channels join the living contents of neighbouring cells",
-    "Every cell has its own wall",
+    "Every cell has a separate wall",
     "Every cell has a nucleus"
    ],
    "a": 0,
@@ -2337,11 +2337,11 @@
    "p": "Which fact best fits the view that a plant is a crowd of cells?",
    "opts": [
     "Fine channels join all the cells into one body",
-    "Each cell has its own nucleus, membrane and wall",
+    "Each cell has a separate nucleus, membrane and wall",
     "A plant can form with no cells at all"
    ],
    "a": 1,
-   "why": "Each cell has its own parts and does its own work, and that fits the idea that cells are the units. Fine channels fit the other view. Some seaweeds have no cross-walls, but that is a different case.",
+   "why": "Each cell has separate parts and does separate work, and that fits the idea that cells are the units. Fine channels fit the other view. Some seaweeds have no cross-walls, but that is a different case.",
    "outcome": 7
   }
  ],
@@ -2458,7 +2458,7 @@
     },
     {
      "t": "write",
-     "p": "Explain why a plant droops when it is short of water. Use the word vacuole.",
+     "p": "Explain why a plant droops when water is short. Use the word vacuole.",
      "lines": 3,
      "a": "A good answer says that the vacuoles shrink when there is little water, so the cells press less on their walls and go slack. Many slack cells make the leaves and stem droop.",
      "why": "A strong answer links water in the vacuole to pressure on the wall, and the pressure to firmness.",
@@ -2580,7 +2580,7 @@
     },
     {
      "t": "match",
-     "p": "Match each plant to the way its stomata are placed or timed.",
+     "p": "Match each plant to the way the stomata are placed or timed.",
      "pairs": [
       [
        "lotus leaf floating on water",
@@ -2718,7 +2718,7 @@
       "Grass has no cellulose"
      ],
      "a": 0,
-     "why": "People cannot digest cellulose, so it passes through as fibre. Cows have microbes in their guts that break it down. Grass is mostly cellulose in its cell walls.",
+     "why": "People cannot digest cellulose, so it passes through as fibre. Cows have microbes in their guts that break it down. Grass is mostly cellulose in the cell walls.",
      "outcome": 1
     },
     {
@@ -2836,7 +2836,7 @@
     },
     {
      "t": "draw",
-     "p": "Graph stomata openness from 6 am to 6 pm for a plant that shuts its pores at hot noon.",
+     "p": "Graph stomata openness from 6 am to 6 pm for a plant that shuts the pores at hot noon.",
      "a": "A line that rises in the morning, dips around noon and rises again in the late afternoon, before falling towards evening.",
      "why": "In hot dry weather, many plants close their pores for a while around noon to save water.",
      "outcome": 4
@@ -3016,7 +3016,7 @@
    "a": "Xylem."
   },
   {
-   "q": "Why does a plant droop when it is short of water?",
+   "q": "Why does a plant droop when water is short?",
    "a": "The vacuoles shrink and the cells go slack."
   },
   {
@@ -3062,7 +3062,7 @@
  "applications": [
   "Paper, cotton cloth, jute bags and coir mats are all made of plant cell walls. The cells that built the walls are no longer alive. Look at the label on a cloth or a rope in your home, and see which plant fibre it is made from.",
   "A cook who soaks limp spinach or coriander in cold water for a while is putting turgor to work. The cells take up water, the vacuoles fill, and the leaves firm up again.",
-  "Farmers who use drip irrigation give water in small amounts straight at the roots of the plant. This helps the plant to keep its leaves firm and wastes less water that would otherwise evaporate from the soil surface.",
+  "Farmers who use drip irrigation give water in small amounts straight at the roots of the plant. This helps the plant to keep the leaves firm and wastes less water that would otherwise evaporate from the soil surface.",
   "Scientists count the stomata on old leaves kept in museum collections, and on fossil leaves. This helps them estimate how much carbon dioxide was in the air long ago. Many plants made fewer pores when the air held more of the gas.",
   "Gardeners water a wilting plant in the early morning or evening, when the air is cooler. The plant loses less water in cool air, so the cells can refill and the leaves rise.",
   "Engineers have built a small model tree from a soft gel that pulls water up under tension, as a leaf does. They hope to use ideas from plants to design new ways to move liquids without a pump."

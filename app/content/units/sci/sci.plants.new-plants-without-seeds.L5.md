@@ -15,7 +15,7 @@
 6. I can discuss what counts as 'one plant' when pieces of a plant live on separately.
 
 ## Terms
-- **Reproduction**: Making new living beings of the same kind. A plant can do this by seeds or by pieces of itself. *e.g.* A banana plant makes new banana plants, and so does a mango tree.
+- **Reproduction**: Making new living beings of the same kind. A plant can do this by seeds or by pieces cut from the plant. *e.g.* A banana plant makes new banana plants, and so does a mango tree.
 - **Vegetative reproduction**: Making a new plant from a piece of the parent, such as a stem, a root or a leaf, with no flower or seed. *e.g.* A mint stem in a tumbler of water grows roots and becomes a new mint plant.
 - **Sexual reproduction**: Making a new plant from a seed, which began when a male cell joined an egg cell. The seed carries instructions from two parents. *e.g.* A mustard plant grown from a mustard seed.
 - **Asexual reproduction**: Making young from one parent only, with no joining of cells from two parents. Plants, animals, fungi and bacteria can all do this. *e.g.* A bacterium dividing in two, and a hydra growing a bud.
@@ -35,13 +35,13 @@
 - **Clove**: One small bud, wrapped in food, that makes up part of a garlic bulb. *e.g.* One garlic clove pushed into soil grows a new garlic plant.
 - **Slip**: A shoot twisted off a sweet potato that is planted as a new plant. *e.g.* Farmers plant slips from a sprouting sweet potato.
 - **Crown**: The short piece of stem at the very top of a root vegetable, where its leaves grow. *e.g.* The part of a carrot where the green leaves come out.
-- **Plantlet**: A tiny whole plant, with its own roots and leaves, that grows on a leaf or a stem of another plant. *e.g.* The small plants along the edge of a Bryophyllum leaf.
+- **Plantlet**: A tiny whole plant, with roots and leaves, that grows on a leaf or a stem of another plant. *e.g.* The small plants along the edge of a Bryophyllum leaf.
 - **Cell**: The tiny living unit that every plant and animal is built from. Most cells are too small to see without a microscope. *e.g.* A thin slice of onion skin under a microscope shows many separate cells.
-- **Gene**: A set of instructions kept inside a cell. Genes help decide what a plant looks like and how it grows. *e.g.* A gene helps decide if a hibiscus is red or pink.
+- **Gene**: A set of instructions kept inside a cell. Genes help decide what plants look like and how they grow. *e.g.* A gene helps decide if a hibiscus is red or pink.
 - **Totipotent**: A word for a cell that holds the full set of instructions and can grow into a whole new plant. *e.g.* A cell from a carrot root, fed in coconut water, grew into a whole carrot plant.
 - **Auxin**: A plant signal that gathers at the cut end of a stem and tells cells there to make roots. *e.g.* Gardeners' rooting powder holds a chemical like auxin.
-- **Inherit**: To receive from a parent. A new plant inherits its genes from its parent or parents. *e.g.* A cutting of a red hibiscus inherits the red flower.
-- **Clone**: A plant with exactly the same genes as the plant it was grown from. Cuttings, suckers and tubers give clones. *e.g.* All the mint grown from one mint stem.
+- **Inherit**: To receive from a parent. A new plant inherits genes from the parent or parents. *e.g.* A cutting of a red hibiscus inherits the red flower.
+- **Clone**: A plant with exactly the same genes as the parent plant from which the clone was grown. Cuttings, suckers and tubers give clones. *e.g.* All the mint grown from one mint stem.
 - **Variety**: A kind of crop plant that people have chosen and named, with its own look and taste. *e.g.* Alphonso and Banganapalli are two varieties of mango.
 - **Seedling**: A young plant that has just grown from a seed. *e.g.* A tiny mango plant that comes up from a mango stone.
 - **Grafting**: Joining a cut shoot of one plant onto the cut stem of a rooted plant so that the two grow together as one. *e.g.* An Alphonso shoot joined to the roots of a mango seedling.
@@ -270,12 +270,12 @@ The cutting's cells went on dividing, each time copying the genes they already h
 
 A plant with the same genes as another is called a clone. Take ten cuttings from one red hibiscus, and you get ten red hibiscus plants with the same flower.
 
-A grower who has found one excellent plant can have a thousand more just like it. A named kind of crop that growers keep in this way is called a variety.
+A grower who has found one excellent plant can have a thousand more just like that plant. A named kind of crop that growers keep in this way is called a variety.
 - e.g. Every sugarcane plant of one named variety is a clone, grown from pieces of pieces of one first plant.
 - e.g. All the mint in a pot grown from one stem is one clone.
 - e.g. The word clone comes from a Greek word for a twig.
 ### Seedlings differ · *defined*
-**In short:** A seed carries a new mix of genes, so a seedling differs from its parents.
+**In short:** A seed carries a new mix of genes, so a seedling differs from the parents.
 
 **Definition:** A seed carries a new mix of genes from two parents. So a plant grown from a seed is like the parents in many ways and is not the same as either.
 
@@ -473,7 +473,7 @@ Science uses the word individual every day and cannot fully define it.
 - **A plant that spreads by pieces is one individual, however many separate pieces there are.** (John Harper in 1977, and biologists who count by genes; *debated*)  
   For: All the pieces grew from one seed and share one set of genes. For questions about how life changes over time, the whole clone lives or dies as one.  
   Against: The pieces are not joined, do not share food, and can die separately. Over time their genes drift apart a little. Other biologists, such as those who follow Ellen Clarke's work from 2012, argue that an individual is whatever unit lives and competes as a whole. They say the answer differs from plant to plant.
-- **A cutting from an old tree is as old as that tree and will wear out with it.** (Thomas Andrew Knight in 1795, and some fruit growers since; *rejected*)  
+- **A cutting from an old tree is as old as that tree and will wear out with that tree.** (Thomas Andrew Knight in 1795, and some fruit growers since; *rejected*)  
   For: Cuttings from old trees often root poorly and grow slowly. Several famous old fruit varieties became weak in orchards.  
   Against: Most of that weakness turned out to be viruses built up over many years. Once the viruses are removed by tissue culture, old varieties grow as strongly as new ones. Some grafted varieties have been grown for hundreds of years.
 - **The way to save the shop banana from disease is to change the plant's genes in a laboratory.** (James Dale and his team in Australia, who in 2017 reported Cavendish plants with a wild banana gene that resisted the fungus; *debated*)  
@@ -512,7 +512,7 @@ Cut a mint stem into pieces, and you do not get broken fragments. You get new wh
 - *big:* A field of one variety is easy to grow and sell, and can be wiped out by one disease. Where else in life do people choose sameness and take on a hidden risk? (hint: Look at shops, school lessons, the food on your own plate, or the languages people speak.)
 - *deep:* If every cell of a plant holds the instructions for the whole plant, why does a leaf cell stay a leaf cell? What tells a cell which part of the instructions to read? (hint: Think about what changed for the cells of the mint stem when the stem was cut.)
 - *big:* A plant can be cut in two and both halves live on as whole plants. Most animals cannot do this. Does that make a plant one being, or a community of parts that each could be a being? (hint: Ask what holds an animal's body together as one, and whether a plant has the same thing.)
-- *big:* When the first tree of a variety dies and its grafts live on in a thousand orchards, has that tree died? (hint: Decide what 'that tree' means to you. Then see whether your meaning also works for the Great Banyan.)
+- *big:* When the first tree of a variety dies and the grafts taken from that tree live on in a thousand orchards, has that tree died? (hint: Decide what 'that tree' means to you. Then see whether your meaning also works for the Great Banyan.)
 - *deep:* Seeds shuffle and pieces copy. In a place that never changed, which way would do better? And in a place that changes every year? (hint: Think about a plant who is already doing well in one spot, and then about a new disease arriving.)
 
 ## Story: The Hibiscus That Moved House
@@ -583,7 +583,7 @@ Imran looked at the two pots, and then down the lane at the gap where the house 
 - **Printable score sheet: Score sheet, to copy by hand: one row for each player:** Player name.; Pairs won, written as strokes.; Total pairs.
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the 28 cards. Shuffle them. Lay them face down in four rows of seven.  
-  *Parent says:* In this game you find a plant and the way it is started. What do you already know about how a potato or a rose is grown?  
+  *Parent says:* In this game you find a plant and the way that plant is started. What do you already know about how a potato or a rose is grown?  
   *Child mode:* Cut out the 28 cards. Shuffle and lay them face down.
   - Note: Cut the cards before the game, or let the older child do it. Small cards are not for children under five.
 - **g1s2 (15 min)**  
@@ -836,7 +836,7 @@ Imran looked at the two pots, and then down the lane at the gap where the house 
    **Answer:** True. *Why:* True. A seed forms when a male cell from pollen joins an egg cell, so it carries instructions from both parents.
 4. (match) Match each plant to the piece that starts a new one.  
    **Answer:** Potato → a piece with an eye; Ginger → a finger of underground stem with a bud; Sugarcane → a piece of cane with buds; Banana → a sucker from the base; Bryophyllum → small plants at the notches of a leaf. *Why:* Each plant is started from a piece that holds a bud or a growing point. The piece does not need a flower or a seed.
-5. (sort) Sort each new plant by the part of the old plant that starts it.  
+5. (sort) Sort each new plant by the part of the old plant that starts the new one.  
    **Answer:** a rose cutting → A stem piece; a potato piece with an eye → A stem piece; a sweet potato slip → A root; a Bryophyllum leaf edge → A leaf; a sugarcane piece → A stem piece. *Why:* A potato is an underground stem and a rose cutting and a sugarcane piece are stems. A sweet potato is a swollen root and a Bryophyllum leaf grows plantlets at its edge.
 6. (mcq) Two pieces of money plant stem stand in water, one with a node and one without. Which will most likely grow roots?  
    Options: Neither, because water has no food / The piece without a node / The piece with a node  
@@ -866,15 +866,15 @@ Imran looked at the two pots, and then down the lane at the gap where the house 
 1. (mcq) A grower joins an Alphonso shoot onto the roots of a mango seedling. Which mangoes will the tree bear?  
    Options: Mixed mangoes from the roots and the shoot / Mangoes like the seedling's parent / Alphonso mangoes  
    **Answer:** Alphonso mangoes. *Why:* A graft keeps its own genes. The shoot bears its own fruit, and the roots only feed it.
-2. (fill) A plant grown from a piece of its parent has the same genes, so it is a ____ of the parent.  
-   **Answer:** ['clone']. *Why:* A clone is a plant with the same genes as the plant it came from.
+2. (fill) A plant grown from a piece of the parent has the same genes, so the new plant is a ____ of the parent.  
+   **Answer:** ['clone']. *Why:* A clone is a plant with the same genes as the plant that gave the cutting.
 3. (truefalse) Two cuttings from one plant must always look exactly alike.  
    **Answer:** False. *Why:* False. The genes are the same, but light, water and soil change how the genes are used, so two clones can look different.
 4. (mcq) A potato piece starts to grow in dry soil with no leaves. Where does the food come from?  
    Options: From the food stored in the potato / From the sun, through the soil / From the air around it  
    **Answer:** From the food stored in the potato. *Why:* A potato is a stem swollen with stored food. The shoot lives on that food until its leaves reach the light.
 5. (sort) Sort each reason by the way that gives it: planting a piece, or planting a seed.  
-   **Answer:** a plant just like the parent → A piece gives it; a plant that can wait in dry soil for a long time → A seed gives it; a plant that bears sooner → A piece gives it; a plant that can travel far in a bird's gut → A seed gives it; a plant from a variety that makes no seeds → A piece gives it. *Why:* A piece is already a growing part, with food and a bud, so it starts fast and copies the parent. A seed is small and dry, so it can wait and travel.
+   **Answer:** a plant just like the parent → A piece gives it; a plant that can wait in dry soil for a long time → A seed gives it; a plant that bears sooner → A piece gives it; a plant that can travel far in a bird's gut → A seed gives it; a plant from a variety that makes no seeds → A piece gives it. *Why:* A piece is already a growing part, with food and a bud, so it starts fast and copies the parent. A seed is small and dry, so seeds can wait and travel.
 6. (order) Put these steps of tissue culture in order.  
    **Answer:** ['A tiny shoot tip is cut from one healthy plant', 'The tip is cleaned of all germs', 'The tip is placed in a jar of food jelly', 'The tip grows into a clump of shoots', 'The clump is divided and put in new jars']. *Why:* A tiny clean tip grows on a jelly of food into a clump. Dividing the clump again and again gives thousands of plants.
 7. (match) Match each problem to the best way to solve it.  
@@ -896,7 +896,7 @@ Imran looked at the two pots, and then down the lane at the gap where the house 
 14. (draw) Draw a Bryophyllum leaf with its plantlets. Label the notch, a new leaf and a new root.  
    **Answer:** A thick leaf with a wavy edge. Small plants grow at the notches, each with two small leaves and thin roots. The labels are in the right places.. *Why:* A Bryophyllum plantlet grows from a bud in a notch, and has its own roots and leaves, so it is a whole new plant.
 15. (write) A friend says: 'Every Alphonso mango tree in India is the same tree.' Is that true? Give a reason.  
-   **Answer:** It depends on what you count. The trees have the same genes, so they are one clone. But each tree has its own body and roots, so they are many separate trees.. *Why:* A strong answer shows two ways of counting.
+   **Answer:** It depends on what you count. The trees have the same genes, so they are one clone. But each tree has a body and roots separate from the others, so they are many separate trees.. *Why:* A strong answer shows two ways of counting.
 ### Tests, risks and open questions (challenge) (challenge, 15 questions)
 1. (mcq) A clone line copies its genes for ages, so mistakes can build up. How does a seed line avoid this?  
    Options: Seeds never have mistakes / Mixing genes lets some young lose harmful changes / Seeds copy their genes more carefully  
@@ -959,7 +959,7 @@ Imran looked at the two pots, and then down the lane at the gap where the house 
    **Answer:** Seeds mix genes from two parents. *Why:* A stone is a seed, and a seed carries a new mix of genes from two parents. A cutting or a graft would copy the parent.
 7. (mcq) Ten cuttings from one hibiscus grow in different places. After a year they look unlike each other. Why?  
    Options: Cuttings have different genes / Hibiscus changes by itself / Light, water and soil change how the same genes are used  
-   **Answer:** Light, water and soil change how the same genes are used. *Why:* Cuttings are clones with the same genes. What each plant meets in its life shapes how the genes are used.
+   **Answer:** Light, water and soil change how the same genes are used. *Why:* Cuttings are clones with the same genes. What each plant meets in life shapes how the genes are used.
 8. (mcq) A grower wants 500 mango trees that all bear Alphonso mangoes. What is the best method?  
    Options: Graft Alphonso shoots onto seedling roots / Plant 500 stones / Spray the young trees with water  
    **Answer:** Graft Alphonso shoots onto seedling roots. *Why:* A graft copies the chosen shoot, so each tree bears Alphonso fruit. Stones would give 500 different mixes.
@@ -1008,7 +1008,7 @@ Imran looked at the two pots, and then down the lane at the gap where the house 
 - Which would you rather grow in your garden: ten plants of one kind, or ten different kinds? Why?
 - If a farmer plants only the best mango variety, what could go wrong in a hundred years?
 - What is the oldest plant you know? How would you find out how old it really is?
-- If you could make a clone of any plant, which would it be, and what would you do with all the copies?
+- If you could make a clone of any plant, which would you choose, and what would you do with all the copies?
 
 ## Jokes
 - Why did the potato join the detective team? *It had so many eyes.*
@@ -1046,7 +1046,7 @@ Spore, Cone and Flower (sci.plants.L5): Topic-level song
 ## Warm-up
 - Which part of a potato grows into a new plant? → The eye, which is a bud. A piece with no eye does not sprout.
 - Name two kitchen things that grow new shoots if they stay in the basket for weeks. → Potato, onion, garlic and ginger all do.
-- Is a plant that grew from a cutting a clone or a seedling? → A clone. It has the same genes as the plant it was cut from.
+- Is a plant that grew from a cutting a clone or a seedling? → A clone. The new plant has the same genes as the plant that gave the cutting.
 - Why do mango growers not plant the stone of their best mango? → A seed mixes genes from two parents, so the fruit will not taste the same.
 - What is a node on a stem? → The place where a leaf joins the stem. A node holds a bud.
 - A banana plant has no seeds. How does a farmer get new plants? → From suckers that grow at the base of the plant, or from tissue culture plants.

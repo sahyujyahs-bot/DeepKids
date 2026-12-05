@@ -284,7 +284,7 @@
    "concept": "A plant grown from a piece is a clone: same genes, same looks, same weaknesses.",
    "status": "defined",
    "definition": "A plant grown from a piece has the same genes as the parent plant. Such a plant is called a clone of the parent. To inherit means to receive from a parent.",
-   "description": "Genes also explain what a new plant looks like. A plant grown from a cutting did not get a new mix of genes from two parents.\n\nThe cutting's cells went on dividing, each time copying the genes they already had. So the new plant inherits everything the parent's genes decide. That includes the colour and scent of the flower, the taste of the fruit and the shape of the leaf. It also includes any weakness to a disease.\n\nA plant with the same genes as another is called a clone. Take ten cuttings from one red hibiscus, and you get ten red hibiscus plants with the same flower.\n\nA grower who has found one excellent plant can have a thousand more just like it. A named kind of crop that growers keep in this way is called a variety.",
+   "description": "Genes also explain what a new plant looks like. A plant grown from a cutting did not get a new mix of genes from two parents.\n\nThe cutting's cells went on dividing, each time copying the genes they already had. So the new plant inherits everything the parent's genes decide. That includes the colour and scent of the flower, the taste of the fruit and the shape of the leaf. It also includes any weakness to a disease.\n\nA plant with the same genes as another is called a clone. Take ten cuttings from one red hibiscus, and you get ten red hibiscus plants with the same flower.\n\nA grower who has found one excellent plant can have a thousand more just like that plant. A named kind of crop that growers keep in this way is called a variety.",
    "examples": [
     "Every sugarcane plant of one named variety is a clone, grown from pieces of pieces of one first plant.",
     "All the mint in a pot grown from one stem is one clone.",
@@ -297,7 +297,7 @@
   },
   {
    "term": "Seedlings differ",
-   "concept": "A seed carries a new mix of genes, so a seedling differs from its parents.",
+   "concept": "A seed carries a new mix of genes, so a seedling differs from the parents.",
    "status": "defined",
    "definition": "A seed carries a new mix of genes from two parents. So a plant grown from a seed is like the parents in many ways and is not the same as either.",
    "description": "Now compare with a seed. Eat the sweetest Banganapalle mango you have ever tasted, and plant the stone.\n\nA young plant grown from a seed is called a seedling. After many years the tree will fruit, but the mangoes will almost never taste like the one you ate. They may be small, sour or full of fibre.\n\nThe stone was a seed. Half of its genes came from the pollen of some other mango tree, carried in by a fly. Even the half from the mother tree was a fresh shuffle.\n\nSeeds give variety, and a grower who wants this exact mango does not want variety. The answer is to grow the next tree from a piece of the old tree.",
@@ -332,7 +332,7 @@
      "explanation": "Portuguese settlers and local growers together made grafting of mangoes common on the west coast. The Alphonso is said to be named after Afonso de Albuquerque. Before grafting spread, most mango trees in India were seedlings, each with fruit of their own kind."
     }
    ],
-   "art": "A mango seedling with its top cut off and a shoot from another tree bound onto it with tape, with the join circled.",
+   "art": "A mango seedling with the top cut off and a shoot from another tree bound onto it with tape, with the join circled.",
    "context": "This card explains grafting, the method that keeps fruit varieties the same for hundreds of years."
   },
   {
@@ -553,7 +553,7 @@
    "context": "Biologists disagree about how to count plants that spread by pieces. It is here because the lesson's own experiment raises the question."
   },
   {
-   "claim": "A cutting from an old tree is as old as that tree and will wear out with it.",
+   "claim": "A cutting from an old tree is as old as that tree and will wear out with that tree.",
    "who": "Thomas Andrew Knight in 1795, and some fruit growers since",
    "for": "Cuttings from old trees often root poorly and grow slowly. Several famous old fruit varieties became weak in orchards.",
    "against": "Most of that weakness turned out to be viruses built up over many years. Once the viruses are removed by tissue culture, old varieties grow as strongly as new ones. Some grafted varieties have been grown for hundreds of years.",
@@ -606,7 +606,7 @@
    "hint": "Ask what holds an animal's body together as one, and whether a plant has the same thing."
   },
   {
-   "q": "When the first tree of a variety dies and its grafts live on in a thousand orchards, has that tree died?",
+   "q": "When the first tree of a variety dies and the grafts taken from that tree live on in a thousand orchards, has that tree died?",
    "kind": "big",
    "hint": "Decide what 'that tree' means to you. Then see whether your meaning also works for the Great Banyan."
   },
@@ -851,9 +851,9 @@
  "terms": [
   {
    "term": "Reproduction",
-   "meaning": "Making new living beings of the same kind. A plant can do this by seeds or by pieces of itself.",
+   "meaning": "Making new living beings of the same kind. A plant can do this by seeds or by pieces cut from the plant.",
    "example": "A banana plant makes new banana plants, and so does a mango tree.",
-   "art": "A plant with a small new plant growing beside it."
+   "art": "A plant with a small new plant growing beside the parent."
   },
   {
    "term": "Vegetative reproduction",
@@ -925,7 +925,7 @@
    "term": "Sucker",
    "meaning": "A new shoot that comes up from the base or the underground parts of the parent plant.",
    "example": "Small banana plants around the foot of a big banana plant.",
-   "art": "A banana plant with two small shoots at its foot."
+   "art": "A banana plant with two small shoots at the foot."
   },
   {
    "term": "Tuber",
@@ -971,7 +971,7 @@
   },
   {
    "term": "Plantlet",
-   "meaning": "A tiny whole plant, with its own roots and leaves, that grows on a leaf or a stem of another plant.",
+   "meaning": "A tiny whole plant, with roots and leaves, that grows on a leaf or a stem of another plant.",
    "example": "The small plants along the edge of a Bryophyllum leaf.",
    "art": "A Bryophyllum leaf with small plants at the notches."
   },
@@ -983,7 +983,7 @@
   },
   {
    "term": "Gene",
-   "meaning": "A set of instructions kept inside a cell. Genes help decide what a plant looks like and how it grows.",
+   "meaning": "A set of instructions kept inside a cell. Genes help decide what plants look like and how they grow.",
    "example": "A gene helps decide if a hibiscus is red or pink.",
    "art": "A cell with a thread inside and one short part marked."
   },
@@ -1001,13 +1001,13 @@
   },
   {
    "term": "Inherit",
-   "meaning": "To receive from a parent. A new plant inherits its genes from its parent or parents.",
+   "meaning": "To receive from a parent. A new plant inherits genes from the parent or parents.",
    "example": "A cutting of a red hibiscus inherits the red flower.",
    "art": "Two hibiscus plants with a dotted arrow from the old one to the new one."
   },
   {
    "term": "Clone",
-   "meaning": "A plant with exactly the same genes as the plant it was grown from. Cuttings, suckers and tubers give clones.",
+   "meaning": "A plant with exactly the same genes as the parent plant from which the clone was grown. Cuttings, suckers and tubers give clones.",
    "example": "All the mint grown from one mint stem.",
    "art": "Three identical plants grown from one parent."
   },
@@ -1131,7 +1131,7 @@
   },
   {
    "q": "Is a plant that grew from a cutting a clone or a seedling?",
-   "a": "A clone. It has the same genes as the plant it was cut from."
+   "a": "A clone. The new plant has the same genes as the plant that gave the cutting."
   },
   {
    "q": "Why do mango growers not plant the stone of their best mango?",
@@ -1175,7 +1175,7 @@
     "The cells only divided, and copied the genes each time."
    ],
    [
-    "Every plant grown from seed is exactly like its parent.",
+    "Every plant grown from seed is exactly like the parent.",
     false,
     "A seed mixes genes from two parents, so the seedling is a new mix."
    ],
@@ -1310,7 +1310,7 @@
   "Which would you rather grow in your garden: ten plants of one kind, or ten different kinds? Why?",
   "If a farmer plants only the best mango variety, what could go wrong in a hundred years?",
   "What is the oldest plant you know? How would you find out how old it really is?",
-  "If you could make a clone of any plant, which would it be, and what would you do with all the copies?"
+  "If you could make a clone of any plant, which would you choose, and what would you do with all the copies?"
  ],
  "jokes": [
   {
@@ -2574,7 +2574,7 @@
      "id": "g1s1",
      "mins": 5,
      "do": "Cut out the 28 cards. Shuffle them. Lay them face down in four rows of seven.",
-     "say": "In this game you find a plant and the way it is started. What do you already know about how a potato or a rose is grown?",
+     "say": "In this game you find a plant and the way that plant is started. What do you already know about how a potato or a rose is grown?",
      "kid": "Cut out the 28 cards. Shuffle and lay them face down.",
      "adult": false,
      "parent": "Cut the cards before the game, or let the older child do it. Small cards are not for children under five."
@@ -2678,7 +2678,7 @@
     },
     {
      "t": "sort",
-     "p": "Sort each new plant by the part of the old plant that starts it.",
+     "p": "Sort each new plant by the part of the old plant that starts the new one.",
      "cats": [
       "A stem piece",
       "A root",
@@ -2841,11 +2841,11 @@
     },
     {
      "t": "fill",
-     "p": "A plant grown from a piece of its parent has the same genes, so it is a ____ of the parent.",
+     "p": "A plant grown from a piece of the parent has the same genes, so the new plant is a ____ of the parent.",
      "a": [
       "clone"
      ],
-     "why": "A clone is a plant with the same genes as the plant it came from.",
+     "why": "A clone is a plant with the same genes as the plant that gave the cutting.",
      "outcome": 3
     },
     {
@@ -2897,7 +2897,7 @@
       ]
      ],
      "a": "as given",
-     "why": "A piece is already a growing part, with food and a bud, so it starts fast and copies the parent. A seed is small and dry, so it can wait and travel.",
+     "why": "A piece is already a growing part, with food and a bud, so it starts fast and copies the parent. A seed is small and dry, so seeds can wait and travel.",
      "outcome": 4
     },
     {
@@ -3013,7 +3013,7 @@
      "t": "write",
      "p": "A friend says: 'Every Alphonso mango tree in India is the same tree.' Is that true? Give a reason.",
      "lines": 2,
-     "a": "It depends on what you count. The trees have the same genes, so they are one clone. But each tree has its own body and roots, so they are many separate trees.",
+     "a": "It depends on what you count. The trees have the same genes, so they are one clone. But each tree has a body and roots separate from the others, so they are many separate trees.",
      "why": "A strong answer shows two ways of counting.",
      "outcome": 6
     }
@@ -3274,7 +3274,7 @@
     "Light, water and soil change how the same genes are used"
    ],
    "a": 2,
-   "why": "Cuttings are clones with the same genes. What each plant meets in its life shapes how the genes are used.",
+   "why": "Cuttings are clones with the same genes. What each plant meets in life shapes how the genes are used.",
    "outcome": 3
   },
   {
