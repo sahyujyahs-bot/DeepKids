@@ -78,196 +78,374 @@
 - **fluke**: A result that happens by luck once and may not happen again. *e.g.* You hit the bin from far away once, but it was a fluke, because you missed the next five.
 
 ## Explanations
-### No vehicle starts moving by itself: something must push or pull it · *defined*
+### Energy to move · *defined*
+**In short:** A vehicle cannot start by itself. It needs energy to push or pull it.
+
 **Definition:** A vehicle is anything made to carry people or goods from place to place. To start moving, every vehicle needs a push or pull from a source of energy.
 
-A parked cycle stays parked. A boat with no wind and no oars only drifts. A bus with an empty tank will not start, however hard the driver turns the key. Every vehicle needs something to set it moving and keep it moving. Scientists call that something energy. For a cycle, the push comes from your legs. For a cart, it comes from a bullock. For a bus, it comes from burning fuel. For an electric scooter, it comes from a battery. The wheels and the body only carry and steer.
+Picture a parked cycle. It stays exactly where it is until someone pushes. A boat with no wind and no oars only drifts. A bus with an empty tank will not start, however hard the driver turns the key.
+
+So every vehicle needs something to set it moving and keep it moving. Scientists call that something energy.
+
+See where it comes from. For a cycle, the push comes from your legs. For a cart, it comes from a bullock. For a bus, it comes from burning something. For an electric scooter, it comes from a battery. The wheels and the body only carry and steer.
 - e.g. A swing stops unless someone pushes it or you pump your legs.
 - e.g. A paper boat in a bucket moves only when you blow on it or stir the water.
 - e.g. A cycle going downhill is being pulled by the Earth, and you paid for that earlier by pedalling up.
 - **Aristotle, a Greek thinker of the 4th century BCE:** A moving thing needs a push all the time, and it stops the moment the push ends. This fits a cart on a rough road very well, and people believed it for about 2,000 years.
 - **Galileo Galilei and Isaac Newton, in the 1600s:** A moving thing would go on for ever if nothing rubbed against it. On a real road, the rubbing of tyres and air slows it down. So a vehicle needs energy to start, and then more to make up for what the rubbing takes.
 - **The Vaisheshika Sutra of Kanada, chapter 5, composed in India more than 2,000 years ago:** Kanada wrote that motion begins from a push, a pull or a blow. He added that a moving thing carries a tendency, called vega, that keeps it going until something stops it. That is close to the later view.
-### Muscle power: legs and animals have moved people for most of history · *defined*
+### Muscle power · *defined*
+**In short:** Our legs, and the legs of animals, have moved people for most of history.
+
 **Definition:** Muscle power is movement made by the muscles of a person or another animal. The energy for it comes from food.
 
-For most of history, going somewhere meant using muscles. People walked. They rowed boats. They rode horses and camels. They loaded carts and bullocks pulled them. Muscles are still at work everywhere. A child walks to school, a vegetable seller pushes a handcart, a cycle rickshaw driver pedals three passengers along. A muscle needs fuel too, and its fuel is food. Your breakfast is what moves your legs. The bullock's breakfast of straw and oilcake moves the cart.
+Our first source of energy was the one inside us. For most of history, going somewhere meant using muscles.
+
+Picture it. People walked. They rowed boats. They rode horses and camels. They loaded carts and bullocks pulled them.
+
+Muscles are still at work everywhere. A child walks to school, a vegetable seller pushes a handcart, a cycle rickshaw driver pedals three passengers along.
+
+A muscle needs its own supply of energy, and that supply is food. Your breakfast is what moves your legs. The bullock's breakfast of straw and oilcake moves the cart.
 - e.g. A person walks at about 5 kilometres in an hour and cycles at about 15.
 - e.g. A pair of bullocks pulls a cart with about a tonne of sugarcane at walking speed.
 - e.g. Dabbawalas in Mumbai deliver about two lakh lunch boxes a day using legs, cycles, handcarts and local trains.
-### A cycle carries you farther on a plate of food than any other way of travelling · *defined*
+### Cycling · *defined*
+**In short:** A cycle takes you farther on a plate of food than any other way of travelling.
+
 **Definition:** A person on a bicycle uses about one-fifth of the energy that the same person uses to walk the same distance.
 
-Walk one kilometre to a shop, and your body burns a little of your breakfast. Cycle the same kilometre, and you burn only about a fifth as much. Why? When you walk, your legs lift your whole body a little at every step and catch it again. On a cycle, the saddle holds you up and the wheels roll. Your legs only turn the pedals. In 1973 the engineer S. S. Wilson compared many animals and machines. For moving one's own weight a certain distance, a person on a cycle beat every animal and every engine he measured.
+Muscles can do more with a good machine. Walk one kilometre to a shop, and your body uses a little of your breakfast. Cycle the same kilometre, and you use only about a fifth as much.
+
+Why? When you walk, your legs lift your whole body a little at every step and catch it again. On a cycle, the saddle holds you up and the wheels roll. Your legs only turn the pedals.
+
+In 1973 the engineer S. S. Wilson compared many animals and machines. For moving one's own weight a certain distance, a person on a cycle beat every animal and every engine he measured.
 - e.g. You can cycle 5 kilometres and still feel fresh. Walking 5 kilometres takes an hour and tired legs.
 - e.g. A cycle weighs about 15 kilograms and carries a person of 60. A car weighs about 1,000 kilograms and often carries one person of 60.
 - e.g. India makes more than one crore bicycles a year, many of them in Ludhiana in Punjab.
-### Wind and flowing water carried boats for thousands of years before engines · *defined*
+### Wind and water · *defined*
+**In short:** Wind and flowing water carried boats for thousands of years before engines.
+
 **Definition:** A sail catches moving air and a river current carries a floating boat, so wind and water can move vehicles without any fuel being burned.
 
-Long before engines, sailors let the wind do the work. A sail is a big cloth that catches moving air. Indian sailors knew that the monsoon wind blows from the south-west for half the year and from the north-east for the other half. So ships left Kerala and Gujarat for Arabia and East Africa with one wind and came home with the other. Wooden ships called urus are still built by hand at Beypore in Kerala. On rivers, boats float down with the current. Wind and water are free. But they go only where and when they choose.
+Muscles are not the only free push. Long before engines, sailors let the wind do the work.
+
+A sail is a big cloth that catches moving air. Indian sailors knew that the monsoon wind blows from the south-west for half the year and from the north-east for the other half. So ships left Kerala and Gujarat for Arabia and East Africa with one wind and came home with the other.
+
+Wooden ships called urus are still built by hand at Beypore in Kerala. On rivers, boats float down with the current.
+
+Wind and water are free. But they go only where and when they choose.
 - e.g. The English word 'catamaran' comes from the Tamil kattumaram, a boat of logs tied together.
 - e.g. A paper boat in a gutter after rain is carried by the water with no push from you.
 - e.g. The seeds of a silk-cotton tree ride the wind on fluff, with no fuel at all.
 - **A Greek sailors' guide of the 1st century CE, the Periplus of the Erythraean Sea:** It says a Greek pilot named Hippalus discovered how to cross the open sea to India on the monsoon wind.
 - **Historians of the Indian Ocean, such as Lotika Varadarajan:** Indian, Arab and East African sailors were crossing on the monsoon long before any Greek ship came. The Greek book records the moment when Greeks learned of it, and not the moment of discovery.
-### A fuel is something that gives out heat when it burns · *defined*
+### Fuel · *defined*
+**In short:** A fuel is something that gives out heat when it burns.
+
 **Definition:** A fuel is a material that releases stored energy as heat when it burns. Petrol, diesel, CNG, cooking gas, coal and wood are fuels.
 
-Light a diya, and the oil slowly disappears while the flame gives light and warmth. The oil is a fuel, because burning it gives out heat. Wood, coal, kerosene and cooking gas are fuels. Most vehicles on the road burn one of three. Petrol is a thin liquid that catches fire very easily, and it is used in scooters and many cars. Diesel is a thicker, oily liquid, used in buses, lorries and tractors. CNG is a gas squeezed tightly into a strong cylinder, used in many autos and city buses. Burning also needs air.
+Wind and water are free but unreliable, so people also learned to burn things. Light a diya, and the oil slowly disappears while the flame gives light and warmth.
+
+The oil is a fuel, because burning it gives out heat. Wood, coal, kerosene and cooking gas are fuels too.
+
+Most vehicles on the road burn one of three. Petrol is a thin liquid that catches fire very easily, and it is used in scooters and many cars. Diesel is a thicker, oily liquid, used in buses, lorries and tractors. CNG is a gas squeezed tightly into a strong cylinder, used in many autos and city buses.
+
+Burning also needs air.
 - e.g. A candle under an upturned tumbler goes out in a few seconds, because the air inside is used up. An engine needs a steady supply of air for the same reason.
 - e.g. A petrol pump has separate nozzles for petrol and diesel. Putting the wrong one in a vehicle spoils the engine.
 - e.g. Aeroplanes burn a fuel much like kerosene. Big ships burn a thick, tarry oil.
-### An engine burns fuel in a closed space, and the hot gas pushes the wheels round · *defined*
+### The engine · *defined*
+**In short:** An engine burns fuel in a closed space, and the hot gas pushes the wheels round.
+
 **Definition:** An engine is a machine that turns the heat from burning fuel into movement. In a vehicle engine, fuel burns inside closed tubes called cylinders and the expanding hot gas pushes a piston.
 
-Inside an engine are metal tubes called cylinders. In each tube sits a metal plug that can slide, called a piston. A tiny spray of fuel and some air go into the tube. A spark sets them alight. The burning makes very hot gas, and hot gas needs far more room. It shoves the piston down hard. This happens many times a second. Rods and gears turn those shoves into the spinning of the wheels. But most of the heat never reaches the wheels. In a petrol car, only about a quarter of the fuel's energy moves the car. The rest warms the engine and the air.
+Now we can see how a vehicle uses fuel. Inside an engine are metal tubes called cylinders. In each tube sits a metal plug that can slide, called a piston.
+
+A tiny spray of fuel and some air go into the tube. A spark sets them alight. The burning makes very hot gas, and hot gas needs far more room. It shoves the piston down hard. This happens many times a second.
+
+Rods and gears turn those shoves into the spinning of the wheels.
+
+But most of the heat never reaches the wheels. In a petrol car, only about a quarter of the fuel's energy moves the car. The rest warms the engine and the air.
 - e.g. The bonnet of a car that has just been driven is hot to stand near. That warmth is fuel that did no pushing.
 - e.g. The 'dug-dug-dug' of a motorcycle is the sound of fuel burning in the cylinder, one small bang after another.
 - e.g. A pressure cooker's whistle is lifted by hot steam that needs more room. A steam engine uses the same push.
-### Petrol and diesel come from oil under the ground, made from tiny sea beings of long ago · *defined*
+### Where petrol comes from · *defined*
+**In short:** Petrol and diesel come from oil under the ground, made from tiny sea beings of long ago.
+
 **Definition:** Petrol and diesel are made from petroleum, a thick dark oil found deep underground. Petroleum formed over millions of years from the buried remains of tiny beings that lived in ancient seas. Coal formed from ancient forests. These are called fossil fuels.
 
-Where does petrol come from? Many people think of dinosaurs. The real answer is smaller and stranger. Long before the dinosaurs, and during their time, warm seas were full of tiny floating beings, too small to see. When they died, they sank into the mud. More mud covered them. Over millions of years the layers were squeezed and heated deep underground. The remains slowly turned into a thick dark oil called petroleum, and into gas. Today people drill deep wells to bring up the oil. At a factory called a refinery it is separated into petrol, diesel, kerosene, cooking gas and tar.
+Engines burn petrol and diesel, so where do these come from? Many people think of dinosaurs. The real answer is smaller and stranger.
+
+Picture warm seas full of tiny floating beings, too small to see. This was long before the dinosaurs, and during their time. When they died, they sank into the mud. More mud covered them.
+
+Over millions of years the layers were squeezed and heated deep underground. The remains slowly turned into a thick dark oil called petroleum, and into gas.
+
+Today people drill deep wells to bring up the oil. At a factory called a refinery it is separated into petrol, diesel, kerosene, cooking gas and tar.
 - e.g. India's first oil well was drilled at Digboi in Assam in about 1889, and oil is still pumped there.
 - e.g. Bombay High, an oil field under the sea west of Mumbai, has been worked since the 1970s.
 - e.g. India finds only a small part of the oil it uses. About 85 out of every 100 litres come by ship from other countries.
 - e.g. The black tar on a road is the thickest part of the same oil.
-### Fossil fuel is very old sunlight, and we burn it far faster than it was made · *defined*
+### Fossil fuel and sunlight · *defined*
+**In short:** Fossil fuel is very old sunlight, and we burn it far faster than it was made.
+
 **Definition:** The energy in fossil fuels was first caught from sunlight by living beings millions of years ago. These fuels take millions of years to form, so the amount that can be taken from the Earth is limited.
 
-Those tiny sea beings lived on sunlight, as green plants do today. They caught the Sun's energy and stored it in their bodies. When their remains became oil, the stored energy stayed. So when an engine burns petrol, the heat that comes out is sunlight that fell on a sea millions of years ago. The oil took millions of years to make. People began burning it in large amounts only a century and a half ago. Nobody can make more. That is the first reason to use petrol and diesel carefully. One honest note: science can measure energy exactly, but has no final answer to what energy is.
+Those tiny sea beings also tell us what fuel really is. They lived on sunlight, as green plants do today. They caught the Sun's energy and stored it in their bodies.
+
+When their remains became oil, the stored energy stayed. So when an engine burns petrol, the heat that comes out is sunlight that fell on a sea millions of years ago.
+
+Now count the time. The oil took millions of years to make. People began burning it in large amounts only a century and a half ago. Nobody can make more. That is the first reason to use petrol and diesel carefully.
+
+One honest note: science can measure energy exactly, but has no final answer to what energy is.
 - e.g. The grass a bullock eats caught its sunlight this season. The diesel in a tractor caught its sunlight before there were any people.
 - e.g. A piece of coal sometimes shows the print of a leaf from a forest of about 30 crore years ago.
 - e.g. The world burns about 10 crore barrels of oil every single day. A barrel holds nearly 160 litres.
 - **Geologists such as M. King Hubbert, who warned in 1956 that oil would run short:** The oil that is easy to reach will be used up, and what is left will cost much more to get. He predicted that oil from American wells would begin to fall by about 1970, and it did for several decades.
 - **Economists such as Morris Adelman:** New methods keep finding and reaching more oil. The world will stop burning oil because of the harm it does and because better things replace it, long before the last drop is gone.
-### Burning one litre of petrol puts more than two kilograms of an unseen gas into the air · *defined*
+### Burning and carbon dioxide · *defined*
+**In short:** Burning a litre of petrol puts more than two kilograms of an unseen gas into the air.
+
 **Definition:** When fuel burns, it joins with oxygen from the air and forms carbon dioxide, an invisible gas that traps heat around the Earth. Burning one litre of petrol produces about 2.3 kilograms of carbon dioxide.
 
-Burning does not make the fuel vanish. It joins with a part of the air called oxygen and becomes new gases. The main one is carbon dioxide. You cannot see or smell it. A litre of petrol weighs less than a kilogram, yet burning it makes about 2.3 kilograms of carbon dioxide. The extra weight is oxygen taken from the air. Carbon dioxide spreads through the sky and holds in heat, like a blanket. More of it means a warmer Earth. Exhaust pipes also give out soot and gases that hurt lungs. That is the second reason to save fuel.
+Burning fuel has a second cost, and it is in the air. Burning does not make the fuel vanish. It joins with a part of the air called oxygen and becomes new gases.
+
+The main one is carbon dioxide. You cannot see or smell it.
+
+Now the sum. A litre of petrol weighs less than a kilogram, yet burning it makes about 2.3 kilograms of carbon dioxide. The extra weight is oxygen taken from the air.
+
+Carbon dioxide spreads through the sky and holds in heat, like a blanket. More of it means a warmer Earth. Exhaust pipes also give out soot and gases that hurt lungs. That is the second reason to save fuel.
 - e.g. Look at the edge of a busy road, or under a flyover. A dark grey film there is often soot from exhaust pipes. Look only, and never touch it.
 - e.g. On a busy road your eyes sting. In the open country they do not.
 - e.g. A car that runs 15 kilometres on a litre puts out close to 150 grams of carbon dioxide for every kilometre.
 - **Eunice Foote, an American scientist, in 1856:** She filled glass tubes with different gases and stood them in the sun. The tube of carbon dioxide grew hottest and stayed hot longest. She wrote that an atmosphere of this gas would give the Earth a higher temperature. Her work was forgotten for a hundred and fifty years.
 - **Svante Arrhenius, a Swedish scientist, in 1896:** He worked out how much the Earth would warm if the carbon dioxide in the air doubled. He thought it would take thousands of years and might be pleasant. Burning has grown so fast that the doubling may come in two or three centuries from the 1850s, far sooner than he thought.
-### CNG is a cleaner-burning gas, and Delhi's buses and autos switched to it by 2002 · *defined*
+### CNG and cleaner air · *defined*
+**In short:** CNG burns cleaner than diesel, and Delhi's buses and autos switched to it by 2002.
+
 **Definition:** CNG, compressed natural gas, is mostly a gas called methane, squeezed into strong cylinders. It burns with much less soot than diesel.
 
-Natural gas is found underground, often together with oil. It is squeezed until a great deal fits in a cylinder, and it is then called CNG. Look for a green or yellow auto or bus with 'CNG' painted on it. This gas burns with almost no black smoke. In the 1990s Delhi's air was thick with diesel soot. A lawyer, M. C. Mehta, took the matter to the Supreme Court. Scientists and writers at the Centre for Science and Environment, led by Anil Agarwal and Sunita Narain, gathered the evidence. The court ordered every bus, auto and taxi in Delhi to switch. By the end of 2002 they had.
+Some fuels give out less soot than others. Natural gas is found underground, often together with oil. It is squeezed until a great deal fits in a cylinder, and it is then called CNG.
+
+Look for a green or yellow auto or bus with 'CNG' painted on it. This gas burns with almost no black smoke.
+
+In the 1990s Delhi's air was thick with diesel soot. A lawyer, M. C. Mehta, took the matter to the Supreme Court. Scientists and writers at the Centre for Science and Environment, led by Anil Agarwal and Sunita Narain, gathered the evidence.
+
+The court ordered every bus, auto and taxi in Delhi to switch. By the end of 2002 they had.
 - e.g. A CNG bus pulling away from a stop leaves no black cloud behind.
 - e.g. CNG is still a fossil fuel. Burning it makes carbon dioxide, though somewhat less than petrol or diesel for the same journey.
 - e.g. Mumbai, Ahmedabad, Pune and many other cities now run autos and buses on CNG.
 - **The Centre for Science and Environment, and studies soon after the switch:** Soot and some harmful gases in Delhi's air fell in the first years after 2002. It showed that a city can change its fuel in a few years when it decides to.
 - **Researchers who measured Delhi's air in later years, such as Sarath Guttikunda:** The gain was soon swallowed. The number of private cars and two-wheelers kept rising, and smoke from lorries, dust, factories and burning waste grew as well. A cleaner fuel helps, and it cannot make up for many more vehicles.
-### An electric vehicle has a battery and a motor in place of a fuel tank and an engine · *defined*
+### Electric vehicle · *defined*
+**In short:** An electric vehicle has a battery and a motor in place of a fuel tank and an engine.
+
 **Definition:** An electric vehicle stores electrical energy in a battery. An electric motor uses magnets to turn that energy directly into the spinning of the wheels, without burning anything.
 
-An electric scooter has no fuel tank and no exhaust pipe. It carries a battery, which is a store of electricity like the one in a phone, only far bigger. Wires take the electricity to a motor. Inside a motor, electricity makes magnets push and pull each other, and this turns a rod round and round. Nothing burns, so the motor is quiet and stays fairly cool. It wastes little. More than three-quarters of the battery's energy reaches the wheels. When the battery is empty, it is filled again from a plug. That takes far longer than filling a tank.
+There is another way to move a vehicle, with nothing burning at all. An electric scooter has no fuel tank and no exhaust pipe.
+
+It carries a battery, which is a store of electricity like the one in a phone, only far bigger. Wires take the electricity to a motor. Inside a motor, electricity makes magnets push and pull each other, and this turns a rod round and round.
+
+Nothing burns, so the motor is quiet and stays fairly cool. It wastes little. More than three-quarters of the battery's energy reaches the wheels.
+
+When the battery is empty, it is filled again from a plug. That takes far longer than filling a tank.
 - e.g. Stand beside an electric auto as it starts. You hear a soft whine and no rattle.
 - e.g. A ceiling fan, a mixer and a toy car all have electric motors inside.
 - e.g. India's first electric car, the Reva, was built in Bengaluru in 2001 by Chetan Maini's company.
 - e.g. E-rickshaws, which run on batteries, now carry crores of short rides in Indian towns every day.
-### Electric cars are older than petrol cars, and they lost the first race · *defined*
+### Early electric cars · *defined*
+**In short:** Electric cars are older than petrol cars, and they lost the first race.
+
 **Definition:** Battery-powered carriages were built from the 1830s. In the year 1900 more electric cars than petrol cars were made in the USA.
 
-Most people think the electric car is a new invention. It is older than the petrol car. Inventors built small carriages run by batteries in the 1830s. By 1900 electric taxis worked in New York and London. They were quiet and clean and needed no cranking to start. In that year American factories made more electric cars than petrol cars. They made even more steam cars than either. Then petrol won. Oil was found in huge amounts and became cheap. A petrol tank took a car much farther than the heavy batteries of that time could. For a hundred years the electric car was almost forgotten.
+The electric vehicle may sound new, but it is not. Most people think the electric car is a new invention. It is older than the petrol car.
+
+Inventors built small carriages run by batteries in the 1830s. By 1900 electric taxis worked in New York and London. They were quiet and clean and needed no cranking to start.
+
+In that year American factories made more electric cars than petrol cars. They made even more steam cars than either.
+
+Then petrol won. Oil was found in huge amounts and became cheap. A petrol tank took a car much farther than the heavy batteries of that time could. For a hundred years the electric car was almost forgotten.
 - e.g. Milk was delivered by quiet electric vans in British cities for most of the 1900s.
 - e.g. In 2019 the Nobel Prize in Chemistry went to John Goodenough, Stanley Whittingham and Akira Yoshino. They made the light, strong lithium battery that brought electric vehicles back.
 - e.g. Electric trains never went away. Mumbai's first electric train ran in 1925.
-### Is an electric vehicle clean? It depends on where the electricity comes from and how the battery is made · *debated*
+### Is electric clean? · *debated*
+**In short:** How clean an electric vehicle is depends on where its electricity comes from.
+
 **Definition:** An electric vehicle gives out no exhaust on the road. How clean it is overall depends on how its electricity is made and how its battery is mined and built.
 
-An electric scooter has no smoke coming out of it. But the electricity in its battery was made somewhere. In India about seven units of electricity in every ten come from burning coal at power stations. So some smoke has only moved, from the street to a chimney far away. The battery needs metals such as lithium and cobalt, which are dug from mines. Much of the world's cobalt comes from the Congo in Africa, where some mines are dangerous and children have been found working in them. So is an electric vehicle better? Most careful studies say yes, by a modest amount today and by more in future. Not everyone agrees on how much.
+So is the electric vehicle the answer? Look at where its energy begins. An electric scooter has no smoke coming out of it. But the electricity in its battery was made somewhere.
+
+In India about seven units of electricity in every ten come from burning coal at power stations. So some smoke has only moved, from the street to a chimney far away.
+
+The battery needs metals such as lithium and cobalt, which are dug from mines. Much of the world's cobalt comes from the Congo in Africa, where some mines are dangerous and children have been found working in them.
+
+Most careful studies say an electric vehicle is better, by a modest amount today and by more in future. Not everyone agrees on how much.
 - e.g. An electric scooter charged from solar panels on a roof in the daytime is running on that day's sunlight.
 - e.g. City air gets cleaner where people breathe it, even when the power station still burns coal.
 - **The International Council on Clean Transportation, in a study led by Georg Bieker in 2021:** Counting everything from mine to scrapyard, an electric car in India caused about a fifth to a third less warming gas than a petrol car. The gap will widen as India builds more solar and wind power.
 - **Critics such as the energy writer Vaclav Smil:** Mining, heavy batteries and coal power take away much of the gain. Replacing a billion engines with a billion batteries leaves the real problem, which is too many heavy vehicles.
 - **People who live near the mines, and groups such as Amnesty International in a report of 2016:** The cleaner air of rich cities is paid for by miners and villages elsewhere. A fair change must count their health and their land as well.
-### Fuel from plants: ethanol in petrol, and the argument over food or fuel · *debated*
+### Fuel from plants · *debated*
+**In short:** Fuel can be grown from plants, but then land and water are not used for food.
+
 **Definition:** Ethanol is a liquid fuel made by fermenting the sugar or starch of plants such as sugarcane, maize and rice. In India it is mixed into petrol.
 
-Fuel can be grown. Sugarcane juice is left for tiny beings called yeast to feed on. They turn the sugar into a liquid that burns, called ethanol. Since 2025, about one-fifth of the petrol sold at most Indian pumps has been ethanol. The good side is that the plants caught their sunlight this year, and new plants grow next year. India also buys less oil from abroad. But there is another side. Sugarcane is a very thirsty crop. And land, water and grain used for fuel are not being used for food.
+Electricity is not the only other choice. Fuel can be grown. Sugarcane juice is left for tiny beings called yeast to feed on. They turn the sugar into a liquid that burns, called ethanol.
+
+Since 2025, about one-fifth of the petrol sold at most Indian pumps has been ethanol.
+
+The good side is that the plants caught their sunlight this year, and new plants grow next year. India also buys less oil from abroad.
+
+But there is another side. Sugarcane is a very thirsty crop. And land, water and grain used for fuel are not being used for food.
 - e.g. A sticker on many petrol pumps reads 'E20', meaning 20 parts ethanol in every 100.
 - e.g. Brazil began a national ethanol programme in 1975. Many Brazilian cars now run on ethanol, on petrol, or on any mix of the two.
 - e.g. Rudolf Diesel showed one of his first engines running on groundnut oil at a fair in Paris in 1900.
 - **The Government of India and NITI Aayog, in the ethanol plan of 2021:** Blending ethanol saves foreign money, gives farmers a second buyer for their crop and reduces some harmful exhaust gases.
 - **Water and food researchers, such as the economist Ashok Gulati:** Growing the sugarcane for one litre of ethanol takes thousands of litres of water, in states that are already short of it. Using rice and maize for fuel can push up the price of food for the poor.
 - **Engineers working on ethanol from farm waste:** Ethanol can also be made from straw, husks and stalks left after harvest, which nobody eats. This is harder and costlier today. If it can be made cheaply, the quarrel between food and fuel goes away.
-### A full bus uses far less fuel for each person than a car or scooter · *defined*
+### Fuel for each person · *defined*
+**In short:** A full bus uses far less fuel for each person than a car or a scooter.
+
 **Definition:** Fuel use per person is the fuel a vehicle burns divided by the number of people it carries. A vehicle with many passengers shares its fuel among them.
 
-A city bus is a thirsty machine. It goes only about 4 kilometres on a litre of diesel, while a car goes about 15. So is the car better? Count the people. If the bus carries 50 people, that one litre has moved 50 people 4 kilometres. That is the same as moving one person 200 kilometres. The car with only its driver has moved one person 15 kilometres. The bus is more than ten times better. Fill the car with four people and it improves to 60. Trains and metros do better still. Sharing is the biggest fuel saver there is.
+Whatever the fuel, we can ask how much each person uses. A city bus is a thirsty machine. It goes only about 4 kilometres on a litre of diesel, while a car goes about 15. So is the car better? Count the people.
+
+If the bus carries 50 people, that one litre has moved 50 people 4 kilometres. That is the same as moving one person 200 kilometres.
+
+The car with only its driver has moved one person 15 kilometres. The bus is more than ten times better. Fill the car with four people and it improves to 60.
+
+Trains and metros do better still. Sharing is the biggest fuel saver there is.
 - e.g. A scooter that goes 45 kilometres on a litre and carries two people has moved one person 90 kilometres on that litre.
 - e.g. A school bus with 40 children replaces 40 separate trips by car or scooter.
 - e.g. An empty bus is worse than a car. Sharing saves fuel only when the seats are filled.
-### Ways to save petrol and diesel: fewer trips, shared trips and gentle driving · *defined*
+### Saving petrol and diesel · *defined*
+**In short:** We can save fuel with fewer trips, shared trips and gentle driving.
+
 **Definition:** Saving fuel means getting the same travel done while burning less. It can be done by avoiding engine trips, by sharing vehicles and by using each vehicle carefully.
 
-There are three kinds of saving. First, do not burn fuel at all: walk or cycle for short trips, and do three errands in one outing in place of three. Second, share: take the bus, train or metro, use the school bus, or travel with neighbours going the same way. Third, drive with care. Switch off the engine at a long red light or a railway gate. Keep the tyres pumped up, because soft tyres drag. Drive at a steady 45 to 55 kilometres an hour without sudden racing and braking. Have the engine serviced. Do not carry loads you do not need.
+Counting people shows us the biggest saving, and there are others. There are three kinds of saving.
+
+First, do not burn fuel at all: walk or cycle for short trips, and do three errands in one outing in place of three.
+
+Second, share: take the bus, train or metro, use the school bus, or travel with neighbours going the same way.
+
+Third, drive with care. Switch off the engine at a long red light or a railway gate. Keep the tyres pumped up, because soft tyres drag. Drive at a steady 45 to 55 kilometres an hour without sudden racing and braking. Have the engine serviced. Do not carry loads you do not need.
 - e.g. A car standing with the engine running burns roughly half a litre to one litre of petrol in an hour and goes nowhere.
 - e.g. At a closed railway gate, count how many drivers switch off and how many keep the engine running.
 - e.g. A shop 500 metres away is six or seven minutes on foot. Starting a cold engine for that trip uses extra fuel.
 - e.g. India's Petroleum Conservation Research Association has taught these tips to drivers since 1978.
-### When engines waste less fuel, people often travel more: the saving that gets eaten · *debated*
+### The rebound effect · *debated*
+**In short:** When engines waste less fuel, people often travel more, and the saving gets eaten.
+
 **Definition:** The rebound effect is the tendency for people to use more of something when it becomes cheaper to use. Better engines lower the cost of each kilometre, which can lead to more driving and larger vehicles.
 
-Here is a puzzle. Engines today get much more out of a litre than engines fifty years ago. Yet the world burns more petrol and diesel than ever. How can that be? In 1865 an English thinker, William Stanley Jevons, noticed the same thing with coal. Steam engines had been made far more saving. Coal use went up, not down. Cheaper running meant that people built more engines and used them more. The same has happened on the roads. When each kilometre costs less, people drive farther and buy bigger vehicles. So better machines alone may not save fuel.
+Saving fuel sounds simple, but there is a puzzle. Engines today get much more out of a litre than engines fifty years ago. Yet the world burns more petrol and diesel than ever. How can that be?
+
+In 1865 an English thinker, William Stanley Jevons, noticed the same thing with coal. Steam engines had been made far more saving. Coal use went up, not down. Cheaper running meant that people built more engines and used them more.
+
+The same has happened on the roads. When each kilometre costs less, people drive farther and buy bigger vehicles.
+
+So better machines alone may not save fuel.
 - e.g. Cars sold in India have grown taller and heavier over twenty years, even as their engines improved.
 - e.g. A family that buys a scooter after years of cycling may make trips it never made before.
 - **William Stanley Jevons, in 'The Coal Question', 1865:** It is a confusion of ideas to suppose that using a fuel more efficiently leads to using less of it. The very opposite is the truth. Efficiency makes a fuel more useful, so more is wanted.
 - **Energy researchers such as Steve Sorrell, in a review of 2007:** The rebound is real but usually partial. For cars, something like a tenth to a third of the saving is eaten by extra driving. The rest is a true saving, so better engines are still worth having.
 - **Many economists:** A better engine alone is not enough. Saving comes when it is joined with a limit, such as a fuel tax or fewer parking spaces. Good buses also help, because they make people choose not to drive.
-### City traffic and village traffic are different in number, kind, speed and noise · *defined*
+### City and village traffic · *defined*
+**In short:** City traffic and village traffic differ in number, kind, speed and noise.
+
 **Definition:** Traffic is all the vehicles and people moving on roads. A city has many more vehicles in a small space than a village, and a different mix of them.
 
-Stand at a city crossing for five minutes. You may count hundreds of vehicles: cars, scooters, autos, buses, lorries, perhaps a metro train overhead. There are signals, flyovers, horns, and often a jam. Now stand on a village road. In the same five minutes you may count only about ten. They might be a tractor, a shared auto, two motorcycles, some cycles, a bullock cart and a bus that comes four times a day. People walk in the road and animals cross it. The air is clearer and you can hear birds. But the school, the market or the hospital may be many kilometres away, with few ways to reach them.
+All these vehicles end up on roads, and roads look different in different places. Stand at a city crossing for five minutes. You may count hundreds of vehicles: cars, scooters, autos, buses, lorries, perhaps a metro train overhead. There are signals, flyovers, horns, and often a jam.
+
+Now stand on a village road. In the same five minutes you may count only about ten. They might be a tractor, a shared auto, two motorcycles, some cycles, a bullock cart and a bus that comes four times a day. People walk in the road and animals cross it.
+
+The air is clearer and you can hear birds. But the school, the market or the hospital may be many kilometres away, with few ways to reach them.
 - e.g. India has more than 30 crore registered motor vehicles, and about three in every four are two-wheelers.
 - e.g. In Bengaluru in 2023, a trip of 10 kilometres took about 28 minutes on average. That is a speed of only about 21 kilometres an hour.
 - e.g. In many villages one jeep or shared auto carries schoolchildren, milk cans and vegetable sacks in the same trip.
 - e.g. At harvest time a village road fills with tractors and loaded carts, and for a few weeks it has a rush hour of its own.
 - **City dwellers and city planners:** Cities have many choices: buses every few minutes, metros, taxis, hospitals close by. The price is jams, noise, dirty air and danger in crossing the road.
 - **Village residents and rural researchers:** Village roads are quieter and the air is cleaner. But a sick person may wait hours for a vehicle, and a girl may leave school because it is too far to walk. India's rural roads programme, begun in 2000, was started for this reason.
-### Why jams happen, and why building wider roads often brings them back · *defined*
+### Traffic jams · *defined*
+**In short:** A jam forms when more vehicles use a road than it can carry, and wider roads fill up again.
+
 **Definition:** A traffic jam forms when more vehicles try to use a road than it can carry. A jam can also start with no obstacle at all, when one driver brakes and the drivers behind brake harder.
 
-A road is like a pipe. Only so much can flow through. When too many vehicles enter, they slow and stop. But jams also appear from nothing. In 2008 Yuki Sugiyama and his team in Japan put 22 cars on a circular track and asked the drivers to keep a steady speed. Within minutes one driver slowed a little. The one behind slowed more. Soon a clump of stopped cars was creeping backwards round the circle. What about building a wider road? Studies of many cities found that new road space fills up within a few years. Easier driving brings out more drivers.
+In a city, too many vehicles lead to jams. A road is like a pipe. Only so much can flow through. When too many vehicles enter, they slow and stop.
+
+But jams also appear from nothing. In 2008 Yuki Sugiyama and his team in Japan put 22 cars on a circular track and asked the drivers to keep a steady speed. Within minutes one driver slowed a little. The one behind slowed more. Soon a clump of stopped cars was creeping backwards round the circle.
+
+What about building a wider road? Studies of many cities found that new road space fills up within a few years. Easier driving brings out more drivers.
 - e.g. A jam on a highway often has no accident at its front. It is a wave of braking passing backwards down the line.
 - e.g. After a new flyover opens, traffic moves well for a year or two and then thickens again.
 - e.g. Ants on a busy trail hardly ever jam. In tests reported in 2019, Argentine ants kept moving smoothly even when their bridge was four-fifths full.
 - **Gilles Duranton and Matthew Turner, economists, in a study of American cities in 2011:** Driving rises in step with road building, almost one for one. Building roads to cure jams does not work. Charging for road use at busy hours and running good public transport do.
 - **Road engineers and many city governments:** A growing city does need more roads and bridges, and a new road lets more people travel even if it is full. The jam returns, but more journeys are being made.
 - **Audrey Dussutour and colleagues, who study ants, in 2019:** Ants avoid jams because each ant adjusts to the others. When the trail is crowded they slow slightly, and they stop joining the trail when it is too full. No ant tries to get ahead of the rest.
-### Bullocks, horses and camels who pull carts are workers who tire, feel heat and need rest · *defined*
+### Working animals · *defined*
+**In short:** Bullocks, horses and camels who pull carts are workers who tire, feel heat and need rest.
+
 **Definition:** A draught animal is an animal who pulls or carries loads for people. Indian law limits how long and in what heat such animals may be worked.
 
-A tractor can be left in the sun all day. A bullock cannot. Animals who pull carts are living beings who do a job. They get tired and thirsty. They feel the heat, the weight and the whip. India has a law for them. Rules made in 1965 say a working animal must not be worked for more than nine hours in a day. In the hottest part of a hot day, the animal must rest. An animal who is sick, hurt or too young must not be worked at all. A good cart owner knows each animal's ways and looks after them like a partner.
+Not every vehicle on the road is a machine. Some are pulled by living beings, and they are not like engines. A tractor can be left in the sun all day. A bullock cannot.
+
+Animals who pull carts are living beings who do a job. They get tired and thirsty. They feel the heat, the weight and the whip.
+
+India has a law for them. Rules made in 1965 say a working animal must not be worked for more than nine hours in a day. In the hottest part of a hot day, the animal must rest. An animal who is sick, hurt or too young must not be worked at all.
+
+A good cart owner knows each animal's ways and looks after them like a partner.
 - e.g. At Pongal in Tamil Nadu, on the day called Mattu Pongal, cattle are bathed, their horns are painted and they are fed sweet rice.
 - e.g. A bullock cart with rubber tyres and good bearings is far easier to pull than one with wooden wheels.
 - e.g. Hand-pulled rickshaws, in which a person does this work for other people, still run in parts of Kolkata.
 - **Farmers and cart owners:** A bullock eats straw from the farm, gives dung for the field and goes where no lorry can. For a small farmer the animal is both family and livelihood.
 - **Animal rights thinkers such as Peter Singer, in 'Animal Liberation', 1975:** An animal cannot agree to work and cannot leave. Using another being as an engine is wrong however kindly it is done, now that machines can do the job.
 - **N. S. Ramaswamy, an Indian management teacher who studied animal power from the 1970s:** He counted crores of working animals in India and argued for better carts, harnesses and animal health care. In his view the animals did a large share of the country's haulage and were being ignored.
-### Living travellers carry their own fuel: a small bird can fly for eleven days without landing · *defined*
+### Travellers with their own fuel · *defined*
+**In short:** Living travellers carry their own fuel: a small bird can fly eleven days without landing.
+
 **Definition:** Migrating animals store energy from food as body fat before a long journey and use it up as they travel.
 
-People are not the only ones who make long journeys. A bird called the bar-tailed godwit flies from Alaska to New Zealand and Australia every year. In 2022 a young godwit wearing a tiny tracker flew about 13,500 kilometres in 11 days without landing once. Before leaving, godwits eat until nearly half their body is fat. That fat is their fuel tank. Amur falcons gather in Nagaland every autumn in lakhs. Then they cross the Arabian Sea to Africa without a rest, more than 3,000 kilometres over water. Their long flights are paid for by the fat they stored, as a bus journey is paid for by the fuel in its tank.
+Animals carry loads, and some make journeys of their own. People are not the only ones who travel far.
+
+A bird called the bar-tailed godwit flies from Alaska to New Zealand and Australia every year. In 2022 a young godwit wearing a tiny tracker flew about 13,500 kilometres in 11 days without landing once.
+
+Before leaving, godwits eat until nearly half their body is fat. That fat is their fuel tank.
+
+Amur falcons gather in Nagaland every autumn in lakhs. Then they cross the Arabian Sea to Africa without a rest, more than 3,000 kilometres over water.
+
+Their long flights are paid for by the fat they stored, as a bus journey is paid for by the fuel in its tank.
 - e.g. A monarch butterfly crosses North America on the sugar of flower nectar.
 - e.g. A coconut can float across an ocean on the currents and sprout on a far beach, using no fuel at all.
 - e.g. Before the flight, a godwit's stomach and gut shrink to save weight, as a racing cyclist strips a cycle.
-### Wheels and carts are about 5,500 years old, and Harappan children played with toy carts · *defined*
+### The wheel · *defined*
+**In short:** Wheels and carts are about 5,500 years old, and Harappan children played with toy carts.
+
 **Definition:** The wheel is a round frame that turns on a central rod called an axle. Wheeled carts appear in the records of several regions from about 3500 BCE.
 
-Dragging a load is hard, because the whole underside rubs on the ground. A wheel rolls, so it rubs only at the axle. The oldest signs of wheeled carts are about 5,500 years old. They come from Mesopotamia, from eastern Europe and from the lands north of the Black Sea, at nearly the same time. Nobody knows who was first. In the cities of the Indus valley, at Harappa and Mohenjo-daro, people made small clay carts with solid wheels more than 4,000 years ago. Many seem to have been toys. Bullock carts in Sindh and Punjab kept nearly the same shape into modern times.
+Whatever carries the energy, most vehicles stand on one old invention. Dragging a load is hard, because the whole underside rubs on the ground. A wheel rolls, so it rubs only at the axle.
+
+The oldest signs of wheeled carts are about 5,500 years old. They come from Mesopotamia, from eastern Europe and from the lands north of the Black Sea, at nearly the same time. Nobody knows who was first.
+
+In the cities of the Indus valley, at Harappa and Mohenjo-daro, people made small clay carts with solid wheels more than 4,000 years ago. Many seem to have been toys.
+
+Bullock carts in Sindh and Punjab kept nearly the same shape into modern times.
 - e.g. The stone chariot at Hampi in Karnataka shows how much the wheel meant to its builders. So do the great stone wheels of the Sun temple at Konark in Odisha.
 - e.g. The peoples of ancient Mexico made wheeled toys but used no carts. They had no large animals to pull them and their land was steep.
 - **Katha Upanishad 1.3.3 and 1.3.4:** This old text pictures a person as a chariot, with the body as the vehicle, the senses as the horses and the mind as the reins. Its teachers chose the best vehicle of their day as the picture. The roots page gives the verse in full.
 - **The Ramayana, in its account of the Pushpaka vimana:** The epic describes a flying chariot that went wherever its owner wished. This is a work of imagination, showing that people dreamed of a vehicle with no animals long before one existed. It is not evidence of ancient aircraft.
 - **Archaeologists such as David Anthony, in 2007:** The wheel spread very quickly once it appeared, so its birthplace is hard to pin down. It needed good woodworking tools of metal, and that may be why it appeared when it did.
-### Who is a road for? Most Indians walk, cycle or take the bus, and most road space goes to cars · *debated*
+### Who is a road for? · *debated*
+**In short:** Most Indians walk, cycle or take the bus, yet most road space goes to cars.
+
 **Definition:** Road space is shared among walkers, cyclists, buses, two-wheelers, cars and goods vehicles. How to divide it is a choice that cities argue about.
 
-Look at a city road and ask who uses it. In the 2011 census, about one in three working Indians who travelled to work went on foot or by cycle. Many more took a bus. Only a few went by car. Now look at how the road is built. Most of the width is for motor vehicles. The footpath is narrow, broken or missing. About 1.7 lakh people died on India's roads in 2022, and about one in five were walking. So people ask a fair question. Should a city be built so that cars move fast, or so that people can get about safely?
+We began with what makes a vehicle move. Last, ask who the road is for. Walkers, cyclists, buses, two-wheelers, cars and goods vehicles all want a share of it.
+
+In the 2011 census, about one in three working Indians who travelled to work went on foot or by cycle. Many more took a bus. Only a few went by car.
+
+Now look at how the road is built. Most of the width is for motor vehicles. The footpath is narrow, broken or missing. About 1.7 lakh people died on India's roads in 2022, and about one in five were walking.
+
+So people ask a fair question. Should a city be built so that cars move fast, or so that people can get about safely?
 - e.g. Chennai adopted a policy in 2014 that put walking and cycling first, and rebuilt many footpaths wide enough for a wheelchair.
 - e.g. Count the footpath on your own street. Is it wide enough for two people to pass? Is there a slope at the kerb?
 - e.g. On 'Raahgiri' days in Gurugram, Bhopal and other cities, a road is closed to motor vehicles for a morning. People walk, skate and play on it.
