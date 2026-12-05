@@ -83,7 +83,7 @@
   },
   {
    "term": "Hot and packed close",
-   "concept": "Squeeze something and it gets hotter. So the early, packed-close universe was very hot.",
+   "concept": "Squeezing makes things hotter, so the packed-close early universe was very hot.",
    "status": "defined",
    "definition": "When a gas or a glow of light is squeezed into a smaller space, its temperature rises. When it expands, its temperature falls. So the early, closely packed universe was very hot.",
    "description": "Counting backwards gave us a universe packed close. What was it like then?\n\nPump up a cycle tyre and the pump gets hot, because you squeezed the air. Let air rush out of the tyre and it feels cool. The universe follows the same rule.\n\nToday the space between galaxies is very cold. Count backwards, and everything is closer together and hotter. When the part we can see was a thousand times smaller across, it was about a thousand times hotter.\n\nWhen the universe was one second old, its temperature was about 1,000 crore degrees. Nothing we know as ordinary matter could hold together in that heat. There were only the tiniest particles and light.",
@@ -181,7 +181,9 @@
    "status": "defined",
    "definition": "The cosmic microwave background has the same mix of wavelengths as the glow of a perfectly even hot body at 2.725 degrees above absolute zero.",
    "description": "The old light was found. Is it exactly the light the theory expects?\n\nA hot piece of iron glows with a particular mix of colours that depends only on its temperature. If the old light really came from a hot, even fog, it should have exactly that kind of mix.\n\nIn 1989 a satellite called COBE was launched to check. John Mather showed the first results to a hall of astronomers in January 1990. The measured points lay so exactly on the predicted curve that the audience stood up and clapped.",
-   "examples": [],
+   "examples": [
+    "John Mather and George Smoot received a Nobel Prize in 2006 for this measurement of the glow and for the ripples found next."
+   ],
    "perspectives": [],
    "one_view": "The shape of the glow is one of the most exact measurements in all of science, and no other explanation has matched it as well. A rival explanation is given in a later card.",
    "art": "A smooth hill-shaped curve with small dots lying exactly on it, and a hall of people standing and clapping.",
@@ -195,8 +197,7 @@
    "description": "The glow matched the sums. In 1992 the same satellite found something else: the glow is not perfectly even.\n\nOn the sky map, some patches are a little hotter and some a little colder. The differences are tiny.\n\nA thicker patch has slightly stronger gravity, so it pulls in more gas. These patches are where galaxies began, as the examples below show.",
    "examples": [
     "One part in a lakh is like a difference of one millimetre in the height of a 100-metre hill.",
-    "Those slightly thicker patches had slightly stronger gravity. Over crores of years they pulled in more and more gas and became galaxies and clusters of galaxies. Without the ripples there would be no stars and no us.",
-    "John Mather and George Smoot received a Nobel Prize in 2006 for these two measurements."
+    "Those slightly thicker patches had slightly stronger gravity. Over crores of years they pulled in more and more gas and became galaxies and clusters of galaxies. Without the ripples there would be no stars and no us."
    ],
    "perspectives": [],
    "one_view": "That the old light has ripples of one part in a lakh is measured and agreed.",

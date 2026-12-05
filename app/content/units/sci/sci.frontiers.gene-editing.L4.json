@@ -26,7 +26,7 @@
    "concept": "DNA is the long molecule in every cell, written in four letters.",
    "status": "defined",
    "definition": "DNA is the long molecule in every cell that carries a living being's instructions, written in four chemical letters.",
-   "description": "This lesson is about changing genes, so we start with what genes are made of.\n\nPicture a very long ribbon inside every cell, with a row of beads along it. Each bead is one of four letters, which we call A, T, G and C. Reading the ribbon is like reading a recipe book written with only four letters.\n\nThe ribbon is very long. A rice plant has about 40 crore letters in one set of DNA. A human has about 300 crore.",
+   "description": "This lesson is about changing genes, so we start with what genes are made of.\n\nPicture a very long ribbon inside every cell, with a row of beads along it. Each bead is one of four letters, which we call A, T, G and C. Reading the ribbon is like reading a recipe book written with only four letters.\n\nThe ribbon is very long. A rice plant has about 40 crore letters in one set of DNA. A human has 300 crore.",
    "examples": [
     "A change of one single letter in the DNA is the difference between typical red blood cells and the curved cells of sickle cell disease."
    ],
@@ -118,7 +118,7 @@
    "concept": "Nature moves genes between species too, even into the sweet potato.",
    "status": "defined",
    "definition": "Some bacteria naturally insert pieces of their own DNA into the DNA of plants. Genes also pass between species of bacteria, and sometimes into animals.",
-   "description": "So far, genes passed from parent to young, with changes along the way. Nature has another trick.\n\nFor a long time biologists thought a gene could only pass from parent to young. Then a soil bacterium, Agrobacterium, showed otherwise. These bacteria enter a wound in a plant and make the plant grow a lump. In 1977 Mary-Dell Chilton and her team in the United States proved how. The bacterium cuts out a piece of its own DNA and stitches it into the plant's DNA.\n\nIn 2015 Tina Kyndt in Belgium read the DNA of nearly 300 kinds of cultivated sweet potato. Every one carried genes from Agrobacterium, put there long ago with no human help. People had been eating a naturally gene-altered crop all along.",
+   "description": "So far, genes passed from parent to young, with changes along the way. Nature has another trick.\n\nFor a long time biologists thought a gene could only pass from parent to young. Then a soil bacterium, Agrobacterium, showed otherwise. These bacteria enter a wound in a plant and make the plant grow a lump. In 1977 Mary-Dell Chilton and her team in the United States proved how. The bacterium cuts out a piece of their own DNA and stitches the piece into the plant's DNA.\n\nIn 2015 Tina Kyndt in Belgium read the DNA of nearly 300 kinds of cultivated sweet potato. Every one carried genes from Agrobacterium, put there long ago with no human help. People had been eating a naturally gene-altered crop all along.",
    "examples": [
     "Scientists learned to remove the bacterium's lump-making genes and put a chosen gene in their place. Agrobacterium became the main tool for adding genes to plants.",
     "Bacteria pass genes to unrelated bacteria so often that the family tree of bacteria looks partly like a net.",
@@ -134,7 +134,7 @@
    "concept": "Genetic engineering moves a chosen gene from one living being into another.",
    "status": "defined",
    "definition": "Genetic engineering means cutting a chosen gene out of one living being's DNA and joining it into another's, so that the second can make something new.",
-   "description": "Nature moves genes between species. In 1973 scientists learned to do it on purpose.\n\nBacteria defend themselves against viruses with proteins that cut DNA at exact spots. Scientists learned to use these proteins as tools. In 1973 Stanley Cohen and Herbert Boyer in California cut a gene from one bacterium. They joined it into a small ring of DNA in another. The second bacterium read the new gene as if the gene were their own. The next year they did the same with a gene from a frog.\n\nThis alarmed scientists themselves. In February 1975, about 140 of them met at Asilomar in California. They agreed on safety rules before going further, such as using weakened bacteria that cannot live outside a laboratory.",
+   "description": "Nature moves genes between species. In 1973 scientists learned to do it on purpose.\n\nBacteria defend themselves against viruses with proteins that cut DNA at exact spots. Scientists learned to use these proteins as tools. In 1973 Stanley Cohen and Herbert Boyer in California cut a gene from one bacterium. They joined it into a small ring of DNA in another. The second bacterium read the new gene as if the gene were their own. The next year they did the same with a gene from a frog.\n\nThis alarmed scientists themselves. In February 1975, 140 of them met at Asilomar in California. They agreed on safety rules before going further, such as using weakened bacteria that cannot live outside a laboratory.",
    "examples": [
     "The first gene-altered plants, tobacco and petunia, were made in 1983 by several teams, including Mary-Dell Chilton's.",
     "Critics note that the Asilomar meeting was nearly all scientists. Farmers, patients and the public were not in the room."
@@ -338,7 +338,8 @@
    "definition": "Cas9 carries a guide of about 20 letters and cuts the DNA where those 20 letters match.",
    "description": "We know Cas9 cuts where a guide matches. How does it find one place among billions of letters?\n\nThe guide is a short strand of RNA, a chemical cousin of DNA, 20 letters long. Cas9 slides along the DNA, opening it a little at a time, and tests for a match.\n\nWhy 20? With 4 letters to choose from, there are more than a lakh crore different 20-letter sequences. That is far more than the 300 crore letters of human DNA. So a well-chosen guide usually matches only one place.\n\nThis is a simplified picture. Real Cas9 also needs a short extra signal next to the place, which this lesson leaves out.",
    "examples": [
-    "In the Guide Length Test, a guide of 2 letters matches many places on a strip of 240 letters, and a guide of 5 letters usually matches one or none."
+    "In the Guide Length Test, a guide of 2 letters matches many places on a strip of 240 letters.",
+    "In the same test, a guide of 5 letters usually matches one or none."
    ],
    "perspectives": [],
    "one_view": "The mechanism of how Cas9 finds its place is measured in detail.",
@@ -362,10 +363,10 @@
   },
   {
    "term": "Edited or genetically modified?",
-   "concept": "A GM plant carries a foreign gene. An edited plant has only its own letters changed.",
+   "concept": "A GM plant carries a foreign gene. An edited plant has only some of its own DNA letters changed.",
    "status": "debated",
    "definition": "A transgenic or 'GM' plant carries a gene added from another species. A gene-edited plant has had some letters of the plant's own DNA changed, with nothing foreign left behind.",
-   "description": "Bt cotton holds a gene from a bacterium. A gene-edited rice has only had a few of its own letters changed or removed, as a natural mutation might do. Should the law treat them alike?\n\nCountries disagree. In 2018 Europe's highest court ruled that edited crops fall under the strict GM rules. Japan and the United States regulate them lightly.\n\nIn 2022 India exempted edited plants that carry no foreign DNA from the GM rules. In May 2025 India announced its first two gene-edited rice varieties, developed at public institutes in Hyderabad and Delhi. The government said they give more grain and need less water. Critics asked for the safety data to be made public.",
+   "description": "Bt cotton holds a gene from a bacterium. A gene-edited rice has only had a few letters of the plant's own DNA changed or removed, as a natural mutation might do. Should the law treat them alike?\n\nCountries disagree. In 2018 Europe's highest court ruled that edited crops fall under the strict GM rules. Japan and the United States regulate them lightly.\n\nIn 2022 India exempted edited plants that carry no foreign DNA from the GM rules. In May 2025 India announced its first two gene-edited rice varieties, developed at public institutes in Hyderabad and Delhi. The government said they give more grain and need less water. Critics asked for the safety data to be made public.",
    "examples": [
     "A tomato edited to hold more of a calming natural substance has been sold in Japan since 2021.",
     "No laboratory test can always tell a small edit from a natural mutation, which makes labelling hard to enforce."
@@ -450,8 +451,16 @@
    "examples": [
     "The children born in 2018 are reported to be healthy. Their privacy is protected, and little else is known."
    ],
-   "perspectives": [],
-   "one_view": "That scientists around the world condemned the 2018 work, for reasons of safety, benefit and consent, is on record.",
+   "perspectives": [
+    {
+     "who": "Most scientific academies, in statements from 2015 onwards",
+     "explanation": "Inheritable editing is not yet safe enough and should not be done now. It might be considered one day for serious diseases, if safety is proved and society broadly agrees."
+    },
+    {
+     "who": "Disability-rights writers such as Rosemarie Garland-Thomson, and many deaf people and people with dwarfism",
+     "explanation": "Who decides which bodies need correcting? Many lives that others call defective are good lives. Editing them out would tell people living now that they should not exist."
+    }
+   ],
    "art": "Two newborn cots with a closed door between them and a courtroom scale beside them.",
    "context": "This card tells the 2018 case that showed why inheritable editing is not allowed."
   },
