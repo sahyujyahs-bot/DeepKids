@@ -63,150 +63,336 @@
 - **Galaxy**: A huge family of billions of stars held together by gravity. Our own galaxy is called the Milky Way. *e.g.* On a very dark night, far from city lights, the pale band across the sky is our own galaxy seen from the inside.
 
 ## Explanations
-### A magnet moves a steel clip without touching it · *defined*
+### Force across a gap · *defined*
+**In short:** A magnet can pull a steel clip without touching it.
+
 **Definition:** A non-contact force is a force that acts on a thing across a gap, with nothing touching the thing.
 
-Tie a steel paper clip to a thread and tape the thread to a table. Hold a magnet a little above the clip. The clip rises and strains towards the magnet, and the thread goes tight. You can pass a finger through the gap between them. Nothing you can see or feel joins the two. Yet the magnet attracts the clip, which means the magnet pulls the clip towards itself. A force that works across a gap like this is called a non-contact force. Most forces you meet are contact forces: a hand on a door, a foot on a ball, a rope on a bucket.
+Start with something you can try. Tie a steel paper clip to a thread and tape the thread to a table. Hold a magnet a little above the clip.
+
+The clip rises and strains towards the magnet, and the thread goes tight. You can pass a finger through the gap between them. Nothing you can see or feel joins the two. The magnet attracts the clip, which means it pulls the clip towards itself.
+
+This kind of pull is called a non-contact force. Most forces you meet are contact forces: a hand on a door, a foot on a ball, a rope on a bucket. This lesson is about the pulls that need no touch.
 - e.g. A fridge magnet holds a paper to a steel door, pulling through the paper.
 - e.g. A magnet under a table can drag a steel pin across the table top.
 - e.g. Two magnets with like ends facing push each other apart before they touch. This is called repelling.
-### Three forces work across a gap: magnetic, electric and gravity · *defined*
+### Magnetic, electric, gravity · *defined*
+**In short:** Magnets, rubbed plastic and the Earth all pull across empty space.
+
 **Definition:** The magnetic force, the electric force and gravity all act without contact. Gravity is the attraction between any two things that have mass.
 
-The magnet is not alone. Rub a plastic comb on dry hair and hold the comb near scraps of paper. The scraps jump up to the comb before the comb touches them. That is the electric force. Now drop a lime. The Earth pulls the lime down, and no string joins them. That is gravity. Mass is the amount of matter in a thing. So three forces of everyday life cross empty-looking space. A magnet attracts only a few materials, such as iron and steel. Gravity attracts everything.
+The magnet is not alone. Two more everyday forces also cross a gap.
+
+Rub a plastic comb on dry hair and hold it near scraps of paper. The scraps jump up to the comb before it touches them. This is the electric force, which comes from a property of things called electric charge.
+
+Now drop a lime. The Earth pulls the lime down, and no string joins them. This is gravity. Mass is the amount of matter in a thing.
+
+So three forces of everyday life cross empty-looking space. A magnet attracts only a few materials, such as iron and steel. Gravity attracts everything.
 - e.g. A rubbed balloon sticks to a wall, held by the electric force.
 - e.g. The Earth's gravity holds the Moon, about 3,84,000 kilometres away.
 - e.g. The Sun's gravity holds the Earth from about 15 crore kilometres away.
-### The pull grows weaker as the gap grows · *defined*
-**Definition:** A non-contact force is strongest close to its source and weaker farther away. For gravity, twice the distance from the centre gives one quarter of the pull.
+### Pull and distance · *defined*
+**In short:** The farther the gap, the weaker the pull.
 
-Lift the magnet slowly away from the hanging clip. At some height the clip drops. The pull did not stop there. It only became smaller than the clip's weight. Gravity weakens with distance too, by an exact rule. Measure from the centre of the Earth. At twice that distance, the pull is one quarter. At three times, it is one ninth. The space station flies about 400 kilometres up, which is only a little farther from the centre. So gravity there is still nearly nine-tenths as strong as on the ground. A small magnet's pull fades far more quickly than that.
+**Definition:** A non-contact force is strongest close to its source and weaker farther away.
+
+Now ask how far a pull can reach. Lift the magnet slowly away from the hanging clip. At some height the clip drops.
+
+The pull did not stop there. It only became smaller than the Earth's pull on the clip. A small magnet's pull fades very quickly as the gap grows.
+
+The nearer you are to the source, the stronger the pull. That is the first rule about pulls across a gap.
 - e.g. A magnet that lifts a clip from 2 cm away may not stir the same clip from 6 cm.
+### Gravity and distance · *defined*
+**In short:** Twice as far from the Earth's centre gives a quarter of the pull.
+
+**Definition:** For gravity, twice the distance from the centre gives one quarter of the pull.
+
+Gravity weakens with distance too, but by an exact rule. Forces are counted in a unit called the newton.
+
+Measure from the centre of the Earth. At twice that distance, the pull is one quarter. At three times, it is one ninth.
+
+Now a sum. The space station flies about 400 kilometres up, which is only a little farther from the centre. So gravity there is still nearly nine-tenths as strong as on the ground.
+
+A small magnet's pull fades far more quickly than that.
 - e.g. On the ground the Earth pulls each kilogram with about 9.8 newtons. At the space station's height the pull is about 8.7 newtons.
 - e.g. At the Moon's distance, 60 times farther from the Earth's centre, the Earth's pull on each kilogram is 3,600 times weaker than on the ground.
-### Paper, water and your finger do not stop a magnet, and nothing known stops gravity · *defined*
+### What blocks a pull · *defined*
+**In short:** Most things let a magnet's pull through, and nothing blocks gravity.
+
 **Definition:** Most materials let a magnetic pull pass through them. Iron and steel can lead the pull away. No material is known to block gravity.
 
-Slide a sheet of paper into the gap under the magnet. The clip stays up. Try cloth, a plastic lid, a leaf, your finger. The clip still stays up. Now slide in a steel lid or a steel spoon. Often the clip drops. Steel does not swallow the pull. It gathers the pull into itself and leads it away from the clip. Gravity is stricter still. Nobody has found any material that weakens gravity behind it. You weigh the same under a concrete roof, under water and in a deep mine, apart from tiny changes that come from the rock around you.
+If a pull crosses a gap, can something in the gap stop it? Slide a sheet of paper into the gap under the magnet. The clip stays up. Try cloth, a plastic lid, a leaf, your finger. It still stays up.
+
+Now slide in a steel lid or a steel spoon. Often the clip drops. Steel does not swallow the pull. It gathers the pull into itself and leads it away from the clip.
+
+Gravity is stricter still. Nobody has found any material that weakens gravity behind it. You weigh the same under a concrete roof, under water and in a deep mine, apart from tiny changes from the rock around you.
 - e.g. A magnet can move a steel pin at the bottom of a plastic tumbler of water.
 - e.g. Engineers wrap delicate instruments in a nickel and iron metal to guide magnetic pulls around them.
 - e.g. In a total solar eclipse the Moon stands between the Sun and us. Gravity meters used then have shown no sign that the Moon blocks the Sun's pull.
-### Many languages named the magnet 'the stone that loves' · *defined*
+### Lodestone and its names · *defined*
+**In short:** Many languages named the magnet 'the stone that loves'.
+
 **Definition:** A lodestone is a natural rock that is a magnet. People in many lands knew lodestones more than two thousand years ago and explained their pull in different ways.
 
-People met this puzzle long ago, through a black rock called lodestone, which attracts iron. In Sanskrit one name for it is ayaskanta, which means 'beloved of iron'. An old Chinese name means 'loving stone'. The French word for a magnet, aimant, also means 'loving'. The Greek thinker Thales, about 600 BCE, is reported to have said that the stone has a soul, because the stone moves iron. In India, the Vaisheshika thinkers listed the needle's move towards the lodestone among things caused by adrishta. Adrishta means 'the unseen'. They were honest: they named the cause as not yet seen.
+People met this puzzle long ago, and their answers show how many ways there are to wonder about it.
+
+The puzzle came through a black rock called lodestone, which attracts iron. In Sanskrit one name for it is ayaskanta, which means 'beloved of iron'. An old Chinese name means 'loving stone'. The French word for a magnet, aimant, also means 'loving'.
+
+The Greek thinker Thales, about 600 BCE, is reported to have said that the stone has a soul, because the stone moves iron. In India, the Vaisheshika thinkers listed the needle's move towards the lodestone among things caused by adrishta, 'the unseen'. They were honest: they named the cause as not yet seen.
 - e.g. The Tamil word for a magnet, kaantham, comes from the same root as the Sanskrit name.
 - e.g. In China, Shen Kuo wrote in about 1088 CE that a needle rubbed with lodestone points south. He also noticed that it points a little away from true south.
 - **Thales of Miletus, about 600 BCE, as reported later by Aristotle:** Whatever moves another thing by itself must be alive in some way. So the lodestone has a soul.
 - **The Vaisheshika school of India, in the Vaisheshika Sutra:** Some motions have causes we can see, like a hand throwing. The needle's motion towards the lodestone has a cause that is real but unseen.
 - **William Gilbert, in his book 'On the Magnet', in 1600:** Stop guessing and test. He shaped lodestone into a small ball, moved a compass needle over it, and showed that the whole Earth acts as one great magnet.
-### Before Newton, Brahmagupta and Bhaskara said that the Earth attracts · *defined*
+### The Earth attracts · *defined*
+**In short:** Brahmagupta and Bhaskara said the Earth attracts, before Newton.
+
 **Definition:** Indian astronomers wrote that things fall because the Earth attracts them, many centuries before Newton gave the rule for how strong the attraction is.
 
-Why does a lime fall? For a long time the usual answer in Europe was that heavy things seek their natural place, the centre of the world. In India, Brahmagupta wrote in 628 CE that bodies fall towards the Earth because it is in the nature of the Earth to attract them. He compared this with water, whose nature is to flow. In about 1150 CE, Bhaskara the second wrote that the Earth has a power of attraction, and draws heavy things in the sky towards itself. Neither gave a rule for how the pull changes with distance. Neither linked the falling lime to the Moon. Newton did both, in 1687.
+The lodestone is one pull. What about the pull that brings a lime down? Why does a lime fall?
+
+For a long time the usual answer in Europe was that heavy things seek their natural place, the centre of the world.
+
+In India, Brahmagupta wrote in 628 CE that bodies fall towards the Earth because it is in the nature of the Earth to attract them. He compared this with water, whose nature is to flow.
+
+In about 1150 CE, Bhaskara the second wrote that the Earth has a power of attraction, and draws heavy things in the sky towards itself. Neither gave a rule for how the pull changes with distance. Neither linked the falling lime to the Moon. Newton did both, in 1687.
 - e.g. Brahmagupta worked at Bhillamala, in what is now Rajasthan. Scholars still argue about where Bhaskara the second was born. Many place his home near Patan in Maharashtra, some say Beed, and some older books name places in Karnataka.
 - **Writers who say that India discovered gravity before Newton:** The idea that the Earth attracts is clearly stated, about a thousand years before Newton, and deserves credit.
 - **Historians of science such as those who study Brahmagupta's and Bhaskara's texts:** The credit is real, and so is the limit. Saying that the Earth attracts is one step. A rule with numbers, which also explains the Moon and the planets, is another step, and that step was Newton's.
-### Newton gave the rule for gravity and admitted he could not say how it crosses space · *defined*
+### Newton and action at a distance · *defined*
+**In short:** Newton gave the rule for gravity and admitted he could not say how it crosses space.
+
 **Definition:** Action at a distance is the idea that one thing acts on another far away with nothing in between. Newton's law of gravity worked this way, and Newton himself did not believe it could be the full story.
 
-In 1687 Isaac Newton published a rule for gravity that matched falling apples, the Moon and the planets. But his rule had the Sun pulling the Earth across 15 crore kilometres of nothing, at once. In a letter to the scholar Richard Bentley, Newton wrote that such action across empty space, with nothing passing between, seemed to him a great absurdity. Later he wrote that he would make no guess about the cause. Other thinkers attacked the rule for this. The rule worked so well that, for about 150 years, most scientists stopped asking the question.
+Newton's rule is the next step. In 1687 Isaac Newton published a rule for gravity that matched falling apples, the Moon and the planets.
+
+But picture what it says. The Sun pulls the Earth across 15 crore kilometres of nothing, at once. Thinkers call this action at a distance.
+
+In a letter to the scholar Richard Bentley, Newton wrote that such action across empty space, with nothing passing between, seemed to him a great absurdity. Later he wrote that he would make no guess about the cause.
+
+Other thinkers attacked the rule for this. The rule worked so well that, for about 150 years, most scientists stopped asking the question.
 - e.g. Using Newton's rule, Urbain Le Verrier and John Couch Adams worked out where an unseen planet must be. Neptune was found there in 1846.
 - **René Descartes, in the 1640s:** Empty space cannot exist. Space is full of unseen matter that swirls like water, and these whirlpools carry the planets round. Every push is by touch.
 - **Gottfried Leibniz, about 1715:** A pull across nothing is a return to magic. A real explanation must show what passes between the two things.
 - **Isaac Newton, in the second edition of his 'Principia', 1713:** The rule describes how gravity acts, and it agrees with the sky. He had not found the cause, and he would not invent one.
-### A field is a map of the pull at every point in space · *defined*
+### Field · *defined*
+**In short:** A field is a map of the pull at every point in space.
+
 **Definition:** A field gives, for each point in space, the direction and the strength of the force that a small test thing would feel if placed there.
 
-Michael Faraday, a bookbinder's apprentice in London who became a great experimenter, offered a new picture in the 1830s and 1840s. A magnet changes the space around itself. At every point near the magnet, the space carries a direction and a strength. A clip placed at that point feels a pull that way, that hard. Faraday called this condition of space a field. So the magnet does not reach out to the far clip. The magnet makes a field, and the clip meets the field where the clip is. Physicists use the word 'field' with confidence. Yet science has no final answer to what a field is made of, or whether it is made of anything.
+The puzzle of the gap got a new answer in the 1830s and 1840s. Michael Faraday, a bookbinder's apprentice in London who became a great experimenter, offered a new picture.
+
+Picture a magnet changing the space around itself. At every point near the magnet, the space carries a direction and a strength. A clip placed at that point feels a pull that way, that hard.
+
+Faraday called this condition of space a field. So the magnet does not reach out to the far clip. It makes a field, and the clip meets the field where the clip is.
+
+Physicists use the word 'field' with confidence. Yet science has no final answer to what a field is made of, or whether it is made of anything.
 - e.g. A weather map of wind is a field too: at each place there is a wind direction and a wind speed.
 - e.g. Around a bar magnet, the field at a spot 1 cm from an end is far stronger than at a spot 5 cm away.
 - **Michael Faraday, from the 1830s:** The field is a real state of space. He trusted this because he could see iron filings arrange themselves along curved lines, and because the curves made correct predictions.
 - **Many mathematicians of Faraday's time, such as Wilhelm Weber:** The curved lines are a vague picture. Newton-style sums of pulls between distant points give exact answers and need no such thing in between.
-### Field lines are a drawing of the field, and the drawing has limits · *defined*
+### Field lines · *defined*
+**In short:** Field lines are a drawing of the field, and the drawing has limits.
+
 **Definition:** A field line is a curve drawn so that, at every point on it, it runs along the direction of the field. Where the lines are drawn close together, the field is strong.
 
-Scatter iron filings on a card over a magnet and tap the card. The filings line up in curves from one end of the magnet to the other. Each tiny filing becomes a small magnet and turns to point along the field. We draw these curves as field lines. Crowded lines mean a strong field. Spread lines mean a weak one. But there is no fixed number of lines, and no empty space between them. The field is at every point, also between the lines we chose to draw. The lines are our picture of the field, in the same way that height lines on a map are our picture of a hill.
+How can we see a field? Scatter iron filings on a card over a magnet and tap the card. The filings line up in curves from one end of the magnet to the other.
+
+Each tiny filing becomes a small magnet and turns to point along the field. We draw these curves as field lines. Crowded lines mean a strong field. Spread lines mean a weak one.
+
+But there is no fixed number of lines, and no empty space between them. The field is at every point, also between the lines we chose to draw. The lines are our picture of the field, in the same way that height lines on a map are our picture of a hill.
 - e.g. A small compass moved round a magnet turns to follow the same curves, one point at a time.
 - e.g. At the two ends of a bar magnet, called the poles, the lines crowd together, and that is where clips cling most.
-### The Earth has a magnetic field, made deep inside, and it slowly moves · *defined*
+### Gravity field · *defined*
+**In short:** Gravity has a field too: about 9.8 newtons on each kilogram near the ground.
+
+**Definition:** A gravity field gives, for each point, the direction and strength of the pull on each kilogram placed there. Near the Earth's surface it is about 9.8 newtons on each kilogram, pointing to the centre of the Earth.
+
+The field idea works for gravity too. Around the Earth, every point has a direction, towards the centre of the Earth, and a strength.
+
+The strength is a number of newtons for each kilogram. At ground level each kilogram feels about 9.8 newtons. On the Moon's surface, the Moon's field pulls each kilogram with about 1.6 newtons.
+
+So one field gives a number at every point. Satellites measure these numbers all around the Earth.
+- e.g. Geologists carry very exact gravity meters over the land to find dense ores and hidden hollows underground.
+### Bumps in gravity · *defined*
+**In short:** Gravity is a little uneven, and the Indian Ocean has the deepest dip.
+
+**Definition:** The Earth's gravity field is slightly uneven. Its deepest dip lies in the Indian Ocean, south of Sri Lanka. There the sea surface sits about 100 metres lower than the average shape of the Earth.
+
+The gravity field is not perfectly smooth. The Earth's field is slightly uneven, because rock is not spread evenly inside.
+
+Satellites have mapped these bumps and dips. The biggest dip on the whole planet lies in the Indian Ocean, south of Sri Lanka.
+
+The bumps are tiny, yet real. You weigh very slightly differently from place to place.
+- e.g. You weigh very slightly less in Kanyakumari than in Delhi. This is partly because the spinning Earth bulges at the equator, and partly because of what lies below.
+- e.g. In 2023 Debanjan Pal and Attreyee Ghosh of the Indian Institute of Science in Bengaluru proposed a cause. Their models say hot, light rock rises from deep under Africa and spreads under the Indian Ocean. This helps make the dip.
+### Earth's magnetic field · *defined*
+**In short:** The Earth is a huge, weak magnet, and its field slowly moves.
+
 **Definition:** The Earth acts as a huge, weak magnet. Its magnetic field is made by liquid iron moving in the outer core, and it reaches far out into space.
 
-A compass needle is a small magnet that is free to turn. Anywhere on Earth, the needle turns to line up with the Earth's magnetic field. This field is made about 3,000 kilometres under your feet, where liquid iron flows in the Earth's outer core. At the surface the field is weak, about a hundred times weaker than the field at the face of a fridge magnet. It is also restless. The north magnetic pole has been drifting from Canada towards Siberia by tens of kilometres a year. Old lava holds a record of the field. It shows that the field has flipped many times, north for south. The last full flip was about 7.7 lakh years ago.
+Gravity is one field of the Earth. The Earth has a magnetic one too.
+
+A compass needle is a small magnet that is free to turn. Anywhere on Earth, the needle turns to line up with the Earth's magnetic field. This field is made about 3,000 kilometres under your feet, where liquid iron flows in the Earth's outer core.
+
+At the surface the field is weak, about a hundred times weaker than the field at the face of a fridge magnet. It is also restless. The north magnetic pole has been drifting from Canada towards Siberia by tens of kilometres a year.
+
+Old lava holds a record of the field. It shows that the field has flipped many times, north for south. The last full flip was about 7.7 lakh years ago.
 - e.g. India has measured the Earth's magnetic field for over 180 years, first at Colaba in Mumbai and later at Alibag nearby.
 - e.g. The Earth's field turns aside most of the solar wind, a stream of charged particles from the Sun. Where particles do reach the air near the poles, the sky glows. These glows are called auroras.
 - e.g. In May 2024, during a strong solar storm, a red glow of this kind was photographed from Hanle in Ladakh.
-### Turtles, birds and bacteria sense the Earth's magnetic field · *debated*
-**Definition:** Magnetoreception is the sensing of magnetic fields by a living being. Many animals and some bacteria have this sense. How most animals do it is still argued.
+### Animals that sense the field · *defined*
+**In short:** Turtles, birds and bacteria sense the Earth's magnetic field.
 
-People need a compass to sense the Earth's field. Many other beings sense the field with their own bodies. Young sea turtles, tested in tanks ringed with wire coils, change their swimming direction when the field around them is changed. Robins in a cage hop towards their travel direction, and turn when the field is turned. Some bacteria grow a chain of tiny magnetic crystals inside their one-celled bodies and swim along the field lines. For the bacteria the working is clear. For birds and turtles, scientists agree that they sense the field, and disagree on the sensor.
-- e.g. Salvatore Bellini in Italy described magnet-following bacteria in 1963. His reports reached only a few Italian universities and were not printed until 2009. Richard Blakemore found them again in 1975 and is usually given the credit.
+**Definition:** Magnetoreception is the sensing of magnetic fields by a living being. Many animals and some bacteria have this sense.
+
+People need a compass to sense the Earth's field. Many other beings sense the field with their own bodies.
+
+Young sea turtles, tested in tanks ringed with wire coils, change their swimming direction when the field around them is changed. Robins in a cage hop towards their travel direction, and turn when the field is turned.
+
+Some bacteria grow a chain of tiny magnetic crystals inside their one-celled bodies and swim along the field lines. For the bacteria the working is clear. For birds and turtles, the sensor is the open question.
+- e.g. Salvatore Bellini in Italy described magnet-following bacteria in 1963. His reports reached only a few universities and were not printed until 2009. Richard Blakemore found the bacteria again in 1975 and is usually given the credit.
+### How animals sense it · *debated*
+**In short:** Scientists agree that animals sense the field and disagree on the sensor.
+
+**Definition:** How most animals sense the Earth's magnetic field is still argued. The sensor may be in the eye, in tiny crystals, or both.
+
+The last card ended on a question. Scientists agree that birds and turtles sense the field, and they disagree on the sensor.
+
+One idea puts the sensor in the eye, where light starts a chemical step. A second puts it in tiny crystals joined to nerve cells. A third says an animal may use both.
+
+The views below give the best case for each. None has yet won.
 - e.g. Roswitha and Wolfgang Wiltschko showed in 1972 that robins read the tilt of the field lines, not which end is north.
 - **Klaus Schulten in 1978, and later Thorsten Ritz and Henrik Mouritsen:** The sensor is in the bird's eye. Light starts a chemical step in a molecule called cryptochrome, and the Earth's field changes how that step ends. The bird may see the field as a faint pattern.
 - **Joseph Kirschvink and others who study magnetic crystals in animals:** The sensor is made of tiny crystals of magnetite, the same mineral as lodestone, joined to nerve cells. A crystal twists in the field and pulls on the cell.
 - **Researchers who think both are used:** The eye may give the direction and the crystals may give the strength, which changes from place to place and could serve as a map.
-### The Earth's gravity field has a strength at every point, and it is not the same everywhere · *defined*
-**Definition:** A gravity field gives, for each point, the direction and strength of the pull on each kilogram placed there. Near the Earth's surface it is about 9.8 newtons on each kilogram, pointing to the centre of the Earth.
+### Electricity and magnetism · *defined*
+**In short:** A moving electric charge makes a magnetic field, so the two fields are linked.
 
-The field idea works for gravity too. Around the Earth, every point has a direction, towards the centre of the Earth, and a strength. A newton is the unit of force. Near the ground, the field pulls each kilogram with about 9.8 newtons. On the Moon's surface, the Moon's field pulls each kilogram with about 1.6 newtons. The Earth's field is slightly uneven, because rock is not spread evenly inside. Satellites have mapped these bumps and dips. The deepest dip on the whole planet lies in the Indian Ocean, south of Sri Lanka. There the sea surface sits about 100 metres lower than the average shape of the Earth.
-- e.g. You weigh very slightly less in Kanyakumari than in Delhi. This is partly because the spinning Earth bulges at the equator, and partly because of what lies below.
-- e.g. In 2023 Debanjan Pal and Attreyee Ghosh of the Indian Institute of Science in Bengaluru proposed a cause. Their models say hot, light rock rises from deep under Africa and spreads under the Indian Ocean. This helps make the dip.
-- e.g. Geologists carry very exact gravity meters over the land to find dense ores and hidden hollows underground.
-### A moving electric charge makes a magnetic field, so the two fields are linked · *defined*
 **Definition:** Electric fields and magnetic fields are linked. A flow of electric charge makes a magnetic field, and a changing magnetic field makes an electric field.
 
-For a long time, electricity and magnetism were studied as two separate subjects. In 1820, in Copenhagen, Hans Christian Ørsted switched on an electric current in a wire. A compass needle lying nearby swung round. A flow of electric charge had made a magnetic field. In 1831 Faraday found the reverse: a magnet moved near a coil of wire makes a current flow. So a change in one field makes the other field. The two are parts of one thing, now called the electromagnetic field.
+We have met three pulls across a gap. Two of them turn out to be one story. A charge has a field around it, just as a magnet does.
+
+For a long time, electricity and magnetism were studied as two separate subjects. In 1820, in Copenhagen, Hans Christian Ørsted switched on an electric current in a wire. A compass needle lying nearby swung round. A flow of electric charge had made a magnetic field.
+
+In 1831 Faraday found the reverse: a magnet moved near a coil of wire makes a current flow. So a change in one field makes the other field. The two are parts of one thing, now called the electromagnetic field.
 - e.g. A battery, a wire and a nail make an electromagnet: the current in the coiled wire makes a magnetic field.
 - e.g. A cycle dynamo works the other way: a turning magnet makes a current that lights the lamp.
-### Light is a ripple in the electric and magnetic fields · *defined*
-**Definition:** An electromagnetic wave is a ripple of electric and magnetic fields that travels through space. Light, radio waves and X-rays are all electromagnetic waves.
+### Light as a ripple · *defined*
+**In short:** Light is a ripple in the electric and magnetic fields.
 
-In 1865 the Scottish physicist James Clerk Maxwell put Faraday's pictures into mathematics. His equations said something startling. A changing electric field makes a magnetic field, which makes an electric field again, and this ripple travels away by itself. Maxwell worked out its speed. It came to about 3 lakh kilometres each second, the measured speed of light. So light is a ripple in the field. Maxwell's equations also said that ripples too long for eyes to see must exist. Heinrich Hertz made such radio waves in the 1880s. In 1895, in Kolkata, Jagadish Chandra Bose sent very short radio waves through walls to ring a bell in another room.
+**Definition:** An electromagnetic wave is a ripple of electric and magnetic fields that travels through space. Light is one.
+
+If changing fields make each other, something surprising follows. In 1865 the Scottish physicist James Clerk Maxwell put Faraday's pictures into mathematics.
+
+His equations said something startling. A changing electric field makes a magnetic field, which makes an electric field again, and this ripple travels away by itself.
+
+Maxwell worked out its speed. It came to about 3 lakh kilometres each second, the measured speed of light. So light is a ripple in the field.
 - e.g. A phone call, sunlight and the heat you feel from a tawa held near your cheek all reach you as ripples in the same field.
+### Radio waves · *defined*
+**In short:** Radio waves are long ripples in the field, made by Hertz and used by Bose.
+
+**Definition:** Radio waves are electromagnetic waves too long for the eye to see. Heinrich Hertz made them in the 1880s.
+
+Maxwell's equations said more. Ripples too long for eyes to see must exist.
+
+Heinrich Hertz made such radio waves in the 1880s. In 1895, in Kolkata, Jagadish Chandra Bose sent very short radio waves through walls to ring a bell in another room.
+
+Today radio, X-rays and sunlight all reach us as ripples in the same field.
 - e.g. Bose refused to patent most of his radio work. He held that knowledge should be free for everyone to use.
-### A change in a field takes time to arrive · *defined*
+### Time to arrive · *defined*
+**In short:** A change in a field takes time to arrive.
+
 **Definition:** Changes in the electromagnetic field and in the gravity field both travel at the speed of light, about 3 lakh kilometres each second. They do not arrive at once.
 
-Newton's rule had gravity acting at once across any distance. The field picture says otherwise. Sunlight takes about 8 minutes and 20 seconds to reach us. Suppose the Sun vanished this second. For about 8 minutes and 20 seconds you would still see it shine, and the Earth would still go round the spot where it had been. Then both the light and the pull would end together. In 2017 this was tested by nature. Two dead stars collided about 13 crore light years away. A light year is the distance light travels in a year. The ripple in gravity and a flash of light from the crash arrived here within 2 seconds of each other.
+If fields carry pulls, news of a change should take time to cross the gap. Newton's rule had gravity acting at once across any distance. The field picture says otherwise.
+
+Sunlight takes about 8 minutes and 20 seconds to reach us. Suppose the Sun vanished this second. For that long you would still see it shine, and the Earth would still go round the spot where it had been. Then both the light and the pull would end together.
+
+In 2017 this was tested by nature. A light year is the distance light travels in a year. Two dead stars collided about 13 crore light years away. The ripple in gravity and a flash of light from the crash arrived here within 2 seconds of each other.
 - e.g. Ripples in gravity, called gravitational waves, were first caught on 14 September 2015 by the two LIGO detectors in the United States.
 - e.g. A third LIGO detector is being built in Hingoli district, Maharashtra.
-### Is a field a real thing, or a way of doing sums? · *debated*
+### Is a field real? · *debated*
+**In short:** Is a field a real thing, or a way of doing sums?
+
 **Definition:** Physicists use fields in every calculation of forces. They do not fully agree on whether a field exists in its own right or only describes what particles would do.
 
-A field cannot be seen or held. We only ever see what a clip, a compass or a detector does. So is the field there when no clip is? Most physicists say yes, for two reasons. A field carries energy from place to place. And a ripple in it keeps travelling after its source has gone. Light from stars that died long ago still reaches us. A smaller group has shown that the sums can be done another way, with particles acting on each other directly across space and time. Both ways give the same answers to every test done so far.
+We now have a picture with a field in the gap. Is it real? A field cannot be seen or held. We only ever see what a clip, a compass or a detector does. So is the field there when no clip is?
+
+Most physicists say yes, for two reasons. A field carries energy from place to place. And a ripple in it keeps travelling after its source has gone. Light from stars that died long ago still reaches us.
+
+A smaller group has shown that the sums can be done another way, with particles acting on each other directly across space and time. Both ways give the same answers to every test done so far.
 - e.g. Sunlight warms your arm. The energy left the Sun 8 minutes earlier, and in between it was nowhere except in the field.
 - e.g. A radio message sent to a spacecraft keeps travelling even if the transmitter is switched off a second later.
 - **James Clerk Maxwell and, later, Albert Einstein:** The field is as real as a stone. It holds energy, pushes on things, and takes time to change. Einstein agreed, and treated the field as a real thing in its own right.
 - **John Wheeler and Richard Feynman, in papers of 1945 and 1949:** Electric charges can be described as acting on one another directly, with a delay, and no separate field at all. The field is then book-keeping for what charges do to charges.
 - **Philosophers of science who call themselves instrumentalists:** A theory is a tool for predicting what instruments will read. Asking whether the field is 'really there' goes beyond what any test can settle.
-### Einstein described gravity as the shape of space and time · *defined*
+### Gravity as bent space · *defined*
+**In short:** Einstein described gravity as the shape of space and time.
+
 **Definition:** In Einstein's general theory of relativity, mass bends space and time, and things move along the straightest paths they can in that bent space and time. Science has no final answer to what gravity is.
 
-In 1915 Albert Einstein gave gravity a field of a new kind. In his theory the field is the shape of space and time themselves. The Sun's mass bends the space and time around it. The Earth then follows the straightest path it can through that bent region, and the path closes into an orbit. The theory predicted that starlight passing near the Sun would bend by a certain small angle. In 1919, during a solar eclipse, teams led by Arthur Eddington and Frank Dyson measured the bend. Their result agreed with Einstein's number. Still, nobody knows why mass bends space and time, or what space and time are made of.
-- e.g. Clocks on navigation satellites run a little faster than clocks on the ground, because gravity is weaker up there. Satellites must correct for this. Without the correction, your map position would drift by kilometres in a day.
+The gravity field got a deeper picture in 1915. Albert Einstein made the field the shape of space and time themselves.
+
+Picture the Sun's mass bending the space and time around it. The Earth then follows the straightest path it can through that bent region, and the path closes into an orbit.
+
+Still, nobody knows why mass bends space and time, or what space and time are made of.
 - e.g. A rubber sheet with a heavy ball in the middle is a common picture of this idea. The picture is flawed, because it uses real gravity to pull the ball down into the sheet.
 - **Isaac Newton's picture, still used to send spacecraft to the Moon and Mars:** Gravity is a force between masses. It is simple, and accurate enough for almost every engineering task.
 - **Albert Einstein's general relativity, 1915:** Gravity is the bending of space and time. A falling thing is not being pulled. It is following the straightest path available.
 - **Physicists working on quantum gravity, such as Abhay Ashtekar:** Space and time may themselves be built of tiny pieces. If so, the smooth bending in Einstein's theory is an average, as a smooth cloth is an average over its threads. No experiment has yet shown this.
-### In modern physics, particles themselves are ripples in fields · *debated*
+### Testing Einstein · *defined*
+**In short:** Bent starlight and satellite clocks agree with Einstein.
+
+**Definition:** Starlight bends near the Sun by the amount Einstein's theory gave. Clocks on navigation satellites also need the theory to stay right.
+
+A picture of bent space must be tested. The theory said that starlight passing near the Sun would bend by a certain small angle.
+
+In 1919, during a solar eclipse, teams led by Arthur Eddington and Frank Dyson measured the bend. Their result agreed with Einstein's number.
+
+The theory is also used every day, by the satellites that guide your phone.
+- e.g. Clocks on navigation satellites run a little faster than clocks on the ground, because gravity is weaker up there. Satellites must correct for this. Without the correction, your map position would drift by kilometres in a day.
+### Particles as ripples · *debated*
+**In short:** In modern physics, particles themselves are ripples in fields.
+
 **Definition:** Quantum field theory describes each kind of particle as a ripple in a field that fills all of space. It is the most exactly tested theory in science, and what the fields are is not known.
 
-Physics in the last hundred years turned the old picture round. At first, the field was a helper that carried forces between solid particles. In today's best theory, called quantum field theory, the fields come first. There is one electron field, filling all of space. Each electron is a small ripple in it. This explains a strange fact: every electron ever measured is exactly like every other. In 2012, at the CERN laboratory near Geneva, physicists found a ripple in one more field, the Higgs field. Teams from India helped to build the detectors. What a field is, underneath, the theory does not say.
+So far fields carried forces between things. Physics of the last hundred years turned the picture round. At first, the field was a helper that carried forces between solid particles.
+
+In today's best theory, called quantum field theory, the fields come first. There is one electron field, filling all of space. Each electron is a small ripple in it. This explains a strange fact: every electron ever measured is exactly like every other.
+
+In 2012, at the CERN laboratory near Geneva, physicists found a ripple in one more field, the Higgs field. Teams from India helped to build the detectors. What a field is, underneath, the theory does not say.
 - e.g. The atoms of a steel clip, of the magnet and of your finger are, in this theory, patterns of ripples in the same few fields.
 - e.g. Gravity is the one field that has not yet been fitted into quantum field theory.
 - **Most particle physicists, following Paul Dirac, Julian Schwinger and Sin-Itiro Tomonaga:** Fields are the basic things in nature. Particles are what we see when a field is disturbed.
 - **Physicists and philosophers such as those who favour a particle-first reading:** Every experiment detects particles: a click, a dot on a screen. Fields might be the mathematics that predicts where the clicks come. In physics, anything that detects is called an observer, and it need not be a mind.
-### Living bodies make fields, and some animals hunt by them · *defined*
+### Fields in living bodies · *defined*
+**In short:** Living bodies make fields, and some animals hunt by them.
+
 **Definition:** Every living body makes weak electric and magnetic fields, because charged particles move in nerves and muscles. Some animals sense the electric fields of others.
 
-Your heart beats because electric charge moves through its muscle. Moving charge makes a magnetic field, so your heart has one. It is hundreds of thousands of times weaker than the Earth's field, and doctors can still measure it with very sensitive instruments. Sharks and rays go further. Around their snouts are small jelly-filled pores. With these they sense the faint electric field of a fish hidden under sand. Bumblebees can tell the electric field of a flower. A bee who has just visited leaves the flower's field changed, and the next bee can sense that.
+We end close to home. Your heart beats because electric charge moves through its muscle. Moving charge makes a magnetic field, so your heart has one.
+
+It is hundreds of thousands of times weaker than the Earth's field, and doctors can still measure it with very sensitive instruments.
+
+Sharks and rays go further. Around their snouts are small jelly-filled pores. With these they sense the faint electric field of a fish hidden under sand.
+
+Bumblebees can tell the electric field of a flower. A bee who has just visited leaves the flower's field changed, and the next bee can sense that.
 - e.g. Gerhard Baule and Richard McFee first measured the magnetic field of a human heart in 1963.
 - e.g. Daniel Robert's group at Bristol reported the bumblebee result in 2013.
 - e.g. You also have a gravity field. You pull the Earth up towards you exactly as hard as the Earth pulls you down.
-### Engineers use fields to lift trains, look inside bodies and find the way · *defined*
+### Fields at work · *defined*
+**In short:** Engineers use fields to lift trains, look inside bodies and find the way.
+
 **Definition:** Many machines work by making or measuring a field: maglev trains, hospital scanners, compasses in phones and gravity surveys.
 
-Once a field can be made and measured, it can be put to work. A maglev train has no wheels on the track. Magnetic fields hold the train a small gap above the guideway, so there is no rolling friction. The maglev line in Shanghai has carried passengers at up to 431 kilometres per hour, until its speed was lowered in 2021. A hospital MRI scanner puts the body in a field about 30,000 times stronger than the Earth's. The hydrogen nuclei in the body's water line up with the field, and the machine reads their signals to draw the soft parts inside. A phone holds a sensor the size of a grain of rice that measures the Earth's field and turns the map to face the right way.
+Once a field can be made and measured, it can be put to work.
+
+A maglev train has no wheels on the track. Magnetic fields hold it a small gap above the guideway, so there is no rolling friction. The Shanghai maglev line has carried passengers at up to 431 kilometres per hour, until its speed was lowered in 2021.
+
+A hospital MRI scanner puts the body in a field about 30,000 times stronger than the Earth's. The hydrogen nuclei in the body's water line up with the field, and the machine reads their signals to draw the soft parts inside.
+
+A phone holds a sensor the size of a grain of rice that measures the Earth's field and turns the map to face the right way.
 - e.g. Ships once carried a compass in a bowl of oil, hung so that it stayed level in the waves.
 - e.g. Two satellites called GRACE flew one behind the other and measured the changing gap between them. From this, scientists mapped the Earth's gravity field and saw groundwater falling under north India.
 

@@ -228,8 +228,8 @@
   {
    "term": "Bumps in gravity",
    "concept": "Gravity is a little uneven, and the Indian Ocean has the deepest dip.",
-   "status": "debated",
-   "definition": "The Earth's gravity field is slightly uneven. The deepest dip in it lies in the Indian Ocean, south of Sri Lanka, where the sea surface sits about 100 metres lower than the average shape of the Earth.",
+   "status": "defined",
+   "definition": "The Earth's gravity field is slightly uneven. Its deepest dip lies in the Indian Ocean, south of Sri Lanka. There the sea surface sits about 100 metres lower than the average shape of the Earth.",
    "description": "The gravity field is not perfectly smooth. The Earth's field is slightly uneven, because rock is not spread evenly inside.\n\nSatellites have mapped these bumps and dips. The biggest dip on the whole planet lies in the Indian Ocean, south of Sri Lanka.\n\nThe bumps are tiny, yet real. You weigh very slightly differently from place to place.",
    "examples": [
     "You weigh very slightly less in Kanyakumari than in Delhi. This is partly because the spinning Earth bulges at the equator, and partly because of what lies below.",
@@ -263,8 +263,7 @@
    "definition": "Magnetoreception is the sensing of magnetic fields by a living being. Many animals and some bacteria have this sense.",
    "description": "People need a compass to sense the Earth's field. Many other beings sense the field with their own bodies.\n\nYoung sea turtles, tested in tanks ringed with wire coils, change their swimming direction when the field around them is changed. Robins in a cage hop towards their travel direction, and turn when the field is turned.\n\nSome bacteria grow a chain of tiny magnetic crystals inside their one-celled bodies and swim along the field lines. For the bacteria the working is clear. For birds and turtles, the sensor is the open question.",
    "examples": [
-    "Salvatore Bellini in Italy described magnet-following bacteria in 1963. His reports reached only a few Italian universities and were not printed until 2009. Richard Blakemore found them again in 1975 and is usually given the credit.",
-    "Roswitha and Wolfgang Wiltschko showed in 1972 that robins read the tilt of the field lines, not which end is north."
+    "Salvatore Bellini in Italy described bacteria that follow a magnet in 1963. Few people read his reports, and they were not printed until 2009. Richard Blakemore found the bacteria again in 1975 and is usually given the credit."
    ],
    "perspectives": [],
    "one_view": "Scientists agree that these turtles, birds and bacteria sense the field. How the birds and turtles do it is the next card.",
@@ -277,7 +276,9 @@
    "status": "debated",
    "definition": "How most animals sense the Earth's magnetic field is still argued. The sensor may be in the eye, in tiny crystals, or both.",
    "description": "The last card ended on a question. Scientists agree that birds and turtles sense the field, and they disagree on the sensor.\n\nOne idea puts the sensor in the eye, where light starts a chemical step. A second puts it in tiny crystals joined to nerve cells. A third says an animal may use both.\n\nThe views below give the best case for each. None has yet won.",
-   "examples": [],
+   "examples": [
+    "Roswitha and Wolfgang Wiltschko showed in 1972 that robins read the tilt of the field lines, not which end is north."
+   ],
    "perspectives": [
     {
      "who": "Klaus Schulten in 1978, and later Thorsten Ritz and Henrik Mouritsen",

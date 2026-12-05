@@ -69,166 +69,409 @@
 - **Dam**: A wall built across a river to hold water back. It must resist the sideways push of deep water. *e.g.* The Kallanai dam on the Kaveri in Tamil Nadu has held back water for about two thousand years.
 
 ## Explanations
-### To read the forces on a thing, ask two questions · *defined*
-**Definition:** The forces on an object come from whatever touches it and from a few things that can pull or push it without touching.
+### Force and the newton · *defined*
+**In short:** A force is a push or a pull, and we count it in newtons.
 
-A force is a push or a pull. Several forces usually act on one thing at the same moment. To find them all, pick one thing and ask two questions. First: what is touching it? Each thing that touches can push or pull. Second: what is pulling or pushing it from a distance? In daily life the answer to the second question is nearly always the Earth, through gravity, and sometimes a magnet. Take a school bag hanging on a hook. The hook touches the bag and pulls up. The air touches the bag and hardly pushes at all. The Earth pulls the bag down from a distance. That gives two forces that matter.
-- e.g. A dosa on a tawa: the tawa touches the dosa and pushes up. The Earth pulls the dosa down.
-- e.g. A ceiling fan: the rod touches the fan and pulls up. The Earth pulls down.
-- e.g. A steel pin under a magnet: the magnet pulls up from a distance, and the Earth pulls down from a distance. Nothing touches the pin for a moment as it jumps.
-### Gravity pulls on everything, all the time, towards the centre of the Earth · *defined*
+**Definition:** The newton is the unit of force. The Earth pulls a one-kilogram bag of sugar down with about 10 newtons.
+
+Start with something you already know. A push or a pull is a force. Opening a door, kicking a ball and pulling a rope all use forces.
+
+Several forces usually act on one thing at the same moment. To talk about them, we need a number for how strong a force is.
+
+Hold a one-kilogram bag of sugar. You feel it press on your hand, because the Earth pulls it down. That pull is about 10 newtons.
+
+So every kilogram is about 10 newtons of pull. We will count in newtons all through this lesson.
+- e.g. A child of 30 kilograms is pulled down with roughly 300 newtons.
+### Gravity and weight · *defined*
+**In short:** Gravity pulls on everything, all the time, and its size on a thing is its weight.
+
 **Definition:** Gravity is the pull that the Earth has on every object. The size of this pull on an object is called its weight, and it is measured in newtons.
 
-The Earth pulls on you when you fall. The Earth also pulls on you just as hard when you sit, when you sleep and when you jump upward. Gravity never switches off. The pull on a one-kilogram bag of sugar is about 10 newtons. The newton is the unit of force. A child of 30 kilograms is pulled down with roughly 300 newtons. 'Down' means towards the centre of the Earth. So 'down' in Chennai and 'down' in Mexico point in nearly opposite directions. Gravity also works both ways. While the Earth pulls you with 300 newtons, you pull the Earth with 300 newtons. The Earth is so massive that your pull does not move it by any amount we could notice.
+We now have a number for a pull. Meet the biggest pull in your life. The Earth pulls on you when you fall. It pulls just as hard when you sit, when you sleep and when you jump upward.
+
+This pull is called gravity. It never switches off. How big it is on one thing has its own name, which is that thing's weight. So the child of 30 kilograms weighs roughly 300 newtons.
+
+'Down' means towards the centre of the Earth. So 'down' in Chennai and 'down' in Mexico point in nearly opposite directions.
+
+Gravity also works both ways. While the Earth pulls you down with 300 newtons, you pull the Earth up with 300 newtons. The Earth is so massive that your pull does not move it by any amount we could notice.
 - e.g. A ball thrown up is pulled down the whole time, even on the way up. That is why it slows.
 - e.g. A mango on a branch is pulled down for months before the stalk gives way.
 - e.g. On the Moon the pull is about one-sixth as strong, so a 30 kilogram child would weigh about 50 newtons there.
-### Astronauts float because they are falling, and gravity is still pulling them · *defined*
-**Definition:** In a spacecraft going round the Earth, gravity is almost as strong as on the ground. The crew feel weightless because they and the craft are falling together.
+### Finding the forces · *defined*
+**In short:** To read the forces on a thing, ask what touches it and what pulls from far.
 
-People often say there is no gravity in space. That is not so. The International Space Station flies about 400 kilometres above the ground. Up there the Earth's pull is still about nine-tenths as strong as in your room. So why do astronauts float? Because the station is falling. It also moves sideways at about 28,000 kilometres per hour. That is so fast that as it falls, the round Earth curves away beneath it. It keeps falling and keeps missing the ground. The astronauts fall along with the station, so the floor never pushes up on their feet. What you feel as your weight is that push from the floor.
-- e.g. In a lift that starts downward quickly, you feel lighter for a moment, because the floor pushes up on you a little less.
-- e.g. At the top of a jump on a trampoline, nothing pushes on you, and for a moment you feel weightless.
-- e.g. Rakesh Sharma in 1984, Sunita Williams on several flights, and Shubhanshu Shukla in 2025 all floated inside spacecraft. Gravity was holding those craft in their paths round the Earth.
-### A table pushes up: the support force · *defined*
+**Definition:** The forces on an object come from whatever touches it and from a few things that can pull or push it without touching.
+
+Gravity is one force on a thing, but it is seldom the only one. So how do we find all of them? Pick one thing and ask two questions.
+
+First: what is touching it? Each thing that touches can push or pull. Second: what is pulling or pushing it from a distance? In daily life the answer is nearly always the Earth, through gravity, and sometimes a magnet.
+
+Take a school bag hanging on a hook. The hook touches the bag and pulls up. The air touches the bag and hardly pushes at all. The Earth pulls the bag down from a distance.
+
+That gives two forces that matter. We will use these two questions on every card from here on.
+- e.g. A dosa on a tawa: the tawa touches the dosa and pushes up. The Earth pulls the dosa down.
+- e.g. A ceiling fan: the rod touches the fan and pulls up. The Earth pulls down.
+- e.g. A steel pin under a magnet: the magnet pulls up from a distance, and the Earth pulls down from a distance. Nothing touches the pin for a moment as it jumps.
+### Support force · *defined*
+**In short:** A table pushes up on whatever rests on it. This is the support force.
+
 **Definition:** The support force is the push that a surface gives to anything pressing on it. It acts straight out from the surface.
 
-Put a book on a table. The Earth pulls the book down with about 5 newtons. The book stays still. So something must push up on the book with 5 newtons. Only the table is touching the book. The table is pushing. How can a table push? When the book lands, the table top is squashed by a tiny amount, far too small to see. A squashed thing pushes back, as a mattress does when you sit on it. The table is like a very stiff mattress. Put a heavier book down, and the table is squashed a little more and pushes back harder. The table always gives exactly the push that is needed, until it breaks.
+Put a book on a table. Now ask our two questions. The Earth pulls the book down with about 5 newtons. Only the table is touching the book.
+
+The book stays still. So something must push up on it with 5 newtons, and the table is the only thing that can. How can a table push?
+
+When the book lands, the table top is squashed by a tiny amount, far too small to see. A squashed thing pushes back, as a mattress does when you sit on it. The table is like a very stiff mattress.
+
+Put a heavier book down, and the table squashes a little more and pushes back harder. It gives exactly the push that is needed, until it breaks. This push is the support force.
 - e.g. Lay a metre ruler across two piles of books and put a tumbler in the middle. You can see the ruler bend. A table does the same, only far less.
 - e.g. A bathroom scale does not measure the pull of the Earth on you. The scale measures how hard its own top is pushing up on your feet.
 - e.g. Lean on a wall. The wall pushes sideways on your shoulder, or you would fall through.
-### A thing at rest has balanced forces, not zero forces · *defined*
+### Balanced forces · *defined*
+**In short:** A still thing has balanced forces, not zero forces.
+
 **Definition:** Forces on an object are balanced when they cancel each other exactly. The object then stays at rest if it was at rest.
 
-The book has two forces on it: 5 newtons down from the Earth and 5 newtons up from the table. They are equal and opposite, so they cancel. Scientists say the forces are balanced. A balanced pair is not the same as no force. If you could switch off the table's push, the book would fall. If you could switch off gravity, nothing would hold the book to the table. Almost every still thing around you is held still by forces in balance. A building, a hanging lamp and a child sitting on a chair are all in the middle of a tie.
+Look again at the book. Down: 5 newtons from the Earth. Up: 5 newtons from the table. They are equal and opposite, so they cancel. Scientists say the forces are balanced.
+
+Balanced is not the same as no force. If you could switch off the table's push, the book would fall. If you could switch off gravity, nothing would hold the book to the table.
+
+Almost every still thing around you is held still by forces in balance. A building, a hanging lamp and a child sitting on a chair are all in the middle of a tie.
 - e.g. In a tug of war where neither team moves, each team may be pulling with 2,000 newtons.
 - e.g. A picture on a wall: the nail pulls up, the Earth pulls down.
 - e.g. A pot on a tripod stand: three legs push up, and together their pushes equal the weight of the pot.
-### A thing moving at a steady speed also has balanced forces · *defined*
+### Floating in orbit · *defined*
+**In short:** Astronauts float because they are falling, and gravity is still pulling them.
+
+**Definition:** In a spacecraft going round the Earth, gravity is almost as strong as on the ground. The crew feel weightless because they and the craft are falling together.
+
+We said that you feel your weight as the floor's push. So what happens when the floor stops pushing? People often say there is no gravity in space. That is not so.
+
+The International Space Station flies about 400 kilometres above the ground. Up there the Earth's pull is still about nine-tenths as strong as in your room.
+
+So why do astronauts float? Because the station is falling. It also moves sideways at about 28,000 kilometres per hour. That is so fast that, as it falls, the round Earth curves away beneath it. It keeps falling and keeps missing the ground.
+
+The astronauts fall along with the station, so the floor never pushes up on their feet. What you feel as your weight is that push from the floor. Without it, the crew feel weightless.
+- e.g. In a lift that starts downward quickly, you feel lighter for a moment, because the floor pushes up on you a little less.
+- e.g. At the top of a jump on a trampoline, nothing pushes on you, and for a moment you feel weightless.
+- e.g. Rakesh Sharma in 1984, Sunita Williams on several flights, and Shubhanshu Shukla in 2025 all floated inside spacecraft. Gravity was holding those craft in their paths round the Earth.
+### Friction · *defined*
+**In short:** Friction points against sliding, and that is how it pushes you forward.
+
+**Definition:** Friction is a force between two surfaces in contact. It acts along the surfaces, in the direction that stops them sliding past each other.
+
+Let us meet another force that touches. People say friction always slows things. Look at your foot as you walk.
+
+Your foot pushes backward on the ground. If the ground were ice, your foot would slide backward. Friction stops that slide. So the friction on your foot points forward, and that forward push is what moves you along.
+
+The same is true for a cycle and a bus. The tyre pushes backward on the road, and friction from the road pushes the tyre forward.
+
+Without friction no walker or wheel could start, turn or stop.
+- e.g. On a wet bathroom floor there is little friction, so your foot slips backward and you do not go forward.
+- e.g. A bus stuck in mud spins its wheels. The wheels turn but the mud cannot give enough forward friction.
+- e.g. When you brake, friction from the road points backward on the tyre and slows you.
+### Air resistance · *defined*
+**In short:** Air and water push back on anything moving through them.
+
+**Definition:** Air resistance and water resistance are forces that act on an object moving through air or water. They point against the motion and grow larger as the object moves faster.
+
+Friction acts where solid things touch. Air and water touch moving things too. Air is made of tiny particles. A thing moving through air must shove them aside, and they push back. This push is called air resistance.
+
+It has two features that friction between solids does not have. It grows as the speed grows: go twice as fast, and the push becomes about four times as large.
+
+It also depends on shape and size. A wide, flat thing meets more air than a narrow, pointed one.
+
+Water pushes back in the same way, only much harder. That is why wading through a pool is harder than walking beside it.
+- e.g. In 2023 the Indian badminton player Satwiksairaj Rankireddy hit a smash measured at 565 kilometres per hour. The feathers of a shuttlecock catch so much air that the shuttle slows to a small part of that speed before it crosses the court.
+- e.g. Wading through a swimming pool is far harder than walking beside it, because water pushes back much more than air.
+### Balanced forces in motion · *defined*
+**In short:** A thing moving at a steady speed also has balanced forces.
+
 **Definition:** If the forces on an object are balanced, its motion does not change. It stays at rest, or keeps moving in a straight line at the same speed.
 
-Most people believe that a moving thing needs a force to keep it moving. It feels true, because a cycle slows down when you stop pedalling. But the cycle slows because friction and air push backward on it. Suppose you pedal so that your forward push is exactly equal to those backward pushes. The forces are balanced. The cycle does not stop. It keeps going at a steady speed. So balanced forces do not mean 'not moving'. They mean 'not changing'. A force is needed to speed up, slow down or turn. No force is needed just to keep going.
+Balanced forces keep a still thing still. Does the same hold for a moving thing? Most people believe that a moving thing needs a force to keep it moving.
+
+It feels true, because a cycle slows down when you stop pedalling. But the cycle slows because friction and air push backward on it.
+
+Suppose you pedal so that your forward push is exactly equal to those backward pushes. The forces are balanced. The cycle does not stop. It keeps going at a steady speed.
+
+So balanced forces do not mean 'not moving'. They mean 'not changing'. A force is needed to speed up, slow down or turn. No force is needed just to keep going.
 - e.g. A carrom striker slides far on a powdered board, because the powder leaves very little friction to slow it.
 - e.g. The spacecraft Voyager 1 was launched in 1977. Its engines are off, and it is still moving away from the Sun at about 17 kilometres each second.
 - e.g. In a train moving steadily, a cup of tea on the table sits as still as it would at home.
 - **Aristotle, in Greece, about 350 BCE:** He taught that everything on Earth comes to rest unless something keeps pushing it. This fitted carts, ploughs and boats, and it was taught for nearly two thousand years.
 - **John Philoponus of Alexandria about 530 CE, and Ibn Sina in Persia about 1020 CE:** They argued that a thrower gives the thrown thing an inner push that carries it along. Ibn Sina added that in empty space this push would never fade. The Vaisheshika school in India described something similar and called it vega.
 - **Galileo Galilei in 1638 and Isaac Newton in 1687:** Galileo rolled balls on smoother and smoother slopes and saw them go further each time. He reasoned that with no friction a ball would never stop. Newton made this his first law of motion.
-### The force diagram: draw one thing alone, with an arrow for each force on it · *defined*
-**Definition:** A force diagram shows a single object with one arrow for each force acting on it. Each arrow points the way the force acts, and a longer arrow means a larger force.
+### Terminal speed · *defined*
+**In short:** A falling thing speeds up until the air pushes back as hard as gravity pulls.
 
-When many things push on many things, it is easy to get lost. So scientists draw one thing only. Draw the thing as a dot or a box. Leave out the table, the hand and the rope. Then add an arrow for each force that acts on your thing, and label it with what is doing the pushing or pulling. Take a kite held steady in the sky. Three forces act on the kite. The Earth pulls it down. The string pulls it down and back towards the flier. The wind pushes it up and away from the flier. When the kite hangs still, the three arrows cancel.
-- e.g. A book on a table: two arrows, weight down and support force up, of equal length.
-- e.g. A bucket being raised from a well at a steady speed: rope pulling up and weight down, of equal length.
-- e.g. A bucket just starting to rise: the rope's arrow is longer than the weight's arrow.
-### Friction points against sliding, and that is how it pushes you forward · *defined*
-**Definition:** Friction is a force between two surfaces in contact. It acts along the surfaces, in the direction that stops them sliding past each other.
+**Definition:** Terminal speed is the steady speed of a falling object, reached when the push of the air equals the pull of gravity.
 
-People say friction always slows things. Look at your foot as you walk. Your foot pushes backward on the ground. If the ground were ice, your foot would slide backward. Friction stops that slide. So the friction on your foot points forward. That forward friction is the force that moves you along. The same is true for a cycle and a bus. The tyre pushes backward on the road, and friction from the road pushes the tyre forward. Without friction no walker or wheel could start, turn or stop.
-- e.g. On a wet bathroom floor there is little friction, so your foot slips backward and you do not go forward.
-- e.g. A bus stuck in mud spins its wheels. The wheels turn but the mud cannot give enough forward friction.
-- e.g. When you brake, friction from the road points backward on the tyre and slows you.
-### Tension is the pull that runs along a tight rope, thread or chain · *defined*
+Now put air resistance and balanced forces together. Drop something from a great height. At first it speeds up, because gravity pulls and the air hardly pushes back.
+
+As it speeds up, the air pushes back harder. At some speed the push of the air equals the pull of gravity. The forces are balanced, so the thing stops speeding up and falls at a steady speed from then on.
+
+This steady speed is called terminal speed. A wide, flat thing meets more air, so its terminal speed is lower. That is how a parachute works.
+- e.g. A large raindrop falls at about 9 metres each second and no faster, however high the cloud.
+- e.g. A skydiver lying flat falls at about 200 kilometres per hour. When the parachute opens, its wide cloth meets far more air, and the steady speed drops to about 20.
+### Tension · *defined*
+**In short:** Tension is the pull that runs along a tight rope, thread or chain.
+
 **Definition:** Tension is the pulling force carried along a stretched rope, string, cable or chain. It pulls inward on whatever is tied at each end.
 
-A rope cannot push. It can only pull, and only when it is tight. The pull that a tight rope carries is called tension. Tension acts along the rope. It pulls on the things at both ends, towards the middle of the rope. Hang a 2 kilogram bag of rice from a string. The Earth pulls the bag down with about 20 newtons. The string pulls up on the bag with 20 newtons. The same string pulls down on the hook with 20 newtons. A pulley, which is a wheel with a groove for a rope, can turn the direction of the tension. That is why you pull down on a well rope to bring the bucket up.
+So far the touching forces have been pushes. A rope is different. A rope cannot push. It can only pull, and only when it is tight.
+
+Hang a 2 kilogram bag of rice from a string. The Earth pulls the bag down with about 20 newtons. The string must pull up on the bag with 20 newtons, or the bag would fall. The same string pulls down on the hook with 20 newtons.
+
+The pull that a tight rope carries is called tension. It acts along the rope and pulls on the things at both ends, towards the middle of the rope.
 - e.g. A clothesline loaded with wet saris is under tension along its whole length.
 - e.g. The steel cables of a lift carry the weight of the cabin and the people in it.
 - e.g. A kite string is tight when the wind pulls the kite, and goes slack when the wind drops.
 - e.g. A spider hanging from her thread is held up by tension in the silk.
-### Air and water push back on anything moving through them · *defined*
-**Definition:** Air resistance and water resistance are forces that act on an object moving through air or water. They point against the motion and grow larger as the object moves faster.
+### Pulley · *defined*
+**In short:** A pulley turns the direction of a tension.
 
-Air is made of tiny particles. A thing moving through air must shove them aside, and they push back. This push is called air resistance. It has two features that friction between solids does not have. It grows as the speed grows: go twice as fast, and the push becomes about four times as large. It also depends on shape and size. A wide, flat thing meets more air than a narrow, pointed one. Now think of something falling. At first it speeds up. As it speeds up, the air pushes back harder. At some speed the push of the air equals the pull of gravity. The forces are balanced, and the thing falls at a steady speed from then on. This steady speed is called its terminal speed.
-- e.g. A large raindrop falls at about 9 metres each second and no faster, however high the cloud.
-- e.g. A skydiver lying flat falls at about 200 kilometres per hour. When the parachute opens, its wide cloth meets far more air, and the steady speed drops to about 20.
-- e.g. In 2023 the Indian badminton player Satwiksairaj Rankireddy hit a smash measured at 565 kilometres per hour. The feathers of a shuttlecock catch so much air that the shuttle slows to a small part of that speed before it crosses the court.
-- e.g. Wading through a swimming pool is far harder than walking beside it, because water pushes back much more than air.
-### Upthrust: water and air push upward on things in them · *defined*
+**Definition:** A pulley is a wheel with a groove for a rope. It can turn the direction of the tension.
+
+Tension pulls along the rope, so it points the way the rope runs. What if you want to lift something by pulling down? Use a pulley.
+
+A pulley is a wheel with a groove for a rope. The rope bends round the wheel, and so the tension changes direction.
+
+That is why you pull down on a well rope to bring the bucket up.
+- e.g. Pulling down on a well rope brings the full bucket up.
+### Force diagram · *defined*
+**In short:** Draw one thing alone, with an arrow for each force on it.
+
+**Definition:** A force diagram shows a single object with one arrow for each force acting on it. Each arrow points the way the force acts, and a longer arrow means a larger force.
+
+We now know many forces. When many things push on many things, it is easy to get lost. So scientists draw one thing only.
+
+Draw the thing as a dot or a box. Leave out the table, the hand and the rope. Then add an arrow for each force that acts on your thing, and label it with what is doing the pushing or pulling.
+
+Take a kite held steady in the sky. Three forces act on it. The Earth pulls it down. The string pulls it down and back towards the flier. The wind pushes it up and away from the flier.
+
+When the kite hangs still, the three arrows cancel.
+- e.g. A book on a table: two arrows, weight down and support force up, of equal length.
+- e.g. A bucket being raised from a well at a steady speed: rope pulling up and weight down, of equal length.
+- e.g. A bucket just starting to rise: the rope's arrow is longer than the weight's arrow.
+### Upthrust · *defined*
+**In short:** Water and air push upward on things in them.
+
 **Definition:** Upthrust is the upward push that a liquid or a gas gives to any object placed in it. It equals the weight of the liquid or gas that the object pushes aside.
 
-Lower a steel tumbler into a bucket of water, open end up. You feel the water pushing up on it. That push is called upthrust. Water presses on a thing from all sides, and it presses harder deeper down. So the push on the bottom of the tumbler is greater than the push on the top, and the result is a push upward. About 250 BCE, Archimedes of Syracuse found the rule. The upthrust equals the weight of the water that the object pushes out of the way. If the upthrust can equal the object's weight, the object floats. If it cannot, the object sinks, but still feels lighter under water.
+A force diagram of a thing in water needs one more arrow. Lower a steel tumbler into a bucket of water, open end up. You feel the water pushing up on it. That push is called upthrust.
+
+Water presses on a thing from all sides, and it presses harder deeper down. So the push on the bottom of the tumbler is greater than the push on the top, and the result is a push upward.
+
+About 250 BCE, Archimedes of Syracuse found the rule. The upthrust equals the weight of the water that the object pushes out of the way.
+
+If the upthrust can equal the object's weight, the object floats. If it cannot, the object sinks, but still feels lighter under water.
 - e.g. A steel katori floats when set down gently, because its hollow shape pushes aside a lot of water. The same katori sinks when filled.
 - e.g. A big ship of steel floats for the same reason as the katori.
 - e.g. A stone that is hard to lift on the river bank is easier to lift under water.
 - e.g. Air gives upthrust too. A balloon filled with the light gas helium rises because the air pushes it up more strongly than the Earth pulls it down.
-### Magnetic force in a home: it acts across a gap and fades quickly with distance · *defined*
+### Magnetic force · *defined*
+**In short:** A magnet pulls across a gap, and the pull fades quickly with distance.
+
 **Definition:** Magnetic force is the pull or push between magnets, and the pull of a magnet on iron, nickel and cobalt. It acts without touching.
 
-A magnet pulls on a steel pin before they touch. The force crosses air, paper, cloth and your finger. It is strong close up and fades very quickly with distance. Pull a fridge magnet one centimetre away from the door and you can hardly feel the pull. A magnet pulls strongly on only a few materials: iron and steel, nickel and cobalt. It does not pull copper, aluminium, gold or wood. Every magnet has two ends called poles, north and south. Two like poles push each other apart, which scientists call repelling. Two unlike poles pull together, which is called attracting. The Earth is itself a huge, weak magnet, and that is why a compass needle turns to point north.
+All the forces so far needed a touch, except gravity. Here is another that does not. A magnet pulls on a steel pin before they touch. The force crosses air, paper, cloth and your finger.
+
+It is strong close up and fades very quickly with distance. Pull a fridge magnet one centimetre away from the door and you can hardly feel the pull.
+
+A magnet pulls strongly on only a few materials: iron and steel, nickel and cobalt. It does not pull copper, aluminium, gold or wood.
+
+People first found this force in a natural magnetic rock, the lodestone.
 - e.g. A soft magnetic strip runs inside the rubber edge of a fridge door and holds the door shut.
 - e.g. The speaker in a phone and the motor in a toy car both have magnets inside.
 - e.g. Some pencil boxes, bag flaps and cupboard doors close with small magnets.
 - e.g. At a scrapyard, a crane with a magnet that can be switched on and off lifts steel and leaves plastic behind.
+- **Thales of Miletus, about 600 BCE, as reported by Aristotle in 'On the Soul':** Thales is said to have held that the lodestone has a soul, because it moves iron. For him, whatever could cause movement by itself was alive in some way.
+### Poles · *defined*
+**In short:** Every magnet has a north and a south pole. Unlike poles attract, like poles repel.
+
+**Definition:** Every magnet has two ends called poles, north and south. Like poles repel and unlike poles attract.
+
+A magnet pulls hardest at its two ends. These ends are called poles, north and south.
+
+Bring two magnets together. Two like poles push each other apart, which scientists call repelling. Two unlike poles pull together, which is called attracting.
+
+So a magnet can push as well as pull, though it only pulls on iron. That is why two magnets can seem to float apart, with nothing between them.
+- e.g. A fridge magnet can push another magnet away, though it never pushes a steel pin away.
+### Compass and the Earth magnet · *defined*
+**In short:** The Earth is a huge, weak magnet, and a compass needle points north.
+
+**Definition:** A compass is a magnetic needle that is free to turn. It points north because the Earth is itself a huge, weak magnet.
+
+Poles explain the compass. The Earth is itself a huge, weak magnet. A needle that is free to turn lines up with it, and so its end turns to point north.
+
+This is a compass. People learned to make one by rubbing a needle on a lodestone and hanging it from a thread.
+
+That one small needle told people that the whole Earth is a magnet.
+- e.g. A compass needle turns to point north wherever you stand.
 - **Shen Kuo, in China, in his 'Dream Pool Essays' of about 1088 CE:** He described how to make a needle magnetic by rubbing it on a lodestone, a natural magnetic rock. He then hung the needle from a thread to find direction. He also noted that the needle points a little away from true south.
 - **William Gilbert, in England, in his book 'De Magnete' of 1600:** He shaped a lodestone into a ball and showed that small compass needles behave near it as real compasses behave on the Earth. He concluded that the Earth is a great magnet.
-- **Thales of Miletus, about 600 BCE, as reported by Aristotle in 'On the Soul':** Thales is said to have held that the lodestone has a soul, because it moves iron. For him, whatever could cause movement by itself was alive in some way.
-### The static electric force: a rubbed comb pulls paper without touching · *defined*
+### Static electric force · *defined*
+**In short:** A rubbed comb pulls paper without touching.
+
 **Definition:** The static electric force is the pull or push between objects that carry electric charge. Like the magnetic force, it acts across a gap.
 
-Run a plastic comb through dry hair a few times and hold it near tiny pieces of paper. The pieces jump up to the comb. No magnet is involved, and paper is not iron. This is a different force, called the electric force. Rubbing moves some very small particles, called electrons, from the hair onto the comb. The comb now has extra electric charge. A charged thing pulls on light things nearby. Two things with the same kind of charge push each other apart. That is why freshly combed hair stands up and spreads: each hair is pushing the others away.
+Magnetism is not the only pull across a gap. Run a plastic comb through dry hair a few times and hold it near tiny pieces of paper. The pieces jump up to the comb.
+
+No magnet is involved, and paper is not iron. This is a different force, called the electric force.
+
+Rubbing moves some very small particles, called electrons, from the hair onto the comb. The comb now has extra electric charge. A charged thing pulls on light things nearby.
+
+Two things with the same kind of charge push each other apart. That is why freshly combed hair stands up and spreads: each hair is pushing the others away.
 - e.g. A polyester shirt pulled off on a dry winter day crackles and clings.
 - e.g. A balloon rubbed on a woollen sweater sticks to a wall.
 - e.g. Dust gathers on a television screen because the screen becomes charged.
 - e.g. The Greek word for amber, a yellow tree gum, hardened over millions of years, that pulls dust when rubbed, is 'elektron'. The word electricity comes from it.
-### How a muscle makes a pull · *defined*
+### Muscle force · *defined*
+**In short:** A muscle makes a pull when threads inside it slide past each other.
+
 **Definition:** Muscle force is the pull made when a muscle shortens. Inside the muscle, two kinds of protein thread slide past each other.
 
-Every push you give begins as a pull by a muscle. A muscle is a bundle of long cells called fibres. Inside each fibre lie two kinds of very thin thread, made of proteins. One kind carries tiny heads along its length. When the muscle gets a signal from a nerve, each head grabs the other thread and tugs. Then it lets go and grabs again further along, like hands hauling a rope. The threads slide past each other and the fibre shortens. One head pulls with a force far too small to feel. A single muscle has many billions of heads, and their tiny pulls add up. This work uses energy from your food. Energy is what lets a body move things or change them.
+Every push you give begins as a pull by a muscle. A muscle is a bundle of long cells called fibres. Inside each fibre lie two kinds of very thin thread, made of proteins.
+
+One kind carries tiny heads along its length. When a nerve sends a signal, each head grabs the other thread and tugs. Then it lets go and grabs again further along, like hands hauling a rope. The fibre shortens.
+
+One head pulls with a force far too small to feel. A single muscle has many billions of heads, and their tiny pulls add up.
+
+This work uses energy from your food. Energy is what lets a body move things or change them.
 - e.g. Your jaw muscles let your back teeth press together with a force of several hundred newtons, enough to crack a groundnut shell.
 - e.g. Your heart is a muscle that squeezes roughly 100,000 times a day without a rest.
 - e.g. An ant can carry 10 to 50 times their own weight.
 - **Jean Hanson with Hugh Huxley, and Andrew Huxley with Rolf Niedergerke, in two papers printed together in 1954:** Before 1954 most scientists thought the threads themselves shrank or folded. These four showed, with new microscopes, that the threads keep their length and slide past each other. Jean Hanson's share in this is often left out.
 - **Ayurvedic texts such as the Charaka Samhita:** They explain all movement in the body, from a blink to a step, by vata, the moving principle, linked with air and breath. This is an older account, framed differently from the measured one, and the two are not the same kind of claim.
-### Your bones are levers, so a muscle often pulls much harder than the load weighs · *defined*
-**Definition:** A lever is a stiff bar that turns about a fixed point. In the arm, the forearm bones are the bar, the elbow is the turning point and the muscle pulls close to the elbow.
+### Lever · *defined*
+**In short:** A lever is a stiff bar that turns about a fixed point.
 
-Hold a one-litre bottle of water in your hand, with your elbow bent and your forearm level. The bottle weighs about 10 newtons. How hard is the muscle in your upper arm pulling? You might guess 10 newtons. The true answer is about 80. The muscle, called the biceps, is joined to the forearm only about 4 centimetres from the elbow. The bottle is about 32 centimetres from the elbow, which is 8 times as far. A pull close to the turning point must be much larger to balance a load far from it. So the muscle pulls with about 8 times the load. This is a simple picture, because other muscles share the work. What the body gains in return is speed and reach. A small shortening of the muscle swings the hand a long way.
+**Definition:** A lever is a stiff bar that turns about a fixed point called the pivot. A force far from the pivot does more than the same force close to it.
+
+A muscle pulls on a bone. To see what that does, we need one more tool. Think of a door. Pushing it near the hinges takes a hard shove, and at the handle a light touch will do.
+
+The door turns about its hinge. That hinge is the fixed point, and it is called the pivot. Try it, and you will feel the difference.
+
+So a small force far from the pivot can balance a large force close to it. A force close to the pivot must be much larger to balance a load far from it.
 - e.g. A door is hard to push near the hinges and easy to push at the handle. It is the same rule.
 - e.g. When you stand on tiptoe, your foot is a lever. The ball of the foot is the pivot, and the calf muscle pulls up on the heel bone.
+### The arm as a lever · *defined*
+**In short:** A muscle in your arm pulls about 8 times as hard as the load it holds.
+
+**Definition:** In the arm, the forearm bones are the lever, the elbow is the pivot and the biceps pulls close to the elbow.
+
+Your bones are levers too. Hold a one-litre bottle of water in your hand, with your elbow bent and your forearm level. The bottle weighs about 10 newtons.
+
+How hard is the muscle in your upper arm pulling? You might guess 10 newtons. The true answer is about 80.
+
+The muscle, called the biceps, is joined to the forearm only about 4 centimetres from the elbow. The bottle is about 32 centimetres from the elbow, which is 8 times as far. So the muscle pulls with about 8 times the load.
+
+This is a simple picture, because other muscles share the work. What the body gains in return is speed and reach. A small shortening of the muscle swings the hand a long way.
 - e.g. A grasshopper's leg muscle pulls on a short lever inside the leg, and the long leg swings fast. The leg also stores the muscle's work in a springy part first, then lets go all at once, which throws the grasshopper many body lengths.
-### Every living being meets the same forces, each in their own way · *defined*
+### Living beings and forces · *defined*
+**In short:** Every living being meets the same forces, each in their own way.
+
 **Definition:** Plants, animals and microbes sense and use gravity, grip, upthrust and magnetic force, each with their own body.
 
-Forces are not only a matter for people and machines. A seed planted upside down still sends their root downward. Cells in the root tip hold tiny heavy grains. The grains settle to the lower side, so the root senses which way gravity points and grows that way. A gecko walks across a ceiling. Each toe carries a huge number of very fine hairs. The hairs come so close to the surface that a weak electric pull between hair and ceiling holds the gecko up. Most fish hold a small bag of gas inside the body and change its size to rise or sink. Some birds sense the Earth's magnetic field and steer by it on long journeys.
+The forces in this lesson are not only for people and machines. Every living being meets them with its own body.
+
+A seed planted upside down still sends their root downward. Cells in the root tip hold tiny heavy grains. The grains settle to the lower side, so the root senses which way gravity points and grows that way.
+
+A gecko walks across a ceiling. Each toe carries a huge number of very fine hairs. The hairs come so close to the surface that a weak electric pull between hair and ceiling holds the gecko up.
+
+Most fish hold a small bag of gas inside the body and change its size to rise or sink. Some birds sense the Earth's magnetic field and steer by it on long journeys.
 - e.g. Charles Darwin and his son Francis showed in 1880 that the tip of a root is the part that senses gravity.
 - e.g. Kellar Autumn and his colleagues measured the grip of a single gecko hair in 2000.
 - e.g. In the 1960s Wolfgang Wiltschko put European robins in a closed room. When he turned the magnetic field round them with coils, the robins changed the way they faced.
 - **Plant scientists such as Monica Gagliano and Stefano Mancuso:** A root tip takes in signals about gravity, water, touch and chemicals and settles on a direction. They describe this as deciding.
 - **Plant scientists such as Lincoln Taiz:** He and others reply that the settling grains and the growth chemicals they set moving fully explain the root's turn. They say a word like 'decide' fits animals with brains, and that a root needs no deciding.
-### Underneath, only four kinds of force are known, and most everyday forces are one of them · *defined*
-**Definition:** Physicists know of four basic forces: gravity, the electromagnetic force and two forces that act only inside the centres of atoms. Every everyday force except gravity is electromagnetic.
+### Four basic forces · *defined*
+**In short:** Underneath, only four kinds of force are known.
 
-This lesson has named many forces. Underneath, physicists have found only four kinds. Two of them act only inside the tiny centre of an atom, and you never meet them directly. That leaves two for daily life. One is gravity. The other is the electromagnetic force, which is the electric force and the magnetic force together. The push of a table is this one force. So are the grip of friction, the pull in a rope, the push of air and the tug of a muscle. They come from electrons in the atoms of one thing pushing or pulling on the atoms of another. Even touch is this force. When you press a table, the electrons in your finger repel the electrons in the wood before the atoms ever meet.
+**Definition:** Physicists know of four basic forces: gravity, the electromagnetic force and two forces that act only inside the centres of atoms.
+
+This lesson has named many forces. Underneath, physicists have found only four kinds.
+
+Two of them act only inside the tiny centre of an atom, and you never meet them directly. Atoms are the tiny building blocks of everything. That leaves two for daily life.
+
+One is gravity. The other is the electromagnetic force, which is the electric force and the magnetic force together.
+
+Gravity is far weaker than it seems. A small magnet lifts a steel pin off the floor, and so beats the whole Earth.
 - e.g. A small magnet lifts a steel pin off the floor. In that contest, one small magnet beats the gravity of the whole Earth, which shows how weak gravity is by comparison.
-- e.g. A rope holds because the atoms along each fibre attract their neighbours electrically.
-- e.g. Hans Christian Ørsted found in 1820 that an electric current turns a compass needle. In 1865 James Clerk Maxwell showed that electricity and magnetism are two sides of one force.
 - **Physicists since the 1970s, including Abdus Salam of Pakistan, Sheldon Glashow and Steven Weinberg:** They showed that the electromagnetic force and one of the forces inside the atom are two forms of one force. Many physicists hope that all four will turn out to be one.
 - **Physicists who think gravity is not a basic force like the others, such as Erik Verlinde:** They point out that gravity has refused to join the others for a hundred years. They think gravity may be a different kind of thing, which is the subject of the next card.
-### What is gravity? We know how it acts, and nobody knows what it finally is · *debated*
+### Electromagnetic force · *defined*
+**In short:** Every everyday force except gravity is the electromagnetic force.
+
+**Definition:** Every everyday force except gravity is electromagnetic.
+
+Of the two forces we meet daily, the electromagnetic force does nearly all the work. The push of a table is this one force. So are the grip of friction, the pull in a rope, the push of air and the tug of a muscle.
+
+They come from electrons in the atoms of one thing pushing or pulling on the atoms of another.
+
+Even touch is this force. When you press a table, the electrons in your finger repel the electrons in the wood before the atoms ever meet. So you never quite touch anything.
+- e.g. A rope holds because the atoms along each fibre attract their neighbours electrically.
+- e.g. Hans Christian Ørsted found in 1820 that an electric current turns a compass needle. In 1865 James Clerk Maxwell showed that electricity and magnetism are two sides of one force.
+### What is gravity? · *debated*
+**In short:** We know how gravity acts, and nobody knows what it finally is.
+
 **Definition:** Gravity is described very exactly by rules that predict how things fall and move. There is no agreed account of why masses draw towards each other.
 
-You can predict to a fraction of a second when a dropped ball will land. That does not mean anyone knows what gravity is. Isaac Newton gave the rule for how strongly two masses pull each other. He was asked what causes the pull, and wrote that he would make no guess. In 1915 Albert Einstein gave a different picture. A mass such as the Earth bends the space and time around it, and things move along the bends. Here 'time' means what a clock measures. Clocks measure it very exactly, yet science cannot yet say what time finally is. In his picture a falling ball has no force on it at all. Both pictures predict everyday falling equally well. A third account, which would join gravity with the physics of tiny particles, does not yet exist.
-- e.g. Satellite navigation on a phone works only because its sums include Einstein's bending of time near the Earth.
-- e.g. In 2015 instruments in the United States picked up ripples in space. They came from two black holes that crashed together far away, as Einstein's picture predicts. Another such instrument is being built at Hingoli in Maharashtra.
+We said gravity is one of the four. Yet gravity is also the one nobody can explain. You can predict to a fraction of a second when a dropped ball will land. That does not mean anyone knows what gravity is.
+
+Isaac Newton gave the rule for how strongly two masses pull each other. He was asked what causes the pull, and wrote that he would make no guess.
+
+People in India had asked the same question long before. They answered that heaviness, or the Earth's own nature, draws things down.
+- e.g. Dropped ball: the pull of the Earth makes it fall, and Newton's rule predicts when it lands.
 - **Kanada, in the Vaisheshika Sutra 5.1.7, composed in India more than 2,000 years ago:** He states that when nothing holds a thing up, it falls because of gurutva, heaviness. He treats heaviness as a quality in the object that causes falling.
 - **Brahmagupta, in the Brahmasphutasiddhanta of 628 CE, and Bhaskara II, in the Siddhanta Shiromani of 1150 CE:** Brahmagupta wrote that things fall towards the Earth because it is the Earth's nature to draw them, as it is water's nature to flow. Bhaskara wrote that the Earth draws heavy things towards itself by its own power.
 - **Isaac Newton, in the second edition of his 'Principia', 1713:** Gravity is a pull between any two masses, across empty space. He gave its exact rule and wrote that he framed no hypotheses about its cause.
+### Bent space and time · *debated*
+**In short:** Einstein pictured gravity as mass bending space and time.
+
+**Definition:** Einstein's picture says that mass bends space and time, and a falling thing moves freely through the bends. No account yet joins gravity with the physics of tiny particles.
+
+In 1915 Albert Einstein gave a different picture. A mass such as the Earth bends the space and time around it, and things move along the bends.
+
+Here 'time' means what a clock measures. Clocks measure it very exactly, yet science cannot yet say what time finally is.
+
+In this picture a falling ball has no force on it at all. Both pictures predict everyday falling equally well.
+
+A third account, which would join gravity with the physics of tiny particles, does not yet exist.
+- e.g. Satellite navigation on a phone works only because its sums include Einstein's bending of time near the Earth.
+- e.g. In 2015 instruments in the United States picked up ripples in space. They came from two black holes that crashed together far away, as Einstein's picture predicts. Another such instrument is being built at Hingoli in Maharashtra.
 - **Albert Einstein, in 1915:** Gravity is not a pull. Mass bends space and time, and a falling thing is simply moving freely through bent space and time.
 - **Physicists who try to join gravity with the physics of tiny particles, such as Abhay Ashtekar:** Ashtekar works on the idea that space itself is made of tiny separate pieces. Others expect that gravity is carried by a particle called the graviton. No experiment has yet shown either.
-### What is a force, really? A useful idea that may not be basic · *idea*
+### What is a force, really? · *idea*
+**In short:** A force is a useful idea that may not be basic.
+
 **Definition:** 'A force is a push or a pull' is a working definition. Physicists do not agree on whether force is a basic part of nature or a handy way of describing something deeper.
 
-We have used the word force on every card. We can measure a force in newtons and predict what it will do. Can we say what a force is? Nobody has ever seen a force. We see a spring stretch or a ball speed up, and we say a force did it. Newton's own rule says that a force is what changes motion, which defines force by what it does. In modern physics the deepest descriptions do not use force at all. They use energy and things called fields, which fill space. Some physicists say force is only a useful everyday word, like 'sunrise'. So this is a word that sounds settled and is not. What do you think a force is?
+We have used the word force on every card. We can measure a force in newtons and predict what it will do. Can we say what a force is?
+
+Nobody has ever seen a force. We see a spring stretch or a ball speed up, and we say a force did it. Newton's own rule says that a force is what changes motion, which defines force by what it does.
+
+In modern physics the deepest descriptions do not use force at all. They use energy and things called fields, which fill space.
+
+Some physicists say force is only a useful everyday word, like 'sunrise'. So this is a word that sounds settled and is not. What do you think a force is?
 - e.g. We say 'the Sun rises', and the phrase is useful, though it is the Earth that turns.
 - e.g. A force diagram of a kite predicts correctly whether the kite will climb, without telling us what an arrow is made of.
 - **Engineers and most physics teachers:** Force is as real as anything in science. Bridges stand and rockets fly because the forces were worked out correctly.
 - **Heinrich Hertz in 1894 and Ernst Mach in 1883:** Both tried to write the science of motion without force as a basic idea. They thought force was a name we give to a pattern in how things move, not a thing in itself.
 - **Frank Wilczek, a Nobel Prize physicist, writing in 2004:** He asked why the idea of force survives, when the deepest theories do without it. His answer was that force is a wonderfully practical way of thinking, and that this is not the same as being basic.
-### Engineers arrange forces so that they balance: dams, bridges and nets · *defined*
+### Forces in building · *defined*
+**In short:** Engineers arrange forces so that they balance: dams, bridges and nets.
+
 **Definition:** A structure stands when every push and pull on each of its parts is balanced by another.
 
-A bridge does not stand because it is strong in some general way. It stands because an engineer has traced where every force goes. The weight of a bus presses down on the deck. The deck pulls on cables or pushes on steel beams. The beams push on the towers, and the towers push on the ground. The ground pushes back. If one link cannot give the push or pull that is asked of it, the bridge falls. A dam must do the same against the sideways push of deep water. Good engineering is reading forces carefully before anything is built.
+We began with two questions: what touches it, and what pulls from far? Engineers ask them about every part of a structure.
+
+A bridge does not stand because it is strong in some general way. It stands because an engineer has traced where every force goes. The weight of a bus presses down on the deck. The deck pulls on cables or pushes on steel beams. The beams push on the towers, and the towers push on the ground. The ground pushes back.
+
+If one link cannot give the push or pull that is asked of it, the bridge falls. A dam must do the same against the sideways push of deep water.
+
+Good engineering is reading forces carefully before anything is built.
 - e.g. The Kallanai dam on the Kaveri in Tamil Nadu was built of rough stone under the Chola king Karikala, about the 2nd century CE. It still turns the river's water into the fields today.
 - e.g. The Howrah Bridge in Kolkata, opened in 1943, hangs its road from two great steel arms that balance on two piers. Its steel is joined with rivets, which are metal pins hammered tight, and it has no nuts and bolts.
 - e.g. The Bandra-Worli Sea Link in Mumbai, opened in 2009, holds up its road with slanting steel cables in tension.

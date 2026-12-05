@@ -152,10 +152,10 @@
   },
   {
    "term": "Light's speed",
-   "concept": "Light has the same speed for every watcher.",
+   "concept": "Every watcher measures light at one speed, whatever their own motion.",
    "status": "defined",
    "definition": "In empty space, light always travels at 299,792 kilometres each second, which is close to 3 lakh kilometres. Every watcher measures this same speed, however fast the watcher or the lamp is moving.",
-   "description": "Newton said time is the same for everyone. Light puts that idea to the test. We call anyone who measures something a watcher.\n\nThrow a ball forward from a moving train, and the ball's speed over the ground is the train's speed plus your throw. Speeds add up.\n\nLight breaks this rule. Shine a torch forward from a moving train. The light does not go faster. Someone on the train and someone on the platform both measure the same speed for it.\n\nIn 1887, Albert Michelson and Edward Morley in the United States looked for a change in light's speed as the Earth moved round the Sun. They found none. Every test since has agreed.\n\nNow think what speed is: a distance divided by a time. If two watchers agree on the speed but not on the distance, they cannot agree on the time.",
+   "description": "Newton said time is the same for everyone. Light tests that idea. We call anyone who measures something a watcher.\n\nThrow a ball forward from a moving train, and the ball's speed over the ground is the train's speed plus your throw. Speeds add up.\n\nLight breaks this rule. Shine a torch forward from a moving train. The light does not go faster. Watchers on the train and on the platform measure the same speed.\n\nIn 1887, Albert Michelson and Edward Morley in the United States looked for a change in light's speed as the Earth moved round the Sun. They found none. Every test since has agreed.\n\nNow think what speed is: a distance divided by a time. If two watchers agree on the speed but not on the distance, they cannot agree on the time.",
    "examples": [
     "The Earth moves round the Sun at about 30 kilometres each second. Light from a star ahead of us and from a star behind us arrives at exactly the same speed.",
     "Light from a lamp on a fast aircraft reaches the ground no sooner than light from a lamp on a hill."
@@ -175,7 +175,7 @@
     "In this drawing the clock slides 3 squares while the light covers 5. So the clock is moving at three-fifths of the speed of light."
    ],
    "perspectives": [],
-   "one_view": "The slant of 5 squares from 4 up and 3 across is plain measuring on squared paper, and light's speed being the same for every watcher is measured.",
+   "one_view": "Measuring on squared paper gives a slant of 5 squares from 4 up and 3 across. Light's speed being the same for every watcher is measured.",
    "art": "Two mirrors on squared paper, one flash going straight up, and a second flash on a slant of 5 squares while the clock slides 3 squares sideways.",
    "context": "This card builds a clock from light and shows the moving clock's longer path."
   },
@@ -207,7 +207,7 @@
    "concept": "The slowing is tiny at everyday speeds and huge near light's speed.",
    "status": "defined",
    "definition": "The slowing of a moving clock depends on its speed compared with the speed of light. It is tiny at the speeds of cars and planes, and grows without limit as the speed nears the speed of light.",
-   "description": "Time dilation depends on one thing: how fast a clock moves compared with light. Einstein's theory gives a formula, and with it we can work out numbers.\n\nNobody noticed moving clocks running slow for thousands of years, because everything people rode was so slow compared with light. From its speed alone, a clock on a passenger plane would lose about one second in ninety thousand years.\n\nThe International Space Station goes round the Earth at about 28,000 kilometres an hour. An astronaut who stays there for six months comes home about five thousandths of a second younger than if they had stayed on the ground.\n\nNow go faster. At three-fifths of light's speed, a clock ticks 4 times for every 5 ticks at home. At 99 per cent of light's speed, one year passes on board for every seven years at home.",
+   "description": "Time dilation depends on how fast a clock moves compared with light. Einstein's theory gives a formula for it.\n\nNobody noticed moving clocks running slow for thousands of years, because everything people rode was so slow compared with light. From its speed alone, a clock on a passenger plane would lose about one second in ninety thousand years.\n\nThe International Space Station goes round the Earth at about 28,000 kilometres an hour. An astronaut who stays there for six months comes home about five thousandths of a second younger than if they had stayed on the ground.\n\nNow go faster. At three-fifths of light's speed, a clock ticks 4 times for every 5 ticks at home. At 99 per cent of light's speed, one year passes on board for every seven years at home.",
    "examples": [
     "Shubhanshu Shukla of India spent about 18 days on the Space Station in 2025. By the usual sum, his clock fell behind clocks on the ground by about half a thousandth of a second.",
     "Rakesh Sharma, the first Indian in orbit, spent nearly eight days in orbit in 1984. By the same sum, his clock fell behind by about a fifth of a thousandth of a second.",
@@ -223,7 +223,7 @@
    "concept": "Muons last too briefly to reach the ground unless their clocks run slow.",
    "status": "defined",
    "definition": "A muon is a tiny particle, like a heavy electron, that breaks up into other particles about 2 millionths of a second after it forms. Muons are made high in the air by cosmic rays, which are fast particles arriving from beyond the Earth.",
-   "description": "Everyday speeds hide the slowing. Is there any natural speed fast enough to show it? Yes: tiny particles from the sky.\n\nCosmic rays strike the air about 15 kilometres up. They make particles called muons. A muon lasts only about 2 millionths of a second before breaking up.\n\nEven at nearly the speed of light, a muon should cover only about 660 metres in that time. Yet muons reach the ground in great numbers. About one passes through each fingernail-sized patch of your body every minute.\n\nHow do they survive a trip more than twenty times too long? They move so fast that their own clocks run about twenty or more times slower than ours. In 1940 and 1941, Bruno Rossi and David Hall counted muons on a mountain in Colorado and lower down. Far more survived than Newton's time would allow.",
+   "description": "Everyday speeds hide the slowing. Is there any natural speed fast enough to show it? Yes: tiny particles from the sky.\n\nCosmic rays strike the air about 15 kilometres up and make particles called muons. A muon lasts only about 2 millionths of a second.\n\nEven at nearly the speed of light, a muon should cover only about 660 metres in that time. Yet muons reach the ground in great numbers. About one passes through each fingernail-sized patch of your body every minute.\n\nHow do they survive a trip more than twenty times too long? They move so fast that their own clocks run about twenty or more times slower than ours. In 1940 and 1941, Bruno Rossi and David Hall counted muons on a mountain in Colorado and lower down. Far more survived than Newton's time would allow.",
    "examples": [
     "In 1977, scientists at the CERN laboratory in Europe sent muons round a ring at very nearly light's speed. The muons lasted about 29 times longer than muons at rest, as the formula predicts.",
     "In about 1941, Bibha Chowdhuri and Debendra Mohan Bose of Kolkata reported tracks of such cosmic particles. They used photographic plates left on high ground near Darjeeling. Better plates could not be had in wartime, and the war stopped their work. The Nobel Prize for this kind of work went to Cecil Powell in 1950.",
@@ -325,7 +325,7 @@
    "concept": "Clocks at different heights really have been caught disagreeing.",
    "status": "defined",
    "definition": "The slowing of clocks by gravity has been measured directly, by comparing clocks or beams of light at different heights.",
-   "description": "Is this slowing by gravity real? Yes, and it has been measured many times.\n\nIn 1959, Robert Pound and Glen Rebka used a tower 22.5 metres tall at Harvard University in the United States. They sent gamma rays, a kind of light, up the tower. The beat of the rays at the top differed from the beat at the bottom by just the amount Einstein predicted.\n\nIn 1976 a rocket carried an atomic clock about 10,000 kilometres up, and its clock ran faster than a twin on the ground. In 2010, two optical clocks in one laboratory disagreed when one was lifted by 33 centimetres.\n\nIn 2020, Hidetoshi Katori's team carried a clock up the Tokyo Skytree tower, 450 metres high, and found the same. In 2022, Jun Ye's team in Colorado measured the difference between the top and the bottom of a cloud of atoms one millimetre tall.",
+   "description": "Is the slowing by gravity real? Yes, and it has been measured many times.\n\nIn 1959, Robert Pound and Glen Rebka used a tower 22.5 metres tall at Harvard University. They sent gamma rays, a kind of light, up the tower. The beat of the rays at the top differed from the beat at the bottom by just the amount Einstein predicted.\n\nIn 1976 a rocket carried an atomic clock about 10,000 kilometres up, and its clock ran faster than a twin on the ground. In 2010, two optical clocks in one laboratory disagreed when one was lifted by 33 centimetres.\n\nIn 2020, Hidetoshi Katori's team took a clock up the Tokyo Skytree tower, 450 metres high, and found the same. In 2022, Jun Ye's team in Colorado measured the difference across a cloud of atoms one millimetre tall.",
    "examples": [
     "Engineers hope to use such clocks to measure height. A clock that runs slightly fast must be slightly higher, so clocks could map hills and the slow rise and fall of the ground.",
     "Light climbing away from a star loses a little of its beat, and astronomers see this as a small change of colour."
@@ -340,7 +340,7 @@
    "concept": "Navigation satellites need both kinds of slowing corrected, or they fail within a day.",
    "status": "defined",
    "definition": "A navigation satellite carries an atomic clock and broadcasts the time. A phone receives the time from several satellites. It works out where it is from the tiny differences between those times.",
-   "description": "These tiny differences matter in daily life, because a phone uses them every time it finds its place.\n\nA phone listens to several satellites. Each one sends out the time from its atomic clock. The signal travels at light's speed, so a time error of one millionth of a second is a distance error of about 300 metres.\n\nNow both kinds of slowing matter. The satellites of the American system, called GPS, fly about 20,200 kilometres up at about 14,000 kilometres an hour. Their speed slows their clocks by about 7 millionths of a second each day. Their height, far from the Earth's mass, speeds the clocks up by about 45.\n\nThe total is about 38 millionths of a second fast each day. Left alone, that would put the map wrong by about 11 kilometres after one day. So the clocks are adjusted for it.",
+   "description": "These tiny differences matter every time a phone finds its place. A phone listens to several satellites. Each one sends out the time from its atomic clock. The signal travels at light's speed, so a time error of one millionth of a second is a distance error of about 300 metres.\n\nNow both kinds of slowing matter. The satellites of the American system, called GPS, fly about 20,200 kilometres up at 14,000 kilometres an hour. Their speed slows their clocks by about 7 millionths of a second each day. Their height, far from the Earth's mass, speeds the clocks up by about 45.\n\nThe total is about 38 millionths of a second fast each day. Left alone, that would put the map wrong by about 11 kilometres after one day. So the clocks are adjusted for it.",
    "examples": [
     "India's own system is called NavIC. Its satellites sit about 36,000 kilometres up and their clocks need the same kinds of correction.",
     "Several atomic clocks bought from abroad failed on an early NavIC satellite in about 2016 and 2017. A satellite launched in 2023 carried an atomic clock made in India.",
@@ -380,7 +380,7 @@
    "concept": "Space and time are joined into one thing, and no one yet knows what they are made of.",
    "status": "debated",
    "definition": "Spacetime is the name for space and time treated together as one thing with four directions: three of space and one of time. Science has no final definition of space or of time.",
-   "description": "Speed and gravity both change time, and they do it through space. So a tidy picture joins the two.\n\nIn 1908, Hermann Minkowski, who had been one of Einstein's teachers, showed a tidy way to hold all this together. Treat time as a fourth direction, beside length, width and height. The four together are called spacetime.\n\nTwo watchers who move past each other slice spacetime differently into 'space' and 'time'. That is why they disagree about lengths and about clock readings, and still agree on what happened. Mass bends spacetime, and clocks reveal the bending.\n\nThis picture has passed every test. But it describes how space and time behave. It does not say what they are. Science has no final definition of space, just as it has none of time. Many physicists now suspect that both are built from something deeper.",
+   "description": "Speed and gravity both change time. One picture holds all this together.\n\nIn 1908, Hermann Minkowski, who had been one of Einstein's teachers, showed it. Treat time as a fourth direction, beside length, width and height. The four together are called spacetime.\n\nTwo watchers who move past each other slice spacetime differently into 'space' and 'time'. That is why they disagree about lengths and about clock readings, and still agree on what happened. Mass bends spacetime, and clocks reveal the bending.\n\nThis picture has passed every test. But it describes how space and time behave. It does not say what they are. Science has no final definition of space, just as it has none of time. Many physicists now suspect that both are built from something deeper.",
    "examples": [
     "To meet a friend you need four numbers: three to say where, and one to say when.",
     "In 2015, detectors in the United States felt a ripple in spacetime made by two black holes joining more than a billion light years away."
@@ -426,7 +426,7 @@
    "concept": "Change runs from tidy to mixed, because there are far more mixed ways.",
    "status": "idea",
    "definition": "Entropy is a measure of how spread out and mixed up things are.",
-   "description": "Boltzmann's idea answers the puzzle of the last card.\n\nThink of a deck of cards. There is one tidy order and a huge number of mixed-up ones. A shuffle almost always lands on a mixed one.\n\nIn the 1870s, Ludwig Boltzmann in Austria gave this answer for all things. There are vastly more ways for things to be spread out and mixed than tidy. So change almost always goes from tidy to mixed.\n\nBut this needs the universe to have started out extremely tidy. Nobody knows why it did.",
+   "description": "The last card ended with a question: where does the one-way direction come from?\n\nIn the 1870s, Ludwig Boltzmann in Austria gave an answer. There are vastly more ways for things to be spread out and mixed than tidy. So change almost always goes from tidy to mixed.\n\nBut this needs the universe to have started out extremely tidy. Nobody knows why it did.",
    "examples": [
     "A drop of ink spreads through a glass of water in minutes. You could watch for longer than the age of the universe and never see the ink gather back into a drop."
    ],
@@ -444,7 +444,7 @@
      "explanation": "The puzzle is the beginning. The young universe was tidy in one special way that has to do with gravity, and present theories do not explain why."
     }
    ],
-   "art": "A tidy row of marbles beside a huge crowd of scattered marbles, with the words 'few ways' and 'very many ways'.",
+   "art": "A small tidy group beside a huge crowd of scattered, mixed-up things, with the words 'few ways' and 'very many ways'.",
    "context": "This card gives Boltzmann's answer about spreading and the open question of the tidy start."
   },
   {

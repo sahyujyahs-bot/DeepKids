@@ -64,195 +64,389 @@
 - **Pulse**: The small beat you can feel in your wrist each time the heart pushes blood along. *e.g.* Press two fingers on the inside of your wrist and you can count your pulse.
 
 ## Explanations
-### Every living being uses energy at every moment, even when asleep or waiting · *defined*
-**Definition:** A living being needs a steady supply of energy to stay alive. The energy is used for moving, growing, mending the body and keeping every cell working.
+### Energy · *idea*
+**In short:** Energy is a number we can count, but nobody knows what it is.
 
-When you sleep, your heart still beats and your chest still rises. Your body is still mending a scraped knee and growing a little taller. All of this needs energy. A person who lies in bed all day still uses more than half the energy they would use on a normal day. Staying alive is the biggest job a body does. This is true of a neem tree, an ant and a mushroom as well. A dry moong seed in a tin is alive too. The seed uses energy very slowly while waiting for water.
-- e.g. A resting child's heart beats about 60 to 100 times each minute, even when the child is sitting still.
-- e.g. A neem tree with no new leaves is still moving water up the trunk and mending bark.
-- e.g. Dry moong seeds kept for a year will still sprout, because each seed has stayed alive on a tiny trickle of energy.
-- e.g. A crocodile lying still on a river bank is digesting, breathing and keeping a heartbeat.
-### Energy is something science can count, but nobody can say what energy is · *idea*
 **Definition:** Scientists use the word energy for a number that can be worked out for anything that moves, heats, lights or grows. The total stays the same when things change. What energy is, underneath the number, is not known.
 
-We say food 'has energy' and a tired child 'has no energy'. In science, energy is a number you can work out. When a banana is eaten and a child runs, the numbers before and after add up to the same total. This counting has passed every test for almost two hundred years. But the number is all we have. No one can show you a piece of energy by itself. The physicist Richard Feynman told his students that physics has no knowledge of what energy is. What do you think energy is? How would you test your idea?
+Let us begin with a word everyone uses. We say food 'has energy' and a tired child 'has no energy'.
+
+Picture a banana before it is eaten, and a child running after. In science, energy is a number you can work out for each. Add up the numbers before and after, and the total is the same.
+
+This counting has passed every test for almost two hundred years. But the number is all we have. No one can show you a piece of energy by itself. The physicist Richard Feynman told his students that physics has no knowledge of what energy is.
+
+So we use the number, and we leave the big question open. What do you think energy is? How would you test your idea?
 - e.g. A food packet prints the energy inside as a number, but you cannot see or weigh the energy.
 - e.g. A running child, a hot dosa pan and a ringing bell all have energy, though they look nothing alike.
 - **Richard Feynman, in his Lectures on Physics, given in the early 1960s:** Energy is a number that does not change when nature changes. He said we have no picture of energy as little lumps, and no knowledge of what energy is. We only know how to calculate it.
 - **The Prashna Upanishad and the yoga traditions of India:** These speak of prana, the breath of life that moves in every living being. Prana is not the same idea as the physicist's energy, and cannot be counted in the same way. Both are attempts to name what makes a living body go.
 - **Biologists who study how bodies use food:** For their work, the number is enough. They can measure how much energy a mouse takes in as food and gives out as heat, and the two match. They leave the question of what energy is to the physicists and philosophers.
-### Food is stored energy, and food is also what a body is built from · *defined*
-**Definition:** Food holds energy in the links between its atoms. The energy in food is measured in kilocalories. One kilocalorie is the energy that heats one litre of water by one degree Celsius.
+### Living beings need energy · *defined*
+**In short:** Every living being uses energy all the time, even when asleep.
 
-Food does two jobs. Food gives a body material to build with, and food gives energy to run on. The energy is counted in kilocalories. One kilocalorie could heat a litre of water by one degree Celsius. A medium banana holds about 100 kilocalories. That is enough to heat a litre of water from fridge-cold to boiling hot, if all of it went into the water. A small spoon of oil holds about 40 kilocalories, because fat packs more than twice as much energy into each gram as rice or sugar does. So where did the banana get this energy?
+**Definition:** A living being needs a steady supply of energy to stay alive. The energy is used for moving, growing, mending the body and keeping every cell working.
+
+Now we can count energy. Who uses it? Every living being does, at every moment.
+
+Think of yourself asleep. Your heart still beats and your chest still rises. Your body is still mending a scraped knee and growing a little taller. All of this needs energy.
+
+A person who lies in bed all day still uses more than half the energy they would use on a normal day. Staying alive is the biggest job a body does.
+
+The same is true of a neem tree, an ant and a mushroom. A dry moong seed in a tin is alive too. The seed uses energy very slowly while waiting for water.
+- e.g. A resting child's heart beats about 60 to 100 times each minute, even when the child is sitting still.
+- e.g. A neem tree with no new leaves is still moving water up the trunk and mending bark.
+- e.g. Dry moong seeds kept for a year will still sprout, because each seed has stayed alive on a tiny trickle of energy.
+- e.g. A crocodile lying still on a river bank is digesting, breathing and keeping a heartbeat.
+### Food as energy · *defined*
+**In short:** Food gives a body energy to run on and material to build with.
+
+**Definition:** Food holds energy in the links between its atoms.
+
+We have seen that a living being needs energy all the time. Where does a body get it? From food.
+
+Food does two jobs. It gives a body material to build with, and it gives energy to run on. Think of a brick that is also a fuel.
+
+The energy is held in food, in the links between atoms. Atoms are the tiny pieces that all matter is made of. When the links are opened inside a body, the energy comes out.
+- e.g. Water and salt are needed by the body, but they give no energy at all.
+### The kilocalorie · *defined*
+**In short:** We count the energy in food in kilocalories.
+
+**Definition:** The energy in food is measured in kilocalories. One kilocalorie is the energy that heats one litre of water by one degree Celsius.
+
+Food has energy, but how much? Picture a litre of water on a stove, slowly getting warmer. Heat is energy too, so heat can be our measuring stick.
+
+Food energy is counted in kilocalories, written kcal. Each kilocalorie warms the water a little, and many kilocalories bring it to the boil.
+
+A medium banana holds about 100 kilocalories. That is enough to heat a litre of water from fridge-cold to boiling hot, if all of it went into the water.
+
+A small spoon of oil holds about 40 kilocalories. Fat packs more than twice as much energy into each gram as rice or sugar does. So where did the banana get its energy?
 - e.g. A food label in India prints 'Energy' in kilocalories, written kcal, for every 100 grams.
 - e.g. A gram of ghee or oil holds about 9 kilocalories. A gram of sugar or starch holds about 4.
-- e.g. Water and salt are needed by the body, but they give no energy at all.
-### Plants make food from sunlight, air and water, and this is called photosynthesis · *defined*
+### Photosynthesis · *defined*
+**In short:** Plants make their own food from sunlight, air and water.
+
 **Definition:** Photosynthesis is the way plants, algae and some bacteria use the energy of light to join carbon dioxide and water into sugar. Oxygen is given out.
 
-A banana plant does not eat. They make their own food. Their leaves take in a gas from the air called carbon dioxide, through tiny openings. Their roots take in water. Inside the leaf, the energy of sunlight is used to join the carbon dioxide and the water into sugar. Oxygen, the gas we breathe in, is left over and goes out into the air. The light's energy is now held in the sugar. The plant uses some of the sugar, and stores some in fruits, seeds, roots and stems. Every banana, grain of rice and coconut began this way.
+A banana holds energy. Where did the banana plant get it? The plant made the food themselves.
+
+Picture a leaf in the sun. Tiny openings take in a gas from the air called carbon dioxide. Roots bring up water. Inside the leaf, sunlight does the joining, and the result is sugar. This way of making food from light is called photosynthesis.
+
+Some oxygen is left over. This is the gas we breathe in, and it goes out into the air. The light's energy is now held in the sugar.
+
+The plant uses some of the sugar, and stores some in fruits, seeds, roots and stems. Every banana, grain of rice and coconut began this way.
 - e.g. Rice grains are packed with starch, which the paddy plant made by joining many sugar units together.
 - e.g. Sugarcane stores sugar in the stem. Tapioca and sweet potato store starch in swollen roots.
 - e.g. A water plant kept in a bowl in sunlight often gives off small bubbles. The bubbles are mostly oxygen.
 - e.g. Seaweeds and the green film on a wet wall make food in the same way.
-### A plant's body is built mostly from air and water, and very little from soil · *defined*
+### Plant bodies · *defined*
+**In short:** A plant's body comes mostly from air and water, not from soil.
+
 **Definition:** Most of the dry weight of a plant comes from carbon dioxide taken from the air. Water supplies much of the rest. Soil supplies a small but needed share of minerals.
 
-It seems obvious that a tree grows by eating soil. Some years before 1644, a Flemish doctor named Jan Baptista van Helmont tested this. He planted a small willow in a tub of weighed, dried soil. For five years he gave the willow only water. The willow gained about 75 kilograms. The soil had lost only about 60 grams. So the tree was not made of soil. Van Helmont decided the tree was made of water. He was half right. He did not know that the leaves were also taking carbon dioxide from the air. About half of dry wood is carbon, and all of that carbon came from air.
+So a plant builds sugar from air and water. Does the plant's body come from soil as well? Many people think a tree grows by eating soil.
+
+A Flemish doctor, Jan Baptista van Helmont, tested this some years before 1644. He planted a small willow in a tub of weighed, dried soil. For five years he gave the willow only water.
+
+The willow gained about 75 kilograms. The soil had lost only about 60 grams. So the tree was not made of soil. Van Helmont decided the tree was made of water.
+
+He was half right. He did not know that the leaves were also taking carbon dioxide from the air. About half of dry wood is carbon, and all of that carbon came from air.
 - e.g. A coconut palm in a pot grows much heavier over the years, but the soil level in the pot hardly drops.
 - e.g. A wooden door, a cotton shirt and a sheet of paper are made mostly of material that plants took from the air.
 - e.g. Soil gives minerals such as nitrogen and iron. A plant needs only a little of each, but cannot grow without them.
 - **Aristotle and the Greek thinkers who followed him, about the 4th century BCE:** Plants take ready-made food from the soil through their roots, as an animal takes food through the mouth. This fitted what people saw: plants die when pulled from the soil, and grow better in rich soil.
 - **Jan Baptista van Helmont, whose willow test was published in 1648:** He weighed the soil before and after, and found that almost none had gone. He concluded that the whole tree came from water. His test was right, and his conclusion missed the air.
 - **Farmers and soil scientists:** The soil's share is small in weight but decides the harvest. A field short of one mineral gives a poor crop however much sun and water it gets. So for a farmer, soil is far from unimportant.
-### Chlorophyll catches the light, and a plant catches only a small share of the sunlight that falls on them · *defined*
+### Chlorophyll and light · *defined*
+**In short:** Chlorophyll is the green stuff that catches light, but not much of the light.
+
 **Definition:** Chlorophyll is the green substance in leaves that takes in light energy for photosynthesis. Plants store only a few parts in a hundred of the sunlight that reaches them.
 
-Leaves are green because of chlorophyll. Chlorophyll takes in red and blue light and sends back most of the green, so green is what reaches your eye. Chlorophyll passes the light's energy on to the parts of the leaf that build sugar. Plants are not greedy catchers. Over a season, a field of crops usually stores only about one or two parts in a hundred of the sunlight that fell on the field. The rest is sent back, passes through, or heats the leaf. That small share is enough to feed nearly all life on land.
+Photosynthesis needs light. How does a leaf catch it? Look at the colour of a leaf. Leaves are green because of chlorophyll.
+
+Chlorophyll takes in red and blue light and sends back most of the green, so green is what reaches your eye. It passes the light's energy on to the parts of the leaf that build sugar.
+
+You might expect a plant to catch nearly all the light. They do not. Over a season, a field of crops usually stores only about one or two parts in a hundred of the sunlight that fell on the field. The rest is sent back, passes through, or heats the leaf.
+
+Even so, that small share is enough to feed nearly all life on land.
 - e.g. A croton or a red amaranth leaf still has chlorophyll. Other colours in the leaf hide the green.
 - e.g. A plant kept in a dark room for many days turns pale, because the leaves stop making new chlorophyll.
 - e.g. Tiny floating algae and bacteria in the sea have chlorophyll too. They make about half of the oxygen made on Earth each year.
 - **Engineers who build solar panels:** A common rooftop solar panel turns about 20 parts in a hundred of the sunlight into electricity. By that measure a leaf looks wasteful.
 - **Plant biologists:** A leaf does much more than catch light. A leaf builds the plant's whole body out of air, mends their own damage, makes more leaves, and feeds the forest when they fall. No panel does these things. A plant also turns extra light away on purpose, because too much light harms the leaf.
-### Plants use their own sugar for energy, day and night · *defined*
-**Definition:** Plants release energy from sugar in all their living cells, all the time, taking in oxygen and giving out carbon dioxide as they do so.
+### Respiration · *defined*
+**In short:** Respiration is how a cell gets energy out of food. It is not breathing.
 
-Many people learn that plants breathe in carbon dioxide and breathe out oxygen, while animals do the opposite. That is only half of what a plant does. A plant makes sugar in the light. A plant also needs energy to grow roots, open flowers and mend leaves. For that, every living cell of the plant takes in oxygen and lets the energy out of sugar, giving out carbon dioxide. This goes on all day and all night. In daylight the leaves make far more oxygen than the plant uses. At night only the using goes on.
-- e.g. Roots need oxygen. In a pot that is always flooded, water fills the air gaps in the soil, and the roots can die.
-- e.g. A sprouting seed has no green leaf yet, so all of their energy comes from using up stored food.
-- e.g. A banana keeps using their own sugar after being picked. That is one reason fruit kept cool lasts longer.
-- e.g. A potted plant in a bedroom gives out a little carbon dioxide at night. The amount is far smaller than a sleeping person gives out, and is no danger.
-### Respiration is how a cell gets energy out of food, and respiration is not the same as breathing · *defined*
 **Definition:** Respiration is the set of chemical steps inside a living cell that release the energy held in food. Breathing is the movement of air in and out of the body.
 
-A cell is the tiny living unit that every body is built from. You are made of many lakh crore cells. Each cell must get energy out of food for themselves. This is called respiration. In most cells, sugar and oxygen go in. Carbon dioxide and water come out, and energy is released. Breathing is different. Breathing only moves air in and out of the lungs. Blood then carries the oxygen to the cells, where respiration happens. A moong seed, a yeast and a mushroom have no lungs and do not breathe as we do. They all respire.
+Sugar holds the Sun's energy. Now the energy must come out again, and that happens inside cells.
+
+A cell is the tiny living unit that every body is built from. You are made of many lakh crore cells. Each cell must get energy out of food for themselves.
+
+In most cells, sugar and oxygen go in. Carbon dioxide and water come out, and energy is released. This is called respiration.
+
+Breathing is different, though the two share a word. Breathing only brings air to the lungs. Blood then carries the oxygen to the cells, where respiration happens. A moong seed, a yeast and a mushroom have no lungs and do not breathe as we do. They all respire.
 - e.g. Breathe onto a cold steel plate. The mist is water, and some of that water was made in your cells during respiration.
 - e.g. After running, you breathe faster because your muscle cells are respiring faster and need more oxygen.
 - e.g. An earthworm has no lungs. Oxygen passes straight through the earthworm's damp skin to reach the cells.
 - e.g. A fish's gills take oxygen from water. The cells of the fish then respire as yours do.
 - **Doctors and nurses:** In a clinic, 'respiration' usually means breathing. A nurse who counts your 'respiratory rate' is counting breaths in a minute. Many school books use the word in this way too.
 - **Biologists who study cells:** They use 'respiration' for the chemistry inside the cell. To be clear, they often say 'cellular respiration'. Breathing is one way to bring oxygen to that chemistry. Many living beings respire without ever breathing.
-### Respiration ends where burning ends, but goes there in many small steps with no flame · *defined*
+### Respiration and burning · *defined*
+**In short:** Respiration ends like burning, but in small steps with no flame.
+
 **Definition:** In respiration, sugar joins with oxygen to give carbon dioxide and water, as in burning. In a cell this happens in many small steps at body temperature, each helped by an enzyme.
 
-When sugar burns (never try this alone), it joins with oxygen. Carbon dioxide and water are made, and the energy comes out in a rush as heat and light. In your cells, sugar also ends as carbon dioxide and water, and the same amount of energy is released. But a cell does this in many small steps, at about 37 degrees Celsius, with no flame. Each step is helped by an enzyme, a protein that speeds up one change. Because the energy comes out a little at each step, the cell can catch some of it and use it. A flame catches none.
+Respiration also gives carbon dioxide and water. So is it just a slow fire? Partly.
+
+When sugar burns (never try this alone), it joins with oxygen. Carbon dioxide and water are made, and the energy comes out in a rush as heat and light.
+
+In your cells, sugar also ends as carbon dioxide and water, and the same amount of energy is released. But a cell takes many small steps, at about 37 degrees Celsius, with no flame.
+
+Each step is helped by an enzyme, a protein that speeds up one change. Because the energy comes out a little at each step, the cell can catch some of it and use it. A flame catches none.
 - e.g. A matchstick gives out its energy in a few seconds. A banana gives you the same kind of energy over hours.
 - e.g. Sugar does not catch fire at body temperature in air. Enzymes make the slow, cool route possible.
 - e.g. If you count the heat given out by a resting animal and by a flame using the same amount of oxygen, the two are close.
 - **Antoine Lavoisier and Pierre-Simon Laplace, in Paris in the early 1780s:** They kept a guinea pig in a chamber packed round with ice. They compared the ice the guinea pig's body melted with the ice melted by burning charcoal that gave off the same carbon dioxide. The two were close. Lavoisier wrote that respiration is a very slow burning. Marie-Anne Paulze Lavoisier kept the laboratory records and drew the apparatus.
 - **Peter Mitchell, an English biochemist, in 1961:** He showed that the likeness to burning holds only at the start and the end. Inside the cell, the energy of food piles up tiny charged particles on one side of a thin skin, like water behind a dam. Their flow back makes the cell's energy carrier. Most biochemists rejected his idea for years. He received the Nobel Prize in 1978.
-### Cells carry energy about in small molecules called ATP · *defined*
+### Plants respire too · *defined*
+**In short:** Plants use their own sugar for energy, day and night.
+
+**Definition:** Plants release energy from sugar in all their living cells, all the time, taking in oxygen and giving out carbon dioxide as they do so.
+
+Plant cells are cells too, so they respire. This corrects a common story.
+
+Many people learn that plants breathe in carbon dioxide and breathe out oxygen, while animals do the opposite. That is only half of what a plant does.
+
+A plant makes sugar in the light. A plant also needs energy to grow roots, open flowers and mend leaves. For that, each living cell of the plant respires, just as yours do. Oxygen goes in, and carbon dioxide comes out.
+
+This goes on all day and all night. In daylight, the leaves make far more oxygen than the plant uses. At night only the using goes on.
+- e.g. Roots need oxygen. In a pot that is always flooded, water fills the air gaps in the soil, and the roots can die.
+- e.g. A sprouting seed has no green leaf yet, so all of their energy comes from using up stored food.
+- e.g. A banana keeps using their own sugar after being picked. That is one reason fruit kept cool lasts longer.
+- e.g. A potted plant in a bedroom gives out a little carbon dioxide at night. The amount is far smaller than a sleeping person gives out, and is no danger.
+### ATP · *defined*
+**In short:** Cells carry energy about in small molecules called ATP.
+
 **Definition:** ATP is a small molecule that every known living cell uses to carry energy from where it is released to where it is needed.
 
-The energy in one sugar molecule is too large for most jobs in a cell. It is like a 500-rupee note at a shop where everything costs one rupee. So the cell changes the note for coins. During respiration, the energy from one sugar molecule is used to load about thirty small molecules called ATP. Each ATP carries a small, fixed amount of energy to wherever the cell needs it. A muscle fibre shortening, a root hair pulling in minerals and a firefly glowing all spend ATP. Once spent, ATP molecules are loaded again, over and over.
+Respiration lets energy out of sugar. But how does the cell hand that energy to the places that need it?
+
+Picture a 500-rupee note at a shop where everything costs one rupee. The note is no use until it is changed for coins. The energy in one sugar molecule is like that note: too large for most jobs in a cell. (A molecule is a few atoms joined together.)
+
+So the cell changes the note for coins. During respiration, the energy from one sugar molecule is used to load about thirty small molecules called ATP. Each one carries a small, fixed amount of energy.
+
+A muscle fibre shortening, a root hair pulling in minerals and a firefly glowing all spend ATP. Once spent, ATP molecules are loaded again, over and over.
 - e.g. Bacteria, banyan trees, mushrooms and people all use ATP. No living cell has been found that does not.
 - e.g. By one common estimate, a person loads and spends about their own body weight in ATP every day. The body holds only a little at a time, and each molecule is reused many times.
 - e.g. A firefly's light comes from a reaction that spends ATP and oxygen.
-### Mitochondria release most of a cell's energy, and their ancestors were free-living bacteria · *defined*
+### Mitochondria · *defined*
+**In short:** Mitochondria are the parts of a cell where most energy is released.
+
 **Definition:** Mitochondria are small parts inside the cells of animals, plants and fungi where most of the energy of food is released. They have their own DNA and descend from bacteria that began living inside other cells long ago.
 
-Inside nearly every one of your cells are tiny bean-shaped parts called mitochondria. Most of the oxygen you breathe in is used there, and most of your ATP is loaded there. Plant cells have mitochondria too. Mitochondria carry their own small set of DNA, the molecules that hold a living being's building instructions. They also divide by themselves, as bacteria do. In 1967 the American biologist Lynn Margulis argued that mitochondria were once free bacteria. They came to live inside larger cells, well over a thousand million years ago. She later said that about fifteen journals turned her paper down. Later studies of DNA showed she was right.
+We know a cell loads ATP. Where in the cell does this happen? Mostly in tiny parts called mitochondria.
+
+Inside nearly every one of your cells are bean-shaped mitochondria. Most of the oxygen you breathe in is used there, and most of your ATP is loaded there. Plant cells have mitochondria too.
+
+Mitochondria carry their own small set of DNA, the molecules that hold a living being's building instructions. They also divide by themselves, as bacteria do.
+
+In 1967 the American biologist Lynn Margulis argued that mitochondria were once free bacteria. They came to live inside larger cells, well over a thousand million years ago. She later said that about fifteen journals turned her paper down. Later studies of DNA showed she was right.
 - e.g. A heart muscle cell, which never rests, is packed with thousands of mitochondria.
 - e.g. In people, mitochondria are passed on almost entirely through the egg, so yours came from the egg cell you grew from.
 - e.g. The green parts inside leaf cells, called chloroplasts, also have their own DNA. Their ancestors were light-catching bacteria.
 - **Most biologists before the 1970s:** New living forms arise by small changes passed from parent to young. On this view the parts of a cell formed slowly inside the cell. The idea that one living being could come to live inside another and become a part of them seemed far-fetched.
 - **Lynn Margulis in 1967, building on Konstantin Mereschkowski in 1905 and Ivan Wallin in the 1920s:** Some big steps in life came from different beings joining together. Mitochondria and chloroplasts look like bacteria, divide as bacteria do and carry DNA like bacteria. Their ancestors were bacteria.
-### Without oxygen, some cells still get energy by fermentation, but they get far less · *defined*
+### Fermentation · *defined*
+**In short:** Without oxygen, some cells get a little energy by fermentation.
+
 **Definition:** Fermentation is a way of releasing a little of the energy in sugar without using oxygen. The sugar is only partly broken down, so most of its energy stays in what is left over.
 
-Some living beings can get energy from sugar with no oxygen. This is called fermentation. Yeasts, who are tiny fungi, break sugar into alcohol and carbon dioxide. Many bacteria break sugar into lactic acid, which tastes sour. Fermentation loads only about two ATP from each sugar molecule, where respiration with oxygen loads about thirty. Most of the energy is left behind in the alcohol or the acid. Your own muscle cells can do this for a short time. In a hard sprint they need energy faster than oxygen arrives, and they make a substance called lactate.
+Respiration with oxygen loads about thirty ATP from one sugar molecule. What if oxygen is missing? Some cells can still get a little energy. This is called fermentation.
+
+Yeasts, who are tiny fungi, break sugar into alcohol and carbon dioxide. Many bacteria break sugar into lactic acid, which tastes sour.
+
+The catch is the price. Fermentation loads only about two ATP from each sugar molecule. Most of the energy is left behind in the alcohol or the acid.
+
+Your own muscle cells can ferment for a short time. In a hard sprint they need energy faster than oxygen arrives, and they make a substance called lactate.
 - e.g. Idli and dosa batter rises overnight because bacteria and yeasts in the batter ferment and give off carbon dioxide gas.
 - e.g. Milk turns to curd when bacteria ferment the milk sugar into lactic acid.
 - e.g. Bread dough rises because yeasts give off carbon dioxide. The small amount of alcohol leaves in the oven.
 - e.g. Bacteria living in the mud at the bottom of a pond, where there is no oxygen, live by fermentation and similar routes.
 - **Many older textbooks and sports coaches:** Lactic acid builds up in hard-working muscles as a waste, makes them burn, and causes the soreness felt the next day.
 - **George Brooks at the University of California, Berkeley, and other exercise scientists since the 1980s:** Lactate is a fuel. Muscles and the heart take it up and use it for energy, and the extra is cleared within about an hour. The soreness that comes a day later is now put down to tiny damage in the muscle fibres and their repair.
-### Most of the energy from food ends up as heat · *defined*
+### Heat from food · *defined*
+**In short:** Most of the energy from food ends up as heat.
+
 **Definition:** When a living being uses the energy of food, only a part does useful jobs such as moving and growing. In the end nearly all of it leaves the body as heat.
 
-Respiration is not perfect at catching energy. Only part of the energy in sugar is caught in ATP. The rest becomes heat straight away. Then, each time ATP is spent on a heartbeat or a step, that energy also turns to heat in the end. This is why your body stays near 37 degrees Celsius in a cool room, and why you feel hot after running. The heat is not wasted for a bird or a mammal. Their bodies work best when warm. Many other living beings give off heat too, though too little for us to feel.
+Follow the energy once more. Respiration is not perfect at catching energy. Only part of the energy in sugar is caught in ATP. The rest becomes heat straight away.
+
+Then, each time ATP is spent on a heartbeat or a step, that energy also turns to heat in the end.
+
+This is why your body stays near 37 degrees Celsius in a cool room, and why you feel hot after running. It is also why your cheek is warm.
+
+The heat is not wasted for a bird or a mammal. Their bodies work best when warm. Many other living beings give off heat too, though too little for us to feel.
 - e.g. A room full of people gets warm even with no stove, because each body gives off heat.
 - e.g. When you shiver, your muscles are spending ATP only to make heat.
 - e.g. Honeybees crowd together in cold weather and shiver their flight muscles. This keeps the middle of the cluster warm.
 - e.g. The flower of the sacred lotus makes heat. Researchers have measured the flower staying at about 30 to 36 degrees Celsius while the air around cooled at night.
-### Living beings store energy for later, in seeds, roots and fat · *defined*
-**Definition:** A living being can keep food energy in a compact form, such as starch, oil or fat. She uses it when no fresh supply is coming in.
+### Energy spent by bodies · *defined*
+**In short:** Warm bodies and small bodies spend energy fastest.
 
-A plant in sunlight often makes more sugar than they need that day. They join the sugar units into starch, or turn them into oil, and store these. A moong seed is a baby plant packed with such a store by the parent plant. The two thick halves of the seed are the store. When the seed gets water, the baby plant respires this food and grows, even in the dark. The store has to last until the first green leaves open and catch light. Animals store energy mostly as fat, which holds the most energy for the least weight.
-- e.g. In the Dark Cupboard Moong Test, the shoots in the cupboard should grow long with no light. The two seed halves usually shrink and wrinkle as their food is used.
-- e.g. A potato, a tapioca root and a coconut are all stores made by a plant for their own young or for a hard season.
-- e.g. A camel's hump is a store of fat, not of water.
-- e.g. Amur falcons feed heavily in Nagaland each autumn. They then fly across the Arabian Sea to Africa on stored fat, a sea crossing of about three thousand kilometres.
-### A food chain shows who gets energy from whom, and each chain starts with a being who makes food · *defined*
-**Definition:** A food chain is a line of living beings in which each one gets energy by eating the one before. The first is a producer, who makes food. The rest are consumers, who eat food made by others.
-
-Grass makes food from sunlight. A chital deer eats the grass. A tiger eats the chital. This line is called a food chain. The arrow in a food chain points the way the energy goes, from the eaten to the eater: grass → chital → tiger. The first in any chain is a producer, a being who makes food. All the others are consumers. Trace any meal back and you reach a producer. Curd rice gives two chains. The rice came straight from a paddy plant. The curd came from milk, the milk from a cow, and the cow ate grass.
-- e.g. In a paddy field: paddy plant → grasshopper → frog → snake → crested serpent eagle.
-- e.g. In the sea off Kerala: floating algae → tiny drifting animals → sardine → seer fish → a person.
-- e.g. A mushroom's chain starts with a tree: the mushroom fed on dead wood, and the tree made the wood from sunlight and air.
-- e.g. Honey comes from nectar, which a flowering plant made from sugar.
-- **School textbooks:** A chain is a clear way to show one path of energy. It is easy to draw and to follow.
-- **Ecologists, the scientists who study how living beings live together:** No being eats only one kind of food, and few are eaten by only one kind of hunter. A frog eats many kinds of insect, and is eaten by snakes, herons and fish. So real feeding links form a web. A chain is one thread pulled out of that web.
-### Only about a tenth of the energy passes on at each step of a food chain · *defined*
-**Definition:** At each step of a food chain, most of the energy taken in is used by that living being and leaves as heat. Roughly one-tenth is built into the body and can pass to whoever eats them. The share varies a great deal.
-
-A chital eats grass all day. Most of the energy in that grass keeps the chital alive and leaves as heat. Some passes out undigested. Only a small share is built into the chital's body. That share is all a tiger can get. In 1942 the American ecologist Raymond Lindeman measured this for a lake. Others later turned his results into a rough rule: about one-tenth passes on at each step. So 10,000 kilocalories of grass make about 1,000 kilocalories of chital and about 100 kilocalories of tiger. The real share has been measured from a few parts in a hundred to about twenty.
-- e.g. A forest holds far more weight of grass and leaves than of deer, and far more deer than tigers.
-- e.g. A tiger needs about one deer-sized animal each week. That is why each tiger needs a large stretch of forest.
-- e.g. Food chains rarely have more than four or five steps. After that, too little energy is left to feed another hunter.
-- **School textbooks that teach 'the ten per cent law':** One-tenth is a simple number that makes the sums easy and gives the right picture: each step up has much less energy.
-- **Ecologists who measure real lakes, forests and seas:** No law fixes the share at ten. Animals who make their own body heat, such as deer, pass on only a few parts in a hundred. Fish and insects, who do not, can pass on much more. Ten is a rough middle, not a rule of nature.
-### Decomposers get their energy from dead bodies and waste, and give the materials back · *defined*
-**Definition:** Decomposers are living beings, mostly fungi and bacteria, who feed on dead plants, dead animals and waste. They release the last of the energy as heat and return the materials to soil, water and air.
-
-A fallen leaf still holds energy. Fungi and bacteria feed on the leaf, respire, and take that energy for their own lives. They are called decomposers. Earthworms, termites and dung beetles help by breaking dead matter into small pieces. When the decomposers have finished, the leaf's carbon has gone back to the air as carbon dioxide. The minerals are in the soil for roots to take up again. So the materials of life go round and round. The energy does not come back. It leaves as heat at every step, and fresh energy must keep arriving from the Sun.
-- e.g. The middle of a large compost heap can reach more than 50 degrees Celsius, heated by the respiration of crores of bacteria and fungi.
-- e.g. A fallen log in a wet forest in the Western Ghats is slowly eaten by bracket fungi over many years.
-- e.g. Without decomposers, dead leaves would pile up and the minerals in them would stay locked away.
-### Some living communities run on chemicals from inside the Earth, with no sunlight · *defined*
-**Definition:** Chemosynthesis is making food with the energy of chemicals, such as hydrogen sulphide, instead of light. Some bacteria do this. Whole communities of animals live on what they make.
-
-For a long time, scientists thought every food chain began with sunlight. In 1977 a team in the small submarine Alvin dived about 2,500 metres down, near the Galápagos Islands in the Pacific Ocean. No sunlight reaches that depth. They found hot water pouring from cracks in the sea floor. Around the cracks lived crowds of clams, crabs and red-tipped tube worms about as long as a person. The producers there are bacteria. They take energy from chemicals in the hot water and use it to make sugar. This is called chemosynthesis. In 1981 Colleen Cavanaugh, then a student, worked out that the tube worms have no mouth and are fed by bacteria living inside them.
-- e.g. The chain at a hot vent runs: chemicals in the hot water → bacteria → tube worms and clams → crabs.
-- e.g. Similar bacteria live in hot springs and deep inside rock.
-- e.g. Even the vent animals are not fully cut off from the Sun. The oxygen they respire with was made by photosynthesis far above.
-- **Biologists before 1977:** All life depends on sunlight caught by plants and algae. The deep sea floor must be nearly empty, fed only by scraps sinking from above.
-- **Astrobiologists, who study where else life might exist:** If life on Earth can run on chemicals in the dark, life might run that way elsewhere. Europa, a moon of Jupiter, and Enceladus, a moon of Saturn, have dark oceans under their ice. Nobody has found any life there yet.
-### Different kinds of bodies spend energy at very different speeds · *defined*
 **Definition:** Birds and mammals make their own body heat. They use several times more energy than snakes, frogs and fish of the same size, who take heat from their surroundings. Small animals use more energy for each gram of body than large ones.
 
-A bird or a mammal keeps the body hot from the inside, and that costs a great deal of food. A snake or a frog takes heat from the Sun and the ground, and needs several times less food for the same body size. Size matters too. A small body loses heat fast, so each gram must respire faster. A shrew the size of your thumb must eat at least their own weight in insects every day. An Asian elephant eats up to about 150 kilograms of plants a day, yet that is only a small part of the elephant's weight.
+Heat has a price in food. Some bodies pay far more of it than others.
+
+A bird or a mammal keeps the body hot from the inside, and that costs a great deal of food. A snake or a frog takes heat from the Sun and the ground, and needs several times less food for the same body size.
+
+Size matters too. A small body loses heat fast, so each gram must respire faster. A shrew the size of your thumb must eat at least their own weight in insects every day.
+
+An Asian elephant eats up to about 150 kilograms of plants a day, yet that is only a small part of the elephant's weight.
 - e.g. A python who has swallowed a large meal may not eat again for many weeks.
 - e.g. A purple sunbird visits flower after flower through the day, because a tiny warm body runs out of fuel quickly.
 - e.g. The heart of the smallest shrews beats around eight hundred times a minute at rest and can pass a thousand. An elephant's heart beats about thirty times.
 - e.g. A hibernating Himalayan marmot lets the body cool, and so makes stored fat last through the winter.
 - **The everyday labels 'warm-blooded' and 'cold-blooded':** Birds and mammals are called warm-blooded and reptiles cold-blooded. The labels are easy to remember.
 - **Zoologists who measure the body temperature of reptiles:** A lizard basking on a hot rock can have blood warmer than yours. What differs is where the heat comes from: inside the body, or outside. So zoologists prefer to say which animals make their own heat and which collect it.
-### A field feeds more people when they eat the plants than when animals eat the plants first · *debated*
-**Definition:** Only part of the energy passes on at each step of a food chain. So food from animals needs more land and water than the same energy eaten as plants. What follows for how people should eat is argued over.
+### Stored energy · *defined*
+**In short:** Living beings save energy for later in seeds, roots and fat.
 
-If people eat rice, they get the energy the paddy stored. If the grain is fed to a chicken and people eat the chicken, most of that energy has already been used by the chicken to live. So the same field feeds fewer people. That much is agreed. What people should do about it is not. Land, health, custom, money and the lives of animals all come into the choice. Different families, places and traditions answer in different ways. What does your family eat, and what reasons would you give?
-- e.g. Much of the maize and soya grown in the world is fed to farm animals, not eaten by people.
-- e.g. A goat grazing a dry, stony hillside is eating plants that people cannot digest, on land that cannot grow rice.
-- **Ecologists and the United Nations Food and Agriculture Organization:** Animal foods use more land, water and feed for each kilocalorie than plant foods. Eating lower on the food chain leaves more room for forests and wild animals.
-- **Herding peoples such as the Raika of Rajasthan, the Toda of the Nilgiris and the Changpa of Ladakh:** Camels, buffaloes, goats and yaks graze dry or high land where no crop will grow. They turn grass that people cannot digest into milk and wool. On such land, animals add food that would not exist otherwise.
-- **The Jain tradition, in texts such as the Acharanga Sutra:** Every living being wishes to live, and none should be harmed where it can be avoided. This is ahimsa. For Jains the first reason to eat plants is the life of the animal, not the sum of energy.
-- **Nutrition scientists:** A diet of plants can be healthy, but needs planning. Vitamin B12, for example, is not made by plants, so people who eat no animal foods need another source. Milk, eggs, fish and meat are important foods for many children who have little else.
-### Plants sense light and choose how to grow towards it · *defined*
+**Definition:** A living being can keep food energy in a compact form, such as starch, oil or fat. She uses it when no fresh supply is coming in.
+
+Energy is not always spent at once. A living being can save some for later.
+
+A plant in sunlight often makes more sugar than they need that day. They join the sugar units into starch, or turn them into oil, and store these. A moong seed is a baby plant packed with such a store by the parent plant.
+
+The two thick halves of the seed are the store. When the seed gets water, the baby plant respires this food and grows, even in the dark. The store has to last until the first green leaves open and catch light.
+
+Animals store energy mostly as fat, which holds the most energy for the least weight.
+- e.g. In the Dark Cupboard Moong Test, the shoots in the cupboard should grow long with no light. The two seed halves usually shrink and wrinkle as their food is used.
+- e.g. A potato, a tapioca root and a coconut are all stores made by a plant for their own young or for a hard season.
+- e.g. A camel's hump is a store of fat, not of water.
+- e.g. Amur falcons feed heavily in Nagaland each autumn. They then fly across the Arabian Sea to Africa on stored fat, a sea crossing of about three thousand kilometres.
+### Plants sense light · *defined*
+**In short:** Plants sense light and choose how to grow towards it.
+
 **Definition:** Plants detect the direction, colour and amount of light, and change their growth in response. Bending towards light is called phototropism.
 
-A plant has to find their own energy supply, and cannot walk to it. So plants sense light and decide how to grow. A plant on a windowsill bends towards the glass. A moong seedling in a dark cupboard does something different. The seedling stays pale and puts nearly all of the stored food into a long, thin stem, and very little into leaves. In a seed buried deep in soil, this choice reaches the light before the store runs out. Plants sense, remember and decide. Some scientists prefer to call these automatic responses.
+A seed's store must last until the leaves reach light. A plant cannot walk to the light, so how do they find it?
+
+A plant on a windowsill bends towards the glass. A moong seedling in a dark cupboard does something different. The seedling stays pale and puts nearly all of the stored food into a long, thin stem, and very little into leaves.
+
+In a seed buried deep in soil, this choice reaches the light before the store runs out. The bending towards light has a name: phototropism.
+
+Plants sense, remember and decide. Some scientists prefer to call these automatic responses.
 - e.g. In the Dark Cupboard Moong Test, the cupboard shoots should be longer, thinner and paler than the window shoots.
 - e.g. Young sunflower plants turn to face the Sun through the day, and turn back east during the night.
 - e.g. A money plant kept in a corner sends long stems towards the nearest window.
 - **Charles Darwin and his son Francis Darwin, in 'The Power of Movement in Plants', 1880:** They covered the tips of grass seedlings with tiny caps, and the seedlings stopped bending to the light. Covering the lower stem made no difference. So the tip senses the light and sends a message down to the part that bends.
 - **Jagadish Chandra Bose, in Kolkata in the early 1900s:** He built instruments that could record very small movements and electrical signals in plants. He argued that plants respond to the world as animals do, with signals that travel through the body. Many scientists of his time did not accept this.
 - **Plant scientists such as Lincoln Taiz, who wrote on this in 2019:** The plant's bending is explained by light-sensing molecules and growth chemicals. Words such as 'decide' and 'choose' add nothing, and may mislead, because a plant senses and acts through chemicals, not through a brain like ours. Others, such as Monica Gagliano, answer that deciding does not need a brain.
-### What is life? Science has no agreed definition, and the flow of energy is one of the best clues · *idea*
+### Food chain · *defined*
+**In short:** A food chain shows who gets energy from whom.
+
+**Definition:** A food chain is a line of living beings in which each one gets energy by eating the one before.
+
+So far we followed energy inside one body. Now follow it from one being to another.
+
+Picture a forest. Grass makes food from sunlight. A chital deer eats the grass. A tiger eats the chital.
+
+Draw an arrow between each. The arrow points the way the energy goes, from the eaten to the eater: grass → chital → tiger. A line like this is a food chain.
+- e.g. In a paddy field: paddy plant → grasshopper → frog → snake → crested serpent eagle.
+- e.g. In the sea off Kerala: floating algae → tiny drifting animals → sardine → seer fish → a person.
+- **School textbooks:** A chain is a clear way to show one path of energy. It is easy to draw and to follow.
+- **Ecologists, the scientists who study how living beings live together:** No being eats only one kind of food, and few are eaten by only one kind of hunter. A frog eats many kinds of insect, and is eaten by snakes, herons and fish. So real feeding links form a web. A chain is one thread pulled out of that web.
+### Producers and consumers · *defined*
+**In short:** Every food chain starts with a being who makes food.
+
+**Definition:** The first in a chain is a producer, who makes food. The rest are consumers, who eat food made by others.
+
+Look again at grass → chital → tiger. The grass gets energy from sunlight. The chital and the tiger get theirs by eating.
+
+Grass is the producer in this chain. The chital and the tiger are consumers. Trace any meal back, and you reach a producer.
+
+Curd rice gives two chains. The rice came straight from a paddy plant. The curd came from milk, the milk from a cow, and the cow ate grass.
+- e.g. A mushroom's chain starts with a tree: the mushroom fed on dead wood, and the tree made the wood from sunlight and air.
+- e.g. Honey comes from nectar, which a flowering plant made from sugar.
+### One-tenth at each step · *defined*
+**In short:** Only about a tenth of the energy passes on at each step.
+
+**Definition:** At each step of a food chain, most of the energy taken in is used by that living being and leaves as heat. Roughly one-tenth is built into the body and can pass to whoever eats them. The share varies a great deal.
+
+Does all the grass's energy reach the tiger? No. A chital eats grass all day. Most of that energy is spent keeping the chital alive, and ends as heat. Some passes out undigested. Only a small share is built into the chital's body.
+
+That share is all a tiger can get. In 1942 the American ecologist Raymond Lindeman measured this for a lake. Others later turned his results into a rough rule: about one-tenth passes on at each step.
+
+Now the sum. 10,000 kilocalories of grass make about 1,000 kilocalories of chital and about 100 kilocalories of tiger. Real shares have been measured from a few parts in a hundred to about twenty.
+
+This is why there are always fewer hunters than plant-eaters.
+- e.g. A forest holds far more weight of grass and leaves than of deer, and far more deer than tigers.
+- e.g. A tiger needs about one deer-sized animal each week. That is why each tiger needs a large stretch of forest.
+- e.g. Food chains rarely have more than four or five steps. After that, too little energy is left to feed another hunter.
+- **School textbooks that teach 'the ten per cent law':** One-tenth is a simple number that makes the sums easy and gives the right picture: each step up has much less energy.
+- **Ecologists who measure real lakes, forests and seas:** No law fixes the share at ten. Animals who make their own body heat, such as deer, pass on only a few parts in a hundred. Fish and insects, who do not, can pass on much more. Ten is a rough middle, not a rule of nature.
+### Decomposers · *defined*
+**In short:** Decomposers feed on dead things and give the materials back.
+
+**Definition:** Decomposers are living beings, mostly fungi and bacteria, who feed on dead plants, dead animals and waste. They release the last of the energy as heat and return the materials to soil, water and air.
+
+What happens at the end of a chain? A fallen leaf still holds energy. Fungi and bacteria feed on the leaf, respire, and take that energy for their own lives. We call them decomposers.
+
+Earthworms, termites and dung beetles help by breaking dead matter into small pieces.
+
+When the decomposers have finished, the leaf's carbon has gone back to the air as carbon dioxide. The minerals are in the soil for roots to take up again.
+
+So the materials of life go round and round. The energy does not come back. It leaves as heat at every step, and fresh energy must keep arriving from the Sun.
+- e.g. The middle of a large compost heap can reach more than 50 degrees Celsius, heated by the respiration of crores of bacteria and fungi.
+- e.g. A fallen log in a wet forest in the Western Ghats is slowly eaten by bracket fungi over many years.
+- e.g. Without decomposers, dead leaves would pile up and the minerals in them would stay locked away.
+### Chemosynthesis · *defined*
+**In short:** Some bacteria make food from chemicals, and whole communities live on it.
+
+**Definition:** Chemosynthesis is making food with the energy of chemicals, such as hydrogen sulphide, instead of light. Some bacteria do this. Whole communities of animals live on what they make.
+
+We said fresh energy must keep arriving from the Sun. Is sunlight always where a food chain starts? For a long time, scientists thought so.
+
+In 1977 a team in the small submarine Alvin dived about 2,500 metres down, near the Galápagos Islands in the Pacific Ocean. No sunlight reaches that depth. They found hot water pouring from cracks in the sea floor.
+
+Around the cracks lived crowds of clams, crabs and red-tipped tube worms about as long as a person. The producers there are bacteria. They take energy from chemicals in the hot water and use it to make sugar. This is called chemosynthesis.
+
+In 1981 Colleen Cavanaugh, then a student, worked out that the tube worms have no mouth and are fed by bacteria living inside them.
+- e.g. The chain at a hot vent runs: chemicals in the hot water → bacteria → tube worms and clams → crabs.
+- e.g. Similar bacteria live in hot springs and deep inside rock.
+- e.g. Even the vent animals are not fully cut off from the Sun. The oxygen they respire with was made by photosynthesis far above.
+- **Biologists before 1977:** All life depends on sunlight caught by plants and algae. The deep sea floor must be nearly empty, fed only by scraps sinking from above.
+- **Astrobiologists, who study where else life might exist:** If life on Earth can run on chemicals in the dark, life might run that way elsewhere. Europa, a moon of Jupiter, and Enceladus, a moon of Saturn, have dark oceans under their ice. Nobody has found any life there yet.
+### Plates and fields · *debated*
+**In short:** A field feeds more people when they eat the plants directly.
+
+**Definition:** Only part of the energy passes on at each step of a food chain. So food from animals needs more land and water than the same energy eaten as plants. What follows for how people should eat is argued over.
+
+Now take the one-tenth sum to the dinner plate. If people eat rice, they get the energy the paddy stored.
+
+If the grain is fed to a chicken and people eat the chicken, most of that energy has already been used by the chicken to live. So the same field feeds fewer people. That much is agreed.
+
+What people should do about it is not agreed. Land, health, custom, money and the lives of animals all come into the choice. Different families, places and traditions answer in different ways.
+
+What does your family eat, and what reasons would you give?
+- e.g. Much of the maize and soya grown in the world is fed to farm animals, not eaten by people.
+- e.g. A goat grazing a dry, stony hillside is eating plants that people cannot digest, on land that cannot grow rice.
+- **Ecologists and the United Nations Food and Agriculture Organization:** Animal foods use more land, water and feed for each kilocalorie than plant foods. Eating lower on the food chain leaves more room for forests and wild animals.
+- **Herding peoples such as the Raika of Rajasthan, the Toda of the Nilgiris and the Changpa of Ladakh:** Camels, buffaloes, goats and yaks graze dry or high land where no crop will grow. They turn grass that people cannot digest into milk and wool. On such land, animals add food that would not exist otherwise.
+- **The Jain tradition, in texts such as the Acharanga Sutra:** Every living being wishes to live, and none should be harmed where it can be avoided. This is ahimsa. For Jains the first reason to eat plants is the life of the animal, not the sum of energy.
+- **Nutrition scientists:** A diet of plants can be healthy, but needs planning. Vitamin B12, for example, is not made by plants, so people who eat no animal foods need another source. Milk, eggs, fish and meat are important foods for many children who have little else.
+### What is life? · *idea*
+**In short:** Science has no agreed meaning of life. The flow of energy is a clue.
+
 **Definition:** There is no agreed scientific definition of life. One working idea is that a living being keeps themselves in order by taking in a steady flow of energy and giving out heat.
 
-A candle flame takes in wax and oxygen. A flame gives out heat and carbon dioxide, and keeps a shape while the materials pass through. A mouse does all of this too. Yet we call the mouse alive and the flame not. Why? Scientists have no agreed answer. A mouse mends their own body, makes more mice, and carries instructions in DNA. But for every rule that has been offered, someone has found a case that does not fit. What would your rule be? Try it on a seed, a virus, a flame and a river.
+We have followed energy from the Sun, through plants, into cells, and out as heat. Every being we met uses energy at every moment. Does that flow tell us what life is?
+
+Picture a candle flame. A flame takes in wax and oxygen, gives out heat and carbon dioxide, and keeps a shape while the materials pass through. A mouse does all of this too. Yet we call the mouse alive and the flame not. Why?
+
+Scientists have no agreed answer. A mouse mends their own body, makes more mice, and carries instructions in DNA. But for every rule that has been offered, someone has found a case that does not fit.
+
+What would your rule be? Try it on a seed, a virus, a flame and a river.
 - e.g. A virus has instructions and can make copies, but only inside another being's cell.
 - e.g. A dried moong seed, or the tiny animals called water bears, can lie for years with almost no energy use and then become active again.
 - e.g. A mule is alive but cannot have young, so 'able to reproduce' does not work as a rule.
