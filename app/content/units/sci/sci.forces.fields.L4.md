@@ -251,7 +251,7 @@ People need a compass to sense the Earth's field. Many other beings sense the fi
 Young sea turtles, tested in tanks ringed with wire coils, change their swimming direction when the field around them is changed. Robins in a cage hop towards their travel direction, and turn when the field is turned.
 
 Some bacteria grow a chain of tiny magnetic crystals inside their one-celled bodies and swim along the field lines. For the bacteria the working is clear. For birds and turtles, the sensor is the open question.
-- e.g. Salvatore Bellini in Italy described magnet-following bacteria in 1963. His reports reached only a few universities and were not printed until 2009. Richard Blakemore found the bacteria again in 1975 and is usually given the credit.
+- e.g. Salvatore Bellini in Italy described bacteria that follow a magnet in 1963. Few people read his reports, and they were not printed until 2009. Richard Blakemore found the bacteria again in 1975 and is usually given the credit.
 ### How animals sense it · *debated*
 **In short:** Scientists agree that animals sense the field and disagree on the sensor.
 

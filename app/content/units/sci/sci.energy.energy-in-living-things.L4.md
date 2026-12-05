@@ -98,7 +98,7 @@ The same is true of a neem tree, an ant and a mushroom. A dry moong seed in a ti
 - e.g. Dry moong seeds kept for a year will still sprout, because each seed has stayed alive on a tiny trickle of energy.
 - e.g. A crocodile lying still on a river bank is digesting, breathing and keeping a heartbeat.
 ### Food as energy · *defined*
-**In short:** Food gives a body energy to run on and material to build with.
+**In short:** Food is both the fuel and the building material of a body.
 
 **Definition:** Food holds energy in the links between its atoms.
 
@@ -127,7 +127,7 @@ A small spoon of oil holds about 40 kilocalories. Fat packs more than twice as m
 
 **Definition:** Photosynthesis is the way plants, algae and some bacteria use the energy of light to join carbon dioxide and water into sugar. Oxygen is given out.
 
-A banana holds energy. Where did the banana plant get it? The plant made the food themselves.
+A banana holds energy. Where did the banana plant get this energy? The plant made the food themselves.
 
 Picture a leaf in the sun. Tiny openings take in a gas from the air called carbon dioxide. Roots bring up water. Inside the leaf, sunlight does the joining, and the result is sugar. This way of making food from light is called photosynthesis.
 
@@ -357,7 +357,7 @@ Draw an arrow between each. The arrow points the way the energy goes, from the e
 - **School textbooks:** A chain is a clear way to show one path of energy. It is easy to draw and to follow.
 - **Ecologists, the scientists who study how living beings live together:** No being eats only one kind of food, and few are eaten by only one kind of hunter. A frog eats many kinds of insect, and is eaten by snakes, herons and fish. So real feeding links form a web. A chain is one thread pulled out of that web.
 ### Producers and consumers · *defined*
-**In short:** Every food chain starts with a being who makes food.
+**In short:** The first being in any food chain is one who makes food.
 
 **Definition:** The first in a chain is a producer, who makes food. The rest are consumers, who eat food made by others.
 

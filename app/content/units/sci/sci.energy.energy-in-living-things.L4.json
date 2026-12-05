@@ -68,7 +68,7 @@
   },
   {
    "term": "Food as energy",
-   "concept": "Food gives a body energy to run on and material to build with.",
+   "concept": "Food is both the fuel and the building material of a body.",
    "status": "defined",
    "definition": "Food holds energy in the links between its atoms.",
    "description": "We have seen that a living being needs energy all the time. Where does a body get it? From food.\n\nFood does two jobs. It gives a body material to build with, and it gives energy to run on. Think of a brick that is also a fuel.\n\nThe energy is held in food, in the links between atoms. Atoms are the tiny pieces that all matter is made of. When the links are opened inside a body, the energy comes out.",
@@ -100,7 +100,7 @@
    "concept": "Plants make their own food from sunlight, air and water.",
    "status": "defined",
    "definition": "Photosynthesis is the way plants, algae and some bacteria use the energy of light to join carbon dioxide and water into sugar. Oxygen is given out.",
-   "description": "A banana holds energy. Where did the banana plant get it? The plant made the food themselves.\n\nPicture a leaf in the sun. Tiny openings take in a gas from the air called carbon dioxide. Roots bring up water. Inside the leaf, sunlight does the joining, and the result is sugar. This way of making food from light is called photosynthesis.\n\nSome oxygen is left over. This is the gas we breathe in, and it goes out into the air. The light's energy is now held in the sugar.\n\nThe plant uses some of the sugar, and stores some in fruits, seeds, roots and stems. Every banana, grain of rice and coconut began this way.",
+   "description": "A banana holds energy. Where did the banana plant get this energy? The plant made the food themselves.\n\nPicture a leaf in the sun. Tiny openings take in a gas from the air called carbon dioxide. Roots bring up water. Inside the leaf, sunlight does the joining, and the result is sugar. This way of making food from light is called photosynthesis.\n\nSome oxygen is left over. This is the gas we breathe in, and it goes out into the air. The light's energy is now held in the sugar.\n\nThe plant uses some of the sugar, and stores some in fruits, seeds, roots and stems. Every banana, grain of rice and coconut began this way.",
    "examples": [
     "Rice grains are packed with starch, which the paddy plant made by joining many sugar units together.",
     "Sugarcane stores sugar in the stem. Tapioca and sweet potato store starch in swollen roots.",
@@ -407,7 +407,7 @@
   },
   {
    "term": "Producers and consumers",
-   "concept": "Every food chain starts with a being who makes food.",
+   "concept": "The first being in any food chain is one who makes food.",
    "status": "defined",
    "definition": "The first in a chain is a producer, who makes food. The rest are consumers, who eat food made by others.",
    "description": "Look again at grass → chital → tiger. The grass gets energy from sunlight. The chital and the tiger get theirs by eating.\n\nGrass is the producer in this chain. The chital and the tiger are consumers. Trace any meal back, and you reach a producer.\n\nCurd rice gives two chains. The rice came straight from a paddy plant. The curd came from milk, the milk from a cow, and the cow ate grass.",
