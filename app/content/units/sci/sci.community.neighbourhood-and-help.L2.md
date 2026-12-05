@@ -58,105 +58,209 @@
 - **CCTV camera**: A camera fixed in one place that records what happens near it, so that people can watch the film later. *e.g.* A CCTV camera above a shop door records who comes and goes.
 
 ## Explanations
-### A neighbourhood is the places, people and other beings around your home · *defined*
+### Neighbourhood · *defined*
+**In short:** Your neighbourhood is everything around your home that you can walk to.
+
 **Definition:** A neighbourhood is the area around a home that people can reach on foot. It holds houses, shops, a school, open places and the ones who live and work there.
 
-Stand at your door. Everything you can walk to in about ten minutes is your neighbourhood. It has places: houses, a shop, perhaps a school, a park, a clinic. It has people: neighbours, shopkeepers, the person who delivers the post. It has other beings too: the trees, the crows, the street dogs. A village neighbourhood, a city neighbourhood and a hill neighbourhood look different. Each one meets the same needs.
+Stand at your door and look around. Everything you could walk to in about ten minutes is your neighbourhood.
+
+It has places: houses, a shop, perhaps a school, a park, a clinic. It has people: neighbours, shopkeepers, the person who delivers the post. It has other beings too: the trees, the crows, the street dogs.
+
+A village neighbourhood, a city neighbourhood and a hill neighbourhood look different. Each one meets the same needs. The next cards visit these places one by one.
 - e.g. In a village, the neighbourhood may hold a well, a ration shop, a school and fields.
 - e.g. In a city, a single tall building can hold more people than a whole village.
 - e.g. A street dog knows the same lanes by smell, and a crow knows them from the rooftops.
 - **Tolkappiyam, the oldest Tamil grammar, about 2,000 years ago:** It sorts the Tamil land into five kinds of place: hills, forests, farmland, seashore and dry land. Each has its own people, work, plants, animals and music. So people saw long ago that where you live shapes how you live.
 - **Scientists who study animals in cities:** A street dog keeps to a few lanes and knows every dog and person in them. A pair of crows may hold the same trees for years. Each animal has a neighbourhood of their own, laid over ours.
-### To say where a place is, you must name other places · *defined*
+### Shops and markets · *defined*
+**In short:** Shops and markets are where a neighbourhood gets its food and daily goods.
+
+**Definition:** A shop is a place where things are sold. A market is a place where many sellers gather. A ration shop is a shop run under the government's rules that sells rice, wheat, sugar and other basic foods at low prices.
+
+Let us begin with the first need, food. Nobody grows and makes everything they need, so neighbourhoods have places where goods are gathered and sold.
+
+The small grocery shop sells dal, oil, soap and matchboxes. The vegetable seller brings what farmers grew. The ration shop makes sure that families with little money can still buy grain.
+
+The shopkeeper knows what the neighbourhood needs and often knows every family by name.
+- e.g. Many shopkeepers let a known family pay at the end of the month.
+- e.g. A weekly market brings sellers from many villages to one place on one day. It is called a sandhai in Tamil Nadu and a haat in the north and east.
+- e.g. The tea shop is where many people hear the day's news.
+### Learning and play · *defined*
+**In short:** A neighbourhood has places to learn and places to play, and people who care for them.
+
+**Definition:** A school is a place where children learn together with teachers. An anganwadi is a centre for children under six, where they play, learn and get a meal and health checks. A library is a place that lends books. A park is an open place with trees, kept for everyone.
+
+After food, a neighbourhood needs places for growing minds and moving bodies.
+
+Teachers work at the school. An anganwadi worker, nearly always a woman from the same area, looks after the youngest children and visits mothers and babies. A librarian helps you find a book. A gardener tends the park.
+
+The park's trees are also home to birds, squirrels and insects, so the park belongs to them as well.
+- e.g. India's anganwadis began in 1975, and there are now more than ten lakh of them.
+- e.g. A library book is shared: the same copy may be read by a hundred children.
+- **S. R. Ranganathan, born at Sirkazhi in Tamil Nadu, in his 'Five Laws of Library Science', 1931:** His first law was 'Books are for use'. In his time many libraries locked books away to keep them safe. He argued that a book nobody reads is wasted, and that a library should serve every reader, rich or poor.
+- **Families who teach their children at home:** They point out that learning happens in many places besides school: at home, in the market, in the library and in the park.
+### Health places · *defined*
+**In short:** For a fever or a cut, go to a clinic, a health centre or a medical shop.
+
+**Definition:** A clinic is a place where a doctor or a nurse sees people who are ill or hurt. A hospital is a large place where very ill people can stay and be treated. A medical shop sells medicines.
+
+Next comes a need we all have sometimes: help when we are ill or hurt.
+
+For a fever or a cut, you go to a clinic or to the government's primary health centre. Doctors find out what is wrong. Nurses give injections, dress wounds and look after patients.
+
+At the medical shop, a pharmacist gives out the medicines the doctor wrote down.
+
+In villages and many towns, a health worker called an ASHA visits homes. She checks on babies and pregnant women and brings families to the health centre.
+- e.g. About ten lakh women work as ASHAs across India. In 2022 the World Health Organization gave them an award for their work.
+- e.g. A vaccine card, kept at home, records the injections that protect a child from illnesses.
+### Address and landmarks · *defined*
+**In short:** To say where a place is, you must name other places.
+
 **Definition:** An address is the set of words and numbers that tells where a home is. A landmark is something big and easy to see, such as a temple, a water tank or a large tree. People use landmarks to find their way.
 
-Try to say where your home is. You will say a door number, a street, an area and a town. Or you will say 'behind the school' or 'two doors from the tea shop'. Each of these names something else. A map is a drawing of an area as a bird would see it from above, with places marked. Every helper who comes to find you will ask first: where are you? So learn your full address, and two landmarks near your home.
+Now that we know the places in a neighbourhood, we can use them to say where a home is.
+
+Try to say where your home is. You will say a door number, a street, an area and a town. Or you will say 'behind the school' or 'two doors from the tea shop'. Each of these names something else.
+
+A map is a drawing of an area as a bird would see the area from above, with places marked.
+
+Every helper who comes to find you will ask first: where are you? So learn your full address, and two landmarks near your home.
 - e.g. 'Near the big neem tree, opposite the ration shop' is how many addresses in India are given.
 - e.g. 'Left' and 'right' change when you turn round. 'Towards the temple' stays the same.
 - e.g. An address goes from small to big: door, street, area, town, state, PIN code.
 - **John O'Keefe in 1971, and May-Britt Moser and Edvard Moser in 2005:** These scientists found cells in the brains of rats that become active only when the rat is at one certain spot. They found other cells that mark out distances like the squares on graph paper. The brain builds a map of its own. The three shared a Nobel Prize in 2014.
 - **Postal workers in India:** A postal worker often finds a house from a landmark and a name even when the door number is missing. They carry a map of the neighbourhood in their heads, built from years of walking it.
-### Places for daily needs: shops, the market and the ration shop · *defined*
-**Definition:** A shop is a place where things are sold. A market is a place where many sellers gather. A ration shop is a shop run under the government's rules that sells rice, wheat, sugar and other basic foods at low prices.
+### Post office and PIN code · *defined*
+**In short:** A PIN code is a number that tells the post office which area a letter is going to.
 
-Nobody grows and makes everything they need. So neighbourhoods have places where goods are gathered and sold. The small grocery shop sells dal, oil, soap and matchboxes. The vegetable seller brings what farmers grew. The ration shop makes sure that families with little money can still buy grain. The shopkeeper knows what the neighbourhood needs and often knows every family by name.
-- e.g. Many shopkeepers let a known family pay at the end of the month.
-- e.g. A weekly market brings sellers from many villages to one place on one day. It is called a sandhai in Tamil Nadu and a haat in the north and east.
-- e.g. The tea shop is where many people hear the day's news.
-### Places to learn and to play: school, anganwadi, library and park · *defined*
-**Definition:** A school is a place where children learn together with teachers. An anganwadi is a centre for children under six, where they play, learn and get a meal and health checks. A library is a place that lends books. A park is an open place with trees, kept for everyone.
-
-A neighbourhood needs places for growing minds and moving bodies. Teachers work at the school. An anganwadi worker, nearly always a woman from the same area, looks after the youngest children and visits mothers and babies. A librarian helps you find a book. A gardener tends the park. The park's trees are also home to birds, squirrels and insects, so the park belongs to them as well.
-- e.g. India's anganwadis began in 1975, and there are now more than ten lakh of them.
-- e.g. A library book is shared: the same copy may be read by a hundred children.
-- **S. R. Ranganathan, born at Sirkazhi in Tamil Nadu, in his 'Five Laws of Library Science', 1931:** His first law was 'Books are for use'. In his time many libraries locked books away to keep them safe. He argued that a book nobody reads is wasted, and that a library should serve every reader, rich or poor.
-- **Families who teach their children at home:** They point out that learning happens in many places besides school: at home, in the market, in the library and in the park.
-### Places for health: the clinic, the health centre and the medical shop · *defined*
-**Definition:** A clinic is a place where a doctor or a nurse sees people who are ill or hurt. A hospital is a large place where very ill people can stay and be treated. A medical shop sells medicines.
-
-For a fever or a cut, you go to a clinic or to the government's primary health centre. Doctors find out what is wrong. Nurses give injections, dress wounds and look after patients. At the medical shop, a pharmacist gives out the medicines the doctor wrote down. In villages and many towns, a health worker called an ASHA visits homes. She checks on babies and pregnant women and brings families to the health centre.
-- e.g. About ten lakh women work as ASHAs across India. In 2022 the World Health Organization gave them an award for their work.
-- e.g. A vaccine card, kept at home, records the injections that protect a child from illnesses.
-### The post office carries letters and parcels, and the PIN code tells it where · *defined*
 **Definition:** A post office is a place that collects, sorts and delivers letters and parcels. A PIN code is a six-digit number that stands for one delivery area in India.
 
-You drop a letter in the red box. Postal workers collect it and sort it by the PIN code. Lorries, trains and planes carry it, and a postal worker brings it to the door. India has more than one and a half lakh post offices, more than any other country. The PIN code began on 15 August 1972. It was worked out by Shriram Bhikaji Velankar. The first digit shows the part of India. Tamil Nadu and Kerala start with 6, and Karnataka, Andhra Pradesh and Telangana with 5.
+An address needs to be read by someone far away. The post office is how a letter finds your home.
+
+You drop a letter in the red box. Postal workers collect it and sort it by the PIN code. Lorries, trains and planes carry it, and a postal worker brings it to the door.
+
+India has more than one and a half lakh post offices, more than any other country.
+
+The PIN code began on 15 August 1972. It was worked out by Shriram Bhikaji Velankar. The first digit shows the part of India. Tamil Nadu and Kerala start with 6, and Karnataka, Andhra Pradesh and Telangana with 5.
 - e.g. Many people also keep their savings at the post office.
 - e.g. Find your own PIN code on a letter or a bill that came to your home. What is its first digit?
-### The police station: people whose work is to keep others safe · *defined*
+### Police · *defined*
+**In short:** The police are there to keep people safe, and a lost child can ask them for help.
+
 **Definition:** The police are people employed by the government to keep others safe, to help in trouble and to see that laws are followed. A police station is where they work.
 
-Police officers guide traffic, look for lost children, stop fights and find out who broke a law. A lost child can go to a police officer. You may also walk into a police station with a grown-up and ask for help. Some people feel afraid of the police, and that fear is real. Some stations now have desks for children and for women.
+Some helpers keep a whole neighbourhood safe. The first are the police.
+
+Police officers guide traffic, look for lost children, stop fights and find out who broke a law. A lost child can go to a police officer. You may also walk into a police station with a grown-up and ask for help.
+
+Some people feel afraid of the police, and that fear is real. Some stations now have desks for children and for women.
 - e.g. India's first police station staffed entirely by women opened at Kozhikode in Kerala in 1973.
 - e.g. A traffic officer at a crossing can stop the vehicles so that you can cross.
 - **Police officers:** They say most of their day is spent helping: finding lost people, settling quarrels, guiding traffic and guarding festivals.
 - **People who have been treated badly by the police:** Some people, often poor people, have been shouted at or turned away at a station. They say the police must earn trust by treating every person with equal respect.
-### The fire station: people who put out fires and rescue the trapped · *defined*
+### Firefighters · *defined*
+**In short:** Firefighters put out fires, and water puts a fire out by taking away its heat.
+
 **Definition:** A firefighter is a person trained to put out fires and to rescue people and other animals from danger. A fire station is where firefighters and their fire engines wait, ready to leave within moments.
 
-A fire needs three things: something to burn, air and heat. Take away any one, and the fire dies. Water takes away the heat. Firefighters carry long hoses, ladders and tanks of water. They also rescue people from fallen buildings and floods, and pull other animals out of wells. They wear thick suits that do not catch fire easily, and helmets. When the bell rings, they aim to be on the road within minutes.
+Another helper waits for the sudden dangers: the fire station.
+
+A fire needs three things: something to burn, air and heat. Take away any one, and the fire dies. Water takes away the heat.
+
+Firefighters carry long hoses, ladders and tanks of water. They also rescue people from fallen buildings and floods, and pull other animals out of wells.
+
+They wear thick suits that do not catch fire easily, and helmets. When the bell rings, they aim to be on the road within minutes.
 - e.g. Harshini Kanhekar joined India's national fire service college at Nagpur in 2002, the first woman to do so, and became a fire officer.
 - e.g. If your clothes catch fire, do not run. Stop, drop to the ground and roll.
-### The bus stop and the station join one neighbourhood to the next · *defined*
+### Bus stops and stations · *defined*
+**In short:** Bus stops and stations are the doors from one neighbourhood to the next.
+
 **Definition:** A bus stop is a marked place where buses halt to let people on and off. Public transport is travel that anyone may use for a small fare, such as buses, trains and metro rail.
 
-Most people work, study or shop outside their own neighbourhood on some days. The bus stop, the auto stand and the railway station are the doors between neighbourhoods. A driver drives the bus, and a conductor gives tickets and knows every stop on the route. A bus or railway station is also a place where staff in uniform can help a lost child.
+Helpers and shops are close by, but people also go further.
+
+Most people work, study or shop outside their own neighbourhood on some days. The bus stop, the auto stand and the railway station are the doors between neighbourhoods.
+
+A driver drives the bus, and a conductor gives tickets and knows every stop on the route. A bus or railway station is also a place where staff in uniform can help a lost child.
 - e.g. A bus route number is a short name for a whole path through a town.
 - e.g. In some Indian states, women ride government buses free.
-### The numbers to call for help, and what to say · *defined*
+### Emergency numbers · *defined*
+**In short:** Call 112 in any emergency, and say who you are, where you are and what happened.
+
 **Definition:** An emergency is a sudden danger to someone's life or safety. An emergency number is a short phone number, free to call, that brings help quickly.
 
-In India, 112 is the one number for any emergency. Learn this one first. Older numbers still work in many places. These are 100 for the police, 101 for the fire service, 108 for an ambulance and 1098 for a child in trouble, or for anyone worried about a child. They can differ from state to state. The emergency numbers for your own area are often painted on a wall at school or at the clinic. Ask a grown-up to check them with you. When someone answers, say three things slowly: who you are, where you are, and what has happened. Stay on the phone until they tell you to put it down. Never call these numbers for fun.
+A phone call brings these helpers to you.
+
+In India, 112 is the one number for any emergency. Learn this one first.
+
+Older numbers still work in many places. These are 100 for the police, 101 for the fire service and 108 for an ambulance. The number 1098 is for a child in trouble, or for anyone worried about a child. They can differ from state to state.
+
+The emergency numbers for your own area are often painted on a wall at school or at the clinic. Ask a grown-up to check them with you.
+
+When someone answers, say three things slowly: who you are, where you are, and what has happened. Stay on the phone until they tell you to put it down. Never call these numbers for fun.
 - e.g. 'My name is Meena. I am at the bus stand near the big temple. Someone has fallen and cannot get up.'
 - e.g. Most phones can call 112 even when locked. Ask a grown-up to show you how on your phone.
-### If you are lost: stop, stay, choose a helper, tell · *defined*
+### If you are lost · *defined*
+**In short:** If you are lost, stop, stay, choose a safe helper and tell them who you are.
+
 **Definition:** To be lost is to not know where you are, or to be separated from the grown-up you came with.
 
-Being lost can happen to anyone in a market, a station or a fair. Do four things. Stop walking. Stay where you are, because the grown-up looking for you will come back to the last place they saw you. Choose a safe helper. This can be a police officer, a person behind a shop counter, a guard, a bus conductor, or a grown-up who has children with them. Tell them your full name and your grown-up's name and phone number. Do not go away with anyone who chooses you.
+Now we use all of this. Being lost can happen to anyone in a market, a station or a fair. Do four things.
+
+Stop walking. Stay where you are, because the grown-up looking for you will come back to the last place they saw you.
+
+Choose a safe helper. This can be a police officer, a person behind a shop counter, a guard, a bus conductor, or a grown-up who has children with them.
+
+Tell them your full name and your grown-up's name and phone number. Do not go away with anyone who chooses you.
 - e.g. Learn one grown-up's phone number by heart. Say it in three chunks, like a song.
 - e.g. Before entering a crowded place, agree on a meeting point, such as 'the ticket counter'.
 - **Search and rescue teams in San Diego, America, who began the Hug-a-Tree programme:** They teach that a lost person who stays in one spot is found much sooner than one who keeps walking. In 1981 a nine-year-old boy was lost in the hills near San Diego. After that, rescuers began Hug-a-Tree, a programme for children that teaches exactly this.
-### Strangers: most will help you, so how do you choose? · *debated*
+### Choosing a helper · *debated*
+**In short:** You choose the helper. Be careful of any grown-up who chooses you.
+
 **Definition:** A stranger is a person you do not know. A trusted grown-up is a grown-up you know well, who listens to you and keeps you safe.
 
-Children were long told, 'Never talk to strangers.' But a lost child needs a stranger's help, and most strangers are kind. So many teachers of child safety now give a different rule. You choose the helper. Be careful of any grown-up who chooses you. A safe grown-up does not ask a child for help, offer sweets or a ride, or ask a child to keep a secret. If anyone does, say 'No', move away towards other people, and tell a trusted grown-up. Count your trusted grown-ups on one hand.
+The lost-child steps ask you to choose a helper, and that raises an old question about strangers.
+
+Children were long told, 'Never talk to strangers.' But a lost child needs a stranger's help, and most strangers are kind. So many teachers of child safety now give a different rule. You choose the helper.
+
+A safe grown-up does not ask a child for help, offer sweets or a ride, or ask a child to keep a secret. If anyone does, say 'No', move away towards other people, and tell a trusted grown-up.
+
+Count your trusted grown-ups on one hand.
 - e.g. Asking the woman at the bangle stall for help when you are lost is a safe choice, because you picked her.
 - e.g. A person who says 'Your family sent me, come quickly' is choosing you. Stay where you are, and check first with a grown-up you trust.
 - e.g. An uneasy feeling in your stomach is information. Move away first and work out why later.
 - **Parents and teachers who keep the old rule:** They say a simple rule is easier for a young child to remember than a careful one. They add that it is safer to be too careful.
 - **People who study harm to children:** They point out that most harm to children comes from people the child already knows, and little from strangers. So a rule only about strangers guards the wrong door. They teach children to judge what a person asks for, and not only who the person is.
-### What fear does in your body, and how slow breathing calms it · *defined*
+### Fear and calm breathing · *defined*
+**In short:** Fear is your body's alarm, and slow breathing can turn it down.
+
 **Definition:** Fear is the body's alarm. When you sense danger, your body gets ready to run, fight or keep very still.
 
-When you are scared, two small organs above your kidneys send a chemical called adrenaline into your blood. In seconds your heart beats faster, you breathe quickly, and your legs get extra blood. Your body is ready to run. That is useful if a dog is chasing you. It is less useful when you are lost and need to stand still and think. You can turn the alarm down. Breathe in slowly while you count to four. Breathe out even more slowly while you count to six. Do it five times.
+Even when you know what to do, being lost is scary. Here is what happens in your body.
+
+When you are scared, two small organs above your kidneys send a chemical called adrenaline into your blood. In seconds your heart beats faster, you breathe quickly, and your legs get extra blood. Your body is ready to run.
+
+That is useful if a dog is chasing you. It is less useful when you are lost and need to stand still and think.
+
+You can turn the alarm down. Breathe in slowly while you count to four. Breathe out even more slowly while you count to six. Do it five times.
 - e.g. A dry mouth, cold hands and a thumping chest are signs of the alarm, and they pass.
 - e.g. Telling a trusted grown-up 'I am scared' makes the fear smaller.
 - **Walter Cannon, a scientist in America, in 1915:** He studied what a frightened animal's body does and named it the 'fight or flight' response. Flight means running away.
 - **Shelley Taylor and her team, in 2000:** She pointed out that Cannon's studies were mostly of males. Under threat, many animals and people, most of all females, do something else. They gather their young and move closer to others. She called this 'tend and befriend'. So fear can also send us to seek help.
-### Neighbours help one another, and that help holds a neighbourhood together · *defined*
+### Neighbours helping · *defined*
+**In short:** Neighbours help one another, and that help holds a neighbourhood together.
+
 **Definition:** A neighbour is someone who lives near you. To cooperate is to work together so that everyone is better off.
 
-A neighbour keeps a spare key, lends a cup of sugar and watches a child for an hour. A neighbour shares sweets at a festival, and calls for help when an old person falls. No office arranges this. In a flood or a power cut, the first help often comes from next door, well before an engine or an ambulance can arrive. Humans are animals who survive by cooperating. So are ants, bees, elephants and wolves.
+We began with a neighbourhood of places and helpers. The last idea is the people next door.
+
+A neighbour keeps a spare key, lends a cup of sugar and watches a child for an hour. A neighbour shares sweets at a festival, and calls for help when an old person falls.
+
+No office arranges this. In a flood or a power cut, the first help often comes from next door, well before an engine or an ambulance can arrive.
+
+Humans are animals who survive by cooperating. So are ants, bees, elephants and wolves.
 - e.g. In the Kerala floods of August 2018, fishing workers brought their own boats inland and rescued many thousands of trapped people.
 - e.g. In Kerala, more than 40 lakh women belong to Kudumbashree, begun in 1998. Small groups of women from one neighbourhood save money together and run canteens, farms and shops.
 - e.g. In many lanes, neighbours take turns to sweep the common path or to water a shared tree.

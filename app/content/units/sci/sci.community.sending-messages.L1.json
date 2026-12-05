@@ -22,10 +22,11 @@
  ],
  "explanations": [
   {
-   "concept": "A message is something one mind wants another mind to know",
+   "term": "Messages",
+   "concept": "A message is something one person wants another to know.",
    "status": "defined",
    "definition": "A message is anything a sender makes so that a receiver will know, feel or do something.",
-   "description": "A baby cries, and someone comes. A friend waves, and you wave back. Each of these is a message. Every message has a sender, who makes it, and a receiver, who gets it. Something must carry the message between them: a sound, a look, a mark on paper, a light. We will call this the carrier. To communicate means to send and to get messages. People do it all day, with words and without them.",
+   "description": "Think of a baby who cries, and someone comes. Think of a friend who waves, and you wave back. Each of these is a message.\n\nEvery message has a sender, who makes it, and a receiver, who gets it. Something must carry the message between them: a sound, a look, a mark on paper, a light. We will call this the carrier.\n\nTo communicate means to send and to get messages. People do it all day, with words and without them. This lesson follows messages from the nearest to the farthest.",
    "examples": [
     "A smile, a frown and a hug are messages with no words.",
     "A school bell says 'class is starting' to hundreds of children at once.",
@@ -45,10 +46,11 @@
    "context": "This card says what a message is and names its three parts: sender, carrier and receiver."
   },
   {
-   "concept": "Speaking and signing are both full languages",
+   "term": "Speaking and signing",
+   "concept": "Words can travel by voice to the ears, or by hands to the eyes.",
    "status": "defined",
    "definition": "A language is a shared set of signals, with rules, that a group of people use to say anything they need to say.",
-   "description": "When you speak, your throat shakes the air, and the shaking air reaches a listener's ears. This works in the dark and round corners. When a person signs, the hands, face and body make shapes and movements, and these reach a watcher's eyes. This works across a noisy road and through a closed window. Indian Sign Language is used by lakhs of deaf people in India. It has its own words and its own grammar, and anything can be said in it. A language works because its users have agreed on what the signals mean.",
+   "description": "Now that we know a message needs a carrier, let us look at the two carriers of words.\n\nWhen you speak, your throat shakes the air, and the shaking air reaches a listener's ears. This works in the dark and round corners.\n\nWhen a person signs, the hands, face and body make shapes and movements, and these reach a watcher's eyes. This works across a noisy road and through a closed window.\n\nIndian Sign Language is used by lakhs of deaf people in India. It has its own words and its own grammar, and anything can be said in it. A language works because its users have agreed on what the signals mean.",
    "examples": [
     "The word for water is 'thanni' in Tamil, 'neeru' in Kannada, 'paani' in Hindi and 'jol' in Bengali. The water is the same, and each group agreed on a different sound.",
     "People who are blind can read with their fingertips, using raised dots called Braille.",
@@ -68,10 +70,11 @@
    "context": "This card shows two ways of sending words, by voice and by hands, and says why a language works."
   },
   {
-   "concept": "A voice fades with distance, so people made louder carriers: drums, bells and flags",
+   "term": "Signals that reach far",
+   "concept": "A voice fades, so people made louder carriers: drums, bells and flags.",
    "status": "defined",
    "definition": "A signal is a simple sound, light or movement with an agreed meaning, used to send a message far.",
-   "description": "Shout as loudly as you can, and a person two streets away still cannot make out your words. So people found carriers that reach further. A drum is louder than a voice. In Tamil Nadu the parai drum has announced news for a very long time, and the word 'parai' also means 'to tell'. In West Africa, drummers make 'talking drums' rise and fall like the tune of spoken words. Bells, conches, horns, whistles, lamps and flags are far-carriers too. A far-carrier usually sends a short message that everyone has agreed on beforehand.",
+   "description": "A voice and a pair of hands only reach so far. Shout as loudly as you can, and a person two streets away still cannot make out your words.\n\nSo people found carriers that reach further. A drum is louder than a voice. In Tamil Nadu the parai drum has announced news for a very long time, and the word 'parai' also means 'to tell'. In West Africa, drummers make 'talking drums' rise and fall like the tune of spoken words.\n\nBells, conches, horns, whistles, lamps and flags are far-carriers too. A far-carrier usually sends a short message that everyone has agreed on beforehand.",
    "examples": [
     "A railway guard's green flag says 'go', and the red flag says 'stop'.",
     "An ambulance siren says 'make way' to a whole road.",
@@ -91,10 +94,11 @@
    "context": "This card explains why people invented loud and far-reaching carriers, and why their messages are short and agreed beforehand."
   },
   {
-   "concept": "Writing lets a message wait, and travel without the sender",
+   "term": "Writing",
+   "concept": "Writing lets a message wait, and travel without the sender.",
    "status": "defined",
    "definition": "Writing is a set of marks that stand for words, so that a message can be kept and carried.",
-   "description": "A spoken word is gone as soon as it is said. Marks on a surface stay. A written message can wait for a day or for a thousand years. It can travel while the sender stays at home. More than 2,200 years ago the emperor Ashoka had messages to his people cut into rocks and stone pillars across India. People can still read them. Later, people wrote on palm leaves, and then on paper. A letter is a written message for one person. A notice is a written message for everyone who passes.",
+   "description": "A drum is gone as soon as it stops, and so is a spoken word. Marks on a surface stay.\n\nA written message can wait for a day or for a thousand years. It can travel while the sender stays at home. More than 2,200 years ago the emperor Ashoka had messages to his people cut into rocks and stone pillars across India. People can still read them.\n\nLater, people wrote on palm leaves, and then on paper. A letter is a written message for one person. A notice is a written message for everyone who passes.",
    "examples": [
     "A shopping list is a message from you to yourself, later.",
     "A postcard carries a message and an address on one small card.",
@@ -114,13 +118,12 @@
    "context": "This card explains what writing adds: a message that can be kept and can travel alone."
   },
   {
-   "concept": "A letter is passed along a chain of post workers, from one door to another",
+   "term": "The post",
+   "concept": "A letter is passed along a chain of post workers, from one door to another.",
    "status": "defined",
    "definition": "The post is the service that carries letters and parcels from a sender to an address.",
-   "description": "You write a letter, write the address, stick on a stamp and drop the letter in a red post box. A post worker empties the box. At a sorting office, workers and machines group the letters by PIN code. A PIN code is a six-digit number that tells which post office serves an address. Vans, trains and planes carry the bags. At the far end, a postperson walks or cycles to the right door with the letter. India has more than one and a half lakh post offices. A letter can reach a village in the hills or on an island.",
+   "description": "A letter is a message that must travel to someone far away. The post is how it gets there.\n\nYou write a letter, write the address, stick on a stamp and drop the letter in a red post box. A post worker empties the box. At a sorting office, workers and machines group the letters by the number at the end of the address, which we meet on the next card. Vans, trains and planes carry the bags.\n\nAt the far end, a postperson walks or cycles to the right door with the letter. India has more than one and a half lakh post offices. A letter can reach a village in the hills or on an island.",
    "examples": [
-    "The first digit of a PIN code tells the part of India. Codes in Tamil Nadu and Kerala begin with 6.",
-    "Shriram Bhikaji Velankar, an officer of the post office, designed the PIN code. India began using it in 1972.",
     "Before vans and trains, runners carried the mail bags on foot, each handing the bag to the next runner."
    ],
    "perspectives": [
@@ -137,10 +140,26 @@
    "context": "This card follows one letter through the post and names the workers who pass it along."
   },
   {
-   "concept": "A newspaper prints one message many times, for many readers",
+   "term": "PIN code",
+   "concept": "A PIN code sends a letter to the right post office, like 600001 for Chennai.",
+   "status": "defined",
+   "definition": "A PIN code is a six-digit number that tells which post office serves an address.",
+   "description": "On the last card, workers sorted letters by this number. Here is what it is.\n\nLook at any address in India. At the end sits a six-digit number. Machines and people read it faster than they can read a long address.\n\nThe first digit tells the part of India. The other digits narrow it down, until the number points to one post office. The examples below show who made it and how the first digit works.",
+   "examples": [
+    "The first digit of a PIN code tells the part of India. Codes in Tamil Nadu and Kerala begin with 6.",
+    "Shriram Bhikaji Velankar, an officer of the post office, designed the PIN code. India began using it in 1972."
+   ],
+   "perspectives": [],
+   "one_view": "The PIN code is one agreed numbering that every post office in India follows.",
+   "art": "A letter with a six-digit number in boxes at the end of the address, and a map of India split into numbered parts.",
+   "context": "This card explains what a PIN code is and what its first digit tells."
+  },
+  {
+   "term": "Newspapers",
+   "concept": "A newspaper prints one message many times, for many readers.",
    "status": "defined",
    "definition": "News is a report of something that has just happened. A newspaper is news printed on paper, usually every day.",
-   "description": "A letter goes to one door. A newspaper goes to lakhs of doors with the same words. Reporters go and find out what happened. Editors check the reports and choose what goes on each page. Printing machines make the copies at night. Before sunrise, delivery workers carry the bundles to every lane. Newspapers come in many languages, such as Tamil, Malayalam, Telugu, Kannada, Hindi, Bengali, Urdu and English. A newspaper is a one-way carrier. You read what the writers say, and they cannot hear you.",
+   "description": "A letter goes to one door. What if the same message must reach lakhs of people?\n\nThat is the job of a newspaper. It goes to lakhs of doors with the same words. Reporters go and find out what happened. Editors check the reports and choose what goes on each page.\n\nPrinting machines make the copies at night. Before sunrise, delivery workers carry the bundles to every lane. Newspapers come in many languages, such as Tamil, Malayalam, Telugu, Kannada, Hindi, Bengali, Urdu and English.\n\nA newspaper is a one-way carrier. You read what the writers say, and they cannot hear you.",
    "examples": [
     "A newspaper has a date at the top, because news is about one day.",
     "Weather, cricket scores, a notice about a water cut and a picture story for children can all be in one paper.",
@@ -160,10 +179,11 @@
    "context": "This card explains how a newspaper is made and why it is a one-to-many, one-way carrier."
   },
   {
-   "concept": "Radio carries sound through the air on waves we cannot see",
+   "term": "Radio",
+   "concept": "Radio carries sound through the air on waves we cannot see.",
    "status": "defined",
    "definition": "Radio waves are a kind of light that human eyes cannot see. They can carry sound from one station to many radios at once.",
-   "description": "At a radio station, a person speaks into a microphone. The station turns the voice into a pattern and sends the pattern out on radio waves. Radio waves are the same kind of wave as light, only longer, so our eyes miss them. They pass through air and through walls, with no wire. A radio set that is tuned to the station catches the waves and turns the pattern back into sound. So one voice can reach lakhs of listeners at the same moment. In India, Akashvani, also called All India Radio, broadcasts in many languages.",
+   "description": "A newspaper must be printed and carried. Radio sends a voice with no paper at all.\n\nAt a radio station, a person speaks into a microphone. The station turns the voice into a pattern and sends the pattern out on radio waves. Radio waves are the same kind of wave as light, only longer, so our eyes miss them. They pass through air and through walls, with no wire.\n\nA radio set that is tuned to the station catches the waves and turns the pattern back into sound. So one voice can reach lakhs of listeners at the same moment. In India, Akashvani, also called All India Radio, broadcasts in many languages.",
    "examples": [
     "Fishers at sea listen to the radio for storm warnings.",
     "A cricket commentator's words reach a tea shop, a kitchen and a moving bus together.",
@@ -183,40 +203,43 @@
    "context": "This card explains how radio sends one voice to many listeners without wires."
   },
   {
-   "concept": "Television sends moving pictures and sound together",
+   "term": "Television",
+   "concept": "Television sends moving pictures and sound together.",
    "status": "defined",
    "definition": "Television sends many still pictures each second, with sound. The eyes join the pictures into movement.",
-   "description": "A camera takes many still pictures every second. The television station sends them out with the sound, through the air, through cables or by satellite. A satellite is a machine that people have put high above the Earth to pass signals on. Your television shows the pictures one after another, so quickly that your eyes join them into smooth movement. So you can watch a cricket match or a rocket launch far away while it happens. India's television service, Doordarshan, began in Delhi in 1959.",
+   "description": "Radio sends only sound. Television adds pictures.\n\nA camera takes many still pictures every second. The television station sends them out with the sound, through the air, through cables or by satellite. A satellite is a machine that people have put high above the Earth to pass signals on.\n\nYour television shows the pictures one after another, so quickly that your eyes join them into smooth movement. So you can watch a cricket match or a rocket launch far away while it happens. India's television service, Doordarshan, began in Delhi in 1959.",
    "examples": [
     "Draw a small figure on the corner of each page of a notebook and flip the pages. The figure seems to move, and television pictures work the same way.",
     "On some news programmes, a person in a small box signs the news in sign language.",
     "A cartoon, a film song and a nature programme are messages made for joy and for learning."
    ],
+   "perspectives": [],
    "one_view": "How television works is engineering that is measured and agreed.",
    "art": "A flip-book corner with a running figure, beside a camera, a satellite and a television showing a cricket match.",
-   "context": "This card explains how television sends moving pictures, and why the movement is made by your eyes.",
-   "perspectives": []
+   "context": "This card explains how television sends moving pictures, and why the movement is made by your eyes."
   },
   {
-   "concept": "A phone lets two people talk at once across any distance",
+   "term": "The phone",
+   "concept": "A phone lets two people talk at once across any distance.",
    "status": "defined",
    "definition": "A phone turns a voice into a pattern, sends the pattern far away, and turns it back into a voice.",
-   "description": "Radio and television talk to you and cannot hear you. A phone goes both ways. When you speak, the phone turns your voice into a pattern of numbers. A mobile phone sends the pattern on radio waves to the nearest tower. From there the pattern usually travels as flashes of light through thin glass threads, and some of these threads lie along the sea floor. Near the other person, a tower sends the pattern on by radio waves to their phone, which turns it back into sound. All of this takes less than a second. Many workers keep the chain going, such as tower technicians and cable layers.",
+   "description": "Radio and television talk to you and cannot hear you. A phone goes both ways.\n\nWhen you speak, the phone turns your voice into a pattern of numbers. A mobile phone sends the pattern on radio waves to the nearest tower. From there the pattern usually travels as flashes of light through thin glass threads, and some of these threads lie along the sea floor.\n\nNear the other person, a tower sends the pattern on by radio waves to their phone, which turns it back into sound. All of this takes less than a second. Many workers keep the chain going, such as tower technicians and cable layers.",
    "examples": [
     "On a video call the phone also sends pictures, many each second.",
     "A text message can wait in the phone until the receiver has time to read.",
     "When a phone shows 'no signal', no tower is near enough to catch the phone's radio waves."
    ],
+   "perspectives": [],
    "one_view": "How a phone call travels is engineering that is measured and agreed.",
    "art": "Two phones far apart joined by a line that goes phone, tower, cable under the sea, tower, phone.",
-   "context": "This card follows a phone call from one phone to another and names the workers behind it.",
-   "perspectives": []
+   "context": "This card follows a phone call from one phone to another and names the workers behind it."
   },
   {
-   "concept": "Many messages are sent for joy: songs, stories, games and greetings",
+   "term": "Messages for joy",
+   "concept": "Many messages are sent for joy: songs, stories, games and greetings.",
    "status": "defined",
    "definition": "Recreation is anything people do for rest and joy. Much of it is sending and receiving messages.",
-   "description": "Messages are not only for news and work. A lullaby is a message. A film song on the radio, a cartoon, a story read aloud and a riddle are messages too. So is a greeting card for Pongal, Eid or Christmas. So is a video call with someone you love who lives far away. A story is a message from a person you may never meet, and some stories are thousands of years old. Fun messages need care too. Eyes and ears get tired. So we take breaks, keep the sound low, and stop when a grown-up says it is time.",
+   "description": "So far our messages were for news and work. Many are only for joy.\n\nA lullaby is a message. A film song on the radio, a cartoon, a story read aloud and a riddle are messages too. So is a greeting card for Pongal, Eid or Christmas. So is a video call with someone you love who lives far away. A story is a message from a person you may never meet, and some stories are thousands of years old.\n\nFun messages need care too. Eyes and ears get tired. So we take breaks, keep the sound low, and stop when a grown-up says it is time.",
    "examples": [
     "Antakshari is a game of sending songs back and forth.",
     "A cricket commentary on the radio lets you follow a match with your ears.",
@@ -236,10 +259,11 @@
    "context": "This card shows that people and other animals also send messages for play and joy."
   },
   {
-   "concept": "A message can change each time it is passed on",
+   "term": "Passing a message on",
+   "concept": "A message can change each time it is passed on.",
    "status": "defined",
    "definition": "A rumour is a message passed from person to person that nobody has checked.",
-   "description": "When you pass a message on, you first take it in. Then you make it again in your own words. Small things change. A detail drops out. A guess slips in. Pass the message through five people, and the fifth may hear something quite different from what the first one said. Nobody needs to have lied. A message that has been passed along without being checked is called a rumour. The way to check is to go back to the first sender, or to a person who saw the thing happen.",
+   "description": "Messages often pass through many people before they arrive. What happens on the way?\n\nWhen you pass a message on, you first take it in. Then you make it again in your own words. Small things change. A detail drops out. A guess slips in.\n\nPass the message through five people, and the fifth may hear something quite different from what the first one said. Nobody needs to have lied.\n\nA message that has been passed along without being checked is called a rumour. The way to check is to go back to the first sender, or to a person who saw the thing happen.",
    "examples": [
     "'The school gate will be painted tomorrow' can turn into 'school is shut tomorrow' after a few tellings.",
     "A drawing copied from a copy of a copy drifts further from the first drawing each time.",
@@ -259,14 +283,14 @@
    "context": "This card explains why a passed-along message changes without anyone lying, and how to check it."
   },
   {
-   "concept": "Some messages are wrong, and some are made to trick",
+   "term": "Checking a message",
+   "concept": "Some messages are wrong, and some are made to trick, so we check them.",
    "status": "defined",
    "definition": "To check a message is to find out who sent it and whether it is true, before believing it or passing it on.",
-   "description": "A message can be wrong by mistake. A message can also be made to trick people. An advertisement is a message from a seller, who wants you to buy. A message may say that you have won a prize. A caller may say they are someone they are not. These are ways that messages are misused. You do not have to work this out alone. Ask three things. Who sent this? How do they know? Does a grown-up I trust say the same? If you do not know the sender, do not answer and do not tap. Show a trusted grown-up.",
+   "description": "A rumour is wrong by accident. Some messages are wrong on purpose.\n\nAn advertisement is a message from a seller, who wants you to buy. A message may say that you have won a prize. A caller may say they are someone they are not. These are ways that messages are misused.\n\nYou do not have to work this out alone. Ask three things. Who sent this? How do they know? Does a grown-up I trust say the same?\n\nIf you do not know the sender, do not answer and do not tap. Show a trusted grown-up.",
    "examples": [
-    "Your full name, your address, your school and any number or password on a phone are shared only by your grown-up.",
-    "A forwarded message that says 'send this to ten people' has usually not been checked by anyone.",
-    "If you answered or tapped by mistake, tell a trusted grown-up. You are never in trouble for telling."
+    "A written message has no face and no voice, so a joke can read as an insult. Kind words make your meaning clear.",
+    "Leaving someone out of a game on purpose sends a message too, without any words."
    ],
    "perspectives": [
     {
@@ -282,32 +306,49 @@
    "context": "This card says how messages can be misused, gives three checking questions, and says to show a trusted grown-up."
   },
   {
-   "concept": "Words can hurt though they touch nothing, so we send messages kindly",
+   "term": "Unkind messages",
+   "concept": "Words can hurt though they touch nothing.",
    "status": "defined",
    "definition": "An unkind message is one meant to hurt, frighten or leave someone out.",
-   "description": "A push hurts the body. An unkind word hurts feelings, and that hurt can last longer. Unkind messages can come as teasing, as a note or on a phone. If one reaches a child, the fault is never the child's. The thing to do is not to answer back, to keep the message, and to show a trusted grown-up. When you are the sender, you choose. Say who you are when you call. Greet, listen and take turns. Ask before you take or send anyone's picture. Before you send, ask: would I say this to their face? If someone is in danger and needs help at once, call 112. It is free. If a message worries you and no trusted grown-up is near, Childline 1098 is, in many places, a free helpline for children.",
+   "description": "Checking keeps us safe from tricks. Another danger is a message meant to hurt.\n\nA push hurts the body. An unkind word hurts feelings, and that hurt can last longer. Unkind messages can come as teasing, as a note or on a phone.\n\nIf one reaches a child, the fault is never the child's. The thing to do is not to answer back, to keep the message, and to show a trusted grown-up.\n\nIf someone is in danger and needs help at once, call 112. It is free. If a message worries you and no trusted grown-up is near, Childline 1098 is, in many places, a free helpline for children.",
    "examples": [
-    "A written message has no face and no voice, so a joke can read as an insult. Kind words make your meaning clear.",
-    "Leaving someone out of a game on purpose sends a message too, without any words.",
-    "A thank-you call or a get-well card costs little and can change someone's whole day."
+    "Leaving someone out of a game on purpose sends a message too, without any words."
    ],
    "perspectives": [
     {
      "who": "Tiruvalluvar, in the Thirukkural, verse 129",
      "explanation": "A burn made by fire heals in time. A wound made by the tongue leaves a mark that does not heal."
-    },
+    }
+   ],
+   "one_view": "That unkind words can hurt as much as a push is agreed, and the fault is never the child who receives them.",
+   "art": "A child holding a phone with a worried face, and a grown-up sitting close to look at the screen.",
+   "context": "This card explains why unkind messages hurt and what to do if one reaches you."
+  },
+  {
+   "term": "Sending kindly",
+   "concept": "When you are the sender, you choose to send kindly.",
+   "status": "defined",
+   "definition": "A kind sender thinks about the receiver before sending, and sends only what they would say to the receiver's face.",
+   "description": "Now turn it round. When you are the sender, you choose.\n\nSay who you are when you call. Greet, listen and take turns. Ask before you take or send anyone's picture.\n\nBefore you send, ask: would I say this to their face? The examples below show why that question matters.",
+   "examples": [
+    "A written message has no face and no voice, so a joke can read as an insult. Kind words make your meaning clear.",
+    "A thank-you call or a get-well card costs little and can change someone's whole day."
+   ],
+   "perspectives": [
     {
      "who": "The Buddha, in the Anguttara Nikaya, 5.198",
      "explanation": "Words are well spoken when they are said at the right time, are true, are gentle, do good and come from a friendly mind."
     }
    ],
+   "one_view": "Thinking before you send, and asking before you share someone's picture, are agreed good habits.",
    "art": "A child holding a phone and thinking, with a thought bubble showing a friend's face, before pressing send.",
-   "context": "This card explains why unkind messages hurt, what to do about one, and the habits of a kind sender."
+   "context": "This card gives the habits of a kind sender."
   },
   {
-   "concept": "Do plants send messages? Scientists argue about the word",
+   "term": "Do plants send messages?",
+   "concept": "Scientists argue about whether a smell from a plant is a message.",
    "status": "debated",
-   "description": "When a caterpillar chews a leaf, many plants give off a smell into the air. Nearby plants who sense the smell often make their own leaves harder to eat. Did the first plant send a message? Or did the neighbours simply notice a smell? Plants sense, signal and respond, and so do fungi and bacteria. Scientists agree on what happens. They disagree about what to call it. So 'message' is a word that people are still learning how to use. What would you call it?",
+   "description": "We began with a sender, a carrier and a receiver. Do other beings fit this too?\n\nWhen a caterpillar chews a leaf, many plants give off a smell into the air. Nearby plants who sense the smell often make their own leaves harder to eat. Did the first plant send a message? Or did the neighbours simply notice a smell?\n\nPlants sense, signal and respond, and so do fungi and bacteria. Scientists agree on what happens. They disagree about what to call it.\n\nSo 'message' is a word that people are still learning how to use. What would you call it?",
    "examples": [
     "Ants lay a trail of smell that shows other ants the way to food.",
     "Fireflies flash patterns of light to find each other at night.",

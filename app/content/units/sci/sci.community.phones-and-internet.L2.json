@@ -23,10 +23,10 @@
  ],
  "explanations": [
   {
-   "concept": "A phone carries your voice and your words to someone far away",
+   "term": "A phone",
+   "concept": "A phone sends the pattern of your voice, not your voice.",
    "status": "defined",
    "definition": "A phone is a device that changes sound, words and pictures into a signal. It sends the signal far away and changes it back at the other end.",
-   "description": "When you speak, your voice shakes the air. A tiny part inside the phone, called a microphone, feels the shaking. The phone changes the shaking into a signal. A signal is a pattern that can travel. The signal travels to the other phone. That phone changes the pattern back into shaking air, and your friend hears you. A typed message and a photo travel the same way, as patterns.",
    "examples": [
     "A call from Chennai to Delhi covers about 1,800 kilometres. Your voice arrives in less than one second.",
     "Shout from your balcony. Your real voice reaches about one street. A phone does not make your voice louder. The phone sends a pattern of your voice.",
@@ -43,13 +43,14 @@
     }
    ],
    "art": "A girl speaking into a phone, with wavy lines of sound going in. A row of dots and dashes travels across a map of India, and wavy lines come out of a second phone.",
-   "context": "This card says what a phone does: it turns your voice and words into a pattern that can travel."
+   "context": "This card says what a phone does: it turns your voice and words into a pattern that can travel.",
+   "description": "Start with a call to someone far away. How does your voice get there?\n\nWhen you speak, your voice shakes the air. A tiny part inside the phone, called a microphone, feels the shaking.\n\nThe phone changes the shaking into a signal. A signal is a pattern that can travel. It goes to the other phone, which changes the pattern back into shaking air, and your friend hears you.\n\nA typed message and a photo travel the same way, as patterns."
   },
   {
-   "concept": "A mobile phone talks to a tower with radio waves that we cannot see",
+   "term": "Radio waves",
+   "concept": "A mobile phone sends its signal through the air as radio waves.",
    "status": "defined",
    "definition": "Radio waves are a kind of light that human eyes cannot see. A mobile phone sends and receives its signals as radio waves.",
-   "description": "A mobile phone has no wire. So how does the signal leave the phone? The phone sends radio waves. Radio waves belong to the same family as the light from a torch. Our eyes cannot see them. They pass through air, glass and most walls. The waves reach the nearest mobile tower. From the tower, the signal goes on through cables to the tower nearest your friend.",
    "examples": [
     "Walk into a lift or a basement and the call may break. Thick concrete and metal stop many of the radio waves.",
     "A mobile tower in a city often serves phones within about one or two kilometres of it. In open country one tower can reach much farther.",
@@ -70,13 +71,14 @@
     }
    ],
    "art": "A phone in a child's hand, with curved wave lines going out through a window to a tall tower. A cable runs from the foot of the tower into the ground.",
-   "context": "This card explains how a phone with no wire still sends a signal: with radio waves, which are light we cannot see."
+   "context": "This card explains how a phone with no wire still sends a signal: with radio waves, which are light we cannot see.",
+   "description": "A mobile phone has no wire. So how does the signal leave it?\n\nThe phone sends radio waves. Radio waves belong to the same family as the light from a torch, but our eyes cannot see them. They pass through air, glass and most walls.\n\nThe waves reach the nearest mobile tower. From the tower, the signal goes on through cables to the tower nearest your friend."
   },
   {
-   "concept": "The internet is millions of computers joined together, and many of the cables lie under the sea",
+   "term": "The internet",
+   "concept": "The internet is millions of computers joined together, many by cables under the sea.",
    "status": "defined",
    "definition": "The internet is a network: a very large number of computers and phones joined so that any one can send a message to any other.",
-   "description": "A network is many things joined together, like the lanes of a town. The internet is a network of computers. Most of the joining is done by cables. Inside the cables are threads of glass, as thin as a hair. Messages run along the glass as flashes of light. Cables as thick as a garden hose lie on the floor of the sea and join the countries. In India they come ashore at cities such as Mumbai, Chennai and Kochi.",
    "examples": [
     "A video call from Madurai to an aunt in Singapore travels under the Bay of Bengal as flashes of light in glass.",
     "Nearly all the messages that go between countries travel through undersea cables. Satellites carry only a small part.",
@@ -93,13 +95,14 @@
     }
    ],
    "art": "A cutaway of the sea with a cable lying on the sea floor between India and another coast. Small flashes of light run inside the cable, and a fish swims above.",
-   "context": "This card says what the internet is made of, so the child knows it is a real thing and not magic."
+   "context": "This card says what the internet is made of, so the child knows it is a real thing and not magic.",
+   "description": "The tower passes your signal into cables. Where do they lead?\n\nA network is many things joined together, like the lanes of a town. The internet is a network of computers.\n\nMost of the joining is done by cables. Inside them are threads of glass, as thin as a hair. Messages run along the glass as flashes of light.\n\nCables as thick as a garden hose lie on the floor of the sea and join the countries. In India they come ashore at cities such as Mumbai, Chennai and Kochi."
   },
   {
-   "concept": "A message travels in small pieces and is put together again",
+   "term": "Packets",
+   "concept": "A message is cut into small pieces and put together again.",
    "status": "defined",
    "definition": "A packet is one small piece of a message, sent with the address of where it is going.",
-   "description": "The internet does not send your photo in one lump. Your phone cuts the photo into many small pieces called packets. Each packet carries an address and a number. The packets may take different roads. At the other end, the phone puts them back in order by their numbers. If one packet is lost, the phone asks for that packet again.",
    "examples": [
     "Tear a drawing into 8 numbered pieces. Send them across the room with different people. The person at the other end can still rebuild the drawing from the numbers.",
     "When a video stops and shows a turning circle, the phone is waiting for packets that are late."
@@ -107,13 +110,14 @@
    "perspectives": [],
    "one_view": "How packets work is a design that engineers chose and wrote down, so there is one account of it. Radia Perlman, an engineer, wrote a set of rules in 1985 that helps networks find a road with no loops, and it is still in use.",
    "art": "A photo of a mango cut into eight numbered squares. The squares fly along three different winding roads, and the whole mango photo is rebuilt on a second phone.",
-   "context": "This card shows that a message is cut into pieces and rebuilt, which is why the internet keeps working when one road is blocked."
+   "context": "This card shows that a message is cut into pieces and rebuilt, which is why the internet keeps working when one road is blocked.",
+   "description": "Now picture a photo going along those cables. It does not go in one lump.\n\nYour phone cuts the photo into many small pieces called packets. Each packet carries an address and a number.\n\nThe packets may take different roads. At the other end, the phone puts them back in order by their numbers. If one packet is lost, the phone asks for that packet again."
   },
   {
-   "concept": "A phone is made from sand, rock and metals taken out of the Earth",
+   "term": "What a phone is made of",
+   "concept": "A phone is made of sand, rock and metals dug out of the Earth.",
    "status": "defined",
    "definition": "A phone is built from many materials. They include glass made from sand and over 30 different metals dug from the ground.",
-   "description": "A phone looks smooth and clean. The glass began as sand. The wires hold copper. The battery holds metals called lithium and cobalt. People dig these out of the ground in mines. Most of the world's cobalt comes from one country in Africa, the Democratic Republic of the Congo. So a phone is a piece of the Earth, shaped by many hands. An old phone thrown in a bin wastes those metals and can poison soil and water.",
    "examples": [
     "A phone holds a very small amount of gold, because gold carries electricity well and does not rust.",
     "A shop that takes back old phones sends them to be taken apart, so the metals can be used again.",
@@ -130,13 +134,14 @@
     }
    ],
    "art": "A phone opened like a book. Thin lines lead from its parts to a pile of sand, a copper rock, and a miner's hands holding a grey stone.",
-   "context": "This card shows where a phone comes from, so that caring for a device and keeping it long makes sense."
+   "context": "This card shows where a phone comes from, so that caring for a device and keeping it long makes sense.",
+   "description": "We have followed a message. Now look at the phone itself.\n\nA phone looks smooth and clean. The glass began as sand. The wires hold copper. The battery holds metals called lithium and cobalt.\n\nPeople dig these out of the ground in mines. Most of the world's cobalt comes from one country in Africa, the Democratic Republic of the Congo.\n\nSo a phone is a piece of the Earth, shaped by many hands. An old phone thrown in a bin wastes those metals and can poison soil and water."
   },
   {
-   "concept": "A sent message can be copied, so it cannot be fully taken back",
+   "term": "Sent means copied",
+   "concept": "A sent message can be copied, so you cannot fully take it back.",
    "status": "defined",
    "definition": "Once a message or a photo is sent, a copy exists on another device, and the sender no longer controls that copy.",
-   "description": "Words you say aloud fade from the air. A sent message does not fade. A copy sits on your friend's phone. Your friend can show it, pass it on, or take a picture of the screen. Some apps let you delete a message. That removes one copy. It cannot remove a copy that someone has already saved. So the time to think is before you press send.",
    "examples": [
     "You send a silly photo to one cousin. She forwards it to the family group of 40 people. Now 40 phones hold a copy.",
     "A message deleted after ten minutes may already have been read and remembered.",
@@ -145,13 +150,14 @@
    "perspectives": [],
    "one_view": "That a sent message can be copied is simply how devices work, and nobody disputes it.",
    "art": "One phone sending a photo, and the same photo appearing on more and more small phones spreading out like the branches of a tree.",
-   "context": "This card explains why a message is different from spoken words: it stays, and it can multiply."
+   "context": "This card explains why a message is different from spoken words: it stays, and it can multiply.",
+   "description": "Back to the message. What happens when it arrives?\n\nWords you say aloud fade from the air. A sent message does not fade. A copy sits on your friend's phone.\n\nYour friend can show it, pass it on, or take a picture of the screen. Some apps let you delete a message. That removes one copy. It cannot remove a copy that someone has already saved.\n\nSo the time to think is before you press send."
   },
   {
-   "concept": "A typed message leaves the face and the voice behind",
+   "term": "Tone",
+   "concept": "A typed message has your words but not your tone.",
    "status": "defined",
    "definition": "Tone is the feeling that a voice and a face add to words. A typed message carries the words without the tone.",
-   "description": "When you talk, people read your face and hear your voice. That is how they know if you are joking. A typed message has only letters. So the reader has to guess your feeling, and often guesses wrongly. In 2005, the psychologists Justin Kruger and Nicholas Epley and their team tested this. People who sent emails felt sure their tone would be understood about 78 times out of 100. The readers got it right only about 56 times out of 100. That is hardly better than tossing a coin.",
    "examples": [
     "'Okay.' can mean 'Yes, happily', 'I am upset' or 'I am busy'. The letters are the same each time.",
     "A voice note or a call carries your voice, so less is lost.",
@@ -168,13 +174,38 @@
     }
    ],
    "art": "The word 'Okay.' in the middle, with three different faces around it: a smiling one, a sad one and a busy one.",
-   "context": "This card explains why kind people still hurt each other by message: the reader cannot see the face or hear the voice."
+   "context": "This card explains why kind people still hurt each other by message: the reader cannot see the face or hear the voice.",
+   "description": "Think about what a message leaves out. When you talk, people read your face and hear your voice. That is how they know if you are joking.\n\nA typed message has only letters. So the reader has to guess your feeling, and often guesses wrongly.\n\nIn 2005, the psychologists Justin Kruger and Nicholas Epley and their team tested this. People who sent emails felt sure their tone would be understood about 78 times out of 100. The readers got it right only about 56 times out of 100. That is hardly better than tossing a coin."
   },
   {
-   "concept": "Unkind messages hurt a real person, and doing it again and again is bullying",
+   "term": "A trusted adult",
+   "concept": "When something feels wrong, stop, keep it, and tell a trusted adult.",
+   "status": "defined",
+   "definition": "A trusted adult is a grown-up you know well, who keeps you safe and listens to you. A parent, a grandparent, an older relative or a teacher can be one.",
+   "examples": [
+    "Childline, on the number 1098, is a free phone service in India for any child who needs help. The emergency number 112 reaches the police, an ambulance or the fire service.",
+    "For money tricks on the phone, families in India can call the cyber helpline 1930.",
+    "Words you can use: 'Something on the phone scared me. Please look at it with me.'"
+   ],
+   "perspectives": [
+    {
+     "who": "Children, when researchers ask why they did not tell anyone",
+     "explanation": "Many say they were afraid the phone would be taken away, or that they would be scolded. So the telling stops."
+    },
+    {
+     "who": "Child-safety workers",
+     "explanation": "They ask parents to make one promise in advance. 'If you tell me, I will not be angry, and I will not punish you for telling'. Children who have heard such a promise are more likely to tell."
+    }
+   ],
+   "art": "Four small pictures in a row. A raised hand means stop, and a closed mouth means do not answer. A phone with a small lock on the message means keep it. The last shows a child giving the phone to a grown-up, who kneels down to listen.",
+   "context": "This card gives the four steps to take when anything on a device feels wrong, and says who a trusted adult is.",
+   "description": "Words with no face can go wrong, so let us learn what to do when they do. Your body often knows first. Your stomach tightens, or your face goes hot.\n\nIf a message, a picture, a call or a person on a screen makes you feel scared, confused or dirty, do four things. Stop. Do not answer. Do not delete it, because the adult needs to see it. Tell a trusted adult the same day.\n\nIt is never your fault, even if you pressed something you were told not to press. If the first adult does not listen, tell another."
+  },
+  {
+   "term": "Bullying",
+   "concept": "Unkind messages hurt a real person. Doing it again and again is bullying.",
    "status": "defined",
    "definition": "Bullying is hurting someone on purpose, again and again. When it is done with phones or the internet it is called cyberbullying.",
-   "description": "There is always a person at the other end of a message. That person has a body, and feelings show up in the body. A cruel message can make a child's stomach hurt or keep them awake. On a phone the hurt can follow a child home, into their own room, at any hour. Misuse of a phone includes sending mean words and leaving one child out of a group on purpose. It also includes passing on a photo to make people laugh at someone.",
    "examples": [
     "Three children make a group and name it after a classmate's stammer. That is bullying, even if each child sent only one message.",
     "A test before sending: would I say this to their face, with their grandparent standing beside them?",
@@ -191,13 +222,14 @@
     }
    ],
    "art": "A child sitting on a bed at night looking at a glowing phone, with a small dark cloud over their stomach.",
-   "context": "This card names one kind of misuse, bullying by message, and says why it hurts as much as bullying face to face."
+   "context": "This card names one kind of misuse, bullying by message, and says why it hurts as much as bullying face to face.",
+   "description": "Now we can look at the worst case of careless words. There is always a person at the other end of a message.\n\nThat person has a body, and feelings show up in the body. A cruel message can make a child's stomach hurt or keep them awake.\n\nOn a phone the hurt can follow a child home, into their own room, at any hour. Hurting with a phone includes sending mean words and leaving one child out of a group on purpose. It also includes passing on a photo to make people laugh at someone."
   },
   {
-   "concept": "On a screen you cannot see who is really there",
+   "term": "Strangers on a screen",
+   "concept": "On a screen anyone can use any name, so you cannot see who is really there.",
    "status": "defined",
    "definition": "Anyone can type any name and use any picture. A person on a screen may not be who they say they are.",
-   "description": "At your door you can see who has come. On a screen you see only a name and a picture, and both can be false. Some people use this to trick others. A caller may say 'I am from the bank' to get money. A stranger in a game may say 'I am eight, like you' and may be a grown-up. A message may say 'You have won a prize, press here'. A safe rule is this. If you have not met the person in real life with your family, they are a stranger.",
    "examples": [
     "A bank sends a secret number to a phone, called a one-time password or OTP. A real bank never asks you to read it out. Anyone who asks for it is trying to steal.",
     "A message with a link from a number you do not know: do not press it. Show a grown-up.",
@@ -206,13 +238,14 @@
    "perspectives": [],
    "one_view": "That names and pictures on a screen can be false is a plain fact about how accounts work. People disagree only about how to guard against it.",
    "art": "A friendly cartoon child's picture on a phone screen, and behind the phone a shadow of a much taller figure holding it.",
-   "context": "This card teaches the most important fact for safety: a name on a screen proves nothing about who is typing."
+   "context": "This card teaches the most important fact for safety: a name on a screen proves nothing about who is typing.",
+   "description": "Cruel messages can come from people we know. Some come from people we do not.\n\nAt your door you can see who has come. On a screen you see only a name and a picture, and both can be false. Some people use this to trick others.\n\nA caller may say 'I am from the bank' to get money. A stranger in a game may say 'I am eight, like you' and may be a grown-up. A message may say 'You have won a prize, press here'.\n\nA safe rule: if you have not met the person in real life with your family, they are a stranger."
   },
   {
-   "concept": "Some facts about you are private, and passwords are never shared with friends",
+   "term": "Private facts and passwords",
+   "concept": "Keep private facts and passwords safe. Share a password only with your parent.",
    "status": "defined",
    "definition": "Private information is anything that lets a stranger find you, pretend to be you, or get into your family's accounts.",
-   "description": "Some facts are like the key to your house. Your full name, your home address, your school's name, your phone number and your photo can lead a stranger to you. A password is a secret word that opens an account. An account is your own space in an app. A password is shared only with your parent or the adult who looks after you. A best friend today may not be a best friend next month, and the password will still work.",
    "examples": [
     "A photo in your school uniform, standing at your gate, tells a stranger your school and your house in one picture.",
     "A game asks for your birthday and address to 'unlock a prize'. Ask a grown-up first. Most games do not need these.",
@@ -229,13 +262,14 @@
     }
    ],
    "art": "A house key drawn large, with small pictures hanging from its ring: a school badge, a door number, a phone number and a padlock.",
-   "context": "This card says which facts to guard and why a password is different from an ordinary secret."
+   "context": "This card says which facts to guard and why a password is different from an ordinary secret.",
+   "description": "So what should a stranger never learn? Some facts are like the key to your house.\n\nYour full name, your home address, your school's name, your phone number and your photo can lead a stranger to you.\n\nA password is a secret word that opens an account. An account is your own space in an app. A password is shared only with your parent or the adult who looks after you.\n\nA best friend today may not be a best friend next month, and the password will still work."
   },
   {
-   "concept": "Ask before you take or share someone's picture",
+   "term": "Consent for pictures",
+   "concept": "Ask before you take or share someone's picture.",
    "status": "defined",
    "definition": "Consent means a person freely says yes. A photo or video of someone should be taken and shared only with their consent.",
-   "description": "A photo of you is a piece of you that travels without you. So each person decides about their own picture. Before you take a photo of a friend, ask. Before you send that photo to anyone, ask again. If they say no, or say nothing, the answer is no. The same holds for you. You may say 'Please do not post that' to a friend, a relative or a teacher.",
    "examples": [
     "Your little brother is crying with rasam on his shirt. A video would be funny today. Ask yourself how he will feel when his class sees it in five years.",
     "Taking a photo of someone who is changing clothes or bathing is never all right. Tell a trusted adult if anyone does this or asks for this."
@@ -251,13 +285,14 @@
     }
    ],
    "art": "A girl holding up a phone camera and asking with a raised hand, and her friend answering with a thumbs up.",
-   "context": "This card gives the rule for cameras: every person decides about their own picture."
+   "context": "This card gives the rule for cameras: every person decides about their own picture.",
+   "description": "A photo is one of the facts that can travel. It is also a picture of someone, and that someone has a say.\n\nA photo of you is a piece of you that travels without you. So each person decides about their own picture.\n\nBefore you take a photo of a friend, ask. Before you send that photo to anyone, ask again. If they say no, or say nothing, the answer is no.\n\nThe same holds for you. You may say 'Please do not post that' to a friend, a relative or a teacher."
   },
   {
-   "concept": "Not everything on a screen is true",
+   "term": "Rumours",
+   "concept": "Not everything on a screen is true. Check before you believe or forward.",
    "status": "defined",
    "definition": "A rumour is a story passed from person to person that nobody has checked.",
-   "description": "Anyone can type anything and send it to thousands of people. A false story often travels faster than a true one, because it is surprising. In 2018, the scientist Soroush Vosoughi and his team studied about 1.26 lakh stories (126,000) on one large social site. False stories reached people about six times faster than true ones. So before you believe or forward something, ask two questions. Who is saying this? How do they know?",
    "examples": [
     "A forwarded message says 'School is closed tomorrow because of rain'. The check is to ask the school or a teacher, not to forward the message.",
     "A picture can be changed, and computer programs can now make pictures and voices of things that never happened.",
@@ -274,13 +309,14 @@
     }
    ],
    "art": "A phone showing a message with many forward arrows, and a child holding a magnifying glass over it with two question marks.",
-   "context": "This card gives two questions to ask before believing or passing on anything seen on a screen."
+   "context": "This card gives two questions to ask before believing or passing on anything seen on a screen.",
+   "description": "We have asked who is really there. Now ask whether what they say is true.\n\nAnyone can type anything and send it to thousands of people. A false story often travels faster than a true one, because it is surprising.\n\nIn 2018, the scientist Soroush Vosoughi and his team studied about 1.26 lakh stories (126,000) on one large social site. False stories reached people about six times faster than true ones.\n\nSo before you believe or forward something, ask two questions. Who is saying this? How do they know?"
   },
   {
-   "concept": "Many apps and games are built to keep you looking",
+   "term": "Apps built to keep you looking",
+   "concept": "Many apps and games are designed so that it is hard to stop.",
    "status": "defined",
    "definition": "Some features of apps, such as the next video starting by itself, are designed so that people find it hard to stop.",
-   "description": "Have you ever meant to watch one video and watched six? That is partly by design. In many apps the next video starts without being asked. The page never reaches a bottom. A red dot or a ping calls you back. Many free apps earn money from advertisements, so more minutes of looking means more money. Knowing this helps. When you feel the tug to keep going, the tug was built on purpose, and you can still choose.",
    "examples": [
     "Turn off 'play next video automatically' with a grown-up, and see if stopping becomes easier.",
     "A game that gives a prize 'only if you come back tomorrow' is using the same trick.",
@@ -301,13 +337,14 @@
     }
    ],
    "art": "A child's thumb on a phone, with a long strip of video pictures running off the bottom of the screen and curling away with no end.",
-   "context": "This card explains why stopping is hard, so that the child does not blame themselves and can plan ahead."
+   "context": "This card explains why stopping is hard, so that the child does not blame themselves and can plan ahead.",
+   "description": "Even true things on a screen can pull at us. Have you ever meant to watch one video and watched six? That is partly by design.\n\nIn many apps the next video starts without being asked. The page never reaches a bottom. A red dot or a ping calls you back.\n\nMany free apps earn money from advertisements, so more minutes of looking means more money.\n\nKnowing this helps. When you feel the tug to keep going, the tug was built on purpose, and you can still choose."
   },
   {
-   "concept": "A screen held close for a long time tires the eyes and can push sleep later",
+   "term": "Eyes and sleep",
+   "concept": "A close screen tires the eyes, and a bright one late at night delays sleep.",
    "status": "defined",
    "definition": "Looking at something near for a long time makes the small muscles of the eye work without rest. Bright light late in the evening tells the body it is still day.",
-   "description": "To look at something near, small muscles inside your eyes squeeze. Held for an hour, they get tired, and you blink less, so your eyes feel dry. Eye doctors suggest the 20-20-20 habit. Every 20 minutes, look at something 20 feet away, which is about 6 metres, for 20 seconds. Bright screens late at night also matter. Your body reads bright light as daytime and holds back its sleep signal.",
    "examples": [
     "Look out of the window at the farthest tree or tower you can see. That rests the eye muscles.",
     "In a small study in 2015, the scientist Anne-Marie Chang asked adults to read on a bright screen before bed. They took about 10 minutes longer to fall asleep than when they read a paper book.",
@@ -324,13 +361,14 @@
     }
    ],
    "art": "A child looking up from a tablet to a far-off coconut tree through a window, with a small clock showing 20 minutes.",
-   "context": "This card says what long screen use does to the body, and gives one simple habit to rest the eyes."
+   "context": "This card says what long screen use does to the body, and gives one simple habit to rest the eyes.",
+   "description": "Time on a screen also affects the body. To look at something near, small muscles inside your eyes squeeze. Held for an hour, they get tired, and you blink less, so your eyes feel dry.\n\nEye doctors suggest the 20-20-20 habit. Every 20 minutes, look at something 20 feet away, which is about 6 metres, for 20 seconds.\n\nBright screens late at night add to this. Your body reads bright light as daytime and holds back its sleep signal."
   },
   {
-   "concept": "Is screen time bad for children? Scientists disagree",
+   "term": "Is screen time bad?",
+   "concept": "Scientists agree sleep and play are important, but disagree about screens.",
    "status": "debated",
    "definition": "Scientists agree that sleep, play and time with people matter for children. They disagree about how much harm screens themselves do.",
-   "description": "You may have heard that screens are bad for children. The evidence is mixed. Some scientists find that children who use screens a lot are a little less happy. Others look at the same numbers and find the link is very small. It is also hard to know which comes first. Does the phone make a child sad, or does a sad child pick up the phone more? What a child does on the screen matters too. A video call with a grandparent is not the same as two hours of videos alone. Even the word 'time' hides a puzzle. Physicists have no final answer about what time itself is. Here 'screen time' only means hours counted on a clock, and a clock cannot tell what the child did in those hours.",
    "examples": [
     "One hour spent drawing on a tablet with a cousin, and one hour scrolling alone, both count as 'one hour of screen time'.",
     "In November 2024, Australia passed a law that keeps children under 16 off social media apps. Other countries are watching to see what happens."
@@ -350,36 +388,14 @@
     }
    ],
    "art": "A balance scale with a phone on one side and a ball, a pillow and a group of friends on the other. A question mark hangs above.",
-   "context": "This card is honest that scientists have not settled how much screens harm children, and gives the best case on each side."
+   "context": "This card is honest that scientists have not settled how much screens harm children, and gives the best case on each side.",
+   "description": "You may have heard that screens are bad for children. The evidence is mixed.\n\nSome scientists find that children who use screens a lot are a little less happy. Others look at the same numbers and find the link is very small. It is also hard to know which comes first. Does the phone make a child sad, or does a sad child pick up the phone more?\n\nWhat a child does on the screen counts too. A video call with a grandparent is not the same as two hours of videos alone.\n\nEven the word 'time' hides a puzzle. Physicists have no final answer about what time itself is. Here 'screen time' only means hours counted on a clock, and a clock cannot tell what the child did in those hours."
   },
   {
-   "concept": "When something feels wrong: stop, do not answer, keep it, and tell a trusted adult",
-   "status": "defined",
-   "definition": "A trusted adult is a grown-up you know well, who keeps you safe and listens to you. A parent, a grandparent, an older relative or a teacher can be one.",
-   "description": "Your body often knows first. Your stomach tightens, or your face goes hot. If a message, a picture, a call or a person on a screen makes you feel scared, confused or dirty, do four things. Stop. Do not answer. Do not delete it, because the adult needs to see it. Tell a trusted adult the same day. It is never your fault, even if you pressed something you were told not to press. If the first adult does not listen, tell another.",
-   "examples": [
-    "Childline, on the number 1098, is a free phone service in India for any child who needs help. The emergency number 112 reaches the police, an ambulance or the fire service.",
-    "For money tricks on the phone, families in India can call the cyber helpline 1930.",
-    "Words you can use: 'Something on the phone scared me. Please look at it with me.'"
-   ],
-   "perspectives": [
-    {
-     "who": "Children, when researchers ask why they did not tell anyone",
-     "explanation": "Many say they were afraid the phone would be taken away, or that they would be scolded. So the telling stops."
-    },
-    {
-     "who": "Child-safety workers",
-     "explanation": "They ask parents to make one promise in advance. 'If you tell me, I will not be angry, and I will not punish you for telling'. Children who have heard such a promise are more likely to tell."
-    }
-   ],
-   "art": "Four small pictures in a row. A raised hand means stop, and a closed mouth means do not answer. A phone with a small lock on the message means keep it. The last shows a child giving the phone to a grown-up, who kneels down to listen.",
-   "context": "This card gives the four steps to take when anything on a device feels wrong, and says who a trusted adult is."
-  },
-  {
-   "concept": "Guard the device: a lock, an ask-first rule, and the same care for tablets, computers, televisions and speakers",
+   "term": "Guarding a device",
+   "concept": "Guard every device with a lock and an ask-first rule.",
    "status": "defined",
    "definition": "Misuse of a device means using it to harm, to trick, to spy or to take what is not yours. It also means using someone's device without their permission.",
-   "description": "A phone holds a family's photos, messages and money. So it needs a guard, like a front door. A screen lock is a secret number or pattern that opens the phone. Ask before you use anyone's device. Ask before you download an app, press a link or buy anything in a game. Tablets, computers, smart televisions and talking speakers are joined to the internet too. They can have cameras and microphones. The same rules guard all of them.",
    "examples": [
     "A found phone or a pen drive on the road is not yours to open. Give it to a grown-up.",
     "A game says 'Buy 500 coins'. That is real money from a real bank account.",
@@ -389,13 +405,14 @@
    "perspectives": [],
    "one_view": "These are agreed safety habits. The disagreements about how much freedom a child should have with devices are given in the card on screen time.",
    "art": "A phone, a tablet, a laptop, a television and a round speaker in a row, each with a small padlock and a small 'ask first' hand.",
-   "context": "This card lists the habits that guard a device from misuse, and shows they apply to every device that joins the internet."
+   "context": "This card lists the habits that guard a device from misuse, and shows they apply to every device that joins the internet.",
+   "description": "A phone holds a family's photos, messages and money. So it needs a guard, like a front door.\n\nA screen lock is a secret number or pattern that opens the phone. Ask before you use anyone's device. Ask before you download an app, press a link or buy anything in a game.\n\nTablets, computers, smart televisions and talking speakers are joined to the internet too. They can have cameras and microphones. The same rules guard all of them."
   },
   {
-   "concept": "A phone used well saves lives and joins people, and not everyone has one",
+   "term": "Phones for good",
+   "concept": "A phone can save lives and join people, but not everyone has one.",
    "status": "defined",
    "definition": "A tool is not good or bad by itself. What it does depends on how it is used, how it is designed and who gets to use it.",
-   "description": "One phone can be used to hurt someone, and that same phone can bring an ambulance. Phones bring weather warnings to fishing boats. They let a child in Bengaluru see a grandparent in Shillong. They read text aloud for people who cannot see. A study on the Kerala coast shows how much they can change. Yet not every family has a phone. In India, far fewer women than men own a smartphone, so many women and girls are left out of what phones can do.",
    "examples": [
     "Between 1997 and 2001, mobile towers came to the Kerala coast. The economist Robert Jensen found that fishers began to phone the markets from their boats to find where fish were needed. Fish that used to be thrown away unsold were no longer wasted, and prices became fairer.",
     "In an emergency a child can dial 112 from most phones, even one that is locked.",
@@ -412,13 +429,14 @@
     }
    ],
    "art": "A small fishing boat on the sea off Kerala, and a woman on the shore at a fish market. Each holds a phone, and a dotted line joins them.",
-   "context": "This card balances the warnings: the same device does great good, and being left without one is also a harm."
+   "context": "This card balances the warnings: the same device does great good, and being left without one is also a harm.",
+   "description": "We have met many risks. Now see the other side. One phone can be used to hurt someone, and that same phone can bring an ambulance.\n\nPhones bring weather warnings to fishing boats. They let a child in Bengaluru see a grandparent in Shillong. They read text aloud for people who cannot see. A study on the Kerala coast shows how much they can change.\n\nYet not every family has a phone. In India, far fewer women than men own a smartphone, so many women and girls are left out of what phones can do."
   },
   {
-   "concept": "People are not the only beings who send messages far",
+   "term": "Messages in nature",
+   "concept": "People are not the only beings who send messages far.",
    "status": "defined",
    "definition": "Many living beings send signals over long distances, using sound, smell, touch and movement.",
-   "description": "Long before phones, other beings were sending messages across forests and fields. Elephants make rumbles so deep that human ears cannot hear them. These rumbles carry for several kilometres. A honey bee who finds flowers comes home and dances, and her sisters read from the dance which way to fly and how far. The phone is one more way of sending a message, among very many on Earth.",
    "examples": [
     "A male koel calls from a mango tree in March, and a koel far across the neighbourhood answers.",
     "Ants leave a line of smell on the ground. The ants who follow read the smell as 'food this way'."
@@ -434,13 +452,14 @@
     }
    ],
    "art": "An elephant herd on one side of a forest and another herd far away, joined by long low wavy lines along the ground. In a corner a honey bee dances on a comb.",
-   "context": "This card places the phone among the many ways living beings send messages, so the child sees that messaging did not begin with people."
+   "context": "This card places the phone among the many ways living beings send messages, so the child sees that messaging did not begin with people.",
+   "description": "Let us step outside the phone. Long before phones, other beings were sending messages across forests and fields.\n\nElephants make rumbles so deep that human ears cannot hear them. These rumbles carry for several kilometres.\n\nA honey bee who finds flowers comes home and dances, and her sisters read from the dance which way to fly and how far.\n\nThe phone is one more way of sending a message, among very many on Earth."
   },
   {
-   "concept": "Some voices on a phone are computer programs. Do they understand?",
+   "term": "Voices that are programs",
+   "concept": "Some voices on a phone are computer programs. Do they understand? Nobody knows yet.",
    "status": "debated",
    "definition": "A chatbot or a voice assistant is a computer program that answers in words. Scientists and philosophers disagree about whether such a program understands anything.",
-   "description": "Some voices that answer you are not people. A voice assistant and a chatbot are computer programs. They have learnt patterns from a huge amount of human writing. They can be helpful, and they can also be wrong while sounding sure. A program cannot come to your house to help you, so it is not your trusted adult. Does the program understand what it says? Science has no agreed test for understanding, and no final definition of it. So this question is open.",
    "examples": [
     "In 1966 Joseph Weizenbaum wrote a simple program named ELIZA. It turned a person's sentences into questions. Many people who typed to ELIZA felt truly listened to. This alarmed him.",
     "Ask a chatbot and a grandparent the same question about your own town. Notice who can say how they know."
@@ -460,13 +479,14 @@
     }
    ],
    "art": "A phone with a speech bubble coming out of it and no face behind the bubble, and a child tilting her head, wondering.",
-   "context": "This card says that some answers on a device come from programs, that they can be wrong, and that nobody yet knows if a program understands."
+   "context": "This card says that some answers on a device come from programs, that they can be wrong, and that nobody yet knows if a program understands.",
+   "description": "Some of the voices that answer us on a phone are not beings at all. A voice assistant and a chatbot are computer programs.\n\nThey have learnt patterns from a huge amount of human writing. They can be helpful, and they can also be wrong while sounding sure.\n\nA program cannot come to your house to help you, so it is not your trusted adult.\n\nDoes the program understand what it says? Science has no agreed test for understanding, and no final definition of it. So this question is open."
   },
   {
-   "concept": "Old tests for words: is it true, is it kind, is it useful, is this the right time?",
+   "term": "Tests for words",
+   "concept": "Before you send, ask: is it true, kind, useful, and the right time?",
    "status": "idea",
    "definition": "Teachers in ancient India set out tests a person can put to their words before speaking. The same tests work for a message.",
-   "description": "People worried about hurtful words long before phones. About 2,500 years ago the Buddha gave five tests for speech. Is it said at the right time? Is it true? Is it gentle? Is it useful? Is it said with goodwill? The Tamil book Tirukkural has a poem by Tiruvalluvar. Using harsh words when sweet ones are at hand, he wrote, is like eating unripe fruit when ripe fruit is there. These are teachings and not science. You can still test them yourself.",
    "examples": [
     "Before sending 'You were so slow in the race', try the tests. It may be true. Is it gentle? Is it useful? Is this the right time?",
     "A true thing can be said kindly: 'I waited for you at the finish line.'"
@@ -486,7 +506,8 @@
     }
    ],
    "art": "A message bubble passing through four small gates in a row, labelled true, kind, useful and right time, before reaching a send button.",
-   "context": "This card brings old Indian teachings about speech to the new question of what to send."
+   "context": "This card brings old Indian teachings about speech to the new question of what to send.",
+   "description": "We end where we began, with words that travel. People worried about hurtful words long before phones.\n\nAbout 2,500 years ago the Buddha gave five tests for speech. Is it said at the right time? Is it true? Is it gentle? Is it useful? Is it said with goodwill?\n\nThe Tamil book Tirukkural has a poem by Tiruvalluvar. Using harsh words when sweet ones are at hand, he wrote, is like eating unripe fruit when ripe fruit is there.\n\nThese are teachings and not science. You can still test them yourself."
   }
  ],
  "agreed": [

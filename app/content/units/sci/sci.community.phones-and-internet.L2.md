@@ -72,182 +72,334 @@
 - **electromagnetic wave**: A ripple of electricity and magnetism that travels through air, glass and empty space. Radio waves, light and X-rays are all kinds. *e.g.* Radio waves, the light from a torch and the flashes in a sea cable are all electromagnetic waves. They differ only in length.
 
 ## Explanations
-### A phone carries your voice and your words to someone far away · *defined*
+### A phone · *defined*
+**In short:** A phone sends the pattern of your voice, not your voice.
+
 **Definition:** A phone is a device that changes sound, words and pictures into a signal. It sends the signal far away and changes it back at the other end.
 
-When you speak, your voice shakes the air. A tiny part inside the phone, called a microphone, feels the shaking. The phone changes the shaking into a signal. A signal is a pattern that can travel. The signal travels to the other phone. That phone changes the pattern back into shaking air, and your friend hears you. A typed message and a photo travel the same way, as patterns.
+Start with a call to someone far away. How does your voice get there?
+
+When you speak, your voice shakes the air. A tiny part inside the phone, called a microphone, feels the shaking.
+
+The phone changes the shaking into a signal. A signal is a pattern that can travel. It goes to the other phone, which changes the pattern back into shaking air, and your friend hears you.
+
+A typed message and a photo travel the same way, as patterns.
 - e.g. A call from Chennai to Delhi covers about 1,800 kilometres. Your voice arrives in less than one second.
 - e.g. Shout from your balcony. Your real voice reaches about one street. A phone does not make your voice louder. The phone sends a pattern of your voice.
 - e.g. India has more than 100 crore mobile phone connections.
 - **Alexander Graham Bell, who received the first telephone patent in 1876:** Bell showed that a voice could travel along a wire as a changing electric current. He is usually named as the inventor of the telephone.
 - **Antonio Meucci, a poor Italian candle-maker in New York, and the inventor Elisha Gray:** Meucci said he built a voice device years earlier, and he could not pay to keep his claim alive. Gray filed his own design on the same day as Bell. In 2002 the United States House of Representatives passed a resolution honouring Meucci's work. Historians still argue about who was first.
-### A mobile phone talks to a tower with radio waves that we cannot see · *defined*
+### Radio waves · *defined*
+**In short:** A mobile phone sends its signal through the air as radio waves.
+
 **Definition:** Radio waves are a kind of light that human eyes cannot see. A mobile phone sends and receives its signals as radio waves.
 
-A mobile phone has no wire. So how does the signal leave the phone? The phone sends radio waves. Radio waves belong to the same family as the light from a torch. Our eyes cannot see them. They pass through air, glass and most walls. The waves reach the nearest mobile tower. From the tower, the signal goes on through cables to the tower nearest your friend.
+A mobile phone has no wire. So how does the signal leave it?
+
+The phone sends radio waves. Radio waves belong to the same family as the light from a torch, but our eyes cannot see them. They pass through air, glass and most walls.
+
+The waves reach the nearest mobile tower. From the tower, the signal goes on through cables to the tower nearest your friend.
 - e.g. Walk into a lift or a basement and the call may break. Thick concrete and metal stop many of the radio waves.
 - e.g. A mobile tower in a city often serves phones within about one or two kilometres of it. In open country one tower can reach much farther.
 - e.g. A radio, a television remote and Wi-Fi at home all use waves from this same family.
 - **Jagadish Chandra Bose, in Kolkata in 1895:** Bose sent very short radio waves across a hall and through walls. Reports of the time say the waves rang a bell and set off a little gunpowder in another room. He took out very few patents, because he wanted everyone to be free to use his work.
 - **Guglielmo Marconi, in 1901:** Marconi sent a radio signal across the Atlantic Ocean and built a business from it. Some historians argue that the receiver he used was based on a design by Bose.
 - **Hedy Lamarr, a film actor, and George Antheil, a composer, in 1942:** They patented a way to make a radio signal hop quickly between channels so that nobody could jam it with noise. The idea was ignored for years. Hopping ideas like theirs are used in Bluetooth today.
-### The internet is millions of computers joined together, and many of the cables lie under the sea · *defined*
+### The internet · *defined*
+**In short:** The internet is millions of computers joined together, many by cables under the sea.
+
 **Definition:** The internet is a network: a very large number of computers and phones joined so that any one can send a message to any other.
 
-A network is many things joined together, like the lanes of a town. The internet is a network of computers. Most of the joining is done by cables. Inside the cables are threads of glass, as thin as a hair. Messages run along the glass as flashes of light. Cables as thick as a garden hose lie on the floor of the sea and join the countries. In India they come ashore at cities such as Mumbai, Chennai and Kochi.
+The tower passes your signal into cables. Where do they lead?
+
+A network is many things joined together, like the lanes of a town. The internet is a network of computers.
+
+Most of the joining is done by cables. Inside them are threads of glass, as thin as a hair. Messages run along the glass as flashes of light.
+
+Cables as thick as a garden hose lie on the floor of the sea and join the countries. In India they come ashore at cities such as Mumbai, Chennai and Kochi.
 - e.g. A video call from Madurai to an aunt in Singapore travels under the Bay of Bengal as flashes of light in glass.
 - e.g. Nearly all the messages that go between countries travel through undersea cables. Satellites carry only a small part.
 - e.g. When a ship's anchor cuts an undersea cable, the internet in whole countries can slow down until a repair ship mends it.
 - **Engineers who build networks:** The internet is a real, heavy thing: glass, metal, buildings and electricity. Words like 'the cloud' hide this. The photos you save are kept in large buildings full of computers, which need a lot of electricity and a lot of water for cooling.
 - **Tim Berners-Lee, who invented the World Wide Web in 1989:** The web is the pages and links that run on top of the internet. He gave it away free and has said it should belong to everyone. He has also said he is worried by how it is misused.
-### A message travels in small pieces and is put together again · *defined*
+### Packets · *defined*
+**In short:** A message is cut into small pieces and put together again.
+
 **Definition:** A packet is one small piece of a message, sent with the address of where it is going.
 
-The internet does not send your photo in one lump. Your phone cuts the photo into many small pieces called packets. Each packet carries an address and a number. The packets may take different roads. At the other end, the phone puts them back in order by their numbers. If one packet is lost, the phone asks for that packet again.
+Now picture a photo going along those cables. It does not go in one lump.
+
+Your phone cuts the photo into many small pieces called packets. Each packet carries an address and a number.
+
+The packets may take different roads. At the other end, the phone puts them back in order by their numbers. If one packet is lost, the phone asks for that packet again.
 - e.g. Tear a drawing into 8 numbered pieces. Send them across the room with different people. The person at the other end can still rebuild the drawing from the numbers.
 - e.g. When a video stops and shows a turning circle, the phone is waiting for packets that are late.
-### A phone is made from sand, rock and metals taken out of the Earth · *defined*
+### What a phone is made of · *defined*
+**In short:** A phone is made of sand, rock and metals dug out of the Earth.
+
 **Definition:** A phone is built from many materials. They include glass made from sand and over 30 different metals dug from the ground.
 
-A phone looks smooth and clean. The glass began as sand. The wires hold copper. The battery holds metals called lithium and cobalt. People dig these out of the ground in mines. Most of the world's cobalt comes from one country in Africa, the Democratic Republic of the Congo. So a phone is a piece of the Earth, shaped by many hands. An old phone thrown in a bin wastes those metals and can poison soil and water.
+We have followed a message. Now look at the phone itself.
+
+A phone looks smooth and clean. The glass began as sand. The wires hold copper. The battery holds metals called lithium and cobalt.
+
+People dig these out of the ground in mines. Most of the world's cobalt comes from one country in Africa, the Democratic Republic of the Congo.
+
+So a phone is a piece of the Earth, shaped by many hands. An old phone thrown in a bin wastes those metals and can poison soil and water.
 - e.g. A phone holds a very small amount of gold, because gold carries electricity well and does not rust.
 - e.g. A shop that takes back old phones sends them to be taken apart, so the metals can be used again.
 - e.g. Suppose two phones would each last two and a half years. One phone that lasts five years takes the place of both, so one phone fewer has to be made from metals dug out of the ground.
 - **Amnesty International, in a report of 2016:** The report found children working in small cobalt mines in the Congo, digging by hand for very little money. It asked phone and battery companies to check where their cobalt comes from.
 - **Repair workers in markets such as Ritchie Street in Chennai and Nehru Place in Delhi:** A phone that can be opened and mended lasts years longer. Many repairers say phones are now glued shut so that people buy a new one instead.
-### A sent message can be copied, so it cannot be fully taken back · *defined*
+### Sent means copied · *defined*
+**In short:** A sent message can be copied, so you cannot fully take it back.
+
 **Definition:** Once a message or a photo is sent, a copy exists on another device, and the sender no longer controls that copy.
 
-Words you say aloud fade from the air. A sent message does not fade. A copy sits on your friend's phone. Your friend can show it, pass it on, or take a picture of the screen. Some apps let you delete a message. That removes one copy. It cannot remove a copy that someone has already saved. So the time to think is before you press send.
+Back to the message. What happens when it arrives?
+
+Words you say aloud fade from the air. A sent message does not fade. A copy sits on your friend's phone.
+
+Your friend can show it, pass it on, or take a picture of the screen. Some apps let you delete a message. That removes one copy. It cannot remove a copy that someone has already saved.
+
+So the time to think is before you press send.
 - e.g. You send a silly photo to one cousin. She forwards it to the family group of 40 people. Now 40 phones hold a copy.
 - e.g. A message deleted after ten minutes may already have been read and remembered.
 - e.g. A good habit: count to three and read the message once before you send it.
-### A typed message leaves the face and the voice behind · *defined*
+### Tone · *defined*
+**In short:** A typed message has your words but not your tone.
+
 **Definition:** Tone is the feeling that a voice and a face add to words. A typed message carries the words without the tone.
 
-When you talk, people read your face and hear your voice. That is how they know if you are joking. A typed message has only letters. So the reader has to guess your feeling, and often guesses wrongly. In 2005, the psychologists Justin Kruger and Nicholas Epley and their team tested this. People who sent emails felt sure their tone would be understood about 78 times out of 100. The readers got it right only about 56 times out of 100. That is hardly better than tossing a coin.
+Think about what a message leaves out. When you talk, people read your face and hear your voice. That is how they know if you are joking.
+
+A typed message has only letters. So the reader has to guess your feeling, and often guesses wrongly.
+
+In 2005, the psychologists Justin Kruger and Nicholas Epley and their team tested this. People who sent emails felt sure their tone would be understood about 78 times out of 100. The readers got it right only about 56 times out of 100. That is hardly better than tossing a coin.
 - e.g. 'Okay.' can mean 'Yes, happily', 'I am upset' or 'I am busy'. The letters are the same each time.
 - e.g. A voice note or a call carries your voice, so less is lost.
 - e.g. A small picture face, called an emoji, puts back a little of the missing feeling. Even emojis are read differently by different people.
 - **Justin Kruger and Nicholas Epley, psychologists, in 2005:** The sender hears their own voice in their head while typing, so the message sounds clear to them. The reader does not get that voice. The sender forgets this.
 - **Letter writers and poets, for thousands of years:** Written words can carry deep feeling when the writer takes time and care. A hurried message is the problem, more than writing itself.
-### Unkind messages hurt a real person, and doing it again and again is bullying · *defined*
+### A trusted adult · *defined*
+**In short:** When something feels wrong, stop, keep it, and tell a trusted adult.
+
+**Definition:** A trusted adult is a grown-up you know well, who keeps you safe and listens to you. A parent, a grandparent, an older relative or a teacher can be one.
+
+Words with no face can go wrong, so let us learn what to do when they do. Your body often knows first. Your stomach tightens, or your face goes hot.
+
+If a message, a picture, a call or a person on a screen makes you feel scared, confused or dirty, do four things. Stop. Do not answer. Do not delete it, because the adult needs to see it. Tell a trusted adult the same day.
+
+It is never your fault, even if you pressed something you were told not to press. If the first adult does not listen, tell another.
+- e.g. Childline, on the number 1098, is a free phone service in India for any child who needs help. The emergency number 112 reaches the police, an ambulance or the fire service.
+- e.g. For money tricks on the phone, families in India can call the cyber helpline 1930.
+- e.g. Words you can use: 'Something on the phone scared me. Please look at it with me.'
+- **Children, when researchers ask why they did not tell anyone:** Many say they were afraid the phone would be taken away, or that they would be scolded. So the telling stops.
+- **Child-safety workers:** They ask parents to make one promise in advance. 'If you tell me, I will not be angry, and I will not punish you for telling'. Children who have heard such a promise are more likely to tell.
+### Bullying · *defined*
+**In short:** Unkind messages hurt a real person. Doing it again and again is bullying.
+
 **Definition:** Bullying is hurting someone on purpose, again and again. When it is done with phones or the internet it is called cyberbullying.
 
-There is always a person at the other end of a message. That person has a body, and feelings show up in the body. A cruel message can make a child's stomach hurt or keep them awake. On a phone the hurt can follow a child home, into their own room, at any hour. Misuse of a phone includes sending mean words and leaving one child out of a group on purpose. It also includes passing on a photo to make people laugh at someone.
+Now we can look at the worst case of careless words. There is always a person at the other end of a message.
+
+That person has a body, and feelings show up in the body. A cruel message can make a child's stomach hurt or keep them awake.
+
+On a phone the hurt can follow a child home, into their own room, at any hour. Hurting with a phone includes sending mean words and leaving one child out of a group on purpose. It also includes passing on a photo to make people laugh at someone.
 - e.g. Three children make a group and name it after a classmate's stammer. That is bullying, even if each child sent only one message.
 - e.g. A test before sending: would I say this to their face, with their grandparent standing beside them?
 - e.g. If you see bullying in a group, you can refuse to pass it on, say a kind word to the child, and tell a trusted adult.
 - **Naomi Eisenberger, a brain scientist, in 2003:** Her team left people out of a simple ball game on a screen. Parts of the brain that are busy during body pain also became busy when people were left out. She argues that being left out really hurts.
 - **Some people, who say 'they are only words on a screen':** They hold that a child can switch the phone off and walk away. Children who have been bullied answer that the messages are still there when the phone is switched on again, and that everyone else has read them.
-### On a screen you cannot see who is really there · *defined*
+### Strangers on a screen · *defined*
+**In short:** On a screen anyone can use any name, so you cannot see who is really there.
+
 **Definition:** Anyone can type any name and use any picture. A person on a screen may not be who they say they are.
 
-At your door you can see who has come. On a screen you see only a name and a picture, and both can be false. Some people use this to trick others. A caller may say 'I am from the bank' to get money. A stranger in a game may say 'I am eight, like you' and may be a grown-up. A message may say 'You have won a prize, press here'. A safe rule is this. If you have not met the person in real life with your family, they are a stranger.
+Cruel messages can come from people we know. Some come from people we do not.
+
+At your door you can see who has come. On a screen you see only a name and a picture, and both can be false. Some people use this to trick others.
+
+A caller may say 'I am from the bank' to get money. A stranger in a game may say 'I am eight, like you' and may be a grown-up. A message may say 'You have won a prize, press here'.
+
+A safe rule: if you have not met the person in real life with your family, they are a stranger.
 - e.g. A bank sends a secret number to a phone, called a one-time password or OTP. A real bank never asks you to read it out. Anyone who asks for it is trying to steal.
 - e.g. A message with a link from a number you do not know: do not press it. Show a grown-up.
 - e.g. A stranger who says 'Keep this our secret' is giving you the clearest sign to tell an adult.
-### Some facts about you are private, and passwords are never shared with friends · *defined*
+### Private facts and passwords · *defined*
+**In short:** Keep private facts and passwords safe. Share a password only with your parent.
+
 **Definition:** Private information is anything that lets a stranger find you, pretend to be you, or get into your family's accounts.
 
-Some facts are like the key to your house. Your full name, your home address, your school's name, your phone number and your photo can lead a stranger to you. A password is a secret word that opens an account. An account is your own space in an app. A password is shared only with your parent or the adult who looks after you. A best friend today may not be a best friend next month, and the password will still work.
+So what should a stranger never learn? Some facts are like the key to your house.
+
+Your full name, your home address, your school's name, your phone number and your photo can lead a stranger to you.
+
+A password is a secret word that opens an account. An account is your own space in an app. A password is shared only with your parent or the adult who looks after you.
+
+A best friend today may not be a best friend next month, and the password will still work.
 - e.g. A photo in your school uniform, standing at your gate, tells a stranger your school and your house in one picture.
 - e.g. A game asks for your birthday and address to 'unlock a prize'. Ask a grown-up first. Most games do not need these.
 - e.g. A strong password is long. Three odd words in a row, such as 'idli-kite-monsoon', are hard to guess and easy to remember.
 - **People who study privacy, such as the legal scholar Usha Ramanathan in India:** They argue that small facts about a person add up. One fact seems harmless. Many facts together can show where a person lives, what they buy and who they meet.
 - **Many companies that run free apps:** They say that collecting facts about users lets them keep the app free and show each person what they like. Critics answer that the user is paying with their private life.
-### Ask before you take or share someone's picture · *defined*
+### Consent for pictures · *defined*
+**In short:** Ask before you take or share someone's picture.
+
 **Definition:** Consent means a person freely says yes. A photo or video of someone should be taken and shared only with their consent.
 
-A photo of you is a piece of you that travels without you. So each person decides about their own picture. Before you take a photo of a friend, ask. Before you send that photo to anyone, ask again. If they say no, or say nothing, the answer is no. The same holds for you. You may say 'Please do not post that' to a friend, a relative or a teacher.
+A photo is one of the facts that can travel. It is also a picture of someone, and that someone has a say.
+
+A photo of you is a piece of you that travels without you. So each person decides about their own picture.
+
+Before you take a photo of a friend, ask. Before you send that photo to anyone, ask again. If they say no, or say nothing, the answer is no.
+
+The same holds for you. You may say 'Please do not post that' to a friend, a relative or a teacher.
 - e.g. Your little brother is crying with rasam on his shirt. A video would be funny today. Ask yourself how he will feel when his class sees it in five years.
 - e.g. Taking a photo of someone who is changing clothes or bathing is never all right. Tell a trusted adult if anyone does this or asks for this.
 - **Parents and grandparents who share children's photos in family WhatsApp groups, a common habit in Indian families:** They share children's photos out of love, so that relatives far away can watch the children grow.
 - **Children's rights groups, and the United Nations Committee on the Rights of the Child in a statement of 2021:** They hold that children have a right to privacy online, and that adults should think about the child's own wishes before posting.
-### Not everything on a screen is true · *defined*
+### Rumours · *defined*
+**In short:** Not everything on a screen is true. Check before you believe or forward.
+
 **Definition:** A rumour is a story passed from person to person that nobody has checked.
 
-Anyone can type anything and send it to thousands of people. A false story often travels faster than a true one, because it is surprising. In 2018, the scientist Soroush Vosoughi and his team studied about 1.26 lakh stories (126,000) on one large social site. False stories reached people about six times faster than true ones. So before you believe or forward something, ask two questions. Who is saying this? How do they know?
+We have asked who is really there. Now ask whether what they say is true.
+
+Anyone can type anything and send it to thousands of people. A false story often travels faster than a true one, because it is surprising.
+
+In 2018, the scientist Soroush Vosoughi and his team studied about 1.26 lakh stories (126,000) on one large social site. False stories reached people about six times faster than true ones.
+
+So before you believe or forward something, ask two questions. Who is saying this? How do they know?
 - e.g. A forwarded message says 'School is closed tomorrow because of rain'. The check is to ask the school or a teacher, not to forward the message.
 - e.g. A picture can be changed, and computer programs can now make pictures and voices of things that never happened.
 - e.g. A message that says 'Send this to ten people quickly' is asking you to skip the checking.
 - **Soroush Vosoughi, Deb Roy and Sinan Aral, in the journal Science, 2018:** They found that people, more than automatic programs, spread false stories, mostly because false stories felt new and surprising.
 - **The Nyaya school of Indian philosophy, in the Nyaya Sutras of Gautama, sutras 1.1.3 to 1.1.7:** Nyaya lists four ways of knowing: seeing for yourself, reasoning, comparing, and the word of a trustworthy person. A word counts only if the speaker truly knows the thing and wishes to tell it honestly.
-### Many apps and games are built to keep you looking · *defined*
+### Apps built to keep you looking · *defined*
+**In short:** Many apps and games are designed so that it is hard to stop.
+
 **Definition:** Some features of apps, such as the next video starting by itself, are designed so that people find it hard to stop.
 
-Have you ever meant to watch one video and watched six? That is partly by design. In many apps the next video starts without being asked. The page never reaches a bottom. A red dot or a ping calls you back. Many free apps earn money from advertisements, so more minutes of looking means more money. Knowing this helps. When you feel the tug to keep going, the tug was built on purpose, and you can still choose.
+Even true things on a screen can pull at us. Have you ever meant to watch one video and watched six? That is partly by design.
+
+In many apps the next video starts without being asked. The page never reaches a bottom. A red dot or a ping calls you back.
+
+Many free apps earn money from advertisements, so more minutes of looking means more money.
+
+Knowing this helps. When you feel the tug to keep going, the tug was built on purpose, and you can still choose.
 - e.g. Turn off 'play next video automatically' with a grown-up, and see if stopping becomes easier.
 - e.g. A game that gives a prize 'only if you come back tomorrow' is using the same trick.
 - e.g. Decide before you start: 'two videos', or 'until the timer rings at 20 minutes'.
 - **Aza Raskin, the designer who invented the page that scrolls without end, in 2006:** He has said he is sorry he made it. He meant to save people effort and did not foresee how much time it would take from them.
 - **The makers of apps and games, in their public statements about parental controls:** They say they give people what people enjoy, and that parents can set time limits in the settings.
 - **Tristan Harris, who once worked on design at Google:** He argues that when thousands of engineers work to hold a child's attention, it is not a fair contest, and that the designs should change.
-### A screen held close for a long time tires the eyes and can push sleep later · *defined*
+### Eyes and sleep · *defined*
+**In short:** A close screen tires the eyes, and a bright one late at night delays sleep.
+
 **Definition:** Looking at something near for a long time makes the small muscles of the eye work without rest. Bright light late in the evening tells the body it is still day.
 
-To look at something near, small muscles inside your eyes squeeze. Held for an hour, they get tired, and you blink less, so your eyes feel dry. Eye doctors suggest the 20-20-20 habit. Every 20 minutes, look at something 20 feet away, which is about 6 metres, for 20 seconds. Bright screens late at night also matter. Your body reads bright light as daytime and holds back its sleep signal.
+Time on a screen also affects the body. To look at something near, small muscles inside your eyes squeeze. Held for an hour, they get tired, and you blink less, so your eyes feel dry.
+
+Eye doctors suggest the 20-20-20 habit. Every 20 minutes, look at something 20 feet away, which is about 6 metres, for 20 seconds.
+
+Bright screens late at night also matter. Your body reads bright light as daytime and holds back its sleep signal.
 - e.g. Look out of the window at the farthest tree or tower you can see. That rests the eye muscles.
 - e.g. In a small study in 2015, the scientist Anne-Marie Chang asked adults to read on a bright screen before bed. They took about 10 minutes longer to fall asleep than when they read a paper book.
 - e.g. Keep the phone at arm's length, and out of the bedroom at night.
 - **The Indian Academy of Pediatrics, the children's doctors of India, in guidelines of 2021:** They advise less than 2 hours of screen time a day for children of 5 to 10 years. They say play outdoors, sleep and family time should come first.
 - **Eye researchers such as Pei-Chang Wu in Taiwan:** They find that time outdoors in daylight protects children's eyes from becoming short-sighted, and that the missing daylight may matter more than the screen itself.
-### Is screen time bad for children? Scientists disagree · *debated*
+### Is screen time bad? · *debated*
+**In short:** Scientists agree sleep and play matter, but disagree about screens.
+
 **Definition:** Scientists agree that sleep, play and time with people matter for children. They disagree about how much harm screens themselves do.
 
-You may have heard that screens are bad for children. The evidence is mixed. Some scientists find that children who use screens a lot are a little less happy. Others look at the same numbers and find the link is very small. It is also hard to know which comes first. Does the phone make a child sad, or does a sad child pick up the phone more? What a child does on the screen matters too. A video call with a grandparent is not the same as two hours of videos alone. Even the word 'time' hides a puzzle. Physicists have no final answer about what time itself is. Here 'screen time' only means hours counted on a clock, and a clock cannot tell what the child did in those hours.
+You may have heard that screens are bad for children. The evidence is mixed.
+
+Some scientists find that children who use screens a lot are a little less happy. Others look at the same numbers and find the link is very small. It is also hard to know which comes first. Does the phone make a child sad, or does a sad child pick up the phone more?
+
+What a child does on the screen matters too. A video call with a grandparent is not the same as two hours of videos alone.
+
+Even the word 'time' hides a puzzle. Physicists have no final answer about what time itself is. Here 'screen time' only means hours counted on a clock, and a clock cannot tell what the child did in those hours.
 - e.g. One hour spent drawing on a tablet with a cousin, and one hour scrolling alone, both count as 'one hour of screen time'.
 - e.g. In November 2024, Australia passed a law that keeps children under 16 off social media apps. Other countries are watching to see what happens.
 - **Jean Twenge, a psychologist, in her book 'iGen' of 2017, and Jonathan Haidt in 'The Anxious Generation' of 2024:** They point out that sadness and worry among teenagers rose in several countries after about 2012, when smartphones became common. They argue that phones are a main cause.
 - **Amy Orben and Andrew Przybylski, in a study of 2019:** They studied records of more than 3 lakh young people. Screen use explained less than half of one percent of the differences in how happy the young people were. They wrote that eating potatoes had about as strong a link.
 - **Candice Odgers, a psychologist who studies children's lives:** She argues that blaming phones may hide other causes of unhappiness, such as poverty, loneliness and violence. She adds that some lonely children find their friends on the phone.
-### When something feels wrong: stop, do not answer, keep it, and tell a trusted adult · *defined*
-**Definition:** A trusted adult is a grown-up you know well, who keeps you safe and listens to you. A parent, a grandparent, an older relative or a teacher can be one.
+### Guarding a device · *defined*
+**In short:** Guard every device with a lock and an ask-first rule.
 
-Your body often knows first. Your stomach tightens, or your face goes hot. If a message, a picture, a call or a person on a screen makes you feel scared, confused or dirty, do four things. Stop. Do not answer. Do not delete it, because the adult needs to see it. Tell a trusted adult the same day. It is never your fault, even if you pressed something you were told not to press. If the first adult does not listen, tell another.
-- e.g. Childline, on the number 1098, is a free phone service in India for any child who needs help. The emergency number 112 reaches the police, an ambulance or the fire service.
-- e.g. For money tricks on the phone, families in India can call the cyber helpline 1930.
-- e.g. Words you can use: 'Something on the phone scared me. Please look at it with me.'
-- **Children, when researchers ask why they did not tell anyone:** Many say they were afraid the phone would be taken away, or that they would be scolded. So the telling stops.
-- **Child-safety workers:** They ask parents to make one promise in advance. 'If you tell me, I will not be angry, and I will not punish you for telling'. Children who have heard such a promise are more likely to tell.
-### Guard the device: a lock, an ask-first rule, and the same care for tablets, computers, televisions and speakers · *defined*
 **Definition:** Misuse of a device means using it to harm, to trick, to spy or to take what is not yours. It also means using someone's device without their permission.
 
-A phone holds a family's photos, messages and money. So it needs a guard, like a front door. A screen lock is a secret number or pattern that opens the phone. Ask before you use anyone's device. Ask before you download an app, press a link or buy anything in a game. Tablets, computers, smart televisions and talking speakers are joined to the internet too. They can have cameras and microphones. The same rules guard all of them.
+A phone holds a family's photos, messages and money. So it needs a guard, like a front door.
+
+A screen lock is a secret number or pattern that opens the phone. Ask before you use anyone's device. Ask before you download an app, press a link or buy anything in a game.
+
+Tablets, computers, smart televisions and talking speakers are joined to the internet too. They can have cameras and microphones. The same rules guard all of them.
 - e.g. A found phone or a pen drive on the road is not yours to open. Give it to a grown-up.
 - e.g. A game says 'Buy 500 coins'. That is real money from a real bank account.
 - e.g. A device is also a thing that can be damaged. Keep it dry, do not charge it under a pillow where it can get hot, and never touch a charger with wet hands.
 - e.g. Looking through another person's messages without asking is misuse, even at home.
-### A phone used well saves lives and joins people, and not everyone has one · *defined*
+### Phones for good · *defined*
+**In short:** A phone can save lives and join people, but not everyone has one.
+
 **Definition:** A tool is not good or bad by itself. What it does depends on how it is used, how it is designed and who gets to use it.
 
-One phone can be used to hurt someone, and that same phone can bring an ambulance. Phones bring weather warnings to fishing boats. They let a child in Bengaluru see a grandparent in Shillong. They read text aloud for people who cannot see. A study on the Kerala coast shows how much they can change. Yet not every family has a phone. In India, far fewer women than men own a smartphone, so many women and girls are left out of what phones can do.
+We have met many risks. Now see the other side. One phone can be used to hurt someone, and that same phone can bring an ambulance.
+
+Phones bring weather warnings to fishing boats. They let a child in Bengaluru see a grandparent in Shillong. They read text aloud for people who cannot see. A study on the Kerala coast shows how much they can change.
+
+Yet not every family has a phone. In India, far fewer women than men own a smartphone, so many women and girls are left out of what phones can do.
 - e.g. Between 1997 and 2001, mobile towers came to the Kerala coast. The economist Robert Jensen found that fishers began to phone the markets from their boats to find where fish were needed. Fish that used to be thrown away unsold were no longer wasted, and prices became fairer.
 - e.g. In an emergency a child can dial 112 from most phones, even one that is locked.
 - e.g. A person who cannot hear can talk with friends by video in sign language.
 - **The GSMA, a worldwide group of mobile companies, in yearly reports on women and phones:** The reports find that in many countries women are less likely than men to own a phone. Often the reasons are cost and families who do not allow it.
 - **Some village councils and families in India:** They have stopped girls from having phones, saying it keeps them safe. Many girls and women's groups answer that this takes away their schooling, their work and their way to call for help.
-### People are not the only beings who send messages far · *defined*
+### Messages in nature · *defined*
+**In short:** People are not the only beings who send messages far.
+
 **Definition:** Many living beings send signals over long distances, using sound, smell, touch and movement.
 
-Long before phones, other beings were sending messages across forests and fields. Elephants make rumbles so deep that human ears cannot hear them. These rumbles carry for several kilometres. A honey bee who finds flowers comes home and dances, and her sisters read from the dance which way to fly and how far. The phone is one more way of sending a message, among very many on Earth.
+Let us step outside the phone. Long before phones, other beings were sending messages across forests and fields.
+
+Elephants make rumbles so deep that human ears cannot hear them. These rumbles carry for several kilometres.
+
+A honey bee who finds flowers comes home and dances, and her sisters read from the dance which way to fly and how far.
+
+The phone is one more way of sending a message, among very many on Earth.
 - e.g. A male koel calls from a mango tree in March, and a koel far across the neighbourhood answers.
 - e.g. Ants leave a line of smell on the ground. The ants who follow read the smell as 'food this way'.
 - **Katy Payne, who studied elephants in the 1980s:** She felt a throbbing in the air near elephants in a zoo and recorded it. She showed that elephants call to each other with sounds below human hearing.
 - **Karl von Frisch, who studied honey bees and shared a Nobel Prize in 1973:** He worked out the meaning of the bees' dance. Some scientists of his time doubted that an insect could do this, and later tests with radar tracking supported him.
-### Some voices on a phone are computer programs. Do they understand? · *debated*
+### Voices that are programs · *debated*
+**In short:** Some voices on a phone are computer programs. Do they understand? Nobody knows yet.
+
 **Definition:** A chatbot or a voice assistant is a computer program that answers in words. Scientists and philosophers disagree about whether such a program understands anything.
 
-Some voices that answer you are not people. A voice assistant and a chatbot are computer programs. They have learnt patterns from a huge amount of human writing. They can be helpful, and they can also be wrong while sounding sure. A program cannot come to your house to help you, so it is not your trusted adult. Does the program understand what it says? Science has no agreed test for understanding, and no final definition of it. So this question is open.
+Some of the voices that answer us on a phone are not beings at all. A voice assistant and a chatbot are computer programs.
+
+They have learnt patterns from a huge amount of human writing. They can be helpful, and they can also be wrong while sounding sure.
+
+A program cannot come to your house to help you, so it is not your trusted adult.
+
+Does the program understand what it says? Science has no agreed test for understanding, and no final definition of it. So this question is open.
 - e.g. In 1966 Joseph Weizenbaum wrote a simple program named ELIZA. It turned a person's sentences into questions. Many people who typed to ELIZA felt truly listened to. This alarmed him.
 - e.g. Ask a chatbot and a grandparent the same question about your own town. Notice who can say how they know.
 - **Alan Turing, a mathematician, in 1950:** He proposed a test. If you chat by typing and cannot tell the machine from a person, he said, it is fair to say the machine thinks.
 - **John Searle, a philosopher, in 1980:** He imagined a man in a room who follows a rule book to answer Chinese letters without knowing any Chinese. The answers are perfect, and the man understands nothing. Searle argued that a program is like that man.
 - **Thinkers of Advaita Vedanta in India, and some modern scientists who hold a view called panpsychism:** They hold that consciousness is the ground of everything that exists. On this view the question changes. It asks what form awareness takes in a machine, and nobody knows the answer.
-### Old tests for words: is it true, is it kind, is it useful, is this the right time? · *idea*
+### Tests for words · *idea*
+**In short:** Before you send, ask: is it true, kind, useful, and the right time?
+
 **Definition:** Teachers in ancient India set out tests a person can put to their words before speaking. The same tests work for a message.
 
-People worried about hurtful words long before phones. About 2,500 years ago the Buddha gave five tests for speech. Is it said at the right time? Is it true? Is it gentle? Is it useful? Is it said with goodwill? The Tamil book Tirukkural has a poem by Tiruvalluvar. Using harsh words when sweet ones are at hand, he wrote, is like eating unripe fruit when ripe fruit is there. These are teachings and not science. You can still test them yourself.
+We end where we began, with words that travel. People worried about hurtful words long before phones.
+
+About 2,500 years ago the Buddha gave five tests for speech. Is it said at the right time? Is it true? Is it gentle? Is it useful? Is it said with goodwill?
+
+The Tamil book Tirukkural has a poem by Tiruvalluvar. Using harsh words when sweet ones are at hand, he wrote, is like eating unripe fruit when ripe fruit is there.
+
+These are teachings and not science. You can still test them yourself.
 - e.g. Before sending 'You were so slow in the race', try the tests. It may be true. Is it gentle? Is it useful? Is this the right time?
 - e.g. A true thing can be said kindly: 'I waited for you at the finish line.'
 - **The Buddha, in the Vaca Sutta, Anguttara Nikaya 5.198:** Speech is well spoken when it is timely, true, gentle, beneficial and spoken with a mind of goodwill.
