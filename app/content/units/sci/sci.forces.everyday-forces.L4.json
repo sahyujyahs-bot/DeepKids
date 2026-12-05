@@ -26,7 +26,7 @@
    "concept": "A force is a push or a pull, and we count it in newtons.",
    "status": "defined",
    "definition": "The newton is the unit of force. The Earth pulls a one-kilogram bag of sugar down with about 10 newtons.",
-   "description": "Start with something you already know. A push or a pull is a force. Opening a door, kicking a ball and pulling a rope all use forces.\n\nSeveral forces usually act on one thing at the same moment. To talk about them, we need a number for how strong a force is.\n\nHold a one-kilogram bag of sugar. You feel it press on your hand, because the Earth pulls it down. That pull is about 10 newtons. A child of 30 kilograms is pulled down with roughly 300 newtons.\n\nSo every kilogram is about 10 newtons of pull. We will count in newtons all through this lesson.",
+   "description": "Start with something you already know. A push or a pull is a force. Opening a door, kicking a ball and pulling a rope all use forces.\n\nSeveral forces usually act on one thing at the same moment. To talk about them, we need a number for how strong a force is.\n\nHold a one-kilogram bag of sugar. You feel it press on your hand, because the Earth pulls it down. That pull is about 10 newtons.\n\nSo every kilogram is about 10 newtons of pull. We will count in newtons all through this lesson.",
    "examples": [
     "A child of 30 kilograms is pulled down with roughly 300 newtons."
    ],
@@ -40,7 +40,7 @@
    "concept": "Gravity pulls on everything, all the time, and its size on a thing is its weight.",
    "status": "defined",
    "definition": "Gravity is the pull that the Earth has on every object. The size of this pull on an object is called its weight, and it is measured in newtons.",
-   "description": "We now have a number for a pull. Meet the biggest pull in your life. The Earth pulls on you when you fall. It pulls just as hard when you sit, when you sleep and when you jump upward.\n\nThis pull is called gravity. It never switches off. How big it is on one thing has its own name, which is that thing's weight. So the child of 30 kilograms has a weight of about 300 newtons.\n\n'Down' means towards the centre of the Earth. So 'down' in Chennai and 'down' in Mexico point in nearly opposite directions.\n\nGravity also works both ways. While the Earth pulls you with 300 newtons, you pull the Earth with 300 newtons. The Earth is so massive that your pull does not move it by any amount we could notice.",
+   "description": "We now have a number for a pull. Meet the biggest pull in your life. The Earth pulls on you when you fall. It pulls just as hard when you sit, when you sleep and when you jump upward.\n\nThis pull is called gravity. It never switches off. How big it is on one thing has its own name, which is that thing's weight. So the child of 30 kilograms weighs roughly 300 newtons.\n\n'Down' means towards the centre of the Earth. So 'down' in Chennai and 'down' in Mexico point in nearly opposite directions.\n\nGravity also works both ways. While the Earth pulls you down with 300 newtons, you pull the Earth up with 300 newtons. The Earth is so massive that your pull does not move it by any amount we could notice.",
    "examples": [
     "A ball thrown up is pulled down the whole time, even on the way up. That is why it slows.",
     "A mango on a branch is pulled down for months before the stalk gives way.",
@@ -151,7 +151,7 @@
    "concept": "A thing moving at a steady speed also has balanced forces.",
    "status": "defined",
    "definition": "If the forces on an object are balanced, its motion does not change. It stays at rest, or keeps moving in a straight line at the same speed.",
-   "description": "Balanced forces keep a still thing still. Do they also say something about a moving thing? Most people believe that a moving thing needs a force to keep it moving.\n\nIt feels true, because a cycle slows down when you stop pedalling. But the cycle slows because friction and air push backward on it.\n\nSuppose you pedal so that your forward push is exactly equal to those backward pushes. The forces are balanced. The cycle does not stop. It keeps going at a steady speed.\n\nSo balanced forces do not mean 'not moving'. They mean 'not changing'. A force is needed to speed up, slow down or turn. No force is needed just to keep going.",
+   "description": "Balanced forces keep a still thing still. Does the same hold for a moving thing? Most people believe that a moving thing needs a force to keep it moving.\n\nIt feels true, because a cycle slows down when you stop pedalling. But the cycle slows because friction and air push backward on it.\n\nSuppose you pedal so that your forward push is exactly equal to those backward pushes. The forces are balanced. The cycle does not stop. It keeps going at a steady speed.\n\nSo balanced forces do not mean 'not moving'. They mean 'not changing'. A force is needed to speed up, slow down or turn. No force is needed just to keep going.",
    "examples": [
     "A carrom striker slides far on a powdered board, because the powder leaves very little friction to slow it.",
     "The spacecraft Voyager 1 was launched in 1977. Its engines are off, and it is still moving away from the Sun at about 17 kilometres each second.",
@@ -281,7 +281,9 @@
    "status": "defined",
    "definition": "Every magnet has two ends called poles, north and south. Like poles repel and unlike poles attract.",
    "description": "A magnet pulls hardest at its two ends. These ends are called poles, north and south.\n\nBring two magnets together. Two like poles push each other apart, which scientists call repelling. Two unlike poles pull together, which is called attracting.\n\nSo a magnet can push as well as pull, though it only pulls on iron. That is why two magnets can seem to float apart, with nothing between them.",
-   "examples": [],
+   "examples": [
+    "A fridge magnet can push another magnet away, though it never pushes a steel pin away."
+   ],
    "perspectives": [],
    "one_view": "The rule for poles is measured in every magnet and is agreed.",
    "art": "Two bar magnets in a row: one pair with unlike poles facing and pulling together, one pair with like poles facing and pushing apart.",
@@ -355,7 +357,7 @@
    "concept": "A lever is a stiff bar that turns about a fixed point.",
    "status": "defined",
    "definition": "A lever is a stiff bar that turns about a fixed point called the pivot. A force far from the pivot does more than the same force close to it.",
-   "description": "A muscle pulls on a bone. To see what that does, we need one more tool. Think of a door. It is hard to push near the hinges and easy to push at the handle.\n\nThe door is a lever, a stiff bar that turns about a fixed point. The fixed point is called the pivot. A push far from the pivot does much more than the same push close to it.\n\nSo a small force far from the pivot can balance a large force close to it. A force close to the pivot must be much larger to balance a load far from it.",
+   "description": "A muscle pulls on a bone. To see what that does, we need one more tool. Think of a door. Pushing it near the hinges takes a hard shove, and at the handle a light touch will do.\n\nThe door turns about its hinge. That hinge is the fixed point, and it is called the pivot. Try it, and you will feel the difference.\n\nSo a small force far from the pivot can balance a large force close to it. A force close to the pivot must be much larger to balance a load far from it.",
    "examples": [
     "A door is hard to push near the hinges and easy to push at the handle. It is the same rule.",
     "When you stand on tiptoe, your foot is a lever. The ball of the foot is the pivot, and the calf muscle pulls up on the heel bone."
@@ -384,7 +386,7 @@
    "concept": "Every living being meets the same forces, each in their own way.",
    "status": "defined",
    "definition": "Plants, animals and microbes sense and use gravity, grip, upthrust and magnetic force, each with their own body.",
-   "description": "The forces in this lesson are not only for people and machines. Every living being meets them with its own body.\n\nA seed planted upside down still sends its root downward. Cells in the root tip hold tiny heavy grains. The grains settle to the lower side, so the root senses which way gravity points and grows that way.\n\nA gecko walks across a ceiling. Each toe carries a huge number of very fine hairs. The hairs come so close to the surface that a weak electric pull between hair and ceiling holds the gecko up.\n\nMost fish hold a small bag of gas inside the body and change its size to rise or sink. Some birds sense the Earth's magnetic field and steer by it on long journeys.",
+   "description": "The forces in this lesson are not only for people and machines. Every living being meets them with its own body.\n\nA seed planted upside down still sends their root downward. Cells in the root tip hold tiny heavy grains. The grains settle to the lower side, so the root senses which way gravity points and grows that way.\n\nA gecko walks across a ceiling. Each toe carries a huge number of very fine hairs. The hairs come so close to the surface that a weak electric pull between hair and ceiling holds the gecko up.\n\nMost fish hold a small bag of gas inside the body and change its size to rise or sink. Some birds sense the Earth's magnetic field and steer by it on long journeys.",
    "examples": [
     "Charles Darwin and his son Francis showed in 1880 that the tip of a root is the part that senses gravity.",
     "Kellar Autumn and his colleagues measured the grip of a single gecko hair in 2000.",
@@ -446,7 +448,9 @@
    "status": "debated",
    "definition": "Gravity is described very exactly by rules that predict how things fall and move. There is no agreed account of why masses draw towards each other.",
    "description": "We said gravity is one of the four. Yet gravity is also the one nobody can explain. You can predict to a fraction of a second when a dropped ball will land. That does not mean anyone knows what gravity is.\n\nIsaac Newton gave the rule for how strongly two masses pull each other. He was asked what causes the pull, and wrote that he would make no guess.\n\nPeople in India had asked the same question long before. They answered that heaviness, or the Earth's own nature, draws things down.",
-   "examples": [],
+   "examples": [
+    "Dropped ball: the pull of the Earth makes it fall, and Newton's rule predicts when it lands."
+   ],
    "perspectives": [
     {
      "who": "Kanada, in the Vaisheshika Sutra 5.1.7, composed in India more than 2,000 years ago",

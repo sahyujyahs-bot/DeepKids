@@ -60,158 +60,338 @@
 - **Pressure**: How hard something pushes on each patch of a surface. *e.g.* The pressure in the core of the Sun squeezes hydrogen nuclei together.
 
 ## Explanations
-### The nucleus holds protons and neutrons, and one element can have several kinds of nucleus · *defined*
-**Definition:** The nucleus is the tiny, heavy centre of an atom. It is made of protons and neutrons. The number of protons names the element. Atoms of one element with different numbers of neutrons are called isotopes.
+### The nucleus · *defined*
+**In short:** Every atom has a tiny, heavy centre, and its protons name the element.
 
-Every atom has a tiny centre called the nucleus. It is made of two kinds of particle packed together. Protons carry a positive electric charge. Neutrons carry none. The number of protons decides which element the atom is. Six protons is always carbon. Ninety-two is always uranium. The number of neutrons can vary. Most carbon atoms have 6 neutrons, and are called carbon-12, because 6 and 6 make 12. A few have 8 neutrons, and are called carbon-14. Both are carbon and behave alike in a flame or a leaf. They are called isotopes of carbon. The nucleus of one is a little heavier.
+**Definition:** The nucleus is the tiny, heavy centre of an atom. It is made of protons and neutrons. The number of protons names the element.
+
+This lesson is about the very centre of the atom. Picture an atom as wide as a stadium. The nucleus would be a tiny grain in the middle.
+
+Inside it are two kinds of particle packed together. Protons carry a positive electric charge. Neutrons carry none.
+
+Now the key point. Six protons is always carbon. Ninety-two is always uranium. Count the protons, and you know the element.
+- e.g. Uranium-238 has 92 protons and 146 neutrons.
+### Isotopes · *defined*
+**In short:** Atoms of one element can have different numbers of neutrons.
+
+**Definition:** Atoms of one element with different numbers of neutrons are called isotopes.
+
+We counted protons to name an element. The neutrons can still vary.
+
+Take carbon. Most carbon atoms have 6 neutrons. Six protons and 6 neutrons make 12, so these atoms are called carbon-12. A few have 8 neutrons. Six and 8 make 14, so these are carbon-14.
+
+Both are carbon, and behave alike in a flame or a leaf. The nucleus of carbon-14 is a little heavier. We say they are isotopes of carbon. An isotope's name is the element and the total count.
 - e.g. Hydrogen has three isotopes, with 0, 1 or 2 neutrons beside its one proton.
-- e.g. Uranium-238 has 92 protons and 146 neutrons. Uranium-235 has 92 protons and 143 neutrons.
-### Some nuclei are unstable and change by themselves, as Henri Becquerel found in a drawer · *defined*
+- e.g. Uranium-235 has 92 protons and 143 neutrons, so it is an isotope of uranium-238.
+### Unstable nuclei · *defined*
+**In short:** Some nuclei change by themselves. This is radioactivity.
+
 **Definition:** Radioactivity is the change of an unstable nucleus, by itself, into a different nucleus, with radiation given out. Radiation here means fast particles or rays that carry energy away.
 
-Most kinds of nucleus are stable. They last without any change. Roughly 250 stable kinds are known. Several thousand other kinds are unstable. An unstable nucleus changes by itself and throws out a fast particle or a ray. This is radioactivity. It was found by accident. In February 1896, in Paris, Henri Becquerel wanted to test whether sunlight makes uranium crystals give out rays. The sky stayed cloudy. He put the crystals away in a dark drawer, on top of a wrapped photographic plate. Days later he developed the plate anyway. It showed a strong dark image of the crystals. The uranium had given out rays in the dark, with no sunlight at all.
+Now that we know isotopes, we can sort them. Most kinds of nucleus are stable and last without any change. Roughly 250 stable kinds are known. Several thousand other kinds are unstable. An unstable nucleus changes by itself, and throws out a fast particle or a ray.
+
+This was found by accident. In February 1896, in Paris, Henri Becquerel wanted to test whether sunlight makes uranium crystals give out rays. The sky stayed cloudy. He put the crystals away in a dark drawer, on top of a wrapped photographic plate.
+
+Days later he developed the plate anyway. It showed a strong dark image of the crystals. The uranium had given out rays in the dark, with no sunlight at all.
 - e.g. Carbon-12 is stable. Carbon-14 is unstable, and slowly changes into nitrogen.
 - e.g. Uranium ore dug today is still giving out rays, though it has been in the ground since before the Earth had oceans.
-### Marie Curie showed that the rays come from inside the atom · *defined*
+### Rays from inside the atom · *defined*
+**In short:** Marie Curie showed the rays come from inside the atom.
+
 **Definition:** Marie Curie measured that the strength of the rays depends only on how much uranium or thorium is present, whatever it is combined with. So the rays come from the atom itself.
 
-Marie Sklodowska Curie, a young Polish scientist in Paris, chose Becquerel's rays for her research. She used a very sensitive electric meter built by her husband Pierre and his brother. She tested uranium as metal, as powder, wet, dry, heated and mixed into other substances. The rays depended on one thing only: how much uranium was there. Nothing done to the uranium from outside changed them. So she reasoned that the rays must come from within the uranium atom. This was a bold claim in 1898, when many scientists still thought of atoms as plain, changeless balls. She named the effect radioactivity.
+Becquerel's rays raised a question. Do they come from the atom itself, or from something done to it?
+
+Marie Sklodowska Curie, a young Polish scientist in Paris, chose this for her research. She used a very sensitive electric meter built by her husband Pierre and his brother. She tested uranium as metal, as powder, wet, dry, heated and mixed into other substances.
+
+Only the amount of uranium made any difference. Nothing done from outside changed the rays. So she reasoned that they must come from within the uranium atom. This was a bold claim in 1898, when many scientists still thought of atoms as plain, changeless balls. She named the effect radioactivity.
 - e.g. She found that an ore called pitchblende gave stronger rays than its uranium could explain, and guessed that it held unknown elements. With Pierre she found two: polonium, named for Poland, and radium.
 - e.g. To get one tenth of a gram of radium salt, she worked through tonnes of ore. It took about four years, and she stirred boiling vats in a leaking shed.
 - **The 1903 Nobel committee, at first:** The first proposal for the physics prize named Becquerel and Pierre Curie and left Marie out. A Swedish mathematician warned Pierre, who insisted that her part be recognised. All three then shared the prize.
 - **Historians of science today:** The key idea, that radioactivity belongs to the atom, was Marie Curie's own. She won a second Nobel Prize alone, in chemistry, in 1911. Her notebooks are still radioactive and are kept in lead-lined boxes. She died in 1934 of a blood illness that was very probably caused by her years of exposure.
-### Three kinds of radiation: alpha, beta and gamma · *defined*
-**Definition:** Alpha radiation is a cluster of two protons and two neutrons. Beta radiation is a fast electron. Gamma radiation is light of very high energy. Each is stopped by a different thickness of material.
+### Alpha and beta · *defined*
+**In short:** Alpha rays are heavy lumps. Beta rays are fast electrons.
 
-The rays turned out to be of three kinds, named after the first three Greek letters. An alpha particle is a small, heavy cluster: two protons and two neutrons. It is stopped by a sheet of paper, or by the dead outer layer of skin. A beta particle is a fast electron. An electron is a very light particle with a negative charge. It passes through paper and is stopped by a thin sheet of aluminium. A gamma ray is light, of far higher energy than the light we see. It passes through a hand and needs thick lead or concrete to weaken it. Ernest Rutherford sorted out alpha and beta in 1899. Paul Villard found gamma in 1900.
-- e.g. A gamma ray and a ray of sunlight are the same kind of thing, an electromagnetic wave. The gamma ray carries lakhs of times more energy in each packet.
+**Definition:** Alpha radiation is a cluster of two protons and two neutrons. Beta radiation is a fast electron.
+
+Curie's rays turned out to be of more than one kind. They are named after the first Greek letters.
+
+Picture a small, heavy lump of 2 protons and 2 neutrons stuck together. That is an alpha particle. A sheet of paper stops it, and so does the dead outer layer of skin.
+
+A beta particle is a fast electron. An electron is a very light particle with a negative charge. Beta passes through paper, and a thin sheet of aluminium stops it.
+
+Ernest Rutherford sorted out alpha and beta in 1899.
 - e.g. An alpha source outside the body does little harm, since skin stops it. Breathed in or swallowed, it can damage the cells beside it.
-### A radioactive change turns one element into another · *defined*
+### Gamma rays · *defined*
+**In short:** Gamma rays are light of very high energy, and they go far.
+
+**Definition:** Gamma radiation is light of very high energy. Each of the three kinds is stopped by a different thickness of material.
+
+Alpha and beta are particles. The third kind is different.
+
+Think of the light we see. It stops at a wall. A gamma ray is light too, but of far higher energy. It passes through a hand, and it needs thick lead or concrete to weaken it.
+
+Paul Villard found gamma in 1900. Now set the three side by side. Paper stops alpha, thin aluminium stops beta, and only thick lead or concrete weakens gamma.
+- e.g. A gamma ray and a ray of sunlight are the same kind of thing, an electromagnetic wave. The gamma ray carries lakhs of times more energy in each packet.
+### One element becomes another · *defined*
+**In short:** A nucleus that changes can become a different element.
+
 **Definition:** When a nucleus gives out an alpha or a beta particle, its number of protons changes, so the atom becomes a different element. This is called transmutation.
 
-For centuries, alchemists tried to turn one element into another and failed. Chemists then decided it was impossible. In 1902, in Canada, Ernest Rutherford and Frederick Soddy found that nature does it all the time. A uranium-238 nucleus has 92 protons. It throws out an alpha particle, which carries away 2 protons. What remains has 90 protons, and 90 is thorium. The thorium is unstable too, and changes again. The chain runs through 14 steps and ends at lead-206, which is stable. So every bit of uranium ore holds a little of each element along the way, and slowly gathers lead.
+Now that we know what an unstable nucleus throws out, ask what is left behind.
+
+For centuries, alchemists tried to turn one element into another and failed. Chemists then decided it was impossible. In 1902, in Canada, Ernest Rutherford and Frederick Soddy found that nature does it all the time.
+
+Here is the sum. A uranium-238 nucleus has 92 protons. It throws out an alpha particle, which carries away 2 protons. So 92 minus 2 leaves 90 protons, and 90 is thorium. The thorium is unstable too, and changes again.
+
+The chain runs through 14 steps and ends at lead-206, which is stable. So every bit of uranium ore holds a little of each element along the way, and slowly gathers lead.
 - e.g. Harriet Brooks, a Canadian physicist who worked with Rutherford, was among the first to show that a radioactive element gives off a new substance. She is seldom named in the usual account.
 - e.g. Radon, a gas, is one step in uranium's chain. It seeps out of some rocks and soils.
-### Half-life: the time in which half of the nuclei change · *defined*
+### Half-life · *defined*
+**In short:** Half-life is the time in which half the nuclei change.
+
 **Definition:** The half-life of an isotope is the time it takes for half of its nuclei to change. Each isotope has its own half-life, from a fraction of a second to many times the age of the universe.
 
-Shake 64 paper squares in a box, each marked on one side, and tip them out. Remove those that land marked side up. About 32 are left. Shake again, and about 16 are left. Then 8, then 4. Each shake removes about half of whatever remains. Unstable nuclei follow the same rule. For each isotope there is a fixed time in which half of the nuclei change. This time is called the half-life. After one half-life, half remain. After two, a quarter. After three, an eighth. The half-life of carbon-14 is 5,730 years. That of uranium-238 is roughly 450 crore years, close to the age of the Earth.
+We know a nucleus changes. Now ask how fast.
+
+Shake 64 paper squares in a box, each marked on one side, and tip them out. Remove those that land marked side up. About 32 are left. Shake again, and about 16 are left. Then 8, then 4. Each shake removes about half of whatever remains.
+
+Unstable nuclei follow the same rule. Each isotope has its own fixed wait, after which only half are left. We call this wait the half-life. After two half-lives, a quarter remain. After three, an eighth.
+
+The half-life of carbon-14 is 5,730 years. That of uranium-238 is roughly 450 crore years, close to the age of the Earth.
 - e.g. Iodine-131, used in treating the thyroid gland, has a half-life of 8 days. After 80 days, less than a thousandth of it remains.
 - e.g. Technetium-99m, used in hospital scans, has a half-life of 6 hours, so most of it is gone from the body within two days.
-### Nobody can say when one nucleus will change · *debated*
+### Chance and one nucleus · *debated*
+**In short:** We can say how many nuclei will change, but not which one.
+
 **Definition:** The moment at which a single unstable nucleus changes cannot be predicted by any known method. Only the chance of it changing in a given time is known. Physicists disagree about whether this chance is basic to nature.
 
-Watch one square in the box. Will it flip on this shake? You cannot tell. But you can say with confidence that about half the squares will. A nucleus is the same, and stranger. Take two uranium-238 nuclei that are alike in every way anyone can measure. One changes in the next minute. The other lasts another 500 crore years. Nothing that we can find marks the difference. In 1928 George Gamow showed how an alpha particle gets out. By the rules of quantum physics, a trapped particle has a small chance in each moment of turning up outside its trap. The theory gives the chance exactly, and it gives nothing more.
+Half-life tells us how many nuclei change. Can it tell us which one?
+
+Watch one square in the box. Will it flip on this shake? You cannot tell. But you can say with confidence that about half the squares will.
+
+A nucleus is the same, and stranger. Take two uranium-238 nuclei that are alike in every way anyone can measure. One changes in the next minute. The other lasts another 500 crore years. Nothing that we can find marks the difference.
+
+In 1928 George Gamow showed how an alpha particle gets out. By the rules of quantum physics, a trapped particle has a small chance in each moment of turning up outside its trap. The theory gives the chance exactly, and nothing more.
 - e.g. A Geiger counter near a weak source clicks at uneven gaps, like rain starting on a tin roof. Count for long enough and the average is steady.
 - e.g. A coin toss is unpredictable because we do not know enough about the flick. For a nucleus, most physicists think there is nothing more to know.
 - **Niels Bohr, Werner Heisenberg and most physicists since the 1920s:** The chance is real and basic. Nature does not hold a hidden timetable for each nucleus. Only the odds are fixed.
 - **Albert Einstein, and later David Bohm:** A complete theory should say what each particle does and why. The odds must reflect something that is hidden from us at present. Einstein put it as a refusal to believe that God plays dice.
 - **John Bell in 1964, and the experimenters who shared the 2022 Nobel Prize:** Bell found a way to test one kind of hidden timetable. The experiments went against it. A hidden cause is still possible, but only a very strange one that links distant particles at once.
-### Beta decay seemed to lose energy, and the puzzle led to the neutrino · *defined*
+### Beta decay and the neutrino · *defined*
+**In short:** Beta decay seemed to lose energy. The missing energy led to the neutrino.
+
 **Definition:** In beta decay a neutron in the nucleus becomes a proton. An electron and a neutrino fly out. A neutrino is a very light particle with no charge. It passes through almost everything.
 
-In beta decay, a neutron in the nucleus turns into a proton, and an electron shoots out. Physicists measured the electrons' energies and found a problem. Each decay should release the same energy. Yet the electrons came out with all sorts of energies, usually less than the full amount. Was energy vanishing? Lise Meitner and Charles Ellis argued over the measurements through the 1920s, and Ellis's result held. In 1930 Wolfgang Pauli proposed a way out. An unseen, very light particle with no charge must carry off the rest. It was later named the neutrino. Nobody caught one until 1956, because a neutrino can pass through the whole Earth without touching anything.
+Look again at the beta particle. Where does the electron come from? In beta decay, a neutron in the nucleus turns into a proton, and an electron shoots out.
+
+Now a puzzle. Physicists measured the electrons' energies. Each decay should release the same energy. Yet the electrons came out with all sorts of energies, usually less than the full amount. Was energy vanishing?
+
+Lise Meitner and Charles Ellis argued over the measurements through the 1920s, and Ellis's result held. In 1930 Wolfgang Pauli proposed a way out. An unseen, very light particle must carry off the rest. It was later named the neutrino.
+
+Nobody caught one until 1956, because a neutrino can pass through the whole Earth without touching anything.
 - e.g. About 6,500 crore neutrinos from the Sun pass through each square centimetre of your skin every second, by day and by night.
 - e.g. In 1965, a team from Mumbai, Osaka and Durham worked deep in the Kolar Gold Fields in Karnataka. They were among the first in the world to detect neutrinos made by cosmic rays in the air.
-### Radiation is all around us and inside us, and always has been · *defined*
+### Background radiation · *defined*
+**In short:** Radiation is all around us and inside us, and always has been.
+
 **Definition:** Background radiation is the radiation that reaches every living being from natural sources: rocks and soil, the air, food, outer space and the body's own atoms.
 
-Radioactivity is not rare. Rocks and soil hold uranium and thorium. The air holds a little radon gas that seeps from the ground. Particles from outer space, called cosmic rays, rain down all the time. Food holds potassium, and a tiny share of all potassium is the unstable isotope potassium-40. So bananas, coconut water, potatoes and you are slightly radioactive. In a grown person's body, several thousand nuclei change every second. Life has lived with this from the start. The amount of radiation a body takes in is called a dose. It is measured in millisieverts. The world average from natural sources is roughly 2.4 millisieverts a year.
-- e.g. On parts of the coast near Karunagappally in Kerala, the black beach sand is rich in thorium. People there receive several times the world average dose, and in a few spots far more.
+Where do we meet all this? Everywhere. Radioactivity is not rare.
+
+Rocks and soil hold uranium and thorium. The air holds a little radon gas that seeps from the ground. Particles from outer space, called cosmic rays, rain down all the time.
+
+Food holds potassium, and a tiny share of all potassium is the unstable isotope potassium-40. So bananas, coconut water, potatoes and you are slightly radioactive. In a grown person's body, several thousand nuclei change every second.
+
+Life has lived with this from the start.
+- e.g. On parts of the coast near Karunagappally in Kerala, the black beach sand is rich in thorium.
+### Dose · *defined*
+**In short:** A dose counts how much radiation a body takes in.
+
+**Definition:** A dose is the amount of radiation a body takes in. It is measured in millisieverts. The world average from natural sources is roughly 2.4 millisieverts a year.
+
+Radiation reaches us all the time, so we need a way to count it. Think of sunshine. A little each day is normal, but a long day in harsh sun is not.
+
+We count radiation the same way, by how much a body takes in. We measure it in millisieverts.
+
+Now the sums. Nature alone gives a world average of roughly 2.4 millisieverts a year. A chest X-ray is a small fraction of that. Doctors and safety workers add up doses in this way.
+- e.g. At Karunagappally, people receive several times the world average dose, and in a few spots far more.
 - e.g. A large study followed tens of thousands of people in Karunagappally for years. It was published in 2009. It found no rise in cancer linked to their higher natural dose.
 - e.g. A chest X-ray gives about 0.1 millisievert or less.
-### What radiation does to living cells depends on the dose · *defined*
+### Radiation and living cells · *defined*
+**In short:** A big dose harms cells. Small damage is repaired.
+
 **Definition:** Ionising radiation is radiation with enough energy to knock electrons out of atoms. In a living cell this can break molecules, including DNA. Cells repair most small damage. A very large dose at once makes a person seriously ill.
 
-Alpha, beta and gamma radiation carry enough energy to knock electrons out of the atoms they hit. This is why they are called ionising radiation. In a living cell, a hit can break a molecule. If the molecule is DNA, which carries the cell's instructions, the cell must repair it. Cells are good at this. They mend many thousands of breaks every day, from all causes. Trouble comes when the damage outruns repair. A very large dose in a short time, hundreds of times the yearly background, kills many cells at once and makes a person very ill. Doses well below that, repeated over many years, raise the chance of cancer a little. The next card is about where that effect fades out. This is why hospital workers stand behind shields, and why a dose is always measured.
+What does a dose do inside the body? Alpha, beta and gamma radiation hit atoms hard enough to strip off electrons. We call this ionising radiation.
+
+In a living cell, a hit can break a molecule. If it is DNA, which carries the cell's instructions, the cell must repair it. Cells mend many thousands of breaks every day, from all causes.
+
+Trouble comes when damage outruns repair. A very large dose in a short time, hundreds of times the yearly background, kills many cells and makes a person very ill. Doses well below that, repeated over many years, raise the chance of cancer a little. The next card is about where that effect fades out.
+
+This is why hospital workers stand behind shields.
 - e.g. The same property is used to heal. In radiotherapy, beams of radiation are aimed at a tumour to kill its cells while sparing the tissue around it.
 - e.g. Some living beings withstand huge doses. The bacterium Deinococcus radiodurans survives about a thousand times the dose that would kill a person, by rebuilding her shattered DNA.
-### Is a very small dose harmful? Scientists disagree · *debated*
+### Very small doses · *debated*
+**In short:** Nobody agrees yet how harmful a very small dose is.
+
 **Definition:** For doses near the natural background, any effect on health is too small to measure directly. Scientists use different models to estimate it, and they do not agree.
 
-At high doses, more radiation plainly means more harm. What about tiny doses, such as an X-ray or living in Karunagappally? The harm, if any, is too small to pick out from all the other causes of illness. So scientists must reason from the high-dose evidence downward, and they do this in different ways. Most safety rules assume that risk falls in a straight line with dose, all the way to zero. So no dose is entirely free of risk. Others think that below some level the body's repair deals with everything. A few think that tiny doses may even strengthen repair. The evidence does not yet decide.
+We know large doses harm. What about tiny ones, such as an X-ray or living at Karunagappally?
+
+At high doses, more radiation plainly means more harm. At tiny doses the harm, if any, is too small to pick out from all the other causes of illness. So scientists must reason downward from the high-dose evidence, and they do this in different ways.
+
+Most safety rules assume that risk falls in a straight line with dose, all the way to zero. So no dose is entirely free of risk. Others think that below some level the body's repair deals with everything. A few think that tiny doses may even strengthen repair. The evidence does not yet decide.
 - e.g. The largest body of evidence comes from the long study of people who survived the atomic bombs of 1945.
 - e.g. In 2005 and 2006, the science academies of France and of the United States reviewed the same studies and came to different conclusions.
 - **The United States National Academy of Sciences, in its 2006 report, and most regulators:** The straight-line model fits the evidence best and is the cautious choice. Assume that every extra dose adds a little risk, and keep doses as low as can reasonably be managed.
 - **The French Academy of Sciences, in its 2005 report:** Cells respond differently to low doses. Repair works well there, and the straight-line model probably overstates the risk of very small doses.
 - **Researchers who study hormesis, such as Edward Calabrese:** Very small doses may switch on the body's defences and leave it slightly better protected. Most scientists consider the evidence for this weak.
-### Unstable nuclei are clocks: dating old charcoal and the Earth itself · *defined*
+### Nuclei as clocks · *defined*
+**In short:** The share of an isotope left in a sample tells its age.
+
 **Definition:** Because each isotope changes at a fixed half-life, the share that remains in a sample tells how old the sample is. Carbon-14 dates once-living things up to about 50,000 years old. Uranium and lead date rocks that are crores of years old.
 
-A living plant takes in carbon from the air, including a tiny, steady share of carbon-14. When the plant dies, no new carbon comes in. The carbon-14 changes away with a half-life of 5,730 years. So a piece of old wood or charcoal with half the usual carbon-14 died about 5,730 years ago. Willard Libby worked this out in 1949. For rocks, uranium does the same job over far longer times. In 1956 Clair Patterson measured uranium and lead in meteorites, which formed along with the planets. He found the Earth to be roughly 455 crore years old.
+Half-life is a steady clock, and we can read it.
+
+A living plant takes in carbon from the air, including a tiny, steady share of carbon-14. When the plant dies, no new carbon comes in. The carbon-14 changes away with a half-life of 5,730 years.
+
+So a piece of old wood or charcoal with half the usual carbon-14 died about 5,730 years ago. Willard Libby worked this out in 1949.
+
+For rocks, uranium does the same job over far longer times. In 1956 Clair Patterson measured uranium and lead in meteorites, which formed along with the planets. He found the Earth to be roughly 455 crore years old.
 - e.g. At Keezhadi, near Madurai in Tamil Nadu, charcoal from the lower layers of an ancient town was dated by carbon-14 to about the 6th century BCE.
 - e.g. Tiny crystals called zircons from Western Australia are roughly 440 crore years old, the oldest known pieces of the Earth's crust.
-### Radioactivity heats the Earth from inside · *defined*
+### Heat inside the Earth · *defined*
+**In short:** Radioactivity keeps the inside of the Earth hot.
+
 **Definition:** About half of the heat that flows out of the Earth's interior comes from radioactive changes of uranium, thorium and potassium in the rock. The rest is heat left from the Earth's formation.
 
-The inside of the Earth is hot enough to melt rock. In the 1860s the physicist William Thomson, later Lord Kelvin, treated the Earth as a ball that began hot and had been cooling ever since. From how fast it loses heat, he worked out an age of some tens of millions of years. Geologists and Charles Darwin needed far longer, and could not answer his sums. Kelvin was missing one thing: radioactivity, which had not yet been found. Uranium, thorium and potassium in the rock give out heat as their nuclei change. That keeps the inside hot, and it has done so for hundreds of crores of years. This heat drives volcanoes and moves the continents.
+Radioactive changes give out energy as well as particles. What does that do to a whole planet?
+
+The inside of the Earth is hot enough to melt rock. In the 1860s the physicist William Thomson, later Lord Kelvin, treated the Earth as a ball that began hot and had been cooling ever since. From how fast it loses heat, he worked out an age of some tens of millions of years. Geologists and Charles Darwin needed far longer, and could not answer his sums.
+
+Kelvin was missing radioactivity, which had not yet been found. Uranium, thorium and potassium in the rock give out heat as their nuclei change. That has kept the inside hot for hundreds of crores of years. It drives volcanoes and moves the continents.
 - e.g. India drifts north by a few centimetres a year and pushes up the Himalaya. The engine is slow-moving hot rock, kept hot in part by radioactivity.
 - e.g. In 2011 a detector in Japan counted neutrinos coming up from inside the Earth. It found that radioactive change supplies roughly half of the Earth's heat flow.
-### The energy comes from mass: the pieces weigh less than the whole · *defined*
+### Mass and energy · *defined*
+**In short:** The pieces weigh a little less than the whole, and the difference is energy.
+
 **Definition:** When a nucleus changes, the products have slightly less mass than the starting nucleus. The missing mass appears as energy, by Einstein's relation between mass and energy. Science has no final definition of what energy is.
 
-Where does a nucleus get the energy to fling out a particle at thousands of kilometres a second? Weigh everything very exactly before and after. The products come to slightly less mass than the nucleus that made them. In 1905 Albert Einstein had shown that mass and energy can be exchanged, and that a tiny mass equals a huge energy. The missing mass has become the energy of the flying particles. The amounts are startling. When one kilogram of uranium-235 splits completely, about one gram of mass disappears. The energy released equals that from burning nearly 3,000 tonnes of coal. Energy is a number that physicists can track through every change. What energy is, underneath, they cannot yet say.
+Where does a nucleus get the energy to fling out a particle at thousands of kilometres a second? Weigh everything very exactly before and after. The products come to slightly less mass than the nucleus that made them.
+
+In 1905 Albert Einstein had shown that mass and energy can be exchanged, and that a tiny mass equals a huge energy. The missing mass has become the energy of the flying particles.
+
+Here is a sum. When one kilogram of uranium-235 splits completely, about one gram of mass disappears. The energy released equals that from burning nearly 3,000 tonnes of coal.
+
+Physicists use energy as a number to track through every change. What energy is, underneath, they cannot yet say.
 - e.g. A coal fire rearranges electrons at the outer edge of atoms. A nuclear change rearranges the nucleus, where the forces are far stronger. That is why the energy for each atom is millions of times greater.
 - e.g. The physicist Richard Feynman told his students that physics has no knowledge of what energy is, only rules for calculating it.
 - **Albert Einstein, 1905:** Mass is a very concentrated form of energy. A body that gives out energy loses a little mass.
 - **Physicists who study the particles inside protons and neutrons, since the 1970s:** Most of the mass of a proton is itself the energy of the motion and binding of the smaller particles inside it. So the line between mass and energy is thinner than Einstein's formula alone suggests.
-### Fission: a heavy nucleus can split in two, as Lise Meitner worked out · *defined*
+### Fission · *defined*
+**In short:** A heavy nucleus can split in two, as Lise Meitner worked out.
+
 **Definition:** Fission is the splitting of a heavy nucleus into two smaller nuclei, with a few neutrons and a large amount of energy released. It can happen when a neutron strikes a nucleus of uranium-235.
 
-In 1938, in Berlin, the chemists Otto Hahn and Fritz Strassmann fired neutrons at uranium. Among the products they found barium, an element with little more than half of uranium's protons. They could not explain it. Hahn wrote to Lise Meitner, the physicist who had been Hahn's partner for thirty years. She had just fled Germany, because she was of Jewish birth and the Nazi government had taken away her protections. With her nephew Otto Frisch, she saw the answer. The uranium nucleus had wobbled like a drop of water and split in two. She worked out the energy from the missing mass. Frisch named the process fission.
+So far a nucleus has given out only small pieces. Can one break in two?
+
+In 1938, in Berlin, the chemists Otto Hahn and Fritz Strassmann fired neutrons at uranium. Among the products they found barium, an element with little more than half of uranium's protons. They could not explain it.
+
+Hahn wrote to Lise Meitner, the physicist who had been his partner for thirty years. She had just fled Germany, because she was of Jewish birth and the Nazi government had taken away her protections. With her nephew Otto Frisch, she saw the answer. The uranium nucleus had wobbled like a drop of water and split in two. She worked out the energy from the missing mass. Frisch named the process fission.
 - e.g. Ida Noddack, a German chemist, had suggested in 1934 that a nucleus struck by a neutron might break into several large pieces. Her paper was ignored.
 - e.g. Hahn alone received the Nobel Prize for fission. Meitner was nominated many times and never chosen. Element 109 was named meitnerium in 1997.
 - **The Nobel chemistry committee of 1944:** The discovery was a chemical one: the finding of barium. The prize went to the chemist who found it.
 - **Historians who studied the committee's papers when they were opened in the 1990s, such as Ruth Lewin Sime:** The work was a joint project that Meitner had started and guided, and the explanation was hers. The committee lacked the physics to judge this, and her exile made her easy to overlook.
-### A chain reaction: each split can cause more splits, and a reactor keeps this steady · *defined*
+### Chain reaction and reactor · *defined*
+**In short:** Each split can cause more splits, and a reactor keeps this steady.
+
 **Definition:** A chain reaction happens when the neutrons released by one fission cause further fissions. In a nuclear reactor the chain is held steady, and the heat is used to make electricity.
 
-When a uranium-235 nucleus splits, it lets go of two or three neutrons. If one of them splits another nucleus, and one from that splits another, the process keeps itself going. This is a chain reaction. In a nuclear reactor, engineers hold the chain exactly steady. Rods of a material that soaks up neutrons are slid in to slow the chain, and drawn out to speed it up. The fuel gets hot. The heat boils water, the steam turns a turbine, and the turbine drives a generator. From the steam onward, a nuclear power station works like a coal one. It burns nothing and gives out no smoke.
+Fission lets go of neutrons too. That is the key.
+
+When a uranium-235 nucleus splits, it lets go of two or three neutrons. If one of them splits another nucleus, and one from that splits another, the process keeps itself going. Picture a row of dominoes, where each one topples two or three more.
+
+In a nuclear reactor, engineers hold the chain exactly steady. Rods of a material that soaks up neutrons are slid in to slow the chain, and drawn out to speed it up.
+
+The fuel gets hot. The heat boils water, the steam turns a turbine, and the turbine drives a generator. From the steam onward, a nuclear power station works like a coal one. It burns nothing and gives out no smoke.
 - e.g. The first reactor ran in Chicago in December 1942, under Enrico Fermi. Leona Woods, aged 23, built its neutron detectors and was the only woman on the team.
 - e.g. Apsara, at Trombay near Mumbai, started in 1956 and is usually called the first research reactor in Asia. Today the largest Indian reactors are at Kudankulam in Tamil Nadu.
 - e.g. India's long-term plan, laid out by Homi Bhabha in the 1950s, aims to use thorium from the beach sands of Kerala, Tamil Nadu and Odisha.
-### Nature built a nuclear reactor roughly 200 crore years ago · *defined*
+### The reactor at Oklo · *defined*
+**In short:** Nature ran its own nuclear reactor, roughly 200 crore years ago.
+
 **Definition:** At Oklo in Gabon, in Africa, a rich seam of uranium ore sustained natural chain reactions roughly 200 crore years ago. They went on and off for something like a hundred thousand years.
 
-In 1972, workers at a French fuel plant noticed that uranium from the Oklo mine in Gabon had slightly too little uranium-235. The missing part had already been used. Scientists found the remains of at least a dozen natural reactors in the rock. Roughly 200 crore years ago, natural uranium held a far larger share of uranium-235 than it does today, because uranium-235 has the shorter half-life. Groundwater soaked into the rich ore and slowed the neutrons, which helps them split more nuclei. A chain reaction began. The heat boiled the water away, and the reaction stopped. The rock cooled, water seeped back, and the reaction began again. This went on for hundreds of thousands of years.
+A chain reaction needs a rich bed of uranium, and nature once made one.
+
+In 1972, workers at a French fuel plant noticed that uranium from the Oklo mine in Gabon had slightly too little uranium-235. The missing part had already been used. Scientists found the remains of at least a dozen natural reactors in the rock.
+
+Roughly 200 crore years ago, natural uranium held a far larger share of uranium-235 than it does today, because uranium-235 has the shorter half-life. Groundwater soaked into the rich ore and slowed the neutrons, which helps them split more nuclei. A chain reaction began.
+
+The heat boiled the water away, and the reaction stopped. The rock cooled, water seeped back, and the reaction began again. This went on for hundreds of thousands of years.
 - e.g. From gases trapped in the rock, scientists worked out the rhythm of the Oklo reactors. They ran for about half an hour and then rested for about two and a half hours, again and again.
 - e.g. The waste from those reactions has moved only a few metres through the rock over 200 crore years. This interests people who plan how to bury reactor waste.
-### Bombs, accidents and waste: is nuclear power wise? · *debated*
+### Bombs, accidents and waste · *debated*
+**In short:** Nuclear power has benefits and costs, and people disagree on the balance.
+
 **Definition:** Nuclear energy can be released all at once in a weapon or steadily in a reactor. Reactors make electricity without smoke, and they leave radioactive waste and carry a small risk of serious accident. People disagree on whether the benefits outweigh the costs.
 
-If a chain reaction is allowed to run away, the energy is released in an instant. In August 1945, two atomic bombs were dropped on the Japanese cities of Hiroshima and Nagasaki. By most estimates, between about 1.1 and 2.1 lakh people had died by the end of that year. Reactors cannot explode like a bomb. But they can fail. At Chernobyl in 1986 and at Fukushima in 2011, reactors released radioactive material, and lakhs of people had to leave their homes. Used fuel also stays dangerously radioactive for tens of thousands of years and must be stored with great care. Against this, reactors give steady electricity with almost no smoke and none of the gases that are heating the planet.
+The chain reaction that runs a reactor can also run away. Then the energy is released in an instant. In August 1945, two atomic bombs were dropped on the Japanese cities of Hiroshima and Nagasaki. By most estimates, between about 1.1 and 2.1 lakh people had died by the end of that year.
+
+Reactors cannot explode like a bomb. But they can fail. At Chernobyl in 1986 and at Fukushima in 2011, reactors released radioactive material, and lakhs of people had to leave their homes. Used fuel also stays dangerously radioactive for tens of thousands of years and must be stored with great care.
+
+Against this, reactors give steady electricity with almost no smoke and none of the gases that are heating the planet.
 - e.g. The earthquake and tsunami that led to the Fukushima accident left roughly 18,000 people dead or missing. Radiation from the damaged reactors has been officially linked to very few deaths. The stress of the hurried evacuation is thought to have cost roughly 2,000 lives.
 - e.g. In 2011 and 2012, fishing families at Idinthakarai in Tamil Nadu protested for many months against the Kudankulam reactors nearby. They feared for the sea and for their safety.
 - e.g. Finland has dug a store for used fuel more than 400 metres down in solid rock.
 - **Supporters of nuclear power, such as the climate scientist James Hansen:** For the same amount of electricity, nuclear power has caused far fewer deaths than coal, whose smoke kills lakhs of people every year. It works day and night on very little land. Turning away from it means burning more coal.
 - **Opponents, such as the people's movement at Idinthakarai and many environmental groups:** A rare accident can empty a whole district for decades. The waste is a burden on thousands of future generations who had no say. Reactors are costly and slow to build, and the knowledge spreads the ability to make weapons. Sun and wind are now cheaper.
 - **Joseph Rotblat, the physicist who left the bomb project in 1944 on grounds of conscience:** Scientists are responsible for what their work is used for. He spent the rest of his life working to end nuclear weapons, and shared the Nobel Peace Prize in 1995.
-### Fusion: light nuclei join, and that is why the Sun shines · *defined*
+### Fusion · *defined*
+**In short:** Light nuclei join and give out energy. This is why the Sun shines.
+
 **Definition:** Fusion is the joining of light nuclei into a heavier one, with energy released. In the Sun, hydrogen nuclei fuse into helium.
 
-Fission splits the heaviest nuclei. The lightest nuclei release energy in the opposite way, by joining. This is fusion. In the core of the Sun, at about 1.5 crore degrees Celsius, hydrogen nuclei are pressed together into helium. The helium has a little less mass than the hydrogen that made it. Each second the Sun turns about 40 lakh tonnes of mass into light. It has done this for roughly 460 crore years and has used only a small part of its hydrogen. Nobody knew what stars were made of until 1925. That year Cecilia Payne, a young astronomer, showed from starlight that stars are almost entirely hydrogen and helium.
+Fission splits the heaviest nuclei. The lightest nuclei give out energy in the opposite way, by joining. This is fusion.
+
+In the core of the Sun, at about 1.5 crore degrees Celsius, hydrogen nuclei are pressed together into helium. The helium has a little less mass than the hydrogen that made it. Each second the Sun turns about 40 lakh tonnes of mass into light.
+
+It has done this for roughly 460 crore years and has used only a small part of its hydrogen.
+
+Nobody knew what stars were made of until 1925. That year Cecilia Payne, a young astronomer, showed from starlight that stars are almost entirely hydrogen and helium.
 - e.g. Henry Norris Russell, a leading astronomer, told Payne that her result could not be right. She wrote in her thesis that it was probably not real. Four years later Russell reached the same result and was long given the credit.
 - e.g. Even at the Sun's heat, two protons should not be able to get close enough to join. They manage it by the same quantum chance that lets an alpha particle leave a nucleus.
-### Fusion on Earth: nearly within reach, and still not a power station · *debated*
+### Fusion on Earth · *debated*
+**In short:** Fusion on Earth is close, but it is not yet a power station.
+
 **Definition:** A fusion reactor would join forms of hydrogen to release energy, as the Sun does. Experiments have made fusion happen. None has yet produced more electricity than the whole machine uses.
 
-Fusion fuel can be taken from sea water, and fusion leaves far less long-lived waste than fission. So people have tried for seventy years to build a fusion power station. It is very hard. The fuel must be heated beyond 10 crore degrees Celsius, hotter than the Sun's core, and no solid wall can hold that. One method holds the hot gas in a ring with strong magnetic fields. Another crushes a tiny pellet of fuel with laser beams. In December 2022, a laboratory in California got more energy out of a pellet than the lasers put into it, for the first time. But the lasers themselves drew about a hundred times more from the electric supply.
+The Sun does fusion in its core. Can people do it on Earth?
+
+Fusion fuel can be taken from sea water, and fusion leaves far less long-lived waste than fission. So people have tried for seventy years to build a fusion power station.
+
+It is very hard. The fuel must be heated beyond 10 crore degrees Celsius, hotter than the Sun's core, and no solid wall can hold that. One method holds the hot gas in a ring with strong magnetic fields. Another crushes a tiny pellet of fuel with laser beams.
+
+In December 2022, a laboratory in California got more energy out of a pellet than the lasers put into it, for the first time. But the lasers themselves drew about a hundred times more from the electric supply.
 - e.g. ITER, a huge ring-shaped machine, is being built in France by seven partners, including India. Its outer steel vessel, as tall as a ten-storey building, was made in Gujarat.
 - e.g. The Institute for Plasma Research in Gandhinagar runs India's own ring-shaped fusion machines.
 - **Fusion researchers at ITER and at national laboratories:** Each generation of machines has come much closer. The 2022 result showed that the physics works. What remains is engineering, and it will be done.
 - **Critics such as the physicist Daniel Jassby, who worked in fusion for decades:** A working station must also breed its own fuel, survive a storm of neutrons and run for years without failing. These problems are unsolved, and money might do more good spent on sun and wind power now.
-### The uranium in a reactor was forged in the death of stars · *defined*
+### Where uranium comes from · *defined*
+**In short:** Heavy elements such as uranium were made when stars died.
+
 **Definition:** Fusion in stars builds nuclei up to about iron. Nuclei heavier than iron, such as gold and uranium, are made in rare violent events, including collisions of dead stars. Their fission gives back energy stored then.
 
-Fusion gives out energy only up to a point. Joining nuclei lighter than iron releases energy. Joining nuclei heavier than iron uses energy up. So a star can build elements up to about iron in its core, and then the fusion fire fails. The heavier elements need a violent event that floods nuclei with neutrons. Such events include the explosion of a giant star and the collision of two dead stars. In 2017, astronomers watched such a collision and saw the glow of freshly made heavy elements. The uranium in the Earth was made in this way before the Sun was born. A reactor releases energy that was stored in a stellar catastrophe.
+We have seen fusion build helium in the Sun. Does it build everything?
+
+Fusion gives out energy only up to a point. Joining nuclei lighter than iron releases energy. Joining nuclei heavier than iron uses energy up. So a star can build elements up to about iron in its core, and then the fusion fire fails.
+
+The heavier elements need a violent event that floods nuclei with neutrons. Such events include the explosion of a giant star and the collision of two dead stars. In 2017, astronomers watched such a collision and saw the glow of freshly made heavy elements.
+
+The uranium in the Earth was made in this way before the Sun was born. A reactor releases energy that was stored in a stellar catastrophe. So the nucleus we began with has a long story behind it.
 - e.g. Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle set out in 1957 how the elements are built in stars. Margaret Burbidge was the first author.
 - e.g. Much of the gold in a ring or a bangle was probably made in collisions of dead stars.
-### Unstable nuclei at work in hospitals, kitchens and farms · *defined*
-**Definition:** Radioactive isotopes are used to see inside the body, to treat cancer, to keep food from spoiling, to sterilise medical supplies and in smoke alarms.
-
-Because radiation can be detected in the tiniest amounts, a radioactive atom works as a marker. A doctor gives a patient a very small amount of a short-lived isotope. It gathers in a bone or in the heart, and a camera outside the body follows its gamma rays to make a picture. A stronger beam, carefully aimed, treats cancer. India builds its own cancer treatment machines, which use the isotope cobalt-60. Gamma rays are also passed through sealed packs of syringes and bandages to kill every microbe inside. The same is done for some foods. Food treated in this way does not become radioactive.
-- e.g. At Lasalgaon in Maharashtra, a plant treats onions with gamma rays so that they do not sprout in storage.
-- e.g. Many smoke alarms hold a speck of the isotope americium-241. Smoke entering the alarm blocks its alpha particles, and the alarm sounds.
 
 ## Mostly agreed
 - People can now make elements that are not found in nature, by firing nuclei at one another. *How we know:* In 1934 Irène Joliot-Curie and Frédéric Joliot-Curie made a radioactive isotope of phosphorus by striking aluminium with alpha particles. It was the first radioactivity made by people. Since then more than twenty new elements beyond uranium have been made, up to element 118.
