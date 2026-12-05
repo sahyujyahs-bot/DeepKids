@@ -27,7 +27,7 @@
    "concept": "How fast something goes round tells you how much matter is in the middle.",
    "status": "defined",
    "definition": "An orbit is the path of one body going round another, held by gravity. The speed needed to stay in an orbit depends on how much matter is inside the orbit.",
-   "description": "This lesson is about weighing things that nobody can put on a scale. We start with the tool we will use all the way through.\n\nThink of a ball whirled on a string. The faster it goes round, the harder the string must pull. In space, gravity plays the part of the string.\n\nThe Earth goes round the Sun at about 30 kilometres each second. If the Sun had more matter, its gravity would be stronger, and the Earth would need to go faster to stay in the same orbit.\n\nSo the speed of the thing going round tells you the amount of matter in the middle. Nobody has put the Sun on a scale, yet we know how much matter the Sun has. This is the main tool of the whole lesson.",
+   "description": "This lesson is about weighing things that nobody can put on a scale. We start with the tool we will use all the way through.\n\nThink of a string holding something in a circle. In space, gravity plays the part of the string.\n\nThe Earth goes round the Sun at about 30 kilometres each second. If the Sun had more matter, its gravity would be stronger, and the Earth would need to go faster to stay in the same orbit.\n\nSo the speed of the thing going round tells you the amount of matter in the middle. Nobody has put the Sun on a scale, yet we know how much matter the Sun has. This is the main tool of the whole lesson.",
    "examples": [
     "Whirl a soft ball on a string in an open space. The faster it goes round, the harder you must pull on the string. Gravity plays the part of the string for a planet.",
     "The Moon's speed round the Earth tells us the Earth's mass in the same way.",
@@ -59,7 +59,9 @@
    "status": "defined",
    "definition": "A galaxy is a huge family of stars, gas and dust held together by gravity. In a spiral galaxy the stars go round the centre in a flat disc.",
    "description": "Next we leave the solar system for something far bigger, a galaxy.\n\nPicture a spiral galaxy: a flat disc of stars turning slowly, brightest in the middle and fading towards the edge.\n\nIf the light shows where the matter is, then most of the matter is in the middle, as in the solar system. By our tool, stars far out should go round slowly.\n\nTo check this, we need the speeds of stars too far away to watch moving. The next card shows how that is done.",
-   "examples": [],
+   "examples": [
+    "In the solar system nearly all the matter is in the Sun, and the far planets go slowly. A galaxy that is bright in the middle should work in the same way."
+   ],
    "perspectives": [],
    "one_view": "This expectation follows from the same law of gravity that works so well in the solar system.",
    "art": "A flat spiral galaxy, bright in the middle and fading towards the edge, with short arrows on the outer stars.",
@@ -70,7 +72,7 @@
    "concept": "Light shifts a little to blue from things coming towards us, and to red from things going away.",
    "status": "defined",
    "definition": "A colour shift is a small change in the colour of light, caused by the movement of the thing that gave the light out.",
-   "description": "To get the speed of a star too far away to watch moving, astronomers use the colour of its light.\n\nThink of a train horn. It sounds higher as the train comes towards you and lower as it goes away. Light changes in a similar way, in colour.\n\nLight from gas moving towards us is shifted a little towards blue. Light from gas moving away is shifted a little towards red. The size of the shift gives the speed.\n\nA spinning galaxy has one side turning towards us and one turning away, so we can measure the speed all across it.",
+   "description": "To get the speed of a star too far away to watch moving, astronomers use the colour of its light.\n\nSound gives a hint of how this works. Light changes in a similar way, in colour.\n\nLight from gas moving towards us is shifted a little towards blue. Light from gas moving away is shifted a little towards red. The size of the shift gives the speed.\n\nA spinning galaxy has one side turning towards us and one turning away, so we can measure the speed all across it.",
    "examples": [
     "A train horn sounds higher as the train comes towards you and lower as it goes away. Light changes in a similar way, in colour.",
     "One side of a spinning galaxy turns towards us and the other side turns away. So one side's light is shifted to blue and the other's to red."
@@ -351,8 +353,10 @@
    "concept": "Einstein added a term to hold the universe still. It is back with a new job.",
    "status": "idea",
    "definition": "The cosmological constant is a fixed amount of energy that every bit of empty space would have, causing space to push itself apart.",
-   "description": "What could dark energy be? The simplest guess goes back to 1917.\n\nEinstein believed, as nearly everyone did, that the universe was neither growing nor shrinking. His equations would not allow that, so he added an extra term, the cosmological constant, to hold the universe still. When the expansion was found in the 1920s, he dropped the term.\n\nNow it is back with a new job. Picture a box of empty space with a tiny glow in it. Double the box and you double the glow. If empty space has a small energy of its own, more space means more of that energy, and the push grows as the universe grows.\n\nThis fits the measurements well.",
-   "examples": [],
+   "description": "What could dark energy be? The simplest guess goes back to 1917.\n\nEinstein believed, as nearly everyone did, that the universe was neither growing nor shrinking. His equations would not allow that, so he added an extra term, the cosmological constant, to hold the universe still. When the expansion was found in the 1920s, he dropped the term.\n\nNow it is back with a new job. If empty space has a small energy of its own, more space means more of that energy, and the push grows as the universe grows.\n\nThis fits the measurements well.",
+   "examples": [
+    "Picture a box of empty space with a tiny glow in it. Double the box and you double the glow: twice the space, twice the energy."
+   ],
    "perspectives": [],
    "art": "A box of empty space labelled with a tiny glow, then the same box doubled in size with twice as many tiny glows, and arrows pushing its walls outward.",
    "context": "This card explains the leading idea about dark energy at a simple level.",

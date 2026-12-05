@@ -60,155 +60,355 @@
 - **budget**: A list of how much of a whole belongs to each part. The budget of the universe lists the shares of ordinary matter, dark matter and dark energy. *e.g.* If the universe were 100 rupees, about 5 would be ordinary matter, about 27 dark matter and about 68 dark energy.
 
 ## Explanations
-### You can weigh a thing you cannot touch, from how fast something goes round it · *defined*
+### Weighing by orbit speed · *defined*
+**In short:** How fast something goes round tells you how much matter is in the middle.
+
 **Definition:** An orbit is the path of one body going round another, held by gravity. The speed needed to stay in an orbit depends on how much matter is inside the orbit.
 
-Nobody has put the Sun on a scale. Yet we know how much matter the Sun has. Here is how. The Earth goes round the Sun at about 30 kilometres each second. Gravity is what keeps the Earth from flying off in a straight line. If the Sun had more matter, its gravity would be stronger, and the Earth would need to go faster to stay in the same orbit. So the speed of the thing going round tells you the amount of matter in the middle. This is the main tool of the whole lesson.
+This lesson is about weighing things that nobody can put on a scale. We start with the tool we will use all the way through.
+
+Think of a string holding something in a circle. In space, gravity plays the part of the string.
+
+The Earth goes round the Sun at about 30 kilometres each second. If the Sun had more matter, its gravity would be stronger, and the Earth would need to go faster to stay in the same orbit.
+
+So the speed of the thing going round tells you the amount of matter in the middle. Nobody has put the Sun on a scale, yet we know how much matter the Sun has. This is the main tool of the whole lesson.
 - e.g. Whirl a soft ball on a string in an open space. The faster it goes round, the harder you must pull on the string. Gravity plays the part of the string for a planet.
 - e.g. The Moon's speed round the Earth tells us the Earth's mass in the same way.
 - e.g. Scientists can calculate with gravity very exactly. What gravity finally is, nobody can yet say.
-### In the solar system, the far planets go slower than the near ones · *defined*
+### Speeds of the planets · *defined*
+**In short:** Far planets go slower than near ones.
+
 **Definition:** When nearly all the matter is at the centre, the speed needed for an orbit falls as the distance from the centre grows.
 
-The Sun holds nearly all the matter of the solar system. Its gravity is strong close in and weak far out. So a near planet must move fast to stay in orbit, and a far planet needs only a slow speed. Mercury, the nearest, moves at about 47 kilometres each second. The Earth moves at about 30. Jupiter moves at about 13. Neptune, the farthest planet, moves at only about 5. The German astronomer Johannes Kepler found this pattern in the early 1600s, and Isaac Newton explained it with gravity later in that century.
+Now we use that tool on the solar system. The Sun holds nearly all the matter there, so its gravity is strong close in and weak far out.
+
+Picture the planets as runners on circular tracks round the Sun. A runner on an inner track must go fast to stay in orbit. A runner on an outer track needs only a slow speed.
+
+Here are the numbers. Mercury, the nearest, moves at about 47 kilometres each second. The Earth moves at about 30. Jupiter moves at about 13. Neptune, the farthest planet, moves at only about 5.
+
+The German astronomer Johannes Kepler found this pattern in the early 1600s, and Isaac Newton explained it with gravity later in that century. It shows what to expect whenever nearly all the matter sits in the middle.
 - e.g. Neptune is about 30 times as far from the Sun as the Earth is, and moves about five and a half times slower.
 - e.g. If you drew a graph of speed against distance for the planets, the line would slope steadily downward.
-### Astronomers expected the outer stars of a galaxy to be slow as well · *defined*
+### What to expect of a galaxy · *defined*
+**In short:** Most of a galaxy's light is in the middle, so its outer stars should go slowly.
+
 **Definition:** A galaxy is a huge family of stars, gas and dust held together by gravity. In a spiral galaxy the stars go round the centre in a flat disc.
 
-A spiral galaxy is brightest in the middle and fades towards the edge. If the light shows where the matter is, then most of the matter is in the middle, as in the solar system. So stars far out should go round slowly. To check, you need the speeds of stars too far away to watch moving. Astronomers use the colour of their light. Light from gas moving towards us is shifted a little towards blue. Light from gas moving away is shifted a little towards red. The size of the shift gives the speed.
+Next we leave the solar system for something far bigger, a galaxy.
+
+Picture a spiral galaxy: a flat disc of stars turning slowly, brightest in the middle and fading towards the edge.
+
+If the light shows where the matter is, then most of the matter is in the middle, as in the solar system. By our tool, stars far out should go round slowly.
+
+To check this, we need the speeds of stars too far away to watch moving. The next card shows how that is done.
+- e.g. In the solar system nearly all the matter is in the Sun, and the far planets go slowly. A galaxy that is bright in the middle should work in the same way.
+### Speed from colour shift · *defined*
+**In short:** Light shifts a little to blue from things coming towards us, and to red from things going away.
+
+**Definition:** A colour shift is a small change in the colour of light, caused by the movement of the thing that gave the light out.
+
+To get the speed of a star too far away to watch moving, astronomers use the colour of its light.
+
+Sound gives a hint of how this works. Light changes in a similar way, in colour.
+
+Light from gas moving towards us is shifted a little towards blue. Light from gas moving away is shifted a little towards red. The size of the shift gives the speed.
+
+A spinning galaxy has one side turning towards us and one turning away, so we can measure the speed all across it.
 - e.g. A train horn sounds higher as the train comes towards you and lower as it goes away. Light changes in a similar way, in colour.
 - e.g. One side of a spinning galaxy turns towards us and the other side turns away. So one side's light is shifted to blue and the other's to red.
-### Vera Rubin and Kent Ford found that the outer stars do not slow down · *defined*
+### Rubin and Ford's galaxies · *defined*
+**In short:** Stars far out in a galaxy do not slow down.
+
 **Definition:** A rotation curve is a graph of how fast the stars and gas of a galaxy go round, at each distance from its centre.
 
-In the late 1960s the American astronomer Vera Rubin began measuring speeds across the Andromeda galaxy, our nearest large neighbour. She worked with Kent Ford, who had built a very sensitive instrument for splitting faint light into colours. They expected the speeds to drop towards the edge. The speeds stayed almost the same, right out to the faintest parts they could measure. By 1980 they had measured more than twenty galaxies. None of them fell away. On a graph, the line did not slope down. It ran flat, or even rose a little.
+Now we can test the prediction. If the outer stars slow down, a graph of speed against distance should slope down, as it does for the planets. A graph like this has a name, the rotation curve.
+
+In the late 1960s the American astronomer Vera Rubin began measuring speeds across the Andromeda galaxy, our nearest large neighbour. She worked with Kent Ford, who had built a very sensitive instrument for splitting faint light into colours.
+
+They expected the speeds to drop towards the edge. The speeds stayed almost the same, right out to the faintest parts they could measure.
+
+By 1980 they had measured more than twenty galaxies. None of them fell away. On the graph, the line did not slope down. It ran flat, or even rose a little.
 - e.g. Our Sun goes round the centre of the Milky Way at roughly 220 kilometres each second. Stars and gas much farther out move at about the same speed.
 - e.g. In 1948 Rubin asked about studying astronomy at Princeton University. Its graduate programme did not take women, and kept that rule until 1975. She studied elsewhere and did much of her work while raising four children.
 - e.g. Radio astronomers such as Morton Roberts and Albert Bosma traced gas far beyond the stars, and found the speeds still flat.
-### The flat speeds mean one of two things: unseen matter, or a different law of gravity · *debated*
+### Two ways out · *debated*
+**In short:** Flat speeds mean unseen matter, or a different law of gravity.
+
 **Definition:** Dark matter is the name for matter that would explain the extra gravity in galaxies, and that gives off no light of any kind.
 
-A star that moves fast at the edge of a galaxy should fly off, unless strong gravity holds it. The stars and gas we can see do not have enough gravity. Thinking carefully, there are two ways out. Either there is much more matter in each galaxy than we can see, spread in a huge round haze that reaches far beyond the stars. Or the law of gravity that works so well in the solar system does not work in the same way across a whole galaxy. Both are honest possibilities. The next cards give the evidence.
+So the outer stars are too fast. What could explain it?
+
+A star that moves fast at the edge of a galaxy should fly off, unless strong gravity holds it. The stars and gas we can see do not have enough gravity.
+
+Thinking carefully, there are two ways out. Either there is much more matter in each galaxy than we can see, spread in a huge round haze that reaches far beyond the stars. We call that unseen matter dark matter. Or the law of gravity that works so well in the solar system does not work in the same way across a whole galaxy.
+
+Both are honest possibilities. The next cards give the evidence.
 - e.g. For a galaxy like ours, the unseen matter would need to be roughly ten times the mass of all the stars and gas, or more.
 - e.g. In the Hidden Coins test, a see-saw that tips more than the visible coins can explain means hidden coins. It could also mean that the ruler does not balance where you thought.
 - **Most astronomers and physicists:** There is extra matter of a kind we have not met before. It does not shine, and light passes through it. Several different kinds of evidence, described in the next cards, all point to about the same amount.
 - **Mordehai Milgrom of Israel, since 1983, and a smaller group of astronomers:** There is no extra matter. Gravity weakens more slowly than Newton's law says, wherever the pull is extremely gentle, as at the edges of galaxies. With one small change to the law, he could predict the speeds in a galaxy from its visible matter alone.
-### Fritz Zwicky saw the same puzzle forty years earlier, and was mostly ignored · *defined*
+### Zwicky and the Coma cluster · *defined*
+**In short:** Fritz Zwicky saw a similar puzzle in 1933, but few followed it up.
+
 **Definition:** A galaxy cluster is a group of hundreds or thousands of galaxies held together by gravity.
 
-In 1933 the Swiss astronomer Fritz Zwicky, working in California, measured the speeds of galaxies in a large cluster in the constellation Coma. The galaxies were moving so fast that the cluster should have scattered long ago. To hold it together, the cluster needed far more matter than its galaxies could supply. Zwicky wrote of 'dunkle Materie', German for dark matter. A year earlier the Dutch astronomer Jan Oort had found a similar hint from stars near the Sun. Hardly anyone followed up for decades.
+Rubin and Ford were not the first to see something strange. Forty years earlier, the same puzzle showed up in a bigger place.
+
+Picture a cluster as a swarm of galaxies, all pulling on one another. In 1933 the Swiss astronomer Fritz Zwicky, working in California, measured the speeds of galaxies in a large cluster in the constellation Coma. They moved so fast that the cluster should have scattered long ago.
+
+To hold it together, the cluster needed far more matter than its galaxies could supply. Zwicky wrote of 'dunkle Materie', German for dark matter.
+
+A year earlier the Dutch astronomer Jan Oort had found a similar hint from stars near the Sun. Hardly anyone followed up for decades.
 - e.g. Zwicky's result looked odd to astronomers of his day, and few followed it up. Being ignored is not the same as being wrong.
 - e.g. The gap between Zwicky's cluster and Rubin and Ford's galaxies was about forty years.
-### Gravity bends light, and that gives a second way to weigh things · *defined*
+### Gravitational lensing · *defined*
+**In short:** Heavy things bend light, so bent light can weigh a cluster.
+
 **Definition:** Gravitational lensing is the bending of light as it passes a large mass. The more mass there is, the more the light is bent.
 
-Albert Einstein showed in 1915 that matter bends the path of light that passes near it. This was first checked in 1919, when stars seen near the edge of the Sun during a total eclipse appeared slightly out of place. A whole cluster of galaxies bends light far more. Galaxies lying behind a cluster appear stretched into thin arcs. By measuring the arcs, astronomers work out the mass of the cluster. This method does not use speeds at all. It gives the same answer as Zwicky's method: far more mass than the visible galaxies and gas.
+Zwicky used speeds. Now we meet a second way to weigh a cluster, one that does not use speeds at all.
+
+Think of how a clear glass tumbler bends what you see through it. Matter does something like this to light. Albert Einstein showed in 1915 that matter bends the path of light that passes near it. This was first checked in 1919, when stars seen near the edge of the Sun during a total eclipse appeared slightly out of place.
+
+A whole cluster of galaxies bends light far more. Galaxies lying behind a cluster appear stretched into thin arcs. By measuring the arcs, astronomers work out the mass of the cluster.
+
+This gives the same answer as Zwicky's method: far more mass than the visible galaxies and gas.
 - e.g. Look at a line of print through the curved bottom of a clear plastic tumbler. The letters stretch and bend. A cluster of galaxies does this to the galaxies behind it.
 - e.g. Never look at the Sun to check this, in an eclipse or at any other time.
-### In one pair of crashing clusters, the mass and the visible gas are in different places · *defined*
+### The Bullet Cluster · *defined*
+**In short:** In a pair of crashing clusters, the mass and the visible gas are in different places.
+
 **Definition:** The Bullet Cluster is a pair of galaxy clusters that passed through each other. It is used as a test of the two explanations for extra gravity.
 
-Most of the ordinary matter in a cluster is hot gas between the galaxies. In 2006 a team led by Douglas Clowe studied two clusters that had crashed through each other. The gas clouds of the two clusters had hit, slowed down and stayed in the middle. X-ray telescopes show them there. But lensing showed that most of the mass had passed straight through and now sat on either side. So most of the mass is not where most of the ordinary matter is. That is hard to explain by changing the law of gravity alone.
+Lensing shows where the mass is. That lets us test the two ways out, if we find a place where the mass and the visible matter are pulled apart.
+
+Most of the ordinary matter in a cluster, the kind made of atoms, is hot gas between the galaxies. In 2006 a team led by Douglas Clowe studied two clusters that had crashed through each other. The gas clouds of the two clusters had hit, slowed down and stayed in the middle. X-ray telescopes show them there.
+
+But lensing showed that most of the mass had passed straight through and now sat on either side.
+
+So most of the mass is not where most of the ordinary matter is. That is hard to explain by changing the law of gravity alone.
 - e.g. Picture two swarms of bees flying through each other, each carrying a cloud of smoke. The smoke clouds meet and stop. The bees pass through and fly on.
 - e.g. If gravity came only from visible matter, the strongest lensing should be where the gas is. It is not.
 - **Most astronomers:** This is the clearest single sign that dark matter is a real substance. It moved separately from the gas, and its gravity is where the gas is not.
 - **Supporters of changed gravity:** One system should not settle the matter. Changed-gravity theories with some extra unseen ordinary particles might fit it, and other crashing clusters look less tidy. Most astronomers are not persuaded by this reply.
-### The oldest light in the universe also points to unseen matter · *defined*
+### The oldest light · *defined*
+**In short:** Patches in the oldest light also point to unseen matter.
+
 **Definition:** The cosmic microwave background is very faint light left over from the hot, young universe. It comes from every direction in the sky.
 
-The young universe was hot and nearly smooth, and it left a faint glow that still fills the sky. The glow is not perfectly even. It has slightly hotter and cooler patches. The sizes of the patches depend on what the young universe was made of. Ordinary matter was pushed around by light and bounced like sound waves. Matter that light does not touch would simply gather under its own gravity. Space telescopes have measured the patches very finely. The pattern fits a universe with about five times as much unseen matter as ordinary matter.
+A third clue comes from the young universe, not from any galaxy.
+
+The young universe was hot and nearly smooth, and it left a faint glow that still fills the sky. The glow is not perfectly even. It has slightly hotter and cooler patches.
+
+The sizes of the patches depend on what the young universe was made of. Ordinary matter was pushed around by light and bounced like sound waves. Matter that light does not touch would simply gather under its own gravity.
+
+Space telescopes have measured the patches very finely. The pattern fits a universe with about five times as much unseen matter as ordinary matter.
 - e.g. The European satellite Planck mapped this glow, and its main results came out in 2013.
 - e.g. Computer models of the universe grow galaxies in the right places and at the right times. They only do so when unseen matter is included to pull the gas together.
-### What dark matter is not: not black, not ordinary dust, and not made of atoms · *defined*
+### What dark matter is not · *defined*
+**In short:** Dark matter is see-through. It is not black, and probably not made of atoms.
+
 **Definition:** 'Dark' in dark matter means that it gives out no light, takes in no light and blocks no light. It is see-through.
 
-The name misleads. Dark matter is not black stuff. A black cloud blocks the light behind it, and we would see its outline. As far as any test can tell, light goes straight through it. A better name might be 'transparent matter'. Could it be ordinary matter that is hard to see, such as cold gas, dim dead stars or planets with no sun? Astronomers searched for these for years. They found some, but not nearly enough. And the old light sets a limit on the total amount of matter made of atoms. So most scientists think dark matter is not made of atoms at all.
+We have three kinds of evidence. Now: what is this stuff? First, what it is not.
+
+The name misleads. Dark matter is not black stuff. A black cloud blocks the light behind it, and we would see its outline. As far as any test can tell, light goes straight through it. A better name might be 'transparent matter'.
+
+Could it be ordinary matter that is hard to see, such as cold gas, dim dead stars or planets with no sun? Astronomers searched for these for years. They found some, but not nearly enough.
+
+And the old light sets a limit on the total amount of matter made of atoms. So most scientists think dark matter is not made of atoms at all.
 - e.g. In the 1990s several teams watched millions of stars for the brief brightening that happens when a dim heavy body passes in front. They saw far too few such events to account for the dark matter.
 - e.g. If dark matter is a kind of particle, a great many of them may be passing through your body every second, without touching anything.
-### What dark matter might be: only ideas so far · *idea*
+### What it might be · *idea*
+**In short:** Nobody knows what dark matter is. There are only ideas.
+
 **Definition:** A hypothesis is a possible explanation that can be tested. Every answer to what dark matter is made of is still a hypothesis.
 
-One real particle shows that 'ghostly' matter is possible. Neutrinos are particles with almost no mass that hardly touch anything. Many billions of them from the Sun pass through your thumbnail every second. But neutrinos are too light and too fast to clump into the haze around a galaxy. So physicists have proposed new particles. Nobody has found any of them. Science has no final definition of matter, and dark matter makes that plain.
+If dark matter is not made of atoms, what could it be? So far we have only guesses.
+
+One real particle shows that 'ghostly' matter is possible. Neutrinos are particles with almost no mass that hardly touch anything. Many billions of them from the Sun pass through your thumbnail every second.
+
+But neutrinos are too light and too fast to clump into the haze around a galaxy. So physicists have proposed new particles. Nobody has found any of them.
+
+Science has no final definition of matter, and dark matter makes that plain.
 - e.g. The neutrino was predicted by Wolfgang Pauli in 1930 from missing energy in experiments. It was caught in 1956. A particle guessed from its effects turned out to be real.
 - e.g. What would you look for, if you had to catch something that passes through walls?
 - **Physicists who favour heavy, slow particles, often called WIMPs:** A new particle, heavier than a proton, that feels gravity and almost nothing else. For years this was the favourite, because such particles would have been made in about the right amount in the young universe.
 - **Physicists who favour axions:** An extremely light particle, first proposed in the 1970s to solve a different puzzle about the forces inside the nucleus. Vast numbers of them would act together like a smooth fluid.
 - **Physicists who favour small black holes made in the young universe:** No new particle is needed. Black holes formed in the first moments could supply the mass. Searches have ruled this out for most sizes of black hole, but not all.
-### Searches deep underground have found nothing so far · *defined*
+### Searching underground · *defined*
+**In short:** Searches deep underground have found no dark matter particle yet.
+
 **Definition:** A direct-detection experiment waits for a dark matter particle to bump into an ordinary atom inside a very quiet, shielded detector.
 
-If dark matter particles pass through the Earth, once in a long while one might bump an atom. To notice so rare a bump, a detector must be shielded from everything else. So these experiments sit deep underground, under a mountain or in an old mine, where rock blocks other particles from space. Large detectors filled with very cold liquid xenon have run for years in Italy, the United States and China. They have grown ever more sensitive. None has seen a clear signal. The largest particle machine, the Large Hadron Collider, has not made any dark matter particles either.
+An idea about a particle can be tested only by trying to catch one.
+
+If dark matter particles pass through the Earth, once in a long while one might bump an atom. To notice so rare a bump, a detector must be shielded from everything else. So these experiments sit deep underground, under a mountain or in an old mine, where rock blocks other particles from space.
+
+Large detectors filled with very cold liquid xenon have run for years in Italy, the United States and China. They have grown ever more sensitive. None has seen a clear signal.
+
+The largest particle machine, the Large Hadron Collider, has not made any dark matter particles either.
 - e.g. India has a long record of underground physics. For decades, experiments ran deep in the Kolar Gold Fields in Karnataka. A small laboratory for this kind of search has been set up in a mine at Jaduguda in Jharkhand.
 - e.g. Finding nothing is a result. Each empty search rules out some kinds of particle, and the heavy slow kind now has much less room to hide.
 - **Physicists running the searches:** The particle may touch ordinary matter even more weakly than hoped, or be of a kind these detectors cannot catch. Bigger detectors and new methods are being built.
 - **Critics, including supporters of changed gravity:** After about forty years of searching with nothing found, it is fair to ask whether the particle exists. An idea that can always retreat to 'it is harder to find than we thought' needs watching.
-### The rival idea: change the law of gravity · *debated*
+### Changed gravity (MOND) · *debated*
+**In short:** The rival idea adds no matter. It changes the law of gravity.
+
 **Definition:** Modified Newtonian dynamics, called MOND, is the proposal that gravity follows a different rule where its pull is extremely weak.
 
-In 1983 Mordehai Milgrom proposed a small change to the law of gravity. Where the pull is stronger than a certain tiny amount, nothing changes. Where it is weaker, as at the edge of a galaxy, gravity fades more slowly than Newton said. With this one rule he could take the visible stars and gas of a galaxy and predict its rotation curve. It worked for galaxy after galaxy, including kinds not yet measured when he wrote. That is a real success. The idea does less well with clusters of galaxies and with the oldest light.
+Now the other way out, which adds no matter and changes the law instead.
+
+In 1983 Mordehai Milgrom proposed a small change to the law of gravity. Where the pull is stronger than a certain tiny amount, nothing changes. Where it is weaker, as at the edge of a galaxy, gravity fades more slowly than Newton said.
+
+With this one rule he could take the visible stars and gas of a galaxy and predict its rotation curve. It worked for galaxy after galaxy, including kinds not yet measured when he wrote. That is a real success.
+
+The idea does less well with clusters of galaxies and with the oldest light.
 - e.g. MOND predicted a tight link between how much visible matter a galaxy has and how fast it spins. Astronomers such as Stacy McGaugh have found that link to hold very closely.
 - e.g. In clusters of galaxies, even with MOND there is not enough visible matter. Some unseen matter is still needed.
 - **Mordehai Milgrom, Stacy McGaugh and other supporters:** Dark matter theories did not predict the tidy link between visible matter and spin. MOND did, in advance. A regular pattern like that looks more like a law than like an accident of how haloes formed.
 - **Most cosmologists:** MOND fits single galaxies and fails on larger scales, where dark matter fits several separate kinds of evidence with one number. They expect the tidy link to come out of how galaxies form inside dark matter.
 - **Physicists such as Erik Verlinde, since 2016:** Gravity may not be a basic force at all, but something that arises from deeper ingredients of space. If so, the extra pull in galaxies could be a sign of that, with no new particle.
-### History has gone both ways: once the hidden thing was real, and once the law was wrong · *defined*
+### Hidden thing or wrong law · *defined*
+**In short:** History has gone both ways: a hidden thing, and a wrong law.
+
 **Definition:** When a measurement does not fit a law, either something unseen is acting, or the law needs changing. Science has examples of each.
 
-In the 1840s the planet Uranus was not keeping to its predicted path. Urbain Le Verrier in France and John Couch Adams in England each worked out that an unseen planet must be pulling on it. In 1846 astronomers looked where Le Verrier said, and found Neptune. Later, Mercury's path was also found to be slightly off. Le Verrier proposed another unseen planet, close to the Sun, and people named it Vulcan. Nobody ever found it. In 1915 Einstein's new theory of gravity explained Mercury's path with no extra planet.
+Which way out is more likely? History helps us think, though it cannot decide.
+
+In the 1840s the planet Uranus was not keeping to its predicted path. Urbain Le Verrier in France and John Couch Adams in England each worked out that an unseen planet must be pulling on it. In 1846 astronomers looked where Le Verrier said, and found Neptune.
+
+Later, Mercury's path was also found to be slightly off. Le Verrier proposed another unseen planet, close to the Sun, and people named it Vulcan. Nobody ever found it. In 1915 Einstein's new theory of gravity explained Mercury's path with no extra planet.
 - e.g. Neptune: an unseen thing was predicted from its pull, and it was there.
 - e.g. Vulcan: an unseen thing was predicted from its pull, and it was not there. The law had to change.
-### A second surprise: the growth of the universe is speeding up · *defined*
-**Definition:** The universe is expanding, which means the distances between far-apart galaxies are growing. Since 1998 the evidence has shown that this growth is getting faster.
+### The growing universe · *defined*
+**In short:** Far galaxies are moving apart, so the distances between them keep growing.
 
-Astronomers have known since the 1920s that far galaxies are moving apart. Gravity pulls all matter together, so everyone expected the growth to be slowing. In the 1990s two teams set out to measure how much. They used a kind of exploding star that always reaches nearly the same true brightness. How dim one looks tells its distance. The far ones were dimmer, and so farther, than they should be in a slowing universe. In 1998 both teams announced the same result. The growth has been speeding up for the last few billion years.
+**Definition:** The universe is expanding, which means the distances between far-apart galaxies are growing.
+
+Now a second puzzle, from the whole universe instead of one galaxy.
+
+Picture dots drawn on a balloon that is being blown up. The dots move apart as the balloon grows. Far galaxies behave in a similar way.
+
+Astronomers have known since the 1920s that far galaxies are moving apart. Gravity pulls all matter together, so everyone expected the growth to be slowing.
+
+The open question was how much it was slowing.
+- e.g. In 1955 Amal Kumar Raychaudhuri of Calcutta published an equation. It shows that the gravity of ordinary matter always pulls nearby paths closer together. That is one reason why a speeding up was such a shock.
+### Speeding up · *defined*
+**In short:** Exploding stars showed that the growth is getting faster, not slower.
+
+**Definition:** Since 1998 the evidence has shown that the growth of the universe is getting faster.
+
+To measure the slowing, two teams in the 1990s used a kind of exploding star that always reaches nearly the same true brightness. How dim one looks tells its distance.
+
+The far ones were dimmer, and so farther, than they should be in a slowing universe.
+
+In 1998 both teams announced the same result. The growth has been speeding up for the last few billion years.
 - e.g. A street lamp of known brightness looks dimmer the farther away it is. If you know how bright it really is, its dimness tells you the distance.
 - e.g. One team was led by Saul Perlmutter and the other by Brian Schmidt, with Adam Riess. They were rivals and checked each other. The three shared the Nobel Prize in Physics in 2011.
-- e.g. In 1955 Amal Kumar Raychaudhuri of Calcutta published an equation. It shows that the gravity of ordinary matter always pulls nearby paths closer together. That is one reason why a speeding up was such a shock.
-### Dark energy is a name for whatever is making the growth speed up · *idea*
+### Dark energy · *idea*
+**In short:** Dark energy is the name for whatever makes the growth speed up.
+
 **Definition:** Dark energy is the name given to the unknown cause of the speeding up of the universe's expansion.
 
-Something is pushing the growth of the universe faster, against the pull of gravity. Nobody knows what. In 1998 the American cosmologist Michael Turner gave it a name, dark energy, to match dark matter. The two share a word and almost nothing else. Dark matter pulls things together and gathers in clumps round galaxies. Dark energy seems to be spread evenly through all of space and drives distant galaxies apart. 'Dark' in both names means only that we do not know what they are.
+Something must explain the speeding up, so let us give it a name.
+
+Something is pushing the growth of the universe faster, against the pull of gravity. Nobody knows what. In 1998 the American cosmologist Michael Turner gave it a name, dark energy, to match dark matter.
+
+The two share a word and almost nothing else. Dark matter pulls things together and gathers in clumps round galaxies. Dark energy seems to be spread evenly through all of space and drives distant galaxies apart.
+
+'Dark' in both names means only that we do not know what they are.
 - e.g. Dark energy has no effect you could notice inside a room, a planet or even a galaxy. It shows only across the vast gaps between clusters of galaxies.
 - e.g. Science has no final definition of energy. Physicists can calculate with it exactly, and cannot say what it is. Dark energy is a second layer of not knowing on top of that.
 - **Most cosmologists:** Dark energy is a real feature of space, and the simplest version of it, described in the next card, fits nearly all measurements.
 - **A smaller group of physicists:** There may be no such thing. The speeding up could mean that Einstein's law of gravity needs changing across the largest distances, much as supporters of changed gravity argue for galaxies.
-### The simplest guess: empty space itself has energy, called the cosmological constant · *idea*
+### Einstein's constant · *idea*
+**In short:** Einstein added a term to hold the universe still. It is back with a new job.
+
 **Definition:** The cosmological constant is a fixed amount of energy that every bit of empty space would have, causing space to push itself apart.
 
-In 1917 Einstein believed, as nearly everyone did, that the universe was neither growing nor shrinking. His equations would not allow that, so he added an extra term, the cosmological constant, to hold the universe still. When the expansion was found in the 1920s, he dropped the term. Now it is back with a new job. If empty space has a small energy of its own, more space means more of that energy, and the push grows as the universe grows. This fits the measurements well. But no theory explains why the amount is what it is. A word of care: science has no final definition of 'space'. We use it for the room in which things sit and move, and physicists still argue about what space is.
+What could dark energy be? The simplest guess goes back to 1917.
+
+Einstein believed, as nearly everyone did, that the universe was neither growing nor shrinking. His equations would not allow that, so he added an extra term, the cosmological constant, to hold the universe still. When the expansion was found in the 1920s, he dropped the term.
+
+Now it is back with a new job. If empty space has a small energy of its own, more space means more of that energy, and the push grows as the universe grows.
+
+This fits the measurements well.
+- e.g. Picture a box of empty space with a tiny glow in it. Double the box and you double the glow: twice the space, twice the energy.
+### Why this amount? · *idea*
+**In short:** No theory explains why empty space has the amount of energy it does.
+
+**Definition:** No theory yet explains why the energy of empty space has the amount that is measured.
+
+The cosmological constant fits well, but one question is left: why this amount? No theory explains it.
+
+A word of care: science has no final definition of 'space'. We use it for the room in which things sit and move, and physicists still argue about what space is.
+
+So the puzzle of the amount is also a puzzle about what space is.
 - e.g. Physicists can calculate the energy of empty space from the theory of particles. The answer is enormously larger than what is measured. It may be the worst mismatch between theory and measurement in physics.
 - e.g. The Indian physicist Thanu Padmanabhan, who worked in Pune, spent much of his career on this puzzle. He argued that it is a clue to what space is made of.
 - **Supporters of the cosmological constant:** A constant energy of space is the simplest idea, needs only one number, and has passed most tests for about twenty-five years.
 - **Supporters of a changing dark energy:** Dark energy may be a field that grows weaker or stronger over time. In 2024 and 2025 a large survey of galaxies, called DESI, reported hints of such a change. The hints are not yet strong enough to be sure.
-### The budget of the universe: about 5 parts ordinary matter, 27 dark matter, 68 dark energy · *defined*
+### The budget of the universe · *defined*
+**In short:** About 5 parts ordinary matter, 27 dark matter and 68 dark energy.
+
 **Definition:** Ordinary matter is everything made of atoms. By today's best measurements it is only about one-twentieth of everything in the universe.
 
-Add up all the evidence and you get a budget. Out of every 100 parts of the universe, about 5 are ordinary matter: every star, planet, cloud of gas, tree and person. About 27 are dark matter. About 68 are dark energy. These numbers are measured, and several methods agree on them. What the 27 and the 68 are made of is not known. So the numbers are solid, and the names beside the two biggest ones are placeholders.
+Now we can add it all up.
+
+Picture the whole universe as 100 parts. About 5 are ordinary matter: every star, planet, cloud of gas, tree and person. About 27 are dark matter. About 68 are dark energy.
+
+These numbers are measured, and several methods agree on them. What the 27 and the 68 are made of is not known.
+
+So the numbers are solid, and the names beside the two biggest ones are placeholders.
 - e.g. If the universe were 100 rupees, everything anyone has ever seen through any telescope would be about 5 rupees of it.
 - e.g. Even of the 5 parts, the stars are a small share. Most ordinary matter is thin gas between the galaxies.
 - **Most cosmologists:** This budget, called the standard model of cosmology, fits a very wide range of measurements with only a few numbers. It is the best account available.
 - **Jayant Narlikar, who founded the astronomy centre IUCAA in Pune, and other doubters:** Narlikar and Fred Hoyle argued for decades that the standard picture was accepted too quickly. They said other pictures of the universe deserved testing. Most of their own proposals have not fitted later measurements. Their point about questioning a popular picture still stands.
-### Two ways of measuring how fast the universe grows do not agree · *debated*
+### Expansion rate clash · *debated*
+**In short:** Two good ways to measure the growth rate give different answers.
+
 **Definition:** The expansion rate says how fast the distance between far-apart galaxies grows. Two good methods give answers that differ by about one part in twelve.
 
-One way to find how fast the universe is growing today is to measure distances and speeds of galaxies directly, step by step outward. Another way is to start from the oldest light and use the standard budget to work out what the rate should be now. The two answers differ by roughly eight or nine in a hundred. Each side has checked its work for years, and the gap has not closed. Either one of the measurements has a hidden error, or something is missing from the standard picture.
+The budget fits very well, but one test does not quite match.
+
+One way to find how fast the universe is growing today is to measure distances and speeds of galaxies directly, step by step outward. Another way is to start from the oldest light and use the standard budget to work out what the rate should be now.
+
+The two answers differ by roughly eight or nine in a hundred. Each side has checked its work for years, and the gap has not closed.
+
+Either one of the measurements has a hidden error, or something is missing from the standard picture.
 - e.g. Imagine measuring a child's growth with a tape each month, and also predicting it from her height as a baby. If the two keep disagreeing, either the tape or the prediction is off.
 - e.g. The James Webb Space Telescope has repeated some of the distance measurements with sharper pictures. So far the disagreement remains.
 - **Adam Riess and others who measure distances directly:** Their distance measurements have been cross-checked with different kinds of stars and different telescopes. They think the gap is real, and a sign of new physics.
 - **Wendy Freedman and other careful measurers:** Some other methods of measuring distance give answers in between. A small unnoticed error in the distance steps could still explain the gap, so it is too early to rewrite the theory.
-### What happens far in the future depends on what dark energy is · *idea*
+### The far future · *idea*
+**In short:** How the universe goes on depends on what dark energy is.
+
 **Definition:** The fate of the universe is how its expansion will go on over a very long time. It cannot be predicted until dark energy is understood.
 
-If dark energy stays constant, the growth keeps speeding up for ever. Distant galaxies will slip out of sight one by one, and after an unimaginably long time the universe will be cold, thin and dark. If dark energy grows stronger, the stretching could one day pull apart even galaxies and atoms. If it weakens or reverses, the growth could slow and turn into a collapse. Nobody can say which, because nobody knows what dark energy is. None of this affects the Earth for many billions of years.
+If we do not know what dark energy is, what comes next?
+
+If dark energy stays constant, the growth keeps speeding up for ever. Distant galaxies will slip out of sight one by one, and after an unimaginably long time the universe will be cold, thin and dark.
+
+If dark energy grows stronger, the stretching could one day pull apart even galaxies and atoms. If it weakens or reverses, the growth could slow and turn into a collapse.
+
+Nobody can say which, because nobody knows what dark energy is. None of this affects the Earth for many billions of years.
 - e.g. Galaxy groups held by their own gravity, such as ours and Andromeda, are not being pulled apart. The stretching wins only across the largest gaps.
 - e.g. The Puranas of India describe the universe as going through endless cycles of making and unmaking. That is a teaching, not a measurement. Some physicists have proposed cycling universes too, and so far there is no evidence for them.
 - **Cosmologists who take the cosmological constant as it stands:** Expansion without end, with the universe growing ever colder and emptier, is the plain reading of today's measurements.
 - **Cosmologists who think dark energy changes:** If the DESI hints hold up, the future is open again. A weakening dark energy would allow quite different endings.
-### What is solid and what is not known, said plainly · *defined*
+### Measured and not known · *defined*
+**In short:** The measurements are solid. The explanations are not finished.
+
 **Definition:** A measurement is what was observed. An explanation is the story told about why. In this subject the measurements are strong and the explanations are unfinished.
 
-It is easy to come away thinking that scientists have discovered two mysterious substances. That is not quite what happened. They made measurements that do not fit what was expected. The outer stars were too fast. Light bent too strongly. The oldest light had patches. Exploding stars looked too dim. Those measurements are solid and repeated. Then they gave names to whatever would explain them. Nobody has held dark matter or dark energy, or seen either directly. They are not proven things. They are the best current labels for two real gaps in what we understand.
+We end where we began, with the puzzle of weighing what we cannot touch.
+
+It is easy to come away thinking that scientists have discovered two mysterious substances. That is not quite what happened.
+
+They made measurements that do not fit what was expected. The outer stars were too fast. Light bent too strongly. The oldest light had patches. Exploding stars looked too dim. Those measurements are solid and repeated.
+
+Then they gave names to whatever would explain them. Nobody has held dark matter or dark energy, or seen either directly. They are not proven things. They are the best current labels for two real gaps in what we understand.
 - e.g. Solid: the outer stars of galaxies move too fast for the visible matter. Not known: why.
 - e.g. Solid: the expansion is speeding up. Not known: what drives it.
 - e.g. The gaps are a reason to keep asking, and a good place for new questions. What would you measure next?
