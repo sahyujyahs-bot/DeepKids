@@ -62,10 +62,18 @@
 - **Coevolution**: When two kinds of living beings change each other over a very long time, such as a flower and the animal that visits the flower. *e.g.* A long thin beak and a long thin flower tube that fit each other.
 
 ## Explanations
-### A flower is the part of a plant that makes seeds, and its parts sit in four rings · *defined*
+### A flower and its rings · *defined*
+**In short:** A flower is a short shoot made for making seeds, with its parts set in rings.
+
 **Definition:** A flower is a short shoot whose leaves have changed into parts for making seeds. Most flowers have four kinds of parts set in rings: sepals, petals, stamens and, in the centre, the carpel.
 
-Hold a hibiscus and work from the outside in. First come small green leaf-like parts called sepals. Next come the five big red petals. Inside them stands a long tube covered in yellow dots. The dots are the tops of the stamens, which make a yellow powder called pollen. Through the middle of the tube runs the carpel, which ends in five red velvety pads. The two outer rings protect the flower and signal to visitors. The two inner rings make the seed. Not every flower has all four rings, and that is where this lesson is going.
+This lesson is about how a flower makes seeds. Start with one you can hold.
+
+Pick up a hibiscus and work from the outside in. First come small green leaf-like parts. Next come the five big red petals. Inside them stands a long tube covered in yellow dots. Through its middle runs a part that ends in five red velvety pads.
+
+These are the four rings, and each has a name. The green parts are sepals. The coloured parts are petals. The yellow dots belong to the stamens, which make a yellow powder. The part in the centre is the carpel.
+
+The two outer rings protect the flower and signal to visitors. The two inner rings make the seed. Not every flower has all four rings, and that is where this lesson is going.
 - e.g. A mustard flower has 4 sepals, 4 yellow petals in the shape of a cross, 6 stamens and one seed-making part in the centre.
 - e.g. A marigold is not one flower. Each 'petal' you pull out is a whole small flower with its own parts, and a marigold head holds dozens of them.
 - e.g. On a banana flower, sold as vazhaipoo in Tamil Nadu, the big purple covers are special leaves. The true flowers are the rows of small cream tubes under each cover.
@@ -73,176 +81,380 @@ Hold a hibiscus and work from the outside in. First come small green leaf-like p
 - **Johann Wolfgang von Goethe, the German poet, in 'The Metamorphosis of Plants', 1790:** Goethe looked at many flowers and argued that sepals, petals, stamens and carpels are all leaves that have changed their form. Few botanists took a poet seriously at the time.
 - **Enrico Coen and Elliot Meyerowitz, plant geneticists, in 1991:** They studied plants in which a few genes were not working. Genes are instructions kept inside every cell. In those plants, petals grew where stamens should be, or every ring grew as green leaves. So a small set of genes tells each ring of leaves what to become. Goethe's idea held up.
 - **Kapilar, a Tamil poet of the Sangam age, about 2,000 years ago:** Kapilar's poem Kurinjipattu names 99 different flowers, one after another. Tamil poets of that time knew each flower by its place and season. They named whole landscapes after flowers: kurinji for the mountains, mullai for the forest and neythal for the seashore.
-### The two outer rings: sepals cover the bud, and petals signal to visitors · *defined*
+### Sepals and petals · *defined*
+**In short:** Sepals wrap the bud. Petals call visitors to the flower.
+
 **Definition:** Sepals are the outer parts, usually green, that wrap and protect the bud. Petals are the next ring, usually coloured or scented, that show visitors where the flower is and where to land.
 
-Look at a hibiscus bud before it opens. All you see is green, because the sepals are wrapped around everything else. They keep the soft parts inside from drying out and from being eaten. When the bud opens, the petals unfold. Petals do no seed-making themselves. Their colour, their scent and their shape tell a passing bee or bird that food is here. Many petals also carry lines or spots that point to the centre, where a sweet liquid called nectar is kept. A flower that needs no visitor often has tiny petals or none.
+Now the two outer rings. They do not make seeds themselves.
+
+Look at a hibiscus bud before it opens. All you see is green, because the sepals are wrapped around everything else. They keep the soft parts inside from drying out and from being eaten.
+
+When the bud opens, the petals unfold. Their colour, their scent and their shape tell a passing bee or bird that food is here. Many petals also carry lines or spots that point to the centre, where a sweet liquid called nectar is kept.
+
+A flower that needs no visitor often has tiny petals or none.
 - e.g. The green cap on a brinjal, a tomato and a bhindi is the ring of sepals, which stayed on after the petals fell.
 - e.g. Jasmine and tuberose are white and smell strongest in the evening. White shows up in the dark, and their main visitors are moths that fly at night.
 - e.g. A rice flower has no petals you can see. Wind carries its pollen, so the plant spends nothing on colour.
 - e.g. A pea flower has a wide petal on top like a flag and two joined petals below, which make a platform where a bee lands.
-### Stamens make pollen, and each pollen grain carries male cells · *defined*
+### Stamens and pollen · *defined*
+**In short:** A stamen makes pollen, and each pollen grain carries male cells.
+
 **Definition:** A stamen is a thin stalk, called the filament, with a small bag on top, called the anther. The anther makes pollen grains. Each pollen grain carries the male cells of the plant.
 
-Touch the yellow dots on a hibiscus and look at your finger. The yellow powder is pollen. Each dot is an anther, a small bag that splits open when the pollen is ready. Press sticky tape on the anthers and look at the tape with a magnifying glass. You see hundreds of separate grains. Each grain is alive. A pollen grain has a hard coat and, inside, a few cells. Two of those cells will be male cells, which can join with an egg cell to start a seed. Most pollen grains are between a hundredth and a tenth of a millimetre across.
+Now the first of the two inner rings, the one that gives the yellow powder.
+
+Touch the yellow dots on a hibiscus and look at your finger. The powder on it is pollen. Each dot is an anther, a small bag that splits open when the pollen is ready.
+
+Press sticky tape on the anthers and look at the tape with a magnifying glass. You see hundreds of separate grains, and each grain is alive. A grain has a hard coat and, inside, a few cells. Two of those cells are male cells, which will help start a seed.
+
+Most pollen grains are between a hundredth and a tenth of a millimetre across.
 - e.g. A hibiscus has dozens of anthers on one tube. A mustard flower has six stamens, four long and two short.
 - e.g. One maize plant sheds millions of pollen grains from the tassel at the top.
 - e.g. Each kind of plant makes pollen with a shape and pattern of their own. People who test honey can tell which flowers the bees visited by looking at the pollen grains in the honey.
 - e.g. The coat of a pollen grain is so tough that pollen thousands of years old is found in the mud at the bottom of lakes. Scientists read that old pollen to learn which plants grew there long ago.
 - **Most school books, and most gardeners:** The stamen is called the male part of the flower, and pollen is treated as a powder. This is good enough for growing vegetables and for most of this lesson.
 - **Wilhelm Hofmeister, a German botanist who taught himself, in 1851:** Hofmeister compared mosses, ferns and seed plants. He showed that a pollen grain matches the tiny separate plant that a fern grows from a spore. So a pollen grain is a very small plant of their own, who lives for a short time and makes the male cells. On this view the big hibiscus plant is neither male nor female. The pollen grains are the males.
-### The carpel in the centre holds the ovules, which can become seeds · *defined*
+### The carpel · *defined*
+**In short:** The carpel catches pollen and holds the ovules, which can become seeds.
+
 **Definition:** The carpel is the seed-making part in the centre of a flower. Many books call it the pistil. It has a tip that catches pollen, called the stigma, a stalk called the style, and a swollen base called the ovary. Inside the ovary are the ovules, and each ovule holds one egg cell.
 
-Find the five red pads at the very tip of a hibiscus. Each pad is a stigma. A stigma is sticky or hairy, so pollen grains that land there stay there. Below the stigmas a thin stalk, the style, runs down through the stamen tube. At the bottom, hidden inside the sepals, is the ovary. Ask an adult to cut the ovary across with a blade. You see small pale beads in rows. These are the ovules. Each ovule can become one seed, but only if a male cell from a pollen grain reaches the egg cell inside. An ovule that no male cell reaches dries up.
+Now the centre of the flower, where a seed will start.
+
+Find the five red pads at the very tip of a hibiscus. Each pad is a stigma. It is sticky or hairy, so pollen grains that land there stay there.
+
+Below the stigmas a thin stalk, the style, runs down through the stamen tube. At the bottom, hidden inside the sepals, is the ovary.
+
+Ask an adult to cut the ovary across with a blade. You see small pale beads in rows. These are the ovules, and inside each is an egg cell.
+
+An ovule can become one seed, but only if a male cell from a pollen grain reaches the egg cell. An ovule that no male cell reaches dries up.
 - e.g. Bhindi is a close relative of hibiscus. Cut a bhindi across and you see five or more chambers with seeds in rows. Each seed was once an ovule.
 - e.g. A mango flower has one ovule, so a mango has one seed. A papaya flower has hundreds of ovules, so a papaya has hundreds of seeds.
 - e.g. On a maize cob, each long silk thread is a style. Each thread leads to one ovule, which becomes one grain of corn.
 - e.g. Saffron, grown in Kashmir, is the dried red stigmas of a crocus flower. Each flower has only three, which is why saffron costs so much.
-### Most flowers have both stamens and a carpel: hibiscus, mustard, brinjal, rice · *defined*
+### Bisexual flowers · *defined*
+**In short:** Most flowers have both stamens and a carpel. We call them bisexual.
+
 **Definition:** A flower with both stamens and a carpel is called a bisexual flower. It can give pollen and can also make seeds.
 
-Open a hibiscus, a mustard flower or a brinjal flower. Each one has stamens with pollen and a carpel with ovules. Botanists call such a flower bisexual, which means 'of two sexes'. Most kinds of flowering plants make flowers like this, more than seven in every ten. It is a thrifty design. One visit from one bee can bring pollen in and take pollen out. A plant standing alone, with no partner nearby, can still make seeds with their own pollen. So why would any plant do things differently? Many do.
+Now we know the rings, we can ask which flowers have which.
+
+Open a hibiscus, a mustard flower or a brinjal flower. Each one has stamens with pollen and a carpel with ovules. Botanists call such a flower bisexual, which means 'of two sexes'.
+
+More than seven in every ten kinds of flowering plants make flowers like this. It is a thrifty design. One visit from one bee can bring pollen in and take pollen out. A plant standing alone, with no partner nearby, can still make seeds with its own pollen.
+
+So why would any plant do things differently? Many do.
 - e.g. Tomato, chilli, bean, pea, lotus, rose and lemon flowers all have both parts.
 - e.g. In a rice flower, six stamens and a feathery stigma sit together inside two green husks.
 - e.g. In a hibiscus the stigmas stand well beyond the anthers. A visitor touches the stigmas first, on the way in.
-### Some flowers have only stamens or only a carpel: pumpkin, coconut, papaya · *defined*
+### Unisexual flowers · *defined*
+**In short:** Some flowers have only stamens or only a carpel. We call them unisexual.
+
 **Definition:** A flower with only stamens or only a carpel is called a unisexual flower. A flower with only stamens gives pollen and never becomes a fruit. A flower with only a carpel can become a fruit and makes no pollen.
 
-Look at a pumpkin vine in the morning. Some flowers stand on a thin plain stalk. Inside is a column of pollen and no carpel. Other flowers have a small green ball under the petals. That ball is the ovary, a baby pumpkin waiting. Inside those flowers is a stigma and no pollen. The vine carries both kinds of flower on one plant. A papaya often goes further. One papaya plant may bear only pollen flowers, and another only seed-making flowers. Then only the second plant ever bears fruit, and she needs the first plant somewhere near.
+Not every flower has both. Look at a pumpkin vine in the morning.
+
+Some flowers stand on a thin plain stalk. Inside is a column of pollen and no carpel. Other flowers have a small green ball under the petals. That ball is the ovary, a baby pumpkin waiting. Inside is a stigma and no pollen.
+
+Botanists call a flower with only one kind of part unisexual. To know which flower can give you a pumpkin, look for the green ball.
+- e.g. On a maize plant the tassel at the top is all pollen flowers. The cobs lower down are all seed-making flowers.
+### One house or two · *defined*
+**In short:** Both kinds of flower may grow on one plant, or on two separate plants.
+
+**Definition:** A plant that bears both kinds of unisexual flower is called monoecious, from Greek words meaning 'one house'. A plant that bears only one kind, with the other kind on separate plants, is called dioecious, 'two houses'.
+
+Next question: where do the two kinds of flower grow?
+
+The pumpkin vine carries both on the same plant. A papaya often goes further. One papaya plant may bear only pollen flowers, and another only seed-making flowers. Then only the second plant ever bears fruit, and she needs the first plant somewhere near.
+
+So whether a plant lives in one house or two decides whether a lone plant can ever bear fruit.
+
+About one in twenty kinds of flowering plants live in two houses.
 - e.g. Pumpkin, bottle gourd, bitter gourd, cucumber and maize keep two kinds of flower on one plant. Botanists call this monoecious, from Greek words meaning 'one house'.
 - e.g. Papaya, date palm, nutmeg and the palmyra palm of Tamil Nadu often keep the two kinds on separate plants. This is called dioecious, 'two houses'. About one in twenty kinds of flowering plants live this way.
 - e.g. A coconut palm puts both on one flower bunch. Hundreds of small pollen flowers sit along the branches, and a few round seed-making flowers, called buttons, sit near the base.
-- e.g. On a maize plant the tassel at the top is all pollen flowers. The cobs lower down are all seed-making flowers.
 - **Palm growers in Tamil Nadu and date growers in Kutch:** A grower cannot tell a pollen-bearing palm from a fruit-bearing palm until the first flowers come, which takes years. So growers plant many, keep most of the fruit-bearing trees, and keep a few pollen-bearing trees among them.
 - **Botanists who count papaya plants:** Papaya comes in three kinds, not two. Some plants bear pollen flowers, some bear seed-making flowers, and some bear flowers with both parts. Most papayas sold in shops come from the third kind.
-### Pollination is a delivery: a carrier brings pollen to a stigma · *defined*
-**Definition:** Pollination is the moving of pollen from an anther to a stigma. In self-pollination the pollen lands on a stigma of the same plant. In cross-pollination the pollen reaches a stigma on another plant of the same kind.
+### Pollination · *defined*
+**In short:** Pollination is a delivery: a carrier brings pollen to a stigma.
 
-A plant is rooted in one place. The pollen is on an anther, and the egg cells are inside an ovary, perhaps on another plant a field away. Something has to carry the pollen across. That journey is called pollination. The carrier may be an insect, a bird, a bat, the wind or water. Pollination ends when the grain sticks to a stigma. No seed has begun yet. Pollination is only the delivery. What the grain does after landing comes on a later card.
-- e.g. A pea flower usually pollinates itself inside the closed bud, before any visitor arrives.
+**Definition:** Pollination is the moving of pollen from an anther to a stigma.
+
+Now we know where pollen is made and where it must go. The two may be far apart.
+
+A plant is rooted in one place. The pollen is on an anther, and the egg cells are inside an ovary, perhaps on another plant a field away. Something has to carry the pollen across.
+
+That journey is called pollination. The carrier may be an insect, a bird, a bat, the wind or water. Pollination ends when the grain sticks to a stigma.
+
+No seed has begun yet. Pollination is only the delivery. What the grain does after landing comes on a later card.
 - e.g. A pumpkin's pollen flower and seed-making flower are on one vine, a metre apart. The pollen still cannot cross that metre without a carrier.
+### Self and cross pollination · *defined*
+**In short:** Pollen may reach the same plant (self) or a different plant (cross).
+
+**Definition:** In self-pollination the pollen lands on a stigma of the same plant. In cross-pollination the pollen reaches a stigma on another plant of the same kind.
+
+Pollination can go two ways, and the difference is where the pollen ends up.
+
+Imagine a bee visiting two flowers on one hibiscus shrub. The pollen she carries lands on a stigma of the same plant. If she then flies on to the next shrub, her pollen lands on a different plant.
+
+The first is self-pollination. The second is cross-pollination.
+
+This matters because a seed from cross-pollination has two parent plants, and a seed from self-pollination has only one. Later cards ask when each way wins.
+- e.g. A pea flower usually pollinates itself inside the closed bud, before any visitor arrives.
 - e.g. A fruit-bearing papaya plant may receive pollen from a plant several houses away.
-### Bees carry pollen while collecting food, and many kinds of bee do this work in India · *defined*
+### Bees · *defined*
+**In short:** Bees carry pollen from flower to flower while collecting food.
+
 **Definition:** A bee visits flowers to collect nectar and pollen as food. Pollen sticks to her hairy body and rubs off on the stigma of the next flower she visits.
 
-A worker bee is female. She comes to a flower for two foods. Nectar gives her sugar, and pollen gives her protein for the young in the nest. As she pushes into the flower, pollen catches in the branched hairs all over her body. She may visit 50 to 100 flowers on one trip, and she usually keeps to one kind of flower on that trip. So pollen from one mustard flower reaches another mustard flower. India has many kinds of bee. The rock bee builds a single big comb under a cliff or a water tank. The small Indian hive bee nests in hollows. Tiny stingless bees nest in walls.
+Now meet the carriers, starting with the most famous.
+
+A worker bee is female. She comes to a flower for two foods. Nectar gives her sugar, and pollen gives her protein for the young in the nest.
+
+As she pushes into the flower, pollen catches in the branched hairs all over her body. She may visit 50 to 100 flowers on one trip, and she usually keeps to one kind of flower on that trip. So pollen from one mustard flower reaches another mustard flower.
+
+India has many kinds of bee. The rock bee builds a single big comb under a cliff or a water tank. The small Indian hive bee nests in hollows. Tiny stingless bees nest in walls.
 - e.g. A brinjal or tomato flower holds pollen inside anthers with a small hole at the tip. A carpenter bee grips the flower and buzzes her flight muscles, and the pollen shakes out. Honeybees do not do this.
 - e.g. Cardamom growers in Kerala and Karnataka depend on honeybees. Coffee bushes set more berries when bees visit.
 - e.g. Sunflower, mustard, apple, litchi, coriander and onion grown for seed all give much more when bees come.
 - **Christian Konrad Sprengel, a schoolteacher in Germany, in 1793:** Sprengel watched flowers for years and wrote that their colours, scents and nectar exist to bring insects, who carry the pollen. His book was ignored for about sixty years, until Charles Darwin read it and tested the idea.
 - **Beekeepers and honey gatherers, such as the Kurumba people of the Nilgiris:** People who gather honey from rock bees have long known which trees flower when, and where the bees will go next. They read the forest's flowering as a calendar.
-### Birds, bats, moths, flies and beetles carry pollen too · *defined*
+### Birds, bats and flies · *defined*
+**In short:** Birds, bats, moths, flies and beetles carry pollen too.
+
 **Definition:** Any animal that moves from flower to flower and touches the anthers and stigmas can pollinate. Different animals visit different flowers.
 
-Watch a hibiscus or a coral tree in the morning. A sunbird, smaller than a sparrow, pushes a thin curved beak into the flower to drink nectar. Pollen dusts the bird's forehead and rides to the next flower. After dark, other carriers take over. Fruit bats visit the pale night-opening flowers of the kapok tree, the mahua tree and wild bananas. Hawk moths hover at jasmine. Many carriers are not pretty at all. Flies do much of the pollinating of mango trees. Tiny midges, each smaller than a mustard seed, pollinate the cocoa tree that gives us chocolate.
+Bees are not the only carriers.
+
+Watch a hibiscus or a coral tree in the morning. A sunbird, smaller than a sparrow, pushes a thin curved beak into the flower to drink nectar. Pollen dusts the bird's forehead and rides to the next flower.
+
+After dark, other carriers take over. Fruit bats visit the pale night-opening flowers of the kapok tree, the mahua tree and wild bananas. Hawk moths hover at jasmine.
+
+Many carriers are not pretty at all. Flies do much of the pollinating of mango trees. Tiny midges, each smaller than a mustard seed, pollinate the cocoa tree that gives us chocolate.
 - e.g. Flowers that birds visit are often red or orange and shaped like tubes, with plenty of thin nectar and little scent.
 - e.g. Flowers that bats visit often open at night, are pale, and have a strong, sour smell.
 - e.g. The flower of the elephant foot yam smells like rotting meat. The smell brings flies and beetles, who carry the pollen.
 - e.g. In Southeast Asia the durian fruit depends on a cave-living bat called the dawn bat. When people damaged the caves, durian growers noticed fewer fruits.
-### Wind and water carry pollen for plants that need no visitor · *defined*
+### Wind and water · *defined*
+**In short:** Some plants send pollen on the wind or on water, with no visitor needed.
+
 **Definition:** Wind-pollinated plants release large amounts of light, dry pollen into the air. Their flowers are small, with no bright petals, scent or nectar, and their stigmas are large and feathery to catch passing grains.
 
-Rice, wheat, maize, ragi, bamboo and every grass send their pollen out on the wind. Wind does not aim. Most grains land on soil, water or your shirt. So these plants make pollen in huge amounts. Their stigmas are long and feathery, like nets. They spend nothing on colour or nectar, because wind does not need to be invited. This matters for what we eat. Rice, wheat and maize together give people most of their grain, and none of them needs a bee. A few water plants send pollen by water.
+Some plants need no animal at all.
+
+Rice, wheat, maize, ragi, bamboo and every grass send their pollen out on the wind. Wind does not aim. Most grains land on soil, water or your shirt. So these plants make pollen in huge amounts.
+
+Their stigmas are long and feathery, like nets. They spend nothing on colour or nectar, because wind does not need to be invited.
+
+This matters for what we eat. Rice, wheat and maize together give people most of their grain, and none of them needs a bee. A few water plants send pollen by water.
 - e.g. Shake a flowering maize tassel over dark paper. A fine yellow dust falls. That is pollen for the silk threads below.
 - e.g. A coconut palm is pollinated both by wind and by insects.
 - e.g. Vallisneria, a water plant kept in aquariums, lets go of tiny pollen flowers under water. They float up and drift on the surface until they bump into a seed-making flower.
 - e.g. People whose noses and eyes react to pollen are usually reacting to wind pollen from grasses and trees, because that is the pollen in the air.
-### Can you tell a flower's visitor from the flower's shape and colour? Botanists disagree · *debated*
+### Flower shape and visitors · *debated*
+**In short:** A flower's shape hints at its visitor, but botanists disagree on how well.
+
 **Definition:** Many books teach that each kind of pollinator has a matching kind of flower. For example, red tubes are said to suit birds. Botanists call these matches pollination syndromes, and they disagree about how reliable the matches are.
 
-The last three cards gave a tidy picture. Blue and yellow flowers are for bees. Red tubes are for birds. Pale night flowers are for bats and moths. Dull flowers are for wind. The picture is useful, and it is not a rule. A honeybee sees blue and green light, and also ultraviolet, a light our eyes cannot see. She sees red poorly. Yet bees visit plenty of red flowers. Hibiscus looks like a bird flower, and bees and butterflies visit hibiscus all day. When botanists sit and count every visitor to a flower, they often find a crowd of different animals. So does the shape of a flower tell you who the main carrier is? Two careful studies gave two answers.
+The last three cards gave a tidy picture. Blue and yellow flowers are for bees. Red tubes are for birds. Pale night flowers are for bats and moths. Dull flowers are for wind.
+
+The picture is useful, and it is not a rule. A honeybee sees blue and green light, and also ultraviolet, a light our eyes cannot see. She sees red poorly. Yet bees visit plenty of red flowers.
+
+Hibiscus looks like a bird flower, and bees and butterflies visit hibiscus all day. When botanists count every visitor to a flower, they often find a crowd of different animals.
+
+So does the shape of a flower tell you who the main carrier is? Two careful studies gave two answers.
 - e.g. Sit by one flowering bush for 15 minutes and tally every kind of visitor. Most children count four or more kinds.
 - e.g. Some orchids give no nectar at all. Their flowers look and smell like a female insect, and male insects carry the pollen while trying to mate with the flower.
 - **Jeff Ollerton and his team, in 2009:** They checked the flowers of several hundred plant species in six places around the world. The classic matches predicted the most common visitor for only about one-third of them. They concluded that most flowers are open to many kinds of visitor.
 - **Víctor Rosas-Guerrero and his team in Mexico, in 2014:** They gathered the results of many studies that measured which visitor actually moved the most pollen. The flower's shape and colour predicted that best carrier well. A flower may have many visitors and still be shaped by the one who does the most work.
-### Many plants have ways to keep their own pollen from making their seeds · *defined*
+### Avoiding own pollen · *defined*
+**In short:** Many plants have ways to stop their own pollen making their seeds.
+
 **Definition:** Many plants avoid self-pollination. They keep stamens and carpels in separate flowers or on separate plants. Or they ripen the two at different times. Or the stigma stops the plant's own pollen.
 
-Now the pumpkin's two kinds of flower make sense. When pollen flowers and seed-making flowers are apart, a carrier must travel between them, and often brings pollen from another vine. Separate plants, as in papaya, make mixing certain. Plants with both parts in one flower have other ways. In many flowers the anthers and the stigma are ready at different times. In others the stigma can tell the plant's own pollen from a stranger's. Own pollen lands, and the stigma stops those grains from growing. Why would a plant go to this trouble? A seed made from two different parents carries a new mix of genes, so the seedlings differ from one another.
+Now the pumpkin's two kinds of flower make sense. When the pollen flowers and seed-making flowers are apart, a carrier must travel between them, and often brings pollen from another vine. Separate plants, as in papaya, make mixing certain.
+
+Plants with both parts in one flower have other ways. In many flowers the anthers and the stigma are ready at different times. In others the stigma can tell the plant's own pollen from a stranger's, and stops those grains from growing.
+
+Why go to this trouble? A seed made from two different parents carries a new mix of genes, the instructions each parent passes on. So the seedlings differ from one another.
 - e.g. In a custard apple flower the stigmas are ready first and the pollen is shed later. Growers often carry pollen by hand from an older flower to a younger one.
 - e.g. Cabbage and radish plants usually cannot set seed with their own pollen. The stigma recognises those grains and blocks them.
 - e.g. On a tall coconut palm, the pollen flowers of a bunch usually finish before the buttons of the same bunch are ready.
 - **Charles Darwin, in 'The Effects of Cross and Self Fertilisation in the Vegetable Kingdom', 1876:** Darwin grew pairs of plants side by side for years, one from self-pollinated seed and one from cross-pollinated seed. In most of his species the crossed plants grew taller and gave more seed. He concluded that plants gain from mixing.
-### Yet peas, groundnut and rice mostly use their own pollen. Is mixing better, or is certainty better? · *debated*
+### Mixing or certainty · *debated*
+**In short:** Mixing gives varied seedlings. Using your own pollen gives certainty.
+
 **Definition:** Self-pollination gives a plant seeds without any partner or carrier. Cross-pollination gives more varied seedlings. Scientists still argue about when each way wins.
 
-If mixing were always better, every plant would mix. Many do not. A pea flower pollinates itself in the bud. So does a groundnut flower, who then pushes the young fruit down into the soil. Rice and wheat mostly use their own pollen. These plants never fail for want of a bee or a partner. That is a real advantage for a plant growing alone on new ground. The cost is that the seedlings are nearly alike, so one disease that harms one may harm all. There is a deeper puzzle underneath. Mixing is costly, and nobody has fully explained why so much of life does it.
+Mixing sounds like the winner. But if mixing were always better, every plant would mix. Many do not.
+
+A pea flower uses its own pollen in the bud. So does a groundnut flower, which then pushes the young fruit down into the soil. Rice and wheat mostly use their own pollen.
+
+These plants never fail for want of a bee or a partner. That is a real advantage for a plant growing alone on new ground. The cost is that the seedlings are nearly alike, so one disease that harms one may harm all.
+
+There is a deeper puzzle underneath. Mixing is costly, and nobody has fully explained why so much of life does it.
 - e.g. Gregor Mendel chose peas for his famous experiments in the 1850s and 1860s because peas pollinate themselves, so each line stays the same year after year.
 - e.g. A violet makes two kinds of flower on one plant: open ones that insects visit, and small closed ones near the soil that pollinate themselves. The plant keeps both options.
 - **Herbert Baker, a botanist, in 1955:** Baker noticed that plants found on far islands are very often able to pollinate themselves. One seed that arrives alone can start a whole population. He argued that certainty matters most to a plant who travels.
 - **G. Ledyard Stebbins, a plant scientist, in 1957:** Stebbins argued that self-pollination helps for a while and then traps the plant. With little variety, a line of plants that pollinate themselves cannot keep up when diseases and weather change, and tends to die out sooner. Picture a field of 1,000 plants that are nearly copies of each other. One new disease that kills one of them can kill all 1,000.
 - **Leigh Van Valen in 1973 and William Hamilton in the 1980s:** They proposed that living beings mix their genes mainly to stay ahead of germs and parasites, which change quickly. A new mix in each child is a lock the old keys do not fit. This idea has support from snails and worms, and has not been proved for plants in general.
-### After landing, a pollen grain grows a tube down the style to an ovule · *defined*
+### The pollen tube · *defined*
+**In short:** A pollen grain grows a thin tube down the style to an ovule.
+
 **Definition:** A pollen grain that lands on a matching stigma takes in water and grows a thin tube. The tube grows down through the style into the ovary and enters an ovule. The male cells travel down inside the tube.
 
-A pollen grain has no legs or tail, and the egg cell is deep inside the ovary. So how do the two meet? The grain grows. On the stigma the grain drinks sugary liquid and swells. Then a thin tube pushes out through a weak spot in the coat. The tube grows down between the cells of the style, fed by the style on the way. The two male cells ride inside, near the tip. In a hibiscus the tube must grow about 5 centimetres, which is about five hundred times the width of the grain. The ovule gives off chemical signals, and the tip of the tube steers towards them.
+A pollen grain has landed on a stigma. The egg cell is deep inside the ovary, and the grain has no legs or tail. So how do the two meet?
+
+The grain grows. On the stigma it drinks sugary liquid and swells. Then a thin tube pushes out through a weak spot in the coat. The tube grows down between the cells of the style, fed by the style on the way. The two male cells ride inside, near the tip.
+
+In a hibiscus the tube must grow about 5 centimetres, which is about five hundred times the width of the grain. The ovule gives off chemical signals, and the tip of the tube steers towards them.
 - e.g. In maize the tube grows down the whole silk thread, which can be 20 centimetres long, in about a day.
 - e.g. Pollen dropped into weak sugar water will often start growing tubes within an hour. With a school microscope you can watch them lengthen.
 - e.g. A stigma often receives far more grains than there are ovules, so the tubes are in a race.
 - **Giovanni Battista Amici, an Italian maker of microscopes, in 1823:** Amici was testing a new microscope on a small garden flower when he saw a pollen grain put out a tube. Until then nobody knew how anything from the pollen got inside the ovary. Many thought only a vapour or a spirit passed down.
 - **Tetsuya Higashiyama and his team in Japan, in 2009:** They found small molecules made by two cells beside the egg cell that draw the pollen tube to the ovule. They named the molecules LUREs. How the tube finds the way for the rest of the journey is only partly known.
-### Fertilisation: one male cell joins the egg cell, and the second starts the seed's food store · *defined*
-**Definition:** Fertilisation is the joining of a male cell with an egg cell to make the first cell of a new plant. In flowering plants a second male cell joins another cell in the ovule, and that starts the food store of the seed, called the endosperm.
+### Fertilisation · *defined*
+**In short:** A male cell joins the egg cell, and a new plant begins as one cell.
 
-The tube reaches the ovule, and its tip opens. One male cell joins the egg cell. The joined cell now holds instructions from two parents. This is the first cell of a new plant, and the joining is called fertilisation. The joined cell divides again and again and becomes the embryo, the baby plant inside a seed. Flowering plants do something more. The second male cell joins a different large cell in the ovule. That joined cell grows into a store of food for the embryo. So two joinings happen in each ovule. Plants make the food store only when an embryo has begun.
-- e.g. The white part of a rice grain is mostly this food store. The embryo is the tiny piece at one end, which is polished off to make white rice.
+**Definition:** Fertilisation is the joining of a male cell with an egg cell to make the first cell of a new plant.
+
+The tube has done its job, and now the two cells meet.
+
+The tube reaches the ovule, and its tip opens. One male cell joins the egg cell. The joined cell now holds instructions from two parents. Botanists call this joining fertilisation.
+
+The joined cell divides again and again. It becomes the embryo, the baby plant inside a seed.
+- e.g. In a rice grain the embryo is the tiny piece at one end, which is polished off to make white rice.
+### The seed's food store · *defined*
+**In short:** A second joining makes the food store the baby plant will live on.
+
+**Definition:** In flowering plants a second male cell joins another cell in the ovule, and that starts the food store of the seed, called the endosperm.
+
+Fertilisation brings a second joining in flowering plants.
+
+The tube carries two male cells, not one. The first joined the egg cell. The second joins a different large cell in the ovule, and that cell grows into food for the embryo. So two joinings happen in each ovule.
+
+Plants make this store only when an embryo has begun. Its name is endosperm.
+- e.g. The white part of a rice grain is mostly this food store.
 - e.g. Coconut water and the white coconut flesh are both the food store of one very large seed.
 - e.g. In a groundnut or a bean, the baby plant uses up the food store early and keeps the food in two thick seed leaves. That is why a groundnut splits into two halves.
-### The ovule becomes the seed and the ovary becomes the fruit · *defined*
-**Definition:** After fertilisation each ovule grows into a seed. The ovary around the ovules grows into the fruit. To a botanist, a fruit is whatever grew from the ovary of a flower and holds the seeds.
+### The seed · *defined*
+**In short:** Each fertilised ovule grows into a seed.
 
-Once ovules are fertilised, the flower changes fast. The petals and stamens have done their work, and they wilt and fall. Each fertilised ovule becomes a seed, with an embryo, a food store and a coat. The growing seeds send out chemical signals, and the ovary wall around them swells. The ovary becomes the fruit. So a fruit is a ripened ovary. By this meaning a tomato, a brinjal, a bhindi, a cucumber, a chilli and a pumpkin are all fruits. Each seed needed a pollen grain of their own. A pumpkin with 300 seeds received at least 300 pollen grains that finished the journey.
+**Definition:** After fertilisation each ovule grows into a seed, with an embryo, a food store and a coat.
+
+After fertilisation, the flower changes fast.
+
+The petals and stamens have done their work, and they wilt and fall. Each fertilised ovule keeps growing. Inside are the embryo and its food store, and a tough coat forms around them.
+
+Now it is a seed. Each seed needed a pollen grain of their own.
+- e.g. A pumpkin with 300 seeds received at least 300 pollen grains that finished the journey.
+### The fruit · *defined*
+**In short:** The ovary around the seeds swells and becomes the fruit.
+
+**Definition:** The ovary around the ovules grows into the fruit. To a botanist, a fruit is whatever grew from the ovary of a flower and holds the seeds.
+
+Now look at what surrounds the seeds.
+
+The growing seeds send out chemical signals, and the ovary wall around them swells. So a fruit is a ripened ovary.
+
+By this meaning a tomato, a brinjal, a bhindi, a cucumber, a chilli and a pumpkin are all fruits. Cooks and vegetable sellers sort them differently, because they ask a different question.
 - e.g. On a young bhindi you can still find the dried petals stuck at the tip and the sepals at the base.
 - e.g. A cucumber that is fat at one end and thin at the other often had ovules fertilised at one end only. The ovary swelled only where seeds were growing.
 - e.g. A jackfruit is not one fruit. Hundreds of small flowers on one stalk each make a fruit, and these join into one. Each bulb you eat came from one flower.
 - e.g. In a cashew, the juicy 'cashew apple' is the swollen stalk. The true fruit is the grey kidney-shaped shell below, with the cashew seed inside.
 - **Cooks and vegetable sellers:** In the kitchen a fruit is sweet and eaten raw, and a vegetable is cooked with salt. By that sorting a tomato is a vegetable. Both ways of sorting are useful. They answer different questions: where did this grow from, and how do we eat it?
-### Some fruits grow with no fertilisation, which is why a banana has no seeds · *defined*
+### Seedless fruit · *defined*
+**In short:** Some fruits swell with no fertilisation, so they have no seeds.
+
 **Definition:** Some plants can swell the ovary into a fruit without any ovule being fertilised. The fruit then has no seeds. Botanists call this parthenocarpy.
 
-Cut a banana across and look at the centre. You see tiny black specks. These are ovules that were never fertilised and never became seeds. The banana plant swelled the ovary anyway. Wild bananas are different. Their fruits are packed with hard seeds the size of peppercorns, and there is little flesh to eat. Long ago, people in Southeast Asia and New Guinea found plants whose fruits swelled without seeds, and kept them. A seedless plant cannot be grown from seed. So how are banana plants made? From pieces of the parent plant. That is another way of making new plants, without flowers at all.
+Usually the growing seeds start the swelling, so no seeds means no fruit. Some plants break that rule.
+
+Cut a banana across and look at the centre. You see tiny black specks. These are ovules that were never fertilised and never became seeds. The banana plant swelled the ovary anyway.
+
+Wild bananas are different. Their fruits are packed with hard seeds the size of peppercorns, and there is little flesh to eat. Long ago, people in Southeast Asia and New Guinea found plants whose fruits swelled without seeds, and kept them.
+
+A seedless plant cannot be grown from seed. So how are banana plants made? From pieces of the parent plant. That is another way of making new plants, without flowers at all.
 - e.g. Seedless grapes and seedless watermelons are grown for the same reason: people prefer to eat them.
 - e.g. Pineapples are seedless when no pollen reaches them. Where hummingbirds pollinate pineapple flowers, the fruits fill with hard seeds.
 - e.g. Growers of some cucumbers for greenhouses choose kinds that swell without pollination, because no bees fly inside.
-### A fig tree and the fig wasp need each other completely · *defined*
+### Figs and fig wasps · *defined*
+**In short:** A fig tree and its wasp each need the other to make young.
+
 **Definition:** A fig is a hollow stalk lined on the inside with hundreds of tiny flowers. Fig trees, including the banyan and the peepal, are pollinated by tiny wasps who live part of their lives inside the figs.
 
-A banyan or a peepal tree never seems to flower. The flowers are hidden. Each small fig is a hollow ball, and the flowers line the inside wall. One small hole at the end is the only way in. A female fig wasp, about 2 millimetres long, squeezes in through the hole carrying pollen from the fig where she was born. Inside, she pollinates the flowers and lays her eggs in some of them. Her young grow up inside the fig. The new females collect pollen and fly off to find another fig. Each kind of fig tree usually has a wasp of their own kind. Neither can have young without the other.
+Fruit usually follows a flower you can see. A banyan or a peepal tree never seems to flower, yet it makes fruit.
+
+The flowers are hidden. Each small fig is a hollow ball, and the flowers line the inside wall. One small hole at the end is the only way in.
+
+A female fig wasp, about 2 millimetres long, squeezes in through the hole carrying pollen from the fig where she was born. Inside, she pollinates the flowers and lays her eggs in some of them. Her young grow up inside the fig. The new females collect pollen and fly off to find another fig.
+
+Each kind of fig tree usually has a wasp of their own kind. Neither can have young without the other.
 - e.g. A banyan in fruit feeds mynas, barbets, koels, bats, monkeys and squirrels. All of that food depends on a wasp most people have never seen.
 - e.g. A fig tree planted far from others of the same kind, where the right wasp does not live, makes figs that never ripen with good seeds.
 - **Theophrastus, a Greek student of plants, in his 'Enquiry into Plants', about 300 BCE:** Theophrastus described how fig growers hung branches of wild figs in their orchards. Small insects came out of the wild figs, and the garden figs then ripened. Growers knew that it worked. The reason was understood more than two thousand years later.
-### In plants, 'male' and 'female' are not two fixed boxes · *defined*
+### Male and female plants · *defined*
+**In short:** 'Male' and 'female' name what a flower does this year, not always the whole plant.
+
 **Definition:** A plant may make pollen, or ovules, or both. Some plants do different things on different branches or in different years. So the words male and female describe what a flower is doing, and often do not describe the whole plant.
 
-We borrowed the words male and female from animals such as cows and hens. Plants do not fit them neatly. A hibiscus flower is both at once. A pumpkin vine is both, in separate flowers, and usually opens pollen flowers for a week or two before the first seed-making flower. Papaya comes in three kinds. A papaya plant that has borne only pollen flowers sometimes surprises a grower with a few fruits when the season changes. Some plants change with age and size. So when someone points at a tree and says 'that is a male tree', it is worth asking what the tree is doing this year.
+Now the words 'male' and 'female' need a second look.
+
+We borrowed them from animals such as cows and hens. Plants do not fit them neatly. A hibiscus flower is both at once. A pumpkin vine is both, in separate flowers, and usually opens pollen flowers for a week or two before the first seed-making flower.
+
+Papaya comes in three kinds. A papaya plant that has borne only pollen flowers sometimes surprises a grower with a few fruits when the season changes. Some plants change with age and size.
+
+So when someone points at a tree and says 'that is a male tree', it is worth asking what the tree is doing this year.
 - e.g. Cobra lilies, which grow in the Western Ghats and the Himalaya, often make only pollen when the plant is small. When the plant has grown big and stored more food, the same plant makes seeds.
 - e.g. On one maize plant the top flowers give pollen and the side flowers make grain.
 - e.g. Count the flowers on a pumpkin vine in a dry month. You will usually find many pollen flowers for each one with a baby pumpkin under the petals. Making a pumpkin costs the vine far more than making pollen.
 - **Eric Charnov and other biologists, from the 1970s:** They treat making pollen and making seeds as two ways a plant can spend food, and they ask how much the plant spends on each. A small plant spends on pollen, which is cheap. A big plant can afford fruit. The sums fit what cobra lilies do.
 - **Carl Linnaeus, the Swedish botanist, in 1735:** Linnaeus sorted all plants by counting their stamens and carpels, and described flowers as husbands and wives. His system made plants easy to name. Later botanists dropped the system, and many pointed out that it pushed human marriage customs onto plants.
-### People pollinate by hand: vanilla, pumpkins and new crop varieties · *defined*
+### Hand pollination · *defined*
+**In short:** People can do a carrier's job by moving pollen by hand.
+
 **Definition:** Hand pollination means a person moves pollen from an anther to a stigma. Growers do this where the natural carrier is missing, and plant breeders do this to choose both parents of a seed.
 
-Vanilla is an orchid from Mexico, where native bees pollinate the flowers. Taken to other countries, vanilla vines flowered for years and gave no pods. In 1841, on the island of Réunion, a boy of twelve named Edmond Albius found the way. He was enslaved. With a thin stick he lifted the small flap between the anther and the stigma and pressed them together with his thumb. Each flower opens for one morning only. Nearly every vanilla pod in the world, including those grown in Kerala and Karnataka, is still pollinated by hand in this way. Plant breeders use the same skill to choose both parents of a new variety.
+People can do the carrier's job. Vanilla shows how.
+
+Vanilla is an orchid from Mexico, where native bees pollinate the flowers. Taken to other countries, vanilla vines flowered for years and gave no pods.
+
+In 1841, on the island of Réunion, a boy of twelve named Edmond Albius found the way. He was enslaved. With a thin stick he lifted the small flap between the anther and the stigma and pressed them together with his thumb. Each flower opens for one morning only.
+
+Nearly every vanilla pod in the world, including those grown in Kerala and Karnataka, is still pollinated by hand in this way. The examples show the same skill in the hands of breeders.
 - e.g. A terrace gardener picks a pumpkin's pollen flower at dawn, peels back the petals, and dabs the pollen onto the stigma of a seed-making flower.
 - e.g. E. K. Janaki Ammal was a botanist born in Thalassery in Kerala in 1897. In the 1930s she crossed sugarcanes by hand at Coimbatore, to breed canes suited to Indian fields.
 - e.g. In 1970 C. T. Patel in Gujarat released a hybrid cotton whose seed is made by hand, flower by flower.
 - e.g. Date growers have dusted seed-making date flowers with pollen flowers for at least 2,500 years.
 - **Apple and pear growers in parts of Sichuan in China, since the 1980s:** After heavy spraying killed most wild bees there, people began pollinating orchard blossoms by hand with brushes. Some see this as proof that people can replace pollinators. Others see it as a warning, because one person can do only a few trees a day, and a bee colony visits millions of flowers.
-### Flowering all together: the kurinji that blooms once in 12 years · *idea*
+### Mass flowering · *idea*
+**In short:** Some plants wait many years, then all flower together.
+
 **Definition:** Some plants of one kind all flower in the same season after waiting many years. Botanists call this mass flowering. How the plants keep count of the years is not known.
 
-A flower that opens alone, when no other plant of the same kind is flowering, has no partner to trade pollen with. So timing matters as much as parts. The neelakurinji, a shrub of the Nilgiris and the hills near Munnar, takes timing to an extreme. The plants grow for about 12 years without flowering. Then whole hillsides turn blue together, as in 2006 and 2018. Bees crowd in, seeds set, and the old plants die. One idea is that so many seeds at once are more than seed-eating animals can finish. Another is that crowds of flowers draw crowds of bees. Nobody knows how a plant counts 12 years.
+Pollination also depends on timing. A flower that opens alone, when no other plant of the same kind is flowering, has no partner to trade pollen with.
+
+The neelakurinji, a shrub of the Nilgiris and the hills near Munnar, takes timing to an extreme. The plants grow for about 12 years without flowering. Then whole hillsides turn blue together, as in 2006 and 2018. Bees crowd in, seeds set, and the old plants die.
+
+One idea is that so many seeds at once are more than seed-eating animals can finish. Another is that crowds of flowers draw crowds of bees. Nobody knows how a plant counts 12 years.
 - e.g. The Muthuvan people of the hills near Munnar are said to have counted a person's age by the number of kurinji flowerings they had seen.
 - e.g. A bamboo of Mizoram flowers together about every 48 years. The flood of seed is followed by a rise in the number of rats, and people there call the event mautam.
 - e.g. Mango trees in one district flower within the same few weeks each year, set off by cool, dry weather.
 - **Daniel Janzen, an ecologist, in 1976:** Janzen argued that mass flowering after long gaps starves the seed-eaters in between and then overwhelms them. Plants that flowered out of step lost all their seeds, so only the well-timed lines remained.
 - **Botanists who study wind and insect pollination:** They point out that flowering together also raises the share of flowers that receive pollen. Both effects may work at once. Neither explains the clock inside the plant.
-### Does a flower choose? Stigmas sort pollen, and flowers respond to visitors · *debated*
+### Does a flower choose · *debated*
+**In short:** A stigma lets some pollen grow and stops other pollen. Is that choosing?
+
 **Definition:** A stigma lets some pollen grains grow and stops others. Flowers also change what they do when visitors come. Whether to call this choosing is argued among scientists.
 
-Plants sense, decide and remember. A flower shows this clearly. The stigma tests each pollen grain by the molecules on the grain's coat. Pollen from a different kind of plant is refused. In many plants, the plant's own pollen is refused too. Among the grains that are accepted, the style feeds some tubes better than others. Flowers also react to their visitors. Many flowers change colour after pollination, and bees learn to skip them. Some scientists call all this an automatic chemical response and say that 'choosing' is the wrong word. The same argument is made about animals, and about us.
+We end where we began, with the red pads of a hibiscus. They do more than catch pollen.
+
+Plants sense, decide and remember. A flower shows this clearly. The stigma tests each pollen grain by the molecules on the grain's coat. Pollen from a different kind of plant is refused. In many plants, the plant's own pollen is refused too. Among the grains that are accepted, the style feeds some tubes better than others.
+
+Flowers also react to their visitors. Many flowers change colour after pollination, and bees learn to skip them.
+
+Some scientists call all this an automatic chemical response and say that 'choosing' is the wrong word. The same argument is made about animals, and about us.
 - e.g. A lantana flower head has yellow flowers in the middle and pink or orange ones outside. The yellow ones are fresh. Each flower changes colour after about a day, and butterflies go to the yellow.
 - e.g. In 2019 a team led by Lilach Hadany in Israel played the sound of a flying bee to evening primrose flowers. Within three minutes the flowers' nectar became sweeter. Other scientists want to see the result repeated.
 - **Monica Gagliano, Anthony Trewavas and other scientists who study plant behaviour:** A flower takes in information, weighs it and acts differently depending on what was found. That is what deciding means in any living being. A brain is one way of doing it, and plants have others.

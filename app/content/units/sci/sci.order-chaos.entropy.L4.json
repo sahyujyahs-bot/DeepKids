@@ -23,10 +23,11 @@
  ],
  "explanations": [
   {
-   "concept": "Many everyday changes run in one direction only",
+   "term": "One-way changes",
+   "concept": "Many everyday changes go one way and never go back by themselves.",
    "status": "defined",
    "definition": "A change that happens by itself in one direction, and never by itself in the other, is called irreversible.",
-   "description": "Drop a spoon of sugar into water and it spreads through the whole tumbler. It never gathers back into a heap. A hot dosa left on a plate cools to the temperature of the room. A cold dosa never heats itself up by cooling the room. An egg breaks, and broken eggs do not mend. Smoke from an agarbatti spreads through a room and never returns to the stick. None of these needs anyone to push it. Each goes one way by itself, and going back the other way would need a great deal of work from outside, if it can be done at all.",
+   "description": "Let us begin with things you have seen many times.\n\nDrop a spoon of sugar into water and it spreads through the whole tumbler. It never gathers back into a heap. A hot dosa left on a plate cools to the temperature of the room. A cold dosa never heats itself up by cooling the room.\n\nAn egg breaks, and broken eggs do not mend. Smoke from an agarbatti spreads through a room and never returns to the stick. None of these needs anyone to push it.\n\nScience has a name for such changes: irreversible. Going back the other way would need a great deal of work from outside, if it can be done at all. This lesson asks why.",
    "examples": [
     "A drop of ink in a bucket of still water spreads out over a few hours, even if nobody stirs.",
     "A cycle left in the rain rusts. The rust does not turn back into shiny steel by itself.",
@@ -38,10 +39,11 @@
    "context": "This card collects the one-way changes of daily life that the lesson sets out to explain."
   },
   {
-   "concept": "Yet the rules for single molecules work equally well backwards",
+   "term": "Two-way molecules",
+   "concept": "The rules for single molecules work the same forwards and backwards.",
    "status": "defined",
    "definition": "The laws that describe how two particles move and collide are reversible: if a motion is allowed, the same motion run backwards is allowed too.",
-   "description": "Everything is made of very tiny particles called molecules, which are always moving. Film two carrom coins as they hit each other and bounce apart. Play the film backwards. The two coins come together, hit, and bounce apart again. Nothing looks wrong. You cannot tell which way the film is running. The rules for two colliding molecules are like that. So here is the puzzle. A cup of tea is nothing but molecules. Each bump between two of them could run either way. How can billions of two-way bumps add up to a one-way change?",
+   "description": "So why do things go one way? Start with what everything is made of.\n\nEverything is made of very tiny particles called molecules, which are always moving. Film two carrom coins as they hit each other and bounce apart. Play the film backwards. The two coins come together, hit, and bounce apart again. Nothing looks wrong.\n\nThe rules for two colliding molecules are like that. Scientists call such rules reversible. You cannot tell which way the film is running.\n\nHere is the puzzle. A cup of tea is nothing but molecules. Each bump between two of them could run either way. How can billions of two-way bumps add up to a one-way change?",
    "examples": [
     "A film of the planets going round the Sun looks just as sensible run backwards. The planets would simply go round the other way.",
     "A film of one molecule of milk bouncing among molecules of tea looks the same in both directions. Only the film of the whole cup looks wrong backwards.",
@@ -61,12 +63,13 @@
    "context": "This card states the puzzle exactly: two-way rules for molecules, one-way behaviour for cups of tea."
   },
   {
-   "concept": "Count the arrangements: mixed rows are far more common than neat ones",
+   "term": "Counting arrangements",
+   "concept": "Mixed rows of coins are more common than neat rows, because there are more of them.",
    "status": "defined",
    "definition": "An arrangement is one exact way of setting out a group of things. For a row of coins, there are many more arrangements with about half heads than with all heads.",
-   "description": "Take four coins in a row. Each can show heads or tails, so there are 2 times 2 times 2 times 2, which is 16, different rows. Only one of the 16 is all heads. Only one is all tails. Four rows have three heads, four have one head, and six have two heads and two tails. So if someone hands you a row picked by chance, 'half and half' is six times as likely as 'all heads'. Nothing prefers a mixed row. There are simply more of them. With six coins there are 64 rows, and 20 of them are exactly half and half.",
+   "description": "To solve the puzzle we need to count. Start small, with coins.\n\nTake four coins in a row. Each can show heads or tails, so there are 2 times 2 times 2 times 2, which is 16, different rows. We will call each different row an arrangement.\n\nOnly one of the 16 is all heads. Only one is all tails. Four rows have three heads, four have one head, and six have two heads and two tails.\n\nSo if someone hands you a row picked by chance, 'half and half' is six times as likely as 'all heads'. Nothing prefers a mixed row. There are simply more of them. With six coins there are 64 rows, and 20 of them are exactly half and half.",
    "examples": [
-    "Write out all 16 rows for four coins: HHHH, HHHT, HHTH and so on. Sort them by the number of heads and count each pile: 1, 4, 6, 4, 1.",
+    "Write out all 16 rows for four coins: HHHH, HHHT, HHTH and the rest. Sort them by the number of heads and count each pile: 1, 4, 6, 4, 1.",
     "With ten coins there are 1,024 rows. Just 1 is all heads, and 252 are exactly five heads and five tails.",
     "Rows with 4, 5 or 6 heads out of ten make up 672 of the 1,024. Two out of every three rows are 'about half'."
    ],
@@ -76,10 +79,11 @@
    "context": "This card does the counting that the whole idea of entropy rests on."
   },
   {
-   "concept": "With many things, the neat arrangements become so rare that you would never meet one",
+   "term": "Very large numbers",
+   "concept": "With many things, neat arrangements are so rare that you would never see one.",
    "status": "defined",
    "definition": "As the number of things grows, the share of arrangements that look 'mixed' grows towards the whole, and the share that look 'neat' shrinks towards nothing.",
-   "description": "With ten coins, all heads is 1 row in about a thousand. With twenty coins it is 1 in about ten lakh. With a hundred coins it is 1 in a number written as 1 followed by 30 zeros. If you shook a hundred coins once every second, you could go on for the whole age of the universe and still have almost no chance of seeing all heads once. Now think of a real thing. One drop of water has more than a thousand billion billion molecules. For numbers like that, 'very unlikely' turns into 'will never be seen'.",
+   "description": "Four coins are easy. Now let the number of coins grow.\n\nWith ten coins, all heads is 1 row in about a thousand. With twenty coins it is 1 in about ten lakh. With a hundred coins it is 1 in a number written as 1 followed by 30 zeros.\n\nShake a hundred coins once every second for the whole age of the universe. You would still have almost no chance of seeing all heads once.\n\nNow think of a real thing. One drop of water has more than a thousand billion billion molecules. For numbers like that, 'very unlikely' turns into 'will never be seen'.",
    "examples": [
     "A pack of 52 playing cards can be put in order in about 8 followed by 67 zeros of ways. A well-shuffled pack is almost certainly in an order that no pack has ever been in before.",
     "The universe is about 4 followed by 17 zeros of seconds old. That is nowhere near enough shakes for a hundred coins.",
@@ -91,10 +95,11 @@
    "context": "This card shows what happens to the counting when the numbers get as big as the numbers of molecules."
   },
   {
-   "concept": "How you count depends on whether the things can be told apart: Satyendra Nath Bose's discovery",
+   "term": "Counting identical things",
+   "concept": "If two things cannot be told apart, swapping them is not a new arrangement.",
    "status": "defined",
    "definition": "If two particles are truly identical, swapping them does not give a new arrangement. Counting arrangements for identical particles gives different answers from counting them for things that can be told apart.",
-   "description": "With two coins we counted four rows: HH, HT, TH and TT. That is right if you can tell the coins apart, so that 'first heads, second tails' differs from 'first tails, second heads'. In 1924 Satyendra Nath Bose, a physicist at Dhaka University, was working on particles of light. He counted them as if two particles that had been swapped were still the very same arrangement. That gives three cases and not four. His new counting gave exactly the measured glow of hot bodies, which older counting could not. By most accounts a journal turned his paper down or never replied. He posted it to Albert Einstein, who translated it into German himself and had it published.",
+   "description": "Counting needs care about one more thing: can the things be told apart?\n\nWith two coins we counted four rows: HH, HT, TH and TT. That is right if you can tell the coins apart, so that 'first heads, second tails' differs from 'first tails, second heads'.\n\nIn 1924 Satyendra Nath Bose, a physicist at Dhaka University, was working on particles of light. He counted two swapped particles as the very same arrangement. That gives three cases and not four.\n\nHis new counting gave exactly the measured glow of hot bodies, which older counting could not. By most accounts a journal turned his paper down or never replied. He posted it to Albert Einstein, who translated it into German himself and had it published.",
    "examples": [
     "A whole family of particles is now named 'bosons' after Bose.",
     "The lesson is wider than light. Entropy depends on what counts as 'the same arrangement', and that depends on what can be told apart."
@@ -105,10 +110,11 @@
    "context": "This card shows that even counting has to be done with care, and credits an Indian physicist."
   },
   {
-   "concept": "Entropy is a number for how many hidden arrangements look the same from outside",
+   "term": "Entropy",
+   "concept": "Entropy counts how many hidden arrangements look the same from outside.",
    "status": "defined",
    "definition": "The entropy of a thing is a measure of the number of different arrangements of its particles that would all look the same to us. More arrangements means higher entropy.",
-   "description": "From outside, a tumbler of water looks like one thing in one state. Inside, its molecules could be arranged in a gigantic number of ways and it would look exactly the same. Entropy is the measure of that hidden number. Ludwig Boltzmann worked this out in Vienna in 1877. When he did, many leading scientists doubted that atoms and molecules existed at all, and they attacked his work. He died in 1906, shortly before new experiments settled the matter in his favour. The formula that ties entropy to the number of arrangements, in the form Max Planck later gave it, is carved on his gravestone. The word itself had been invented in 1865 by Rudolf Clausius.",
+   "description": "Now we can name the idea that the counting leads to.\n\nFrom outside, a tumbler of water looks like one thing in one state. Inside, its molecules could be arranged in a gigantic number of ways and it would look exactly the same. Entropy is the measure of that hidden number.\n\nLudwig Boltzmann worked this out in Vienna in 1877. Many leading scientists then doubted that atoms and molecules existed at all, and they attacked his work.\n\nHe died in 1906, shortly before new experiments settled the matter in his favour. The formula that ties entropy to the number of arrangements, in the form Max Planck later gave it, is carved on his gravestone. The word itself had been invented in 1865 by Rudolf Clausius.",
    "examples": [
     "'All heads' is a low-entropy state of a row of coins: one arrangement fits the description. 'About half heads' is a high-entropy state: very many arrangements fit.",
     "Ice has lower entropy than the same water melted. In ice each molecule is held in place. In liquid water the molecules can be in far more positions.",
@@ -132,10 +138,11 @@
    "context": "This card finally says what entropy is, using the counting from the earlier cards."
   },
   {
-   "concept": "Mixing happens by itself because 'mixed' covers almost all the arrangements",
+   "term": "Why mixing happens",
+   "concept": "Things mix by themselves because almost every arrangement is a mixed one.",
    "status": "defined",
    "definition": "When two things are free to mix, they end up mixed because nearly all possible arrangements of their particles are mixed ones. Unmixing by chance is not forbidden. It is too unlikely ever to be seen.",
-   "description": "Put a drop of ink in still water. The molecules are knocked about in every direction, with no aim. After each knock, the ink molecules are in a new arrangement. Almost every possible arrangement has the ink spread evenly through the water. Hardly any has all the ink in one corner. So as the arrangements keep changing, the ink is nearly certain to be found spread out. No force pulls the ink apart. To get the ink back, you must do work from outside: boil off the water and catch it, for example. That takes fuel, and it heats the kitchen.",
+   "description": "Now let us use entropy on something you can watch: ink in water.\n\nPut a drop of ink in still water. The molecules are knocked about in every direction, with no aim. After each knock, the ink molecules are in a new arrangement. Almost every possible arrangement has the ink spread evenly through the water. Hardly any has all the ink in one corner.\n\nSo as the arrangements keep changing, the ink is nearly certain to be found spread out. No force pulls the ink apart.\n\nTo get the ink back, you must do work from outside: boil off the water and catch it, for example. That takes fuel, and it heats the kitchen.",
    "examples": [
     "For 10 ink molecules, the chance that all are in the left half of the tumbler at one moment is 1 in 1,024. For 100 it is 1 in a number written as 1 followed by 30 zeros. A drop has far more than 100.",
     "Getting salt back out of sea water takes work. Chennai's plants at Minjur and Nemmeli turn sea water into drinking water, and they use a few units of electricity for every 1,000 litres. Reverse-osmosis plants are often quoted at about 2 to 4.",
@@ -147,10 +154,11 @@
    "context": "This card applies the counting to the board point: mixing is easy, unmixing is hard."
   },
   {
-   "concept": "Heat spreads from hot to cold for the same reason",
+   "term": "Heat flow",
+   "concept": "Heat moves from hot to cold because there are more ways to share energy than to keep it.",
    "status": "defined",
    "definition": "Heat passes by itself from a hotter thing to a colder thing, and never by itself the other way. This is because there are far more ways to share the energy among all the molecules than to keep it in a few.",
-   "description": "In hot tea the molecules jiggle fast. In the cooler air around the tumbler they move more slowly. Where the two meet, fast molecules knock into slow ones and pass on some of their motion. Could the knocks go the other way, so that the tea got hotter and the room colder? Each single knock could. But there are overwhelmingly more ways for the energy to be shared among all the molecules of the tea and the room than to be crowded into the tea. So the tea cools. Rudolf Clausius stated this as a law in 1850. Energy is a word for a number that stays the same through every change, and science has no final answer to what energy is.",
+   "description": "Cooling is the same kind of event as mixing. One word first: energy is a word for a number that stays the same through every change. Science has no final answer to what energy is.\n\nIn hot tea the molecules jiggle fast. In the cooler air around the tumbler they move more slowly. Where the two meet, fast molecules knock into slow ones and pass on some of their motion.\n\nCould the knocks go the other way, so that the tea got hotter and the room colder? Each single knock could. But far more ways exist to share the energy among the molecules of the tea and the room than to crowd it into the tea. So the tea cools.\n\nRudolf Clausius stated this as a law in 1850.",
    "examples": [
     "A steel spoon left in hot sambar gets hot all the way up its handle. The fast jiggling passes from particle to particle along the steel.",
     "Ice in buttermilk melts because heat flows from the drink into the ice. 'Cold' does not flow out of the ice.",
@@ -162,10 +170,11 @@
    "context": "This card shows that cooling is the same kind of event as mixing: energy spreading among more molecules."
   },
   {
-   "concept": "The second law: total entropy does not go down, and this is a law of overwhelming chance",
+   "term": "The second law",
+   "concept": "Total entropy does not go down, because a fall is overwhelmingly unlikely.",
    "status": "defined",
    "definition": "The second law of thermodynamics says that in any change, the total entropy of everything involved stays the same or rises. Thermodynamics is the science of heat and energy.",
-   "description": "Mixing and cooling are two cases of one rule. Count everything that takes part in a change, and the total entropy afterwards is never less than before. This is called the second law of thermodynamics. It is one of the best-tested laws in science. It is also an unusual kind of law. It does not say that a fall in entropy is impossible. It says such a fall is so unlikely, for anything big enough to see, that it will not happen. For very small things over very short times, entropy can dip, and this has been seen.",
+   "description": "Mixing and cooling are two cases of one rule. Count everything that takes part in a change, and the total entropy afterwards is never less than before.\n\nThis is called the second law of thermodynamics. It is one of the best-tested laws in science.\n\nIt is also an unusual kind of law. It does not say that a fall in entropy is impossible. It says such a fall is so unlikely, for anything big enough to see, that it will not happen.\n\nFor very small things over very short times, entropy can dip, and this has been seen.",
    "examples": [
     "In 2002 a team in Australia, including Edith Sevick and Denis Evans, watched tiny plastic beads in water. Over fractions of a second, a bead was sometimes pushed by the water molecules in the 'wrong' direction, against the law. Over longer times, of the order of a couple of seconds, this almost never happened.",
     "The astronomer Arthur Eddington said in 1927 that if your theory disagrees with the second law, there is no hope for your theory."
@@ -184,10 +193,11 @@
    "context": "This card states the second law and makes clear what kind of law it is."
   },
   {
-   "concept": "Is entropy 'disorder'? The word helps a little and misleads a lot",
+   "term": "Is entropy disorder?",
+   "concept": "'Messy' is a rough picture of entropy and sometimes gives the wrong answer.",
    "status": "debated",
    "definition": "Entropy is often described as disorder or messiness. This matches some cases and gives the wrong answer in others, and scientists disagree about the best plain word for it.",
-   "description": "This lesson's short name says things 'get messier', and a messy room is a fair first picture. But 'messy' is a human opinion, and entropy is a count. The two can disagree. Shake oil and water together and leave them. They separate into two neat layers by themselves. That looks like order appearing, yet the total entropy has gone up, because the water molecules have more freedom to move when they are not crowded round droplets of oil. Leave salt water in the sun and neat, sharp-edged crystals grow, while the water that left as vapour carries entropy away into the air.",
+   "description": "People often call entropy 'disorder'. Is that right?\n\nThis lesson's short name says things 'get messier', and a messy room is a fair first picture. But 'messy' is a human opinion, and entropy is a count. The two can disagree.\n\nShake oil and water together and leave them. They separate into two neat layers by themselves. That looks like order appearing. Yet the total entropy has gone up, because the water molecules have more freedom to move when they are not crowded round droplets of oil.\n\nLeave salt water in the sun and neat, sharp-edged crystals grow, while the water that left as vapour carries entropy away into the air.",
    "examples": [
     "A pack of cards arranged ace to king looks 'ordered' to us. To the cards, it is one arrangement like any other. Calling it low entropy depends on our deciding that this order is special.",
     "A snowflake is far more orderly to look at than a drop of water. When the drop froze, it gave out heat, and that heat raised the entropy of the air by more than the water lost."
@@ -210,10 +220,11 @@
    "context": "This card warns that 'messier' is only a rough picture of entropy, and gives the three main ways scientists put it into words."
   },
   {
-   "concept": "Order can be made in one place, but only by spreading more heat somewhere else",
+   "term": "Order made elsewhere",
+   "concept": "Order can grow in one place if more heat is spread somewhere else.",
    "status": "defined",
    "definition": "The entropy of one thing can be lowered if the entropy of its surroundings is raised by at least as much. The total still does not fall.",
-   "description": "The second law is about the total. It does not stop entropy from falling in one place. A fridge makes its inside cold and turns water into neat crystals of ice. To do that it pumps heat out through its back and sides, and it gives out more heat than it took from the food. The kitchen ends up with more entropy than the ice lost. When you tidy a shelf of books, the shelf becomes more ordered. Your muscles burned food to do it, your body gave out heat, and you breathed out carbon dioxide and water vapour. The room's air gained more entropy than the shelf lost.",
+   "description": "Oil and water showed order appearing while the total went up. Fridges and tidy shelves do the same.\n\nThe second law is about the total. It does not stop entropy from falling in one place.\n\nA fridge makes its inside cold and turns water into neat crystals of ice. To do that it pumps heat out through its back and sides, and it gives out more heat than it took from the food. The kitchen ends up with more entropy than the ice lost.\n\nTidy a shelf of books, and the shelf becomes more ordered. Your muscles burned food to do it, your body gave out heat, and you breathed out carbon dioxide and water vapour. The room's air gained more entropy than the shelf lost.",
    "examples": [
     "The sides or back of a working fridge can feel warm. That is the heat taken from the food, plus the extra heat from running the machine.",
     "A resting human body gives out heat at about the rate of a bright old-style light bulb, roughly 100 watts.",
@@ -225,10 +236,27 @@
    "context": "This card covers the board point that every bit of order made somewhere makes more mess around it."
   },
   {
-   "concept": "Living beings keep their order by passing entropy to their surroundings",
+   "term": "Heat engines",
+   "concept": "No engine can turn all of its heat into useful work.",
+   "status": "defined",
+   "definition": "A heat engine is a machine that turns heat into motion. The second law sets a limit: some of the heat must always be passed on to something colder and cannot be used.",
+   "description": "A fridge uses work to move heat. An engine does the opposite: it uses heat to make work, which here means useful motion.\n\nIn 1824 a young French engineer, Sadi Carnot, asked how much work a steam engine could possibly give. His answer still stands.\n\nAn engine works only when heat flows from something hot to something cold, and it can turn only part of that heat into motion. The rest must go out into the cold surroundings. The bigger the gap between the hot and the cold temperatures, the bigger the useful share can be.\n\nNo cleverness in design can pass this limit. This is why every power station has cooling towers or a river beside it, and why an engine always has an exhaust.",
+   "examples": [
+    "A typical coal power station turns only about one-third of the heat of its coal into electricity. The other two-thirds leaves as waste heat.",
+    "A scooter engine and a human muscle both waste well over half of their fuel's energy as heat.",
+    "Inventors have claimed 'perpetual motion' machines for centuries. Patent offices in many countries refuse to examine them without a working model, and no working model has ever been produced."
+   ],
+   "perspectives": [],
+   "one_view": "Carnot's limit has been confirmed by two centuries of engine building and is not disputed.",
+   "art": "A simple engine drawn as a box between a hot red block and a cold blue block, with a large arrow of heat coming in, a medium arrow of work turning a wheel, and a medium arrow of waste heat leaving.",
+   "context": "This card shows the second law at work in engineering."
+  },
+  {
+   "term": "Living beings",
+   "concept": "Living beings keep their order by taking in useful energy and giving out heat.",
    "status": "defined",
    "definition": "A living being stays highly organised by taking in useful energy, such as food or sunlight. It gives out heat and waste, which raises the entropy of the surroundings.",
-   "description": "A living body is one of the most organised things known. A dead leaf crumbles, but a living leaf mends itself, grows and keeps its shape for months. Living beings do not break the second law. They take in energy in a concentrated form. A plant takes in sunlight. An animal eats plants or other animals. They use that energy to build and repair themselves, and they give it out again as heat, spread thinly. In 1944 the physicist Erwin Schrödinger put it this way: an organism stays alive by continually drawing order from its surroundings. Science has no final definition of the word 'life'.",
+   "description": "A living body keeps its order for years. Does it break the rule?\n\nA living body is one of the most organised things known. A dead leaf crumbles, but a living leaf mends itself, grows and keeps its shape for months.\n\nLiving beings do not break the second law. They take in energy in a concentrated form. A plant takes in sunlight. An animal eats plants or other animals. They use that energy to build and repair themselves, and they give it out again as heat, spread thinly.\n\nIn 1944 the physicist Erwin Schrödinger put it this way: an organism stays alive by continually drawing order from its surroundings.\n\nScience has no final definition of the word 'life'.",
    "examples": [
     "A banana plant builds huge, exact leaves from air, water and a little soil. The plant pays for this with sunlight, and gives off heat and water vapour all day.",
     "A sparrow at rest is hotter than the air and loses heat every second. The sparrow must eat often through the day to keep going.",
@@ -252,10 +280,11 @@
    "context": "This card applies the idea to living beings, and gives three views of how life and the second law fit together."
   },
   {
-   "concept": "The Earth's order is paid for by sunlight: one packet of light in, about twenty out",
+   "term": "Sunlight and Earth",
+   "concept": "The Earth takes in one packet of sunlight and sends out about twenty of heat.",
    "status": "defined",
    "definition": "The Earth takes in energy from the Sun as visible light and sends the same amount of energy back to space as infrared rays. The outgoing energy is spread over about twenty times as many packets of light, so it carries away far more entropy.",
-   "description": "The Earth is not getting steadily hotter from sunshine, because it sends as much energy back to space as it receives. So what does the Earth gain from the Sun? Low entropy. Light comes in packets called photons. Sunlight arrives as a smaller number of energetic photons, from a source at about 5,500 degrees Celsius. The Earth, at about 15 degrees, sends its heat away as invisible infrared rays, in photons each carrying much less energy. For each photon that arrives, about twenty leave. The same energy, split among twenty times as many packets, has far more entropy. That difference pays for winds, rain, rivers, forests and every living being.",
+   "description": "If living beings draw order from their surroundings, where does the whole Earth get its order?\n\nThe Earth is not getting steadily hotter from sunshine, because it sends as much energy back to space as it receives. So what does the Earth gain from the Sun? Low entropy.\n\nLight comes in packets called photons. Sunlight arrives as a smaller number of energetic photons, from a source at about 5,500 degrees Celsius. The Earth, at about 15 degrees, sends its heat away as invisible infrared rays, in photons each carrying much less energy.\n\nFor each photon that arrives, about twenty leave. The same energy, split among twenty times as many packets, has far more entropy. That difference pays for winds, rain, rivers, forests and every living being.",
    "examples": [
     "The night sky is dark and very cold. Without that cold sky to send heat away into, the Sun's energy could not flow through the Earth and do anything.",
     "A solar cooker, a paddy field and a thunderstorm all run on the same flow: concentrated light in, spread-out heat away."
@@ -266,14 +295,13 @@
    "context": "This card answers a deep question: if the Earth gives back all the Sun's energy, what does it keep?"
   },
   {
-   "concept": "Maxwell's demon: could a clever being sort molecules and beat the law?",
+   "term": "Maxwell's demon",
+   "concept": "An imagined tiny sorter seems to beat the second law.",
    "status": "debated",
    "definition": "Maxwell's demon is an imagined tiny being that watches molecules and opens a small door to let only fast ones pass one way. If the demon could do this for free, heat would flow from cold to hot and the second law would fail.",
-   "description": "In 1867 James Clerk Maxwell imagined a box of air divided by a wall with a tiny door. A being small enough to see molecules opens the door only for fast molecules going right and slow ones going left. Soon the right side is hot and the left is cold, with no work done. Physicists argued about this being for more than a century. The answer most accept came in two steps. In 1961 Rolf Landauer showed that erasing information always gives out a little heat. In 1982 Charles Bennett showed that the demon must keep a record of each molecule and, sooner or later, wipe that record clean. The wiping gives out at least as much entropy as the sorting removed.",
+   "description": "Can the second law ever be beaten? A famous thought experiment says maybe.\n\nIn 1867 James Clerk Maxwell imagined a box of air divided by a wall with a tiny door. A being small enough to see molecules opens the door only for fast molecules going right and slow ones going left. The being was later nicknamed a demon.\n\nSoon the right side is hot and the left is cold, with no work done. Heat has gone from cold to hot by itself.\n\nPhysicists argued about this being for more than a century. Three answers follow.",
    "examples": [
-    "In 2010 a team in Japan, led by Shoichi Toyabe and Masaki Sano, watched a tiny bead. They used what they knew of its position to make it climb. Information was turned into energy, as the theory says.",
-    "In 2012 a team in France measured the tiny heat given out when one bit of information is erased, and found Landauer's amount.",
-    "This is one reason why computers and phones get hot, though today's machines give out far more heat than Landauer's lowest limit."
+    "In 2010 a team in Japan, led by Shoichi Toyabe and Masaki Sano, watched a tiny bead. They used what they knew of its position to make it climb. Information was turned into energy, as the theory says."
    ],
    "perspectives": [
     {
@@ -290,13 +318,59 @@
     }
    ],
    "art": "A box split by a wall with a tiny trapdoor, a small watchful figure at the door holding a notebook full of ticks, fast red dots on one side and slow blue dots on the other.",
-   "context": "This card tells the most famous challenge to the second law and what was learned from it."
+   "context": "This card tells the most famous challenge to the second law and the answers given to it."
   },
   {
-   "concept": "Entropy gives time a direction",
+   "term": "Erasing information",
+   "concept": "Wiping a memory clean gives out heat, and that saves the second law.",
+   "status": "defined",
+   "definition": "A bit is the smallest piece of information, one yes-or-no answer. Wiping a record clean always gives out a little heat.",
+   "description": "The answer most physicists accept looks at the demon's memory.\n\nFor every molecule, the demon must note whether it was fast or slow. A notebook holds only so much, so sooner or later the pages must be wiped to make room.\n\nIn 1961 Rolf Landauer showed that this cost cannot be avoided. In 1982 Charles Bennett showed that the demon must keep a record of each molecule and, sooner or later, wipe that record clean.\n\nThe wiping gives out at least as much entropy as the sorting removed. So the demon cannot win.",
+   "examples": [
+    "In 2012 a team in France measured the tiny heat given out when one bit of information is erased, and found Landauer's amount.",
+    "This is one reason why computers and phones get hot, though today's machines give out far more heat than Landauer's lowest limit."
+   ],
+   "perspectives": [],
+   "one_view": "That erasing a bit of information gives out a tiny amount of heat has been measured, as the second example shows.",
+   "art": "A small notebook full of ticks with an eraser rubbing it clean, and a tiny wavy heat arrow rising from the rubbed page.",
+   "context": "This card gives the answer most physicists accept to Maxwell's demon: the cost of wiping the memory."
+  },
+  {
+   "term": "Gravity and clumping",
+   "concept": "For huge clouds held by gravity, clumping together raises entropy.",
+   "status": "defined",
+   "definition": "For a small amount of gas, the highest entropy is reached when it is spread out evenly. For a huge cloud held by its own gravity, pulling together into clumps raises the entropy, because the clumping releases heat and light.",
+   "description": "The demon fooled us with tiny molecules. Now think very large.\n\nInk spreads out, so you might think high entropy always means 'spread evenly'. Gravity changes this.\n\nPicture a vast gas cloud falling together under its own gravity. It heats up and pours light out into space in all directions. That light carries entropy away.\n\nSo for a star-sized cloud, clumping is the direction of higher entropy. Stars are born this way.",
+   "examples": [
+    "A huge gas cloud falling together under its own gravity heats up and pours light into space. The light carries off more entropy than the gas loses."
+   ],
+   "perspectives": [],
+   "one_view": "That self-gravitating clouds gain entropy by clumping is accepted physics.",
+   "art": "On the left a jar of gas spreading out evenly with an 'entropy up' arrow. On the right a huge gas cloud drawing together into a bright star with rays of light streaming away and the same arrow.",
+   "context": "This card corrects the idea that high entropy always means 'spread out'."
+  },
+  {
+   "term": "Black hole entropy",
+   "concept": "A black hole has entropy in proportion to the area of its surface.",
+   "status": "defined",
+   "definition": "A black hole is a place where gravity is so strong that light cannot leave. Its entropy is in proportion to the area of its surface.",
+   "description": "The end of the clumping road is a black hole: a place where gravity is so strong that light cannot leave.\n\nIn 1972 Jacob Bekenstein, a student born in Mexico, proposed that black holes have entropy, tied to the area of their surface. A black hole too is a count of hidden arrangements, but nobody yet knows what those arrangements are.\n\nThe next examples show how large this entropy is, and how a famous critic came to agree.",
+   "examples": [
+    "Stephen Hawking at first argued strongly against Bekenstein. In 1974, trying to prove him wrong, Hawking found that black holes do have a temperature and do give off faint rays. Bekenstein had been right.",
+    "A black hole with the mass of the Sun would have somewhere between a billion billion and a hundred billion billion times the entropy of the Sun itself. The range depends on how the Sun's entropy is estimated.",
+    "By most estimates, the giant black holes at the centres of galaxies hold far more entropy than all the stars, gas and light in the universe put together."
+   ],
+   "perspectives": [],
+   "one_view": "That black holes have entropy is accepted physics. What the hidden arrangements of a black hole actually are is an open question.",
+   "art": "A black hole drawn as a dark disc with a grid of small squares tiling its surface and a label 'entropy = surface area'.",
+   "context": "This card credits a student who was right against a famous critic."
+  },
+  {
+   "term": "The arrow of time",
+   "concept": "Time has a direction because entropy rises.",
    "status": "idea",
    "definition": "The arrow of time is the difference between the past and the future. The only law of basic physics that tells the two apart is the second law: the future is the direction in which total entropy is higher.",
-   "description": "You remember yesterday and not tomorrow. You can break an egg and cannot unbreak one. Where does this one-way character of time come from? It is not in the rules for single particles, which work both ways. It appears only with entropy. The astronomer Arthur Eddington called this 'time's arrow' in 1927. Even memory depends on it. A footprint in wet sand is a record of a foot that came before. Making any record, in sand or in a brain, raises entropy. So records are always of the lower-entropy side, which we call the past. Science has no final definition of time, and this is one idea about its direction.",
+   "description": "Rising entropy may even explain why time seems to run one way.\n\nYou remember yesterday and not tomorrow. You can break an egg and cannot unbreak one. Where does this one-way character of time come from? It is not in the rules for single particles, which work both ways. It appears only with entropy.\n\nThe astronomer Arthur Eddington called this 'time's arrow' in 1927.\n\nEven memory depends on it. A footprint in wet sand is a record of a foot that came before. Making any record, in sand or in a brain, raises entropy. So records are always of the lower-entropy side, which we call the past.\n\nScience has no final definition of time, and this is one idea about its direction.",
    "examples": [
     "Run the film of a planet in orbit backwards and nothing looks wrong. Run the film of milk going into tea backwards and everyone laughs. Only the second film has entropy changing.",
     "A burnt matchstick tells you a flame happened earlier. Nothing in the room today tells you, in the same way, about a flame tomorrow."
@@ -319,13 +393,14 @@
    "context": "This card covers the board point that time has a direction, and gives three different views of why."
   },
   {
-   "concept": "The deepest puzzle: why did the universe start with such low entropy?",
+   "term": "The Past Hypothesis",
+   "concept": "The universe began with very low entropy, and nobody knows why.",
    "status": "idea",
    "definition": "The Past Hypothesis is the assumption that the universe began in a state of very low entropy. Entropy has been rising ever since, and nobody knows why it began so low.",
-   "description": "Entropy rises because the present state has fewer arrangements than the states it can move into. That means yesterday's entropy was lower still, and the day before lower again. Follow this back, and the universe must have begun in a state of astonishingly low entropy, about 1,380 crore years ago. Every one-way change since then has been living off that beginning: the Sun shines, so plants grow, so you can break an egg. Counting cannot explain the start. By counting alone, a low-entropy beginning is the least likely thing there could be. The philosopher David Albert named this assumption the Past Hypothesis in 2000.",
+   "description": "If entropy always rises, we can ask what came before.\n\nEntropy rises because the present state has fewer arrangements than the states it can move into. That means yesterday's entropy was lower still, and the day before lower again.\n\nFollow this back, and the universe must have begun in a state of astonishingly low entropy, about 1,380 crore years ago. Every one-way change since then has been living off that beginning: the Sun shines, so plants grow, so you can break an egg.\n\nCounting cannot explain the start. By counting alone, a low-entropy beginning is the least likely thing there could be. The philosopher David Albert named this assumption the Past Hypothesis in 2000.",
    "examples": [
     "Boltzmann himself discussed one answer in the 1890s, crediting his assistant, Dr Schuetz. The universe is mostly in dull balance, and our region is a rare chance dip in entropy. Most physicists reject this, because a much smaller dip would be vastly more likely than one the size of all we see.",
-    "The glowing gas of the early universe was almost perfectly even. For a gas in a jar, even means high entropy. When gravity matters, it is the other way round, as the next card explains."
+    "The glowing gas of the early universe was almost perfectly even. For a gas in a jar, even means high entropy. When gravity matters, it is the other way round, as the card on gravity explained."
    ],
    "perspectives": [
     {
@@ -345,40 +420,11 @@
    "context": "This card follows the arrow of time back to its source and reaches an open question."
   },
   {
-   "concept": "Where gravity rules, clumping raises entropy, and black holes have the most",
-   "status": "defined",
-   "definition": "For a small amount of gas, the highest entropy is reached when it is spread out evenly. For a huge cloud held by its own gravity, pulling together into clumps raises the entropy, because the clumping releases heat and light.",
-   "description": "Ink spreads out, so you might think high entropy always means 'spread evenly'. Gravity changes this. When a vast gas cloud falls together under its own gravity, it heats up and pours light out into space in all directions. That light carries off far more entropy than the gas loses by gathering. So for a star-sized cloud, clumping is the direction of higher entropy. The end of this road is a black hole, a place where gravity is so strong that light cannot leave. In 1972 Jacob Bekenstein, a student born in Mexico, proposed that a black hole has entropy, in proportion to the area of its surface.",
-   "examples": [
-    "Stephen Hawking at first argued strongly against Bekenstein. In 1974, trying to prove him wrong, Hawking found that black holes do have a temperature and do give off faint rays. Bekenstein had been right.",
-    "A black hole with the mass of the Sun would have somewhere between a billion billion and a hundred billion billion times the entropy of the Sun itself, depending on how the Sun's entropy is estimated.",
-    "By most estimates, the giant black holes at the centres of galaxies hold far more entropy than all the stars, gas and light in the universe put together."
-   ],
-   "perspectives": [],
-   "one_view": "That self-gravitating clouds gain entropy by clumping, and that black holes have entropy, is accepted physics. What the hidden arrangements of a black hole actually are is an open question.",
-   "art": "On the left a jar of gas spreading out evenly with an 'entropy up' arrow. On the right a huge gas cloud drawing together into a bright star with rays of light streaming away and the same arrow.",
-   "context": "This card corrects the idea that high entropy always means 'spread out', and credits a student who was right against a famous critic."
-  },
-  {
-   "concept": "No engine can turn all of its heat into useful work",
-   "status": "defined",
-   "definition": "A heat engine is a machine that turns heat into motion. The second law sets a limit: some of the heat must always be passed on to something colder and cannot be used.",
-   "description": "In 1824 a young French engineer, Sadi Carnot, asked how much work a steam engine could possibly give. His answer still stands. An engine works only when heat flows from something hot to something cold, and it can turn only part of that heat into motion. The rest must go out into the cold surroundings. The bigger the gap between the hot and the cold temperatures, the bigger the useful share can be. No cleverness in design can pass this limit. This is why every power station has cooling towers or a river beside it, and why an engine always has an exhaust.",
-   "examples": [
-    "A typical coal power station turns only about one-third of the heat of its coal into electricity. The other two-thirds leaves as waste heat.",
-    "A scooter engine and a human muscle both waste well over half of their fuel's energy as heat.",
-    "Inventors have claimed 'perpetual motion' machines for centuries. Patent offices in many countries refuse to examine them without a working model, and no working model has ever been produced."
-   ],
-   "perspectives": [],
-   "one_view": "Carnot's limit has been confirmed by two centuries of engine building and is not disputed.",
-   "art": "A simple engine drawn as a box between a hot red block and a cold blue block, with a large arrow of heat coming in, a medium arrow of work turning a wheel, and a medium arrow of waste heat leaving.",
-   "context": "This card shows the second law at work in engineering."
-  },
-  {
-   "concept": "Thinkers in India and elsewhere made decay and renewal central long before the word entropy",
+   "term": "Old teachings",
+   "concept": "Many traditions taught long ago that all made things pass away.",
    "status": "idea",
    "definition": "Many traditions teach that all made things wear out and pass away. These teachings are about how to live, and they are older than and separate from the physics of entropy.",
-   "description": "That things run down was noticed everywhere, and people built whole ways of living around it. The Buddha taught anicca, impermanence: every thing that is put together comes apart. By the usual account, his last words were that all compounded things decay, and that his followers should keep striving with care. Tiruvalluvar's Tirukkural has a chapter on impermanence, which warns against taking what passes for what lasts. In the Tamil Shaiva tradition, the dancing Shiva at Chidambaram, Nataraja, holds a drum for creation in one hand and fire for dissolution in another. Making and unmaking belong to one dance. In Greece, Heraclitus said that everything flows.",
+   "description": "We began with sugar that spreads and eggs that break. People noticed such running down long before the word entropy.\n\nThe Buddha taught anicca, impermanence: every thing that is put together comes apart. By the usual account, his last words were that all compounded things decay, and that his followers should keep striving with care.\n\nTiruvalluvar's Tirukkural has a chapter on impermanence, which warns against taking what passes for what lasts. In the Tamil Shaiva tradition, the dancing Shiva at Chidambaram, Nataraja, holds a drum for creation in one hand and fire for dissolution in another. Making and unmaking belong to one dance. In Greece, Heraclitus said that everything flows.",
    "examples": [
     "A kolam of rice flour is drawn at dawn knowing that feet, wind, ants and birds will scatter it by evening.",
     "Tibetan Buddhist monks spend days making a mandala of coloured sand, grain by grain, and then sweep it away.",

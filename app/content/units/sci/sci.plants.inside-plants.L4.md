@@ -62,165 +62,343 @@
 - **Sugar**: A sweet substance that plants make in their leaves from carbon dioxide and water, using sunlight. *e.g.* Cane juice is rich in sugar, which the plant made in its leaves.
 
 ## Explanations
-### A plant is built of tiny living rooms called cells · *defined*
+### Cells · *defined*
+**In short:** A plant is built of cells, tiny living rooms.
+
 **Definition:** A cell is the smallest living part of a living being. Every plant, from moss to a banyan, is made of cells.
 
-A house is built of bricks. A plant is built of cells. But a brick is a dead lump, and a cell is alive. Each cell takes in water and food, makes things, and responds to what happens around them. Most plant cells are far too small to see. About 10 to 100 of them, laid side by side, would measure one millimetre. One leaf of a hibiscus holds crores of cells. Some plants are a single cell and live a whole life that way, such as the green algae who colour a pond. A banyan tree began as one cell too, inside a seed. That cell divided, again and again.
+Let us begin with what a plant is built of. A house is built of bricks, but a brick is a dead lump. A plant is built of cells, and every cell is alive.
+
+Each cell takes in water and food, makes things, and responds to what happens around them. Most are too small to see. About 10 to 100 of them, side by side, would measure one millimetre.
+
+One leaf of a hibiscus holds crores of cells. Some plants are a single cell for their whole life, such as the green algae who colour a pond. A banyan tree began as one cell too, inside a seed. That cell divided, again and again.
 - e.g. The thin skin between the layers of an onion is one cell thick. Its cells are among the largest in the kitchen, each about a quarter of a millimetre long. Under a strong magnifying glass they look like rows of faint bricks.
 - e.g. Each white fibre of cotton is a single cell, grown from the skin of a cotton seed. One fibre can be 2 to 3 centimetres long.
 - e.g. Robert Hooke, who first saw cells in cork in 1665, worked out that one cubic inch of cork held more than a hundred crore of them.
-### Inside a plant cell: a thin skin, a living jelly and a nucleus · *defined*
+### Inside a cell · *defined*
+**In short:** Inside, a cell has a thin skin, a streaming jelly and a nucleus.
+
 **Definition:** A plant cell has a cell membrane, which is a thin skin that controls what goes in and out. Inside it lie the cytoplasm, a jelly where the cell's work is done, and the nucleus, which holds the cell's instructions.
 
-Look inside one plant cell. Just within the wall lies a skin thinner than a soap bubble, called the cell membrane. The membrane chooses what may enter and leave. Inside the membrane is a clear jelly called cytoplasm. In a living cell the cytoplasm streams slowly round and round, carrying small parts with it. One of those parts is the nucleus, a rounded body that holds DNA. DNA is the long molecule that carries the instructions for building and running the cell. Other parts burn sugar to release energy the cell can use. So a cell is a busy living being. In no sense is a cell a still box.
+Now let us look inside one cell. Picture a tiny room that is busy and never still.
+
+Just inside the cell's outer edge lies a skin thinner than a soap bubble, called the cell membrane. The membrane is the gatekeeper.
+
+Inside it is a clear jelly called cytoplasm. In a living cell the jelly streams slowly round and round, carrying small parts with it. One part is the nucleus, a rounded body that holds DNA. DNA is a very long chain of tiny pieces that carries the instructions for building and running the cell. Other parts burn sugar to release energy the cell can use.
+
+So a cell is a busy living being. In no sense is a cell a still box.
 - e.g. Look at a leaf of the water plant hydrilla under a school microscope. The green parts can be seen moving round the edge of each cell, carried by the streaming cytoplasm.
 - e.g. The Scottish botanist Robert Brown named the nucleus in 1831, after seeing one in each cell of orchid leaves.
 - e.g. A cell in the tip of a root can divide into two cells in less than a day.
-### Every plant cell lives inside a stiff wall, and animal cells have no wall · *defined*
+### Cell wall · *defined*
+**In short:** A plant cell sits in a stiff wall. Animal cells have none.
+
 **Definition:** A cell wall is a firm layer that a plant cell builds round the outside of their own membrane. Animal cells have a membrane only.
 
-A plant cell is like a balloon blown up inside a cardboard box. The balloon is the membrane. The box is the cell wall. The cell builds the wall from the inside, by pushing out building material through the membrane. Animal cells do not make walls. That is why your cheek is soft, and why you need bones to stand up. A plant has no bones. A plant stands because every one of their crores of cells is boxed in a wall, and the walls are glued to each other. The same walls mean a plant cell cannot crawl to a new place. So a plant grows by adding cells and stretching them.
+Now go to the outside of the cell. Picture a balloon blown up inside a cardboard box. The balloon is the membrane. The box is the cell wall.
+
+The cell builds the wall from the inside, by pushing building material out through the membrane. Animal cells do not make walls. That is why your cheek is soft, and why you need bones to stand up.
+
+A plant has no bones. A plant stands because each of their crores of cells is boxed in a wall, and the walls are glued to each other.
+
+The same walls mean a plant cell cannot crawl to a new place. So a plant grows by adding cells and stretching them.
 - e.g. A raw carrot snaps with a crunch. The crunch is the sound of thousands of cell walls breaking.
 - e.g. Boiling softens the glue between the walls, so a cooked carrot bends and mashes.
 - e.g. Fungi and most bacteria also build cell walls, but from different materials. A mushroom's walls contain chitin, the material of an insect's outer shell.
-### The wall is made of cellulose, the same material as paper and cotton · *defined*
+### Cellulose · *defined*
+**In short:** Cell walls are made of cellulose, strong threads built from sugar.
+
 **Definition:** Cellulose is a tough material that plants build from sugar. It is made of long chains of sugar units laid side by side into strong threads.
 
-A leaf makes sugar from air, water and sunlight. Plant cells join thousands of sugar units into a long chain. They lay many chains side by side to make a thread, and many threads crosswise to make a wall. This material is called cellulose. The threads are very strong when pulled along their length. Cotton is almost pure cellulose. Paper is cellulose from wood, pressed flat. In wood, the cells add a second material called lignin, which fills the gaps and makes the wall hard and waterproof. Cellulose is thought to be the most plentiful material made by living beings on Earth. Every tree trunk is mostly cell walls.
+What is the wall made of? A leaf makes sugar from air, water and sunlight. Plant cells join thousands of sugar units into a long chain, like beads on a string.
+
+They lay many chains side by side to make a thread, and many threads crosswise to make a wall. This material is called cellulose. The threads are very strong when pulled along their length.
+
+You know it already. Cotton is almost pure cellulose. Paper is cellulose from wood, pressed flat.
+
+In wood, the cells add a second material called lignin. It fills the gaps and makes the wall hard and waterproof. Cellulose is thought to be the most plentiful material made by living beings on Earth. Every tree trunk is mostly cell walls.
 - e.g. People cannot digest cellulose. It passes through us as fibre, or roughage. Cows and termites can live on it, because microbes in their guts break it down for them.
 - e.g. A cotton shirt, a jute bag, a coir doormat, a bamboo ladder and this page, if printed, are all made of plant cell walls.
 - e.g. Some of the oldest known pieces of cotton thread and cloth come from the Indus valley cities, more than 4,000 years ago.
-### Water pressing on the walls from inside keeps a plant firm · *defined*
+### Turgor · *defined*
+**In short:** Water inside each cell presses on the wall and keeps the plant firm.
+
 **Definition:** A grown plant cell holds a large water-filled sac called the vacuole. When the vacuole is full, it presses the cell against the wall. This pressing is called turgor.
 
-Most of the space inside a grown plant cell is taken up by one large sac of watery sap, called the vacuole. When the plant has enough water, each vacuole swells and presses outwards against the wall. The wall presses back. The cell becomes tight and firm, like a football pumped full of air. Crores of tight cells pressed against each other make a leaf stand out flat and a young stem stand up. When water runs short, the vacuoles shrink. The cells go slack, and the plant droops. This is wilting. Water the plant in time, and within an hour or two the cells fill again and the leaves rise.
+A wall alone does not make a leaf stand. Water does. Most of the space inside a grown cell is taken up by one large sac of watery sap, called the vacuole.
+
+When the plant has enough water, each vacuole swells and presses outwards against the wall. The wall presses back. The cell becomes tight and firm, like a football pumped full of air.
+
+Crores of tight cells pressed against each other make a leaf stand out flat and a young stem stand up.
+
+When water runs short, the vacuoles shrink. The cells go slack, and the plant droops. This is wilting. Water the plant in time, and within an hour or two the cells fill again and the leaves rise.
 - e.g. A fresh coriander stalk stands up in your hand. One left on the counter for a day hangs limp. Stood in a tumbler of water, the stalk often firms up again.
 - e.g. The pressure inside a firm plant cell can be several times the pressure in a car tyre.
 - e.g. A woody trunk does not droop when dry, because lignin holds the walls stiff. Soft stems and leaves depend on water pressure.
-### Green cells hold chloroplasts, who are descended from free-living bacteria · *defined*
+### Chloroplasts · *defined*
+**In short:** Chloroplasts are green bodies in cells that make sugar from light.
+
 **Definition:** A chloroplast is a small green body inside a plant cell where sunlight is used to make sugar. Chloroplasts descend from bacteria who came to live inside a larger cell very long ago.
 
-A leaf is green because many of the cells hold small green bodies called chloroplasts, from about 20 to well over 100 in one cell. Inside a chloroplast, light is used to join water with carbon dioxide, a gas in the air, to make sugar. Chloroplasts are surprising. They have a little DNA of their own. They divide in two by themselves. They are the size and shape of certain bacteria who make food from light. In 1905 the Russian botanist Konstantin Mereschkowski proposed that chloroplasts were once such bacteria, swallowed by a larger cell and kept alive. In 1967 the American scientist Lynn Margulis argued the case in full. For years many scientists rejected it. Comparisons of DNA later showed that it was right.
+Cells need sugar, so where is it made? Look again at a leaf. A leaf is green because many of the cells hold small green bodies called chloroplasts, from about 20 to well over 100 in one cell.
+
+In them, light drives a trade: water and carbon dioxide, a gas in the air, become sugar.
+
+Chloroplasts are surprising. They have a little DNA of their own. They divide in two by themselves. They are the size and shape of certain bacteria who make food from light.
+
+In 1905 the Russian botanist Konstantin Mereschkowski proposed that chloroplasts were once such bacteria, swallowed by a larger cell and kept alive. In 1967 the American scientist Lynn Margulis argued the case in full. For years many scientists rejected it. Comparisons of DNA later showed that it was right.
 - e.g. Root cells, which live in the dark, have the same DNA as leaf cells but make no green chloroplasts.
 - e.g. A potato left in light turns green at the skin, as cells there build chloroplasts.
 - e.g. By the usual account, Margulis's paper was turned down by about fifteen journals before one printed it.
 - **Lynn Margulis, 1967, building on Konstantin Mereschkowski, 1905:** Chloroplasts are the descendants of free bacteria who made food from light. A plant cell is a partnership of what were once different living beings.
 - **Most cell biologists before the 1970s:** The cell made its own inner parts step by step, by folding its own membranes inward. This was the simpler idea, and there was no way to test the other until DNA could be read.
-### Cells of one kind, working together, form a tissue · *defined*
+### Tissues · *defined*
+**In short:** Cells of one kind, working together, are a tissue.
+
 **Definition:** A tissue is a group of similar cells that do one job together. Plants have three tissue systems: skin, packing and pipes.
 
-A cricket team has batters, bowlers and a wicket-keeper. A plant has cells of different kinds, and those of one kind work as a group called a tissue. Botanists sort plant tissues into three systems. The first is the skin, a single layer of flat cells that covers the whole plant and keeps water in. The second is the packing. It fills the space inside, and its cells make food in leaves and store food in roots and stems. The third is the pipes, bundles of long cells that carry water and sugar. You can see the pipes as the veins of a leaf and as the strings in a stalk of celery or drumstick.
+Cells do not work alone. A cricket team has batters, bowlers and a wicket-keeper, and each plays a part. A plant has cells of different kinds, and those of one kind work as a group called a tissue.
+
+Botanists find three main kinds. The first is the skin, a single layer of flat cells that covers the whole plant and keeps water in. The second is the packing. It fills the space inside, and its cells make food in leaves and store food in roots and stems. The third is the pipes, bundles of long cells that carry water and sugar.
+
+You can see the pipes as the veins of a leaf and as the strings in a stalk of celery or drumstick.
 - e.g. The flesh of a potato is packing tissue, with every cell stuffed with grains of starch.
 - e.g. The tough strings you pull from a French bean or a drumstick are bundles of pipes with stiff fibre cells beside them.
 - e.g. The brown bark of a tree is a thick skin of dead cells whose walls are filled with a waxy material. A bottle cork is cut from such bark.
 - **Julius Sachs, the German botanist who proposed the three tissue systems in the 1870s:** Sorting by position, into skin, pipes and everything between, is simple and works for every plant part.
 - **Botanists who sort by the kind of wall, following Gottlieb Haberlandt in the 1880s:** Sort tissues by the job they do instead. Thin-walled cells stay alive and work. Thick-walled living cells support growing parts. Cells with hard walls give strength after they die.
-### Leaf skin under a microscope: cells that lock together like a jigsaw, under a coat of wax · *defined*
+### Leaf skin · *defined*
+**In short:** Leaf skin is a jigsaw of clear cells under a coat of wax.
+
 **Definition:** The epidermis is the skin of a plant, usually one cell thick. Its outer surface is covered by the cuticle, a thin layer of wax that water cannot pass through.
 
-A grown-up can peel a strip of clear skin from the underside of a leaf of rhoeo, lily or betel. Lay it in a drop of water on a glass slide. Under a microscope, at roughly 100 times, you see a sheet of flat cells fitted edge to edge with no gaps. In many plants the edges are wavy, so the cells lock together like the pieces of a jigsaw puzzle. These skin cells are clear, with no green chloroplasts, so that light passes through to the food-making cells below. Over the whole skin lies a film of wax called the cuticle. Scattered among the jigsaw cells are small pairs of bean-shaped green cells.
+Let us look closely at the skin tissue. A grown-up can peel a strip of clear skin from the underside of a leaf of rhoeo, lily or betel. Lay it in a drop of water on a glass slide.
+
+Under a microscope, at roughly 100 times, you see a sheet of flat cells fitted edge to edge with no gaps. In many plants the edges are wavy, so the cells lock together like the pieces of a jigsaw puzzle.
+
+These skin cells are clear, with no green chloroplasts, so that light passes through to the food-making cells below. Over the whole skin lies a film of wax called the cuticle.
+
+Scattered among the jigsaw cells are small pairs of bean-shaped green cells. What are they for? The next two cards tell.
 - e.g. Sprinkle water on a lotus or colocasia leaf and the drops roll off like beads. The wax on these leaves is built into tiny bumps that water cannot wet.
 - e.g. Leaves of plants from dry places, such as aloe and agave, have a thick shiny cuticle. Leaves of plants from wet shade often have a thin one.
 - e.g. If you have no microscope, look at the photograph or drawing with this card. A phone camera held to the eyepiece of a school or toy microscope can also show the cells.
-### Stomata are pores, and two guard cells open and close each one · *defined*
-**Definition:** A stoma is a tiny pore in the skin of a leaf, between two guard cells. More than one are called stomata. The guard cells open the pore by swelling with water and close it by going slack.
+### Stomata · *defined*
+**In short:** Stomata are tiny pores in the leaf skin.
 
-Each pair of bean-shaped cells in the leaf skin surrounds a pore, called a stoma. The two cells are guard cells. When light falls on a leaf, the guard cells pump in a mineral called potassium from their neighbours. Water follows the potassium in. The guard cells swell. Their walls are thicker on the side that faces the pore, and bands of cellulose wrap round them like hoops round a barrel. So a swelling guard cell cannot get fatter. Each cell gets longer and bends like a banana, and a gap opens between the two. When the cells lose water, they straighten and the pore shuts. The underside of a leaf often has 100 to 300 stomata in each square millimetre.
-- e.g. Blow up a long balloon with a strip of sticky tape down one side. The balloon curves, because the taped side cannot stretch. A guard cell bends for the same reason.
+**Definition:** A stoma is a tiny pore in the skin of a leaf, between two guard cells. More than one are called stomata.
+
+Now back to those bean-shaped pairs. Each pair surrounds a tiny hole, a pore called a stoma. More than one are called stomata.
+
+The wax coat covers the skin, so these pores are the doors of the leaf. There are many of them. The underside of a leaf often has 100 to 300 stomata in each square millimetre.
+
+The two bean-shaped cells beside each pore are the guard cells of that pore. The next card shows how they work the door.
 - e.g. A pore, fully open, is roughly one hundredth to four hundredths of a millimetre long, depending on the plant.
+### Guard cells · *defined*
+**In short:** Guard cells fill with water to open a pore, and go slack to shut it.
+
+**Definition:** The guard cells open the pore by swelling with water and close it by going slack.
+
+We know that water pressure makes a cell firm. Guard cells use it as a switch. When light falls on a leaf, the guard cells pump in a mineral called potassium from their neighbours. Water follows the potassium in, and the guard cells swell.
+
+Now the trick. Their walls are thicker on the side that faces the pore, and bands of cellulose wrap round them like hoops round a barrel. So a swelling guard cell cannot get fatter. Each cell gets longer and bends like a banana, and a gap opens between the two.
+
+When the cells lose water, they straighten and the pore shuts.
+- e.g. Blow up a long balloon with a strip of sticky tape down one side. The balloon curves, because the taped side cannot stretch. A guard cell bends for the same reason.
 - e.g. When roots sense dry soil, they send a chemical signal up to the leaves, and the guard cells close the pores before the leaf has wilted.
 - **Francis Lloyd in 1908, and most botanists for the next fifty years:** Guard cells hold starch. In light the starch turns to sugar, the sugar draws water in, and the cells swell. Starch could be seen to fade in open guard cells, so the idea was reasonable.
 - **The Japanese scientists S. Imamura in 1943 and M. Fujino around 1960, and R. A. Fischer in 1968:** The starch change is too slow and too small. Tests showed potassium flooding into guard cells as they opened and out as they closed. Imamura's work, published in wartime Japan, went largely unread abroad for about twenty years.
-### A leaf cannot take in air without losing water · *defined*
+### Transpiration · *defined*
+**In short:** Open pores let air in, but they let water out too.
+
 **Definition:** Transpiration is the loss of water as vapour from a plant, mostly through open stomata.
 
-A leaf needs carbon dioxide from the air to make sugar. The wax coat keeps air out, so the gas enters through open stomata. But the inside of a leaf is wet, and the air outside is usually drier. So whenever the pores are open, water escapes as vapour, which is water in the form of a gas. This loss is called transpiration. A leaf cannot have one without the other. For every bit of carbon dioxide a plant takes in, the plant can lose 200 to 400 molecules of water. More than 95 parts in every 100 of the water a plant takes from the soil passes out through the leaves. So a plant must keep choosing between making food and saving water.
+Why does a leaf bother with pores at all? A leaf needs carbon dioxide from the air to make sugar. The wax coat keeps air out, so the gas enters through open stomata.
+
+But the inside of a leaf is wet, and the air outside is usually drier. So whenever the pores are open, water slips out as vapour, which is water in the form of a gas. This loss is called transpiration. A leaf cannot have one without the other.
+
+The cost is large. For every bit of carbon dioxide a plant takes in, the plant can lose 200 to 400 molecules of water. More than 95 parts in every 100 of the water a plant takes from the soil passes out through the leaves.
+
+So a plant must keep choosing between making food and saving water.
 - e.g. Field studies suggest that one maize plant gives off tens of litres of water in a growing season.
 - e.g. A large tree on a hot day can give off several hundred litres.
 - e.g. Tie a clear, dry plastic bag over a leafy twig of a potted plant in the morning. By afternoon the inside of the bag is usually misted with drops.
 - e.g. The water a forest gives off cools the air and feeds clouds. A large share of the rain over a great forest fell on the forest before and was breathed out by trees.
-### Different plants place and time their stomata differently, and old leaves record old air · *defined*
+### Where stomata sit · *defined*
+**In short:** Each plant places and times her pores to suit where she lives.
+
 **Definition:** The number, position and opening hours of stomata differ between plants and suit the place each plant lives.
 
-Most broad-leaved land plants keep most of their stomata on the underside of the leaf, which is shaded and cooler, so less water is lost. A lotus leaf floats with its underside on water, so the stomata are on top. Grasses such as rice hold their leaves upright and have stomata on both sides. A cactus does something stranger. A cactus opens her stomata in the cool of the night and stores the carbon dioxide as an acid. By day, with her pores shut, she makes sugar from it. In 1987 the British scientist Ian Woodward counted stomata on tree leaves pressed and stored in a collection over two hundred years. The older leaves had more stomata. As carbon dioxide in the air rose, many trees made fewer pores.
+The same trade is met in different ways. Most broad-leaved land plants keep most of their stomata on the underside of the leaf, which is shaded and cooler, so less water is lost.
+
+A lotus leaf floats with its underside on water, so the stomata are on top. Grasses such as rice hold their leaves upright and have stomata on both sides.
+
+A cactus does something stranger. A cactus opens her stomata in the cool of the night and stores the carbon dioxide as an acid. By day, with her pores shut, she makes sugar from it.
 - e.g. Pineapple and aloe vera also open their stomata at night.
-- e.g. Scientists count stomata on fossil leaves to estimate how much carbon dioxide was in the air crores of years ago.
 - e.g. In many plants in hot dry weather, the stomata close for a while around noon and open again in the late afternoon.
-### Xylem is a set of pipes that carries water and minerals up from the roots · *defined*
+### Old leaves record old air · *defined*
+**In short:** Old leaves keep a record of the air they grew in.
+
+**Definition:** Leaves keep a record of the air they grew in: as carbon dioxide in the air rose, many trees made fewer stomata.
+
+Stomata hold one more surprise. A leaf can record the air in which it grew.
+
+In 1987 the British scientist Ian Woodward counted stomata on tree leaves pressed and stored in a collection over two hundred years. The older leaves had more stomata. As carbon dioxide in the air rose, many trees made fewer pores.
+- e.g. Scientists count stomata on fossil leaves to estimate how much carbon dioxide was in the air crores of years ago.
+### Xylem · *defined*
+**In short:** Xylem is a set of hollow pipes that carries water up from the roots.
+
 **Definition:** Xylem is the tissue that carries water and dissolved minerals from the roots to every other part of the plant. Its pipes are made of the empty walls of dead cells.
 
-Water enters at the roots and leaves at the leaves. Between them it travels in xylem. To make a xylem pipe, a line of long cells thickens their walls with lignin. Then the cells die, and their contents and end walls clear away. What is left is a hollow tube, open from end to end. The widest xylem pipes, in some vines and oaks, are as wide as a few hairs side by side, and many are far thinner. A tree trunk holds lakhs of them. In a tree, the wood is xylem. Only the outer rings carry water. The inner wood is blocked and serves to hold the tree up.
+We now know how a leaf loses water. Where does the new water come from? It enters at the roots and travels to the leaves in pipes called xylem.
+
+To make a xylem pipe, a line of long cells thickens their walls with lignin. Then the cells die, and their contents and end walls clear away. What is left is a hollow tube, open from end to end.
+
+The widest xylem pipes, in some vines and oaks, are as wide as a few hairs side by side, and many are far thinner. A tree trunk holds lakhs of them.
+
+In a tree, the wood is xylem. Only the outer rings carry water. The inner wood is blocked and serves to hold the tree up.
 - e.g. A grown-up can stand a stalk of celery or a white flower in water coloured with food colour. Within some hours the colour usually shows in the leaf veins or petals. It has travelled in the xylem.
 - e.g. Water can move up the xylem of a tree at anything from less than a metre to many metres in an hour.
 - e.g. The rings you count on a tree stump are layers of xylem, one added each growing season.
-### Phloem is a set of living pipes that carries sugar to wherever the plant needs it · *idea*
+### Phloem · *idea*
+**In short:** Phloem is a set of living pipes that carries sugar to where it is needed.
+
 **Definition:** Phloem is the tissue that carries sugar, made in the leaves, to every part of the plant that needs it. Its pipe cells stay alive. How the sugar is pushed along is explained by an idea that fits most of the evidence but is still being tested.
 
-Leaves make sugar. Roots, buds, flowers and fruit need it. Sugar travels dissolved in water through phloem, a second set of pipes lying beside the xylem. Phloem pipe cells stay alive, joined end to end by plates full of holes, like sieves. Sugar can move down to the roots, or up to a ripening mango. In 1930 the German scientist Ernst Münch proposed how. Leaf cells load sugar into the pipes. Water follows the sugar in and raises the pressure. At the other end, cells take sugar out, water leaves, and the pressure falls. So the sap is pushed from the high-pressure end to the low. We think this is right, though it has been hard to prove in tall trees.
+Xylem carries water up. What carries the food? Leaves make sugar. Roots, buds, flowers and fruit need it. Sugar travels dissolved in water through phloem, a second set of pipes lying beside the xylem.
+
+Unlike xylem, phloem pipe cells stay alive, joined end to end by plates full of holes, like sieves. Sugar can move down to the roots, or up to a ripening mango.
+
+How? In 1930 the German scientist Ernst Münch proposed an answer. Leaf cells load sugar into the pipes. Water follows the sugar in and raises the pressure. At the other end, cells take sugar out, water leaves, and the pressure falls. So the sap is pushed from the high-pressure end to the low.
+
+We think this is right, though it has been hard to prove in tall trees.
 - e.g. In a tree, the phloem lies in the soft inner bark. If a ring of bark is stripped right round a trunk, sugar cannot reach the roots, and the tree slowly dies.
 - e.g. An aphid, a small sap-drinking insect, pushes a fine mouth-tube into one phloem cell. In the 1950s scientists learnt to cut the aphid away and collect pure phloem sap from the tube left behind.
 - e.g. Jute fibre, from West Bengal and Bangladesh, is made of bundles of strengthening cells from the phloem region of the jute stem.
 - **Ernst Münch, 1930, and most plant scientists since:** Sugar loaded at one end and unloaded at the other makes a difference in pressure that drives the flow. No pump along the way is needed.
 - **Scientists who doubted that the pressure could be enough in tall trees, such as Robert Turgeon in 2010:** In a tree 50 metres tall the sieve pipes are very long and narrow. The measured pressures in trees looked too low to push sap that far. Either the pipes are easier to flow through than they look, or something else helps.
 - **Michael Knoblauch and his team, 2016:** They measured the pipes and the pressures in a long morning glory vine and found that pressure and pipe size were enough for Münch's flow. Trees remain harder to measure.
-### How does water reach the top of a tall tree? We think the leaves pull it up, and not everyone has agreed · *debated*
+### The pull from the leaves · *defined*
+**In short:** Water evaporating from the leaves pulls water up the xylem.
+
 **Definition:** The cohesion-tension theory says that water evaporating from the leaves pulls on the water in the xylem. Water holds together strongly, so it is pulled up as an unbroken thread.
 
-Sucking on a straw can lift water about 10 metres and no more, because it is really the air outside that pushes the water up. The tallest trees are over 100 metres. In 1894 Henry Dixon and John Joly in Ireland gave an answer. As water evaporates from the wet walls of leaf cells, more is drawn from the xylem behind. Water molecules cling to each other strongly, which is called cohesion. So the whole thread of water, from leaf to root, is pulled up like a rope. Earlier, the German botanist Eduard Strasburger had stood tall cut trees in poison that killed every living cell. They still drew liquid to the top. So living pumps in the stem are not needed. We think this is how tall trees lift water, but not everyone has agreed.
+Xylem is a pipe, but what lifts water up it? Try a drinking straw. Sucking on a straw can lift water about 10 metres and no more, because it is really the air outside that pushes the water up. The tallest trees are over 100 metres.
+
+In 1894 Henry Dixon and John Joly in Ireland gave an answer. As water turns to vapour from the wet walls of leaf cells, more is drawn from the xylem behind. Water molecules cling to each other strongly, which is called cohesion. So the whole thread of water, from leaf to root, is pulled up like a rope.
 - e.g. In 1965 Per Scholander sealed leafy twigs in a strong chamber and measured how hard the water in them was being pulled. He found pulls from about 4 to 80 times the pressure of the air. Many were 10 to 20 times or more, as the theory needs.
 - e.g. A tree trunk gets very slightly thinner on a hot afternoon, when the pull is strongest, and swells back at night. Sensitive bands round trunks record this.
-- e.g. A water thread under such a pull can snap, leaving a bubble. Microphones pressed to drying stems pick up tiny clicks as threads break.
 - **Henry Dixon and John Joly, 1894, and most plant scientists today:** The pull from the leaves and the cohesion of water explain the rise. The Sun does the work by evaporating water, and the tree needs no pump. Measurements with Scholander's chamber support it.
+### Doubts about the pull · *debated*
+**In short:** Living pumps are not needed, but not everyone agreed the pull is enough.
+
+**Definition:** Strasburger's poisoned trees showed that living pumps are not needed to lift water. Some scientists have still doubted that the pull alone does the work.
+
+Does the tree need a living pump as well? Earlier, the German botanist Eduard Strasburger had stood tall cut trees in poison that killed every living cell. They still drew liquid to the top. So living pumps in the stem are not needed.
+
+We think the pull from the leaves is how tall trees lift water, but not everyone has agreed. The views below show where the doubts came from, and what the tests found.
+- e.g. A water thread under such a pull can snap, leaving a bubble. Microphones pressed to drying stems pick up tiny clicks as threads break.
 - **Jagadish Chandra Bose, in his book of 1923 on the rise of sap:** Bose, working in Kolkata, reported rhythmic pulsing in living cells of the stem. He argued that these cells pump sap upward, somewhat as a heart pumps blood. Most scientists did not accept this, since killed stems still lift water. His instruments for recording tiny movements in plants were admired even by his critics.
 - **Ulrich Zimmermann and his colleagues, in papers up to 2004:** Using a fine probe pushed into single xylem pipes, they measured much weaker pulls than Scholander's chamber showed. They argued that water under so great a pull should break, and that several forces must share the work. In 2004 a letter signed by 45 scientists replied that the probe itself lets in air and that the theory stands.
-### Roots also push water up a little · *defined*
+### Root pressure · *defined*
+**In short:** Roots also push water up, but only a little.
+
 **Definition:** Root pressure is a gentle push that roots give to the water in the xylem, by moving minerals into the pipes so that water follows.
 
-The pull from the leaves works only while water is leaving them. At night the stomata are mostly shut. Yet the roots keep taking minerals from the soil and passing them into the xylem. Water follows the minerals in, and a small pressure builds up from below. This is root pressure. It can push sap up a short plant. By most measurements it could lift water only a few metres, so it cannot supply a tall tree. On a cool, damp morning you can see root pressure at work. Small drops stand in a row along the edges or tips of some leaves. This is not dew. The plant has pushed the water out through special pores.
+The leaves pull. Do the roots push as well? The pull from the leaves works only while water is leaving them. At night the stomata are mostly shut. Yet the roots keep taking minerals from the soil and passing them into the xylem. Water follows the minerals in, and a small pressure builds up from below.
+
+This push can lift sap up a short plant. By most measurements it could lift water only a few metres, so it cannot supply a tall tree.
+
+On a cool, damp morning you can see it at work. Small drops stand in a row along the edges or tips of some leaves. This is not dew. The plant has pushed the water out through special pores.
 - e.g. Look at the tips of grass blades or the edges of colocasia and tomato leaves soon after sunrise for these drops. Botanists call this guttation.
 - e.g. When a banana plant is cut down after fruiting, clear sap wells up from the stump for hours, pushed by the roots.
 - e.g. Some scientists think root pressure at night helps to refill xylem pipes that got air bubbles during the day.
-### New cells are made only at growing points, and one plant cell can sometimes rebuild a whole plant · *defined*
+### Air bubbles in pipes · *idea*
+**In short:** When a water thread snaps, a pipe fills with air, and nobody is sure how plants mend it.
+
+**Definition:** An embolism is a bubble of air or vapour that blocks a xylem pipe. How, and how often, plants refill blocked pipes is not settled.
+
+The pull from the leaves has a danger. The water in xylem is under a strong pull. In a drought the pull grows, and sometimes a thread of water snaps. A bubble spreads to fill the pipe, and that pipe carries no more water. If too many pipes block, the branch dies of thirst.
+
+Plants limit the harm. The pipes are joined through small pits with a fine mesh that stops a bubble from passing to the next pipe.
+
+Can a plant refill a blocked pipe? At night, perhaps, when root pressure pushes from below. Some scientists reported that pipes refill even in the daytime, while the pull is on. Others found that the reports came from the way the stems had been cut for study.
+- e.g. In 2013 a team led by James Wheeler tested this. Cutting a stem while its water is under a pull lets in air. That makes it look as if many pipes were blocked.
+- e.g. Scientists now look inside living stems with scanners like those in hospitals, without cutting, and see far less daytime refilling.
+- e.g. Many trees grow a new ring of xylem each year and simply leave the blocked pipes behind.
+- **N. Michele Holbrook and Maciej Zwieniecki, in papers from 1999:** Living cells beside a blocked pipe may release sugar into it and draw water in. This could push the bubble out, even while neighbouring pipes are under a pull.
+- **James Wheeler, John Sperry, Brendan Choat and others, from 2013:** Most evidence for quick daytime refilling came from a cutting error. In many trees, blocked pipes mostly stay blocked, and avoiding bubbles matters more than mending them.
+### Growing points · *defined*
+**In short:** A plant makes new cells only at growing points, called meristems.
+
 **Definition:** A meristem is a region of a plant where cells keep dividing to make new cells. Meristems lie at the tips of shoots and roots, and in a thin layer that makes stems thicker.
 
-An animal grows all over. A plant grows at certain points only. At the very tip of each root and each shoot is a small region of young cells who keep dividing. It is called a meristem. Behind the tip, the new cells stretch, sometimes to twenty times their first length, and then take up a job as skin, packing or pipe. Just behind a root tip, skin cells grow long thin hairs out into the soil, and each root hair is part of a single cell. In 1958 the scientist F. C. Steward grew whole carrot plants from tiny clumps of single cells taken from a carrot root. So a grown plant cell still holds the full instructions.
-- e.g. Many of the banana plants in Indian farms began as a few cells from one chosen plant, grown in jars in a laboratory. This is called tissue culture.
+Now to how a plant gets new cells. An animal grows all over. A plant grows at certain points only. At the very tip of each root and each shoot is a small region of young cells who keep dividing. It is called a meristem.
+
+Behind the tip, the new cells stretch, sometimes to twenty times their first length, and then take up a job as skin, packing or pipe.
+
+Just behind a root tip, skin cells grow long thin hairs out into the soil, and each root hair is part of a single cell.
 - e.g. A nail hammered into a tree trunk stays at the same height for ever, because the trunk grows taller only at the tips.
 - e.g. A thin layer of dividing cells lies just under the bark. It is called the cambium. It adds new xylem inside and new phloem outside, and so makes the trunk thicker each year.
-### Is a plant many cells, or one body divided into rooms? · *debated*
+### One cell, a whole plant · *defined*
+**In short:** One plant cell can sometimes rebuild a whole plant.
+
+**Definition:** A grown plant cell can still hold the full instructions for a whole plant, so a single cell can sometimes rebuild one.
+
+The new cells at a growing point all start with the same instructions. How much of them does a grown cell keep?
+
+In 1958 the scientist F. C. Steward grew whole carrot plants from tiny clumps of single cells taken from a carrot root. So a grown plant cell still holds the full instructions.
+- e.g. Many of the banana plants in Indian farms began as a few cells from one chosen plant, grown in jars in a laboratory. This is called tissue culture.
+### Cell or whole plant? · *debated*
+**In short:** Channels join the cells, so is a plant many cells or one body?
+
 **Definition:** Plasmodesmata are fine channels that pass through the walls between plant cells and join their living contents. They raise the question of whether plant cells are separate units.
 
-The walls between plant cells are not sealed. Fine channels, far too thin for a school microscope, run through them. A single cell may have a thousand or more. They are called plasmodesmata. Through them the cytoplasm of one cell joins that of the next, and sugar, signals and even instructions pass along. So the living jelly of a whole plant is, in a way, one connected body, with walls built through it. This led to an old argument. The cell theory of the 1830s says cells are the units, and a plant is built up from them. The other view says the plant is the unit, and cells are the rooms the plant divides into.
+We have spoken of cells as separate rooms. But the walls between them are not sealed. Fine channels, far too thin for a school microscope, run through them. A single cell may have a thousand or more. They are called plasmodesmata.
+
+Through them the cytoplasm of one cell joins that of the next, and sugar, signals and even instructions pass along. So the living jelly of a whole plant is, in a way, one connected body, with walls built through it.
+
+This led to an old argument. The cell theory of the 1830s says cells are the units, and a plant is built up from them. The other view says the plant is the unit, and cells are the rooms the plant divides into.
 - e.g. A green seaweed called Caulerpa grows to a metre long, with parts shaped like leaves, stems and roots. Yet inside there are no cross-walls. The whole seaweed is one giant cell with many nuclei.
 - e.g. When a plant is attacked by a virus, the virus often spreads from cell to cell through these channels.
 - e.g. Animal cells are joined by channels too, but far fewer cells share one continuous inside.
 - **Matthias Schleiden and Theodor Schwann, who set out the cell theory in 1838 and 1839:** Every plant and animal is made of cells, and each cell lives a life of their own while also serving the whole. To understand the plant, study the cell.
 - **Anton de Bary in 1879, and Donald Kaplan and Wolfgang Hagemann in 1991:** De Bary's view is often put as: the plant forms cells, and the cells do not form the plant. A growing shoot takes its shape first and is then divided into cells. Caulerpa shows that a plant body with leaves and roots can be made with no cells inside at all.
 - **Many plant scientists today, such as William Lucas:** Both are partly right. Plant cells are real units, and they are also joined into larger working groups by their channels. The plant opens and closes the channels to decide which cells act together.
-### A plant senses and decides, pore by pore · *idea*
+### Does a plant decide? · *idea*
+**In short:** Guard cells weigh many signals, but do plants decide?
+
 **Definition:** Guard cells take in several kinds of information at once, such as light, dryness and carbon dioxide. The stoma opens more or less as a result. Whether to call this deciding is a matter on which scientists differ.
 
-Plants sense and remember. Whether they decide is the question. Each pair of guard cells senses blue light and the carbon dioxide inside the leaf. They also sense the dryness of the air and chemical signals from the roots. Each pair weighs these and sets the pore wide, narrow or shut. A plant who has been through a dry spell often keeps the stomata more closed in the next one, even after watering. Many plant scientists describe all this as automatic chemistry and avoid the word 'decide'. Old Indian thinkers held that plants are living beings who feel. In the Shanti Parva of the Mahabharata, the sage Bhrigu argues that trees have senses. He points to signs such as a creeper finding its way to a trunk.
+Back to the pores. Each pair of guard cells senses blue light and the carbon dioxide inside the leaf. They also sense the dryness of the air and chemical signals from the roots. Each pair weighs these and sets the pore wide, narrow or shut.
+
+Plants sense and remember. A plant who has been through a dry spell often keeps the stomata more closed in the next one, even after watering. Whether they decide is the question.
+
+Many plant scientists describe all this as automatic chemistry and avoid the word 'decide'. Old Indian thinkers held that plants are living beings who feel. In the Shanti Parva of the Mahabharata, the sage Bhrigu argues that trees have senses. He points to signs such as a creeper finding its way to a trunk.
 - e.g. Jain texts count plants as living beings with one sense, touch, and ask that they be harmed as little as possible.
 - e.g. J. C. Bose built an instrument called the crescograph in the early 1900s. It magnified plant growth many thousand times. He argued that plants respond to their surroundings as animals do.
 - e.g. In 2023 a team led by Lilach Hadany recorded tomato and tobacco plants giving off clicks too high for human ears when dry or cut. The clicks probably come from bubbles forming in the xylem. Whether any other being listens is not known.
 - **František Baluška, Stefano Mancuso, Monica Gagliano and others who study what they call plant intelligence, from about 2006:** Plants gather information, weigh it, remember and choose among actions. That is what deciding means. A plant senses and responds through chemical signals and changes in water pressure, with no brain.
 - **Lincoln Taiz and seven other plant scientists, in a paper of 2019:** Everything a stoma does can be explained by known chemistry and water movement. Words such as 'decide' and 'feel' suggest an inner experience for which there is no evidence in plants, and they mislead more than they explain.
-### When a water thread snaps, a pipe fills with air, and nobody is sure how plants mend it · *idea*
-**Definition:** An embolism is a bubble of air or vapour that blocks a xylem pipe. How, and how often, plants refill blocked pipes is not settled.
+### Things made of cell walls · *defined*
+**In short:** Wood, paper, cotton, jute, coir and bamboo are all plant cell walls.
 
-The water in xylem is under a strong pull. In a drought the pull grows, and sometimes a thread of water snaps. A bubble spreads to fill the pipe, and that pipe carries no more water. If too many pipes block, the branch dies of thirst. Plants limit the harm. The pipes are joined through small pits with a fine mesh that stops a bubble from passing to the next pipe. Can a plant refill a blocked pipe? At night, perhaps, when root pressure pushes from below. Some scientists reported that pipes refill even in the daytime, while the pull is on. Others found that the reports came from the way the stems had been cut for study.
-- e.g. In 2013 a team led by James Wheeler tested this. Cutting a stem while its water is under a pull lets in air. That makes it look as if many pipes were blocked.
-- e.g. Scientists now look inside living stems with scanners like those in hospitals, without cutting, and see far less daytime refilling.
-- e.g. Many trees grow a new ring of xylem each year and simply leave the blocked pipes behind.
-- **N. Michele Holbrook and Maciej Zwieniecki, in papers from 1999:** Living cells beside a blocked pipe may release sugar into it and draw water in. This could push the bubble out, even while neighbouring pipes are under a pull.
-- **James Wheeler, John Sperry, Brendan Choat and others, from 2013:** Most evidence for quick daytime refilling came from a cutting error. In many trees, blocked pipes mostly stay blocked, and avoiding bubbles matters more than mending them.
-### People build with plant cell walls, and engineers copy the pipes · *defined*
 **Definition:** Fibres are long, thick-walled plant cells or bundles of them. Most of the plant materials people use are the walls that such cells leave behind.
 
-When you use wood, paper, cotton, jute, coir or bamboo, you are using cell walls. Paper is made by beating wood or old cloth in water until the cells separate, then lifting a thin layer on a screen and drying it. The cells cling to each other as they dry. By the usual account, Cai Lun of China made improved paper about 1,900 years ago. Scraps of older paper, over 2,000 years old, have been found there too. Coir is made from the husk of the coconut. The husk is soaked for months until the soft cells rot away, and the hard fibre cells are left. Engineers also copy what plants do. In 2008 Tobias Wheeler and Abraham Stroock built a 'synthetic tree' from a soft gel that pulled water up under tension, as a leaf does.
+Now we come home. When you use wood, paper, cotton, jute, coir or bamboo, you are using cell walls.
+
+Paper is made by beating wood or old cloth in water until the cells separate, then lifting a thin layer on a screen and drying it. The cells cling to each other as they dry. By the usual account, Cai Lun of China made improved paper about 1,900 years ago. Scraps of older paper, over 2,000 years old, have been found there too.
+
+Coir is made from the husk of the coconut. The husk is soaked for months until the soft cells rot away, and the hard fibre cells are left.
 - e.g. Coir fibre cells are hollow and rich in lignin, so a coir rope floats and resists sea water. Kerala's boats were long tied together with it.
 - e.g. Plywood is thin sheets of wood glued with the grain crossed, copying on a large scale the crosswise cellulose threads in a single wall.
+### Copying the plant · *defined*
+**In short:** Engineers copy the way plants move water and sugar.
+
+**Definition:** A synthetic tree is a soft gel that pulls water up under tension, as a leaf does, built by copying how plants move water.
+
+Engineers also copy what plants do. In 2008 Tobias Wheeler and Abraham Stroock built a 'synthetic tree' from a soft gel that pulled water up under tension, as a leaf does.
+
+The pull from the leaves, the sieve pipes of phloem and the cell walls we use each day all came from the same small rooms. A plant is a town of living cells.
 - e.g. Some engineers have built small pumps with no moving parts, based on how phloem moves sugar.
 
 ## Mostly agreed

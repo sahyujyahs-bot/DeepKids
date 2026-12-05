@@ -61,160 +61,306 @@
 - **Space**: The wide region beyond the Earth's air where the planets and stars are. Science has no final definition of space either, only working definitions. *e.g.* Lettuce has been grown on the International Space Station.
 
 ## Explanations
-### Plants sense many things, and answer each one · *defined*
+### Stimulus and response · *defined*
+**In short:** A plant senses changes in the world, and answers each one.
+
 **Definition:** A stimulus is a change that a living being can sense. A response is what the living being does about it.
 
-Plants sense, decide and act. Plant scientists list at least fifteen kinds of thing a plant senses. These include the direction of light, its colour, the length of the night, gravity, touch, wind, heat and cold, water, salt, minerals in the soil, chemicals in the air, and injury. A plant has no single sense organ like an eye. The sensors are molecules inside ordinary cells, spread over the whole body. The response is usually a change in how the plant grows, or a movement, or a new chemical made in the leaves.
+This lesson asks how a plant knows what is happening around her. Picture a pot on a window sill: the leaves lean towards the glass.
+
+Scientists name the two halves of this. The change is the stimulus, and what the plant does in answer is the response. Scientists list at least fifteen kinds of stimulus. They include the direction of light, its colour, the length of the night, gravity and touch. Others are wind, heat and cold, water, salt, minerals in the soil, chemicals in the air, and injury.
+
+A plant has no single sense organ like an eye. The sensors are molecules inside ordinary cells, spread over the whole body. The response is usually a change in growth, or a movement, or a new chemical made in the leaves.
 - e.g. Stimulus: light from one side. Response: the shoot bends that way.
 - e.g. Stimulus: a touch on a touch-me-not. Response: the leaves fold within a second or two.
 - e.g. Stimulus: a caterpillar's bite. Response: the leaves make bitter chemicals within minutes.
 - **Plant scientists such as Anthony Trewavas, Stefano Mancuso and Monica Gagliano:** A plant weighs up many signals together and chooses between responses. That is behaviour, and it deserves the words we use for animals: sensing, deciding, remembering.
 - **Plant scientists such as Lincoln Taiz:** These are automatic responses, built in over a long history. Words like 'decide' are only a manner of speaking, and may mislead.
-### Two ways to respond: by growing, and by quick movement · *defined*
-**Definition:** A tropism is a response in which a plant part grows towards or away from a stimulus. A nastic movement is a quick movement that goes the same way whatever side the stimulus comes from.
+### Tropism · *defined*
+**In short:** A tropism is a plant part growing towards or away from something.
 
-Most plant responses are made by growing. A shoot bends to light because one side grows faster than the other. This takes hours, and the bend stays. A few responses are quick. A touch-me-not folds in one or two seconds. A Venus flytrap shuts in about a tenth of a second. These movements are made by water rushing out of some cells and into others, so that a joint goes limp or snaps over. They can be undone. The touch-me-not opens again in a few minutes.
+**Definition:** A tropism is a response in which a plant part grows towards or away from a stimulus.
+
+Now we know that a plant senses and responds. Most of its responses are made by growing. Look at a shoot beside a window. One side grows faster than the other, so the shoot bends. This takes hours, and the bend stays.
+
+When a plant part grows towards or away from a stimulus like this, the response is called a tropism. Later cards name each tropism by what it answers: light, gravity, water and touch.
 - e.g. Growing responses: a shoot to light, a root downwards, a tendril round a stick.
+### Nastic movement · *defined*
+**In short:** A nastic movement is a quick movement that goes the same way whatever side you touch.
+
+**Definition:** A nastic movement is a quick movement that goes the same way whatever side the stimulus comes from.
+
+Growing is slow. A few responses are quick. A touch-me-not folds in one or two seconds. A Venus flytrap shuts in about a tenth of a second.
+
+These movements are made by water rushing out of some cells and into others, so that a joint goes limp or snaps over. They can be undone. The touch-me-not opens again in a few minutes.
+
+Such a quick movement is called a nastic movement. Touch the leaf from the left or from the right, and it folds the same way.
 - e.g. Quick movements: touch-me-not leaves folding, tamarind leaves closing at dusk, a flytrap snapping.
 - e.g. The sensitive plant's names say what they do: thottavadi in Malayalam, thotta-sinungi in Tamil, lajjabati in Bengali, chhui-mui in Hindi.
-### The tip senses the light, and a part lower down does the bending · *defined*
+### Phototropism · *defined*
+**In short:** The tip of a shoot senses the light, and a part lower down bends.
+
 **Definition:** Phototropism is growth towards light. In a grass seedling the light is sensed at the tip, and the bending happens lower down.
 
-In 1880 Charles Darwin and his son Francis grew canary grass seedlings beside a lamp. The shoots bent to the lamp. Then they tried covering parts. When they put a tiny cap of blackened glass or foil over the very tip, the shoot stayed straight. When they covered the lower part and left the tip bare, the shoot bent as usual. Yet the bend itself always formed lower down, below the tip. So the tip finds out where the light is, and something must travel down the shoot to tell the lower part to bend.
+Take the first tropism, the one you can see on a window sill. How does a shoot know where the light is?
+
+In 1880 Charles Darwin and his son Francis grew canary grass seedlings beside a lamp. The shoots bent to the lamp. Then they tried covering parts. A tiny cap of blackened glass or foil over the very tip kept the shoot straight. When they covered the lower part and left the tip bare, the shoot bent as usual. Yet the bend itself always formed lower down, below the tip.
+
+Growth towards light is called phototropism. So the tip finds out where the light is, and something must travel down to tell the lower part to bend.
 - e.g. A shoot with a clear glass cap still bent. So the weight of the cap was not the reason.
 - e.g. A shoot with the tip cut off did not bend at all.
-### Auxin: the messenger that makes the shady side grow faster · *defined*
+### Auxin · *defined*
+**In short:** Auxin is a messenger that makes the shady side of a shoot grow faster.
+
 **Definition:** Auxin is a plant hormone that makes shoot cells grow longer. A hormone is a chemical made in one part of a living body that carries a message to another part.
 
-What travels down from the tip? In 1928 Frits Went, a young Dutch scientist, cut the tips off oat seedlings and stood them on small blocks of jelly for an hour. Then he threw the tips away. He placed a jelly block on one side of a cut seedling, in the dark. The seedling bent away from the block, as if lit from that side. Something had soaked from the tips into the jelly. The substance came to be called auxin, from a Greek word for 'to grow'. When light falls from one side, more auxin gathers on the shady side. The cells there grow longer, and the shoot curves to the light.
+So what travels down from the tip? In 1928 Frits Went, a young Dutch scientist, cut the tips off oat seedlings and stood them on small blocks of jelly for an hour. Then he threw the tips away. In the dark he placed a jelly block on one side of a cut seedling. The seedling bent away from the block, as if lit from that side. Something had soaked from the tips into the jelly.
+
+The substance came to be called auxin, from a Greek word for 'to grow'. When light falls from one side, more auxin gathers on the shady side. The cells there grow longer, and the shoot curves to the light.
 - e.g. Peter Boysen-Jensen in Denmark and Árpád Paál in Hungary did the experiments between 1910 and 1919 that led to this. Nikolai Cholodny in Ukraine reached the same idea as Went in the same years.
 - e.g. Auxin was first purified, in the 1930s, from human urine, where there is plenty of auxin to collect.
 - **Went and Cholodny, in the late 1920s:** Light makes auxin move sideways to the shady side as it travels down.
 - **Some later plant scientists, from the 1980s:** In some plants they could not measure more auxin on the shady side. They suggested that light also makes growth-slowing chemicals on the bright side. The auxin account has held up for most plants tested, but the details still differ between species.
-### Plants bend to blue light, and they have about a dozen kinds of light sensor · *defined*
+### Light sensors · *defined*
+**In short:** Plants bend to blue light, and have about a dozen kinds of light sensor.
+
 **Definition:** A photoreceptor is a molecule that changes shape when light of a certain colour falls on it, and so starts a response.
 
-Sunlight is a mix of colours. A shoot does not bend to all of them. Shine red light from one side and the shoot grows straight up. Shine blue light and the shoot bends. In the 1990s, scientists in the laboratory of Winslow Briggs in California found the sensors for this. They are proteins named phototropins, and they answer only to blue. Plants have other sensors for other jobs. Phytochromes read red light. Cryptochromes read blue light for timing. Another sensor reads ultraviolet. The small weed thale cress has about a dozen kinds of photoreceptor. Your own eyes work with four or five.
+Next, how does a plant tell one kind of light from another? Sunlight is a mix of colours, and a shoot does not bend to all of them. Shine red light from one side and the shoot grows straight up. Shine blue light and the shoot bends.
+
+In the 1990s, scientists in the laboratory of Winslow Briggs in California found the sensors for this. They are proteins named phototropins, and they answer only to blue. Plants have other sensors for other jobs. Phytochromes read red light, and also far-red, a deep red at the edge of what people can see. Cryptochromes read blue light for timing. Another sensor reads ultraviolet.
+
+The small weed thale cress has about a dozen kinds of photoreceptor. Your own eyes work with four or five.
 - e.g. Blue light from one side: the shoot bends. Red light from one side: the shoot does not bend, though leaves use red light well for making food.
 - e.g. A seed of lettuce or of many weeds sprouts after a flash of red light and stays asleep after a flash of deeper 'far-red' light.
-### A plant can tell that neighbours are near, before they cast any shade · *defined*
+### Shade avoidance · *defined*
+**In short:** A plant can tell that neighbours are near, before they cast any shade.
+
 **Definition:** Shade avoidance is the faster upward growth of a plant that senses other plants close by.
 
-A green leaf soaks up red light and lets far-red light bounce off or pass through. Far-red is a deep red at the edge of what people can see. So the light near other plants has less red light in it, and a bigger share of far-red, than open sunlight. Phytochrome, one of the red sensors, measures this balance. In 1990 Carlos Ballaré and colleagues in Argentina showed that seedlings respond to far-red light bounced sideways off neighbours. At that stage the seedlings are still standing in full sun. They start to grow taller and thinner at once. The plant is reading a sign of shade that has not yet arrived.
+Phytochrome has another job: reading the light around neighbours. A green leaf soaks up red light and lets far-red light bounce off or pass through. So the light near other plants has less red, and a bigger share of far-red, than open sunlight. Phytochrome measures this balance.
+
+In 1990 Carlos Ballaré and colleagues in Argentina showed that seedlings respond to far-red light bounced sideways off neighbours. At that stage the seedlings are still standing in full sun. They start to grow taller and thinner at once. The plant is reading a sign of shade that has not yet arrived.
+
+This faster upward growth is called shade avoidance.
 - e.g. Ragi or mustard sown too thickly grows tall, thin and weak, because every seedling senses the crowd.
 - e.g. Farmers and breeders have chosen wheat and rice plants that respond less to neighbours, so that the plants can be grown close together without falling over.
-### Plants measure the length of the night · *defined*
+### Night length · *defined*
+**In short:** Plants measure the length of the night, and so know the season.
+
 **Definition:** Photoperiodism is the response of a plant to the length of day and night, which tells the plant the season.
 
-How does a plant know when to flower? In 1920 Wightman Garner and Harry Allard, in the United States, had a tobacco plant that would not flower in summer. They moved plants into a dark shed each afternoon to shorten the day, and the plants flowered. Later work showed that the plant really measures the unbroken dark. A flash of light in the middle of the night undoes it. The leaves do the sensing. They send a signal up to the growing tip, where flowers form. In the 1930s the Soviet scientist Mikhail Chailakhyan named this unseen signal florigen. The signal was found to be a small protein only in 2007.
+Light tells a plant more than direction. It can tell the season. How does a plant know when to flower?
+
+In 1920 Wightman Garner and Harry Allard, in the United States, had a tobacco plant that would not flower in summer. They moved plants into a dark shed each afternoon to shorten the day, and the plants flowered. Later work showed that the plant really measures the unbroken dark. A flash of light in the middle of the night undoes it.
+
+The leaves do the sensing and send a signal up to the growing tip, where flowers form. In the 1930s the Soviet scientist Mikhail Chailakhyan named this unseen signal florigen. It was found to be a small protein only in 2007. We call a response to the length of day and night photoperiodism.
 - e.g. Many old kinds of rice in South India flower only when nights grow long, after the monsoon.
 - e.g. Flower growers light chrysanthemum fields at night to hold back flowering until the season when prices are best.
 - e.g. The kurinji of the Nilgiris flowers once in twelve years. Nobody knows how these plants count the years.
-### Plants keep time with a clock inside them · *defined*
+### Inner clock · *defined*
+**In short:** Plants keep time with a clock inside their cells.
+
 **Definition:** A circadian clock is a timekeeper inside living cells that runs on a cycle of about 24 hours, even without light or dark to set it.
 
-A tamarind tree folds their small leaflets together at dusk and opens them at dawn. About 325 BCE a Greek ship's officer named Androsthenes wrote this down on an island in the Persian Gulf. It is the oldest record we have of a plant's daily movement. Are the leaves simply answering the sunset? In 1729 a French scientist, Jean-Jacques de Mairan, shut a touch-me-not in a dark cupboard. The leaves went on opening in the morning and closing in the evening, day after day, with no light to tell them. The plant keeps time from inside. Each cell holds a set of genes that switch each other on and off in a loop that takes about a day.
+To measure a night, a plant needs a clock. Picture a tamarind tree whose small leaflets fold together at dusk and open at dawn. About 325 BCE a Greek ship's officer named Androsthenes wrote this down on an island in the Persian Gulf. It is the oldest record we have of a plant's daily movement.
+
+Are the leaves simply answering the sunset? In 1729 a French scientist, Jean-Jacques de Mairan, shut a touch-me-not in a dark cupboard. The leaves went on opening in the morning and closing in the evening, day after day, with no light to tell them.
+
+The plant keeps time from inside. Each cell holds a set of genes that switch each other on and off in a loop that takes about a day. We call this a circadian clock.
 - e.g. The rain tree is called thoongu moonji maram, 'sleepy-face tree', in Tamil, because the leaves droop shut at dusk.
 - e.g. Young sunflowers turn east before dawn, ahead of the Sun, as Stacey Harmer's team showed in 2016.
 - e.g. The same kind of clock in your cells makes you sleepy at night and gives you jet lag after a long flight.
-### Roots grow down and shoots grow up, even on a spinning wheel · *defined*
+### Gravitropism · *defined*
+**In short:** Roots grow down and shoots grow up, even on a spinning wheel.
+
 **Definition:** Gravitropism is growth in answer to gravity. Roots grow the way gravity pulls, and shoots grow the opposite way. Physicists can describe exactly how gravity acts, but have no final account of what gravity is.
 
-Lay a sprouted bean sideways in the dark. Within a day the root has turned down and the shoot has turned up. No light is involved. In 1806 an English gardener and scientist, Thomas Andrew Knight, wanted to prove that gravity was the cause. He fixed sprouting beans round the rim of a wheel and let a stream turn it fast, day and night. Spinning throws things outward, as you feel on a merry-go-round. On the wheel, every root grew outward and every shoot grew inward, towards the hub. The seedlings had treated the outward fling of the wheel as 'down'.
+Light is one cue. Another is gravity, which works even in the dark. Lay a sprouted bean sideways in the dark. Within a day the root has turned down and the shoot has turned up. No light is involved.
+
+In 1806 an English gardener and scientist, Thomas Andrew Knight, wanted to prove that gravity was the cause. He fixed sprouting beans round the rim of a wheel and let a stream turn it fast, day and night. Spinning throws things outward, as you feel on a merry-go-round. On the wheel, every root grew outward and every shoot grew inward, towards the hub. The seedlings had treated the outward fling as 'down'.
+
+Growth in answer to gravity is called gravitropism.
 - e.g. A potted plant knocked over sideways grows a bend in the stem and stands the tip up again within a few days.
 - e.g. On the International Space Station, where things float, roots grow in wandering directions unless a light is placed to guide the shoot.
-### Tiny grains of starch fall inside root cells and mark which way is down · *defined*
+### Statoliths · *defined*
+**In short:** Heavy starch grains sink inside root cells and show which way is down.
+
 **Definition:** A statolith is a heavy grain inside a cell that sinks to the lowest side and so shows the direction of gravity.
 
-How can a cell know down from up? The very tip of a root wears a root cap, a thimble of cells that protects it. In 1900 two scientists, Gottlieb Haberlandt in Austria and Bohumil Němec in Prague, each noticed that the cells in the middle of the cap hold heavy grains of starch. The grains sink to the bottom of each cell, like sand in a tilted jar. Tilt the root, and within minutes the grains settle on the new lowest side. Roots with the cap removed lose their sense of direction until a new cap grows. In 2023 teams in Japan and China found proteins that ride on the grains and mark the lowest side of the cell.
+But how can a cell know down from up? Think of sand in a tilted jar: it settles at the lowest side.
+
+The very tip of a root wears a root cap, a thimble of cells that protects it. In 1900 two scientists, Gottlieb Haberlandt in Austria and Bohumil Němec in Prague, each noticed something. The cells in the middle of the cap hold heavy grains of starch. The grains sink to the bottom of each cell. Tilt the root, and within minutes the grains settle on the new lowest side. Roots with the cap removed lose their sense of direction until a new cap grows.
+
+A grain that works this way is called a statolith. In 2023 teams in Japan and China found proteins that ride on the grains and mark the lowest side of the cell.
 - e.g. Thale cress plants bred to make no starch still sense gravity, but slowly and weakly.
 - e.g. Your inner ear senses tilt in a similar way, with tiny heavy crystals resting on sensitive hairs.
 - **Haberlandt and Němec in 1900, and most plant scientists today:** The falling starch grains are the sensor.
 - **Scientists such as Randy Wayne and Mark Staves, in the 1990s:** The whole living content of a cell presses on the lower wall, and the cell senses that pressure. Starch grains only add weight. This would explain why plants without starch still respond a little.
-### A root tip senses water, hard objects, salt and other roots · *defined*
+### Hydrotropism and the root tip · *defined*
+**In short:** A root tip senses water, hard objects, salt and other roots.
+
 **Definition:** Hydrotropism is the growth of roots towards wetter soil.
 
-Gravity is only one of the things a root attends to. A root grows towards damp soil and away from dry soil. In 2017 Daniela Dietrich and colleagues showed that this sensing happens a little behind the tip, in the zone where the root is lengthening, and does not need the root cap. A root that meets a stone bends, slides along it and turns down again at the edge. Roots also sense salt, minerals and the roots of other plants. All of this is weighed against gravity. A root will grow sideways, or even upward, to reach water.
+Gravity is only one of the things a root attends to. A root grows towards damp soil and away from dry soil. This is hydrotropism. In 2017 Daniela Dietrich and colleagues showed where it happens. The sensing is a little behind the tip, in the zone where the root is lengthening, and does not need the root cap.
+
+A root that meets a stone bends, slides along it and turns down again at the edge. Roots also sense salt, minerals and the roots of other plants. All of this is weighed against gravity. A root will grow sideways, or even upward, to reach water.
 - e.g. Roots of a peepal or banyan seedling on a wall follow a leaking pipe for metres.
 - e.g. In the last paragraph of his 1880 book, Charles Darwin wrote that the tip of a root takes in many signals and directs the parts behind it. He compared this to the brain of an animal, which sits at the front end of the body.
 - **Charles Darwin in 1880, and František Baluška and Stefano Mancuso today:** The root tip is a command centre. It gathers many kinds of information and settles on one direction.
 - **Many plant scientists:** Each cell responds to what reaches it, and the root's path is the sum. No centre is needed, and 'brain' is the wrong picture.
-### How a touch-me-not folds: water leaves a joint, and an electric signal spreads · *defined*
+### Pulvinus · *defined*
+**In short:** A touch-me-not folds when water leaves a joint at the base of its leaf.
+
 **Definition:** A pulvinus is a swollen joint at the base of a leaf or leaflet. The leaf moves when cells on one side of the pulvinus lose water.
 
-At the base of every leaflet and every leaf stalk of a touch-me-not is a small swelling, the pulvinus. Its cells are normally plump with water, and they hold the leaf out. A touch sets off a tiny electric signal. Charged particles of potassium and chloride rush out of the cells on one side of the joint, and water follows them out. Those cells go limp in about a second, and the leaf drops. The electric signal runs along the stalk at about two to three centimetres each second. That is why the leaflets close in a row, pair after pair.
+Now to the quick movements. How does a touch-me-not fold? At the base of every leaflet and every leaf stalk is a small swelling, the pulvinus. Its cells are normally plump with water, and they hold the leaf out.
+
+A touch sets off a tiny electric signal. Charged particles of potassium and chloride rush out of the cells on one side of the joint, and water follows them out. Those cells go limp in about a second, and the leaf drops.
+
+The signal runs along the stalk at about two to three centimetres each second. That is why the leaflets close in a row, pair after pair.
 - e.g. Touch gently at the tip of one leaf and only a few leaflets close. Pinch harder, or shake the stalk, and the signal can travel to other leaves.
 - e.g. The leaves open again after a few minutes, as the cells pump the particles back in and water returns.
-### A Venus flytrap counts touches · *defined*
+### Electric pulse · *defined*
+**In short:** A plant can send a brief electric pulse from cell to cell, as an animal nerve does.
+
 **Definition:** An action potential is a brief electric pulse that travels across cells. Animal nerves and some plant cells both produce them.
 
-The Venus flytrap grows in bogs in the United States and catches insects in leaves that shut like a book. Each half of the trap has three or four stiff hairs. One touch on a hair does nothing. A second touch within about half a minute snaps the trap shut. A raindrop touches once. A walking fly touches twice. In 1873 the English doctor John Burdon-Sanderson, at Darwin's request, laid wires on a trap and recorded an electric pulse at each touch. It was the first electric pulse of this kind recorded from a plant. In 2016 Rainer Hedrich's team in Germany showed that the trap goes on counting. After about five touches from the struggling insect, the trap starts making digestive juices.
-- e.g. The trap closes in about a tenth of a second, among the fastest movements made by any plant.
+The touch-me-not used an electric signal. Such a signal can be a brief pulse that travels from cell to cell. Animal nerves carry pulses like this, and so do some plant cells.
+
+In 1873 the English doctor John Burdon-Sanderson, at Darwin's request, laid wires on a Venus flytrap and recorded an electric pulse at each touch. It was the first electric pulse of this kind recorded from a plant.
+
+So a plant can be studied with the same instruments as a nerve. A drug that puts people to sleep for operations also stills the plant, as the examples show.
 - e.g. In 2018 Ken Yokawa and colleagues tested ether and other drugs that put people to sleep for operations. These drugs stop the flytrap and the touch-me-not from responding. The plants respond again when the drug wears off.
+### Flytrap counting · *defined*
+**In short:** A Venus flytrap counts touches before it shuts.
+
+**Definition:** A Venus flytrap shuts only after two touches on its hairs within about half a minute, and starts making digestive juices after about five.
+
+The pulse lets the Venus flytrap do something clever. It grows in bogs in the United States and catches insects in leaves that shut like a book. Each half of the trap has three or four stiff hairs.
+
+One touch on a hair does nothing. A second touch within about half a minute snaps the trap shut. A raindrop touches once. A walking fly touches twice.
+
+In 2016 Rainer Hedrich's team in Germany showed that the trap goes on counting. After about five touches from the struggling insect, the trap starts making digestive juices.
+- e.g. The trap closes in about a tenth of a second, among the fastest movements made by any plant.
 - **Rainer Hedrich and colleagues:** The plant counts and remembers for a short time. Each pulse leaves a little more calcium in the cells, and the response starts when enough has built up.
 - **Scientists wary of the word 'count':** A bucket that tips when the second cup of water is poured in is not counting. The trap adds up a chemical, and a threshold is crossed.
-### A tendril feels a stick and coils round it · *defined*
+### Tendrils and touch · *defined*
+**In short:** A tendril feels a stick and coils round it.
+
 **Definition:** Thigmotropism is growth in answer to touch. A tendril is a thin, thread-like part that a climbing plant uses to hold on.
 
-Bitter gourd, ridge gourd, pumpkin and grape climb with tendrils. A young tendril sweeps slowly round in circles as it grows. When one side rubs against a stick, the cells on the touched side grow less and the cells on the far side grow more. The tendril curls towards the stick and wraps round it. Then the rest of the tendril twists into a spring, which pulls the plant close and gives a little in the wind. Charles Darwin tested passionflower tendrils. A loop of thread weighing only a few milligrams was enough to start the curl, and it began within about a minute.
+Touch can steer growth too. Bitter gourd, ridge gourd, pumpkin and grape climb with tendrils. A young tendril sweeps slowly round in circles as it grows. When one side rubs against a stick, the cells on the touched side grow less and the cells on the far side grow more. The tendril curls towards the stick and wraps round it.
+
+Then the rest of the tendril twists into a spring, which pulls the plant close and gives a little in the wind.
+
+Charles Darwin tested passionflower tendrils. A loop of thread weighing only a few milligrams was enough to start the curl, and it began within about a minute.
 - e.g. Darwin noticed that raindrops falling on a tendril did not make it coil. Only a rub or a steady press did.
 - e.g. In 2015 Yuya Fukano and Akira Yamawo in Japan reported a vine whose tendrils coil readily round other plants but avoid coiling round stems of the same plant.
-### When a leaf is bitten, a wave of signal crosses the whole plant · *defined*
+### Wound signal · *defined*
+**In short:** When a leaf is bitten, a wave of signal crosses the whole plant.
+
 **Definition:** A wound signal is a message that spreads from an injured part of a plant to the uninjured parts, which then prepare their defences.
 
-A plant cannot run from a caterpillar. In 2018 Masatsugu Toyota and Simon Gilroy, working in the United States, bred thale cress plants whose cells glow under a special lamp when calcium rises inside them. Then they let a caterpillar bite one leaf, and filmed. A wave of light spread from the bite, down the leaf stalk and out into the other leaves, at about one millimetre each second. Within a couple of minutes, far leaves were switching on defence. They make a hormone named jasmonic acid, and then bitter or poisonous chemicals. The wave is set off by glutamate, a small molecule spilled from torn cells. Animal nerves use glutamate to signal too.
+Touch can also mean danger. A plant cannot run from a caterpillar. In 2018 Masatsugu Toyota and Simon Gilroy, working in the United States, bred thale cress plants. Their cells glow under a special lamp when calcium rises inside them. They let a caterpillar bite one leaf, and filmed.
+
+A wave of light spread from the bite, down the leaf stalk and out into the other leaves, at about one millimetre each second. The wave is set off by glutamate, a small molecule spilled from torn cells. Animal nerves use glutamate to signal too.
+
+Within a couple of minutes, far leaves were switching on defence. They make a hormone named jasmonic acid, and then bitter or poisonous chemicals.
 - e.g. In 2014 Heidi Appel and Rex Cocroft played recordings of caterpillar chewing to plants through tiny vibrators. Those plants later made more defence chemicals than plants played wind or insect song.
 - e.g. Tomato leaves bitten by a caterpillar make a substance that upsets the caterpillar's digestion.
-### Jagadish Chandra Bose asked whether plants respond as animals do · *defined*
+### J. C. Bose · *defined*
+**In short:** Jagadish Chandra Bose set out to measure whether plants respond as animals do.
+
 **Definition:** Jagadish Chandra Bose was an Indian physicist and plant scientist who, from about 1900, measured the responses of plants with instruments he designed.
 
-Bose was born in 1858 in Bengal, in a town now in Bangladesh. He taught physics at Presidency College in Kolkata. Indian professors were then paid far less than British ones. Bose is reported to have refused his whole salary for three years in protest, until he was paid equally. In 1895 he sent and received very short radio waves across a hall and through walls, among the first people anywhere to do so. Then he turned to a question that few physicists would touch. When a plant is touched, heated, cut or poisoned, does anything happen inside like what happens in an animal's muscle and nerve? To find out, he needed to measure movements and electric changes too small and too quick for anyone to see.
+Many of these signals were first measured by one Indian scientist. Bose was born in 1858 in Bengal, in a town now in Bangladesh. He taught physics at Presidency College in Kolkata. Indian professors were then paid far less than British ones. Bose is reported to have refused his whole salary for three years in protest, until he was paid equally.
+
+In 1895 he sent and received very short radio waves across a hall and through walls, among the first people anywhere to do so.
+
+Then he turned to a question that few physicists would touch. When a plant is touched, heated, cut or poisoned, does anything happen inside like what happens in an animal's muscle and nerve? To find out, he needed to measure movements and electric changes too small and too quick to see.
 - e.g. His instruments were built in Kolkata by local craftsmen, working to his drawings.
 - e.g. Abala Bose, an educator who started schools for girls, travelled with him and helped to found the Bose Institute in 1917.
-### The crescograph made a plant's growth visible within seconds · *defined*
+### The crescograph · *defined*
+**In short:** The crescograph made a plant's growth visible within seconds.
+
 **Definition:** The crescograph is an instrument, invented by J. C. Bose, that magnifies the growth of a plant about ten thousand times and draws the growth as a line.
 
-A moong shoot that grows two centimetres in a day lengthens by about one four-thousandth of a millimetre each second. No eye can see that. To test whether a chemical speeds or slows growth, scientists had to wait days. Bose joined the plant's tip by a thread to a light lever. The far end of that lever moved a second lever. Together they magnified the movement about 10,000 times. The last tip traced a line of dots on a plate of smoked glass. Now growth showed within seconds. He could add a drop of something to the water, or heat the air, and watch the line steepen or flatten almost at once.
+His first question was about growth. A moong shoot that grows two centimetres in a day lengthens by about one four-thousandth of a millimetre each second. No eye can see that. To test whether a chemical speeds or slows growth, scientists had to wait days.
+
+Bose joined the plant's tip by a thread to a light lever. The far end of that lever moved a second lever. Together they magnified the movement about 10,000 times. The last tip traced a line of dots on a plate of smoked glass.
+
+Now growth showed within seconds. He could add a drop of something to the water, or heat the air, and watch the line steepen or flatten almost at once.
 - e.g. With 10,000 times magnification, a real growth of one thousandth of a millimetre moves the pointer one centimetre.
 - e.g. He recorded growth stopping under a poison and starting again when the poison was washed out.
 - e.g. A later version, using a magnet and a beam of light, is said to have magnified up to a crore times.
-### The resonant recorder timed a touch-me-not's response to a hundredth of a second · *defined*
+### The resonant recorder · *defined*
+**In short:** The resonant recorder timed a touch-me-not's response to a hundredth of a second.
+
 **Definition:** The resonant recorder is an instrument, invented by J. C. Bose, in which a vibrating pointer taps a moving plate, so that a leaf's movement is recorded without drag and with exact timing.
 
-A falling leaflet is very weak. If a pen dragged along paper, the rubbing would slow the leaf and spoil the record. Bose's answer was a pointer that vibrated at a steady rate, for example a hundred times a second. It only tapped the smoked glass, leaving a row of dots, and never dragged. The gaps between dots also gave the time. With this he measured how long a touch-me-not waits between a tiny electric shock and the first movement. It was about a tenth of a second. He measured how fast the signal runs along the stalk. He also showed that cold, tiredness and drugs slow a plant's response, as they slow a frog's muscle.
+His second question was about quick movements. A falling leaflet is very weak. If a pen dragged along paper, the rubbing would slow the leaf and spoil the record.
+
+Bose's answer was a pointer that vibrated at a steady rate, for example a hundred times a second. It only tapped the smoked glass, leaving a row of dots, and never dragged. The gaps between dots also gave the time.
+
+With this he measured how long a touch-me-not waits between a tiny electric shock and the first movement. It was about a tenth of a second. He measured how fast the signal runs along the stalk. He also showed that cold, tiredness and drugs slow a plant's response, as they slow a frog's muscle.
 - e.g. He recorded the telegraph plant, whose small side leaflets jerk up and down every few minutes without any touch.
 - e.g. Another instrument marked the temperature at which a heated plant gave a sudden spasm, around 60 degrees Celsius, by his reports.
-### Was Bose right? What held up, what did not, and what is still argued · *debated*
+### Was Bose right? · *debated*
+**In short:** Parts of Bose's work held up, parts did not, and some is still argued.
+
 **Definition:** Bose claimed that plants have a system that carries excitation as animal nerves do. Scientists then and now have accepted parts of his work and rejected others.
 
-In 1901 Bose showed his results in London. Some leading physiologists objected strongly. The best known was John Burdon-Sanderson, the same man who had recorded the flytrap's pulse. They did not accept that plants in general carry electric signals, and a paper Bose had sent to the Royal Society is reported to have been held back. He published his work in books. For decades afterwards, most Western textbooks left him out. Today his main finding is accepted. Plants do carry electric signals over long distances. Other claims of his have not lasted.
+What did the world make of these results? In 1901 Bose showed his results in London. Some leading physiologists objected strongly. The best known was John Burdon-Sanderson, the same man who had recorded the flytrap's pulse.
+
+They did not accept that plants in general carry electric signals. A paper Bose had sent to the Royal Society is reported to have been held back. He published his work in books. For decades afterwards, most Western textbooks left him out.
+
+Today his main finding is accepted. Plants do carry electric signals over long distances. Other claims of his have not lasted.
 - e.g. Held up: electric signals travel through ordinary plants, and plants respond to drugs and fatigue.
 - e.g. Not held up: his idea that water rises in a stem because living cells pump in pulses. Water is pulled up from the leaves.
 - e.g. Still argued: whether these signals mean that a plant feels.
 - **J. C. Bose, in his books from 1902 to 1926:** The plant has a nervous mechanism. Living things, plant and animal, share one way of responding, and he saw this as a sign of a unity running through all of nature.
 - **John Burdon-Sanderson, Augustus Waller and other physiologists in London, in 1901:** Electric responses belong to special tissues, such as animal nerve and the flytrap. A physicist's records from ordinary plants could be mere physical effects in wet tissue.
 - **Later reviewers such as Virginia Shepherd in 2005 and P. N. Tandon in 2019:** On electric signalling, Bose was decades ahead and was treated unfairly. On some matters he reached further than his evidence. Both things are true.
-### Do plants have something like nerves? · *debated*
+### Plants and nerves · *debated*
+**In short:** Plants send electric and chemical signals along their own routes.
+
 **Definition:** Plants carry electric and chemical signals over long distances, but have no nerve cells. Scientists disagree about whether the likeness to an animal's nervous system is deep or only on the surface.
 
-An animal's nerve carries pulses at up to about 100 metres each second. A plant's pulses travel a few millimetres or centimetres each second, mostly along the phloem, the tubes that carry sugar. Plants make many of the same small molecules that animal nerves signal with, including glutamate. Drugs that put animals to sleep still a touch-me-not. Is this the same kind of system built from different parts, or only a likeness? In 2006 a group of scientists proposed a new field named 'plant neurobiology'. The next year 36 plant scientists signed a letter saying the name was misleading.
+Bose's electric signals raise a bigger question. An animal's nerve carries pulses at up to about 100 metres each second. A plant's pulses travel a few millimetres or centimetres each second, mostly along the phloem, the tubes that carry sugar.
+
+Plants make many of the same small molecules that animal nerves signal with, including glutamate. Drugs that put animals to sleep still a touch-me-not.
+
+Is this the same kind of system built from different parts, or only a likeness? In 2006 a group of scientists proposed a new field named 'plant neurobiology'. The next year 36 plant scientists signed a letter saying the name was misleading.
 - e.g. A sponge is an animal with no nerve cells at all, yet a sponge senses touch and closes their pores.
 - e.g. A single-celled Paramecium backs away from an obstacle using an electric pulse across the cell's skin.
 - **Eric Brenner, Stefano Mancuso, František Baluška and others, in 2006:** Plants take in information, carry it electrically and chemically, and act on it as a whole. Study them with the questions we ask of nervous systems.
 - **Amedeo Alpi and 35 other plant scientists, in 2007:** Plants have no nerve cells and no organ like a brain. Their signals travel another way, so borrowing nerve words adds confusion and no knowledge.
 - **Biologists who study the earliest animals:** Electric signalling is far older than nerves. Nerves are one way of doing it, and plants have another. Neither is a lesser copy of the other.
-### Plants respond to some sounds, and make sounds too · *debated*
+### Plants and sound · *debated*
+**In short:** Plants respond to some sounds, and make sounds too.
+
 **Definition:** Sound is a vibration travelling through air, water or solid things. Some experiments show plants responding to particular vibrations.
 
-A vibration is a kind of touch, so perhaps it is not strange that plants respond to some. The chewing recordings in an earlier card are one case. In 2019 a team led by Lilach Hadany in Israel played the hum of a flying bee to evening primrose flowers. Within three minutes the flowers' nectar was sweeter. In 2023 the same group put microphones near tomato and tobacco plants in a quiet box. Plants that were dry or had a cut stem gave off clicks, roughly 10 to 35 an hour depending on the plant, too high for human ears. Well-watered plants gave almost none.
+A vibration is a kind of touch, so perhaps it is not strange that plants respond to some. The chewing recordings in an earlier card are one case.
+
+In 2019 a team led by Lilach Hadany in Israel played the hum of a flying bee to evening primrose flowers. Within three minutes the flowers' nectar was sweeter.
+
+In 2023 the same group put microphones near tomato and tobacco plants in a quiet box. Plants that were dry or had a cut stem gave off clicks. These were too high for human ears, roughly 10 to 35 an hour depending on the plant. Well-watered plants gave almost none.
 - e.g. The clicks are thought to come from air bubbles forming and bursting in the water tubes of a thirsty stem.
 - e.g. A bat, a moth or a mouse a few metres away could hear clicks of that pitch.
 - **Lilach Hadany and colleagues:** Plants may be listening for pollinators, and other beings may be listening to plants. This could be a whole hidden layer of signals.
 - **Other plant scientists:** The clicks are a side effect of drying, like a creaking door. The nectar result needs repeating by other laboratories. Nobody has yet shown that any plant or animal uses the clicks.
-### People use what plants sense: in farms, in space and in robots · *defined*
+### Using what plants sense · *defined*
+**In short:** People use what plants sense: in farms, in space and in robots.
+
 **Definition:** Knowing what a plant senses lets people steer how the plant grows, and gives engineers ideas for machines.
 
-Gardeners dip a cutting in rooting powder before planting. The powder holds a man-made auxin, which tells the cut stem to grow roots. Growers who raise vegetables indoors use lamps that give mostly red and blue light, the colours plants use and sense most. On the International Space Station, lettuce has been grown under such lamps since 2014, with the light set above so that the shoots know which way to grow. Engineers copy plants too. In Italy, Barbara Mazzolai's team built a robot root. It grows at the tip by adding material, senses water and hard objects, and steers through soil as a root does.
+We began by asking how a plant knows what is happening around her. The answer lets people steer how she grows.
+
+Gardeners dip a cutting in rooting powder before planting. The powder holds a man-made auxin. It tells the cut stem to grow roots. Growers who raise vegetables indoors use lamps with mostly red and blue light. These are the colours plants use and sense most. On the International Space Station, lettuce has been grown under such lamps since 2014. The light is set above, so that the shoots know which way to grow.
+
+Engineers copy plants too. In Italy, Barbara Mazzolai's team built a robot root. It grows at the tip by adding material, senses water and hard objects, and steers through soil as a root does.
 - e.g. A weedkiller named 2,4-D is a man-made auxin. In large amounts it makes broad-leaved weeds grow themselves to death, while grasses such as wheat are harmed far less. Its effects on health and on other living beings are argued over.
 - e.g. In 2017 a team at Stanford University made a soft tube robot that 'grows' forward like a vine and can pass through rubble.
 

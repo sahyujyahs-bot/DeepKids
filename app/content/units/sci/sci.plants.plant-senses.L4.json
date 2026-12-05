@@ -23,10 +23,10 @@
  ],
  "explanations": [
   {
-   "concept": "A plant senses a change around it, and answers it.",
+   "concept": "A plant senses changes in the world, and answers each one.",
    "status": "defined",
    "definition": "A stimulus is a change that a living being can sense. A response is what the living being does about it.",
-   "description": "This lesson asks how a plant knows what is happening around it. Picture a pot on a window sill: the leaves lean towards the glass.\n\nScientists name the two halves of this. The change is the stimulus, and what the plant does about it is the response. Plant scientists list at least fifteen kinds of stimulus. They include the direction of light, its colour, the length of the night, gravity, touch, wind, heat and cold, water, salt, minerals in the soil, chemicals in the air, and injury.\n\nA plant has no single sense organ like an eye. The sensors are molecules inside ordinary cells, spread over the whole body. The response is usually a change in growth, or a movement, or a new chemical made in the leaves.",
+   "description": "This lesson asks how a plant knows what is happening around her. Picture a pot on a window sill: the leaves lean towards the glass.\n\nScientists name the two halves of this. The change is the stimulus, and what the plant does in answer is the response. Scientists list at least fifteen kinds of stimulus. They include the direction of light, its colour, the length of the night, gravity and touch. Others are wind, heat and cold, water, salt, minerals in the soil, chemicals in the air, and injury.\n\nA plant has no single sense organ like an eye. The sensors are molecules inside ordinary cells, spread over the whole body. The response is usually a change in growth, or a movement, or a new chemical made in the leaves.",
    "examples": [
     "Stimulus: light from one side. Response: the shoot bends that way.",
     "Stimulus: a touch on a touch-me-not. Response: the leaves fold within a second or two.",
@@ -163,7 +163,7 @@
    "concept": "Plants keep time with a clock inside their cells.",
    "status": "defined",
    "definition": "A circadian clock is a timekeeper inside living cells that runs on a cycle of about 24 hours, even without light or dark to set it.",
-   "description": "To measure a night, a plant needs a clock. Picture a tamarind tree that folds its small leaflets together at dusk and opens them at dawn. About 325 BCE a Greek ship's officer named Androsthenes wrote this down on an island in the Persian Gulf. It is the oldest record we have of a plant's daily movement.\n\nAre the leaves simply answering the sunset? In 1729 a French scientist, Jean-Jacques de Mairan, shut a touch-me-not in a dark cupboard. The leaves went on opening in the morning and closing in the evening, day after day, with no light to tell them.\n\nThe plant keeps time from inside. Each cell holds a set of genes that switch each other on and off in a loop that takes about a day. We call this a circadian clock.",
+   "description": "To measure a night, a plant needs a clock. Picture a tamarind tree whose small leaflets fold together at dusk and open at dawn. About 325 BCE a Greek ship's officer named Androsthenes wrote this down on an island in the Persian Gulf. It is the oldest record we have of a plant's daily movement.\n\nAre the leaves simply answering the sunset? In 1729 a French scientist, Jean-Jacques de Mairan, shut a touch-me-not in a dark cupboard. The leaves went on opening in the morning and closing in the evening, day after day, with no light to tell them.\n\nThe plant keeps time from inside. Each cell holds a set of genes that switch each other on and off in a loop that takes about a day. We call this a circadian clock.",
    "examples": [
     "The rain tree is called thoongu moonji maram, 'sleepy-face tree', in Tamil, because the leaves droop shut at dusk.",
     "Young sunflowers turn east before dawn, ahead of the Sun, as Stacey Harmer's team showed in 2016.",
@@ -392,7 +392,7 @@
    "term": "Was Bose right?"
   },
   {
-   "concept": "Plants have electric and chemical signals but no nerve cells.",
+   "concept": "Plants send electric and chemical signals along their own routes.",
    "status": "debated",
    "definition": "Plants carry electric and chemical signals over long distances, but have no nerve cells. Scientists disagree about whether the likeness to an animal's nervous system is deep or only on the surface.",
    "description": "Bose's electric signals raise a bigger question. An animal's nerve carries pulses at up to about 100 metres each second. A plant's pulses travel a few millimetres or centimetres each second, mostly along the phloem, the tubes that carry sugar.\n\nPlants make many of the same small molecules that animal nerves signal with, including glutamate. Drugs that put animals to sleep still a touch-me-not.\n\nIs this the same kind of system built from different parts, or only a likeness? In 2006 a group of scientists proposed a new field named 'plant neurobiology'. The next year 36 plant scientists signed a letter saying the name was misleading.",
@@ -445,7 +445,7 @@
    "concept": "People use what plants sense: in farms, in space and in robots.",
    "status": "defined",
    "definition": "Knowing what a plant senses lets people steer how the plant grows, and gives engineers ideas for machines.",
-   "description": "We began by asking how a plant knows what is happening around it. Knowing the answer lets people steer how a plant grows.\n\nGardeners dip a cutting in rooting powder before planting. The powder holds a man-made auxin, which tells the cut stem to grow roots. Growers who raise vegetables indoors use lamps that give mostly red and blue light. These are the colours plants use and sense most. On the International Space Station, lettuce has been grown under such lamps since 2014, with the light set above so that the shoots know which way to grow.\n\nEngineers copy plants too. In Italy, Barbara Mazzolai's team built a robot root. It grows at the tip by adding material, senses water and hard objects, and steers through soil as a root does.",
+   "description": "We began by asking how a plant knows what is happening around her. The answer lets people steer how she grows.\n\nGardeners dip a cutting in rooting powder before planting. The powder holds a man-made auxin. It tells the cut stem to grow roots. Growers who raise vegetables indoors use lamps with mostly red and blue light. These are the colours plants use and sense most. On the International Space Station, lettuce has been grown under such lamps since 2014. The light is set above, so that the shoots know which way to grow.\n\nEngineers copy plants too. In Italy, Barbara Mazzolai's team built a robot root. It grows at the tip by adding material, senses water and hard objects, and steers through soil as a root does.",
    "examples": [
     "A weedkiller named 2,4-D is a man-made auxin. In large amounts it makes broad-leaved weeds grow themselves to death, while grasses such as wheat are harmed far less. Its effects on health and on other living beings are argued over.",
     "In 2017 a team at Stanford University made a soft tube robot that 'grows' forward like a vine and can pass through rubble."
