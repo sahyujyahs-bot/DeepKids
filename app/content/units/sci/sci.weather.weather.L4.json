@@ -442,7 +442,7 @@
    "definition": "A cloud forms where rising air has cooled to its dew point.",
    "description": "Now we can put the three numbers together.\n\nThe Sun heats the ground, and the ground heats the humid air above it. That air rises. Higher up the pressure is lower, so the air spreads out and cools.\n\nRising air with no cloud in it cools by about 1 degree for every 100 metres. That is faster than the 6.5 degrees per kilometre we met for hills. That number averages the real sky, where drops give back heat and some air sinks.\n\nThe rising air keeps its water vapour, so its temperature drops towards its dew point. At the height where the two meet, vapour turns into tiny drops, and a cloud begins.",
    "examples": [
-    "Heaped clouds on a summer afternoon have flat bottoms, all at one height."
+    "On a summer afternoon, heaped clouds have bottoms that are flat and all at one height."
    ],
    "perspectives": [],
    "one_view": "The way rising air cools and forms cloud is measured and agreed.",
@@ -454,7 +454,7 @@
    "concept": "Temperature minus dew point, times 125, gives the cloud base in metres.",
    "status": "defined",
    "definition": "The height of a cloud's flat base can be worked out from the temperature and the dew point at the ground.",
-   "description": "That is why heaped clouds on a summer afternoon have flat bottoms, all at one height.\n\nThe American weather scientist James Espy first explained this in the 1830s. He gave a rule in yards and degrees Fahrenheit. The 125 metres for each degree Celsius used here is the modern form of that rule.\n\nSo from the ground temperature and the dew point you can say where the clouds will begin.",
+   "description": "Heaped clouds on a summer afternoon have flat bottoms because of this, all at one height.\n\nThe American weather scientist James Espy first explained this in the 1830s. He gave a rule in yards and degrees Fahrenheit. The 125 metres for each degree Celsius used here is the modern form of that rule.\n\nSo from the ground temperature and the dew point you can say where the clouds will begin.",
    "examples": [
     "A rule of thumb: take the temperature at the ground, subtract the dew point, and multiply by 125. That gives the height of the cloud base in metres.",
     "If it is 30 degrees with a dew point of 22, the difference is 8. 8 times 125 is 1,000, so the clouds begin about 1,000 metres up.",

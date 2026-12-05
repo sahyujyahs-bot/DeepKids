@@ -23,10 +23,11 @@
  ],
  "explanations": [
   {
-   "concept": "Water goes into the air from any wet surface, at any temperature",
+   "term": "Evaporation",
+   "concept": "Water slips into the air from any wet surface, even when it is cool.",
    "status": "defined",
    "definition": "Evaporation is the change of liquid water into a gas called water vapour. It happens at the surface of the water, at any temperature.",
-   "description": "Water is made of tiny bits called molecules, far too small to see. They never stop moving. At the surface of a puddle, the fastest molecules fly off into the air, one by one. This is called evaporation. It does not need boiling. A wet floor dries in a cool room, and wet clothes dry in the shade. Three things make evaporation faster: more heat, moving air and a wider surface. This is why clothes are spread out on a line in the sun and the wind.",
+   "description": "Think of a wet floor drying in a cool room. Nobody boiled anything, yet the water went somewhere.\n\nWater is made of tiny bits called molecules, far too small to see. They never stop moving. At the surface of a puddle, the fastest ones fly off into the air, one by one. This is called evaporation. It does not need boiling.\n\nWet clothes dry in the shade. Three things make evaporation faster: more heat, moving air and a wider surface.\n\nThis is why clothes are spread out on a line in the sun and the wind.",
    "examples": [
     "A plate of water dries faster than the same water in a narrow bottle, because the plate has a wider surface.",
     "Sweat cools you because evaporating water takes heat away from your skin.",
@@ -38,10 +39,11 @@
    "perspectives": []
   },
   {
-   "concept": "Water vapour is a gas you cannot see, and the white 'steam' you see is tiny drops",
+   "term": "Water vapour",
+   "concept": "Water vapour is an invisible gas, and the white puff you see is tiny drops.",
    "status": "defined",
    "definition": "Water vapour is water as an invisible gas. Mist, fog and the white puff above a pressure cooker are tiny drops of liquid water.",
-   "description": "Water vapour is a gas, and it is invisible. The air around you holds some right now. On a damp day in Chennai, the air in one small bedroom holds about 700 millilitres of water as vapour, which is close to three tumblers. You cannot see any of it. Look at the spout of a pressure cooker. Next to the spout there is a clear gap. The white puff begins a little way out, where the vapour has cooled into tiny drops. So anything white and misty is liquid water, and vapour itself is never seen.",
+   "description": "Evaporation sends water into the air. Where does it go? It becomes a gas called water vapour, and you cannot see it.\n\nThe air around you holds some right now. On a damp day in Chennai, the air in one small bedroom holds about 700 millilitres of water as vapour, close to three tumblers. You cannot see any of it.\n\nLook at the spout of a pressure cooker. Next to the spout there is a clear gap. The white puff begins a little way out, where the vapour has cooled into tiny drops.\n\nSo anything white and misty is liquid water, and vapour itself is never seen.",
    "examples": [
     "The mist on a cold tumbler came from vapour that was in the air all along.",
     "Your breath shows as a white puff on a cold morning in Ooty or Shimla, and is invisible on a hot afternoon.",
@@ -53,10 +55,11 @@
    "perspectives": []
   },
   {
-   "concept": "Only the water rises, and the salt and mud stay behind",
+   "term": "Salt stays behind",
+   "concept": "Only the water rises, and the salt and mud are left behind.",
    "status": "defined",
    "definition": "When water evaporates, the things dissolved or mixed in it are left behind.",
-   "description": "The sea is salty, and rain is not. The reason is in how evaporation works. Molecules of water fly off the surface, and salt cannot fly off with them. So when sea water evaporates, the vapour is only water. The salt stays in the sea. Mud, colour and most other things stay behind in the same way. Salt makers use this. At Thoothukudi in Tamil Nadu and along the coast of Gujarat, people let sea water into wide, shallow pans. The Sun and the wind take the water, and the salt is left to be raked up.",
+   "description": "Now we know that water leaves as vapour. What about the salt in the sea? The sea is salty, and rain is not.\n\nMolecules of water fly off the surface, and salt cannot fly off with them. So when sea water evaporates, the vapour is only water. The salt stays in the sea. Mud, colour and most other things stay behind in the same way.\n\nSalt makers use this. At Thoothukudi in Tamil Nadu and along the coast of Gujarat, people let sea water into wide, shallow pans. The Sun and the wind take the water, and the salt is left to be raked up.",
    "examples": [
     "A plate of salty water left to dry leaves a white crust of salt.",
     "A muddy puddle dries and leaves a skin of cracked mud, while its water has gone into the air.",
@@ -68,10 +71,11 @@
    "perspectives": []
   },
   {
-   "concept": "Most of the lifting is done by the Sun over the sea",
+   "term": "The Sun and the sea",
+   "concept": "Most of the vapour comes from the sea, lifted by the Sun.",
    "status": "defined",
    "definition": "About 85 parts in every 100 of the water that evaporates on Earth rises from the oceans.",
-   "description": "Oceans cover about 71 parts in every 100 of the Earth's surface. The Sun's heat falls on them all day. So the sea is where most of the lifting happens. The rest rises from lakes, rivers, wet soil, plants and animals. Much of the rain that falls on India began as vapour over the Arabian Sea, the Bay of Bengal or the Indian Ocean. Some of it came from thousands of kilometres away. Wind carried the vapour to the land.",
+   "description": "So the Sun lifts water into the air. Where does most of it come from?\n\nOceans cover about 71 parts in every 100 of the Earth's surface. The Sun's heat falls on them all day. So the sea is where most of the lifting happens. The rest rises from lakes, rivers, wet soil, plants and animals.\n\nMuch of the rain that falls on India began as vapour over the Arabian Sea, the Bay of Bengal or the Indian Ocean. Some of it came from thousands of kilometres away. Wind carried the vapour to the land.",
    "examples": [
     "A puddle on a road and the whole Indian Ocean give up water in the same way. The ocean is simply far wider.",
     "Water evaporating from the sea takes heat with it, which is one reason why the coast is cooler than inland places in summer.",
@@ -83,13 +87,14 @@
    "perspectives": []
   },
   {
-   "concept": "Plants lift water from the soil into the air",
+   "term": "Transpiration",
+   "concept": "Plants lift water from the soil and let it out of their leaves as vapour.",
    "status": "defined",
    "definition": "Transpiration is the passing of water vapour out of a plant, mostly through tiny openings in the leaves called stomata.",
-   "description": "A plant's roots draw water from the soil. The water travels up the stem to the leaves. There most of it leaves as vapour through tiny openings called stomata. This is called transpiration. A plant opens and closes their stomata, and so decides how much water to spend. A large tree can give off a hundred litres or more on a hot day. A forest sends up so much vapour that it helps to make rain further along the wind's path.",
+   "description": "The sea is not the only source. Plants lift water too.\n\nA plant's roots draw water from the soil. The water travels up the stem to the leaves. There most of it leaves as vapour through tiny openings called stomata. This is called transpiration.\n\nA plant opens and closes the stomata, and so decides how much water to spend. A large tree can give off a hundred litres or more on a hot day.\n\nA forest sends up so much vapour that it helps to make rain further along the wind's path.",
    "examples": [
     "Tie a clear plastic bag over a leafy twig of a potted plant in the morning. By afternoon the inside of the bag should be misted with drops.",
-    "The forests of the Western Ghats send vapour into the monsoon winds that cross them.",
+    "The forests of the Western Ghats send vapour into the rain-bearing winds that cross them.",
     "On a very hot, dry afternoon many plants close their stomata to save water, and their leaves droop."
    ],
    "perspectives": [
@@ -106,14 +111,15 @@
    "context": "This card adds plants to the story of rising water, and shows that scientists disagree about how large their share is."
   },
   {
-   "concept": "Rising air cools because it spreads out",
+   "term": "Rising air cools",
+   "concept": "Air that goes up spreads out, and air that spreads out gets cold.",
    "status": "defined",
    "definition": "Air that rises spreads out into the thinner air above, and air that spreads out gets colder.",
-   "description": "Air high up is thinner, because less air is pressing down on it from above. When air rises, it spreads out into that thinner air. Air that spreads out cools. You can feel this. Air sprayed from a can feels cold because it has just spread out. Climb a mountain and the air gets cooler by about 6 degrees Celsius for each kilometre. A mountain top is a little nearer to the Sun, and it is still colder. Air rises for three main reasons: the ground below is hot, a mountain is in the way, or heavier air has pushed underneath.",
+   "description": "Now the vapour is in the air. To become a cloud it must cool, and air cools when it rises.\n\nAir high up is thinner, because less air is pressing down on it from above. When air rises, it spreads out into that thinner air. Air that spreads out cools. You can feel this: air sprayed from a can feels cold because it has just spread out.\n\nClimb a mountain and the air gets cooler by about 6 degrees Celsius for each kilometre. A mountain top is a little nearer to the Sun, and it is still colder.\n\nAir rises for three main reasons: the ground below is hot, a mountain is in the way, or heavier air has pushed underneath.",
    "examples": [
     "Ooty is about 2,200 metres above sea level, and is usually about 8 to 10 degrees Celsius cooler than Coimbatore on the plain below.",
     "On a hot afternoon, air over a tarred road or a dry field rises in an invisible column. Kites and eagles circle in such columns to gain height.",
-    "Monsoon winds that meet the Western Ghats are forced to rise, and they cool as they go up."
+    "Moist winds from the sea that meet the Western Ghats are forced to rise, and they cool as they go up."
    ],
    "one_view": "Why rising air cools is measured and agreed.",
    "art": "A balloon of air drawn small near the ground and larger and bluer high up, beside a mountain with a thermometer at the bottom and the top.",
@@ -121,10 +127,11 @@
    "perspectives": []
   },
   {
-   "concept": "Cooled vapour turns back into liquid: condensation",
+   "term": "Condensation",
+   "concept": "Cooled vapour turns back into drops of water.",
    "status": "defined",
    "definition": "Condensation is the change of water vapour back into liquid water. It happens when air holding vapour is cooled enough.",
-   "description": "In cool air, water molecules move more slowly. When they meet, more of them stay together as liquid. So when air holding vapour is cooled enough, some of the vapour turns back into tiny drops. This is called condensation, and it is evaporation in reverse. You see it on a cold tumbler, on a bathroom mirror and on grass at dawn. In the sky it happens when rising air has cooled enough. The height where this begins is often the same over a wide area, which is why many clouds have flat bottoms.",
+   "description": "Rising air is now cool. What happens to the vapour in it?\n\nIn cool air, water molecules move more slowly. When they meet, more of them stay together as liquid. So some of the vapour turns back into tiny drops. This is called condensation, and it is evaporation in reverse.\n\nYou see it on a cold tumbler, on a bathroom mirror and on grass at dawn.\n\nIn the sky it happens when rising air has cooled enough. The height where this begins is often the same over a wide area, which is why many clouds have flat bottoms.",
    "examples": [
     "Dew on grass and on parked scooters at sunrise is vapour that condensed in the cool of the night.",
     "A cold bottle from the fridge gets wet outside faster on a damp day than on a dry day.",
@@ -145,10 +152,27 @@
    ]
   },
   {
-   "concept": "Each cloud drop forms on a speck: dust, salt, smoke, pollen or a bacterium",
+   "term": "Clouds and fog",
+   "concept": "A cloud is a crowd of tiny drops or ice crystals, and fog is a cloud on the ground.",
+   "status": "defined",
+   "definition": "A cloud is a very large number of tiny drops of liquid water, or tiny crystals of ice, floating in the air.",
+   "description": "Condensation in the sky gives us clouds. But what is a cloud made of?\n\nA cloud is made of liquid drops or ice crystals. It is not vapour, and it is not a bag that holds water. Between the drops is ordinary air.\n\nEach drop is about 0.02 millimetres across. It takes about a million cloud drops to make one raindrop.\n\nIf you have walked through mist in Munnar, Kodaikanal or Darjeeling, you have been inside a cloud. Fog is a cloud that touches the ground. Your hair and sweater got damp, and nothing poured.",
+   "examples": [
+    "A plane flying through a cloud meets no wall. The windows go grey and wet for a while.",
+    "High, thin clouds are made of ice crystals even over the hottest parts of India, because the air there is far below freezing.",
+    "A cloud looks dark from below when it is thick, because little sunlight gets through to your side."
+   ],
+   "one_view": "What clouds are made of is measured and agreed.",
+   "art": "A walker on a misty hill road in Munnar, with an inset circle showing tiny drops floating with air between them.",
+   "context": "This card says what a cloud is, and corrects two common pictures: a cloud of vapour and a cloud as a bag.",
+   "perspectives": []
+  },
+  {
+   "term": "Specks in the air",
+   "concept": "Every cloud drop begins on a tiny speck floating in the air.",
    "status": "defined",
    "definition": "A cloud drop forms around a tiny solid or liquid speck floating in the air. Scientists call these specks condensation nuclei.",
-   "description": "Vapour does not easily turn into a drop in empty, clean air. It needs something to gather on. The air is full of specks too small to see. There is dust from fields and deserts, salt from sea spray, smoke and pollen. There are also living bacteria lifted by the wind. Each cloud drop begins on one speck. In 1880, John Aitken in Scotland showed this with jars of air. Air with dust made a thick fog when cooled. Filtered air made almost none. So a cloud needs water, cooling and specks.",
+   "description": "We now know a cloud is made of drops. How does each drop start?\n\nVapour does not easily turn into a drop in empty, clean air. It needs something to gather on. The air is full of specks too small to see: dust from fields and deserts, salt from sea spray, smoke and pollen. There are also living bacteria lifted by the wind.\n\nIn 1880, John Aitken in Scotland showed this with jars of air. Air with dust made a thick fog when cooled. Filtered air made almost none.\n\nSo a cloud needs water, cooling and specks.",
    "examples": [
     "Fog in North Indian cities in winter is thicker when the air is full of smoke, because smoke gives the vapour more specks to gather on.",
     "Sea spray dries into tiny salt specks that drift up and start cloud drops over the ocean.",
@@ -168,25 +192,11 @@
    "context": "This card adds the third thing a cloud needs, after water and cooling: tiny specks for the drops to form on."
   },
   {
-   "concept": "A cloud is a crowd of tiny drops or ice crystals, and fog is a cloud on the ground",
-   "status": "defined",
-   "definition": "A cloud is a very large number of tiny drops of liquid water, or tiny crystals of ice, floating in the air.",
-   "description": "A cloud is made of liquid drops or ice crystals. It is not vapour, and it is not a bag that holds water. Each drop is about 0.02 millimetres across. It takes about a million cloud drops to make one raindrop. Between the drops is ordinary air. If you have walked through mist in Munnar, Kodaikanal or Darjeeling, you have been inside a cloud. Fog is a cloud that touches the ground. Your hair and sweater got damp, and nothing poured.",
-   "examples": [
-    "A plane flying through a cloud meets no wall. The windows go grey and wet for a while.",
-    "High, thin clouds are made of ice crystals even over the hottest parts of India, because the air there is far below freezing.",
-    "A cloud looks dark from below when it is thick, because little sunlight gets through to your side."
-   ],
-   "one_view": "What clouds are made of is measured and agreed.",
-   "art": "A walker on a misty hill road in Munnar, with an inset circle showing tiny drops floating with air between them.",
-   "context": "This card says what a cloud is, and corrects two common pictures: a cloud of vapour and a cloud as a bag.",
-   "perspectives": []
-  },
-  {
-   "concept": "A cloud is heavy, and it stays up because its drops fall very slowly while air rises",
+   "term": "Why clouds stay up",
+   "concept": "A cloud is heavy, but its drops sink so slowly that rising air holds them up.",
    "status": "defined",
    "definition": "Cloud drops are so small that they fall about one centimetre each second. Air rising under the cloud lifts them faster than they fall.",
-   "description": "A small white cloud about one kilometre across holds roughly 500 tonnes of water. That is the weight of roughly a hundred elephants. The cloud does not fall, because the water is spread among drops so tiny that each falls only about one centimetre each second. Air rising under the cloud carries them up faster than that. A cloud is also always changing. New drops form at the bottom, and old drops evaporate at the edges. Some clouds stay over a hilltop for hours while the wind blows straight through them.",
+   "description": "A cloud is made of water, and water is heavy. So why does a cloud not fall?\n\nA small white cloud about one kilometre across holds roughly 500 tonnes of water. That is the weight of roughly a hundred elephants.\n\nThe water is spread among drops so tiny that each sinks only about one centimetre in a second. Air rising under the cloud carries them up faster than that.\n\nA cloud is also always changing. New drops form at the bottom, and old drops evaporate at the edges. Some clouds stay over a hilltop for hours while the wind blows straight through them.",
    "examples": [
     "A cap of cloud can sit on a peak in the Nilgiris all morning. The air keeps moving, and drops form on one side and vanish on the other.",
     "Fine dust hangs in a sunbeam for the same reason that cloud drops hang in the sky: very small things fall very slowly.",
@@ -206,10 +216,11 @@
    "context": "This card answers how something so heavy can float, and shows that a cloud is a changing process."
   },
   {
-   "concept": "Clouds are named by shape and height: heaps, sheets and wisps",
+   "term": "Kinds of cloud",
+   "concept": "Clouds are named by shape and height: heaps, sheets and wisps.",
    "status": "defined",
    "definition": "Cumulus clouds are heaps, stratus clouds are flat sheets, and cirrus clouds are thin wisps of ice high up. 'Nimbus' in a name means the cloud brings rain.",
-   "description": "Clouds come in three main shapes. Cumulus clouds are white heaps with flat bottoms, made by columns of rising air. Stratus clouds are flat grey sheets that cover the sky. Cirrus clouds are thin wisps of ice, more than 6 kilometres up. The word 'nimbus' means rain. Nimbostratus is a thick grey sheet that gives steady rain for hours. Cumulonimbus is a heap grown into a tower. Its top can reach 12 kilometres or more above the ground, higher than Mount Everest. These towers bring heavy showers, thunder, lightning and sometimes hail.",
+   "description": "Now we can look up and sort the clouds. There are three main shapes.\n\nCumulus clouds are white heaps with flat bottoms, made by columns of rising air. Stratus clouds are flat grey sheets that cover the sky. Cirrus clouds are thin wisps of ice, more than 6 kilometres up.\n\nThe word 'nimbus' means rain. Nimbostratus is a thick grey sheet that gives steady rain for hours. Cumulonimbus is a heap grown into a tower.\n\nIts top can reach 12 kilometres or more above the ground, higher than Mount Everest. These towers bring heavy showers, thunder, lightning and sometimes hail.",
    "examples": [
     "Small cumulus clouds on a bright morning usually mean fair weather.",
     "A grey nimbostratus sky over Mumbai in July can give rain all day.",
@@ -233,10 +244,11 @@
    "context": "This card names the main kinds of clouds, says which bring rain, and shows that the naming was a human choice."
   },
   {
-   "concept": "In tall clouds, most rain begins as ice, even over hot land",
+   "term": "Rain from ice",
+   "concept": "In tall clouds, rain begins as ice, even over hot land.",
    "status": "defined",
    "definition": "In clouds whose tops are below freezing, ice crystals grow quickly, fall, and melt into raindrops on the way down.",
-   "description": "The top of a tall cloud is far below freezing, even over India in summer. Up there, ice crystals and very cold liquid drops float side by side. Vapour gathers on the ice much faster than on the drops, so the crystals grow quickly while the drops shrink. The crystals become heavy and fall. Lower down, the air is above freezing and they melt into raindrops. So much of the heavy rain that falls on a hot day began as ice. In low clouds that are not cold enough for ice, rain forms when drops bump into each other and join.",
+   "description": "Rain begins in two ways, and tall clouds like the cumulonimbus show the first.\n\nThe top of a tall cloud is far below freezing, even over India in summer. Up there, ice crystals and very cold liquid drops float side by side. Vapour gathers on the ice much faster than on the drops, so the crystals grow quickly while the drops shrink.\n\nThe crystals become heavy and fall. Lower down, the air is above freezing and they melt into raindrops. So much of the heavy rain that falls on a hot day began as ice.\n\nIn low clouds that are not cold enough for ice, rain forms when drops bump into each other and join.",
    "examples": [
     "Hail is ice that was carried up and down inside a tall cloud many times, gaining a new layer on each trip.",
     "A hailstone cut in half can show rings, like the rings of an onion.",
@@ -256,25 +268,40 @@
    "context": "This card gives the second way rain begins, through ice, and shows how scientists corrected an idea that went too far."
   },
   {
-   "concept": "A raindrop is shaped like a bun, and some rain dries up before it lands",
+   "term": "Raindrop shape",
+   "concept": "A raindrop is a ball when small and a bun when large, never a teardrop.",
    "status": "defined",
-   "definition": "A falling raindrop is round when small and flattened underneath when larger. Rain that evaporates on the way down is called virga.",
-   "description": "Pictures show raindrops as teardrops with pointed tops. Real raindrops never look like that. A small one is a ball. A larger one is pressed flat underneath by the air it falls through, like a bun. A drop wider than about 5 millimetres gets pulled apart into smaller drops. A typical raindrop falls about 6 metres each second. On the way down, each drop is evaporating. If the air below the cloud is dry, the rain can vanish before it lands. You see grey streaks hanging under a cloud that fade out in mid-air.",
+   "definition": "A falling raindrop is round when small and flattened underneath when larger.",
+   "description": "Rain has left the cloud. What do the drops look like as they fall?\n\nPictures show raindrops as teardrops with pointed tops. Real raindrops never look like that. A small one is a ball. A larger one is pressed flat underneath by the air it falls through, like a bun.\n\nA drop wider than about 5 millimetres gets pulled apart into smaller drops. A typical raindrop falls about 6 metres each second.",
    "examples": [
-    "Over the Thar desert, streaks of rain often hang below a cloud and never reach the sand.",
-    "The first big drops of a shower are often far apart, because many smaller drops evaporated on the way down.",
     "Fast cameras in the 20th century showed the bun shape. Before that, people drew what they imagined."
    ],
    "one_view": "The shape and fall of raindrops have been photographed and measured.",
    "art": "Three raindrops side by side: a small ball, a medium bun shape, and a large drop breaking apart, next to a crossed-out teardrop.",
-   "context": "This card corrects the teardrop picture of rain, and shows that rain keeps evaporating as it falls.",
+   "context": "This card corrects the teardrop picture of rain.",
    "perspectives": []
   },
   {
-   "concept": "Falling rain gathers dust, smoke and smell on the way down",
+   "term": "Rain that dries up",
+   "concept": "Some rain evaporates on the way down and never lands.",
+   "status": "defined",
+   "definition": "Rain that evaporates on the way down is called virga.",
+   "description": "A raindrop is still water in the air, so it keeps evaporating as it falls.\n\nIf the air below the cloud is dry, the rain can vanish before it lands. You see grey streaks hanging under a cloud that fade out in mid-air. This is called virga.",
+   "examples": [
+    "Over the Thar desert, streaks of rain often hang below a cloud and never reach the sand.",
+    "The first big drops of a shower are often far apart, because many smaller drops evaporated on the way down."
+   ],
+   "one_view": "The shape and fall of raindrops have been photographed and measured.",
+   "art": "Grey streaks of rain hanging under a cloud and fading out in the dry air above the ground.",
+   "context": "This card shows that rain keeps evaporating as it falls.",
+   "perspectives": []
+  },
+  {
+   "term": "What rain carries",
+   "concept": "Rain starts almost pure, then picks up dust, smoke and smell as it falls.",
    "status": "defined",
    "definition": "Rain is nearly pure water when it forms. It collects gases, dust and smoke from the air as it falls.",
-   "description": "Rain starts nearly pure, because only water rose. Then the drop falls through the air and picks things up. It collects dust, smoke and gases. After a shower the air is clearer, because the rain has washed it. In smoky air, rain gathers gases that make it slightly sour, and this is called acid rain. The smell of the first rain on dry ground has a cause as well. Raindrops hitting dry soil throw up tiny bubbles that carry scents made by soil bacteria and by plants.",
+   "description": "The raindrop is falling through the air, and the air is not clean.\n\nOnly water rose, so a new raindrop is almost pure. Then it picks things up on the way. It collects dust, smoke and gases. After a shower the air is clearer, because the rain has washed it.\n\nIn smoky air, rain gathers gases that make it slightly sour, and this is called acid rain.\n\nThe smell of the first rain on dry ground has a cause as well. Raindrops hitting dry soil throw up tiny bubbles that carry scents made by soil bacteria and by plants.",
    "examples": [
     "The first rain after a dry spell can leave muddy spots on a parked car, from the dust it washed out of the air.",
     "In Kannauj in Uttar Pradesh, perfume makers capture the smell of first rain on baked clay and sell it as 'mitti attar'.",
@@ -294,13 +321,14 @@
    "context": "This card completes the journey down: rain leaves the cloud clean and gathers things as it falls."
   },
   {
-   "concept": "Rain is measured as a depth, and one millimetre means one litre on every square metre",
+   "term": "Measuring rain",
+   "concept": "Rainfall is the depth of the water collected, and one millimetre is one litre on every square metre.",
    "status": "defined",
    "definition": "A rain gauge is a straight-sided container that collects rain. Rainfall is the depth of water collected, in millimetres.",
-   "description": "Rain is measured by its depth. If rain fell on a flat floor and none ran away, how deep would the water be? That depth, in millimetres, is the rainfall. A rain gauge is a straight-sided container that catches rain to measure this. A wide bucket and a narrow tumbler left out in the same rain fill to the same depth, as long as their sides are straight. One millimetre of rain puts one litre of water on every square metre. So 10 millimetres of rain on a roof that is 10 metres long and 10 metres wide brings 1,000 litres.",
+   "description": "Now we can count rain. Picture rain falling on a flat floor, with none running away. How deep would the water be?\n\nThat depth, in millimetres, is the rainfall. A wide bucket and a narrow tumbler left out in the same rain fill to the same depth, as long as their sides are straight.\n\nOne millimetre of rain puts one litre of water on every square metre. So 10 millimetres of rain on a roof that is 10 metres long and 10 metres wide brings 1,000 litres.\n\nA rain gauge gives this number for each place.",
    "examples": [
     "Weather offices across India read their rain gauges at 8:30 every morning, so that all the readings can be compared.",
-    "A light shower gives 2 or 3 millimetres. A very heavy monsoon day in Mumbai can give more than 200.",
+    "A light shower gives 2 or 3 millimetres. A very heavy rainy day in Mumbai can give more than 200.",
     "A gauge is kept in the open, away from walls and trees, which would block or drip extra rain."
    ],
    "perspectives": [
@@ -321,10 +349,11 @@
    "context": "This card says what a rainfall number means, and turns millimetres into litres a family can picture."
   },
   {
-   "concept": "Rain falls very unevenly across India, and mountains are one reason",
+   "term": "Rain shadow",
+   "concept": "Mountains make one side very wet and the far side dry.",
    "status": "defined",
    "definition": "When wind is forced up a mountain side, it cools and drops its rain there. The far side stays drier and is called a rain shadow.",
-   "description": "Mawsynram in Meghalaya gets about 11,800 millimetres of rain in a year. Jaisalmer in Rajasthan gets less than 250. Mountains explain much of this. Moist wind from the sea meets a mountain and is forced to rise. It cools, clouds form and the rain falls on that side. By the time the air crosses the top, it has lost much of its water. As it sinks on the far side it gets hotter and drier. That drier side is called a rain shadow.",
+   "description": "Now we can compare places. Mawsynram in Meghalaya gets about 11,800 millimetres of rain in a year. Jaisalmer in Rajasthan gets less than 250.\n\nMountains explain much of this. Moist wind from the sea meets a mountain and is forced to rise. We know that rising air cools, so clouds form and the rain falls on that side.\n\nBy the time the air crosses the top, it has lost much of its water. As it sinks on the far side it gets hotter and drier. That drier side is called a rain shadow.",
    "examples": [
     "Agumbe, on the sea-facing side of the Western Ghats in Karnataka, gets about 7,000 millimetres a year. Bengaluru, further inland, gets about 1,000.",
     "Mangaluru on the coast gets about 3,500 millimetres. Much of the Deccan plateau behind the Ghats gets less than a quarter of that.",
@@ -336,10 +365,11 @@
    "perspectives": []
   },
   {
-   "concept": "The monsoon is a yearly change of winds that brings most of India's rain in four months",
+   "term": "The monsoon",
+   "concept": "The monsoon is a wind that turns with the season and brings most of India's rain.",
    "status": "defined",
    "definition": "A monsoon is a wind that reverses with the season. India's south-west monsoon blows from the sea from June to September and brings about three-quarters of the year's rain.",
-   "description": "The word 'monsoon' comes from the Arabic word 'mausim', which means season. In winter, winds over most of India blow from the land towards the sea, and they are dry. Around the start of June the winds turn round. They blow from the south-west, across the warm sea, loaded with vapour. The rains usually reach Kerala about 1 June and cover the whole country by early July. In these four months India gets about three-quarters of its yearly rain. From October to December, winds from the north-east bring Tamil Nadu about half of its rain.",
+   "description": "Mountains are one reason for uneven rain. The seasons are another. The word 'monsoon' comes from the Arabic word 'mausim', which means season.\n\nIn winter, winds over most of India blow from the land towards the sea, and they are dry. Around the start of June the winds turn round. They blow from the south-west, across the warm sea, loaded with vapour.\n\nThe rains usually reach Kerala about 1 June and cover the whole country by early July. In these four months India gets about three-quarters of its yearly rain.\n\nFrom October to December, winds from the north-east bring Tamil Nadu about half of its rain.",
    "examples": [
     "The monsoon winds split into two arms: one comes in over the Arabian Sea, and one curves up the Bay of Bengal towards Bengal and Assam.",
     "Chennai is often dry in July, when Mumbai is soaked, and gets its heaviest rain in November.",
@@ -351,9 +381,10 @@
    "perspectives": []
   },
   {
-   "concept": "Why does the monsoon come? Scientists give more than one picture",
+   "term": "Why the monsoon comes",
+   "concept": "Everyone agrees how the rain forms, but scientists differ on what drives the winds.",
    "status": "debated",
-   "description": "Everyone agrees that the monsoon winds bring vapour from the sea, and that the vapour rises, cools and falls as rain. Scientists disagree about what drives the winds. The oldest picture is a giant sea breeze. In summer the land gets hotter than the sea. The hot air over the land rises, and sea air flows in to replace it. A newer picture says that a band of rain which circles the Earth near the equator moves north over India in summer, following the Sun. A third looks at the Himalaya. The pictures are not enemies, and each explains some things better than the others.",
+   "description": "We know what the monsoon does. Why it comes is still argued.\n\nEveryone agrees that the monsoon winds bring vapour from the sea, and that the vapour rises, cools and falls as rain. Scientists disagree about what drives the winds.\n\nThe oldest picture is a giant sea breeze. In summer the land gets hotter than the sea. The hot air over the land rises, and sea air flows in to replace it.\n\nA newer picture says that a band of rain which circles the Earth near the equator moves north over India in summer, following the Sun. A third looks at the Himalaya.\n\nThe pictures are not enemies, and each explains some things better than the others.",
    "examples": [
     "The giant sea breeze picture has a puzzle. The land is hottest in May, before the rains, and cools once they begin. Yet the monsoon carries on.",
     "The moving rain band picture explains why the rain comes in bursts and breaks that travel north across the country."
@@ -376,10 +407,11 @@
    "context": "This card gives the honest state of the science: the monsoon's rain is understood, and its cause is still argued over."
   },
   {
-   "concept": "Farmers, families and other beings wait for the rain and read its signs",
+   "term": "Waiting for rain",
+   "concept": "Farms, families and other beings depend on the rain and read its signs.",
    "status": "defined",
    "definition": "A rain-fed field is one that gets water only from rain, with no canal or well. About half of India's farmland is rain-fed.",
-   "description": "About half of India's farmland has no canal or well and depends on rain alone. Farmers on such land sow ragi, millets, paddy, pulses and cotton when the rains arrive. A monsoon that is a week late, or that stops for three weeks, can decide a family's whole year. So people have always watched for signs. Other beings wait as well. Many frogs, insects and plants time their whole lives to the first rains. Today people use both old signs and forecasts from the weather office.",
+   "description": "The monsoon matters because so many lives lean on it.\n\nAbout half of India's farmland has no canal or well and depends on rain alone. Farmers on such land sow ragi, millets, paddy, pulses and cotton when the rains arrive. A monsoon that is a week late, or that stops for three weeks, can decide a family's whole year.\n\nSo people have always watched for signs. Other beings wait as well. Many frogs, insects and plants time their whole lives to the first rains.\n\nToday people use both old signs and forecasts from the weather office.",
    "examples": [
     "The pied cuckoo flies from Africa and reaches North India a little before the rains. People there have long taken their arrival as a sign of the monsoon.",
     "The purple frog of the Western Ghats lives under the ground almost all year. They come out for a few days in the monsoon to lay eggs.",
@@ -403,9 +435,10 @@
    "context": "This card shows why the monsoon matters so much to people and to other beings, and how its coming is read."
   },
   {
-   "concept": "The monsoon differs from year to year, and it is changing",
+   "term": "Changing monsoons",
+   "concept": "No two monsoons are alike, and a hotter Earth may be changing them.",
    "status": "debated",
-   "description": "No two monsoons are alike. In about 1904, Gilbert Walker, the head of India's weather office, began searching world weather records for a pattern. He found that air pressure over the Pacific Ocean and the Indian Ocean swings like a see-saw. In years when the eastern Pacific Ocean is hotter than usual, called El Niño years, India's monsoon is often weak. But not always: 1997 had a very strong El Niño and a normal monsoon. Now the whole Earth is getting hotter. Hotter air can carry more vapour. What that will do to India's rain is not settled.",
+   "description": "Because the monsoon matters so much, people try to forecast it. No two are alike.\n\nIn about 1904, Gilbert Walker, the head of India's weather office, began searching world weather records for a pattern. He found that air pressure over the Pacific Ocean and the Indian Ocean swings like a see-saw.\n\nIn years when the eastern Pacific Ocean is hotter than usual, called El Niño years, India's monsoon is often weak. But not always: 1997 had a very strong El Niño and a normal monsoon.\n\nNow the whole Earth is getting hotter. Hotter air can carry more vapour. What that will do to India's rain is not settled.",
    "examples": [
     "For each degree Celsius that air gets hotter, it can carry about 7 parts in every hundred more vapour before clouds form.",
     "A study led by Roxy Mathew Koll in Pune, in 2017, found that widespread extreme rain events over central India were changing. They had become about three times as common since 1950.",
@@ -425,10 +458,11 @@
    "context": "This card explains why the monsoon cannot be forecast with certainty, and what is and is not known about how it is changing."
   },
   {
-   "concept": "People catch rain where it falls: tanks, stepwells and rooftops",
+   "term": "Catching rain",
+   "concept": "People store rain where it falls, in tanks, stepwells and on roofs.",
    "status": "defined",
    "definition": "Rainwater harvesting is collecting rain where it falls and storing it, or letting it soak into the ground, for use in dry months.",
-   "description": "Most of India's rain falls in a few months, and people need water in all twelve. So for a very long time people here have built ways to hold rain. Tamil Nadu has tens of thousands of eris, which are tanks made by a curved earth bank across a gentle slope. Each eri overflows into the next one down the slope. Rajasthan has johads and stepwells. Rain that soaks into the ground becomes groundwater, which fills wells and borewells. A borewell is drinking old rain. Since 2003, buildings in Tamil Nadu have had to collect the rain that falls on their roofs.",
+   "description": "Most of India's rain falls in a few months, and people need water in all twelve. So for a very long time people here have built ways to hold rain.\n\nTamil Nadu has tens of thousands of eris, which are tanks made by a curved earth bank across a gentle slope. Each eri overflows into the next one down the slope. Rajasthan has johads and stepwells.\n\nRain that soaks into the ground becomes groundwater, which fills wells and borewells. A borewell is drinking old rain.\n\nSince 2003, buildings in Tamil Nadu have had to collect the rain that falls on their roofs.",
    "examples": [
     "The Kallanai, a stone dam across the Kaveri built in the time of the Chola king Karikala about 2,000 years ago, still sends water to fields.",
     "Rani ki Vav in Gujarat, a stepwell of the 11th century CE, goes down seven levels to reach water.",
@@ -448,10 +482,11 @@
    "context": "This card shows the engineering that rain has called for in India, old and new, and the trade-offs between large and small works."
   },
   {
-   "concept": "The water cycle is many paths with very different waiting times, and people are part of it",
+   "term": "The water cycle",
+   "concept": "Water takes many paths and waits very different times in each, and people are part of it.",
    "status": "defined",
    "definition": "The water cycle is the movement of Earth's water between sea, air, land, ice, the ground and living beings. Water takes many different paths and stays in each place for a very different time.",
-   "description": "School pictures show water going round one neat circle: sea, cloud, rain, river, sea. The real journey has many paths. Most rain, more than three-quarters, falls straight back onto the sea. A molecule of water stays in the air for about 5 to 10 days on average, depending on how it is counted. In a river it may stay for weeks, and in the ocean for about 3,000 years. In deep groundwater it can stay for thousands of years, and ice in Antarctica has kept water for more than 8 lakh years. Living beings and people are paths too. Dams, canals, borewells, taps and drains now move a large share of the land's water.",
+   "description": "Now we can put the whole story together. School pictures show water going round one neat circle: sea, cloud, rain, river, sea. The real journey has many paths.\n\nMost rain, more than three-quarters, falls straight back onto the sea. A molecule of water stays in the air for about 5 to 10 days on average, depending on how it is counted.\n\nIn a river it may stay for weeks, and in the ocean for about 3,000 years. In deep groundwater it can stay for thousands of years, and ice in Antarctica has kept water for more than 8 lakh years.\n\nLiving beings and people are paths too. Dams, canals, borewells, taps and drains now move a large share of the land's water.",
    "examples": [
     "About 97 parts in every 100 of Earth's water are salty. Most of the fresh water is locked in ice or lies under the ground.",
     "A sip of water may hold molecules that were in a cloud last month and others that were deep in the sea a thousand years ago.",
@@ -471,9 +506,10 @@
    "context": "This card replaces the neat circle with the honest picture: many paths, very different waiting times, and people inside the cycle."
   },
   {
-   "concept": "Where did Earth's water come from? Nobody is sure",
+   "term": "Earth's first water",
+   "concept": "Nobody is sure whether Earth's water came from space or was here from the start.",
    "status": "idea",
-   "description": "The water on Earth is very old, and nearly all of it has been here for billions of years. Where it first came from is not settled. For a long time most scientists thought that the young Earth was too hot to hold water. So the water must have arrived later on icy rocks from space. Newer measurements suggest that the rocks which built the Earth already held enough. The amount is not perfectly fixed either. A little water is carried deep into the Earth, volcanoes bring some back, and a tiny amount escapes to space. What do you think: did the rain arrive from outside, or was it here from the start?",
+   "description": "Let us go back to the beginning of the cycle. The water on Earth is very old, and nearly all of it has been here for billions of years. Where it first came from is not settled.\n\nFor a long time most scientists thought that the young Earth was too hot to hold water. So the water must have arrived later on icy rocks from space. Newer measurements suggest that the rocks which built the Earth already held enough.\n\nThe amount is not perfectly fixed either. A little water is carried deep into the Earth, volcanoes bring some back, and a tiny amount escapes to space.\n\nWhat do you think: did the rain arrive from outside, or was it here from the start?",
    "examples": [
     "Some stony meteorites, which are pieces of rock from space, hold water locked inside their rock.",
     "Steam from volcanoes is water coming out of the deep Earth."

@@ -67,187 +67,373 @@
 - **Cloud seeding**: Putting tiny specks into a cloud, from a plane or from the ground, to try to help rain form. *e.g.* In some places, planes spray specks into clouds in the hope of more rain, and scientists are still checking how well it works.
 
 ## Explanations
-### Water goes into the air from any wet surface, at any temperature · *defined*
+### Evaporation · *defined*
+**In short:** Water slips into the air from any wet surface, even when it is cool.
+
 **Definition:** Evaporation is the change of liquid water into a gas called water vapour. It happens at the surface of the water, at any temperature.
 
-Water is made of tiny bits called molecules, far too small to see. They never stop moving. At the surface of a puddle, the fastest molecules fly off into the air, one by one. This is called evaporation. It does not need boiling. A wet floor dries in a cool room, and wet clothes dry in the shade. Three things make evaporation faster: more heat, moving air and a wider surface. This is why clothes are spread out on a line in the sun and the wind.
+Think of a wet floor drying in a cool room. Nobody boiled anything, yet the water went somewhere.
+
+Water is made of tiny bits called molecules, far too small to see. They never stop moving. At the surface of a puddle, the fastest ones fly off into the air, one by one. This is called evaporation. It does not need boiling.
+
+Wet clothes dry in the shade. Three things make evaporation faster: more heat, moving air and a wider surface.
+
+This is why clothes are spread out on a line in the sun and the wind.
 - e.g. A plate of water dries faster than the same water in a narrow bottle, because the plate has a wider surface.
 - e.g. Sweat cools you because evaporating water takes heat away from your skin.
 - e.g. On a damp day in Kochi clothes dry slowly, because the air already holds a lot of water vapour.
-### Water vapour is a gas you cannot see, and the white 'steam' you see is tiny drops · *defined*
+### Water vapour · *defined*
+**In short:** Water vapour is an invisible gas, and the white puff you see is tiny drops.
+
 **Definition:** Water vapour is water as an invisible gas. Mist, fog and the white puff above a pressure cooker are tiny drops of liquid water.
 
-Water vapour is a gas, and it is invisible. The air around you holds some right now. On a damp day in Chennai, the air in one small bedroom holds about 700 millilitres of water as vapour, which is close to three tumblers. You cannot see any of it. Look at the spout of a pressure cooker. Next to the spout there is a clear gap. The white puff begins a little way out, where the vapour has cooled into tiny drops. So anything white and misty is liquid water, and vapour itself is never seen.
+Evaporation sends water into the air. Where does it go? It becomes a gas called water vapour, and you cannot see it.
+
+The air around you holds some right now. On a damp day in Chennai, the air in one small bedroom holds about 700 millilitres of water as vapour, close to three tumblers. You cannot see any of it.
+
+Look at the spout of a pressure cooker. Next to the spout there is a clear gap. The white puff begins a little way out, where the vapour has cooled into tiny drops.
+
+So anything white and misty is liquid water, and vapour itself is never seen.
 - e.g. The mist on a cold tumbler came from vapour that was in the air all along.
 - e.g. Your breath shows as a white puff on a cold morning in Ooty or Shimla, and is invisible on a hot afternoon.
 - e.g. A cloud is white for the same reason as the puff from a cooker: it is made of drops, and drops scatter light.
-### Only the water rises, and the salt and mud stay behind · *defined*
+### Salt stays behind · *defined*
+**In short:** Only the water rises, and the salt and mud are left behind.
+
 **Definition:** When water evaporates, the things dissolved or mixed in it are left behind.
 
-The sea is salty, and rain is not. The reason is in how evaporation works. Molecules of water fly off the surface, and salt cannot fly off with them. So when sea water evaporates, the vapour is only water. The salt stays in the sea. Mud, colour and most other things stay behind in the same way. Salt makers use this. At Thoothukudi in Tamil Nadu and along the coast of Gujarat, people let sea water into wide, shallow pans. The Sun and the wind take the water, and the salt is left to be raked up.
+Now we know that water leaves as vapour. What about the salt in the sea? The sea is salty, and rain is not.
+
+Molecules of water fly off the surface, and salt cannot fly off with them. So when sea water evaporates, the vapour is only water. The salt stays in the sea. Mud, colour and most other things stay behind in the same way.
+
+Salt makers use this. At Thoothukudi in Tamil Nadu and along the coast of Gujarat, people let sea water into wide, shallow pans. The Sun and the wind take the water, and the salt is left to be raked up.
 - e.g. A plate of salty water left to dry leaves a white crust of salt.
 - e.g. A muddy puddle dries and leaves a skin of cracked mud, while its water has gone into the air.
 - e.g. Sailors in trouble at sea can make drinking water by catching the vapour from sea water on a cold surface.
-### Most of the lifting is done by the Sun over the sea · *defined*
+### The Sun and the sea · *defined*
+**In short:** Most of the vapour comes from the sea, lifted by the Sun.
+
 **Definition:** About 85 parts in every 100 of the water that evaporates on Earth rises from the oceans.
 
-Oceans cover about 71 parts in every 100 of the Earth's surface. The Sun's heat falls on them all day. So the sea is where most of the lifting happens. The rest rises from lakes, rivers, wet soil, plants and animals. Much of the rain that falls on India began as vapour over the Arabian Sea, the Bay of Bengal or the Indian Ocean. Some of it came from thousands of kilometres away. Wind carried the vapour to the land.
+So the Sun lifts water into the air. Where does most of it come from?
+
+Oceans cover about 71 parts in every 100 of the Earth's surface. The Sun's heat falls on them all day. So the sea is where most of the lifting happens. The rest rises from lakes, rivers, wet soil, plants and animals.
+
+Much of the rain that falls on India began as vapour over the Arabian Sea, the Bay of Bengal or the Indian Ocean. Some of it came from thousands of kilometres away. Wind carried the vapour to the land.
 - e.g. A puddle on a road and the whole Indian Ocean give up water in the same way. The ocean is simply far wider.
 - e.g. Water evaporating from the sea takes heat with it, which is one reason why the coast is cooler than inland places in summer.
 - e.g. Your own breath and skin add a little vapour to the air every minute.
-### Plants lift water from the soil into the air · *defined*
+### Transpiration · *defined*
+**In short:** Plants also send water into the air, through their leaves.
+
 **Definition:** Transpiration is the passing of water vapour out of a plant, mostly through tiny openings in the leaves called stomata.
 
-A plant's roots draw water from the soil. The water travels up the stem to the leaves. There most of it leaves as vapour through tiny openings called stomata. This is called transpiration. A plant opens and closes their stomata, and so decides how much water to spend. A large tree can give off a hundred litres or more on a hot day. A forest sends up so much vapour that it helps to make rain further along the wind's path.
+The sea is not the only source. Plants lift water too.
+
+A plant's roots draw water from the soil. The water travels up the stem to the leaves. There most of it leaves as vapour through tiny openings called stomata. This is called transpiration.
+
+A plant opens and closes its stomata, and so decides how much water to spend. A large tree can give off a hundred litres or more on a hot day.
+
+A forest sends up so much vapour that it helps to make rain further along the wind's path.
 - e.g. Tie a clear plastic bag over a leafy twig of a potted plant in the morning. By afternoon the inside of the bag should be misted with drops.
-- e.g. The forests of the Western Ghats send vapour into the monsoon winds that cross them.
+- e.g. The forests of the Western Ghats send vapour into the rain-bearing winds that cross them.
 - e.g. On a very hot, dry afternoon many plants close their stomata to save water, and their leaves droop.
 - **Scott Jasechko and his team, in 2013:** They studied the water in lakes around the world. They estimated that plants send up far more of the land's vapour than bare soil and open water together. Their guess was 80 to 90 parts in every 100.
 - **Miriam Coenders-Gerrits and her team, in 2014:** They checked the same data and found that the share could be much lower, from 35 to 80 parts in every 100. Everyone agrees that plants lift a great deal. The exact share is still being measured.
-### Rising air cools because it spreads out · *defined*
+### Rising air cools · *defined*
+**In short:** Air that goes up spreads out, and air that spreads out gets cold.
+
 **Definition:** Air that rises spreads out into the thinner air above, and air that spreads out gets colder.
 
-Air high up is thinner, because less air is pressing down on it from above. When air rises, it spreads out into that thinner air. Air that spreads out cools. You can feel this. Air sprayed from a can feels cold because it has just spread out. Climb a mountain and the air gets cooler by about 6 degrees Celsius for each kilometre. A mountain top is a little nearer to the Sun, and it is still colder. Air rises for three main reasons: the ground below is hot, a mountain is in the way, or heavier air has pushed underneath.
+Now the vapour is in the air. To become a cloud it must cool, and air cools when it rises.
+
+Air high up is thinner, because less air is pressing down on it from above. When air rises, it spreads out into that thinner air. Air that spreads out cools. You can feel this: air sprayed from a can feels cold because it has just spread out.
+
+Climb a mountain and the air gets cooler by about 6 degrees Celsius for each kilometre. A mountain top is a little nearer to the Sun, and it is still colder.
+
+Air rises for three main reasons: the ground below is hot, a mountain is in the way, or heavier air has pushed underneath.
 - e.g. Ooty is about 2,200 metres above sea level, and is usually about 8 to 10 degrees Celsius cooler than Coimbatore on the plain below.
 - e.g. On a hot afternoon, air over a tarred road or a dry field rises in an invisible column. Kites and eagles circle in such columns to gain height.
-- e.g. Monsoon winds that meet the Western Ghats are forced to rise, and they cool as they go up.
-### Cooled vapour turns back into liquid: condensation · *defined*
+- e.g. Moist winds from the sea that meet the Western Ghats are forced to rise, and they cool as they go up.
+### Condensation · *defined*
+**In short:** Cooled vapour turns back into drops of water.
+
 **Definition:** Condensation is the change of water vapour back into liquid water. It happens when air holding vapour is cooled enough.
 
-In cool air, water molecules move more slowly. When they meet, more of them stay together as liquid. So when air holding vapour is cooled enough, some of the vapour turns back into tiny drops. This is called condensation, and it is evaporation in reverse. You see it on a cold tumbler, on a bathroom mirror and on grass at dawn. In the sky it happens when rising air has cooled enough. The height where this begins is often the same over a wide area, which is why many clouds have flat bottoms.
+Rising air is now cool. What happens to the vapour in it?
+
+In cool air, water molecules move more slowly. When they meet, more of them stay together as liquid. So some of the vapour turns back into tiny drops. This is called condensation, and it is evaporation in reverse.
+
+You see it on a cold tumbler, on a bathroom mirror and on grass at dawn.
+
+In the sky it happens when rising air has cooled enough. The height where this begins is often the same over a wide area, which is why many clouds have flat bottoms.
 - e.g. Dew on grass and on parked scooters at sunrise is vapour that condensed in the cool of the night.
 - e.g. A cold bottle from the fridge gets wet outside faster on a damp day than on a dry day.
 - e.g. Look at a field of puffy clouds: their bottoms usually sit at one level, like cotton on a glass shelf.
 - **Scientists who study the fog-basking beetle of the Namib Desert:** This beetle lives where almost no rain falls. It faces the morning fog wind and tilts its body head-down, and drops of fog gather on its back and roll towards its mouth. Scientists once thought that tiny bumps on the shell did the work, and now think that the head-down stance matters more. For the beetle, condensation is drinking water.
 - **Villagers who use fog nets in parts of Chile and Morocco:** Fine mesh nets are hung on hills where fog blows in. Fog drops gather on the mesh, run into a gutter and fill a tank. People use the same change that makes dew, on purpose, to get water in dry places.
-### Each cloud drop forms on a speck: dust, salt, smoke, pollen or a bacterium · *defined*
+### Clouds and fog · *defined*
+**In short:** A cloud is a crowd of tiny drops or ice crystals, and fog is a cloud on the ground.
+
+**Definition:** A cloud is a very large number of tiny drops of liquid water, or tiny crystals of ice, floating in the air.
+
+Condensation in the sky gives us clouds. But what is a cloud made of?
+
+A cloud is made of liquid drops or ice crystals. It is not vapour, and it is not a bag that holds water. Between the drops is ordinary air.
+
+Each drop is about 0.02 millimetres across. It takes about a million cloud drops to make one raindrop.
+
+If you have walked through mist in Munnar, Kodaikanal or Darjeeling, you have been inside a cloud. Fog is a cloud that touches the ground. Your hair and sweater got damp, and nothing poured.
+- e.g. A plane flying through a cloud meets no wall. The windows go grey and wet for a while.
+- e.g. High, thin clouds are made of ice crystals even over the hottest parts of India, because the air there is far below freezing.
+- e.g. A cloud looks dark from below when it is thick, because little sunlight gets through to your side.
+### Specks in the air · *defined*
+**In short:** Every cloud drop begins on a tiny speck floating in the air.
+
 **Definition:** A cloud drop forms around a tiny solid or liquid speck floating in the air. Scientists call these specks condensation nuclei.
 
-Vapour does not easily turn into a drop in empty, clean air. It needs something to gather on. The air is full of specks too small to see. There is dust from fields and deserts, salt from sea spray, smoke and pollen. There are also living bacteria lifted by the wind. Each cloud drop begins on one speck. In 1880, John Aitken in Scotland showed this with jars of air. Air with dust made a thick fog when cooled. Filtered air made almost none. So a cloud needs water, cooling and specks.
+We now know a cloud is made of drops. How does each drop start?
+
+Vapour does not easily turn into a drop in empty, clean air. It needs something to gather on. The air is full of specks too small to see: dust from fields and deserts, salt from sea spray, smoke and pollen. There are also living bacteria lifted by the wind.
+
+In 1880, John Aitken in Scotland showed this with jars of air. Air with dust made a thick fog when cooled. Filtered air made almost none.
+
+So a cloud needs water, cooling and specks.
 - e.g. Fog in North Indian cities in winter is thicker when the air is full of smoke, because smoke gives the vapour more specks to gather on.
 - e.g. Sea spray dries into tiny salt specks that drift up and start cloud drops over the ocean.
 - e.g. A single cloud drop is so small that about a hundred of them side by side would span the thickness of a coin.
 - **Kalidasa, in an early verse of the Meghaduta, probably 1,500 to 1,600 years ago:** The poet asks what a cloud is, and answers: a coming together of smoke, light, water and wind. Three of the four match what science lists today: specks, water and moving air. He was writing a poem, and he was not reporting an experiment.
 - **David Sands, a plant scientist in the USA, in 1982:** He proposed that some bacteria who live on leaves get lifted into clouds. There they help ice to form, and they come down with the rain onto new plants. In 2008 Brent Christner found such bacteria in snow and rain around the world. How much rain they help to make is not yet known.
-### A cloud is a crowd of tiny drops or ice crystals, and fog is a cloud on the ground · *defined*
-**Definition:** A cloud is a very large number of tiny drops of liquid water, or tiny crystals of ice, floating in the air.
+### Why clouds stay up · *defined*
+**In short:** A cloud is heavy, but its drops sink so slowly that rising air holds them up.
 
-A cloud is made of liquid drops or ice crystals. It is not vapour, and it is not a bag that holds water. Each drop is about 0.02 millimetres across. It takes about a million cloud drops to make one raindrop. Between the drops is ordinary air. If you have walked through mist in Munnar, Kodaikanal or Darjeeling, you have been inside a cloud. Fog is a cloud that touches the ground. Your hair and sweater got damp, and nothing poured.
-- e.g. A plane flying through a cloud meets no wall. The windows go grey and wet for a while.
-- e.g. High, thin clouds are made of ice crystals even over the hottest parts of India, because the air there is far below freezing.
-- e.g. A cloud looks dark from below when it is thick, because little sunlight gets through to your side.
-### A cloud is heavy, and it stays up because its drops fall very slowly while air rises · *defined*
 **Definition:** Cloud drops are so small that they fall about one centimetre each second. Air rising under the cloud lifts them faster than they fall.
 
-A small white cloud about one kilometre across holds roughly 500 tonnes of water. That is the weight of roughly a hundred elephants. The cloud does not fall, because the water is spread among drops so tiny that each falls only about one centimetre each second. Air rising under the cloud carries them up faster than that. A cloud is also always changing. New drops form at the bottom, and old drops evaporate at the edges. Some clouds stay over a hilltop for hours while the wind blows straight through them.
+A cloud is made of water, and water is heavy. So why does a cloud not fall?
+
+A small white cloud about one kilometre across holds roughly 500 tonnes of water. That is the weight of roughly a hundred elephants.
+
+The water is spread among drops so tiny that each sinks only about one centimetre in a second. Air rising under the cloud carries them up faster than that.
+
+A cloud is also always changing. New drops form at the bottom, and old drops evaporate at the edges. Some clouds stay over a hilltop for hours while the wind blows straight through them.
 - e.g. A cap of cloud can sit on a peak in the Nilgiris all morning. The air keeps moving, and drops form on one side and vanish on the other.
 - e.g. Fine dust hangs in a sunbeam for the same reason that cloud drops hang in the sky: very small things fall very slowly.
 - e.g. Watch one small cloud for ten minutes, and its shape will not stay the same.
 - **Painters and picture books, which draw a cloud as one solid white shape:** In pictures, and when we say 'that cloud', a cloud is treated like a stone: one lasting thing that drifts along.
 - **Cloud physicists:** A cloud is a place where vapour is turning into drops for a while. The drops in a cloud now are mostly not the drops that were in it half an hour ago. A cloud is closer to a queue at a shop than to a stone: the queue stays while the people change.
-### Clouds are named by shape and height: heaps, sheets and wisps · *defined*
+### Kinds of cloud · *defined*
+**In short:** Clouds are named by shape and height: heaps, sheets and wisps.
+
 **Definition:** Cumulus clouds are heaps, stratus clouds are flat sheets, and cirrus clouds are thin wisps of ice high up. 'Nimbus' in a name means the cloud brings rain.
 
-Clouds come in three main shapes. Cumulus clouds are white heaps with flat bottoms, made by columns of rising air. Stratus clouds are flat grey sheets that cover the sky. Cirrus clouds are thin wisps of ice, more than 6 kilometres up. The word 'nimbus' means rain. Nimbostratus is a thick grey sheet that gives steady rain for hours. Cumulonimbus is a heap grown into a tower. Its top can reach 12 kilometres or more above the ground, higher than Mount Everest. These towers bring heavy showers, thunder, lightning and sometimes hail.
+Now we can look up and sort the clouds. There are three main shapes.
+
+Cumulus clouds are white heaps with flat bottoms, made by columns of rising air. Stratus clouds are flat grey sheets that cover the sky. Cirrus clouds are thin wisps of ice, more than 6 kilometres up.
+
+The word 'nimbus' means rain. Nimbostratus is a thick grey sheet that gives steady rain for hours. Cumulonimbus is a heap grown into a tower.
+
+Its top can reach 12 kilometres or more above the ground, higher than Mount Everest. These towers bring heavy showers, thunder, lightning and sometimes hail.
 - e.g. Small cumulus clouds on a bright morning usually mean fair weather.
 - e.g. A grey nimbostratus sky over Mumbai in July can give rain all day.
 - e.g. A cumulonimbus tower on a hot April evening in Bengaluru or Kolkata brings a short, loud thunderstorm.
 - **Luke Howard, a chemist in London, in 1802:** He gave clouds the Latin names cumulus, stratus, cirrus and nimbus, and showed that the shapes change into one another. His names are used around the world today.
 - **Jean-Baptiste Lamarck, a scientist in France, in 1802:** In the same year he offered a different list of cloud types with French names. Few people took it up. The names we use were one choice among others.
 - **Varahamihira, in the Brihat Samhita, in the 6th century CE:** This Indian book describes clouds by their colour, shape, direction and season, and uses them to judge the rain to come. It sorts clouds by what they mean for farmers, where Howard sorted them by shape.
-### In tall clouds, most rain begins as ice, even over hot land · *defined*
+### Rain from ice · *defined*
+**In short:** In tall clouds, rain begins as ice, even over hot land.
+
 **Definition:** In clouds whose tops are below freezing, ice crystals grow quickly, fall, and melt into raindrops on the way down.
 
-The top of a tall cloud is far below freezing, even over India in summer. Up there, ice crystals and very cold liquid drops float side by side. Vapour gathers on the ice much faster than on the drops, so the crystals grow quickly while the drops shrink. The crystals become heavy and fall. Lower down, the air is above freezing and they melt into raindrops. So much of the heavy rain that falls on a hot day began as ice. In low clouds that are not cold enough for ice, rain forms when drops bump into each other and join.
+Rain begins in two ways, and tall clouds like the cumulonimbus show the first.
+
+The top of a tall cloud is far below freezing, even over India in summer. Up there, ice crystals and very cold liquid drops float side by side. Vapour gathers on the ice much faster than on the drops, so the crystals grow quickly while the drops shrink.
+
+The crystals become heavy and fall. Lower down, the air is above freezing and they melt into raindrops. So much of the heavy rain that falls on a hot day began as ice.
+
+In low clouds that are not cold enough for ice, rain forms when drops bump into each other and join.
 - e.g. Hail is ice that was carried up and down inside a tall cloud many times, gaining a new layer on each trip.
 - e.g. A hailstone cut in half can show rings, like the rings of an onion.
 - e.g. Drizzle from a low grey sheet has usually formed without ice.
 - **Alfred Wegener, in Germany, in 1911:** He first proposed that ice crystals in a cloud grow at the cost of the cold drops around them.
 - **Tor Bergeron, in Sweden, in the 1930s:** He worked out how this would start rain, after noticing on walks through hill fog that the fog cleared around frosty trees. For some years many scientists thought all rain began as ice. Later measurements in the tropics showed that low clouds without ice rain as well.
-### A raindrop is shaped like a bun, and some rain dries up before it lands · *defined*
-**Definition:** A falling raindrop is round when small and flattened underneath when larger. Rain that evaporates on the way down is called virga.
+### Raindrop shape · *defined*
+**In short:** A raindrop is a ball when small and a bun when large, never a teardrop.
 
-Pictures show raindrops as teardrops with pointed tops. Real raindrops never look like that. A small one is a ball. A larger one is pressed flat underneath by the air it falls through, like a bun. A drop wider than about 5 millimetres gets pulled apart into smaller drops. A typical raindrop falls about 6 metres each second. On the way down, each drop is evaporating. If the air below the cloud is dry, the rain can vanish before it lands. You see grey streaks hanging under a cloud that fade out in mid-air.
+**Definition:** A falling raindrop is round when small and flattened underneath when larger.
+
+Rain has left the cloud. What do the drops look like as they fall?
+
+Pictures show raindrops as teardrops with pointed tops. Real raindrops never look like that. A small one is a ball. A larger one is pressed flat underneath by the air it falls through, like a bun.
+
+A drop wider than about 5 millimetres gets pulled apart into smaller drops. A typical raindrop falls about 6 metres each second.
+- e.g. Fast cameras in the 20th century showed the bun shape. Before that, people drew what they imagined.
+### Rain that dries up · *defined*
+**In short:** Some rain evaporates on the way down and never lands.
+
+**Definition:** Rain that evaporates on the way down is called virga.
+
+A raindrop is still water in the air, so it keeps evaporating as it falls.
+
+If the air below the cloud is dry, the rain can vanish before it lands. You see grey streaks hanging under a cloud that fade out in mid-air. This is called virga.
 - e.g. Over the Thar desert, streaks of rain often hang below a cloud and never reach the sand.
 - e.g. The first big drops of a shower are often far apart, because many smaller drops evaporated on the way down.
-- e.g. Fast cameras in the 20th century showed the bun shape. Before that, people drew what they imagined.
-### Falling rain gathers dust, smoke and smell on the way down · *defined*
+### What rain carries · *defined*
+**In short:** Rain starts almost pure, then picks up dust, smoke and smell as it falls.
+
 **Definition:** Rain is nearly pure water when it forms. It collects gases, dust and smoke from the air as it falls.
 
-Rain starts nearly pure, because only water rose. Then the drop falls through the air and picks things up. It collects dust, smoke and gases. After a shower the air is clearer, because the rain has washed it. In smoky air, rain gathers gases that make it slightly sour, and this is called acid rain. The smell of the first rain on dry ground has a cause as well. Raindrops hitting dry soil throw up tiny bubbles that carry scents made by soil bacteria and by plants.
+The raindrop is falling through the air, and the air is not clean.
+
+Only water rose, so a new raindrop is almost pure. Then it picks things up on the way. It collects dust, smoke and gases. After a shower the air is clearer, because the rain has washed it.
+
+In smoky air, rain gathers gases that make it slightly sour, and this is called acid rain.
+
+The smell of the first rain on dry ground has a cause as well. Raindrops hitting dry soil throw up tiny bubbles that carry scents made by soil bacteria and by plants.
 - e.g. The first rain after a dry spell can leave muddy spots on a parked car, from the dust it washed out of the air.
 - e.g. In Kannauj in Uttar Pradesh, perfume makers capture the smell of first rain on baked clay and sell it as 'mitti attar'.
 - e.g. The scientists Isabel Joy Bear and Richard Thomas in Australia named the smell 'petrichor' in 1964.
 - **People who collect rain for drinking:** Across India, families let the first few minutes of rain run off the roof before collecting. They have long known that the first rain carries the dust of the air and the roof.
 - **Scientists who study the air:** They collect rain to find out what is in the air. The chemistry of a rain sample tells them about smoke, sea salt and desert dust from hundreds of kilometres upwind.
-### Rain is measured as a depth, and one millimetre means one litre on every square metre · *defined*
+### Measuring rain · *defined*
+**In short:** Rainfall is the depth of the water collected, and one millimetre is one litre on every square metre.
+
 **Definition:** A rain gauge is a straight-sided container that collects rain. Rainfall is the depth of water collected, in millimetres.
 
-Rain is measured by its depth. If rain fell on a flat floor and none ran away, how deep would the water be? That depth, in millimetres, is the rainfall. A rain gauge is a straight-sided container that catches rain to measure this. A wide bucket and a narrow tumbler left out in the same rain fill to the same depth, as long as their sides are straight. One millimetre of rain puts one litre of water on every square metre. So 10 millimetres of rain on a roof that is 10 metres long and 10 metres wide brings 1,000 litres.
+Now we can count rain. Picture rain falling on a flat floor, with none running away. How deep would the water be?
+
+That depth, in millimetres, is the rainfall. A wide bucket and a narrow tumbler left out in the same rain fill to the same depth, as long as their sides are straight.
+
+One millimetre of rain puts one litre of water on every square metre. So 10 millimetres of rain on a roof that is 10 metres long and 10 metres wide brings 1,000 litres.
+
+A rain gauge gives this number for each place.
 - e.g. Weather offices across India read their rain gauges at 8:30 every morning, so that all the readings can be compared.
-- e.g. A light shower gives 2 or 3 millimetres. A very heavy monsoon day in Mumbai can give more than 200.
+- e.g. A light shower gives 2 or 3 millimetres. A very heavy rainy day in Mumbai can give more than 200.
 - e.g. A gauge is kept in the open, away from walls and trees, which would block or drip extra rain.
 - **Kautilya's Arthashastra, Book 2, about 2,000 years ago:** It tells the king's officers to keep a bowl of a fixed width at the storehouse to measure rain. It lists how much rain different regions should get for a good crop. It is among the oldest known records of measuring rain.
 - **The court of King Sejong in Korea, in 1441 CE:** Standard rain gauges of one size were sent to every province, and the readings were reported to the capital. This made one of the first rain-measuring networks.
 - **Anna Mani, a physicist of the India Meteorological Department:** After 1948 she led the making of weather instruments in India, so that more could be built at home. Before her work, most had to be bought from abroad.
-### Rain falls very unevenly across India, and mountains are one reason · *defined*
+### Rain shadow · *defined*
+**In short:** Mountains make one side very wet and the far side dry.
+
 **Definition:** When wind is forced up a mountain side, it cools and drops its rain there. The far side stays drier and is called a rain shadow.
 
-Mawsynram in Meghalaya gets about 11,800 millimetres of rain in a year. Jaisalmer in Rajasthan gets less than 250. Mountains explain much of this. Moist wind from the sea meets a mountain and is forced to rise. It cools, clouds form and the rain falls on that side. By the time the air crosses the top, it has lost much of its water. As it sinks on the far side it gets hotter and drier. That drier side is called a rain shadow.
+Now we can compare places. Mawsynram in Meghalaya gets about 11,800 millimetres of rain in a year. Jaisalmer in Rajasthan gets less than 250.
+
+Mountains explain much of this. Moist wind from the sea meets a mountain and is forced to rise. We know that rising air cools, so clouds form and the rain falls on that side.
+
+By the time the air crosses the top, it has lost much of its water. As it sinks on the far side it gets hotter and drier. That drier side is called a rain shadow.
 - e.g. Agumbe, on the sea-facing side of the Western Ghats in Karnataka, gets about 7,000 millimetres a year. Bengaluru, further inland, gets about 1,000.
 - e.g. Mangaluru on the coast gets about 3,500 millimetres. Much of the Deccan plateau behind the Ghats gets less than a quarter of that.
 - e.g. The hills of Meghalaya stand in the path of wet winds from the Bay of Bengal, which is why Mawsynram and Cherrapunji are so wet.
-### The monsoon is a yearly change of winds that brings most of India's rain in four months · *defined*
+### The monsoon · *defined*
+**In short:** The monsoon is a wind that turns with the season and brings most of India's rain.
+
 **Definition:** A monsoon is a wind that reverses with the season. India's south-west monsoon blows from the sea from June to September and brings about three-quarters of the year's rain.
 
-The word 'monsoon' comes from the Arabic word 'mausim', which means season. In winter, winds over most of India blow from the land towards the sea, and they are dry. Around the start of June the winds turn round. They blow from the south-west, across the warm sea, loaded with vapour. The rains usually reach Kerala about 1 June and cover the whole country by early July. In these four months India gets about three-quarters of its yearly rain. From October to December, winds from the north-east bring Tamil Nadu about half of its rain.
+Mountains are one reason for uneven rain. The seasons are another. The word 'monsoon' comes from the Arabic word 'mausim', which means season.
+
+In winter, winds over most of India blow from the land towards the sea, and they are dry. Around the start of June the winds turn round. They blow from the south-west, across the warm sea, loaded with vapour.
+
+The rains usually reach Kerala about 1 June and cover the whole country by early July. In these four months India gets about three-quarters of its yearly rain.
+
+From October to December, winds from the north-east bring Tamil Nadu about half of its rain.
 - e.g. The monsoon winds split into two arms: one comes in over the Arabian Sea, and one curves up the Bay of Bengal towards Bengal and Assam.
 - e.g. Chennai is often dry in July, when Mumbai is soaked, and gets its heaviest rain in November.
 - e.g. In an average year the four monsoon months bring India about 87 centimetres of rain.
-### Why does the monsoon come? Scientists give more than one picture · *debated*
-Everyone agrees that the monsoon winds bring vapour from the sea, and that the vapour rises, cools and falls as rain. Scientists disagree about what drives the winds. The oldest picture is a giant sea breeze. In summer the land gets hotter than the sea. The hot air over the land rises, and sea air flows in to replace it. A newer picture says that a band of rain which circles the Earth near the equator moves north over India in summer, following the Sun. A third looks at the Himalaya. The pictures are not enemies, and each explains some things better than the others.
+### Why the monsoon comes · *debated*
+**In short:** Everyone agrees how the rain forms, but scientists differ on what drives the winds.
+
+We know what the monsoon does. Why it comes is still argued.
+
+Everyone agrees that the monsoon winds bring vapour from the sea, and that the vapour rises, cools and falls as rain. Scientists disagree about what drives the winds.
+
+The oldest picture is a giant sea breeze. In summer the land gets hotter than the sea. The hot air over the land rises, and sea air flows in to replace it.
+
+A newer picture says that a band of rain which circles the Earth near the equator moves north over India in summer, following the Sun. A third looks at the Himalaya.
+
+The pictures are not enemies, and each explains some things better than the others.
 - e.g. The giant sea breeze picture has a puzzle. The land is hottest in May, before the rains, and cools once they begin. Yet the monsoon carries on.
 - e.g. The moving rain band picture explains why the rain comes in bursts and breaks that travel north across the country.
 - **Edmond Halley, in England, in 1686:** He explained the monsoon as a giant sea breeze, caused by land heating faster than sea. For three hundred years this was the standard account, and many school books still give only this.
 - **Sulochana Gadgil, of the Indian Institute of Science, Bengaluru, in 2003:** She argued that the monsoon is the yearly northward move of the Earth's equator rain band over India. Her evidence includes the way cloud bands are born over the warm ocean and travel north.
 - **William Boos and Zhiming Kuang, in the USA, in 2010:** Their computer models suggested that the Himalaya matter mainly as a wall. The wall keeps cold, dry air from the north away from the moist, hot air over India, and this lets the monsoon grow strong.
-### Farmers, families and other beings wait for the rain and read its signs · *defined*
+### Waiting for rain · *defined*
+**In short:** Farms, families and other beings depend on the rain and read its signs.
+
 **Definition:** A rain-fed field is one that gets water only from rain, with no canal or well. About half of India's farmland is rain-fed.
 
-About half of India's farmland has no canal or well and depends on rain alone. Farmers on such land sow ragi, millets, paddy, pulses and cotton when the rains arrive. A monsoon that is a week late, or that stops for three weeks, can decide a family's whole year. So people have always watched for signs. Other beings wait as well. Many frogs, insects and plants time their whole lives to the first rains. Today people use both old signs and forecasts from the weather office.
+The monsoon matters because so many lives lean on it.
+
+About half of India's farmland has no canal or well and depends on rain alone. Farmers on such land sow ragi, millets, paddy, pulses and cotton when the rains arrive. A monsoon that is a week late, or that stops for three weeks, can decide a family's whole year.
+
+So people have always watched for signs. Other beings wait as well. Many frogs, insects and plants time their whole lives to the first rains.
+
+Today people use both old signs and forecasts from the weather office.
 - e.g. The pied cuckoo flies from Africa and reaches North India a little before the rains. People there have long taken their arrival as a sign of the monsoon.
 - e.g. The purple frog of the Western Ghats lives under the ground almost all year. They come out for a few days in the monsoon to lay eggs.
 - e.g. Odisha welcomes the first rains with the festival of Raja Parba, and Tamil Nadu marks the rising of the Kaveri with Aadi Perukku.
 - **Farmers who read traditional signs:** Farmers watch the colour of the evening sky, the direction of the wind, ants moving their eggs and the flowering of certain trees. These signs hold many generations of careful watching of one place.
 - **The India Meteorological Department, since Henry Blanford's first monsoon forecast in 1886:** Forecasters use measurements from land, sea, balloons and satellites, and computer models. They can cover the whole country and give numbers. Their forecast for one village on one day is still uncertain.
 - **Scientists who test traditional signs:** Some signs have held up when checked against rain records, and some have not. Many have never been tested at all.
-### The monsoon differs from year to year, and it is changing · *debated*
-No two monsoons are alike. In about 1904, Gilbert Walker, the head of India's weather office, began searching world weather records for a pattern. He found that air pressure over the Pacific Ocean and the Indian Ocean swings like a see-saw. In years when the eastern Pacific Ocean is hotter than usual, called El Niño years, India's monsoon is often weak. But not always: 1997 had a very strong El Niño and a normal monsoon. Now the whole Earth is getting hotter. Hotter air can carry more vapour. What that will do to India's rain is not settled.
+### Changing monsoons · *debated*
+**In short:** No two monsoons are alike, and a hotter Earth may be changing them.
+
+Because the monsoon matters so much, people try to forecast it. No two are alike.
+
+In about 1904, Gilbert Walker, the head of India's weather office, began searching world weather records for a pattern. He found that air pressure over the Pacific Ocean and the Indian Ocean swings like a see-saw.
+
+In years when the eastern Pacific Ocean is hotter than usual, called El Niño years, India's monsoon is often weak. But not always: 1997 had a very strong El Niño and a normal monsoon.
+
+Now the whole Earth is getting hotter. Hotter air can carry more vapour. What that will do to India's rain is not settled.
 - e.g. For each degree Celsius that air gets hotter, it can carry about 7 parts in every hundred more vapour before clouds form.
 - e.g. A study led by Roxy Mathew Koll in Pune, in 2017, found that widespread extreme rain events over central India were changing. They had become about three times as common since 1950.
 - e.g. The same region had slightly less rain in total over those years: fewer rainy days, and heavier rain on some of them.
 - **Scientists who expect more rain:** Hotter seas give more vapour, and hotter air carries more of it to the land. Most computer models show India's total monsoon rain rising later in this century.
 - **Scientists who point to the records so far:** Measured rain over parts of India fell slightly in the second half of the 20th century. Smoke and haze, changes in land use and a fast-heating Indian Ocean may all weaken the winds. The models and the records do not yet agree.
-### People catch rain where it falls: tanks, stepwells and rooftops · *defined*
+### Catching rain · *defined*
+**In short:** People store rain where it falls, in tanks, stepwells and on roofs.
+
 **Definition:** Rainwater harvesting is collecting rain where it falls and storing it, or letting it soak into the ground, for use in dry months.
 
-Most of India's rain falls in a few months, and people need water in all twelve. So for a very long time people here have built ways to hold rain. Tamil Nadu has tens of thousands of eris, which are tanks made by a curved earth bank across a gentle slope. Each eri overflows into the next one down the slope. Rajasthan has johads and stepwells. Rain that soaks into the ground becomes groundwater, which fills wells and borewells. A borewell is drinking old rain. Since 2003, buildings in Tamil Nadu have had to collect the rain that falls on their roofs.
+Most of India's rain falls in a few months, and people need water in all twelve. So for a very long time people here have built ways to hold rain.
+
+Tamil Nadu has tens of thousands of eris, which are tanks made by a curved earth bank across a gentle slope. Each eri overflows into the next one down the slope. Rajasthan has johads and stepwells.
+
+Rain that soaks into the ground becomes groundwater, which fills wells and borewells. A borewell is drinking old rain.
+
+Since 2003, buildings in Tamil Nadu have had to collect the rain that falls on their roofs.
 - e.g. The Kallanai, a stone dam across the Kaveri built in the time of the Chola king Karikala about 2,000 years ago, still sends water to fields.
 - e.g. Rani ki Vav in Gujarat, a stepwell of the 11th century CE, goes down seven levels to reach water.
 - e.g. In Meghalaya, Khasi and Jaintia people train the living roots of rubber fig trees across streams, to make bridges that survive the heaviest monsoon floods.
 - **Builders of big dams:** A large dam stores a whole river's monsoon flow and can water lakhs of hectares and make electricity. It also floods forests and villages, and people and other animals lose their homes.
 - **Village water groups, such as those who revived johads in Alwar, Rajasthan, from 1985 with Rajendra Singh:** Thousands of small structures hold rain where it falls and let it soak in. Wells fill, and some dry streams have begun to flow again. Small structures cannot supply a big city.
-### The water cycle is many paths with very different waiting times, and people are part of it · *defined*
+### The water cycle · *defined*
+**In short:** Water takes many paths and waits very different times in each, and people are part of it.
+
 **Definition:** The water cycle is the movement of Earth's water between sea, air, land, ice, the ground and living beings. Water takes many different paths and stays in each place for a very different time.
 
-School pictures show water going round one neat circle: sea, cloud, rain, river, sea. The real journey has many paths. Most rain, more than three-quarters, falls straight back onto the sea. A molecule of water stays in the air for about 5 to 10 days on average, depending on how it is counted. In a river it may stay for weeks, and in the ocean for about 3,000 years. In deep groundwater it can stay for thousands of years, and ice in Antarctica has kept water for more than 8 lakh years. Living beings and people are paths too. Dams, canals, borewells, taps and drains now move a large share of the land's water.
+Now we can put the whole story together. School pictures show water going round one neat circle: sea, cloud, rain, river, sea. The real journey has many paths.
+
+Most rain, more than three-quarters, falls straight back onto the sea. A molecule of water stays in the air for about 5 to 10 days on average, depending on how it is counted.
+
+In a river it may stay for weeks, and in the ocean for about 3,000 years. In deep groundwater it can stay for thousands of years, and ice in Antarctica has kept water for more than 8 lakh years.
+
+Living beings and people are paths too. Dams, canals, borewells, taps and drains now move a large share of the land's water.
 - e.g. About 97 parts in every 100 of Earth's water are salty. Most of the fresh water is locked in ice or lies under the ground.
 - e.g. A sip of water may hold molecules that were in a cloud last month and others that were deep in the sea a thousand years ago.
 - e.g. In 2022 the United States Geological Survey redrew its well-known water cycle picture to include towns, farms, dams and factories.
 - **Tiruvalluvar, in the Thirukkural, verse 17:** Even the wide sea would grow poorer if the clouds did not draw water from it and give the water back. The poet saw the sea, the cloud and the rain as one exchange, many centuries before it was measured.
 - **Benjamin Abbott and his team, in 2019:** They studied more than 450 water cycle pictures from books around the world. About 85 in every 100 showed no people at all. They argued that such pictures make water problems harder to understand.
-### Where did Earth's water come from? Nobody is sure · *idea*
-The water on Earth is very old, and nearly all of it has been here for billions of years. Where it first came from is not settled. For a long time most scientists thought that the young Earth was too hot to hold water. So the water must have arrived later on icy rocks from space. Newer measurements suggest that the rocks which built the Earth already held enough. The amount is not perfectly fixed either. A little water is carried deep into the Earth, volcanoes bring some back, and a tiny amount escapes to space. What do you think: did the rain arrive from outside, or was it here from the start?
+### Earth's first water · *idea*
+**In short:** Nobody is sure whether Earth's water came from space or was here from the start.
+
+Let us go back to the beginning of the cycle. The water on Earth is very old, and nearly all of it has been here for billions of years. Where it first came from is not settled.
+
+For a long time most scientists thought that the young Earth was too hot to hold water. So the water must have arrived later on icy rocks from space. Newer measurements suggest that the rocks which built the Earth already held enough.
+
+The amount is not perfectly fixed either. A little water is carried deep into the Earth, volcanoes bring some back, and a tiny amount escapes to space.
+
+What do you think: did the rain arrive from outside, or was it here from the start?
 - e.g. Some stony meteorites, which are pieces of rock from space, hold water locked inside their rock.
 - e.g. Steam from volcanoes is water coming out of the deep Earth.
 - **Scientists who favour delivery from space:** The young Earth formed close to the Sun, where it was too hot for ice. Water-rich rocks from further out fell on it later and brought the seas. The water in some of these rocks is a close chemical match to sea water.

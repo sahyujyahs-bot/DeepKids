@@ -124,7 +124,7 @@ Scales are a choice, but one thing is not. Slow molecules give low temperatures,
 
 That limit is about minus 273 degrees Celsius. It is called absolute zero. Nothing has ever been cooled all the way to it.
 
-Scientists often use the Kelvin scale, which starts at absolute zero, so it has no minus numbers. Water freezes at about 273 kelvin.
+Scientists measure from this point on the Kelvin scale, so it has no minus numbers.
 - e.g. Scientists often use the Kelvin scale, which starts at absolute zero, so it has no minus numbers. Water freezes at about 273 kelvin.
 ### Temperature is an average · *defined*
 **In short:** Temperature belongs to a crowd, not to one molecule.
@@ -373,13 +373,13 @@ The Sun heats the ground, and the ground heats the humid air above it. That air 
 Rising air with no cloud in it cools by about 1 degree for every 100 metres. That is faster than the 6.5 degrees per kilometre we met for hills. That number averages the real sky, where drops give back heat and some air sinks.
 
 The rising air keeps its water vapour, so its temperature drops towards its dew point. At the height where the two meet, vapour turns into tiny drops, and a cloud begins.
-- e.g. Heaped clouds on a summer afternoon have flat bottoms, all at one height.
+- e.g. On a summer afternoon, heaped clouds have bottoms that are flat and all at one height.
 ### Height of a cloud base · *defined*
 **In short:** Temperature minus dew point, times 125, gives the cloud base in metres.
 
 **Definition:** The height of a cloud's flat base can be worked out from the temperature and the dew point at the ground.
 
-That is why heaped clouds on a summer afternoon have flat bottoms, all at one height.
+Heaped clouds on a summer afternoon have flat bottoms because of this, all at one height.
 
 The American weather scientist James Espy first explained this in the 1830s. He gave a rule in yards and degrees Fahrenheit. The 125 metres for each degree Celsius used here is the modern form of that rule.
 
