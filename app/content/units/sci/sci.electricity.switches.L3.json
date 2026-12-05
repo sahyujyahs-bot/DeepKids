@@ -22,10 +22,11 @@
  ],
  "explanations": [
   {
-   "concept": "A switch is a gap in a circuit that you open and close on purpose",
+   "term": "Switch",
+   "concept": "A switch opens or closes a gap in a loop, so you can stop and start the current.",
    "status": "defined",
    "definition": "A circuit is a complete loop that electric current can go round, from a cell, through a bulb and back to the cell. A switch is a part that makes a gap in the loop or closes the gap.",
-   "description": "A bulb lights only when it is part of a complete loop. Break the loop anywhere, and the bulb goes dark. You could do this by pulling a wire off the cell each time. A switch does the same job neatly. It holds two pieces of metal that can be brought together or moved apart. Together, they complete the loop. Apart, they leave a gap. So a switch does not make electricity, store it or use it up. It only decides if the loop is whole.",
+   "description": "A bulb lights only when it is part of a complete loop. Break the loop anywhere, and the bulb goes dark.\n\nYou could break it by pulling a wire off the cell each time. A switch does the same job neatly. It holds two pieces of metal that can be brought together or moved apart.\n\nTogether, they complete the loop. Apart, they leave a gap. So a switch does not make electricity, store it or use it up. It only decides if the loop is whole.",
    "examples": [
     "The button on a torch pushes a metal strip against a contact, which completes the loop through the cells and the bulb.",
     "Lifting one end of a foil strip off a cell is a switch too, only a clumsy one."
@@ -36,10 +37,11 @@
    "context": "This card says what a switch is, using the idea of a circuit as a complete loop."
   },
   {
-   "concept": "'Closed' means on and 'open' means off, the opposite of a tap",
+   "term": "Open and closed",
+   "concept": "Closed means current flows. Open means it stops. This is the opposite of a tap.",
    "status": "defined",
    "definition": "A closed switch has its metal pieces touching, so current flows. An open switch has a gap, so no current flows.",
-   "description": "The words for switches run the other way from the words for taps and doors. A closed tap stops water. A closed switch lets current through. An open door lets you pass. An open switch stops the current. The reason is that the words describe the gap. Closing a switch closes the gap in the loop. Opening a switch opens a gap. Electricians and engineers use 'closed' and 'open' because 'on' and 'off' describe the lamp. One switch does not always decide the lamp alone, as later cards show.",
+   "description": "Now that we know what a switch does, let us name its two states.\n\nThink of a tap. A closed tap stops water. An open door lets you pass. The words for switches run the other way. A closed switch lets current through. An open switch stops it.\n\nThe reason is that the words describe the gap. Closing a switch closes the gap in the loop. Opening a switch opens a gap.\n\nElectricians and engineers use 'closed' and 'open' because 'on' and 'off' describe the lamp. One switch does not always decide the lamp alone, as later cards show.",
    "examples": [
     "A circuit drawing shows an open switch as a little raised arm, like a drawbridge that is up.",
     "A closed circuit is a complete loop. An open circuit is a loop with a gap in it."
@@ -50,10 +52,40 @@
    "context": "This card sorts out two words that often confuse people: open and closed."
   },
   {
-   "concept": "A gap as thin as a hair is enough, because air does not carry the current of a small cell",
+   "term": "Volts: how hard the push is",
+   "concept": "A volt measures how hard a source pushes current. The wall socket pushes 150 times harder than one AA cell.",
+   "status": "defined",
+   "definition": "The volt is the unit for how hard a source pushes electric current. An AA cell pushes with 1.5 volts. The mains supply in Indian homes pushes with roughly 230 volts.",
+   "description": "A loop needs something to push the current round. In a torch, that is the cell.\n\nSome pushes are gentler than others. Scientists measure the push in a unit called the volt. One AA cell pushes with 1.5 volts. The mains supply in Indian homes, which comes through the wall socket, pushes with roughly 230 volts.\n\nDivide 230 by 1.5 and you get 150, near enough. The mains pushes about 150 times harder than the cell in your switch.\n\nThat gap is why every test in this lesson uses small cells only.",
+   "examples": [
+    "Two AA cells in a row give 3 volts. That is still far below anything harmful."
+   ],
+   "perspectives": [],
+   "one_view": "These are measured values and agreed safety rules.",
+   "art": "One AA cell beside a tall stack of 150 AA cells reaching up to a wall socket, with a red hand-off sign on the socket.",
+   "context": "This card gives the unit for the push on a current and compares a small cell with the mains by a number."
+  },
+  {
+   "term": "A paper clip switch",
+   "concept": "You can make a real switch from a paper clip, two split pins, card and foil.",
+   "status": "defined",
+   "definition": "A home-made switch needs two metal contacts fixed to an insulator, and a metal mover that can touch both. It is used only with small cells of 1.5 volts.",
+   "description": "Let us build a switch and watch the idea work. You will use a small cell only, never the wall socket.\n\nPush two split pins through a piece of card, about 3 centimetres apart. Hook a metal paper clip round one pin so that it can swing and touch the other. Fold foil into long strips to use as wires.\n\nTape the strips from the pins to an AA cell and a small torch bulb. Swing the clip onto the second pin and the bulb should light.\n\nThis switch is safe because one AA cell pushes very gently. Never join the two ends of a cell with foil or wire alone, with no bulb in the loop. The foil and the cell get hot.",
+   "examples": [
+    "A press switch: fold a card in half, tape foil inside each half so that the two foils touch only when the card is pressed shut.",
+    "If you use an LED in place of a bulb, use one sold for 3 volts, with two AA cells in a row. It lights only one way round. If it stays dark, turn it round."
+   ],
+   "perspectives": [],
+   "one_view": "This is a building method, so there is one view. Other good designs exist, and the child is free to invent one.",
+   "art": "A step picture of the paper clip switch: two split pins in card, the clip hooked on one, foil strips leading to an AA cell and a torch bulb.",
+   "context": "This card shows how to make a real switch at home, with a small cell only and never the wall socket."
+  },
+  {
+   "term": "Conductors and insulators",
+   "concept": "A hair-thin gap is enough, because air does not carry the current of a small cell.",
    "status": "defined",
    "definition": "A conductor is a material that lets electric current pass easily. An insulator is a material that does not let it pass. Metals are conductors. Air, plastic, rubber, glass and dry paper are insulators.",
-   "description": "When you lift the paper clip, the gap is filled with air. Air is an insulator for the gentle push of a 1.5 volt cell. So even a gap you can hardly see stops the whole loop. Test other things across the gap, one at a time. A steel spoon, a coin and a strip of foil should light the bulb. The dark core of a pencil may light it dimly, or not at all. That dark core is graphite, one of the few conductors that is not a metal. A plastic ruler, an eraser, a dry stick and a strip of paper should leave it dark.",
+   "description": "Now lift the paper clip. The gap is filled with air. Air is an insulator for the gentle push of a 1.5 volt cell. So even a gap you can hardly see stops the whole loop.\n\nTest other things across the gap, one at a time. A steel spoon, a coin and a strip of foil should light the bulb. A plastic ruler, an eraser, a dry stick and a strip of paper should leave it dark.\n\nThe dark core of a pencil may light the bulb dimly, or not at all. That core is graphite, one of the few conductors that is not a metal.",
    "examples": [
     "Copper and aluminium are used for wires because they are very good conductors.",
     "The plastic coat on a wire is an insulator. It keeps the current inside the copper and away from your hand.",
@@ -65,10 +97,11 @@
    "context": "This card explains why a tiny gap is enough, and sorts materials into those that carry current and those that stop it."
   },
   {
-   "concept": "Every switch has three parts: two contacts, a mover and an insulating body",
+   "term": "The three parts of a switch",
+   "concept": "Every switch has two contacts, a mover and an insulating body.",
    "status": "defined",
    "definition": "The contacts are the two metal pieces that touch. The mover brings them together or apart. The body is an insulator that holds the parts and keeps fingers away from the metal.",
-   "description": "Look at the paper clip switch. The two metal pins are the contacts. The paper clip is the mover, and it is also a conductor that bridges the pins. The card is the body. Card is an insulator, so current cannot sneak from one pin to the other through it. Every switch you will ever meet has these three parts, however it looks from outside. A switch needs a conductor exactly where the loop must be joined, and insulators everywhere else. If the body were made of metal, the switch could never be off.",
+   "description": "Now that you have built one, look at your paper clip switch again. The two metal pins are the contacts. The paper clip is the mover, and it is also a conductor that bridges the pins.\n\nThe card is the body. Card is an insulator, so current cannot sneak from one pin to the other through it.\n\nEvery switch you will ever meet has these three parts, however it looks from outside. A switch needs a conductor exactly where the loop must be joined, and insulators everywhere else. If the body were made of metal, the switch could never be off.",
    "examples": [
     "In a wall switch the body is hard plastic, and the contacts are small pieces of brass or copper hidden inside.",
     "In a torch with a metal case, the case itself is often part of the loop, and the sliding button moves a strip to touch it."
@@ -79,24 +112,11 @@
    "context": "This card names the parts of a switch and says which must be conductors and which insulators."
   },
   {
-   "concept": "A switch you can make from a paper clip, two split pins, card and foil",
-   "status": "defined",
-   "definition": "A home-made switch needs two metal contacts fixed to an insulator, and a metal mover that can touch both. It is used only with small cells of 1.5 volts.",
-   "description": "Push two split pins through a piece of card, about 3 centimetres apart. Hook a metal paper clip round one pin so that it can swing and touch the other. Fold foil into long strips to use as wires, and tape them from the pins to an AA cell and a small torch bulb. Swing the clip onto the second pin and the bulb should light. This switch is safe because one AA cell pushes very gently. Never join the two ends of a cell with foil or wire alone, with no bulb in the loop. The foil and the cell get hot.",
-   "examples": [
-    "A press switch: fold a card in half, tape foil inside each half so that the two foils touch only when the card is pressed shut.",
-    "If you use an LED in place of a bulb, use one sold for 3 volts, with two AA cells in a row. It lights only one way round. If it stays dark, turn it round."
-   ],
-   "perspectives": [],
-   "one_view": "This is a building method, so there is one view. Other good designs exist, and the child is free to invent one.",
-   "art": "A step picture of the paper clip switch: two split pins in card, the clip hooked on one, foil strips leading to an AA cell and a torch bulb.",
-   "context": "This card shows how to make a real switch at home, with a small cell only and never the wall socket."
-  },
-  {
-   "concept": "In a simple loop a switch works anywhere, before the bulb or after it",
+   "term": "Where a switch goes",
+   "concept": "In a simple loop a switch works before the bulb or after it.",
    "status": "defined",
    "definition": "The current is the same all the way round a single loop. A gap anywhere in the loop stops the current everywhere in it at once.",
-   "description": "Many people guess that the switch must come before the bulb, to stop the electricity from reaching it. Try it. Put the switch between the cell's plus end and the bulb. Then move it between the bulb and the cell's minus end. The bulb should behave the same both times. The wires are already full of tiny charged particles called electrons, all the way round. When the loop is complete they all start to move together. When there is a gap they all stop together. A cycle chain is like this. Hold any one link still, and the whole chain stops.",
+   "description": "Here is a guess to test with your paper clip switch. Many people think the switch must come before the bulb, to stop the electricity from reaching it.\n\nTry it. Put the switch between the cell's plus end and the bulb. Then move it between the bulb and the cell's minus end. The bulb should behave the same both times.\n\nThe wires are already full of tiny charged particles called electrons, all the way round. When the loop is complete they all start to move together. When there is a gap they all stop together.\n\nA cycle chain is like this. Hold any one link still, and the whole chain stops.",
    "examples": [
     "A loop of children holding hands and passing a squeeze round stops everywhere when any two let go.",
     "In a home the rule changes for safety, and the place of the switch matters a great deal. A later card explains why."
@@ -115,10 +135,11 @@
    "context": "This card tests a common guess and shows that a simple loop works as one whole."
   },
   {
-   "concept": "Switches differ in what moves them, and in whether they stay put",
+   "term": "Kinds of switch",
+   "concept": "Switches differ in what moves them, and in whether they stay put.",
    "status": "defined",
    "definition": "A push switch that springs back is closed only while it is pressed. A stay-put switch remains open or closed until someone moves it again. Other switches are moved by a tilt, a magnet, a float or light.",
-   "description": "A doorbell button is closed only while your finger is on it. A spring opens it when you let go. A wall switch for a light is different. It stays where you leave it. Some switches are worked without any finger at all. A float switch in a water tank rises with the water and opens the pump's circuit when the tank is full. A reed switch has two thin metal strips sealed in a small tube, and a magnet brought near makes the strips touch. Many street lights have a sensor that switches them on when daylight fades.",
+   "description": "Every switch so far was moved by a hand. Other switches are moved in other ways, yet each still only opens or closes a gap.\n\nA doorbell button is closed only while your finger is on it. A spring opens it when you let go. A wall switch for a light stays where you leave it.\n\nSome switches work without any finger. A float switch in a water tank rises with the water and opens the pump's circuit when the tank is full. A reed switch has two thin metal strips sealed in a small tube, and a magnet brought near makes the strips touch.\n\nMany street lights have a sensor that switches them on when daylight fades.",
    "examples": [
     "A door alarm often has a reed switch on the frame and a magnet on the door.",
     "A fridge has a small push switch in the door frame. The closed door presses it and the inside light goes off.",
@@ -130,10 +151,11 @@
    "context": "This card shows the many kinds of switch, which all still only open or close a gap."
   },
   {
-   "concept": "A stay-put switch holds a memory of the last thing done to it",
+   "term": "Memory and the bit",
+   "concept": "A switch that stays put remembers the last thing done to it.",
    "status": "defined",
    "definition": "A switch that stays where it is left has two possible states and keeps one of them. Keeping one of two states is the smallest piece of memory there can be.",
-   "description": "Press a stay-put switch and walk away. An hour later the switch is still as you left it. In a small way, the switch has remembered. It holds the answer to one yes-or-no question: was the last press an 'on' press? Engineers call one such yes-or-no answer a bit. A doorbell button remembers nothing, because it springs back. This difference looks small. It turns out to be the start of every computer memory, which is built from a huge number of tiny parts that each hold one bit.",
+   "description": "The difference between a doorbell button and a wall switch leads somewhere big.\n\nPress a stay-put switch and walk away. An hour later it is still as you left it. In a small way, the switch has remembered. It holds the answer to one yes-or-no question: was the last press an 'on' press?\n\nEngineers call one such yes-or-no answer a bit. A doorbell button remembers nothing, because it springs back.\n\nThis difference looks small. It turns out to be the start of every computer memory, which is built from a huge number of tiny parts that each hold one bit.",
    "examples": [
     "A switch left on in an empty room tells the next person that someone was there and forgot.",
     "A row of 8 stay-put switches can make 256 different patterns, since each one doubles the number of patterns."
@@ -144,10 +166,33 @@
    "context": "This card shows that a switch which stays put is a tiny memory, which leads towards computers."
   },
   {
-   "concept": "Two switches in a row need both closed, and two side by side need only one",
+   "term": "Counting with two digits",
+   "concept": "With only 0 and 1, a row of switches can count and make patterns.",
+   "status": "defined",
+   "definition": "Counting with two digits uses only 0 for off and 1 for on. Each place in the number is one switch, off or on.",
+   "description": "If one switch holds one bit, what can a row of them hold?\n\nTake 8 stay-put switches. Each one doubles the number of patterns, so 8 switches can make 256 different patterns.\n\nThey can also count. Write 0 for off and 1 for on. Then 0, 1, 10, 11, 100 stand for zero, one, two, three and four. This is counting with only two digits.\n\nPeople used two signs for patterns and counting long before any machine did, as the views below show.",
+   "examples": [
+    "Counting with two digits: 0, 1, 10, 11, 100 stand for zero, one, two, three and four. Each place is one switch, off or on."
+   ],
+   "perspectives": [
+    {
+     "who": "Pingala, an Indian scholar of verse who lived perhaps about 2,200 years ago",
+     "explanation": "Sanskrit verse is built from short and long syllables. In his work on metre he listed every possible pattern of short and long in a line, step by step. This is a full system of patterns made from two signs, written long before any machine used one. Scholars are not sure of his exact dates."
+    },
+    {
+     "who": "The Chinese Book of Changes, and Gottfried Leibniz in Germany in 1703",
+     "explanation": "The old Chinese book builds its 64 figures from stacks of six lines, each either broken or unbroken. Leibniz wrote out counting with only 0 and 1, and noticed that the 64 figures match the numbers 0 to 63 written that way."
+    }
+   ],
+   "art": "A row of eight rocker switches with a 1 or a 0 under each, and beside them a strip of long and short marks.",
+   "context": "This card shows that switches can count and make patterns using only two digits, which sets up how computers work."
+  },
+  {
+   "term": "AND and OR",
+   "concept": "Two switches in a row need both closed. Two side by side need only one.",
    "status": "defined",
    "definition": "Switches in a row are joined one after the other in the same loop. Switches side by side each give the current its own path across the gap.",
-   "description": "Put two paper clip switches one after the other in the loop. The bulb lights only when the first and the second are both closed. Engineers call this arrangement AND. Now join the two switches side by side, so that each one bridges the same gap. The bulb lights when the first or the second is closed, or both. Engineers call this OR. So two switches and a few strips of foil can answer a small question about the world. One example is 'are both doors shut?' Another is 'has anyone pressed a button?'",
+   "description": "Our switches so far worked alone. What happens with two?\n\nPut two paper clip switches one after the other in the loop. The bulb lights only when the first and the second are both closed. Engineers call this arrangement AND.\n\nNow join the two side by side, so that each one bridges the same gap. The bulb lights when the first or the second is closed, or both. Engineers call this OR.\n\nSo two switches and a few strips of foil can answer a small question about the world. One example is 'are both doors shut?' Another is 'has anyone pressed a button?'",
    "examples": [
     "A washing machine runs only when the door switch and the start switch are both closed. That is AND.",
     "A doorbell with a button at the front gate and another at the back door rings when either is pressed. That is OR.",
@@ -159,10 +204,11 @@
    "context": "This card shows that the way switches are joined lets a circuit make a simple choice."
   },
   {
-   "concept": "Two-way switches: one stair light worked from two places",
+   "term": "Two-way switches",
+   "concept": "Two switches can each choose between two wires, so one light is worked from two places.",
    "status": "defined",
    "definition": "A two-way switch does not open the circuit. It chooses between two wires. Two such switches joined by two wires light the lamp when both have chosen the same wire.",
-   "description": "A stair light often has one switch at the bottom and one at the top. Either switch can turn the light on or off, whatever the other is doing. Each switch is like a see-saw that touches one of two wires running between them. If both switches touch the same wire, the loop is complete and the light is on. If they touch different wires, the loop has a gap. So flipping either switch always changes the light. With these switches, the position of one switch alone tells you nothing about the light.",
+   "description": "AND and OR use switches that open and close. Another kind chooses instead.\n\nA stair light often has one switch at the bottom and one at the top. Either switch can turn the light on or off, whatever the other is doing.\n\nEach switch is like a see-saw that touches one of two wires running between them. If both switches touch the same wire, the loop is complete and the light is on. If they touch different wires, the loop has a gap.\n\nSo flipping either switch always changes the light. With these switches, the position of one switch alone tells you nothing about the light.",
    "examples": [
     "A bedroom light with one switch at the door and another beside the bed is wired this way.",
     "You can model it with small cells: two card see-saws of foil, two foil 'traveller' strips between them, a cell and a bulb."
@@ -181,66 +227,25 @@
    "context": "This card explains the stair light that two switches control, and shows that 'down is on' is a custom."
   },
   {
-   "concept": "The wall socket pushes roughly 150 times harder than one AA cell, so hands stay off",
+   "term": "The mains and hands off",
+   "concept": "The mains can harm a body, so keep hands away from sockets and switches.",
    "status": "defined",
    "definition": "The volt is the unit for how hard a source pushes electric current. An AA cell pushes with 1.5 volts. The mains supply in Indian homes pushes with roughly 230 volts.",
-   "description": "Divide 230 by 1.5 and you get roughly 150. The mains pushes roughly 150 times harder than the cell in your switch. The gentle push of one cell cannot drive a harmful current through dry skin. The push of the mains can drive a current through a human body that stops the heart. That is why every test in this lesson uses small cells only. Never put a finger, a pin, foil or a wire into a wall socket. Never open a wall switch or a plug. Wet hands make it worse, because water with salts in it carries current.",
+   "description": "We have said the mains pushes about 150 times harder than a cell. Here is what that means for you.\n\nThe gentle push of one cell cannot drive a harmful current through dry skin. The push of the mains can drive a current through a human body that stops the heart.\n\nSo keep to these rules. Never put a finger, a pin, foil or a wire into a wall socket. Never open a wall switch or a plug.\n\nWet hands make it worse, because water with salts in it carries current.",
    "examples": [
-    "Two AA cells in a row give 3 volts. That is still far below anything harmful.",
     "The thick wires on tall towers outside towns carry many thousands of volts. That is why nobody may climb the towers or fly a kite near the wires."
    ],
    "perspectives": [],
    "one_view": "These are measured values and agreed safety rules.",
    "art": "One AA cell beside a tall stack of 150 AA cells reaching up to a wall socket, with a red hand-off sign on the socket.",
-   "context": "This card compares a small cell with the mains by a number, and gives the rule of hands off."
+   "context": "This card says why the mains is dangerous and gives the rule of hands off."
   },
   {
-   "concept": "A home switch is put on the live wire, so that 'off' leaves the lamp safe",
-   "status": "defined",
-   "definition": "Home wiring brings current on a live wire and takes it back on a neutral wire. The live wire is the one that can give a shock to anyone touching it and the ground.",
-   "description": "In your paper clip loop the switch works on either side of the bulb. In a home it also works on either side, in the sense that the lamp goes dark. But think about what is left when the lamp is off. If the switch breaks the live wire, nothing beyond the switch is joined to the live wire, and the lamp holder is safe. If the switch were on the neutral wire, the lamp would be dark and its holder would still be joined to the live wire. Someone changing the bulb could get a shock. Only a trained electrician does wiring, and even with the switch off, children never touch a lamp holder.",
-   "examples": [
-    "Electricians use a tester to check which wire is live before they touch anything, and they switch off the main switch first.",
-    "A third wire, the earth wire, joins the metal body of a fridge or iron to the ground. If there is a fault, the current goes into the ground and not through a person."
-   ],
-   "perspectives": [],
-   "one_view": "This is the wiring rule that electricians follow for safety, so there is one view.",
-   "art": "Two simple drawings of a lamp and switch: one with the switch on the live wire and the lamp holder marked safe, one with the switch on the neutral wire and the holder marked with a warning sign.",
-   "context": "This card says simply why the place of a switch matters in a home, though it does not matter in a small cell loop."
-  },
-  {
-   "concept": "Fuses and circuit breakers are switches that open by themselves",
-   "status": "defined",
-   "definition": "A fuse is a thin wire that melts and breaks the loop when too much current flows. A circuit breaker is a switch that springs open by itself when the current is too large or is leaking.",
-   "description": "If two bare wires touch, or too many machines run at once, a very large current can flow. Wires then get hot enough to start a fire. A fuse is a short piece of thin wire made to melt first. When it melts, the loop has a gap. Most homes now have small circuit breakers in a box near the meter. Each one trips, which means it snaps open, when the current is too large. Another kind compares the current going out with the current coming back. If some is missing, it may be leaking through a person, and the breaker opens in a small fraction of a second.",
-   "examples": [
-    "A tripped breaker can be switched back on by a grown-up, once the cause has been found. A melted fuse wire has to be replaced.",
-    "A breaker that keeps tripping is giving a warning, and an electrician should be called."
-   ],
-   "perspectives": [],
-   "one_view": "How fuses and breakers work is settled engineering.",
-   "art": "A box of small circuit breakers near an electricity meter with one lever down, and beside it a fuse holder with a melted wire.",
-   "context": "This card shows switches that guard a home by opening on their own."
-  },
-  {
-   "concept": "Electric shock: keep back, call 112 and get a grown-up",
-   "status": "defined",
-   "definition": "A person getting a shock from the mains may still be joined to the current. Anyone who touches them can get the same shock.",
-   "description": "If you see someone getting a shock, do not touch them, however much you want to help. Call 112, India's emergency number, and say what happened and where. If you are alone, shout for a grown-up too. A grown-up switches off the main switch if they can reach it safely. If they cannot, they stand on something dry. They push the person clear with a dry wooden stick, never with bare hands or anything wet or metal. Stay with the person until help comes. These steps are worth saying aloud at home once, so that everyone knows them.",
-   "examples": [
-    "Know where the main switch of your home is, and who is tall enough to reach it.",
-    "A fallen wire on a wet road after a storm may be live. Stay far away and tell a grown-up, who can call the electricity office or 112."
-   ],
-   "perspectives": [],
-   "one_view": "These are the standard first steps taught for electric shock.",
-   "art": "A grown-up reaching to switch off a main switch while a child stands back and holds a phone showing 112.",
-   "context": "This card gives the steps to follow if someone gets a shock, starting with what not to do."
-  },
-  {
-   "concept": "A spark jumps when a switch opens, so switches are made to snap",
+   "term": "Sparks and the snap",
+   "concept": "A spark jumps when a strong current's switch opens, so wall switches snap open fast.",
    "status": "defined",
    "definition": "As two contacts carrying a large current begin to part, the current can keep flowing across the first tiny gap as a hot spark.",
-   "description": "Air stops the current of a small cell. With the strong push of the mains, the current can cross a very thin gap for a moment as a spark. A spark is extremely hot. If the contacts part slowly, the spark lasts longer and burns the metal a little each time. So the mover inside a wall switch is driven by a spring. However slowly you press, the spring flicks the contacts apart quickly. That flick is the click you hear. Your paper clip switch needs no spring, because one small cell cannot make a spark worth noticing.",
+   "description": "Air stops the current of a small cell. The mains is a different matter.\n\nWith its strong push, the current can cross a very thin gap for a moment as a spark. A spark is extremely hot. If the contacts part slowly, the spark lasts longer and burns the metal a little each time.\n\nSo the mover inside a wall switch is driven by a spring. However slowly you press, the spring flicks the contacts apart quickly. That flick is the click you hear.\n\nYour paper clip switch needs no spring, because one small cell cannot make a spark worth noticing.",
    "examples": [
     "In a dark room you may see a tiny flash inside an old wall switch as it is turned off. Look from a distance and never open the switch.",
     "Welders use a steady, powerful spark on purpose, to melt and join steel."
@@ -251,10 +256,56 @@
    "context": "This card explains the click of a switch, and why a strong current needs a fast gap."
   },
   {
-   "concept": "A relay is a switch worked by electricity in place of a finger",
+   "term": "The live wire",
+   "concept": "A home switch goes on the live wire, so that 'off' leaves the lamp safe.",
+   "status": "defined",
+   "definition": "Home wiring brings current on a live wire and takes it back on a neutral wire. The live wire is the one that can give a shock to anyone touching it and the ground.",
+   "description": "In your paper clip loop the switch works on either side of the bulb. In a home it also works on either side, in the sense that the lamp goes dark. But think about what is left when the lamp is off.\n\nIf the switch breaks the live wire, nothing beyond the switch is joined to the live wire, and the lamp holder is safe.\n\nIf the switch were on the neutral wire, the lamp would be dark and its holder would still be joined to the live wire. Someone changing the bulb could get a shock.\n\nOnly a trained electrician does wiring, and even with the switch off, children never touch a lamp holder.",
+   "examples": [
+    "Electricians use a tester to check which wire is live before they touch anything, and they switch off the main switch first.",
+    "A third wire, the earth wire, joins the metal body of a fridge or iron to the ground. If there is a fault, the current goes into the ground and not through a person."
+   ],
+   "perspectives": [],
+   "one_view": "This is the wiring rule that electricians follow for safety, so there is one view.",
+   "art": "Two simple drawings of a lamp and switch: one with the switch on the live wire and the lamp holder marked safe, one with the switch on the neutral wire and the holder marked with a warning sign.",
+   "context": "This card says simply why the place of a switch matters in a home, though it does not matter in a small cell loop."
+  },
+  {
+   "term": "Fuses and circuit breakers",
+   "concept": "Fuses and circuit breakers are switches that open by themselves.",
+   "status": "defined",
+   "definition": "A fuse is a thin wire that melts and breaks the loop when too much current flows. A circuit breaker is a switch that springs open by itself when the current is too large or is leaking.",
+   "description": "A wall switch needs a hand. Some switches guard the home without one.\n\nIf two bare wires touch, or too many machines run at once, a very large current can flow. Wires then get hot enough to start a fire.\n\nA fuse is a short piece of thin wire made to melt first. When it melts, the loop has a gap.\n\nMost homes now have small circuit breakers in a box near the meter. Each one trips, which means it snaps open, when the current is too large.\n\nAnother kind compares the current going out with the current coming back. If some is missing, it may be leaking through a person, and the breaker opens in a small fraction of a second.",
+   "examples": [
+    "A tripped breaker can be switched back on by a grown-up, once the cause has been found. A melted fuse wire has to be replaced.",
+    "A breaker that keeps tripping is giving a warning, and an electrician should be called."
+   ],
+   "perspectives": [],
+   "one_view": "How fuses and breakers work is settled engineering.",
+   "art": "A box of small circuit breakers near an electricity meter with one lever down, and beside it a fuse holder with a melted wire.",
+   "context": "This card shows switches that guard a home by opening on their own."
+  },
+  {
+   "term": "If someone gets a shock",
+   "concept": "Keep back, call 112 and get a grown-up.",
+   "status": "defined",
+   "definition": "A person getting a shock from the mains may still be joined to the current. Anyone who touches them can get the same shock.",
+   "description": "Fuses and breakers cannot always act in time, so everyone should know what to do.\n\nIf you see someone getting a shock, do not touch them, however much you want to help. Call 112, India's emergency number, and say what happened and where. If you are alone, shout for a grown-up too.\n\nA grown-up switches off the main switch if they can reach it safely. If they cannot, they stand on something dry. They push the person clear with a dry wooden stick, never with bare hands or anything wet or metal.\n\nStay with the person until help comes. These steps are worth saying aloud at home once, so that everyone knows them.",
+   "examples": [
+    "Know where the main switch of your home is, and who is tall enough to reach it.",
+    "A fallen wire on a wet road after a storm may be live. Stay far away and tell a grown-up, who can call the electricity office or 112."
+   ],
+   "perspectives": [],
+   "one_view": "These are the standard first steps taught for electric shock.",
+   "art": "A grown-up reaching to switch off a main switch while a child stands back and holds a phone showing 112.",
+   "context": "This card gives the steps to follow if someone gets a shock, starting with what not to do."
+  },
+  {
+   "term": "Relay",
+   "concept": "A relay is a switch worked by electricity in place of a finger.",
    "status": "defined",
    "definition": "A relay has a coil of wire that becomes a magnet when a small current flows in it. The magnet pulls a metal strip that closes or opens a second, separate circuit.",
-   "description": "A switch does not need a hand. In a relay, a small current in one circuit makes an iron core into a magnet. The magnet pulls a springy metal strip across a gap in a second circuit. So one circuit switches another. This means a weak current can control a strong one from far away. It also means that the result of one switch can be fed into the next. The American scientist Joseph Henry built an early relay in about 1835. Telegraph lines soon used relays to pass messages on across whole countries.",
+   "description": "So far a hand moved every switch, or a spring, float or magnet did. A switch can also be moved by another circuit.\n\nIn a relay, a small current in one circuit makes an iron core into a magnet. The magnet pulls a springy metal strip across a gap in a second circuit. So one circuit switches another.\n\nThis means a weak current can control a strong one from far away. It also means that the result of one switch can be fed into the next.\n\nThe American scientist Joseph Henry built an early relay in about 1835. Telegraph lines soon used relays to pass messages on across whole countries.",
    "examples": [
     "When a car's key is turned, a small current works a relay that switches on the large current for the starter motor.",
     "Railway signals have long been worked by rooms full of relays, which stop two trains from being sent onto the same track."
@@ -265,10 +316,11 @@
    "context": "This card shows a switch that is worked by another circuit, which lets switches control each other."
   },
   {
-   "concept": "A transistor is a switch with no moving parts",
+   "term": "Transistor",
+   "concept": "A transistor is a switch with no moving parts.",
    "status": "defined",
    "definition": "A transistor is a tiny part made from a material such as silicon. A small electric signal on one of its three connections decides whether current can pass between the other two.",
-   "description": "A relay has a strip that must move, so it is slow and it wears out. In 1947, at Bell Laboratories in the United States, John Bardeen, Walter Brattain and William Shockley made a new kind of switch. It was a solid crystal with nothing in it that moves. It was named the transistor. Silicon is a semiconductor, which means it carries current only under certain conditions. A small signal changes those conditions. Transistors can be made unbelievably small. The main chip in a recent phone holds hundreds to well over a thousand crore of them. Each can switch on and off hundreds of crore times in a second.",
+   "description": "A relay has a strip that must move, so it is slow and it wears out.\n\nIn 1947, at Bell Laboratories in the United States, John Bardeen, Walter Brattain and William Shockley made a new kind of switch. It was a solid crystal with nothing in it that moves. It was named the transistor.\n\nSilicon is a semiconductor, which means it carries current only under certain conditions. A small signal changes those conditions.\n\nTransistors can be made unbelievably small. The main chip in a recent phone holds hundreds to well over a thousand crore of them. Each can switch on and off hundreds of crore times in a second.",
    "examples": [
     "A light that comes on when you wave a hand near it uses a sensor and a transistor in place of a finger and a mover.",
     "Before transistors, radios and early computers used glass valves as switches. The valves were as big as a thumb, got hot and often failed."
@@ -287,35 +339,42 @@
    "context": "This card follows the switch down to the transistor, the tiny switch inside phones and computers."
   },
   {
-   "concept": "Switches joined together can do logic and sums",
+   "term": "Logic and computers",
+   "concept": "Switches joined together can follow the rules of yes-or-no reasoning, and so build a computer.",
    "status": "defined",
    "definition": "Logic is the set of rules for joining yes-or-no statements with words such as AND, OR and NOT. A circuit of switches can follow those rules exactly.",
-   "description": "You saw that two switches in a row act as AND, and two side by side act as OR. In 1937 a young American student, Claude Shannon, showed that this goes all the way. Any piece of yes-or-no reasoning can be built from switches, and so can adding numbers, if numbers are written using only two digits. A few years earlier Akira Nakashima, an engineer in Japan, had published similar ideas about switch circuits. The rules of yes-and-no reasoning they used had been set out by George Boole in England in 1854. A computer is a very large number of switches joined in this way.",
+   "description": "We now have tiny switches and a way to join them. Remember that two switches in a row act as AND, and two side by side act as OR.\n\nIn 1937 a young American student, Claude Shannon, showed that this goes all the way. Any piece of yes-or-no reasoning can be built from switches, and so can adding numbers written with two digits.\n\nA few years earlier Akira Nakashima, an engineer in Japan, had published similar ideas about switch circuits. The rules of yes-and-no reasoning they used had been set out by George Boole in England in 1854.\n\nA computer is a very large number of switches joined in this way.",
    "examples": [
-    "Counting with two digits: 0, 1, 10, 11, 100 stand for zero, one, two, three and four. Each place is one switch, off or on.",
     "A calculator adding 2 and 3 is opening and closing transistors that are joined as ANDs, ORs and NOTs."
    ],
-   "perspectives": [
-    {
-     "who": "Pingala, an Indian scholar of verse who lived perhaps about 2,200 years ago",
-     "explanation": "Sanskrit verse is built from short and long syllables. In his work on metre he listed every possible pattern of short and long in a line, step by step. This is a full system of patterns made from two signs, written long before any machine used one. Scholars are not sure of his exact dates."
-    },
-    {
-     "who": "The Chinese Book of Changes, and Gottfried Leibniz in Germany in 1703",
-     "explanation": "The old Chinese book builds its 64 figures from stacks of six lines, each either broken or unbroken. Leibniz wrote out counting with only 0 and 1, and noticed that the 64 figures match the numbers 0 to 63 written that way."
-    }
-   ],
-   "art": "Two paper clip switches in a row feeding a bulb labelled AND, a pair side by side labelled OR, and a strip of long and short marks beside the digits 1 and 0.",
+   "perspectives": [],
+   "one_view": "These rules of yes-or-no reasoning and their use in switch circuits are settled mathematics and engineering, so there is one view.",
+   "art": "Two paper clip switches in a row feeding a bulb labelled AND, and a pair side by side labelled OR.",
    "context": "This card shows how switches, joined together, become the working parts of a computer."
   },
   {
-   "concept": "Living beings use switches too: in genes, in nerves and in a plant's trap",
+   "term": "Genes switched on and off",
+   "concept": "A living cell can switch a gene on or off, as if with a switch.",
    "status": "defined",
    "definition": "A gene is a stretch of DNA that carries the instructions for making one part of a living being. A cell can switch a gene on, so that its instructions are used, or off.",
-   "description": "Bacteria called E. coli can feed on milk sugar. They make the tools for digesting milk sugar only when milk sugar is around. In 1961 François Jacob and Jacques Monod in Paris worked out how. A small protein sits on the DNA and blocks the gene. When milk sugar arrives, the protein lets go, and the gene is switched on. Your own nerve cells carry signals by opening and closing tiny gates in their skins. A Venus flytrap closes the trap made by her leaves only when the hairs inside are touched twice within about half a minute. One touch alone does nothing, which is like two switches in a row.",
+   "description": "Switches are not only made of metal. Living beings use them too.\n\nBacteria called E. coli can feed on milk sugar. They make the tools for digesting milk sugar only when milk sugar is around. In 1961 François Jacob and Jacques Monod in Paris worked out how.\n\nA small protein sits on the DNA and blocks the gene. When milk sugar arrives, the protein lets go, and the gene is switched on.\n\nYour own body works this way. Every cell holds the same genes, and which are switched on makes a skin cell differ from a nerve cell.",
    "examples": [
     "Every cell in your body holds the same genes. A skin cell and a nerve cell differ because different genes are switched on in each.",
     "Barbara McClintock, studying maize in the 1940s, saw that something was switching genes on and off and changing the colours of the grains. Few scientists accepted her idea for many years, and she later received a Nobel Prize."
+   ],
+   "perspectives": [],
+   "one_view": "How a gene is switched on and off has been tested in many experiments, so there is one view.",
+   "art": "A bacterium with a strand of DNA and a protein letting go of it.",
+   "context": "This card shows that a cell can switch its genes on and off."
+  },
+  {
+   "term": "Switching in nerves and plants",
+   "concept": "Nerves and a plant's trap use switching too, and scientists disagree on what to call it.",
+   "status": "defined",
+   "definition": "A nerve cell carries a signal by opening and closing tiny gates in its skin. A Venus flytrap closes its trap only when the hairs inside are touched twice within about half a minute.",
+   "description": "Genes are not the only living switches.\n\nYour own nerve cells carry signals by opening and closing tiny gates in their skins.\n\nA Venus flytrap closes her trap only after two touches on the hairs inside, close together in time.\n\nIs the plant counting and deciding? Scientists disagree, as the views below show.",
+   "examples": [
+    "The flytrap's trap does nothing after one touch, which is like two switches in a row."
    ],
    "perspectives": [
     {
@@ -327,14 +386,15 @@
      "explanation": "These are automatic responses built by evolution. They argue that words like 'decide' and 'count' should be kept for animals with brains, and that using them for plants and bacteria misleads."
     }
    ],
-   "art": "Three small panels: a bacterium with a strand of DNA and a protein letting go of it, a nerve cell with tiny gates in its skin, and a Venus flytrap with a fly touching two hairs.",
-   "context": "This card shows that switching is found in bacteria, plants and our own nerves, and gives two views on what that means."
+   "art": "Two small panels: a nerve cell with tiny gates in its skin, and a Venus flytrap with a fly touching two hairs.",
+   "context": "This card shows switching in nerves and in a plant, and gives two views on what that means."
   },
   {
-   "concept": "Is the world on-and-off at the bottom, or smooth? Nobody knows",
+   "term": "Digital and continuous",
+   "concept": "Is the world on-and-off at the bottom, or smooth? Nobody knows.",
    "status": "idea",
    "definition": "A thing is digital if it has separate states with nothing counted in between, like a switch. A thing is continuous if it can change smoothly by any amount, like the height of water in a tank.",
-   "description": "A switch seems to be purely on or off. Look closer, and for a tiny moment the contacts are barely touching and the current is in between. A fan regulator or a dimmer is made to stay in between. So is the world smooth, with on and off as a rough description? Or is the world made of yes-and-no steps underneath, with smoothness as the rough description? Physics has found steps in some places. Energy, for one, is passed in tiny fixed packets. Space and time have looked smooth in every test so far.",
+   "description": "We have seen switches everywhere, from a torch to a cell. That raises a big question.\n\nA switch seems to be purely on or off. Look closer, and for a tiny moment the contacts are barely touching and the current is in between. A fan regulator or a dimmer is made to stay in between.\n\nSo is the world smooth, with on and off as a rough description? Or is the world made of yes-and-no steps underneath, with smoothness as the rough description?\n\nPhysics has found steps in some places. Energy, for one, is passed in tiny fixed packets. Space and time have looked smooth in every test so far.",
    "examples": [
     "A photograph on a phone looks smooth, yet it is made of lakhs of tiny squares that each hold a few numbers.",
     "A ramp is continuous and a staircase is digital. From far away, a staircase with very small steps looks like a ramp."
@@ -353,10 +413,11 @@
    "context": "This card asks an open question that the switch raises about the whole world."
   },
   {
-   "concept": "What is the electric charge that a switch holds back? Science can measure it and cannot say what it is",
+   "term": "Electric charge",
+   "concept": "Science can measure electric charge and cannot say what it is.",
    "status": "idea",
    "definition": "Electric charge is the property that makes particles such as electrons push and pull on one another. An electric current is charge on the move.",
-   "description": "When your switch is closed, electrons drift round the loop. They move because each one carries electric charge, and the cell pushes on charge. Scientists use the word charge for whatever it is that makes this push and pull happen. They can measure it very exactly. Every electron carries the same tiny amount, first measured by Robert Millikan and his student Harvey Fletcher in about 1909. But why there is charge at all, and why it comes in that one fixed amount, no theory yet explains. So what is it that your paper clip is holding back?",
+   "description": "Last, let us go back to your paper clip switch and ask what it holds back.\n\nWhen your switch is closed, electrons drift round the loop. They move because each one carries electric charge, and the cell pushes on charge.\n\nScientists use the word charge for whatever it is that makes this push and pull happen. They can measure it very exactly. Every electron carries the same tiny amount, first measured by Robert Millikan and his student Harvey Fletcher in about 1909.\n\nBut why there is charge at all, and why it comes in that one fixed amount, no theory yet explains.\n\nSo what is it that your paper clip is holding back?",
    "examples": [
     "A rubbed balloon sticks to a wall because rubbing has moved some charge onto the balloon.",
     "In a wire, the electrons drift very slowly, far slower than you walk. The loop responds at once because all the electrons start together."

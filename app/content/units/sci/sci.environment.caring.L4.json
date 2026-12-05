@@ -23,10 +23,11 @@
  ],
  "explanations": [
   {
-   "concept": "A shared place is used by many and owned by no single family",
+   "term": "Shared places",
+   "concept": "A shared place is used by many and owned by none.",
    "status": "defined",
    "definition": "A shared place, also called a commons, is a place or a thing that many people and other living beings use. No one family owns it.",
-   "description": "Your kitchen belongs to your home. The street outside does not. Many people walk on the street, dogs sleep there, a crow drinks from the puddle, and a tree shades all of them. A place like this is a shared place. An old English word for it is a commons. A park, a lake, a beach, a village grazing ground and a forest path are all commons. So is the air, which nobody can fence. A shared place has many users. The question this lesson asks is who its carers are.",
+   "description": "Start with a place you know. Your kitchen belongs to your home. The street outside does not.\n\nMany people walk on the street, dogs sleep there, a crow drinks from the puddle, and a tree shades all of them. A place like this is a shared place. An old English word for it is a commons.\n\nA park, a lake, a beach, a village grazing ground and a forest path are all commons. So is the air, which nobody can fence.\n\nA shared place has many users. The question this lesson asks is who its carers are.",
    "examples": [
     "Marina Beach in Chennai is used by walkers, fishing families, sellers, crows and crabs. No one of them owns the beach.",
     "A lake in Bengaluru gives water to the ground, a home to fish and herons, and a walking path to people.",
@@ -51,10 +52,11 @@
    "context": "This card says what a shared place is, so that the rest of the lesson can ask how such places are kept well."
   },
   {
-   "concept": "Shared places are easily spoiled, because the gain goes to one and the loss is spread over all",
+   "term": "Why shared places spoil",
+   "concept": "When one user takes extra, the gain is theirs and the loss is everyone's.",
    "status": "defined",
    "definition": "When one user takes a little extra from a shared place, that user gets the whole gain, while the harm is divided among all the users. So each one feels only a small part of the harm they cause.",
-   "description": "Picture one tank of water that 100 families share. One family fills an extra pot each day. That family gains a full pot. The loss, one pot less in the tank, is shared by all 100 families, so each loses a hundredth of a pot. The extra pot looks almost free. Now every family thinks the same way, and 100 extra pots leave the tank each day. Nobody meant to empty the tank. In 1968 the American scientist Garrett Hardin wrote that this would ruin every shared place in the end. He called it 'the tragedy of the commons'. The next card shows where he was wrong.",
+   "description": "Now that we know what a shared place is, ask how it can be spoiled.\n\nPicture one tank of water that 100 families share. One family fills an extra pot each day. That family gains a full pot. The loss, one pot less in the tank, is shared by all 100 families, so each loses a hundredth of a pot. The extra pot looks almost free.\n\nNow every family thinks the same way, and 100 extra pots leave the tank each day. Nobody meant to empty the tank.\n\nIn 1968 the American scientist Garrett Hardin wrote that this would ruin every shared place in the end. He called it 'the tragedy of the commons'. The next card shows where he was wrong.",
    "examples": [
     "One person leaves a tap in the lane dripping, because closing it is 'not my job'. Fifty people walk past the same tap.",
     "One extra goat on a shared grazing ground eats a little grass. Fifty extra goats leave bare soil.",
@@ -74,10 +76,11 @@
    "context": "This card explains with one sum why nobody plans to spoil a shared place and yet it still gets spoiled."
   },
   {
-   "concept": "A shared place lasts when its users make the rules together and keep watch together",
+   "term": "Rules made together",
+   "concept": "A shared place lasts when its users make the rules and keep watch together.",
    "status": "defined",
    "definition": "Ostrom found that commons which last usually share several things. Five of them are these. Everyone knows who the users are. The users make the rules and keep watch. A rule-breaker pays a small fair price. There is a quick way to settle quarrels.",
-   "description": "Elinor Ostrom studied shared forests, pastures and water channels in many countries. She asked a plain question: which ones are still healthy, and what do they have in common? She found the things listed in the definition above, and her full list is longer. None of them needs a rich owner or a distant office. In 2009 she became the first woman to win the Nobel Prize in economics for this work. India had such systems long before the prize. In Tamil Nadu, villages shared rain-fed tanks called eris. Each family gave days of work to clear silt from the tank and mend its bund. This shared work was called kudimaramathu.",
+   "description": "If shared places spoil so easily, how do some last for centuries? Elinor Ostrom asked this plain question.\n\nShe studied shared forests, pastures and water channels in many countries. Which ones are still healthy, and what do they have in common? She found the things listed in the definition above, and her full list is longer. None of them needs a rich owner or a distant office. In 2009 she became the first woman to win the Nobel Prize in economics for this work.\n\nIndia had such systems long before the prize. In Tamil Nadu, villages shared rain-fed tanks called eris. Each family gave days of work to clear silt from the tank and mend its bund. This shared work was called kudimaramathu.",
    "examples": [
     "In Uttarakhand, village forest councils called van panchayats have managed shared forests since about 1931. Villagers decide when grass and wood may be cut.",
     "In a block of flats, a water roster that the families wrote themselves is usually followed more than a notice from an unknown office.",
@@ -97,10 +100,11 @@
    "context": "This card gives the five things that long-lasting shared places have, found by Elinor Ostrom and practised in India's village tanks."
   },
   {
-   "concept": "Sacred groves: patches of forest that communities have left uncut for generations",
+   "term": "Sacred groves",
+   "concept": "A sacred grove is a patch of forest that a community leaves uncut.",
    "status": "defined",
    "definition": "A sacred grove is a patch of forest that a community protects by custom. The community usually holds the grove to belong to a deity, a spirit or the ancestors.",
-   "description": "In many parts of India there are small forests where nobody cuts a tree or hunts. People say the grove belongs to a deity or to the ancestors, and the rule is passed from old to young. These are sacred groves. They have many names: kavu in Kerala, devarakadu in Karnataka, kovil kaadu in Tamil Nadu, sarna in Jharkhand, oran in Rajasthan and law kyntang in Meghalaya. Because nobody cut them, many groves still hold old trees, springs and animals that have gone from the land around. A grove is a commons kept by a shared belief, with no fence and no guard.",
+   "description": "Some shared places are kept safe by belief as well as by rules.\n\nIn many parts of India there are small forests where nobody cuts a tree or hunts. People say the grove belongs to a deity or to the ancestors, and the rule is passed from old to young. These are sacred groves.\n\nThey have many names: kavu in Kerala, devarakadu in Karnataka, kovil kaadu in Tamil Nadu, sarna in Jharkhand, oran in Rajasthan and law kyntang in Meghalaya.\n\nBecause nobody cut them, many groves still hold old trees, springs and animals that have gone from the land around. A grove is a commons kept by a shared belief, with no fence and no guard.",
    "examples": [
     "A kavu beside a home or a temple in Kerala often shelters snakes, frogs, old trees and a pond.",
     "The Mawphlang grove in Meghalaya is kept by the Khasi people. By custom, not even a dry leaf is carried out.",
@@ -124,10 +128,11 @@
    "context": "This card shows one of the oldest ways India has cared for shared forest: by leaving a patch alone, by custom."
   },
   {
-   "concept": "People who stood between the trees and the axes: Khejarli in 1730 and Chipko in 1973",
+   "term": "Khejarli and Chipko",
+   "concept": "Villagers stood against the trees to keep the axes away.",
    "status": "defined",
    "definition": "Chipko means 'to hug' or 'to cling'. In the Chipko movement, villagers of the Himalaya, most of them women, protected trees from felling by standing against the trunks.",
-   "description": "In 1730, soldiers came to the village of Khejarli in Rajasthan to cut khejri trees for a king's building. The Bishnoi people of the village hold that no green tree should be cut. By the Bishnoi account, a woman named Amrita Devi held a tree and refused to move. She was killed, and 363 villagers died the same way before the cutting was stopped. In 1973, in Chamoli in the Himalaya, villagers stopped a company from felling trees by standing against them. By the usual account, in 1974 the men of Reni village were away. Gaura Devi led the women and girls of the village, about two dozen by most counts, who stood by the trees until the cutters left. The women needed that forest every day for firewood, fodder and water.",
+   "description": "Some people have guarded shared forests with their own bodies.\n\nIn 1730, soldiers came to Khejarli in Rajasthan to cut khejri trees for a king's building. The Bishnoi people of the village hold that no green tree should be cut. By their account, a woman named Amrita Devi held a tree and refused to move. She was killed, and 363 villagers died the same way before the cutting was stopped.\n\nIn 1973, in Chamoli in the Himalaya, villagers stopped a company from felling trees by standing against them. This is the Chipko movement. By the usual account, in 1974 the men of Reni village were away. Gaura Devi led the women and girls, about two dozen by most counts, who stood by the trees until the cutters left. They needed that forest every day for firewood, fodder and water.",
    "examples": [
     "Chandi Prasad Bhatt and his village group in Chamoli organised the first Chipko actions in 1973.",
     "Sundarlal Bahuguna walked thousands of kilometres through the Himalaya to carry Chipko's message from village to village.",
@@ -152,10 +157,11 @@
    "context": "This card tells how ordinary villagers, many of them women, protected shared forests with nothing but their presence."
   },
   {
-   "concept": "Van Mahotsav: India's tree-planting festival, held in the rainy season, about 1 to 7 July",
+   "term": "Van Mahotsav",
+   "concept": "India plants trees each year in the first week of July.",
    "status": "defined",
    "definition": "Van Mahotsav is a tree-planting festival held across India each year in the rainy season, about 1 to 7 July, to make the earth greener. 'Van' means forest and 'mahotsav' means great festival.",
-   "description": "In the first week of July, schools, offices and neighbourhoods in India plant saplings. A sapling is a young tree, usually knee-high to waist-high. The festival is called Van Mahotsav, the great festival of the forest. It was started in 1950 by K. M. Munshi, who was then India's minister for food and farming. He wanted every person to feel that planting and caring for trees was their own work, and not only the forest department's. The week was chosen because the rains have reached most of India by then. Why the rain matters so much to a sapling is the subject of the next card.",
+   "description": "Caring for shared forests can also begin with planting.\n\nIn the first week of July, schools, offices and neighbourhoods in India plant saplings. A sapling is a young tree, usually knee-high to waist-high. The festival is called Van Mahotsav, the great festival of the forest.\n\nIt was started in 1950 by K. M. Munshi, who was then India's minister for food and farming. He wanted every person to feel that planting and caring for trees was their own work, and not only the forest department's.\n\nThe week was chosen because the rains have reached most of India by then. Why the rain matters so much to a sapling is the subject of the next card.",
    "examples": [
     "A school plants saplings along its wall and gives each class one sapling to look after.",
     "Forest departments give away saplings of neem, pongam, jamun and other trees during the week.",
@@ -167,10 +173,11 @@
    "context": "This card says what Van Mahotsav is and when it is held, before the lesson asks why that time was chosen."
   },
   {
-   "concept": "Why the rainy season: a newly planted sapling loses water faster than their torn roots can take it in",
+   "term": "Why plant in the rains",
+   "concept": "A moved sapling loses water faster than its torn roots can drink.",
    "status": "defined",
    "definition": "Transpiration is the loss of water as vapour from a plant's leaves. A plant stays firm only if the roots take in water as fast as the leaves lose it.",
-   "description": "A plant drinks through fine roots, thinner than a thread. Their leaves lose water to the air all day, through tiny openings. This loss is called transpiration. When a sapling is lifted from a nursery bag and put into a pit, many fine roots tear. The leaves go on losing water, but the roots can now take in less. That is why a moved sapling droops. In the rains, the soil stays wet and the air is damp, so the leaves lose water more slowly. The sapling gets weeks to grow new roots. In the Three Sprigs Test you see both halves of this: water at the stem, and damp air round the leaves.",
+   "description": "Why does the rain matter so much to a sapling? Start with how a plant drinks.\n\nA plant drinks through fine roots, thinner than a thread. Its leaves lose water to the air all day, through tiny openings. This loss is called transpiration.\n\nWhen a sapling is lifted from a nursery bag and put into a pit, many fine roots tear. The leaves go on losing water, but the roots can now take in less. That is why a moved sapling droops.\n\nIn the rains, the soil stays wet and the air is damp, so the leaves lose water more slowly. The sapling gets weeks to grow new roots. In the Three Sprigs Test you see both halves of this: water at the stem, and damp air round the leaves.",
    "examples": [
     "A sprig of coriander left on a dry plate should droop within a few hours. A sprig standing in water should stay firm.",
     "A sprig under an upturned bowl with a wet cloth beside the sprig should stay fresh much longer than a sprig in open air. No water touches its stem.",
@@ -191,10 +198,11 @@
    "context": "This card explains the science behind the festival's date: a moved sapling needs steady water until new roots grow."
   },
   {
-   "concept": "Planting is day one: a tree is counted when they are still alive after about three years",
+   "term": "Survival rate",
+   "concept": "Planting is day one. Count the trees still alive after about three years.",
    "status": "defined",
    "definition": "The survival rate of a planting is the number of saplings still alive after a set time, compared with the number planted.",
-   "description": "A sapling planted in July must live through the first dry season, the first summer, grazing animals, feet and weeds. Many do not. So the number that tells the truth about a planting drive is not how many saplings went into the ground. It is how many are alive later. Foresters call this the survival rate. If 100 saplings are planted and 40 are alive after three years, the survival rate is 40 out of 100. Each living sapling needed someone, or something, to give them water and guard them for those three years. A banner that says '100 trees planted' reports only the first day.",
+   "description": "Once the sapling is in the ground, the real work starts.\n\nA sapling planted in July must live through the first dry season, the first summer, grazing animals, feet and weeds. Many do not. So the number that tells the truth about a planting drive is not how many saplings went into the ground. It is how many are alive later.\n\nForesters call this the survival rate. If 100 saplings are planted and 40 are alive after three years, the survival rate is 40 out of 100.\n\nEach living sapling needed someone, or something, to give it water and guard it for those three years. A banner that says '100 trees planted' reports only the first day.",
    "examples": [
     "School A plants 100 saplings and 20 live. School B plants 30 and 24 live. School B has grown more trees with fewer saplings.",
     "A tree guard of bamboo or thorn branches keeps goats and cows from eating the young leaves.",
@@ -214,10 +222,11 @@
    "context": "This card separates planting a tree from growing a tree. If a school plants 100 saplings and 20 live, its banner says 100, but the survival rate is 20 out of 100."
   },
   {
-   "concept": "One carer, many years: Saalumarada Thimmakka and Jadav Payeng",
+   "term": "Years of care",
+   "concept": "Care that lasts means going back to the same plants for many years.",
    "status": "defined",
    "definition": "Long care means going back to the same plants, season after season, for many years.",
-   "description": "By the usual account, Thimmakka was a farm labourer in Karnataka who never went to school. From about the 1950s, she and her husband Chikkaiah planted banyan saplings along the road between the villages of Hulikal and Kudur. They carried water in pots for kilometres and fenced each sapling with thorns. More than 300 of those banyans now shade about four kilometres of road. People named her Saalumarada, which means 'row of trees' in Kannada. In Assam, Jadav Payeng of the Mising community says he began planting on a bare sandbank of the Brahmaputra in about 1979. He kept going back for about forty years. A forest of several hundred hectares stands there now, and elephants, deer and many birds use it.",
+   "description": "Care that lasts is care that keeps coming back.\n\nBy the usual account, Thimmakka was a farm labourer in Karnataka who never went to school. From about the 1950s, she and her husband Chikkaiah planted banyan saplings along the road between the villages of Hulikal and Kudur. They carried water in pots for kilometres and fenced each sapling with thorns. More than 300 of those banyans now shade about four kilometres of road. People named her Saalumarada, which means 'row of trees' in Kannada.\n\nIn Assam, Jadav Payeng of the Mising community says he began planting on a bare sandbank of the Brahmaputra in about 1979. He kept going back for about forty years. A forest of several hundred hectares stands there now, and elephants, deer and many birds use it.",
    "examples": [
     "Thimmakka and Chikkaiah planted a few saplings each year, in the rains, and looked after each batch before adding the next.",
     "The forest Payeng grew is called Molai forest, after his pet name.",
@@ -237,10 +246,11 @@
    "context": "This card shows what years of care look like, through two real people who are often left out of science books."
   },
   {
-   "concept": "A tree's body is built mostly from air and water",
+   "term": "What a tree is made of",
+   "concept": "A tree is built mostly from air and water, not from soil.",
    "status": "defined",
    "definition": "In photosynthesis, a plant uses the energy of sunlight to join carbon dioxide from the air with water, making sugar. The plant builds wood, leaves and roots out of that sugar.",
-   "description": "Where does the wood of a tree come from? Most people guess the soil. In the 1600s CE, a scientist in Belgium, Jan van Helmont, grew a willow in a pot for five years. The tree grew from about 2 kilograms to about 77 kilograms. The soil lost only about 57 grams. He thought the tree was made of water. Later scientists found the missing part: a gas in the air called carbon dioxide. Leaves take this gas in, and with water and sunlight they make sugar. Wood is built from that sugar. About half the weight of dry wood is carbon that came out of the air. So a growing tree removes carbon dioxide from the air and stores it as the tree's own body.",
+   "description": "Where does the wood of a tree come from?\n\nMost people guess the soil. In the 1600s CE, a scientist in Belgium, Jan van Helmont, grew a willow in a pot for five years. The tree grew from about 2 kilograms to about 77 kilograms. The soil lost only about 57 grams. He thought the tree was made of water.\n\nLater scientists found the missing part: a gas in the air called carbon dioxide. Leaves take this gas in, and with water and sunlight they make sugar. This is photosynthesis. Wood is built from that sugar.\n\nAbout half the weight of dry wood is carbon that came out of the air. So a growing tree removes carbon dioxide from the air and stores it as the tree's own body.",
    "examples": [
     "When wood burns, the carbon joins the air again as carbon dioxide. The small heap of ash left behind is the part that came from the soil.",
     "Cars, power stations and fires add carbon dioxide to the air, and extra carbon dioxide traps more of the Sun's heat. This is one reason people want more trees.",
@@ -252,10 +262,11 @@
    "context": "This card answers what a tree is made of, which explains why growing trees matters for the air."
   },
   {
-   "concept": "The right tree in the right place: a local tree feeds and shelters more neighbours",
+   "term": "Native and introduced trees",
+   "concept": "A local tree feeds and shelters more of its neighbours.",
    "status": "defined",
    "definition": "A native plant is one that has grown in a region for a very long time without being brought there by people. An introduced plant was carried in from another region.",
-   "description": "A tree is food and a home for others. Insects, birds, bats and fungi have lived alongside the local trees of a place for thousands of years, so they know how to use them. Neem, peepal, banyan, pongam and jamun are native to India. A tree brought from far away may grow fast and still feed few of the local animals. Eucalyptus came from Australia. Gulmohar came from Madagascar. A thorny shrub called Prosopis juliflora, known in Tamil as seemai karuvelam, was brought from the Americas in the 1800s to green dry land. They spread so well that they now crowd out local plants over large areas. So choosing the sapling matters as much as planting them.",
+   "description": "Now that we know a tree is food and a home for others, ask which tree to plant.\n\nInsects, birds, bats and fungi have lived alongside the local trees of a place for thousands of years, so they know how to use them. Neem, peepal, banyan, pongam and jamun are native to India.\n\nA tree brought from far away may grow fast and still feed few of the local animals. Eucalyptus came from Australia. Gulmohar came from Madagascar. A thorny shrub called Prosopis juliflora, known in Tamil as seemai karuvelam, was brought from the Americas in the 1800s to green dry land. Some of these spread so well that they now crowd out local plants over large areas.\n\nSo choosing the sapling matters as much as planting it.",
    "examples": [
     "A fig tree such as a banyan or peepal in fruit draws barbets, mynas, koels, bats and squirrels within the same week.",
     "A pongam tree, called honge in Kannada, suits dry roadsides of the Deccan and needs little water once grown.",
@@ -279,10 +290,11 @@
    "context": "This card asks which tree to plant, and shows that a tree is judged by how many neighbours they support."
   },
   {
-   "concept": "A forest is many kinds of beings living together, and a plantation is one kind in rows",
+   "term": "Forest and plantation",
+   "concept": "A forest is many kinds living together. A plantation is one kind in rows.",
    "status": "defined",
    "definition": "A forest is a community of many kinds of trees, shrubs, climbers, fungi, animals and tiny soil life of all ages. A plantation is a planted stand of trees, often of one kind and one age. Growing a single kind is called monoculture.",
-   "description": "Walk through a natural forest and no two steps are alike. There are tall old trees, young ones, fallen logs, climbers, mushrooms, ferns, ants and birds at every height. Walk through a plantation of teak or eucalyptus and you see one kind of tree, all the same age, in straight rows. Both are green in a photograph taken from the sky. They are very different places. A fallen log in a forest feeds beetles and fungi, who return the food to the soil. Many animals need tree holes, which only old trees have. When scientists compared the two, natural forests held far more kinds of life and stored much more carbon than single-kind plantations.",
+   "description": "A planted wood and a forest can both look green, so how do they differ?\n\nWalk through a natural forest and no two steps are alike. There are tall old trees, young ones, fallen logs, climbers, mushrooms, ferns, ants and birds at every height. Walk through a plantation of teak or eucalyptus and you see one kind of tree, all the same age, in straight rows. Growing one kind like this is called monoculture. Both are green in a photograph taken from the sky.\n\nA fallen log in a forest feeds beetles and fungi, who return the food to the soil. Many animals need tree holes, which only old trees have.\n\nWhen scientists compared the two, natural forests held far more kinds of life and stored much more carbon than single-kind plantations.",
    "examples": [
     "A woodpecker or a hornbill nests in a hole in an old trunk. A plantation cut every ten years rarely has such a trunk.",
     "In the Nilgiris, plantations of tea, wattle and eucalyptus look green from far away. They hold fewer kinds of local birds than the native shola forest beside them.",
@@ -302,10 +314,11 @@
    "context": "This card shows why 'green cover' on a map can hide two very different places."
   },
   {
-   "concept": "Do trees share food through threads of fungus under the soil?",
+   "term": "Trees and fungus threads",
+   "concept": "Fungus threads join tree roots. How much food moves along them is not settled.",
    "status": "debated",
    "definition": "Many trees live joined to fungi. The fungus grows as fine threads round and into the roots, brings the tree water and minerals from the soil, and receives sugar from the tree.",
-   "description": "Under a forest floor, the roots of most trees are wrapped in fine threads of fungus. The fungus gathers water and minerals for the tree, and the tree pays in sugar. One fungus can join the roots of several trees. In 1997 the Canadian scientist Suzanne Simard reported that carbon moved from one tree to another through such threads. Trees sense their neighbours and respond to them, and many forest scientists now speak of a 'wood wide web'. How much food really travels this way in a wild forest is not settled. This matters for planting. If old trees do feed seedlings, then a sapling planted near old trees starts life with help.",
+   "description": "A forest also has a hidden layer under the soil. Under a forest floor, the roots of most trees are wrapped in fine threads of fungus.\n\nThe fungus gathers water and minerals for the tree, and the tree pays in sugar. One fungus can join the roots of several trees.\n\nIn 1997 the Canadian scientist Suzanne Simard reported that carbon moved from one tree to another through such threads. Trees sense their neighbours and respond to them, and many forest scientists now speak of a 'wood wide web'. How much food really travels this way in a wild forest is not settled.\n\nThis matters for planting. If old trees do feed seedlings, then a sapling planted near old trees starts life with help.",
    "examples": [
     "When you lift a handful of damp forest soil or old leaf litter, the white cotton-like threads in it are fungus.",
     "Some nursery growers add a spoon of soil from under an old tree to a new sapling's pit, to bring the right fungi along."
@@ -324,10 +337,11 @@
    "context": "This card gives a live argument among forest scientists about what happens under the soil where trees grow together."
   },
   {
-   "concept": "Not every open land needs trees: grasslands, deserts and wetlands are complete homes",
+   "term": "Grasslands and wetlands",
+   "concept": "Open land is not empty. Grasslands, deserts and wetlands are complete homes.",
    "status": "defined",
    "definition": "A grassland is land where grasses, not trees, are the main plants. A wetland is land that is covered with shallow water for all or part of the year. Each is an ecosystem, which means a community of living beings together with the land, water and air they share.",
-   "description": "A wide open plain with grass and few trees can look empty, as if waiting to be planted. Look closer. Larks and lapwings nest on the ground there. Blackbuck graze, and wolves and foxes hunt. The great Indian bustard, a tall bird of open grassland, has become one of the rarest birds in India. Trees planted in rows across such land take away the open ground these animals need. The same is true of a marsh that is filled in and planted. In the Nilgiris, wide natural grasslands on the hilltops were planted with wattle, pine and eucalyptus over many years. The grassland's own plants and animals lost their home.",
+   "description": "So should every open place be planted with trees? Not always.\n\nA wide open plain with grass and few trees can look empty, as if waiting to be planted. Look closer. Larks and lapwings nest on the ground there. Blackbuck graze, and wolves and foxes hunt. The great Indian bustard, a tall bird of open grassland, has become one of the rarest birds in India.\n\nTrees planted in rows across such land take away the open ground these animals need. The same is true of a marsh that is filled in and planted.\n\nIn the Nilgiris, wide natural grasslands on the hilltops were planted with wattle, pine and eucalyptus over many years. The grassland's own plants and animals lost their home.",
    "examples": [
     "The Banni grassland of Kutch in Gujarat supports herders, buffalo and many birds. The introduced Prosopis shrub has covered large parts of this grassland.",
     "A marsh such as Pallikaranai in Chennai soaks up flood water and shelters thousands of water birds.",
@@ -351,10 +365,11 @@
    "context": "This card pushes against the idea that more trees is always better, by showing places that are whole without them."
   },
   {
-   "concept": "What trees do on a city street: shade, cooler air, slower rain and homes",
+   "term": "Trees on a city street",
+   "concept": "A street tree gives shade, cooler air, slower rain and homes.",
    "status": "defined",
    "definition": "Shade is the area where an object blocks direct sunlight. Tree shade is cooler than open ground because less of the Sun's heat reaches the surface below, and because water leaving the leaves carries heat away.",
-   "description": "Stand on a bare road at two in the afternoon, and then under a rain tree or a neem. The difference you feel has two causes. The leaves block sunlight, so the road below takes in less heat. The leaves also give off water vapour, and turning water into vapour uses up heat from the air around. A big tree also breaks the fall of rain. Drops hit the leaves first and drip down slowly, so more water soaks into the soil and less rushes into the drain. Dust settles on leaves. Birds, squirrels, bats, ants and lichens live on the trunk and branches. One street tree is a shared place in the shape of a single living being.",
+   "description": "Trees do a lot in a city too. Stand on a bare road at two in the afternoon, and then under a rain tree or a neem.\n\nThe difference you feel has two causes. The leaves block sunlight, so the road below takes in less heat. The leaves also give off water vapour, and turning water into vapour uses up heat from the air around.\n\nA big tree also breaks the fall of rain. Drops hit the leaves first and drip down slowly, so more water soaks into the soil and less rushes into the drain. Dust settles on leaves.\n\nBirds, squirrels, bats, ants and lichens live on the trunk and branches. One street tree is a shared place in the shape of a single living being.",
    "examples": [
     "A tarred road in full sun can become too hot to touch, while the same road under a tree usually stays comfortable to stand on.",
     "Vendors, auto drivers and street dogs gather under the same big tree at noon in almost every Indian town.",
@@ -366,10 +381,11 @@
    "context": "This card lists what one street tree gives to everyone nearby, with the cause of each."
   },
   {
-   "concept": "A clean-up removes what is there today, and the litter returns unless its source changes",
+   "term": "Clean-ups and their source",
+   "concept": "A clean-up removes today's litter. It returns unless the source changes.",
    "status": "defined",
    "definition": "A community clean-up is a day or a regular time when neighbours clear the litter from a shared place together. The source of litter is where it first comes from: the shop, the packet, the missing bin or the missing collection.",
-   "description": "In October 2015, a lawyer named Afroz Shah and his elderly neighbour began picking up rubbish on Versova beach in Mumbai. Others joined each weekend. Over about three years, the volunteers cleared what is reported as thousands of tonnes from the sand. In 2018, baby olive ridley turtles were seen walking from the beach to the sea, after many years without a sighting there. A clean-up can do that much. Each high tide also brought new plastic. A clean-up deals with what has already arrived. To stop the arriving, something further back has to change: what is sold in throwaway packets, whether there are bins, and whether the waste is collected.",
+   "description": "Care for a shared place also means looking after what people throw away.\n\nIn October 2015, a lawyer named Afroz Shah and his elderly neighbour began picking up rubbish on Versova beach in Mumbai. Others joined each weekend. Over about three years, the volunteers cleared what is reported as thousands of tonnes from the sand. In 2018, baby olive ridley turtles were seen walking from the beach to the sea, after many years without a sighting there. A clean-up can do that much.\n\nEach high tide also brought new plastic. A clean-up deals with what has already arrived. To stop the arriving, something further back has to change: what is sold in throwaway packets, whether there are bins, and whether the waste is collected.",
    "examples": [
     "A lane is cleaned on Sunday. By Wednesday the corner near the shop has packets again, because the shop has no bin and the van does not stop there.",
     "Volunteers who sort and count what they pick up can show which kinds of packets, and whose, turn up most.",
@@ -393,10 +409,11 @@
    "context": "This card says honestly what a clean-up achieves and where its limit lies."
   },
   {
-   "concept": "The people who clean shared places every day, and why littering is not a fault of poor families",
+   "term": "Sanitation workers",
+   "concept": "Sanitation workers and waste pickers care for shared places every day.",
    "status": "defined",
    "definition": "A sanitation worker is a person employed to sweep streets, clear drains or collect waste. A waste picker is a person who earns a living by collecting and sorting things that can be recycled.",
-   "description": "Before you wake, someone has swept your street. Sanitation workers and waste pickers do a very large share of the caring for India's shared places, every day of the year. Waste pickers pull paper, metal and plastic out of the waste and send it to be recycled. Their work is hard and often unsafe, and it is paid and thanked far too little. Many of them come from communities that caste pushed into this work. It is also wrong to blame families with little money for litter. A household that buys less throws away less. Where a neighbourhood has no bins and no collection van, people have no clean way to get rid of waste. That is a failure of the service.",
+   "description": "Who cleans between the clean-ups? Before you wake, someone has swept your street.\n\nSanitation workers and waste pickers do a very large share of the caring for India's shared places, every day of the year. Waste pickers pull paper, metal and plastic out of the waste and send it to be recycled. Their work is hard and often unsafe, and it is paid and thanked far too little. Many of them come from communities that caste pushed into this work.\n\nIt is also wrong to blame families with little money for litter. A household that buys less throws away less. Where a neighbourhood has no bins and no collection van, people have no clean way to get rid of waste. That is a failure of the service.",
    "examples": [
     "In Pune, waste pickers formed their own cooperative, SWaCH, which collects waste from homes door to door.",
     "A family can hand over waste sorted into wet and dry, with sharp things wrapped and marked, so the worker's hands are safe.",
@@ -416,10 +433,11 @@
    "context": "This card credits the workers who care for shared places daily, and removes blame from families who have no service."
   },
   {
-   "concept": "People copy what they see: a clean place tends to stay clean",
+   "term": "People copy what they see",
+   "concept": "People copy what they see, so a clean place tends to stay clean.",
    "status": "defined",
    "definition": "A social norm is what people in a place take to be the usual and accepted way to behave. People read the norm from what they see around them. In a 2008 study, about one cyclist in three dropped a flyer by a clean wall. By a scribbled wall, about two in three did.",
-   "description": "In 1990 the American researcher Robert Cialdini and his team put a paper flyer on parked cars. In a clean car park, few drivers threw the flyer on the ground. In a car park already full of litter, many more did. In 2008 Kees Keizer and his team in the Netherlands hung flyers on bicycles in a lane. With clean walls, about one rider in three dropped the flyer. When the walls had been scribbled on, about two in three did. The riders were the same kind of people. The place had told them what others do here. So the first hour after a clean-up is not the end. A cared-for look is itself a message.",
+   "description": "Why does litter gather where litter already lies? People read the place.\n\nIn 1990 the American researcher Robert Cialdini and his team put a paper flyer on parked cars. In a clean car park, few drivers threw the flyer on the ground. In a car park already full of litter, many more did.\n\nIn 2008 Kees Keizer and his team in the Netherlands hung flyers on bicycles in a lane. Beside clean walls, about a third of the riders dropped the flyer. Beside scribbled walls, about two thirds did. The riders were the same kind of people. The place had told them what others do here.\n\nSo the first hour after a clean-up is not the end. A cared-for look is itself a message.",
    "examples": [
     "A wall with fresh paintings by local children may gather less rubbish at its foot than a stained wall.",
     "One bag left at a street corner in the morning can become a heap by evening.",
@@ -439,10 +457,11 @@
    "context": "This card gives the evidence that how a place looks changes how the next visitor treats the place."
   },
   {
-   "concept": "Does one family's care count, or must the rules and the makers change?",
+   "term": "One family or the system",
+   "concept": "Careful families help, and so do better rules and makers.",
    "status": "debated",
    "definition": "Individual action is what one person or household does. Systemic change is a change in laws, services, prices or the way things are made, which alters what everyone does.",
-   "description": "You carry a cloth bag, water a sapling and pick up litter. Does that change anything, when millions of packets are made every day? People who think hard about this disagree. Some say that every large change began with a few people acting. Others say that asking families to be careful lets governments and large companies avoid their own part. A third group says both layers are needed, and that they feed each other. A lane that cleans up together can also go to the ward office together. It can ask for a bin and a collection time.",
+   "description": "We began by asking who cares for a shared place. Does one family's care count?\n\nYou carry a cloth bag, water a sapling and pick up litter. Does that change anything, when millions of packets are made every day? People who think hard about this disagree.\n\nSome say that every large change began with a few people acting. Others say that asking families to be careful lets governments and large companies avoid their own part. A third group says both layers are needed, and that they feed each other.\n\nA lane that cleans up together can also go to the ward office together. It can ask for a bin and a collection time.",
    "examples": [
     "Wangari Maathai began with seven saplings in Kenya in 1977. The women's groups of her Green Belt Movement went on to plant tens of millions of trees. They also pressed their government to protect public forests and parks.",
     "A single family refusing throwaway packets changes little. A rule that makes companies take back their packaging changes what every shop sells.",
@@ -466,10 +485,11 @@
    "context": "This card lays out a real disagreement about where caring should start, and gives the strongest form of each side."
   },
   {
-   "concept": "Is a planted forest 'natural'? The words 'nature' and 'natural' have no sharp edge",
+   "term": "Is it natural?",
+   "concept": "Science has no sharp line between natural and made by people.",
    "status": "idea",
    "definition": "Scientists who study living communities use the word ecosystem, which has a working meaning. The words 'nature' and 'natural' are everyday words, and science has no agreed test for them.",
-   "description": "The forest Jadav Payeng planted now holds wild elephants. Is that forest natural? A sacred grove has been shaped by people's rules for centuries. Is the grove wild? Many forests that look untouched were burned, grazed or harvested by people long ago. The word 'nature' sounds as if it has a clear meaning: everything that people did not make. Science cannot find that line. Humans are animals, and our homes and cities are built from the same earth as a termite mound. What ecologists can do is measure: how many kinds of life a place holds, how the water and food move, how well the place recovers. What nobody can finally say is where 'natural' stops. What do you think? What would you measure?",
+   "description": "One word has been hiding in all these cards: 'nature'.\n\nThe forest Jadav Payeng planted now holds wild elephants. Is that forest natural? A sacred grove has been shaped by people's rules for centuries. Is the grove wild? Many forests that look untouched were burned, grazed or harvested by people long ago.\n\nThe word 'nature' sounds as if it has a clear meaning: everything that people did not make. Science cannot find that line. Humans are animals, and our homes and cities are built from the same earth as a termite mound.\n\nWhat ecologists can do is measure: how many kinds of life a place holds, how the water and food move, how well the place recovers. What nobody can finally say is where 'natural' stops. What do you think? What would you measure?",
    "examples": [
     "A banyan growing out of a crack in an old building was planted by a bird, in a wall built by people.",
     "A paddy field is made by people, and herons, frogs, snails and dragonflies live there by their own choice.",
