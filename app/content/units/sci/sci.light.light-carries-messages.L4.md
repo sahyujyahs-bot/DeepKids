@@ -64,170 +64,400 @@
 - **Quantum**: A word from the physics of the very small. It names the smallest steps in which things such as light can come. *e.g.* A single particle of light is one quantum of light.
 
 ## Explanations
-### A signal is a change that someone else can notice and read · *defined*
+### Signals · *defined*
+**In short:** A signal is a change that someone else can notice and read.
+
 **Definition:** A signal is a change made by a sender so that a receiver can notice it and act on it. A light signal is a change in light: on or off, bright or dim, one colour or another.
 
-A lighthouse lamp turns on a rocky coast. A sailor far out sees the flash and steers away. The lamp did not push the ship. The lamp only changed what the sailor could see, and the sailor did the rest. That is what a signal is: a change that one being makes and another being notices. Light is good for signals because it is fast and it travels far. Light from a lamp one kilometre away reaches you in about three millionths of a second. But the flash is only half of the work. The other half is knowing what the flash means.
+Think of a lighthouse lamp on a rocky coast. A sailor far out sees the flash and steers away.
+
+The lamp did not push the ship. It only changed what the sailor could see, and the sailor did the rest. That is what a signal is: a change that one being makes and another being notices.
+
+Light is good for signals because it is fast and it travels far. Light from a lamp one kilometre away reaches you in about three millionths of a second.
+
+But the flash is only half of the work. The other half is knowing what the flash means. The next cards show how.
 - e.g. A traffic light uses three colours as three signals: stop, wait and go.
 - e.g. The blinking indicator on an autorickshaw tells the driver behind which way the auto will turn.
 - e.g. Lighthouses, such as the one at Mahabalipuram in Tamil Nadu, flash in a rhythm of their own, so sailors can tell one from another. Each lighthouse's rhythm is printed in sailors' lists.
 - e.g. A green light on a charger says 'full'. Nobody told you in words. You learned the code from the box.
-### Light travels in straight lines, so the sender and the receiver must be able to see each other · *defined*
+### Line of sight · *defined*
+**In short:** Light goes straight, so the sender and the receiver must see each other.
+
 **Definition:** Line of sight means a straight, clear path between two places. A light signal through the air works only along a line of sight.
 
-Light through the air goes straight. It does not bend round a hill, a wall or the curve of the Earth. So people who signalled with light went up high. Soldiers on the Great Wall of China are said to have used fire on the towers at night. By day they used smoke, flags or gunshots, depending on the period. Each tower passed the warning to the next. A person standing on a beach sees the sea only out to about 5 kilometres, because the Earth curves away. From the top of a 50-metre tower the same person sees out to about 25 kilometres. Height buys distance. This is why lighthouses are tall and why signal fires were lit on hills.
+Now that we know what a signal is, ask how far it can go through air.
+
+Light in air goes straight. It does not bend round a hill, a wall or the curve of the Earth. So people who signalled with light went up high.
+
+Picture standing on a beach. You see the sea only out to about 5 kilometres, because the Earth curves away. From the top of a 50-metre tower you see out to about 25 kilometres. Height buys distance. This is why lighthouses are tall and why signal fires were lit on hills.
+
+Soldiers on the Great Wall of China are said to have used fire on the towers at night. By day they used smoke, flags or gunshots, depending on the period. Each tower passed the warning to the next.
 - e.g. Stand behind a door with a torch. A friend in the next room sees a glow on the wall but cannot read your flashes.
 - e.g. Forts in India often stood on hills in chains, in sight of one another. Warnings are said to have passed between them by fire, smoke, drums or gunshots. The ways differ from place to place and are not all well recorded.
 - e.g. In France in 1794, Claude Chappe built a line of towers with wooden arms that could be set in many shapes. Each tower copied the one before it, watched through a telescope. Fog and night stopped the whole line.
-### A code is an agreement about what each pattern means · *defined*
+### Code · *defined*
+**In short:** A code is an agreement about what each pattern means.
+
 **Definition:** A code is a list, shared by the sender and the receiver, that says which pattern of signals stands for which letter, number or idea.
 
-One fire on a hill can say only one thing, such as 'the enemy is coming'. To say more, people need more patterns and a shared list of what each pattern means. That list is a code. Suppose you and a friend agree that one flash means 'come', two flashes mean 'wait' and three flashes mean 'go home'. Now the torch can say three things. A stranger who sees the same flashes learns nothing, because the stranger does not have your list. So the light carries the pattern, and the code turns the pattern into meaning. Change the list, and the same flashes mean something else.
+One flash can carry only one message. How can we say more?
+
+One fire on a hill can say only one thing, such as 'the enemy is coming'. To say more, people need more patterns.
+
+Suppose you and a friend agree that one flash means 'come', two flashes mean 'wait' and three flashes mean 'go home'. Now the torch can say three things. A stranger who sees the same flashes learns nothing, because the stranger does not have your list.
+
+Such a shared list is called a code. The light carries the pattern, and the code turns the pattern into meaning. Change the list, and the same flashes mean something else.
 - e.g. In the code used at sea, the flashes short, short, short, long, long, long, short, short, short spell SOS, a call for help. The letters were chosen because the pattern is easy to send and hard to mistake. They do not stand for any words.
 - e.g. A kolam drawn at the door, a rangoli, a school bell and a train guard's green flag are all signals. They work because the people nearby share the code.
 - e.g. If you and a friend swap the meanings of 'one flash' and 'two flashes' without telling anyone, your signals become a secret.
 - **Claude Shannon, an engineer at Bell Laboratories in the United States, in 1948:** Shannon wrote that the meaning of a message does not matter to the engineer. The engineer's job is only to get the pattern across without mistakes. This view let engineers build every network we use today.
 - **Bhartrihari, a philosopher of language in India, by the usual account in about the 5th century CE:** In his book on sentences and words, Bhartrihari argued that meaning is grasped whole, in one flash of understanding. It does not sit in the separate sounds. On this view the pattern is only a doorway, and the meaning lives in the understanding of the one who receives it.
-### On and off are enough: every letter can be written with just two signs · *defined*
+### Bits · *defined*
+**In short:** On and off are enough: two signs can write every letter.
+
 **Definition:** A bit is one choice between two signs, such as on or off, short or long, 1 or 0. A row of bits can stand for any letter or number.
 
-A torch has only two states, on and off. That sounds too little to write 26 letters. Count the patterns. One flash-place, on or off, gives 2 patterns. Two places give 4. Three give 8, four give 16 and five give 32. Each extra place doubles the count. Five places give 32 patterns, which is enough for 26 letters with 6 to spare. Each on-or-off choice is called a bit. Ten bits give 1,024 patterns. Twenty bits give more than ten lakh. So two signs, used in rows, can name as many things as you like.
+A code needs many patterns, but a torch has only two states, on and off. That sounds too little to write 26 letters.
+
+So count the patterns. One flash-place, on or off, gives 2 patterns. Two places give 4. Three give 8, four give 16 and five give 32. Each extra place doubles the count.
+
+Five places give 32 patterns, which is enough for 26 letters with 6 to spare. Each on-or-off choice is called a bit.
+
+Ten bits give 1,024 patterns. Twenty bits give more than ten lakh. So two signs, used in rows, can name as many things as you like.
 - e.g. In the list that most computers share, the letter A is the number 65, written in bits as 1000001.
 - e.g. The Tamil letter அ is the number 2,949 in the shared world list called Unicode, which holds the letters of nearly every script.
 - e.g. A colour photo from a phone is several million numbers, one set for each tiny dot of the picture. All of them are sent as bits.
 - **Pingala, a scholar of Sanskrit verse in India, by the usual account more than 2,000 years ago:** Pingala's book on poetic metres lists every way to arrange short and long syllables in a line. There are 2 ways for one syllable, 4 for two and 8 for three. This is the same doubling that bits follow. He was counting poems, and his dates are uncertain.
 - **Gottfried Leibniz, a German mathematician, in 1703:** Leibniz showed how to do all arithmetic with only 0 and 1. The old Chinese book called the I Ching also arranges broken and unbroken lines in every possible way. He noticed this.
 - **John Tukey and Claude Shannon, in the 1940s:** Tukey suggested the short word 'bit' and Shannon used it in 1948 as the unit for measuring information. One bit is the answer to one yes-or-no question.
-### Morse code gives the commonest letters the shortest patterns · *defined*
+### Morse code · *defined*
+**In short:** Morse code gives the commonest letters the shortest patterns.
+
 **Definition:** Morse code is a code of short and long signals. The letters used most often have the shortest patterns, so messages take less time to send.
 
-In Morse code each letter is a pattern of short and long signals. E, the commonest letter in English, is one short signal. T is one long signal. Q, a rare letter, needs four: long, long, short, long. This is a clever saving. A sender spends less time on the letters that come up most. The code was made in the United States in the 1830s and 1840s for the electric telegraph, which sent signals along a wire. Later the same code was flashed with lamps. The code carries the name of Samuel Morse. Many historians think his assistant Alfred Vail worked out much of the letter code, and they still disagree about how much.
+Now we know a code can be written with two signs. A famous code of this kind uses short and long signals.
+
+In it, E, the commonest letter in English, is one short signal. T is one long signal. Q, a rare letter, needs four: long, long, short, long. A sender spends less time on the letters that come up most.
+
+The code was made in the United States in the 1830s and 1840s for the electric telegraph, which sent signals along a wire. Later the same code was flashed with lamps.
+
+It carries the name of Samuel Morse. Many historians think his assistant Alfred Vail worked out much of the letter code, and they still disagree about how much.
 - e.g. A is short, long. N is long, short. Mixing them up changes the word, so the sender must keep a clear gap between letters.
 - e.g. A code where A is 1 flash, B is 2 and Z is 26 is easy to learn. But the word ZOO needs 56 flashes in that code, and 10 signals in Morse.
 - e.g. A code that suits English does not suit every language. In Tamil or Hindi, other sounds are the commonest, so the best short patterns would be different.
 - **Historians who credit Samuel Morse:** Morse had the idea of an electric telegraph with a code, raised the money and held the patents. His first plan used a code of numbers that the receiver looked up in a word book.
 - **Historians who credit Alfred Vail:** Vail built the working machines. By several accounts he replaced the number book with patterns for letters, and counted the letters in a printer's type tray to find which were commonest. His agreement with Morse put all patents in Morse's name.
-### Signal lamps and sun mirrors sent Morse across seas and deserts · *defined*
-**Definition:** A signal lamp is a lamp with a shutter that opens and closes to send a code. A heliograph is a mirror that flashes sunlight in a code.
+### Signal lamp · *defined*
+**In short:** A signal lamp flashes Morse code with a shutter.
 
-A ship's signal lamp has a bright bulb and a shutter worked by a handle. The signaller opens the shutter for a short time or a long time, and a watcher on another ship reads the letters. A trained signaller sends words much more slowly than a person talks, perhaps ten in a minute. Navies still use signal lamps, because a narrow beam of light cannot be overheard the way radio can. On land, armies once used the heliograph, a small mirror on a stand that flashed sunlight. Henry Mance, a British telegraph engineer, made a well-known one in about 1869, and the British army used it in India and Afghanistan. Flashes were usually read over about 50 kilometres. In 1894, soldiers in the United States reported a record of about 295 kilometres between two mountain tops.
+**Definition:** A signal lamp is a lamp with a shutter that opens and closes to send a code.
+
+Morse code can be sent with light. At sea, ships used a lamp for it.
+
+Picture a bright bulb with a shutter worked by a handle. The signaller opens the shutter for a short time or a long time, and a watcher on another ship reads the letters.
+
+A trained signaller sends words much more slowly than a person talks, perhaps ten in a minute.
+
+Navies still use signal lamps, because a narrow beam of light cannot be overheard the way radio can.
+- e.g. A signal lamp's beam is narrow. A ship to one side of the beam sees nothing, which keeps the message private.
+### Heliograph · *defined*
+**In short:** A heliograph flashes Morse code with a mirror and sunlight.
+
+**Definition:** A heliograph is a mirror that flashes sunlight in a code.
+
+A lamp needs power, and on land that was hard to carry. Another tool uses only the Sun.
+
+Picture a small mirror on a stand. The signaller tilts it so that the sunlight flashes toward a far hill, in short and long flashes.
+
+Henry Mance, a British telegraph engineer, made a well-known one in about 1869, and the British army used it in India and Afghanistan.
+
+Flashes were usually read over about 50 kilometres. In 1894, soldiers in the United States reported a record of about 295 kilometres between two mountain tops.
 - e.g. A heliograph needs no fuel, no wire and no cells. It needs clear air and the Sun, so it fails at night and in the monsoon.
 - e.g. The people who aim a heliograph look at the far station and at the mirror, never at the Sun. Nobody should ever look at the Sun, with eyes or through anything.
-- e.g. A signal lamp's beam is narrow. A ship to one side of the beam sees nothing, which keeps the message private.
-### How fast a message goes depends on how many signals fit into each second · *defined*
+### Message rate · *defined*
+**In short:** A message is fast when many signals fit into each second.
+
 **Definition:** The rate of a signal is the number of bits sent each second. A higher rate means more message in the same time.
 
-Light itself is always fast. But a message is slow if the sender is slow. A person with a signal lamp makes only a few signals each second at the very best, and the watcher's eyes must keep up. So a page of writing takes many minutes. To send more, you need flashes that are much shorter and a receiver that can count them. A machine can do what a hand cannot. A small laser can switch tens of billions of times each second, and a tiny light sensor can count every flash. That is the difference between a ship's lamp and the internet. Both use light. One makes a few flashes a second, and the other makes billions.
+A lamp is slow. Why, when light is so fast?
+
+Light itself is always fast. But a message is slow if the sender is slow. A person with a signal lamp makes only a few signals each second at the very best, and the watcher's eyes must keep up. So a page of writing takes many minutes.
+
+To send more, you need flashes that are much shorter and a receiver that can count them. A machine can switch a tiny light on and off tens of billions of times each second, and a light sensor can count every flash.
+
+That is the difference between a ship's lamp and the internet. Both use light. One makes a few flashes a second, and the other makes billions. We count this in bits each second.
 - e.g. A few minutes of film can need about a billion bits. Even at 10 bits a second, which is faster than any hand lamp, that would take about three years without a rest.
-- e.g. A home fibre link sold as '100 megabits' carries one hundred million bits each second.
+- e.g. A home internet link sold as '100 megabits' carries one hundred million bits each second.
 - e.g. Your eyes stop seeing separate flashes at somewhere around 60 flashes a second and see a steady light instead. So no human can read fast light signals without a machine.
-### Light can be trapped inside water or glass and made to follow a bend · *defined*
+### Trapping light · *defined*
+**In short:** Light can be trapped inside water or glass and made to follow a bend.
+
 **Definition:** Total internal reflection happens when light inside glass or water meets the edge at a shallow slant. All of the light bounces back inside, and none leaks out.
 
-Air is a poor road for messages, because fog, rain, hills and the Earth's curve all get in the way. A pipe for light would solve this. In about 1841, Daniel Colladon in Geneva shone a lamp into a tank of water with a hole in the side. The water poured out in a curved jet, and the light stayed inside the jet and followed the curve. Light inside water or glass that meets the edge at a shallow slant is reflected back in completely. This is called total internal reflection. The light bounces along inside, from edge to edge, and goes wherever the jet or the glass goes.
+A fast machine still needs a road for the light. Air is a poor road, because fog, rain, hills and the Earth's curve all get in the way. A pipe for light would solve this.
+
+In about 1841, Daniel Colladon in Geneva shone a lamp into a tank of water with a hole in the side. The water poured out in a curved jet, and the light stayed inside the jet and followed the curve.
+
+Light that hits the wall of the jet at a shallow slant is thrown back in whole. Scientists call this total internal reflection. The light bounces along inside, from edge to edge, and goes wherever the jet or the glass goes.
 - e.g. The French scientist Jacques Babinet reported the same effect in about 1842, in water and in bent glass rods.
 - e.g. John Tyndall showed the glowing water jet in a London lecture in 1854. He is often named as the discoverer, though Colladon and Babinet came earlier.
 - e.g. A plastic toy lamp with glowing tips at the ends of many thin strands works this way. The strands are dark along their length and bright only at the tips.
-### An optical fibre is a glass thread with a core and a cladding · *defined*
+### Optical fibre · *defined*
+**In short:** An optical fibre is a glass thread that keeps light inside.
+
 **Definition:** An optical fibre is a very thin thread of glass. Light travels in its centre, called the core. A second layer of glass around the core, called the cladding, keeps the light in.
 
-An optical fibre is a thread of very pure glass, about as thick as a hair. It has two parts. The core in the middle carries the light. In fibres that cross oceans the core is about 9 thousandths of a millimetre across. Around it is the cladding, a slightly different glass. Light that meets the line between the two is reflected back into the core. Without cladding, light would leak out wherever the fibre touched a finger, a drop of water or another fibre. In 1954, Narinder Singh Kapany, born in Moga in Punjab, and Harold Hopkins in London showed that a bundle of glass fibres could carry a picture. In the same journal issue, Abraham van Heel in the Netherlands described fibres with cladding.
+Light can follow a bend in water, so a thin glass thread can be a pipe for light.
+
+That thread is an optical fibre, about as thick as a hair. The core in the middle carries the light. In fibres that cross oceans the core is about 9 thousandths of a millimetre across.
+
+Around it is the cladding, a slightly different glass. Light that meets the line between the two is reflected back into the core.
+
+Without cladding, light would leak out wherever the fibre touched a finger, a drop of water or another fibre.
 - e.g. A glass thread this thin bends like a fishing line and does not snap, though a thick glass rod would.
+### Fibre bundles · *defined*
+**In short:** A bundle of glass fibres can carry a picture.
+
+**Definition:** A fibre bundle is many glass fibres laid side by side, so that together they carry a picture.
+
+Once the thread was understood, people asked what it could carry.
+
+In 1954, Narinder Singh Kapany, born in Moga in Punjab, and Harold Hopkins in London showed that a bundle of glass fibres could carry a picture. In the same journal issue, Abraham van Heel in the Netherlands described fibres with cladding.
+
+This was a picture carried through glass, a first step toward carrying messages.
 - e.g. Doctors use bundles of fibres to look inside the stomach without cutting. Basil Hirschowitz, with Lawrence Curtiss and Wilbur Peters, made the first such tool to be used on patients, in about 1957.
 - e.g. Kapany used the words 'fibre optics' as the title of a magazine article in 1960, and the name stayed.
 - **Writers who call Narinder Singh Kapany the 'father of fibre optics':** Kapany carried pictures through fibre bundles, wrote an early book on the subject and named the field. He spent his life on it. He was not included in the Nobel Prize of 2009 for fibre communication, and many people in India and elsewhere felt he was passed over.
 - **Historians of fibre optics such as Jeff Hecht:** Many people built the field. Van Heel and Brian O'Brien brought in cladding, Curtiss made the first good glass-clad fibre, and Kapany's bundles carried pictures only a few metres. The 2009 prize was for showing how light could carry messages over many kilometres, which was a different problem.
-### The glass had to become so clear that light could cross kilometres of it · *defined*
-**Definition:** Loss is the share of light that is absorbed or scattered as it travels through glass. Low-loss glass lets light travel many kilometres before it fades.
+### Loss in glass · *defined*
+**In short:** Glass swallows a little light, so old glass could not carry it far.
 
-A window pane looks perfectly clear. But a block of the same glass several metres thick looks dark green, because a little light is lost in every centimetre. In the best glass of the early 1960s, only about one part in a hundred of the light was left after 20 metres. So engineers thought glass could never carry messages between cities. In 1966, Charles Kao and George Hockham, working in England, argued that the glass itself was not to blame. The loss came from traces of other materials, such as iron, left in the glass. Remove them, they said, and one part in a hundred would survive a whole kilometre. In 1970, Robert Maurer, Donald Keck and Peter Schultz at the Corning glass company made such a fibre.
-- e.g. In today's best fibre, half the light is still there after about 15 kilometres.
+**Definition:** Loss is the share of light that is absorbed or scattered as it travels through glass.
+
+Glass can bend light, but can it carry light far?
+
+A window pane looks perfectly clear. But a block of the same glass several metres thick looks dark green, because a little light is lost in every centimetre.
+
+In the best glass of the early 1960s, only about one part in a hundred of the light was left after 20 metres. So engineers thought glass could never carry messages between cities.
 - e.g. In the clearest sea water, most sunlight is gone by about 200 metres down. Fibre glass is hundreds of times clearer than that.
-- e.g. Fibre glass is made from gases that are cleaned again and again. By the usual account, fewer than one atom in a billion is an unwanted one.
-### The light in a fibre is infrared from a laser, which our eyes cannot see · *defined*
-**Definition:** Infrared is light with waves a little longer than red light, which human eyes do not see. A laser is a lamp that makes light of nearly one exact wavelength in a narrow, steady beam.
+### Pure glass · *defined*
+**In short:** Purer glass let light cross kilometres.
 
-The flashes in a long fibre are not white or red. They are infrared, a kind of light with waves a little longer than red. Human eyes do not see it. Engineers chose infrared because glass is clearest for it. The usual choice has a wavelength of about 1,550 nanometres. A nanometre is a millionth of a millimetre. The lamp is a laser smaller than a grain of rice. A laser makes light of nearly one exact wavelength, in a narrow beam, and it can be switched billions of times a second. Theodore Maiman built the first laser in 1960. Small lasers made from materials like those in computer chips came in 1962, and by 1970 they could run steadily at room temperature.
-- e.g. An ordinary bulb sends light of many wavelengths in all directions. Very little of it would enter a core 9 thousandths of a millimetre wide.
+**Definition:** Low-loss glass lets light travel many kilometres before it fades.
+
+Then came a new idea about why the glass was so dark.
+
+In 1966, Charles Kao and George Hockham, working in England, argued that the glass itself was not to blame. The loss came from traces of other materials, such as iron, left in the glass.
+
+Remove them, they said, and one part in a hundred would survive a whole kilometre. In 1970, Robert Maurer, Donald Keck and Peter Schultz at the Corning glass company made such a fibre.
+
+Glass for fibres is made from gases that are cleaned again and again, and today's best fibre is far clearer still.
+- e.g. In today's best fibre, half the light is still there after about 15 kilometres.
+- e.g. Fibre glass is made from gases that are cleaned again and again. By the usual account, fewer than one atom in a billion is an unwanted one.
+### Infrared light · *defined*
+**In short:** The light in a fibre is infrared, which our eyes cannot see.
+
+**Definition:** Infrared is light with waves a little longer than red light, which human eyes do not see.
+
+Glass is clear to some light better than to other light, so engineers chose with care.
+
+The flashes in a long fibre are not white or red. They are infrared, a kind of light just beyond red. Our eyes do not see it, but glass is clearest for it.
+
+The length of one wave is its wavelength. The usual choice is about 1,550 nanometres. A nanometre is a millionth of a millimetre.
+
+So the flashes in a fibre are a colour that nobody has ever seen.
 - e.g. Fibre workers never look into the end of a live fibre. The infrared beam cannot be seen, and it can harm the eye.
+### Laser · *defined*
+**In short:** A laser makes a narrow, steady beam of one exact wavelength.
+
+**Definition:** A laser is a lamp that makes light of nearly one exact wavelength in a narrow, steady beam.
+
+Infrared needs a special lamp.
+
+Picture a beam that stays thin and does not spread out. A laser makes light like that. It can also be switched on and off billions of times a second. The lamp in a fibre is a laser smaller than a grain of rice.
+
+Theodore Maiman built the first laser in 1960. Small lasers made from materials like those in computer chips came in 1962, and by 1970 they could run steadily at room temperature.
+- e.g. An ordinary bulb sends light of many wavelengths in all directions. Very little of it would enter a core 9 thousandths of a millimetre wide.
 - e.g. C. Kumar N. Patel, born in Baramati in Maharashtra, invented a powerful infrared laser in 1964 that is used for cutting and for surgery.
 - **Charles Townes and Arthur Schawlow, who published the plan for a laser in 1958:** They worked out on paper how such a lamp could be built, and their employer held an early patent. Townes shared a Nobel Prize in 1964.
 - **Gordon Gould, then a research student in New York:** Gould wrote the idea in a notebook in 1957, had it signed and dated, and was the first to write the word 'laser'. He fought in the courts for about thirty years and at last won several patents.
-### A message becomes numbers, the numbers become bits, and the bits become flashes · *defined*
+### Data and bits · *defined*
+**In short:** A message becomes numbers, the numbers become bits, and the bits become flashes.
+
 **Definition:** Data is anything written as numbers so that a machine can store or send it. In a fibre, data travels as bits, with each bit sent as a change in the laser's light.
 
-Follow one word, 'vanakkam', from a phone in Madurai. First the phone looks up each letter in the shared list and gets a number. Then it writes each number as bits. Then the bits go through the air as radio waves to a tower or to a home box. There a laser turns them into flashes in a fibre. In the simplest scheme, light on means 1 and light off means 0. A voice is handled the same way. The phone measures the loudness of the sound thousands of times a second and sends each measurement as a number. A video is a pile of pictures, and each picture is millions of numbers. To the fibre, all of it is the same: a very long row of bits.
+How does a phone message become flashes?
+
+Follow one word, 'vanakkam', from a phone in Madurai. First the phone looks up each letter in the shared list and gets a number. Then it writes each number as bits.
+
+The bits go through the air as radio waves to a tower or to a home box. There a laser turns them into flashes in a fibre. In the simplest scheme, light on means 1 and light off means 0.
+
+A voice is handled the same way. The phone measures the loudness of the sound thousands of times a second and sends each measurement as a number. A video is a pile of pictures, and each picture is millions of numbers. To the fibre, all of it is a very long row of bits.
 - e.g. A one-minute voice note is about one million bits. A one-minute video can be about one hundred times more.
 - e.g. Fast modern links do more than switch the light on and off. They also shift the timing and strength of the waves, so each flash carries several bits.
 - e.g. Data is cut into small packets, each labelled with an address. Packets from one photo may take different routes and are put back in order at the far end.
-### One fibre carries many messages at once, each on its own shade of infrared · *defined*
+### Many streams, one fibre · *defined*
+**In short:** One fibre carries many messages, each on its own wavelength.
+
 **Definition:** Sending many streams of data through one fibre, each with light of a slightly different wavelength, is called wavelength division multiplexing.
 
-Shine a red torch and a green torch through the same window. The two lights pass through each other and do not mix up. A fibre uses this. Many lasers, each with a slightly different wavelength of infrared, shine into one core at once. Each laser carries its own stream of bits. At the far end, a part that works like a prism spreads the wavelengths apart, and each goes to its own sensor. One core often carries about 80 or more such streams. A cable holds many fibres, and each fibre is used in this way. So one cable as thick as a garden hose can carry the calls, films and lessons of millions of people at the same moment.
+One laser sends one stream of bits. A fibre can carry far more than that.
+
+Shine a red torch and a green torch through the same window. The two lights pass through each other and do not mix up. A fibre uses this.
+
+Many lasers, each with a slightly different wavelength of infrared, shine into one core at once. Each carries its own stream of bits. At the far end, a part that works like a prism spreads the wavelengths apart, and each goes to its own sensor.
+
+One core often carries about 80 or more such streams. So one cable as thick as a garden hose can carry the calls, films and lessons of millions of people at the same moment.
 - e.g. Different radio stations share the air in the same way. Each uses its own wavelength, and your radio picks one.
 - e.g. Adding lasers of new wavelengths at the two ends raises what an old cable can carry. Nobody has to lift the cable from the sea floor.
 - e.g. Engineers call the wavelengths 'colours', though all of them are infrared and none can be seen.
-### Light fades on a long trip, so the cable boosts it every 50 to 100 kilometres · *defined*
+### Amplifiers · *defined*
+**In short:** Light fades on a long trip, so the cable boosts it every 50 to 100 kilometres.
+
 **Definition:** An optical amplifier is a part of the cable that makes a faded light signal strong again, without turning it into electricity first.
 
-Even in the clearest fibre, only about one part in a hundred of the light is left after 100 kilometres. An ocean is thousands of kilometres wide. So the signal must be made strong again many times on the way. Early cables did this by turning the light into electricity and back at every stop, which was slow and costly. In about 1987, David Payne's team in Southampton, and Emmanuel Desurvire and others at Bell Laboratories, made a better booster. It is a short piece of fibre with a little of a metal called erbium mixed into the glass. A second laser feeds the erbium with energy. When the faded signal passes through, the erbium gives out extra light that copies it exactly.
+Even in clear glass, light fades on a long trip.
+
+In the clearest fibre, only about one part in a hundred of the light is left after 100 kilometres. An ocean is thousands of kilometres wide. So the signal must be made strong again many times on the way.
+
+Early cables did this by turning the light into electricity and back at every stop, which was slow and costly.
+
+In about 1987, David Payne's team in Southampton, and Emmanuel Desurvire and others at Bell Laboratories, made a better booster. It is a short piece of fibre with a little of a metal called erbium mixed into the glass. A second laser feeds the erbium with energy. When the faded signal passes through, the erbium gives out extra light that copies it exactly.
 - e.g. One amplifier boosts all the wavelengths in the fibre at once, so all the streams are made strong together.
 - e.g. Amplifiers on the sea floor need electricity. It is fed along a copper layer inside the cable from the shore at each end.
 - e.g. A cable from India to Europe has amplifiers along its whole length, about one every 50 to 100 kilometres.
-### Most of the internet between countries travels through cables on the sea floor · *defined*
-**Definition:** A submarine cable is a cable of optical fibres laid on the sea floor between countries. A landing station is the building on the coast where the cable comes ashore.
+### Sea-floor cables · *defined*
+**In short:** Most of the internet between countries travels through cables on the sea floor.
 
-When you watch a video kept on a computer in another country, the bits almost never go by satellite. By the usual estimates, more than 95 out of every 100 parts of the data between continents goes through cables on the sea floor. There are more than 500 such cables, about 15 lakh kilometres or more in all. In deep water a cable is about as thick as a garden hose. Inside are a few hair-thin fibres, a copper layer for power, steel wires for strength and a plastic coat. India's cables come ashore at landing stations in Mumbai, Chennai, Kochi, Thoothukudi and Thiruvananthapuram, among other places. A cable laid in 2020 joins Chennai to the Andaman and Nicobar Islands, about 2,300 kilometres away.
+**Definition:** A submarine cable is a cable of optical fibres laid on the sea floor between countries.
+
+Now put the pieces together. Where do the long cables lie?
+
+When you watch a video kept on a computer in another country, the bits almost never go by satellite. By the usual estimates, more than 95 out of every 100 parts of the data between continents goes through cables on the sea floor.
+
+There are more than 500 such cables, about 15 lakh kilometres or more in all. In deep water a cable is about as thick as a garden hose.
+
+Inside are a few hair-thin fibres, a copper layer for power, steel wires for strength and a plastic coat.
 - e.g. The first fibre cable across the Atlantic Ocean opened in 1988. It could carry about 40,000 phone calls at once, and it was full within about 18 months, by the usual account.
-- e.g. A cable from Kochi to the Lakshadweep islands opened in 2024.
 - e.g. Satellites still matter for ships, aircraft, remote villages and mountains, where no cable reaches.
 - **Network engineers who build cables:** A cable carries far more data than any one satellite, and its delay is shorter. So the sea floor is the sensible place for the main roads of the internet.
 - **Researchers who study who owns the cables, such as the media scholar Nicole Starosielski:** Cables follow old trade and telegraph routes, and a few large companies now own much of the newest cable. Islands and poorer coasts often depend on one cable. So the map of light is also a map of who has power.
-### Cables break, and ships mend them · *defined*
+### Landing stations · *defined*
+**In short:** A cable comes ashore at a landing station.
+
+**Definition:** A landing station is the building on the coast where a submarine cable comes ashore.
+
+A sea cable must end on land somewhere.
+
+India's cables come ashore at landing stations in Mumbai, Chennai, Kochi, Thoothukudi and Thiruvananthapuram, among other places.
+
+From there the light goes on by land to towers and homes.
+
+A cable laid in 2020 joins Chennai to the Andaman and Nicobar Islands, about 2,300 kilometres away.
+- e.g. A cable from Kochi to the Lakshadweep islands opened in 2024.
+### Cable faults · *defined*
+**In short:** Cables break, and ships mend them.
+
 **Definition:** A cable fault is a place where a submarine cable is cut or damaged so that light no longer passes. A cable ship finds the fault, lifts the cable and joins new fibre into it.
 
-Somewhere in the world a sea cable is damaged about three or four times every week. By the usual counts, most of the damage, roughly seven or eight cases in ten, comes from fishing nets and ships' anchors. Earthquakes and undersea landslides cause much of the rest. Engineers on shore send a flash into the fibre and time the faint echo from the break. Light in glass travels about 2 lakh kilometres each second, so the echo's delay tells them how far away the break is. Then a cable ship sails out, drags a hook along the sea floor, lifts both ends and joins in a new piece. Each hair-thin fibre is melted to the next under a microscope. A repair often takes one to two weeks.
+Cables lie on the sea floor, so they get hurt.
+
+Somewhere in the world a sea cable is damaged about three or four times every week. By the usual counts, most of the damage, roughly seven or eight cases in ten, comes from fishing nets and ships' anchors. Earthquakes and undersea landslides cause much of the rest.
+
+Engineers on shore send a flash into the fibre and time the faint echo from the break. Light in glass travels about 2 lakh kilometres each second, so the echo's delay tells them how far away the break is.
+
+Then a cable ship sails out, drags a hook along the sea floor, lifts both ends and joins in a new piece. Each hair-thin fibre is melted to the next under a microscope. A repair often takes one to two weeks.
 - e.g. In January 2022 a volcano cut the only cable to the island country of Tonga. Most of the country was without internet for about five weeks.
 - e.g. In 2024 several cables in the Red Sea were cut. Reports said about a quarter of the data between Asia and Europe had to be sent another way.
 - e.g. Sharks have been filmed biting cables. Cable makers say this is a very small share of the damage.
-### The last stretch to your hand is radio waves, and light in glass is slower than light in air · *defined*
+### Delay · *defined*
+**In short:** Light is slower in glass than in air, so every long cable adds a small delay.
+
 **Definition:** Delay is the time a signal takes to travel from sender to receiver. In glass, light travels at about two-thirds of its speed in air, so every 1,000 kilometres of fibre adds about 5 thousandths of a second.
 
-A phone has no fibre plugged into it. The last few metres go by radio waves, from a Wi-Fi box at home or from a mobile tower. The box or the tower is joined to fibre. So a message is carried by radio for metres and by glass for thousands of kilometres. Light slows down inside glass. In air it covers about 3 lakh kilometres each second. In a fibre it covers about 2 lakh. Over 10,000 kilometres of cable, a signal takes about one-twentieth of a second. That is too short to notice in a chat. Players of fast online games do notice it, and so do banks whose computers trade in thousandths of a second.
+We have followed the light from the sea. Now come to your hand. A phone has no fibre plugged into it. The last few metres go by radio waves, from a Wi-Fi box at home or from a mobile tower joined to fibre.
+
+So a message goes by radio for metres and by glass for thousands of kilometres.
+
+Light slows down inside glass. In air it covers about 3 lakh kilometres each second. In a fibre it covers about 2 lakh.
+
+Over 10,000 kilometres of cable, a signal waits about one-twentieth of a second. That is too short to notice in a chat. Players of fast online games do notice it, and so do banks whose computers trade in thousandths of a second.
 - e.g. A video call between Chennai and Singapore crosses about 3,000 kilometres of cable. The light needs about 15 thousandths of a second each way.
 - e.g. A call through a satellite parked about 36,000 kilometres above the Earth has a pause of about a quarter of a second. The path up and down is so long. Satellites in low orbits, only a few hundred kilometres up, have a much shorter pause.
 - e.g. Some companies have paid for straighter cables between cities to save a few thousandths of a second.
-### Is there a limit to how much one fibre can carry? Engineers disagree about how close we are · *debated*
+### Noise and limits · *debated*
+**In short:** Noise sets a top limit on what one fibre can carry. Engineers disagree about how near we are.
+
 **Definition:** Noise is any unwanted change that gets mixed into a signal. Claude Shannon showed in 1948 that noise sets a highest rate at which any link can carry data without mistakes.
 
-Every link has some noise, which means unwanted flickers mixed into the signal. In 1948, Claude Shannon proved that noise sets a top rate for any link. To beat noise you can send brighter light. But glass misbehaves when the light in it is very bright. The streams begin to disturb one another, and the signal smears. So a single glass core has a ceiling. Many engineers think the best fibres are already close to it. Others are building ways round it. In 2023 a laboratory in Japan reported sending about 23 million billion bits each second through one special fibre. That fibre had many cores side by side.
+Clear glass, many wavelengths and amplifiers raise what one fibre can carry. Is there an end?
+
+Every link has some noise, which means unwanted flickers mixed into the signal. That puts a top limit on what a link can carry.
+
+To beat noise you can send brighter light. But glass misbehaves when the light in it is very bright. The streams begin to disturb one another, and the signal smears. So a single glass core has a ceiling.
+
+Many engineers think the best fibres are already close to it. Others are building ways round it. In 2023 a laboratory in Japan reported sending about 23 million billion bits each second through one special fibre. That fibre had many cores side by side.
 - e.g. A hollow fibre guides light through air in a thin glass tube. Light goes about one and a half times faster in it than in solid glass, and very bright light smears less.
 - e.g. The world's internet traffic has grown by roughly a fifth to a third each year in recent years, by the usual estimates.
 - e.g. Laying more cables always works, but each ocean cable costs thousands of crores of rupees.
 - **Engineers who warn of a 'capacity crunch', such as David Richardson of Southampton:** Traffic keeps growing and a single core is near its ceiling. Unless new kinds of fibre are ready, the cost of each bit will stop falling.
 - **Engineers who expect steady progress:** Every earlier limit was passed by a new idea. Clearer glass, amplifiers, many wavelengths and cleverer signals each did it. Extra fibres in each cable, and extra cores in each fibre, can keep the growth going for decades.
 - **Researchers on hollow fibre, such as Francesco Poletti's group in Southampton:** Guiding light in air inside the fibre removes much of the problem that glass causes. Their recent fibres are reported to lose less light than the best solid glass. Critics answer that hollow fibre is hard to make and to join, and the world has already laid millions of kilometres of solid fibre.
-### Light can also carry voices and data through open air, without any glass · *defined*
+### Light through air · *defined*
+**In short:** Light can also carry voices and data through open air, without any glass.
+
 **Definition:** Free-space optical communication means sending data on a beam of light through air or through the emptiness between satellites, with no fibre.
 
-In 1880, Alexander Graham Bell and Charles Sumner Tainter sent a voice on a beam of sunlight. A thin mirror shook when someone spoke at it, so the reflected beam grew brighter and dimmer in step with the voice. About 213 metres away, a receiver turned the flickering beam back into sound. They called it the photophone. Bell is reported to have thought it a greater invention than his telephone. Clouds stopped it, and it was set aside for about a hundred years. The idea is back. Many satellites now pass data to one another by laser beams. In 2011, Harald Haas showed a room lamp flickering too fast to see and sending a video to a computer. He named this Li-Fi.
+We have followed light in glass. Light can also carry a message with no glass at all.
+
+In 1880, Alexander Graham Bell and Charles Sumner Tainter sent a voice on a beam of sunlight. A thin mirror shook when someone spoke at it, so the reflected beam grew brighter and dimmer in step with the voice. About 213 metres away, a receiver turned the flickering beam back into sound. They called it the photophone.
+
+Bell is reported to have thought it a greater invention than his telephone. Clouds stopped it, and it was set aside for about a hundred years.
+
+The idea is back. Many satellites now pass data to one another by laser beams. In 2011, Harald Haas showed a room lamp flickering too fast to see and sending a video to a computer. He named this Li-Fi.
 - e.g. A television remote sends its code as flashes of infrared light across the room.
 - e.g. Above the air there is no fog or rain, and light travels about one and a half times faster than in glass. So laser links between satellites suit very long routes.
 - e.g. Li-Fi stops at a wall. That is a weakness for a house and a strength for a bank or a hospital that wants signals to stay in one room.
-### Other living beings signal with light too, and they can read, answer and even cheat · *debated*
-**Definition:** Biologists call a change a 'signal' when a living being makes it in order to affect another being. They call it a 'cue' when the other being simply notices something that was not made for them.
+### Animals and light · *defined*
+**In short:** Other living beings signal with light too, and they can read, answer and even cheat.
 
-People are not the only ones who send light messages. A cuttlefish changes the patterns on their skin within a second to court a mate or to warn a rival. Each kind of firefly has a flash rhythm of their own, which works as a code. In North America, females of one group of fireflies copy the answering flash of another kind. A male who comes to that flash is caught and eaten. So a light code can carry a lie. Plants read light as well. A leaf soaks up red light and lets a deeper red, called far-red, pass through. A seedling who senses extra far-red light grows taller, away from the neighbours' shade. Is the neighbour's far-red light a message? Biologists argue about this.
+**Definition:** Cuttlefish and fireflies make changes in light that other living beings read and answer.
+
+People are not the only ones who send light messages.
+
+A cuttlefish changes the patterns on their skin within a second to court a mate or to warn a rival. Each kind of firefly has a flash rhythm of their own, which works as a code.
+
+In North America, females of one group of fireflies copy the answering flash of another kind. A male who comes to that flash is caught and eaten. So a light code can carry a lie.
 - e.g. By the usual tests cuttlefish do not see colours as we do, yet they match the colours around them. How they do this is not settled.
 - e.g. The firefly who copies another's code was studied by the scientist James Lloyd from the 1960s onwards.
+### Signal or cue · *debated*
+**In short:** Is a plant's light a message? Biologists argue about this.
+
+**Definition:** Biologists call a change a 'signal' when a living being makes it in order to affect another being. They call it a 'cue' when the other being simply notices something that was not made for them.
+
+Animals clearly send light signals. What about plants? They read light as well.
+
+A leaf soaks up red light and lets a deeper red, called far-red, pass through. A seedling who senses extra far-red light grows taller, away from the neighbours' shade.
+
+Is the neighbour's far-red light a message? Biologists argue about this, and the three views below show why.
 - e.g. Light bounced off a peacock's tail carries news about his health to a peahen, who decides what to do about it.
 - **Biologists who study animal signals, following John Maynard Smith and David Harper:** A signal is something shaped over many generations because it changes what others do. Far-red light from a leaf is only a cue, a side effect that the neighbour happens to read. Keeping the two words apart keeps the science clear.
 - **Plant scientists such as Monica Gagliano and František Baluška:** Plants sense, remember and decide. They also change their own light, scent and chemistry in ways that neighbours respond to. Drawing a hard line between signal and cue may hide how much plants communicate.
 - **Claude Shannon's information theory:** For the mathematics it makes no difference who sent a pattern or why. Any change that lowers the receiver's doubt about the world counts as information.
-### What is information? Science can count it but has not agreed what it is · *idea*
+### Information · *idea*
+**In short:** What is information? Science can count it but has not agreed what it is.
+
 **Definition:** Information is counted in bits. One bit is one yes-or-no answer. The number of answers needed to pick one message out of all the possible ones is the number of bits. Science has no final definition of what information is. It also has no agreed account of how a pattern comes to have meaning.
 
-Engineers can count information exactly. A message that picks one choice out of two holds one bit. One out of 32 holds five bits. This counting built the internet. But it leaves a question open. The same row of flashes holds the same number of bits if it spells a poem or a jumble. So the count is not the meaning. Science has no final definition of information, and no agreed account of how a pattern comes to mean something. Some physicists think information is only a handy way to describe things. Others suspect it is as basic as matter. Matter is another word that science uses every day and cannot yet define fully. What do you think a message is made of?
+We can now count messages. But what is information?
+
+Engineers can count information exactly. A message that picks one choice out of two holds one bit. One out of 32 holds five bits. This counting built the internet.
+
+But it leaves a question open. The same row of flashes holds the same number of bits if it spells a poem or a jumble. So the count is not the meaning.
+
+Some physicists think information is only a handy way to describe things. Others suspect it is as basic as matter. Matter is another word that science uses every day and cannot yet define fully.
+
+What do you think a message is made of?
 - e.g. A surprising flash tells you more than an expected one. A torch that always flashes at 8 o'clock tells you nothing new at 8 o'clock.
 - e.g. A book, a memory card and a strand of DNA all hold information. They are made of quite different materials.
 - e.g. If every copy of a code sheet were lost, the patterns written in that code would still exist. Would the messages?

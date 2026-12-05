@@ -23,10 +23,11 @@
  ],
  "explanations": [
   {
-   "concept": "A star is a sun far away",
+   "term": "Stars are suns",
+   "concept": "Every star is a sun. It looks small because it is far away.",
    "status": "defined",
    "definition": "A star is a very large ball of very hot gas that makes its own light. The Sun is a star. It looks different from the others only because it is very much nearer.",
-   "description": "The Sun is a huge ball of glowing hot gas, wide enough for roughly 109 Earths to sit side by side across it. Every star you see at night is a ball of the same kind. Some are smaller than the Sun and many of the bright ones are far larger. They look like points because of distance. Light from the Sun reaches us in about 8 minutes. Light from the next nearest star, a faint one named Proxima Centauri, takes a little over 4 years. So that star is more than two lakh times farther than the Sun. Move the Sun that far away, and it would be one more point of light in the night.",
+   "description": "This lesson starts with the night sky. Most of the points of light you see there are stars, and the Sun is one too.\n\nThe Sun is a huge ball of glowing hot gas, wide enough for roughly 109 Earths to sit side by side across it. Some stars are smaller than the Sun, and many of the bright ones are far larger.\n\nWhy do they look like points? Distance. Light from the Sun reaches us in about 8 minutes. Light from the next nearest star, a faint one named Proxima Centauri, takes a little over 4 years. So that star is more than two lakh times farther than the Sun.\n\nMove the Sun that far away, and it would be one more point of light in the night.",
    "examples": [
     "Sirius, the brightest star of the night sky, is about twice as heavy as the Sun and about 25 times as bright in total.",
     "A street lamp at the end of a long road looks like a dot, though close up it is larger than your head.",
@@ -50,10 +51,11 @@
    "context": "This card gives the main idea: every star is a sun, and distance makes the difference in how they look."
   },
   {
-   "concept": "A light-year is a distance: how far light travels in one year",
+   "term": "The light-year",
+   "concept": "A light-year is how far light goes in one year.",
    "status": "defined",
    "definition": "A light-year is the distance that light travels in one year, about 9.5 lakh crore kilometres.",
-   "description": "Kilometres are too small for stars. Light is the fastest thing known, at about 3 lakh kilometres every second. In one year light covers about 9.5 lakh crore kilometres. Astronomers call that distance one light-year. Note that a light-year measures distance, though it has the word 'year' in it. On this scale the Sun is 8 light-minutes away. The nearest other star is about 4.2 light-years away. Sirius is about 8.6. Most stars you can see without a telescope are tens to hundreds of light-years away. To feel the size of this, shrink the Sun to a grain of rava. The Earth is then a speck you cannot see, about a hand's width away. The next star is another grain of rava, about 30 kilometres off.",
+   "description": "Distances to stars are huge, so kilometres are too small a ruler. Light is the fastest thing known, at about 3 lakh kilometres every second.\n\nAstronomers use the distance light covers in a year as a new unit, the light-year. It measures distance, though it has the word 'year' in it.\n\nOn this ruler the Sun is 8 light-minutes away. The nearest other star is about 4.2 light-years away. Sirius is about 8.6. Most stars you can see without a telescope are tens to hundreds of light-years away.\n\nTo feel the size, shrink the Sun to a grain of rava. The Earth is then a speck you cannot see, about a hand's width away. The next star is another grain of rava, about 30 kilometres off.",
    "examples": [
     "The fastest spacecraft people have sent out of the solar system would need tens of thousands of years to cover 4 light-years.",
     "The Moon is a little over 1 light-second away."
@@ -64,10 +66,11 @@
    "context": "This card gives the unit astronomers use for star distances and helps you picture how empty space is."
   },
   {
-   "concept": "Looking far away is looking at the past",
+   "term": "Starlight is old",
+   "concept": "We see a star as it was when its light left.",
    "status": "defined",
    "definition": "Because light takes time to travel, we see every star as the star was when the light left, and not as the star is now.",
-   "description": "Light from Sirius takes about 8.6 years to arrive. So tonight you see Sirius as that star was about 8.6 years ago. If you are nine, that light set out soon after you were born. Light from the bright red star Betelgeuse has travelled for several hundred years. It left before anyone alive today was born. So the night sky is not one moment. It is a collection of different pasts, arriving together. If a far star had stopped shining last year, we would go on seeing it for a long time. Astronomers use this. To learn what the universe was like long ago, they look at things very far away.",
+   "description": "Light takes time to travel, and that has a strange result.\n\nLight from Sirius takes about 8.6 years to arrive. So tonight you see Sirius as it was about 8.6 years ago. If you are nine, that light set out soon after you were born.\n\nLight from the bright red star Betelgeuse has travelled for several hundred years. It left before anyone alive today was born. So the night sky is not one moment. It is a collection of different pasts, arriving together.\n\nIf a far star had stopped shining last year, we would go on seeing it for a long time. Astronomers use this. To learn what the universe was like long ago, they look at things very far away.",
    "examples": [
     "You see the Sun as it was about 8 minutes ago.",
     "The Andromeda galaxy can be seen as a faint smudge from a dark place. Its light has travelled for about 25 lakh years, since before there were any humans of our kind."
@@ -78,10 +81,11 @@
    "context": "This card shows that starlight is old, so the sky you see is made of many different times."
   },
   {
-   "concept": "Brightness falls off fast with distance: twice as far means one quarter as bright",
+   "term": "Brightness and distance",
+   "concept": "Twice as far means a quarter as bright.",
    "status": "defined",
    "definition": "Light from a point spreads out as it travels. At twice the distance, the same light covers four times the area, so each part receives one quarter as much.",
-   "description": "Shine a torch on a wall from one step away, and it makes a small bright circle. Step back to two steps. The circle is about twice as wide, and it is dimmer. A circle twice as wide has four times the area. The same light now covers four times as much wall, so each patch gets a quarter of the light. At three steps the light covers nine times the area. Starlight spreads the same way in all directions. So a star's brightness in our sky depends on two things: how much light the star really gives out, and how far away the star is. A dim star nearby can outshine a brilliant star far away. Looking alone cannot separate the two.",
+   "description": "Stars are at very different distances, so why do some look brighter? Try it with a torch.\n\nShine a torch on a wall from one step away, and it makes a small bright circle. Step back to two steps. The circle is about twice as wide, and it is dimmer.\n\nA circle twice as wide has four times the area. The same light covers four times as much wall, so each patch gets a quarter of the light. At three steps the light covers nine times the area.\n\nStarlight spreads the same way. So a star's brightness in our sky depends on two things: how much light it really gives out, and how far away it is. A dim star nearby can outshine a brilliant star far away. Looking alone cannot separate the two.",
    "examples": [
     "A scooter headlamp at the far end of a street can look fainter than a diya on your own doorstep.",
     "Sirius looks brightest of all stars mostly because Sirius is close. Rigel, in the same part of the sky, gives out thousands of times more light but is about a hundred times farther."
@@ -92,10 +96,11 @@
    "context": "This card explains the result of the torch test and why a star's brightness cannot tell you its distance."
   },
   {
-   "concept": "A star's colour tells its temperature",
+   "term": "Colour and temperature",
+   "concept": "Red stars are cool. Blue-white stars are hot.",
    "status": "defined",
    "definition": "The colour of a star shows the temperature of its surface. Red stars are the coolest, yellow-white stars are in between, and blue-white stars are the hottest.",
-   "description": "Look carefully and the stars are not all white. Some are reddish, some yellowish and some bluish. A piece of iron in a blacksmith's fire does the same thing. It glows dull red first, then orange, then yellow-white as it gets hotter. Stars follow the same rule. A red star has a surface at about 3,000 degrees Celsius. The Sun, a yellow-white star, is at about 5,500 degrees. A blue-white star can be above 10,000 degrees. So with only your eyes, you can read the temperature of something that is hundreds of light-years away. The winter evening sky shows this well. In the pattern called Orion, one shoulder star, Betelgeuse, is clearly orange-red. The star at the opposite corner, Rigel, is blue-white.",
+   "description": "Brightness is not the only clue in starlight. Look carefully, and the stars are not all white. Some are reddish, some yellowish and some bluish.\n\nA piece of iron in a blacksmith's fire does the same. It glows dull red first, then orange, then yellow-white as it gets hotter. Stars follow the same rule.\n\nA red star has a surface at about 3,000 degrees Celsius. The Sun, a yellow-white star, is at about 5,500 degrees. A blue-white star can be above 10,000 degrees. So with only your eyes, you can read the temperature of something hundreds of light-years away.\n\nThe winter evening sky shows this well. In the pattern called Orion, one shoulder star, Betelgeuse, is clearly orange-red. The star at the opposite corner, Rigel, is blue-white.",
    "examples": [
     "Betelgeuse is usually matched with Ardra in India, and with Thiruvathirai in Tamil.",
     "Aldebaran, known in India as Rohini, is an orange star near Orion.",
@@ -107,13 +112,14 @@
    "context": "This card shows how to tell a hot star from a cooler one just by colour."
   },
   {
-   "concept": "What stars are made of: Meghnad Saha and Cecilia Payne read the starlight",
+   "term": "Reading starlight",
+   "concept": "Dark lines in starlight show what a star is made of.",
    "status": "defined",
    "definition": "A spectrum is light spread out into its colours. Dark lines in a star's spectrum show which kinds of atoms are in the star. Stars are made mostly of hydrogen and helium.",
-   "description": "Spread a star's light into a band of colours, and thin dark lines appear in it. Each kind of atom makes its own set of lines, like a signature. But the lines were hard to read, because they also change with temperature. In 1920 Meghnad Saha, a young physicist in Kolkata, worked out an equation that links the lines to temperature. In 1925 Cecilia Payne, a student from England working in the United States, used Saha's equation on many stars. She found that stars are made almost wholly of hydrogen and helium, the two lightest gases. A senior astronomer told her the result could not be right. Four years later he found the same thing himself.",
+   "description": "Colour tells how hot a star is. Can light also tell what the star is made of? It can.\n\nSpread a star's light into a band of colours, and thin dark lines appear in it. Each kind of atom makes its own set of lines, like a signature. But the lines were hard to read, because they also change with temperature.\n\nIn 1920 Meghnad Saha, a young physicist in Kolkata, worked out an equation that links the lines to temperature. In 1925 Cecilia Payne, a student from England working in the United States, used Saha's equation on many stars. She found that stars are made almost wholly of hydrogen and helium, the two lightest gases.\n\nA senior astronomer told her the result could not be right. Four years later he found the same thing himself.",
    "examples": [
     "Helium was found in the Sun's light during a solar eclipse seen from Guntur, in today's Andhra Pradesh, in 1868. It was found on Earth only years later. Its name comes from the Greek word for the Sun.",
-    "Sodium street lamps glow orange-yellow at exactly the wavelengths where sunlight shows a pair of dark sodium lines."
+    "Sodium street lamps glow orange-yellow at exactly the places in the colour band where sunlight shows a pair of dark sodium lines."
    ],
    "perspectives": [
     {
@@ -129,10 +135,11 @@
    "context": "This card tells how people found out what stars are made of without ever going to one, with an Indian equation at the centre of it."
   },
   {
-   "concept": "Stars shine by joining small atoms into bigger ones",
+   "term": "Fusion",
+   "concept": "A star shines by joining small atoms into bigger ones.",
    "status": "defined",
    "definition": "Nuclear fusion is the joining of the centres of light atoms to make a heavier atom. Fusion in a star's core turns hydrogen into helium and gives out the energy that becomes starlight.",
-   "description": "What keeps a star hot? Not burning, as wood burns. A Sun of coal or wood would have burned out in a few thousand years. The answer was worked out in the 1920s and 1930s. The centre of the Sun is at about 1.5 crore degrees Celsius and is squeezed very hard. There, the centres of hydrogen atoms are forced together and join to make helium. The joining is called fusion. The helium has slightly less mass than the hydrogen that went in. The missing mass has become energy. Each second, the Sun turns about 40 lakh tonnes of its mass into energy this way. It has so much hydrogen that it can do this for about 1,000 crore years in all. About half of that time has passed.",
+   "description": "What keeps a star so hot? Not burning, as wood burns. A Sun of coal or wood would have burned out in a few thousand years. The answer was worked out in the 1920s and 1930s.\n\nThe centre of the Sun is at about 1.5 crore degrees Celsius. Gravity, the pull between all things that have mass, squeezes it very hard. There, the centres of hydrogen atoms are forced together and join to make helium.\n\nThe helium has slightly less mass than the hydrogen that went in. The missing mass has become energy. Each second, the Sun turns about 40 lakh tonnes of its mass into energy this way.\n\nThe Sun has so much hydrogen that it can do this for about 1,000 crore years in all. About half of that time has passed.",
    "examples": [
     "Energy made in the Sun's core takes a very long time, many thousands of years, to work its way out to the surface. From there light reaches us in 8 minutes.",
     "Scientists are trying to make fusion work in machines on Earth as a source of electricity. A large test machine is being built in France by many countries, including India."
@@ -151,10 +158,11 @@
    "context": "This card explains what makes a star shine, and how long the Sun can keep doing it."
   },
   {
-   "concept": "A star is a balance between gravity pulling in and hot gas pushing out",
+   "term": "Gravity and pressure",
+   "concept": "Gravity pulls a star in, hot gas pushes it out, and the two balance.",
    "status": "defined",
    "definition": "Gravity is the attraction between all things that have mass. In a star, gravity pulls all the gas towards the centre, and the pressure of the hot gas pushes outward. A steady star is one where the two balance.",
-   "description": "A star has no skin holding it in, and no floor holding it up. Gravity pulls every part of the star towards the centre. If nothing resisted, the star would fall in on itself. The gas inside is extremely hot, and hot gas pushes outward in every direction. That push is called pressure. In a steady star the two are equal at every depth. This balance looks after itself. If the star shrinks a little, the core is squeezed, fusion speeds up, the gas gets hotter and pushes the star back out. If the star swells, the core cools, fusion slows, and gravity pulls the star back in. The Sun has held this balance for roughly 460 crore years.",
+   "description": "Fusion keeps the core hot. Why does the star not fall in, or fly apart?\n\nA star has no skin holding it in and no floor holding it up. Gravity pulls every part towards the centre. If nothing resisted, the star would fall in on itself.\n\nThe gas inside is extremely hot, and hot gas pushes outward in every direction. That push is called pressure. In a steady star the two are equal at every depth.\n\nThis balance looks after itself. If the star shrinks, the core is squeezed, fusion speeds up, and the hotter gas pushes the star back out. If the star swells, the core cools, fusion slows, and gravity pulls it back in.\n\nThe Sun has held this balance for roughly 460 crore years.",
    "examples": [
     "A balloon keeps its size because the air inside pushes out as hard as the stretched rubber pushes in.",
     "A heavier star has stronger gravity, so its core must be hotter to hold it up. It uses its hydrogen much faster and has a much shorter life."
@@ -165,10 +173,11 @@
    "context": "This card shows why a star neither collapses nor flies apart for crores of years."
   },
   {
-   "concept": "Stars are born in clouds of gas and dust",
+   "term": "Birth of a star",
+   "concept": "A star is born when a cloud of gas and dust pulls together.",
    "status": "defined",
    "definition": "A nebula is a large cloud of gas and dust in space. Stars form where part of such a cloud is pulled together by its own gravity until its centre is hot enough for fusion to begin.",
-   "description": "The space between stars is not quite empty. In places there are vast, cold clouds of gas and fine dust, called nebulae. One such cloud is a nebula. Where a part of a cloud is a little denser, its gravity draws in more gas. The clump grows and heats up as it is squeezed. After some lakhs of years its centre becomes hot enough for fusion to start, and a star begins to shine. Left-over gas and dust circling the new star can gather into planets. One cloud usually makes many stars, so stars are often born in groups. You can see a star nursery with your own eyes. Below the three stars of Orion's belt hangs a fuzzy patch, the Orion Nebula, about 1,300 light-years away.",
+   "description": "Where do stars come from? The space between stars is not quite empty. In places there are vast, cold clouds of gas and fine dust, called nebulae.\n\nWhere a part of a cloud is a little denser, its gravity draws in more gas. The clump grows and heats up as it is squeezed. After some lakhs of years its centre becomes hot enough for fusion to start, and a star begins to shine.\n\nLeft-over gas and dust circling the new star can gather into planets. One cloud usually makes many stars, so stars are often born in groups.\n\nYou can see a star nursery with your own eyes. Below the three stars of Orion's belt hangs a fuzzy patch, the Orion Nebula, about 1,300 light-years away.",
    "examples": [
     "The Pleiades, known in India as Krittika and in Tamil as Karthigai, are a group of young stars born together from one cloud.",
     "The Sun and the planets formed roughly 460 crore years ago from one such cloud."
@@ -179,14 +188,26 @@
    "context": "This card describes how stars begin, and points to a star nursery you can see in Orion."
   },
   {
-   "concept": "Stars end, and Chandrasekhar found the rule that decides how",
+   "term": "Red giant and white dwarf",
+   "concept": "A star like the Sun swells up, then shrinks to a small white core.",
    "status": "defined",
-   "definition": "When a star runs out of fuel, gravity wins. A star like the Sun ends as a white dwarf, a dead star about the size of the Earth. A much heavier star explodes as a supernova and leaves a neutron star or a black hole.",
-   "description": "When the hydrogen in a star's core runs out, the balance breaks. A star like the Sun swells into a red giant, puffs off its outer layers and leaves a small, dense core called a white dwarf. In 1930 Subrahmanyan Chandrasekhar, aged 19, was sailing from India to England to study. On the ship he worked out that a white dwarf heavier than about 1.4 Suns cannot hold itself up. Gravity must crush it further. In 1935 the famous astronomer Arthur Eddington dismissed the idea in public. Chandrasekhar was right. Stars that start out many times heavier than the Sun end in an explosion called a supernova. What remains is a neutron star, about as wide as a city, or a black hole, from which no light can leave. Chandrasekhar shared the Nobel Prize in 1983.",
+   "definition": "When a star runs out of fuel, gravity wins. A star like the Sun ends as a white dwarf, a dead star about the size of the Earth.",
+   "description": "Every star has only so much hydrogen to fuse. How it ends depends on how heavy it is.\n\nWhen the hydrogen in a star's core runs out, the balance breaks. A star like the Sun swells into a red giant. It puffs off its outer layers and leaves a small, dense core, called a white dwarf.",
    "examples": [
-    "In 1054 CE astronomers in China recorded a 'guest star' bright enough to see by day for some weeks. The glowing cloud left by that supernova, the Crab Nebula, can still be seen through telescopes.",
     "The Sun is expected to become a red giant in roughly 500 crore years."
    ],
+   "perspectives": [],
+   "one_view": "Astronomers agree that a star like the Sun ends as a white dwarf, and many white dwarfs have been found.",
+   "art": "A Sun-like star swelling to a red giant and then shrinking to a small white dot.",
+   "context": "This card tells how a star like the Sun ends."
+  },
+  {
+   "term": "Chandrasekhar's limit",
+   "concept": "A white dwarf cannot be heavier than about 1.4 Suns.",
+   "status": "defined",
+   "definition": "Chandrasekhar's limit is the greatest mass a white dwarf can have, about 1.4 times the mass of the Sun.",
+   "description": "How heavy can a white dwarf be? In 1930 Subrahmanyan Chandrasekhar, aged 19, was sailing from India to England to study. On the ship he worked out the answer. A white dwarf heavier than about 1.4 Suns cannot hold itself up, and gravity must crush it further.\n\nIn 1935 the famous astronomer Arthur Eddington dismissed the idea in public. Chandrasekhar was right. He shared the Nobel Prize in 1983.",
+   "examples": [],
    "perspectives": [
     {
      "who": "Arthur Eddington, in 1935",
@@ -197,14 +218,29 @@
      "explanation": "He did not fight on. He wrote a book setting out his work, moved to another subject, and was proved right when collapsed stars were found from the 1960s."
     }
    ],
-   "art": "Two paths drawn from left to right: a Sun-like star swelling to a red giant and shrinking to a small white dot, and a large blue star exploding and leaving a tiny dense ball.",
-   "context": "This card tells how stars end, and how a nineteen-year-old from India found the limit that decides it."
+   "art": "A young man on the deck of a ship writing a sum, with a small white dwarf drawn beside it marked '1.4 Suns'.",
+   "context": "This card tells how a nineteen-year-old from India found the limit on a white dwarf."
   },
   {
-   "concept": "The atoms in your body were made in stars",
+   "term": "Supernovae",
+   "concept": "A very heavy star ends in a huge explosion.",
+   "status": "defined",
+   "definition": "A supernova is the explosion of a star many times heavier than the Sun. It leaves a neutron star or a black hole.",
+   "description": "Stars that start out many times heavier than the Sun end more violently, in an explosion called a supernova.\n\nWhat remains is a neutron star, about as wide as a city, or a black hole, from which no light can leave.",
+   "examples": [
+    "In 1054 CE astronomers in China recorded a 'guest star' bright enough to see by day for some weeks. The glowing cloud left by that supernova, the Crab Nebula, can still be seen through telescopes."
+   ],
+   "perspectives": [],
+   "one_view": "Astronomers agree that very heavy stars end in supernovae, and the Crab Nebula is one that can still be seen.",
+   "art": "A large blue star exploding and leaving a tiny dense ball.",
+   "context": "This card tells how very heavy stars end."
+  },
+  {
+   "term": "Atoms from stars",
+   "concept": "Most of the atoms in your body were made inside stars.",
    "status": "defined",
    "definition": "Hydrogen and most helium formed when the universe began. Nearly all other kinds of atoms were made by fusion inside stars and in the explosions and collisions of dying stars. These include carbon, oxygen, calcium and iron.",
-   "description": "The young universe had almost nothing but hydrogen and helium. So where did the carbon in a leaf, the oxygen in air and the iron in blood come from? They were made inside stars. In its later life, a star fuses helium into carbon and oxygen. Heavy stars go on to make heavier atoms, up to iron. Still heavier ones, such as gold, form in supernova explosions and when neutron stars collide. Dying stars throw these atoms out into space. They mix into the gas clouds from which new stars and planets form. In 1957 four scientists set this out in one long paper: Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle. So the calcium in your teeth was once inside a star that died before the Sun was born.",
+   "description": "We saw stars join hydrogen into helium. Stars make bigger atoms too, and your body is built from them.\n\nThe young universe had almost nothing but hydrogen and helium. So where did the carbon in a leaf, the oxygen in air and the iron in blood come from? They were made inside stars.\n\nIn its later life, a star fuses helium into carbon and oxygen. Heavy stars go on to make heavier atoms, up to iron. Still heavier ones, such as gold, form in supernova explosions and when neutron stars collide.\n\nDying stars throw these atoms out into space, into the gas clouds from which new stars and planets form. In 1957 four scientists set this out: Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle.\n\nSo the calcium in your teeth was once inside a star that died before the Sun was born.",
    "examples": [
     "The hydrogen in a glass of water is about as old as the universe. The oxygen in it was made in a star.",
     "The gold in a bangle was most likely made in a collision of neutron stars or in a supernova."
@@ -215,10 +251,11 @@
    "context": "This card connects stars to your own body: nearly every atom in you was made in a star."
   },
   {
-   "concept": "A constellation is a pattern people draw, and its stars are usually not neighbours",
+   "term": "Constellations",
+   "concept": "A constellation is a picture drawn on the sky. Its stars are usually not neighbours.",
    "status": "defined",
    "definition": "A constellation is a group of stars that people have joined into a picture as seen from the Earth. The stars of one constellation are often at very different distances from us.",
-   "description": "From the Earth, the stars look as if they are painted on the inside of one dome. People joined the bright ones into pictures. Such a picture is a constellation. But the dome is not real. Take Orion. Betelgeuse is roughly 500 to 700 light-years away. Rigel is roughly 860. The belt stars are farther still. They only seem to be together because they lie in nearly the same direction from us. Seen from another star, they would make no hunter at all. So a constellation is real as a pattern in our sky, and it is not a real group in space. In the 1920s astronomers from many countries agreed on 88 constellations to divide up the whole sky, like districts on a map.",
+   "description": "Now step back from single stars to the patterns people drew. From the Earth, the stars look as if they are painted on the inside of one dome. People joined the bright ones into pictures.\n\nBut the dome is not real. Take Orion. Betelgeuse is roughly 500 to 700 light-years away. Rigel is roughly 860. The belt stars are farther still. They only seem together because they lie in nearly the same direction from us.\n\nSeen from another star, they would make no hunter at all. So a constellation is real as a pattern in our sky, and it is not a real group in space.\n\nIn the 1920s astronomers from many countries agreed on 88 constellations to divide up the whole sky, like districts on a map.",
    "examples": [
     "Two street lamps, one near and one far, can line up to look side by side from your window.",
     "Some groups are true families. The stars of the Pleiades really are close together in space, roughly 440 light-years from us, and were born together."
@@ -237,10 +274,11 @@
    "context": "This card shows that star patterns depend on where you stand, and that most are chance line-ups."
   },
   {
-   "concept": "The same stars carry different stories in different places",
+   "term": "Sky stories",
+   "concept": "The same stars carry different stories in different places.",
    "status": "defined",
    "definition": "Different cultures have joined the same stars into different pictures and told different stories about them.",
-   "description": "Seven bright stars in the northern sky show this best. In India they are the Saptarishi, the seven sages. In China they are the Northern Ladle. In North America they are called the Big Dipper, and in Britain the Plough. The little cluster called the Pleiades is Krittika in Sanskrit and Karthigai in Tamil, where the stars are the women who nursed the child Murugan. For the Māori of New Zealand it is Matariki, and its return to the dawn sky marks the new year. In Greek stories and in many stories of Aboriginal Australian peoples, the same cluster is a group of sisters. Orion is a hunter to the Greeks. In India the same stars are Mriga, the deer, and the bright star Sirius nearby is the hunter. No one of these is the correct picture.",
+   "description": "The same stars can carry very different stories. Seven bright stars in the northern sky show this best. In India they are the Saptarishi, the seven sages. In China they are the Northern Ladle. In North America they are the Big Dipper, and in Britain the Plough.\n\nThe little cluster called the Pleiades is Krittika in Sanskrit and Karthigai in Tamil, where the stars are the women who nursed the child Murugan. For the Māori of New Zealand it is Matariki, and its return to the dawn sky marks the new year. In Greek stories and many Aboriginal Australian stories, it is a group of sisters.\n\nOrion is a hunter to the Greeks. In India the same stars are Mriga, the deer, and the bright star Sirius nearby is the hunter. No one of these is the correct picture.",
    "examples": [
     "The middle star of the Saptarishi's handle has a faint companion. In India the pair are Vasishtha and Arundhati, and in some South Indian weddings the couple are shown the pair in the sky.",
     "The Pole Star is Dhruva in India, from the story of a child who was given a place that never moves.",
@@ -260,10 +298,11 @@
    "context": "This card gives sky stories from India and around the world for the same stars, and shows that none is the one right picture."
   },
   {
-   "concept": "People used the stars as a calendar and a compass",
+   "term": "Calendar and compass",
+   "concept": "Stars told people the season and the direction.",
    "status": "defined",
    "definition": "The stars visible in the evening change steadily through the year and return on the same dates each year. People have used this to tell seasons and directions.",
-   "description": "Sky stories were also working tools. Because the Earth goes round the Sun, the stars you see after sunset change through the year. The same stars come back at the same season every year. So a star group's first appearance at dawn or dusk works as a date. Farmers in many lands timed sowing by the Pleiades. In ancient Egypt, the first dawn rising of Sirius came at about the time of the Nile's yearly flood. Stars also give direction. Sailors of the Pacific islands learnt by heart the points on the horizon where dozens of stars rise and set. They steered canoes across thousands of kilometres of open sea with no instruments. A story made the pattern easy to remember and to teach.",
+   "description": "Sky stories were also working tools. Because the Earth goes round the Sun, the stars you see after sunset change through the year. The same stars come back at the same season every year.\n\nSo a star group's first appearance at dawn or dusk works as a date. Farmers in many lands timed sowing by the Pleiades. In ancient Egypt, the first dawn rising of Sirius came at about the time of the Nile's yearly flood.\n\nStars also give direction. Sailors of the Pacific islands learnt by heart the points on the horizon where dozens of stars rise and set. They steered canoes across thousands of kilometres of open sea with no instruments. A story made the pattern easy to remember and to teach.",
    "examples": [
     "In Tamil Nadu and Kerala the festival of Karthigai falls when the full Moon is near the Karthigai stars.",
     "The names of the months in many Indian calendars come from the nakshatra near which the Moon is full in that month."
@@ -274,10 +313,11 @@
    "context": "This card shows what star patterns were for: keeping track of the year and finding the way."
   },
   {
-   "concept": "Astronomy and astrology are two different things",
+   "term": "Astronomy and astrology",
+   "concept": "Astronomy tests its claims. Astrology is a tradition, not a science.",
    "status": "defined",
    "definition": "Astronomy studies stars, planets and galaxies by observing, measuring and testing. Astrology is an old tradition that links the sky at a person's birth to that person's nature and future. Scientists do not count it as a science.",
-   "description": "The two words sound alike, and for a long time the same people practised both. Today they are separate. Astronomy asks what the things in the sky are and how they move. Its claims are tested. It can predict an eclipse to within a minute or two, years ahead. Astrology makes claims about people's characters and lives from the sky at their birth. These claims have been tested many times. In one careful test in 1985, astrologers were asked to match people's birth charts to their personality profiles. They did no better than guessing. No force is known by which a far planet could shape a baby's nature. So scientists do not count astrology as a science. Many families value astrology as part of their culture and customs. That is a different matter from whether its predictions are correct.",
+   "description": "Sky stories and sky science were often practised by the same people, and the two words sound alike. Today they are separate.\n\nAstronomy asks what the things in the sky are and how they move. Its claims are tested. It can predict an eclipse to within a minute or two, years ahead.\n\nAstrology makes claims about people's characters and lives from the sky at their birth. These claims have been tested many times. In one careful test in 1985, astrologers were asked to match people's birth charts to their personality profiles. They did no better than guessing. No force is known by which a far planet could shape a baby's nature.\n\nMany families value astrology as part of their culture and customs. That is a different matter from whether its predictions are correct.",
    "examples": [
     "A panchangam gives the times of sunrise, moonrise, festivals and eclipses. That part is astronomy, worked out by calculation.",
     "The pull of gravity on a newborn from the person holding them is greater than the pull from the planet Mars. Mars is so far away."
@@ -300,10 +340,11 @@
    "context": "This card says plainly what astronomy and astrology each are, and why only the first is a science."
   },
   {
-   "concept": "The Milky Way is our galaxy, seen from the inside",
+   "term": "The Milky Way",
+   "concept": "The pale band across a dark sky is our own galaxy, seen from inside.",
    "status": "defined",
    "definition": "A galaxy is a huge group of stars, gas and dust held together by gravity. The Milky Way is the galaxy that the Sun belongs to. It holds at least 10,000 crore stars.",
-   "description": "From a truly dark place you can see a pale, uneven band of light across the sky. In India it is called Akash Ganga, the Ganga of the sky. In China it is the Silver River. Among the San people of southern Africa, a story tells of a girl who threw wood ashes into the sky to make a path of light. In 1610 Galileo turned a small telescope on the band and saw that it is countless faint stars. We live inside a great flat disc of stars, and the band is the disc seen edge-on from within. This disc is our galaxy, the Milky Way. It holds at least 10,000 crore stars and is about 1 lakh light-years across. The Sun is about 26,000 light-years from the centre and takes about 23 crore years to go once round.",
+   "description": "Now we go from single stars to a great crowd of them. From a truly dark place you can see a pale, uneven band of light across the sky. In India it is called Akash Ganga, the Ganga of the sky. In China it is the Silver River. Among the San people of southern Africa, a story tells of a girl who threw wood ashes into the sky to make a path of light.\n\nIn 1610 Galileo turned a small telescope on the band and saw that it is countless faint stars. We live inside a great flat disc of stars, and the band is the disc seen edge-on from within. This disc is our galaxy, the Milky Way.\n\nIt is about 1 lakh light-years across. The Sun is about 26,000 light-years from the centre and takes about 23 crore years to go once round.",
    "examples": [
     "Every single star you can see with your eyes belongs to the Milky Way.",
     "A dosa seen from the side looks like a thin line. From inside the Milky Way's flat disc, we see it as a band."
@@ -322,10 +363,11 @@
    "context": "This card explains the pale band across a dark sky: it is our own galaxy, seen from within."
   },
   {
-   "concept": "A giant black hole sits at the centre of the Milky Way",
+   "term": "The central black hole",
+   "concept": "A giant black hole sits at the centre of our galaxy.",
    "status": "defined",
    "definition": "A black hole is a place where a great deal of mass is squeezed into a very small space. Its gravity lets nothing leave, not even light. The one at the centre of the Milky Way has about 40 lakh times the mass of the Sun.",
-   "description": "The centre of the Milky Way lies in the direction of the constellation Sagittarius. Dust hides it from ordinary telescopes. Infrared light gets through the dust. From the 1990s two teams tracked single stars near the centre year after year. One team was led by Andrea Ghez in the United States and the other by Reinhard Genzel in Germany. The stars were whipping round an empty-looking point at enormous speeds. One star goes round it in about 16 years. From the orbits they worked out the mass at that point: about 40 lakh Suns, in a space smaller than our solar system. Only a black hole fits. Ghez and Genzel shared the Nobel Prize in 2020. In 2022 a worldwide network of radio telescopes made a picture of the glowing gas around its dark middle.",
+   "description": "The centre of the Milky Way lies in the direction of the constellation Sagittarius. Dust hides it from ordinary telescopes. Infrared light, which our eyes cannot see, gets through the dust.\n\nFrom the 1990s two teams tracked single stars near the centre year after year. One was led by Andrea Ghez in the United States and the other by Reinhard Genzel in Germany. The stars were whipping round an empty-looking point at enormous speeds. One star goes round it in about 16 years.\n\nFrom the orbits they worked out the mass at that point: about 40 lakh Suns, in a space smaller than our solar system. Only a black hole fits. Ghez and Genzel shared the Nobel Prize in 2020. In 2022 a worldwide network of radio telescopes made a picture of the glowing gas around its dark middle.",
    "examples": [
     "We are in no danger from it. The Sun is about 26,000 light-years away and simply goes round the galaxy's centre.",
     "Most large galaxies seem to have a giant black hole at the centre."
@@ -336,13 +378,28 @@
    "context": "This card tells what lies at the centre of our galaxy and how astronomers found it by watching stars for years."
   },
   {
-   "concept": "The Milky Way is one galaxy among a vast number: Henrietta Leavitt's ruler",
+   "term": "Leavitt's rule",
+   "concept": "A pulsing star's beat tells how bright it truly is, and so how far away.",
+   "status": "defined",
+   "definition": "Leavitt's rule links the beat of a pulsing star to the light it truly gives out. It lets astronomers find how far away such a star is.",
+   "description": "Earlier we saw that looking alone cannot give a star's distance. Henrietta Leavitt found a way round this.\n\nShe worked at Harvard Observatory, examining photographs of stars. About 1912 she found a rule for one kind of star that brightens and dims in a steady beat. The slower the beat, the more light the star truly gives out.\n\nSo timing the beat tells the true brightness. Compare that with how bright the star looks, using the fading rule from the torch, and you can work out the distance. This gave astronomers a ruler for the far sky.",
+   "examples": [
+    "By the usual account, Henrietta Leavitt was deaf, was paid very little and had little say over what she studied. She died in 1921 before her rule was used to measure the universe."
+   ],
+   "perspectives": [],
+   "one_view": "The rule comes from careful measurement of many stars, and astronomers went on to use it to measure distances far beyond the Milky Way.",
+   "art": "A woman at a desk examining a glass photographic plate with a magnifier, a pulsing star marked on the plate.",
+   "context": "This card tells how Henrietta Leavitt found a ruler for measuring far distances."
+  },
+  {
+   "term": "Other galaxies",
+   "concept": "The Milky Way is one galaxy among a vast number.",
    "status": "defined",
    "definition": "The universe holds a vast number of galaxies beyond the Milky Way. The nearest large one, the Andromeda galaxy, is about 25 lakh light-years away.",
-   "description": "A century ago astronomers argued over whether the Milky Way was the whole universe. Telescopes showed faint spiral smudges. Were they small clouds inside our galaxy, or far galaxies of their own? To decide, someone had to measure their distance. The key came from Henrietta Leavitt, who worked at Harvard Observatory examining photographs of stars. About 1912 she found a rule for one kind of star that brightens and dims in a steady beat. The slower the beat, the more light the star truly gives out. So timing the beat tells the true brightness, and comparing that with how bright the star looks gives the distance. In 1923 Edwin Hubble found such a star in the Andromeda smudge. It was far outside the Milky Way. Andromeda is a galaxy.",
+   "description": "A century ago astronomers argued over whether the Milky Way was the whole universe. Telescopes showed faint spiral smudges. Were they small clouds inside our galaxy, or far galaxies of their own? To decide, someone had to measure their distance.\n\nIn 1923 Edwin Hubble used Leavitt's rule on a pulsing star in the Andromeda smudge. It was far outside the Milky Way. Andromeda is a galaxy, and there are many more.",
    "examples": [
     "From a dark place in autumn or winter, Andromeda can be seen without a telescope as a small faint smudge. It is the farthest thing most people can see with their own eyes.",
-    "By the usual account, Henrietta Leavitt was deaf, was paid very little and had little say over what she studied. She died in 1921 before her rule was used to measure the universe."
+    "The number of galaxies we could in principle see is at least 10,000 crore. One estimate in 2016 said twenty times that, and later measurements suggest fewer."
    ],
    "perspectives": [
     {
@@ -354,36 +411,61 @@
      "explanation": "He argued that the spirals are separate 'island universes' like our own. His evidence included new stars flaring in them that looked far fainter than those in the Milky Way. On the main question he was right."
     }
    ],
-   "art": "A woman at a desk examining a glass photographic plate with a magnifier, and above her a spiral galaxy with one pulsing star marked.",
-   "context": "This card tells how people learnt that our galaxy is not the whole universe, using a rule found by Henrietta Leavitt."
+   "art": "A spiral galaxy far outside the Milky Way, with one pulsing star marked, and a faint scatter of other galaxies around it.",
+   "context": "This card tells how people learnt that our galaxy is not the whole universe."
   },
   {
-   "concept": "The galaxies are moving apart, because space itself is stretching",
+   "term": "Redshift",
+   "concept": "Light from a thing moving away shifts towards red.",
    "status": "defined",
-   "definition": "Nearly all galaxies are moving away from us, and the farther a galaxy is, the faster it moves away. This is because the space between galaxies is expanding. Run backward, it gives the universe an age of about 1,380 crore years.",
-   "description": "When a thing giving off light moves away, its light waves are stretched and shift towards red. From about 1912 the American astronomer Vesto Slipher measured this in the light of galaxies. Nearly all were shifted to red, so nearly all were moving away. In 1927 Georges Lemaître, a Belgian priest and physicist, showed from Einstein's equations that space itself could be expanding. In 1929 Hubble, using Leavitt's rule for distance, showed that a galaxy twice as far away moves off twice as fast. Draw dots on a balloon and blow it up. Every dot moves away from every other, and no dot is the centre. Run this backward and everything was once packed hot and close. That beginning is called the Big Bang, about 1,380 crore years ago.",
+   "definition": "Redshift is the stretching of light from something that moves away, which shifts it towards red. Nearly all galaxies show it.",
+   "description": "Galaxies are far away, but their light carries news of how they move. When a thing giving off light moves away, its light waves are stretched and shift towards red.\n\nFrom about 1912 the American astronomer Vesto Slipher measured this in the light of galaxies. Nearly all were shifted to red, so nearly all were moving away.",
+   "examples": [],
+   "perspectives": [],
+   "one_view": "The shift is measured directly in the light of galaxies, and astronomers agree on what it means.",
+   "art": "A row of galaxies with arrows pointing away from us, and a wave of light stretching from blue towards red.",
+   "context": "This card shows how astronomers learnt that galaxies move away."
+  },
+  {
+   "term": "Expanding space",
+   "concept": "Space itself is stretching, so galaxies move apart.",
+   "status": "defined",
+   "definition": "The farther a galaxy is, the faster it moves away from us. This is because the space between galaxies is expanding.",
+   "description": "Why are the galaxies moving away? In 1927 Georges Lemaître, a Belgian priest and physicist, showed from Einstein's equations that space itself could be expanding. In 1929 Hubble, using Leavitt's rule for distance, showed that a galaxy twice as far away moves off twice as fast.\n\nPicture it with a balloon. Draw dots on it and blow it up. Every dot moves away from every other, and no dot is the centre.",
    "examples": [
-    "A raisin cake rising in an oven carries every raisin away from every other, though no raisin moves through the dough.",
-    "The number of galaxies we could in principle see is at least 10,000 crore. One estimate in 2016 said twenty times that, and later measurements suggest fewer."
+    "A raisin cake rising in an oven carries every raisin away from every other, though no raisin moves through the dough."
    ],
    "perspectives": [
     {
      "who": "Albert Einstein, before 1929",
      "explanation": "His own equations said the universe should be expanding or shrinking. He disliked that and added an extra term to hold it still. He later gave the term up."
-    },
+    }
+   ],
+   "art": "A balloon with dots drawn on it shown small and then blown up large, the dots farther apart, beside a row of galaxies with arrows that grow longer for the more distant ones.",
+   "context": "This card shows that the universe is not standing still: space is stretching."
+  },
+  {
+   "term": "The Big Bang",
+   "concept": "Run the stretching backward and the universe began hot and crowded.",
+   "status": "defined",
+   "definition": "The Big Bang is the hot, crowded beginning of the universe, found by running its expansion backward. It was about 1,380 crore years ago.",
+   "description": "Now play the balloon backward. The dots draw closer and closer. Run the expansion back far enough, and everything was once packed hot and close.\n\nCounting how long ago that was gives the age of the universe.",
+   "examples": [],
+   "perspectives": [
     {
      "who": "The steady state school: Hoyle, Bondi and Gold from 1948, with Narlikar joining Hoyle later",
      "explanation": "They proposed a 'steady state' universe that expands but has no beginning, with new matter slowly appearing. It was a serious rival until the faint glow left from the hot early universe was found in 1964. Most astronomers then gave it up."
     }
    ],
-   "art": "A balloon with dots drawn on it shown small and then blown up large, the dots farther apart, beside a row of galaxies with arrows that grow longer for the more distant ones.",
-   "context": "This card shows that the universe is not standing still: galaxies are moving apart as space stretches."
+   "art": "The balloon drawn small with its dots close together, then blown up large, with an arrow of time between.",
+   "context": "This card gives the beginning and the age of the universe."
   },
   {
-   "concept": "Galaxies spin too fast for the matter we can see: the puzzle of dark matter",
+   "term": "Dark matter",
+   "concept": "Galaxies hold together as if unseen matter were present. Nobody knows what it is.",
    "status": "debated",
    "definition": "Dark matter is the name for unseen matter that astronomers propose to explain why galaxies hold together. It has not been detected directly.",
-   "description": "In the 1970s the American astronomer Vera Rubin, working with Kent Ford, measured how fast stars go round in spiral galaxies. She expected the outer stars to go more slowly than the inner ones, as the far planets go more slowly round the Sun. They did not. The outer stars went round just as fast. At those speeds, the gravity of all the visible stars and gas is not enough to hold them in. The galaxies should fly apart, and they do not. Most astronomers conclude that each galaxy sits in a large cloud of matter that gives off no light. They call it dark matter. By their sums there is about five times more of it than ordinary matter. Nobody knows what it is. Decades of searching have not caught a single particle of it.",
+   "description": "One more puzzle comes from how galaxies spin. In the 1970s the American astronomer Vera Rubin, working with Kent Ford, measured how fast stars go round in spiral galaxies. She expected the outer stars to go more slowly than the inner ones, as the far planets go more slowly round the Sun. They did not. The outer stars went round just as fast.\n\nAt those speeds, the gravity of all the visible stars and gas is not enough to hold them in. The galaxies should fly apart, and they do not.\n\nMost astronomers conclude that each galaxy sits in a large cloud of matter that gives off no light. They call it dark matter. By their sums there is about five times more of it than ordinary matter. Nobody knows what it is. Decades of searching have not caught a single particle of it.",
    "examples": [
     "In the 1930s the Swiss astronomer Fritz Zwicky had seen the same problem in a cluster of galaxies. Few took notice until Rubin's measurements.",
     "Light from far galaxies is bent by gravity as it passes clusters of galaxies. The bending is stronger than the visible matter can cause."
@@ -406,10 +488,11 @@
    "context": "This card says where the science runs out: most of what holds a galaxy together has never been seen, and nobody knows what it is."
   },
   {
-   "concept": "We are losing the night sky to light, and India has set aside a place to keep it",
+   "term": "Light pollution",
+   "concept": "City lamps hide the stars. India has set aside a dark place to keep them.",
    "status": "defined",
    "definition": "Light pollution is the brightening of the night sky by lamps on the ground. It hides faint stars.",
-   "description": "From a dark place with no Moon, a person can see a few thousand stars at one time, and the Milky Way from horizon to horizon. From the middle of a big city, you may count only twenty or thirty. The stars have not changed. Light from street lamps, signs and buildings scatters in the air and makes the sky glow, and the faint stars are lost in the glow. Most city children have never seen the Milky Way. The glow also confuses other beings. Baby sea turtles on the coast of Odisha head for the brightest horizon, which should be the sea. Many birds that migrate at night steer partly by the stars. In 2022 the land around Hanle, in Ladakh, was declared India's first Dark Sky Reserve. Villages there shield their lamps to keep the sky dark.",
+   "description": "We end where we began, with the stars you can see. From a dark place with no Moon, a person can see a few thousand stars at one time, and the Milky Way from horizon to horizon. From the middle of a big city, you may count only twenty or thirty.\n\nThe stars have not changed. Light from street lamps, signs and buildings scatters in the air and makes the sky glow, and the faint stars are lost in the glow. Most city children have never seen the Milky Way.\n\nThe glow also confuses other beings. Baby sea turtles on the coast of Odisha head for the brightest horizon, which should be the sea. Many birds that migrate at night steer partly by the stars.\n\nIn 2022 the land around Hanle, in Ladakh, was declared India's first Dark Sky Reserve. Villages there shield their lamps to keep the sky dark.",
    "examples": [
     "A lamp with a shade that sends light only downward lights the road just as well and spills far less into the sky.",
     "India's AstroSat observatory, launched in 2015, and the Aditya-L1 spacecraft, launched in 2023 to study the Sun, work from space, above the air and the glow."

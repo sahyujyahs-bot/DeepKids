@@ -23,10 +23,11 @@
  ],
  "explanations": [
   {
-   "concept": "A living body is mostly water plus four families of large carbon molecules",
+   "term": "Water and four families",
+   "concept": "A body is mostly water, plus four families of big carbon molecules.",
    "status": "defined",
    "definition": "Every living being is built from water, a few minerals such as salt and calcium, and four families of large molecules. Chemists name them carbohydrates, lipids, proteins and nucleic acids.",
-   "description": "Take any living being: a tulsi plant, a crow, a mushroom, a bacterium, you. Chemists who take a tiny sample apart find the same list every time. Most of the sample is water. In a grown human body, roughly 60 parts in every 100 by weight are water. Nearly all the rest belongs to four families of molecules built around chains and rings of carbon atoms. Carbohydrates are the sugars and the chains made from sugars. Lipids are the fats, oils and waxes. Proteins are chains that fold into working shapes. Nucleic acids, DNA and RNA, carry instructions. Each family has its own jobs, and no living being manages without all four.",
+   "description": "Take any living being: a tulsi plant, a crow, a mushroom, a bacterium, you. Chemists who take a tiny sample apart find the same list every time.\n\nMost of the sample is water. In a grown human body, roughly 60 parts in every 100 by weight are water.\n\nNearly all the rest is four families of molecules built around chains and rings of carbon atoms. Carbohydrates are the sugars and the chains made from sugars. Lipids are the fats, oils and waxes. Proteins are chains that fold into working shapes. Nucleic acids, DNA and RNA, carry instructions.\n\nEach family has its own jobs, and no living being manages without all four. The next cards take them one at a time, starting with sugars.",
    "examples": [
     "In a bacterium such as E. coli, about 7 parts in every 10 are water. More than half of what is left is protein.",
     "A grain of rice is mostly carbohydrate, with some protein, a little lipid, and DNA in every cell."
@@ -37,41 +38,44 @@
    "context": "This card gives the whole list first: water and four families of large molecules, in every living being."
   },
   {
-   "concept": "Three of the four families are chains: small units joined end to end",
-   "status": "defined",
-   "definition": "A polymer is a long molecule made of many small units, called monomers, joined in a chain. Large carbohydrates, proteins and nucleic acids are polymers. Lipids are not long chains of repeating units.",
-   "description": "A garland is made by threading flowers one after another. Cells build their largest molecules the same way. Sugar units join to make starch. Amino acids join to make a protein. Nucleotides join to make DNA and RNA. Each time two units join, the cell removes one molecule of water from between them. To take a chain apart, the cell does the reverse and adds a water molecule back at each link. That is what digestion is: adding water to food chains, link by link, until only the small units are left. The small units are small enough to pass from your gut into your blood.",
-   "examples": [
-    "One starch molecule can hold thousands of glucose units.",
-    "When a grain of dry rice is cooked, water enters and the starch swells. The cutting of the chains into single sugars happens later, in your mouth and gut."
-   ],
-   "perspectives": [],
-   "one_view": "That these molecules are chains of joined units was settled by chemists in the first half of the 1900s and is measured routinely.",
-   "art": "A jasmine garland beside three drawn chains: beads marked 'sugar', beads of twenty colours marked 'amino acid', and beads of four colours marked 'nucleotide', with a small water drop leaving each new link.",
-   "context": "This card gives the building plan shared by three of the four families, and explains digestion as taking chains apart with water."
-  },
-  {
-   "concept": "Carbohydrates begin with sugars, and glucose is the sugar nearly every cell uses for energy",
+   "term": "Sugars and glucose",
+   "concept": "Glucose is the sugar nearly every cell burns for energy.",
    "status": "defined",
    "definition": "Carbohydrates are molecules made of carbon, hydrogen and oxygen atoms, built from one or more sugar units. Glucose is a sugar with six carbon atoms.",
-   "description": "The smallest carbohydrates are single sugars. Glucose is the most common. Plants make glucose in their leaves from carbon dioxide, water and sunlight. Your blood carries glucose to every cell, all day and all night. A cell joins glucose with oxygen and uses the energy given out. Energy is a number scientists can count for anything that can make a change happen, and science has no final answer to what energy is. Other sugars are close relatives. Fructose is a main sugar of ripe fruit and honey. Table sugar, called sucrose, is one glucose joined to one fructose. The sugar in milk, called lactose, is one glucose joined to a sugar called galactose. All of these taste sweet because your tongue has sensors that fit small sugar molecules.",
+   "description": "We begin with the smallest carbohydrates, the single sugars.\n\nPicture a green leaf in the sun. The leaf makes glucose from carbon dioxide, water and sunlight. Glucose is the most common sugar.\n\nYour blood carries glucose to every cell, all day and all night. A cell joins glucose with oxygen and uses the energy given out. Energy is a number scientists can count for anything that can make a change happen, and science has no final answer to what energy is.\n\nSo glucose is the fuel that nearly every living cell runs on.",
+   "examples": [
+    "A leaf in sunlight makes glucose from carbon dioxide and water.",
+    "Blood carries glucose to every cell of your body, all day and all night."
+   ],
+   "perspectives": [],
+   "one_view": "The structures of the common sugars were worked out by Emil Fischer and others by about 1900 and are not disputed.",
+   "art": "A green leaf with sunlight arriving and a glucose molecule leaving, and a blood vessel carrying the glucose to a cell.",
+   "context": "This card names the first carbohydrate, glucose, and says why cells need it."
+  },
+  {
+   "term": "Other sugars",
+   "concept": "Fructose, sucrose and lactose are close relatives of glucose.",
+   "status": "defined",
+   "definition": "Fructose, sucrose and lactose are sugars. Sucrose and lactose are each made of two sugar units joined together.",
+   "description": "Glucose has close relatives, and you have tasted all of them.\n\nFructose is a main sugar of ripe fruit and honey. Table sugar, called sucrose, is one glucose joined to one fructose. The sugar in milk, called lactose, is one glucose joined to a sugar called galactose.\n\nAll of these taste sweet because your tongue has sensors that fit small sugar molecules.\n\nSo the sugar in your tea and the sugar in your milk are two different sugars.",
    "examples": [
     "Sugarcane and palm trees send sucrose through their sap. Jaggery is that sap boiled down.",
-    "Mammal babies make an enzyme, lactase, that splits lactose. Many grown people around the world make less of this enzyme, and that is an ordinary difference between bodies.",
+    "Mammal babies make a molecule called lactase that splits lactose. Many grown people around the world make less of it, and that is an ordinary difference between bodies.",
     "Curd holds less lactose than milk, because the bacteria who set the curd have turned some lactose into sour lactic acid."
    ],
    "perspectives": [],
    "one_view": "The structures of the common sugars were worked out by Emil Fischer and others by about 1900 and are not disputed.",
-   "art": "A six-cornered ring labelled 'glucose', and beside it pairs of rings labelled 'sucrose: glucose + fructose' and 'lactose: glucose + galactose', with a sugarcane stalk and a tumbler of milk.",
-   "context": "This card introduces the small sugars, the units from which all bigger carbohydrates are made."
+   "art": "Three sugar pictures side by side: a glucose and a fructose joined as table sugar, and a glucose and a galactose joined as milk sugar.",
+   "context": "This card shows the other common sugars as joined or changed forms of glucose."
   },
   {
-   "concept": "Starch and glycogen are glucose chains for storing fuel",
+   "term": "Starch and glycogen",
+   "concept": "Plants and animals store spare glucose as long chains.",
    "status": "defined",
    "definition": "Starch is a carbohydrate made of many glucose units joined in chains that coil and branch. Plants store glucose as starch. Animals and fungi store glucose as a similar, more branched chain called glycogen.",
-   "description": "A plant makes more glucose on a sunny day than the plant can use. Loose glucose would dissolve and draw water into the cell. So the plant joins the glucose units into starch, which packs into dry grains. Rice, ragi, wheat, potato and tapioca are all places where a plant has stored starch for a seed or a new shoot. Your body keeps a store as well. Your liver and muscles hold glycogen, enough to keep you going for many hours. Between meals, the liver cuts glucose off the glycogen chains and sends the glucose into the blood. Starch does not taste sweet, because whole chains are too big to fit the sweet sensors on your tongue.",
+   "description": "Glucose is fuel, and fuel is worth saving. A plant makes more glucose on a sunny day than it can use.\n\nLoose glucose would dissolve and draw water into the cell. So the plant joins the glucose units into starch, which packs into dry grains. Rice, ragi, wheat, potato and tapioca are all places where a plant has stored starch for a seed or a new shoot.\n\nYour body keeps a store as well. Your liver and muscles hold glycogen, enough to keep you going for many hours. Between meals, the liver cuts glucose off the glycogen chains and sends the glucose into the blood.\n\nStarch does not taste sweet, because whole chains are too big to fit the sweet sensors on your tongue.",
    "examples": [
-    "Chew a mouthful of plain rice or roti for a full minute. It usually begins to taste slightly sweet, because an enzyme in saliva is cutting starch into sugars.",
+    "Chew a mouthful of plain rice or roti for a full minute. It usually begins to taste slightly sweet, because a molecule in saliva is cutting starch into sugars.",
     "A drop of iodine solution from a first-aid box turns blue-black on starch. The iodine slips inside the coils of the starch chain.",
     "A sprouting ragi seed breaks down their starch to feed the tiny growing root."
    ],
@@ -81,12 +85,13 @@
    "context": "This card shows how plants and animals store glucose by joining the units into chains."
   },
   {
-   "concept": "Cellulose is also a glucose chain, but a different link makes a strong fibre instead of a food store",
+   "term": "Cellulose",
+   "concept": "Cellulose is glucose joined a different way, making strong fibre.",
    "status": "defined",
    "definition": "Cellulose is a carbohydrate made of glucose units joined in straight chains. The chains lie side by side and hold on to each other, forming strong fibres. Cellulose makes the walls of plant cells.",
-   "description": "Starch and cellulose are both made of nothing but glucose. In starch every glucose faces the same way, and the chain coils. In cellulose every second glucose is flipped over, and the chain runs straight. Straight chains pack side by side into fibres that water cannot easily pull apart. So one small change in the link gives two very different materials. One becomes idli and the other becomes a cotton shirt. Wood, paper, coir, jute and the strings in a drumstick pod are mostly cellulose. Your enzymes fit the starch link and cannot cut the cellulose link. So cellulose passes through you as fibre, which feeds the bacteria living in your gut.",
+   "description": "Starch is not the only chain made of glucose. Cellulose is made of nothing but glucose too, yet it behaves very differently.\n\nIn starch every glucose faces the same way, and the chain coils. In cellulose every second glucose is flipped over, and the chain runs straight. Straight chains pack side by side into fibres that water cannot easily pull apart.\n\nSo one small change in the link gives two very different materials. One becomes idli and the other becomes a cotton shirt. Wood, paper, coir, jute and the strings in a drumstick pod are mostly cellulose.\n\nYour body's tools fit the starch link and cannot cut the cellulose link. So cellulose passes through you as fibre, which feeds the bacteria living in your gut.",
    "examples": [
-    "A cow cannot cut cellulose by her own enzymes either. Microbes living in her stomach do the cutting, and she lives on what they make.",
+    "A cow cannot cut cellulose with her own digestive molecules either. Microbes living in her stomach do the cutting, and she lives on what they make.",
     "Termites eat wood with the help of microbes in their gut.",
     "Chitin is a close relative of cellulose with nitrogen added. Chitin makes the hard outer skin of a beetle and the cell walls of a mushroom.",
     "Cellulose is often called the most plentiful carbon molecule made by living beings on land."
@@ -97,10 +102,25 @@
    "context": "This card pushes against the idea that what a thing is made of decides what it is: the same glucose, joined differently, gives food or fibre."
   },
   {
-   "concept": "Lipids are the molecules that do not mix with water, and fats and oils store the most energy in the least weight",
+   "term": "Lipids",
+   "concept": "Lipids are the molecules that do not mix with water.",
    "status": "defined",
-   "definition": "Lipids are a family of molecules that do not dissolve in water. Fats and oils are lipids made of three long chains, called fatty acids, joined to a small molecule called glycerol.",
-   "description": "Pour oil into water and the oil floats in drops. That one behaviour puts a molecule in the lipid family. A fat that is liquid at room temperature is called an oil. Gram for gram, fat stores more than twice as much energy as carbohydrate or protein. One gram of fat gives about 37 kilojoules when joined with oxygen. One gram of starch gives about 17. Fat also packs with no water around it. So fat is the lightest way to carry a large store of fuel. Seeds pack oil to feed the young plant. Animals carry fat under the skin and around organs, where the fat also holds heat in and cushions against knocks.",
+   "definition": "Lipids are a family of molecules that do not dissolve in water.",
+   "description": "Sugars and their chains all live happily with water. The next family does not.\n\nPour oil into water and the oil floats in drops. That one behaviour puts a molecule in the lipid family.\n\nLipids are a big family. Fats and oils store fuel, some lipids build the skin of a cell, and others are waxes, messengers and vitamins. The next cards take each in turn.",
+   "examples": [
+    "A lotus leaf is coated in wax, so raindrops roll off in beads."
+   ],
+   "perspectives": [],
+   "one_view": "The structure of fats and their energy content are measured and agreed. How much of each kind of fat suits a person is a question for the lessons on diet, and nutrition scientists still study it.",
+   "art": "A glass of water with drops of oil floating on top, each drop labelled 'lipid'.",
+   "context": "This card names the lipid family by the one thing they share: they do not mix with water."
+  },
+  {
+   "term": "Fats and oils",
+   "concept": "Gram for gram, fat stores the most energy in the least weight.",
+   "status": "defined",
+   "definition": "Fats and oils are lipids made of three long chains, called fatty acids, joined to a small molecule called glycerol.",
+   "description": "Fats and oils are the best-known lipids. A fat that is liquid at room temperature is called an oil.\n\nThink of carrying food for a long journey. Gram for gram, fat stores more than twice as much energy as carbohydrate or protein. One gram of fat gives about 37 kilojoules when joined with oxygen. One gram of starch gives about 17.\n\nFat also packs with no water around it. So fat is the lightest way to carry a large store of fuel.\n\nSeeds pack oil to feed the young plant. Animals carry fat under the skin and around organs, where the fat also holds heat in and cushions against knocks.",
    "examples": [
     "Groundnut, sesame, mustard seed and coconut are all seeds or fruits in which a plant has stored oil.",
     "A camel's hump is a store of fat. It is not a tank of water.",
@@ -109,14 +129,15 @@
    ],
    "perspectives": [],
    "one_view": "The structure of fats and their energy content are measured and agreed. How much of each kind of fat suits a person is a question for the lessons on diet, and nutrition scientists still study it.",
-   "art": "A fat molecule drawn as a small head with three long zigzag tails, beside a balance scale on which one gram of fat lifts more than two grams of starch.",
-   "context": "This card introduces lipids through the fats and oils, and explains why living beings choose fat for long-term fuel."
+   "art": "Two heaps of equal weight, one of starch and one of fat, with the fat heap labelled '37' and the starch heap labelled '17' kilojoules.",
+   "context": "This card shows why fat is the body's and the seed's compact fuel store."
   },
   {
-   "concept": "Lipids build the thin skin around every cell",
+   "term": "Cell membranes",
+   "concept": "Lipids join by themselves into a thin skin around every cell.",
    "status": "defined",
    "definition": "A phospholipid is a lipid with a head that is attracted to water and two tails that avoid water. A cell membrane is a double layer of phospholipids that surrounds every cell.",
-   "description": "Every cell is a tiny drop of watery liquid sitting in more watery liquid. Something must keep the inside from mixing with the outside. That something is made of lipids. A phospholipid has two ends that behave differently. The head mixes with water and the two tails avoid water. Put many of them in water and they arrange themselves, with no help, into a sheet two molecules thick. The tails hide in the middle and the heads face the water on both sides. The sheet closes into a bag. This bag is the membrane of the cell. It is only a few millionths of a millimetre thick, and it is fluid, more like a film of oil than a wall.",
+   "description": "Lipids also build things. Every cell is a tiny drop of watery liquid sitting in more watery liquid. Something must keep the inside from mixing with the outside. That something is made of lipids.\n\nA phospholipid has two ends that behave differently. The head mixes with water, and the two tails avoid water.\n\nPut many of them in water and they arrange themselves, with no help, into a sheet two molecules thick. The tails hide in the middle and the heads face the water on both sides. The sheet closes into a bag.\n\nThis bag is the membrane of the cell. It is only a few millionths of a millimetre thick, and it is fluid, more like a film of oil than a wall.",
    "examples": [
     "A soap bubble is also a thin film that forms by itself from molecules with a water-loving end and a water-avoiding end.",
     "Proteins float in the membrane like boats on a pond. Some are gates that let sugar or salts through.",
@@ -128,10 +149,11 @@
    "context": "This card shows a second great job of lipids: making the boundary of every cell."
   },
   {
-   "concept": "Other lipids work as waterproofing, messengers and vitamins",
+   "term": "Waxes, cholesterol, vitamins",
+   "concept": "Other lipids waterproof, build and carry messages.",
    "status": "defined",
    "definition": "Waxes, cholesterol, some hormones and some vitamins are lipids. A hormone is a messenger molecule that one part of a body sends to another through the blood or sap.",
-   "description": "Not every lipid is a fat. Waxes are lipids that stay solid and shed water. A lotus leaf is coated in wax, so raindrops roll off in beads. Worker honeybees make wax in glands under their bodies and build the comb from it. Cholesterol is a lipid with four small rings of carbon atoms. Every animal cell needs cholesterol in the membrane, to keep the membrane from being too runny or too stiff. Your liver is the main place where your body makes cholesterol. From cholesterol your body also makes vitamin D, when sunlight falls on your skin, and several hormones. So the word cholesterol names a needed part of your body, and not a harmful substance.",
+   "description": "Not every lipid is a fat. Waxes are lipids that stay solid and shed water. A lotus leaf is coated in wax, so raindrops roll off in beads. Worker honeybees make wax in glands under their bodies and build the comb from it.\n\nCholesterol is a lipid with four small rings of carbon atoms. Every animal cell needs it in the membrane, to keep the membrane from being too runny or too stiff. Your liver is the main place where your body makes it.\n\nFrom cholesterol your body also makes vitamin D, when sunlight falls on your skin, and several hormones. So cholesterol is a needed part of your body, and not a harmful substance.",
    "examples": [
     "The shine on a mango leaf and on an apple's skin is a layer of wax that keeps water in.",
     "A duck spreads oil from a gland near the tail over their feathers, and water runs off.",
@@ -143,10 +165,11 @@
    "context": "This card widens the lipid family beyond fat and oil, and corrects the idea that cholesterol is only something bad."
   },
   {
-   "concept": "Proteins are chains of amino acids, and there are twenty kinds of amino acid to choose from",
+   "term": "Amino acids and proteins",
+   "concept": "A protein is a chain of amino acids, chosen from twenty kinds.",
    "status": "defined",
    "definition": "A protein is a large molecule made of one or more chains of amino acids. An amino acid is a small molecule containing carbon, hydrogen, oxygen and nitrogen. Living beings build proteins from twenty kinds of amino acid.",
-   "description": "Starch is a chain of one building block repeated. A protein is a chain in which each place can hold any one of twenty different units. That changes everything. With the 26 letters of English you can write a shopping list or a poem. With twenty amino acids, a cell can write a chain that becomes silk, or one that becomes a muscle fibre, or one that digests milk. The order decides which. Chains differ in length too. Insulin, a small protein that tells cells to take in glucose, has 51 amino acids. The longest protein in your muscles has more than 30,000. Your body makes many tens of thousands of different proteins.",
+   "description": "Now we come to the family that does most of the work. Starch is a chain of one building block repeated. A protein is a chain in which each place can hold any one of twenty different units. That changes everything.\n\nWith the 26 letters of English you can write a shopping list or a poem. With twenty amino acids, a cell can write a chain that becomes silk, or one that becomes a muscle fibre, or one that digests milk. The order decides which.\n\nChains differ in length too. Insulin, a small protein that tells cells to take in glucose, has 51 amino acids. The longest protein in your muscles has more than 30,000. Your body makes many tens of thousands of different proteins.",
    "examples": [
     "A chain of only 5 amino acids can be ordered in 20 × 20 × 20 × 20 × 20 ways. That is 32 lakh different chains.",
     "Hair, nails, a peacock's feather and a rhinoceros's horn are all made mainly of proteins called keratins.",
@@ -158,10 +181,11 @@
    "context": "This card introduces proteins and shows why twenty different units make so many more molecules possible than one repeated unit."
   },
   {
-   "concept": "A protein works because of its folded shape, and heat or acid can undo the fold",
+   "term": "Protein shape",
+   "concept": "A protein works because of its folded shape.",
    "status": "defined",
    "definition": "A protein chain folds into a particular three-dimensional shape that is set by the order of its amino acids. When a protein loses this shape, the protein is said to be denatured and usually stops working.",
-   "description": "A protein chain does not stay straight. Within a fraction of a second after being made, most chains fold into coils, flat sheets and loops, and then into one exact shape. Some amino acids avoid water and tuck inside. Others face outward. The shape gives the protein pockets and grips that fit other molecules, and that fit is how the protein does a job. Heat shakes the fold apart. This is what you see when clear egg white turns solid and white in a pan. The chains have unfolded and tangled together. Acid does the same to milk. A squeeze of lemon splits hot milk, and the clumps are pressed into paneer.",
+   "description": "A chain of amino acids is only the start, because a protein chain does not stay straight. Within a fraction of a second after being made, most chains fold into coils, flat sheets and loops, and then into one exact shape.\n\nSome amino acids avoid water and tuck inside. Others face outward. The shape gives the protein pockets and grips that fit other molecules, and that fit is how the protein does a job.\n\nHeat shakes the fold apart. You see this when clear egg white turns solid and white in a pan: the chains have unfolded and tangled together. Acid does the same to milk. A squeeze of lemon splits hot milk, and the clumps are pressed into paneer.",
    "examples": [
     "A very high fever is dangerous partly because some of the body's proteins begin to lose their shape when they get too hot.",
     "In sickle cell disease, one amino acid out of 146 in a chain of the oxygen-carrying protein is different. That one change can make red blood cells bend out of shape. Many people in India and Africa live with this condition.",
@@ -185,10 +209,11 @@
    "context": "This card explains that a protein's shape is what does the work, and shows what the child sees in the kitchen when the shape is lost."
   },
   {
-   "concept": "Proteins do most of the work in a cell: speeding reactions, carrying, building, moving, defending and signalling",
+   "term": "What proteins do",
+   "concept": "Proteins do most of the work in a cell.",
    "status": "defined",
    "definition": "Proteins are the working molecules of a cell. Different proteins act as enzymes, carriers, building material, movers, defenders and messengers.",
-   "description": "If you ask what is doing a job inside a living body, the answer is nearly always a protein. Enzymes are proteins that speed up reactions. Carrier proteins move things about. Haemoglobin, the red protein in your blood, carries oxygen from your lungs to your toes. Structural proteins give strength. Collagen holds your skin, bones and tendons together, and is the most plentiful protein in your body. Two proteins called actin and myosin slide past each other to shorten a muscle. That is how you lift a spoon. Antibodies are proteins that grip one particular germ and mark that germ for removal. Some hormones, such as insulin, are proteins that carry messages.",
+   "description": "Because shape gives a protein its job, proteins do very different jobs. If you ask what is doing a job inside a living body, the answer is nearly always a protein.\n\nEnzymes are proteins that speed up reactions. Carrier proteins move things about. Haemoglobin, the red protein in your blood, carries oxygen from your lungs to your toes.\n\nStructural proteins give strength. Collagen holds your skin, bones and tendons together, and is the most plentiful protein in your body. Two proteins called actin and myosin slide past each other to shorten a muscle. That is how you lift a spoon.\n\nAntibodies are proteins that grip one particular germ and mark that germ for removal. Some hormones, such as insulin, are proteins that carry messages.",
    "examples": [
     "A spider's web and a silkworm's cocoon are both made of protein spun from liquid into thread.",
     "In 1954 in Madras, now Chennai, G. N. Ramachandran and Gopinath Kartha proposed that collagen is three chains twisted together like a rope. Later work by others refined the model, and the three-chain rope is accepted.",
@@ -200,10 +225,11 @@
    "context": "This card lists the main kinds of work proteins do, so the child sees why cells make so many of them."
   },
   {
-   "concept": "Enzymes: each one fits one job and makes one reaction go thousands of times faster",
+   "term": "Enzymes",
+   "concept": "An enzyme fits one job and makes that reaction thousands of times faster.",
    "status": "defined",
    "definition": "An enzyme is a molecule made by a living cell that speeds up one particular reaction without being used up. Nearly all enzymes are proteins.",
-   "description": "Left alone in water at body temperature, starch would take years to break into sugars. With the enzyme amylase from saliva, the breaking starts within seconds. Each enzyme has a pocket shaped to hold one kind of molecule. The enzyme grips that molecule, bends the bonds a little, and the reaction happens. Then the enzyme lets go and takes the next one. Some enzyme molecules handle thousands of molecules every second. Because the fit is so exact, the enzyme that cuts starch does nothing to protein, and the enzyme that cuts protein does nothing to fat. A cell controls its chemistry by deciding which enzymes to make.",
+   "description": "One of those jobs deserves a closer look: speeding up reactions. Left alone in water at body temperature, starch would take years to break into sugars. With the enzyme amylase from saliva, the breaking starts within seconds.\n\nEach enzyme has a pocket shaped to hold one kind of molecule. The enzyme grips that molecule, bends the bonds a little, and the reaction happens. Then the enzyme lets go and takes the next one. Some enzyme molecules handle thousands of molecules every second.\n\nBecause the fit is so exact, the enzyme that cuts starch does nothing to protein, and the enzyme that cuts protein does nothing to fat. A cell controls its chemistry by deciding which enzymes to make.",
    "examples": [
     "Raw pineapple and raw papaya hold enzymes that cut proteins. Cooks use papaya paste to soften meat for this reason.",
     "Washing powders sold as 'bio' have enzymes that cut the proteins and fats in food stains.",
@@ -215,25 +241,40 @@
    "context": "This card looks closely at the proteins that control every reaction in a cell."
   },
   {
-   "concept": "Protein in food: your body needs nine amino acids from outside, and many kinds of plate supply them",
+   "term": "Essential amino acids",
+   "concept": "Your body must get nine amino acids from food.",
    "status": "defined",
    "definition": "An essential amino acid is one that a body cannot make and must get from food. Humans have nine essential amino acids. The body makes the other eleven from other molecules.",
-   "description": "Your body does not use food proteins as they are. Your gut cuts every protein into single amino acids. Your cells then join those amino acids in a new order to make human proteins. Eleven of the twenty kinds your cells can make for themselves. Nine must come from food. Milk, curd, paneer, eggs, fish, chicken, meat and soya each supply all nine in good balance. Dals, chana and rajma supply plenty of protein but are a little low in one of the nine. Rice, wheat and millets are a little low in a different one. Eaten together over a day, a grain and a pulse fill each other's gap. Families choose their food for many reasons, and all these kinds of plate can supply the nine.",
+   "description": "Proteins are built from amino acids, so where do yours come from? Your body does not use food proteins as they are. Your gut cuts every protein into single amino acids. Your cells then join those amino acids in a new order to make human proteins.\n\nOf the twenty kinds, your cells can make eleven for themselves. Nine must come from food. Milk, curd, paneer, eggs, fish, chicken, meat and soya each supply all nine in good balance.",
    "examples": [
-    "Idli and dosa batter joins rice with urad dal. Khichdi, rajma with rice, and sattu with roti make the same pairing in other parts of India.",
-    "A handful of roasted chana or groundnuts is mostly protein and fat, with some starch.",
     "A cow can live on grass because microbes in her stomach make all the amino acids, and she then digests the microbes."
    ],
    "perspectives": [],
    "one_view": "Which amino acids are essential for humans was established by feeding studies in the 1930s and 1940s and is agreed. How much protein a person needs each day depends on the person, and is covered in the lessons on diet.",
-   "art": "A plate of idli with sambar beside a plate with an egg and a piece of fish, and under both the same row of nine coloured beads all ticked.",
-   "context": "This card connects proteins to the dinner plate and states fairly that many kinds of food supply the needed amino acids."
+   "art": "A plate of food being cut into single amino acids, with nine of the twenty marked 'must come from food'.",
+   "context": "This card says which amino acids a body cannot make and which foods supply them."
   },
   {
-   "concept": "Your body is built from food that has been taken apart and put together again, and the rebuilding never stops",
+   "term": "A grain and a dal",
+   "concept": "A grain with a dal gives all nine.",
+   "status": "defined",
+   "definition": "A grain and a pulse eaten together over a day fill each other's gap in the nine essential amino acids.",
+   "description": "Many kinds of plate can give you all nine.\n\nDals, chana and rajma supply plenty of protein but are a little low in one of the nine. Rice, wheat and millets are a little low in a different one.\n\nEaten together over a day, a grain and a pulse fill each other's gap. That is why so many meals pair them.\n\nFamilies choose their food for many reasons, and all these kinds of plate can supply the nine.",
+   "examples": [
+    "Idli and dosa batter joins rice with urad dal. Khichdi, rajma with rice, and sattu with roti make the same pairing in other parts of India.",
+    "A handful of roasted chana or groundnuts is mostly protein and fat, with some starch."
+   ],
+   "perspectives": [],
+   "one_view": "Which amino acids are essential for humans was established by feeding studies in the 1930s and 1940s and is agreed. How much protein a person needs each day depends on the person, and is covered in the lessons on diet.",
+   "art": "A plate with rice on one side and dal on the other, each with one amino acid missing, together making a full set of nine.",
+   "context": "This card shows how everyday Indian meals fill each other's gaps."
+  },
+  {
+   "term": "Food becomes body",
+   "concept": "The body is rebuilt from food all the time, like a fountain.",
    "status": "defined",
    "definition": "Body tissues are continually broken down and rebuilt from molecules that arrive in food. Scientists call this turnover.",
-   "description": "It is easy to picture a body as a finished building that food only fuels, the way petrol runs a car. In the 1930s Rudolf Schoenheimer tested this picture in New York. He fed animals amino acids and fats made with slightly heavier atoms, which he could trace. He expected the marked molecules to be used for energy and leave. He found most of them built into the animals' muscles, liver and fat stores within days. Molecules that had been in the body before were leaving in their place. So a body is more like a fountain than a building. The shape stays, and what the shape is made of keeps changing.",
+   "description": "We have seen food cut into amino acids and joined again. Is the body then a finished building that food only fuels, the way petrol runs a car? In the 1930s Rudolf Schoenheimer tested this picture in New York.\n\nHe fed animals amino acids and fats made with slightly heavier atoms, which he could trace. He expected the marked molecules to be used for energy and leave.\n\nHe found most of them built into the animals' muscles, liver and fat stores within days. Molecules that had been in the body before were leaving in their place.\n\nSo a body is more like a fountain than a building. The shape stays, and what the shape is made of keeps changing.",
    "examples": [
     "The cells lining your gut are replaced every few days. Red blood cells last about four months.",
     "Most of the proteins in your liver are taken apart and replaced within days or weeks.",
@@ -257,26 +298,41 @@
    "context": "This card replaces the picture of the body as a fixed thing with the measured fact that its molecules are constantly exchanged with food."
   },
   {
-   "concept": "Nucleic acids carry the instructions: three letters of DNA or RNA stand for one amino acid",
+   "term": "DNA and RNA",
+   "concept": "DNA is a long line of four letters that remembers the order of amino acids.",
    "status": "defined",
-   "definition": "Nucleic acids are chains of units called nucleotides. DNA and RNA are the two kinds. The order of four kinds of nucleotide along the chain spells out the order of amino acids in each protein. The rule for reading it is called the genetic code.",
-   "description": "A protein's job depends on the order of the amino acids. Something must remember that order. DNA molecules do. Each DNA chain is written in four kinds of nucleotide, known by the letters A, T, G and C. A cell copies one stretch of DNA into RNA, a close relative that can leave the cell's centre. The cell then reads the RNA three letters at a time. Each group of three stands for one amino acid. Four letters taken three at a time give 64 groups, which is more than enough for twenty amino acids. So most amino acids have several spellings. In the 1960s, Marshall Nirenberg, Har Gobind Khorana and others worked out which group means which amino acid.",
+   "definition": "Nucleic acids are chains of units called nucleotides. DNA and RNA are the two kinds.",
+   "description": "A protein's job depends on the order of its amino acids. Something must remember that order. DNA molecules do.\n\nEach DNA chain is written in four kinds of nucleotide, known by the letters A, T, G and C. So DNA is a long line of four letters.\n\nA cell copies one stretch of DNA into RNA, a close relative that can leave the cell's centre. The RNA carries the message to where proteins are made.",
    "examples": [
-    "Khorana was born in a village in Punjab, in what was then British India. He made RNA chains with known repeating letters and saw which amino acids they produced. He shared the Nobel Prize in 1968.",
-    "In 1929, Karl Lohmann in Germany found ATP in muscle. At the same time, Cyrus Fiske and Yellapragada Subbarow found it in the United States. Subbarow was born in Bhimavaram, in today's Andhra Pradesh."
+    "The DNA in one human cell holds about six hundred crore pairs of letters, in two copies of the instructions. Stretched out, the chains would be about 2 metres long."
    ],
    "perspectives": [],
    "one_view": "The genetic code has been read in thousands of species and confirmed by building genes to order.",
-   "art": "A strip of letters in groups of three, each group joined by a line to one coloured bead, and the beads joined into a short chain that begins to fold.",
-   "context": "This card introduces the fourth family and adds what the DNA lessons leave out: the code that joins nucleic acids to proteins."
+   "art": "A strand of DNA with the letters A, T, G, C along it and an RNA copy leaving the cell's centre.",
+   "context": "This card says what nucleic acids are and how DNA is copied into RNA."
   },
   {
-   "concept": "One nucleotide, ATP, carries energy around every cell",
+   "term": "The genetic code",
+   "concept": "Three letters of DNA or RNA stand for one amino acid.",
+   "status": "defined",
+   "definition": "The order of four kinds of nucleotide along the chain spells out the order of amino acids in each protein. The rule for reading it is called the genetic code.",
+   "description": "Four letters must somehow stand for twenty amino acids. The cell reads the RNA three letters at a time. Each group of three stands for one amino acid.\n\nCount the groups. Four letters taken three at a time give 64 groups. That is more than enough for twenty amino acids, so most amino acids have several spellings.\n\nThat reading rule has a name, the genetic code. In the 1960s, Marshall Nirenberg, Har Gobind Khorana and others worked out which group means which amino acid.",
+   "examples": [
+    "Khorana was born in a village in Punjab, in what was then British India. He made RNA chains with known repeating letters and saw which amino acids they produced. He shared the Nobel Prize in 1968."
+   ],
+   "perspectives": [],
+   "one_view": "The genetic code has been read in thousands of species and confirmed by building genes to order.",
+   "art": "An RNA strand cut into groups of three letters, each group pointing to one amino acid bead.",
+   "context": "This card shows how three-letter groups become the order of amino acids."
+  },
+  {
+   "term": "ATP",
+   "concept": "ATP is the small change that carries energy around every cell.",
    "status": "defined",
    "definition": "ATP is a nucleotide with three phosphate groups in a row. Cells use ATP to carry energy from the reactions that give energy out to the reactions that need energy put in.",
-   "description": "Nucleotides are not only letters. One of the four RNA letters, with two extra phosphate groups added, is ATP. A phosphate group is a phosphorus atom surrounded by oxygen atoms. When a cell joins glucose with oxygen, the cell uses part of the energy to make ATP. ATP molecules then drift to wherever work is being done. There the last phosphate is passed on, and the reaction that needed a push can go. What is left is rebuilt into ATP and used again. So ATP works like small change in a market. Big notes of fuel are broken into coins that every stall accepts. A cell holds only a little ATP at any moment and remakes each molecule many times a day.",
+   "description": "Cells need energy as well as instructions. Nucleotides are not only letters. One of the four RNA letters, with two extra phosphate groups added, is ATP. A phosphate group is a phosphorus atom surrounded by oxygen atoms.\n\nWhen a cell joins glucose with oxygen, the cell uses part of the energy to make ATP. ATP molecules then drift to wherever work is being done. There the last phosphate is passed on, and the reaction that needed a push can go. What is left is rebuilt into ATP and used again.\n\nSo ATP works like small change in a market. Big notes of fuel are broken into coins that every stall accepts. A cell holds only a little ATP at any moment and remakes each molecule many times a day.",
    "examples": [
-    "The DNA in one human cell holds about six hundred crore pairs of letters, in two copies of the instructions. Stretched out, the chains would be about 2 metres long.",
+    "In 1929, Karl Lohmann in Germany found ATP in muscle. At the same time, Cyrus Fiske and Yellapragada Subbarow found it in the United States. Subbarow was born in Bhimavaram, in today's Andhra Pradesh.",
     "A firefly's light, a muscle's pull and the copying of DNA all run on ATP.",
     "Bacteria, mushrooms, mango trees and humans all use the same ATP."
    ],
@@ -286,10 +342,11 @@
    "context": "This card shows that the nucleotide family also supplies the energy carrier of all cells."
   },
   {
-   "concept": "The ribosome is where instructions become proteins, and is built from both RNA and protein",
+   "term": "The ribosome",
+   "concept": "The ribosome reads an RNA message and builds the protein.",
    "status": "defined",
    "definition": "A ribosome is a tiny machine found in every cell that reads an RNA message and joins amino acids in the order the message gives. Ribosomes are made of RNA and proteins together.",
-   "description": "An RNA copy of a gene is only a list. Something has to read the list and build the chain. That is the work of ribosomes. An RNA message threads through a ribosome like a tape. For each group of three letters, a small helper RNA brings the matching amino acid. The ribosome joins that amino acid to the growing chain and moves on three letters. A bacterium's ribosome adds about 15 to 20 amino acids every second. One cell can hold many thousands of ribosomes. In about 2000, scientists finally saw the ribosome atom by atom. They found a surprise: the part that joins the amino acids is made of RNA and not of protein.",
+   "description": "An RNA copy of a stretch of DNA, called a gene, is only a list. Something has to read the list and build the chain. That is the work of ribosomes.\n\nPicture a tape threading through a machine. An RNA message threads through a ribosome like a tape. For each group of three letters, a small helper RNA brings the matching amino acid. The ribosome joins it to the growing chain and moves on three letters.\n\nA bacterium's ribosome adds about 15 to 20 amino acids every second. One cell can hold many thousands of ribosomes.\n\nIn about 2000, scientists finally saw the ribosome atom by atom. They found a surprise: the part that joins the amino acids is made of RNA and not of protein.",
    "examples": [
     "Venkatraman Ramakrishnan was born in Chidambaram in Tamil Nadu. He shared the 2009 Nobel Prize in Chemistry with Ada Yonath of Israel and Thomas Steitz of the United States. They showed the structure of the ribosome.",
     "Ada Yonath began trying to make crystals of ribosomes around 1980, when many scientists thought this could not be done.",
@@ -301,10 +358,26 @@
    "context": "This card shows the place where nucleic acids and proteins meet, and credits the scientists who made its structure visible."
   },
   {
-   "concept": "The four families are often joined to one another, as in the sugars that mark your blood group",
+   "term": "Chains of units",
+   "concept": "Starch, proteins and DNA are all chains of small units.",
+   "status": "defined",
+   "definition": "A polymer is a long molecule made of many small units, called monomers, joined in a chain. Large carbohydrates, proteins and nucleic acids are polymers. Lipids are not long chains of repeating units.",
+   "description": "Look back over the lesson. Starch, proteins and DNA look very different, yet each is a chain.\n\nThink of a garland made by threading flowers one after another. Cells build their largest molecules the same way. Sugar units join to make starch. Amino acids join to make a protein. Nucleotides join to make DNA and RNA.\n\nEach time two units join, the cell removes one molecule of water from between them. To take a chain apart, the cell adds a water molecule back at each link.\n\nThat is what digestion is: adding water to food chains, link by link, until only the small units are left. The small units are small enough to pass from your gut into your blood.",
+   "examples": [
+    "One starch molecule can hold thousands of glucose units.",
+    "When a grain of dry rice is cooked, water enters and the starch swells. The cutting of the chains into single sugars happens later, in your mouth and gut."
+   ],
+   "perspectives": [],
+   "one_view": "That these molecules are chains of joined units was settled by chemists in the first half of the 1900s and is measured routinely.",
+   "art": "A jasmine garland beside three drawn chains: beads marked 'sugar', beads of twenty colours marked 'amino acid', and beads of four colours marked 'nucleotide', with a small water drop leaving each new link.",
+   "context": "This card gives the building plan shared by three of the four families, and explains digestion as taking chains apart with water."
+  },
+  {
+   "term": "Joined families",
+   "concept": "The four families are often joined, as in your blood group sugars.",
    "status": "defined",
    "definition": "A glycoprotein is a protein with sugar chains attached. A glycolipid is a lipid with sugar chains attached. Many molecules on the surface of cells are of these joined kinds.",
-   "description": "The four families are a way of sorting, and cells do not keep them apart. The outside of every cell in your body is covered in short sugar chains. Each chain is fixed to a protein or a lipid in the membrane. Other cells read these chains by touch, the way fingers read Braille. Your blood group is one such label. People with group A have one kind of sugar at the tip of a chain on their red blood cells. People with group B have a slightly different sugar there. People with group AB have both, and people with group O have neither of these two. A hospital checks these sugars before giving blood, because the body's defences react to an unfamiliar one.",
+   "description": "The four families are a way of sorting, and cells do not keep them apart. The outside of every cell in your body is covered in short sugar chains. Each chain is fixed to a protein or a lipid in the membrane. Other cells read these chains by touch, the way fingers read Braille.\n\nYour blood group is one such label. People with group A have one kind of sugar at the tip of a chain on their red blood cells. People with group B have a slightly different sugar there. People with group AB have both, and people with group O have neither of these two.\n\nA hospital checks these sugars before giving blood, because the body's defences react to an unfamiliar one.",
    "examples": [
     "Fats travel in your watery blood packed inside small parcels of protein and lipid, called lipoproteins.",
     "The slippery coat on a fish and the mucus in your nose are made of proteins carrying a great many sugar chains.",
@@ -316,10 +389,11 @@
    "context": "This card shows that the four families combine, and gives a familiar example in blood groups."
   },
   {
-   "concept": "Every living being uses the same four families and nearly the same code",
+   "term": "The same in all life",
+   "concept": "Every living being uses the same four families and nearly the same code.",
    "status": "defined",
    "definition": "All known living beings store instructions in nucleic acids. They build proteins from the same twenty amino acids, using nearly the same genetic code. Their cells are wrapped in lipid membranes.",
-   "description": "A tiger, a tamarind tree, a yeast cell and a bacterium in a hot spring look as different as things can. Their molecules are startlingly alike. All four store instructions in DNA with the same four letters. All read the instructions with ribosomes, using almost exactly the same code. All build proteins from the same twenty amino acids. All wrap their cells in lipid membranes and carry energy in ATP. A human gene placed in a bacterium is read correctly, and the bacterium makes the human protein. Most insulin used by people with diabetes is made this way. Biologists take this sameness as strong evidence that all life on Earth descends from the same ancestors, 350 crore years ago or earlier.",
+   "description": "Now step back and compare living beings. A tiger, a tamarind tree, a yeast cell and a bacterium in a hot spring look as different as things can. Their molecules are startlingly alike.\n\nAll four store instructions in DNA with the same four letters. All read the instructions with ribosomes, using almost exactly the same code. All build proteins from the same twenty amino acids. All wrap their cells in lipid membranes and carry energy in ATP.\n\nA human gene placed in a bacterium is read correctly, and the bacterium makes the human protein. Most insulin used by people with diabetes is made this way.\n\nBiologists take this sameness as strong evidence that all life on Earth descends from the same ancestors, 350 crore years ago or earlier.",
    "examples": [
     "A virus is built from the same families: nucleic acid inside a protein coat, sometimes with a lipid wrapping. A virus uses a cell's ribosomes to make their proteins.",
     "The protein that helps your cells copy DNA is recognisably similar to the one in a rice plant.",
@@ -339,10 +413,11 @@
    "context": "This card steps back to show that the four families and the code are shared by all known life."
   },
   {
-   "concept": "Life uses left-handed amino acids and right-handed sugars, and nobody knows why",
+   "term": "Left and right hands",
+   "concept": "Life uses left-handed amino acids and right-handed sugars.",
    "status": "idea",
    "definition": "",
-   "description": "Hold up your two hands. They have the same parts, yet a left glove will not fit a right hand. Many molecules are like this. They come in two forms that are mirror images of each other. Louis Pasteur discovered such mirror forms in 1848. When chemists make amino acids in a flask, they get the two forms in equal amounts. Living cells are different. Their proteins are built almost entirely from the form called left-handed, and their DNA and RNA use only right-handed sugars. A protein made of mixed forms could not fold properly, so using one form makes sense. But why this one and not its mirror image? That is not known.",
+   "description": "Some of the sameness goes deeper, down to the handedness of molecules. Hold up your two hands. They have the same parts, yet a left glove will not fit a right hand. Many molecules are like this. They come in two forms that are mirror images of each other. Louis Pasteur discovered such mirror forms in 1848.\n\nWhen chemists make amino acids in a flask, they get the two forms in equal amounts. Living cells are different. Their proteins are built almost entirely from the form called left-handed, and their DNA and RNA use only right-handed sugars.\n\nA protein made of mixed forms could not fold properly, so using one form makes sense. But why this one and not its mirror image? That is not known.",
    "examples": [
     "Some molecules smell different in their two mirror forms, because the smell sensors in a nose are themselves one-handed proteins.",
     "A few amino acids found inside meteorites show a small excess of the left-handed form."
@@ -361,10 +436,11 @@
    "context": "This card tells the child about a plain fact of life's molecules that science cannot yet explain."
   },
   {
-   "concept": "Which came first? Proteins need nucleic acids to be built, and nucleic acids need proteins to be copied",
+   "term": "Which came first?",
+   "concept": "Proteins and nucleic acids each need the other, so how did life begin?",
    "status": "debated",
    "definition": "",
-   "description": "In a cell today, DNA cannot be copied without enzymes, which are proteins. Proteins cannot be built without the instructions in DNA and RNA. Each needs the other. So how did either begin? In 1952 Stanley Miller, working with Harold Urey, passed sparks through a mixture of simple gases and water. Within days the water held several amino acids. Amino acids have since been found in meteorites and in samples brought back from asteroids. So the small units form by themselves, on Earth and in space. Joining them into chains that copy themselves is the hard part. No one has yet made that happen from simple beginnings. Scientists disagree about the most likely path.",
+   "description": "The same puzzle sits under all of this. In a cell today, DNA cannot be copied without enzymes, which are proteins. Proteins cannot be built without the instructions in DNA and RNA. Each needs the other. So how did either begin?\n\nIn 1952 Stanley Miller, working with Harold Urey, passed sparks through a mixture of simple gases and water. Within days the water held several amino acids. Amino acids have since been found in meteorites and in samples brought back from asteroids. So the small units form by themselves, on Earth and in space.\n\nJoining them into chains that copy themselves is the hard part. No one has yet made that happen from simple beginnings. Scientists disagree about the most likely path.",
    "examples": [
     "In the early 1980s Thomas Cech and Sidney Altman found RNA molecules that act as enzymes. Before that, most scientists assumed only proteins could.",
     "Japanese and American spacecraft brought samples from the asteroids Ryugu and Bennu to Earth. Reports say the samples hold amino acids and the letters used in DNA and RNA."
@@ -387,10 +463,11 @@
    "context": "This card presents a live scientific debate about how the molecules of life first got started."
   },
   {
-   "concept": "Are these molecules alive? Science has no agreed definition of life",
+   "term": "Are they alive?",
+   "concept": "Science has no agreed definition of life.",
    "status": "idea",
    "definition": "",
-   "description": "A dry enzyme in a bottle on a laboratory shelf does nothing. Add water and starch, and the enzyme cuts starch exactly as in a mouth. DNA in a tube sits unchanged for years. Put that DNA into a cell and a protein gets made. No single one of these molecules eats, grows or has young. Yet a cell is nothing but these molecules, with water and salts, working together. So where does life begin? Scientists use working definitions, such as the one NASA uses: life is a chemical system that keeps itself going and can evolve. Every definition offered so far lets in something odd or leaves out something that seems alive. Living and non-living is a line that people draw. The molecules on both sides of that line sense, fit and respond. What would you count?",
+   "description": "This is where the lesson began, with a living body made of molecules. A dry enzyme in a bottle on a laboratory shelf does nothing. Add water and starch, and the enzyme cuts starch exactly as in a mouth. DNA in a tube sits unchanged for years. Put that DNA into a cell and a protein gets made.\n\nNo single one of these molecules eats, grows or has young. Yet a cell is these molecules, with water and salts, working together. So where does life begin?\n\nScientists use working definitions. NASA's is that life is a chemical system that keeps itself going and can evolve. Every definition so far lets in something odd or leaves out something that seems alive.\n\nLiving and non-living is a line that people draw. The molecules on both sides of that line sense, fit and respond. What would you count?",
    "examples": [
     "A virus outside a cell is as still as a grain of salt. Inside a cell, the virus has copies made of themselves and evolves.",
     "A dried tardigrade or a dry seed can show no measurable activity for years and then carry on living when water returns."

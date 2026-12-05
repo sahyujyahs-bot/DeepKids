@@ -71,7 +71,7 @@
    "concept": "For about 10,000 years farmers have changed genes by choosing the parents.",
    "status": "defined",
    "definition": "Selective breeding means choosing which plants or animals become parents of the next generation, so that chosen traits become more common.",
-   "description": "Nature changes genes by itself, but slowly. People have steered the change for a very long time.\n\nAbout 9,000 years ago, farmers in southern Mexico grew a wild grass called teosinte. Its ear was shorter than a finger, with about ten hard seeds. By sowing seed from the best plants each year, they and their descendants turned it into maize. In Asia, farmers did the same with wild rice.\n\nNobody saw a gene. But choosing parents chooses genes, and this is called selective breeding.\n\nIndia's farmers, very many of them women who select and store the seed, bred many thousands of kinds of rice: for flood, drought, salty soil, fragrance and festivals. Dogs were bred from wolves, and Kangayam and Ongole cattle from wild cattle.",
+   "description": "Nature changes genes by itself, but slowly. People have steered the change for a very long time.\n\nAbout 9,000 years ago, farmers in southern Mexico grew a wild grass called teosinte. Its ear was shorter than a finger, with about ten hard seeds. By sowing seed from the best plants each year, they and their descendants turned it into maize. In Asia, farmers did the same with wild rice.\n\nNobody saw a gene. But choosing parents chooses genes, and this is called selective breeding.\n\nIndia's farmers bred many thousands of kinds of rice: for flood, drought, salty soil, fragrance and festivals. Very many of them were women, who select and store the seed. Dogs were bred from wolves, and Kangayam and Ongole cattle from wild cattle.",
    "examples": [
     "Wild bananas are full of hard seeds. The banana you eat is a seedless kind that farmers have grown from side shoots for thousands of years.",
     "Pokkali rice, grown in the salty backwaters of Kerala, was bred by farmers to stand salt water and to grow tall above the tide.",
@@ -134,7 +134,7 @@
    "concept": "Genetic engineering moves a chosen gene from one living being into another.",
    "status": "defined",
    "definition": "Genetic engineering means cutting a chosen gene out of one living being's DNA and joining it into another's, so that the second can make something new.",
-   "description": "Nature moves genes between species. In 1973 scientists learned to do it on purpose.\n\nBacteria defend themselves against viruses with proteins that cut DNA at exact spots. Scientists learned to use these proteins as tools. In 1973 Stanley Cohen and Herbert Boyer in California cut a gene from one kind of bacterium and joined it into a small ring of DNA in another. The second bacterium read the new gene as if the gene were their own. The next year they did the same with a gene from a frog.\n\nThis alarmed scientists themselves. In February 1975, about 140 of them met at Asilomar in California. They agreed on safety rules before going further, such as using weakened bacteria that cannot live outside a laboratory.",
+   "description": "Nature moves genes between species. In 1973 scientists learned to do it on purpose.\n\nBacteria defend themselves against viruses with proteins that cut DNA at exact spots. Scientists learned to use these proteins as tools. In 1973 Stanley Cohen and Herbert Boyer in California cut a gene from one bacterium. They joined it into a small ring of DNA in another. The second bacterium read the new gene as if the gene were their own. The next year they did the same with a gene from a frog.\n\nThis alarmed scientists themselves. In February 1975, about 140 of them met at Asilomar in California. They agreed on safety rules before going further, such as using weakened bacteria that cannot live outside a laboratory.",
    "examples": [
     "The first gene-altered plants, tobacco and petunia, were made in 1983 by several teams, including Mary-Dell Chilton's.",
     "Critics note that the Asilomar meeting was nearly all scientists. Farmers, patients and the public were not in the room."
@@ -172,7 +172,7 @@
    "concept": "A jellyfish protein that glows green can show us where a gene is working.",
    "status": "defined",
    "definition": "Green fluorescent protein, or GFP, is a protein from a jellyfish that glows green under blue or ultraviolet light. Its gene can be joined to another gene, so that the glow shows where and when that gene is used.",
-   "description": "Engineered cells can also make a protein that does not heal but glows. Its story shows how many people a discovery needs.\n\nIn 1962 the Japanese scientist Osamu Shimomura purified the glowing protein of a jellyfish. Over the years he and his family netted hundreds of thousands of jellyfish for the work. In 1992 Douglas Prasher found and copied its gene. His research money then ran out, so he gave samples of the gene to two other scientists and left the field.\n\nIn 1994 Martin Chalfie put the gene into a tiny worm, and chosen cells glowed green. Roger Tsien changed the protein to glow in other colours.\n\nIn 2008 Shimomura, Chalfie and Tsien shared a Nobel Prize. Prasher was then driving a courtesy bus for a car dealer. The winners thanked him and paid for him to attend the ceremony.",
+   "description": "Engineered cells can also make a protein that glows. Its story shows how many people a discovery needs.\n\nIn 1962 the Japanese scientist Osamu Shimomura purified the glowing protein of a jellyfish. Over the years he and his family netted hundreds of thousands of jellyfish. In 1992 Douglas Prasher found and copied its gene. His money then ran out, so he gave samples of the gene to two other scientists and left the field.\n\nIn 1994 Martin Chalfie put the gene into a tiny worm, and chosen cells glowed green. Roger Tsien changed the protein to glow in other colours.\n\nIn 2008 Shimomura, Chalfie and Tsien shared a Nobel Prize. Prasher was then driving a courtesy bus for a car dealer. The winners thanked him and paid for him to attend the ceremony.",
    "examples": [
     "Scientists join the GFP gene to a gene they are studying. Wherever the cell uses that gene, the cell lights up, so they can watch a nerve grow or a cancer cell move.",
     "No electricity is involved. The protein takes in blue light and gives out green light."
@@ -287,7 +287,7 @@
    "concept": "Gene-altered mustard and golden rice are still undecided or not grown at scale.",
    "status": "debated",
    "definition": "Gene-altered mustard and golden rice are two more food crops developed for South Asia and held back by public debate, court cases and government decisions.",
-   "description": "Brinjal was not the only food crop to stall. Two more show the same pattern.\n\nA gene-altered mustard made by Deepak Pental's team at Delhi University was cleared for release in 2022. In 2024 two Supreme Court judges disagreed about it and the case went to a larger bench, so its future is still undecided.\n\nGolden rice carries genes that make the grain produce the yellow substance our bodies turn into vitamin A. It was first made in 2000, and is still not grown at scale anywhere. A court in the Philippines, where it had been approved, ordered a stop to its commercial planting in 2024.",
+   "description": "Brinjal was not the only food crop to stall. Two more show the same pattern.\n\nA gene-altered mustard made by Deepak Pental's team at Delhi University was cleared for release in 2022. In 2024 two Supreme Court judges disagreed about it. The case went to a larger bench, so its future is still undecided.\n\nGolden rice carries genes that make the grain produce the yellow substance our bodies turn into vitamin A. It was first made in 2000, and is still not grown at scale anywhere. A court in the Philippines, where it had been approved, ordered a stop to its commercial planting in 2024.",
    "examples": [
     "Too little vitamin A harms the eyesight of very many children in poor regions. Critics of golden rice say that greens, papaya, eggs and vitamin drops already solve this where families can get them."
    ],
@@ -309,7 +309,7 @@
    "concept": "CRISPR is a bacterial defence that scientists turned into a tool for editing DNA.",
    "status": "defined",
    "definition": "CRISPR-Cas9 is a tool taken from bacteria. A protein called Cas9 carries a short guide and cuts DNA at the place whose letters match the guide.",
-   "description": "Genetic engineering was slow and clumsy. Then a tool arrived that made editing fast.\n\nBacteria keep short copies of the DNA of viruses that attacked them, and use the copies to find and cut the same virus later. The Spanish scientist Francisco Mojica worked out in the early 2000s that this was a defence.\n\nIn June 2012 Emmanuelle Charpentier and Jennifer Doudna, with Martin Jinek and Krzysztof Chylinski, showed that the cutting protein, Cas9, could be given any set of letters to look for. Cas9 would then cut exactly there in a test tube. In early 2013 Feng Zhang and George Church showed separately that it worked inside human and mouse cells.\n\nEditing a gene had taken months or years. Now it took days and cost little. Charpentier and Doudna won the Nobel Prize in Chemistry in 2020.",
+   "description": "Genetic engineering was slow and clumsy. Then a tool arrived that made editing fast.\n\nBacteria keep short copies of the DNA of viruses that attacked them. They use the copies to find and cut the same virus later. The Spanish scientist Francisco Mojica worked out in the early 2000s that this was a defence.\n\nIn June 2012 Emmanuelle Charpentier and Jennifer Doudna, with Martin Jinek and Krzysztof Chylinski, showed something new. The cutting protein, Cas9, could be given any set of letters to look for. It then cut exactly there in a test tube. In early 2013 Feng Zhang and George Church showed separately that it worked inside human and mouse cells.\n\nEditing a gene had taken months or years. Now it took days and cost little. Charpentier and Doudna won the Nobel Prize in Chemistry in 2020.",
    "examples": [
     "Virginijus Šikšnys in Lithuania reached the same result in 2012. A leading journal turned his paper away without review, and it was printed some months after Doudna and Charpentier's.",
     "Two American universities fought for years in court over who owns the patent for using CRISPR in plant and animal cells."
@@ -347,9 +347,9 @@
   },
   {
    "term": "Repair and off-target cuts",
-   "concept": "The cell repairs the cut, and the repair makes the change. Sometimes Cas9 cuts the wrong place.",
+   "concept": "The cell mends the cut, and the mending makes the change. Cas9 can also cut the wrong place.",
    "status": "defined",
-   "definition": "The cell repairs the cut that Cas9 makes, and the repair makes the change.",
+   "definition": "After a cut by Cas9, the cell repairs the DNA, and the repair makes the change.",
    "description": "Now Cas9 has found its place and cut. What happens next?\n\nThe cell hurries to rejoin the ends. The repair often drops or adds a letter, which switches the gene off. If scientists supply a new piece of DNA, the cell may copy that in.\n\nSometimes Cas9 cuts at a place that matches nearly but not fully. This is called an off-target cut, and it is the main technical risk of editing.",
    "examples": [
     "In 2016 David Liu's laboratory, with Alexis Komor, made a 'base editor' that changes a single letter without cutting through both strands of the DNA.",
@@ -392,7 +392,7 @@
    "concept": "The first CRISPR medicine treats sickle cell disease, but few can reach it.",
    "status": "defined",
    "definition": "In gene therapy by editing, a patient's own cells are changed so that they work properly. The change stays in that person's body and is not passed to their children.",
-   "description": "CRISPR also works on people. The first approved medicine treats sickle cell disease.\n\nIn this disease red blood cells bend into a curved shape, block small blood vessels and cause great pain. It is inherited. In India it is most common among Adivasi communities of central India and in parts of the Nilgiris.\n\nIn late 2023, Britain and then the United States approved the first CRISPR medicine. Doctors take blood-forming cells from the patient, edit one switch in their DNA, and return them. The edited cells make a form of haemoglobin that babies make before birth, which does not sickle. Victoria Gray of Mississippi was the first person treated in the trial, in 2019, and has spoken of living without the pain.\n\nThe treatment costs about 2.2 million dollars in the United States and needs weeks in a specialist hospital.",
+   "description": "CRISPR also works on people. The first approved medicine treats sickle cell disease.\n\nIn this disease red blood cells bend into a curved shape, block small blood vessels and cause great pain. In India it is most common among Adivasi communities of central India and in parts of the Nilgiris.\n\nIn late 2023, Britain and then the United States approved the first CRISPR medicine. Doctors take blood-forming cells from the patient, edit one switch in their DNA, and give them back. The edited cells make a form of haemoglobin that babies make before birth, which does not sickle. Victoria Gray of Mississippi was the first person treated in the trial, in 2019, and has spoken of living without pain.\n\nThe treatment costs about 2.2 million dollars in the United States and needs weeks in a specialist hospital.",
    "examples": [
     "In 2025 doctors in Philadelphia reported treating a baby known as KJ with an editor designed for his own rare mutation and made in about six months.",
     "Indian public laboratories, including a CSIR institute in Delhi, are working on lower-cost gene therapy for sickle cell disease.",
@@ -460,7 +460,7 @@
    "concept": "A gene drive is built so that nearly all the young inherit a change, not half.",
    "status": "debated",
    "definition": "A gene drive is a genetic change built so that nearly all of an animal's young inherit the change, in place of the usual half.",
-   "description": "Edits so far spread slowly, or not at all. A gene drive is built to spread fast.\n\nUsually a gene from one parent reaches about half the young. In 2003 Austin Burt in London proposed building genes that copy themselves onto the matching DNA from the other parent, so that nearly all the young inherit them. With CRISPR this became possible.\n\nIn 2014 Kevin Esvelt described how, and in the same paper he urged that no such animal be released without public discussion first.",
+   "description": "Edits so far spread slowly, or not at all. A gene drive is built to spread fast.\n\nUsually a gene from one parent reaches about half the young. In 2003 Austin Burt in London proposed building genes that copy themselves onto the matching DNA from the other parent. Then nearly all the young inherit them. With CRISPR this became possible.\n\nIn 2014 Kevin Esvelt described how. In the same paper he urged that no such animal be released without public discussion first.",
    "examples": [
     "A released drive would not stop at a village boundary or a national border. Mosquitoes fly, and so one country's decision becomes everyone's."
    ],
@@ -481,8 +481,8 @@
    "term": "Drives against malaria",
    "concept": "The main plan is a drive in the mosquito that carries malaria, and no drive has been released in the wild.",
    "status": "debated",
-   "definition": "A drive could spread through a wild population within some dozens of generations.",
-   "description": "Why would anyone want such a thing? The main target is the mosquito who carries malaria.\n\nMalaria kills about six lakh people a year, most of them African children. In 2018 Andrea Crisanti's team released a drive into cages of mosquitoes. Within seven to eleven generations the caged mosquitoes laid no eggs.\n\nA drive could spread through a wild population within some dozens of generations. As far as is publicly known, no gene drive has been released in the wild.",
+   "definition": "A gene drive could spread through a wild population within some dozens of generations.",
+   "description": "Why would anyone want such a thing? The main target is the mosquito who carries malaria.\n\nMalaria kills about six lakh people a year, most of them African children. In 2018 Andrea Crisanti's team released a drive into cages of mosquitoes. Within seven to eleven generations the caged mosquitoes laid no eggs.\n\nSuch a drive might reach a whole wild species in a few dozen generations. As far as is publicly known, no gene drive has been released in the wild.",
    "examples": [
     "Bats, fish, dragonflies and birds eat mosquitoes, and some flowers are pollinated by them. What happens to these beings if one mosquito species vanishes has been studied only a little."
    ],
@@ -508,7 +508,7 @@
    "concept": "Editing animals can spare them suffering, but an animal feels pain and fear.",
    "status": "debated",
    "definition": "Gene editing is being used to make farm animals resist disease or tolerate heat.",
-   "description": "Gene editing of animals raises a question that editing a plant raises less sharply, because an animal feels pain and fear in ways we recognise.\n\nSome edits may spare animals suffering. Cattle edited to be born without horns would not need their horn buds burned off. Pigs have been edited to resist a virus that kills piglets.\n\nMistakes happen too. In 2019, government scientists found that a well-known hornless bull also carried a stray piece of bacterial DNA that the company had not noticed.",
+   "description": "Editing an animal raises a question that editing a plant raises less sharply. An animal feels pain and fear in ways we recognise.\n\nSome edits may spare animals suffering. Cattle edited to be born without horns would not need their horn buds burned off. Pigs have been edited to resist a virus that kills piglets.\n\nMistakes happen too. In 2019, government scientists found that a well-known hornless bull also carried a stray piece of bacterial DNA. The company had not noticed it.",
    "examples": [
     "Some cattle carry a natural gene for a short, slick coat that keeps them cooler. Editors have copied that change into other breeds for hotter climates."
    ],
@@ -556,7 +556,7 @@
    "concept": "Patents let a company own a seed, but India's law lets farmers save and share seed.",
    "status": "debated",
    "definition": "Gene-altered seeds and gene-editing tools are covered by patents.",
-   "description": "Every card so far ends in one question: who has the power to decide? Start with who owns a seed.\n\nA farmer who saves seed owns the next crop. A patented seed must be bought each season, and the owner sets the price. India took an unusual path. Its Protection of Plant Varieties and Farmers' Rights Act of 2001 says farmers may save, sow, exchange and share seed of any variety, as long as they do not sell it under the brand.\n\nIn 2019 a soft-drink company sued potato farmers in Gujarat for growing its registered potato. After protests the company withdrew the cases, and in 2021 the plant-variety authority cancelled the company's registration. Courts later set that cancellation aside, and the Supreme Court has said that farmers who are sued can use the protection in the law.",
+   "description": "Every card so far ends in one question: who has the power to decide? Start with who owns a seed.\n\nA farmer who saves seed owns the next crop. A patented seed must be bought each season, and the owner sets the price. India took an unusual path. Its Protection of Plant Varieties and Farmers' Rights Act of 2001 says farmers may save, sow, exchange and share seed of any variety. They may not sell it under the brand.\n\nIn 2019 a soft-drink company sued potato farmers in Gujarat for growing its registered potato. After protests the company withdrew the cases, and in 2021 the plant-variety authority cancelled the company's registration. Courts later set that cancellation aside. The Supreme Court has said that farmers who are sued can use the protection in the law.",
    "examples": [
     "A gene that lets rice survive about two weeks under flood water was found in an old farmers' rice of Odisha. Breeders moved it into popular varieties by ordinary crossing, and lakhs of farmers now grow them."
    ],
