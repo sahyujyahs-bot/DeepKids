@@ -23,10 +23,25 @@
  ],
  "explanations": [
   {
-   "concept": "A musical note is a steady vibration, and its pitch is how many times it vibrates each second",
+   "term": "Vibration and noise",
+   "concept": "A steady shake makes a note. A messy shake makes noise.",
    "status": "defined",
-   "definition": "A note is a sound made by a steady, regular vibration. Its frequency is the number of vibrations in one second, measured in hertz. A higher frequency is heard as a higher pitch.",
-   "description": "A vibration is a quick movement to and fro. When a thing vibrates in a steady, regular way, we hear a note with a clear pitch. That means we can say how high or low it is. When it shakes in an irregular way, as a dropped steel plate does, we hear noise. The number of vibrations in each second is called the frequency. It is counted in hertz. A string that goes to and fro 240 times in a second has a frequency of 240 hertz. Make it vibrate faster and the pitch rises. People can hear from about 20 hertz up to about 20,000 hertz when they are young.",
+   "definition": "A note is a sound made by a steady, regular vibration.",
+   "description": "This lesson is about music, so we start with what makes a sound.\n\nTouch your throat while you hum. You can feel a quick shaking. A vibration is a quick movement to and fro, and every sound begins with one.\n\nWhen a thing shakes in a steady, regular way, we hear a note that sounds high or low, and we can sing it back.\n\nWhen it shakes in an irregular way, we hear noise. A steel plate dropped on the floor gives noise, and you cannot sing its sound back.",
+   "examples": [
+    "A plucked string shakes steadily and gives a note. A dropped steel plate shakes in an irregular way and gives noise."
+   ],
+   "perspectives": [],
+   "one_view": "That pitch follows frequency is measured and agreed.",
+   "art": "A plucked string drawn as a blur between two posts, beside a dropped steel plate with jagged lines around it.",
+   "context": "This card says what a note is and what noise is."
+  },
+  {
+   "term": "Frequency and pitch",
+   "concept": "Frequency counts the shakes in one second. More shakes make a higher note.",
+   "status": "defined",
+   "definition": "Its frequency is the number of vibrations in one second, measured in hertz. A higher frequency is heard as a higher pitch.",
+   "description": "Now that we know a note is a steady shake, we can count it.\n\nWatch a plucked string blur. It goes to and fro many times in one second. That count is the frequency. We measure it in hertz, so a string that goes to and fro 240 times in a second has a frequency of 240 hertz.\n\nFrequency decides how high or low a note sounds, and we call this the pitch. Make the string shake faster and the pitch rises.\n\nWe use these two words all through this lesson. Young people can hear from about 20 hertz up to about 20,000 hertz.",
    "examples": [
     "A grown woman's speaking voice vibrates roughly 200 times each second, a grown man's roughly 120 and a child's roughly 250 to 300.",
     "A mosquito's whine is the pitch of her wings, which beat several hundred times each second."
@@ -34,13 +49,14 @@
    "perspectives": [],
    "one_view": "That pitch follows frequency is measured and agreed.",
    "art": "A plucked string drawn as a blur between two posts, with a counter beside it reading 240 in one second.",
-   "context": "This card gives the two words, note and frequency, that every later card uses."
+   "context": "This card gives the two words, frequency and pitch, that every later card uses."
   },
   {
-   "concept": "A string gives a higher note when it is shorter, tighter or thinner",
+   "term": "Strings and pitch",
+   "concept": "A shorter, tighter or thinner string gives a higher note.",
    "status": "defined",
    "definition": "The frequency of a stretched string depends on three things: its length, how tightly it is pulled, and how heavy it is for its length. Half the length gives twice the frequency.",
-   "description": "A veena player has only a few strings and plays dozens of notes. She presses a string against a metal bar called a fret. Only the part between the fret and the bridge can vibrate now. A shorter string swings to and fro more quickly, so the note is higher. There are two more ways to change a string's note. Turn the peg to pull the string tighter, and the note rises. Use a thinner, lighter string, and the note rises. That is why the low strings of a veena or a guitar are thick and the high ones thin. In 1636 the French friar Marin Mersenne measured these three rules and gave them as exact sums.",
+   "description": "Now we can ask what changes a string's frequency.\n\nA veena player has only a few strings and plays dozens of notes. She presses a string against a metal bar called a fret. Only the part between the fret and the bridge can vibrate now. A shorter string swings to and fro more quickly, so the note is higher.\n\nTwo more things change the note. Pull the string tighter with the peg, and the note rises. Use a thinner, lighter string, and the note rises. That is why the low strings of a veena or a guitar are thick and the high ones thin.\n\nIn 1636 the French friar Marin Mersenne measured these three rules and gave them as exact sums.",
    "examples": [
     "A violinist has no frets. One finger slides to shorten the string by any amount, so every pitch in between can be played.",
     "To raise a string's note to double the frequency by tightening alone, you must pull four times as hard."
@@ -51,10 +67,11 @@
    "context": "This card says how a string instrument makes its different notes."
   },
   {
-   "concept": "In a flute or a nadaswaram the air inside vibrates, and a longer column gives a lower note",
+   "term": "Wind instruments",
+   "concept": "In a flute the air inside shakes. A shorter column of air gives a higher note.",
    "status": "defined",
    "definition": "In a wind instrument the vibrating thing is the column of air inside the tube. Opening a finger hole makes the column shorter and the note higher.",
-   "description": "A bamboo flute has no string. The player blows across a hole, and the air inside the tube starts to vibrate. The length of that column of air sets the note. With every finger hole closed, the column is the whole tube, and the note is the lowest. Lift the finger nearest the far end, and the column ends at that open hole. It is shorter, so the note is higher. Blow harder in the right way, and the same fingering jumps to a note twice the frequency. The pitch of a wind instrument also drifts. As the player's breath heats the air inside, sound travels faster in it, and every note rises a little.",
+   "description": "Strings are not the only way to make a note.\n\nA bamboo flute has no string. The player blows across a hole, and the air inside the tube starts to vibrate. The length of that column of air sets the note.\n\nWith every finger hole closed, the column is the whole tube, and the note is the lowest. Lift the finger nearest the far end, and the column ends at that open hole. It is shorter, so the note is higher.\n\nBlow harder in the right way, and the same fingering jumps to a note of twice the frequency. The player's breath also heats the air inside, where sound travels faster, so every note rises a little.",
    "examples": [
     "A long nadaswaram plays lower than a short one. Players choose the length to suit the singer or the hall.",
     "Blow across the mouth of an empty plastic bottle, then add water and blow again. Less air gives a higher hoot."
@@ -65,24 +82,11 @@
    "context": "This card says how a wind instrument makes its different notes."
   },
   {
-   "concept": "Most drums have no clear note, because their inner vibrations do not fit together",
-   "status": "defined",
-   "definition": "A stretched skin vibrates in many patterns at once. In a plain drum the frequencies of these patterns are not simple multiples of the lowest one. So the ear hears a thud more than a pitch.",
-   "description": "Tighten a drum skin and its sound rises. Use a bigger skin and its sound falls. So far a drum is like a string. But tap a plain drum, a tin or a table, and try to sing the note back. It is hard. A skin vibrates in several patterns at the same moment, and each pattern has its own frequency. In a plain round skin these frequencies come at awkward steps, such as 1.59 and 2.14 times the lowest. They do not blend into one clear pitch. A string behaves differently, as a later card shows. Some drum makers found a way round this, and that has its own card.",
-   "examples": [
-    "A ghatam, the clay pot from Manamadurai played in Carnatic concerts, gives a ringing tone because the pot's wall and the air inside both vibrate.",
-    "In a jalatarangam, a row of china bowls holds different amounts of water. A bowl with more water gives a lower note when tapped."
-   ],
-   "perspectives": [],
-   "one_view": "The vibration patterns of a round skin were worked out mathematically in the 1800s and are confirmed by experiment.",
-   "art": "A round drum skin seen from above with three different patterns of vibration drawn on three copies, each marked with its awkward number.",
-   "context": "This card says why a thud is not a note, which prepares for what makes a note clear."
-  },
-  {
-   "concept": "The octave: double the frequency, and the note sounds like the same note again, higher",
+   "term": "The octave",
+   "concept": "Double the frequency and you hear the same note again, higher.",
    "status": "defined",
    "definition": "Two notes are an octave apart when one has exactly twice the frequency of the other. In Indian music these are sa and upper sa.",
-   "description": "Pluck a string, then stop it exactly at its middle and pluck one half. The half vibrates twice as fast. The new note is clearly higher, yet it sounds like the same note come again. Musicians call this step an octave. In Indian music both notes are named sa. If the lower sa is 240 hertz, upper sa is 480 hertz. When a grown man, a woman and a child sing a song together, they usually sing an octave or two apart without noticing. Everyone feels they are singing the same tune. Many musical cultures treat notes an octave apart as partners.",
+   "description": "Back to the string. What happens when we halve it?\n\nPluck a string, then stop it exactly at its middle and pluck one half. The half vibrates twice as fast. The new note is clearly higher, yet it sounds like the same note come again. Musicians call this step an octave.\n\nIn Indian music the home note is called sa, and both notes are named sa. If the lower sa is 240 hertz, upper sa is 480 hertz.\n\nWhen a grown man, a woman and a child sing a song together, they usually sing an octave or two apart without noticing. Everyone feels they are singing the same tune. Many cultures treat notes an octave apart as partners.",
    "examples": [
     "Sa, ri, ga, ma, pa, dha, ni and then sa again: the eighth step lands on double the frequency.",
     "In a test in 2000, rhesus monkeys learnt a simple tune. They recognised it again when it was moved up by exactly one octave, and not when it was moved by other amounts."
@@ -101,12 +105,13 @@
    "context": "This card names the most basic step in music and the number behind it."
   },
   {
-   "concept": "Simple fractions of a string give sa, pa and ma, and three old cultures each found this",
+   "term": "Pa and ma",
+   "concept": "Two-thirds of a string gives pa. Three-quarters gives ma.",
    "status": "defined",
    "definition": "Two-thirds of a string gives a frequency one and a half times as high, which is pa. Three-quarters of the string gives ma. Notes whose frequencies stand in simple ratios, such as 2 to 3, blend smoothly.",
-   "description": "Stop a string so that two-thirds of it vibrates. The note is pa. Its frequency is one and a half times that of sa: 360 hertz if sa is 240. Three-quarters of the string gives ma, at 320 hertz. So the notes that sound most settled against sa sit at the simplest fractions. People found this in several places. In India, Bharata's Natya Shastra describes tuning two veenas against each other to show the small steps of the scale. It was written between about 200 BCE and 200 CE. In China, a book of about 239 BCE gives a rule for cutting pitch pipes by thirds. In Greece, followers of Pythagoras studied the same fractions on a single string.",
+   "description": "The half string gave the octave. Other simple fractions give other notes.\n\nStop a string so that two-thirds of it vibrates. The note is pa. Its frequency is one and a half times that of sa: 360 hertz if sa is 240. Three-quarters of the string gives ma, at 320 hertz.\n\nSo the notes that sound most settled against sa sit at the simplest fractions. Sa and pa stand in the ratio 2 to 3.\n\nThree old cultures found this. Bharata's Natya Shastra, written between about 200 BCE and 200 CE, describes tuning two veenas against each other. A Chinese book of about 239 BCE cuts pitch pipes by thirds. Followers of Pythagoras in Greece studied the same fractions on one string.",
    "examples": [
-    "A tambura is usually tuned pa, sa, sa and low sa, so the room is filled with the ratio 2 to 3 and the octave.",
+    "A tambura is the drone instrument of Indian music. It is usually tuned pa, sa, sa and low sa, so the room is filled with the ratio 2 to 3 and the octave.",
     "A popular old story says Pythagoras found the fractions by hearing blacksmiths' hammers of different weights. Hammers do not behave that way, and the story is false."
    ],
    "perspectives": [
@@ -127,10 +132,11 @@
    "context": "This card gives the fractions that the main investigation finds, and credits three traditions."
   },
   {
-   "concept": "One note holds many notes: a string vibrates as a whole and in parts at the same time",
+   "term": "Overtones",
+   "concept": "One string shakes as a whole and in parts, all at once. The parts give higher notes.",
    "status": "defined",
    "definition": "A vibrating string moves as a whole and also in halves, thirds, quarters and smaller parts, all at once. These give a ladder of frequencies at 2, 3, 4, 5 and higher whole-number times the lowest. The higher ones are called overtones or harmonics.",
-   "description": "A plucked string does something hard to believe. While the whole string swings, its two halves also swing, twice as fast. Its three thirds swing three times as fast. All of this happens together. So a string sounding sa at 240 hertz also gives out 480, 720 and 960 hertz, and higher ones. These higher notes are called overtones. The ear does not hear a crowd. It joins them into one note and gives it the pitch of the lowest. Now look at the numbers. 480 is upper sa. 720 is pa above that. So pa and upper sa are already present inside sa.",
+   "description": "So far one string gave one note at a time. Now we look closer.\n\nA plucked string does something hard to believe. While the whole string swings, its two halves also swing, twice as fast. Its three thirds swing three times as fast. All of this happens together.\n\nSo a string sounding sa at 240 hertz also gives out 480, 720 and 960 hertz, and higher ones. These higher notes are called overtones. The ear does not hear a crowd. It joins them into one note and gives it the pitch of the lowest.\n\nNow look at the numbers. 480 is upper sa. 720 is pa above that. So pa and upper sa are already present inside sa.",
    "examples": [
     "On a guitar or a veena, touch the string very lightly at its exact middle and pluck. The whole-string swing is stopped, and you hear the halves alone as a clear, bell-like upper sa.",
     "Marin Mersenne wrote in 1636 that he could hear several higher notes inside the note of one string. Joseph Sauveur explained them in 1701."
@@ -141,10 +147,11 @@
    "context": "This card holds the central idea of the lesson: a single note is a family of notes."
   },
   {
-   "concept": "A veena and a flute playing the same note differ in their mix of overtones",
+   "term": "Timbre",
+   "concept": "Two instruments on one note differ in their mix of overtones.",
    "status": "defined",
    "definition": "Timbre is the quality that lets us tell two sounds apart when they have the same pitch and the same loudness. It comes mainly from which overtones are strong, and from how the sound starts and fades.",
-   "description": "A veena and a bamboo flute can both play sa at 240 hertz. You can tell them apart at once. The difference is called timbre, also known as tone colour. The flute's sound is nearly all the lowest vibration, with weak overtones. It sounds smooth and plain. The veena's sound has many strong overtones, so it sounds bright and rich. The nadaswaram has even more, and can fill a temple street. The first split second matters too. A plucked string starts suddenly and fades. A blown note swells and can be held. If a recording is cut so that the starts are removed, even musicians find it hard to name the instrument.",
+   "description": "Overtones let us answer a puzzle: why do two instruments sound different on the same note?\n\nA veena and a bamboo flute can both play sa at 240 hertz. You can tell them apart at once. The difference is called timbre, also known as tone colour.\n\nThe flute's sound is nearly all the lowest vibration, with weak overtones, so it sounds smooth and plain. The veena has many strong overtones, so it sounds bright and rich. The nadaswaram has even more, and can fill a temple street.\n\nThe first split second matters too. A plucked string starts suddenly and fades. A blown note swells and can be held. Cut the starts out of a recording, and even musicians find it hard to name the instrument.",
    "examples": [
     "You know a friend's voice on the phone within one word. You are recognising their mix of overtones.",
     "Many free phone apps draw the frequencies in a sound. A whistle shows nearly one line. A sung 'aa' shows a ladder of lines."
@@ -155,10 +162,27 @@
    "context": "This card answers the question the lesson began with: why two instruments sound different on one note."
   },
   {
-   "concept": "Your mouth shapes one note into 'aa', 'oo' and 'mm' by choosing which overtones get through",
+   "term": "Resonance",
+   "concept": "A thing shakes strongly when pushed at its own favourite frequency.",
+   "status": "defined",
+   "definition": "Every springy thing has frequencies at which it vibrates most easily. Resonance is the strong vibration that builds up when a thing is pushed at one of these frequencies.",
+   "description": "Now a new question: how does a quiet string make a loud sound?\n\nA string, a bottle of air, a steel tumbler and a room each have favourite frequencies. Push a thing again and again at its favourite frequency, and each small push adds to the last. The vibration grows large. This is resonance.\n\nTry it. Sing a steady note close to a veena or a guitar and then stop. One or two strings are humming, though nobody touched them. Your voice pushed every string, and only the strings sharing a frequency with your voice built up a swing.\n\nInstruments use this too. A string alone moves very little air. The wooden body takes up its vibration and moves much more air, so the note is loud.",
+   "examples": [
+    "A sitar and a sarangi have extra strings that are never plucked. They ring by resonance when the main strings play their notes.",
+    "Singing in a small tiled bathroom sounds full, because some notes match the room's favourite frequencies and build up.",
+    "A veena from Thanjavur is carved from jackfruit wood, chosen by makers for how it rings."
+   ],
+   "perspectives": [],
+   "one_view": "Resonance is measured and used in the design of every instrument and hall.",
+   "art": "A child singing towards a veena on a mat, with one of the veena's strings shown blurred and the others still.",
+   "context": "This card explains resonance with instruments, ready for resonance in the body."
+  },
+  {
+   "term": "Vowels and the voice",
+   "concept": "Your mouth picks which overtones come through. That makes 'aa', 'oo' and 'mm'.",
    "status": "defined",
    "definition": "The voice box makes a buzz rich in overtones. The throat, mouth and nose strengthen some overtones and weaken others. Each vowel is a different pattern of strengthened overtones.",
-   "description": "Two small folds in your voice box vibrate when you sing. They make a buzz with a long ladder of overtones. That buzz then passes through your throat and mouth. Open your mouth wide for 'aa', and the space strengthens overtones in the range of 700 to 900 hertz. Round your lips for 'oo', and the strong region drops to near 300 hertz. Close your lips for 'mm', and the sound must leave through the nose, which lets mostly the low part through. The note from your throat did not change. The sacred syllable Om is often sounded as A, U, M. Sung on one note, it moves from the most open mouth shape to the closed one.",
+   "description": "Your own body is an instrument that resonates.\n\nTwo small folds in your voice box vibrate when you sing. They make a buzz with a long ladder of overtones. That buzz passes through your throat and mouth, whose shape decides which overtones come through loud.\n\nOpen your mouth wide for 'aa', and the space strengthens overtones in the range of 700 to 900 hertz. Round your lips for 'oo', and the strong region drops to near 300 hertz. Close your lips for 'mm', and the sound must leave through the nose, which lets mostly the low part through.\n\nThe note from your throat did not change. The sacred syllable Om is often sounded as A, U, M. Sung on one note, it moves from the most open mouth shape to the closed one.",
    "examples": [
     "Throat singers of Tuva and Mongolia shape the mouth so finely that one overtone rings out as a separate whistle above the low note.",
     "A baby's babbling moves through 'aa', 'oo' and 'mm' sounds early, because these need only the jaw and lips."
@@ -177,25 +201,11 @@
    "context": "This card applies overtones to the voice, and explains the sound of A, U, M."
   },
   {
-   "concept": "Resonance: a thing answers strongly when it meets its own frequency",
-   "status": "defined",
-   "definition": "Every springy thing has frequencies at which it vibrates most easily. Resonance is the strong vibration that builds up when a thing is pushed at one of these frequencies.",
-   "description": "A string, a bottle of air, a steel tumbler and a room each have favourite frequencies. Push a thing again and again at its favourite frequency, and each small push adds to the last. The vibration grows large. This is resonance. Sing a steady note close to a veena or a guitar and then stop. One or two strings are humming, though nobody touched them. Your voice pushed every string, and only the strings that share a frequency with your voice built up a swing. The hollow body of an instrument uses resonance too. A string alone moves very little air. The wooden body takes up the string's vibration and moves much more air, so the note is loud.",
-   "examples": [
-    "A sitar and a sarangi have extra strings that are never plucked. They ring by resonance when the main strings play their notes.",
-    "Singing in a small tiled bathroom sounds full, because some notes match the room's favourite frequencies and build up.",
-    "A veena from Thanjavur is carved from jackfruit wood, chosen by makers for how it rings."
-   ],
-   "perspectives": [],
-   "one_view": "Resonance is measured and used in the design of every instrument and hall.",
-   "art": "A child singing towards a veena on a mat, with one of the veena's strings shown blurred and the others still.",
-   "context": "This card explains resonance with instruments, ready for resonance in the body."
-  },
-  {
-   "concept": "Om and humming: what has been measured, and what is only claimed",
+   "term": "Om and humming",
+   "concept": "Humming shakes your chest and slows your breath. Bigger claims are not proved.",
    "status": "debated",
    "definition": "Chanting and humming make the chest, throat and face vibrate, and slow the breathing. These effects are measured. No test has shown that one syllable has effects that other slow sounds do not.",
-   "description": "Hum 'mmm' with a hand on your chest and a finger on the side of your nose. You can feel both vibrating. The air spaces in your chest, mouth and nose resonate with your voice. A long chant also does something to breathing. To hold a long sound you must breathe out slowly. In a study in 2001, people reciting a mantra or a rosary prayer slowed to about six breaths a minute. Their heartbeat also became steadier in rhythm. Humming also raises a gas called nitric oxide in the nose. These are real, measured effects. They come from slow breathing and vibration, and they have been found for many kinds of chant and song.",
+   "description": "Now that we know the body resonates, we can look at Om with a calm eye.\n\nHum 'mmm' with a hand on your chest and a finger on the side of your nose. You can feel both vibrating, because the air spaces in your chest, mouth and nose resonate with your voice.\n\nA long chant also changes breathing. To hold a long sound you must breathe out slowly. In a study in 2001, people reciting a mantra or a rosary prayer slowed to about six breaths a minute. Their heartbeat also became steadier in rhythm. Humming also raises a gas called nitric oxide in the nose.\n\nThese are real, measured effects. They come from slow breathing and vibration, and they have been found for many kinds of chant and song.",
    "examples": [
     "A widely shared message says that NASA recorded the Sun chanting Om. This is not true. The Sun's vibrations are far too slow to hear, and scientists speed them up many thousands of times to make a hum.",
     "Your own voice sounds deeper to you than on a recording, because part of it reaches your ears through the bones of your head."
@@ -218,24 +228,11 @@
    "context": "This card looks at Om and resonance calmly, keeping what is measured apart from what is taught and what is merely claimed."
   },
   {
-   "concept": "Sruti: in Indian music, sa is wherever the singer places it",
-   "status": "defined",
-   "definition": "In Indian classical music, the base note sa has no fixed frequency. Each performer chooses a sa, called the sruti or base pitch, and a drone holds it. Every other note is a relation to that sa.",
-   "description": "Ask a pianist for the note A, and you get 440 hertz. Western musicians agreed on that number at a meeting in 1939. Ask a Carnatic singer for sa, and she will ask which sruti you want. Her sa may be 208 hertz. A man's may be 139. A flute's may be 330. Sa is the home note, and it is placed where the voice or instrument is most at ease. A tambura or a small sruti box then sounds sa and pa without a break, and every other note is tuned by ear against that drone. So in this music a note's name tells you a ratio. It does not tell you a frequency.",
-   "examples": [
-    "The word sruti is used in two ways. It names the base pitch a performer chooses, and it names the smallest step of pitch that the ear can tell.",
-    "When a singer has a cold she may lower her sruti for the day, and every note moves down with it."
-   ],
-   "perspectives": [],
-   "one_view": "This is how the music is practised, and musicians agree on it.",
-   "art": "Three singers of different ages each with a tambura, and three different numbers in hertz written above the word 'sa'.",
-   "context": "This card explains a real difference between Indian and Western music using frequency."
-  },
-  {
-   "concept": "The tambura's buzz comes from a thread under the string, as C. V. Raman showed",
+   "term": "The tambura's buzz",
+   "concept": "A thread under a tambura string makes it buzz with overtones.",
    "status": "defined",
    "definition": "A tambura string rests on a wide, gently curved bridge with a thread placed under it. The string grazes the bridge as it vibrates, and this throws energy into a long ladder of overtones.",
-   "description": "A tambura has four strings and plays no tune. Yet its sound seems to shimmer with many notes. The secret is in the bridge. It is wide and slightly curved, and the player slides a small cotton or silk thread between the string and the bridge. At the right spot, the string grazes the bridge with every swing. Each graze sends a fresh burst of high overtones through the string. Musicians call this buzzing richness jivari. In 1921 the physicist C. V. Raman, then in Kolkata, studied the tambura and the veena. He showed that their curved bridges make overtones that a plain string on a sharp bridge cannot have.",
+   "description": "Overtones are not only found by accident. Some instruments make them on purpose.\n\nA tambura has four strings and plays no tune, yet its sound seems to shimmer with many notes. The secret is in the bridge, which is wide and slightly curved. The player slides a small cotton or silk thread between the string and the bridge.\n\nAt the right spot, the string grazes the bridge with every swing. Each graze sends a fresh burst of high overtones through the string. Musicians call this buzzing richness jivari.\n\nIn 1921 the physicist C. V. Raman, then in Kolkata, studied the tambura and the veena. He showed that their curved bridges make overtones that a plain string on a sharp bridge cannot have.",
    "examples": [
     "Move the thread a few millimetres and the tambura's sound goes dull. Players adjust it by ear before every concert.",
     "The sitar and the Saraswati veena also have wide bridges, which give them their bright, lasting tone."
@@ -246,10 +243,41 @@
    "context": "This card shows overtones being made on purpose, in an instrument most Indian children have heard."
   },
   {
-   "concept": "The black patch on a mridangam makes the drum sing a clear note",
+   "term": "Sruti: where sa sits",
+   "concept": "In Indian music, sa is wherever the singer chooses it.",
+   "status": "defined",
+   "definition": "In Indian classical music, the base note sa has no fixed frequency. Each performer chooses a sa, called the sruti or base pitch, and a drone holds it. Every other note is a relation to that sa.",
+   "description": "The tambura holds a note steady. Which note, and how high?\n\nAsk a pianist for the note A, and you get 440 hertz. Western musicians agreed on that number at a meeting in 1939. Ask a Carnatic singer for sa, and she will ask which sruti you want.\n\nHer sa may be 208 hertz. A man's may be 139. A flute's may be 330. Sa is the home note, placed where the voice or instrument is most at ease.\n\nA tambura or a small sruti box then sounds sa and pa without a break, and every other note is tuned by ear against that drone. So in this music a note's name tells you a ratio. It does not tell you a frequency.",
+   "examples": [
+    "The word sruti is used in two ways. It names the base pitch a performer chooses, and it names the smallest step of pitch that the ear can tell.",
+    "When a singer has a cold she may lower her sruti for the day, and every note moves down with it."
+   ],
+   "perspectives": [],
+   "one_view": "This is how the music is practised, and musicians agree on it.",
+   "art": "Three singers of different ages each with a tambura, and three different numbers in hertz written above the word 'sa'.",
+   "context": "This card explains a real difference between Indian and Western music using frequency."
+  },
+  {
+   "term": "Why most drums thud",
+   "concept": "A plain drum shakes in patterns that do not fit, so we hear a thud.",
+   "status": "defined",
+   "definition": "A stretched skin vibrates in many patterns at once. In a plain drum the frequencies of these patterns are not simple multiples of the lowest one. So the ear hears a thud more than a pitch.",
+   "description": "We have used strings and air. What about a drum?\n\nTighten a drum skin and its sound rises. Use a bigger skin and its sound falls. So far a drum is like a string.\n\nBut tap a plain drum, a tin or a table, and try to sing the note back. It is hard. A skin vibrates in several patterns at the same moment, each with its own frequency. In a plain round skin these come at awkward steps, such as 1.59 and 2.14 times the lowest.\n\nA string's overtones come at 2, 3, 4 and 5 times the lowest, and blend into one pitch. The drum's do not, so we hear a thud. Some drum makers found a way round this, and the next card shows it.",
+   "examples": [
+    "A ghatam, the clay pot from Manamadurai played in Carnatic concerts, gives a ringing tone because the pot's wall and the air inside both vibrate.",
+    "In a jalatarangam, a row of china bowls holds different amounts of water. A bowl with more water gives a lower note when tapped."
+   ],
+   "perspectives": [],
+   "one_view": "The vibration patterns of a round skin were worked out mathematically in the 1800s and are confirmed by experiment.",
+   "art": "A round drum skin seen from above with three different patterns of vibration drawn on three copies, each marked with its awkward number.",
+   "context": "This card says why a thud is not a note, which prepares for what makes a note clear."
+  },
+  {
+   "term": "The mridangam's black patch",
+   "concept": "A black patch of paste makes the drum sing a clear note.",
    "status": "defined",
    "definition": "The mridangam and the tabla have a patch of dense paste at the centre of the skin. The extra weight shifts the skin's vibration patterns so that their frequencies become simple multiples, as on a string.",
-   "description": "Most drums give a thud, because their vibration patterns do not fit together. The mridangam is different. On its right-hand skin is a black circle. It is built up in thin layers from a paste of cooked rice and a fine black powder of ground stone or iron ore. The patch loads the middle of the skin with weight. That shifts the skin's vibration patterns until their frequencies stand close to 1, 2, 3, 4 and 5 times the lowest. So the drum sounds a real note, and the player tunes it to the singer's sa. C. V. Raman measured this in 1920 and again in 1934. The method itself is far older. Generations of makers arrived at it by hand and ear.",
+   "description": "Now the answer to the thud.\n\nThe mridangam is a drum that gives a real note. On its right-hand skin is a black circle. It is built up in thin layers from a paste of cooked rice and a fine black powder of ground stone or iron ore. The patch loads the middle of the skin with weight.\n\nThat shifts the skin's vibration patterns until their frequencies stand close to 1, 2, 3, 4 and 5 times the lowest, as on a string. So the drum sounds a real note, and the player tunes it to the singer's sa.\n\nC. V. Raman measured this in 1920 and again in 1934. The method itself is far older. Generations of makers arrived at it by hand and ear.",
    "examples": [
     "Many of the families who make mridangams in Tamil Nadu are Dalit Christians. For a long time, concert notes named the player and never the maker. T. M. Krishna's book of 2020 tells the makers' history.",
     "The tabla's patch is made in a similar way and has the same effect."
@@ -260,10 +288,11 @@
    "context": "This card credits the drum makers who solved, by craft, the problem the earlier drum card described."
   },
   {
-   "concept": "Two notes that are nearly the same make a slow wobble called beats",
+   "term": "Beats",
+   "concept": "Two nearly equal notes make a slow wobble. Its speed is the gap between them.",
    "status": "defined",
    "definition": "When two notes of slightly different frequency sound together, the loudness rises and falls. The number of these beats each second is the difference between the two frequencies.",
-   "description": "Play a note of 240 hertz and another of 243 hertz together. You do not hear two notes. You hear one note that swells and fades three times every second: wah, wah, wah. These swells are called beats. They happen because the two vibrations slip in and out of step. When they push together, the sound is loud. When one pushes while the other pulls, the sound is soft. The number of beats each second is the difference: 243 minus 240 is 3. Musicians tune by this. As two strings are brought closer in pitch, the beats slow down. When the beats stop, the strings match.",
+   "description": "Players tune by ear against a drone. How do they hear a tiny mismatch?\n\nPlay a note of 240 hertz and another of 243 hertz together. You do not hear two notes. You hear one note that swells and fades three times every second: wah, wah, wah. These swells are called beats.\n\nThey happen because the two vibrations slip in and out of step. When they push together, the sound is loud. When one pushes while the other pulls, the sound is soft.\n\nThe number of beats each second is the difference: 243 minus 240 is 3. As two strings are brought closer in pitch, the beats slow down. When the beats stop, the strings match.",
    "examples": [
     "A violinist tuning to the tambura listens for the wobble to slow and vanish.",
     "Two notes 20 to 40 hertz apart beat too fast to count, and the sound turns rough. Helmholtz argued that this roughness is what we call a clash."
@@ -274,10 +303,11 @@
    "context": "This card explains how musicians hear a tiny difference in frequency, which the tuning cards need."
   },
   {
-   "concept": "The fractions do not fit together, so every way of tuning gives something up",
+   "term": "The tuning gap",
+   "concept": "Exact fractions never close up, so every tuning gives something up.",
    "status": "debated",
    "definition": "Building a scale from exact simple ratios never closes neatly. Twelve steps of 2 to 3 overshoot seven octaves by about one part in 74. Equal temperament spreads this error evenly. Just intonation keeps chosen ratios exact.",
-   "description": "Go up from sa by the ratio 2 to 3, again and again, twelve times. You pass through twelve different notes and arrive very near a sa. But not exactly on it. One and a half multiplied by itself twelve times is close to 129.7. Seven octaves is 2 multiplied by itself seven times, which is 128. The two do not match, and no trick can make them. Every tuning must hide the gap somewhere. In 1584 the Ming prince Zhu Zaiyu worked out twelve exactly equal steps, each a little impure. Pianos, guitars and harmoniums use that. A singer with a tambura keeps pa at the exact 2 to 3.",
+   "description": "Fractions give lovely notes. But do they all fit together?\n\nGo up from sa by the ratio 2 to 3, again and again, twelve times. You pass through twelve different notes and arrive very near a sa, but not exactly on it. One and a half multiplied by itself twelve times is close to 129.7. Seven octaves is 2 multiplied by itself seven times, which is 128.\n\nThe two do not match, and no trick can make them. Every tuning must hide the gap somewhere.\n\nIn 1584 the Ming prince Zhu Zaiyu worked out twelve exactly equal steps, each a little impure. Pianos, guitars and harmoniums use that. A singer with a tambura keeps pa at the exact 2 to 3.",
    "examples": [
     "With sa at 240 hertz, the exact pa is 360 hertz. On a harmonium it is close to 359.6. The exact ga used in many ragas is 300. On a harmonium it is close to 302.4.",
     "All India Radio kept the harmonium out of its classical broadcasts from 1940 for about thirty years. One reason was that its fixed, equal steps cannot glide or match the drone exactly."
@@ -300,10 +330,11 @@
    "context": "This card shows a real mathematical gap inside music and the argument over how to live with it."
   },
   {
-   "concept": "The 22 srutis: exact fractions, or flexible regions of pitch?",
+   "term": "The 22 srutis",
+   "concept": "Old texts name 22 srutis in an octave. Were they exact pitches or zones?",
    "status": "debated",
    "definition": "Old Indian texts divide the octave into 22 srutis. Scholars and musicians disagree on whether these were 22 exact pitches or 22 small regions within which a note may move.",
-   "description": "A harmonium has 12 notes in an octave. The Natya Shastra, and the Sangita Ratnakara of Sarngadeva in the 13th century CE, speak of 22 srutis. What were they? One group of scholars assigns each sruti an exact fraction, such as 16 to 15 or 10 to 9. Another group points to what performers do. In 1963 Nazir Jairazbhoy and A. W. Stone measured recordings of great Hindustani musicians. They found that the same note was sung at slightly different pitches by different artists, and by one artist at different moments. On that reading, a sruti is a small zone in which a note lives and moves.",
+   "description": "The gap leaves a question about India's own scale: how many steps does an octave hold?\n\nA harmonium has 12 notes in an octave. The Natya Shastra, and the Sangita Ratnakara of Sarngadeva in the 13th century CE, speak of 22 srutis. What were they?\n\nOne group of scholars assigns each sruti an exact fraction, such as 16 to 15 or 10 to 9. Another group points to what performers do.\n\nIn 1963 Nazir Jairazbhoy and A. W. Stone measured recordings of great Hindustani musicians. They found that the same note was sung at slightly different pitches by different artists, and by one artist at different moments. On that reading, a sruti is a small zone in which a note lives and moves.",
    "examples": [
     "In Carnatic music a note is often played with gamaka, a controlled swing of pitch. The ga of one raga may swing over a range that touches two harmonium keys.",
     "In the 17th century, Venkatamakhin arranged the scales of Carnatic music into 72 parent scales, called the melakarta scheme, using 12 note positions."
@@ -322,10 +353,11 @@
    "context": "This card presents an open scholarly argument about India's own theory of pitch."
   },
   {
-   "concept": "A raga is a way of moving through notes, and claims about its powers need care",
+   "term": "What a raga is",
+   "concept": "A raga is a way of moving through notes. Claims about its powers need care.",
    "status": "debated",
    "definition": "A raga is a set of notes together with rules for how to move among them. The rules say which phrases to use, which swings of pitch to make, and which notes to dwell on. Two ragas can share the same notes and sound quite different.",
-   "description": "A scale is a list of notes. A raga is more than that. It has its own typical phrases, notes to rest on, notes to touch lightly, and gamakas. Tradition also links ragas with moods, with hours of the day and with seasons. Stories tell of a raga that brought rain and another that lit lamps. These are stories, and no test has shown music doing such things. What has been measured is gentler. Music that a person likes can slow the breath, ease worry and lift mood. This holds for a lullaby, a film song or a raga. Nobody has shown that a particular raga cures a particular illness.",
+   "description": "Notes and tuning are the bones of the music. A raga is how the notes are used.\n\nA scale is a list of notes. A raga is more than that. It has its own typical phrases, notes to rest on, notes to touch lightly, and gamakas, which are controlled swings of pitch.\n\nTradition also links ragas with moods, with hours of the day and with seasons. Stories tell of a raga that brought rain and another that lit lamps. These are stories, and no test has shown music doing such things.\n\nWhat has been measured is gentler. Music that a person likes can slow the breath, ease worry and lift mood. This holds for a lullaby, a film song or a raga. Nobody has shown that a particular raga cures a particular illness.",
    "examples": [
     "In a study of 1999, Canadian listeners who had never heard Hindustani music were played ragas. They could often tell which performances were meant to be joyful and which sad.",
     "The same listeners did less well with the mood of peace, which suggests that some of a raga's meaning must be learnt."
@@ -348,10 +380,11 @@
    "context": "This card says what a raga is, and separates tradition, measured effects and unsupported claims."
   },
   {
-   "concept": "Do sweet-sounding note pairs come from nature or from habit?",
+   "term": "Sweet note pairs",
+   "concept": "Do some note pairs sound sweet because of nature or because of habit?",
    "status": "debated",
    "definition": "Consonance is the name for note pairs that sound smooth or pleasant together. Scientists disagree on how much of this comes from the physics of overtones and how much is learnt.",
-   "description": "Sa with pa sounds settled to most people who grew up with Indian or Western music. Two notes right next to each other sound tense. Is that built into ears, or learnt? Helmholtz argued for physics. When two notes are in a simple ratio, their overtones fall on the same frequencies and make no rough beats. In 2016 Josh McDermott and his team tested this with the Tsimane' people. They live in the Amazon forest of Bolivia and had heard very little outside music. The Tsimane' could hear roughness. But they rated the 'smooth' and the 'tense' pairs as equally pleasant. City dwellers in Bolivia and the United States did not.",
+   "description": "Back to the simple ratios: why do they sound so settled?\n\nSa with pa sounds settled to most people who grew up with Indian or Western music. Two notes right next to each other sound tense. Is that built into ears, or learnt?\n\nHelmholtz argued for physics. When two notes are in a simple ratio, their overtones fall on the same frequencies and make no rough beats.\n\nIn 2016 Josh McDermott and his team tested this with the Tsimane' people. They live in the Amazon forest of Bolivia and had heard very little outside music. The Tsimane' could hear roughness. But they rated the 'smooth' and the 'tense' pairs as equally pleasant. City dwellers in Bolivia and the United States did not.",
    "examples": [
     "In some village singing of Bulgaria, two voices sing very close notes on purpose, and the singers enjoy the ringing beats.",
     "The gongs of a gamelan orchestra in Indonesia are tuned in pairs slightly apart, so that the whole orchestra shimmers with beats."
@@ -374,10 +407,11 @@
    "context": "This card gives the best evidence on each side of an argument that began with Pythagoras and is still open."
   },
   {
-   "concept": "Other animals sing in pitches too, and whether it is music is argued",
+   "term": "Animal song",
+   "concept": "Other animals sing in pitches too. Whether it is music is argued.",
    "status": "debated",
    "definition": "Many birds, whales and other animals produce patterned sounds with clear pitches. Some patterns follow the same overtone ladder as a string. Scientists and musicians disagree on whether to call this music.",
-   "description": "People are animals who sing, and we are not the only ones. A male hermit thrush is a small North American bird. His notes fit an overtone ladder, as if he were choosing from the notes inside one string. Male humpback whales sing long songs with repeated themes. In the South Pacific, a new song has been tracked spreading from one group of whales to the next. It crossed thousands of kilometres within a few years. A koel's rising call and a gibbon's morning duet have steady pitches and patterns. Nobody can ask these singers what the song is to them.",
+   "description": "Is music only for people?\n\nPeople are animals who sing, and we are not the only ones. A male hermit thrush is a small North American bird. His notes fit an overtone ladder, as if he were choosing from the notes inside one string.\n\nMale humpback whales sing long songs with repeated themes. In the South Pacific, a new song has been tracked spreading from one group of whales to the next. It crossed thousands of kilometres within a few years.\n\nA koel's rising call and a gibbon's morning duet have steady pitches and patterns. Nobody can ask these singers what the song is to them.",
    "examples": [
     "Emily Doolittle, who is a composer, and her fellow researchers reported the hermit thrush result in 2014.",
     "Ellen Garland and others reported the spread of humpback songs in 2011."
@@ -396,10 +430,11 @@
    "context": "This card looks beyond people and asks who else makes music."
   },
   {
-   "concept": "Stone pillars that ring and bone flutes: people have shaped resonance for a very long time",
+   "term": "Ringing stone and bone",
+   "concept": "People have shaped shaking things into tuned instruments for a very long time.",
    "status": "defined",
    "definition": "People have made tuned instruments for at least 40,000 years, and have shaped stone, bone, clay, wood and metal so that each resonates at chosen notes.",
-   "description": "A solid thing has favourite frequencies just as a string does. A slim stone column, held at its ends, rings when tapped, and its note depends on its length, thickness and kind of stone. In the Vittala temple at Hampi in Karnataka, built in the 16th century, clusters of slim granite columns give different notes when tapped. The Nellaiappar temple in Tirunelveli has such columns too. The carvers must have chosen and shaped each one by ear. Far older are flutes. A flute made from a vulture's wing bone, found in a cave in Germany, is about 40,000 years old. In Jiahu in China, flutes of crane bone about 8,000 years old can still be played.",
+   "description": "We end where we began, with things that shake.\n\nA solid thing has favourite frequencies just as a string does. A slim stone column, held at its ends, rings when tapped. Its note depends on its length, thickness and kind of stone.\n\nIn the Vittala temple at Hampi in Karnataka, built in the 16th century, clusters of slim granite columns give different notes when tapped. The Nellaiappar temple in Tirunelveli has such columns too. The carvers must have chosen and shaped each one by ear.\n\nFar older are flutes. A flute made from a vulture's wing bone, found in a cave in Germany, is about 40,000 years old. In Jiahu in China, flutes of crane bone about 8,000 years old can still be played.",
    "examples": [
     "Visitors are no longer allowed to tap the Hampi columns, because years of tapping wore them down.",
     "Engineers who design concert halls shape the walls and ceiling so that no single note resonates far more than the others."

@@ -66,82 +66,187 @@
 - **Space**: The huge place beyond the Earth where the Sun, Moon and stars are. Science uses the word in several ways, and nobody has a final answer to what space itself is. *e.g.* Meteorites are rocks that fell from space.
 
 ## Explanations
-### A rock is made of minerals, packed together as grains or crystals · *defined*
+### Rocks and minerals · *defined*
+**In short:** A rock is a mix of tiny crystals called minerals.
+
 **Definition:** A mineral is a natural solid whose tiny particles are arranged in a regular pattern. A rock is a solid made of one or more minerals packed together.
 
-Look closely at a piece of granite, such as a kitchen counter or a grinding stone. You can see three kinds of grain. The glassy grey ones are a mineral called quartz. The pink or white ones are feldspar. The small black or shiny flakes are mica. Each grain is a crystal. A crystal is a solid with flat faces, which grew that way because its particles are stacked in a regular pattern. Granite is these three minerals locked together. Most rocks are like this: a mix of minerals. A few are made of only one.
+Let us begin with the stones under our feet. Look closely at a piece of granite, such as a kitchen counter or a grinding stone.
+
+You can see three kinds of grain. The glassy grey ones are quartz. The pink or white ones are feldspar. The small black or shiny flakes are mica. Each grain is a crystal: a solid with flat faces, which grew that way because its particles are stacked in a regular pattern.
+
+Each kind of grain is a mineral. Granite is three minerals locked together, and that is what a rock is. Most rocks are a mix like this. A few are made of only one mineral.
 - e.g. A grain of table salt is a crystal of a mineral. Under a hand lens each grain is a tiny cube.
 - e.g. Marble is made almost wholly of one mineral, called calcite.
 - e.g. Sand on many beaches is mostly loose grains of quartz.
+### Hardness and the scratch test · *defined*
+**In short:** A harder thing scratches a softer thing. This helps us name minerals.
+
+**Definition:** Hardness is how well a mineral resists being scratched. A harder thing scratches a softer thing, and never the other way round.
+
+Grains can look alike, so geologists test them. Take a small loose stone, a fingernail and a steel spoon. Try to scratch the stone with each one.
+
+How well a mineral resists scratching is its hardness. In 1812 the German scientist Friedrich Mohs ranked ten minerals from 1 to 10. Talc is 1 and diamond is 10.
+
+A fingernail is about 2 and a half. A steel spoon is about 5 to 6. Quartz is 7. Marble is calcite, which is 3, so steel scratches marble. Steel cannot scratch the quartz in granite.
+
+So a spoon and a fingernail can help you name a stone.
 - e.g. Soapstone, used for cooking pots called kalchatti in Tamil Nadu and Kerala, is made mostly of talc, the softest common mineral.
-### Geologists sort rocks by how they were made, and there are three ways · *defined*
+### Three kinds of rock · *defined*
+**In short:** Rocks are sorted by how they were made: igneous, sedimentary or metamorphic.
+
 **Definition:** Igneous rocks formed from melted rock that cooled. Sedimentary rocks formed from grains that settled and stuck together. Metamorphic rocks formed when heat and squeezing changed an older rock.
 
-A geologist is a scientist who studies the Earth and its rocks. Geologists do not sort rocks by colour or by hardness. They sort them by history. Did this rock cool from a melt? Then it is igneous, from a Latin word for fire. Did it form from grains or shells that settled in layers? Then it is sedimentary, from a Latin word for settling. Was it an older rock that was heated and squeezed until it changed? Then it is metamorphic, from Greek words that mean a change of form. So the name of a rock's group tells you what happened to it.
+Now we can ask how a rock was made. A geologist is a scientist who studies the Earth and its rocks.
+
+Geologists do not sort rocks by colour or by hardness. They sort them by history, with three questions.
+
+Did the rock cool from a melt? Then it is igneous, from a Latin word for fire. Did it form from grains or shells that settled in layers? Then it is sedimentary, from a Latin word for settling. Was it an older rock that was heated and squeezed until it changed? Then it is metamorphic, from Greek words that mean a change of form.
+
+So the name of a rock's group tells you what happened to it.
 - e.g. Granite and basalt are igneous.
 - e.g. Sandstone and limestone are sedimentary.
 - e.g. Marble and slate are metamorphic.
 - e.g. Two rocks made of the same mineral can belong to different groups. Limestone and marble are both calcite. Their histories differ.
-### Igneous rock: melted rock that cooled and turned solid · *defined*
+### Igneous rock · *defined*
+**In short:** Igneous rock is melted rock that has cooled and turned solid.
+
 **Definition:** Igneous rock forms when melted rock cools and becomes solid. Melted rock under the ground is called magma. When it flows out on the surface it is called lava.
 
-Deep inside the Earth it is hot enough in some places to melt rock. The melted rock, called magma, is lighter than the solid rock around it, so it rises. Some magma stops below the surface and cools there. Some reaches the surface through a volcano and flows out as lava. Lava is hotter than 700 degrees Celsius, and some is near 1,200. That is many times hotter than boiling water. As the melt loses heat, crystals of minerals begin to grow in it. When all of it has turned to crystals, it is igneous rock.
+Let us take the first group. Deep inside the Earth it is hot enough in some places to melt rock.
+
+Picture that melt rising, because it is lighter than the solid rock around it. Some of it stops below the surface and cools there. Some reaches the surface through a volcano and flows out.
+
+We call the melt magma while it is underground, and lava once it flows out. Lava is hotter than 700 degrees Celsius, and some is near 1,200. That is many times hotter than boiling water.
+
+As the melt loses heat, crystals of minerals begin to grow in it. When all of it has turned to crystals, it is igneous rock.
 - e.g. Basalt is lava that cooled on the surface. It is dark and heavy.
 - e.g. Granite is magma that cooled several kilometres underground.
 - e.g. Pumice is lava that frothed with gas as it cooled. It is so full of bubbles that a piece can float on water.
 - e.g. Obsidian is lava that cooled so fast that no crystals had time to grow. It is a natural glass.
-### Crystal size tells how fast a melt cooled: granite and basalt · *defined*
+### Crystal size and cooling · *defined*
+**In short:** Big crystals mean slow cooling. Tiny crystals mean fast cooling.
+
 **Definition:** A melt that cools slowly grows large crystals. A melt that cools quickly grows crystals too small to see.
 
-A crystal grows by adding particles one layer at a time, and that takes time. Deep underground, a body of magma is wrapped in hot rock. It may take many thousands of years to cool. A few crystals start, and they have time to grow large. That is why you can see the grains in granite with your bare eyes. Lava on the surface meets air or water and cools in days or weeks. Many crystals start at once, and none has time to grow. That is why basalt looks plain and dark, with no grains to see. So a rock's grain size is a record of how fast it cooled.
+Look again at granite and basalt. Both are igneous, but granite shows its grains and basalt does not. Why?
+
+A crystal grows by adding particles one layer at a time, and that takes time. Deep underground, magma is wrapped in hot rock and may take many thousands of years to cool. A few crystals start, and they have time to grow large. That is why you can see the grains in granite with your bare eyes.
+
+Lava on the surface meets air or water and cools in days or weeks. Many crystals start at once, and none has time to grow. That is why basalt looks plain and dark.
+
+So a rock's grain size is a record of how fast it cooled.
 - e.g. The pink and grey grains in a granite counter are a few millimetres across.
 - e.g. A dark basalt step or paving stone shows no grains even under a hand lens.
 - e.g. Sugar shows the same rule. Large crystals of sugar candy, called kalkandu or mishri, are grown slowly over days. Fine sugar is made quickly.
-### The Deccan: lava that covered much of western and central India · *defined*
+### The Deccan lava · *defined*
+**In short:** The Deccan hills are basalt lava, flow on top of flow.
+
 **Definition:** The Deccan Traps are a huge pile of basalt lava flows that cover most of Maharashtra and parts of the states around it.
 
-About 66 million years ago, lava poured out of long cracks in the ground in what is now western India. It did not come from one cone-shaped volcano. Flow after flow spread across the land, one on top of another. Today this basalt still covers about 5 lakh square kilometres. Near the Western Ghats the pile is more than 2 kilometres thick. From a distance the hills look like giant steps, because each flow makes one step. The name Traps comes from a Swedish word for stairs.
+Basalt is the lava rock of the surface, and India has a great deal of it.
+
+About 66 million years ago, lava poured out of long cracks in the ground in what is now western India. It did not come from one cone-shaped volcano. Flow after flow spread across the land, one on top of another.
+
+Today this basalt still covers about 5 lakh square kilometres. Near the Western Ghats the pile is more than 2 kilometres thick. From a distance the hills look like giant steps, because each flow makes one step. The name Traps comes from a Swedish word for stairs.
 - e.g. The black soil of Maharashtra, in which cotton grows well, is basalt broken down by rain and time.
 - e.g. The caves of Ajanta and Ellora were cut into Deccan basalt. The Kailasa temple at Ellora was carved downwards out of one mass of rock in the 8th century CE.
 - e.g. At St Mary's Islands near Udupi in Karnataka, volcanic rock cracked as it cooled into tall six-sided columns.
-### The old granite and gneiss of South India · *defined*
+### Granite and gneiss of South India · *defined*
+**In short:** Much of South India stands on some of the oldest rock in the world.
+
 **Definition:** Much of South India stands on granite and a banded rock called gneiss. Some of this rock is more than 3 billion years old, among the oldest in the world.
 
-A billion is a thousand million. The hard grey rock under Bengaluru, Hyderabad, Hampi and much of Tamil Nadu formed between about 2.5 and 3.4 billion years ago. That was long before any animal or plant lived on land. This rock formed deep underground. Over an immense time, the rock above it wore away, and the deep rock came to the surface. It is very hard and takes a fine polish, so people have carved and built with it for thousands of years.
+From young lava we turn to very old rock. A billion is a thousand million.
+
+The hard grey rock under Bengaluru, Hyderabad, Hampi and much of Tamil Nadu formed between about 2.5 and 3.4 billion years ago. That was long before any animal or plant lived on land.
+
+This rock formed deep underground. Over an immense time, the rock above it wore away, and the deep rock came to the surface. It is very hard and takes a fine polish, so people have carved and built with it for thousands of years.
 - e.g. The rock hill in Lalbagh garden in Bengaluru is gneiss about 3 billion years old, and is a protected national geological monument.
 - e.g. At Mamallapuram in Tamil Nadu, sculptors of the 7th century CE carved whole temples out of granite boulders where they lay. They also carved a huge scene of humans and other animals.
 - e.g. The great temple at Thanjavur, finished in 1010 CE, is built of granite.
 - e.g. A dark rock from St Thomas Mount in Chennai was used for the tombstone of Job Charnock in Kolkata. In 1893 the geologist Thomas Holland named that kind of rock charnockite after him.
-### Sedimentary rock: grains that settled, were buried and stuck together · *defined*
+### Weathering · *defined*
+**In short:** Rain, ice, roots and heat break rock into small pieces.
+
+**Definition:** Weathering is the slow breaking down of rock, by rain, wind, ice, heat and cold, and by the roots of plants and lichens, into small pieces.
+
+So far rock has been made and has stayed. But no rock stays whole for ever.
+
+Picture a granite hill over thousands of years. Rain beats on it, and heat and cold work at it. The roots of plants push into its cracks. Lichens, who are a fungus and an alga living as one, dissolve the rock a little at a time.
+
+This breaking down is called weathering. A grinding stone shows it on a small scale: the hollow in it is where rock was worn off as fine powder.
+
+Next we follow where the small pieces go.
+- e.g. A grinding stone that has been used for many years has a hollow in it. The missing rock was worn off as fine powder.
+### Sedimentary rock · *defined*
+**In short:** Sedimentary rock is grains that settled, were buried and stuck together.
+
 **Definition:** Sediment is loose material such as sand, mud and shells that settles in layers. Sedimentary rock forms when sediment is buried, pressed and cemented into stone.
 
-Rain, wind, ice and roots break rock into small pieces. Rivers carry the pieces away and drop them where the water slows down: on a river plain, in a lake, on the sea floor. Layer settles on layer. The weight of the upper layers presses the lower ones and squeezes out water. Water that seeps between the grains leaves minerals behind, and these minerals glue the grains together. This natural glue is called cement. After a very long time, sand has become sandstone and mud has become mudstone. In sandstone you can still see and feel the sand grains.
+Weathering gives us loose pieces. Rivers carry them away and drop them where the water slows down: on a river plain, in a lake, on the sea floor. Layer settles on layer.
+
+The weight of the upper layers presses the lower ones and squeezes out water. Water that seeps between the grains leaves minerals behind, and these minerals glue the grains together. This natural glue is called cement.
+
+After a very long time, sand has become sandstone and mud has become mudstone. In sandstone you can still see and feel the sand grains.
 - e.g. The red and pink sandstone of Rajasthan built the Hawa Mahal in Jaipur. Sandstone from Dholpur in Rajasthan built Rashtrapati Bhavan in Delhi.
 - e.g. The red colour of many sandstones is iron joined with oxygen, the same material as rust, coating the grains.
 - e.g. Rub two pieces of sandstone together and loose sand falls out.
 - e.g. The painted rock shelters of Bhimbetka in Madhya Pradesh are hollows in sandstone. People painted animals and hunters on their walls thousands of years ago.
-### Layers are pages, with the oldest at the bottom · *defined*
+### Layers: oldest at the bottom · *defined*
+**In short:** In a stack of layers, the bottom one is the oldest.
+
 **Definition:** In a stack of sedimentary layers that has not been overturned, each layer is younger than the one below it.
 
-A layer cannot settle on a layer that is not yet there. So the bottom layer of a stack was laid first and the top one last. This simple rule lets geologists read a cliff like a book, from the bottom up. A layer of sandstone with ripple marks says that shallow water moved here. A layer of mudstone says that the water was still. A layer with sea shells says that this place was once under the sea. Layers can later be tilted, bent into folds or even turned over, so geologists look for clues that show which way was up.
+Sedimentary rock comes in layers, and the layers have an order. A layer cannot settle on a layer that is not yet there.
+
+So the bottom layer of a stack was laid first and the top one last. This simple rule lets geologists read a cliff like a book, from the bottom up.
+
+Sandstone with ripple marks says that shallow water moved here. Mudstone says that the water was still. A layer with sea shells says that this place was once under the sea.
+
+Layers can later be tilted, bent into folds or even turned over, so geologists look for clues that show which way was up.
 - e.g. Road cuttings through hills often show layers as clear stripes.
 - e.g. The steps of the Deccan hills are layers too, though each is a lava flow and not sediment.
 - e.g. A stack of newspapers in a corner follows the same rule. The oldest paper is at the bottom.
 - **Ibn Sina, in the Book of Healing, written in Persia about 1027 CE:** He wrote that some stone forms when soft mud dries and hardens over a very long time. He also wrote that mountains are raised and then carved by water. He took shells in rock to be the remains of water animals.
 - **Shen Kuo, in the Dream Pool Essays, written in China in 1088 CE:** He saw a band of sea shells in a cliff of the Taihang Mountains, hundreds of kilometres from the sea. He reasoned that the cliff had once been a seashore and that mud carried by rivers had built the land since.
 - **Nicolas Steno, a Danish scientist working in Italy, in 1669:** He stated the rule plainly: layers are laid down flat, one upon another, and the lower is the older. Where layers are tilted, something moved them afterwards.
-### Limestone and coal: rock made by living beings · *defined*
-**Definition:** Limestone is a sedimentary rock made mostly of calcite, much of it from the shells and skeletons of sea animals. Coal is a rock made from buried plants.
+### Limestone · *defined*
+**In short:** Limestone is made largely from the shells of sea animals.
 
-Snails, clams, corals and many tiny sea creatures build their shells from a material dissolved in sea water. When they die, their shells fall to the sea floor. Over millions of years the shell mud piles up, is buried and hardens into limestone. So a limestone hill is largely made of the hard parts of beings who once lived. Coal began as thick layers of dead plants in swamps. The plants were buried before they could rot, and were pressed and heated for millions of years. Some rock is built by living beings while they are alive. Mats of bacteria in shallow water trap mud, layer upon layer, and build banded rocks called stromatolites.
+**Definition:** Limestone is a sedimentary rock made mostly of calcite, much of it from the shells and skeletons of sea animals.
+
+Some sedimentary rock is not broken rock at all. Snails, clams, corals and many tiny sea creatures build their shells from a material dissolved in sea water.
+
+When they die, their shells fall to the sea floor. Over millions of years the shell mud piles up, is buried and hardens into limestone. So a limestone hill is largely made of the hard parts of beings who once lived.
+
+Some rock is built by living beings while they are alive. Mats of bacteria in shallow water trap mud, layer upon layer, and build banded rocks called stromatolites.
 - e.g. Cement is made from limestone, so a concrete building is partly made from ancient shells.
 - e.g. The Belum caves in Andhra Pradesh and the long caves of Meghalaya were dissolved out of limestone by water.
-- e.g. Most of India's coal, mined in Jharkhand, West Bengal, Odisha and Chhattisgarh, formed from forests that grew more than 250 million years ago.
 - e.g. Stromatolites about 3.5 billion years old, found in Australia, are among the oldest signs of life on Earth. Much younger stromatolites are found in Rajasthan.
-### Fossils: the shapes of past life kept in rock · *defined*
+### Coal · *defined*
+**In short:** Coal is rock made from plants that were buried before they rotted.
+
+**Definition:** Coal is a rock made from buried plants.
+
+Sea animals make limestone. Land plants make coal.
+
+Picture a swamp with thick layers of dead plants. Dead plants usually rot away. Here the plants were buried before they could rot, and then they were pressed and heated for millions of years.
+
+The result is coal, a black rock that burns. A thick seam of coal was once many times as thick as dead plants.
+- e.g. Most of India's coal, mined in Jharkhand, West Bengal, Odisha and Chhattisgarh, formed from forests that grew more than 250 million years ago.
+### Fossils · *defined*
+**In short:** A fossil is the shape of a past living being, kept in rock.
+
 **Definition:** A fossil is the remains or the trace of a living being from the distant past, kept in rock.
 
-Suppose a sea animal dies and sinks into soft mud. More mud covers the body. The soft parts usually rot, but the shell or bones stay. As the mud hardens into rock, water seeping through may slowly replace the shell with minerals, grain by grain, keeping the shape exactly. Or the shell may dissolve and leave a hollow of the same shape, called a mould. Tracks, burrows and droppings can be kept too. These are called trace fossils. Almost all fossils are found in sedimentary rock. Melted rock would destroy them, and so would strong heat and squeezing.
+Limestone is full of shells, and some rock keeps whole shapes. Suppose a sea animal dies and sinks into soft mud. More mud covers the body.
+
+The soft parts usually rot, but the shell or bones stay. As the mud hardens into rock, water seeping through may slowly replace the shell with minerals, grain by grain, keeping the shape exactly. Or the shell may dissolve and leave a hollow of the same shape, called a mould.
+
+Tracks, burrows and droppings can be kept too. These are called trace fossils.
+
+Almost all fossils are found in sedimentary rock. Melted rock would destroy them, and so would strong heat and squeezing.
 - e.g. Around Ariyalur in Tamil Nadu, the rocks hold shells and other remains of sea animals. They lived there more than 66 million years ago, when the sea covered that land.
 - e.g. At Balasinor in Gujarat, people have found nests of dinosaur eggs and the bones of a meat-eating dinosaur named Rajasaurus.
 - e.g. At Thiruvakkarai in Tamil Nadu lie tree trunks that have turned to stone.
@@ -149,86 +254,157 @@ Suppose a sea animal dies and sinks into soft mud. More mud covers the body. The
 - **Mary Anning of Lyme Regis in England, who lived from 1799 to 1847:** She collected fossils from sea cliffs from childhood and sold them for a living. She found the first complete skeletons of several great sea reptiles and worked out what they were. The scientists who wrote about her finds seldom named her, and as a woman she could not join their society.
 - **Birbal Sahni, who lived from 1891 to 1949:** He studied the fossil plants of India. He showed how they could be used to work out the age of rocks and the past positions of the land. In 1946 he founded an institute for this work in Lucknow.
 - **People for whom a fossil is sacred, such as those who honour the shaligram:** A fossil can be a record for a geologist and a holy object for a worshipper at once. The stone is the same. The questions asked of it differ.
-### Fossils are rare: quick burial is needed, and most beings leave none · *defined*
+### Why fossils are rare · *defined*
+**In short:** Few beings become fossils, so a missing fossil proves little.
+
 **Definition:** A body usually becomes a fossil only when it is buried quickly, before other beings eat it, water scatters it or air rots it.
 
-When an animal dies in a forest, others eat the body within days. Bones are gnawed, scattered and broken down by weather. Leaves rot into soil. For a shape to be kept, mud or sand must cover the body soon after death and keep air out. That happens in few places: a sea floor, a lake bed, a river in flood. Beings with shells and bones are kept far more often than soft beings such as worms and jellyfish. So the fossils in the rocks are a small and uneven sample of everyone who has lived. A missing fossil does not show that a being was missing.
+We have seen how a fossil forms. Now ask how often it happens. When an animal dies in a forest, others eat the body within days. Bones are gnawed, scattered and broken down by weather. Leaves rot into soil.
+
+For a shape to be kept, mud or sand must cover the body soon after death and keep air out. That happens in few places: a sea floor, a lake bed, a river in flood.
+
+Beings with shells and bones are kept far more often than soft beings such as worms and jellyfish.
+
+So the fossils in the rocks are a small and uneven sample of everyone who has lived. A missing fossil does not show that a being was missing.
 - e.g. In your own test, a print covered at once stays sharp, and a print left open and sprinkled with water is lost.
 - e.g. Sea animals with shells are common as fossils. Forest birds and insects are very rare.
 - e.g. Insects are sometimes kept whole in amber, which is hardened tree resin that trapped them and sealed out the air.
-### Sea shells on mountain tops: rock is lifted · *defined*
+### Sea shells on mountain tops · *defined*
+**In short:** Rock from a sea floor can be lifted into high mountains.
+
 **Definition:** Rock that formed on a sea floor can be pushed up, very slowly, to become high land.
 
-The rock at the very top of Mount Everest is limestone, and it holds the remains of sea animals. That rock formed under a sea. It is now more than 8,800 metres above the sea. The Earth's outer shell is broken into huge slabs, called plates, that move a few centimetres a year. The plate that carries India has been pushing into Asia for tens of millions of years. The sea floor that lay between them was squeezed, folded and lifted to make the Himalaya. The pushing has not stopped, and the mountains are still rising by some millimetres each year.
+Fossils of sea animals turn up in a surprising place: high on mountains. How did they get there?
+
+The rock at the very top of Mount Everest is limestone, and it holds the remains of sea animals. That rock formed under a sea. It is now more than 8,800 metres above the sea.
+
+The Earth's outer shell is broken into huge slabs, called plates, that move a few centimetres a year. The plate that carries India has been pushing into Asia for tens of millions of years. The sea floor between them was squeezed, folded and lifted to make the Himalaya.
+
+The pushing has not stopped, and the mountains are still rising by some millimetres each year.
 - e.g. Ammonite fossils, who were sea animals, are found high in the Himalaya of Nepal, Uttarakhand and Spiti.
 - e.g. Layers that were laid flat on a sea floor can be seen bent into great folds on Himalayan mountainsides.
 - e.g. The fossils near Ariyalur lie on dry land in the middle of Tamil Nadu, far from today's shore.
-### Metamorphic rock: changed by heat and squeezing, without melting · *defined*
+### Metamorphic rock · *defined*
+**In short:** Metamorphic rock is old rock changed by heat and squeezing, not melted.
+
 **Definition:** Metamorphic rock forms when an older rock is heated and squeezed deep in the Earth until its minerals change, while the rock stays solid.
 
-The deeper you go into the Earth, the hotter it gets: about 25 degrees Celsius hotter for each kilometre down. The weight of the rock above also presses harder. When rock is buried deep, or caught where two plates push together, its crystals slowly regrow in new sizes and new arrangements. The rock never melts. It changes while solid, over a very long time. Limestone becomes marble, with larger, sparkling crystals. Sandstone becomes quartzite, so hard that it breaks through the grains instead of around them. Mudstone becomes slate, which splits into flat sheets. Granite becomes gneiss, with its minerals drawn out into bands.
+Lifted or buried, rock keeps moving. Now we meet the third group.
+
+The deeper you go into the Earth, the hotter it gets: about 25 degrees Celsius hotter for each kilometre down. The weight of the rock above also presses harder. When rock is buried deep, or caught where two plates push together, its crystals slowly regrow in new sizes and new arrangements. The rock never melts.
+
+The changes are easy to name. Limestone becomes marble, with larger, sparkling crystals. Sandstone becomes quartzite, so hard that it breaks through the grains instead of around them. Mudstone becomes slate, which splits into flat sheets. Granite becomes gneiss, with its minerals drawn out into bands.
 - e.g. The white marble of the Taj Mahal came from Makrana in Rajasthan, where it is still quarried.
 - e.g. Slate from the hills of Himachal Pradesh covers roofs there, and children once wrote on slates with a slate pencil.
 - e.g. Bread shows a small likeness. Dough put in a hot oven changes into something new without ever melting.
-### The rock cycle: any rock can become any other · *defined*
+### The rock cycle · *defined*
+**In short:** Any rock can become any other, over millions of years.
+
 **Definition:** The rock cycle is the set of slow changes by which rock is broken down, carried, buried, changed, melted and made again.
 
-No rock is finished. Granite on a hill is broken by rain, by heat and cold, and by the roots of plants. This breaking down is called weathering. Lichens, who are a fungus and an alga living as one, dissolve rock a little at a time. Rivers carry the grains to the sea. There they may become sandstone. Buried deeper, sandstone becomes quartzite. Deeper still, it may melt and later cool into a new igneous rock. Lifted up, that rock is worn down again. Any of the three kinds can become any of the three. One turn takes many millions of years.
+We have met all three groups and weathering. Now join them. No rock is finished.
+
+Picture granite on a hill, weathered into grains. Rivers carry the grains to the sea. There they may become sandstone. Buried deeper, sandstone becomes quartzite. Deeper still, it may melt and later cool into a new igneous rock. Lifted up, that rock is worn down again.
+
+So any of the three kinds can become any of the three. One turn takes many millions of years.
 - e.g. The Ganga and the Brahmaputra together carry about a billion tonnes of sediment out of the Himalaya every year.
 - e.g. That sediment has built a pile on the floor of the Bay of Bengal that is the largest of its kind on Earth.
-- e.g. A grinding stone that has been used for many years has a hollow in it. The missing rock was worn off as fine powder.
 - **James Hutton, a Scottish farmer and scientist, in 'Theory of the Earth', 1788:** He saw land being worn into the sea and old sea floor lifted into land, round and round. He wrote that in the Earth he could find no trace of a beginning and no sign of an end.
 - **The Tao Te Ching, chapter 78:** Nothing in the world is softer or weaker than water, the text says, yet nothing is better at wearing down what is hard and strong.
 - **Planetary scientists who study the Moon and Mars:** The cycle is not the same everywhere. The Moon has no rain and no moving plates, so its rocks have sat almost unchanged for billions of years. Mars has mudstone laid down in ancient lakes, found by a rover, so part of the cycle once ran there.
-### Reading a loose stone, and collecting without harm · *defined*
-**Definition:** Hardness is how well a mineral resists being scratched. A harder thing scratches a softer thing, and never the other way round.
+### Collecting without harm · *defined*
+**In short:** Collect only small loose stones, and leave the rest.
 
-You can learn a lot from a small loose stone with your eyes, a fingernail and a steel spoon. Are there grains you can see? Are there layers or bands? Is there anything shaped like a shell or a leaf? Then test hardness. In 1812 the German scientist Friedrich Mohs ranked ten minerals from 1 to 10. Talc is 1 and diamond is 10. A fingernail is about 2 and a half. A steel spoon is about 5 to 6. Quartz is 7. So steel scratches marble, which is calcite at 3. Steel cannot scratch the quartz in granite. Collect with care, for your sake and the land's.
+**Definition:** Collect only small, loose stones from open ground, and leave rocks, fossils and old monuments where they are.
+
+Now that you can read a stone, you may want to take some home. Rock falls without warning, chips fly, and old places belong to everyone.
+
+So collect with care, for your sake and the land's. The rules below keep you safe and leave things for the next person.
+
+A photograph keeps what you found. The stone can stay where it is.
 - e.g. Pick up only small, loose stones from open ground, a roadside heap or a riverbank, and wash your hands afterwards.
 - e.g. Never break a rock with a hammer or by throwing it. Sharp chips fly, and they can blind an eye.
 - e.g. Never climb a cliff or go into a quarry or a mine to collect. Rock falls without warning.
 - e.g. Never take stones or fossils from a national park, a sanctuary, a fossil park, a temple or any old monument. Take a photograph and leave them for the next person.
-### How old is a rock? Atoms that keep time · *defined*
+### Dating rocks with atoms · *defined*
+**In short:** Atoms that change at a steady rate work as a clock in a crystal.
+
 **Definition:** Some kinds of atom change into other kinds at a steady, known rate. By measuring how much has changed inside a crystal, scientists can tell how long ago the crystal formed.
 
-An atom is one of the tiny particles that everything is made of. Atoms of uranium slowly change into atoms of lead. In 4.5 billion years, half of any amount of the common kind of uranium becomes lead. A crystal called zircon takes uranium into itself when it forms, and takes no lead. So any lead found inside a zircon was once uranium. Measure the two amounts, and you know how long the crystal has existed. By this method the oldest known rock on Earth, in Canada, is about 4 billion years old. The Earth itself is about 4.54 billion years old. What time itself is, science has not settled. Clocks and atoms measure it, and nobody has yet said what it is.
+We keep saying millions and billions of years. How do we know? An atom is one of the tiny particles that everything is made of.
+
+Atoms of uranium slowly change into atoms of lead. In 4.5 billion years, half of any amount of the common kind of uranium becomes lead. A crystal called zircon takes uranium into itself when it forms, and takes no lead. So any lead found inside a zircon was once uranium.
+
+Measure the two amounts, and you know how long the crystal has existed. By this method the oldest known rock on Earth, in Canada, is about 4 billion years old. The Earth itself is about 4.54 billion years old.
+
+What time itself is, science has not settled.
 - e.g. In 1956 the American scientist Clair Patterson measured lead in meteorites, which are rocks fallen from space, and found the age of the Earth.
 - e.g. Tiny zircon crystals from Australia are about 4.4 billion years old, older than any whole rock.
 - **James Ussher, an Irish archbishop, in 1650:** He added up the ages of people named in the Bible and placed the making of the world in 4004 BCE. Many people in Europe accepted this for two centuries.
 - **The Vishnu Purana, book 1, chapter 3:** The text counts time in vast cycles. One day of Brahma, called a kalpa, is given as 4.32 billion years. The number is close in size to the measured age of the Earth. It was reached by counting cycles and not by measuring rocks.
 - **Lord Kelvin, a British physicist, in the 1860s:** He worked out how long a melted Earth would take to cool and got between 20 and 100 million years. His sums were careful. He did not know that changing atoms inside the Earth keep giving off heat, so his answer was far too small.
 - **Geologists today, following Arthur Holmes and Clair Patterson:** Several different kinds of changing atom give the same ages for the same rocks. That agreement is why the age of about 4.54 billion years is trusted.
-### What killed the dinosaurs: the Deccan lava, a rock from space, or both? · *debated*
+### What ended the dinosaurs · *debated*
+**In short:** The Deccan lava and a rock from space both struck. Which did the killing?
+
 **Definition:** About 66 million years ago, about three-quarters of the kinds of animals and plants on Earth died out, including all dinosaurs except the birds. Scientists disagree about the main cause.
 
-Two huge events happened close together in time. The Deccan lava was pouring out in India, releasing gases that could heat, cool and poison the air and the sea. And a rock from space, about 10 kilometres across, struck the Earth where Mexico is today. Around the world there is a thin layer of clay of that age. It is rich in a metal called iridium, which is rare on Earth and common in rocks from space. The buried crater has been found. Both events are real. The argument is about which did the killing.
+Remember the Deccan lava. It comes into a famous argument. About 66 million years ago, two huge events happened close together.
+
+The Deccan lava was pouring out in India, releasing gases that could heat, cool and poison the air and the sea. And a rock from space, about 10 kilometres across, struck the Earth where Mexico is today.
+
+Around the world there is a thin layer of clay of that age. It is rich in iridium, a metal that is rare on Earth and common in rocks from space. The buried crater has been found.
+
+Both events are real. The argument is about which did the killing.
 - e.g. The iridium layer has been found at more than a hundred places around the world.
 - e.g. The crater, called Chicxulub, is about 180 kilometres across and lies buried under the coast of Mexico.
 - **Luis Alvarez, Walter Alvarez, Frank Asaro and Helen Michel, in 1980:** They found the iridium layer and proposed that a great rock from space struck the Earth. The dust and soot would have blocked the Sun for months, so plants died, and then the animals who ate them.
 - **Gerta Keller, a geologist at Princeton University, with Indian geologists who study the Deccan:** She argues that the Deccan eruptions were the main cause. Her studies of tiny sea fossils suggest that life was already in trouble before the impact. She also finds that the largest lava flows came very close to the time of the dying.
 - **Many geologists today:** They think the impact was the final blow to a world that the eruptions had already strained. A large study in 2020 found that the impact fits the timing of the dying better than the eruptions do. The question is not closed.
-### The Earth is the source of our materials: stone, sand, salt and metals · *defined*
+### Materials from the Earth · *defined*
+**In short:** Almost everything we use that is not grown came from the Earth.
+
 **Definition:** Almost every material that is not grown comes out of the Earth. An ore is rock that holds enough of a metal to be worth mining.
 
-Look around a room. The steel of a spoon began as iron ore, a red-brown rock. The aluminium of a pressure cooker began as a reddish rock called bauxite. Copper wire began as copper ore. Glass is melted sand. Bricks and clay pots are baked clay. Cement is made from limestone. Salt is dried from sea water or dug as rock salt. A phone holds more than thirty different materials from rocks, including copper, gold and lithium. To get a metal, people dig the ore, crush it and heat it strongly until the metal separates. All of this takes a great deal of energy.
+Rocks are not only to look at. Look around a room. The steel of a spoon began as iron ore, a red-brown rock. The aluminium of a pressure cooker began as a reddish rock called bauxite. Copper wire began as copper ore.
+
+Glass is melted sand. Bricks and clay pots are baked clay. Cement is made from limestone. Salt is dried from sea water or dug as rock salt. A phone holds more than thirty different materials from rocks, including copper, gold and lithium.
+
+To get a metal, people dig the ore, crush it and heat it strongly until the metal separates. All of this takes a great deal of energy.
 - e.g. Iron ore is mined around Ballari in Karnataka and in Odisha. Bauxite is mined in Odisha.
 - e.g. The Kolar Gold Fields in Karnataka were among the deepest mines in the world, going down about 3 kilometres, before they closed in 2001.
 - e.g. At Zawar near Udaipur in Rajasthan, miners and metal workers were making zinc metal on a large scale by about the 12th century CE. This was hundreds of years before anyone in Europe could.
 - e.g. Steel makers in South India made a famous hard steel in small clay pots more than two thousand years ago. It was sold far across the sea.
 - **Kautilya's Arthashastra, book 2, chapter 12, on the work of the director of mines:** This Indian text on running a state is about two thousand years old. It tells how to recognise ores of gold, silver, copper and iron by their colour, weight and other signs. It treats mines as a main source of a kingdom's strength.
 - **The Dongria Kondh people of the Niyamgiri hills in Odisha:** The hill is their home and the home of Niyam Raja, whom they honour. For them the hill is a relative to be cared for. In 2013 all twelve village councils that were asked voted against a bauxite mine there.
-### Oil, natural gas and coal: old life, buried and heated · *defined*
+### Oil, gas and coal fuels · *defined*
+**In short:** Oil and gas are old sea life, buried and heated. We burn them fast.
+
 **Definition:** Oil and natural gas formed from the remains of tiny sea beings buried in mud. Coal formed from buried plants. All three are called fossil fuels.
 
-Tiny living beings drift in the sea in vast numbers. When they died, their remains sank into the mud of the sea floor. More mud buried them. Deep down, at about 60 to 120 degrees Celsius, their remains slowly changed into oil over millions of years. Where it was hotter, they changed into natural gas. Oil and gas do not lie in underground lakes. They sit in the tiny holes of rocks such as sandstone, the way water sits in a sponge. People drill down and pump them out. Petrol, diesel, cooking gas and most plastics are made from them. They form over millions of years and are used up in a few hundred. Burning them adds a gas to the air that is heating the Earth.
+Materials also include fuels. Tiny living beings drift in the sea in vast numbers. When they died, their remains sank into the mud of the sea floor, and fresh mud buried them.
+
+Deep down, at about 60 to 120 degrees Celsius, the remains slowly changed into oil over millions of years. Where it was hotter, they changed into natural gas.
+
+Oil and gas do not lie in underground lakes. They sit in the tiny holes of rocks such as sandstone, the way water sits in a sponge. People drill down and pump them out.
+
+Petrol, diesel, cooking gas and most plastics are made from them. They form over millions of years and are used up in a few hundred. Burning them adds a gas to the air that is heating the Earth.
 - e.g. India's first oil well was drilled at Digboi in Assam in 1889.
 - e.g. Since the 1970s India has pumped oil and gas from under the sea floor west of Mumbai.
 - e.g. The CNG in a bus or an autorickshaw is natural gas squeezed into a tank.
 - e.g. A coal seam, which is a layer of coal, can be many metres thick. Each metre was once many metres of dead plants.
-### Mining: who digs, who pays the cost, and who decides · *debated*
+### Mining and its costs · *debated*
+**In short:** Mining gives us materials, and it has costs that must be shared fairly.
+
 **Definition:** Mining gives everyone the materials of daily life. It also changes land for ever and can harm the people who do the digging and the people who live nearby.
 
-Everything in the last two cards was dug by someone. Mining and quarrying are hard and risky work. Fine rock dust, breathed in for years, damages the lungs. Many sandstone workers in Rajasthan have fallen ill this way, with a disease called silicosis. In parts of Jharkhand and Bihar, children have been found working in small mica mines when they should be in school. A mine also removes forest and farmland, and often the land belongs to Adivasi communities. None of this is a child's fault, and nobody can live without mined materials. The honest question is how to mine less, how to mine safely, and how to share the costs fairly.
+Everything in the last two cards was dug by someone. Mining and quarrying are hard and risky work.
+
+Fine rock dust, breathed in for years, damages the lungs. Many sandstone workers in Rajasthan have fallen ill this way, with a disease called silicosis. In parts of Jharkhand and Bihar, children have been found working in small mica mines when they should be in school.
+
+A mine also removes forest and farmland, and often the land belongs to Adivasi communities.
+
+None of this is a child's fault, and nobody can live without mined materials. The honest question is how to mine less, how to mine safely, and how to share the costs fairly.
 - e.g. Wet cutting and masks keep rock dust out of workers' lungs.
 - e.g. Melting old aluminium to use again takes about one-twentieth of the energy of making it from ore.
 - e.g. River sand for concrete is dug faster than rivers bring it, which lowers riverbeds and harms the fish and plants who live there.
@@ -236,10 +412,18 @@ Everything in the last two cards was dug by someone. Mining and quarrying are ha
 - **Mine workers' unions and doctors who treat lung disease:** Rules help only when they are followed. Many workers are hired by the day in small quarries, with no masks and no health checks. The people who take the most risk are paid the least.
 - **Adivasi communities such as the Dongria Kondh, and those who study forests:** A hill is a home for people, animals, trees and streams. Once it is removed, no payment brings it back. The people who live on the land should decide.
 - **Engineers who work on recycling:** Old phones, cables and cans already hold refined metal. Collecting and melting them is sometimes called mining the city. It reduces the need for new mines, though it cannot yet replace them.
-### What counts as a rock or a mineral? Ice, coal, glass and the edges of the words · *idea*
+### What counts as a rock? · *idea*
+**In short:** Ice, coal and glass sit at the edges of the words rock and mineral.
+
 **Definition:** The words rock and mineral have working definitions that fit most cases. Some cases sit on the edge, and scientists have settled them by agreement.
 
-A mineral is usually defined as a natural solid with its particles in a regular pattern. By that rule, ice is a mineral, and a glacier, which is a mass of ice crystals, is a rock. Coal is called a rock, though it is made of plant remains and not of minerals. Obsidian is called a rock, though it is a glass with no crystals at all. Stranger still, most kinds of mineral exist only because of living beings. The American scientist Robert Hazen and his colleagues proposed in 2008 that many minerals need oxygen. About two-thirds of the kinds of mineral on Earth, they said, could not form until life had filled the air with oxygen. So is a rock alive? What do you think the word should cover?
+Now look again at our two words. A mineral is usually a natural solid with its particles in a regular pattern. By that rule, ice is a mineral, and a glacier, which is a mass of ice crystals, is a rock.
+
+Coal is called a rock, though it is made of plant remains and not of minerals. Obsidian is called a rock, though it is a glass with no crystals at all.
+
+Stranger still, most kinds of mineral exist only because of living beings. In 2008 the American scientist Robert Hazen and colleagues proposed that many minerals need oxygen. About two-thirds of Earth's mineral kinds, they said, could not form until life had filled the air with oxygen.
+
+So is a rock alive? What should the word cover?
 - e.g. The mineral of your bones and teeth is very like a rock mineral called apatite.
 - e.g. A pearl is layers of mineral laid down by a living oyster.
 - e.g. Rock salt, called sendha namak, is a rock that people eat.
@@ -247,9 +431,17 @@ A mineral is usually defined as a natural solid with its particles in a regular 
 - **Robert Hazen and colleagues, in a paper of 2008:** Minerals have a history that is tied to life. The young Earth had perhaps a few hundred kinds. Today about six thousand are known, and life made most of them possible.
 - **Many peoples of the world, such as the Anangu of central Australia, for whom the great rock Uluru is sacred:** A rock or a hill can be an ancestor, a relative or a person, to be greeted and cared for. On this view the question of whether a rock is alive was answered long ago.
 ### Did life begin on rock? · *idea*
+**In short:** Several ideas place life's beginning where rock meets water.
+
 **Definition:** Nobody knows how life began. Several leading ideas place the beginning at a meeting of rock and water.
 
-The oldest signs of life are about 3.5 billion years old, and they are in rock. So life began early, on a young Earth of rock, water and gases. One idea is that life began at vents on the deep sea floor. There, hot water rich in minerals flows out of the rock and builds chimneys full of tiny holes. The holes could have held the first chemicals close together. Another idea is that life began in shallow pools on volcanic land, which dried out and filled again. Drying pushes small molecules to join into long ones. A molecule is a group of atoms joined together. Science has no agreed definition of life, so even what counts as the beginning is not settled.
+Our last question is the biggest. The oldest signs of life are about 3.5 billion years old, and they are in rock. So life began early, on a young Earth of rock, water and gases.
+
+One idea is that life began at vents on the deep sea floor. There, hot water rich in minerals flows out of the rock and builds chimneys full of tiny holes. The holes could have held the first chemicals close together.
+
+Another idea is that life began in shallow pools on volcanic land, which dried out and filled again. Drying pushes small molecules to join into long ones. A molecule is a group of atoms joined together.
+
+Science has no agreed definition of life, so even what counts as the beginning is not settled.
 - e.g. In 2000, scientists found a field of tall white mineral chimneys on the floor of the Atlantic Ocean and named it the Lost City.
 - e.g. Clay minerals have surfaces on which small molecules line up and join.
 - **Michael Russell and William Martin, from the 1990s onwards:** Life began in the mineral chimneys of sea-floor vents. The rock supplied the energy, the metals and the tiny chambers that the first living chemistry needed.
