@@ -135,12 +135,7 @@ function wbSpeak(text) {
   if (!("speechSynthesis" in window)) return wbWait(guess);
   voxCtl("stop");
   return new Promise((go) => {
-    const u = new SpeechSynthesisUtterance(text),
-      v = _vv || (_vv = pickVoice());
-    u.lang = v?.lang || "en-IN";
-    if (v) u.voice = v;
-    u.rate = voxRate();
-    u.pitch = 1.05;
+    const u = voxUtter(text);
     u.onend = u.onerror = () => go();
     WB.timers.push(setTimeout(go, guess * 2));
     document.querySelector("#wbDlg .wbiam")?.classList.add("iamtalk");
