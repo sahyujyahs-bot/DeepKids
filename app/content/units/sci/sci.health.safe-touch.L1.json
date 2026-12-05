@@ -150,10 +150,10 @@
   },
   {
    "term": "Unsafe touch",
-   "concept": "A touch is unsafe if it has any one of three signs.",
+   "concept": "An unsafe touch has one of three signs.",
    "status": "defined",
    "definition": "An unsafe touch is a touch that hurts you on purpose, or breaks the private-parts rule, or comes with a demand to keep it secret. Many people call it a bad touch.",
-   "description": "Now we can say which touches are not safe. A touch is unsafe if it has any one of three signs.\n\nOne: someone hurts you on purpose, by hitting, pinching, kicking or pulling hair. Two: the touch breaks the rule for private parts. Three: the person says, 'Don't tell anyone.'\n\nMany books call this a bad touch. The touch is what is bad. The child is never bad. You may also hear 'good touch and bad touch' at school. They mean the same as safe and unsafe.",
+   "description": "Now we can say which touches are not safe. Look for three signs. Any one of them is enough.\n\nOne: someone hurts you on purpose, by hitting, pinching, kicking or pulling hair. Two: the touch breaks the rule for private parts. Three: the person says, 'Don't tell anyone.'\n\nMany books call this a bad touch. The touch is what is bad. The child is never bad. You may also hear 'good touch and bad touch' at school. They mean the same as safe and unsafe.",
    "examples": [
     "A bigger child twists your arm in the playground. Sign one.",
     "Someone touches you under your clothes when you do not need washing or a doctor. Sign two.",
@@ -173,11 +173,27 @@
    "context": "This card says what an unsafe touch, or bad touch, is, with three signs a child can check."
   },
   {
-   "term": "Trusted grown-ups",
+   "term": "Surprises and unsafe secrets",
    "concept": "Choose five grown-ups you can tell, one for each finger.",
    "status": "defined",
-   "definition": "A trusted grown-up is an adult who listens to you, believes you and helps keep you safe.",
+   "definition": "A surprise is something happy that will be told soon. An unsafe secret is about touch, or makes you worried, or is meant to be kept for ever.",
    "description": "When a touch is unsafe, you need someone to tell. Hold up one hand and choose one trusted grown-up for each finger.\n\nA trusted grown-up listens to you and believes you. Choose some from home and at least one from outside home, such as a teacher.\n\nIf the first grown-up is busy, or does not believe you, tell the next one. Keep telling until someone helps.\n\nIn India, any child can also call 1098. It is a free phone line for children, open day and night.",
+   "examples": [
+    "'Don't tell Appa we made him a card.' A surprise. He will see it on Sunday.",
+    "'Don't tell anyone I touched you, or your mother will be angry.' An unsafe secret. Tell.",
+    "'I'll give you a chocolate every day if this stays between us.' An unsafe secret. Tell."
+   ],
+   "one_view": "People who study how children are harmed agree that the demand for secrecy is one of the surest signs. A family rule of 'we have surprises, we do not have secrets' takes that power away.",
+   "art": "A wrapped present with a ribbon on one side, and on the other side a closed box with a worried face drawn on it.",
+   "context": "This card says which secrets are never kept, and why someone asks for one.",
+   "perspectives": []
+  },
+  {
+   "term": "Trusted grown-ups",
+   "concept": "Your body gives you a warning before you find the words.",
+   "status": "defined",
+   "definition": "A trusted grown-up is an adult who listens to you, believes you and helps keep you safe.",
+   "description": "Now let us ask how you know a touch is wrong. When something seems wrong, your body tells you before you find the words.\n\nYour heart beats fast. Your tummy feels tight or fluttery. Your hands get sweaty. Your legs want to move away. You may feel like crying.\n\nA small part deep in your brain raises this alarm, and your body gets ready. Other animals have this alarm too.\n\nA warning feeling means: stop, notice, and tell a trusted grown-up what you felt.",
    "examples": [
     "Thumb: Amma. First finger: Appa. Middle finger: Paatti. Ring finger: my class teacher. Little finger: Sharada aunty next door.",
     "If the unsafe touch came from someone on your hand, tell another finger."
@@ -197,10 +213,10 @@
   },
   {
    "term": "Warning feelings",
-   "concept": "Your body gives you a warning before you find the words.",
+   "concept": "A bad feeling is not a sure test, so check the three signs.",
    "status": "defined",
    "definition": "A warning feeling is a change in the body that tells you something may be wrong, such as a fast heart or a tight tummy.",
-   "description": "Now let us ask how you know a touch is wrong. When something seems wrong, your body tells you before you find the words.\n\nYour heart beats fast. Your tummy feels tight or fluttery. Your hands get sweaty. Your legs want to move away. You may feel like crying.\n\nA small part deep in your brain raises this alarm, and your body gets ready. Other animals have this alarm too.\n\nA warning feeling means: stop, notice, and tell a trusted grown-up what you felt.",
+   "description": "A warning feeling helps, but it cannot sort every touch. An injection hurts, and it is safe. The nurse tells you why, your parent is there, and nobody hides it. Having a splinter pulled out hurts, and it helps you.\n\nNow the other way round. An unsafe touch may not hurt at all. It may tickle, or feel strange, or come from someone you like, with sweets. That is very confusing.\n\nSo do not ask only, 'Did it feel bad?' Ask the three signs. Did someone hurt me on purpose? Did it break the private-parts rule? Did they want it kept secret?",
    "examples": [
     "A deer lifts her head and holds still when she hears a twig snap.",
     "You feel a tight tummy when a big dog runs at you.",
@@ -221,10 +237,10 @@
   },
   {
    "term": "Feelings and the three signs",
-   "concept": "A bad feeling is not a sure test, so check the three signs.",
+   "concept": "When a touch is unsafe: say no, go, and tell.",
    "status": "defined",
    "definition": "Some safe touches feel bad, and some unsafe touches do not hurt. So we check the three signs as well as the feeling.",
-   "description": "A warning feeling helps, but it cannot sort every touch. An injection hurts, and it is safe. The nurse tells you why, your parent is there, and nobody hides it. Having a splinter pulled out hurts, and it helps you.\n\nNow the other way round. An unsafe touch may not hurt at all. It may tickle, or feel strange, or come from someone you like, with sweets. That is very confusing.\n\nSo do not ask only, 'Did it feel bad?' Ask the three signs. Did someone hurt me on purpose? Did it break the private-parts rule? Did they want it kept secret?",
+   "description": "Now you know the signs. Here is what to do about an unsafe touch. There are three things.\n\nNo: say 'No!' or 'Stop! I don't like that!' in a big, loud voice. You are allowed to be loud and rude to stay safe.\n\nGo: move away. Go to where other people are.\n\nTell: tell a trusted grown-up what happened, as soon as you can.\n\nIf you could not say no or go, you can still tell. Telling works later too, even after many days.",
    "examples": [
     "A dentist's drill feels horrid. It is safe: it keeps your teeth well and nobody hides it.",
     "A grown-up strokes a child under the clothes and gives a chocolate. It does not hurt. It is unsafe, by signs two and three."
@@ -244,10 +260,10 @@
   },
   {
    "term": "No, Go, Tell",
-   "concept": "When a touch is unsafe: say no, go, and tell.",
+   "concept": "A freeze is the body's own answer to fear, and it is never a yes.",
    "status": "defined",
    "definition": "When a touch is unsafe: say no in a big voice, go away to where other people are, and tell a trusted grown-up.",
-   "description": "Now you know the signs. Here is what to do about an unsafe touch. There are three things.\n\nNo: say 'No!' or 'Stop! I don't like that!' in a big, loud voice. You are allowed to be loud and rude to stay safe.\n\nGo: move away. Go to where other people are.\n\nTell: tell a trusted grown-up what happened, as soon as you can.\n\nIf you could not say no or go, you can still tell. Telling works later too, even after many days.",
+   "description": "What if you cannot say no or go? Sometimes a frightened child cannot shout or run. The body goes stiff and quiet, and the voice will not come. The body chooses this faster than you can think.\n\nMany animals freeze when they are scared. A rabbit sits stone-still under a hawk. A lizard stops halfway up the wall. Freezing has kept animals alive for a very long time.\n\nSo if you froze, your body was trying to keep you safe. You did nothing wrong. You can still tell.",
    "examples": [
     "Practise the big voice at home: stand tall, hand out like a stop sign, and say 'No! Stop!'",
     "On a bus, 'go' can mean moving to stand beside a woman with children, or the bus driver.",
@@ -260,10 +276,10 @@
   },
   {
    "term": "Freezing",
-   "concept": "A freeze is the body's own answer to fear, and it is never a yes.",
+   "concept": "A surprise is told soon. An unsafe secret is never kept.",
    "status": "defined",
    "definition": "To freeze is to go still and silent when frightened. The body does this by itself. It does not mean the child agreed.",
-   "description": "What if you cannot say no or go? Sometimes a frightened child cannot shout or run. The body goes stiff and quiet, and the voice will not come. The body chooses this faster than you can think.\n\nMany animals freeze when they are scared. A rabbit sits stone-still under a hawk. A lizard stops halfway up the wall. Freezing has kept animals alive for a very long time.\n\nSo if you froze, your body was trying to keep you safe. You did nothing wrong. You can still tell.",
+   "description": "Telling can feel hard when someone asks you to keep quiet. So let us tell secrets apart. A surprise is fun. You hide Akka's birthday present, and in two days everyone knows and laughs.\n\nAn unsafe secret is different. It is about a touch, or about private parts. Or it sits in your tummy and worries you. Or the person says you must never tell.\n\nThey may give you a gift to keep quiet. They may say something scary will happen if you tell. Those words are a trick.\n\nSecrets like these are never kept. You tell a trusted grown-up, and you will not be in trouble.",
    "examples": [
     "A child is touched in an unsafe way and stays silent. Later she tells her father. That is exactly right.",
     "A squirrel caught in the open flattens against a branch and does not move a whisker."
@@ -280,22 +296,6 @@
    ],
    "art": "A rabbit sitting very still in grass with the shadow of a bird passing over, beside a child standing still with wide eyes.",
    "context": "This card says why a child may not be able to say no, and that this is never a yes."
-  },
-  {
-   "term": "Surprises and unsafe secrets",
-   "concept": "A surprise is told soon. An unsafe secret is never kept.",
-   "status": "defined",
-   "definition": "A surprise is something happy that will be told soon. An unsafe secret is about touch, or makes you worried, or is meant to be kept for ever.",
-   "description": "Telling can feel hard when someone asks you to keep quiet. So let us tell secrets apart. A surprise is fun. You hide Akka's birthday present, and in two days everyone knows and laughs.\n\nAn unsafe secret is different. It is about a touch, or about private parts. Or it sits in your tummy and worries you. Or the person says you must never tell.\n\nThey may give you a gift to keep quiet. They may say something scary will happen if you tell. Those words are a trick.\n\nSecrets like these are never kept. You tell a trusted grown-up, and you will not be in trouble.",
-   "examples": [
-    "'Don't tell Appa we made him a card.' A surprise. He will see it on Sunday.",
-    "'Don't tell anyone I touched you, or your mother will be angry.' An unsafe secret. Tell.",
-    "'I'll give you a chocolate every day if this stays between us.' An unsafe secret. Tell."
-   ],
-   "one_view": "People who study how children are harmed agree that the demand for secrecy is one of the surest signs. A family rule of 'we have surprises, we do not have secrets' takes that power away.",
-   "art": "A wrapped present with a ribbon on one side, and on the other side a closed box with a worried face drawn on it.",
-   "context": "This card says which secrets are never kept, and why someone asks for one.",
-   "perspectives": []
   },
   {
    "term": "People you know",

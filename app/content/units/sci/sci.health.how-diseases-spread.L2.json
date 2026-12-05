@@ -22,10 +22,11 @@
  ],
  "explanations": [
   {
-   "concept": "Germs are living beings too small to see",
+   "term": "Microbes and germs",
+   "concept": "Microbes are living beings too small to see. Germs are the few that can make us ill.",
    "status": "defined",
    "definition": "A microbe is a living being too small to see without a microscope. 'Germ' is the everyday word for a microbe who can make us ill.",
-   "description": "Look at the smallest mark on your ruler, one millimetre. About a thousand bacteria could lie side by side across that mark. Bacteria are one kind of microbe. Viruses are another kind, and they are many times smaller still. Some fungi are microbes too. Fungi are the relatives of yeast and mushrooms. Microbes live on your skin, in soil, in water and in the air. You have never seen one with your bare eyes, yet they are around you all the time.",
+   "description": "Start with something you can see: the smallest mark on your ruler, one millimetre.\n\nAbout a thousand bacteria could lie side by side across that mark. Bacteria are one kind of microbe. Viruses are another kind, and they are many times smaller still. Some fungi are microbes too. Fungi are the relatives of yeast and mushrooms.\n\nMicrobes live on your skin, in soil, in water and in the air. You have never seen one with your bare eyes, yet they are around you all the time.",
    "examples": [
     "A pinch of garden soil can hold about as many bacteria as there are people in India.",
     "A microscope is a tool with lenses that makes tiny things look hundreds of times bigger.",
@@ -45,10 +46,11 @@
    "context": "This card says what microbes and germs are, and how small they are."
   },
   {
-   "concept": "Most microbes do us no harm, and many help us",
+   "term": "Helpful microbes",
+   "concept": "Most microbes do us no harm, and many help us.",
    "status": "defined",
    "definition": "Only a small share of all the kinds of microbes can make people ill. Most kinds live beside us without harm, and some do work that we need.",
-   "description": "Bacteria turn milk into curd. Bacteria and yeast make idli batter rise overnight. Bacteria in your gut help to break down your food. Microbes on your skin leave less room for harmful newcomers. Microbes in the soil turn fallen leaves back into soil. Your body carries about as many bacteria as the cells that are the body's own. Out of the millions of kinds of microbes, fewer than about 1,500 kinds are known to make people ill. So the word 'germ' fits only a few of them.",
+   "description": "We have met microbes and called a few of them germs. Now see how many are on our side.\n\nBacteria turn milk into curd. Bacteria and yeast make idli batter rise overnight. Bacteria in your gut help to break down your food. Microbes on your skin leave less room for harmful newcomers. Microbes in the soil turn fallen leaves back into soil.\n\nYour body carries about as many bacteria as the cells that are the body's own. Out of the millions of kinds of microbes, fewer than about 1,500 kinds are known to make people ill. So the word 'germ' fits only a few of them.",
    "examples": [
     "A spoon of old curd stirred into milk carries the bacteria who make the next day's curd.",
     "Dosa batter smells sour because bacteria in the batter have made a mild acid.",
@@ -60,10 +62,11 @@
    "context": "This card shows that harmful microbes are the few, and names the work that helpful ones do."
   },
   {
-   "concept": "Feeling ill is partly your own body at work",
+   "term": "Infection and the body's defence",
+   "concept": "A runny nose, a cough, a fever and tiredness are your own body fighting germs.",
    "status": "defined",
    "definition": "An infection happens when germs get inside a body and multiply there.",
-   "description": "When germs multiply inside you, your body notices and acts. Your nose makes extra mucus, which traps germs and washes them out. That is a runny nose. A cough or a sneeze throws germs out fast. Your body may raise its own heat, and this is a fever. Many germs grow more slowly in that heat, and your body's defenders work faster. You feel tired, so you rest, and your body spends its energy on the fight. Most colds end in about a week. Always tell a grown-up when you feel ill, because some illnesses need a doctor and a medicine.",
+   "description": "Some germs do get in. What happens next is partly your own body at work.\n\nWhen germs multiply inside you, your body notices and acts. Your nose makes extra mucus, which traps germs and washes them out. That is a runny nose. A cough or a sneeze throws germs out fast.\n\nYour body may raise its own heat, and this is a fever. Many germs grow more slowly in that heat, and your body's defenders work faster. You feel tired, so you rest, and your body spends its energy on the fight.\n\nMost colds end in about a week. Always tell a grown-up when you feel ill, because some illnesses need a doctor and a medicine.",
    "examples": [
     "White blood cells are defenders in your blood. Some of them swallow germs whole.",
     "Pus in a small wound is mostly white blood cells who died fighting germs.",
@@ -87,10 +90,11 @@
    "context": "This card explains what a runny nose, a cough, a fever and tiredness are for."
   },
   {
-   "concept": "To spread, a germ must make a journey in three parts",
+   "term": "A germ's journey",
+   "concept": "To spread, a germ must leave one body, cross over and get inside another.",
    "status": "defined",
    "definition": "Spreading means that a germ leaves one body, crosses to another body and gets inside.",
-   "description": "A germ has no legs and no wings. To reach a new person, a germ needs a way out, a way across and a way in. Ways out are a sneeze, a cough, spit, poo, or the wet of a sore. Ways across are the air, hands, things, water, food and some insects. Ways in are the nose, the mouth, the eyes and a break in the skin. Whole, unbroken skin is a good wall. If any one of the three parts fails, the germ does not arrive. Many illnesses make no such journey at all. A broken arm, asthma and an allergy cannot pass from one person to another.",
+   "description": "We know what germs do once they are inside. Now ask how they get from one person to the next.\n\nA germ has no legs and no wings. To reach a new person, a germ needs a way out, a way across and a way in. Ways out are a sneeze, a cough, spit, poo, or the wet of a sore. Ways across are the air, hands, things, water, food and some insects. Ways in are the nose, the mouth, the eyes and a break in the skin.\n\nWhole, unbroken skin is a good wall. If any one of the three parts fails, the germ does not arrive.\n\nMany illnesses make no such journey at all. A broken arm, asthma and an allergy cannot pass from one person to another.",
    "examples": [
     "You cannot catch a friend's asthma or a friend's broken leg by sitting beside them.",
     "A plaster over a cut closes one way in.",
@@ -110,10 +114,11 @@
    "context": "This card gives the idea behind the whole lesson: a germ's journey has three parts, and any part can be blocked."
   },
   {
-   "concept": "Path one: coughs, sneezes and breath",
+   "term": "Droplets in the air",
+   "concept": "Coughs, sneezes and breath send out tiny drops that carry germs through the air.",
    "status": "defined",
    "definition": "A droplet is a tiny drop of liquid. A cough or a sneeze sprays out droplets, and droplets from an ill person carry germs.",
-   "description": "One sneeze sprays out many thousands of droplets. The big ones fall to the ground or a table within a metre or two. The smallest ones are so light that they float in the air of a closed room for many minutes. Another person breathes them in, and the germs have crossed. Talking and singing send out droplets too, though fewer. Colds, coughs and flu mostly travel in this way. That is why these illnesses pass quickly through a crowded, closed room.",
+   "description": "The first way across is the air.\n\nPicture one sneeze. Many thousands of droplets fly out. The big ones fall to the ground or a table within a metre or two. The smallest ones are so light that they float in the air of a closed room for many minutes.\n\nAnother person breathes them in, and the germs have crossed. Talking and singing send out droplets too, though fewer.\n\nColds, coughs and flu mostly travel in this way. That is why these illnesses pass quickly through a crowded, closed room.",
    "examples": [
     "Breathe onto a cold steel plate. The mist on the plate shows that your breath carries water.",
     "In a beam of sunlight you can see dust floating. The smallest droplets float in the same way.",
@@ -125,10 +130,11 @@
    "context": "This card explains how germs cross from person to person through the air."
   },
   {
-   "concept": "Path two: hands and things",
+   "term": "Hands and things",
+   "concept": "Germs cross when hands or shared things touch another person.",
    "status": "defined",
    "definition": "Germs spread by contact when skin, or a thing that carries germs, touches another person.",
-   "description": "A person with a cold coughs into a palm. The palm opens a door. The next person opens the same door, and later rubs an eye or touches their nose. The germs have crossed without any sneeze. People touch their own faces about 20 times an hour and do not notice. Some germs stay alive on a hard thing for hours. Some skin troubles travel by contact too. One kind of itchy round patch on the skin is caused by a fungus, and passes on shared towels, combs and caps. So each person keeps their own towel and comb.",
+   "description": "The second way across is touch.\n\nA person with a cold coughs into a palm. The palm opens a door. The next person opens the same door, and later rubs an eye or touches their nose. The germs have crossed without any sneeze.\n\nPeople touch their own faces about 20 times an hour and do not notice. Some germs stay alive on a hard thing for hours.\n\nSome skin troubles travel by contact too. One kind of itchy round patch on the skin is caused by a fungus, and passes on shared towels, combs and caps. So each person keeps their own towel and comb.",
    "examples": [
     "Door handles, taps, switches, phones and shared pencils are touched by many hands.",
     "Head lice are tiny insects and not germs. They walk from head to head and ride on shared combs. Lice live in clean hair as happily as in any other.",
@@ -140,10 +146,11 @@
    "context": "This card explains how germs cross by touch, and why towels and combs are not shared."
   },
   {
-   "concept": "Path three: water and food",
+   "term": "Water and food",
+   "concept": "Germs from poo can get into water and food and upset tummies.",
    "status": "defined",
    "definition": "Germs from poo that reach water or food can cause tummy upsets in the people who swallow them.",
-   "description": "The germs that upset tummies leave an ill person's body in poo. If toilet waste leaks into a well, a river or a pipe, the germs enter the water. If hands are not washed after the toilet, the germs reach food. The next person swallows them and may get loose motions, vomiting or a tummy ache. Clean water breaks this path. Water is made safe by boiling it for at least one full minute, or by a good filter. A grown-up does the boiling. Keep safe water in a clean, covered pot. Take it out with a tap or a long-handled ladle, and never dip a hand in. A toilet that holds its waste safely protects everyone who lives downstream.",
+   "description": "The third way across is what we drink and eat.\n\nThe germs that upset tummies leave an ill person's body in poo. If toilet waste leaks into a well, a river or a pipe, the germs enter the water. If hands are not washed after the toilet, the germs reach food. The next person swallows them and may get loose motions, vomiting or a tummy ache.\n\nClean water breaks this path. Water is made safe by boiling it for at least one full minute, or by a good filter. A grown-up does the boiling.\n\nKeep safe water in a clean, covered pot. Take it out with a tap or a long-handled ladle, and never dip a hand in. A toilet that holds its waste safely protects everyone who lives downstream.",
    "examples": [
     "Wash fruit that is eaten raw, and wash hands before cooking and before eating.",
     "Cooked food left open for many hours can gather germs, so freshly cooked or reheated food is safer.",
@@ -163,10 +170,11 @@
    "context": "This card explains how tummy germs travel in water and food, and how clean water stops them."
   },
   {
-   "concept": "Path four: flies and mosquitoes",
+   "term": "Flies and mosquitoes",
+   "concept": "Flies and mosquitoes can carry germs from one place to another.",
    "status": "defined",
    "definition": "A carrier is an animal who moves a germ from one place or body to another.",
-   "description": "A housefly feeds on rubbish, on poo and on our food alike. Germs stick to the fly's hairy feet and body. When the fly lands on uncovered food, some germs are left behind. So we cover food, close bins and keep toilets clean. A female mosquito needs a meal of blood to make her eggs. If she bites an ill person and later bites another person, she can carry some kinds of germs across. Mosquitoes lay their eggs in still water. So we empty old tyres, pots and trays of water every week, and many people sleep under nets. Flies and mosquitoes do not know what they carry.",
+   "description": "The fourth way across is a small animal on the wing.\n\nA housefly feeds on rubbish, on poo and on our food alike. Germs stick to the fly's hairy feet and body. When the fly lands on uncovered food, some germs are left behind. So we cover food, close bins and keep toilets clean.\n\nA female mosquito needs a meal of blood to make her eggs. If she bites an ill person and later bites another person, she can carry some kinds of germs across.\n\nMosquitoes lay their eggs in still water. So we empty old tyres, pots and trays of water every week, and many people sleep under nets. Flies and mosquitoes do not know what they carry.",
    "examples": [
     "A plate or a mesh cover over food keeps a fly's feet off the food.",
     "The young of flies, called maggots, clean up dead plants and animals.",
@@ -186,10 +194,11 @@
    "context": "This card explains how flies and mosquitoes can carry germs, and what keeps them from doing so."
   },
   {
-   "concept": "Washing hands with soap breaks the hand path",
+   "term": "Washing hands",
+   "concept": "Washing hands with soap breaks the hand path.",
    "status": "defined",
    "definition": "Washing with soap and running water removes most germs from the hands.",
-   "description": "Wash your hands after the toilet. Wash them before you eat or touch food. Wash them after you cough, sneeze or blow your nose. Wash them after play, after touching animals or rubbish, and when you come home. Here is how. Wet your hands. Rub soap over the palms, the backs, between the fingers, the thumbs, under the nails and the wrists. Keep rubbing for about 20 seconds. Rinse under running water. Dry on a clean cloth. Water alone leaves many germs behind. Look closely at the thumbs and nails, which are easy to forget.",
+   "description": "Now we can start to block the paths. First, the hands.\n\nWash your hands after the toilet, before you eat or touch food, and after you cough, sneeze or blow your nose. Wash them after play, after touching animals or rubbish, and when you come home.\n\nHere is how. Wet your hands. Rub soap over the palms, the backs, between the fingers, the thumbs, under the nails and the wrists. Keep rubbing for about 20 seconds. Rinse under running water. Dry on a clean cloth.\n\nWater alone leaves many germs behind. Look closely at the thumbs and nails, which are easy to forget.",
    "examples": [
     "Twenty seconds is about the time it takes to count slowly to twenty.",
     "A bar of soap, liquid soap and soap powder all work.",
@@ -201,10 +210,11 @@
    "context": "This card says when and how to wash hands so that germs cannot cross on them."
   },
   {
-   "concept": "Covering coughs, and fresh air, break the air path",
+   "term": "Covering coughs, fresh air",
+   "concept": "Cover coughs and sneezes, and let fresh air in, to break the air path.",
    "status": "defined",
    "definition": "Covering the mouth and nose catches droplets as they leave. Fresh air thins out the droplets that escape.",
-   "description": "When you feel a cough or a sneeze coming, turn your head away from people and food. Cover your mouth and nose with the inside of your bent elbow, or with a hanky or a tissue. Your palm is the worst cover, because your palm touches everything next. Put a used tissue in the bin, and wash a hanky every day. Then wash your hands. A mask worn by a person who is ill catches droplets at the start of their journey. Open windows help too. Moving air carries floating droplets out of the room and spreads the rest thin.",
+   "description": "The air path can be blocked too.\n\nWhen you feel a cough or a sneeze coming, turn your head away from people and food. Cover your mouth and nose with the inside of your bent elbow, or with a hanky or a tissue. Your palm is the worst cover, because your palm touches everything next.\n\nPut a used tissue in the bin, and wash a hanky every day. Then wash your hands.\n\nA mask worn by a person who is ill catches droplets at the start of their journey. Open windows help too. Moving air carries floating droplets out of the room and spreads the rest thin.",
    "examples": [
     "A sneeze into the elbow lands on a sleeve that touches very little.",
     "A classroom with windows open on two sides changes its air many times in an hour.",
@@ -224,10 +234,11 @@
    "context": "This card shows how to cover a cough or sneeze, and why open windows help."
   },
   {
-   "concept": "Nobody is to blame for being ill, and resting at home helps everyone",
+   "term": "No blame, rest at home",
+   "concept": "Nobody is to blame for being ill, and resting at home helps everyone.",
    "status": "defined",
    "definition": "Nobody chooses to catch a germ. Catching one is never a fault.",
-   "description": "A child catches about six to eight colds in a year, and a grown-up about two to four. Germs cannot be seen. A person can pass on a cold a day before feeling ill at all. So nobody can know the moment a germ arrives or leaves. Germs do not choose people by their family, their religion, their language or their money. A person who is ill is not dirty and has done nothing wrong. When you are ill, resting at home helps your body, and the germ's journey ends at your door. An ill friend is still your friend. Send a drawing, wave from the gate and share your notes.",
+   "description": "Blocking the paths is a way to care for each other, never a way to blame.\n\nA child catches about six to eight colds in a year, and a grown-up about two to four. Germs cannot be seen. A person can pass on a cold a day before feeling ill at all. So nobody can know the moment a germ arrives or leaves.\n\nGerms do not choose people by their family, their religion, their language or their money. A person who is ill is not dirty and has done nothing wrong.\n\nWhen you are ill, resting at home helps your body, and the germ's journey ends at your door. An ill friend is still your friend. Send a drawing, wave from the gate and share your notes.",
    "examples": [
     "Teasing or avoiding a child after they come back from an illness hurts, and has no use. A person who is well again spreads nothing.",
     "Families with little clean water or space fall ill more often. The cause is the water and the crowding, and never the people.",
@@ -247,10 +258,11 @@
    "context": "This card explains why no one is at fault for catching an illness, and why staying home is a kindness."
   },
   {
-   "concept": "The body remembers a germ, and a vaccine teaches the body safely",
+   "term": "Memory and vaccines",
+   "concept": "A vaccine teaches the body to know a germ without the illness.",
    "status": "defined",
    "definition": "A vaccine is a weakened or dead germ, or a harmless piece of a germ, that teaches the body to know the real germ.",
-   "description": "After your body has fought a germ, some defender cells remember that germ for years. If the same germ returns, your body fights fast, and often you do not fall ill at all. Colds keep coming back because more than 200 different kinds of virus cause colds, and each kind is new to you once. A vaccine gives the body a safe lesson. The body meets a harmless form of the germ and builds a memory without the illness. Vaccines are given as drops or as a small injection. A vaccinated person often protects others too, because the germ's journey is often stopped at them.",
+   "description": "Another way to stop the journey is to make the body ready before the germ arrives.\n\nAfter your body has fought a germ, some defender cells remember that germ for years. If the same germ returns, your body fights fast, and often you do not fall ill at all. Colds keep coming back because more than 200 different kinds of virus cause colds, and each kind is new to you once.\n\nA vaccine gives the body a safe lesson. The body meets a harmless form of the germ and builds a memory without the illness. Vaccines are given as drops or as a small injection.\n\nA vaccinated person often protects others too, because the germ's journey is often stopped at them.",
    "examples": [
     "One illness that once harmed people in every country has been ended across the whole world by vaccines. It was declared gone in 1980.",
     "The word 'vaccine' comes from 'vacca', the Latin word for a cow, because an early vaccine came from a mild illness of cows.",
@@ -274,10 +286,11 @@
    "context": "This card explains how the body remembers germs, and how a vaccine uses that memory."
   },
   {
-   "concept": "Who helps when we are ill",
+   "term": "Who helps when we are ill",
+   "concept": "When we are ill, we tell a grown-up first, and then trained health helpers help.",
    "status": "defined",
    "definition": "A person who is ill is helped first by the grown-up who cares for them, then by trained health helpers.",
-   "description": "When you feel ill, tell a grown-up who cares for you. Say how you feel, where it hurts and for how long. The grown-up decides between rest at home and a visit to a doctor. A doctor or a nurse examines you. A pharmacist gives the medicine the doctor has written down. Take only the medicine that a grown-up gives you. Near most Indian homes there is also a health worker. ASHA workers are about ten lakh women who visit families, bring vaccines close and guide people to a hospital. In an emergency, such as a person who cannot breathe well or cannot be woken, tell a grown-up and call 112. Say what has happened and where you are.",
+   "description": "Last, what to do when a germ does get through.\n\nWhen you feel ill, tell a grown-up who cares for you. Say how you feel, where it hurts and for how long. The grown-up decides between rest at home and a visit to a doctor. A doctor or a nurse examines you. A pharmacist gives the medicine the doctor has written down. Take only the medicine that a grown-up gives you.\n\nNear most Indian homes there is also a health worker. ASHA workers are about ten lakh women who visit families, bring vaccines close and guide people to a hospital.\n\nIn an emergency, such as a person who cannot breathe well or cannot be woken, tell a grown-up and call 112. Say what has happened and where you are.",
    "examples": [
     "For loose motions, a drink called ORS puts back the water and salts that the body has lost. It is clean water with sugar and salt in exact amounts.",
     "In 1971 Dr Dilip Mahalanabis used ORS in crowded camps at Bangaon in West Bengal, when hospital drips ran out. Far fewer people died. ORS has since saved many lakhs of lives.",
@@ -297,10 +310,11 @@
    "context": "This card names the people who help when we are ill, explains ORS, and says when to call 112."
   },
   {
-   "concept": "Are viruses alive? Scientists do not agree",
+   "term": "Are viruses alive?",
+   "concept": "Scientists do not agree on whether a virus is alive.",
    "status": "debated",
    "definition": "A virus is a set of instructions, called genes, inside a tiny coat. Science has no agreed definition of life, so whether a virus is alive is an open question.",
-   "description": "A bacterium is a whole cell. A bacterium takes in food, grows and splits into two. A virus is far smaller. Outside a cell, a virus does nothing that we can measure. When a virus enters a cell, the virus's instructions lead the cell to build new viruses. Viruses belong to the story of life. They carry genes, they change over time, and they have left their mark on every living being. Yet scientists have never agreed on what 'alive' means. So they give different answers about viruses. What do you think a thing must do to be called alive?",
+   "description": "We end with a puzzle that runs through this lesson. Viruses spread illness, but are they alive?\n\nA bacterium is a whole cell. A bacterium takes in food, grows and splits into two. A virus is far smaller. Outside a cell, a virus does nothing that we can measure.\n\nWhen a virus enters a cell, the virus's instructions lead the cell to build new viruses. Viruses belong to the story of life. They carry genes, they change over time, and they have left their mark on every living being.\n\nYet scientists have never agreed on what 'alive' means. So they give different answers about viruses. What do you think a thing must do to be called alive?",
    "examples": [
     "A seed can lie dry and still for years, and then sprout when water comes.",
     "The cold viruses change a little every year, which is one reason colds return.",

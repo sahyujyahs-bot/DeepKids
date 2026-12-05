@@ -42,153 +42,285 @@
 - **touch-me-not**: A small plant, called Mimosa pudica, that folds her leaves when you touch her and opens them again after a few minutes. *e.g.* A child brushes a touch-me-not leaf, and the leaves fold in a few seconds.
 
 ## Explanations
-### Your body belongs to you · *defined*
+### My body · *defined*
+**In short:** My body is mine, and I have a say about touch.
+
 **Definition:** Your body is yours. You have a say in who touches you and how.
 
-Your arms, your hair, your tummy and your feet are all yours. Nobody else lives in your body. You are the one who feels what happens to your body. So you get a say about touch. You may say, 'Yes, I would like a hug.' You may say, 'No, thank you.' Grown-ups keep you clean, fed and safe. That is their job. But your body is still yours, even when you are small.
+Let us begin with you. Your arms, your hair, your tummy and your feet are all yours. Nobody else lives in your body, and you are the one who feels what happens to it.
+
+So you get a say about touch. You may say, 'Yes, I would like a hug.' You may say, 'No, thank you.'
+
+Grown-ups keep you clean, fed and safe. That is their job. But your body is still yours, even when you are small.
 - e.g. An aunt wants to pinch your cheeks. You may say, 'Please don't. I will say namaste.'
 - e.g. A friend wants to hold your hand in the line. You may say yes or no.
 - e.g. Your hair, your school bag and your tiffin are yours too. But only your body can feel.
 - **The United Nations Convention on the Rights of the Child, 1989, article 19:** Nearly every country, India among them, has agreed that every child must be kept safe from being hurt in body or mind. India agreed to this promise in 1992.
 - **Many families in India and elsewhere:** Elders decide many things for a small child, and a polite child greets relatives the way the family does. Many parents now keep the greeting and let the child choose the kind: a namaste, a wave, a high five or a hug.
-### Your skin feels every touch with tiny sensors · *defined*
+### Touch sensors · *defined*
+**In short:** Skin has tiny sensors that feel every touch.
+
 **Definition:** A sensor is a tiny part of the body that notices something and sends a message to the brain. Skin has touch sensors all over.
 
-Your skin covers all of you. Inside your skin are tiny sensors. A sensor notices something and sends a message along a nerve to your brain. Some sensors notice a light stroke. Some notice a hard press. Some notice hot, cold or pain. Your fingertips and lips have the most touch sensors, packed close together. Your back has far fewer. That is why you read a coin's edge with a fingertip and never with your back.
+Now let us ask how you feel a touch at all. Your skin covers all of you, and inside it are tiny sensors.
+
+A sensor notices something and sends a message along a nerve to your brain. Some sensors notice a light stroke. Some notice a hard press. Some notice hot, cold or pain.
+
+Your fingertips and lips have the most, packed close together. Your back has far fewer. That is why you read a coin's edge with a fingertip and never with your back.
 - e.g. Two pencil points about 3 millimetres apart feel like two points on a fingertip. On the back they feel like one point until they are about 4 centimetres apart.
 - e.g. With your eyes shut you can tell a coin from a button by touch alone.
 - e.g. An elephant's trunk tip and a cat's whiskers are full of touch sensors too.
-### A safe touch is good for the body · *defined*
+### Safe touch · *defined*
+**In short:** A safe touch is one you like, and it is good for you.
+
 **Definition:** A safe touch is a touch you are happy to have, that does not hurt you, and that nobody asks you to hide. Many people call it a good touch.
 
-A hug from Amma. Holding hands to cross the road. A pat on the back from your teacher. A friend's high five. These are safe touches. You feel warm, cared for and calm. Scientists have found that gentle touch is good for the body. Skin has special nerves that answer best to a slow, soft stroke. Tiny babies who are held against a parent's bare chest grow better.
+Now that we know how skin feels, let us look at touches that are good for us. Think of a hug from Amma, holding hands to cross the road, a pat on the back from your teacher, or a friend's high five.
+
+You feel warm, cared for and calm. Scientists have found that gentle touch is good for the body. Skin has special nerves that answer best to a slow, soft stroke.
+
+Tiny babies who are held against a parent's bare chest grow better. That is why hospitals use this care.
 - e.g. In 1986 a scientist in the United States, Tiffany Field, gently massaged very small babies each day. These babies gained weight faster than babies who were not massaged.
 - e.g. In 1978 doctors in Bogotá, Colombia, began asking mothers to hold very small babies skin to skin on the chest all day. It is called kangaroo care, and hospitals across India now use it. Fathers do it too.
 - e.g. Monkeys sit and comb each other's fur with their fingers. This calms them and keeps friends close.
 - **Scientists who study touch, such as Tiffany Field and Håkan Olausson:** Gentle touch slows the heart and lowers the body's worry chemicals. Olausson's team in Sweden showed in 2002 that some skin nerves carry only the feeling of a soft, slow stroke.
 - **People who do not enjoy much touch:** Some children and grown-ups find hugs too tight or too much. They show love with words, time and play. Their way is just as real.
-### Even a safe touch needs your yes · *defined*
+### Saying yes: consent · *defined*
+**In short:** Even a safe touch needs your yes, and you can change your mind.
+
 **Definition:** A yes that you give freely is called consent. A touch without your yes can be stopped, even if the person means well.
 
-A tickle is fun until you have had enough. Then you say 'Stop', and the tickling must stop at once. The same hug can feel lovely today and wrong tomorrow. That is all right. Your yes is for this touch, now. You can change your mind in the middle. People who love you want to know what you like. Saying no to a hug is not rude. You can offer something else.
+A safe touch is still your choice. Think of a tickle. It is fun until you have had enough. Then you say 'Stop', and the tickling must stop at once.
+
+The same hug can feel lovely today and wrong tomorrow. That is all right. Your yes is for this touch, now, and you can change your mind in the middle.
+
+People who love you want to know what you like. Saying no to a hug is not rude. You can offer something else.
 - e.g. 'No hug today, Thatha. Shall we do a fist bump?'
 - e.g. You say 'Stop' in a tickle game, and your cousin stops. That is a good game.
 - e.g. A friend says no to holding hands. You say 'Okay' and walk beside them.
 - **Body-safety teachers, such as the Tulir centre in Chennai:** A child who is listened to about small touches, like hugs and tickles, learns that their no counts. That child finds it easier to speak up about an unsafe touch.
 - **Elders who worry about manners:** Some elders feel hurt when a child refuses a hug, and fear the child is being taught disrespect. A greeting the child chooses keeps both the respect and the child's say.
-### Private parts have real names · *defined*
+### Private parts · *defined*
+**In short:** Private parts are the parts your underwear covers. Learn their real names.
+
 **Definition:** Private parts are the parts of the body that underwear covers. Their real names are penis, vulva, bottom and chest.
 
-Some parts of your body are private. Private means not for everyone to see or touch. Your underwear covers them. Boys have a penis. Girls have a vulva. Everyone has a bottom and a chest. Your mouth is special too, because nobody may put anything in your mouth that you do not want. These names are plain body words, like elbow and knee. Many families also have home words. Learn the real names as well, so that a doctor or a teacher understands you at once.
+Now we come to the parts of the body that need extra care. Some parts are private. Private means not for everyone to see or touch. Your underwear covers them.
+
+Boys have a penis. Girls have a vulva. Everyone has a bottom and a chest. Your mouth is special too, because nobody may put anything in your mouth that you do not want.
+
+These names are plain body words, like elbow and knee. Many families also have home words. Learn the real names as well, so that a doctor or a teacher understands you at once.
 - e.g. 'My knee hurts.' 'My vulva is itching.' Both are plain sentences a doctor needs to hear.
 - e.g. A swimming costume covers the private parts. That is an easy way to remember them.
 - **Sandy Wurtele, a psychologist in the United States who has studied body-safety lessons since the 1980s:** Her studies found that children of three to five can learn the real names easily, and are not upset by them. A child who knows the names can say clearly what happened.
 - **Families who feel shy about these words:** In many homes these parts are never named aloud, out of modesty. The worry is real. But silence also teaches a child that these parts cannot be talked about, even when something is wrong.
 ### The rule for private parts · *defined*
+**In short:** Nobody touches or looks at your private parts, except to keep you clean or healthy.
+
 **Definition:** Nobody touches or looks at your private parts, asks you to touch or look at theirs, or shows you pictures of private parts. The only reason is to keep you clean or healthy, and that is never a secret.
 
-Here is the rule. Nobody touches your private parts. Nobody asks you to touch theirs. Nobody shows you theirs, or pictures of them, and nobody takes pictures of yours. There is one reason a grown-up may touch or look. It is to keep you clean or healthy. A parent helps a small child wash. A doctor checks you while your parent is in the room, and says what she is doing and why. That kind of touch is quick, and nobody hides it.
+Now that the parts have names, we can make a rule about them. Nobody touches your private parts. Nobody asks you to touch theirs. Nobody shows you theirs, or pictures of them, and nobody takes pictures of yours.
+
+There is one reason a grown-up may touch or look: to keep you clean or healthy. A parent helps a small child wash. A doctor checks you while your parent is in the room, and says what she is doing and why.
+
+That kind of touch is quick, and nobody hides it.
 - e.g. A doctor says, 'I need to look at the rash on your bottom. Amma is right here.' This is safe.
 - e.g. Someone says, 'Let me see under your clothes, and don't tell.' This breaks the rule.
 - e.g. The rule is the same for an older child, a relative, a teacher, a neighbour or a stranger.
-### An unsafe touch: three signs · *defined*
+### Unsafe touch · *defined*
+**In short:** An unsafe touch has one of three signs.
+
 **Definition:** An unsafe touch is a touch that hurts you on purpose, or breaks the private-parts rule, or comes with a demand to keep it secret. Many people call it a bad touch.
 
-A touch is unsafe if it has any one of three signs. One: someone hurts you on purpose, by hitting, pinching, kicking or pulling hair. Two: the touch breaks the rule for private parts. Three: the person says, 'Don't tell anyone.' Many books call this a bad touch. The touch is what is bad. The child is never bad. You may also hear 'good touch and bad touch' at school. They mean the same as safe and unsafe.
+Now we can say which touches are not safe. Look for three signs. Any one of them is enough.
+
+One: someone hurts you on purpose, by hitting, pinching, kicking or pulling hair. Two: the touch breaks the rule for private parts. Three: the person says, 'Don't tell anyone.'
+
+Many books call this a bad touch. The touch is what is bad. The child is never bad. You may also hear 'good touch and bad touch' at school. They mean the same as safe and unsafe.
 - e.g. A bigger child twists your arm in the playground. Sign one.
 - e.g. Someone touches you under your clothes when you do not need washing or a doctor. Sign two.
 - e.g. Someone holds you on their lap too tightly and whispers, 'This is our secret.' Sign three.
 - **Cordelia Anderson, a teacher in Minneapolis in the United States, in the late 1970s:** She saw that touch is not only good or bad. She drew a line with caring touch at one end, hurting touch at the other, and confusing touch in the middle. Children told her the middle was the hardest part to talk about.
 - **School books in India that teach 'good touch and bad touch':** Two short words are easy for a six-year-old to remember and to say to a parent. Most Indian schools and police programmes use these words for that reason.
-### Your body gives you warning feelings · *defined*
+### Surprises and unsafe secrets · *defined*
+**In short:** Choose five grown-ups you can tell, one for each finger.
+
+**Definition:** A surprise is something happy that will be told soon. An unsafe secret is about touch, or makes you worried, or is meant to be kept for ever.
+
+When a touch is unsafe, you need someone to tell. Hold up one hand and choose one trusted grown-up for each finger.
+
+A trusted grown-up listens to you and believes you. Choose some from home and at least one from outside home, such as a teacher.
+
+If the first grown-up is busy, or does not believe you, tell the next one. Keep telling until someone helps.
+
+In India, any child can also call 1098. It is a free phone line for children, open day and night.
+- e.g. 'Don't tell Appa we made him a card.' A surprise. He will see it on Sunday.
+- e.g. 'Don't tell anyone I touched you, or your mother will be angry.' An unsafe secret. Tell.
+- e.g. 'I'll give you a chocolate every day if this stays between us.' An unsafe secret. Tell.
+### Trusted grown-ups · *defined*
+**In short:** Your body gives you a warning before you find the words.
+
+**Definition:** A trusted grown-up is an adult who listens to you, believes you and helps keep you safe.
+
+Now let us ask how you know a touch is wrong. When something seems wrong, your body tells you before you find the words.
+
+Your heart beats fast. Your tummy feels tight or fluttery. Your hands get sweaty. Your legs want to move away. You may feel like crying.
+
+A small part deep in your brain raises this alarm, and your body gets ready. Other animals have this alarm too.
+
+A warning feeling means: stop, notice, and tell a trusted grown-up what you felt.
+- e.g. Thumb: Amma. First finger: Appa. Middle finger: Paatti. Ring finger: my class teacher. Little finger: Sharada aunty next door.
+- e.g. If the unsafe touch came from someone on your hand, tell another finger.
+- **Jeroo Billimoria, a social worker in Mumbai:** In 1996 she started Childline, the 1098 phone line, so that street children had a number to ring for help. It grew to cover the whole country.
+- **The Protective Behaviours programme:** Its second idea is that nothing is so awful that we cannot talk about it with someone we trust. It also began the habit of naming helpers on the fingers of one hand.
+### Warning feelings · *defined*
+**In short:** A bad feeling is not a sure test, so check the three signs.
+
 **Definition:** A warning feeling is a change in the body that tells you something may be wrong, such as a fast heart or a tight tummy.
 
-When something seems wrong, your body tells you before you find the words. Your heart beats fast. Your tummy feels tight or fluttery. Your hands get sweaty. Your legs want to move away. You may feel like crying. These are warning feelings. A small part deep in your brain raises the alarm, and your body gets ready. Other animals have this alarm too. A warning feeling means: stop, notice, and tell a trusted grown-up what you felt.
+A warning feeling helps, but it cannot sort every touch. An injection hurts, and it is safe. The nurse tells you why, your parent is there, and nobody hides it. Having a splinter pulled out hurts, and it helps you.
+
+Now the other way round. An unsafe touch may not hurt at all. It may tickle, or feel strange, or come from someone you like, with sweets. That is very confusing.
+
+So do not ask only, 'Did it feel bad?' Ask the three signs. Did someone hurt me on purpose? Did it break the private-parts rule? Did they want it kept secret?
 - e.g. A deer lifts her head and holds still when she hears a twig snap.
 - e.g. You feel a tight tummy when a big dog runs at you.
 - e.g. You feel 'yucky and mixed up' when someone stands too close. That counts as a warning.
 - **Peg Flandreau West, who began the Protective Behaviours programme in Madison in the United States in the 1970s:** She taught children to notice these body signals and named them 'early warning signs'. Her first idea was that everyone has the right to feel safe all the time.
 - **Doctors who study the brain:** The alarm is quick and rough. It also rings for things that are safe, such as a stage, an exam or a loud cracker. So a warning feeling is a reason to check, and it is not proof by itself.
-### A feeling alone cannot sort every touch · *defined*
+### Feelings and the three signs · *defined*
+**In short:** When a touch is unsafe: say no, go, and tell.
+
 **Definition:** Some safe touches feel bad, and some unsafe touches do not hurt. So we check the three signs as well as the feeling.
 
-An injection hurts, and it is safe. The nurse tells you why, your parent is there, and nobody hides it. Having a splinter pulled out hurts, and it helps you. Now the other way round. An unsafe touch may not hurt at all. It may tickle, or feel strange, or come from someone you like, with sweets. That is very confusing. So do not ask only, 'Did it feel bad?' Ask the three signs. Did someone hurt me on purpose? Did it break the private-parts rule? Did they want it kept secret?
+Now you know the signs. Here is what to do about an unsafe touch. There are three things.
+
+No: say 'No!' or 'Stop! I don't like that!' in a big, loud voice. You are allowed to be loud and rude to stay safe.
+
+Go: move away. Go to where other people are.
+
+Tell: tell a trusted grown-up what happened, as soon as you can.
+
+If you could not say no or go, you can still tell. Telling works later too, even after many days.
 - e.g. A dentist's drill feels horrid. It is safe: it keeps your teeth well and nobody hides it.
 - e.g. A grown-up strokes a child under the clothes and gives a chocolate. It does not hurt. It is unsafe, by signs two and three.
 - **Researchers such as Sandy Wurtele and David Finkelhor:** They found that 'bad touch' misleads some children, because the unsafe touch did not feel bad to them. Some children then think they are the ones who did wrong. A rule that does not depend on the feeling protects better.
 - **Teachers who stay with feelings:** A six-year-old may forget a rule and still notice a yucky feeling. So most programmes teach both: trust the feeling, and know the rule.
 ### No, Go, Tell · *defined*
+**In short:** A freeze is the body's own answer to fear, and it is never a yes.
+
 **Definition:** When a touch is unsafe: say no in a big voice, go away to where other people are, and tell a trusted grown-up.
 
-There are three things to do about an unsafe touch. No: say 'No!' or 'Stop! I don't like that!' in a big, loud voice. You are allowed to be loud and rude to stay safe. Go: move away. Go to where other people are. Tell: tell a trusted grown-up what happened, as soon as you can. If you could not say no or go, you can still tell. Telling works later too, even after many days.
+What if you cannot say no or go? Sometimes a frightened child cannot shout or run. The body goes stiff and quiet, and the voice will not come. The body chooses this faster than you can think.
+
+Many animals freeze when they are scared. A rabbit sits stone-still under a hawk. A lizard stops halfway up the wall. Freezing has kept animals alive for a very long time.
+
+So if you froze, your body was trying to keep you safe. You did nothing wrong. You can still tell.
 - e.g. Practise the big voice at home: stand tall, hand out like a stop sign, and say 'No! Stop!'
 - e.g. On a bus, 'go' can mean moving to stand beside a woman with children, or the bus driver.
 - e.g. 'Amma, yesterday something happened that I did not like.' That is a fine way to begin telling.
-### Sometimes the body freezes, and a freeze is not a yes · *defined*
+### Freezing · *defined*
+**In short:** A surprise is told soon. An unsafe secret is never kept.
+
 **Definition:** To freeze is to go still and silent when frightened. The body does this by itself. It does not mean the child agreed.
 
-Sometimes a frightened child cannot shout or run. The body goes stiff and quiet. The voice will not come. This is called freezing. The body chooses it faster than you can think. Many animals freeze when they are scared. A rabbit sits stone-still under a hawk. A lizard stops halfway up the wall. Freezing has kept animals alive for a very long time. So if you froze, your body was trying to keep you safe. You did nothing wrong. You can still tell.
+Telling can feel hard when someone asks you to keep quiet. So let us tell secrets apart. A surprise is fun. You hide Akka's birthday present, and in two days everyone knows and laughs.
+
+An unsafe secret is different. It is about a touch, or about private parts. Or it sits in your tummy and worries you. Or the person says you must never tell.
+
+They may give you a gift to keep quiet. They may say something scary will happen if you tell. Those words are a trick.
+
+Secrets like these are never kept. You tell a trusted grown-up, and you will not be in trouble.
 - e.g. A child is touched in an unsafe way and stays silent. Later she tells her father. That is exactly right.
 - e.g. A squirrel caught in the open flattens against a branch and does not move a whisker.
 - **Scientists who study fear in humans and other animals:** They count three quick answers to danger: fight, run away, or freeze. Which one comes is decided by old parts of the brain in less than a second.
 - **Many parents and teachers of earlier generations, in India and elsewhere:** For a long time, many grown-ups asked, 'Why didn't you shout?' and took silence to mean nothing bad had happened. Now we know that freezing is the body's own quick answer to fear, so this was unfair. India's 2012 law says a child under 18 cannot agree to an unsafe touch, so silence is never a yes.
-### A surprise is told soon. An unsafe secret is never kept · *defined*
-**Definition:** A surprise is something happy that will be told soon. An unsafe secret is about touch, or makes you worried, or is meant to be kept for ever.
+### People you know · *defined*
+**In short:** The three signs work for anyone, not only strangers.
 
-A surprise is fun. You hide Akka's birthday present, and in two days everyone knows and laughs. An unsafe secret is different. It is about a touch, or about private parts. Or it sits in your tummy and worries you. Or the person says you must never tell. They may give you a gift to keep quiet. They may say something scary will happen if you tell. Those words are a trick. Secrets like these are never kept. You tell a trusted grown-up, and you will not be in trouble.
-- e.g. 'Don't tell Appa we made him a card.' A surprise. He will see it on Sunday.
-- e.g. 'Don't tell anyone I touched you, or your mother will be angry.' An unsafe secret. Tell.
-- e.g. 'I'll give you a chocolate every day if this stays between us.' An unsafe secret. Tell.
-### Trusted grown-ups: five on your hand · *defined*
-**Definition:** A trusted grown-up is an adult who listens to you, believes you and helps keep you safe.
-
-Hold up one hand. Choose one trusted grown-up for each finger. A trusted grown-up listens, believes you and does not ask for unsafe secrets. Choose some from home and at least one from outside home, such as a teacher. If the first grown-up is busy, or does not believe you, tell the next one. Keep telling until someone helps. In India, any child can also call 1098. It is a free phone line for children, open day and night.
-- e.g. Thumb: Amma. First finger: Appa. Middle finger: Paatti. Ring finger: my class teacher. Little finger: Sharada aunty next door.
-- e.g. If the unsafe touch came from someone on your hand, tell another finger.
-- **Jeroo Billimoria, a social worker in Mumbai:** In 1996 she started Childline, the 1098 phone line, so that street children had a number to ring for help. It grew to cover the whole country.
-- **The Protective Behaviours programme:** Its second idea is that nothing is so awful that we cannot talk about it with someone we trust. It also began the habit of naming helpers on the fingers of one hand.
-### An unsafe touch can come from someone you know · *defined*
 **Definition:** The body rules are about the touch. They are the same whoever the person is.
 
-Many people think danger comes only from strangers. Studies show something else. A person who gives an unsafe touch is more often someone the child knows: a neighbour, a relative, an older child, a helper. This is hard to think about. Most people you know are kind and safe. So we do not sort people into safe and unsafe by how well we know them. We look at the touch. The three signs work for anyone at all. And they work for boys and for girls.
+Now let us ask who might give an unsafe touch. Many people think danger comes only from strangers. Studies show something else.
+
+A person who gives an unsafe touch is more often someone the child knows: a neighbour, a relative, an older child, a helper. This is hard to think about, because most people you know are kind and safe.
+
+So we do not sort people into safe and unsafe by how well we know them. We look at the touch. The three signs work for anyone at all. And they work for boys and for girls.
 - e.g. In 2007 the Government of India asked more than 12,000 children in 13 states. About half of those who had been touched unsafely said it was by someone they knew and trusted.
 - e.g. The same study found that boys were harmed about as often as girls.
 - **David Finkelhor, a researcher in the United States, from 1979:** His surveys were among the first to show that most harm to children comes from people they know. He argued that teaching only 'do not talk to strangers' leaves children unprotected.
 - **Parents and teachers who teach 'stranger danger':** A stranger who offers a lift or sweets is a real risk, though a rarer one. It is still right to teach a child never to go anywhere with anyone without asking the grown-up in charge.
-### It is never the child's fault · *defined*
+### Never the child's fault · *defined*
+**In short:** The fault is always with the older person, never the child.
+
 **Definition:** When an older person breaks the body rules, the older person did wrong. The child did not.
 
-If someone gives you an unsafe touch, the fault is theirs. It is theirs even if you did not say no. It is theirs even if you took the sweet, or liked the person, or kept the secret for a while. Grown-ups and older children know the rules. They are the ones who must follow them. In India there is a law, made in 2012, that protects every child under 18 from unsafe touch. A good grown-up who hears about it says: 'Thank you for telling me. I believe you. It is not your fault.'
+If something unsafe has happened, one thing matters most. If someone gives you an unsafe touch, the fault is theirs.
+
+It is theirs even if you did not say no. It is theirs even if you took the sweet, or liked the person, or kept the secret for a while. Grown-ups and older children know the rules. They are the ones who must follow them.
+
+In India there is a law, made in 2012, that protects every child under 18 from unsafe touch.
+
+A good grown-up who hears about it says: 'Thank you for telling me. I believe you. It is not your fault.'
 - e.g. A child kept an unsafe secret for a month and then told her teacher. She did right by telling. She did no wrong by waiting.
 - e.g. The law is called the Protection of Children from Sexual Offences Act. People call it POCSO.
-### Other people's bodies belong to them · *defined*
+### Asking before touching · *defined*
+**In short:** The rules work both ways: I ask first, and I stop at no.
+
 **Definition:** The body rules work both ways. I ask before I touch, and I stop when someone says no.
 
-Your body is yours. In the same way, your friend's body is your friend's. So you ask before you hug, climb on, tickle or carry someone. You watch their face and listen. If they say no, or pull back, or go quiet, you stop. You never hit, bite or pinch to get your way. And you never look at or touch anyone's private parts. The rule that keeps you safe is the same rule that keeps others safe from you.
+So far we have looked at your own body. Now we turn the rules around. In the same way, your friend's body is your friend's.
+
+So you ask before you hug, climb on, tickle or carry someone. You watch their face and listen. If they say no, or pull back, or go quiet, you stop.
+
+You never hit, bite or pinch to get your way. And you never look at or touch anyone's private parts.
+
+The rule that keeps you safe is the same rule that keeps others safe from you.
 - e.g. 'Can I hug you?' 'Not now.' 'Okay!' That is the whole of it.
 - e.g. Your baby brother cannot say no in words. He turns his head away and fusses. That is his no.
 - e.g. In a wrestling game, 'stop' always means stop.
 - **The Thirukkural, by the Tamil poet Thiruvalluvar, kural 316:** What a person has felt as painful to themselves, they must not do to another. The poem was written in Tamil about 1,500 to 2,000 years ago.
 - **The Acharanga Sutra, the oldest Jain scripture, book 1, lecture 4, lesson 1:** No breathing, living, feeling being should be hurt, ill-treated or tormented. Jain teachers call this ahimsa, which means not harming.
-### Other animals and plants say yes and no to touch · *defined*
+### Animals and plants · *defined*
+**In short:** Animals and plants also show a yes and a no to touch.
+
 **Definition:** Every living being feels touch and answers in their own way. We learn their signs and respect them.
 
-A cat who wants a stroke pushes her head into your hand. A cat who has had enough flicks her tail and walks off. A dog who wants to play bows down with front legs low and tail up. A puppy yelps when a bite is too hard, and the game stops. These are their yes and their no. Plants feel touch too. Brush a touch-me-not plant, and their leaves fold shut in a second or two. So ask an animal as well: hold out your hand, wait, and let them come to you.
+Other living beings have a say too. A cat who wants a stroke pushes her head into your hand. A cat who has had enough flicks her tail and walks off.
+
+A dog who wants to play bows down with front legs low and tail up. A puppy yelps when a bite is too hard, and the game stops. These are their yes and their no.
+
+Plants feel touch too. Brush a touch-me-not plant, and the leaves fold shut in a second or two.
+
+So ask an animal as well: hold out your hand, wait, and let them come to you.
 - e.g. Marc Bekoff has studied how dogs play since the 1970s. He found that a dog bows low with her front legs to ask, 'Shall we play?' She bows again to say, 'That bite was only play.'
 - e.g. In 2014 Monica Gagliano dropped touch-me-not plants gently, again and again. The plants stopped folding once they had learned the drop did no harm. They still remembered a month later.
 - e.g. A calf turns away from a hand they do not know and walks back to their mother.
 - **Monica Gagliano and other scientists who study plant behaviour:** Plants feel, learn and remember. The touch-me-not told a harmless drop from a harmful shake and changed what they did.
 - **Plant scientists such as Lincoln Taiz:** They call the folding an automatic response, and say words like 'learn' and 'feel' should be kept for beings with nerves. The two groups still disagree.
-### People greet and show love in many ways · *defined*
+### Greetings differ · *defined*
+**In short:** People greet in many ways, but the three signs stay the same.
+
 **Definition:** How much people touch, and how, differs from family to family and place to place. The body rules stay the same everywhere.
 
-In many Indian homes people greet with joined palms and no touch at all. Namaste, vanakkam, namaskara and sat sri akal are greetings like this. Younger people may touch an elder's feet. Friends shake hands or hug. Māori people of New Zealand press noses and foreheads together, which is called a hongi. In France friends kiss the air beside each cheek. No one way is the right way. Some families hug all day, and some hardly at all. In every one of them, the three signs of an unsafe touch are the same.
+People differ in how much they touch, so let us look at greetings. In many Indian homes people greet with joined palms and no touch at all. Namaste, vanakkam, namaskara and sat sri akal are greetings like this. Younger people may touch an elder's feet.
+
+Friends shake hands or hug. Māori people of New Zealand press noses and foreheads together, which is called a hongi. In France friends kiss the air beside each cheek.
+
+No one way is the right way. Some families hug all day, and some hardly at all. In every one of them, the three signs of an unsafe touch are the same.
 - e.g. A child from a hugging family meets a friend from a namaste family. Each asks the other, 'What do you like?'
 - e.g. During the Covid years, people all over the world greeted without touching, and still showed care.
-### What does 'mine' mean, when we say 'my body'? · *idea*
+### What 'mine' means · *idea*
+**In short:** What does 'mine' mean in 'my body'? Nobody has the final answer.
+
 **Definition:** We use 'my body' to mean 'the body I feel from the inside and have a say over'. What a self is, and how it is joined to a body, has no agreed answer.
 
-You say 'my bag' and 'my body'. A bag can be given away. A body cannot. Your body is built from food, water and air that came from outside you. And yet only you feel your tummy ache. So what does 'mine' mean here? For keeping safe, the meaning is clear: you have the say. But ask what the 'I' is that has a body, and thinkers have given different answers for thousands of years. Science has no final answer either. What do you think?
+We end with a question to think about. You say 'my bag' and 'my body'. A bag can be given away. A body cannot.
+
+Your body is built from food, water and air that came from outside you. And yet only you feel your tummy ache. So what does 'mine' mean here?
+
+For keeping safe, the meaning is clear: you have the say. But ask what the 'I' is that has a body, and thinkers have given different answers for thousands of years.
+
+Science has no final answer either. What do you think?
 - e.g. You can lend your pencil. Can you lend your hand?
 - e.g. The skin you had as a baby has been replaced many times. Is this the same body?
 - **The Katha Upanishad, chapter 1, section 3, verse 3:** The Upanishad pictures the self as a rider and the body as a chariot. The body is yours to look after, and you are more than the body.
