@@ -637,7 +637,7 @@ Yazhini sat down and picked up her strips. They were only a little bent.
 - **Do other animals find some things beautiful?** Charles Darwin thought that birds have a taste for the beautiful. We can count what an animal chooses, but nobody has yet found a way to measure what the animal feels.
 - **Why do birds sing most at dawn?** Scientists have several explanations: still air, poor light for feeding, and showing strength after the night. They do not yet agree on one.
 - **What does a female pufferfish judge in a sand circle?** The circle was linked to the pufferfish only in 2011. Scientists do not yet know which part of the circle makes a female accept the male.
-- **Do animals who pair for years feel attached to each other, as people do?** In prairie voles, who live in pairs, the pair bond needs the same body chemicals that help people to bond. What the voles feel cannot yet be measured.
+- **Do other animals who pair for years feel attached to each other, as people do?** In prairie voles, who live in pairs, the pair bond needs the same body chemicals that help people to bond. What the voles feel cannot yet be measured.
 
 ## Questions to ask kids
 - That pigeon is bowing again. What is the other pigeon doing?

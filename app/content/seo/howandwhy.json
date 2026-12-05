@@ -330,7 +330,7 @@
  },
  {
   "n": 45,
-  "q": "Can animals tell the weather before we can?",
+  "q": "Can other animals tell the weather before humans can?",
   "unit": "sci.weather.forecasting.L3",
   "concept": "Can animals forecast the weather?",
   "exact": true,

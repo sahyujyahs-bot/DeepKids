@@ -276,7 +276,7 @@ The city then fitted rubber pads to the track and sound-absorbing ceilings to th
 
 We are not the only listeners. Our noise reaches other living beings too.
 
-Most animals depend on sound more than we do. A bird's song tells other birds, 'This patch is mine,' and calls a mate. A whale's call keeps a group together across many kilometres of dark water. Our noise covers these sounds.
+Many other animals depend on sound more than we do. A bird's song tells other birds, 'This patch is mine,' and calls a mate. A whale's call keeps a group together across many kilometres of dark water. Our noise covers these sounds.
 
 In 2003 Hans Slabbekoorn and Margriet Peet reported in the journal Nature a surprise. Great tits, small songbirds, sing at a higher pitch in the noisy parts of a Dutch city. Traffic rumble is low, so a higher song gets through.
 

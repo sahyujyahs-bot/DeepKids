@@ -684,7 +684,7 @@ Meenakshi grinned. "Yes. In deep water, the push is passed on faster. It is like
 - **What exactly is at the very centre of the Earth?** Some scientists think the solid inner core has a different innermost part at its centre, found from earthquake waves. Others are not sure yet, because few waves pass right through the middle.
 - **Why do giant 'rogue waves' suddenly appear at sea?** Sailors have long told of single waves much taller than the rest. Scientists have measured them, and have several ideas about how they form, but cannot yet say exactly when one will appear.
 - **Can we know a tsunami is coming before the earthquake starts it?** Scientists can warn after an earthquake, but nobody can yet predict when an earthquake will happen.
-- **Do some animals really sense earthquakes and tsunamis before people do?** There are many stories, including after 2004, but they are hard to test, and scientists still disagree about what the animals were sensing.
+- **Do some other animals really sense earthquakes and tsunamis before humans do?** There are many stories, including after 2004, but they are hard to test, and scientists still disagree about what the animals were sensing.
 
 ## Questions to ask kids
 - When a tap drips into the bucket, what travels to the edge?

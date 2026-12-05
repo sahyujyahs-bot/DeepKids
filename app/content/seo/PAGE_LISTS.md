@@ -94,7 +94,7 @@ The answers come from our own explanations. Where scientists disagree, the page 
    Unit: `sci.sky.history-of-astronomy.L3`
 44. Why does the monsoon come? (more than one picture)  
    Unit: `sci.weather.clouds-and-rain.L3`
-45. Can animals tell the weather before we can?  
+45. Can other animals tell the weather before humans can?  
    Unit: `sci.weather.forecasting.L3`
 46. Why should we save water if the Earth has so much?  
    Unit: `sci.water.saving-water.L3`
