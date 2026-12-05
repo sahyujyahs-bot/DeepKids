@@ -53,151 +53,350 @@
 - **Gravity**: The pull that makes things fall towards the Earth, and that holds the air to the planet. Science can measure it very exactly, but has no final answer yet to what gravity is. *e.g.* Gravity pulls the whole column of air above you down, and that weight is the air pressure.
 
 ## Explanations
-### Weather is the state of the air here and now, and three numbers describe most of it · *defined*
+### Weather and three numbers · *defined*
+**In short:** Weather is the air here and now, and three numbers describe it.
+
 **Definition:** Weather is what the air is like at one place at one time. Temperature, humidity and air pressure are three measurements of that air.
 
-Air is a gas. A gas is made of very tiny particles called molecules, far too small to see, with empty gaps between them. In air, about 78 molecules in every 100 are nitrogen and about 21 are oxygen. The rest are other gases, and one of those is water. Temperature says how hot the air is. Humidity says how much water is in it as a gas. Air pressure says how hard the air pushes. Wind, cloud and rain all come from changes in these three. So the weather report on a phone is a report on one crowd of molecules.
+This lesson is about the air around you. You cannot see it, but you feel it as wind, heat and damp.
+
+Air is a gas. A gas is made of very tiny particles called molecules, far too small to see, with empty gaps between them. In air, about 78 molecules in every 100 are nitrogen and about 21 are oxygen. The rest are other gases, and one of those is water.
+
+Three numbers describe most of the weather. Temperature says how hot the air is. Humidity says how much water is in it as a gas. Air pressure says how hard the air pushes.
+
+Wind, cloud and rain all come from changes in these three. So the weather report on a phone is a report on one crowd of molecules.
 - e.g. A space the size of a sugar cube holds about 25 billion billion molecules of air.
 - e.g. A weather report for Chennai may say: 33 degrees Celsius, humidity 70 per cent, pressure 1008 hectopascals. Each number answers a different question about the same air.
 - e.g. Wind is the same crowd of molecules moving together in one direction.
-### Temperature tells how fast the molecules are moving · *defined*
+### Temperature · *defined*
+**In short:** Hotter air means faster molecules.
+
 **Definition:** Temperature is a measure of how fast the molecules of a thing are moving, on average. Faster molecules mean a higher temperature.
 
-The molecules of the air in your room never stop. At room temperature they fly at about 500 metres each second, which is about 1,800 kilometres per hour. They do not blow you over, because they fly in every direction at once and bump into each other billions of times each second. When air is heated, its molecules fly faster. When air cools, they slow down. A thermometer in the air is hit by these molecules until the molecules of the thermometer jiggle as fast as the air does. Then the thermometer shows the air's temperature.
+Weather is a crowd of molecules, so first we ask how fast they move.
+
+Think of a still room. The air in it is not still at all. At room temperature its molecules fly at about 500 metres each second, which is about 1,800 kilometres per hour. They do not blow you over, because they fly in every direction at once and bump into each other billions of times each second.
+
+When air is heated, its molecules fly faster. When air cools, they slow down.
+
+That is how a thermometer works. The air's molecules hit it until the molecules of the thermometer jiggle as fast as the air does. Then it shows the air's temperature.
 - e.g. The smell of sambar takes many seconds to cross a room, though the molecules fly at 500 metres each second. Each molecule is knocked off course billions of times on the way.
 - e.g. On a 40 degree day in Nagpur the air molecules move only about 3 parts in 100 faster than on a 20 degree day. A small change in their speed is a big change for a body.
 - e.g. In a steel tumbler of hot rasam the molecules jiggle fast. They knock into the steel, and the steel's own particles jiggle faster, so the tumbler becomes hot.
 - **Antoine Lavoisier and most chemists of the 1780s, in France:** Heat is an invisible fluid called caloric. A hot thing has more caloric in it, and caloric flows from hot things to cold things. This idea explained why a hot spoon heats cold water, and it was taught for about 70 years.
 - **Benjamin Thompson, called Count Rumford, at a cannon workshop in Munich in 1798:** Boring a cannon with a blunt drill gave out heat for as long as the drilling went on. A fluid stored in the metal would run out. So he argued that heat is a kind of motion. Later measurements by James Joule in the 1840s supported him.
-### Heat and temperature are two different things · *defined*
+### Heat and temperature · *defined*
+**In short:** Temperature and heat are not the same thing.
+
 **Definition:** Temperature says how fast the molecules move on average. Heat is the energy that passes from a hotter thing to a colder thing.
 
-A spark from a sparkler at Deepavali is at about 1,000 degrees Celsius or more. A bucket of bath water at 60 degrees can scald you badly. The spark is far hotter, but it is a tiny speck with few molecules, so it has very little heat to give. (Sparks can still burn, so never touch one.) The bucket has a huge number of molecules, all ready to pass energy to your skin. So temperature alone does not say how much heating a thing can do. You need to know how much of the thing there is as well.
+Fast molecules mean a high temperature. But a high temperature does not always mean a lot of heat.
+
+Picture a spark from a sparkler at Deepavali. It is at about 1,000 degrees Celsius or more. Now picture a bucket of bath water at 60 degrees, which can scald you badly.
+
+The spark is far hotter, but it is a tiny speck with few molecules, so it has very little heat to give. (Sparks can still burn, so never touch one.) The bucket has a huge number of molecules, all ready to pass energy to your skin.
+
+So temperature alone does not say how much heating a thing can do. You need to know how much of the thing there is as well.
 - e.g. The sea at Kovalam at 28 degrees holds far more heat than a cup of tea at 80 degrees, because there is so much more sea.
 - e.g. Heat passes by itself only one way, from the hotter thing to the colder one. Ice in buttermilk does not send 'cold' into the drink. Heat leaves the drink and goes into the ice.
 - e.g. Energy is a word scientists use for a number they can calculate, which stays the same through every change. Science has no final answer to what energy is.
-### Temperature scales are agreements, but the coldest possible temperature is a fact · *defined*
-**Definition:** A temperature scale is an agreed set of numbers for hot and cold. On the Celsius scale water freezes at 0 degrees and boils at 100 degrees at sea level. Absolute zero, about minus 273 degrees Celsius, is the lowest temperature there can be.
+### Temperature scales · *defined*
+**In short:** The numbers on a thermometer are a human choice.
 
-In 1742 the Swedish astronomer Anders Celsius made a scale with 100 steps between freezing and boiling water. His scale was upside down: water boiled at 0 and froze at 100. It was turned over soon after he died in 1744, and historians are not sure who did it first. So the numbers on a thermometer are a human choice. One thing is not a choice. Slow molecules give low temperatures, and there is a limit to how slow they can go. That limit is about minus 273 degrees Celsius. It is called absolute zero. Nothing has ever been cooled all the way to it.
+**Definition:** A temperature scale is an agreed set of numbers for hot and cold. On the Celsius scale water freezes at 0 degrees and boils at 100 degrees at sea level.
+
+We have a temperature, but what do the numbers mean? People had to agree on them.
+
+In 1742 the Swedish astronomer Anders Celsius made a scale with 100 steps between freezing and boiling water. His scale was upside down: water boiled at 0 and froze at 100. It was turned over soon after he died in 1744, and historians are not sure who did it first.
+
+So the numbers on a thermometer are a human choice, and a scale can be turned over.
+
+We use the Celsius scale in this lesson. A healthy body stays near 37 on it.
 - e.g. A healthy human body stays near 37 degrees Celsius.
 - e.g. The highest air temperature recorded in India is 51 degrees, at Phalodi in Rajasthan, on 19 May 2016.
 - e.g. The lowest air temperature recorded on Earth is about minus 89 degrees, at Vostok station in Antarctica, in July 1983.
+### Absolute zero · *defined*
+**In short:** There is a lowest temperature, and nature fixed it.
+
+**Definition:** Absolute zero, about minus 273 degrees Celsius, is the lowest temperature there can be.
+
+Scales are a choice, but one thing is not. Slow molecules give low temperatures, and there is a limit to how slow they can go.
+
+That limit is about minus 273 degrees Celsius. It is called absolute zero. Nothing has ever been cooled all the way to it.
+
+Scientists often use the Kelvin scale, which starts at absolute zero, so it has no minus numbers. Water freezes at about 273 kelvin.
 - e.g. Scientists often use the Kelvin scale, which starts at absolute zero, so it has no minus numbers. Water freezes at about 273 kelvin.
-### Temperature belongs to a crowd of molecules, and one molecule has none · *defined*
+### Temperature is an average · *defined*
+**In short:** Temperature belongs to a crowd, not to one molecule.
+
 **Definition:** Temperature is an average over a very large number of molecules. A single molecule has a speed, but it does not have a temperature.
 
-Ask how tall a class is 'on average' and you get one number, though no child may be exactly that tall. Temperature is like that. It is a number about the whole crowd. This has a strange result. About 300 kilometres above the Earth, the few molecules of air fly so fast that the temperature there is more than 1,000 degrees Celsius. Yet a bare thermometer there would not show it, and an astronaut would not be burnt. The molecules are so few that they almost never hit anything. So a very high temperature can have almost no heat to give.
+We said temperature is how fast molecules move. But molecules do not all move at the same speed.
+
+Ask how tall a class is 'on average' and you get one number, though no child may be exactly that tall. Temperature is like that. It is a number about the whole crowd.
+
+This has a strange result. About 300 kilometres above the Earth, the few molecules of air fly so fast that the temperature there is more than 1,000 degrees Celsius. Yet a bare thermometer there would not show it, and an astronaut would not be burnt.
+
+The molecules are so few that they almost never hit anything. So a very high temperature can have almost no heat to give.
 - e.g. In your room, some air molecules are moving at 100 metres each second and some at 1,000, all at the same moment. The temperature is one number for all of them.
 - e.g. When a puddle dries, the fastest water molecules are the ones that escape. The slower ones stay behind, so the water left is cooler.
 - **Ludwig Boltzmann in Vienna and James Clerk Maxwell in Britain, in the 1860s and 1870s:** A gas is a crowd of molecules with many different speeds. Temperature, pressure and heat can all be worked out by counting and averaging over the crowd. Temperature is a summary. It is not an extra thing the gas has.
 - **Ernst Mach and Wilhelm Ostwald, around 1900:** Nobody had seen an atom or a molecule. Science should stay with what can be measured, such as temperature and pressure. It should not explain them by invisible particles. After 1908, experiments on the jiggling of tiny grains in water convinced Ostwald that molecules are real.
-### Humidity: the air always has water in it, as a gas you cannot see · *defined*
+### Humidity · *defined*
+**In short:** Air always holds invisible water, called water vapour.
+
 **Definition:** Water vapour is water in the form of a gas. Humidity is the amount of water vapour in the air.
 
-Water has three forms: solid ice, liquid water and a gas called water vapour. Water vapour is single water molecules flying about among the nitrogen and oxygen molecules. You cannot see it. The white cloud over a boiling pot is tiny liquid drops, which have already formed again from the vapour. When wet clothes dry, the water does not vanish. Water molecules leave the cloth one by one and join the air. This change from liquid to gas is called evaporation. The air of an ordinary room has a surprising amount of water in it.
+Now the second number. Water is the one gas in air that you can also see and touch as something else.
+
+Water has three forms: solid ice, liquid water and a gas called water vapour. Water vapour is single water molecules flying about among the nitrogen and oxygen molecules. You cannot see it.
+
+The white cloud over a boiling pot is tiny liquid drops, which have already formed again from the vapour.
+
+When wet clothes dry, the water does not vanish. Water molecules leave the cloth one by one and join the air. This change from liquid to gas is called evaporation.
+
+The air of an ordinary room has a surprising amount of water in it.
 - e.g. A bedroom is 4 metres long, 3 wide and 3 high. At 30 degrees Celsius, its air can have up to about 1 litre of water in it as vapour.
 - e.g. A wet floor in Madurai dries in minutes at noon in May. All of that water is now in the air.
 - e.g. Your breath carries water vapour out of your lungs all day, about one or two tumblers of water in a day.
-### Hot air can have much more water vapour in it than cold air, and relative humidity says how near the limit it is · *defined*
-**Definition:** At each temperature there is a greatest amount of water vapour that a space can have. Relative humidity is the amount of vapour present, given as a percentage of that greatest amount.
+### Most vapour air can have · *defined*
+**In short:** Warmer air can have much more water vapour in it.
 
-There is a limit to how much water can stay as vapour, and the limit rises quickly with temperature. In one cubic metre, which is a box one metre long, wide and high, the limit is about 9 grams of water at 10 degrees Celsius. It is about 17 grams at 20 degrees, 30 grams at 30 degrees and 51 grams at 40 degrees. So the limit grows to nearly double for every 10 degrees of heating. A weather report gives relative humidity. '50 per cent' means the air has half the vapour it could have at that temperature. At 100 per cent no more water can evaporate into it.
+**Definition:** At each temperature there is a greatest amount of water vapour that a space can have.
+
+Air has water vapour in it. Can it take any amount? It cannot.
+
+There is a limit to how much water can stay as vapour, and the limit rises quickly with temperature. Take one cubic metre, which is a box one metre long, wide and high. The limit is about 9 grams of water at 10 degrees Celsius. It is about 17 grams at 20 degrees, 30 grams at 30 degrees and 51 grams at 40 degrees.
+
+So the limit grows to nearly double for every 10 degrees of heating.
+- e.g. In one cubic metre, the limit is about 9 grams of vapour at 10 degrees Celsius and about 51 grams at 40 degrees.
+- e.g. Rising temperature makes the limit grow to nearly double for every 10 degrees.
+- **Most school books and weather reports:** Hot air can 'hold' more water than cold air, the way a bigger sponge holds more. This picture is easy to remember and gives the right numbers.
+- **John Dalton in Manchester, in about 1801, and atmospheric physicists such as Craig Bohren today:** The air does not hold the water at all. The limit would be almost the same in a box with no air in it. It depends on the temperature, because hotter water molecules escape from liquid more easily. 'Holding' is a handy phrase and not what happens.
+### Relative humidity · *defined*
+**In short:** Relative humidity says how close the air is to its limit.
+
+**Definition:** Relative humidity is the amount of vapour present, given as a percentage of the greatest amount at that temperature.
+
+The limit changes with temperature, so a bare amount of vapour tells us little. We need to compare it with the limit.
+
+A weather report gives relative humidity. '50 per cent' means the air has half the vapour it could have at that temperature. At 100 per cent no more water can evaporate into it.
+
+So the same air can have a different relative humidity when its temperature changes, though no water has been added or taken away.
 - e.g. Air at 30 degrees with 15 grams of vapour in each cubic metre is at 50 per cent. Cool the same air to 20 degrees, and the same 15 grams is now close to 90 per cent.
 - e.g. Kochi in July is often above 85 per cent. Jaisalmer on a May afternoon can be below 15 per cent.
 - e.g. That is why relative humidity is usually highest just before dawn, when the air is coolest, though no water has been added.
 - **Most school books and weather reports:** Hot air can 'hold' more water than cold air, the way a bigger sponge holds more. This picture is easy to remember and gives the right numbers.
 - **John Dalton in Manchester, in about 1801, and atmospheric physicists such as Craig Bohren today:** The air does not hold the water at all. The limit would be almost the same in a box with no air in it. It depends on the temperature, because hotter water molecules escape from liquid more easily. 'Holding' is a handy phrase and not what happens.
-### Cool the air enough and the vapour turns back into drops: the dew point · *defined*
+### Dew point · *defined*
+**In short:** Cool air enough and its vapour turns back into drops.
+
 **Definition:** The dew point is the temperature to which air must be cooled for its water vapour to start turning into liquid drops. This change from gas to liquid is called condensation.
 
-Take air at 30 degrees that has 17 grams of vapour in each cubic metre. Cool it. At 20 degrees, 17 grams is the limit. Cool it any further, and some vapour must turn back into liquid water. So 20 degrees is the dew point of that air. A steel tumbler of cold buttermilk is colder than the dew point of the room. The air touching it is cooled, and its vapour turns into drops on the steel. The tumbler is not leaking. The water came out of the air. Dew on grass, fog and clouds form in the same way.
+If air cools, its limit falls. What happens when the vapour is more than the new limit?
+
+Take air at 30 degrees that has 17 grams of vapour in each cubic metre. Cool it. At 20 degrees, 17 grams is the limit. Cool it any further, and some vapour must turn back into liquid water. So 20 degrees is the dew point of that air.
+
+A steel tumbler of cold buttermilk is colder than the dew point of the room. The air touching it is cooled, and its vapour turns into drops on the steel. The tumbler is not leaking. The water came out of the air.
+
+Dew on grass, fog and clouds form in the same way.
 - e.g. Spectacles mist over when you step out of a cold shop into a humid Chennai street. The cold glass cools the air touching it below its dew point.
 - e.g. On a winter morning in Shimla you can see your breath. Your breath is cooled by the cold air until its vapour becomes tiny drops.
 - e.g. A high dew point, such as 26 degrees, means there is a lot of water in the air, whatever the temperature is. Forecasters often trust dew point more than relative humidity for that reason.
-### Humid air is lighter than dry air · *defined*
+### Humid air is lighter · *defined*
+**In short:** Humid air weighs less than dry air.
+
 **Definition:** Take two boxes of air of the same size, at the same temperature and pressure. The box of humid air weighs a little less, because a water molecule is lighter than the molecules it replaces.
 
-Humid air feels heavy, so most people guess that it weighs more. It weighs less. At the same temperature and pressure, a box of gas has the same number of molecules whatever the gas is. The Italian scientist Amedeo Avogadro proposed this in 1811. So when water molecules join the air, they take the places of nitrogen and oxygen molecules. A water molecule weighs 18 units. A nitrogen molecule weighs 28 and an oxygen molecule weighs 32. Each swap makes the box lighter. This is one reason why humid air rises and makes clouds.
+Water vapour is a gas mixed into air. So what does it do to the weight of the air?
+
+Humid air feels heavy, so most people guess that it weighs more. It weighs less.
+
+At the same temperature and pressure, a box of gas has the same number of molecules whatever the gas is. The Italian scientist Amedeo Avogadro proposed this in 1811. So when water molecules join the air, they take the places of nitrogen and oxygen molecules.
+
+A water molecule weighs 18 units. A nitrogen molecule weighs 28 and an oxygen molecule weighs 32. Each swap makes the box lighter.
+
+This is one reason why humid air rises and makes clouds.
 - e.g. At 30 degrees, fully humid air is lighter than dry air by about 1 or 2 parts in 100. That small difference is enough to help air rise.
 - e.g. The 'heavy' feeling on a humid day comes from your body. Sweat cannot dry, so you cannot lose heat easily.
 - **Many cricket commentators and bowlers:** On humid, cloudy days the ball swings more in the air, because the damp air is heavier and grips the ball. Many players are sure they have felt this.
 - **Rabindra Mehta, a scientist at NASA who has studied the swinging cricket ball since the 1980s:** Humid air is slightly lighter, and wind-tunnel tests show that humidity has almost no direct effect on swing. If the ball does swing more on such days, the cause may be something else. It may be calmer air over the pitch on cloudy days, or the state of the ball. The question is not fully settled.
-### Evaporation takes heat away, and that is how sweat cools a body · *defined*
+### Cooling by evaporation · *defined*
+**In short:** Evaporation takes heat away, so sweat cools us.
+
 **Definition:** When a liquid evaporates, the fastest molecules leave, and they take heat with them. So the surface they leave is cooled.
 
-Wet the back of one hand and blow on both hands. The wet hand feels colder. The water molecules that escape are the fastest ones, and they carry heat away from your skin. A human body uses this all day. Sweat spreads on the skin and evaporates, and heat leaves with it. This only works if the sweat can evaporate. In dry air it evaporates quickly. In air near 100 per cent humidity it hardly evaporates at all, and sweat only drips. This is why the same temperature feels so different in dry and humid places.
+We saw that water molecules leave wet cloth and join the air. What does that do to the thing they leave?
+
+Wet the back of one hand and blow on both hands. The wet hand feels colder. The water molecules that escape are the fastest ones, and they carry heat away from your skin.
+
+A human body uses this all day. Sweat spreads on the skin and evaporates, and heat leaves with it.
+
+This only works if the sweat can evaporate. In dry air it evaporates quickly. In air near 100 per cent humidity it hardly evaporates at all, and sweat only drips. This is why the same temperature feels so different in dry and humid places.
 - e.g. A clay pot cools drinking water, because water seeps through the clay and evaporates from the outside. The pot cools water well in dry Delhi in May and poorly in humid Chennai.
 - e.g. Honeybees carry water into a hot hive and fan their wings over the drops. The hive is cooled by evaporation.
 - e.g. Dogs have few sweat glands, so they pant. Water evaporates from the tongue and the airways.
 - e.g. Many plants open tiny pores in their leaves and let water evaporate, and the leaf is cooled. In very dry air many plants close these pores to save water.
-### How much heat and humidity can a human body bear? Scientists disagree on the number · *debated*
+### Wet-bulb temperature · *debated*
+**In short:** How much heat and humidity a body can bear is argued over.
+
 **Definition:** The wet-bulb temperature is the reading of a thermometer whose bulb is wrapped in wet cloth and kept in moving air. It shows the lowest temperature that evaporation can cool a thing to in that air.
 
-In dry air a wet thermometer is cooled a lot by evaporation, so it reads far below the ordinary one. In very humid air the two read almost the same. A sweating body is like the wet thermometer. If the wet-bulb temperature climbs close to the temperature of the skin, which is about 35 degrees, sweating can no longer remove the body's heat. Then even a healthy person resting in the shade grows hotter and hotter. Where exactly the limit lies is still argued over. It matters greatly for India, where hot and humid spells are becoming more common along the coasts and the northern plains.
+If humid air stops sweat from cooling us, is there a point where the body cannot cope? Scientists measure this with a wet thermometer.
+
+In dry air a wet thermometer is cooled a lot by evaporation, so it reads far below the ordinary one. In very humid air the two read almost the same.
+
+A sweating body is like the wet thermometer. If the wet-bulb temperature climbs close to the temperature of the skin, which is about 35 degrees, sweating can no longer remove the body's heat. Then even a healthy person resting in the shade grows hotter and hotter.
+
+Where exactly the limit lies is still argued over. It matters greatly for India, where hot and humid spells are becoming more common along the coasts and the northern plains.
 - e.g. At 40 degrees and 20 per cent humidity the wet-bulb temperature is about 22 degrees. At 34 degrees and 90 per cent it is about 32.5 degrees, which is far more dangerous.
 - e.g. Weather stations at Jacobabad in Pakistan and on the coast of the Persian Gulf have reported wet-bulb readings above 35 degrees for an hour or two.
 - **Steven Sherwood and Matthew Huber, climate scientists, in 2010:** Heat flow follows fixed physics. At a wet-bulb temperature of 35 degrees for about six hours, no human can stay safe. This holds however fit they are, even with shade, water and a fan.
 - **Daniel Vecellio, Larry Kenney and their team at Pennsylvania State University, in 2022:** They tested young, healthy volunteers in a heated room. The volunteers' bodies began to overheat at wet-bulb temperatures of about 30 to 31 degrees in humid air. In hot, dry air they overheated at even lower readings. So the real limit is well below 35.
 - **Public health workers who study heat deaths in Indian cities:** No single number fits everyone. Old people, babies, people who work outdoors and people in tin-roofed homes are harmed at much lower readings. What matters is who you are, what work you must do and whether you can rest and drink.
-### Air has weight, and air pressure is the push of all the air above us · *defined*
+### Air pressure · *defined*
+**In short:** Air has weight, and its push on us is air pressure.
+
 **Definition:** Air pressure is the force with which air pushes on each square centimetre of a surface. At sea level it is about the weight of 1 kilogram on every square centimetre.
 
-Air is light, but it is not weightless. The air in a small bedroom weighs about 43 kilograms, about as much as a twelve-year-old child. Above every place on Earth there is a column of air many kilometres high, and gravity pulls all of it down. The weight of that column presses on everything below. At sea level it presses with about 1 kilogram on each square centimetre, which is about the size of a fingernail. Down among the molecules, pressure is the patter of billions of molecules hitting a surface every moment. More molecules, or faster ones, give more pressure.
+Now the third number. Air is made of molecules, and molecules have weight.
+
+Air is light, but it is not weightless. The air in a small bedroom weighs about 43 kilograms, about as much as a twelve-year-old child.
+
+Above every place on Earth there is a column of air many kilometres high, and gravity pulls all of it down. The weight of that column presses on everything below. At sea level it presses with about 1 kilogram on each square centimetre, which is about the size of a fingernail.
+
+Down among the molecules, pressure is the patter of billions of molecules hitting a surface every moment. More molecules, or faster ones, give more pressure.
 - e.g. A page of a long notebook has about 620 square centimetres. The air presses on it with about 640 kilograms, as much as a very small car weighs.
 - e.g. A cycle tyre is hard because the air packed inside pushes outwards on the rubber with two or three times the pressure of the air outside.
 - e.g. Half of all the air lies below about 5.5 kilometres. The air thins out gradually and has no sharp top.
-### The air pushes from every side, which is why we are not crushed and why a straw works · *defined*
+### Pressure pushes every way · *defined*
+**In short:** Air pushes on all sides, so we are not crushed.
+
 **Definition:** A gas pushes equally in all directions: down, up and sideways. A thing is squashed only when the push on one side is greater than the push on the other.
 
-With 640 kilograms on a notebook page, why can you lift the page? Because the air under the page pushes up just as hard as the air above pushes down. Your body is not crushed for the same reason. The air and liquids inside you push outwards as hard as the outside air pushes in. Now think of a drinking straw. You do not pull the buttermilk up. You take some air out of the straw, so the push inside the straw becomes smaller. The air pressing on the buttermilk in the tumbler then pushes the drink up the straw.
+With 640 kilograms of air on a notebook page, why can you lift the page? Because the air pushes in every direction, not only down.
+
+The air under the page pushes up just as hard as the air above pushes down. Your body is not crushed for the same reason. The air and liquids inside you push outwards as hard as the outside air pushes in.
+
+A thing is squashed only when one side is pushed harder than the other. The tumbler and bottle tricks below show it.
 - e.g. Fill a plastic tumbler to the brim with water, cover it with a postcard and turn it over above a sink. The air pushing up on the card is stronger than the weight of the water, so the card stays.
 - e.g. Pour hot water into a plastic bottle, pour it out, and screw the cap on at once. As the air inside cools, its pressure drops, and the outside air crushes the bottle. A grown-up does the pouring.
+- **Aristotle, in Greece in the 4th century BCE, and European scholars for nearly 2,000 years after him:** Water rises in a pump or a straw because nature does not allow an empty space. This fitted what everyone saw: water always rushes in to fill a gap.
+- **Evangelista Torricelli, in Florence, in a letter of 1644:** Nothing pulls the water up. We live at the bottom of a sea of air, and the weight of that air pushes the water up. It can push water up only about 10 metres, because that much water weighs as much as the whole column of air.
+### Why a straw works · *defined*
+**In short:** A straw works because air pushes the drink up.
+
+**Definition:** Liquid rises in a straw or pump because the air outside pushes harder than the thinned air inside.
+
+If air pushes on everything, it can push a drink up a straw. Think of how you drink buttermilk.
+
+You do not pull the buttermilk up. You take some air out of the straw, so the push inside the straw becomes smaller. The air pressing on the buttermilk in the tumbler then pushes the drink up the straw.
 - e.g. Because of this, no pump that works by sucking can lift water higher than about 10 metres. Well-diggers in Italy knew this limit before anyone could explain it.
 - **Aristotle, in Greece in the 4th century BCE, and European scholars for nearly 2,000 years after him:** Water rises in a pump or a straw because nature does not allow an empty space. This fitted what everyone saw: water always rushes in to fill a gap.
 - **Evangelista Torricelli, in Florence, in a letter of 1644:** Nothing pulls the water up. We live at the bottom of a sea of air, and the weight of that air pushes the water up. It can push water up only about 10 metres, because that much water weighs as much as the whole column of air.
-### A barometer measures air pressure, and India makes its own · *defined*
+### Barometer · *defined*
+**In short:** A barometer measures air pressure.
+
 **Definition:** A barometer is an instrument that measures air pressure. Weather reports give pressure in hectopascals, and the average at sea level is about 1013 hectopascals.
 
-In 1643 Torricelli filled a glass tube with mercury, a heavy liquid metal, and turned it upside down in a dish of mercury. The mercury did not all run out. It stood about 76 centimetres high, held up by the air pressing on the dish. When the air pressure changed, the height changed. That was the first barometer. Mercury is poisonous, so today's barometers use a small sealed metal box that is squeezed a little more or less as the pressure changes. Many phones have a tiny pressure sensor of this kind. It can sense the change in pressure when you climb one floor.
+We know air pushes. How do we put a number on the push? Torricelli found a way.
+
+In 1643 he filled a glass tube with mercury, a heavy liquid metal, and turned it upside down in a dish of mercury. The mercury did not all run out. It stood about 76 centimetres high, held up by the air pressing on the dish. When the air pressure changed, the height changed. That was the first barometer.
+
+Mercury is poisonous, so today's barometers use a small sealed metal box that is squeezed a little more or less as the pressure changes. Many phones have a tiny pressure sensor of this kind. It can sense the change in pressure when you climb one floor.
 - e.g. Air pressure of 1013 hectopascals holds up 76 centimetres of mercury, or about 10.3 metres of water. Mercury is about 13.6 times as heavy as water.
 - e.g. After independence, India bought most weather instruments from abroad. Anna Mani was a physicist, born in Peermade in Kerala in 1918. She led a team at the India Meteorological Department in Pune. The team designed and made about a hundred kinds of instrument in India.
 - e.g. A reading that falls by several hectopascals in a few hours is a warning that stormy weather may be coming.
-### The higher you climb, the less air is above you, so the pressure falls · *defined*
+### Pressure and height · *defined*
+**In short:** The higher you go, the lower the pressure.
+
 **Definition:** Air pressure is greatest at sea level and falls as height increases, because less air lies above.
 
-On a hill there is less air above you than at the seaside, so the pressure is lower. At Ooty, about 2,240 metres up, it is about three-quarters of the pressure at the sea. At Leh, about 3,500 metres up, it is about two-thirds. On top of Mount Everest it is about one-third. Each breath there brings in only one-third as many oxygen molecules. Low pressure also changes cooking. Water boils when its vapour can push back against the air. With less air pushing down, water boils at a lower temperature, so food in an open pot cooks slowly.
+Pressure comes from the air above us. So what happens when we climb and leave some of that air below?
+
+On a hill there is less air above you than at the seaside, so the pressure is lower. At Ooty, about 2,240 metres up, it is about three-quarters of the pressure at the sea. At Leh, about 3,500 metres up, it is about two-thirds. On top of Mount Everest it is about one-third. Each breath there brings in only one-third as many oxygen molecules.
+
+Low pressure also changes cooking. Water boils when its vapour can push back against the air. With less air pushing down, water boils at a lower temperature, so food in an open pot cooks slowly.
 - e.g. In Leh, water boils at about 88 degrees Celsius. A pressure cooker raises the pressure inside the pot, so the water gets hotter and the dal cooks.
 - e.g. A sealed packet of chips carried from Chandigarh to Leh puffs up tight. The air inside still pushes as hard as before, and the air outside pushes less.
 - e.g. Your ears 'pop' on a ghat road. Air trapped behind the eardrum is at the old pressure, and a swallow lets it even out.
 - e.g. Bar-headed geese fly over the Himalayas twice a year. They have been tracked at more than 6,000 metres, where the air has less than half its sea-level pressure.
-### Air that spreads out cools, and that is why hill towns are cool · *defined*
+### Air cools as it rises · *defined*
+**In short:** Air that spreads out cools, so high places are cool.
+
 **Definition:** When air rises, the pressure around it falls, so it spreads out. Air that spreads out without being heated becomes cooler. Air that is squeezed becomes hotter.
 
-Pump up a cycle tyre and feel the bottom of the pump. It gets hot, because you squeezed the air. The opposite happens when air spreads out. Air that rises up a hillside moves into lower pressure, spreads out and cools. On average the air is about 6.5 degrees Celsius cooler for every kilometre you climb. Many people think mountains should be hotter, because they are nearer the Sun. But the Sun is about 15 crore kilometres away. Being 2 kilometres nearer changes nothing. The Sun heats the ground, the ground heats the air, and the air cools as it rises and spreads.
+Rising air meets lower pressure. What does lower pressure do to its temperature?
+
+Pump up a cycle tyre and feel the bottom of the pump. It gets hot, because you squeezed the air. The opposite happens when air spreads out. Air that rises up a hillside moves into lower pressure, spreads out and cools.
+
+On average the air is about 6.5 degrees Celsius cooler for every kilometre you climb.
+
+Many people think mountains should be hotter, because they are nearer the Sun. But the Sun is about 15 crore kilometres away. Being 2 kilometres nearer changes nothing. The Sun heats the ground, the ground heats the air, and the air cools as it rises and spreads.
 - e.g. Ooty is about 1.8 kilometres higher than Coimbatore. 1.8 times 6.5 is about 12, and Ooty is usually about 12 degrees cooler.
 - e.g. Air let out of a cycle tyre feels cool on your finger. It was squeezed inside, and it spreads out as it leaves.
 - e.g. A passenger jet flies about 11 kilometres up, where the air outside is at about minus 55 degrees.
-### Air flows from high pressure towards low pressure, and the turning Earth bends its path · *defined*
-**Definition:** A high is a region where the air pressure is greater than in the places around it. A low is a region where it is less. Wind is air moving from highs towards lows, bent by the turning of the Earth.
+### Highs, lows and wind · *defined*
+**In short:** Wind is air moving from high pressure to low pressure.
 
-Pressure at sea level is not the same everywhere. The differences are small, perhaps 1020 hectopascals in one place and 1000 in another. They are enough to move the air. In a low, air flows in and rises, and rising air makes cloud and rain. In a high, air sinks, and the sky is mostly clear. But the wind does not run straight from high to low. The Earth is turning under the moving air, so the path curves. North of the Equator, winds go round a low anticlockwise. A cyclone is a very deep low with winds racing round it.
-- e.g. In the centre of the cyclone that struck Odisha in October 1999, the pressure fell to about 912 hectopascals, by the weather department's estimate.
+**Definition:** A high is a region where the air pressure is greater than in the places around it. A low is a region where it is less. Wind is air moving from highs towards lows.
+
+Pressure changes with height. It also changes from place to place on the ground, and that makes wind.
+
+Pressure at sea level is not the same everywhere. The differences are small, perhaps 1020 hectopascals in one place and 1000 in another. They are enough to move the air.
+
+In a low, air flows in and rises, and rising air makes cloud and rain. In a high, air sinks, and the sky is mostly clear.
 - e.g. In the monsoon months, a low over the Bay of Bengal on the weather map often brings heavy rain to Odisha and Bengal.
+- **George Hadley, an English lawyer, in 1735:** Air heated near the Equator rises, and cooler air flows in below. Because the Earth turns, these winds arrive slanted and not straight. His picture of the steady tropical winds was right in outline.
+- **William Ferrel, a farmer's son and schoolteacher in the United States who taught himself mathematics, in 1856:** He showed with mathematics how the turning Earth bends every wind, whichever way it blows. This is why winds circle round lows. The bending is named after Gaspard-Gustave de Coriolis. In 1835 Coriolis had worked out the same mathematics for machines, but he did not apply it to weather.
+### Wind bends and cyclones · *defined*
+**In short:** The turning Earth bends the path of the wind.
+
+**Definition:** The turning of the Earth bends the path of moving air, so wind circles a low instead of running straight into it.
+
+Wind runs from high to low. But the path is not straight.
+
+The Earth is turning under the moving air, so the path curves. North of the Equator, winds go round a low anticlockwise. A cyclone is a very deep low with winds racing round it.
+- e.g. In the centre of the cyclone that struck Odisha in October 1999, the pressure fell to about 912 hectopascals, by the weather department's estimate.
 - e.g. South of the Equator, winds go round a low the other way, clockwise.
 - **George Hadley, an English lawyer, in 1735:** Air heated near the Equator rises, and cooler air flows in below. Because the Earth turns, these winds arrive slanted and not straight. His picture of the steady tropical winds was right in outline.
 - **William Ferrel, a farmer's son and schoolteacher in the United States who taught himself mathematics, in 1856:** He showed with mathematics how the turning Earth bends every wind, whichever way it blows. This is why winds circle round lows. The bending is named after Gaspard-Gustave de Coriolis. In 1835 Coriolis had worked out the same mathematics for machines, but he did not apply it to weather.
-### The three numbers work together: how rising air makes a cloud · *defined*
-**Definition:** A cloud forms where rising air has cooled to its dew point. The height of a cloud's flat base can be worked out from the temperature and the dew point at the ground.
+### How a cloud forms · *defined*
+**In short:** Rising air cools until its vapour turns into a cloud.
 
-Now put the three measurements together. The Sun heats the ground, and the ground heats the humid air above it. That air rises. Higher up the pressure is lower, so the air spreads out and cools. Rising air with no cloud in it cools by about 1 degree for every 100 metres. That is faster than the 6.5 degrees per kilometre on the hill-town card. That number averages the real sky, where drops give back heat and some air sinks. Its water vapour stays the same, so its temperature drops towards its dew point. At the height where the two meet, vapour turns into tiny drops, and a cloud begins. That is why heaped clouds on a summer afternoon have flat bottoms, all at one height. The American weather scientist James Espy first explained this in the 1830s. He gave a rule in yards and degrees Fahrenheit. The 125 metres for each degree Celsius used here is the modern form of that rule.
+**Definition:** A cloud forms where rising air has cooled to its dew point.
+
+Now we can put the three numbers together.
+
+The Sun heats the ground, and the ground heats the humid air above it. That air rises. Higher up the pressure is lower, so the air spreads out and cools.
+
+Rising air with no cloud in it cools by about 1 degree for every 100 metres. That is faster than the 6.5 degrees per kilometre we met for hills. That number averages the real sky, where drops give back heat and some air sinks.
+
+The rising air keeps its water vapour, so its temperature drops towards its dew point. At the height where the two meet, vapour turns into tiny drops, and a cloud begins.
+- e.g. Heaped clouds on a summer afternoon have flat bottoms, all at one height.
+### Height of a cloud base · *defined*
+**In short:** Temperature minus dew point, times 125, gives the cloud base in metres.
+
+**Definition:** The height of a cloud's flat base can be worked out from the temperature and the dew point at the ground.
+
+That is why heaped clouds on a summer afternoon have flat bottoms, all at one height.
+
+The American weather scientist James Espy first explained this in the 1830s. He gave a rule in yards and degrees Fahrenheit. The 125 metres for each degree Celsius used here is the modern form of that rule.
+
+So from the ground temperature and the dew point you can say where the clouds will begin.
 - e.g. A rule of thumb: take the temperature at the ground, subtract the dew point, and multiply by 125. That gives the height of the cloud base in metres.
 - e.g. If it is 30 degrees with a dew point of 22, the difference is 8. 8 times 125 is 1,000, so the clouds begin about 1,000 metres up.
 - e.g. On a very humid monsoon day in Mangaluru the difference may be only 2 degrees, and the clouds hang about 250 metres above the ground.
-### Bodies, plants and old calendars read the same air without instruments · *defined*
+### Reading the air without instruments · *defined*
+**In short:** Bodies, plants and old calendars read the same air.
+
 **Definition:** Many materials and living beings change in a regular way when the humidity, temperature or pressure of the air changes. People have long read the weather from such changes.
 
-Instruments are only one way to read the air. A human hair grows about 2 or 3 parts in 100 longer in very humid air than in dry air. In 1783 the Swiss scientist Horace Bénédict de Saussure used a stretched hair to make a humidity meter. Wooden doors swell and stick in the monsoon for the same reason. People made calendars from such signs. The Tolkappiyam, an old Tamil book of grammar and poetry, speaks of six seasons in the year. In the 6th century CE, Varahamihira of Ujjain wrote in his Brihat Samhita about clouds, winds and signs of coming rain.
+We have measured temperature, humidity and pressure. People read them long before any instrument, using things around them.
+
+A human hair grows about 2 or 3 parts in 100 longer in very humid air than in dry air. In 1783 the Swiss scientist Horace Bénédict de Saussure used a stretched hair to make a humidity meter. Wooden doors swell and stick in the monsoon for the same reason.
+
+People made calendars from such signs. The Tolkappiyam, an old Tamil book of grammar and poetry, speaks of six seasons in the year. In the 6th century CE, Varahamihira of Ujjain wrote in his Brihat Samhita about clouds, winds and signs of coming rain.
 - e.g. Salt in an open dish turns damp in the monsoon, because salt draws water vapour out of humid air.
 - e.g. Farmers in Kerala follow the njattuvela calendar, which divides the year by the Sun's place among the stars and says which weeks suit which planting.
 - e.g. Some people say their joints ache before rain. Pressure does fall before many storms, but careful studies of joint pain and weather have given mixed results.
