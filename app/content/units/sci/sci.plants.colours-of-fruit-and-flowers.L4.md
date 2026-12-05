@@ -57,185 +57,412 @@
 - **Fossil**: The remains or print of a living being from long ago, kept in rock. *e.g.* A leaf print pressed into old rock is a fossil of a leaf that lived millions of years ago.
 
 ## Explanations
-### A plant's colours come from pigments, and almost all of them belong to four families · *defined*
+### Four pigment families · *defined*
+**In short:** Plant colours come from pigments, and nearly all belong to four families.
+
 **Definition:** A pigment is a substance that soaks up some light and sends back the rest. The four main families of plant pigments are chlorophylls, carotenoids, anthocyanins and betalains.
 
-Stand at a vegetable cart and look. Green palak, orange carrot, purple brinjal, magenta beetroot. Each colour is a pigment inside the plant's cells. A pigment soaks up part of the light and sends back the rest, and the part sent back is the colour you see. Plants make thousands of pigments, yet nearly all fit into four families. Chlorophylls are green. Carotenoids are yellow, orange and red. Anthocyanins are red, purple and blue. Betalains are magenta and yellow. Each family is made in a different way, sits in a different part of the cell, and behaves differently in your kitchen. Once you know the four, you can read a plate of food like a map.
+This lesson asks why plants wear their colours, so we start with what you can see.
+
+Stand at a vegetable cart and look. Green palak, orange carrot, purple brinjal, magenta beetroot. Each colour is a pigment inside the plant's cells.
+
+A pigment takes in part of the light, and the part it throws back is the colour you see.
+
+Plants make thousands of pigments, yet nearly all fit into four families. Chlorophylls are green. Carotenoids are yellow, orange and red. Anthocyanins are red, purple and blue. Betalains are magenta and yellow.
+
+Each family is made in a different way, sits in a different part of the cell, and behaves differently in your kitchen. Once you know the four, you can read a plate of food like a map.
 - e.g. A plate of sambar rice with beetroot poriyal, a slice of mango and a few curry leaves holds all four families.
 - e.g. A marigold garland is carotenoid. A purple orchid is anthocyanin. A pink bougainvillea is betalain.
 - e.g. A few plant colours fall outside the four. The yellow of turmeric is one, and you test it in this lesson.
-### Chlorophyll is green, catches light for making food, and hides the other pigments · *defined*
+### Chlorophyll · *defined*
+**In short:** Chlorophyll is the green in leaves, and it hides the other colours.
+
 **Definition:** Chlorophyll is the green pigment in leaves and unripe fruit. It soaks up red and blue light, and the plant uses that light to make sugar.
 
-Chlorophyll soaks up red light and blue light, and sends back green. That is why leaves are green. The light chlorophyll catches is used to make sugar from air and water. Chlorophyll sits in tiny green parcels inside the cell, called chloroplasts. A leaf holds so much chlorophyll that the green covers every other pigment. But the other pigments are there. A green leaf also holds yellow and orange carotenoids. You see them only when the chlorophyll goes. Chlorophyll does not last. The plant must keep making new chlorophyll, and needs light to do so. When a leaf grows old or a fruit ripens, the plant takes the chlorophyll apart, and the hidden colours come out.
+Of the four families, we start with the one you see most: green.
+
+Take a leaf in your hand. Its cells hold tiny green parcels called chloroplasts, packed with chlorophyll. The light the parcels catch is used to make sugar from air and water. A leaf holds so much chlorophyll that the green covers every other pigment.
+
+But the others are there. A green leaf also holds yellow and orange carotenoids. You see them only when the chlorophyll goes.
+
+Chlorophyll does not last. The plant must keep making new chlorophyll, and needs light to do so. When a leaf grows old or a fruit ripens, the plant takes the chlorophyll apart, and the hidden colours come out.
 - e.g. A curry leaf that falls and yellows on the ground shows the carotenoids that were in the leaf all along.
 - e.g. A potato left in light turns green on the skin, because the potato has begun to make chlorophyll.
 - e.g. A raw banana and a raw mango are green with chlorophyll in the peel.
-### Carotenoids are yellow, orange and red, and they dissolve in oil · *defined*
+### Carotenoids · *defined*
+**In short:** Carotenoids are yellow, orange and red, and they dissolve in oil.
+
 **Definition:** Carotenoids are yellow, orange and red pigments that dissolve in oil and not in water. They colour mango, carrot, tomato, papaya, marigold and red chilli.
 
-Cook a tomato in oil, and the oil turns orange. Soak a chopped tomato in water, and the water stays almost clear. That is the mark of a carotenoid. Carotenoids sit in small oily parcels inside the cell. Different carotenoids give different colours. The orange of carrot and mango is one called beta-carotene. The red of tomato, watermelon and pink guava is one called lycopene. In a leaf, carotenoids help chlorophyll to catch light and protect the leaf from too much sun. Nearly all animals, including us, cannot make carotenoids, so we must eat them. Your body cuts beta-carotene in two to make vitamin A, which your eyes need for seeing in dim light.
+When the green goes, the hidden yellows and oranges show. These are carotenoids.
+
+Cook a tomato in oil, and the oil turns orange. Soak a chopped tomato in water, and the water stays almost clear. That is the mark of a carotenoid. The pigments sit in small oily parcels inside the cell.
+
+Different carotenoids give different colours. Beta-carotene is the orange of carrot and mango. Lycopene is the red of tomato, watermelon and pink guava.
+
+In a leaf, carotenoids help chlorophyll to catch light and protect the leaf from too much sun.
+
+Nearly all animals, including us, cannot make carotenoids, so we must eat them. Your body cuts beta-carotene in two to make vitamin A, which your eyes need for seeing in dim light.
 - e.g. The red oil floating on a fish curry or a rasam is carotenoid from red chilli, dissolved in the oil.
 - e.g. A hen who eats marigold petals or yellow maize lays eggs with deeper yellow yolks.
 - e.g. Flamingos at Sewri in Mumbai or at Pulicat Lake are pink from the carotenoids in their food.
 - e.g. The gold of saffron from Kashmir is an unusual carotenoid that does dissolve in water, which is why saffron colours milk.
-### Anthocyanins are red, purple and blue, and they dissolve in water · *defined*
+### Anthocyanins · *defined*
+**In short:** Anthocyanins are red, purple and blue, and they dissolve in water.
+
 **Definition:** Anthocyanins are red, purple and blue pigments that dissolve in water. They sit in the watery sap inside plant cells and colour jamun, purple cabbage, brinjal skin, pomegranate and many flowers.
 
-Eat a jamun, and your tongue turns purple. Wash it, and the colour comes off in the water. That is the mark of an anthocyanin. Each plant cell has a large bag of watery sap in the middle, called the vacuole. Anthocyanins float in this sap. One group of pigments gives the red of pomegranate, the purple of brinjal and the blue of a shankhpushpi flower. How can one group give three colours? The next cards answer that. A plant does not need anthocyanins to make food. So a plant can make a great deal, a little or none, and still be healthy. Leaves, stems and roots can hold them too.
+Carotenoids dissolve in oil. The next family does the opposite.
+
+Eat a jamun, and your tongue turns purple. Wash it, and the colour comes off in the water. That is the mark of an anthocyanin.
+
+The big bag in the middle of a plant cell is called the vacuole. It holds watery sap, and the anthocyanins float in it.
+
+One group of pigments gives the red of pomegranate, the purple of brinjal and the blue of a shankhpushpi flower. How can one group give three colours? The next cards answer that.
+
+A plant does not need anthocyanins to make food. So a plant can make a great deal, a little or none, and still be healthy. Leaves, stems and roots can hold them too.
 - e.g. Kokum soaked in water makes the pink of sol kadhi.
 - e.g. Chak-hao, the black rice of Manipur, turns the cooking water deep purple.
 - e.g. Red onion skin, black grapes, purple yam and the red of a hibiscus are all anthocyanins.
 - e.g. The name comes from two Greek words meaning 'flower' and 'blue'. Ludwig Marquart gave it in 1835.
-### Betalains colour beetroot and bougainvillea, and never share a plant with anthocyanins · *defined*
+### Betalains · *defined*
+**In short:** Betalains are magenta and yellow. A plant makes them or anthocyanins, never both.
+
 **Definition:** Betalains are magenta and yellow pigments that dissolve in water. They are found in only one large group of related plants, including beetroot, red amaranth, bougainvillea and cactus fruit.
 
-Beetroot looks as if it belongs with purple cabbage. It does not. The magenta of beetroot is a betalain, a pigment built in a different way from quite different starting material. Betalains do the same jobs as anthocyanins. They colour flowers and fruit, and they dissolve in the cell's sap. Here is the odd part. A plant has one or the other. In more than a hundred years of searching, nobody has found a plant that makes both. The plants with betalains are all relatives: beetroot, red amaranth, bougainvillea, the four o'clock flower, prickly pear and dragon fruit. Why this one branch of the plant family switched pigments, and never kept both, is not known.
+Beetroot looks as if it belongs with purple cabbage. It does not.
+
+Its magenta is a betalain, a pigment built in a different way from quite different starting material. Betalains do the same jobs as anthocyanins: they colour flowers and fruit, and they dissolve in the cell's sap.
+
+Here is the odd part. A plant has one or the other. In more than a hundred years of searching, nobody has found a plant that makes both.
+
+The plants with betalains are all relatives: beetroot, red amaranth, bougainvillea, the four o'clock flower, prickly pear and dragon fruit. Why this one branch of the plant family switched pigments, and never kept both, is not known.
 - e.g. Red thandu keerai, also called lal saag or thotakura, colours the dal pink with betalain.
 - e.g. The bright 'petals' of bougainvillea are papery leaves coloured by betalain. The true flower is the small white tube in the middle.
 - e.g. The purple berries of Malabar spinach leave a magenta stain that children use as ink.
 - **Plant chemists who study how pigments are made:** Both pigments are made from related starting materials. They suggest that an early ancestor of the beetroot group lost a late step of anthocyanin-making, and that betalains took over the job. This would explain why the two never appear together.
 - **Other botanists:** They note that carnations and some other relatives in the same larger plant order make anthocyanins, not betalains. So the switch may have happened more than once, and a simple story of one early loss does not fit. They treat the question as open.
-### Anthocyanin changes colour with acid and base · *defined*
+### Acid, base and colour · *defined*
+**In short:** Anthocyanin changes colour when you add lemon or baking soda.
+
 **Definition:** An acid is a sour substance such as lemon juice. A base is the chemical opposite of an acid, such as baking soda in water. Anthocyanin is red or pink in acid, purple in plain water, and blue to green in a base.
 
-Soak chopped purple cabbage in warm water, and the water turns purple. Pour it into three tumblers. Add lemon juice to the first, and it turns pink. Leave the second alone. Add baking soda to the third, and it turns blue-green. You added nothing coloured. The acid or the base changed the shape of the pigment a little. The new shape soaks up different light. Scientists measure acid and base on a scale called pH, from 0 to 14. Lemon juice is about 2. Pure water is 7. Baking soda in water is about 8. A substance that shows acid or base by its colour is called an indicator. Purple cabbage water is one that you can make at home.
+We saw that one group of anthocyanins gives red, purple and blue. Here is a first answer you can try at home.
+
+Soak chopped purple cabbage in warm water, and the water turns purple. Pour it into three tumblers. Add lemon juice to the first, and it turns pink. Leave the second alone. Add baking soda to the third, and it turns blue-green.
+
+You added nothing coloured. The acid or the base changed the shape of the pigment a little. The new shape soaks up different light.
+
+So one pigment shows three colours, and you made them with things from your kitchen.
 - e.g. Blue shankhpushpi tea turns purple when you squeeze lemon into it.
 - e.g. A drop of vinegar on a slice of purple cabbage leaves a pink spot.
+### pH and indicators · *defined*
+**In short:** pH is a number for how acid a liquid is. An indicator shows it by colour.
+
+**Definition:** Scientists measure acid and base on a scale called pH, from 0 to 14. Lemon juice is about 2, pure water is 7 and baking soda in water is about 8. A substance that shows acid or base by its colour is called an indicator.
+
+The tumblers show acid and base by colour. Scientists also want a number.
+
+They use a scale called pH, from 0 to 14. Lemon juice is about 2. Pure water is 7. Baking soda in water is about 8. The lower the number, the more acid the liquid.
+
+Purple cabbage water is an indicator, and you can make it at home. Other plant colours work as indicators too, each in its own way.
+
+So a kitchen colour change becomes a test. People used such changes long before the words acid and base came into use.
 - e.g. Turmeric is an indicator too, of a different kind. Turmeric stays yellow in acid and turns red in a base such as soap.
 - e.g. Beetroot juice hardly changes with lemon or baking soda. That is one way to tell a betalain from an anthocyanin.
 - **Robert Boyle, in his book on colours of 1664:** He described how syrup of violets turns red with acids and green with their opposites. He used this to sort liquids into groups. It is often called the first written test for acids in Europe.
 - **Households across India, for many centuries:** Kumkum is traditionally made by treating yellow turmeric with slaked lime, which is a strong base. The turmeric turns deep red. People used the colour change long before the words acid and base were in use.
-### A plant sets a petal's colour by changing the pigment's surroundings, and for about ninety years scientists argued about how · *defined*
-**Definition:** A petal's colour comes from three things working together. They are how acid its sap is, metals joined to the pigment, and helper molecules stacked around the pigment.
+### Sap and petal colour · *defined*
+**In short:** A petal's colour shifts as its sap becomes more or less acid.
 
-A red rose and a blue cornflower hold nearly the same anthocyanin. How can one pigment be red in one flower and blue in another? In 1913 the German chemist Richard Willstätter gave an answer: the sap of the cornflower must be a base. In 1919 the Japanese botanist Keita Shibata disagreed. He said the sap of living cells is never a strong base. He proposed that the pigment in blue flowers is joined to a metal. The argument lasted many years. In 2005 a Japanese team worked out the full shape of the cornflower's blue. It is six pigment molecules and six helper molecules held around four metal atoms, including iron. Shibata was right about the cornflower. Willstätter was right about some other flowers.
+**Definition:** How acid a petal's sap is changes the colour of its pigment.
+
+The cabbage tumblers hint at how flowers do it. A red rose and a blue cornflower hold nearly the same anthocyanin. How can one pigment be red in one flower and blue in another?
+
+One answer is the sap. The petal cells can make their sap more or less acid, and the colour moves just as it did in your tumblers.
+
+But is this the whole answer? For about ninety years, scientists argued. The next card tells how.
 - e.g. A morning glory bud is reddish-purple. As the flower opens, the petal cells make their sap less acid, and the petals turn sky blue within hours.
+### Metals and helpers · *defined*
+**In short:** Some blues come from metals and helper molecules, not only from acid.
+
+**Definition:** Metals joined to the pigment, and helper molecules stacked around it, also set a petal's colour.
+
+Acid in the sap is one way to change a colour. Is it the only way?
+
+In 1913 the German chemist Richard Willstätter said the sap of the cornflower must be a base. In 1919 the Japanese botanist Keita Shibata disagreed. He said the sap of living cells is never a strong base. He proposed that the pigment in blue flowers is joined to a metal.
+
+In 2005 a Japanese team worked out the full shape of the cornflower's blue. It is six pigment molecules and six helper molecules held around four metal atoms, including iron.
+
+Shibata was right about the cornflower. Willstätter was right about some other flowers.
 - e.g. A hydrangea bush gives blue flowers in acid soil and pink flowers in less acid soil. Acid soil lets the roots take up aluminium, and the metal joins the pigment.
 - e.g. No blue rose exists in nature.
 - **Richard Willstätter, in 1913:** The same pigment is red in acid and blue in base, as anyone can show in a glass. So flowers differ in colour because their sap differs in acidity. This is true of the morning glory.
 - **Keita Shibata and his brother Yuji Shibata, in 1919:** They measured plant sap and found it mildly acid in blue flowers too. They argued that metals joined to the pigment make the blue. The argument was not settled for many years.
 - **Kosaku Takeda, Kumi Yoshida, Masaaki Shiono and their colleagues, from 1995 to 2005:** They measured the sap of single petal cells and worked out the shape of the cornflower's blue. Their results show that plants use both methods, sometimes in the same flower.
-### One kind of plant can be white, pink or deep red, because a pigment is made in steps · *defined*
+### Genes and colour varieties · *defined*
+**In short:** A pigment is made in steps, so one plant can come in white, pink or deep red.
+
 **Definition:** A pigment is made in a chain of steps, each done by a protein built from one gene. Varieties of one plant differ in colour when a step runs fast, slowly or not at all.
 
-Hibiscus flowers come in red, pink, yellow and white, and all are hibiscus. Making anthocyanin takes a chain of several steps. Each step needs a worker protein, and each worker is built from the instruction in one gene. Other genes act as switches. They decide in which part of the plant, and when, the workers are made. If a switch is fully on in the fruit, the fruit is deep red. If it is half on, the fruit is pink. If one worker is absent, no anthocyanin is made, and the fruit is white or cream. The leaves stay green, because chlorophyll is made by a separate chain. This is why a white pomegranate or a white jamun is a healthy variety.
+Next: how does a plant make a pigment at all?
+
+Hibiscus comes in red, pink, yellow and white.
+
+Making anthocyanin takes a chain of several steps. Each step needs a worker, which is a protein, and the recipe for each worker is one gene. Other genes act as switches. They decide where in the plant, and when, the workers are made.
+
+If a switch is fully on in the fruit, the fruit is deep red. If it is half on, the fruit is pink. If one worker is absent, no anthocyanin is made, and the fruit is white or cream.
+
+The leaves stay green, because chlorophyll is made by a separate chain. This is why a white pomegranate or a white jamun is a healthy variety.
 - e.g. Guava comes with white flesh or pink flesh. The pink variety makes the red carotenoid lycopene in the flesh, and the white one does not.
 - e.g. A red-skinned apple with white flesh has the switch on in the skin and off inside.
 - e.g. Purple, green and white brinjals are one kind of plant with the skin's anthocyanin switch set differently.
 - e.g. A white petal with no pigment looks white because air between the cells scatters the light.
-### A flower's colour is an advertisement to the animals who carry pollen · *defined*
+### Pollen and pollinators · *defined*
+**In short:** Flower colour tells animals where the food is, and the animals carry pollen.
+
 **Definition:** Pollen is the powder a flower makes that must reach another flower of the same kind for seeds to form. Many plants use colour to draw animals, called pollinators, who carry the pollen.
 
-A plant cannot walk to another plant. For seeds to form, pollen must travel from one flower to another. Many plants send it with an animal. The flower offers sweet nectar and spare pollen as food. The colour says where the food is. A bee who visits picks up pollen on their hairy body and leaves some at the next flower. So the flower is not coloured for decoration. The plant is communicating, and the message has changed the lives of both sides. In 1793 a German schoolteacher, Christian Konrad Sprengel, first set this out in a book. Most botanists ignored the book for about seventy years.
+So far we asked how a petal gets its colour. Now we ask what the colour is for.
+
+A plant cannot walk to another plant. For seeds to form, pollen must travel from one flower to another, and many plants send it with an animal.
+
+The flower offers sweet nectar and spare pollen as food. The colour says where the food is. A bee who visits picks up pollen on their hairy body and leaves some at the next flower.
+
+So the flower is not coloured for decoration. The plant is communicating, and the message has changed the lives of both sides.
+
+In 1793 a German schoolteacher, Christian Konrad Sprengel, first set this out in a book. Most botanists ignored the book for about seventy years.
 - e.g. Grasses, rice and coconut send pollen on the wind. Their flowers are small and dull, with no colour to pay for.
 - e.g. A pumpkin vine's big yellow flowers open in the morning, when bees are flying.
 - e.g. Brinjal, tomato, mustard, mango and most fruit trees depend on insects to carry pollen.
 - **Christian Konrad Sprengel, in 1793:** He watched flowers for years and wrote that their colours, scents and marks exist to bring insects, and that the insects carry pollen. He called it nature's secret. Charles Darwin took up his work in the 1860s and showed he was right.
 - **Many botanists today:** They describe flower colour as a signal shaped over millions of years. Plants whose colours brought more visitors left more seeds. On this view the plant does not intend the message.
 - **Scientists who study plant behaviour, such as Monica Gagliano:** Plants sense, remember and adjust what they do. Some flowers change their nectar within minutes of sensing a bee's buzz. An evening primrose did so within three minutes. On this view the plant is an active partner who communicates, and 'signal' is the right word in its full sense.
-### A bee sees ultraviolet and does not see red, so a bee's flower is not our flower · *defined*
+### How bees see · *defined*
+**In short:** A bee sees ultraviolet and not red, so a bee's flower is not our flower.
+
 **Definition:** Ultraviolet light is light with waves too short for human eyes to detect. A honeybee's eyes detect ultraviolet, blue and green light, and are almost blind to red.
 
-Your eyes have three kinds of colour sensor, tuned to red, green and blue light. A honeybee also has three: for green, blue and ultraviolet. So a bee misses the red end that you see, and sees an end that you miss. Many flowers that look plain yellow to you carry marks that show only in ultraviolet. Often the centre soaks up ultraviolet and the petal tips send it back. To a bee, the flower has a dark target in the middle, pointing to the nectar. These marks are called nectar guides. They are made by pale pigments that are close relatives of the anthocyanins. The flower has been showing a sign that people could not read until cameras for ultraviolet light were made.
-- e.g. Sunflowers, and many kinds of mustard, look evenly yellow to us and two-toned to a bee.
+A flower's colour is aimed at its visitor, so we must ask how the visitor sees.
+
+Your eyes have three kinds of colour sensor, tuned to red, green and blue light. A honeybee also has three, but it swaps your red one for one that senses ultraviolet.
+
+So a bee misses the red end that you see, and sees an end that you miss. We both count three, but not the same three.
+
+This is why we should never assume a bee sees a flower as we do.
 - e.g. A pure red flower looks dark to a bee. Bees do visit some red flowers, which also send back ultraviolet.
 - e.g. Bees can see a flower's colour only from close by. From farther away they find flowers by shape and scent.
 - **Charles Henry Turner, an African American scientist and schoolteacher, in 1910:** He trained honeybees to come to coloured discs and boxes for food, and showed that bees tell colours apart. He was refused a university post because of his race and did his research while teaching in a high school.
 - **Karl von Frisch, in 1914:** He trained bees to feed at a blue card set among cards of many shades of grey. The bees found the blue every time, so they were not going by brightness. He later won a Nobel Prize. For decades Turner's earlier work was rarely mentioned.
 - **Carl von Hess, an eye doctor in Munich, around 1912:** He argued that bees are colour-blind, because in his tests they always moved towards the brightest light. His tests were careful, but they measured which light bees flew towards, not which colour led them to food. A being can use colour for one task and ignore it for another.
-### Red for birds, pale and scented for moths and bats: flower colours hint at who visits · *debated*
+### Nectar guides · *defined*
+**In short:** Marks seen only in ultraviolet point a bee to the nectar.
+
+**Definition:** Nectar guides are marks on a petal, seen in ultraviolet light, that point a bee to the nectar.
+
+Now use the bee's eyes on a flower.
+
+Many flowers that look plain yellow to you carry marks that show only in ultraviolet. Often the centre soaks up ultraviolet and the petal tips send it back. To a bee, the flower has a dark target in the middle, pointing to the nectar.
+
+These marks are called nectar guides. They are made by pale pigments that are close relatives of the anthocyanins.
+
+The flower has been showing a sign that people could not read until cameras for ultraviolet light were made.
+- e.g. Sunflowers, and many kinds of mustard, look evenly yellow to us and two-toned to a bee.
+### Flowers and visitors · *debated*
+**In short:** Red often suits birds, and pale scented flowers suit moths and bats.
+
 **Definition:** Flowers visited mostly by one kind of animal often share a colour, shape and scent. How reliable this pattern is, scientists disagree.
 
-Birds see red very well. Most birds have four kinds of colour sensor, one more than we have. Many flowers that birds visit are red or orange, with plenty of thin nectar and little scent, because most birds have a weak sense of smell. Look at the silk cotton tree, the Indian coral tree and the palash in February. Their red flowers are crowded with sunbirds, mynas and bulbuls. Flowers that open at night are often white or pale, and strongly scented. White shows best in dim light, and scent travels in the dark. Moths and some bats visit them. So you can often guess the visitor from the flower. But how often is the guess correct?
+Bees are not the only visitors, and other animals see differently. So flower colours hint at who comes.
+
+Birds see red very well. Most birds have four kinds of colour sensor, one more than we have. Many flowers that birds visit are red or orange, with plenty of thin nectar and little scent, because most birds have a weak sense of smell.
+
+Look at the silk cotton tree, the Indian coral tree and the palash in February. Their red flowers are crowded with sunbirds, mynas and bulbuls.
+
+Flowers that open at night are often white or pale, and strongly scented. White shows best in dim light, and scent travels in the dark. Moths and some bats visit them.
+
+So you can often guess the visitor from the flower. But how often is the guess correct?
 - e.g. Jasmine, parijat and raat ki rani are pale and pour out scent after dark.
 - e.g. The red flowers of the Indian coral tree have almost no smell.
 - e.g. A yellow or blue flower with a landing platform, such as a pea flower, usually suits a bee.
 - **Knut Faegri and Leendert van der Pijl, in their textbook of 1966:** They sorted flowers into sets of features: bee flowers, bird flowers, moth flowers, bat flowers. They taught that the set tells you the pollinator. This is how most schoolbooks still teach it.
 - **Jeff Ollerton and his colleagues, in 2009:** They checked nearly 500 kinds of plant in many places around the world. The textbook sets predicted the most common visitor for only about one plant in three. Most flowers are visited by many kinds of animal.
 - **Other pollination scientists, in reply:** They argue that many visitors do not mean many good pollinators. When you count only the animals who carry pollen well, the sets predict much better. The argument continues.
-### Some flowers change colour after a visit, to tell pollinators the nectar is finished · *defined*
+### Colour change after a visit · *defined*
+**In short:** Some flowers change colour when the nectar is gone, and visitors learn to skip them.
+
 **Definition:** In many plants an old or already pollinated flower changes colour while staying on the plant. Pollinators learn to skip the changed flowers.
 
-Look closely at a lantana bush. Each small bunch has yellow flowers in the middle and pink or red ones round the edge. The yellow flowers are fresh, with nectar. The pink ones are a day or two old, and their nectar is gone. In 1991 Martha Weiss showed what this does. Butterflies learn that yellow pays and pink does not, and go straight to the yellow. The plant gains twice. The old flowers still make the bunch big and easy to spot from far away. And the visitor wastes no time on empty flowers, so more pollen reaches the fresh ones. The plant is giving honest information, and both sides gain from it.
+Colour can also carry news that changes by the day.
+
+Look closely at a lantana bush. Each small bunch has yellow flowers in the middle and pink or red ones round the edge. The yellow flowers are fresh, with nectar. The pink ones are a day or two old, and their nectar is gone.
+
+In 1991 Martha Weiss showed what this does. Butterflies learn that yellow pays and pink does not, and go straight to the yellow.
+
+The plant gains twice. The old flowers still make the bunch big and easy to spot from far away. And the visitor wastes no time on empty flowers, so more pollen reaches the fresh ones. The plant is giving honest information, and both sides gain from it.
 - e.g. The Rangoon creeper, called madhumalti, opens white at dusk, turns pink the next day and red after that.
 - e.g. Lantana came to India from tropical America about two hundred years ago and now grows wild in many forests.
 - e.g. Later surveys found colour change of this kind in many plant families, more than 70 by one count.
-### What happens inside a fruit as it ripens · *defined*
+### Ripening · *defined*
+**In short:** Ripening is a fruit's cells getting it ready to eat.
+
 **Definition:** Ripening is what a fruit does when its seeds are ready. The colour changes, starch becomes sugar, the flesh softens, sourness falls and a scent appears.
 
-An unripe mango is green, hard, sour and almost without smell. Green hides the fruit among the leaves. Hardness and sourness guard the seed, who is not ready yet. Then, when the seed is ready, the fruit changes within days. The cells take the chlorophyll apart, so the green fades. Carotenoids that were hidden now show, and the cells build new ones. In some fruits anthocyanins are made in the skin. Starch is cut into sugar, so the fruit turns sweet. The walls between cells loosen, so the flesh softens. Scent chemicals are released. Every one of these is work done by living cells. The ripe fruit is a message with a gift attached: eat this, and carry my seeds away.
+Flowers advertise to carry pollen. Fruits advertise too, once their seeds are ready. First, what happens as a fruit ripens?
+
+An unripe mango is green, hard, sour and almost without smell. Green hides the fruit among the leaves. Hardness and sourness guard the seed, who is not ready yet.
+
+Then, when the seed is ready, the fruit changes within days. The cells take the chlorophyll apart, so the green fades. Carotenoids that were hidden now show, and the cells build new ones. In some fruits anthocyanins are made in the skin.
+
+Starch is cut into sugar, so the fruit turns sweet. The cell walls loosen, so the flesh softens. Scent chemicals are released.
+
+Every one of these is work done by living cells. The ripe fruit is a message with a gift attached: eat this, and carry my seeds away.
 - e.g. A tomato turns red because the cells change their green parcels into red, lycopene-filled parcels.
 - e.g. A raw banana is roughly one-fifth starch. A ripe one has turned nearly all of that into sugar.
 - e.g. A jamun goes from green to pink to deep purple as anthocyanin builds up in the skin.
-### Ethylene, a gas that fruit gives off, tells the fruit and its neighbours to ripen · *defined*
+### Ethylene · *defined*
+**In short:** A gas called ethylene tells fruit to ripen, and ripening fruit makes more.
+
 **Definition:** Ethylene is a gas with no colour that plants make. In fruits such as mango, banana, tomato and papaya, a small amount of ethylene starts ripening, and the ripening fruit then makes more.
 
-Put one ripe banana in a paper bag with three hard, green mangoes. Close the bag. In two or three days the mangoes ripen, sooner than mangoes left outside. The banana gave off ethylene, and the gas in the closed bag told the mangoes to begin. Once a fruit begins, the fruit makes more ethylene, so ripening speeds up and spreads. This is why one over-ripe fruit hurries a whole basket. In 1901 Dimitry Neljubow in Russia found that this gas, leaking from street lamps, changed how pea seedlings grew. In 1934 Richard Gane in Britain showed that ripening apples make the gas themselves. People had used it for a very long time without knowing its name.
+Who tells a fruit to ripen, and how does the news spread? A gas does.
+
+Put one ripe banana in a paper bag with three hard, green mangoes. Close the bag. In two or three days the mangoes ripen, sooner than mangoes left outside.
+
+The banana gave off ethylene, and the gas in the closed bag told the mangoes to begin. Once a fruit begins, it makes more ethylene, so ripening speeds up and spreads. This is why one over-ripe fruit hurries a whole basket.
+
+In 1901 Dimitry Neljubow in Russia found that this gas, leaking from street lamps, changed how pea seedlings grew. In 1934 Richard Gane in Britain showed that ripening apples make the gas themselves. People had used it for a very long time without knowing its name.
 - e.g. Families across India ripen mangoes by burying them in rice straw or in a bin of rice. The straw holds the fruit's own ethylene close.
 - e.g. Fruit sellers may lawfully use ethylene gas in closed rooms. Calcium carbide, a cheaper chemical, is banned for ripening in India, because it carries poisonous impurities.
 - e.g. Grapes, oranges and pomegranates do not ripen after picking. They must ripen on the plant.
-### A ripe fruit's colour is aimed at the animals who will carry the seeds · *defined*
+### Seed dispersal · *defined*
+**In short:** A ripe fruit's colour is aimed at the animals who carry its seeds.
+
 **Definition:** Seed dispersal is seeds travelling away from the parent plant. For example, a bulbul eats a guava and drops the seeds in another garden. Fruits eaten by different animals suit those animals' senses.
 
-A seed that falls under the parent tree must compete with the parent for light and water. A seed carried away has a better chance. So the tree pays an animal with fruit. Which animal? Birds find food mainly by sight, and see red and black well against green leaves. Fruits eaten mostly by birds are often small, red or black, and have little smell. Fruit bats feed at night and find fruit largely by smell. Fruits they eat are often dull green or yellow and strongly scented. In 2018 Kim Valenta, Omer Nevo and their colleagues measured fruits in Uganda and Madagascar. The colours stood out best to the eyes of the animals who ate each fruit.
+Ripening ends in a message: eat this. Whom is it for?
+
+A seed that falls under the parent tree must compete with the parent for light and water. A seed carried away has a better chance. So the tree pays an animal with fruit.
+
+Which animal? Birds find food mainly by sight, and see red and black well against green leaves. Fruits eaten mostly by birds are often small, red or black, and have little smell.
+
+Fruit bats feed at night and find fruit largely by smell. Fruits they eat are often dull green or yellow and strongly scented.
+
+In 2018 Kim Valenta, Omer Nevo and their colleagues measured fruits in Uganda and Madagascar. The colours stood out best to the eyes of the animals who ate each fruit.
 - e.g. Chilli fruits are red, and the seeds are spread by birds. In 2001 Joshua Tewksbury and Gary Nabhan showed that birds do not sense the burn, while mice do. Mice chew the seeds, and birds pass them whole.
 - e.g. Banyan and peepal figs are eaten by barbets, mynas, bulbuls, bats and monkeys, and their seeds sprout on walls and other trees.
 - e.g. A jackfruit advertises with smell and size more than with colour.
 - **Kim Valenta, Omer Nevo and colleagues, in 2018:** Fruit colours are tuned to the eyes of the seed carriers of each forest. Where the main fruit eaters see colour differently, the fruits contrast with leaves in a different way.
 - **Scientists who stress other causes:** Pigments also protect a fruit from strong sunlight and from fungi. The red blush on the sunny side of a mango or an apple is one example, since the shaded side stays green or yellow. Related plants tend to keep the same fruit colour whoever eats the fruit. So colour is only partly a message, and partly family history and protection.
-### Colour is not always a sign of ripeness, and not always a sign of sickness · *defined*
+### When colour misleads · *defined*
+**In short:** Colour is a clue, not proof. Green fruit can be ripe and red leaves can be healthy.
+
 **Definition:** Colour is one clue to a plant's condition and can mislead. Some fruits are ripe while green, some plant parts are red or purple while healthy, and one colour change can have several causes.
 
-Oranges grown in the warm south of India are often ripe and sweet while the peel is still green. An orange peel loses chlorophyll only when the nights turn cool. A Langra mango stays green when fully ripe. So does a ripe green grape. For these, colour says nothing, and you must use smell, softness and taste. The same care is needed with leaves. The new leaves of mango, peepal and ashoka are coppery red, and they are perfectly healthy. A yellow leaf may be old, or short of water, or short of a nutrient, or just shaded. One colour, many causes. A good gardener looks at which leaves changed, where on the plant, and when.
+We have read colour as a message. But a message can mislead, so take care.
+
+Oranges grown in the warm south of India are often ripe and sweet while the peel is still green. An orange peel loses chlorophyll only when the nights turn cool. A Langra mango stays green when fully ripe. So does a ripe green grape. For these, colour says nothing, and you must use smell, softness and taste.
+
+The same care is needed with leaves. The new leaves of mango, peepal and ashoka are coppery red, and they are perfectly healthy.
+
+A yellow leaf may be old, or short of water, or short of a nutrient, or just shaded. One colour, many causes. A good gardener looks at which leaves changed, where on the plant, and when.
 - e.g. A ripe guava and a ripe custard apple are green. Their scent tells you.
 - e.g. Purple cabbage and red amaranth are coloured from seedling to harvest.
 - e.g. A watermelon's green skin tells you nothing of the red inside. Sellers tap the fruit and listen.
-### Why are young leaves and autumn leaves red? Scientists disagree · *debated*
+### Red young leaves · *debated*
+**In short:** Scientists disagree about why young and autumn leaves turn red.
+
 **Definition:** Many trees make red anthocyanin in new leaves, and some make it in old leaves before they fall. The reason is not settled.
 
-A leaf does not need anthocyanin to make food. Making it costs the tree sugar. So why would a mango tree colour every new leaf red, only to turn the leaf green two weeks later? And why do maple trees in Kashmir and the Himalayas turn red in autumn, just before dropping their leaves? A tree would not spend sugar for nothing. There must be a gain. Scientists have proposed several, and tests have given mixed results. This is a good example of a question that looks simple and is not. You can stand under a mango tree in March and think about it yourself.
+Red new leaves raise a puzzle that has nothing to do with flowers or fruit.
+
+A leaf does not need anthocyanin to make food. Making it costs the tree sugar. So why would a mango tree colour every new leaf red, only to turn the leaf green two weeks later? And why do maple trees in Kashmir and the Himalayas turn red in autumn, just before dropping their leaves?
+
+A tree would not spend sugar for nothing. There must be a gain. Scientists have proposed several, and tests have given mixed results.
+
+This is a good example of a question that looks simple and is not. You can stand under a mango tree in March and think about it yourself.
 - e.g. New leaves of mango, peepal, cinnamon and many rainforest trees hang soft and red for days before they green.
 - e.g. Chinar trees in Kashmir turn red and gold each autumn.
 - e.g. In many trees the red is stronger on the sunny side.
 - **David Lee, Kevin Gould and others, from the 1990s:** The red pigment is a sunshade. A young leaf is still building its light-catching parts, and an old leaf is taking them apart. In both states strong light can do damage. Anthocyanin soaks up the extra light. Tests show that red leaves are harmed less by bright light.
 - **William Hamilton and Sam Brown, in 2001:** Autumn colour is a warning to insects such as aphids, who choose trees in autumn to lay eggs on. A tree turning deep red would be saying 'lay your eggs somewhere else' to an aphid. A strongly coloured tree is saying 'I am healthy and well defended'. They found that trees with brighter autumn colours tend to be the kinds with more aphid enemies.
 - **Scientists who study leaf-eating animals in the tropics:** A red young leaf may look dead or dull to insects, who mostly cannot see red. Or the red may come with bad-tasting chemicals. Either way, fewer soft new leaves get eaten.
-### Why do people see red and green as different? Perhaps because of fruit, perhaps because of leaves · *debated*
+### Why we see red and green · *debated*
+**In short:** Scientists disagree about why people can tell red from green.
+
 **Definition:** Most other mammals have two kinds of colour sensor and cannot tell red from green. People, apes and many monkeys have three. Why our ancestors gained the third is debated.
 
-A dog, a cow and a cat cannot tell a red fruit from a green leaf by colour. They have two kinds of colour sensor. We have three, and so do apes and the monkeys of Asia and Africa, such as the bonnet macaque and the langur. Why did this group of animals gain a third sensor? Since 1879 the usual answer has been fruit: an animal who sees red against green finds ripe fruit quickly. In 2001 a different answer came from a forest in Uganda. And not all people see red and green apart. About 1 man in 12 and 1 woman in every 200 do not. So even among people, the colour of a ripe fruit is not the same for all.
+Colour sensors bring us to a question about ourselves.
+
+A dog, a cow and a cat cannot tell a red fruit from a green leaf by colour. They have two kinds of colour sensor. We have three, and so do apes and the monkeys of Asia and Africa, such as the bonnet macaque and the langur.
+
+Why did this group of animals gain a third sensor? Since 1879 the usual answer has been fruit: an animal who sees red against green finds ripe fruit quickly. In 2001 a different answer came from a forest in Uganda.
+
+Not all people see red and green apart. About 1 man in 12 and 1 woman in every 200 do not. So even among people, the colour of a ripe fruit is not the same for all.
 - e.g. A person who cannot tell red from green often sorts ripe fruit by smell, softness and shade, and does it well.
 - e.g. Honeybees have three kinds of sensor, most birds have four, and most other mammals two.
 - **Grant Allen in 1879, and John Mollon and colleagues in the 1990s:** Three sensors let a monkey spot yellow, orange and red fruit among leaves from far away. The exact colours our red and green sensors detect are close to the best possible for this task.
 - **Nathaniel Dominy and Peter Lucas, in 2001:** They watched monkeys and apes in Kibale forest in Uganda. The third sensor helped most in finding young red leaves, which are tender and rich in protein. Fruit can also be found by smell, but a tender young leaf gives little scent to follow.
 - **Amanda Melin and her colleagues, from 2007:** In some American monkeys, part of the group has two sensors and part has three. She found that the monkeys with two sensors were better at catching insects who hide by blending in. So seeing fewer colours is an advantage for some tasks.
-### What colour is a flower: the colour a bee sees, or the one a child sees? · *idea*
+### Plant colours in India · *defined*
+**In short:** People in India have long dyed, cooked and bred with plant colours.
+
+**Definition:** A dye is a pigment taken from one thing and fixed onto another, such as cloth. Farmers change crop colours over generations by saving seed from the plants whose colour they want.
+
+People used all this long before the science had names.
+
+The word 'indigo' comes from the Greek word for India. For more than 2,000 years, dyers in India drew a deep blue from the leaves of the indigo plant. Red came from the roots of madder, yellow from turmeric, and orange from palash flowers, still soaked for Holi colour.
+
+Farmers shaped colour too. Each season they saved seed from the plants they liked. The first carrots grown, in the region of Afghanistan about 1,000 years ago, were purple and yellow. Orange carrots became common only about 400 years ago. The dark purple carrot is still grown in North India and used for kanji.
+
+Every coloured variety on a vegetable cart is the result of such choices, made by farmers, including many women, over hundreds of harvests.
+- e.g. Chak-hao black rice from Manipur and red rice varieties from Kerala and Tamil Nadu were kept going by farming families.
+- e.g. Kolam and rangoli powders were traditionally coloured with turmeric, kumkum and powdered leaves.
+- e.g. The seeds of the sinduri or annatto tree give the orange used to colour butter and cheese.
+- e.g. Mehndi stains skin orange-brown with a pigment from the leaves of the henna bush.
+### Building with pigments · *defined*
+**In short:** Knowing the steps lets scientists move a colour-making step into another plant.
+
+**Definition:** Because the steps for making each pigment are known, scientists can move one step from a plant into another.
+
+Once you know the steps, you can add a step.
+
+Roses have no gene for the bluest anthocyanin. In 2004 a Japanese company moved that gene from a pansy into a rose. The rose that grew was mauve, not sky blue, because rose sap is too acid.
+
+In 2017 Naonobu Noda's team in Japan made a truly blue chrysanthemum, using two genes from other flowers. In 2008 Cathie Martin's team in Britain made a purple tomato, with anthocyanin through the flesh.
+- e.g. In 2000 Ingo Potrykus and Peter Beyer made a rice with beta-carotene in the grain, called golden rice, for people short of vitamin A.
+- **Plant scientists such as Cathie Martin:** Adding a pigment gene can put more nourishment into a common food at no extra cost to the eater. The purple tomato was approved for growing in the United States in 2022.
+- **Many farmers' groups and some scientists, in India and elsewhere:** They ask who owns the new seeds, and what happens to old local varieties. They point out that drumstick leaves, carrots, papaya and red amaranth already supply vitamin A, and that helping families grow these may do more good.
+### Colour as a tool · *defined*
+**In short:** A pigment's colour change can be used as a signal.
+
+**Definition:** A pigment's colour change can be used as a tool.
+
+Engineers use the colour change itself.
+
+Anthocyanin changes colour with acid, as your cabbage water did. So engineers are testing food labels dyed with anthocyanin, which change colour as fish or milk begins to spoil.
+
+The same idea is older than it looks. Natural colours go into sweets and drinks, and school laboratories use dyed paper to test for acids.
+- e.g. Beetroot red and turmeric yellow are used as natural colours in sweets, ice cream and drinks.
+- e.g. Litmus paper, used in school laboratories to test for acids, is dyed with pigments from lichens.
+- e.g. In 1991 Michael Grätzel and Brian O'Regan made a solar cell that uses a dye to catch light. School versions work with anthocyanin from berries.
+### What is colour? · *idea*
+**In short:** Colour means light, pigment or what a being sees, and science has no single final meaning.
+
 **Definition:** Science uses the word colour in three ways: for a kind of light, for a pigment that soaks up light, and for what a being sees. It has no single final definition that joins the three.
 
-A sunflower sends out a certain mix of light. That can be measured, and everyone agrees on the measurement. But a child sees plain yellow, a bee sees two tones, and a cow sees something duller. Which is the flower's colour? Here is how scientists use the word: they say which meaning they intend. Here is what science cannot yet say: what a colour is like for a bee, or why seeing feels like anything at all. In 1996 Lars Chittka showed that bees' colour sensors are older than flowers. Flowers came later and fitted their colours to eyes that already existed. So the colour of a flower was shaped by the being who looks. What do you think, and how would you test it?
+We end where we began, at the coloured plate and the flower bed. But what is colour?
+
+A sunflower sends out a certain mix of light. That can be measured, and everyone agrees on the measurement. A child sees plain yellow, a bee sees two tones, and a cow sees something duller. Which is the flower's colour?
+
+Scientists say which meaning they intend. Science cannot yet say what a colour is like for a bee, or why seeing feels like anything at all.
+
+In 1996 Lars Chittka showed that bees' colour sensors are older than flowers. Flowers came later and fitted their colours to eyes that already existed. So the colour of a flower was shaped by the being who looks. What do you think, and how would you test it?
 - e.g. Fossils of the first flowers are more than 100 million years old. The three kinds of colour sensor that bees use are older than that, and insects who split from bees before flowers existed have them too.
 - e.g. A red hibiscus under an orange sodium street lamp looks dull brown, though the petal has not changed.
 - **Physicists:** The flower sends back a measurable mix of light. That mix is the same whoever looks. If 'colour' means anything fixed, it means this.
 - **Scientists who study the senses of animals, such as Lars Chittka:** Colour is made by an eye and a mind out of light. The flower's pigments were shaped over millions of years by what bees could see. So a flower's colour is a joint product of plant and bee.
 - **The Nyaya-Vaisheshika thinkers of ancient India, as in Prashastapada's commentary of about the 6th century CE:** They listed colour as a real quality that belongs to things made of earth, water and fire, and held that the eye detects it. They also taught that heat can destroy one colour in a thing and produce another, as when a clay pot is baked from dark to red.
-### People in India have bred, cooked and dyed with plant colours for thousands of years · *defined*
-**Definition:** A dye is a pigment taken from one thing and fixed onto another, such as cloth. Farmers change crop colours over generations by saving seed from the plants whose colour they want.
-
-The word 'indigo' comes from the Greek word for India. For more than 2,000 years, dyers in India drew a deep blue from the leaves of the indigo plant. Red came from the roots of madder, yellow from turmeric, and orange from palash flowers, still soaked for Holi colour. Farmers shaped colour too. Each season they saved seed from the plants they liked. The first carrots grown, in the region of Afghanistan about 1,000 years ago, were purple and yellow. Orange carrots became common only about 400 years ago. The dark purple carrot is still grown in North India and used for kanji. Every coloured variety on a vegetable cart is the result of such choices, made by farmers, including many women, over hundreds of harvests.
-- e.g. Chak-hao black rice from Manipur and red rice varieties from Kerala and Tamil Nadu were kept going by farming families.
-- e.g. Kolam and rangoli powders were traditionally coloured with turmeric, kumkum and powdered leaves.
-- e.g. The seeds of the sinduri or annatto tree give the orange used to colour butter and cheese.
-- e.g. Mehndi stains skin orange-brown with a pigment from the leaves of the henna bush.
-### Engineers and plant scientists now build with plant pigments · *defined*
-**Definition:** Because the steps for making each pigment are known, scientists can move one step from a plant into another. They can also use a pigment's colour change as a tool.
-
-Once you know the steps, you can add a step. Roses have no gene for the bluest anthocyanin. In 2004 a Japanese company moved that gene from a pansy into a rose. The rose that grew was mauve, not sky blue, because rose sap is too acid. In 2017 Naonobu Noda's team in Japan made a truly blue chrysanthemum, using two genes from other flowers. In 2008 Cathie Martin's team in Britain made a purple tomato, with anthocyanin through the flesh. In 2000 Ingo Potrykus and Peter Beyer made a rice with beta-carotene in the grain, called golden rice, for people short of vitamin A. Other engineers use the colour change itself. They are testing food labels dyed with anthocyanin, which change colour as fish or milk begins to spoil.
-- e.g. Beetroot red and turmeric yellow are used as natural colours in sweets, ice cream and drinks.
-- e.g. Litmus paper, used in school laboratories to test for acids, is dyed with pigments from lichens.
-- e.g. In 1991 Michael Grätzel and Brian O'Regan made a solar cell that uses a dye to catch light. School versions work with anthocyanin from berries.
-- **Plant scientists such as Cathie Martin:** Adding a pigment gene can put more nourishment into a common food at no extra cost to the eater. The purple tomato was approved for growing in the United States in 2022.
-- **Many farmers' groups and some scientists, in India and elsewhere:** They ask who owns the new seeds, and what happens to old local varieties. They point out that drumstick leaves, carrots, papaya and red amaranth already supply vitamin A, and that helping families grow these may do more good.
 
 ## Mostly agreed
 - A plant can make a brilliant colour with no pigment at all, by building very thin layers that reflect light. *How we know:* In 2012 Silvia Vignolini and her colleagues studied the berries of Pollia, an African forest plant. The berries are a shining metallic blue. They hold no blue pigment. Their skin cells are made of stacked, twisted fibres that reflect blue light. Berries collected in 1974 and kept in a museum were still as blue as fresh ones.
