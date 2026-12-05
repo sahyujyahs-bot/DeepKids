@@ -3,7 +3,7 @@
 
 **Summary.** A brinjal flower holds plenty of pollen, yet a honeybee can visit all day and carry none away. A carpenter bee can empty the flower in one second, so why the difference? A plant cannot walk to a mate, so pollen must be carried by wind, water or an animal, and each flower is built for a carrier. In this lesson you meet the carriers of India, from fig wasps to fruit bats, and you test how far one load of pollen travels on a bee who keeps cleaning herself. You also weigh the arguments about whether bees and flowers are partners, and whether pollinators are disappearing.
 
-**Intro.** *Think of the last fruit you ate. Before that fruit grew, something had to happen at a flower. Who or what do you think visited that flower? Make a guess, and say why.* A mango tree gets much of its pollen from flies. A fig needs a wasp smaller than a sesame seed. A brinjal gives its best fruit when a bee buzzes at the right pitch, and some wild bananas are visited by bats. Maize needs only the wind. None of these visitors comes in order to help the plant. Each comes for something of their own. How does a flower turn a hungry visitor into a carrier of pollen? It is one of the cleverest stories in nature, and people argued for two hundred years about what was really going on.
+**Intro.** *Think of the last fruit you ate. Before that fruit grew, something had to happen at a flower. Who or what do you think visited that flower? Make a guess, and say why.* Flies carry much of a mango tree's pollen. A fig needs a wasp smaller than a sesame seed. A brinjal gives its best fruit when a bee buzzes at the right pitch, and some wild bananas are visited by bats. Maize needs only the wind. None of these visitors comes in order to help the plant. Each comes for something of their own. How does a flower turn a hungry visitor into a carrier of pollen? It is one of the cleverest stories in nature, and people argued for two hundred years about what was really going on.
 
 ## Learning outcomes
 0. I can explain what pollination is and why a plant needs pollen to be carried.
@@ -80,14 +80,14 @@ A seed starts to grow only when a grain of pollen from the same kind of plant la
 
 We know a flower needs pollen. Now ask where the pollen comes from.
 
-A plant can use its own. Rice and wheat mostly do. Pollen from another plant of the same kind, the same species, is the other choice.
+A plant can use pollen from her own flowers. Rice and wheat mostly do. Pollen from another plant of the same kind, the same species, is the other choice.
 
 Why does it matter? Seeds made with pollen from another plant mix two sets of genes, the instructions for how a young plant grows. The young then differ more from each other. That often helps when disease or weather changes.
 
 So most plants have ways to get pollen from somewhere else.
 - e.g. A groundnut flower pollinates itself, often before it opens, and then pushes the young pod down into the soil.
 ### Pollen carriers · *defined*
-**In short:** A rooted plant needs a carrier for its pollen: mostly animals, then wind, a few use water.
+**In short:** A rooted plant needs a carrier for her pollen: mostly animals, then wind, a few use water.
 
 **Definition:** A pollinator is an animal who carries pollen from flower to flower.
 
@@ -180,7 +180,7 @@ Picture a salt shaker. The anthers of a brinjal or tomato flower are closed tube
 
 A carpenter bee or a blue-banded bee lands, grips the tubes, and shivers her flight muscles without moving her wings. The flower vibrates a few hundred times each second. Pollen shoots out on to her belly. You hear a short high buzz, different from the hum of flying.
 
-Honeybees do not do this. About 1 in every 12 to 15 kinds of flowering plant keeps its pollen locked in this way.
+Honeybees do not do this. About 1 in every 12 to 15 kinds of flowering plant keeps the pollen locked in this way.
 - e.g. Watch brinjal or tomato flowers on a sunny morning and listen for a bee whose buzz suddenly rises in pitch for a second.
 - e.g. Tomato growers with closed greenhouses buy boxes of bumblebees, who can buzz, or shake the flower stalks with a vibrating wand.
 ### What each side wants · *defined*
@@ -671,7 +671,7 @@ In the morning she said, 'Aunty, our coffee is not only on our farm.'
 - **record:** A table with the day, each food eaten and its letter: A, W, P or ?. A bar chart of the groups at the end.
 - **schedule:** day 1: Make the sorting list and the table. (20 min); day 2: Write what was eaten today and sort each food. (10 min); day 3: Write what was eaten today and sort each food. (10 min); day 4: Write what was eaten today and sort each food. (10 min); day 5: Write what was eaten today and sort each food. (10 min); day 6: Count each group, draw a bar chart and talk about what you find. (20 min)
 - **p1s1 (20 min)**  
-  *Parent does:* Make a list of foods in four groups. Group A gives more, or better, crops when an animal pollinates it. It holds mango, apple, guava, pumpkin, gourds, brinjal, mustard oil, sunflower oil, cardamom, coffee and many fruits and vegetables. Group W is pollinated by wind or by itself: rice, wheat, maize and ragi. Group P is grown from pieces of the plant, not seed: banana, potato and sugarcane. Group ? is for foods you are not sure about. Draw a table with five rows for the days.  
+  *Parent does:* Make a list of foods in four groups. Group A gives more, or better, crops when an animal pollinates the plant. It holds mango, apple, guava, pumpkin, gourds, brinjal, mustard oil, sunflower oil, cardamom, coffee and many fruits and vegetables. Group W is pollinated by wind or by itself: rice, wheat, maize and ragi. Group P is grown from pieces of the plant, not seed: banana, potato and sugarcane. Group ? is for foods you are not sure about. Draw a table with five rows for the days.  
   *Parent says:* Many foods began with a flower. Which of your favourite foods do you think needed a bee, a fly or a bat?  
   *Child mode:* Write the four groups. Draw a table with five rows.
   - Note: This list comes from a large review of the world's crops. Add other foods as you find out. Ask your child to put a question mark beside any food they are unsure of, and look it up later. You do not need to know your family's whole menu, only what is eaten.
@@ -728,7 +728,7 @@ In the morning she said, 'Aunty, our coffee is not only on our farm.'
    **Answer:** A pollen grain of the same species reaches the stigma. *Why:* The grain's male cells must reach an ovule. Nectar and rain do not start a seed.
 3. (truefalse) Pollen can be carried only by animals.  
    **Answer:** False. *Why:* Wind carries pollen for maize and bajra, and water carries it for tape grass. Most flowering plants use animals.
-4. (sort) Sort each plant by who carries its pollen.  
+4. (sort) Sort each plant by who carries the pollen.  
    **Answer:** Bajra → Wind; Hydrilla → Water; Brinjal → Animal; Maize → Wind; Kapok → Animal. *Why:* Wind and water carry pollen for a few plants. Most plants use bees, flies, birds, bats or other animals.
 5. (mcq) A flower opens at dusk, is white and has a strong scent. What is the best first guess for its visitor?  
    Options: A hawkmoth / A sunbird / The wind  

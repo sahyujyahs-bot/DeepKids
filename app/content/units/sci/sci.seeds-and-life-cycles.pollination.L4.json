@@ -8,7 +8,7 @@
  },
  "intro": {
   "hook": "Think of the last fruit you ate. Before that fruit grew, something had to happen at a flower. Who or what do you think visited that flower? Make a guess, and say why.",
-  "text": "A mango tree gets much of its pollen from flies. A fig needs a wasp smaller than a sesame seed. A brinjal gives its best fruit when a bee buzzes at the right pitch, and some wild bananas are visited by bats. Maize needs only the wind. None of these visitors comes in order to help the plant. Each comes for something of their own. How does a flower turn a hungry visitor into a carrier of pollen? It is one of the cleverest stories in nature, and people argued for two hundred years about what was really going on.",
+  "text": "Flies carry much of a mango tree's pollen. A fig needs a wasp smaller than a sesame seed. A brinjal gives its best fruit when a bee buzzes at the right pitch, and some wild bananas are visited by bats. Maize needs only the wind. None of these visitors comes in order to help the plant. Each comes for something of their own. How does a flower turn a hungry visitor into a carrier of pollen? It is one of the cleverest stories in nature, and people argued for two hundred years about what was really going on.",
   "art": "A plate holding a mango slice, a fig, a brinjal curry and a banana, with a small fly, wasp, bee and bat drawn beside each."
  },
  "outcomes": [
@@ -42,7 +42,7 @@
    "concept": "Plants can use their own pollen, but pollen from another plant usually helps more.",
    "status": "defined",
    "definition": "Cross-pollination is pollination with pollen from another plant of the same species. Self-pollination is pollination with the plant's own pollen.",
-   "description": "We know a flower needs pollen. Now ask where the pollen comes from.\n\nA plant can use its own. Rice and wheat mostly do. Pollen from another plant of the same kind, the same species, is the other choice.\n\nWhy does it matter? Seeds made with pollen from another plant mix two sets of genes, the instructions for how a young plant grows. The young then differ more from each other. That often helps when disease or weather changes.\n\nSo most plants have ways to get pollen from somewhere else.",
+   "description": "We know a flower needs pollen. Now ask where the pollen comes from.\n\nA plant can use pollen from her own flowers. Rice and wheat mostly do. Pollen from another plant of the same kind, the same species, is the other choice.\n\nWhy does it matter? Seeds made with pollen from another plant mix two sets of genes, the instructions for how a young plant grows. The young then differ more from each other. That often helps when disease or weather changes.\n\nSo most plants have ways to get pollen from somewhere else.",
    "examples": [
     "A groundnut flower pollinates itself, often before it opens, and then pushes the young pod down into the soil."
    ],
@@ -53,7 +53,7 @@
   },
   {
    "term": "Pollen carriers",
-   "concept": "A rooted plant needs a carrier for its pollen: mostly animals, then wind, a few use water.",
+   "concept": "A rooted plant needs a carrier for her pollen: mostly animals, then wind, a few use water.",
    "status": "defined",
    "definition": "A pollinator is an animal who carries pollen from flower to flower.",
    "description": "A plant is rooted. It cannot walk, swim or fly to a mate as an animal can. So something must carry its pollen.\n\nAn animal that does this is a pollinator. Picture a visitor leaving a flower with a dusting of pollen on its body, on its way to the next one.\n\nAbout 9 of every 10 kinds of flowering plant are pollinated by animals, by one widely used estimate from 2011. Most of the rest use wind, and a few use water.\n\nWe meet wind first, then water, then the animals.",
@@ -161,7 +161,7 @@
    "concept": "Some flowers give up pollen only when a bee shakes it out.",
    "status": "defined",
    "definition": "Buzz pollination is the shaking of pollen out of a flower by a bee who grips the flower and vibrates her flight muscles.",
-   "description": "Some pollen cannot be brushed off. It has to be shaken out.\n\nPicture a salt shaker. The anthers of a brinjal or tomato flower are closed tubes with a tiny hole at the tip, so pollen cannot be licked or brushed out.\n\nA carpenter bee or a blue-banded bee lands, grips the tubes, and shivers her flight muscles without moving her wings. The flower vibrates a few hundred times each second. Pollen shoots out on to her belly. You hear a short high buzz, different from the hum of flying.\n\nHoneybees do not do this. About 1 in every 12 to 15 kinds of flowering plant keeps its pollen locked in this way.",
+   "description": "Some pollen cannot be brushed off. It has to be shaken out.\n\nPicture a salt shaker. The anthers of a brinjal or tomato flower are closed tubes with a tiny hole at the tip, so pollen cannot be licked or brushed out.\n\nA carpenter bee or a blue-banded bee lands, grips the tubes, and shivers her flight muscles without moving her wings. The flower vibrates a few hundred times each second. Pollen shoots out on to her belly. You hear a short high buzz, different from the hum of flying.\n\nHoneybees do not do this. About 1 in every 12 to 15 kinds of flowering plant keeps the pollen locked in this way.",
    "examples": [
     "Watch brinjal or tomato flowers on a sunny morning and listen for a bee whose buzz suddenly rises in pitch for a second.",
     "Tomato growers with closed greenhouses buy boxes of bumblebees, who can buzz, or shake the flower stalks with a vibrating wand."
@@ -1681,7 +1681,7 @@
     {
      "id": "p1s1",
      "mins": 20,
-     "do": "Make a list of foods in four groups. Group A gives more, or better, crops when an animal pollinates it. It holds mango, apple, guava, pumpkin, gourds, brinjal, mustard oil, sunflower oil, cardamom, coffee and many fruits and vegetables. Group W is pollinated by wind or by itself: rice, wheat, maize and ragi. Group P is grown from pieces of the plant, not seed: banana, potato and sugarcane. Group ? is for foods you are not sure about. Draw a table with five rows for the days.",
+     "do": "Make a list of foods in four groups. Group A gives more, or better, crops when an animal pollinates the plant. It holds mango, apple, guava, pumpkin, gourds, brinjal, mustard oil, sunflower oil, cardamom, coffee and many fruits and vegetables. Group W is pollinated by wind or by itself: rice, wheat, maize and ragi. Group P is grown from pieces of the plant, not seed: banana, potato and sugarcane. Group ? is for foods you are not sure about. Draw a table with five rows for the days.",
      "say": "Many foods began with a flower. Which of your favourite foods do you think needed a bee, a fly or a bat?",
      "kid": "Write the four groups. Draw a table with five rows.",
      "adult": false,
@@ -1879,7 +1879,7 @@
     },
     {
      "t": "sort",
-     "p": "Sort each plant by who carries its pollen.",
+     "p": "Sort each plant by who carries the pollen.",
      "cats": [
       "Wind",
       "Water",

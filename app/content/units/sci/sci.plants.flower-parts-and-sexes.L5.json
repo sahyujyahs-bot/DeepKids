@@ -429,10 +429,10 @@
   },
   {
    "term": "Figs and fig wasps",
-   "concept": "A fig tree and its wasp each need the other to make young.",
+   "concept": "A fig tree and a fig wasp each need the other to make young.",
    "status": "defined",
    "definition": "A fig is a hollow stalk lined on the inside with hundreds of tiny flowers. Fig trees, including the banyan and the peepal, are pollinated by tiny wasps who live part of their lives inside the figs.",
-   "description": "Fruit usually follows a flower you can see. A banyan or a peepal tree never seems to flower, yet it makes fruit.\n\nThe flowers are hidden. Each small fig is a hollow ball, and the flowers line the inside wall. One small hole at the end is the only way in.\n\nA female fig wasp, about 2 millimetres long, squeezes in through the hole carrying pollen from the fig where she was born. Inside, she pollinates the flowers and lays her eggs in some of them. Her young grow up inside the fig. The new females collect pollen and fly off to find another fig.\n\nEach kind of fig tree usually has a wasp of their own kind. Neither can have young without the other.",
+   "description": "Fruit usually follows a flower you can see. A banyan or a peepal tree never seems to flower, yet the tree makes fruit.\n\nThe flowers are hidden. Each small fig is a hollow ball, and the flowers line the inside wall. One small hole at the end is the only way in.\n\nA female fig wasp, about 2 millimetres long, squeezes in through the hole carrying pollen from the fig where she was born. Inside, she pollinates the flowers and lays her eggs in some of them. Her young grow up inside the fig. The new females collect pollen and fly off to find another fig.\n\nEach kind of fig tree usually has a wasp of their own kind. Neither can have young without the other.",
    "examples": [
     "A banyan in fruit feeds mynas, barbets, koels, bats, monkeys and squirrels. All of that food depends on a wasp most people have never seen.",
     "A fig tree planted far from others of the same kind, where the right wasp does not live, makes figs that never ripen with good seeds."
@@ -1282,7 +1282,7 @@
    "art": "A brinjal on a kitchen counter with the green cap pointing upward and each sepal drawn as a small point."
   },
   {
-   "text": "Cut a bhindi across before cooking. Count the chambers and count the seeds in each. Each seed was once an ovule, so each needed its own pollen grain.",
+   "text": "Cut a bhindi across before cooking. Count the chambers and count the seeds in each. Each seed was once an ovule, so each needed a separate pollen grain.",
    "art": "A bhindi cut across showing five chambers with seeds in rows, a pencil and a notebook beside it."
   },
   {
@@ -1364,7 +1364,7 @@
  ],
  "maths": [
   {
-   "problem": "A pumpkin has 312 seeds, and each seed needed a pollen grain of its own. Imagine that one bee visit leaves about 20 grains on the stigma. At least how many bee visits would the flower need?",
+   "problem": "A pumpkin has 312 seeds, and each seed needed a separate pollen grain. Imagine that one bee visit leaves about 20 grains on the stigma. At least how many bee visits would the flower need?",
    "answer": "16 visits.",
    "explain": "312 ÷ 20 = 15.6. You cannot have 0.6 of a visit, so round up to 16 visits. Fewer than 16 visits would leave some ovules with no grain.",
    "math_unit": "math.division.remainders-and-cycles.L5",
@@ -1910,7 +1910,7 @@
      "id": "a1s2",
      "mins": 10,
      "do": "Count the seeds in one chamber of the bhindi and multiply by the number of chambers. Count the seeds in the other fruits, or in one slice and multiply by the number of slices. Write the numbers.",
-     "say": "How many seeds does each fruit hold? If every seed needed its own pollen grain, how many grains reached each fruit at the least?",
+     "say": "How many seeds does each fruit hold? If every seed needed a separate pollen grain, how many grains reached each fruit at the least?",
      "kid": "Count the seeds in each fruit. Write how many pollen grains each fruit needed at the least.",
      "adult": false,
      "ask": [
@@ -2726,7 +2726,7 @@
      "t": "count",
      "p": "A bhindi has 5 chambers with 8 seeds in each. At the least, how many pollen grains finished the journey?",
      "a": "40",
-     "why": "5 × 8 = 40 seeds. Each seed needed a pollen grain of its own, so at least 40 grains reached the ovules.",
+     "why": "5 × 8 = 40 seeds. Each seed needed a separate pollen grain, so at least 40 grains reached the ovules.",
      "outcome": 4
     },
     {
@@ -2954,7 +2954,7 @@
      "t": "mcq",
      "p": "One seed lands alone on a new island. Which plant can start a family there?",
      "opts": [
-      "A plant that pollinates itself",
+      "A plant that needs no partner to pollinate",
       "A plant that needs another plant of the same kind",
       "A plant with separate male and female plants"
      ],

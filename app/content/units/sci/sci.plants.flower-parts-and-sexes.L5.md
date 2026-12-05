@@ -380,11 +380,11 @@ A seedless plant cannot be grown from seed. So how are banana plants made? From 
 - e.g. Pineapples are seedless when no pollen reaches them. Where hummingbirds pollinate pineapple flowers, the fruits fill with hard seeds.
 - e.g. Growers of some cucumbers for greenhouses choose kinds that swell without pollination, because no bees fly inside.
 ### Figs and fig wasps · *defined*
-**In short:** A fig tree and its wasp each need the other to make young.
+**In short:** A fig tree and a fig wasp each need the other to make young.
 
 **Definition:** A fig is a hollow stalk lined on the inside with hundreds of tiny flowers. Fig trees, including the banyan and the peepal, are pollinated by tiny wasps who live part of their lives inside the figs.
 
-Fruit usually follows a flower you can see. A banyan or a peepal tree never seems to flower, yet it makes fruit.
+Fruit usually follows a flower you can see. A banyan or a peepal tree never seems to flower, yet the tree makes fruit.
 
 The flowers are hidden. Each small fig is a hollow ball, and the flowers line the inside wall. One small hole at the end is the only way in.
 
@@ -695,7 +695,7 @@ Rosamma chechi put a handful of seeds to dry on a newspaper. 'Plant these next y
   - Note: The fruit wall is the swollen ovary. The seeds were ovules.
 - **a1s2 (10 min)**  
   *Parent does:* Count the seeds in one chamber of the bhindi and multiply by the number of chambers. Count the seeds in the other fruits, or in one slice and multiply by the number of slices. Write the numbers.  
-  *Parent says:* How many seeds does each fruit hold? If every seed needed its own pollen grain, how many grains reached each fruit at the least?  
+  *Parent says:* How many seeds does each fruit hold? If every seed needed a separate pollen grain, how many grains reached each fruit at the least?  
   *Child mode:* Count the seeds in each fruit. Write how many pollen grains each fruit needed at the least.
   - Ask: A mango has one seed and a papaya has hundreds. What does that tell you about the flowers? (good: A mango flower has one ovule and a papaya flower has hundreds.; A papaya flower needed many more pollen grains.)
   - Note: Counting in one chamber and multiplying is faster than counting every seed, and it is a real method scientists use.
@@ -855,7 +855,7 @@ Rosamma chechi put a handful of seeds to dry on a newspaper. 'Plant these next y
 13. (perspective) Two ways for a plant to make seeds.  
    **Answer:** Answers vary. A strong answer says the first way is certain and simple, the second makes new mixes, and each has a cost.. *Why:* Self-pollination gives a sure crop with little variety, and cross-pollination gives variety that a breeder can use. Neither is simply better.
 14. (count) A bhindi has 5 chambers with 8 seeds in each. At the least, how many pollen grains finished the journey?  
-   **Answer:** 40. *Why:* 5 × 8 = 40 seeds. Each seed needed a pollen grain of its own, so at least 40 grains reached the ovules.
+   **Answer:** 40. *Why:* 5 × 8 = 40 seeds. Each seed needed a separate pollen grain, so at least 40 grains reached the ovules.
 15. (mcq) A sunbird sips from a red tube-shaped flower. What does the bird get, and what does the flower get?  
    Options: Pollen on the flower and seeds for the bird / Nectar for the bird and a ride for the pollen / Petals for the bird and a new stigma  
    **Answer:** Nectar for the bird and a ride for the pollen. *Why:* The bird gets nectar. Pollen dusts her forehead and is carried to the next flower. Choosing 'seeds for the bird' mixes up what is eaten with what is carried.
@@ -896,8 +896,8 @@ Rosamma chechi put a handful of seeds to dry on a newspaper. 'Plant these next y
    **Answer:** A plant that uses their own pollen never fails for want of a partner or a bee. A farmer gets a steady crop, with seedlings that are all alike.. *Why:* A strong answer says self-pollination is certain, and may add that it makes little variety.
 ### Tests, trade-offs and open questions (challenge) (challenge, 15 questions)
 1. (mcq) One seed lands alone on a new island. Which plant can start a family there?  
-   Options: A plant that pollinates itself / A plant that needs another plant of the same kind / A plant with separate male and female plants  
-   **Answer:** A plant that pollinates itself. *Why:* A seed that arrives alone can only start a population if the plant can make seeds with their own pollen.
+   Options: A plant that needs no partner to pollinate / A plant that needs another plant of the same kind / A plant with separate male and female plants  
+   **Answer:** A plant that needs no partner to pollinate. *Why:* A seed that arrives alone can only start a population if the plant can make seeds with their own pollen.
 2. (truefalse) A papaya plant that has only borne pollen flowers can never bear a fruit.  
    **Answer:** False. *Why:* False. Some plants change from one kind of flower to another as the season or their size changes, so a plant may surprise a grower.
 3. (mcq) A stigma gets 300 grains, and the flower has only 20 ovules. What does this mean for the tubes?  
@@ -986,7 +986,7 @@ Rosamma chechi put a handful of seeds to dry on a newspaper. 'Plant these next y
 
 ## Spotted around us
 - Look at the green cap on a brinjal, tomato or green chilli in your kitchen. Count the points of the cap and notice that they are the sepals of the flower that the vegetable grew from.
-- Cut a bhindi across before cooking. Count the chambers and count the seeds in each. Each seed was once an ovule, so each needed its own pollen grain.
+- Cut a bhindi across before cooking. Count the chambers and count the seeds in each. Each seed was once an ovule, so each needed a separate pollen grain.
 - At a flower seller's stall, look at a marigold garland. Pull one 'petal' out and look at its base. Notice that every one is a small whole flower, and a marigold head is a crowd of flowers.
 - If a neighbour grows a pumpkin, gourd or cucumber vine, look at two flowers before nine in the morning. Notice that one has a small green ball under the petals and the other has a thin plain stalk.
 - Walk along a roadside in the morning and look at the grasses. Notice the small plain flowers with feathery tips. These are wind-pollinated flowers, like the flowers of rice and wheat.
@@ -1020,7 +1020,7 @@ Rosamma chechi put a handful of seeds to dry on a newspaper. 'Plant these next y
 - What is a papaya's favourite game? *Hide and seed.*
 
 ## Connected maths
-- A pumpkin has 312 seeds, and each seed needed a pollen grain of its own. Imagine that one bee visit leaves about 20 grains on the stigma. At least how many bee visits would the flower need? **16 visits.**. 312 ÷ 20 = 15.6. You cannot have 0.6 of a visit, so round up to 16 visits. Fewer than 16 visits would leave some ovules with no grain. (queues `math.division.remainders-and-cycles.L5`)
+- A pumpkin has 312 seeds, and each seed needed a separate pollen grain. Imagine that one bee visit leaves about 20 grains on the stigma. At least how many bee visits would the flower need? **16 visits.**. 312 ÷ 20 = 15.6. You cannot have 0.6 of a visit, so round up to 16 visits. Fewer than 16 visits would leave some ovules with no grain. (queues `math.division.remainders-and-cycles.L5`)
 - A pollen grain is about 0.1 millimetre across. The pollen tube of a hibiscus grows about 5 centimetres. How many times longer than the grain is the tube? If the grain were as tall as you, 1 metre 20 centimetres, how long would the tube be? **500 times. About 600 metres.**. 5 centimetres is 50 millimetres. 50 ÷ 0.1 = 500, so the tube is 500 times as long as the grain. If the grain were 1.2 metres, the tube would be 500 × 1.2 = 600 metres. (queues `math.measurement-basics.scale-models.L5`)
 - A bhindi has 5 chambers. Three of the chambers have 9 seeds each and two have 8. Another bhindi has 6 chambers with 7 seeds each. Which bhindi needed more pollen grains, and by how many? **The first bhindi, by 1 grain more.**. First bhindi: 3 × 9 = 27 and 2 × 8 = 16, so 27 + 16 = 43 seeds. Second bhindi: 6 × 7 = 42 seeds. Each seed needed one grain, so the first needed 43 and the second 42. The difference is 43 − 42 = 1. (queues `math.multiplication.multi-digit.L5`)
 

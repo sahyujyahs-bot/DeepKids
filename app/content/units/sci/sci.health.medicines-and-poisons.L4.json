@@ -484,7 +484,7 @@
     },
     {
      "who": "More cautious scientists",
-     "explanation": "It is hard to show that the animal was ill, that the plant cured them, and that they chose it for that reason. Many reports rest on a few sightings. More careful tests are needed before calling it medicine."
+     "explanation": "It is hard to show that the animal was ill, that the plant cured them, and that they chose that plant for that reason. Many reports rest on a few sightings. More careful tests are needed before calling it medicine."
     }
    ],
    "art": "A chimpanzee peeling a bitter stem with a tracker and a scientist watching from a distance, and beside it a striped caterpillar on a milkweed leaf with an orange butterfly above.",
@@ -1167,7 +1167,7 @@
        "b": "Answer C. Call 112, keep the person still, and get to a hospital. Home cures do not stop venom. Only antivenom, given in a hospital, does."
       },
       {
-       "f": "A friend wants to touch a snake who seems dead, to see what it feels like.",
+       "f": "A friend wants to touch a snake who seems dead, to see what a snake feels like.",
        "b": "Answer B. A snake who seems dead may still bite. Look, step back and tell a grown-up."
       },
       {
@@ -1632,7 +1632,7 @@
     {
      "id": "a2s1",
      "mins": 5,
-     "do": "Write these habits on twelve slips, one on each: 1 Keep cleaning liquids in a high cupboard. 2 Pour kerosene into a spare drink bottle. 3 Keep a medicine in its own box with the label on. 4 Mix two cleaners to make a stronger one. 5 Leave a strip of tablets on a table. 6 Keep bleach and toilet cleaner apart. 7 Tell a grown-up when you find an open bottle. 8 Call a tablet a sweet. 9 Read the expiry date on a packet. 10 Share a tablet with a friend who has a headache. 11 Wash hands after touching a garden plant. 12 Look at a pretty plant and keep your hands off it.",
+     "do": "Write these habits on twelve slips, one on each: 1 Keep cleaning liquids in a high cupboard. 2 Pour kerosene into a spare drink bottle. 3 Keep a medicine in its own box with the label on. 4 Mix two cleaners to make a stronger one. 5 Leave a strip of tablets on a table. 6 Keep bleach and toilet cleaner apart. 7 Tell a grown-up when you find an open bottle. 8 Call a tablet a sweet. 9 Read the expiry date on a packet. 10 Share a tablet with a friend who has a headache. 11 Wash hands after touching a garden plant. 12 Look at a pretty plant and keep your hands off the plant.",
      "say": "Each slip is a habit. Which of these keep a home safe? Which do not?",
      "kid": "Write each habit on a slip of paper.",
      "adult": true,
@@ -2288,7 +2288,7 @@
     "Carry it by the stem to a grown-up"
    ],
    "a": 0,
-   "why": "Some pretty plants are poisonous in their sap, leaves or seeds. Looking is always safe. Picking or carrying a plant is touching it. If you are worried, tell a grown-up.",
+   "why": "Some pretty plants are poisonous in their sap, leaves or seeds. Looking is always safe. Picking or carrying a plant is touching that plant. If you are worried, tell a grown-up.",
    "outcome": 5
   },
   {
@@ -2435,7 +2435,7 @@
       "Get to a doctor or the nearest hospital",
       "Take the bottle or plant along"
      ],
-     "why": "The first step is to tell a grown-up. Then call 112, get to a doctor or a hospital, and take the bottle or the plant along so that the doctor knows what it was.",
+     "why": "The first step is to tell a grown-up. Then call 112, get to a doctor or a hospital, and take the bottle or the plant along so that the doctor knows what was swallowed.",
      "outcome": 6
     },
     {
@@ -2713,7 +2713,7 @@
     },
     {
      "t": "write",
-     "p": "A friend says, 'If a snake looks dead, I can touch it.' Give a calm, kind reply.",
+     "p": "A friend says, 'If a snake looks dead, I can touch the snake.' Give a calm, kind reply.",
      "lines": 3,
      "a": "A kind reply: please step back, because even a snake who looks dead should not be touched. Look from a distance and tell a grown-up. A bite or a touch can be harmful, and the safest rule has no exceptions.",
      "why": "A strong answer is calm and kind, gives the rule and a reason, and does not frighten or blame.",
