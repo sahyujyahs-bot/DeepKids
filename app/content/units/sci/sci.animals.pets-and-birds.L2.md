@@ -53,100 +53,244 @@
 - **law**: A rule made by the government that everyone must follow. *e.g.* The law in India says no one may catch, sell or keep wild parakeets and mynas.
 
 ## Explanations
-### A pet depends on people for five needs · *defined*
+### Pets and five needs · *defined*
+**In short:** A pet needs five things from us: food, water, shelter, space and company.
+
 **Definition:** A pet is an animal who lives with people and depends on them for care. Every pet needs the right food, clean water, shelter, space to move and company.
 
-A wild animal finds their own food, water and resting place. A pet cannot. A dog cannot open the tap, and a caged bird cannot fly off to look for seeds. So when a family takes in an animal, the animal's needs become the family's job, every day, for the animal's whole life. A dog may live 12 years or more, and a cat even longer. Count the five needs on your fingers: food, water, shelter, space and company.
+Let us start with a question. What does an animal need to stay well?
+
+A wild animal finds their own food, water and resting place. A pet cannot. A dog cannot open the tap, and a caged bird cannot fly off to look for seeds.
+
+So when a family takes in an animal, the animal's needs become the family's job, every day, for the animal's whole life. A dog may live 12 years or more, and a cat even longer.
+
+Count the five needs on your fingers: food, water, shelter, space and company. The next cards take them one by one.
 - e.g. A dog left alone in a flat all day has food and water but may be missing company and space.
 - e.g. A fish in a bowl needs clean water, the right food and room to swim, like any other pet.
 - **Ruth Harrison, in her book 'Animal Machines', England, 1964:** She described how farm animals were kept in tiny cages and crates. Her book led the British government to ask scientists what every kept animal needs. Their answers became known as the Five Freedoms. These include freedom from hunger and thirst, freedom from pain, and freedom to behave in the animal's natural ways.
 - **Rukmini Devi Arundale, a dancer and member of Parliament from Chennai:** She spoke in Parliament in the 1950s about the suffering of animals, and pressed for a law. India's law against cruelty to animals was passed in 1960, and she led the board that was set up to carry it out.
-### Each animal needs their own kind of food · *defined*
+### Food: each animal's diet · *defined*
+**In short:** Each kind of animal needs their own kind of food.
+
 **Definition:** A diet is the food an animal usually eats. Each kind of animal has a body built for a certain diet.
 
-What is good for you may be bad for a pet. Chocolate, grapes, raisins and onions can poison a dog. A cat must have meat or fish, because a cat's body cannot make some things that only meat contains. Many grown cats get a stomach ache from milk. A cow needs grass, hay and other plants, and a cow who eats from rubbish heaps may swallow plastic bags. Hens need grain, greens and some grit, small stones that grind the food inside them.
+The first need is food. What is good for you may be bad for a pet.
+
+Chocolate, grapes, raisins and onions can poison a dog. A cat must have meat or fish, because a cat's body cannot make some things that only meat contains. Many grown cats get a stomach ache from milk.
+
+A cow needs grass, hay and other plants, and a cow who eats from rubbish heaps may swallow plastic bags. Hens need grain, greens and some grit, small stones that grind the food inside them.
+
+So before you feed any animal, ask what that animal's body is built for.
 - e.g. Salty, fried and sweet snacks harm birds and dogs.
 - e.g. A parrot needs fruit, seeds and green things, and not only chillies and rice.
 - e.g. Before giving a pet any new food, ask a vet or look it up with a grown-up.
-### Water is for drinking and also for cooling · *defined*
+### Water and cooling · *defined*
+**In short:** Water is for drinking, and also for staying cool.
+
 **Definition:** To evaporate is to change from a liquid into a gas that goes into the air. When water evaporates from a surface, it takes warmth away from that surface.
 
-On a hot day your skin makes sweat. As the sweat evaporates, it cools you. A dog has thick fur and sweats only a little, through the pads of the paws. So a dog pants: quick, short breaths with the tongue out. Water evaporates from the wet tongue and mouth, and the dog cools down. Birds do not sweat at all. A hot crow or hen holds the beak open and pants. All of this uses up water. So on hot days animals need much more water than usual.
+The second need is water. Animals drink it, and they also use it to cool down.
+
+On a hot day your skin makes sweat. As the sweat evaporates, it cools you.
+
+A dog has thick fur and sweats only a little, through the pads of the paws. So a dog pants: quick, short breaths with the tongue out. Water evaporates from the wet tongue and mouth, and the dog cools down.
+
+Birds do not sweat at all. A hot crow or hen holds the beak open and pants. All of this uses up water, so on hot days animals need much more water than usual.
 - e.g. A dog's bowl should be filled with fresh water at least twice a day, and more often in summer.
 - e.g. Never leave an animal in a parked car. Inside a closed car the air becomes dangerously hot within minutes.
 - e.g. A buffalo lies in muddy water to cool down, and the wet mud keeps cooling them as it dries.
-### Shelter and space: a dry place to rest and room to move · *defined*
-**Definition:** Shelter is a place that protects an animal from Sun, rain, cold and danger. Space is the room an animal needs to move as their body is built to move.
+### Shelter · *defined*
+**In short:** Shelter keeps an animal safe from Sun, rain, cold and danger.
 
-Every animal needs shade at noon, a dry spot in the rain and a safe place to sleep. An animal also needs to use their body. A dog is built to run and sniff. A hen is built to scratch the ground and to bathe in dust, which cleans her feathers. A cow is built to walk and graze. A dog tied on a short chain all day has shelter but no space. So does a hen in a cage where she cannot spread her wings.
+**Definition:** Shelter is a place that protects an animal from Sun, rain, cold and danger.
+
+The third need is shelter. Think of where you go when the noon Sun is fierce or the rain pours down.
+
+Every animal needs shade at noon, a dry spot in the rain and a safe place to sleep.
+
+Shelter alone is not enough, as the next card shows.
 - e.g. A cardboard box with an old cloth, out of the wind, is a good bed for a cat.
+### Space · *defined*
+**In short:** Space lets an animal move the way their body is built to move.
+
+**Definition:** Space is the room an animal needs to move as their body is built to move.
+
+A roof is not the whole story. The fourth need is space, because an animal also needs to use their body.
+
+A dog is built to run and sniff. A hen is built to scratch the ground and to bathe in dust, which cleans her feathers. A cow is built to walk and graze.
+
+A dog tied on a short chain all day has shelter but no space. So does a hen in a cage where she cannot spread her wings.
 - e.g. A dog needs a walk every day, even if the home has a balcony.
 - e.g. Cows tied in one spot for days get sore legs.
-### Company: most pets need others around them · *defined*
+### Company · *defined*
+**In short:** Most pets need others around them.
+
 **Definition:** A social animal is an animal who lives in a group and needs the company of others.
 
-Dogs come from wolves, who live in family groups. A dog treats the people of the home as their group. Left alone for long hours, a dog may howl, chew things or grow dull. Parrots live in noisy flocks, so a single parrot alone in a cage is a lonely bird. Hens live in a flock where every hen knows her place. Cows have friends, and choose to stand near them. Cats are often said to like being alone, yet cats who live near one another form groups too.
+The fifth need is company. Many animals live in groups, and being alone can hurt them.
+
+Dogs come from wolves, who live in family groups. A dog treats the people of the home as their group. Left alone for long hours, a dog may howl, chew things or grow dull.
+
+Parrots live in noisy flocks, so a single parrot alone in a cage is a lonely bird. Hens live in a flock where every hen knows her place. Cows have friends, and choose to stand near them.
+
+Cats are often said to like being alone, yet cats who live near one another form groups too.
 - e.g. In 1921 Thorleif Schjelderup-Ebbe of Norway described how each hen in a flock knows whom she may peck and who may peck her. He called it the pecking order.
 - e.g. A dog greets you at the door after school because you are part of their group, and you have been away.
 - **Krista McLennan, who studied dairy cows in England in about 2011:** She measured the heartbeats of cows penned for a while with their chosen friend, and then with a cow they did not know. With the friend, their hearts beat more slowly, a sign of being calm.
 - **Scientists who are careful with words such as 'friend':** They agree the cows were calmer. They say we cannot be sure that a cow's 'friend' means what the word means for people, and prefer to say 'preferred partner'.
-### Animals speak with their bodies, and we can learn to read them · *defined*
+### Body language · *defined*
+**In short:** Animals speak with their bodies, and we can learn to read them.
+
 **Definition:** Body language is what an animal shows with the tail, ears, eyes, fur and the way they stand.
 
-A dog with a loose body and a wide, sweeping wag is usually friendly. A dog standing stiff, with the tail high and still, or the lips pulled back, is saying 'keep away'. A tail tucked under means fear. A cat who blinks slowly at you is at ease. A cat with flat ears and a lashing tail is upset. To meet a dog you do not know, first ask the person with the dog. If nobody is with the dog, do not go near. If the person says yes, stand still and side-on. Do not stare, and let the dog come and sniff your closed hand.
+We have met the five needs. Now, how can we tell what an animal feels? An animal cannot speak, but the body tells us.
+
+A dog with a loose body and a wide, sweeping wag is usually friendly. A dog standing stiff, with the tail high and still, or the lips pulled back, is saying 'keep away'. A tail tucked under means fear.
+
+A cat who blinks slowly at you is at ease. A cat with flat ears and a lashing tail is upset.
+- e.g. A wagging tail means the dog is stirred up. It does not always mean the dog is happy.
+### Meeting a new dog · *defined*
+**In short:** Ask first, stand still, and let the dog come to you.
+
+**Definition:** To meet an unknown dog safely, ask the owner first, then stand still and let the dog come to you.
+
+Reading the body helps most when you meet a dog you do not know. Here is what to do, step by step.
+
+First ask the person with the dog. If nobody is with the dog, do not go near. If the person says yes, stand still and side-on. Do not stare.
+
+Then let the dog come and sniff your closed hand.
 - e.g. Never touch an animal who is eating, sleeping or feeding their young.
 - e.g. If a dog runs at you, do not run and do not scream. Stand still like a tree, with your arms folded, and look away.
-- e.g. A wagging tail means the dog is stirred up. It does not always mean the dog is happy.
-### Street animals: be kind, and be careful · *defined*
+### Bites, scratches and rabies · *defined*
+**In short:** After any bite or scratch, wash for 15 minutes and tell a grown-up at once.
+
+**Definition:** Rabies is a deadly illness that an animal can pass on through a bite or scratch.
+
+Sometimes a meeting goes wrong. Then what you do next matters a great deal.
+
+A bite or a scratch can pass on rabies, a deadly illness. If any animal bites or scratches you, wash the place with soap and running water for 15 minutes. Tell a grown-up at once.
+
+A doctor will give injections that stop rabies. This is why we do not pet an animal we do not know.
+- e.g. A street dog with a notched ear has had a rabies injection and an operation that stops puppies.
+### Street animals · *defined*
+**In short:** Be kind to street animals, and keep a safe distance.
+
 **Definition:** A street animal is a dog, a cat or a cow who lives in streets and markets and belongs to no single family.
 
-India's street dogs are an old kind of dog who has lived beside people here for thousands of years. Kindness to them is simple: do not throw stones. In summer, help a grown-up put out a bowl of water, and then step away. Care is needed as well. Do not pet an animal you do not know. A bite or a scratch can pass on rabies, a deadly illness. If any animal bites or scratches you, wash the place with soap and running water for 15 minutes, and tell a grown-up at once. A doctor will give injections that stop rabies.
-- e.g. A street dog with a notched ear has had a rabies injection and an operation that stops puppies.
+Now we can look at the animals of the street.
+
+India's street dogs are an old kind of dog who has lived beside people here for thousands of years. Kindness to them is simple: do not throw stones. In summer, help a grown-up put out a bowl of water, and then step away.
+
+Care is needed as well. Do not pet an animal you do not know.
 - e.g. A cow on the road is often owned by someone, and is let out to find food.
 - **People who feed and care for street dogs:** They say the dogs are neighbours. Fed, vaccinated dogs are calmer and healthier, and they keep new, unknown dogs out of the lane.
 - **Residents who are afraid of street dogs:** They point out that dogs in groups sometimes chase and bite people, most of all children and older people. They add that India has more deaths from rabies than any other country. They want fewer dogs on the streets.
-### Hens and cows: pet, farm animal or worker is a line that people draw · *defined*
+### Pet, farm animal or worker · *defined*
+**In short:** Pet, farm animal or worker is a line that people draw.
+
 **Definition:** A farm animal is an animal kept by people for eggs, milk, meat, wool or work.
 
-A hen in a backyard has a name, follows the family about and also lays eggs. Is she a pet or a farm animal? A cow gives milk, pulls no cart and is loved like a family member in many homes. The hen and the cow do not know which box we put them in. Their needs are the same either way: food, water, shelter, space and company. A cow makes milk for her calf, so a fair keeper leaves the calf a share.
+Some animals live with families for a reason beyond love, such as eggs or milk. Where do we draw the line?
+
+A hen in a backyard has a name, follows the family about and also lays eggs. Is she a pet or a farm animal? A cow gives milk, pulls no cart and is loved like a family member in many homes.
+
+The hen and the cow do not know which box we put them in. Their needs are the same either way: food, water, shelter, space and company.
+
+A cow makes milk for her calf, so a fair keeper leaves the calf a share.
 - e.g. On Mattu Pongal in Tamil Nadu, families wash their cattle, paint their horns and feed them sweet pongal. It is a thank-you for the year's work.
 - e.g. A hen lays an egg about once a day at her best, and fewer as she grows older.
 - **Farmers and herding families:** They say they know and care for each animal, and that the animal and the family feed each other. For them, using an animal's milk or eggs and loving the animal go together.
 - **Vegans, who use nothing taken from animals:** They say that keeping any animal for what we can take from them is unfair to the animal, however kindly it is done.
-### Wild birds do not belong in cages · *defined*
+### Wild birds and cages · *defined*
+**In short:** Wild birds do not belong in cages.
+
 **Definition:** A wild bird is a bird who was born free and finds their own food, mate and nesting place.
 
-A rose-ringed parakeet, the green parrot of Indian towns, flies many kilometres a day with a noisy flock. In a cage the same bird can only hop from bar to bar. Many caught birds are hurt or die on the way to market. India's Wild Life (Protection) Act of 1972 protects almost all wild Indian birds, so no one may catch, sell or keep them. That covers parakeets, mynas and munias. Birds such as budgerigars, who have been bred in cages for many generations, may be kept. They too need a big cage, time to fly in a closed room, and other birds for company.
+Not every bird in a home was born there. This card is about birds who were born free.
+
+A rose-ringed parakeet, the green parrot of Indian towns, flies many kilometres a day with a noisy flock. In a cage the same bird can only hop from bar to bar. Many caught birds are hurt or die on the way to market.
+
+India's Wild Life (Protection) Act of 1972 protects almost all wild Indian birds, so no one may catch, sell or keep them. That covers parakeets, mynas and munias.
+
+Birds such as budgerigars, who have been bred in cages for many generations, may be kept. They too need a big cage, time to fly in a closed room, and other birds for company.
 - e.g. If you see wild birds for sale, a grown-up can tell the forest department.
 - e.g. A caged parrot who pulls out their own feathers may be showing great distress.
 - **Kili josiyam fortune-tellers of Tamil Nadu:** For generations they have earned their living with a parakeet who picks a card for the customer. They say the bird is well fed and part of the family, and that the law takes away their only work.
 - **Forest officers and bird scientists:** They answer that a bird built to fly with a flock cannot live fully in a small box, however kindly fed. Each bird bought also means more birds taken from nests.
-### Helping visiting birds: water first, and think before feeding · *debated*
-**Definition:** A visiting bird is a free bird, such as a crow, a sparrow, a myna or a pigeon. She comes to your window, balcony or yard.
+### Water for visiting birds · *defined*
+**In short:** In summer, a shaded dish of water is the best help for birds.
 
-In summer, water is the best help. Use a shallow clay dish, about two fingers deep, with a flat stone in it for small birds to stand on. Keep it in the shade, high up and away from cats. Wash it and fill it every day, so that mosquitoes cannot breed. Food is less simple. A handful of millets or rice helps in a hard season. But daily feeding can make huge flocks, most of all of pigeons. Their dried droppings can harm people's lungs, and some cities now limit pigeon feeding.
+**Definition:** A visiting bird is a free bird, such as a crow, a sparrow, a myna or a pigeon, who comes to your window, balcony or yard.
+
+If wild birds should stay free, how can we help the ones who visit? Start with water.
+
+In summer, a shallow clay dish is the best help. Make it about two fingers deep, and put a flat stone in it for small birds to stand on.
+
+Keep it in the shade, high up and away from cats. Wash it and fill it every day, so that mosquitoes cannot breed.
+- e.g. A clean dish is filled every day, so mosquitoes cannot breed in it.
+### Feeding birds: think first · *debated*
+**In short:** Food for birds is less simple than water, so think before feeding.
+
+**Definition:** Feeding birds by hand means putting out food such as millets or rice for free birds.
+
+Food is less simple than water, and people disagree about it.
+
+A handful of millets or rice helps in a hard season. But daily feeding can make huge flocks, most of all of pigeons. Their dried droppings can harm people's lungs, and some cities now limit pigeon feeding.
+
+There are other ways to help. Plants and nest boxes feed and house birds without feeding by hand.
 - e.g. A hibiscus, a curry leaf plant or any tree that flowers and fruits feeds birds without any feeding by hand.
 - e.g. A small wooden box with a hole, fixed high on a wall, gives sparrows a place to nest.
 - **People who feed birds every day, often as an old family or religious custom:** They feel that sharing food with birds is a duty and a joy, and that city birds have lost much of their natural food.
 - **Doctors and many bird scientists:** They say heavy feeding helps a few bold kinds, such as pigeons and crows. These crowd out shyer birds. They add that heavy feeding brings illness to birds and people. They advise water, plants and nest boxes instead.
 - **The villagers of Kokkare Bellur in Karnataka:** For generations they have let pelicans and painted storks nest in the trees of their village. They do not feed the birds. They protect the trees, and use the droppings to enrich their fields.
-### When an animal needs a vet · *defined*
+### The vet and warning signs · *defined*
+**In short:** An animal cannot say 'I feel ill', so we watch for signs.
+
 **Definition:** A vet, short for veterinarian, is a doctor for animals.
 
-An animal cannot say 'I feel ill', so you watch for signs. Phone a vet if an animal stops eating for a whole day, limps, or has a wound. Phone a vet too if an animal vomits again and again, breathes hard while resting, scratches all the time, or becomes very quiet and dull. Healthy pets also visit the vet for vaccines, which are injections that prevent illness. Vets in India advise a rabies vaccine for dogs and cats every year. Never give a pet a medicine meant for people. A paracetamol tablet can kill a cat.
+What if, in spite of all the care, an animal falls ill? Animals cannot tell us, so we watch.
+
+Phone a vet if an animal stops eating for a whole day, limps, or has a wound. Phone a vet too if an animal vomits again and again, breathes hard while resting, scratches all the time, or becomes very quiet and dull.
+
+If you find a hurt wild bird, a grown-up can help it while you wait for the vet.
 - e.g. If you find a hurt wild bird, do not pick them up. Tell a grown-up, who can gently put the bird in a cardboard box with air holes, in a dark, quiet place, and then wash their hands. Do not force water into the beak. The grown-up phones a vet or a rescue group.
 - e.g. The Blue Cross of India, begun in Chennai in 1959, helps hurt street animals.
 - **Emperor Ashoka, in his Rock Edict 2, about 2,250 years ago:** He had it cut into rock that he had arranged medical care of two kinds across his lands, for people and for animals. He also had healing plants brought and grown, and wells dug along the roads, for both.
-### How dogs and cats came to live with people · *debated*
+### Vaccines and medicines · *defined*
+**In short:** A yearly vaccine keeps a pet well, and human medicine can harm them.
+
+**Definition:** A vaccine is an injection that prevents an illness before it starts.
+
+A vet does more than treat sick animals. Healthy pets visit too.
+
+A vaccine is an injection that prevents illness. Vets in India advise a rabies vaccine for dogs and cats every year, so a bite from a pet is less to fear.
+
+Never give a pet a medicine meant for people. A paracetamol tablet can kill a cat.
+- e.g. The Blue Cross of India, begun in Chennai in 1959, helps hurt street animals.
+### How pets joined people · *debated*
+**In short:** Dogs came from wolves and cats came for mice, but how it happened is still argued.
+
 **Definition:** To domesticate an animal is to change a kind of wild animal, over many generations, into a kind that lives with people.
 
-Dogs came from wolves, at least 15,000 years ago, before people farmed. Nobody knows exactly how. Cats came later. About 10,000 years ago people began to store grain. Mice came for the grain, and wild cats came for the mice. On the island of Cyprus, a person was buried about 9,500 years ago with a cat beside them. So did people tame these animals, or did the animals move in by their own choice?
+We have looked after pets today. How did dogs and cats first come to live with us?
+
+Dogs came from wolves, at least 15,000 years ago, before people farmed. Nobody knows exactly how. Cats came later. About 10,000 years ago people began to store grain. Mice came for the grain, and wild cats came for the mice.
+
+On the island of Cyprus, a person was buried about 9,500 years ago with a cat beside them.
+
+So did people tame these animals, or did the animals move in by their own choice?
 - e.g. A dog can follow a person's pointing finger to find hidden food. Wolves raised by people mostly cannot.
 - e.g. A house cat's body is still very like a wild cat's. A dog's body has changed far more from a wolf's.
 - **Scientists who think people adopted wolf pups:** Hunters may have raised orphaned pups, kept the friendliest ones and bred them. On this view, people chose the dog.
 - **Raymond and Lorna Coppinger, who studied village dogs around the world:** They argued that the boldest, calmest wolves began to feed on leftovers at human camps. Those wolves had more pups, and over a long time they became dogs. On this view, the dog chose people.
-### Why there are fewer sparrows in some big cities · *idea*
-Older people in Chennai, Bengaluru and Mumbai remember sparrows in every house. In the middle of many big cities there are far fewer now. In small towns and villages sparrows are still common. Scientists have several ideas about why. Each idea fits some of the facts, and none has been proved to be the main cause. What would you measure to find out?
+### The missing sparrows · *idea*
+**In short:** Sparrows are fewer in some big cities, and nobody knows the main cause.
+
+Let us end with a puzzle about a bird everyone knows.
+
+Older people in Chennai, Bengaluru and Mumbai remember sparrows in every house. In the middle of many big cities there are far fewer now. In small towns and villages sparrows are still common.
+
+Scientists have several ideas about why. Each idea fits some of the facts, and none has been proved to be the main cause. What would you measure to find out?
 - e.g. Mohammed Dilawar of Nashik began World Sparrow Day on 20 March 2010, and gave out thousands of nest boxes.
 - e.g. Thousands of Indian birdwatchers counted birds, and their report of 2020 found sparrow numbers steady across India as a whole. Numbers were lower in the largest cities.
 - **Scientists who point to buildings:** Old houses had tiled roofs, ventilators and gaps where sparrows nested. Glass and smooth cement leave them no holes.
