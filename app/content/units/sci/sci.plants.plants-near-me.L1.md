@@ -65,98 +65,198 @@
 - **Siddha**: The old system of healing of the Tamil country, which also uses many plants. *e.g.* Siddha healers describe hundreds of plants, such as turmeric and neem.
 
 ## Explanations
-### Plants live almost everywhere near us · *defined*
+### Plants near us · *defined*
+**In short:** Plants grow almost everywhere near us, even where nobody planted them.
+
 **Definition:** A plant is a living being who makes their own food from light, air and water, and who mostly stays rooted in one place.
 
-Plants are in the park and in pots. They are also in places nobody planned: a crack in the pavement, a gap in a wall, the edge of a drain, a roof gutter. Wind, water, birds and ants carry seeds, and a seed starts to grow wherever there is a little soil, water and light. Some plants near you were planted by people. Many planted themselves.
+This lesson starts with what you can see outside your door.
+
+Walk round your street and look at the cracks. Plants are in the park and in pots. They are also in places nobody planned: a crack in the pavement, a gap in a wall, the edge of a drain, a roof gutter.
+
+Wind, water, birds and ants carry seeds, and a seed starts to grow wherever there is a little soil, water and light. Some plants near you were planted by people. Many planted themselves.
 - e.g. A peepal seedling growing high on a building came from a seed in a bird's droppings.
 - e.g. The soft green carpet on a damp wall is moss, made of thousands of tiny plants.
 - e.g. Grass comes up between paving stones within days of the first rain.
 - **Gardeners and farmers:** They call a plant who grows where they did not want one a weed, and they pull such plants out. For them, the place decides the name.
 - **People who study wild plants in cities:** They point out that the same uninvited plants feed bees and butterflies, hold soil together and cool hot streets. For them, there is no such thing as a weed, only a plant with no invitation.
-### Land plants stand in soil: tulsi and neem · *defined*
+### Land plants · *defined*
+**In short:** Land plants stand in soil, and tulsi and neem are two you can find at home.
+
 **Definition:** A land plant is a plant whose roots grow in soil. The roots hold the plant in place and take in water.
 
-Tulsi is a small, bushy plant with a strong, sweet smell. Many Indian homes keep tulsi in a pot. Neem is a tall tree with thin, saw-edged leaves that taste very bitter. Both have roots in soil, a stem that holds them up and leaves that face the light. One is knee-high and lives a few years. The other grows taller than a house and can live for more than a hundred years.
+Now we look at the plants who live on land. They are the ones you meet most often.
+
+Picture a tulsi pot on a balcony. Tulsi is a small, bushy plant with a strong, sweet smell. Many Indian homes keep tulsi in a pot.
+
+Neem is a tall tree with thin, saw-edged leaves that taste very bitter. Both have roots in soil, a stem that holds them up and leaves that face the light.
+
+The sizes differ a lot. One is knee-high and lives a few years. The other grows taller than a house and can live for more than a hundred years.
 - e.g. Rub a tulsi leaf gently and smell your fingers.
 - e.g. Under a neem tree at noon, the air feels cooler than on the open road.
 - e.g. Curry leaf, hibiscus and jasmine are land plants found near many homes in South India.
-### A banyan grows roots from the branches and becomes many trunks · *defined*
+### Banyan · *defined*
+**In short:** A banyan grows roots from its branches and becomes many trunks.
+
 **Definition:** A banyan is a kind of fig tree. Roots grow down from the branches, reach the ground and thicken into new trunks.
 
-Thin brown ropes hang from a banyan's branches. They are roots that begin in the air. When a hanging root touches the soil, the root grows thick and woody and holds up the branch like a pillar. Then the branch can grow longer. Over many years one banyan can look like a whole forest. Thimmamma Marrimanu, a banyan in Andhra Pradesh, spreads over about two hectares. That is larger than two football fields.
+A land plant's roots usually grow under the ground. The banyan is one who breaks that rule.
+
+Look up at a banyan and you see thin brown ropes hanging from the branches. They are roots that begin in the air. When a hanging root touches the soil, it grows thick and woody and holds up the branch like a pillar. Then the branch can grow longer.
+
+Over many years one banyan can look like a whole forest. Thimmamma Marrimanu, a banyan in Andhra Pradesh, spreads over about two hectares. That is larger than two football fields.
 - e.g. The banyan is India's national tree.
 - e.g. Village meetings and weekly markets are often held in a banyan's shade.
 - e.g. Birds, bats, squirrels and monkeys come to eat the small red figs.
-### A coconut palm grows near the sea, and the seed can travel by water · *defined*
+### Coconut palm · *defined*
+**In short:** A coconut palm grows near the sea, and its seed can travel by water.
+
 **Definition:** A coconut palm is a tall tree with no branches and a crown of long leaves at the top. The coconut is the palm's fruit, with one large seed inside.
 
-Coconut palms grow well in the sandy soil of the coasts of Kerala, Tamil Nadu, Karnataka and Goa. A coconut has a thick coat of dry fibre with air trapped in it. So a coconut floats. A coconut that falls into the sea can drift for weeks, land on another beach and sprout there. People use every part: the water and the white flesh as food, the fibre for rope, the shell for ladles and the leaves for roofs.
+Next is another land plant, built for the coast.
+
+Coconut palms grow well in the sandy soil of the coasts of Kerala, Tamil Nadu, Karnataka and Goa.
+
+A coconut has a thick coat of dry fibre with air trapped in it. So a coconut floats. A coconut that falls into the sea can drift for weeks, land on another beach and sprout there.
+
+People use every part: the water and the white flesh as food, the fibre for rope, the shell for ladles and the leaves for roofs.
 - e.g. Shake a ripe coconut and hear the water inside. That water is food for the baby plant.
 - e.g. Coir, the rope and matting made from coconut fibre, is an old craft of Kerala.
-### Grass grows from the bottom, so being eaten does not stop it · *defined*
+### Grass · *defined*
+**In short:** Grass grows from the bottom, so being eaten does not stop it.
+
 **Definition:** Grasses are plants with long, narrow leaves and jointed stems. A grass leaf grows from its base, near the ground.
 
-Most plants grow at their tips. If a goat bites off the tip, that shoot stops. A grass leaf grows from the bottom. So when a cow eats the top, the leaf keeps coming up from below. That is how grass can feed so many animals and still cover the ground. Grass looks small, but the grass family feeds most of the world. Rice, wheat, ragi, jowar, maize and sugarcane are all grasses. So is bamboo, the tallest grass of all.
+The plant you step on most is also a land plant. It is worth a closer look.
+
+Most plants grow at their tips. If a goat bites off the tip, that shoot stops. A grass leaf grows from the bottom. So when a cow eats the top, the leaf keeps coming up from below. That is how grass can feed so many animals and still cover the ground.
+
+Grass looks small, but the grass family feeds most of the world. Rice, wheat, ragi, jowar, maize and sugarcane are all grasses. So is bamboo, the tallest grass of all.
 - e.g. A cut lawn is green again in a week.
 - e.g. The rice in your idli and the ragi in your mudde both came from grasses.
-### Water plants are built for water: the lotus · *defined*
+### Water plants and the lotus · *defined*
+**In short:** Water plants are built for water, and the lotus carries air down its stalk.
+
 **Definition:** A water plant is a plant who lives in a pond, a lake or a slow river. Some are rooted in the mud at the bottom, and some float freely.
 
-A lotus is rooted in the mud under a pond. The leaves and flowers stand on long stalks at the top of the water. Mud under water has almost no air, and roots need air. So lotus stalks have hollow tubes running through them. Air goes in at the leaf and travels down the tubes to the roots. The lotus is India's national flower.
+So far every plant stood on land. Now we go to the pond.
+
+A lotus is rooted in the mud under a pond. The leaves and flowers stand on long stalks at the top of the water.
+
+Mud under water has almost no air, and roots need air. So lotus stalks have hollow tubes running through them. Air goes in at the leaf and travels down the tubes to the roots.
+
+The lotus is India's national flower.
 - e.g. Slices of lotus stem, sold in markets as kamal kakdi or thamarai thandu, show a ring of round holes. Those holes are the air tubes.
 - e.g. Water lilies, whose leaves lie flat on ponds, carry air to their roots in the same way.
-### A lotus leaf pushes water off and stays clean · *defined*
+### Waxy leaf · *defined*
+**In short:** A lotus leaf pushes water off and stays clean.
+
 **Definition:** A waxy leaf is a leaf with a thin coat of wax on the surface. Water does not stick to wax.
 
-Pour water on a lotus leaf, and the water gathers into bright round drops and rolls away. The leaf has a wax coat, and the wax is laid over tiny bumps, far too small to see. A drop sits on the tips of the bumps and hardly touches the leaf. As the drop rolls, it picks up dust and carries it off. So the leaf stays dry and clean, and light and air can reach it. A cabbage leaf has a wax coat that works in a similar way.
+Stay with the lotus a little longer, because its leaf has a second trick.
+
+Pour water on a lotus leaf, and the water gathers into bright round drops and rolls away. The leaf has a wax coat, and the wax is laid over tiny bumps, far too small to see.
+
+A drop sits on the tips of the bumps and hardly touches the leaf. As the drop rolls, it picks up dust and carries it off. So the leaf stays dry and clean, and light and air can reach it.
+
+A cabbage leaf has a wax coat that works in a similar way.
 - e.g. Colocasia leaves, called seppankizhangu or arbi leaves, also make water run about in shining beads.
 - e.g. Wilhelm Barthlott, a plant scientist in Germany, studied these bumps under a powerful microscope and in 1997 named this the 'lotus effect'. Paints and cloths that clean themselves in rain now copy it.
 - **The Bhagavad Gita, chapter 5, verse 10:** The Gita uses this leaf as a picture. A person who works without clinging to the results stays untouched by wrong, as a lotus leaf is untouched by water. People had watched this leaf closely long before microscopes.
-### Water hyacinth floats, spreads fast and changes a pond · *defined*
+### Water hyacinth · *defined*
+**In short:** Water hyacinth floats, spreads fast and changes a pond.
+
 **Definition:** Water hyacinth is a floating water plant with shiny green leaves, swollen spongy stalks full of air, and pale purple flowers.
 
-Squeeze a water hyacinth stalk, and it feels like a sponge. The air inside keeps the plant afloat, and the roots hang loose in the water. Water hyacinths came from South America and were brought to India in the late 1800s for their flowers. Here they found warm water and few animals who eat them. They can double their number in about two weeks. A thick mat shuts out light and air from the pond below, and fish and other water plants suffer.
+Not every water plant is rooted in mud. Some float freely, and one of them has changed many ponds.
+
+Squeeze a water hyacinth stalk, and it feels like a sponge. The air inside keeps the plant afloat, and the roots hang loose in the water.
+
+Water hyacinths came from South America and were brought to India in the late 1800s for their flowers. Here they found warm water and few animals who eat them. They can double their number in about two weeks.
+
+A thick mat shuts out light and air from the pond below, and fish and other water plants suffer.
 - e.g. In the backwaters of Kerala, thick mats of water hyacinth block boats and fishing nets.
 - e.g. In Assam and Manipur, craftspeople dry the stalks and weave them into baskets, bags and mats.
 - **Fishing families and boat workers:** For them these plants are a daily trouble. The mats tear nets, stop boats and leave less fish. They want the plants cleared.
 - **Weavers, and people who clean water:** They see a plant with uses. The stalks make strong craft goods. The roots also take up some poisons from dirty water, so the plants are sometimes grown on purpose in ponds that clean waste water.
 - **People who study how living beings share a place:** They say the plants did nothing wrong. People carried them to a place where nothing keeps their numbers down. The trouble is the move, and people made it.
-### Families have used healing plants for thousands of years · *defined*
+### Healing plants · *defined*
+**In short:** Families have used healing plants for thousands of years.
+
 **Definition:** A healing plant, or medicinal plant, is a plant that people use to feel better when they are ill or hurt. A herb is a small, soft-stemmed plant, and many herbs are used for food and healing.
 
-Many Indian families boil tulsi leaves in water for a cough or a cold. They stir turmeric into warm milk, and put turmeric on a small cut. They rub the cool gel from inside an aloe leaf on a small burn. They chew a neem twig to clean the teeth, and bathe a child who has an itchy rash in neem-leaf water. This knowledge was kept and passed on mostly by women at home, and by healers in every community.
+Many of the plants we have met are also in the kitchen and the medicine shelf.
+
+Many Indian families boil tulsi leaves in water for a cough or a cold. They stir turmeric into warm milk, and put turmeric on a small cut. They rub the cool gel from inside an aloe leaf on a small burn.
+
+They chew a neem twig to clean the teeth, and bathe a child who has an itchy rash in neem-leaf water.
+
+This knowledge was kept and passed on mostly by women at home, and by healers in every community.
 - e.g. Ginger and pepper in hot rasam are a comfort for a blocked nose.
 - e.g. Ajwain or omam water is given for a stomach ache in many homes.
 - e.g. India's old systems of healing, Ayurveda and Siddha, describe hundreds of plants. Siddha grew in the Tamil country.
 - **Adivasi healers, such as those of the Kani people of Kerala:** Forest communities know many plants that city people have never heard of. The Kani people showed scientists a plant they call arogyapacha, whose fruit they eat to keep off tiredness on long walks.
-### Which plant cures really work, and what is safe? · *debated*
+### Which cures work · *debated*
+**In short:** Some plant cures have been tested and some have not, and a plant can be a poison.
+
 **Definition:** A medicine is tested when it has been tried on many people and compared, fairly, with people who did not get it.
 
-Some home cures have been tested and seem to help. Aloe gel helps small burns heal a little sooner. Neem twigs do clean teeth. For others, such as turmeric for many illnesses, tests in people give mixed answers. And 'from a plant' does not mean 'safe'. Some plants near you are strong poisons. So the rule is firm. Never taste, chew or rub on any plant unless a grown-up who knows that plant says yes. For a serious illness, see a doctor.
+If families use these plants, how do we know which ones work? That question needs care.
+
+Some home cures have been tested and seem to help. Aloe gel helps small burns heal a little sooner. Neem twigs do clean teeth. For others, such as turmeric for many illnesses, tests in people give mixed answers.
+
+And 'from a plant' does not mean 'safe'. Some plants near you are strong poisons.
+
+So the rule is firm. Never taste, chew or rub on any plant unless a grown-up who knows that plant says yes. For a serious illness, see a doctor.
 - e.g. Arali, or oleander, has pretty pink flowers, and every part of the plant is poisonous.
 - e.g. The seeds of the castor plant and of datura are poisonous.
 - e.g. The flame lily, Tamil Nadu's state flower, has a poisonous root.
 - **Practitioners of Ayurveda and Siddha:** They say these plants have been used on millions of people for more than two thousand years, and that is a test of its own kind. They add that their medicines are mixtures, and work on the whole person.
 - **Doctors and scientists of modern medicine:** They say long use is a good clue, not proof. People get better from many illnesses with or without a cure, so only a fair comparison shows what the plant did. They also want the amount to be measured, because too much of a medicine can harm.
 - **Tu Youyou, a scientist in China, who won a Nobel Prize in 2015:** She did both. She read a remedy for fever in a Chinese book about 1,600 years old. She tested it carefully and drew from the sweet wormwood plant a medicine for malaria. It has saved millions of lives.
-### Who owns what people know about plants? · *debated*
+### Who owns plant knowledge · *debated*
+**In short:** When an old plant remedy becomes a new medicine, people still argue who should gain.
+
 **Definition:** A patent is a paper from a government that says: this person invented this, and for some years only they may sell it.
 
-In 1995 two scientists in America were given a patent for using turmeric to heal wounds. But families in India had done exactly that for centuries. India's science council, led by Raghunath Mashelkar, went to the patent office with old Indian writings as proof. In 1997 the patent was cancelled. A patent on a use of neem was also fought, by Vandana Shiva and others, and it was cancelled too. Then who should gain when an old remedy becomes a new medicine? People still argue.
+Once a remedy works, a new question comes: who owns the knowledge behind it?
+
+In 1995 two scientists in America were given a patent for using turmeric to heal wounds. But families in India had done exactly that for centuries.
+
+India's science council, led by Raghunath Mashelkar, went to the patent office with old Indian writings as proof. In 1997 the patent was cancelled. A patent on a use of neem was also fought, by Vandana Shiva and others, and it was cancelled too.
+
+Then who should gain when an old remedy becomes a new medicine? People still argue.
 - e.g. India has now written down many thousands of old remedies in a large digital library, so that patent offices can check them.
 - **Scientists at medicine companies, such as the makers of plant-based tonics:** They say turning a plant into a safe, measured medicine takes many years and a great deal of money. Without a patent, nobody would pay for that work.
 - **The Kani people of Kerala, who kept the knowledge:** They say the first discovery was theirs, made over many generations. When scientists made a tonic from the Kani people's arogyapacha in the 1990s, a share of the money was promised to the Kani. It was one of the first such agreements in the world.
-### Looking after a plant means checking light, soil and water · *defined*
+### Caring for a plant · *defined*
+**In short:** Looking after a plant means checking light, soil and water.
+
 **Definition:** To care for a plant is to give them what they need to live: light, water, air round the roots, and room to grow.
 
-Put a pot where light reaches it. Before you water, push a finger into the soil up to the first joint. If the soil feels dry, water the plant. If it feels damp, wait. Roots need air as well as water, and soil that is always soaked has no air. The pot must have a hole in the bottom so that extra water can drain out. Watch the leaves. Drooping leaves, yellow leaves or dry tips are how the plant shows you that something is wrong.
+Now we turn from knowing plants to looking after one.
+
+Put a pot where light reaches it. Before you water, push a finger into the soil up to the first joint. If the soil feels dry, water the plant. If it feels damp, wait.
+
+Roots need air as well as water, and soil that is always soaked has no air. The pot must have a hole in the bottom so that extra water can drain out.
+
+Watch the leaves. Drooping leaves, yellow leaves or dry tips are how the plant shows you that something is wrong.
 - e.g. A tulsi plant kept in a dark corner grows thin and pale, and leans towards the nearest window.
 - e.g. Water that cannot drain is a common reason that potted plants die.
-### Plants are beings who sense and respond · *defined*
+### Sensing and responding · *defined*
+**In short:** Plants are beings who sense and respond, so we say 'they', never 'it'.
+
 **Definition:** To sense is to pick up what is happening around you, such as light, touch or water. To respond is to do something because of it.
 
-Plants sense light, touch, water, warmth and the pull of the Earth. They respond by growing, turning, folding or sending out chemicals. A touch-me-not folds their leaves at a touch. A tamarind tree folds their leaflets at dusk and opens them at dawn. Plants feel, remember and decide. Some scientists prefer to call these automatic responses, and say that we cannot know what a plant feels. Either way a plant is a living someone, and we say 'they', never 'it'.
+We began with plants all around us. We end by asking what it is like to be one.
+
+Plants sense light, touch, water, warmth and the pull of the Earth. They respond by growing, turning, folding or sending out chemicals.
+
+A touch-me-not folds their leaves at a touch. A tamarind tree folds their leaflets at dusk and opens them at dawn.
+
+Plants feel, remember and decide. Some scientists prefer to call these automatic responses, and say that we cannot know what a plant feels.
+
+Either way a plant is a living someone, and we say 'they', never 'it'.
 - e.g. Jagadish Chandra Bose of Kolkata built a machine in the early 1900s, the crescograph, that could show a plant's tiny movements of growth. He argued that plants respond much as animals do.
 - e.g. A creeper's tip circles slowly until it touches a support, and then winds round it.
 - **Tolkappiyam, an ancient Tamil grammar, in its section called Marabiyal:** It sorts living beings by how many senses they have. Grass and trees are living beings with one sense, the sense of touch. So plants were counted among sensing beings in one of the oldest Tamil books.
