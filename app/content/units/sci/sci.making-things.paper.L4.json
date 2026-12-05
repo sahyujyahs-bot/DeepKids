@@ -44,7 +44,7 @@
    "concept": "A fibre is made of cellulose, which a plant builds from air and water.",
    "status": "defined",
    "definition": "Cellulose is the material of plant cell walls. It is made of long chains of sugar units joined end to end.",
-   "description": "We know a fibre is a plant thread. Now we ask what it is made of.\n\nA plant makes sugar from water and from carbon dioxide, a gas in the air, using sunlight. Then it joins thousands of sugar units into long chains. These chains are cellulose. The wall of every plant cell is built of it, and a paper fibre is the wall of one long, thin cell.\n\nHow much is cellulose? Cotton hairs are about 90 parts in every 100. Wood is about 40 to 50 parts in every 100.\n\nSo most of the weight of a page was once air and water, put together by a plant.",
+   "description": "We know a fibre is a plant thread. Now we ask what it is made of.\n\nA plant makes sugar from water and from carbon dioxide, a gas in the air, using sunlight. Then it joins thousands of sugar units into long chains. These chains are cellulose. Every plant cell has a wall built of cellulose, and a paper fibre is the wall of one long, thin cell.\n\nHow much is cellulose? Cotton hairs are about 90 parts in every 100. Wood is about 40 to 50 parts in every 100.\n\nSo most of the weight of a page was once air and water, put together by a plant.",
    "examples": [
     "The tough strings in a drumstick pod or a banana stem are bundles of fibres.",
     "Cotton wool is almost pure cellulose, which is why old cotton cloth makes very good paper.",
@@ -92,7 +92,7 @@
    "concept": "Drain very watery pulp through a screen, and a thin sheet is left.",
    "status": "defined",
    "definition": "A sheet of paper is formed by letting water drain away through a fine screen. The fibres cannot pass, so they are left behind as a thin, even layer.",
-   "description": "We now have pulp. How do loose fibres become one flat sheet?\n\nPulp that is ready is nearly all water. In every 100 cups, less than 1 cup is fibre. The fibres float free. The papermaker dips a fine mesh on a frame, called a mould, into the tub and lifts it out flat.\n\nWater runs through the holes. The fibres are too long to pass, so they settle as a thin wet mat.\n\nWhy so much water? In thick pulp the fibres clump. In thin pulp they spread out, so the sheet is even. The wet mat is then pressed to squeeze out water, and dried.",
+   "description": "We now have pulp. How do loose fibres become one flat sheet?\n\nPulp that is ready is nearly all water. In every 100 cups, less than 1 cup is fibre. The fibres float free. The papermaker dips a fine mesh on a frame, called a mould, into the tub and lifts the frame out flat.\n\nWater runs through the holes. The fibres are too long to pass, so they settle as a thin wet mat.\n\nWhy so much water? In thick pulp the fibres clump. In thin pulp they spread out, so the sheet is even. The wet mat is then pressed to squeeze out water, and dried.",
    "examples": [
     "A tea strainer works the same way. The tea runs through and the leaves stay on the mesh.",
     "A hand papermaker in India gives the mould a quick shake as the water drains, so that the fibres settle in every direction.",
@@ -186,7 +186,7 @@
    "concept": "Paper began in China, and was made by many hands before Cai Lun.",
    "status": "defined",
    "definition": "Sizing is a material added to paper, such as starch, that fills the gaps between fibres and slows water down.",
-   "description": "Because water creeps into gaps, bare paper makes ink blot. Papermakers fix this by adding sizing.\n\nSizing is a material, such as starch, that fills the gaps and coats the fibres. It slows the water down. Now the ink stays where the pen put it. That is why ink stays in a neat line on a notebook and spreads on a tissue.\n\nPaper that must soak up water, such as a kitchen towel, is left without it.\n\nThe shine on a magazine page is a different coat: very fine white clay.",
+   "description": "Because water creeps into gaps, bare paper makes ink blot. Papermakers fix this by adding sizing.\n\nSizing is a material, such as starch, that fills the gaps and coats the fibres. It slows the water down. Now the ink stays where the pen put it. That is why ink stays in a neat line on a notebook and spreads on a tissue.\n\nPaper that must soak up water, such as a kitchen towel, is left without it.",
    "examples": [
     "Indian hand papermakers brushed their sheets with starch paste made from rice or wheat, and then rubbed each sheet with a smooth stone until it shone.",
     "The shine on a magazine page is a coat of very fine white clay, which is ground rock."
@@ -226,7 +226,7 @@
    "concept": "Paper began in China, and made by many hands before Cai Lun.",
    "status": "defined",
    "definition": "The oldest known paper comes from China. A court record credits Cai Lun in 105 CE, but older pieces of paper have been dug up since.",
-   "description": "Now we follow paper to its beginning.\n\nA Chinese history, the Book of the Later Han, says that in 105 CE Cai Lun, an official at the Han court, showed the emperor a way to make paper. He used tree bark, hemp ends, old rags and worn fishing nets. Before that, people in China wrote on heavy bamboo strips and on costly silk.\n\nFor many centuries Cai Lun was named as the inventor. Then archaeologists found scraps of paper in old tombs and ruins in China. Some were made before 100 BCE.\n\nSo workers whose names nobody wrote down were making paper about two centuries before Cai Lun.",
+   "description": "Now we follow paper to its beginning.\n\nA Chinese history, the Book of the Later Han, tells a story. In 105 CE Cai Lun, an official at the Han court, showed the emperor a way to make paper. He used tree bark, hemp ends, old rags and worn fishing nets. Before that, people in China wrote on heavy bamboo strips and on costly silk.\n\nFor many centuries Cai Lun was named as the inventor. Then archaeologists found scraps of paper in old tombs and ruins in China.\n\nSome were made before 100 BCE.\n\nSo workers whose names nobody wrote down were making paper about two centuries before Cai Lun.",
    "examples": [
     "A cart of bamboo-strip books held about as many words as one paper book that a child can carry.",
     "The oldest printed book that carries a date is a paper scroll of the Diamond Sutra, printed in China in 868 CE.",
@@ -332,10 +332,10 @@
   },
   {
    "term": "Paper weight (gsm)",
-   "concept": "Paper weight is counted in grams for each square metre, written gsm.",
+   "concept": "Gsm counts grams in each square metre of paper.",
    "status": "defined",
    "definition": "Gsm means grams for each square metre. It tells how heavy a sheet of paper is for its size.",
-   "description": "The A series gives paper its size. Its thickness is told in another way.\n\nThe weight of paper is given in grams for each square metre, written gsm. A1 sheet of 80 gsm means one square metre of that paper weighs 80 grams.\n\nA4 is one sixteenth of a square metre, so its weight is one sixteenth of the gsm. For 80 gsm, that is 5 grams.\n\nHeavier paper feels thicker and stiffer. Newspaper is about 45 gsm, and chart paper is much heavier than office paper.",
+   "description": "The A series gives paper its size. Its thickness is told in another way.\n\nThe weight of paper is given in grams for each square metre, written gsm. A1 sheet of 80 gsm means one square metre of that paper weighs 80 grams.\n\nA4 is one sixteenth of a square metre, so its weight is one sixteenth of the gsm. For 80 gsm, that is 5 grams.\n\nHeavier paper feels thicker and stiffer.",
    "examples": [
     "Office paper is often 80 gsm. One sixteenth of 80 grams is 5 grams, so an A4 sheet weighs about 5 grams.",
     "Newspaper is about 45 gsm, and chart paper is much heavier than office paper."
@@ -395,7 +395,7 @@
    "concept": "Soak old paper, and its fibres can become a new sheet.",
    "status": "defined",
    "definition": "Recycling paper means soaking used paper until its fibres separate, and then forming those fibres into a new sheet.",
-   "description": "One answer to the cost of paper is to use the fibre again. That is recycling.\n\nBecause water undoes the hold between fibres, old paper needs no cooking. The school method goes like this. Soak torn newspaper in water with fenugreek seeds, called methi. The soaked seeds give a slippery gum that acts as a binder, which means that it helps the fibres stick.\n\nGrind the soaked paper into smooth pulp. Spread it on a cloth, roll it thin and dry it for a day or two. At home you can mash it by hand, or a grown-up can grind it.\n\nMills do the same in huge tubs. They also pick out staples and plastic, and wash out the ink.\n\nEach time, the fibres get shorter and stiffer. In the end they are too short to hold, and they wash away. So recycling always needs some new fibre added.",
+   "description": "One answer to the cost of paper is to use the fibre again. That is recycling.\n\nWater undoes the hold between fibres, so old paper needs no cooking. Here is the school method. Soak torn newspaper in water with fenugreek seeds, called methi. The soaked seeds give a slippery gum that acts as a binder, which means that it helps the fibres stick.\n\nGrind the soaked paper into smooth pulp (at home, mash it by hand). Spread it on a cloth, roll it thin and dry it for a day or two.\n\nMills do the same in huge tubs, and pick out staples and plastic, and wash out the ink.\n\nEach time, the fibres get shorter and stiffer. In the end they are too short to hold, and they wash away. So recycling always needs some new fibre added.",
    "examples": [
     "Recycled paper made at home is grey, because the ink of the newspaper is still in it.",
     "Making paper from old paper uses far less water and energy than making it from wood.",
@@ -408,8 +408,8 @@
    "context": "This card shows how old paper becomes new paper, and why recycling cannot go on for ever."
   },
   {
-   "term": "Where should fibre come from?",
-   "concept": "People agree paper needs fibre. They disagree about which source does least harm.",
+   "term": "Fibre sources",
+   "concept": "Forest, farm trees, bamboo or crop leftovers: each has a cost.",
    "status": "debated",
    "definition": "People who care about forests, farmers and mills all agree that paper needs fibre. They disagree about which source does the least harm.",
    "description": "Recycling cannot supply all fibre, so new fibre is still needed. Where should it come from?\n\nA natural forest is a community of many kinds of trees, animals, fungi and microbes. A pulp plantation is rows of one kind of tree, cut every few years and planted again.\n\nBamboo is a grass that grows back from the same roots after cutting. Bagasse and straw are left over after a crop has fed people.\n\nEach source has people who speak for it, and each has a cost. Read their views below and decide what you think.",

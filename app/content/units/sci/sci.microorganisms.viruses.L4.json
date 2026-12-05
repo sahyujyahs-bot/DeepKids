@@ -23,55 +23,75 @@
  ],
  "explanations": [
   {
-   "concept": "A virus is a set of instructions wrapped in a coat",
+   "term": "A virus",
+   "concept": "A virus is a set of instructions in a coat.",
    "status": "defined",
    "definition": "A virus is a tiny particle made of instructions, written in DNA or RNA, inside a coat of protein. Some viruses have an outer wrapping of fat as well.",
-   "description": "Every living body is built of cells. A cell is the smallest unit that can live alone. A cell has a skin, a watery inside and working parts that make energy and build new material. Each cell keeps instructions for building the cell's parts, written in long molecules called DNA and RNA. A virus has the instructions and almost nothing else. Round the instructions is a coat built of protein, the same kind of material as your hair and nails. A virus has no parts for taking in food, making energy or building anything. A single virus particle is called a virion.",
+   "description": "Let us start with what a virus is made of. Every living body is built of cells. A cell is the smallest unit that can live alone, with a skin, a watery inside and working parts that make energy and build new material.\n\nEach cell keeps instructions for building its parts. They are written in long molecules called DNA and RNA. Think of a recipe book kept in a kitchen.\n\nA virus has the recipe and almost nothing else. Round the instructions is a coat built of protein, the same kind of material as your hair and nails. A single virus particle is called a virion.\n\nA virus has no parts for taking in food, making energy or building anything. It is a recipe in a coat, with no kitchen.",
    "examples": [
     "A flu virus is a small ball with a wrapping of fat, studded with protein spikes, and RNA inside.",
     "A tobacco mosaic virus is a stiff rod: one long thread of RNA with about 2,000 copies of one protein stacked round the thread.",
     "A cold virus of the commonest kind, a rhinovirus, is a bare ball of protein with 20 flat triangular faces and RNA inside."
    ],
+   "perspectives": [],
    "one_view": "Scientists agree on what virus particles are made of, and they have measured this for thousands of viruses. Whether a virus is alive is a separate question, answered on another card.",
    "art": "A cut-away virus particle: a coiled thread labelled 'instructions' inside a shell labelled 'protein coat', with an outer layer labelled 'fat wrapping' and spikes.",
-   "context": "This card says what a virus is made of, and what a virus lacks compared with a cell.",
-   "perspectives": []
+   "context": "This card says what a virus is made of, and what a virus lacks compared with a cell."
   },
   {
-   "concept": "How small: a ladder of sizes from a hair down to a cold virus",
+   "term": "Micrometres and nanometres",
+   "concept": "A nanometre is one millionth of a millimetre.",
    "status": "defined",
-   "definition": "Most viruses are between 20 and 300 nanometres across. A nanometre is one millionth of a millimetre. Most bacteria are about 1,000 to 5,000 nanometres long.",
-   "description": "Start with one millimetre on your ruler. Cut it into 1,000 equal parts, and each part is a micrometre. Cut one micrometre into 1,000 parts, and each is a nanometre. A hair from your head is about 70 micrometres wide. Many cells of your body are about 20 micrometres across. A common gut bacterium is about 2 micrometres long. A flu virus is roughly 100 nanometres across, which is one-tenth of a micrometre. A rhinovirus is about 30 nanometres. So about 20 flu viruses could lie in a row along one bacterium, and roughly 200 across one of your cells.",
+   "definition": "A micrometre is one thousandth of a millimetre. A nanometre is one thousandth of a micrometre, so it is one millionth of a millimetre.",
+   "description": "A virus is too small to see, so we need very small units to talk about its size. Start with one millimetre on your ruler.\n\nCut it into 1,000 equal parts, and each part is a micrometre. Cut one micrometre into 1,000 parts, and each is a nanometre.\n\nNow feel the scale. A hair from your head is about 70 micrometres wide. Many cells of your body are about 20 micrometres across. A common gut bacterium, a tiny living being of one cell, is about 2 micrometres long.\n\nSo we count cells and bacteria in micrometres. For viruses we will need nanometres.",
+   "examples": [
+    "A hair from your head is about 70 micrometres wide.",
+    "Many cells of your body are about 20 micrometres across.",
+    "A common gut bacterium is about 2 micrometres long."
+   ],
+   "perspectives": [],
+   "one_view": "The micrometre and the nanometre are agreed international units of length.",
+   "art": "A ruler zoomed in three times, from a millimetre to a micrometre to a nanometre, with a hair beside the first zoom.",
+   "context": "This card gives the tiny units that the size of a virus needs."
+  },
+  {
+   "term": "How small viruses are",
+   "concept": "Most viruses are 20 to 300 nanometres across, far smaller than a bacterium.",
+   "status": "defined",
+   "definition": "Most viruses are between 20 and 300 nanometres across. Most bacteria are about 1,000 to 5,000 nanometres long.",
+   "description": "Now use those units on a virus. A flu virus is roughly 100 nanometres across, which is one-tenth of a micrometre. A rhinovirus, a common cold virus, is about 30 nanometres.\n\nPicture them beside a bacterium of 2 micrometres. About 20 flu viruses could lie in a row along one bacterium. Roughly 200 could lie across one of your cells.\n\nTo see it with your eyes, make everything 10,000 times bigger. The flu virus becomes a mustard seed, and the other things grow beside it, as the examples show.",
    "examples": [
     "Make everything 10,000 times bigger. The flu virus becomes a mustard seed, about 1 millimetre across.",
     "At that scale the bacterium is a groundnut, about 2 centimetres long, and one of your cells is a coconut, about 20 centimetres across.",
     "At that scale your hair is 70 centimetres thick, and a child 1.3 metres tall stands 13 kilometres high."
    ],
+   "perspectives": [],
    "one_view": "These sizes are measured with electron microscopes and are agreed. A few giant viruses break the pattern, and they have their own card.",
-   "art": "A row of five objects with scale bars: a hair, a human cell, a bacterium, a flu virus and a rhinovirus, each inset zooming from the one before.",
-   "context": "This card gives the real sizes of viruses, bacteria and cells, and a model to picture them.",
-   "perspectives": []
+   "art": "A ladder of sizes drawn as everyday things: a mustard seed, a groundnut and a coconut, labelled virus, bacterium and cell.",
+   "context": "This card shows how small a virus is next to a bacterium and a cell."
   },
   {
-   "concept": "An ordinary microscope cannot show most viruses, because light itself is too coarse",
+   "term": "Seeing viruses",
+   "concept": "Light waves are too long to show a virus, so we use electrons.",
    "status": "defined",
    "definition": "A light microscope cannot show clearly anything much smaller than roughly 200 nanometres. This is because of the waves of visible light. An electron microscope uses a beam of electrons, and can show viruses.",
-   "description": "Light travels as waves. The waves of the light we see are between roughly 400 and 700 nanometres long. Try to feel the shape of a mustard seed while wearing thick woollen gloves. The gloves are too coarse for the job. In the same way, light waves are too long to pick out a virus of 100 nanometres. In 1931, in Germany, Ernst Ruska and Max Knoll built a microscope that used electrons, tiny particles with far shorter waves. By the end of the 1930s, people had the first pictures of viruses. Until then every virus was known only by the illness that followed.",
+   "description": "Viruses are this small, so can we see them? With an ordinary microscope, no.\n\nLight travels as waves. The waves of the light we see are between roughly 400 and 700 nanometres long. Try to feel the shape of a mustard seed while wearing thick woollen gloves. The gloves are too coarse for the job. In the same way, light waves are too long to pick out a virus of 100 nanometres.\n\nIn 1931, in Germany, Ernst Ruska and Max Knoll built a microscope that used electrons, tiny particles with far shorter waves. By the end of the 1930s, people had the first pictures of viruses. Until then every virus was known only by the illness that followed.",
    "examples": [
     "Bacteria were first seen in the 1670s by Antonie van Leeuwenhoek with a single glass lens. Viruses waited more than 250 years longer.",
     "June Almeida, the daughter of a Glasgow bus driver, left school at 16 and became a laboratory technician. In the 1960s she made the first clear pictures of a human coronavirus.",
     "Today scientists freeze viruses in a thin film of ice and map their coats atom by atom with electron microscopes."
    ],
+   "perspectives": [],
    "one_view": "The limit of light microscopes follows from the measured length of light waves, and is agreed physics.",
    "art": "A long wavy line passing over a tiny dot without bending, beside a tight short wave that outlines the dot's shape.",
-   "context": "This card explains why viruses stayed unseen for so long, and credits the people who first made pictures of them.",
-   "perspectives": []
+   "context": "This card explains why viruses stayed unseen for so long, and credits the people who first made pictures of them."
   },
   {
-   "concept": "A virus alone makes no copies: copying happens only inside a living cell",
+   "term": "Copying needs a cell",
+   "concept": "A virus cannot copy itself. It needs a living cell.",
    "status": "defined",
    "definition": "A virus particle outside a cell does not feed, grow or divide. A virus can be copied only by the working parts of a living cell.",
-   "description": "Put one bacterium in warm broth with food, and they divide into two in about 20 minutes. After a few hours there are millions. Put a million virus particles in the same broth, and a week later there are still a million or fewer. Nothing has grown. The reason is in what a virus lacks. To build a copy you need instructions, building material, energy and tools. A bacterium has all four inside one cell. A virus brings only the instructions. The material, the energy and the tools belong to cells. So every virus in the world was made inside some living cell.",
+   "description": "We know what a virus is and how small it is. What can it do on its own? Almost nothing.\n\nPut one bacterium in warm broth with food, and they divide into two in about 20 minutes. After a few hours there are millions. Put a million virus particles in the same broth, and a week later there are still a million or fewer. Nothing has grown.\n\nTo build a copy you need four things: instructions, building material, energy and tools. A bacterium has all four inside one cell. A virus brings only the instructions. The rest belongs to cells. So every virus in the world was made inside some living cell.",
    "examples": [
     "A handwritten recipe on a shelf makes no food. In a kitchen with a cook, a stove and vegetables, the same recipe becomes a meal.",
     "Laboratories that study viruses must first grow living cells in dishes, or use hens' eggs, and then add the virus.",
@@ -91,93 +111,42 @@
    "context": "This card gives the central fact about viruses: they are copied only inside cells, and why."
   },
   {
-   "concept": "Key and lock: each virus can enter only the cells that fit",
+   "term": "Key and lock",
+   "concept": "A virus enters only the cells whose surface fits it.",
    "status": "defined",
    "definition": "The outside of a virus carries proteins with a particular shape. A virus can enter only a cell whose surface has a matching shape, called a receptor.",
-   "description": "The skin of every cell is dotted with proteins that the cell uses for the cell's own work, such as taking in food or receiving signals. A virus's coat proteins happen to fit one of these, as a key fits a lock. When they meet, the virus sticks, and the cell takes the virus in. Without the fit, the virus bumps against the cell and drifts away. This is why a cold virus infects the cells lining your nose and throat and leaves your toes alone. It is also why most viruses of plants, bacteria and other animals cannot infect you. The lock was never made for the virus. The virus is the one who fits the lock.",
+   "description": "If a virus can be copied only inside a cell, how does it get in? It must first fit.\n\nThe skin of every cell is dotted with proteins that the cell uses for its own work, such as taking in food or receiving signals. A virus's coat proteins happen to fit one of these, as a key fits a lock. When they meet, the virus sticks, and the cell takes the virus in. Without the fit, the virus bumps against the cell and drifts away.\n\nThis is why a cold virus infects the cells lining your nose and throat and leaves your toes alone. It is also why most viruses of plants, bacteria and other animals cannot infect you. The lock was never made for the virus. The virus is the one who fits the lock.",
    "examples": [
     "The virus who causes bhindi yellow vein mosaic infects bhindi plants and has no effect on the person who eats the bhindi.",
-    "Rabies viruses fit nerve cells, and travel along the nerves towards the brain.",
-    "Now and then a copying mistake changes a virus's key so that a new lock fits. Some flu viruses of birds and pigs have come to infect people in this way."
+    "Rabies viruses fit nerve cells, and travel along the nerves towards the brain."
    ],
+   "perspectives": [],
    "one_view": "The matching of virus proteins to cell receptors has been mapped for many viruses and is agreed.",
    "art": "A virus with knob-shaped spikes docking onto a cell whose surface has matching cups, and a second virus with star-shaped spikes bouncing off.",
-   "context": "This card explains why each virus infects only certain cells and certain kinds of living being.",
-   "perspectives": []
+   "context": "This card explains why each virus infects only certain cells and certain kinds of living being."
   },
   {
-   "concept": "Inside the cell: the instructions are read, parts are built, and new viruses leave",
+   "term": "Inside the cell",
+   "concept": "Inside a cell, the virus's instructions are read and new viruses are made.",
    "status": "defined",
    "definition": "Once inside, a virus's coat opens and the instructions are released. The cell's own tools read them, build new virus parts, and the parts join into new viruses that leave the cell.",
-   "description": "A cell reads instructions all day, to build what the cell needs. The cell's tools cannot tell the cell's own instructions from a virus's. So they read the virus's RNA or DNA and begin to make virus coat proteins and fresh copies of the virus's instructions. The new parts find each other and click together, with no builder guiding them. Then the new viruses leave. Some push out through the cell's skin and take a piece of the skin as their fat wrapping. Others leave when the cell bursts. One infected cell can release hundreds or thousands of new viruses within hours.",
+   "description": "The virus has fitted the lock and been taken in. Now what happens inside?\n\nA cell reads instructions all day, to build what the cell needs. Its tools cannot tell the cell's own instructions from a virus's. So once the coat opens, which is called uncoating, they read the virus's RNA or DNA. They begin to make virus coat proteins and fresh copies of the virus's instructions.\n\nThe new parts find each other and click together, with no builder guiding them. Then the new viruses leave. Some push out through the cell's skin and take a piece of the skin as their fat wrapping. Others leave when the cell bursts.\n\nOne infected cell can release hundreds or thousands of new viruses within hours.",
    "examples": [
     "The steps in order: stick, enter, uncoat, read and copy, assemble, leave.",
     "In 1955 Heinz Fraenkel-Conrat and Robley Williams took a tobacco mosaic virus apart into RNA and protein. They mixed the parts again in a tube, and the parts rebuilt working viruses by themselves.",
     "Rosalind Franklin and her team worked out the shape of the tobacco mosaic virus in the 1950s. The virus is a hollow rod, with the RNA wound inside the protein."
    ],
+   "perspectives": [],
    "one_view": "The steps have been watched and measured in many viruses, and scientists agree on them.",
    "art": "Six small panels of one cell: a virus sticking, entering, opening, the cell's tools making parts, parts joining, and many new viruses leaving.",
-   "context": "This card follows a virus through a cell step by step.",
-   "perspectives": []
+   "context": "This card follows a virus through a cell step by step."
   },
   {
-   "concept": "Copying mistakes make viruses change",
-   "status": "defined",
-   "definition": "Each time a virus's instructions are copied, small mistakes can happen. A mistake is called a mutation, and mutations are how viruses change over time.",
-   "description": "Copy a page of writing by hand a thousand times, each copy made from the last. Small slips creep in. Viruses whose instructions are in RNA are copied with many slips, because the copying tools they use do not check their work. Most slips spoil the virus, and those copies fail. A few slips change the shape of a coat protein slightly. If the body's defences learnt the old shape, they may be slow to recognise the new one. Such a changed virus spreads well, and soon most copies carry the change. Nothing is planned. Copies that happen to fit their surroundings better become the common ones.",
-   "examples": [
-    "Flu viruses change enough each year that a new flu vaccine is prepared every year, after scientists from many countries meet to compare the latest samples.",
-    "The 'variants' named during the COVID-19 pandemic were copies with new sets of mistakes that spread faster.",
-    "Measles viruses change very little in the parts the body recognises, so one bout of measles or two doses of vaccine usually protect for life."
-   ],
-   "one_view": "Mutation in viruses is observed directly by reading their RNA and DNA letter by letter, and is agreed.",
-   "art": "A chain of hand-copied letters where one letter changes halfway along, and below it a row of virus particles whose spikes change shape at the same point.",
-   "context": "This card explains how viruses change, which the next cards use to explain colds and flu.",
-   "perspectives": []
-  },
-  {
-   "concept": "The common cold is caused by more than 200 different viruses",
-   "status": "defined",
-   "definition": "A cold is a mild infection of the nose and throat. More than 200 kinds of virus can cause one, and rhinoviruses are the commonest.",
-   "description": "A cold brings a runny or blocked nose, sneezing, a sore throat and sometimes a mild cough. Most colds clear in about a week to ten days. People catch colds again and again because there are so many different cold viruses. There are more than 150 kinds of rhinovirus alone. After each cold, your body remembers that one kind. The next cold is usually a kind your body has not met. Children meet many of them for the first time, so children often have six or more colds a year, and most adults have two or three. This is also why nobody has yet made one vaccine against colds.",
-   "examples": [
-    "'Rhino' comes from the Greek word for nose, as in rhinoceros, the animal with a horn on the nose.",
-    "A grandparent who rarely catches colds has already met a great many cold viruses over a long life.",
-    "Rest, fluids and time are the usual care for a cold. No medicine removes the virus."
-   ],
-   "perspectives": [
-    {
-     "who": "Doctors trained in modern medicine",
-     "explanation": "A cold ends when the body's own defences clear the virus. Medicines can ease a blocked nose or a sore throat while that happens."
-    },
-    {
-     "who": "Home traditions across India, such as pepper rasam, tulsi and ginger kashayam, and steam",
-     "explanation": "Hot, spiced drinks and steam soothe the throat and loosen the mucus, and many families find them a comfort. Trials have not shown that they shorten a cold. Steam from boiling water also scalds many children each year, so a grown-up must handle it."
-    }
-   ],
-   "art": "A shelf of many small jars, each holding a differently patterned virus ball, with a child's hand having ticked off only a few.",
-   "context": "This card explains what a cold is and why people catch colds over and over."
-  },
-  {
-   "concept": "Flu is caused by a different virus and is usually a harder illness than a cold",
-   "status": "defined",
-   "definition": "Flu, short for influenza, is an infection of the nose, throat and lungs caused by influenza viruses. Flu usually comes on suddenly, with fever, aching muscles and tiredness.",
-   "description": "People often call any bad cold 'flu', but the two are different. A cold builds slowly and stays mostly in the nose. Flu arrives within hours, with a high temperature, an aching body, a headache and a dry cough. Most healthy people recover in about a week, though the tiredness can last longer. For babies, elders and people who already have an illness, flu can be dangerous, which is why a yearly vaccine is offered to them. A flu virus keeps their RNA in eight separate pieces. When two different flu viruses infect the same cell, the new viruses can come out with a mixture of pieces from both.",
-   "examples": [
-    "A mixed flu virus that nobody's body has met can travel round the world. This happened in 1918 and again in 2009.",
-    "The flu of 1918 killed many millions of people in India. This was before flu vaccines, before antibiotics for the chest infections that follow flu, and before hospital oxygen.",
-    "Flu viruses also live in wild ducks and other water birds, usually without making the birds ill."
-   ],
-   "one_view": "The differences between colds and flu, and the eight-piece RNA of flu viruses, are well established.",
-   "art": "Two children in bed: one sitting up with a tissue and a red nose labelled 'cold', one lying flat with a thermometer and aching limbs labelled 'flu'.",
-   "context": "This card separates flu from colds and explains how new kinds of flu arise.",
-   "perspectives": []
-  },
-  {
-   "concept": "Much of feeling ill is your own body's defence at work",
+   "term": "Your body's defences",
+   "concept": "Fever, a runny nose and tiredness are your own defences at work.",
    "status": "defined",
    "definition": "Fever, a runny nose, coughing and tiredness are mostly produced by the body's defences as they respond to an infection.",
-   "description": "A virus in your nose cells does some damage. But most of what you feel is your own response. An infected cell sends out a chemical alarm called interferon, which tells the cells nearby to prepare. The nose makes extra mucus, which traps viruses and carries them out. A part of your brain turns up your body's temperature setting, and you get a fever. Many viruses are copied more slowly in the extra heat, and defence cells work faster. Tiredness keeps you resting, which leaves more energy for the defence. So the signs of a cold are also the signs of a body doing skilled work.",
+   "description": "Now a virus is copying itself in your cells. Why do you feel ill? A virus in your nose cells does some damage. But most of what you feel is your own response.\n\nAn infected cell sends out a chemical alarm called interferon, which tells the cells nearby to prepare. The nose makes extra mucus, which traps viruses and carries them out.\n\nA part of your brain turns up your body's temperature setting, and you get a fever. Many viruses are copied more slowly in the extra heat, and defence cells work faster. Tiredness keeps you resting, which leaves more energy for the defence.\n\nSo the signs of a cold are also the signs of a body doing skilled work.",
    "examples": [
     "Interferon was discovered in 1957 by Alick Isaacs and Jean Lindenmann, who found that cells exposed to one virus resisted a second.",
     "A sneeze clears viruses out of the nose, and also carries them towards the next person.",
@@ -197,25 +166,11 @@
    "context": "This card explains that fever, mucus and tiredness come mainly from the body's own defence."
   },
   {
-   "concept": "Antibiotics do not work on viruses",
-   "status": "defined",
-   "definition": "An antibiotic is a medicine that kills bacteria or stops them multiplying by damaging parts that only bacteria have. Viruses have none of those parts.",
-   "description": "A bacterium is a whole cell with a wall and working parts of the bacterium's own. Antibiotics are aimed at those parts. Penicillin, for example, stops bacteria from building their cell wall. A virus has no wall and no working parts. Inside your body the virus is being copied by your own cells' tools, and a medicine that broke those tools would harm you. So an antibiotic has nothing to attack in a cold or flu. Taking one for a cold does not help the cold. It also kills helpful bacteria in the gut and gives tough bacteria a chance to take over.",
-   "examples": [
-    "A few medicines called antivirals do work against particular viruses, by blocking a step that only that virus uses.",
-    "Gertrude Elion was an American chemist who was turned away from laboratory jobs because she was a woman. She led the making of acyclovir in the 1970s, one of the first antivirals that worked well. She shared a Nobel Prize in 1988.",
-    "A doctor may give an antibiotic during flu only if bacteria have caused a second infection, for example in the lungs."
-   ],
-   "one_view": "How antibiotics act on bacterial parts is known in detail, and doctors everywhere agree that they do not act on viruses.",
-   "art": "A capsule with arrows hitting the wall of a rod-shaped bacterium, and the same capsule's arrows passing straight by a tiny virus inside a body cell.",
-   "context": "This card explains why a medicine that kills bacteria has nothing to act on in a virus.",
-   "perspectives": []
-  },
-  {
-   "concept": "A vaccine shows the body a harmless likeness of a virus in advance",
+   "term": "Vaccines",
+   "concept": "A vaccine lets your defences meet a harmless likeness of a virus first.",
    "status": "defined",
    "definition": "A vaccine contains a weakened virus, a killed virus, or just a part or a set of instructions for a part. The body's defences learn the shape and can answer quickly if the real virus arrives.",
-   "description": "Long before anyone knew of viruses, people in India, China, Africa and Turkey protected children against smallpox. They scratched a little matter from a mild smallpox sore into the skin of a healthy child. The child usually had a mild illness and was then safe for life. The method carried real risk. In 1796 the English doctor Edward Jenner used matter from cowpox, a milder disease of cattle, which was much safer. The word vaccine comes from the Latin word for cow. Smallpox was declared ended across the world in 1980. Vaccines now protect against measles, polio, rabies and other viral illnesses.",
+   "description": "Your defences learn the shape of a virus they have met, and then answer faster next time. A vaccine lets them learn that shape before the real illness comes.\n\nLong before anyone knew of viruses, people in India, China, Africa and Turkey protected children against smallpox. They scratched a little matter from a mild smallpox sore into the skin of a healthy child. The child usually had a mild illness and was then safe for life. The method carried real risk.\n\nIn 1796 the English doctor Edward Jenner used matter from cowpox, a milder disease of cattle, which was much safer. The word vaccine comes from the Latin word for cow.\n\nSmallpox was declared ended across the world in 1980. Vaccines now protect against measles, polio, rabies and other viral illnesses.",
    "examples": [
     "In 1721 Onesimus, an enslaved African man in Boston, described the African method to the man who held him. This helped bring the practice to North America.",
     "In the same years Lady Mary Wortley Montagu saw women in Turkey use the method. She had her own children treated and pressed doctors in England to try it.",
@@ -239,10 +194,97 @@
    "context": "This card explains how vaccines work against viruses, who first used the idea, and the range of views."
   },
   {
-   "concept": "Phages are viruses who infect bacteria",
+   "term": "The common cold",
+   "concept": "A cold is a mild illness that more than 200 viruses can cause.",
+   "status": "defined",
+   "definition": "A cold is a mild infection of the nose and throat. More than 200 kinds of virus can cause one, and rhinoviruses are the commonest.",
+   "description": "Now two illnesses you know. First the cold, the one you have had most often.\n\nA cold brings a runny or blocked nose, sneezing, a sore throat and sometimes a mild cough. Most colds clear in about a week to ten days.\n\nPeople catch colds again and again because there are so many different cold viruses. There are more than 150 kinds of rhinovirus alone. After each cold, your body remembers that one kind. The next cold is usually a kind your body has not met.\n\nChildren meet many of them for the first time, so children often have six or more colds a year, and most adults have two or three. This is also why nobody has yet made one vaccine against colds.",
+   "examples": [
+    "'Rhino' comes from the Greek word for nose, as in rhinoceros, the animal with a horn on the nose.",
+    "A grandparent who rarely catches colds has already met a great many cold viruses over a long life.",
+    "Rest, fluids and time are the usual care for a cold. No medicine removes the virus."
+   ],
+   "perspectives": [
+    {
+     "who": "Doctors trained in modern medicine",
+     "explanation": "A cold ends when the body's own defences clear the virus. Medicines can ease a blocked nose or a sore throat while that happens."
+    },
+    {
+     "who": "Home traditions across India, such as pepper rasam, tulsi and ginger kashayam, and steam",
+     "explanation": "Hot, spiced drinks and steam soothe the throat and loosen the mucus, and many families find them a comfort. Trials have not shown that they shorten a cold. Steam from boiling water also scalds many children each year, so a grown-up must handle it."
+    }
+   ],
+   "art": "A shelf of many small jars, each holding a differently patterned virus ball, with a child's hand having ticked off only a few.",
+   "context": "This card explains what a cold is and why people catch colds over and over."
+  },
+  {
+   "term": "Flu",
+   "concept": "Flu is a different virus and usually a harder illness than a cold.",
+   "status": "defined",
+   "definition": "Flu, short for influenza, is an infection of the nose, throat and lungs caused by influenza viruses. Flu usually comes on suddenly, with fever, aching muscles and tiredness.",
+   "description": "The second illness is flu, which people often mix up with a cold. People call any bad cold 'flu', but the two are different.\n\nA cold builds slowly and stays mostly in the nose. Flu arrives within hours, with a high temperature, an aching body, a headache and a dry cough. Most healthy people recover in about a week, though the tiredness can last longer.\n\nFor babies, elders and people who already have an illness, flu can be dangerous. This is why a yearly vaccine is offered to them.",
+   "examples": [
+    "The flu of 1918 killed many millions of people in India. This was before flu vaccines, before antibiotics for the chest infections that follow flu, and before hospital oxygen.",
+    "Flu viruses also live in wild ducks and other water birds, usually without making the birds ill."
+   ],
+   "perspectives": [],
+   "one_view": "The differences between colds and flu are well established.",
+   "art": "Two children in bed: one sitting up with a tissue and a red nose labelled 'cold', one lying flat with a thermometer and aching limbs labelled 'flu'.",
+   "context": "This card separates flu from colds and explains how new kinds of flu arise."
+  },
+  {
+   "term": "Mixed flu viruses",
+   "concept": "Two flu viruses can swap pieces and make a brand new flu virus.",
+   "status": "defined",
+   "definition": "A flu virus keeps its RNA in eight separate pieces. When two different flu viruses infect the same cell, the new viruses can come out with a mixture of pieces from both.",
+   "description": "Flu viruses have a trick that cold viruses lack. It comes from how a flu virus is built.\n\nA flu virus keeps its RNA in eight separate pieces, like a recipe split over eight cards. Picture two flu viruses that infect the same cell. The cell makes pieces of both. When the new viruses are put together, they can take a mixture of cards from each.\n\nThe mixed virus is new. If nobody's body has met it, it can travel round the world.\n\nThis is why birds and pigs matter. A flu virus from a bird and one from a person can meet inside one animal.",
+   "examples": [
+    "A mixed flu virus that nobody's body has met can travel round the world. This happened in 1918 and again in 2009."
+   ],
+   "perspectives": [],
+   "one_view": "The eight-piece RNA of flu viruses, and the mixing of pieces, are well established.",
+   "art": "Two flu viruses each with eight coloured threads, and a new virus beside them holding some threads from each.",
+   "context": "This card shows how flu viruses mix pieces to make new kinds."
+  },
+  {
+   "term": "Copying mistakes",
+   "concept": "Copying mistakes make viruses change over time.",
+   "status": "defined",
+   "definition": "Each time a virus's instructions are copied, small mistakes can happen. A mistake is called a mutation, and mutations are how viruses change over time.",
+   "description": "This is why flu and other viruses keep changing. Copy a page of writing by hand a thousand times, each copy made from the last. Small slips creep in.\n\nViruses whose instructions are in RNA are copied with many slips, because the copying tools they use do not check their work. A slip is a mutation. Most slips spoil the virus, and those copies fail.\n\nA few slips change the shape of a coat protein slightly. If the body's defences learnt the old shape, they may be slow to recognise the new one. Such a changed virus spreads well, and soon most copies carry the change.\n\nNothing is planned. Copies that happen to fit their surroundings better become the common ones.",
+   "examples": [
+    "Flu viruses change enough each year that a new flu vaccine is prepared every year, after scientists from many countries meet to compare the latest samples.",
+    "The 'variants' named during the COVID-19 pandemic were copies with new sets of mistakes that spread faster.",
+    "Measles viruses change very little in the parts the body recognises, so one bout of measles or two doses of vaccine usually protect for life.",
+    "Now and then a copying mistake changes a virus's key so that a new lock fits. Some flu viruses of birds and pigs have come to infect people in this way."
+   ],
+   "perspectives": [],
+   "one_view": "Mutation in viruses is observed directly by reading their RNA and DNA letter by letter, and is agreed.",
+   "art": "A chain of hand-copied letters where one letter changes halfway along, and below it a row of virus particles whose spikes change shape at the same point.",
+   "context": "This card explains how viruses change, which the next cards use to explain colds and flu."
+  },
+  {
+   "term": "Antibiotics",
+   "concept": "Antibiotics kill bacteria. They do nothing to viruses.",
+   "status": "defined",
+   "definition": "An antibiotic is a medicine that kills bacteria or stops them multiplying by damaging parts that only bacteria have. Viruses have none of those parts.",
+   "description": "People with a cold or flu often ask for an antibiotic. It will not help. Why not?\n\nA bacterium is a whole cell with a wall and working parts of its own. Antibiotics are aimed at those parts. Penicillin, for example, stops bacteria from building their cell wall.\n\nA virus has no wall and no working parts. Inside your body the virus is being copied by your own cells' tools, and a medicine that broke those tools would harm you. So an antibiotic has nothing to attack in a cold or flu.\n\nTaking one for a cold does not help the cold. It also kills helpful bacteria in the gut and gives tough bacteria a chance to take over.",
+   "examples": [
+    "A few medicines called antivirals do work against particular viruses, by blocking a step that only that virus uses.",
+    "Gertrude Elion was an American chemist who was turned away from laboratory jobs because she was a woman. She led the making of acyclovir in the 1970s, one of the first antivirals that worked well. She shared a Nobel Prize in 1988.",
+    "A doctor may give an antibiotic during flu only if bacteria have caused a second infection, for example in the lungs."
+   ],
+   "perspectives": [],
+   "one_view": "How antibiotics act on bacterial parts is known in detail, and doctors everywhere agree that they do not act on viruses.",
+   "art": "A capsule with arrows hitting the wall of a rod-shaped bacterium, and the same capsule's arrows passing straight by a tiny virus inside a body cell.",
+   "context": "This card explains why a medicine that kills bacteria has nothing to act on in a virus."
+  },
+  {
+   "term": "Phages",
+   "concept": "Phages are viruses who infect bacteria.",
    "status": "defined",
    "definition": "A bacteriophage, or phage, is a virus who infects bacteria. Phages are thought to be the most numerous of all viruses.",
-   "description": "Bacteria catch viruses too. Many phages look like a tiny landing craft: a head packed with DNA, a tail, and thin leg-like fibres. The fibres grip a bacterium, and the tail injects the DNA through the cell wall. About half an hour later the bacterium bursts and releases perhaps a hundred new phages. In 1896 Ernest Hankin, a British scientist working in India, reported that water from the Ganga and the Yamuna killed cholera bacteria. Boiling the water removed this power. Many scientists now think phages were the cause. Frederick Twort in 1915 and Félix d'Herelle in 1917 each found phages. D'Herelle gave them their name, which means 'bacteria eaters'.",
+   "description": "Antibiotics are aimed at bacteria, but bacteria catch viruses too. These viruses are called phages.\n\nMany phages look like a tiny landing craft: a head packed with DNA, a tail, and thin leg-like fibres. The fibres grip a bacterium, and the tail injects the DNA through the cell wall. About half an hour later the bacterium bursts and releases perhaps a hundred new phages.\n\nIn 1896 Ernest Hankin, a British scientist working in India, reported that water from the Ganga and the Yamuna killed cholera bacteria. Boiling the water removed this power. Many scientists now think phages were the cause.\n\nFrederick Twort in 1915 and Félix d'Herelle in 1917 each found phages. D'Herelle gave them their name, which means 'bacteria eaters'.",
    "examples": [
     "Each kind of phage infects only one or a few kinds of bacteria, so a phage against cholera bacteria leaves helpful gut bacteria alone.",
     "Doctors in Georgia have treated infections with phages for about a hundred years, and doctors in Poland for many decades.",
@@ -262,40 +304,43 @@
    "context": "This card shows that bacteria have viruses too, and that these viruses may be used as medicine."
   },
   {
-   "concept": "Most viruses never make people ill: the sea, the soil and your own body are full of them",
+   "term": "Viruses everywhere",
+   "concept": "Most viruses never make people ill. They live in the sea, soil and your body.",
    "status": "defined",
    "definition": "Viruses are found wherever cells live. Nearly all of them infect bacteria and other microbes, and only a small share can infect humans.",
-   "description": "A teaspoon of seawater usually holds millions of virus particles. Almost all are phages. Each day they burst a large share of the sea's bacteria. The contents of the burst cells become food for other microbes, so the sea's nutrients keep moving. Soil holds great numbers of viruses too. So does your gut, where phages live among your gut bacteria. Scientists call the viruses who live on and in a healthy body the virome. Of all the kinds of virus on Earth, only a few hundred are known to make people ill. To a virus, a human is one rare kind of home among many.",
+   "description": "Phages show that viruses are far more than illness. Most viruses have nothing to do with people.\n\nA teaspoon of seawater usually holds millions of virus particles. Almost all are phages. Each day they burst a large share of the sea's bacteria. The contents of the burst cells become food for other microbes, so the sea's nutrients keep moving.\n\nSoil holds great numbers of viruses too. So does your gut, where phages live among your gut bacteria. Scientists call the viruses who live on and in a healthy body the virome.\n\nOf all the kinds of virus on Earth, only a few hundred are known to make people ill. To a virus, a human is one rare kind of home among many.",
    "examples": [
     "By most estimates there are more virus particles on Earth than there are stars in the part of the universe we can see.",
     "The marine scientist Curtis Suttle and others have shown that viruses fall from the sky with dust and sea spray, carried high by the wind.",
     "Some viruses protect their hosts: certain phages in the mucus of the gut are thought to help keep harmful bacteria in check."
    ],
+   "perspectives": [],
    "one_view": "Counts of viruses in seawater and soil have been repeated by many laboratories. How the viruses in a healthy human body affect health is still being studied.",
    "art": "A teaspoon of seawater with a magnified circle showing a few bacteria surrounded by many small virus particles.",
-   "context": "This card corrects the idea that viruses are mainly about human illness.",
-   "perspectives": []
+   "context": "This card corrects the idea that viruses are mainly about human illness."
   },
   {
-   "concept": "Plants catch viruses too, and insects often carry them",
+   "term": "Plant viruses",
+   "concept": "Plants catch viruses too, and insects often carry them.",
    "status": "defined",
    "definition": "Plant viruses infect the cells of plants. Since plant cells have tough walls, the viruses usually enter through a wound, often one made by a feeding insect.",
-   "description": "A plant cell has a stiff wall outside the skin, so a virus cannot simply stick and enter. Most plant viruses ride in the mouthparts of insects who pierce leaves to drink sap. Whiteflies carry the virus who causes yellow vein mosaic in bhindi. The leaf veins turn yellow, the leaves pale, and the plant bears small pale fruits. Aphids carry the virus who causes ringspot in papaya. The plant is not helpless. Plant cells can recognise a virus's RNA and cut the RNA into pieces. They also send a warning signal through the plant's sap tubes to leaves not yet infected.",
+   "description": "Plants are homes for viruses too. A plant cell has a stiff wall outside the skin, so a virus cannot simply stick and enter.\n\nMost plant viruses ride in the mouthparts of insects who pierce leaves to drink sap. Whiteflies carry the virus who causes yellow vein mosaic in bhindi. The leaf veins turn yellow, the leaves pale, and the plant bears small pale fruits. Aphids carry the virus who causes ringspot in papaya.\n\nThe plant is not helpless. Plant cells can recognise a virus's RNA and cut the RNA into pieces. They also send a warning signal through the plant's sap tubes to leaves not yet infected.",
    "examples": [
     "The striped tulips prized in the Netherlands in the 1600s owed their stripes to a virus carried by aphids.",
     "Farmers protect bhindi by growing kinds that resist the virus and by removing infected plants early.",
     "Tobacco mosaic virus can pass on the hands and tools of people who work with the plants."
    ],
+   "perspectives": [],
    "one_view": "The viruses and their insect carriers named here have been identified by plant scientists in India and elsewhere, and are not disputed.",
    "art": "A bhindi plant with yellow-netted leaves and tiny white insects under one leaf, beside a healthy green plant.",
-   "context": "This card shows viruses in plants, with examples from Indian fields.",
-   "perspectives": []
+   "context": "This card shows viruses in plants, with examples from Indian fields."
   },
   {
-   "concept": "Giant viruses are bigger than some bacteria",
+   "term": "Giant viruses",
+   "concept": "Some viruses are bigger than some bacteria.",
    "status": "defined",
    "definition": "A few kinds of virus, called giant viruses, are large enough to see with a light microscope and carry hundreds or thousands of genes. They still cannot be copied outside a cell.",
-   "description": "In 1992 scientists in Bradford, England, found a round microbe living inside an amoeba from a water cooling tower. An amoeba is a single-celled being who lives in water. The microbe was big enough to see with a light microscope, so everyone took them for a bacterium. About ten years later a French team led by Didier Raoult and Bernard La Scola showed that the microbe was a virus. They named them mimivirus, because they mimic a microbe. A mimivirus is roughly 400 to 700 nanometres across and carries about a thousand genes, while a flu virus carries about a dozen. So 'far smaller than bacteria' is true of most viruses, not all.",
+   "description": "Earlier we said viruses are far smaller than bacteria. That is true of most, but not all.\n\nIn 1992 scientists in Bradford, England, found a round microbe living inside an amoeba from a water cooling tower. An amoeba is a single-celled being who lives in water. The microbe was big enough to see with a light microscope, so everyone took them for a bacterium.\n\nAbout ten years later a French team led by Didier Raoult and Bernard La Scola showed that the microbe was a virus. They named them mimivirus, because they mimic a microbe.\n\nA gene is one instruction for building one part. A mimivirus is roughly 400 to 700 nanometres across and carries about a thousand genes, while a flu virus carries about a dozen.",
    "examples": [
     "The filter that defined viruses for a century was the very thing that hid the giant ones. The giant viruses were caught in the filter with the bacteria.",
     "Giant viruses have since been found in ponds, seas and soil, mostly infecting amoebas.",
@@ -315,10 +360,11 @@
    "context": "This card shows an exception to the size rule, and how a method of sorting hid these viruses for years."
   },
   {
-   "concept": "Old virus instructions are part of your own DNA",
+   "term": "Virus DNA in us",
+   "concept": "Old virus instructions are part of your own DNA.",
    "status": "defined",
    "definition": "About 8 parts in every 100 of human DNA came from viruses. These viruses infected our ancestors long ago, and their instructions stayed in the DNA passed to children.",
-   "description": "Some viruses, called retroviruses, write a copy of their instructions into the DNA of the cell they infect. Now and then, over millions of years, this happened in an egg cell or a sperm cell of an ancestor. The baby who grew from that cell carried the virus's instructions in every cell, and passed them on. Most of these old instructions are broken and silent. A few have been put to work. One gives the instructions for a protein that joins cells together. A virus once used the protein to merge with a cell. Mammals now use this protein to build a layer of the placenta, the organ that feeds a baby before birth.",
+   "description": "Viruses are not only visitors. Some have left their instructions in us.\n\nSome viruses, called retroviruses, write a copy of their instructions into the DNA of the cell they infect. Now and then, over millions of years, this happened in an egg cell or a sperm cell of an ancestor. The baby who grew from that cell carried the virus's instructions in every cell, and passed them on.\n\nMost of these old instructions are broken and silent. A few have been put to work. One gives the instructions for a protein that a virus once used to merge with a cell. Mammals now use this protein to build a layer of the placenta, the organ that feeds a baby before birth.",
    "examples": [
     "The placenta protein is called syncytin. In 2000 several research teams showed that the gene for syncytin came from a virus.",
     "Koalas in Australia are being studied now, because a retrovirus is entering their inherited DNA in our own time.",
@@ -338,10 +384,11 @@
    "context": "This card shows that viruses are also part of where we came from."
   },
   {
-   "concept": "Is a virus alive? Scientists do not agree, because 'life' has no final definition",
+   "term": "Is a virus alive?",
+   "concept": "Scientists do not agree whether a virus is alive.",
    "status": "debated",
    "definition": "Science has working definitions of life and no final one. Viruses meet some parts of every definition and fail others.",
-   "description": "Biologists use the word 'life' every day without an agreed definition. One working definition, used by NASA, is a chemical system that keeps itself going and can evolve. Viruses evolve quickly. They cannot keep themselves going, since they need a cell's energy and tools. But many accepted living beings also depend fully on others. Some bacteria can live only inside another being's cells. A virus is part of the living world, senses the right cell by fit, and belongs to a line of ancestors and descendants. Many biologists call viruses complex chemicals instead. The disagreement shows the word 'life' still has an edge that nobody can draw.",
+   "description": "Now we can ask the big question. We have seen what a virus is, how it is copied and how it began to live in us. Is it alive?\n\nBiologists use the word 'life' every day without an agreed definition. One working definition, used by NASA, is a chemical system that keeps itself going and can evolve. To evolve is to change over many copies, as copying mistakes spread.\n\nViruses evolve quickly. They cannot keep themselves going, since they need a cell's energy and tools. But many accepted living beings also depend fully on others. Some bacteria can live only inside another being's cells.\n\nA virus is part of the living world, senses the right cell by fit, and belongs to a line of ancestors and descendants. Many biologists call viruses complex chemicals instead. The disagreement shows the word 'life' still has an edge that nobody can draw.",
    "examples": [
     "A dry seed does nothing for years and is called alive, because the seed can start again when wet.",
     "The bacteria who cause leprosy have never been grown outside living cells, yet everyone counts them as alive.",
@@ -365,10 +412,11 @@
    "context": "This card gives the open argument about whether viruses are alive, and says plainly that science has no final definition of life."
   },
   {
-   "concept": "Where did viruses come from? Three ideas, and none is proved",
+   "term": "Where viruses came from",
+   "concept": "Nobody knows where viruses came from. There are three ideas.",
    "status": "idea",
    "definition": "Nobody knows how viruses began. There are three main ideas, each with some evidence, and viruses may have begun more than once.",
-   "description": "Viruses leave no fossils, so their past must be worked out from the viruses and cells alive today. The first idea says viruses are older than cells. They would be leftovers from a time when loose strands of RNA copied one another. The second idea says viruses began as pieces of a cell's own instructions that broke free and gained a coat. The third idea says viruses were once small cells living inside bigger cells. Over time they lost every part they could borrow. Different viruses may have different origins. A virus is a way of living that could have arisen several times.",
+   "description": "If we do not know whether a virus is alive, can we say where it came from? Not yet.\n\nViruses leave no fossils, so their past must be worked out from the viruses and cells alive today. Three ideas have some evidence.\n\nThe first idea says viruses are older than cells. They would be leftovers from a time when loose strands of RNA copied one another. The second says viruses began as pieces of a cell's own instructions that broke free and gained a coat. The third says viruses were once small cells living inside bigger cells, which lost every part they could borrow.\n\nDifferent viruses may have different origins. A virus is a way of living that could have arisen several times.",
    "examples": [
     "Giant viruses, with their many cell-like genes, are used as evidence for the idea of shrunken cells.",
     "Short pieces of DNA that jump from place to place inside a cell's own instructions are used as evidence for the idea of escaped pieces.",
@@ -388,10 +436,11 @@
    "context": "This card gives the three main ideas about the origin of viruses and says honestly that none is settled."
   },
   {
-   "concept": "People now use viruses as tools",
+   "term": "Viruses as tools",
+   "concept": "People use a virus's skill at entering cells as a tool.",
    "status": "defined",
    "definition": "Scientists can use a virus as a delivery vehicle for instructions. A virus naturally carries instructions into cells. So scientists replace part of the virus's instructions with useful ones.",
-   "description": "A virus's great skill is getting instructions into a cell. Scientists remove the instructions that let a virus be copied, and put in instructions they want delivered. Such a changed virus is called a vector. The Covishield vaccine, given to crores of people in India, used a harmless cold virus of chimpanzees as a vector. The vector carried the instructions for one coronavirus protein into a few of our cells. Those cells made the protein, and the body's defences learnt the shape. Doctors use other vectors to carry a working gene into the cells of people born with a faulty one. Farmers in some countries spray insect viruses that infect only one kind of caterpillar.",
+   "description": "We began with a virus as instructions in a coat. Its great skill is getting those instructions into a cell. People now use that skill.\n\nScientists remove the instructions that let a virus be copied, and put in instructions they want delivered. Such a changed virus is called a vector.\n\nThe Covishield vaccine, given to crores of people in India, used a harmless cold virus of chimpanzees as a vector. The vector carried the instructions for one coronavirus protein into a few of our cells. Those cells made the protein, and the body's defences learnt the shape.\n\nDoctors use other vectors to carry a working gene into the cells of people born with a faulty one. Farmers in some countries spray insect viruses that infect only one kind of caterpillar.",
    "examples": [
     "Phage-based sprays are used in some countries to remove harmful bacteria from food without affecting other microbes.",
     "Laboratories use viruses to switch single genes on or off in cells, to learn what each gene does.",

@@ -63,94 +63,210 @@
 - **Cyclone**: A huge spinning storm with strong wind and heavy rain, which forms over warm sea and can flood the coast. *e.g.* A cyclone that crosses the coast of Odisha can blow down houses and flood villages.
 
 ## Explanations
-### A model shows an object or an idea in a clear way · *defined*
+### Model · *defined*
+**In short:** A model is something that stands for the real thing, so we can study it.
+
 **Definition:** A model is something made to stand for a real object, a process or an idea. It helps us see the real thing and think about it clearly.
 
-Some things are hard to study directly. The Earth is too big to see all at once. A germ is too small. A mountain growing is too slow. Lightning is too fast and too dangerous. An idea, such as how sound travels, cannot be seen at all. So people make something that stands for the real thing and is easy to look at. That is a model. A globe stands for the Earth. A plastic skeleton stands for the bones inside you. A drawing of arrows stands for moving air. A model is not the real thing. It is a tool for thinking about the real thing.
+This lesson is about how we know things we cannot look at directly.
+
+Think of the Earth. It is too big to see all at once. A germ is too small, and a growing mountain is too slow. Lightning is too fast and too dangerous.
+
+So people make something easy to look at that stands for the real thing. We call it a model. A globe stands for the Earth. A plastic skeleton stands for the bones inside you.
+
+A model is not the real thing. It is a tool for thinking about it. Even an idea, such as how sound travels, can get a model: a drawing of arrows standing for moving air.
 - e.g. A globe on a teacher's table is a model of the Earth.
 - e.g. A toy auto-rickshaw is a model of a real one.
 - e.g. A clay heart with tubes is a model of the heart in your chest.
 - e.g. A row of children passing a ball along is a model of how a message travels along a nerve.
-### Every model leaves things out on purpose · *defined*
+### Leaving things out · *defined*
+**In short:** A model keeps what matters and leaves the rest out.
+
 **Definition:** A model shows some important features of the real thing and leaves out the rest. What it keeps depends on what the model is for.
 
-A globe shows the shapes of the land and the sea. It leaves out rain, smells, traffic and nearly everything else. That is not a mistake. Leaving things out is what makes a model clear. A classroom globe is about 30 centimetres across. The real Earth is about 12,742 kilometres across. So one centimetre on the globe stands for about 425 kilometres. At that size Mount Everest would be a bump only one-fifth of a millimetre high, too small to feel. The maker has to choose. A model that kept everything would be as big and as confusing as the thing itself.
+Now that we know what a model is, look at what it keeps.
+
+A globe shows the shapes of land and sea. It leaves out rain, smells, traffic and nearly everything else. That is not a mistake. Leaving things out is what makes a model clear.
+
+Here are the numbers. A classroom globe is about 30 centimetres across. The real Earth is about 12,742 kilometres across. So one centimetre on the globe stands for about 425 kilometres.
+
+At that size Mount Everest would be a bump only one-fifth of a millimetre high, too small to feel. The maker has to choose, because a model that kept everything would be as big and confusing as the thing itself.
 - e.g. A toy car shows the shape and the wheels. It leaves out the engine, the petrol and the noise.
 - e.g. A plastic skeleton shows the bones. It leaves out the muscles, the blood and the living person.
 - e.g. In a story by Lewis Carroll, printed in 1893, a country makes a map as large as the country itself. The farmers complain that it would cover the fields and shut out the sunlight, so the map is never unrolled.
-### Physical models are things you can hold and turn · *defined*
+### Physical models · *defined*
+**In short:** A physical model is an object you can hold and turn.
+
 **Definition:** A physical model is a solid object built to stand for something real. It may be smaller than the real thing, larger, or the same size.
 
-A physical model has length, width and height. You can pick it up, turn it round and look from behind. Some physical models are smaller than the real thing, such as a globe or a model bridge. Some are larger, such as a plastic flower as big as a football, made so that a whole class can see the parts. Some move. A model of the Sun, the Earth and the Moon on wire arms can show how an eclipse happens. The size of a model compared with the real thing is called its scale.
+Now we meet the first kind of model, the kind you can pick up.
+
+Picture a globe in your hands. It has length, width and height. You can turn it round and look at the back.
+
+Some physical models are smaller than the real thing, such as a globe or a model bridge. Some are larger, such as a plastic flower as big as a football, made so a whole class can see the parts. Some move: a model of the Sun, the Earth and the Moon on wire arms can show how an eclipse happens.
+
+How big a model is, compared with the real thing, is called its scale. The next cards use this word.
 - e.g. A model eye that comes apart shows the lens and the layers behind it.
 - e.g. A doll's house is a physical model of a house.
 - e.g. A lump of atta dough pressed with a thumb is a model of how soft rock can be squeezed into folds.
 - e.g. Shop models of teeth let a dentist show a child how to brush.
-### A diagram is a simple drawing that explains · *defined*
+### Diagram · *defined*
+**In short:** A diagram is a simple drawing with labels and arrows.
+
 **Definition:** A diagram is a drawing made of simple lines, labels and arrows that shows the parts of something and how they join or work.
 
-A diagram is a model on paper. It uses plain lines and few colours. It has labels, which are words that name the parts. It often has arrows to show what moves and which way. A diagram can show things you could never see at one glance. It can slice a mango in half to show the seed. It can show the inside of your body with the skin left off. It can show a whole year of rain and sunshine in one loop of arrows. A diagram is made to be understood, not to look pretty.
+A model does not have to be solid. It can be flat, on paper.
+
+Picture a plain drawing of a plant. It uses clean lines and few colours. Labels are words that name the parts. Arrows show what moves and which way.
+
+This is a diagram, a model on paper. It can show what you could never see at one glance. It can slice a mango in half to show the seed. It can show the inside of your body with the skin left off. It can show a whole year of rain and sunshine in one loop of arrows.
+
+A diagram is made to be understood, not to look pretty.
 - e.g. A diagram of a plant with labels for root, stem, leaf, flower and fruit.
 - e.g. The diagram on a medicine leaflet showing how to use an inhaler.
 - e.g. The steps printed on a packet of instant noodles, with arrows from one step to the next.
 - e.g. A raised diagram made of dots and lines that a child who cannot see can read with the fingers.
-### How a diagram is different from a picture · *defined*
+### Scale and 'not to scale' · *defined*
+**In short:** Scale tells how much smaller or bigger a model is than the real thing.
+
+**Definition:** A scale model keeps every size and distance in the same proportion to the real thing. Some real things are spread out so widely that a true scale model will not fit on a page.
+
+Models and diagrams are often much smaller than the real thing, so scale matters.
+
+Picture the solar system in a textbook: the Sun and the planets in a neat row, close together. Now make it true to scale. Let the Sun be a ball 22 centimetres across, about the size of a football.
+
+Then the Earth is a mustard seed 2 millimetres across. The seed must sit about 24 metres from the ball, which is two bus lengths. Neptune is a peppercorn about 700 metres away.
+
+No page can hold that. So the textbook diagram cheats on distance to keep everything in view. Honest diagrams say so, with the words 'not to scale'.
+- e.g. A diagram of an atom draws the centre large. Picture a grain of sand at the middle of a cricket ground. That is the centre of a light atom, and the whole atom reaches almost to the boundary rope.
+- e.g. A map of India in an atlas draws the Ganga as a line you can see. At true scale the river would be far thinner than a hair on that page.
+### Picture or diagram · *defined*
+**In short:** A picture shows how a thing looks. A diagram shows how it is put together.
+
 **Definition:** A picture shows how a thing looks. A diagram shows how a thing is put together or how it works.
 
-Take a photograph of a hibiscus flower. It shows this one flower, on this one day, with its colour, its shadow and the ant walking on a petal. Now look at a diagram of a flower. It has no shadow and no ant. It has clean lines and the names of the parts. It stands for every flower of that kind. A picture keeps whatever the eye or the camera happened to catch. A diagram keeps only what its maker chose, and adds labels and arrows that are not there in real life. So a picture is good for knowing what something looks like. A diagram is good for understanding the thing.
+Now compare a diagram with a picture.
+
+Take a photograph of a hibiscus flower. It shows this one flower on this one day, with its colour, its shadow and an ant walking on a petal.
+
+Now look at a diagram of a flower. It has no shadow and no ant. It has clean lines and the names of the parts, and it stands for every flower of that kind.
+
+A picture keeps whatever the camera happened to catch. A diagram keeps only what its maker chose, and adds labels and arrows that are not there in real life.
+
+So use a picture to recognise a thing, and a diagram to understand it.
 - e.g. A photo of a bicycle shows the mud, the bell and the rust. A diagram of a bicycle shows how the pedals, the chain and the back wheel are joined.
 - e.g. A painting of a river shows the light on the water. A diagram shows where the river starts, which streams join, and where the river meets the sea.
 - e.g. A picture of the Moon shows one evening's Moon. A diagram can show eight shapes of the Moon over a month in one row.
 - **Science teachers and textbook writers:** A diagram is clearer than a picture for learning, because everything that does not matter has been taken away.
 - **Bird watchers and other field naturalists:** A clean drawing shows the perfect bird. The real bird in the bush is half hidden, wet or young. To know a living being you need pictures, notes and many hours of watching as well as the diagram.
 - **Artists of the Warli people of Maharashtra:** Warli paintings show people, animals and trees with circles, triangles and lines. They do not copy how things look. They show how things are joined: the dance, the harvest, the village. A drawing can sit between a picture and a diagram.
-### A map is a diagram of a place, and a flat map must stretch something · *defined*
+### Maps · *defined*
+**In short:** A map is a diagram of a place, drawn small.
+
 **Definition:** A map is a diagram of land or sea, drawn smaller than real size, using a scale and agreed signs.
 
-A map is a model of a place seen from above. It has a scale, which tells you how much real ground each centimetre stands for. It has a key, which explains its signs, such as a blue line for a river. Here is a problem. The Earth is round like a ball, and paper is flat. Try to flatten an orange peel and it tears or stretches. So every flat map of the world stretches some part. On the map used in most classrooms, Greenland looks about as large as Africa. In truth Africa is about 14 times larger than Greenland. India is larger than Greenland too.
+A map is a diagram too, so it uses scale and signs.
+
+Picture a map of your town on a phone. It is a model of a place seen from above. It has a scale, which tells you how much real ground each centimetre stands for. It has a key, which explains the signs, such as a blue line for a river.
+
+Like every model, it leaves things out. It shows every road and leaves out every tree and every dog.
+
+Maps of the whole world raise a new problem, which the next card explains.
+- e.g. A map of your town on a phone leaves out every tree and every dog, and shows every road.
+- **Navigators of the Marshall Islands, in the Pacific Ocean:** Their stick charts are maps of the sea, not of the land. Bent palm ribs show how ocean swells curve round the islands, and a shell marks each island. The navigators learned the charts on land and did not carry them on voyages. At sea they felt the real swells through the canoe, and used the chart in their memory.
+- **Pacific navigators, such as Mau Piailug of Satawal island in 1976:** In 1976 he sailed the canoe Hokule'a from Hawaii to Tahiti, more than 4,000 kilometres, with no map or compass. His model was a star compass, a ring of the places where stars rise and set. He carried it in his memory. Voyagers who steered by such models, including the Polynesian ancestors of the Maori, settled the islands of the Pacific.
+### Flat maps stretch · *defined*
+**In short:** A flat map of the whole world must stretch something.
+
+**Definition:** Every flat map of the world stretches some part of the Earth, because the Earth is round and paper is flat.
+
+Now the problem with a map of the whole Earth.
+
+Picture an orange. Try to flatten its peel, and it tears or stretches. The Earth is round like the orange, and paper is flat. So every flat map of the world stretches some part.
+
+On the map used in most classrooms, Greenland looks about as large as Africa. In truth Africa is about 14 times larger than Greenland. India is larger than Greenland too.
+
+So a map-maker chooses what to keep true. A sailor wants true directions and someone comparing countries wants true sizes. You pick the map for the job.
 - e.g. The classroom map was designed by Gerardus Mercator in 1569 to help sailors steer. It keeps directions right and makes lands far from the middle look too big.
 - e.g. A globe shows sizes truly, but you cannot fold it into a school bag.
-- e.g. A map of your town on a phone leaves out every tree and every dog, and shows every road.
 - **Sailors and pilots:** On Mercator's map a straight line is a steady compass direction. For steering a ship this matters more than true sizes.
 - **Arno Peters in 1973, following James Gall in 1855:** They drew a world map that keeps the sizes of lands true. It makes the shapes look pulled long. Peters argued that the usual map made Europe look more important than Africa, India and South America.
 - **Map-makers today:** No flat map can keep sizes, shapes, distances and directions all true at once. This was proved by the mathematician Carl Friedrich Gauss in 1827. So you pick the map for the job.
-- **Navigators of the Marshall Islands, in the Pacific Ocean:** Their stick charts are maps of the sea, not of the land. Bent palm ribs show how ocean swells curve round the islands, and a shell marks each island. The navigators learned the charts on land and did not carry them on voyages. At sea they felt the real swells through the canoe, and used the chart in their memory.
-- **Pacific navigators, such as Mau Piailug of Satawal island in 1976:** In 1976 he sailed the canoe Hokule'a from Hawaii to Tahiti, more than 4,000 kilometres, with no map or compass. His model was a star compass, a ring of the places where stars rise and set. He carried it in his memory. Voyagers who steered by such models, including the Polynesian ancestors of the Maori, settled the islands of the Pacific.
-### Some models are made of numbers and run inside computers · *defined*
+### Computer models · *defined*
+**In short:** A computer model is a set of rules and numbers that copies a real process.
+
 **Definition:** A computer model is a set of rules and numbers that stands for a real process, such as the weather. A computer works it out.
 
-A model does not have to be a thing or a drawing. It can be a rule. 'Distance equals speed multiplied by time' is a model of a journey. A weather forecast comes from a very large model of this kind. The air over India is divided into boxes. For each box the computer holds numbers for heat, wind and wetness. Rules from science say how each box changes the boxes beside it. The computer steps the numbers forward, hour by hour, and out comes tomorrow's weather. The model leaves out a great deal, so the forecast is a likelihood and not a promise.
+A model can also be made of rules and numbers, not things or drawings.
+
+Here is a small one: 'distance equals speed multiplied by time' is a model of a journey. At 40 kilometres an hour for 3 hours, you go 40 × 3 = 120 kilometres.
+
+A weather forecast comes from a very large model of this kind. The air over India is divided into boxes. For each box the computer holds numbers for heat, wind and wetness. Rules from science say how each box changes the boxes beside it.
+
+The computer steps the numbers forward, hour by hour, and out comes tomorrow's weather. The model leaves out a great deal, so the forecast is a likelihood and not a promise.
 - e.g. In October 2013, forecasters in India used computer models to say where Cyclone Phailin would reach the coast. They gave the warning days ahead. About ten lakh people in Odisha and Andhra Pradesh moved to safety, and fewer than fifty died. In 1999 a cyclone hit Odisha when warnings were weaker, and about 10,000 people died.
 - e.g. A recipe that says 'one tumbler of rice needs two tumblers of water' is a number model of cooking rice.
 - e.g. Doctors use number models to work out how fast an illness might spread through a city.
-### A model in words: 'this is like that' · *defined*
+### Analogy · *defined*
+**In short:** An analogy says one thing is like another in one way.
+
 **Definition:** An analogy is a comparison that explains something unfamiliar by saying it is like something familiar in one way.
 
-You can build a model out of words. 'The heart is like a pump.' 'Electricity in a wire is like water in a pipe.' A comparison like this is called an analogy. It lets you carry what you know about one thing over to another. But an analogy is right in some ways and wrong in others, like every model. Cut a pipe and water spills on the floor. Cut a wire and no electricity pours out. So with every 'this is like that', ask two things. In what way is it like? And where does the likeness stop?
+A model can be made of words alone.
+
+'The heart is like a pump.' 'Electricity in a wire is like water in a pipe.' A comparison like this is called an analogy. It lets you carry what you know about one thing over to another.
+
+But an analogy is right in some ways and wrong in others, like every model. Cut a pipe and water spills on the floor. Cut a wire and no electricity pours out.
+
+So with every 'this is like that', ask two things. In what way is it like? And where does the likeness stop?
 - e.g. 'A seed is like a packed tiffin box.' True: the seed holds a food store for the young plant. Not true: no cook packs a seed. The parent plant makes the food store, and the young plant inside is alive and grows.
 - e.g. 'The Earth is like a spinning top.' True: both spin about a line through the middle. Not true: nobody set the Earth spinning with a string.
 - e.g. 'A nerve is like a telephone wire.' True: both carry signals. Not true: a nerve is made of living cells, which pass the signal along by their own chemistry.
 - **Nyaya Sutra 1.1.6, by Akshapada Gautama, composed perhaps about 2,000 years ago:** The Nyaya school of Indian philosophy counts comparison, called upamana, as one of four proper ways of knowing. The usual example: a man is told that a gavaya, a wild ox, looks like a cow. Later he meets one in the forest and knows what he is seeing.
 - **The Vaisheshika and Buddhist schools of the same period:** They replied that comparison is not a separate way of knowing. It is only seeing joined with reasoning. The schools argued about this for centuries.
 - **The physicist James Clerk Maxwell, in 1855:** He worked out the rules of electricity and magnetism by comparing them with flowing water. He warned that a comparison like this lends ideas. It does not prove that the two things are truly alike.
-### We use a model to explain what we see · *defined*
+### Explaining with a model · *defined*
+**In short:** A model lets you see how something happens.
+
 **Definition:** To explain with a model is to show, step by step on the model, how the real thing comes about.
 
-Why is it day in Kochi while it is night in Mexico? Words alone make this hard. A model makes it easy. Hold a ball in a dark room and shine a torch on it. Half the ball is lit and half is dark. Put a dot of pen on the ball for Kochi and turn the ball slowly. The dot goes into the light and then into the dark. Now you can say why day and night happen: the Earth turns, and each place is carried into the Sun's light and out again. The model did not prove this. It let you see how the explanation works.
+Now we put models to work. Their first job is to explain.
+
+Why is it day in Kochi while it is night in Mexico? Words alone make this hard. Try a model. Hold a ball in a dark room and shine a torch on it. Half the ball is lit and half is dark.
+
+Put a pen dot on the ball for Kochi and turn the ball slowly. The dot goes into the light and then into the dark.
+
+Now you can say why day and night happen: the Earth turns, and each place is carried into the Sun's light and out again. The model did not prove this. It let you see how the explanation works.
 - e.g. A sponge squeezed in a bowl of water explains how soil holds rain and lets it go.
 - e.g. Marbles packed in a box, then shaken, explain how the tiny particles of a solid differ from those of a liquid.
 - e.g. A doctor uses a model of the knee to explain to a patient what is torn.
-### A good model also predicts, and a prediction can show the model is wrong · *defined*
+### Predicting with a model · *defined*
+**In short:** A good model tells you what will happen. A wrong prediction means the model must change.
+
 **Definition:** A model predicts when it lets you say what will happen in a case you have not yet seen. If the prediction fails, the model must be changed.
 
-A model earns trust by telling you something before you look. Take the torch and ball again. Ask it a new question: at the very top of the ball, how long does a day last? Turn the ball. If the ball stands straight, the top is always at the edge of the light. If you tilt the ball, the top stays in the light for turn after turn. So the tilted model predicts that the far north has a season when the Sun does not set. That is true. In June the Sun stays up all night in the far north of Norway. When a model's prediction turns out false, scientists do not hide it. They mend the model or build a new one.
+The second job of a model is to predict. A model earns trust by telling you something before you look.
+
+Take the torch and ball again, and ask a new question: at the very top of the ball, how long does a day last? Turn the ball. If the ball stands straight, the top is always at the edge of the light. If you tilt the ball, the top stays in the light for turn after turn.
+
+So the tilted model predicts that the far north has a season when the Sun does not set. That is true. In June the Sun stays up all night in the far north of Norway.
+
+When a prediction turns out false, scientists do not hide it. They mend the model or build a new one.
 - e.g. A model of a paper bridge predicts where it will fold. Load it with coins and see.
 - e.g. A weather model predicts rain on Thursday. Thursday comes and tests the model.
 - e.g. In 1846 astronomers used Newton's model of gravity to predict where an unseen planet must be. They pointed a telescope there and found Neptune.
-### One thing can have many models, each good for one job · *defined*
+### Many models · *defined*
+**In short:** One thing can have many models. Pick the one that suits your question.
+
 **Definition:** Different models of the same thing keep different features. The best one depends on the question being asked.
 
-Think of a city's metro. One map shows the lines as straight coloured strokes with the stations evenly spaced. It is wrong about distances and bends. It is perfect for answering 'where do I change trains?' Another map shows the true path of the tracks under the streets. It is hard to read on a platform. It is what an engineer needs to dig a tunnel. Neither map is the real metro. Each is right for its job. In science too, one thing often has several models, and a scientist picks one the way you pick a tool.
+Since a model leaves things out, one thing can have several models.
+
+Think of a city's metro. One map shows the lines as straight coloured strokes with the stations evenly spaced. It is wrong about distances and bends. It is perfect for answering 'where do I change trains?'
+
+Another map shows the true path of the tracks under the streets. It is hard to read on a platform, but it is what an engineer needs to dig a tunnel.
+
+Neither map is the real metro. Each is right for its job. In science too, one thing often has several models, and a scientist picks one the way you pick a tool.
 - e.g. The metro map idea came from Harry Beck in London in 1933. His job was drawing electrical wiring plans, and he drew the railway the same way.
 - e.g. The Earth has a globe, a flat map, a model cut open to show its layers, and a computer model of its weather.
 - e.g. Light is modelled as straight rays to explain shadows and as waves to explain the colours on a soap bubble.
@@ -158,77 +274,135 @@ Think of a city's metro. One map shows the lines as straight coloured strokes wi
 - **Jain philosophers, in the teaching called anekantavada:** A real thing has countless sides, and any one statement about it is true only from one standpoint. So several different accounts can each be right in part.
 - **The Udana, a Buddhist text, section 6.4:** A king has men who were born blind each touch one part of an elephant. One says the elephant is like a pot, another like a plough, another like a pillar. They quarrel, because each takes a part for the whole.
 - **Physicists who look for one final theory, such as Steven Weinberg:** They hold that the many models are steps on the way. Underneath there should be one set of laws from which all the others follow.
-### Scale: when a model cannot be drawn to true size · *defined*
-**Definition:** A scale model keeps every size and distance in the same proportion to the real thing. Some real things are spread out so widely that a true scale model will not fit on a page.
+### Right answers, wrong model · *defined*
+**In short:** A model can predict well and still be wrong about how things are.
 
-Textbook diagrams of the solar system show the Sun and the planets in a neat row, close together. Let us make that model true to scale. Let the Sun be a ball 22 centimetres across, about the size of a football. Then the Earth is a mustard seed 2 millimetres across. The seed must sit about 24 metres from the ball, which is two bus lengths. Neptune is a peppercorn about 700 metres away. No page can hold that. So the diagram cheats on distance to keep everything in view. Honest diagrams say so, with the words 'not to scale'.
-- e.g. A diagram of an atom draws the centre large. Picture a grain of sand at the middle of a cricket ground. That is the centre of a light atom, and the whole atom reaches almost to the boundary rope.
-- e.g. A map of India in an atlas draws the Ganga as a line you can see. At true scale the river would be far thinner than a hair on that page.
-### A wrong model can still predict well: the Earth-centred sky · *defined*
 **Definition:** A model can give correct predictions and still be wrong about how the real thing is arranged.
 
-About 150 CE, in Egypt, Ptolemy built a model of the sky with the Earth standing still at the centre. The Sun, the Moon and the planets went round the Earth on circles carried by other circles. This model predicted where each planet would appear, well enough to be used for about 1,400 years. Yet the Earth is not at the centre. The model worked because circles on circles can copy almost any path. A model that gives the right answers has not yet shown that it is built the way the world is built.
+Predicting well sounds like proof. Here is a famous case where it was not.
+
+About 150 CE, in Egypt, Ptolemy built a model of the sky with the Earth standing still at the centre. The Sun, the Moon and the planets went round the Earth on circles carried by other circles.
+
+This model predicted where each planet would appear, well enough to be used for about 1,400 years. Yet the Earth is not at the centre. The model worked because circles on circles can copy almost any path.
+
+So a model that gives the right answers has not yet shown that it is built the way the world is built.
 - e.g. A timetable predicts when the bus comes. It tells you nothing true about how the engine works.
 - e.g. You can predict the Sun's place in the sky tomorrow perfectly well while believing that the Sun goes round the Earth.
 - **Aryabhata, in the Aryabhatiya, Gola section, verse 9, written in 499 CE:** He wrote that the stars only seem to move westward, because the Earth turns, as the bank seems to move backward to someone in a boat. Most astronomers of his time, in India and outside, did not accept this.
 - **Nilakantha Somayaji of Kerala, in the Tantrasangraha, written in 1500 CE:** He changed the model so that Mercury, Venus, Mars, Jupiter and Saturn go round the Sun, while the Sun goes round the Earth. It fitted the planets better than earlier models.
 - **Nicolaus Copernicus in Poland in 1543, and Johannes Kepler in 1609:** Copernicus put the Sun at the centre with the Earth as one of the planets. Kepler found that the paths are stretched circles called ellipses. That model predicted better still, and is the one used today.
-### Models change when new evidence arrives: the atom · *defined*
+### Changing models · *defined*
+**In short:** New evidence can force a change in a model, as it did for the atom.
+
 **Definition:** A scientific model is kept only while it fits the evidence. When a test goes against it, a better model replaces it.
 
-All things are made of tiny particles called atoms. Nobody could see one, so scientists made models. In 1803 John Dalton pictured an atom as a tiny solid ball. In 1904 J. J. Thomson, who had found still smaller particles inside the atom, pictured a soft ball with bits dotted through it. In 1909 Hans Geiger and Ernest Marsden fired fast particles at thin gold. A few bounced straight back, which a soft ball could never do. So in 1911 Ernest Rutherford drew a new model: a tiny hard centre with mostly empty space round it. The model has been changed twice more since. Each change came from a test the old model failed.
+Models are kept only while they pass tests. The atom shows this well.
+
+All things are made of tiny particles called atoms. Nobody could see one, so scientists made models. In 1803 John Dalton pictured an atom as a tiny solid ball. In 1904 J. J. Thomson, who had found still smaller particles inside the atom, pictured a soft ball with bits dotted through it.
+
+In 1909 Hans Geiger and Ernest Marsden fired fast particles at thin gold. A few bounced straight back, which a soft ball could never do. So in 1911 Ernest Rutherford drew a new model: a tiny hard centre with mostly empty space round it.
+
+The model has been changed twice more since. Each change came from a test the old model failed.
 - e.g. Your model of what is inside a wrapped present changes when you shake it and hear a rattle.
 - e.g. Doctors once pictured the stomach as too sour for anything to live there. In 1982 Barry Marshall and Robin Warren found bacteria living in the stomach, and the model had to change.
 - **Kanada, in the Vaisheshika Sutra, composed in India more than 2,000 years ago:** He reasoned that if you keep dividing a thing you must reach a smallest part that cannot be divided, which he called paramanu. He reached this by argument and not by experiment.
 - **Ernst Mach, a physicist in Vienna, until his death in 1916:** He held that atoms were only a handy model for doing sums, since nobody had seen one. He asked, 'Have you seen one?'
 - **Erwin Müller and his student Kanwar Bahadur, in the United States in 1955:** With a new kind of microscope they made the first pictures in which single atoms showed as separate dots. After that, few doubted that atoms are real things.
-### A diagram can be wrong and still be copied for years · *defined*
+### A wrong diagram · *defined*
+**In short:** A neat diagram can be wrong. Ask what evidence is behind it.
+
 **Definition:** A diagram looks certain because its lines are clean. It is only as true as the evidence behind it.
 
-Many school books once had a diagram of the tongue divided into zones. Sweet was at the tip, bitter at the back, and sour and salty at the sides. It is wrong. Every part of the tongue that has taste buds can sense every taste. The mistake began in 1901, when a German scientist, David Hänig, found only very small differences between parts of the tongue. In 1942 a book redrew those small differences as a map with firm borders. The neat map was copied from book to book. In 1974 Virginia Collings tested it again and showed that the differences are tiny. You can test it too. Put a few grains of sugar on the back of your tongue and see what you taste.
+Diagrams look certain because their lines are clean.
+
+Many school books once had a diagram of the tongue divided into zones. Sweet was at the tip, bitter at the back, and sour and salty at the sides. It is wrong. Every part of the tongue that has taste buds can sense every taste.
+
+The mistake began in 1901, when the German scientist David Hänig found only tiny differences between parts of the tongue. In 1942 a book redrew those small differences as a map with firm borders. The neat map was copied from book to book.
+
+In 1974 Virginia Collings tested it again and showed that the differences are tiny. You can test it too. Put a few grains of sugar on the back of your tongue and see what you taste.
 - e.g. A picture of an ape slowly straightening into a walking human suggests that living beings change in one straight line towards us. They do not. The family of living beings branches like a banyan.
 - e.g. Diagrams often draw blood in veins as blue. Blood is always red, darker or brighter.
-### Engineers test models before they build the real thing · *defined*
+### Test models · *defined*
+**In short:** Engineers try a small model first, so mistakes show up before the real build.
+
 **Definition:** A test model is a small, cheap copy of something that is tried out first, so that mistakes are found before the real thing is built.
 
-A real bridge, dam or rocket costs a great deal, and a mistake can kill. So engineers build a small model and test that. A model aeroplane is held in a tunnel while a fan blows air past, and instruments measure the push of the air. A model river, with real water and sand, shows where a flood would break the bank. Today many of these tests are first run as number models inside a computer. A physical model is then built to check the computer.
+Now we see models at work in building things.
+
+A real bridge, dam or rocket costs a great deal, and a mistake can kill. So engineers build a small model and test that.
+
+A model aeroplane is held in a tunnel while a fan blows air past, and instruments measure the push of the air. A model river, with real water and sand, shows where a flood would break the bank.
+
+Today many of these tests are first run as number models inside a computer. A physical model is then built to check the computer.
 - e.g. In 1901 Wilbur and Orville Wright built a wind tunnel from a wooden box and a fan. They tested some two hundred small wing shapes before building the aeroplane that flew in 1903.
 - e.g. The Central Water and Power Research Station in Pune, founded in 1916, builds models of rivers, dams and harbours that are as large as playgrounds.
 - e.g. Small models of India's rockets and aircraft are tested in wind tunnels in Bengaluru before the real ones are built.
 - e.g. A tailor cuts a paper pattern, a flat model of the blouse, before cutting the silk.
-### Other living beings use models too · *defined*
+### Animal models · *defined*
+**In short:** Other living beings carry simple models of the world too.
+
 **Definition:** Many animals pass on or carry a simplified version of the world, which is what a model is.
 
-A honeybee who finds flowers flies home and dances on the comb in the dark hive. She runs in a straight line, waggling her body, then circles back and repeats. The direction of her run, measured from straight up, shows the direction of the flowers measured from the Sun. The time she waggles shows how far to fly, roughly one second for each kilometre. Her sisters read the dance and fly to flowers they have never seen. The dance is a small moving diagram of a journey. It leaves out everything except direction and distance.
+People are not the only ones who use models.
+
+Picture a honeybee who has found flowers. She flies home and dances on the comb in the dark hive. She runs in a straight line, waggling her body, then circles back and repeats.
+
+The direction of her run, measured from straight up, shows the direction of the flowers measured from the Sun. The time she waggles shows how far to fly, roughly one second for each kilometre.
+
+Her sisters read the dance and fly to flowers they have never seen. The dance is a small moving diagram of a journey. It leaves out everything except direction and distance.
 - e.g. Karl von Frisch in Austria worked out the meaning of the dance in the 1940s and shared a Nobel Prize for it in 1973.
 - e.g. In 1948 Edward Tolman showed that rats who had explored a maze could take a new short cut when the usual path was blocked. He said they carry a map of the maze in their heads.
 - **Karl von Frisch and most bee scientists today:** The dance carries information that other bees use, and radar tracking of bees in 2005 confirmed that they fly where the dance points.
 - **Adrian Wenner, an American bee scientist, from the 1960s:** He argued for decades that bees find the flowers by smell alone and that the dance is not read. Later tests went against him, but his challenge forced better experiments.
 - **Scientists who study animal minds:** Bees think, remember and decide. Some scientists prefer to call the dance an automatic signal and avoid the word 'model'. What it is like for a bee to dance or to follow a dance is not known to anyone.
-### Is a good model true, or only useful? · *debated*
+### True or useful · *debated*
+**In short:** Scientists disagree on whether a good model is true or only useful.
+
 **Definition:** Scientists and philosophers disagree about whether a successful model describes the world as it really is or is only a tool that works.
 
-The atom model works. The Sun-centred model works. Does that mean the world really is the way these models say? Or only that the models are handy for getting right answers? This is one of the oldest arguments in science, and it is not settled. Remember Ptolemy, whose model worked for 1,400 years and was wrong. Remember also the atom, which began as a model and was later photographed. One model turned out to be a mere tool. The other turned out to be a real thing. Nobody has a sure way to tell in advance which kind a new model is.
+Models that predict well raise a big question.
+
+The atom model works. The Sun-centred model works. Does that mean the world really is the way these models say? Or only that the models are handy for getting right answers?
+
+This is one of the oldest arguments in science, and it is not settled. Remember Ptolemy, whose model worked for 1,400 years and was wrong. Remember also the atom, which began as a model and was later photographed.
+
+One model turned out to be a mere tool. The other turned out to be a real thing. Nobody has a sure way to tell in advance which kind a new model is.
 - e.g. A weather forecast of '70 per cent chance of rain' is useful. It makes no claim that the sky contains a 70.
 - e.g. A map is useful for finding the bus stand, and the bus stand is really there.
 - **Realists, such as the philosopher Hilary Putnam in 1975:** If our best models were not at least roughly true, their success in predicting new things would be a miracle. So good models describe what is really there.
 - **George Box, a statistician, in 1976:** He wrote that all models are wrong, and later added that some are useful. A model always leaves things out, so the right question is whether it helps.
 - **Alfred Korzybski, a Polish-American thinker, in 1931:** He put it in a phrase that is still quoted: a map is not the territory. The words and pictures we use for a thing are never the thing.
 - **Nagarjuna, a Buddhist philosopher of South India, about the 2nd century CE, in the Mulamadhyamakakarika, chapter 24:** He taught two levels of truth. Everyday truth, in words and ideas, is needed for living and for teaching. Final truth cannot be held in any idea. The first is the way to the second, and should not be mistaken for it.
-### The world you see may be a model that your body builds · *idea*
+### Seeing as a model · *idea*
+**In short:** Your brain may build a best guess of the world, and your eyes correct it.
+
 **Definition:** Many scientists think that seeing is not like a camera taking a picture. The brain builds a best guess about what is out there and checks the guess against signals from the eyes.
 
-Each of your eyes has a small spot at the back where the nerve leaves. That spot has no light sensors, so it sees nothing. Yet you never notice a hole in the world. Why not? The usual explanation is that the brain fills the gap with a guess made from what lies around it. If that is right, part of what you see at this moment is not coming in through the eye. It is being supplied. Some scientists go further. They say all seeing works like this: the brain keeps a running model of the world and uses the eyes to correct it. Others disagree. What seeing finally is, and why there is any inner experience at all, science cannot yet say.
+Last, turn the idea of a model on your own seeing.
+
+Each of your eyes has a small spot at the back where the nerve leaves. That spot has no light sensors, so it sees nothing. Yet you never notice a hole in the world. Why not?
+
+The usual explanation is that the brain fills the gap with a guess made from what lies around it. If that is right, part of what you see at this moment is not coming in through the eye. It is being supplied.
+
+Some scientists go further. They say all seeing works like this: the brain keeps a running model of the world and uses the eyes to correct it. Others disagree. What seeing finally is, and why there is any inner experience at all, science cannot yet say.
 - e.g. The blind spot was found by Edme Mariotte in France in 1660. You can find your own with a dot and a cross drawn 10 centimetres apart on paper, as in the blind-spot test.
 - e.g. In dim light a coil of rope can look like a snake. When the light comes on, the rope is only a rope. The rope did not change. What changed was how much your brain had to guess.
 - e.g. A bee sees ultraviolet patterns on a flower that you cannot see. Her world and yours are built from different signals.
 - **Hermann von Helmholtz in 1867, and the brain scientist Anil Seth today:** Seeing is a kind of guessing that we are not aware of doing. The brain predicts what is there and the senses correct the prediction.
 - **James Gibson, an American scientist of seeing, in 1979:** He argued that there is no inner model. The light reaching a moving animal already holds all the information she needs. She picks it up directly.
 - **Gaudapada, in the Mandukya Karika, chapter 2, verses 17 and 18, about the 7th century CE:** He writes that a rope, not seen clearly in the dark, is imagined to be a snake. When the rope is known, the snake is gone. He uses this to say that we lay our own ideas over what is really there.
-### Three questions to ask of any model · *defined*
+### Three questions · *defined*
+**In short:** Ask of any model: what does it show, what does it leave out, and where does it break?
+
 **Definition:** To judge a model, ask what it shows, what it leaves out, and where it stops being like the real thing.
 
-You now have a way to read any model, diagram, map or comparison. First: what does this model show clearly? Second: what has it left out, and does that matter for my question? Third: where does it break, which means where would it give me a wrong answer? Try it on a globe. It shows the shapes and places of the lands. It leaves out height, weather and life. It breaks if you use it to guess how rough the Earth feels, because the globe is smooth and the Himalayas are not. A person who asks these three questions is hard to fool with a neat diagram.
+Now we can pull the whole lesson together. You have a way to read any model, diagram, map or comparison.
+
+Ask three things. First: what does this model show clearly? Second: what has it left out, and does that matter for my question? Third: where does it break, which means where would it give me a wrong answer?
+
+Try it on a globe. It shows the shapes and places of the lands. It leaves out height, weather and life. It breaks if you use it to guess how rough the Earth feels, because the globe is smooth and the Himalayas are not.
+
+A person who asks these three questions is hard to fool with a neat diagram.
 - e.g. A food pyramid on a packet shows which foods to eat more of. It leaves out how much food your own body needs, which depends on your age and your work.
 - e.g. A toy stethoscope shows the shape of a doctor's tool. It breaks if you try to hear a heartbeat with it.
 - e.g. A diagram of the water cycle shows one drop going round one loop. It leaves out that a drop may wait in the deep sea for hundreds of years.

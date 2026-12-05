@@ -23,10 +23,11 @@
  ],
  "explanations": [
   {
-   "concept": "A question you can test names two things: what you will change and what you will measure",
+   "term": "A testable question",
+   "concept": "A good question names what you change and what you measure.",
    "status": "defined",
    "definition": "A testable question names one thing the tester changes and one thing the tester measures.",
-   "description": "'Which paper is best?' cannot be tested as it stands. Best at what? Change the question to 'Which paper lets water climb highest in 10 minutes?' Now it names the thing you change, which is the kind of paper. It also names the thing you measure, which is the height of the wet part in centimetres. Anyone who reads this question knows what to do and what to look at. Before any investigation, write the question in this shape: 'How does changing this affect that?'",
+   "description": "Every investigation starts with a question. A good one can be tested.\n\nTake 'Which paper is best?' Best at what? You cannot test it as it stands.\n\nChange it to 'Which paper lets water climb highest in 10 minutes?' Now the question names the thing you change, which is the kind of paper. It also names the thing you measure, which is the height of the wet part in centimetres.\n\nAnyone who reads this question knows what to do and what to look at. So before any investigation, write the question in this shape: 'How does changing this affect that?'",
    "examples": [
     "Vague: 'Is a long pendulum different?' Testable: 'How does the length of the thread change the time for 10 swings?'",
     "Vague: 'Do seeds like salt?' Testable: 'How does the amount of salt in the water change how many of 10 moong seeds sprout in 5 days?'",
@@ -38,10 +39,11 @@
    "context": "This card shows how to turn a loose question into one a test can answer."
   },
   {
-   "concept": "Every test has three kinds of variable: the one you change, the one you measure and the ones you keep the same",
+   "term": "Three kinds of variable",
+   "concept": "Change one thing, measure one thing, and keep the rest the same.",
    "status": "defined",
    "definition": "A variable is anything in a test that could be different from one try to the next. The independent variable is the one the tester changes. The dependent variable is the one the tester measures. Control variables are the ones kept the same.",
-   "description": "In earlier lessons you changed one thing and kept the rest the same. Scientists have names for these things. Anything that could differ between two tries is called a variable. The independent variable is the one you change on purpose. The dependent variable is the one you measure, because its value depends on what you changed. The control variables are everything you keep the same. In the climbing water test, the time is the independent variable. The height of the wet part is the dependent variable. The kind of paper, the width of the strip and the depth of the dip are control variables. A plan lists all three kinds by name.",
+   "description": "Our question has a thing to change and a thing to measure. In earlier lessons you also kept the rest the same. Scientists have a name for each of these.\n\nPicture two tries of the same test. Anything that could differ between them is called a variable.\n\nYou change the independent variable on purpose. You measure the dependent variable, because its value depends on what you changed. Everything you keep the same is a control variable.\n\nIn the climbing water test, the time is the independent variable. The height of the wet part is the dependent variable. The kind of paper, the width of the strip and the depth of the dip are control variables. A plan lists all three kinds by name.",
    "examples": [
     "Bounce test. Change: the drop height. Measure: the bounce height. Keep the same: the ball, the floor, the way you let go.",
     "Sprouting test. Change: the amount of salt. Measure: how many seeds sprout. Keep the same: the kind of seed, the amount of water, the place, the number of days.",
@@ -53,10 +55,11 @@
    "context": "This card gives the names scientists use for the three kinds of things in a test."
   },
   {
-   "concept": "Write the plan and the prediction before the test, so that you cannot fool yourself afterwards",
+   "term": "Plan and prediction",
+   "concept": "Write your plan and your guess, with a reason, before you test.",
    "status": "defined",
    "definition": "A plan is a written list of the question, the variables, the steps, the equipment and the prediction, made before any measurement is taken.",
-   "description": "After a test, it is easy to say 'I knew that would happen.' It is also easy to change the question a little. Then the result seems to fit. A plan written first stops both. The plan holds the question, the three kinds of variable, the steps in order, the things you need and your prediction with its reason. A prediction with a reason is worth more than a bare guess. 'The water will slow down, because higher water has more weight to lift' can be checked and argued with. If the result does not match, you have learnt that your reason was wrong, which is useful.",
+   "description": "Now we know the variables, we can plan the test. Plan it before you start, not after.\n\nAfter a test, it is easy to say 'I knew that would happen.' It is also easy to change the question a little. Then the result seems to fit. A plan written first stops both.\n\nWrite down the question, the three kinds of variable, the steps in order, the things you need and your prediction with its reason. A prediction is your guess made before the test.\n\nA prediction with a reason is worth more than a bare guess. 'The water will slow down, because higher water has more weight to lift' can be checked and argued with. If the result does not match, you have learnt that your reason was wrong, which is useful.",
    "examples": [
     "A plan in six lines: my question, I will change, I will measure, I will keep the same, my steps, my prediction and why.",
     "Maya predicts that tissue will beat newspaper. Newspaper wins. Her written prediction shows she was surprised, and a surprise is where new ideas start."
@@ -75,10 +78,11 @@
    "context": "This card explains why the plan and the prediction are written down before the first measurement."
   },
   {
-   "concept": "Choose at least five values, spread wide, or the pattern stays hidden",
+   "term": "Range and values",
+   "concept": "Use at least five values, spread from small to large.",
    "status": "defined",
    "definition": "The range is the spread from the smallest to the largest value of the variable you change. The interval is the gap between one value and the next.",
-   "description": "Suppose you measure the wet height only at 1 minute and at 10 minutes. You get two numbers. Two points can always be joined by a straight line, so you cannot tell if the water climbed steadily or slowed down. Measure at 1, 2, 4, 6, 8 and 10 minutes, and the shape appears. So a plan says which values you will use. Choose at least five. Spread them from small to large, which is the range. Put more values where you expect the change to be quick. Too narrow a range can hide the pattern as well. Water measured only between 8 and 10 minutes looks as if it hardly climbs.",
+   "description": "A plan also says which values you will test. Here is why that matters.\n\nSuppose you measure the wet height only at 1 minute and at 10 minutes. You get two numbers. Two points can always be joined by a straight line, so you cannot tell if the water climbed steadily or slowed down.\n\nMeasure at 1, 2, 4, 6, 8 and 10 minutes, and the shape appears. From the smallest value to the largest is the range. The gaps between one value and the next are the intervals.\n\nSo choose at least five values, spread wide. Put more values where you expect the change to be quick. Too narrow a range can hide the pattern as well. Water measured only between 8 and 10 minutes looks as if it hardly climbs.",
    "examples": [
     "Bounce test: drop from 20, 40, 60, 80 and 100 centimetres, not from 50 and 55 only.",
     "Salt and seeds: try 0, 1, 2, 3 and 4 pinches of salt in the same amount of water. Including zero shows what happens with no salt at all.",
@@ -90,10 +94,11 @@
    "context": "This card shows why a plan chooses several values across a wide range before the test begins."
   },
   {
-   "concept": "Draw the table before the test: a column for each variable, units in the headings, and room for repeats",
+   "term": "Results table",
+   "concept": "Draw your table first, with units in the headings and room for repeats.",
    "status": "defined",
    "definition": "A results table is a grid of rows and columns that holds each measurement beside the value that produced it.",
-   "description": "A table is a plan for your numbers. Draw the table before you start, and you will not forget a measurement while your hands are wet. The first column holds the variable you change, with its values already written in, from smallest to largest. The next columns hold what you measure. Write the unit once, in the heading, like this: 'Height of wet part (cm)'. Then the boxes hold numbers only. If you repeat the test three times, give each try its own column, and add a last column for the average. Leave one wide column at the end called 'What else I noticed'. Odd things belong there, written at the moment you see them.",
+   "description": "Now we know what to measure and when, we need a place for the numbers. That place is a table.\n\nDraw it before you start, and you will not forget a measurement while your hands are wet.\n\nThe first column holds the variable you change, with its values already written in, from smallest to largest. The next columns hold what you measure. Write the unit once, in the heading, like this: 'Height of wet part (cm)'. Then the boxes hold numbers only.\n\nIf you repeat the test three times, give each try its own column. Add a last number column for the average, which is the total of the tries divided by how many there are. Then leave one wide column called 'What else I noticed'. Odd things belong there, written at the moment you see them.",
    "examples": [
     "Headings for the climbing water test: Time (minutes), Strip 1 (cm), Strip 2 (cm), Strip 3 (cm), Average (cm), What else I noticed.",
     "A reading you doubt still goes in the table. Put a small star beside the number and say why in the last column.",
@@ -105,10 +110,11 @@
    "context": "This card shows how to build a results table before any measurement is taken."
   },
   {
-   "concept": "A labelled diagram records what a table cannot: how the test was set up",
+   "term": "Labelled diagram",
+   "concept": "A diagram shows how the test was set up, which a table cannot.",
    "status": "defined",
    "definition": "A scientific diagram is a simple line drawing of the equipment or the thing observed, with straight label lines and measurements written on it.",
-   "description": "Your table says the water reached 6 centimetres. It does not say how wide the strip was, how deep the strip was dipped or where the ruler stood. A diagram holds all of that in one look. Draw the set-up from the side with plain lines. Label each part with a straight line and a word. Write the sizes on the drawing: 'strip 2 cm wide', 'water 1 cm deep'. Some enquiries need a drawing as the result itself. A table suits numbers. A diagram suits shapes, positions and changes, such as how a sprout looks each day. Choose the record that suits what you are finding out.",
+   "description": "A table holds numbers. Some things need a different kind of record.\n\nYour table says the water reached 6 centimetres. It does not say how wide the strip was, how deep it was dipped or where the ruler stood. A diagram holds all of that in one look.\n\nDraw the set-up from the side with plain lines. Label each part with a straight line and a word. Write the sizes on the drawing: 'strip 2 cm wide', 'water 1 cm deep'.\n\nSome enquiries need a drawing as the result itself. A table suits numbers. A diagram suits shapes, positions and changes, such as how a sprout looks each day. Choose the record that suits what you are finding out.",
    "examples": [
     "Sprouting seeds: a small drawing each day shows the root coming first and the leaves later. A number alone cannot show that.",
     "A map of your room with a cross where each paper helicopter landed records a pattern that a list of distances would miss.",
@@ -128,10 +134,11 @@
    "context": "This card explains when a labelled drawing is the right record, alongside or in place of a table."
   },
   {
-   "concept": "A bar chart compares separate groups",
+   "term": "Bar chart",
+   "concept": "Use a bar chart to compare separate groups.",
    "status": "defined",
    "definition": "A bar chart shows one bar for each group. The height of the bar is the measurement for that group.",
-   "description": "Suppose you test three papers: newspaper, notebook paper and brown packing paper. These are separate kinds. There is nothing halfway between newspaper and notebook paper. For separate groups like these, draw a bar chart. Write the groups along the bottom line. Mark the measurement up the side line, starting at zero, in equal steps. Draw one bar for each group, all the same width, with gaps between them. The eye compares the heights at once. Give the chart a title and label both lines, with the unit. A bar chart suits kinds of things: kinds of paper, kinds of seed, days of the week.",
+   "description": "Now we turn the results into a picture. Which picture depends on what you changed.\n\nSuppose you test three papers: newspaper, notebook paper and brown packing paper. These are separate kinds. There is nothing halfway between newspaper and notebook paper. For separate groups like these, draw a bar chart.\n\nWrite the groups along the bottom line. Mark the measurement up the side line, starting at zero, in equal steps. Draw one bar for each group, all the same width, with gaps between them. The eye compares the heights at once.\n\nGive the chart a title and label both lines, with the unit. A bar chart suits kinds of things: kinds of paper, kinds of seed, days of the week.",
    "examples": [
     "Example numbers, made up and not measured: newspaper 6.0 cm, brown paper 4.5 cm, notebook paper 0.5 cm after 10 minutes. Three bars show the order in one glance. Your own papers may come in a different order.",
     "The bars could stand in any order, because the groups have no natural order. Many people sort them from tallest to shortest.",
@@ -143,10 +150,11 @@
    "context": "This card shows which results suit a bar chart, and how to draw one."
   },
   {
-   "concept": "A line graph shows how one measured number changes as another measured number changes",
+   "term": "Line graph",
+   "concept": "Use a line graph when what you change is a number on a scale.",
    "status": "defined",
    "definition": "A line graph has a number scale on both lines. Each result is a point, and the points are joined to show the change between them.",
-   "description": "Time is different from kinds of paper. Between 2 minutes and 4 minutes there is 3 minutes, and the water was somewhere then too. When the thing you change is a number on a scale, draw a line graph. Put what you change along the bottom line. Put what you measure up the side line. Both lines need equal steps. Six minutes must sit three times as far along as two minutes. Mark each result with a small cross. Then join the crosses. The joining line makes a claim: the in-between values lie along here. You make that claim only when in-between values exist.",
+   "description": "A bar chart suits kinds of things. Some tests change something else.\n\nTime is different from kinds of paper. Between 2 minutes and 4 minutes there is 3 minutes, and the water was somewhere then too. When the thing you change is a number on a scale, draw a line graph.\n\nPut what you change along the bottom line. Put what you measure up the side line. Both lines need equal steps. Six minutes must sit three times as far along as two minutes.\n\nMark each result with a small cross. Then join the crosses. The joining line makes a claim: the in-between values lie along here. You make that claim only when in-between values exist.",
    "examples": [
     "Climbing water: put time along the bottom, from 0 to 10 minutes. Put height up the side, from 0 to 7 centimetres. Mark six crosses and join them. The line usually rises fast and then bends flatter.",
     "Never join the tops of the bars for newspaper, brown paper and notebook paper. No paper lies halfway between two of them, so a line there would claim something false.",
@@ -166,10 +174,11 @@
    "context": "This card shows which results suit a line graph, and what the joining line claims."
   },
   {
-   "concept": "A dot plot shows every single measurement, so the spread stays visible",
+   "term": "Dot plot",
+   "concept": "A dot plot shows every measurement, so you can see how they spread.",
    "status": "defined",
    "definition": "A dot plot is a number line with one dot placed above it for every measurement.",
-   "description": "An average squeezes many measurements into one number. Sometimes you need to see them all. Cut eight strips of the same newspaper and test each for 10 minutes. Draw a number line from 5 to 7 centimetres. Put one dot above the line for each strip, at its height. Dots with the same value stack up. Now you see where most results sit, how far they spread and if one stands far from the rest. A dot plot suits repeated measurements of one thing. Two dot plots, one above the other on the same number line, compare two groups honestly, because they show the overlap too.",
+   "description": "A line graph or a table of averages squeezes many measurements into one number. Sometimes you need to see them all.\n\nCut eight strips of the same newspaper and test each for 10 minutes. Draw a number line from 5 to 7 centimetres. Put one dot above the line for each strip, at its height. Dots with the same value stack up.\n\nNow you see where most results sit, how far they spread and if one stands far from the rest. A dot plot suits repeated measurements of one thing.\n\nTwo dot plots, one above the other on the same number line, compare two groups honestly, because they show the overlap too.",
    "examples": [
     "Eight strips: 5.8, 6.0, 6.0, 6.1, 5.9, 6.0, 6.2, 5.1. Seven dots crowd near 6. One sits alone at 5.1 and asks to be looked into.",
     "Two papers may have averages of 6.0 and 5.6. If their dots overlap a lot, the difference may be only chance.",
@@ -181,25 +190,40 @@
    "context": "This card shows a graph that keeps every measurement in view."
   },
   {
-   "concept": "Reading a graph: say the pattern, read between the points, and be careful beyond the last point",
+   "term": "Reading a graph",
+   "concept": "Say in one sentence what the graph shows. Then read between the points.",
    "status": "defined",
-   "definition": "To interpret a graph is to say in words what pattern it shows. Reading a value between two measured points is called interpolating. Reading beyond the last measured point is called extrapolating.",
-   "description": "A graph is finished only when someone has said what it shows. Start with the pattern in one sentence. 'As time goes on, the height rises, quickly at first and then more slowly.' Where the line is steep, the change is fast. Where the line is nearly flat, the change has almost stopped. You can read a value you never measured. At 5 minutes the line passes about 4.6 centimetres. That is safe, because measured points stand on both sides. Now follow the line out to 30 minutes. Will the water reach 8 centimetres, or stop at 6.5? Nothing on the graph can tell you. Beyond the last point you are guessing, and only a new measurement can check the guess.",
+   "definition": "To interpret a graph is to say in words what pattern it shows. Reading a value between two measured points is called interpolating.",
+   "description": "A graph is finished only when someone has said what it shows. Let us learn to read one.\n\nStart with the pattern in one sentence. 'As time goes on, the height rises, quickly at first and then more slowly.' Where the line is steep, the change is fast. Where the line is nearly flat, the change has almost stopped.\n\nYou can also read a value you never measured. At 5 minutes the line passes about 4.6 centimetres. That is safe, because measured points stand on both sides of it.",
    "examples": [
-    "From the bounce graph: a drop of 50 centimetres would bounce to about 30, read between the points for 40 and 60.",
+    "From the bounce graph: a drop of 50 centimetres would bounce to about 30, read between the points for 40 and 60."
+   ],
+   "perspectives": [],
+   "one_view": "The difference in safety between reading inside and outside the measured range is agreed by everyone who works with graphs.",
+   "art": "The climbing water curve with a dotted line dropped from the curve at 5 minutes to the scale, and beyond 10 minutes two faint dotted paths, one rising and one flat, with a question mark.",
+   "context": "This card shows how to say what a graph shows and read values between the points."
+  },
+  {
+   "term": "Beyond the last point",
+   "concept": "Do not trust a line beyond your last measurement.",
+   "status": "defined",
+   "definition": "Reading beyond the last measured point is called extrapolating.",
+   "description": "A graph ends where your measuring ended. What happens after that?\n\nFollow the line out to 30 minutes. Will the water reach 8 centimetres, or stop at 6.5? Nothing on the graph can tell you.\n\nBeyond the last point you are guessing, and only a new measurement can check the guess. So read a graph freely between its points, and be careful past the end.",
+   "examples": [
     "Stretching the same bounce line to a drop of 10 metres would predict a 6 metre bounce. Real balls do not do that, because the air slows a fast ball more.",
     "With the example numbers above, a straight line through the first three points would predict more than 8 centimetres at 10 minutes. The example value at 10 minutes is 6."
    ],
    "perspectives": [],
    "one_view": "The difference in safety between reading inside and outside the measured range is agreed by everyone who works with graphs.",
    "art": "The climbing water curve with a dotted line dropped from the curve at 5 minutes to the scale, and beyond 10 minutes two faint dotted paths, one rising and one flat, with a question mark.",
-   "context": "This card teaches how to put a graph's pattern into words and how far its line can be trusted."
+   "context": "This card warns that a line beyond the last measured point is only a guess."
   },
   {
-   "concept": "A graph can mislead: check the scale before you believe the picture",
+   "term": "Misleading scales",
+   "concept": "Look at the scale before you believe a graph.",
    "status": "defined",
    "definition": "The scale of a graph is the set of equally spaced numbers along each line. The picture a graph gives depends on the scale chosen.",
-   "description": "Two bars show 50 and 52. On a scale from 0 to 60, the bars look almost equal, which is honest. Start the scale at 49 instead, and the second bar stands three times as tall as the first. The numbers are the same. Only the picture has changed. So before you read any bar chart, look at where the scale starts. Check also that the steps are equal. A scale that goes 0, 10, 20, 50, 100 in equal spaces bends every line drawn on it. When you draw your own bar chart, start at zero. On a line graph you may start higher, but mark the break and say so.",
+   "description": "A graph can be drawn without any false number and still mislead. So we check it.\n\nTwo bars show 50 and 52. On a scale from 0 to 60, the bars look almost equal, which is honest. Start the scale at 49 instead, and the second bar stands three times as tall as the first. The numbers are the same. Only the picture has changed.\n\nSo before you read any bar chart, look at where the scale starts. Check also that the steps are equal. A scale that goes 0, 10, 20, 50, 100 in equal spaces bends every line drawn on it.\n\nWhen you draw your own bar chart, start at zero. On a line graph you may start higher, but mark the break and say so.",
    "examples": [
     "An advertisement shows one toothpaste bar towering over another. The side scale runs from 90 to 94.",
     "A cricket run-rate graph looks dramatic or dull depending on how tall the picture is drawn.",
@@ -219,10 +243,11 @@
    "context": "This card shows how the choice of scale changes what a graph seems to say."
   },
   {
-   "concept": "An odd result is kept, starred and looked into, never rubbed out",
+   "term": "Odd results",
+   "concept": "Keep an odd result, mark it with a star and find out why.",
    "status": "defined",
    "definition": "An anomalous result, also called an outlier, is a measurement that lies far from the others taken in the same way.",
-   "description": "One strip reached 5.1 centimetres when seven others reached about 6. This odd one is called an anomalous result. It is tempting to rub that number out. Do not. First look for a cause. Was that strip cut thinner? Did the strip touch the side of the tumbler? If you find a mistake, write the cause beside the number and repeat that try. Then you may leave the number out of the average, and say that you did. If you find no cause, the number stays in. Sometimes the odd result is the most important one on the page, because the world was doing something you did not expect.",
+   "description": "Now suppose one result does not fit the rest.\n\nOne strip reached 5.1 centimetres when seven others reached about 6. This odd one is called an anomalous result. It is tempting to rub that number out. Do not.\n\nFirst look for a cause. Was that strip cut thinner? Did the strip touch the side of the tumbler? If you find a mistake, write the cause beside the number and repeat that try. Then you may leave the number out of the average, and say that you did.\n\nIf you find no cause, the number stays in. Sometimes the odd result is the most important one on the page, because the world was doing something you did not expect.",
    "examples": [
     "A star in the table and a note, 'strip touched the glass', is honest. A missing number is not.",
     "Five bounce heights of 31, 30, 32, 12 and 31 centimetres: the 12 came from a ball that hit a chappal. The note says so, and the try is repeated.",
@@ -242,10 +267,11 @@
    "context": "This card says what to do with a measurement that does not fit the others."
   },
   {
-   "concept": "Spotting an unfair test: four questions to ask of any investigation",
+   "term": "Spotting an unfair test",
+   "concept": "Ask four questions to spot an unfair test.",
    "status": "defined",
    "definition": "A test is unfair when something other than the chosen variable could have caused the difference in the results.",
-   "description": "Read this test. Neha wants to know if tissue soaks up water faster than newspaper. She dips a wide strip of tissue in warm water for 5 minutes. She dips a thin strip of newspaper in cold water for 2 minutes. Tissue wins. Was the test fair? Ask four questions. One: did more than one thing change? Here the paper, the width, the water and the time all changed. Two: was every measurement taken in the same way? Three: was each try repeated, or could one result be a fluke? Four: who chose which thing went where, and did they hope for one answer? Any 'yes, that went wrong' is a place where the test was unfair.",
+   "description": "We can now plan, record and draw a test. Next we learn to judge one.\n\nRead this. Neha wants to know if tissue soaks up water faster than newspaper. She dips a wide strip of tissue in warm water for 5 minutes. She dips a thin strip of newspaper in cold water for 2 minutes. Tissue wins. Was the test fair?\n\nAsk four questions.\n\nOne: did more than one thing change? Here the paper, the width, the water and the time all changed. Two: was every measurement taken in the same way? Three: was each try repeated, or could one result be a fluke? Four: who chose which thing went where, and did they hope for one answer?\n\nAny 'yes, that went wrong' is a place where the test was unfair.",
    "examples": [
     "Two plants: one by the window gets a full tumbler of water, one in the corner gets half. The window plant grows taller. Light and water both changed, so the test cannot say which one helped.",
     "'This oil makes hair grow. My cousin used it and her hair grew.' Hair grows anyway. There is no second person who did not use the oil.",
@@ -257,10 +283,11 @@
    "context": "This card gives a short list of questions that find the unfair part of a test."
   },
   {
-   "concept": "Some differences are hidden, so let a coin decide what goes where",
+   "term": "Chance and hidden differences",
+   "concept": "Let a coin decide, so hidden differences are shared out evenly.",
    "status": "defined",
    "definition": "To randomise is to let chance decide which sample gets which treatment, or which order the tries are done in. A coin toss or a draw of chits is chance at work.",
-   "description": "You can keep the same only the things you have thought of. Paper has a hidden direction, because the paper machine lays most fibres one way. Strips cut along a newspaper page and strips cut across the page may soak differently. A tumbler near a sunny window may be a little hotter than one in the shade. You cannot list every hidden difference. So scientists use a trick. They let chance decide. Toss a coin for each strip to choose which tumbler it goes in. Draw chits to choose the order of your tries. A coin has no favourites. Over many tosses, the hidden differences get shared out among all the groups, and none of them gets all the luck.",
+   "description": "The four questions point to two hard problems. The first is the differences you cannot see.\n\nYou can keep the same only the things you have thought of. Paper has a hidden direction, because the paper machine lays most fibres one way. Strips cut along a newspaper page and strips cut across it may soak differently. A tumbler near a sunny window may be a little hotter than one in the shade.\n\nYou cannot list every hidden difference. So scientists let chance decide. Toss a coin for each strip to choose which tumbler it goes in. Draw chits to choose the order of your tries.\n\nA coin has no favourites. Over many tosses, the hidden differences get shared out among all the groups, and none of them gets all the luck.",
    "examples": [
     "Always testing newspaper first and tissue last is risky. By the last try, the water level has dropped and your hands are tired. Draw chits for the order.",
     "Ten pots on a balcony: the ones near the wall get less wind. Tossing a coin for each pot spreads the two kinds of seed across windy and sheltered spots.",
@@ -284,10 +311,11 @@
    "context": "This card explains how chance protects a test from differences nobody thought of."
   },
   {
-   "concept": "Living beings differ from one another, so test many: why we sow ten seeds and not one",
+   "term": "Many seeds, not one",
+   "concept": "Test many seeds, because each living being is different.",
    "status": "defined",
    "definition": "A sample is the group of individuals actually tested. A larger sample gives a result that depends less on the luck of one individual.",
-   "description": "Two strips of the same newspaper are nearly alike. Two seeds from the same packet are not. Each seed is a living being with their own store of food and their own state of health. Sow one moong seed and one mustard seed, and if the moong fails you have learnt almost nothing. That seed may have been old. So sow ten of each crop, in beds or pots of the same soil. Give them the same water. Count how many have sprouted on day 3, day 5 and day 7. Ten makes the sum easy: 8 of 10 is 80 percent. Then think about causes. If few came up, was the soil too wet or too hard? Was the weather cold? Were the seeds old, sown too deep, or carried off by ants?",
+   "description": "Living things hide the most differences.\n\nTwo strips of the same newspaper are nearly alike. Two seeds from the same packet are not. Each seed is a living being with their own store of food and their own state of health.\n\nSow one moong seed and one mustard seed. If the moong fails, you have learnt almost nothing, because that seed may have been old. So sow ten of each crop, in beds or pots of the same soil, with the same water. Count how many have sprouted on day 3, day 5 and day 7. Ten makes the sum easy: 8 of 10 is 80 percent.\n\nThen think about causes. If few came up, was the soil too wet or too hard? Was the weather cold? Were the seeds old, sown too deep, or carried off by ants?",
    "examples": [
     "One family's count on day 7: moong 9 of 10, methi 8 of 10, mustard 4 of 10. Before blaming the mustard, they checked. The mustard seeds were from an old packet.",
     "The same three crops sown in December in Shimla and in Chennai will give different counts, because cold slows sprouting. Write the weather beside the table.",
@@ -307,10 +335,11 @@
    "context": "This card explains why tests on living beings use many individuals, using a seed bed of ten seeds per crop."
   },
   {
-   "concept": "Outdoors nobody can hold the weather still, so compare side by side and write the weather down",
+   "term": "Field trials",
+   "concept": "Outdoors, test side by side and write the weather down.",
    "status": "defined",
    "definition": "A field trial is a test done outdoors in real conditions, where some variables cannot be controlled and are recorded instead.",
-   "description": "On a table you can control the water, the time and the strip. In a seed bed you cannot control the rain, the heat or the hours of sun. So field testers do two things. They grow the things they are comparing side by side, at the same time. Both then get the same weather, whatever the weather is. And they record what they could not control: rain each day, hot days, cloudy days, visits from birds. Later, the record helps to explain the result. A crop that did poorly in a dry year may do well in a wet one. So one season's result is true for that soil and that weather. Testers repeat a trial in other years and other places before they say more.",
+   "description": "Seed beds bring up another problem: the weather.\n\nOn a table you can control the water, the time and the strip. In a seed bed you cannot control the rain, the heat or the hours of sun. So field testers do two things.\n\nFirst, they grow the things they are comparing side by side, at the same time. Both then get the same weather, whatever it is. Second, they record what they could not control: rain each day, hot days, cloudy days, visits from birds. Later, the record helps to explain the result.\n\nA crop that did poorly in a dry year may do well in a wet one. So one season's result is true for that soil and that weather. Testers repeat a trial in other years and other places before they say more.",
    "examples": [
     "A balcony trial of two kinds of methi. Both trays sit together and are sown on the same day. A column in the table says 'rain today, yes or no'.",
     "A crop variety is tried in many places before farmers are advised to grow it, because soil and rain differ from district to district.",
@@ -330,10 +359,11 @@
    "context": "This card explains how to test fairly when the weather cannot be controlled."
   },
   {
-   "concept": "The tester's hopes can change the result, so test without knowing which is which",
+   "term": "Blind tests",
+   "concept": "Hide which is which until you have measured everything.",
    "status": "defined",
    "definition": "A blind test is one in which the person measuring does not know which sample is which until all the measurements are written down.",
-   "description": "The wet edge on a paper strip is a little fuzzy. Is it at 5.8 or 6.0 centimetres? If you hope newspaper wins, your eye may choose 6.0 for newspaper and 5.8 for the other paper. You would not be cheating. You would not even notice. This happens to trained scientists too. The cure is to hide the labels. Ask someone to mark the strips A, B and C and keep the key. Measure all of them. Only then learn which was which. This is called a blind test. Where the measured person's hopes matter too, as in tasting or in testing a medicine, neither the person nor the measurer knows. That is a double-blind test.",
+   "description": "The second hard problem is the tester's own hopes.\n\nThe wet edge on a paper strip is a little fuzzy. Is it at 5.8 or 6.0 centimetres? If you hope newspaper wins, your eye may choose 6.0 for newspaper and 5.8 for the other paper. You would not be cheating. You would not even notice. This happens to trained scientists too.\n\nThe cure is to hide the labels. Ask someone to mark the strips A, B and C and keep the key. Measure all of them. Only then learn which was which. This is called a blind test.\n\nWhere the measured person's hopes matter too, as in tasting or in testing a medicine, neither the person nor the measurer knows. That is a double-blind test.",
    "examples": [
     "Tasting test: someone pours two brands of buttermilk into plain tumblers marked 1 and 2. The taster scores them before seeing the packets.",
     "In about 1904 in Berlin, a horse named Hans seemed to answer sums by tapping his hoof. In 1907 the psychologist Oskar Pfungst showed that Hans was right only when the questioner knew the answer. Hans was reading tiny movements of the person's face and body, which the person did not know they made.",
@@ -353,10 +383,11 @@
    "context": "This card shows how a tester's hopes creep into measurements, and how hiding the labels stops them."
   },
   {
-   "concept": "Improving an investigation: name the weak point, say the change, and explain how the change helps",
+   "term": "Improving a test",
+   "concept": "Name the weak point, say the change, and say how it helps.",
    "status": "defined",
    "definition": "To evaluate an investigation is to judge how far its results can be trusted and to say what would make them more trustworthy.",
-   "description": "'I would do it more carefully' improves nothing, because nobody can act on those words. A useful improvement has three parts. Name the weak point. Say the change. Explain how the change helps. Here is one. 'The wet edge was fuzzy, so my heights could be wrong by 2 millimetres. Next time I would add a drop of ink to the water. The coloured edge is easier to see, so each reading should be closer to the true height.' Most improvements are one of five kinds. They are more repeats, a wider range or more values, and a better measuring tool. The other two are a variable brought under control, and a way to keep the tester's hopes out.",
+   "description": "The last step is to say how to do the test better.\n\n'I would do it more carefully' improves nothing, because nobody can act on those words. A useful improvement has three parts. Name the weak point. Say the change. Explain how the change helps.\n\nHere is one. 'The wet edge was fuzzy, so my heights could be wrong by 2 millimetres. Next time I would add a drop of ink to the water. The coloured edge is easier to see, so each reading should be closer to the true height.'\n\nMost improvements are one of five kinds. Three are more repeats, a wider range or more values, and a better measuring tool. The other two are a variable brought under control, and a way to keep the tester's hopes out.",
    "examples": [
     "'The three strips gave 5.6, 6.0 and 6.3. That is a wide spread. I would test eight strips, so that one odd strip changes the average less.'",
     "'I stopped at 10 minutes while the water was still climbing. I would go on to 30 minutes, to find out if the water ever stops.'",
@@ -368,10 +399,11 @@
    "context": "This card teaches how to suggest an improvement to a test and explain the reason for it."
   },
   {
-   "concept": "A conclusion says only what was found: these things, this range, this many tries",
+   "term": "Conclusion",
+   "concept": "Say only what you found: these things, this range, this many tries.",
    "status": "defined",
    "definition": "A conclusion is a statement of what the results show, with its limits, and an answer to the question the plan asked.",
-   "description": "Your test used one kind of newspaper, in tap water, for 10 minutes. An honest conclusion stays inside that. Here is a model sentence with made-up numbers. 'In our test, water climbed 6.0 centimetres up newspaper in 10 minutes, quickly at first and then more slowly'. It does not say 'water always stops at 6 centimetres'. It does not say 'newspaper is the best paper'. Go back to your prediction and say if the results support it. Scientists say 'support', not 'prove'. One test cannot rule out every other explanation. A conclusion can also end with what the test could not tell you. That is not a failure. It is the next question.",
+   "description": "After judging the test, we say what it showed. That is the conclusion.\n\nYour test used one kind of newspaper, in tap water, for 10 minutes. An honest conclusion stays inside that. Here is a model sentence, with made-up numbers.\n\n'In our test, water climbed 6.0 centimetres up newspaper in 10 minutes, quickly at first and then more slowly'.\n\nIt does not say 'water always stops at 6 centimetres'. It does not say 'newspaper is the best paper'.\n\nGo back to your prediction and say if the results support it. Scientists say 'support', not 'prove'. One test cannot rule out every other explanation.\n\nA conclusion can also end with what the test could not tell you. That is not a failure. It is the next question.",
    "examples": [
     "Too wide: salt stops seeds from growing. Honest: 'With 3 pinches of salt or more, none of our 10 moong seeds sprouted in 5 days.'",
     "Too wide: 'Brand A batteries last longest.' Honest: 'In this torch, two Brand A batteries lasted 40 minutes longer than two of Brand B. We tested one pair of each.'",
@@ -391,10 +423,11 @@
    "context": "This card shows how to write a conclusion that claims no more than the results show."
   },
   {
-   "concept": "A result counts for more when someone else repeats the test and finds the same",
+   "term": "Repeating by others",
+   "concept": "A result counts for more when someone else repeats it and agrees.",
    "status": "defined",
    "definition": "To replicate a test is for a different person to repeat it from the written method and compare the results.",
-   "description": "You repeated your own test three times. That guards against a fluke. It does not guard against a mistake you make every time, such as reading the ruler from the wrong end. For that, a different person must do the test, in a different place, from your written plan and diagram alone. If their water also climbs about 6 centimetres, the result does not depend on you. This is why scientists publish their methods in full. A method that cannot be followed cannot be checked. When a repeat gives a different answer, nobody has failed. The difference is a clue. Something that varied between the two homes matters, and nobody had listed it.",
+   "description": "A conclusion is stronger when others can check it.\n\nYou repeated your own test three times. That guards against a fluke. It does not guard against a mistake you make every time, such as reading the ruler from the wrong end.\n\nFor that, a different person must do the test, in a different place, from your written plan and diagram alone. If their water also climbs about 6 centimetres, the result does not depend on you.\n\nThis is why scientists publish their methods in full. A method that cannot be followed cannot be checked.\n\nWhen a repeat gives a different answer, nobody has failed. The difference is a clue. Something that varied between the two homes matters, and nobody had listed it.",
    "examples": [
     "Send your plan to a friend in another town. Their newspaper may be printed on different paper. If their result differs, you have found a new variable.",
     "In 2015 a large group of psychologists repeated 100 published studies. Fewer than half gave the same result the second time. This led many sciences to check their methods harder.",
@@ -406,10 +439,11 @@
    "context": "This card explains why a result needs to be repeated by other people, not only by the first tester."
   },
   {
-   "concept": "Is a fair test the only way to know something? People have long disagreed",
+   "term": "Ways of knowing",
+   "concept": "Testing is one way of knowing among several.",
    "status": "debated",
    "definition": "A way of knowing is a route by which a person comes to hold something as true. Examples are seeing, reasoning, comparing and trusting a reliable teller.",
-   "description": "You have never tested that the Earth is round, or that your town's water comes from a certain river. You know them because you trust careful people. So testing is one way of knowing among several. Thinkers have argued for at least two thousand years about which ways can be trusted. A fair test is powerful for a question such as: does changing this affect that? It helps less with questions about long ago or about right and wrong. Knowing which kind of question you have is part of good science.",
+   "description": "We have spent this lesson on fair tests. Now we ask how far they reach.\n\nYou have never tested that the Earth is round, or that your town's water comes from a certain river. You know them because you trust careful people. So testing is one way of knowing among several.\n\nThinkers have argued for at least two thousand years about which ways can be trusted.\n\nA fair test is powerful for a question such as: does changing this affect that? It helps less with questions about long ago or about right and wrong. Knowing which kind of question you have is part of good science.",
    "examples": [
     "'Does this paper soak faster?' suits a fair test.",
     "'Why did the dinosaurs die out?' cannot be rerun. Scientists reason from clues in rock.",
@@ -437,10 +471,11 @@
    "context": "This card sets fair tests beside other ways of knowing, and gives the old and new arguments about them."
   },
   {
-   "concept": "What is a cause? A fair test finds causes, yet nobody has a final definition of the word",
+   "term": "What is a cause?",
+   "concept": "Fair tests find causes, but nobody can say finally what a cause is.",
    "status": "idea",
    "definition": "In everyday science, a cause is something that, when changed while all else is held the same, changes the result. Philosophers have not agreed on what a cause is beyond this working meaning.",
-   "description": "You dipped the strip, and the water climbed. We say the dipping caused the climbing. Look closely at what you saw. You saw one thing happen and then another. You did not see a third thing called 'causing' pass between them. Scientists use the word cause in a working way. If changing only A changes B, every time, A is called a cause of B. That is all a fair test can show, and it has built medicines and bridges. But what a cause is, deep down, has no agreed answer. What do you think you would see if you could see a cause?",
+   "description": "One word has run through this whole lesson: cause. Let us look at it closely.\n\nYou dipped the strip, and the water climbed. We say the dipping caused the climbing. Look at what you saw. You saw one thing happen and then another. You did not see a third thing called 'causing' pass between them.\n\nScientists use the word in a working way. If changing only A changes B, every time, A is called a cause of B. That is all a fair test can show, and it has built medicines and bridges.\n\nBut what a cause is, deep down, has no agreed answer. What do you think you would see if you could see a cause?",
    "examples": [
     "Press a switch on a torch, and the bulb lights. You see the press and the light. The path between them, through the metal strip and the cells, was worked out by many more tests.",
     "A cock crows and then the Sun rises, every single day. Nobody says the crowing causes the sunrise, because keeping the cock quiet changes nothing.",
