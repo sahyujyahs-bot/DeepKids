@@ -23,10 +23,11 @@
  ],
  "explanations": [
   {
-   "concept": "Paper is a thin mat of tiny plant fibres",
+   "term": "Paper and fibres",
+   "concept": "Paper is a mat of tiny plant threads called fibres.",
    "status": "defined",
    "definition": "Paper is a sheet made of a great many thin plant fibres that lie across each other and hold on to each other.",
-   "description": "Tear a page slowly. The torn edge is fuzzy. Each tiny hair is a fibre, a thin thread that was once part of a plant. A fibre from wood is about 1 to 3 millimetres long and far thinner than a hair on your head. One page of a notebook holds millions of them. They lie in every direction, like dry grass stalks dropped on a floor. Because they cross each other, each fibre touches many others. That is all a sheet of paper is: fibres lying on fibres.",
+   "description": "Let us start with a page you can tear.\n\nTear one slowly. The torn edge is fuzzy. Each tiny hair is a fibre, a thin thread that was once part of a plant.\n\nPicture dry grass stalks dropped on a floor. They lie in every direction and cross each other. A page is like that, only much finer. One page of a notebook holds millions of fibres. A fibre from wood is about 1 to 3 millimetres long and far thinner than a hair on your head.\n\nBecause the fibres cross, each one touches many others. That is all a sheet of paper is: fibres lying on fibres. Next we ask what a fibre is made of.",
    "examples": [
     "The edge of a torn newspaper shows the fibres more clearly than the edge of a notebook page, because newspaper is less tightly packed.",
     "Held up to a window, a sheet looks cloudy. The darker clouds are places where more fibres landed.",
@@ -39,10 +40,11 @@
    "context": "This card says what paper is, before we ask where the fibres come from."
   },
   {
-   "concept": "The fibres are made of cellulose, which a plant builds from air and water",
+   "term": "Cellulose",
+   "concept": "A fibre is made of cellulose, which a plant builds from air and water.",
    "status": "defined",
    "definition": "Cellulose is the material of plant cell walls. It is made of long chains of sugar units joined end to end.",
-   "description": "A plant makes sugar from water and from carbon dioxide, a gas in the air, using sunlight. The plant then joins thousands of sugar units into long chains. These chains are cellulose. The wall of every plant cell is built of cellulose. A paper fibre is the wall of one long, thin cell. Cotton hairs are about 90 parts cellulose in every 100. Wood is about 40 to 50 parts cellulose in every 100. So most of the weight of a page was once air and water, put together by a plant.",
+   "description": "We know a fibre is a plant thread. Now we ask what it is made of.\n\nA plant makes sugar from water and from carbon dioxide, a gas in the air, using sunlight. Then it joins thousands of sugar units into long chains. These chains are cellulose. The wall of every plant cell is built of it, and a paper fibre is the wall of one long, thin cell.\n\nHow much is cellulose? Cotton hairs are about 90 parts in every 100. Wood is about 40 to 50 parts in every 100.\n\nSo most of the weight of a page was once air and water, put together by a plant.",
    "examples": [
     "The tough strings in a drumstick pod or a banana stem are bundles of fibres.",
     "Cotton wool is almost pure cellulose, which is why old cotton cloth makes very good paper.",
@@ -55,29 +57,45 @@
    "context": "This card says what a fibre is made of and where that material comes from."
   },
   {
-   "concept": "In wood, a natural glue called lignin holds the fibres, so papermaking starts by separating them",
+   "term": "Lignin",
+   "concept": "In wood, a stiff natural glue called lignin holds the fibres together.",
    "status": "defined",
-   "definition": "Lignin is the stiff natural glue between the fibres of wood. Pulp is plant fibre that has been separated and mixed with water.",
-   "description": "In a tree, lignin glues the fibres to each other so firmly that the trunk can stand tall. To make paper, the fibres must come apart. Mills do this in two main ways. One way is grinding. Wood is pressed against a rough turning surface under water. Almost all the wood becomes pulp, but the lignin stays in. The other way is cooking. Wood chips are cooked under pressure with chemicals that dissolve the lignin. Only about half the wood becomes pulp, but the fibres come out long and whole, so the paper is stronger.",
+   "definition": "Lignin is the stiff natural glue between the fibres of wood.",
+   "description": "Cotton is nearly pure cellulose, but wood is not. Wood holds something else too.\n\nPicture a tall trunk standing in the wind. Its fibres cannot be loose. In a tree, a stiff natural glue called lignin sticks the fibres to each other so firmly that the trunk can stand.\n\nThat is good for a tree and bad for a papermaker. Wood cannot become paper until the fibres come apart, and the lignin stands in the way. Cotton has almost no lignin, so it needs far less work.",
    "examples": [
-    "Newspaper is made largely from ground pulp and old paper. Leave a piece on a sunny windowsill for a week. The paper turns yellow, because light changes the lignin.",
-    "Notebook paper is made from cooked pulp with the lignin removed, so the page stays white for years.",
-    "The strong brown paper of cement bags and cartons is cooked pulp that was not whitened. It is called kraft paper. Kraft is the German word for strength, and Carl Dahl worked out this way of cooking in Germany in 1879.",
+    "Leave a piece of newspaper on a sunny windowsill for a week. The paper turns yellow, because light changes the lignin.",
     "Cotton has almost no lignin, so cotton rags need only soaking and beating."
    ],
    "perspectives": [],
    "one_view": "How wood is turned into pulp is a matter of record in every mill, so there is one honest view here.",
-   "art": "A cut log with a zoom-in showing fibres stuck side by side with brown glue between them, and beside it a tub of water with the same fibres floating free.",
-   "context": "This card explains why wood cannot be made into paper until its fibres are freed, and the two ways mills free them."
+   "art": "A cut log with a zoom-in showing fibres stuck side by side with brown glue between them.",
+   "context": "This card says why wood cannot be made into paper until its fibres are freed."
   },
   {
-   "concept": "A sheet forms when very watery pulp is drained on a screen",
+   "term": "Pulp",
+   "concept": "Pulp is plant fibre set free in water.",
+   "status": "defined",
+   "definition": "Pulp is plant fibre that has been separated and mixed with water.",
+   "description": "Lignin holds wood fibres together, so the mill has to free them. The freed fibres, mixed with water, are called pulp.\n\nMills do this in two main ways. The first is grinding. Wood is pressed against a rough turning surface under water. Almost all the wood becomes pulp, but the lignin stays in.\n\nThe second is cooking. Wood chips are cooked under pressure with chemicals that dissolve the lignin. Only about half the wood becomes pulp, but the fibres come out long and whole, so the paper is stronger.\n\nNext we see how pulp turns into a sheet.",
+   "examples": [
+    "Newspaper is made largely from ground pulp and old paper.",
+    "Notebook paper is made from cooked pulp with the lignin removed, so the page stays white for years.",
+    "The strong brown paper of cement bags and cartons is cooked pulp that was not whitened. It is called kraft paper. Kraft is the German word for strength, and Carl Dahl worked out this way of cooking in Germany in 1879."
+   ],
+   "perspectives": [],
+   "one_view": "How wood is turned into pulp is a matter of record in every mill, so there is one honest view here.",
+   "art": "A tub of water with fibres floating free in it, beside a cut log.",
+   "context": "This card shows the two ways mills free the fibres of wood to make pulp."
+  },
+  {
+   "term": "Forming a sheet",
+   "concept": "Drain very watery pulp through a screen, and a thin sheet is left.",
    "status": "defined",
    "definition": "A sheet of paper is formed by letting water drain away through a fine screen. The fibres cannot pass, so they are left behind as a thin, even layer.",
-   "description": "Pulp that is ready to become a sheet is nearly all water. In every 100 cups of it, less than 1 cup is fibre. The fibres float free. The papermaker dips a fine mesh on a frame, called a mould, into the tub, and lifts the frame out flat. Water runs through the holes. The fibres are too long to pass, so they settle as a thin wet mat. Why so much water? In thick pulp the fibres clump. In thin pulp they spread out, so the sheet is even. The wet mat is then pressed to squeeze out water, and dried.",
+   "description": "We now have pulp. How do loose fibres become one flat sheet?\n\nPulp that is ready is nearly all water. In every 100 cups, less than 1 cup is fibre. The fibres float free. The papermaker dips a fine mesh on a frame, called a mould, into the tub and lifts it out flat.\n\nWater runs through the holes. The fibres are too long to pass, so they settle as a thin wet mat.\n\nWhy so much water? In thick pulp the fibres clump. In thin pulp they spread out, so the sheet is even. The wet mat is then pressed to squeeze out water, and dried.",
    "examples": [
     "A tea strainer works the same way. The tea runs through and the leaves stay on the mesh.",
-    "A Kagzi papermaker gives the mould a quick shake as the water drains, so that the fibres settle in every direction.",
+    "A hand papermaker in India gives the mould a quick shake as the water drains, so that the fibres settle in every direction.",
     "When you make a sheet at home, a piece of cotton cloth does the job of the screen.",
     "Hold a currency note up to the light. The pale picture you see is a watermark. A raised design on the screen made the mat thinner there, so more light passes through."
    ],
@@ -87,10 +105,11 @@
    "context": "This card shows how loose fibres in water become one flat sheet."
   },
   {
-   "concept": "No glue is needed: the fibres hold each other as the water leaves",
+   "term": "Why a sheet holds",
+   "concept": "Fibres hold each other as the water leaves. No glue is needed.",
    "status": "defined",
    "definition": "When wet cellulose fibres dry while they are touching, weak attractions form between their surfaces. A sheet has so many of these that it holds together.",
-   "description": "As the wet mat dries, the last of the water pulls the soft fibres flat against each other. Where two cellulose surfaces lie very close, they attract each other weakly. Chemists call the main attraction a hydrogen bond. One such bond is far too weak to feel. A sheet has more of them than anyone could count. Water can undo them. Water slips between the surfaces, and the fibres let go. That is why a wet paper bag tears. It is also why old paper turns back into pulp when it is soaked.",
+   "description": "The sheet is made. But what keeps it from falling apart?\n\nWatch a wet mat dry. The last of the water pulls the soft fibres flat against each other. Where two cellulose surfaces lie very close, they attract each other weakly. Chemists call the main attraction a hydrogen bond.\n\nOne bond is far too weak to feel. A sheet has more of them than anyone could count, and together they hold.\n\nWater can undo them. It slips between the surfaces, and the fibres let go. That is why a wet paper bag tears. It is also why old paper turns back into pulp when it is soaked.",
    "examples": [
     "A dry paper napkin can carry a spoon. A wet one tears under the same spoon.",
     "A paper boat sails for a while and then sags, as water works its way between the fibres.",
@@ -115,10 +134,11 @@
    "context": "This card answers the puzzle of the lesson: what holds a page together when nobody added glue."
   },
   {
-   "concept": "Beating the pulp frays the fibres, and frayed fibres hold more tightly",
+   "term": "Beating",
+   "concept": "Beating frays the fibres, and frayed fibres hold more tightly.",
    "status": "defined",
    "definition": "Beating means pounding or rubbing wet fibres until they soften and fray at the surface. Frayed fibres touch each other in many more places.",
-   "description": "A fresh fibre is a stiff, smooth tube. When wet fibres are pounded, they swell and soften. Very fine threads peel away from the surface of each fibre, the way the end of a rope frays. Soft, frayed fibres lie closer together and touch in more places, so the dry sheet is stronger. A little beating gives soft, thick paper that soaks up water, such as blotting paper. Long beating gives dense, hard paper that is almost see-through, such as butter paper. The fibre is the same. The beating is different.",
+   "description": "We saw that fibres hold where they touch. So more touching means a stronger sheet. Beating makes more touching.\n\nA fresh fibre is a stiff, smooth tube. Pound wet fibres, and they swell and soften. Very fine threads peel from the surface, the way the end of a rope frays.\n\nFrayed fibres lie closer and touch in more places, so the dry sheet is stronger.\n\nHow long you beat changes the paper. A little beating gives soft, thick paper that soaks up water, such as blotting paper. Long beating gives dense, hard paper that is almost see-through, such as butter paper. The fibre is the same. The beating is different.",
    "examples": [
     "In many old Indian workshops a heavy wooden hammer, worked by foot, pounded the soaked rags for hours.",
     "Around 1680, mill builders in the Netherlands made a tub with a bladed roller that beats pulp as the pulp flows round. It is called the Hollander beater, and handmade paper workshops still use it.",
@@ -130,10 +150,11 @@
    "context": "This card explains why the same fibre can become soft tissue or hard butter paper."
   },
   {
-   "concept": "The plant decides the paper: long fibres give strength, short fibres give smoothness",
+   "term": "Fibre length",
+   "concept": "Long fibres give strength. Short fibres give a smooth page.",
    "status": "defined",
    "definition": "Different plants give fibres of different lengths. Long fibres make paper that is hard to tear. Short fibres make paper with a smooth, even surface.",
-   "description": "A long fibre crosses many neighbours and ties them together, so the sheet is hard to tear. A short fibre packs closely beside others, so the surface is smooth and prints well. Fibres from pine wood are about 3 millimetres long. Fibres from eucalyptus wood are about 1 millimetre long. Bamboo fibres are about 2 millimetres long. Cotton hairs are many times longer than any of these. Mills mix long and short fibres to get the paper they need.",
+   "description": "Beating changes the surface of a fibre. Now look at its length, which depends on the plant.\n\nA long fibre crosses many neighbours and ties them together, so the sheet is hard to tear. A short fibre packs closely beside others, so the surface is smooth and prints well.\n\nHere are some lengths. Pine wood fibres are about 3 millimetres. Bamboo fibres are about 2 millimetres. Eucalyptus wood fibres are about 1 millimetre. Cotton hairs are many times longer than any of these.\n\nMills mix long and short fibres to get the paper they need. So the plant decides what the paper is good for.",
    "examples": [
     "Indian currency notes are made from cotton, not from wood. That is why a note lasts through thousands of folds.",
     "Cartons and paper bags use long fibres, because they must carry weight.",
@@ -146,26 +167,41 @@
    "context": "This card shows that the choice of plant decides what a paper is good for."
   },
   {
-   "concept": "Sizing: why ink stays in a neat line on a notebook and spreads on a tissue",
+   "term": "Capillary action",
+   "concept": "Water creeps by itself into narrow gaps.",
    "status": "defined",
-   "definition": "Sizing is a material added to paper, such as starch, that fills the gaps between fibres and slows water down.",
-   "description": "A sheet of paper is full of tiny gaps between its fibres. Water creeps into narrow gaps by itself. This creeping is called capillary action. Ink is mostly water. On paper with nothing added, ink runs along the fibres and spreads into a blot. So papermakers add sizing. It fills the gaps and coats the fibres, and the ink stays where the pen put it.",
+   "definition": "Capillary action is the way water creeps by itself into narrow gaps, such as the gaps between the fibres of paper.",
+   "description": "A sheet of paper is full of tiny gaps between its fibres. What does water do there?\n\nTouch a corner of a paper napkin to a spill and watch. The water climbs into the napkin by itself. Water creeps into narrow gaps without any push. This creeping is called capillary action.\n\nInk is mostly water. On paper with nothing added, ink runs along the fibres and spreads into a blot. A paper made only of fibres is therefore hard to write on, and the next card shows the fix.",
    "examples": [
     "Touch a wet felt pen to a paper napkin for three seconds, and then to a notebook page. The napkin gets a wide blot and the notebook gets a dot.",
-    "Kagzi papermakers brushed their sheets with starch paste made from rice or wheat, and then rubbed each sheet with a smooth stone until it shone.",
-    "Kitchen towels, blotting paper and filter paper are left without sizing on purpose, because their job is to soak up water.",
-    "The shine on a magazine page is a coat of very fine white clay, which is ground rock."
+    "Kitchen towels, blotting paper and filter paper are left without sizing on purpose, because their job is to soak up water."
    ],
    "perspectives": [],
    "one_view": "The effect of sizing can be tested with one drop of ink, so there is one honest view here.",
    "art": "A paper napkin with a wide fuzzy ink blot beside a notebook page with a small sharp ink dot.",
+   "context": "This card explains why ink spreads along the gaps of paper."
+  },
+  {
+   "term": "Sizing",
+   "concept": "Paper began in China, and was made by many hands before Cai Lun.",
+   "status": "defined",
+   "definition": "Sizing is a material added to paper, such as starch, that fills the gaps between fibres and slows water down.",
+   "description": "Because water creeps into gaps, bare paper makes ink blot. Papermakers fix this by adding sizing.\n\nSizing is a material, such as starch, that fills the gaps and coats the fibres. It slows the water down. Now the ink stays where the pen put it. That is why ink stays in a neat line on a notebook and spreads on a tissue.\n\nPaper that must soak up water, such as a kitchen towel, is left without it.\n\nThe shine on a magazine page is a different coat: very fine white clay.",
+   "examples": [
+    "Indian hand papermakers brushed their sheets with starch paste made from rice or wheat, and then rubbed each sheet with a smooth stone until it shone.",
+    "The shine on a magazine page is a coat of very fine white clay, which is ground rock."
+   ],
+   "perspectives": [],
+   "one_view": "The effect of sizing can be tested with one drop of ink, so there is one honest view here.",
+   "art": "A notebook page with a small sharp ink dot, and a brush spreading starch paste on a sheet.",
    "context": "This card explains what is added to paper so that people can write on it."
   },
   {
-   "concept": "Before paper: palm leaves, birch bark, papyrus and clay",
+   "term": "Before paper",
+   "concept": "People wrote on leaves, bark, reeds and clay before paper.",
    "status": "defined",
    "definition": "Papermakers and historians call a sheet true paper only when its fibres were first separated in water and then formed on a screen.",
-   "description": "People wrote long before paper existed. In South India, scribes scratched letters into dried palm leaves with an iron point. Then they rubbed in lamp soot mixed with oil, so the letters showed dark. In Tamil such a book is called an olai chuvadi. In Kashmir and the Himalaya, people wrote with ink on the thin inner bark of the birch tree. In Egypt, about 4,500 years ago, people cut the stems of the papyrus reed into strips, laid the strips crosswise and pressed them into sheets. In each of these, the plant's own structure is still in place. In paper, the fibres are taken apart and laid down afresh.",
+   "description": "We now know how paper is made. People wrote long before it existed, so what did they use?\n\nIn South India, scribes scratched letters into dried palm leaves with an iron point. Then they rubbed in lamp soot mixed with oil, so the letters showed dark. In Tamil such a book is called an olai chuvadi.\n\nIn Kashmir and the Himalaya, people wrote with ink on the thin inner bark of the birch tree. In Egypt, about 4,500 years ago, people cut papyrus reed stems into strips, laid them crosswise and pressed them into sheets.\n\nIn each of these, the plant's own structure is still in place. In paper, the fibres are taken apart and laid down afresh.",
    "examples": [
     "The English word paper comes from papyrus. The Hindi and Urdu word kagaz came through Persian.",
     "A palm leaf cracks if it is folded, so a palm-leaf book is a stack of long strips tied with a cord through holes.",
@@ -186,10 +222,11 @@
    "context": "This card shows what people wrote on before paper, and what makes paper different from all of them."
   },
   {
-   "concept": "Paper began in China: Cai Lun in 105 CE, and the older sheets found since",
+   "term": "Paper in China",
+   "concept": "Paper began in China, and made by many hands before Cai Lun.",
    "status": "defined",
    "definition": "The oldest known paper comes from China. A court record credits Cai Lun in 105 CE, but older pieces of paper have been dug up since.",
-   "description": "A Chinese history, the Book of the Later Han, says this. In 105 CE Cai Lun, an official at the Han court, showed the emperor a way to make paper. He used tree bark, hemp ends, old rags and worn fishing nets. Before that, people in China wrote on strips of bamboo, which were heavy, and on silk, which was costly. For many centuries Cai Lun was named as the inventor of paper. Then archaeologists found scraps of paper in old tombs and ruins in China. Some were made before 100 BCE. So workers whose names nobody wrote down were making paper about two centuries before Cai Lun.",
+   "description": "Now we follow paper to its beginning.\n\nA Chinese history, the Book of the Later Han, says that in 105 CE Cai Lun, an official at the Han court, showed the emperor a way to make paper. He used tree bark, hemp ends, old rags and worn fishing nets. Before that, people in China wrote on heavy bamboo strips and on costly silk.\n\nFor many centuries Cai Lun was named as the inventor. Then archaeologists found scraps of paper in old tombs and ruins in China. Some were made before 100 BCE.\n\nSo workers whose names nobody wrote down were making paper about two centuries before Cai Lun.",
    "examples": [
     "A cart of bamboo-strip books held about as many words as one paper book that a child can carry.",
     "The oldest printed book that carries a date is a paper scroll of the Diamond Sutra, printed in China in 868 CE.",
@@ -213,10 +250,11 @@
    "context": "This card tells where paper began, and why the usual one-inventor story is too simple."
   },
   {
-   "concept": "Paper came to India, and the Kagzis made it from cotton rags",
+   "term": "Paper in India",
+   "concept": "Paper travelled west along trade roads. In India, the Kagzis made it from cotton rags.",
    "status": "defined",
    "definition": "Kagzi is the name of the communities of hand papermakers of India. The word comes from kagaz, which means paper.",
-   "description": "The craft of papermaking moved west from China along the trade roads. By the 8th century CE paper was made in Samarkand, and soon after in Baghdad. In India, a well-known early centre was Kashmir. Sultan Zain-ul-Abidin, who ruled Kashmir from about 1420 CE to 1470 CE, is recorded as having brought papermakers there from Samarkand. Families who made paper came to be called Kagzi. They did not cut trees. They used worn cotton cloth. The rags were sorted, cut, soaked and beaten. Each sheet was lifted on a mould, pressed, dried, coated with starch and rubbed smooth.",
+   "description": "From China, the craft moved west along the trade roads. By the 8th century CE paper was made in Samarkand, and soon after in Baghdad. A well-known early centre in India was Kashmir.\n\nSultan Zain-ul-Abidin, who ruled Kashmir from about 1420 CE to 1470 CE, is recorded as having brought papermakers there from Samarkand.\n\nFamilies who made paper came to be called Kagzi. They did not cut trees. They used worn cotton cloth. The rags were sorted, cut, soaked and beaten. Each sheet was lifted on a mould, pressed, dried, coated with starch and rubbed smooth.\n\nYou already know each of these steps from earlier cards.",
    "examples": [
     "Sanganer, near Jaipur in Rajasthan, has been a Kagzi centre for several hundred years. Its workshops now use cotton cuttings left over from clothing factories.",
     "Other old papermaking places include Kagzipura near Daulatabad in Maharashtra and Kalpi in Uttar Pradesh.",
@@ -237,10 +275,11 @@
    "context": "This card follows paper from China to India and credits the people who have made it here by hand."
   },
   {
-   "concept": "Wasps made paper from wood long before people did",
+   "term": "Paper wasps",
+   "concept": "Wasps made paper from wood long before people did.",
    "status": "defined",
    "definition": "A paper wasp builds her nest from wood fibres that she scrapes, chews with saliva and spreads thin. People learned to make paper from wood only in the 1840s.",
-   "description": "A paper wasp lands on a dry fence or branch. She scrapes off a thin strip of wood with her jaws. She chews the strip with her saliva into a wet ball of pulp. At the nest she spreads the ball into a thin strip, and the strip dries into grey paper. In 1719 the French scientist René Réaumur watched wasps do this. He wrote that people, too, could make paper from wood. At that time Europe's paper was made from rags, and rags were running short. It still took more than a hundred years. In the 1840s Friedrich Keller in Germany and Charles Fenerty in Canada, working separately, ground wood into pulp that made usable paper.",
+   "description": "All this paper came from rags and bark. Yet an insect had been using wood all along.\n\nA paper wasp lands on a dry fence or branch. She scrapes off a thin strip of wood with her jaws. She chews it with her saliva into a wet ball of pulp. At the nest she spreads the ball thin, and it dries into grey paper.\n\nIn 1719 the French scientist René Réaumur watched wasps do this. He wrote that people could make paper from wood too. Europe's paper then came from rags, and rags were running short.\n\nIt still took more than a hundred years. In the 1840s Friedrich Keller in Germany and Charles Fenerty in Canada, working separately, ground wood into pulp that made usable paper.",
    "examples": [
     "A wasp nest often has bands of different greys and browns. Each band came from a different piece of wood.",
     "If you find a grey papery nest under a ledge, watch from a few steps away and never touch it. Wasps sting to protect their young. If someone is stung and swells up or has trouble breathing, call 112 first.",
@@ -260,10 +299,11 @@
    "context": "This card shows that the idea of making paper from wood came from watching an insect."
   },
   {
-   "concept": "A paper mill does the same steps on a huge scale and at great speed",
+   "term": "The paper mill",
+   "concept": "A mill does the Kagzi's steps on a huge scale and at great speed.",
    "status": "defined",
    "definition": "A paper mill is a factory that separates fibres, forms them into a sheet on a moving screen, and presses and dries the sheet without stopping.",
-   "description": "On a visit to a mill you would see the same steps as at the Kagzi's tub, made very large. Logs lose their bark and are cut into chips. The chips are cooked or ground into pulp. The pulp is washed, and often whitened. It is mixed with a great deal of water and sprayed on to a wide moving belt of fine mesh. Water drains away. Rollers press the wet sheet, and steam-heated drums dry it. The paper is wound on to a reel that can weigh many tonnes. A modern machine can make a strip several metres wide at more than 1,000 metres every minute. That is as fast as a bus on a highway.",
+   "description": "Wood pulp changed how much paper the world could make. So visit a mill.\n\nYou would see the same steps as at the Kagzi's tub, made very large. Logs lose their bark and are cut into chips. The chips are cooked or ground into pulp. The pulp is washed, and often whitened.\n\nIt is mixed with a great deal of water and sprayed on to a wide moving belt of fine mesh. Water drains away. Rollers press the wet sheet, and steam-heated drums dry it. The paper is wound on to a reel that can weigh many tonnes.\n\nA modern machine makes a strip several metres wide at more than 1,000 metres every minute. That is as fast as a bus on a highway.",
    "examples": [
     "The first machine to make paper as one long strip was built by Louis-Nicolas Robert in France in 1798.",
     "Mill work is done in shifts, day and night. People tend the cookers, watch the fast sheet for breaks, test samples in a laboratory and repair the machines. The work is hot and noisy, and workers need ear and eye protection.",
@@ -276,14 +316,13 @@
    "context": "This card shows how a mill makes paper at scale, and who does the work."
   },
   {
-   "concept": "A4: a paper size designed so that half a sheet keeps the same shape",
+   "term": "The A series",
+   "concept": "Fold an A4 sheet in half, and you get a smaller sheet of the same shape.",
    "status": "defined",
    "definition": "In the A series of paper sizes, each size is half of the one before, and every size has the same shape. The long side is about 1.41 times the short side.",
-   "description": "Fold an A4 sheet in half across the middle. You get a size called A5, and it has the same shape as the A4. Fold again and you get A6, the same shape once more. This works for only one shape of rectangle. Its long side must be about 1.41 times its short side. The largest sheet, A0, has an area of exactly 1 square metre. An A4 sheet is one sixteenth of that. So a mill can cut every size from one big sheet and waste nothing. The weight of paper is given in grams for each square metre, written gsm.",
+   "description": "Mills cut paper into sizes. The sizes you know, such as A4, are not random.\n\nFold an A4 sheet in half across the middle. You get a size called A5, and it has the same shape as the A4. Fold again and you get A6, the same shape once more.\n\nThis works for only one shape of rectangle. Its long side must be about 1.41 times its short side.\n\nThe largest sheet, A0, has an area of exactly 1 square metre. An A4 sheet is one sixteenth of that. So a mill can cut every size from one big sheet and waste nothing.",
    "examples": [
     "An A4 sheet is 297 millimetres long and 210 millimetres wide. 297 ÷ 210 is about 1.41.",
-    "Office paper is often 80 gsm. One sixteenth of 80 grams is 5 grams, so an A4 sheet weighs about 5 grams.",
-    "Newspaper is about 45 gsm, and chart paper is much heavier than office paper.",
     "The German scientist Georg Christoph Lichtenberg described the advantage of this shape in a letter in 1786. Germany made it a standard in 1922, and most countries, including India, now use it."
    ],
    "perspectives": [],
@@ -292,10 +331,26 @@
    "context": "This card shows a piece of engineering hidden in an ordinary sheet: a shape chosen so that nothing is wasted."
   },
   {
-   "concept": "Books, newspapers, napkins and chart paper all began as plants, most of them trees",
+   "term": "Paper weight (gsm)",
+   "concept": "Paper weight is counted in grams for each square metre, written gsm.",
+   "status": "defined",
+   "definition": "Gsm means grams for each square metre. It tells how heavy a sheet of paper is for its size.",
+   "description": "The A series gives paper its size. Its thickness is told in another way.\n\nThe weight of paper is given in grams for each square metre, written gsm. A1 sheet of 80 gsm means one square metre of that paper weighs 80 grams.\n\nA4 is one sixteenth of a square metre, so its weight is one sixteenth of the gsm. For 80 gsm, that is 5 grams.\n\nHeavier paper feels thicker and stiffer. Newspaper is about 45 gsm, and chart paper is much heavier than office paper.",
+   "examples": [
+    "Office paper is often 80 gsm. One sixteenth of 80 grams is 5 grams, so an A4 sheet weighs about 5 grams.",
+    "Newspaper is about 45 gsm, and chart paper is much heavier than office paper."
+   ],
+   "perspectives": [],
+   "one_view": "The A sizes are an agreed standard that anyone can check with a ruler.",
+   "art": "A sheet of paper on a small scale beside the label 80 gsm and a sum showing one sixteenth of 80 grams.",
+   "context": "This card shows how the weight of paper is told, using the A series sizes."
+  },
+  {
+   "term": "Where paper comes from",
+   "concept": "Nearly all paper began as plants, mostly trees.",
    "status": "defined",
    "definition": "Almost all paper is made from plant fibre. Across the world most new pulp comes from the wood of trees.",
-   "description": "A schoolbook, a newspaper, a paper napkin and a sheet of chart paper look different. All four began as plants, and most paper in the world begins as trees. So saving paper saves trees, and recycling paper saves them too. India's mills use an unusual mix. They use wood from trees grown on farms, such as eucalyptus, casuarina and subabul. They use bamboo, which is a giant grass. They use what is left over from crops, such as wheat straw and bagasse. Bagasse is the dry stalk left after sugarcane is crushed. They also use a large amount of waste paper.",
+   "description": "We have seen how paper is made. Now ask where its fibre comes from.\n\nA schoolbook, a newspaper, a paper napkin and a sheet of chart paper look different. All four began as plants, and most paper in the world begins as trees. So saving paper saves trees, and recycling paper saves them too.\n\nIndia's mills use an unusual mix. They use wood from trees grown on farms, such as eucalyptus, casuarina and subabul. They use bamboo, which is a giant grass. They use what is left over from crops, such as wheat straw and bagasse. Bagasse is the dry stalk left after sugarcane is crushed.\n\nThey also use a large amount of waste paper.",
    "examples": [
     "A large mill at Kagithapuram in Karur district, Tamil Nadu, makes paper mainly from bagasse brought from sugar mills.",
     "Look inside a toothpaste or medicine carton. A grey inside usually means recycled fibre.",
@@ -308,10 +363,11 @@
    "context": "This card answers a plain question: where do all the paper things in a home come from?"
   },
   {
-   "concept": "What a sheet costs: trees, water, energy and clean rivers",
+   "term": "What a sheet costs",
+   "concept": "A sheet of paper costs trees, water, energy and clean rivers.",
    "status": "defined",
    "definition": "Making paper from wood uses many trees, a great deal of water and a great deal of energy. Used water must be cleaned before it goes back to a river.",
-   "description": "Only about half of the wood that is cooked becomes pulp. So about 2 tonnes of dry wood go into 1 tonne of such paper. Many mills use tens of thousands of litres of water for each tonne. That is about one glass of water for each A4 sheet. Drying the wet sheet needs a lot of heat, and papermaking is one of the big energy-using industries. Mills get much of their steam by burning the lignin they cooked out of the wood. Water from a mill carries fibre and chemicals. If it is not cleaned, it harms the fish and the people downstream. None of this is a child's fault. Paper carries books, medicine labels and drawings. The useful question is: is this sheet needed?",
+   "description": "If paper comes from trees and farms, making it must cost something. What does it cost?\n\nOnly about half of the wood that is cooked becomes pulp. So about 2 tonnes of dry wood go into 1 tonne of such paper.\n\nMany mills use tens of thousands of litres of water for each tonne. That is about one glass of water for each A4 sheet.\n\nDrying needs a lot of heat, so papermaking is one of the big energy-using industries. Mills get much of their steam by burning the lignin they cooked out of the wood.\n\nMill water carries fibre and chemicals. If not cleaned, it harms the fish and the people downstream.\n\nNone of this is a child's fault. The useful question is: is this sheet needed?",
    "examples": [
     "Writing on both sides of a page halves the paper a notebook needs.",
     "Pages used on one side can be clipped together as a rough book.",
@@ -335,10 +391,11 @@
    "context": "This card says honestly what paper costs the Earth, so that a family can decide when a sheet is worth using."
   },
   {
-   "concept": "Recycled paper: old sheets become pulp again, but the fibres wear out",
+   "term": "Recycling paper",
+   "concept": "Soak old paper, and its fibres can become a new sheet.",
    "status": "defined",
    "definition": "Recycling paper means soaking used paper until its fibres separate, and then forming those fibres into a new sheet.",
-   "description": "Because water undoes the hold between fibres, old paper needs no cooking. The school method goes like this. Torn newspaper is soaked in water with fenugreek seeds, called methi. Soaked fenugreek gives a slippery gum that acts as a binder, which means that the gum helps the fibres stick. The soaked paper is ground into a smooth pulp. At home you can mash it by hand, or a grown-up can grind it. The pulp is spread on a cloth, rolled thin and dried for a day or two. Mills do the same in huge tubs. They also pick out staples and plastic, and wash out the ink. Each time, the fibres get shorter and stiffer. In the end they are too short to hold, and they wash away. So recycling always needs some new fibre added.",
+   "description": "One answer to the cost of paper is to use the fibre again. That is recycling.\n\nBecause water undoes the hold between fibres, old paper needs no cooking. The school method goes like this. Soak torn newspaper in water with fenugreek seeds, called methi. The soaked seeds give a slippery gum that acts as a binder, which means that it helps the fibres stick.\n\nGrind the soaked paper into smooth pulp. Spread it on a cloth, roll it thin and dry it for a day or two. At home you can mash it by hand, or a grown-up can grind it.\n\nMills do the same in huge tubs. They also pick out staples and plastic, and wash out the ink.\n\nEach time, the fibres get shorter and stiffer. In the end they are too short to hold, and they wash away. So recycling always needs some new fibre added.",
    "examples": [
     "Recycled paper made at home is grey, because the ink of the newspaper is still in it.",
     "Making paper from old paper uses far less water and energy than making it from wood.",
@@ -351,10 +408,11 @@
    "context": "This card shows how old paper becomes new paper, and why recycling cannot go on for ever."
   },
   {
-   "concept": "Forest, farm trees or farm leftovers: where should the fibre come from?",
+   "term": "Where should fibre come from?",
+   "concept": "People agree paper needs fibre. They disagree about which source does least harm.",
    "status": "debated",
    "definition": "People who care about forests, farmers and mills all agree that paper needs fibre. They disagree about which source does the least harm.",
-   "description": "A natural forest is a community of many kinds of trees, animals, fungi and microbes. A pulp plantation is rows of one kind of tree, cut every few years and planted again. Bamboo is a grass who grows back from the same roots after cutting. Bagasse and straw are left over after a crop has fed people. Each source has people who speak for it, and each has a cost.",
+   "description": "Recycling cannot supply all fibre, so new fibre is still needed. Where should it come from?\n\nA natural forest is a community of many kinds of trees, animals, fungi and microbes. A pulp plantation is rows of one kind of tree, cut every few years and planted again.\n\nBamboo is a grass that grows back from the same roots after cutting. Bagasse and straw are left over after a crop has fed people.\n\nEach source has people who speak for it, and each has a cost. Read their views below and decide what you think.",
    "examples": [
     "A eucalyptus tree on a farm is often cut for pulp after about five to seven years.",
     "A mill that takes bagasse from a sugar mill must give the sugar mill another fuel in return. Sugar mills burn bagasse to make their steam."
@@ -381,10 +439,11 @@
    "context": "This card lays out a real disagreement about where paper's fibre should come from, with no side marked as right."
   },
   {
-   "concept": "Braille: paper that is read with the fingertips",
+   "term": "Braille",
+   "concept": "Braille is writing with raised dots, read by touch.",
    "status": "defined",
    "definition": "Braille is a way of writing in which each letter is a pattern of raised dots in a small cell of six places. People read it by touch.",
-   "description": "Louis Braille, a boy in France, lost his sight as a small child after an accident. At his school in Paris he met a code of raised dots made by Charles Barbier, an army officer. Its patterns used up to twelve dots and were too big for one fingertip. By 1824, when Louis was fifteen, he had cut the pattern to six places, in two columns of three. Six places, each raised or flat, give 63 different patterns. A finger can feel a whole pattern at once. The dots are pressed into thick, strong paper from the back, so that they stand up on the front. The paper needs long fibres, or the dots would crack and flatten.",
+   "description": "Paper can also be read without eyes. Think of the dots on a medicine carton.\n\nLouis Braille, a boy in France, lost his sight as a small child after an accident. At his school in Paris he met a code of raised dots made by Charles Barbier, an army officer. Its patterns used up to twelve dots and were too big for one fingertip.\n\nBy 1824, when Louis was fifteen, he had cut the pattern to six places, in two columns of three. Six places, each raised or flat, give 63 different patterns. A finger can feel a whole pattern at once.\n\nThe dots are pressed into thick, strong paper from the back, so that they stand up on the front. The paper needs long fibres, or the dots would crack and flatten.",
    "examples": [
     "For years the teachers at Braille's own school, who could see, banned his dots. The students went on using them in secret. France accepted Braille officially in 1854, two years after he died.",
     "Bharati Braille, agreed in 1951, uses the same dot pattern for the same sound across Indian languages such as Tamil, Hindi, Bengali and Malayalam.",
@@ -409,10 +468,11 @@
    "context": "This card shows a use of paper that depends on touch, and the argument about whether it is still needed."
   },
   {
-   "concept": "Is the page alive, dead, or was it never alive?",
+   "term": "Is paper alive?",
+   "concept": "Science has no agreed definition of life, so this question is still open.",
    "status": "idea",
    "definition": "Science has no single agreed definition of life. So this question has no final answer yet.",
-   "description": "A paper fibre is the wall of a plant cell. In a living tree, most of the wood is made of cells who have already died. The tree builds each water-carrying cell, the cell dies, and the empty wall goes on carrying water for years. So a living trunk is mostly made of parts that are no longer alive, wrapped in a thin living layer under the bark. Was the fibre in your page ever alive? Is it now? Biologists use working lists to decide: a living being takes in energy, grows, responds and makes more of their kind. No list is agreed by everyone. What do you think? What would you test?",
+   "description": "Last, a question to think about. Paper is made from plants. Is it alive?\n\nA paper fibre is the wall of a plant cell. In a living tree, most of the wood is made of cells that have already died. The tree builds each water-carrying cell, the cell dies, and the empty wall goes on carrying water for years.\n\nSo a living trunk is mostly parts that are no longer alive, wrapped in a thin living layer under the bark.\n\nWas the fibre in your page ever alive? Is it now? Biologists use working lists: a living being takes in energy, grows, responds and makes more of their kind. No list is agreed by everyone.\n\nWhat do you think? What would you test?",
    "examples": [
     "Your hair and nails are made by living cells, and are not alive themselves in the biologists' sense.",
     "A dry seed can lie still for years and then sprout when water comes.",
@@ -436,10 +496,11 @@
    "context": "This card asks a question that the science of paper raises and cannot settle, because the word life itself is not settled."
   },
   {
-   "concept": "How long does a page last? Rag paper, acid paper, palm leaf and computer files",
+   "term": "How long a page lasts",
+   "concept": "Every way of keeping words wears out, and experts disagree on the safest.",
    "status": "debated",
    "definition": "Every way of keeping words wears out. People who look after old writing disagree about which way is safest.",
-   "description": "Paper made from cotton rags has lasted many centuries. Much of the paper made in mills from about 1850 to about 1980 has not. It was sized with a material that slowly turns to acid inside the sheet. Books made of it turn brown and crumble within about a hundred years. Most book paper today is made without acid, with a little chalk in it. A palm leaf lasts a few hundred years in the damp heat of South India. So scribes copied each book on to fresh leaves before the old ones broke. A computer file wears out in a different way. The machines that can read it go out of use within a few decades.",
+   "description": "We began with a page, so end with how long it lasts.\n\nPaper made from cotton rags has lasted many centuries. Much of the paper made in mills from about 1850 to about 1980 has not. It was sized with a material that slowly turns to acid inside the sheet. Books made of it turn brown and crumble within about a hundred years. Most book paper today is made without acid, with a little chalk in it.\n\nA palm leaf lasts a few hundred years in the damp heat of South India. So scribes copied each book on to fresh leaves before the old ones broke.\n\nA computer file wears out in a different way. The machines that can read it go out of use within a few decades.",
    "examples": [
     "An old paperback that sheds brown flakes when you turn a page is made of acid paper.",
     "The verses of the Vedas were passed from teacher to student by memory alone for about three thousand years, with careful ways of checking every sound."

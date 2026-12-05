@@ -53,72 +53,146 @@
 - **Nerve net**: A web of nerve cells spread through the whole body, in beings whose nerves are not gathered into a head. *e.g.* An upside-down jellyfish senses and moves with a nerve net, and still passes the tests for sleep.
 
 ## Explanations
-### Sleep is a state with four marks, and scientists use them to find sleep in any animal · *defined*
+### Sleep · *defined*
+**In short:** Sleep is more than lying still. Scientists look for three signs, plus one that shows up afterwards.
+
 **Definition:** Sleep is a state in which a living being stays still, senses much less, can be woken quickly, and makes up for lost sleep later.
 
-A sleeping cat and a cat lying still look alike. So how do scientists tell them apart? They check four marks. The sleeper stays still, often in a special posture. The sleeper needs a louder sound or a stronger touch to respond. The sleeper can wake within seconds, which is not true of a faint or of a long winter rest. And if the sleeper is kept awake, they sleep longer or deeper afterwards. This last mark is called sleep rebound. It shows that sleep is a need that builds up, like hunger.
-- e.g. A dog asleep on a Chennai pavement does not lift an ear at a passing cycle bell, but jumps up at once when their name is called loudly.
-- e.g. A fruit fly kept awake by gentle tapping all night rests much longer the next day. In 2000, two teams reported this, led by Joan Hendricks and by Paul Shaw.
-- e.g. A ground squirrel's long winter sleep in a cold burrow does not pass the test. Her body cools right down and it takes her hours to warm up and wake fully, so scientists call it a different state.
-### Two things make you sleepy: a pressure that builds all day, and a clock inside you · *defined*
-**Definition:** Sleep pressure is the need for sleep that grows with every hour awake. The body clock is a rhythm of about 24 hours that makes the body ready for sleep at night.
+Let us start with the thing itself. A sleeping cat and a cat lying still look alike. So how do scientists tell them apart?
 
-From the minute you wake, a need for sleep starts to build. One sign of it is a chemical called adenosine, which collects in the brain while brain cells work. More adenosine means a sleepier brain. Sleep clears adenosine away. The second thing is a clock inside your body that runs on a cycle of about 24 hours. In the evening the clock says 'night', and in the morning the clock says 'day'. You fall asleep most easily when both agree: pressure high, clock at night. The Swiss scientist Alexander Borbély put the two together in 1982.
-- e.g. After a late-night wedding you feel very sleepy at 3 in the morning, then oddly awake at 7, though you have slept no more. The pressure is still high, but your clock has moved to 'day'.
+Picture the cat. The sleeper stays still, often in a special posture. The sleeper needs a louder sound or a stronger touch to respond. The sleeper can wake within seconds, which is not true of a faint or of a long winter rest.
+
+These are signs we can check in any animal, from a child to a fly. The fourth sign needs a card of its own, because it tells us something deeper about why we sleep.
+- e.g. A dog asleep on a Chennai pavement does not lift an ear at a passing cycle bell, but jumps up at once when their name is called loudly.
+- e.g. A ground squirrel's long winter sleep in a cold burrow does not pass the test. Her body cools right down and it takes her hours to warm up and wake fully, so scientists call it a different state.
+### Sleep rebound · *defined*
+**In short:** Keep a being awake, and it sleeps longer or deeper afterwards.
+
+**Definition:** Sleep rebound is the longer or deeper sleep that follows being kept awake.
+
+Now the fourth sign of sleep. Imagine a night when you stay up very late. The next night, you fall asleep fast and sleep long.
+
+The same happens in animals. If a sleeper is kept awake, they sleep longer or deeper afterwards. This last mark is called sleep rebound.
+
+Rebound shows that sleep is a need that builds up, like hunger. A being that skips a meal eats more later. A being that skips sleep sleeps more later. The next card asks what builds up.
+- e.g. A fruit fly kept awake by gentle tapping all night rests much longer the next day. In 2000, two teams reported this, led by Joan Hendricks and by Paul Shaw.
+### Sleep pressure · *defined*
+**In short:** The longer you are awake, the sleepier you get. A chemical called adenosine builds up.
+
+**Definition:** Sleep pressure is the need for sleep that grows with every hour awake.
+
+If sleep is a need that builds up, what is building? From the minute you wake, a need for sleep starts to grow. We call it sleep pressure.
+
+Think of a balloon filling with air through the day. One sign of it is a chemical called adenosine, which collects in the brain while brain cells work. More adenosine means a sleepier brain.
+
+Sleep clears adenosine away, so the pressure falls again. Tea and coffee work on this chemical, and a nap eases it, as the examples show.
 - e.g. Tea and coffee hold caffeine. Caffeine sits in the places on brain cells where adenosine would fit, so the brain cannot read how tired it is for some hours.
 - e.g. A short afternoon nap lowers the pressure, which is why a long nap can make it hard to fall asleep at night.
-### The body clock runs without any clue from outside, and light sets it each day · *defined*
+### The body clock · *defined*
+**In short:** A clock inside you, running on about 24 hours, tells you when it is night. Pressure and clock together make you sleepy.
+
+**Definition:** The body clock is a rhythm of about 24 hours that makes the body ready for sleep at night.
+
+Sleep pressure is only half the story. Think of a long night of studying. You feel worst at 3 in the morning, then perk up at 7, though you have slept no more.
+
+The second thing is a clock inside your body that runs on a cycle of about 24 hours. In the evening the clock says 'night', and in the morning the clock says 'day'.
+
+You fall asleep most easily when both agree: pressure high, clock at night. The Swiss scientist Alexander Borbély put the two together in 1982.
+- e.g. After a late-night wedding you feel very sleepy at 3 in the morning, then oddly awake at 7, though you have slept no more. The pressure is still high, but your clock has moved to 'day'.
+### Light sets the clock · *defined*
+**In short:** The clock runs by itself. Daylight in the eyes sets it right each day.
+
 **Definition:** The body clock keeps running in constant darkness, at a little more or less than 24 hours. Daylight reaching the eyes resets it every day.
 
-In 1962 a French cave explorer, Michel Siffre, lived alone in a dark cave for about two months with no watch. He still slept and woke in a regular rhythm, close to 24 hours but not exactly. So the clock is inside us. Each morning, light corrects it. The eye has special cells that do not help you see pictures. They only report how bright the world is, and they send that news to a tiny cluster of cells deep in the brain, the master clock. When evening darkens, the brain releases a chemical called melatonin, which tells the whole body that night has begun.
+Where does the clock get its time? You might guess it follows the Sun. In 1962 a French cave explorer, Michel Siffre, lived alone in a dark cave for about two months with no watch. He still slept and woke in a regular rhythm, close to 24 hours but not exactly. So the clock is inside us.
+
+Each morning, light corrects it. The eye has special cells that do not help you see pictures. They only report how bright the world is, and they send that news to a tiny cluster of cells deep in the brain, the master clock.
+
+When evening darkens, the brain releases a chemical called melatonin, which tells the whole body that night has begun.
 - e.g. A bright phone screen held close late at night sends the 'still day' message to the master clock, and melatonin comes later.
 - e.g. Astronauts on the International Space Station see about 16 sunrises every 24 hours, so engineers fitted lamps that change colour and brightness to keep the crew's clocks steady.
 - e.g. Some people who are blind still set their body clocks by light, because the brightness-reporting cells in their eyes work. This was reported in the 1990s.
 - e.g. After a flight from Kochi to London, the body clock is about five hours ahead of the local time for some days. This is jet lag.
-### Plants, flies and even bacteria keep a daily clock, run by genes inside single cells · *defined*
+### Clocks in all life · *defined*
+**In short:** Plants, flies and even bacteria keep a daily clock, made by genes inside single cells.
+
 **Definition:** Nearly every kind of living being that has been tested keeps a rhythm of about 24 hours, made by genes switching on and off inside cells.
 
-In 1729 CE the French scientist Jean-Jacques de Mairan put a touch-me-not plant in a dark cupboard. The plant still opened their leaves by day and folded them by night. In 1971, Ronald Konopka and Seymour Benzer found fruit flies with broken clocks, and traced the fault to one gene. A gene is a stretch of DNA that helps build one part of a living being. Later work showed how the clock ticks. A gene makes a protein, the protein builds up and switches the gene off, the protein breaks down, and the gene switches on again. One round takes about a day.
+So far the clock has been ours. Is it only ours? In 1729 CE the French scientist Jean-Jacques de Mairan put a touch-me-not plant in a dark cupboard. The plant still opened their leaves by day and folded them by night.
+
+In 1971, Ronald Konopka and Seymour Benzer found fruit flies with broken clocks, and traced the fault to one gene. A gene is a stretch of DNA that helps build one part of a living being.
+
+Later work showed how the clock ticks. A gene makes a protein, the protein builds up and switches the gene off, the protein breaks down, and the gene switches on again. One round takes about a day.
 - e.g. A tamarind tree folds their leaflets at dusk and opens them at dawn. Many children in India know the sight of folded tamarind leaflets in the evening.
 - e.g. Some bacteria who live by sunlight keep a daily clock made of just three proteins.
 - e.g. Jeffrey Hall, Michael Rosbash and Michael Young won the Nobel Prize in 2017 for the clock genes. Ronald Konopka, who found the first one, never won a permanent university post and died in 2015.
 - **Carl Linnaeus, the Swedish naturalist, in 1755:** He wrote a study called 'The Sleep of Plants' and described how many plants fold their leaves at night. He treated this as a kind of sleep.
 - **Most sleep scientists today:** A daily rhythm is not the same as sleep. To call it sleep, they want the four marks, including being harder to rouse and making up for lost rest. For plants, these have not been shown clearly.
 - **Plant scientists who study plant sensing, such as Monica Gagliano:** Plants sense, remember and decide, so it is fair to ask what night is like for a plant. The tests built for animals may be the wrong tests for a being who lives so differently.
-### A night of sleep goes round in cycles, and the first half of the night differs from the second · *defined*
+### Sleep cycles · *defined*
+**In short:** A night of sleep goes round in rounds of about 90 minutes. Early rounds hold more deep sleep, later rounds more REM.
+
 **Definition:** Sleep moves through light sleep, deep sleep and REM sleep in a cycle of roughly 90 minutes in grown-ups, repeated four to six times a night.
 
-In 1924 the German doctor Hans Berger first recorded the tiny electrical waves of a human brain through the skin of the head. In sleep those waves change in a set order. First comes light sleep, with small quick waves. Then deep sleep, with big slow waves. Then the brain climbs back up into a third stage called REM sleep, which a later card explains. One round takes roughly 90 minutes in a grown-up and less in a young child. The rounds are not equal. Early in the night they hold a lot of deep sleep. Towards morning they hold more REM sleep.
+Now that we know why and when we sleep, let us look inside the night. In 1924 the German doctor Hans Berger first recorded the tiny electrical waves of a human brain through the skin of the head.
+
+In sleep those waves change in a set order. First comes light sleep, with small quick waves. Then deep sleep, with big slow waves. Then the brain climbs back up into a third stage called REM sleep. The next two cards explain deep sleep and REM sleep one by one.
+
+One round takes roughly 90 minutes in a grown-up and less in a young child. The rounds are not equal. Early in the night they hold a lot of deep sleep. Towards morning they hold more REM sleep.
 - e.g. If someone wakes you an hour after bedtime, you are probably in deep sleep and feel heavy and confused. Near morning you wake more easily, often out of a dream.
 - e.g. A newborn baby spends about half of all sleep in REM sleep. A grown-up spends about a fifth to a quarter.
 - e.g. Between cycles people often wake for a few seconds, turn over and forget it by morning.
-### Deep sleep: slow waves, growth and repair, and the hardest time to wake · *defined*
+### Deep sleep · *defined*
+**In short:** Deep sleep is the slow-wave stage. The body repairs and grows, and you are hardest to wake.
+
 **Definition:** Deep sleep is the stage with large, slow brain waves, slow breathing and a slow heartbeat, in which the body releases much of its growth hormone.
 
-In deep sleep, millions of brain cells fall silent together and then become active together, about once every second or two. That is what makes the big slow wave. The heart slows, breathing is even, and the body's temperature falls by about half a degree to one degree Celsius through the night. Much of the day's growth hormone is released now. Sleepwalking happens mostly in this stage, and not during dreams as many people think. The body can move, but the part of the brain that plans and remembers is still in deep sleep.
+Let us zoom into the first stage that fills early rounds. Picture millions of brain cells falling silent together and then becoming active together, about once every second or two. That is what makes the big slow wave.
+
+The heart slows, breathing is even, and the body's temperature falls by about half a degree to one degree Celsius through the night. Much of the day's growth hormone is released now.
+
+Sleepwalking happens mostly in this stage, and not during dreams as many people think. The body can move, but the part of the brain that plans and remembers is still in deep sleep.
 - e.g. A child who sleepwalks may sit up or walk with open eyes and remember nothing in the morning. It is common in children and usually stops as they grow. If it worries a family, a doctor can advise.
 - e.g. After a day of hard play, the first cycles of the night hold more deep sleep than usual.
 - e.g. A person woken from deep sleep may need several minutes to think clearly. Scientists call this sleep inertia.
-### REM sleep: the eyes dart, the brain is as busy as when awake, and the muscles are switched off · *defined*
+### REM sleep · *defined*
+**In short:** In REM sleep the eyes dart, the brain is busy and the body is held still.
+
 **Definition:** REM sleep is a stage of sleep. REM is short for rapid eye movement. In this stage the brain is very busy, the eyes dart under the lids, and most muscles cannot move.
 
-In the early 1950s Eugene Aserinsky was a student in Nathaniel Kleitman's sleep laboratory in Chicago. He wired up sleepers, including his own eight-year-old son Armond, and saw bursts of fast eye movements several times a night. People woken in those bursts usually said they had been dreaming. He and Kleitman published this in 1953. In 1959 the French scientist Michel Jouvet found the strangest part. During REM sleep the brain sends a signal down the spine that stops the big muscles from moving. So the brain can run, jump and fly in a dream while the body lies still and safe.
+Deep sleep is quiet. REM sleep is the opposite for the brain. In the early 1950s Eugene Aserinsky was a student in Nathaniel Kleitman's sleep laboratory in Chicago. He wired up sleepers, including his own eight-year-old son Armond, and saw bursts of fast eye movements several times a night.
+
+People woken in those bursts usually said they had been dreaming. He and Kleitman published this in 1953.
+
+In 1959 the French scientist Michel Jouvet found the strangest part. During REM sleep the brain sends a signal down the spine that stops the big muscles from moving. So the brain can run, jump and fly in a dream while the body lies still and safe.
 - e.g. Watch a sleeping dog: paws twitch and whiskers flick. The muscle block is strong but not total, so small twitches get through.
 - e.g. In REM sleep the heartbeat and breathing become uneven, as they are in waking life.
 - e.g. Jouvet called this stage 'paradoxical sleep', because the brain looks awake while the body is most deeply still.
-### A dream is a world the brain builds with the eyes shut, and most dreams are never remembered · *defined*
+### Dreams · *defined*
+**In short:** A dream is a world the brain builds with the eyes shut. Most dreams are forgotten.
+
 **Definition:** A dream is a run of pictures, sounds, movements and feelings that a sleeper experiences as real while they happen.
 
-In a dream you see with no light entering your eyes, and you hear with no sound entering your ears. The parts of the brain that handle seeing and feeling are busy. The parts that check whether things make sense are quiet, so a talking crow seems normal. Dreams are longest and most vivid in REM sleep, but in 1962 David Foulkes showed that people woken from other stages also report shorter, plainer dreams. Nearly everyone dreams several times a night. Most dreams are lost, because the brain's way of storing new memories works poorly during sleep.
+The people woken from REM sleep told of dreams, so let us look at what a dream is. In a dream you see with no light entering your eyes, and you hear with no sound entering your ears.
+
+The parts of the brain that handle seeing and feeling are busy. The parts that check whether things make sense are quiet, so a talking crow seems normal.
+
+Dreams are longest and most vivid in REM sleep, but in 1962 David Foulkes showed that people woken from other stages also report shorter, plainer dreams. Nearly everyone dreams several times a night. Most dreams are lost, because the brain's way of storing new memories works poorly during sleep.
 - e.g. People woken during REM sleep in a laboratory report a dream about four times out of five. The same people at breakfast may say they did not dream at all.
 - e.g. People who have been blind from birth dream in sound, touch, smell and movement.
 - e.g. A dream is easiest to keep if you lie still on waking and go over it before you move or speak.
 - **The Brihadaranyaka Upanishad, one of the oldest Upanishads:** The dreamer has no chariots, no roads and no ponds there, and makes chariots, roads and ponds for themselves. The dreamer is the maker of the dream world. The text uses this to ask who the maker is.
 - **Sleep scientists such as Allan Hobson:** The dream world is built by the same brain systems that build the waking world, running without signals from the senses.
-### Why do we dream? Five answers, and no agreement · *debated*
+### Why we dream · *debated*
+**In short:** Nobody agrees why we dream. Five ideas compete.
+
 **Definition:** Scientists do not agree on what dreams are for, or on whether they are for anything.
 
-A sleeping brain spends energy on dreams every night, so many people expect a purpose. The evidence does not yet pick one answer. Some findings fit several ideas at once. For example, people often dream about what they learned that day. That fits the idea that dreams sort memories. It also fits the idea that dreams are leftovers of the sorting, with no job of their own. Read each view below at its strongest, and ask what test could separate them.
+We know what a dream is. Why we have them is another matter. A sleeping brain spends energy on dreams every night, so many people expect a purpose. The evidence does not yet pick one answer.
+
+Some findings fit several ideas at once. For example, people often dream about what they learned that day. That fits the idea that dreams sort memories. It also fits the idea that dreams are leftovers of the sorting, with no job of their own.
+
+Read each view below at its strongest, and ask what test could separate them.
 - e.g. In 2000, Robert Stickgold had people play a falling-blocks game for hours. Many saw falling blocks as they fell asleep. So did people with memory loss, who could not recall playing at all.
 - e.g. Dreams of being chased are among the most commonly reported dreams around the world.
 - **Sigmund Freud, in 'The Interpretation of Dreams', 1899:** A dream is a hidden wish in disguise. Few scientists now accept this, because it is hard to test, but Freud made dreams a serious subject of study.
@@ -126,73 +200,127 @@ A sleeping brain spends energy on dreams every night, so many people expect a pu
 - **Antti Revonsuo of Finland, in 2000:** Dreams are practice. In a safe place, the brain rehearses escaping and facing danger, which is why so many dreams are chases. Critics answer that many dreams are calm and ordinary.
 - **Memory researchers such as Robert Stickgold and Erin Wamsley:** Dreams are what it is like when the sleeping brain replays the day and joins new memories to old ones.
 - **The philosopher Owen Flanagan:** Sleep has a purpose and dreams have none. They are a side effect, as the sound of a heartbeat is a side effect of pumping blood.
-### In a lucid dream the dreamer knows it is a dream, and this has been proved in a laboratory · *defined*
+### Lucid dreams · *defined*
+**In short:** In a lucid dream you know you are dreaming. A laboratory has proved it.
+
 **Definition:** A lucid dream is a dream in which the sleeper is aware of dreaming while the dream goes on.
 
-For a long time many scientists doubted that anyone could know they were dreaming. How could it be shown? The answer used the one part of the body that is free in REM sleep, the eyes. In 1975, at Hull in England, Keith Hearne asked a practised lucid dreamer, Alan Worsley, for a signal. When he knew he was dreaming, he was to move his eyes left and right a set number of times. The machine showed the signal arriving in the middle of REM sleep. Stephen LaBerge in the United States showed the same thing a few years later, and became far better known for it.
+Dreams can be even stranger. For a long time many scientists doubted that anyone could know they were dreaming. How could it be shown?
+
+The answer used the one part of the body that is free in REM sleep, the eyes. In 1975, at Hull in England, Keith Hearne asked a practised lucid dreamer, Alan Worsley, for a signal. When he knew he was dreaming, he was to move his eyes left and right a set number of times.
+
+The machine showed the signal arriving in the middle of REM sleep. Stephen LaBerge in the United States showed the same thing a few years later, and became far better known for it.
 - e.g. Tibetan Buddhist teachers have taught a practice called dream yoga for about a thousand years, in which a person trains to stay aware inside a dream.
 - e.g. In 2021, four laboratories reported that lucid dreamers could answer easy sums with eye signals while still asleep.
-### The sleeping brain replays the day, and that helps memories last · *defined*
+### Replay and memory · *defined*
+**In short:** While you sleep, the brain replays the day, and this helps memories last.
+
 **Definition:** During sleep, groups of brain cells that were active in the day become active again in the same order, and this strengthens the memory.
 
-In 1924 John Jenkins and Karl Dallenbach found that students remembered more after eight hours asleep than after eight hours awake. For decades the reason was unknown. In 1994 Matthew Wilson and Bruce McNaughton recorded single brain cells in rats. Certain cells became active one after another as a rat ran along a track. Later, when the rat slept, the same cells became active again in the same order, many times faster. The brain was running the track again. Replay happens mostly in deep sleep. It seems to pass a fresh memory from a short-term store to long-term stores.
+Dreams may be one use of sleep. Here is a use we can measure. In 1924 John Jenkins and Karl Dallenbach found that students remembered more after eight hours asleep than after eight hours awake. For decades the reason was unknown.
+
+In 1994 Matthew Wilson and Bruce McNaughton recorded single brain cells in rats. Certain cells became active one after another as a rat ran along a track. Later, when the rat slept, the same cells became active again in the same order, many times faster. The brain was running the track again.
+
+Replay happens mostly in deep sleep. It seems to pass a fresh memory from a short-term store to long-term stores.
 - e.g. Zebra finches, small songbirds, replay the pattern of their song in their brains while they sleep. Daniel Margoliash and Amish Dave reported this in 2000.
 - e.g. A tune practised on a keyboard at night is often played more smoothly the next morning, with no practice in between.
 - **Jan Born's team in Germany and many memory scientists:** Sleep actively strengthens memory. Replay moves it into long-term storage.
 - **Scientists who are more cautious, such as Jerome Siegel:** Sleep may help mainly because nothing new comes in to disturb the memory. Quiet rest awake sometimes helps almost as much, so the special role of sleep may be smaller than claimed.
-### Does the brain wash itself in sleep? A famous finding that is now disputed · *debated*
+### Brain washing · *debated*
+**In short:** Does the brain wash itself in sleep? A famous finding is now disputed.
+
 **Definition:** One idea is that fluid flows through the sleeping brain and carries away waste that built up during the day. Newer measurements disagree.
 
-Brain cells make waste as they work. In 2013 Maiken Nedergaard's laboratory in the United States reported a striking result in mice. In sleep, the spaces between brain cells widened, and fluid washed through and cleared waste about twice as fast. Lulu Xie was the first author of the paper. The idea spread quickly and entered many books. In 2024 a team in London led by Nick Franks measured the flow in mice in a different way and found less clearing in sleep, not more. Both teams are careful. The two used different methods, and the question is open again.
+Memory is one job for sleep. Another idea is cleaning. Brain cells make waste as they work. In 2013 Maiken Nedergaard's laboratory in the United States reported a striking result in mice.
+
+In sleep, the spaces between brain cells widened, and fluid washed through and cleared waste about twice as fast. Lulu Xie was the first author of the paper. The idea spread quickly and entered many books.
+
+In 2024 a team in London led by Nick Franks measured the flow in mice another way. They found less clearing in sleep, not more. Both teams are careful. The two used different methods, and the question is open again.
 - e.g. Both studies were done in mice. Measuring the same flow inside a living human brain is much harder.
 - e.g. This is how science is meant to work: a finding everyone liked was checked again, and the check did not match.
 - **Maiken Nedergaard and Lulu Xie, 2013:** Sleep is the brain's cleaning time. A dye placed in the fluid spread much farther through the brains of sleeping mice than waking ones.
 - **Nick Franks and his team, 2024:** Watching how fast a dye leaves the brain, instead of how fast it enters, shows slower clearing in sleep. The earlier method may have been measuring something else.
-### What too little sleep does, and what a boy who stayed awake for 11 days showed · *defined*
+### Too little sleep · *defined*
+**In short:** Too little sleep hurts attention, memory and mood.
+
 **Definition:** With too little sleep, attention, memory and mood get worse first, and the brain begins to take sleep in bursts of a few seconds.
 
-In 1964 Randy Gardner, a 17-year-old in California, stayed awake for about 11 days for a school science fair. The sleep scientist William Dement watched over him. Gardner grew moody and forgetful, and at times lost track of what he was saying. Afterwards he slept for about 14 hours, and recovered. He did not need to repay all the lost hours. Later studies found that a very tired brain takes microsleeps, which are blanks of a few seconds that the person does not notice. Record books later stopped accepting such attempts because of the risks, and nobody should try it.
+If sleep does so much, what happens without it? In 1964 Randy Gardner, a 17-year-old in California, stayed awake for about 11 days for a school science fair. The sleep scientist William Dement watched over him.
+
+Gardner grew moody and forgetful, and at times lost track of what he was saying. Afterwards he slept for about 14 hours, and recovered. He did not need to repay all the lost hours.
+
+Later studies found that a very tired brain takes microsleeps, which are blanks of a few seconds that the person does not notice. Record books later stopped accepting such attempts because of the risks, and nobody should try it.
 - e.g. After a short night, a sum that is usually easy takes longer and has more slips, though the person may feel fine.
 - e.g. Road-safety engineers cut rumble strips into highway edges. The loud buzz under the tyres wakes a driver who has drifted in a microsleep.
 - e.g. The body's defence against germs also works less well after short sleep. In studies, well-rested people caught fewer colds.
-### Half a brain at a time: how dolphins, seals and some birds sleep and stay on watch · *defined*
+### Half-brain sleep · *defined*
+**In short:** Some animals sleep with half the brain at a time, so they can keep watch or keep breathing.
+
 **Definition:** In half-brain sleep, one half of the brain shows the slow waves of deep sleep while the other half stays awake. The eye opposite the sleeping half is usually shut.
 
-A dolphin must come up to breathe, and each breath is a decision. A dolphin who slept as we do would drown. In the 1970s the Russian scientist Lev Mukhametov recorded the brain waves of bottlenose dolphins. One half of the brain slept while the other half stayed awake, and after an hour or two the halves changed over. In 1999 Niels Rattenborg studied ducks sleeping in a row. The ducks at the two ends kept the outward eye open and slept with the half of the brain behind the other eye. Ducks in the middle slept with both halves.
+Humans sleep with the whole brain, but not every animal can. A dolphin must come up to breathe, and each breath is a decision. A dolphin who slept as we do would drown.
+
+In the 1970s the Russian scientist Lev Mukhametov recorded the brain waves of bottlenose dolphins. One half of the brain slept while the other half stayed awake, and after an hour or two the halves changed over.
+
+In 1999 Niels Rattenborg studied ducks sleeping in a row. The ducks at the two ends kept the outward eye open and slept with the half of the brain behind the other eye. Ducks in the middle slept with both halves.
 - e.g. Great frigatebirds fly over the ocean for weeks. In 2016 Rattenborg's team recorded them sleeping in flight, for about 40 minutes a day in short bursts, often with half the brain. On land the same birds slept for many hours a day, far more than in the air.
 - e.g. A fur seal in the sea sleeps with half the brain and paddles with one flipper. On land the same seal mostly sleeps with both halves.
 - e.g. People do a small version. On the first night in a new place, one half of the human brain sleeps more lightly than the other, as Masako Tamaki reported in 2016.
-### Sleeping on their feet: how horses, elephants and perching birds lock their bodies · *defined*
+### Sleeping standing up · *defined*
+**In short:** Some animals sleep on their feet by locking their joints.
+
 **Definition:** Some animals sleep standing by locking their leg joints or tendons, so that the muscles need not work.
 
-A horse's legs have a set of tendons and ligaments, called the stay apparatus, that locks the joints. A horse can doze in light and deep sleep without falling. But REM sleep switches the muscles off. So for REM sleep a horse must lie down, usually for less than an hour in a day. A perching bird has a tendon that tightens when the leg bends, so the toes grip the branch harder as the bird settles. In 2017 Paul Manger's team fitted trackers to two wild elephant matriarchs in Botswana. The elephants slept about two hours a day, mostly standing, and lay down only every few nights.
+Half-brain sleep solves one problem. Standing up solves another. A horse's legs have a set of tendons and ligaments, called the stay apparatus, that locks the joints. A horse can doze in light and deep sleep without falling.
+
+But REM sleep switches the muscles off. So for REM sleep a horse must lie down, usually for less than an hour in a day.
+
+A perching bird has a tendon that tightens when the leg bends, so the toes grip the branch harder as the bird settles. In 2017 Paul Manger's team fitted trackers to two wild elephant matriarchs in Botswana. The elephants slept about two hours a day, mostly standing, and lay down only every few nights.
 - e.g. A mynah asleep on a wire through a windy night does not fall, because the weight of the body keeps the toes closed.
 - e.g. Sperm whales have been filmed sleeping upright in the sea, hanging still near the surface like pillars.
 - e.g. A cow dozes standing and lies down for deeper sleep. A herd rarely has every animal lying down at once.
 - **Zoo studies before 2017:** Elephants in zoos sleep four to six hours and often lie down. So elephants need that much sleep.
 - **Paul Manger's field study, 2017:** Wild matriarchs slept far less and once walked for nearly two days without sleep. The team studied only two elephants, so more records are needed. The elephants may sleep little because they must eat for most of the day, or because a leader stays on watch.
-### Do other animals dream? Octopuses change colour and spiders twitch in their sleep · *idea*
+### Animal dreams · *idea*
+**In short:** Do other animals dream? Octopuses change colour and spiders twitch in their sleep.
+
 **Definition:** Several animals show a sleep stage with twitching, moving eyes or changing skin colours. Whether they experience dreams cannot yet be tested.
 
-A dreamer can tell us about a dream. Other animals cannot tell us in words, so scientists look for the body signs of REM sleep. In 2021 Sylvia Medeiros and Sidarta Ribeiro in Brazil filmed sleeping octopuses. In one stage the octopuses were pale and still. In another, their skin flashed through colours and their eyes and arms twitched. In 2022 Daniela Rössler filmed baby jumping spiders hanging from a thread at night. Their legs curled and their eye tubes moved in bursts. Octopuses, spiders and humans last shared an ancestor more than 500 million years ago.
+We met REM sleep in humans and in a few animals. A dreamer can tell us about a dream. Other animals cannot tell us in words, so scientists look for the body signs of REM sleep.
+
+In 2021 Sylvia Medeiros and Sidarta Ribeiro in Brazil filmed sleeping octopuses. In one stage the octopuses were pale and still. In another, their skin flashed through colours and their eyes and arms twitched.
+
+In 2022 Daniela Rössler filmed baby jumping spiders hanging from a thread at night. Their legs curled and their eye tubes moved in bursts. Octopuses, spiders and humans last shared an ancestor more than 500 million years ago.
 - e.g. A rat's brain replays the day's maze during sleep, as an earlier card described. Some scientists call that the nearest thing to proof of a rat's dream.
 - e.g. A cuttlefish is a cousin of the octopus. Some scientists report that she also twitches and changes skin pattern in a sleep stage, though fewer studies exist.
 - **Sidarta Ribeiro and David Peña-Guzmán, who wrote on animal dreams:** The body signs match ours so closely that the fairest reading is that many animals dream. Animals are someone, and a someone can dream.
 - **Cautious sleep scientists:** Twitches and colour changes show a brain state. They do not show an inner experience. Without a report from the dreamer, we should say 'active sleep' and not 'dream'.
-### Sleep is risky, yet no animal has been shown to do without sleep. Why? · *debated*
+### Why sleep exists · *debated*
+**In short:** Sleep is risky, yet no animal has been shown to do without sleep. Why?
+
 **Definition:** There is no agreed single reason why sleep exists. Several strong theories compete.
 
-A sleeping animal cannot eat, cannot guard young and may be eaten. If sleep had no vital use, living beings without it should have won out long ago. Yet sleep has been found in nearly every animal tested with care, down to jellyfish, who have a net of nerves and no brain in a head. So sleep must do something that being awake cannot. The rival answers are below. They may all be partly right, and sleep may have begun for one reason and picked up others over hundreds of millions of years.
+With so many sleepers, one big question remains. A sleeping animal cannot eat, cannot guard young and may be eaten. If sleep had no vital use, beings without it should have won out long ago.
+
+Yet sleep has been found in nearly every animal tested with care. That includes jellyfish, who have a net of nerves and no brain in a head. So sleep must do something that being awake cannot.
+
+The rival answers are below. They may all be partly right, and sleep may have begun for one reason and picked up others over hundreds of millions of years.
 - e.g. In 2017 a team at Caltech in California, led by the young scientists Ravi Nath, Claire Bedbrook and Michael Abrams, showed that upside-down jellyfish pass the tests for sleep.
 - e.g. In a warm laboratory, little brown bats slept about 20 hours a day, though less when the room was cooler. Wild elephants sleep about 2. No theory yet explains the spread well.
 - **Giulio Tononi and Chiara Cirelli, since 2003:** Learning all day strengthens the links between brain cells until the brain is costly to run and nearly full. Sleep turns all the links down a little, so the important ones stand out and there is room to learn tomorrow.
 - **Jerome Siegel, in 2009:** Sleep is first of all a way to save energy and stay out of trouble at the hours when an animal's body is poorly suited to being active. That is why sleep times differ so much between animals.
 - **Scientists who study repair and growth:** Cells mend themselves and bodies grow best when the demands of waking life pause. Sleep is the maintenance shift.
 - **Memory scientists:** Replay needs the senses turned down, as a shop must close its doors to count the stock.
-### Is anyone there in deep, dreamless sleep? 'Consciousness' is a word science has not finished defining · *idea*
+### Consciousness in sleep · *idea*
+**In short:** Is anyone there in deep, dreamless sleep? Science has not yet defined 'consciousness'.
+
 **Definition:** Scientists use 'consciousness' to mean having any experience at all. Science has no final definition of the word, and no agreed way to measure it.
 
-Awake, you experience a world. In a dream, you experience a different world. In deep, dreamless sleep, people woken in laboratories often say there was nothing. Was there truly no experience, or an experience that left no memory? No instrument can yet tell. Indian thinkers took up this question at least 2,500 years ago. Science can track which parts of the brain are active in each state. It cannot yet say why any brain activity comes with an inner experience. So this is a place where your own questions count as much as anyone's.
+Last, we come back to the sleeper herself. Awake, you experience a world. In a dream, you experience a different world. In deep, dreamless sleep, people woken in laboratories often say there was nothing.
+
+Was there truly no experience, or an experience that left no memory? No instrument can yet tell. Indian thinkers took up this question at least 2,500 years ago.
+
+Science can track which parts of the brain are active in each state. It cannot yet say why any brain activity comes with an inner experience. So this is a place where your own questions count as much as anyone's.
 - e.g. People say 'I slept so well, I knew nothing at all.' Thinkers have argued for centuries over whether that sentence is a memory or a guess.
 - e.g. Under an anaesthetic in an operation, a person also reports nothing. Brain recordings show that this state is different from sleep.
 - **The Mandukya Upanishad and the Advaita teacher Shankara, about the 8th century CE:** There are three states, waking, dreaming and deep sleep, and a fourth that is present through all three, pure awareness. On waking you can say 'I knew nothing', and Advaita argues that this shows awareness was there to witness the nothing.
