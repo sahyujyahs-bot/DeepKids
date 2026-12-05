@@ -83,7 +83,7 @@ Where the words "lesson" and "unit" appear: families only ever read "this lesson
 - **Say it like science.** State our stance as plain fact, then give the other view fairly after it: "Plants feel, remember and decide. Some scientists call this an automatic response." Never "DeepKids believes", "we believe", "in our view" or "our stance". Never water it down into denial or a maybe.
 - **Never bend the science.** Quantum physics does not prove consciousness. In physics "observer" means anything that measures, such as a detector, not a mind. Say so whenever quantum ideas appear. The parallels are real, and they are parallels, not proofs.
 - **Question, never preach.** The child reaches oneness by thinking it through. We never hand over the conclusion.
-- **Feminist, not human-centred, first principles.** Women and girls do the science, lead and are credited. Humans are animals, 100%. Ask what is really going on underneath and question usual labels and biases, including our own. Neither conformist nor contrarian: follow the evidence.
+- **Feminist, not human-centred, first principles.** Women and girls do the science, lead and are credited. Humans are animals, 100%: "animals" means all animals, us included, so say "other animals" or "non-human animals" when you mean the rest. Ask what is really going on underneath and question usual labels and biases, including our own. Neither conformist nor contrarian: follow the evidence.
 - **Three kinds of statement are kept apart,** and the child always knows which they hear:
   - What science has found: plainly, with how we know.
   - Our stance: as plain fact, then the other view.
