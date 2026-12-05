@@ -63,163 +63,369 @@
 - **Draught**: A stream of air moving through a gap, such as under a door. *e.g.* You feel a draught on your feet near a door gap.
 
 ## Explanations
-### Every breath changes the air: less oxygen goes out than came in, and a hundred times more carbon dioxide · *defined*
+### Air and breathing · *defined*
+**In short:** Each breath uses a little oxygen. It adds carbon dioxide, water vapour and warmth.
+
 **Definition:** Air is a mixture of gases. Out of every 100 parts of air, about 78 are nitrogen, about 21 are oxygen, and a tiny share, about 0.04, is carbon dioxide. Out of every 100 parts of the air a person breathes out, about 16 are oxygen and about 4 are carbon dioxide.
 
-Your body takes a gas called oxygen from the air and uses it to get energy out of food. In return it gives back another gas, carbon dioxide, along with water vapour and warmth. Water vapour is water as a gas, spread through the air. So the air you breathe out is not the air you breathed in. It has a little less oxygen and about a hundred times more carbon dioxide. It is also warmer and wetter. A grown person at rest breathes about 10,000 litres of air in a day. In an open field this changes nothing you could measure. In a closed room, every breath stays in the room.
+Start with something you do all day without thinking: you breathe.
+
+Your body takes a gas called oxygen from the air and uses it to get energy out of food. In return it gives back another gas, carbon dioxide, along with water vapour and warmth. Water vapour is water as a gas, spread through the air.
+
+So the air you breathe out is not the air you breathed in. It has a little less oxygen and about a hundred times more carbon dioxide. It is also warmer and wetter.
+
+A grown person at rest breathes about 10,000 litres of air in a day. In an open field this changes nothing you could measure. In a closed room, every breath stays in the room.
 - e.g. Breathe out onto a cold steel tumbler. The mist on the steel is the water vapour from your breath turning back to drops.
 - e.g. A bedroom of 3 metres by 3 metres by 3 metres holds 27,000 litres of air. Two sleeping people breathe about 7,000 litres in one night, roughly a quarter of the air in the room.
 - e.g. A gas flame, an oil lamp, a pet dog and a pot of sprouting moong all use oxygen and give out carbon dioxide too.
 - **Chandogya Upanishad 5.1, composed more than 2,500 years ago:** The powers of the body quarrel over who is the greatest. Speech leaves for a year, then sight, then hearing, then mind, and each time the body lives on. When breath begins to leave, all the others are torn up with it, and they beg breath to stay. The sages placed breath first among everything a body does.
 - **Joseph Black in Scotland in the 1750s, and Antoine Lavoisier and Marie-Anne Paulze Lavoisier in France in the 1780s:** Black found a gas in breath that is different from ordinary air, the gas we now call carbon dioxide. The Lavoisiers measured people and other animals breathing in closed vessels. Marie-Anne drew the experiments and kept the records. They showed that breathing uses up oxygen much as a slow fire does.
-### Stuffy air is not air that has run out of oxygen · *defined*
+### Stuffy air · *defined*
+**In short:** Stuffy air has not run out of oxygen. Other things have been added to it.
+
 **Definition:** In a closed, crowded room the oxygen falls only slightly. What builds up is carbon dioxide, water vapour, warmth, smells from bodies and things, and whatever else is released into the room.
 
-People often say a closed room has 'no oxygen left'. Measure it, and the room says otherwise. After a whole night with two sleepers and the door shut, oxygen has dropped from 21 parts out of every 100 to a little over 20. People live in good health in Leh, high in Ladakh, where each breath holds about one-third less oxygen than in Chennai. So the small drop in a bedroom is not what you feel. Carbon dioxide, meanwhile, may have risen to several times the outdoor level. The air is also warmer and damper, and carries smells from skin, breath, clothes and furniture. Stuffiness comes from what has been added to the air.
+If every breath stays in a closed room, does the room run out of oxygen? People often say a closed room has 'no oxygen left'. Measure it, and the room says otherwise.
+
+After a whole night with two sleepers and the door shut, oxygen has dropped from 21 parts out of every 100 to a little over 20. People live in good health in Leh, high in Ladakh, where each breath holds about one-third less oxygen than in Chennai. So the small drop in a bedroom is not what you feel.
+
+Carbon dioxide, meanwhile, may have risen to several times the outdoor level. The air is also warmer and damper, and carries smells from skin, breath, clothes and furniture.
+
+Stuffiness comes from what has been added to the air.
 - e.g. Walk into a classroom after a full class has sat in it for an hour with the windows shut. You notice the smell and the warmth at once. The people inside stopped noticing long ago.
 - e.g. Scientists write the amount of carbon dioxide as 'parts per million'. Outdoor air has a little over 400. A shut bedroom in the morning often has 1,500 to 3,000.
 - e.g. A parked car with four people and the windows up feels close within minutes, long before oxygen has changed enough to matter.
 - **Max von Pettenkofer, a German doctor, in 1858:** Pettenkofer did not think carbon dioxide at room levels was harmful. He proposed measuring it as a marker, because it rises together with everything else people give off. He suggested that a room is poorly aired when carbon dioxide passes about 1,000 parts per million. Building rules around the world still use numbers close to his.
 - **Leonard Hill, an English scientist, in about 1913:** Hill shut students in a small sealed chamber until they felt ill. Letting them breathe outside air through a tube did not help. Switching on a fan inside the chamber did, though the air was no fresher. He concluded that heat and dampness trapped against the skin cause most of the discomfort.
-### Ventilation means swapping the air inside for air from outside · *defined*
-**Definition:** Ventilation is the replacing of the air inside a room or building with air from outside. One air change means that a volume of outside air equal to the whole room has come in.
+### Ventilation · *defined*
+**In short:** Ventilation means swapping the air inside for air from outside.
 
-The cure for stale air is to trade it away. Ventilation does not clean the air in a room. It carries that air out, with everything added to it, and lets outside air in. Builders count it in air changes per hour. Take a room that holds 30 cubic metres of air. A cubic metre is a box one metre long, wide and high. If 300 cubic metres of outside air pass through in an hour, that is 10 air changes per hour. The old air does not march out in a block. New and old mix, so each air change removes about two-thirds of what was there.
+**Definition:** Ventilation is the replacing of the air inside a room or building with air from outside.
+
+If stuffiness is what has been added to the air, the cure is to trade that air away.
+
+Picture a stuffy room with a window opened wide. The used air drifts out, and air from outside comes in.
+
+This trade has a name: ventilation. It does not clean the air in a room. It carries that air out, with everything added to it, and lets outside air in.
+
+Even a shut bedroom ventilates a little, through cracks and gaps. An open window ventilates far more.
+- e.g. A bedroom with the door and windows shut still swaps a little air through cracks and gaps.
+### Air changes · *defined*
+**In short:** An air change means a whole room's worth of outside air has come in.
+
+**Definition:** One air change means that a volume of outside air equal to the whole room has come in.
+
+Builders want a number for how fast a room trades its air.
+
+Take a room that holds 30 cubic metres of air. A cubic metre is a box one metre long, wide and high. Suppose 300 cubic metres of outside air pass through in an hour. That is ten rooms' worth, so we say 10 air changes per hour.
+
+The old air does not march out in a block. New and old mix, so each air change removes about two-thirds of what was there.
+
+Builders use this number to say how well a room is aired.
 - e.g. A bedroom with the door and windows shut may have less than one air change per hour, through cracks and gaps.
 - e.g. The same room with two windows open on a breezy day may have ten or more.
 - e.g. Hospitals set a number of air changes per hour for each kind of room, with the highest for operating theatres.
-### Wind moves air through a room only when there is a way in and a way out · *defined*
+### Cross-ventilation · *defined*
+**In short:** Air flows through a room only if it has a way in and a way out.
+
 **Definition:** Cross-ventilation is the flow of air through a room from an opening on one side to an opening on another side. Wind presses air in on the side it strikes, and air leaves on the sheltered side.
 
-Air moves from where it is pressed harder to where it is pressed less. Wind blowing on a wall presses the air there a little harder. On the sheltered side of the house the air is pressed a little less. Open a window on each side, and air flows through the room from one to the other. Open only one window, and very little happens. Air cannot keep coming in unless the same amount goes out. This is why a room with windows on two walls feels fresh. A room with one window on one wall does not, however large that window is. The door counts as an opening too.
+Ventilation needs air to move, so what pushes it through a room?
+
+Feel the wind on your face. Wind pushes on a house in the same way. Air moves from where it is pressed harder to where it is pressed less. Wind blowing on a wall presses the air there a little harder. On the sheltered side of the house the air is pressed a little less.
+
+Open a window on each side, and air flows through the room from one to the other. Open only one window, and very little happens. Air cannot keep coming in unless the same amount goes out.
+
+So a room with windows on two walls feels fresh. A room with one window on one wall does not, however large that window is. The door counts as an opening too.
 - e.g. In a flat with windows on one side only, open the front door a hand-width. The curtains at the window may begin to move.
 - e.g. Many houses on the Kerala and Konkan coasts are built one room deep. Every room then has an opening to the sea breeze on one side and to the land on the other.
 - e.g. A bus with one window open is stuffy. Open a window on the other side, and air rushes through.
-### Warm air rises because the cooler, heavier air around it pushes it up · *defined*
+### Warm air rises · *defined*
+**In short:** Warm air is lighter, so cooler air pushes it up.
+
 **Definition:** When air is warmed it spreads out, so a litre of warm air weighs less than a litre of cool air. The cooler, heavier air sinks under the warm air and pushes it upward.
 
-Air is made of tiny particles that are always moving. Warm them, and they move faster and spread further apart. So a litre of warm air has fewer particles in it and weighs less. Air at 30 degrees Celsius is about 3 parts out of every 100 lighter than air at 20 degrees. That small difference is enough. The cooler, heavier air nearby slides underneath and pushes the warm air up, the way water pushes up a cork. In a room, the air warmed by people, lamps and cooking collects under the ceiling. Stand on a stool on a hot day and you will feel it. The freshest, coolest air lies near the floor.
+Wind is one push on the air of a room. Warmth gives a second push.
+
+Air is made of tiny particles that are always moving. Warm them, and they move faster and spread further apart. So a litre of warm air has fewer particles in it and weighs less.
+
+Air at 30 degrees Celsius is about 3 parts out of every 100 lighter than air at 20 degrees. That small difference is enough. Cooler, heavier air slides underneath and pushes the warm air up, the way water pushes up a cork.
+
+In a room, the air warmed by people, lamps and cooking collects under the ceiling. Stand on a stool on a hot day and you will feel it. The freshest, coolest air lies near the floor.
 - e.g. Smoke from an incense stick goes straight up, carried by air that the glowing tip has warmed.
 - e.g. A paper lantern lit with a small flame rises into the sky because the air inside is hot and light.
 - e.g. On a hot night, many people find it cooler to sleep on a mat on the floor than on a high bunk.
-### A ventilator sits high on the wall because that is where the warm, used air collects · *defined*
-**Definition:** A ventilator is a small opening near the top of a wall. Warm, used air leaves through it, and cooler outside air comes in through lower openings to take its place. The taller the distance between the low opening and the high one, the stronger the flow.
+### The stack effect · *defined*
+**In short:** Warm air leaves high up, and cooler air is drawn in low down.
 
-Now the small high opening makes sense. The warm air under the ceiling carries the breath, the moisture and the cooking fumes of the room. A ventilator gives that air a way out at the very place it gathers. As it leaves, outside air is pushed in through a window, or under the door, lower down. So the room airs itself with no wind and no fan, as long as the inside is warmer than the outside. Builders call this the stack effect, after a chimney stack. Height makes it stronger. A tall stairwell with an opening at the top can drive air through every floor of a building.
+**Definition:** When the air inside a building is warmer than the air outside, the warm air rises and leaves through a high opening. Cooler outside air is drawn in through a low one. The taller the distance between the low opening and the high one, the stronger the flow.
+
+Warm air rises. So what happens in a room with an opening high up and another low down?
+
+Think of a chimney over a wood fire. The hot air inside goes up and out, and cooler air is drawn in at the bottom. The taller the chimney, the stronger the draught.
+
+Builders call this the stack effect, after a chimney stack. It works with no wind and no fan, as long as the inside is warmer than the outside.
+
+Height makes it stronger. A tall stairwell with an opening at the top can drive air through every floor of a building.
+- e.g. A chimney over a wood fire works the same way: the taller the chimney, the stronger the draught.
+### Ventilator · *defined*
+**In short:** A ventilator sits high on the wall, where the warm, used air collects.
+
+**Definition:** A ventilator is a small opening near the top of a wall. Warm, used air leaves through it, and cooler outside air comes in through lower openings to take its place.
+
+Now we can see why a ventilator is a small opening high on a wall.
+
+The warm air under the ceiling carries the breath, the moisture and the cooking fumes of the room. A ventilator gives that air a way out at the very place it gathers.
+
+As it leaves, outside air is pushed in through a window, or under the door, lower down. So the room airs itself, with no wind and no fan.
 - e.g. Hold a thin strip of tissue paper near a kitchen ventilator while food is cooking. The strip leans towards the opening.
 - e.g. Older houses in Chennai, Kolkata and Mumbai have ceilings 3.5 to 4 metres high, with ventilators above the doors and windows. The warm air sits well above people's heads.
-- e.g. A chimney over a wood fire works the same way: the taller the chimney, the stronger the draught.
-### A ceiling fan does not cool the air. It cools you · *defined*
+### Evaporation · *defined*
+**In short:** When water dries into vapour, it takes heat from the skin.
+
+**Definition:** Evaporation is water turning from liquid to vapour. It takes heat from whatever the water was on.
+
+Before we look at a fan, we need one more fact about water.
+
+Wet the back of your hand and blow on it. It feels cold. The water is leaving your skin, and it takes heat with it.
+
+When water turns from liquid to vapour, it is called evaporation. The heat it takes comes from your skin, which is why drying sweat cools you.
+
+Sweat dries slowly in damp air, because damp air can take up little more water. So evaporation cools you best on a dry day.
+- e.g. Sweat dries slowly on a sticky day in Chennai or Kochi, and faster on a dry day in Jaipur. Damp air takes up sweat slowly.
+### Ceiling fan · *defined*
+**In short:** A ceiling fan does not cool the air. It cools you.
+
 **Definition:** A fan moves air. Moving air carries warmth away from the skin and helps sweat to dry, and drying sweat takes heat from the body. The air in the room stays at the same temperature.
 
-Leave a fan running in an empty room for an hour and read a thermometer. The room is no cooler. So why does a fan feel cool? Your body is warm and makes heat all the time. A thin layer of warm, damp air clings to your skin. A fan sweeps that layer away and brings air that is a little cooler and drier. Your sweat then dries faster. When water turns from liquid to vapour, which is called evaporation, it takes heat with it. That heat comes from your skin. A fan also stirs the room, so the warm air under the ceiling mixes with the rest. But a fan alone brings in no outside air.
+Now that evaporation is clear, we can see what a fan does.
+
+Leave a fan running in an empty room for an hour and read a thermometer. The room is no cooler. So why does a fan feel cool?
+
+Your body is warm and makes heat all the time. A thin layer of warm, damp air clings to your skin. A fan sweeps that layer away and brings air that is a little cooler and drier. Your sweat then dries faster.
+
+A fan also stirs the room, so the warm air under the ceiling mixes with the rest. But a fan alone brings in no outside air.
 - e.g. Wet the back of one hand and hold both hands under a fan. The wet hand feels much colder.
 - e.g. A fan helps less on a sticky day in Chennai or Kochi than on a dry day in Jaipur. Damp air takes up sweat slowly.
 - e.g. An ordinary ceiling fan uses about 75 watts of electricity. An air conditioner uses about 1,500 watts, as much as 20 fans.
 - **Health agencies, including the World Health Organization in its older heat advice:** They warned that above about 35 degrees Celsius a fan may not help and could do harm. The reason given was that the fan blows air hotter than the skin onto the body.
 - **Ollie Jay and his team at the University of Sydney, in studies from 2015 onwards:** They tested people in hot rooms. In humid heat, they found, a fan still helps at temperatures well above 35 degrees, because it keeps sweat drying. In very hot, dry air a fan can make things worse unless the skin is kept wet. They argue that the single cut-off number was too simple.
-### An exhaust fan pushes used air out, so that other air must come in · *defined*
+### Exhaust fan · *defined*
+**In short:** An exhaust fan pushes used air out, so other air must come in.
+
 **Definition:** An exhaust fan is a fan fixed in a wall or window that pushes air from the room to the outside. Air from elsewhere then flows into the room through doors, windows and gaps.
 
-A ceiling fan stirs. An exhaust fan removes. It is set in an outside wall, usually high up, in the two rooms that add the most to the air: the kitchen and the bathroom. Its blades push room air out. That leaves a little less air pressing inside the room, so air from the rest of the house is pushed in to fill the space. This means an exhaust fan needs an inlet. Shut a bathroom door tightly with the fan on, and the fan can move very little. A kitchen chimney hood is an exhaust fan placed right above the stove. It catches steam, oil smoke and fumes before they spread.
+A ceiling fan stirs the air. Is there a fan that removes it?
+
+Yes. An exhaust fan is set in an outside wall, usually high up. It sits in the two rooms that add the most to the air: the kitchen and the bathroom. Its blades push room air out.
+
+That leaves a little less air pressing inside the room, so air from the rest of the house is pushed in to fill the space. This means an exhaust fan needs an inlet. Shut a bathroom door tightly with the fan on, and the fan can move very little.
+
+A kitchen chimney hood is an exhaust fan placed right above the stove. It catches steam, oil smoke and fumes before they spread.
 - e.g. Hold a tissue strip at the gap under a bathroom door while the exhaust fan runs. The strip blows inward, towards the bathroom.
 - e.g. Some kitchen hoods only pass the air through a filter and blow it back into the room. Those trap oil, and send the gases and water vapour straight back.
 - e.g. A train toilet has a vent in the roof. The wind of the train's own movement draws air out through it.
-### Burning adds tiny particles to the air, small enough to reach deep into the lungs · *defined*
-**Definition:** Smoke is a mixture of gases and tiny solid and liquid particles made when something burns. The smallest particles, less than 2.5 thousandths of a millimetre across, are called PM2.5. They float for hours and can reach the deepest parts of the lungs.
+### Smoke · *defined*
+**In short:** Burning throws tiny particles into the air. Together they look like haze.
 
-When wood, dung, coal, oil or wax burns, not everything burns up. Some is thrown into the air as particles too small to see one by one. Together they look like haze. The nose and throat catch large dust. The smallest particles get past. Scientists call them PM2.5, because each is under 2.5 thousandths of a millimetre across. Many are far thinner than a hair, which is about 0.075 millimetres wide. Particles this small go down to the tiny air sacs of the lungs, where oxygen crosses into the blood, and some cross over too. Breathed day after day, they harm the lungs, the heart and growing children.
+**Definition:** Smoke is a mixture of gases and tiny solid and liquid particles made when something burns.
+
+So far the air has been changed by breath, bodies and water. Now think of fire.
+
+Picture the haze over a cooking fire. When wood, dung, coal, oil or wax burns, not everything burns up. Some is thrown into the air as particles too small to see one by one. Together they look like haze.
+
+That haze, with the gases that come with it, is what we call smoke.
 - e.g. Shine a torch across a dark room where an incense stick is burning. The beam shows up because the particles scatter the light.
 - e.g. Tempering mustard seeds and frying in very hot oil fill a kitchen with fine particles even when nothing looks smoky.
+### PM2.5 · *defined*
+**In short:** The smallest smoke particles go deep into the lungs and can harm them.
+
+**Definition:** The smallest smoke particles, less than 2.5 thousandths of a millimetre across, are called PM2.5. They float for hours and can reach the deepest parts of the lungs.
+
+Smoke is a crowd of tiny particles. The size of each one decides where it goes in your body.
+
+The nose and throat catch large dust. The smallest particles get past. The 2.5 in the name PM2.5 is their size limit. Many are far thinner than a hair, which is about 0.075 millimetres wide.
+
+Particles this small go down to the tiny air sacs of the lungs, where oxygen crosses into the blood, and some cross over too. Breathed day after day, they harm the lungs, the heart and growing children.
+
+Health bodies therefore set a limit for how much PM2.5 the air may hold.
 - e.g. The World Health Organization advises a limit over one day. The air should hold no more than 15 millionths of a gram of PM2.5 in each cubic metre.
-### The chulha: the person who cooks breathes the most smoke · *defined*
+### The chulha · *defined*
+**In short:** In a kitchen with a chulha, the person who cooks breathes the most smoke.
+
 **Definition:** A chulha is a stove of clay or brick that burns wood, crop stalks or dried dung. Burning these in a room with poor ventilation fills the air with smoke, which the cook and small children nearby breathe for hours each day.
 
-More than 2 billion people in the world cook over open fires or simple stoves. In India the stove is the chulha. Food cooked on it tastes good, and the fuel can be gathered for free. The cost is in the air. Around 2000, Kalpana Balakrishnan and her team in Chennai carried measuring instruments into hundreds of village kitchens in Tamil Nadu. During cooking, the fine particles in the air were many times above the safe level. The person tending the fire breathed the most, and that person was nearly always a woman, often with a small child beside her. For a long time nobody had measured the air of kitchens at all.
+Now think of the place where smoke is made every day: the kitchen.
+
+More than 2 billion people in the world cook over open fires or simple stoves. In India the stove is the chulha. Food cooked on it tastes good, and the fuel can be gathered for free. The cost is in the air.
+
+Around 2000, Kalpana Balakrishnan and her team in Chennai carried measuring instruments into hundreds of village kitchens in Tamil Nadu. During cooking, the fine particles in the air were many times above the safe level.
+
+The person tending the fire breathed the most, and that person was nearly always a woman, often with a small child beside her. For a long time nobody had measured the air of kitchens at all.
 - e.g. A chimney that carries the smoke up and out through the roof lowers the smoke in the kitchen. In the 1950s S. P. Raju, an engineer in Hyderabad, published a design for a smokeless chulha with a chimney.
 - e.g. Cooking in a veranda or in the open lets the smoke blow away, which is why many village kitchens are half outdoors.
 - e.g. A gas or electric stove makes far less smoke. Since 2016 a government scheme has given cooking-gas connections to several crore households in India.
 - **Kirk Smith, who studied household smoke in India from the 1980s, and Kalpana Balakrishnan:** They argued that kitchen smoke is among the largest causes of ill health in poor countries. They said it was ignored because it happens indoors, to women and children, and far from city instruments.
 - **Cooks who still prefer the chulha:** Many families with a gas stove still light the chulha for rotis, for large pots, and to save money on gas. Some say the smoke keeps mosquitoes away and dries the roof thatch. Any change has to work for the person who cooks, or the new stove sits unused.
-### Carbon monoxide: a gas from burning that has no smell and takes the place of oxygen in the blood · *defined*
+### Carbon monoxide · *defined*
+**In short:** Carbon monoxide has no smell. It blocks oxygen from the blood.
+
 **Definition:** Carbon monoxide is a gas made when fuel burns with too little air. It has no colour and no smell. In the blood it holds on to the oxygen-carrying part more than 200 times as strongly as oxygen does, so the blood can carry less oxygen.
 
-Smoke stings the eyes, so people open a window. One product of burning gives no such warning. When coal, wood, gas, petrol or kerosene burns in a place short of air, it makes carbon monoxide. Blood carries oxygen on a red substance called haemoglobin. Carbon monoxide grips haemoglobin more than 200 times as firmly as oxygen does. So even a little in the air crowds oxygen out of the blood. A person feels a headache, then sleepy, and may not wake. This is the one place in this lesson where the body truly goes short of oxygen. The rule that follows is simple. Nothing burns in a closed room.
+Smoke stings the eyes, so people open a window. One product of burning gives no such warning.
+
+When coal, wood, gas, petrol or kerosene burns in a place short of air, it makes carbon monoxide. Blood carries oxygen on a red substance called haemoglobin. Carbon monoxide grips haemoglobin more than 200 times as firmly as oxygen does. So even a little in the air crowds oxygen out of the blood.
+
+A person feels a headache, then sleepy, and may not wake. This is the one place in this lesson where the body truly goes short of oxygen.
+
+The rule that follows is simple. Nothing burns in a closed room.
 - e.g. A coal sigri or a pan of embers must never be left in a shut room on a winter night.
 - e.g. A gas water heater in a small bathroom needs an open ventilator. Doctors in Bengaluru and other cities have reported people fainting in closed bathrooms with these heaters.
 - e.g. A generator or a vehicle engine is never run in a closed garage or room.
-### Small fires count too: incense, mosquito coils and the gas flame · *defined*
+### Small fires indoors · *defined*
+**In short:** Coils, incense and gas flames add to the air too. Open a window when they burn.
+
 **Definition:** Anything that burns or smoulders indoors adds particles and gases to the air. A small source in a closed room can raise the level as much as a large source in an airy one.
 
-A chulha is easy to see as a source of smoke. Smaller fires go unnoticed. A mosquito coil smoulders for about eight hours beside a sleeping family, usually with the windows shut to keep mosquitoes out. In 2003 a team led by Weili Liu measured the smoke. One coil gave off as much fine particle mass as about 75 to 137 cigarettes. Incense sticks and dhoop do the same on a smaller scale. A gas stove makes little smoke, but its flame makes water vapour and a gas called nitrogen dioxide, which irritates the airways. None of this means such things must never be lit. It means that when something burns, a window or ventilator should be open.
+A chulha is easy to see as a source of smoke. Smaller fires go unnoticed.
+
+Take a mosquito coil. It smoulders for about eight hours beside a sleeping family, usually with the windows shut to keep mosquitoes out. In 2003 a team led by Weili Liu measured the smoke. One coil gave off as much fine particle mass as about 75 to 137 cigarettes.
+
+Incense sticks and dhoop do the same on a smaller scale. A gas stove makes little smoke, but its flame makes water vapour and a gas called nitrogen dioxide, which irritates the airways.
+
+None of this means such things must never be lit. It means that when something burns, a window or ventilator should be open.
 - e.g. A mosquito net stops mosquitoes with no smoke at all.
 - e.g. Lighting incense near an open window lets the scent stay and most of the particles leave.
 - e.g. Running the exhaust fan or opening the kitchen window while cooking on gas lowers the nitrogen dioxide in the kitchen.
 - **Families and communities for whom lamps and incense are part of daily life:** A lamp or incense at dawn and dusk matters to many households across India, in homes of many faiths. The smoke is brief and the meaning is large. Most people in this group would sooner open a window than give it up.
 - **Lung doctors who treat children with asthma:** They point out that a child's airways are small and a child breathes faster than an adult. For a child who already wheezes, they advise keeping coils, incense and frying smoke away from the room where the child sleeps.
-### Damp air that cannot leave feeds mould and dust mites · *defined*
+### Damp, mould and mites · *defined*
+**In short:** Damp air that cannot leave feeds mould and dust mites.
+
 **Definition:** People, cooking, bathing and wet clothes add water vapour to indoor air. Where that damp air stays still, moulds grow on walls and cloth, and dust mites grow in bedding.
 
-A household puts several litres of water into the air each day, from breath, sweat, boiling pots, baths and clothes drying on a line. If the damp air cannot get out, the water settles on the coolest surfaces. A grey or black patch spreads in the corner of a bathroom ceiling. That patch is mould, a fungus. A fungus is a living being of the same broad group as mushrooms and yeast. Moulds release tiny spores into the air to start new growth. Bedding in damp rooms also suits dust mites. These tiny relatives of spiders, too small to see, eat the flakes of skin we shed. Some people's noses and lungs react to mould spores and to mite droppings.
+Burning adds particles to the air. Daily life adds something else: water vapour.
+
+A household puts several litres of water into the air each day, from breath, sweat, boiling pots, baths and clothes drying on a line. If the damp air cannot get out, the water settles on the coolest surfaces.
+
+A grey or black patch spreads in the corner of a bathroom ceiling. That patch is mould, a fungus. A fungus is a living being of the same broad group as mushrooms and yeast. Moulds release tiny spores into the air to start new growth.
+
+Bedding in damp rooms also suits dust mites. These tiny relatives of spiders, too small to see, eat the flakes of skin we shed. Some people's noses and lungs react to mould spores and to mite droppings.
 - e.g. In the monsoon in Kochi or Mumbai, a shut cupboard smells musty. That smell is made by moulds growing on the cloth.
 - e.g. Many Indian homes put mattresses and pillows out in strong sun. Sun and dry air take away the damp that mites and moulds need.
 - e.g. A bathroom with a ventilator dries within an hour of a bath. One without stays wet for much of the day.
-### Germs float in room air, and fresh air thins them out · *defined*
+### Germs in the air · *defined*
+**In short:** Tiny drops with germs float in room air, and fresh air thins them out.
+
 **Definition:** When a person with certain illnesses breathes, talks, sings or coughs, tiny drops carrying germs enter the air. The smallest drops float for hours and can be breathed in by others in the room. Ventilation lowers their number.
 
-A cough sends out drops of many sizes. The large ones fall to the floor within a metre or two. In 1934 William Wells, working with his wife, the doctor Mildred Wells, showed that the smallest drops dry out before they land. What is left floats like smoke for hours, and carries living germs. Later Richard Riley piped air from a ward of people with tuberculosis to cages of guinea pigs in another room. The guinea pigs caught the disease from the air alone. Yet for decades most health advice spoke only of large drops and unwashed hands. It took the COVID-19 illness, which began in late 2019, to change that.
+Air can carry something else besides smoke and damp: germs.
+
+A cough sends out drops of many sizes. The large ones fall to the floor within a metre or two. In 1934 William Wells, working with his wife, the doctor Mildred Wells, showed that the smallest drops dry out before they land. What is left floats like smoke for hours, and carries living germs.
+
+Later Richard Riley piped air from a ward of people with tuberculosis to cages of guinea pigs in another room. The guinea pigs caught the disease from the air alone.
+
+Yet for decades most health advice spoke only of large drops and unwashed hands. It took the COVID-19 illness, which began in late 2019, to change that.
 - e.g. In March 2020 one person with COVID-19 sang at a choir practice in the United States. More than 50 of the 61 singers fell ill, including people who sat far from that person.
 - e.g. A study of old hospital wards in Lima, Peru, was published in 2007. Wards with high ceilings and open windows had more air changes than modern wards with machines. Their estimated chance of passing on tuberculosis was lower.
 - e.g. Opening the windows of a classroom or a bus thins out whatever is floating in the air inside.
 - **The World Health Organization, in the first months of 2020:** The agency stated that the new illness spread by large drops and by touch, and that it did not spread through the air over a distance. This followed the standard teaching of the time, which held that only a few diseases, such as measles and tuberculosis, travel that way.
 - **Lidia Morawska, Linsey Marr, Kimberly Prather and over 200 other scientists, in an open letter in July 2020:** They pointed to outbreaks in choirs, restaurants and buses that large drops could not explain. They asked for advice on ventilation. During 2021 the World Health Organization changed its wording and said the illness also spreads through the air indoors.
-### A courtyard moves air through a traditional house: hot air rises out by day, and cool air sinks in at night · *defined*
+### The courtyard · *defined*
+**In short:** An open courtyard keeps air moving through the whole house.
+
 **Definition:** A courtyard is an open space with no roof, set inside a house and surrounded by its rooms. It lets hot air rise out of the house by day and lets cool night air sink in.
 
-Long before fans, builders across India put an opening in the middle of the house. In the nalukettu houses of Kerala, four halls face a sunken courtyard called the nadumuttam. In the houses of Karaikudi in Tamil Nadu, one courtyard follows another from the front door to the back. By day the sun heats the courtyard floor, and the air above it rises out of the house. Cooler air from the shaded rooms and verandas is pushed in to take its place, so air drifts through every room. At night the courtyard faces the cold sky. Cool air sinks into it and flows into the rooms. No part of this needs wind.
+Now we can see how old Indian houses aired themselves with no fan at all.
+
+Long before fans, builders across India put an opening in the middle of the house. In the nalukettu houses of Kerala, four halls face a sunken courtyard called the nadumuttam. In the houses of Karaikudi in Tamil Nadu, one courtyard follows another from the front door to the back.
+
+By day the sun heats the courtyard floor, and the air above it rises out of the house. Cooler air from the shaded rooms and verandas is pushed in to take its place, so air drifts through every room.
+
+At night the courtyard faces the cold sky. Cool air sinks into it and flows into the rooms. No part of this needs wind.
 - e.g. The wada houses of Pune, the pol houses of Ahmedabad and the havelis of Rajasthan are all built around courtyards.
 - e.g. The Mising people of Assam build bamboo houses on stilts. Air passes under the floor and through the woven walls.
 - e.g. Many old courtyards hold a tulsi plant, a well or a patch of wet floor. Water drying from them cools the air a little more.
 - **Builders of city flats, and many families who live in them:** A courtyard uses a great deal of land, lets in rain, dust, mosquitoes and noise, and is hard to keep secure. On a small, costly city plot, stacking rooms and cooling them with fans or machines houses many more people.
 - **Architects such as Laurie Baker in Kerala and Balkrishna Doshi in Ahmedabad:** They argued that the idea can be kept without the land. Baker built low-cost houses and offices in Thiruvananthapuram over many years. He used small open shafts, stairwells and brick screens to do the courtyard's work in a smaller space.
-### A jaali lets air through and keeps sun and glare out · *defined*
+### The jaali · *defined*
+**In short:** A jaali lets air through and keeps sun and glare out.
+
 **Definition:** A jaali is a screen of stone, brick, wood or clay pierced with many small openings. It lets air and soft light pass, shades the room from direct sun, and hides the inside from view.
 
-A plain open window lets in the breeze, and also the full glare and heat of the sun. A jaali is a wall with hundreds of small holes. Air passes freely. Sunlight is broken into small patches, and most of the heat stays outside. People inside can see out, and people outside cannot easily see in. The Hawa Mahal in Jaipur, built in 1799, has 953 small screened windows on one face. Many books say that air cools as it squeezes through a jaali's holes. The air does come through as faster, narrower streams, which feel fresh on the skin. Its temperature hardly changes. The coolness comes from shade and from thick stone that stays cool.
+A courtyard brings air through the middle of a house. A jaali does the work at the window.
+
+A plain open window lets in the breeze, and also the full glare and heat of the sun. A jaali is a wall with hundreds of small holes. Air passes freely. Sunlight is broken into small patches, and most of the heat stays outside. People inside can see out, and people outside cannot easily see in.
+
+The Hawa Mahal in Jaipur, built in 1799, has 953 small screened windows on one face.
+
+Many books say that air cools as it squeezes through a jaali's holes. The air does come through as faster, narrower streams, which feel fresh on the skin. Its temperature hardly changes. The coolness comes from shade and from thick stone that stays cool.
 - e.g. The stone jaali of the Sidi Saiyyed mosque in Ahmedabad, was carved in 1573 in the pattern of a tree. It is one of the most famous in India.
 - e.g. Laurie Baker built whole walls as brick jaalis by leaving out every other brick. They cost less than a solid wall with windows.
 - e.g. Clay jaali blocks in a bathroom or stairwell work as a ventilator that never needs opening or closing.
 - **Many heritage guides and design websites:** They explain that air speeds up through the narrow holes, and that this squeezing cools it. They name the effect after the Italian scientist Giovanni Venturi.
 - **Building physicists who have measured jaali screens:** They agree that air speeds up in the holes. They find the drop in temperature from squeezing far too small to feel. On their measurements, a jaali cools a room by blocking sun and letting air move across the skin.
-### A wind catcher is a tower that turns wind down into the house · *defined*
+### Wind catcher · *defined*
+**In short:** A wind catcher is a tower that turns wind down into the house.
+
 **Definition:** A wind catcher is a tall tower on a roof with openings near the top. Wind entering on one side is turned down a shaft into the rooms below, and used air rises out through the other side.
 
-Wind is stronger and cleaner above the rooftops than in a narrow lane. In the hot, dry city of Yazd in Iran, builders learned centuries ago to reach up for it. They raised towers, called badgirs, with tall slots on each face. Wind striking one face is pressed down the shaft into the house. Warm room air rises out through the sheltered face. Some towers stand over an underground water channel, so the air is cooled by water drying into it before it reaches the rooms. In Hyderabad in Sindh, now in Pakistan, old photographs show a scoop on nearly every roof, all turned to face the summer wind.
+A courtyard needs land. Another old idea reaches up to the sky for air.
+
+Wind is stronger and cleaner above the rooftops than in a narrow lane. In the hot, dry city of Yazd in Iran, builders learned centuries ago to reach up for it. They raised towers, called badgirs, with tall slots on each face.
+
+Wind striking one face is pressed down the shaft into the house. Warm room air rises out through the sheltered face. Some towers stand over an underground water channel, so the air is cooled by water drying into it before it reaches the rooms.
+
+In Hyderabad in Sindh, now in Pakistan, old photographs show a scoop on nearly every roof, all turned to face the summer wind.
 - e.g. The wind tower of the Dowlatabad garden in Yazd is about 33 metres tall.
 - e.g. In North India, people hang wet mats of khus grass in windows in summer. Hot, dry wind passing through is cooled as the water dries. A desert cooler is the same idea with a fan and a pump.
 - e.g. Cooling by drying water works well in Nagpur or Delhi in May and poorly in humid Chennai, where the air can take up little more water.
-### Termites and honeybees ventilate their homes too · *defined*
+### Termites and honeybees · *defined*
+**In short:** Termites and honeybees clear stale air from their homes too.
+
 **Definition:** Other animals who live crowded together also face stale air, and build or act to move it. Termite mounds exchange air through their walls and tunnels, and honeybees fan their wings to drive air through the hive.
 
-A termite mound in a South Indian field may hold over a million termites underground, with the gardens of fungus they grow for food. All of them breathe. The mound above them is their ventilator. In 2015 Hunter King, Samuel Ocko and L. Mahadevan measured mounds near Bengaluru. By day the thin outer ridges warm faster than the thick centre. Air rises in the ridges and sinks in the centre. At night the flow turns round. Once each day the mound's air is flushed, like a slow breath. Honeybees do it with muscle. When carbon dioxide rises in the hive, workers line up at the entrance, face inward and fan their wings together.
+People are not the only ones with stale air to clear. Whole crowds of animals live packed together.
+
+A termite mound in a South Indian field may hold over a million termites underground, with the gardens of fungus they grow for food. All of them breathe. The mound above them is their ventilator.
+
+In 2015 Hunter King, Samuel Ocko and L. Mahadevan measured mounds near Bengaluru. By day the thin outer ridges warm faster than the thick centre. Air rises in the ridges and sinks in the centre. At night the flow turns round. Once each day the mound's air is flushed, like a slow breath.
+
+Honeybees do it with muscle. When carbon dioxide rises in the hive, workers line up at the entrance, face inward and fan their wings together.
 - e.g. Prairie dogs in North America dig burrows with one entrance on a raised mound and another on low ground. Wind passing over the high mound draws air through the tunnel.
 - e.g. The Eastgate Centre is an office building in Harare, Zimbabwe, finished in 1996. Mick Pearce designed it with shafts and chimneys modelled on a termite mound. It uses less energy for cooling than its neighbours.
 - e.g. A leaf has thousands of tiny openings that the plant opens and shuts to trade gases with the air.
 - **Martin Lüscher, a Swiss biologist, in 1961:** Lüscher proposed a steady loop. The heat of the termites' own bodies, he said, drives air up the centre of the mound and down the outer channels. Engineers used his picture for decades.
 - **Scott Turner and Rupert Soar from about 2000, and Mahadevan's team in 2015:** They put instruments inside mounds and did not find a steady loop. They found the air sloshing back and forth with the wind and with the daily rise and fall of temperature. On their view the mound works more like a lung than like a chimney.
-### Is outdoor air always fresh? When the street is smokier than the room, experts disagree about opening windows · *debated*
+### Is outside air fresh? · *debated*
+**In short:** Outside air is not always cleaner. Experts disagree on when to open windows.
+
 **Definition:** Ventilation swaps indoor air for outdoor air. It helps only as far as the outdoor air is cleaner than the indoor air for the thing that matters at that moment.
 
-Every card so far has treated outside air as fresh. Often it is. But there are times when it is not. On a November morning in Delhi, or beside a busy road in any city, the air outside may be smokier than a shut room's air. It may hold more fine particles. Opening the window then trades carbon dioxide, damp and germs for smoke. Shutting it does the opposite. There is no setting that removes everything. Some families run a machine that pulls room air through a fine filter, which traps particles and does nothing for carbon dioxide. So people who study air give different advice, and each is looking at a different harm.
+Every card so far has treated outside air as fresh. Often it is. But there are times when it is not.
+
+On a November morning in Delhi, or beside a busy road in any city, the air outside may be smokier than a shut room's air. It may hold more fine particles. Opening the window then trades carbon dioxide, damp and germs for smoke. Shutting it does the opposite.
+
+There is no setting that removes everything. Some families run a machine that pulls room air through a fine filter, which traps particles and does nothing for carbon dioxide.
+
+So people who study air give different advice, and each is looking at a different harm.
 - e.g. In many cities the outdoor air is cleanest in the early afternoon and dirtiest late at night and at dawn, so the hour of airing matters.
 - e.g. Cooking with the windows shut on a smoggy day can make the kitchen air dirtier than the street.
 - **Air pollution scientists such as Sachchida Nand Tripathi at IIT Kanpur:** They measure particles. They advise keeping windows shut during the worst hours of outdoor smog, and airing the house when outdoor levels fall. Where a family can afford one, a filter cleans the room air.
 - **Scientists who study airborne infection, such as Linsey Marr:** They point out that a shut room with many people lets germs build up. For a classroom or a clinic, they say, the risk from stale air can outweigh the risk from outdoor smoke.
 - **Clean-air campaigners in Indian cities:** They argue that the choice itself is unfair. Filters and sealed windows protect those who can pay. The only answer that covers everyone is to stop the smoke at its sources, such as vehicles, power plants, crop fires and waste burning.
-### Do houseplants clean the air of a room? A famous test said yes, and later sums said hardly at all · *debated*
+### Houseplants and air · *debated*
+**In short:** A few plants hardly change a room's air. An open window does far more.
+
 **Definition:** Plants take in carbon dioxide in light and can take up some chemical vapours. Some say a few potted plants change the air of a real room by an amount that matters. Most scientists now think they do not.
 
-In 1989 Bill Wolverton worked for the American space agency NASA. He sealed potted plants in small chambers with chemical vapours of the kind given off by paints and glues. Over a day the vapours fell. Lists of 'air-purifying plants' have been printed ever since. In 2019 Bryan Cummings and Michael Waring looked again at the numbers from many such tests. A real room is not sealed. Ordinary leaks swap its air many times faster than plants can clean it. They worked out that matching plain ventilation would take between 10 and 1,000 plants on every square metre of floor. Plants do many good things in a home. Replacing an open window is not among them.
+Last, a popular belief: that a few potted plants can clean the air of a room.
+
+In 1989 Bill Wolverton worked for the American space agency NASA. He sealed potted plants in small chambers with chemical vapours of the kind given off by paints and glues. Over a day the vapours fell. Lists of 'air-purifying plants' have been printed ever since.
+
+In 2019 Bryan Cummings and Michael Waring looked again at the numbers from many such tests. A real room is not sealed. Ordinary leaks swap its air many times faster than plants can clean it.
+
+They worked out that matching plain ventilation would take between 10 and 1,000 plants on every square metre of floor. Plants do many good things in a home. Replacing an open window is not among them.
 - e.g. A money plant or a snake plant in a bedroom takes up a little carbon dioxide by day. One sleeping person gives out far more.
 - e.g. The soil of a potted plant holds bacteria and fungi who break down some vapours, which may explain part of the chamber results.
 - **Bill Wolverton and growers of indoor plants:** The chamber tests were real, and plants with their soil do remove vapours. They argue that walls of plants with air blown through the roots could clean the air of a building.
