@@ -134,5 +134,9 @@
  "setup.p1.2": {
   "src": "media/img/sci.animals.insects.L4/setup.p1.2.webp",
   "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.animals.insects.L4/summary.webp",
+  "credit": "Tanner Smida · CC BY 4.0 · Wikimedia Commons"
  }
 }
