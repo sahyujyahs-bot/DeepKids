@@ -229,7 +229,7 @@ Where rain is heavy, as on the coast of Kerala or in the hills of Meghalaya, peo
 - e.g. A Kerala tiled roof slopes steeply and hangs well beyond the walls.
 - e.g. In your own roof test, you can measure how much water runs off at each tilt in ten seconds.
 ### Flat roofs · *defined*
-**In short:** Where little rain falls, a flat roof is cheaper and more useful.
+**In short:** Where little rain falls, a flat roof is cheap and gives a useful floor.
 
 **Definition:** Flat roofs suit places where little rain or snow falls.
 
@@ -345,7 +345,7 @@ Most geographers now say that the land sets limits and makes some things easy an
 - **Paul Vidal de la Blache, a French geographer of the early 1900s:** He replied that the land offers possibilities and people choose among them. Two peoples in the same kind of land often live quite differently. This view is called possibilism.
 - **Most geographers today:** They hold that the land limits and nudges, and that history, trade, knowledge and choice do the rest. They also point out that the strong form of determinism was used by colonial rulers to call some peoples lesser. No evidence supports any such ranking.
 ### Lands shape each other · *defined*
-**In short:** Mountains change the rain, rivers build coasts, and people change all of them.
+**In short:** One land changes the next, and people change them all.
 
 **Definition:** No landform stands alone. Mountains change the rain on plains, rivers build coasts, and people change all of them.
 
