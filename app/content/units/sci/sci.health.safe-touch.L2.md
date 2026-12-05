@@ -45,112 +45,224 @@
 - **Childline 1098**: Childline 1098 is a free number for any child who needs help or wants to talk about something that happened. It works day and night. *e.g.* A person whose job is to help children listens when you call.
 
 ## Explanations
-### Your skin feels touch with tiny sensors, and some parts have many more than others · *defined*
+### Touch sensors · *defined*
+**In short:** Your skin feels with tiny sensors, and your fingertips have the most.
+
 **Definition:** A touch sensor is a tiny ending of a nerve in the skin. It sends a signal to the brain when the skin is pressed, stroked, heated, cooled or hurt.
 
-Your skin is full of sensors too small to see. Some sense a light press. Some sense heat or cold. Some sense pain. They are not spread evenly. Your fingertips and lips are crowded with them. Your back has far fewer. That is why a fingertip can tell two points apart when they are only about 2 to 3 millimetres apart. On your back, two points must be about 4 centimetres apart before you feel two.
+This lesson is about touch, so let us begin with how you feel it at all.
+
+Press a fingertip on the table. Then press your elbow. The fingertip tells you far more. Your skin is full of sensors too small to see. Some sense a light press, some heat or cold, and some pain.
+
+They are not spread evenly. Your fingertips and lips are crowded with them, and your back has far fewer. A fingertip can tell two points apart when they are only about 2 to 3 millimetres apart. On your back, two points must be about 4 centimetres apart before you feel two.
+
+This is why we read Braille with fingers and not with elbows.
 - e.g. You can find a single grain of sugar with a fingertip, and not with your elbow.
 - e.g. A mosquito landing on your arm bends one tiny hair, and you feel it.
 - e.g. People who read Braille feel raised dots with their fingertips, where the sensors are most crowded.
 - **The Charaka Samhita, an old Indian book of medicine:** It teaches that touch runs through the whole body and lies under all the other senses. The skin covers every part, so touch is the widest sense.
 - **Scientists who study nerves today:** They find not one sense of touch but many kinds of sensors, each for a different thing: pressure, stretch, heat, cold and pain. The body has thousands of kinds of sensors in all, and touch is a group of them.
-### Your brain can tell your own touch from someone else's touch · *defined*
+### Your own touch and another's · *defined*
+**In short:** Your brain turns down your own touch, so another person's touch feels stronger.
+
 **Definition:** When you touch yourself, your brain knows the touch is coming and turns the feeling down. Another person's touch is not known in advance, so you feel it more.
 
-Try to tickle your own ribs. It hardly works. Now think of someone else tickling you. That feels much stronger. Your brain sent the order to your own fingers. So your brain already knows where and when that touch will land, and makes it feel smaller. A touch from someone else comes as news. This means your body always marks a line between 'I am touching me' and 'someone is touching me'.
+Now that we know how skin feels, here is a surprise about who is touching.
+
+Try to tickle your own ribs. It hardly works. Now think of someone else tickling you. That feels much stronger.
+
+The reason is that your brain sent the order to your own fingers. So it already knows where and when that touch will land, and makes it feel smaller. A touch from someone else comes as news.
+
+This means your body always marks a line between 'I am touching me' and 'someone is touching me'. That line leads to our next idea.
 - e.g. Scratching your own arm feels mild. The same scratch from someone else can make you jump.
 - e.g. You can wash your own face without thinking. Someone else washing your face feels very different.
 - **Sarah-Jayne Blakemore, Daniel Wolpert and Chris Frith, scientists in London, in 1998:** They built a machine that let people tickle their own hand with a soft pad. When the machine added a small delay, the touch felt more ticklish. The brain could no longer predict it.
-### My body belongs to me, every part of it · *defined*
+### My body is mine · *defined*
+**In short:** My body belongs to me, and I have a say in who touches it.
+
 **Definition:** Your body is yours. You have a say in who touches you, and how.
 
-Your hands, your hair, your cheeks and every other part are yours. Nobody else lives in your body or feels what you feel. So you have a say. A person who loves you may still ask, 'May I hug you?' You may say yes. You may say 'No, thank you.' That is not rude. You can greet in another way: a wave, a namaste, a vanakkam, a high five or a smile.
+The line between your touch and another person's brings us to who your body belongs to.
+
+Your hands, your hair, your cheeks and every other part are yours. Nobody else lives in your body or feels what you feel.
+
+So you have a say. A person who loves you may still ask, 'May I hug you?' You may say yes. You may say 'No, thank you.' That is not rude.
+
+You can greet in another way: a wave, a namaste, a vanakkam, a high five or a smile.
 - e.g. A visitor wants to pinch your cheek. You can step back and say 'Namaste' with joined hands.
 - e.g. A friend wants to hold hands and you do not. You can say 'Not now.'
 - e.g. You wanted a hug yesterday and do not want one today. You can change your mind.
 - **Many families in India:** They teach children to touch an elder's feet or accept a hug as a sign of respect. They worry that a child who refuses will seem rude to the elder.
 - **Teachers of child safety:** They say respect can be shown without touch. A child who is used to choosing their own greeting finds it easier to say no when a touch is truly wrong.
-### Safe touch keeps you cared for, and nobody needs to hide it · *defined*
+### Safe touch · *defined*
+**In short:** A safe touch cares for you, feels fine to you, and is never a secret.
+
 **Definition:** A safe touch is one that helps you or shows care, that you are comfortable with, and that could happen in front of anyone.
 
-Most touch in your day is safe touch. A hand holds yours to cross the road. A friend gives you a hug you wanted. A grown-up you trust helps you wash when you are ill. A doctor or nurse may need to check your body. Then a grown-up you trust stays with you, and the doctor says what they are doing and why. Safe touch is never a secret.
+Since your body is yours, let us sort the touches you meet. We begin with the most common kind.
+
+Most touch in your day is safe touch. A hand holds yours to cross the road. A friend gives you a hug you wanted. A grown-up you trust helps you wash when you are ill.
+
+A doctor or nurse may need to check your body. Then a grown-up you trust stays with you, and the doctor says what they are doing and why.
+
+Safe touch is never a secret.
 - e.g. A pat on the back after a race.
 - e.g. Someone ties your shoelace or combs your hair because you asked.
 - e.g. A nurse gives an injection. It hurts for a moment, and it is still safe touch, because it keeps you well and nobody hides it.
-### Unsafe touch hurts, or touches private parts, or has to be kept secret · *defined*
+### Unsafe touch · *defined*
+**In short:** An unsafe touch hurts, touches private parts, or is kept secret.
+
 **Definition:** An unsafe touch hurts you. It can also be a touch on your private parts that is not there to keep you clean or well. Any touch that someone asks you to keep secret is unsafe too.
 
-Hitting, kicking and pinching are unsafe touch. Your private parts are the parts that underwear covers. Nobody touches them, except to keep you clean or well, and then it is never a secret. Nobody should ask you to touch their private parts, or show you pictures of private parts. A touch that goes on after you say 'stop' is unsafe too. If any of these happen, it is never your fault. The person who broke the rule is the one who did wrong.
+Next to safe touch comes its opposite, and it is important to know it clearly.
+
+Hitting, kicking and pinching are unsafe touch. Your private parts are the parts that underwear covers. Nobody touches them, except to keep you clean or well, and then it is never a secret.
+
+Nobody should ask you to touch their private parts, or show you pictures of private parts. A touch that goes on after you say 'stop' is unsafe too.
+
+If any of these happen, it is never your fault. The person who broke the rule is the one who did wrong.
 - e.g. Someone squeezes your arm hard when they are angry.
 - e.g. Someone touches you and says, 'Do not tell anyone about this.'
 - e.g. A friend keeps pulling your hair after you said stop.
-### Some touches are confusing, and an odd feeling is reason enough to tell · *debated*
+### Confusing touch · *debated*
+**In short:** If a touch feels odd, that feeling is enough reason to tell.
+
 **Definition:** A confusing touch is one you are not sure about. It may start out fine and then feel wrong, or come from someone you like.
 
-Not every touch fits neatly into safe or unsafe. Tickling may start as fun and go on too long. A hug may be too tight. A person you like may touch you in a way that feels odd. You do not have to work out which kind it was. The odd feeling is enough. Tell a grown-up you trust, and let them help you think about it.
+Not every touch fits neatly into the safe and unsafe groups we just learned.
+
+Tickling may start as fun and go on too long. A hug may be too tight. A person you like may touch you in a way that feels odd.
+
+You do not have to work out which kind it was. The odd feeling is enough.
+
+Tell a grown-up you trust, and let them help you think about it.
 - e.g. A cousin wrestles with you, and it stops being fun. You say stop, and you tell if they go on.
 - e.g. Someone always wants you to sit on their lap, and you do not like it.
 - e.g. You are not sure if you are making a fuss about nothing. You tell anyway.
 - **School programmes that teach 'good touch and bad touch':** These two words are easy to remember, and many schools in India use them. A child learns fast that some touches are not allowed.
 - **Many teachers of child safety today:** They prefer 'safe' and 'unsafe'. An unsafe touch may not hurt, and may even feel nice, so 'bad' can mislead. A child may also think 'bad touch' means the child was bad, and that is never true.
-### Your body has an alarm, and freezing is one of the things it does · *defined*
+### The body's alarm · *defined*
+**In short:** Your body has an alarm, and freezing is one thing it can do.
+
 **Definition:** The body's alarm is a quick change that gets you ready for danger. Your heart beats faster and your tummy feels tight. You may want to push away, run or stay very still.
 
-When something feels wrong, your body acts before you think. Your heart beats faster. Your tummy feels tight. You may want to push away or run. Or you may go stiff and silent, as if you were stuck. This is called freezing. Many animals do it. A young deer lies still when danger is near. Freezing is something the body does by itself. So if you could not say no or move, you did nothing wrong.
+An odd feeling is your body speaking. Let us look at how it speaks.
+
+When something feels wrong, your body acts before you think. Your heart beats faster. Your tummy feels tight. You may want to push away or run.
+
+Or you may go stiff and silent, as if you were stuck. This is called freezing. Many animals do it. A young deer lies still when danger is near.
+
+Freezing is something the body does by itself. So if you could not say no or move, you did nothing wrong.
 - e.g. Your legs feel heavy and your voice will not come out.
 - e.g. You laugh while being tickled though you want it to stop. Laughing is something the body does, and it does not mean yes.
 - e.g. Later, when you feel safe, the words come back. You can tell then.
 - **Scientists who study the body under fear:** They describe three quick reactions shared by many animals: fighting, running and freezing. Which one happens is not chosen by the person. The body picks in less than a second.
-### No, Go, Tell: three things you can do · *defined*
+### No, Go, Tell · *defined*
+**In short:** When a touch feels wrong, say No, go to other people, and tell.
+
 **Definition:** No, Go, Tell means: say 'no' or 'stop' in a strong voice, go to where other people are, and tell a grown-up you trust.
 
-If a touch feels wrong, you can do three things. Say 'No!' or 'Stop!' in a loud, strong voice. You may be loud with any person, grown-ups too. Go: move away to a place where there are other people. Tell: find a grown-up you trust and say what happened. You may not manage all three. If you only manage to tell, later, that is enough. It is never too late to tell.
+Knowing what your body does, we can now learn what you can do.
+
+If a touch feels wrong, you can do three things.
+
+Say 'No!' or 'Stop!' in a loud, strong voice. You may be loud with any person, grown-ups too. Go: move away to a place where there are other people. Tell: find a grown-up you trust and say what happened.
+
+You may not manage all three. If you only manage to tell, later, that is enough. It is never too late to tell.
 - e.g. Practise a strong 'No!' with your grown-up, standing tall with a hand held out.
 - e.g. 'Go' can mean walking back into the room where everyone is sitting.
 - e.g. 'Tell' can be said, written or drawn.
-### Tell more than one trusted grown-up, until someone helps · *defined*
+### Trusted grown-ups · *defined*
+**In short:** Choose several trusted grown-ups, and keep telling until one helps.
+
 **Definition:** A trusted grown-up is any grown-up you trust: someone who listens, keeps you safe and does not ask you to keep secrets. You choose several.
 
-A trusted grown-up may be someone at home, a teacher, a neighbour, a school helper or a friend's parent. You choose them. Pick up to five, one for each finger of a hand. Sometimes the first grown-up is busy, or does not understand, or does not believe you. That is hard. It does not mean you were wrong. Go to the next one, and the next. Keep telling until someone helps.
+The last step of No, Go, Tell is telling, so who should you tell?
+
+A trusted grown-up may be someone at home, a teacher, a neighbour, a school helper or a friend's parent. You choose them. Pick up to five, one for each finger of a hand.
+
+Sometimes the first grown-up is busy, or does not understand, or does not believe you. That is hard. It does not mean you were wrong.
+
+Go to the next one, and the next. Keep telling until someone helps.
 - e.g. 'Not now, I am busy.' You tell another grown-up on your hand.
 - e.g. 'Oh, they were only playing.' You tell someone else what you felt.
 - e.g. A trusted grown-up says, 'Thank you for telling me. I believe you. It is not your fault.'
-### A secret about touch is always told · *defined*
+### Secrets and surprises · *defined*
+**In short:** A surprise is happy and soon told. A secret about touch is always told.
+
 **Definition:** A surprise is a happy thing that everyone will soon know. A secret about touch, or any secret that feels odd, is told to a trusted grown-up.
 
-A birthday gift is a surprise. It is kept for a short time, and then everyone is glad. A secret about touch is different. Someone may say, 'This is our little secret.' They may give you a gift to keep quiet. They may say you will be in trouble, or that someone will be upset. None of that changes the rule. You tell. You may tell even if you promised. A promise to keep an unsafe secret does not count.
+Telling can be hard when someone asks you to stay quiet. So let us tell two kinds of hidden things apart.
+
+A birthday gift is a surprise. It is kept for a short time, and then everyone is glad.
+
+A secret about touch is different. Someone may say, 'This is our little secret.' They may give you a gift to keep quiet. They may say you will be in trouble, or that someone will be upset.
+
+None of that changes the rule. You tell. You may tell even if you promised. A promise to keep an unsafe secret does not count.
 - e.g. 'I will give you a chocolate if you do not tell.' You tell.
 - e.g. 'Nobody will believe you.' You tell, and you keep telling.
 - e.g. It happened long ago. You can still tell today.
-### The rule is about what a person does, and not about who the person is · *defined*
+### Actions, not faces · *defined*
+**In short:** The body rules are about what a person does, not who they are.
+
 **Definition:** Body rules are the same for every person: someone you know, someone you like and someone you have never met.
 
-Most grown-ups and older children care about children and keep the body rules. A few people break them. You cannot tell who by looking. Such a person may be a stranger. Such a person may also be someone you know, or someone other people like. So you do not judge the person. You notice what they do. If someone breaks a body rule, you use No, Go, Tell, whoever they are.
+We have learned what to do when a rule is broken. Now, who might break it?
+
+Most grown-ups and older children care about children and keep the body rules. A few people break them. You cannot tell who by looking.
+
+Such a person may be a stranger. Such a person may also be someone you know, or someone other people like.
+
+So you do not judge the person. You notice what they do. If someone breaks a body rule, you use No, Go, Tell, whoever they are.
 - e.g. A friendly, funny visitor does not stop when you say stop. The rule is the same for him.
 - e.g. An older child at school asks you to keep a touch secret. You tell.
 - e.g. A person you know well makes you feel odd. Your feeling counts.
-### I do not go with anyone I do not know, unless a trusted grown-up is with me · *defined*
+### People I do not know · *defined*
+**In short:** I do not go with anyone I do not know unless a trusted grown-up is with me.
+
 **Definition:** A stranger is a person you do not know. Most strangers are kind, but you cannot tell by looking, so you check with a trusted grown-up first.
 
-You meet strangers every day: on the bus, in shops, on the road. Most are kind. Some may not be safe, and their faces do not tell you which. So the rule is simple. You do not go anywhere with a person you do not know. You do not take a ride, a gift or food from them. The only time is when a trusted grown-up is with you, or has told you so themselves. If you are ever lost, stay where you are. Ask a worker at a shop counter, a police officer or a grown-up with children.
+Since faces cannot tell us who is safe, we need one clear rule for people we have never met.
+
+You meet strangers every day: on the bus, in shops, on the road. Most are kind. Some may not be safe, and their faces do not tell you which.
+
+So the rule is simple. You do not go anywhere with a person you do not know. You do not take a ride, a gift or food from them. The only time is when a trusted grown-up is with you, or has told you so themselves.
+
+If you are ever lost, stay where you are. Ask a worker at a shop counter, a police officer or a grown-up with children.
 - e.g. 'Your grown-up sent me to fetch you.' You do not go. You go back inside and check.
 - e.g. 'Come and see the puppies in my car.' You say no, move away and tell.
 - e.g. A stranger asks you the way. You can answer from a distance, or fetch a grown-up.
 - **Safety lessons that teach 'never talk to strangers':** The rule is short and easy for a child to hold on to. It guards against people the family knows nothing about.
 - **Many teachers of child safety today:** They say a lost child may need a stranger's help, so 'never talk' goes too far. They teach 'never go with', and they teach children which strangers to ask.
-### The same rules hold for me: I ask before I touch, and I stop when asked · *defined*
+### Asking before I touch · *defined*
+**In short:** I ask before I touch, and I stop when someone says stop.
+
 **Definition:** Consent means saying yes freely. Before you touch someone, you ask, and you accept the answer.
 
-Every other body belongs to its owner too. So you ask before you hug, tickle or climb on a friend. If they say stop, you stop at once. Other animals also say yes and no, without words. A dog who turns her head away, licks her lips or tucks her tail is saying no. A cat with flat ears and a swishing tail is saying no. A touch-me-not plant folds their leaves when touched.
+So far the rules were about your body. Now we turn them round, because every other body has an owner too.
+
+So you ask before you hug, tickle or climb on a friend. If they say stop, you stop at once.
+
+Other animals also say yes and no, without words. A dog who turns her head away, licks her lips or tucks her tail is saying no. A cat with flat ears and a swishing tail is saying no. A touch-me-not plant folds their leaves when touched.
+
+Watching for these signs is how you ask with your eyes.
 - e.g. 'Can I hug you?' 'Not today.' 'Okay.'
 - e.g. Before stroking a dog, ask the person with the dog. Then hold out your hand and let the dog come to you.
 - e.g. A baby who turns away and cries is saying no to being held by that person.
 - **The Tolkappiyam, the oldest Tamil book of grammar, in its section called Marabiyal:** It sorts living beings by how many senses they have. It says every living being, plants too, has the sense of touch. Touch is the one sense all life shares.
 - **Scientists who study plants:** They have measured electrical signals running through a touch-me-not when a leaf is touched. Plants feel and respond to touch. Some scientists call this an automatic response.
-### 112 and 1098 are numbers that bring help · *defined*
+### Helpline numbers · *defined*
+**In short:** 112 and 1098 are free numbers that bring help.
+
 **Definition:** 112 is India's emergency number. Childline 1098 is a free phone line for children. Both are free to call, at any hour.
 
-Usually you tell a trusted grown-up. If you are in danger and no trusted grown-up is near, call 112. It is free from any phone. Say your name, where you are and what is wrong. There is also Childline, on 1098. It is a free number for any child who needs help or wants to talk about something that happened. A person whose job is to help children will listen.
+Last, let us bring the lesson home: what if no trusted grown-up is near?
+
+Usually you tell a trusted grown-up. If you are in danger and no trusted grown-up is near, call 112. It is free from any phone. Say your name, where you are and what is wrong.
+
+There is also Childline, on 1098. It is a free number for any child who needs help or wants to talk about something that happened. A person whose job is to help children will listen.
+
+With these two numbers, help is always within reach.
 - e.g. Practise: 'My name is … I am at … I need help because …'
 - e.g. Learn the name of your street and one well-known place near your home.
 - e.g. Write 112 and 1098 on a card and keep it where everyone at home can see it.
