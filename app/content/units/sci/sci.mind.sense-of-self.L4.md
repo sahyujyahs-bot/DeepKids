@@ -58,149 +58,301 @@
 - **Soul**: In several Indian traditions, the lasting self that experiences. Whether there is such a thing is argued, and science has no way to measure it. *e.g.* Madhva taught that each soul is a real, lasting individual, and the Buddha taught that no fixed self can be found.
 
 ## Explanations
-### Every living being has an edge: the cell membrane keeps an inside different from the outside · *defined*
+### Cell membrane · *defined*
+**In short:** Every cell has a thin skin that keeps its inside different from the outside.
+
 **Definition:** A cell membrane is a thin, oily skin around every cell. It holds the cell's contents in and keeps them different from what is outside.
 
-All living beings are made of cells, and every cell has a skin called a membrane. A membrane is made of fatty molecules lined up in two layers. It is only about 5 to 10 nanometres thick. A nanometre is a millionth of a millimetre, so many thousands of membranes stacked up would be as thick as one sheet of paper. This thin skin does a great deal. The water inside a cell holds different amounts of salts from the water outside. Your own cells keep far more potassium inside than outside, and far more sodium outside than inside. If that difference is lost, the cell dies. So being alive starts with keeping an inside.
+Start with the smallest living being: one cell. All living beings are made of cells, and every cell has a skin called a membrane.
+
+Oil in water stays in a round drop. A molecule is a tiny clump of joined atoms. A membrane is made of fatty molecules lined up in two layers.
+
+It is only about 5 to 10 nanometres thick. A nanometre is a millionth of a millimetre, so many thousands of membranes stacked up would be as thick as one sheet of paper.
+
+The water inside a cell holds different amounts of salts from the water outside. Your own cells keep far more potassium inside than outside, and far more sodium outside than inside. If that difference is lost, the cell dies. So being alive starts with keeping an inside.
 - e.g. A drop of oil in a tumbler of water stays as a round drop with an edge. A membrane's fatty molecules behave in a similar way in water.
 - e.g. Sprinkle salt on a slice of cucumber, and water leaves the cells. The membranes are still there, but the cells cannot keep their inside as it was.
 - e.g. A bacterium, an amoeba and a cell in your liver all have a membrane built on the same two-layer plan.
-### The edge is a busy gate: a cell that sealed itself off would die · *defined*
+### Gates and pumps · *defined*
+**In short:** The cell's edge is a busy gate, because a sealed cell would die.
+
 **Definition:** A membrane lets some things through and stops others. Proteins set in the membrane act as channels and pumps that choose what crosses.
 
-It is easy to picture the membrane as a wall. A wall would kill the cell, because food must come in and waste must go out. Set into the membrane are thousands of proteins. A protein is a large molecule that does a job in a living being. Some are channels, like doorways that open for one kind of visitor. Some are pumps that push salts through. One pump in your cells pushes sodium out and brings potassium in, and it uses about a fifth to a third of all the energy your resting body spends. So a self is kept by constant exchange. The atoms inside you today are mostly not the ones you had some years ago.
+Now that the cell has an edge, picture it as a wall. A wall would kill the cell, because food must come in and waste must go out.
+
+Set into the membrane are thousands of proteins. A protein is a large molecule that does a job in a living being. Some are channels, like doorways that open for one kind of visitor. Some are pumps that push salts through.
+
+One pump in your cells pushes sodium out and brings potassium in. It uses about a fifth to a third of all the energy your resting body spends.
+
+So a self is kept by constant exchange. The atoms inside you today are mostly not the ones you had some years ago.
 - e.g. You breathe in oxygen that a tree gave out, and breathe out carbon dioxide that a plant may build into a leaf.
 - e.g. The water you drank this morning is inside your cells by the afternoon and in the air as vapour from your breath by evening.
 - e.g. The Danish scientist Jens Christian Skou found the sodium and potassium pump in 1957, in the nerves of shore crabs.
 - **Cell biologists:** A cell is an open system. Matter and energy pass through all the time, and what stays the same is the pattern.
 - **The Greek writer Plutarch, about 100 CE, with the puzzle of the Ship of Theseus:** If every plank of a ship is replaced, one by one, is it the same ship? People have argued about this for two thousand years, and the same question can be asked of a body.
-### How did the first 'inside' begin? Two leading ideas about the first cells · *idea*
+### First cells · *idea*
+**In short:** Nobody knows how the first inside began, but there are two leading ideas.
+
 **Definition:** Nobody knows how the first cells formed. One idea starts with fatty bubbles in pools, and another with tiny rock pockets at vents on the sea floor.
 
-Life on Earth began at least 3.5 billion years ago. At some point, chemistry became enclosed and a first 'inside' appeared. How? Nobody was there, so scientists test what is possible. Fatty molecules in water gather into hollow bubbles without any help. Jack Szostak's laboratory showed that such bubbles can grow, take in small molecules and split in two when shaken. Other scientists start from hot vents on the sea floor. Science has no final definition of 'life', and this is one reason why. Was a fatty bubble with chemistry inside alive? There is no agreed answer.
+We have seen what a membrane does. But where did the very first one come from? Life on Earth began at least 3.5 billion years ago. At some point, chemistry became enclosed and a first 'inside' appeared.
+
+Nobody was there, so scientists test what is possible. Fatty molecules in water gather into hollow bubbles without any help. Jack Szostak's laboratory showed that such bubbles can grow, take in small molecules and split in two when shaken.
+
+Other scientists start from hot vents on the sea floor.
+
+Science has no final definition of 'life', and this is one reason why. Was a fatty bubble with chemistry inside alive? There is no agreed answer.
 - e.g. Shake a little soap in water and bubbles form by themselves. The first membranes may have begun as easily.
 - e.g. Some meteorites carry fatty molecules that form bubbles in water, as David Deamer showed in the 1980s.
 - **Jack Szostak and David Deamer:** The first cells were fatty bubbles in shallow pools on land, which dried and refilled. Drying crowds molecules together and helps them join into chains.
 - **Michael Russell and Nick Lane:** The first 'cells' were tiny pockets in the rock of sea-floor vents. The rock supplied the walls and a steady flow of energy. Membranes came later, and so the first selves had edges of stone.
 - **The hymn of creation in the Rig Veda:** The poet asks how the first beginning came about, and ends by saying that perhaps nobody knows. The hymn keeps the question open, and so does science.
-### A bacterium measures their own body: proteins sweep from end to end to find the middle · *defined*
+### Own DNA and strangers · *defined*
+**In short:** A bacterium tags their own DNA and cuts any DNA that lacks the tag.
+
+**Definition:** Many bacteria tag their own DNA with small chemical marks. Proteins called restriction enzymes cut DNA that does not carry the tag, such as the DNA of an invading virus.
+
+Once a cell has an inside, it must guard it.
+
+DNA is the long molecule that carries a living being's instructions. Viruses who attack bacteria inject their own DNA into the cell. All DNA is made of the same four chemical letters, so how can a bacterium tell whose is whose?
+
+In the early 1960s, in Geneva, Werner Arber and his student Daisy Dussoix found where to look. Later work filled in the rest. An enzyme is a protein that speeds up a chemical job. One enzyme goes along the bacterium's own DNA and sticks a small tag at certain spots. A second enzyme cuts DNA at those same spots if the tag is missing.
+
+The bacterium's own DNA is tagged and safe. A virus's DNA is untagged, and is cut to pieces.
+- e.g. It works like a library that stamps each of its own books. A book with no stamp is known at once to have come from outside.
+- e.g. Scientists later borrowed these cutting enzymes as tools for cutting DNA at chosen places.
+- e.g. Werner Arber shared a Nobel Prize in 1978. Daisy Dussoix, who did much of the early work, did not.
+### Memory of attackers · *defined*
+**In short:** Bacteria store pieces of past attackers' DNA, so they can cut the same virus later.
+
+**Definition:** Many bacteria store short pieces of the DNA of viruses that attacked them, in a part of their own DNA called CRISPR. The stored pieces let the cell recognise and cut the same virus later.
+
+Tags help against any stranger. Some bacteria go further and remember each attacker by name.
+
+In the 1990s Francisco Mojica, a young scientist in Spain, studied microbes from salt marshes. He kept finding odd repeated stretches in their DNA, with short unique pieces in between.
+
+In 2003 he searched a computer database and found that the unique pieces matched the DNA of viruses. He proposed that this was a defence. Journals turned his paper down several times before it was printed in 2005.
+
+In 2007 Rodolphe Barrangou and Philippe Horvath proved it in bacteria that make yoghurt. Bacteria who survived a virus had added a piece of that virus to their own DNA. They were now protected, and so were their daughter cells.
+- e.g. The stored pieces sit in the order the attacks happened, newest first, like a diary of past enemies.
+- e.g. A part of the bacterium's self is a list of what is not self.
+### Finding the middle · *defined*
+**In short:** A bacterium finds their own middle when proteins sweep from end to end.
+
 **Definition:** In the rod-shaped bacterium E. coli, a set of proteins called Min moves back and forth between the two ends. The place they visit least is the middle, and the cell divides there.
 
-E. coli is a bacterium shaped like a short rod, about 2 thousandths of a millimetre long. To multiply, the cell must divide exactly in the middle. But a bacterium has no eyes and no ruler. How do they find their own middle? In 1999 David Raskin and Piet de Boer made the Min proteins glow and filmed them. The proteins gathered at one end of the cell, then let go and gathered at the other end, about once a minute. They spent the least time in the middle. Another protein builds the dividing ring wherever Min is scarce. So the cell divides at the centre, usually within a few hundredths of the cell's length.
+A bacterium knows who is not them. Does a bacterium also know their own body? E. coli is a bacterium shaped like a short rod, about 2 thousandths of a millimetre long.
+
+To multiply, the cell must divide exactly in the middle. But a bacterium has no eyes and no ruler. How do they find their own middle?
+
+In 1999 David Raskin and Piet de Boer made the Min proteins glow and filmed them. The proteins gathered at one end of the cell, then let go and gathered at the other end, about once a minute. They spent the least time in the middle.
+
+Another protein builds the dividing ring wherever Min is scarce. So the cell divides at the centre, usually within a few hundredths of the cell's length.
 - e.g. Bacteria who lack the Min proteins often divide near one end. This makes a tiny 'minicell' with no DNA, and the name Min comes from that.
 - e.g. The bacterium also keeps certain sensors clustered at their ends. So a bacterium has a front, a back and a middle that they keep track of.
 - **Microbiologists such as Piet de Boer and Joe Lutkenhaus:** This is chemistry: proteins that stick to the membrane, push each other off and stick again. Nothing in the cell 'knows' anything.
 - **Scientists who study thinking in cells, such as Pamela Lyon:** A being who measures their own body and acts on the result is doing something we would call knowing in any animal. A bacterium senses, measures and decides, and the chemistry is how they do it.
-### A bacterium marks their own DNA, and cuts any DNA that lacks the mark · *defined*
-**Definition:** Many bacteria tag their own DNA with small chemical marks. Proteins called restriction enzymes cut DNA that does not carry the tag, such as the DNA of an invading virus.
+### Kin and strangers · *defined*
+**In short:** Bacteria in a swarm merge with their own family and keep a line from strangers.
 
-DNA is the long molecule that carries a living being's instructions. Viruses who attack bacteria inject their own DNA into the cell. All DNA is made of the same four chemical letters, so how can a bacterium tell whose is whose? In the early 1960s, in Geneva, Werner Arber and his student Daisy Dussoix found where to look for the answer, and later work filled in the rest. The bacterium has one enzyme that goes along their own DNA and sticks a small tag at certain spots. A second enzyme cuts DNA at those same spots if the tag is missing. The bacterium's own DNA is tagged and safe. A virus's DNA is untagged, and is cut to pieces.
-- e.g. It works like a library that stamps each of its own books. A book with no stamp is known at once to have come from outside.
-- e.g. Scientists later borrowed these cutting enzymes as tools for cutting DNA at chosen places.
-- e.g. Werner Arber shared a Nobel Prize in 1978. Daisy Dussoix, who did much of the early work, did not.
-### Bacteria keep a memory of past attackers, written into their own DNA · *defined*
-**Definition:** Many bacteria store short pieces of the DNA of viruses that attacked them, in a part of their own DNA called CRISPR. The stored pieces let the cell recognise and cut the same virus later.
-
-In the 1990s Francisco Mojica, a young scientist in Spain, studied microbes from salt marshes. He kept finding odd repeated stretches in their DNA, with short unique pieces in between. In 2003 he searched a computer database and found that the unique pieces matched the DNA of viruses. He proposed that this was a defence. Journals turned his paper down several times before it was printed in 2005. In 2007 Rodolphe Barrangou and Philippe Horvath proved it in bacteria that make yoghurt. Bacteria who survived a virus had added a piece of that virus to their own DNA, and were now protected, and so were their daughter cells.
-- e.g. The stored pieces sit in the order the attacks happened, newest first, like a diary of past enemies.
-- e.g. A part of the bacterium's self is a list of what is not self.
-### Bacteria know their kin: two colonies of the same family merge, and strangers leave a line between them · *defined*
 **Definition:** Some bacteria that spread across a surface in a group merge with groups of their own strain and stop at a visible boundary when they meet a different strain.
 
-Proteus mirabilis is a bacterium who moves over a moist surface in a swarm of millions. In 1946 the doctor Louis Dienes placed two swarms on one dish. When both swarms were the same strain, they flowed together into one. When they were different strains of the same species, a clear line stayed between them, as if each had drawn a border. It is now called a Dienes line. The cells touch, pass proteins to each other, and learn from them whether the neighbour is family. So 'us' and 'them' exists for bacteria too.
+Now step from one cell to many. Proteus mirabilis is a bacterium who moves over a moist surface in a swarm of millions.
+
+In 1946 the doctor Louis Dienes placed two swarms on one dish. When both swarms were the same strain, they flowed together into one. A strain is one family line within a species.
+
+When they were different strains of the same species, a clear line stayed between them, as if each had drawn a border. It is now called a Dienes line.
+
+The cells touch, pass proteins to each other, and learn from them whether the neighbour is family. So 'us' and 'them' exists for bacteria too.
 - e.g. Hospitals have used Dienes lines to check whether infections in two patients came from the same source.
 - e.g. Many bacteria also release a signal molecule and sense how much of it is around. This tells them how many of their own kind are near. Bonnie Bassler's laboratory has studied this for decades.
-### Plant roots may tell family from strangers, and plant scientists argue about this · *debated*
+### Plant kin · *debated*
+**In short:** Some plants may grow differently beside relatives, and scientists still argue.
+
 **Definition:** Some experiments find that plants grow their roots differently beside relatives than beside unrelated plants of the same species. Other experiments do not find it.
 
-A plant senses neighbours through their roots, which release chemicals into the soil. In 2007 Susan Dudley and Amanda File in Canada grew sea rocket, a small beach plant, in shared pots. Plants sharing a pot with strangers grew more fine roots, as if competing for the water and food in the soil. Plants sharing with brothers and sisters from the same mother grew fewer. In 2003 Omer Falik and Ariel Novoplansky had shown that a pea root grows less towards other roots of the same plant than towards another plant's roots. Later studies have had mixed results, so the question is still open.
+Do plants tell family from strangers too? A plant senses neighbours through their roots, which release chemicals into the soil.
+
+In 2007 Susan Dudley and Amanda File in Canada grew sea rocket, a small beach plant, in shared pots. Plants sharing a pot with strangers grew more fine roots, as if competing for the water and food in the soil. Plants sharing with brothers and sisters from the same mother grew fewer.
+
+In 2003 Omer Falik and Ariel Novoplansky had shown something similar. A pea root grows less towards other roots of the same plant than towards another plant's roots.
+
+Later studies have had mixed results, so the question is still open.
 - e.g. Many flowers tell their own pollen from another plant's pollen and block their own, which avoids seeds from one parent only.
 - e.g. In some forests the crowns of neighbouring trees stop short of touching, leaving channels of sky. This is called crown shyness, and its cause is still argued.
 - **Susan Dudley and other plant ecologists:** Plants recognise kin and hold back from competing with them. The plant senses, compares and decides how to grow.
 - **Critics such as Hans de Kroon:** The differences in root growth are small. Unequal plant size or pot conditions could cause them, and some repeats found nothing. More and better-controlled tests are needed.
-### A sponge pushed through cloth puts themselves back together, and cells of two sponges sort apart · *defined*
+### Sponge cells · *defined*
+**In short:** Sponge cells find their own kind and rebuild a body.
+
 **Definition:** The separated cells of a sponge can find each other and rebuild a sponge. Mixed cells from two species gather only with their own species.
 
-A sponge is an animal who lives fixed to rocks in water. She has no head and no nerves, yet her cells sense each other by touch. In 1907 the American biologist H. V. Wilson squeezed a living red sponge through fine silk cloth into sea water. The sponge came apart into single cells and small clumps. Within hours the cells crawled together. Within days they had rebuilt small working sponges. Then Wilson mixed the cells of two species of different colours. The cells sorted themselves, each joining only their own kind. Every cell carried molecules on its surface that fitted the molecules of the cell's own species, and no other.
+Animals can tell kin too, even without a head. A sponge is an animal who lives fixed to rocks in water. She has no head and no nerves, yet her cells sense each other by touch.
+
+In 1907 the American biologist H. V. Wilson squeezed a living red sponge through fine silk cloth into sea water. The sponge came apart into single cells and small clumps. Within hours the cells crawled together. Within days they had rebuilt small working sponges.
+
+Then Wilson mixed the cells of two species of different colours. The cells sorted themselves, each joining only their own kind.
+
+Every cell carried molecules on its surface that fitted the molecules of the cell's own species, and no other.
 - e.g. Your own cells carry surface molecules that hold liver cells to liver cells and skin cells to skin cells.
 - e.g. A piece cut from one sponge and pressed onto another sponge of the same species is usually rejected, unless the two grew from the same parent sponge.
-### You carry about as many bacterial cells as human cells, so where does 'you' stop? · *defined*
+### Cells in a body · *defined*
+**In short:** A body holds about as many bacteria as human cells, so where does 'you' stop?
+
 **Definition:** A human body holds roughly 30 trillion human cells and roughly 38 trillion bacteria, most of them in the gut.
 
-For decades books said that bacteria in the body outnumber human cells ten to one. That figure came from a rough estimate made in the 1970s. In 2016 Ron Sender, Shai Fuchs and Ron Milo in Israel counted again with care. For a grown-up of about 70 kilograms they found about 30 trillion human cells, most of them red blood cells, and about 38 trillion bacteria. All those bacteria together weigh only about 200 grams. These bacteria digest parts of your food that you cannot, make some vitamins, and train your defence cells. Some of your own cell parts, called mitochondria, are the descendants of bacteria who moved into larger cells very long ago.
+Now look at your own body, which is full of other beings. For decades books said that bacteria in the body outnumber human cells ten to one. That figure came from a rough estimate made in the 1970s.
+
+In 2016 Ron Sender, Shai Fuchs and Ron Milo in Israel counted again with care. For a grown-up of about 70 kilograms they found about 30 trillion human cells, most of them red blood cells, and about 38 trillion bacteria.
+
+All those bacteria together weigh only close to 200 grams. They digest parts of your food that you cannot, make some vitamins, and train your defence cells.
+
+Some of your own cell parts, called mitochondria, are the descendants of bacteria who moved into larger cells very long ago.
 - e.g. A mouse raised with no bacteria at all has a gut and a defence system that do not develop in the usual way.
 - e.g. Each person's set of gut bacteria is different, and even identical twins do not share the same set.
 - e.g. Mitochondria still carry a small loop of DNA of their own, separate from the DNA in the cell's nucleus.
 - **Scott Gilbert, Jan Sapp and Alfred Tauber, in a 2012 paper:** They argue that no animal has ever been an individual in the old sense. A body is a community of many species that grows up and lives together.
 - **Biologists who keep the usual view:** The human cells share one set of DNA from one fertilised egg, and the bacteria come and go. It is still useful to call the human cells the individual and the bacteria the guests.
-### Your cells wear identity markers, and your defence cells are schooled to accept them · *defined*
+### Body markers · *defined*
+**In short:** Your cells wear markers, and your defence cells are schooled to accept them.
+
 **Definition:** Nearly every cell in the body shows marker molecules on its surface. Defence cells are tested while young, and those that would attack the body's own markers are removed.
 
-The immune system is the body's defence against germs. Its cells patrol the blood and check the surface of every cell they meet. Each of your cells shows a set of marker proteins, and your set is almost certainly different from every other person's. Defence cells called T cells are made with random detectors. So some would, by chance, attack your own cells. They are tested in the thymus, an organ behind the breastbone. T cells that react strongly to the body's own markers are destroyed there, and well over nine in ten do not pass. Jacques Miller showed the thymus's role in 1961, working with mice.
+If your body is so mixed, how does it know which cells are 'me'? The immune system is the body's defence against germs. Its cells patrol the blood and check the surface of every cell they meet.
+
+Each of your cells shows a set of marker proteins, and your set is almost certainly different from every other person's.
+
+Defence cells called T cells are made with random detectors. So some would, by chance, attack your own cells. They are tested in the thymus, an organ behind the breastbone.
+
+T cells that react strongly to the body's own markers are destroyed there, and well over nine in ten do not pass. Jacques Miller showed the thymus's role in 1961, working with mice.
 - e.g. This is why a kidney from another person is attacked unless medicines hold the defence cells back. The first lasting kidney transplant, in Boston in 1954, was between identical twins, whose markers matched.
 - e.g. In the 1940s Peter Medawar found that a second skin graft from the same donor was rejected faster than the first. The body had remembered.
-### Does the body really sort 'self' from 'not-self'? The danger theory says no · *debated*
+### Danger theory · *debated*
+**In short:** Is the body sorting 'self' from 'not-self'? The danger theory says no.
+
 **Definition:** The classic theory says the immune system attacks whatever is foreign. The danger theory says it responds to signs of damage, whether the cause is foreign or not.
 
-The Australian scientist Macfarlane Burnet proposed in 1949 that the immune system learns 'self' early in life and attacks everything else. It explained transplants well. But think of what a body does not attack. Food is foreign. The trillions of gut bacteria are foreign. A baby growing inside a mother carries markers from the other parent and is not rejected. In 1994 Polly Matzinger offered another idea. Defence cells are not asking 'is this me?' They are asking 'is anything being damaged here?' Cells that die by injury spill their contents, and those spills are the alarm. Matzinger had worked at several other jobs before she trained as a scientist.
+The marker story sounds complete, but scientists have questioned it. The Australian scientist Macfarlane Burnet proposed in 1949 that the immune system learns 'self' early in life and attacks everything else. It explained transplants well.
+
+But think of what a body does not attack. Food is foreign. The trillions of gut bacteria are foreign. A baby growing inside a mother carries markers from the other parent and is not rejected.
+
+In 1994 Polly Matzinger offered another idea. Defence cells are not asking 'is this me?' They are asking 'is anything being damaged here?' Cells that die by injury spill their contents. Those spills are the alarm.
+
+Matzinger had worked at several other jobs before she trained as a scientist.
 - e.g. A splinter with no germs on it still causes redness and swelling, because damaged cells raise the alarm.
 - e.g. Charles Janeway proposed in 1989 that defence cells carry detectors for molecules found only on microbes, which adds a third view.
 - **Macfarlane Burnet, 1949, and many textbooks since:** The defence system sorts self from not-self. Everything else is a detail or an exception to be explained.
 - **Charles Janeway, 1989, and Ruslan Medzhitov:** The body recognises old, fixed patterns that mark bacteria, fungi and viruses. It sorts 'microbe-like' from everything else.
 - **Polly Matzinger, 1994:** The body responds to danger. A foreign thing that harms nothing can be left alone, which is why food, gut bacteria and an unborn baby are accepted.
 - **The philosopher Thomas Pradeu:** The body responds to sudden change. Anything that is steadily present, self or not, comes to be accepted.
-### Mothers and children carry a few of each other's living cells for decades · *defined*
+### Shared cells · *defined*
+**In short:** Mothers and children carry a few of each other's living cells for decades.
+
 **Definition:** During pregnancy, some cells cross between mother and baby. Small numbers of them can survive in the other body for many years. This is called microchimerism.
 
-A baby grows inside the mother for about nine months, joined to her by an organ called the placenta. It was long taught that the placenta keeps the two blood supplies fully apart. In 1996 Diana Bianchi tested the blood of women who had given birth to sons. She found cells carrying the Y chromosome, which is normally found only in males. In one woman, the son had been born 27 years earlier. The cells were her child's, alive in her body. Cells pass the other way too, so many people carry a few of their mother's cells. What these cells do is not yet clear.
+Even at the level of cells, two people are not fully separate. A baby grows inside the mother for about nine months, joined to her by an organ called the placenta. It was long taught that the placenta keeps the two blood supplies fully apart.
+
+In 1996 Diana Bianchi tested the blood of women who had given birth to sons. She found cells carrying the Y chromosome, which is normally found only in males. In one woman, the son had been born 27 years earlier. The cells were her child's, alive in her body.
+
+Cells pass the other way too, so many people carry a few of their mother's cells. What these cells do is not yet clear.
 - e.g. Researchers have found a child's cells in a mother's healing wounds, where they may be helping with repair. This is not proved.
 - e.g. A person may carry cells from an older brother or sister, passed on through the mother.
-### Your brain keeps a map of where your body is, built from signals in your muscles and joints · *defined*
+### Body sense · *defined*
+**In short:** Your brain keeps a running map of where your body is.
+
 **Definition:** Proprioception is the sense of where the parts of your body are and how they are moving. It comes from sensors in muscles, tendons and joints.
 
-Shut your eyes and touch your nose. You found it without looking, because sensors in your muscles and joints report every stretch and bend to the brain. The English scientist Charles Sherrington named this sense proprioception in 1906. The brain joins these reports with sight and touch into one running map of the body. The map is not a stored picture. It is rebuilt every moment from fresh signals. When a limb stays still and unseen, fewer signals arrive, and the map of that limb can begin to drift, though not equally in everyone. One small movement brings it back. The Hidden Hand Test in this lesson measures that drift in centimetres.
+So far we have looked at cells. Now turn to the sense of your own body. Shut your eyes and touch your nose. You found it without looking, because sensors in your muscles and joints report every stretch and bend to the brain.
+
+The English scientist Charles Sherrington named this sense proprioception in 1906. The brain joins these reports with sight and touch into one running map of the body.
+
+The map is not a stored picture. It is rebuilt every moment from fresh signals. When a limb stays still and unseen, fewer signals arrive, and the map of that limb can begin to drift, though not equally in everyone. One small movement brings it back.
+
+The Hidden Hand Test in this lesson measures that drift in centimetres.
 - e.g. You can tie a plait or a knot behind your back, where you cannot see your fingers.
 - e.g. A foot that has 'gone to sleep' feels as if it is in the wrong place, because the signals from it have been cut off for a while.
 - e.g. A few people have lost this sense through nerve damage. Ian Waterman of England, who lost it at 19, learned to move again by watching every limb, and falls if the lights go out.
-### The feeling 'this is my body' can be moved onto a rubber hand, or stay in an arm that is gone · *defined*
-**Definition:** The sense of owning a body part is produced by the brain from matching signals of sight and touch. It can be attached to an object, and it can outlast the body part.
+### Rubber hand · *defined*
+**In short:** The feeling 'this is my body' can be moved onto a rubber hand.
 
-In 1998 Matthew Botvinick and Jonathan Cohen sat people at a table with one hand hidden behind a screen and a rubber hand in view. They stroked the hidden hand and the rubber hand with two brushes at the same moment. Within a minute or two, most people felt the brushing in the rubber hand, as if it were their own. The opposite also happens. Many people who have lost an arm or a leg go on feeling it, sometimes for years. V. S. Ramachandran, a scientist who grew up in Tamil Nadu, used a mirror in the 1990s to show such a person the reflection of the remaining hand where the lost one would be. For some, a cramped feeling in the missing hand then eased.
+**Definition:** The sense of owning a body part is produced by the brain from matching signals of sight and touch. It can be attached to an object.
+
+If the map is built from signals, the brain can be fooled. In 1998 Matthew Botvinick and Jonathan Cohen sat people at a table with one hand hidden behind a screen and a rubber hand in view.
+
+They stroked the hidden hand and the rubber hand with two brushes at the same moment. Within a minute or two, most people felt the brushing in the rubber hand, as if it were their own.
+
+So the sense of owning a body part is made from matching signals of sight and touch, and it can be attached to an object.
 - e.g. A practised driver flinches when a branch brushes the side of the car, as if the car's skin were their own.
 - e.g. The rubber hand effect fails when the two brushes are out of time with each other. The brain needs the seen touch and the felt touch to agree.
+### Phantom limb · *defined*
+**In short:** The feeling of owning a limb can outlast the limb itself.
+
+**Definition:** The sense of owning a body part is produced by the brain, and it can outlast the body part.
+
+The opposite also happens. Many people who have lost an arm or a leg go on feeling it, sometimes for years. This feeling of owning a body part can outlast the body part.
+
+V. S. Ramachandran, a scientist who grew up in Tamil Nadu, used a mirror in the 1990s. It showed such a person the reflection of the remaining hand where the lost one would be. For some, a cramped feeling in the missing hand then eased.
+
+Not every body is built like ours, as the octopus below shows.
 - e.g. An octopus has more nerve cells in the arms than in the central brain, and each arm does much of its own sensing and deciding. How an octopus feels their own body may be very unlike how we feel ours.
-### Who recognises themselves in a mirror, and is a mirror a fair test? · *debated*
+### Mirror test · *debated*
+**In short:** In the mirror test, an animal inspects a mark on their own body, and scientists debate what that shows.
+
 **Definition:** In the mirror test, an animal is marked in a place they can see only in a mirror. If they use the mirror to inspect the mark on their own body, they are said to recognise themselves.
 
-In 1970 Gordon Gallup put a dab of red dye on the eyebrows of chimpanzees while they were under anaesthetic. On waking and seeing a mirror, the chimpanzees touched the mark on their own faces. Since then the test has been passed by other great apes, by dolphins, and in 2006 by an Asian elephant named Happy, who touched a white cross on her head with her trunk. In 2008 magpies passed. In 2019 Masanori Kohda in Japan reported that a small fish, the cleaner wrasse, scraped a mark off their throat after seeing it in a mirror. Many scientists found that hard to accept, and the argument about what the test measures began again.
+We have seen the sense of one's own body. How could we know whether other beings have it? In 1970 Gordon Gallup put a dab of red dye on the eyebrows of chimpanzees while they were under anaesthetic. On waking and seeing a mirror, the chimpanzees touched the mark on their own faces.
+
+Since then other great apes and dolphins have passed. In 2006 so did an Asian elephant named Happy, who touched a white cross on her head with her trunk. In 2008 magpies passed.
+
+In 2019 Masanori Kohda in Japan reported that a small fish, the cleaner wrasse, scraped a mark off their throat after seeing it in a mirror. Many scientists found that hard to accept, and the argument about what the test measures began again.
 - e.g. Dogs do not pass the mirror test. In 2017 Alexandra Horowitz built a smell version, and dogs spent longer sniffing their own scent when it had been altered.
 - e.g. Human children usually pass the mirror test at about 18 months to two years, though this varies between cultures.
 - **Gordon Gallup:** Passing the mirror test shows self-awareness. Only a few species have it, and the fish result must have another explanation.
 - **Frans de Waal:** Self-awareness comes in degrees and is not present in some animals and absent in others. Every animal must tell their own body from the rest of the world in order to move at all. The mirror test picks out one kind of self-knowledge.
 - **Alexandra Horowitz and Masanori Kohda:** The test favours animals who rely on sight and care about marks on their skin. A fair test must use the sense that matters to each animal.
-### One self or many? Ant colonies, lichens and a banyan with a thousand trunks · *debated*
+### One or many · *debated*
+**In short:** Where one being ends and many begin depends on a rule people choose.
+
 **Definition:** Some living beings are made of parts that could each be called an individual. Biologists disagree about where to draw the line around 'one being'.
 
-Counting individuals seems easy until you try. An ant colony may hold lakhs of ants. Most of them are sisters who never have young, and the colony finds food, builds and defends as one. William Morton Wheeler called a colony a 'superorganism' in 1911. A lichen, the crusty growth on rocks and tree bark, was taken for a single plant-like being until 1867. In that year Simon Schwendener said a lichen is a fungus and an alga living as one, and many experts rejected the idea for years. In 2016 Toby Spribille found a third partner, a yeast, in many lichens. Is a lichen one being or three?
+Counting individuals seems easy until you try. An ant colony may hold lakhs of ants. Most of them are sisters who never have young, and the colony finds food, builds and defends as one. William Morton Wheeler called a colony a 'superorganism' in 1911.
+
+A lichen, the crusty growth on rocks and tree bark, was taken for a single plant-like being until 1867. In that year Simon Schwendener said a lichen is a fungus and an alga living as one, and many experts rejected the idea for years.
+
+In 2016 Toby Spribille found a third partner, a yeast, in many lichens. Is a lichen one being or three?
 - e.g. A banyan drops roots from the branches, and the roots thicken into new trunks. One old banyan can look like a whole grove.
 - e.g. A grove of quaking aspen trees in Utah, in the United States, is one plant joined by roots, with an estimated 47,000 trunks.
 - e.g. A Portuguese man-of-war looks like one jellyfish and is a colony of joined animals, each doing one job.
 - **Biologists who count by DNA:** One fertilised egg or seed gives one individual, however many trunks or bodies it later has.
 - **Biologists who count by working together:** Whatever feeds, defends and reproduces as a unit is the individual. By this rule a colony or a lichen is one being.
 - **Lynn Margulis, who studied partnerships between species:** Every large living being is a partnership. Asking which partner is the 'real' individual misses how life is built.
-### A living being makes their own parts and their own edge: the idea of autopoiesis · *idea*
+### Self-making · *idea*
+**In short:** A living being keeps making its own parts and its own edge.
+
 **Definition:** Autopoiesis means 'self-making'. It is the idea that a living being is a system that keeps producing the very parts, including the boundary, that make up the system.
 
-A bicycle is built by someone else. A cell builds themselves. The proteins in the membrane are made inside the cell, and the membrane keeps the inside in a state where those proteins can go on being made. Around 1972 two Chilean biologists, Humberto Maturana and Francisco Varela, said this loop is what a living being is. They named it autopoiesis. On their view a self is not a thing a being has. It is something a being does, every second, and a being who stopped doing it would dissolve. This is a way of looking, not a measurement, and scientists differ on how useful it is.
+Now we can sum up the cells we met at the start. A bicycle is built by someone else. A cell builds themselves. The proteins in the membrane are made inside the cell. The membrane keeps the inside in a state where those proteins can go on being made.
+
+Around 1972 two Chilean biologists, Humberto Maturana and Francisco Varela, said this loop is what a living being is. They named it autopoiesis.
+
+On their view a self is not a thing a being has. It is something a being does, every second, and a being who stopped doing it would dissolve.
+
+This is a way of looking, not a measurement, and scientists differ on how useful it is.
 - e.g. A candle flame keeps its shape while wax and air pass through, but the flame does not build its own wick. A cell builds everything, including the wall.
 - e.g. Your skin replaces its outer cells about every month, and your gut lining in a few days, and you remain you.
 - **Humberto Maturana and Francisco Varela:** To live is to keep making yourself. Even a bacterium has a point of view, because some things are good for their self-making and some are bad.
 - **Many molecular biologists:** The idea is interesting and too loose to test. They prefer to define life by genes, copying and evolution.
 - **The Buddha's teaching of not-self:** What we call a self is a stream of processes arising together, with no fixed owner behind them. This teaching, about 2,500 years old, sits close to the view of a self as an activity.
-### What is a self? Thinkers have given opposite answers, and science has no final definition · *idea*
+### What is a self? · *idea*
+**In short:** Thinkers have given opposite answers, and science has no final definition.
+
 **Definition:** In everyday use, 'self' means the one who is having your experiences and doing your actions. Science has no final definition of the word and no agreed way to find a self in the brain.
 
-This lesson has found many kinds of self-keeping: a membrane, a body map in a bacterium, tags on DNA, markers on cells, a brain's map of a hand. Is the 'I' who is reading this one more of these, or something else? Here the measurements stop and the views begin. Read them as serious attempts by careful people, in India and elsewhere, across about 2,700 years. Then ask which one fits what you found with your own hand under the table.
+This lesson has found many kinds of self-keeping. There was a membrane, a bacterium's map of their body, tags on DNA, markers on cells and a brain's map of a hand.
+
+Is the 'I' who is reading this one more of these, or something else? Here the measurements stop and the views begin.
+
+Read them as serious attempts by careful people, in India and elsewhere, across about 2,700 years. Then ask which one fits what you found with your own hand under the table.
 - e.g. You say 'my hand', 'my body', 'my mind' and even 'my self'. Who is the owner in each phrase?
 - e.g. After the Hidden Hand Test, your sense of where your hand was had moved by some centimetres. The one who noticed the mistake had not moved.
 - **The Chandogya Upanishad, in the teaching of Uddalaka to his son Shvetaketu:** The finest essence of everything is one, and that is the self. Uddalaka says to his son, 'You are that.' Advaita teachers such as Shankara took this to mean that the true self of each being is the one reality.
