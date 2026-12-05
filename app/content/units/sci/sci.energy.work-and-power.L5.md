@@ -1,7 +1,7 @@
 # Work and power: when a force does work, when it does none, and how fast the work gets done
 `sci.energy.work-and-power.L5`
 
-**Summary.** Hold a full water bottle straight out at arm's length for one minute. Your arm aches, yet in science you have done no work on the bottle. In this lesson you lift a one-kilogram bottle slowly, then quickly. The bottle gets the same energy both times, but the quick lift takes more power. Power is how fast work is done, and it is measured in watts. You find out what scientists mean by work, and how it differs from energy. Then you read the watts on the appliances at home and see what one unit on the electricity bill really is.
+**Summary.** Hold a full water bottle straight out at arm's length for one minute. Your arm aches, yet in science you have done no work on the bottle. You lift a bottle slowly, then quickly, and see that it gets the same energy both times, but the quick lift needs more power. You find out what work means. Then you read the watts on appliances at home and see what one unit on the electricity bill is.
 
 **Intro.** *Push hard against a wall for ten seconds. Now push a chair across the floor for ten seconds. Both made you try. In which one did you do work?* In everyday talk, both were work, and so is homework. In science the word is kept for one narrow thing: a force making something move. The chair moved, so you did work on the chair. The wall did not move, so you did none on the wall, however hard you pushed. That narrow meaning lets us count work as a number, and compare a child, a pump and a ceiling fan with the same ruler. Today you will measure your own work and how fast you can do it.
 
@@ -68,10 +68,16 @@ A force is a push or a pull. In science, work needs two things together. A force
 - e.g. Sitting and learning a poem by heart: no force moves anything, so in the science sense no work is done on any thing.
 - **Dictionaries of English, Tamil, Hindi and most languages:** Work is any effort made for a purpose: a job, a duty, a task. A teacher, a cook and a writer all work. This meaning is thousands of years older than the science one.
 - **Gaspard-Gustave de Coriolis, a French engineer, in 1829:** He chose the French word for work, 'travail', for the quantity found by multiplying a force by the distance it moves something. Engineers needed one number to compare what different machines could do. The name stayed.
-### A force is measured in newtons: a lemon presses with about 1 newton, and a kilogram with about 10 · *defined*
-**Definition:** The newton is the unit of force. A small lemon resting on your hand presses down with about 1 newton, and every kilogram presses down with about 10 newtons. That downward press is the thing's weight.
+### A force is measured in newtons: a small lemon presses with about 1 newton · *defined*
+**Definition:** The newton is the unit of force. A small lemon resting on your hand presses down with about 1 newton.
 
-Before we can count work, we need a number for the force. Step 1: feel a force. Rest a small lemon on your flat palm. It presses down on your hand, and that press is a force. Everything is pulled down in this way, which is why a dropped spoon falls. Step 2: give the force a number. Scientists measure force in newtons. The press of a small lemon, or of a 100-gram bar of soap, is about 1 newton. Step 3: try something bigger. Ten lemons press about ten times as hard, so about 10 newtons. A one-litre bottle of water is one kilogram, and it presses down about as hard as those ten lemons. So every kilogram presses down with about 10 newtons. This downward press has a name: the thing's weight. Step 4: use it. A 5-kilogram bag of rice presses down with 5 × 10 = 50 newtons. To lift something steadily, you must pull up with a force equal to its weight, so lifting the bag takes about 50 newtons.
+Before we can count work, we need a number for the force. Rest a small lemon on your flat palm. It presses down on your hand, and that press is a force. Everything is pulled down in this way, which is why a dropped spoon falls. Scientists measure force in newtons. The press of a small lemon, or of a 100-gram bar of soap, is about 1 newton.
+- e.g. A 100-gram bar of soap on your palm presses down with about 1 newton.
+- e.g. Ten lemons in a bag press down with about 10 newtons.
+### Every kilogram presses down with about 10 newtons, and this press is its weight · *defined*
+**Definition:** Every kilogram presses down with about 10 newtons. This downward press is the thing's weight.
+
+Ten lemons press about ten times as hard as one, so about 10 newtons. A one-litre bottle of water is one kilogram, and it presses down about as hard as those ten lemons, so about 10 newtons for every kilogram. This downward press has a name: the thing's weight. A 5-kilogram bag of rice presses down with 5 × 10 = 50 newtons. To lift something steadily, you must pull up with a force equal to its weight, so lifting the bag takes about 50 newtons.
 - e.g. A child with a mass of 30 kilograms weighs roughly 300 newtons.
 - e.g. A full 20-litre water can weighs roughly 200 newtons, which is why it takes two hands.
 ### Work is the force multiplied by the distance moved, and is measured in joules · *defined*
