@@ -22,12 +22,12 @@
  ],
  "explanations": [
   {
-   "concept": "Humans are animals, and our nearest living cousins are chimpanzees and bonobos",
+   "term": "Humans are apes",
+   "concept": "We are apes. Chimpanzees and bonobos are our nearest cousins, not our parents.",
    "status": "defined",
    "definition": "Humans belong to the group of animals called apes. Our branch and the branch of chimpanzees and bonobos share ancestors who lived about 6 to 8 million years ago.",
-   "description": "Humans are animals of the ape family, along with chimpanzees, bonobos, gorillas and orangutans. We did not come from chimpanzees. Think of two cousins who share a grandmother. Neither cousin came from the other. In the same way, humans and chimpanzees share ancestors who lived in Africa about 6 to 8 million years ago. From those ancestors two branches grew apart. One branch leads to chimpanzees and bonobos. The other leads to us, and scientists call every member of our branch a hominin. Most hominins were not our ancestors. They were side branches that ended. No fossil of the shared ancestors has been found yet, so nobody knows what they looked like.",
+   "description": "This lesson asks where people came from. We begin with our relatives.\n\nThink of the apes: chimpanzees, bonobos, gorillas and orangutans. Humans belong to this family too.\n\nA common mistake is to say we came from chimpanzees. Picture two cousins who share a grandmother. Neither cousin came from the other.\n\nIn the same way, humans and chimpanzees share ancestors who lived in Africa. From those ancestors two branches grew apart. One leads to chimpanzees and bonobos. The other leads to us.",
    "examples": [
-    "You and a first cousin share grandparents. You and a chimpanzee share ancestors about 3 lakh generations back, by rough estimates.",
     "Chimpanzees have been changing for the same 6 to 8 million years that we have. They are not an older form of us.",
     "Scientists compare DNA, the long molecule in every cell that carries the instructions for building a body. Human and chimpanzee DNA match in most of their letters."
    ],
@@ -35,20 +35,52 @@
     {
      "who": "Carl Linnaeus, the Swedish naturalist, in 1758",
      "explanation": "Linnaeus sorted all known animals into groups by their bodies. He placed humans in one group with the apes and monkeys, and named the group Primates. Many readers were angry. He replied that he could find no feature of the body that put humans in a separate group."
-    },
-    {
-     "who": "Charles Darwin, in 'The Descent of Man', 1871",
-     "explanation": "Darwin noted that our closest living cousins, chimpanzees and gorillas, live in Africa. So he guessed that our early ancestors lived there too. No African fossil of a human relative was known at the time. He called it a guess, and it stayed untested for about fifty years."
     }
    ],
+   "one_view": "Scientists agree that chimpanzees and bonobos are our nearest living cousins, and that humans did not come from chimpanzees.",
    "art": "A branching tree with living tips labelled orangutan, gorilla, chimpanzee, bonobo and human, and a question mark at the fork where the human and chimpanzee branches part.",
    "context": "This card says where humans sit among other animals, and why 'we came from chimpanzees' is not what scientists say."
   },
   {
-   "concept": "How anyone knows the age of a bone or a tool: layers, volcanic ash and carbon",
+   "term": "Hominins",
+   "concept": "Hominin is the name for everyone on our branch.",
+   "status": "defined",
+   "definition": "A hominin is any member of our branch, the one that grew apart from the chimpanzee branch. Most hominins were side branches that ended.",
+   "description": "We have seen the two branches. Now let us name ours.\n\nScientists call every member of our branch a hominin. It is a handy word, like 'cousins' for a whole family.\n\nMost hominins were not our ancestors. Think of a tree with many twigs, where only one twig carries on to the top. The others were side branches that ended.\n\nNobody has yet found the bones of the shared ancestors of us and the chimpanzees. So nobody knows what they looked like.",
+   "examples": [
+    "You and a first cousin share grandparents. You and a chimpanzee share ancestors about 3 lakh generations back, by rough estimates."
+   ],
+   "perspectives": [],
+   "one_view": "Scientists agree that hominin names our whole branch, that most hominins left no descendants, and that no bones of the shared ancestors have been found yet.",
+   "art": "A tree with one thick branch leading to a human figure and several short side twigs, each ending in a small skull drawing.",
+   "context": "This card names our branch, the hominins, and says that most of them were side branches that ended."
+  },
+  {
+   "term": "Fossils",
+   "concept": "A fossil is a trace of a living being from long ago.",
+   "status": "defined",
+   "definition": "A fossil is a trace of a living being from long ago, such as a bone turned to stone.",
+   "description": "We have named our branch. But how can anyone know about beings who lived millions of years ago? Mostly from fossils.\n\nPicture a bone left in mud. Over a very long time it can turn to stone and stay in the ground. That stone bone is a fossil.\n\nFossils are rare. Bones last only in some kinds of ground, and scientists have dug in some places far more than in others. So where fossils are found tells us where bones were kept and searched for.\n\nNext we ask how old a fossil is.",
+   "examples": [
+    "The Kenyan leg bones were reported in 2000 by Brigitte Senut and Martin Pickford.",
+    "The first pieces of Ardi's kind were found in Ethiopia in the 1990s by a team that included the Ethiopian scientist Yohannes Haile-Selassie."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists who study how fossils form",
+     "explanation": "East Africa's Rift Valley buries bones quickly in ash and lake mud, and later cracks open to show them. The wet forests of West and Central Africa have acid soils that dissolve bone. So the map of finds shows where bones were kept and searched for. Early hominins probably lived in many places that left no fossils."
+    }
+   ],
+   "one_view": "Scientists agree that bones last only in some kinds of ground, and that some places have been dug far more than others.",
+   "art": "A bone half buried in layered ground, with a brush sweeping the soil from one end.",
+   "context": "This card says what a fossil is and why the map of fossil finds is uneven."
+  },
+  {
+   "term": "Dating a find",
+   "concept": "Layers show the order. Atom clocks show the years.",
    "status": "defined",
    "definition": "Scientists date a find by the layer of ground around it. Volcanic ash and once-living matter hold kinds of atoms that change at a steady, measured rate, and so they work as clocks.",
-   "description": "Mud, sand and ash settle in layers, year after year. A deeper layer is usually older, the way the bottom newspaper in a pile is the oldest. That gives the order, but it does not give the number of years. The number comes from atoms. Some kinds of atom change into another kind at a steady rate that can be measured in a laboratory. Volcanic ash holds such atoms. East Africa has many volcanoes, so a fossil there often lies between two ash layers with known ages. For things that were once alive and are younger than about 50,000 years, scientists use a kind of carbon atom in the same way. Every date comes with a 'plus or minus', and honest reports say so.",
+   "description": "Now we need to know how old a fossil is.\n\nMud, sand and ash settle in layers, year after year. A deeper layer is usually older, like the bottom newspaper in a pile. That gives the order, but not the number of years.\n\nThe number comes from atoms. Some kinds of atom change into another kind at a steady rate that a laboratory can measure. They work like slow clocks.\n\nVolcanic ash holds such atoms. East Africa has many volcanoes, so a fossil there often lies between two ash layers with known ages. For once-living things younger than about 50,000 years, scientists use a kind of carbon atom in the same way.\n\nEvery date comes with a 'plus or minus', and honest reports say so.",
    "examples": [
     "A skeleton lies above an ash layer dated to 3.4 million years and below one dated to 3.0 million years. So the skeleton is between those two ages.",
     "Carbon dating works on charcoal, bone and shell. It does not work on a stone tool, because the stone was never alive. Scientists date the charcoal or the layer around the tool.",
@@ -61,37 +93,37 @@
    "context": "This card explains how ages of millions of years are worked out, so that the dates in later cards mean something."
   },
   {
-   "concept": "The oldest fossils of our branch have all been found in Africa",
+   "term": "Fossils from Africa",
+   "concept": "The oldest fossils of our branch all come from Africa.",
    "status": "defined",
    "definition": "Every fossil of a human relative older than about 2 million years that has been found so far comes from Africa.",
-   "description": "A fossil is a trace of a living being from long ago, such as a bone turned to stone. The oldest fossils that most scientists place on our branch are African. A skull from Chad is about 7 million years old. Leg bones from Kenya are about 6 million years old. A skeleton from Ethiopia, nicknamed Ardi, is about 4.4 million years old. For the first two-thirds of our branch's history, no fossil from any other continent is accepted by most scientists. This is the plain reason scientists say our branch began in Africa. One caution is needed. Bones last only in some kinds of ground, and scientists have dug in some places far more than in others.",
+   "description": "Now we can read the ages. The oldest fossils that most scientists place on our branch are African.\n\nA skull from Chad is about 7 million years old. Leg bones from Kenya are about 6 million. A skeleton from Ethiopia, nicknamed Ardi, is about 4.4 million.\n\nFor the first two-thirds of our branch's history, most scientists accept no fossil from any other continent. This is the plain reason they say our branch began in Africa.\n\nOne caution: bones last only in some ground, so the map of finds is partly a map of where people have dug.",
    "examples": [
-    "The Chad skull was found in 2001 by Ahounta Djimdoumalbaye, a Chadian member of Michel Brunet's team. The skull was named Toumaï, which by the usual account means 'hope of life' in the local Daza language.",
-    "The Kenyan leg bones were reported in 2000 by Brigitte Senut and Martin Pickford.",
-    "The first pieces of Ardi's kind were found in Ethiopia in the 1990s by a team that included the Ethiopian scientist Yohannes Haile-Selassie."
+    "The Chad skull was found in 2001 by Ahounta Djimdoumalbaye, a Chadian member of Michel Brunet's team. The skull was named Toumaï, which by the usual account means 'hope of life' in the local Daza language."
    ],
    "perspectives": [
     {
-     "who": "Madelaine Böhme and Nikolai Spassov, in 2017",
-     "explanation": "They studied a jaw from Greece and a tooth from Bulgaria, about 7.2 million years old. They argued that the tooth roots look like a hominin's, so our branch may have begun around the Mediterranean Sea. Most scientists answer that one jaw and one tooth are too little to move the whole story."
+     "who": "Charles Darwin, in 'The Descent of Man', 1871",
+     "explanation": "Darwin noted that our closest living cousins, chimpanzees and gorillas, live in Africa. So he guessed that our early ancestors lived there too. No African fossil of a human relative was known at the time. He called it a guess, and it stayed untested for about fifty years."
+    },
+    {
+     "who": "Charles Darwin, in 'The Descent of Man', 1871",
+     "explanation": "Darwin noted that our closest living cousins, chimpanzees and gorillas, live in Africa. So he guessed that our early ancestors lived there too. No African fossil of a human relative was known at the time. He called it a guess, and it stayed untested for about fifty years."
     },
     {
      "who": "Scientists who study how fossils form",
      "explanation": "East Africa's Rift Valley buries bones quickly in ash and lake mud, and later cracks open to show them. The wet forests of West and Central Africa have acid soils that dissolve bone. So the map of finds shows where bones were kept and searched for. Early hominins probably lived in many places that left no fossils."
-    },
-    {
-     "who": "Scientists who doubt that the Chad skull's owner walked upright",
-     "explanation": "A thigh bone found near the skull was described only in 2020 and 2022. One team reads the bone as belonging to an upright walker. Another reads it as belonging to an ape who walked on four limbs. If the second team is right, the skull may not belong on our branch at all."
     }
    ],
    "art": "A map of Africa with three marked sites in Chad, Kenya and Ethiopia, each with a small bone drawing and an age in millions of years.",
    "context": "This card gives the fossil evidence that our branch began in Africa, and the honest doubts about that evidence."
   },
   {
-   "concept": "Our relatives walked on two legs long before their brains grew large",
+   "term": "Walking upright",
+   "concept": "Our relatives walked upright long before their brains grew large.",
    "status": "defined",
    "definition": "Fossils and footprints show hominins walking upright by at least 3.7 million years ago, when their brains were still about the size of a chimpanzee's.",
-   "description": "People once guessed that a big brain came first and upright walking later. The evidence says the opposite. In 1974, in Ethiopia, Donald Johanson and Tom Gray found about 40 of every 100 bones of one small adult. She is known as Lucy, and in Ethiopia as Dinkinesh. She lived about 3.2 million years ago and stood about 1.1 metres tall. Her hip and knee bones show that she walked upright. Her brain was about one third the size of yours. Even older proof lies in Tanzania. At a place called Laetoli, hominins walked across damp volcanic ash about 3.7 million years ago. The ash hardened, and their footprints are still there.",
+   "description": "The African fossils show us how these relatives moved. The surprise is that walking came first.\n\nPeople once guessed that a big brain came first and upright walking later. The evidence says the opposite.\n\nIn 1974, in Ethiopia, Donald Johanson and Tom Gray found about 40 of every 100 bones of one small adult. She is Lucy, called Dinkinesh in Ethiopia. She lived about 3.2 million years ago and stood about 1.1 metres tall. Her hip and knee bones show she walked upright. Her brain was about one third the size of yours.\n\nOlder proof lies at Laetoli in Tanzania. About 3.7 million years ago, hominins walked across damp volcanic ash. The ash hardened, and their footprints are still there.",
    "examples": [
     "The Laetoli trail is about 27 metres long and holds about 70 footprints. Mary Leakey's team uncovered it in 1978.",
     "Each Laetoli footprint has a big toe in line with the other toes, like yours. A chimpanzee's big toe points out to the side, like a thumb.",
@@ -112,10 +144,11 @@
    "context": "This card shows that upright walking came first and big brains much later, using Lucy and the Laetoli footprints."
   },
   {
-   "concept": "Why did our relatives begin to walk upright? Scientists do not agree",
+   "term": "Why walk upright?",
+   "concept": "Nobody knows for sure why our relatives began to walk upright.",
    "status": "debated",
    "definition": "No single explanation for upright walking is accepted. Several ideas each fit some of the evidence.",
-   "description": "Walking on two legs has costs. An upright walker is slower than a galloping baboon, and a hurt ankle is more dangerous. So why did our relatives begin to walk this way? Nobody was there to watch, and behaviour does not turn to stone. Scientists can only test each idea against bones, old soils and living animals. An older idea said that the forests shrank and our relatives stood up to see over tall grass. But Ardi and other very early walkers lived among trees, by the evidence of fossil seeds and animal bones found with them. So that idea has lost support. Several ideas are still alive, and several may be true together.",
+   "description": "We know they walked upright. But why? Walking on two legs has costs. An upright walker is slower than a galloping baboon, and a hurt ankle is more dangerous.\n\nNobody was there to watch, and behaviour does not turn to stone. Scientists can only test each idea against bones, old soils and living animals.\n\nAn older idea said that the forests shrank and our relatives stood up to see over tall grass. But Ardi and other very early walkers lived among trees, by the evidence of fossil seeds and animal bones found with them. So that idea has lost support.\n\nSeveral ideas are still alive, and several may be true together. The boxes below set them side by side.",
    "examples": [
     "A hominin who walks upright has two hands free to carry food, a baby or a stick.",
     "At midday near the equator, a body standing upright catches less direct sunlight than a body on four limbs."
@@ -142,10 +175,11 @@
    "context": "This card lays out the rival explanations for upright walking and the evidence for and against each."
   },
   {
-   "concept": "Human relatives form a branching bush, and several kinds lived at the same time",
+   "term": "A branching bush",
+   "concept": "Human relatives form a bush, not a line.",
    "status": "defined",
    "definition": "Over the last 7 million years there were many kinds of hominin. Often several kinds lived at once, and most of them left no descendants.",
-   "description": "A famous drawing from 1965 shows a row of figures walking in a line, each a little taller and straighter, ending in a modern man. The drawing is wrong in its shape. The fossils do not show one line with one kind following another. They show a bush with many twigs. About 1.8 million years ago, near Lake Turkana in Kenya, at least three kinds of hominin lived in the same region. One kind had huge chewing teeth and a bony ridge on top of the skull. That kind lasted about a million years and then died out. No kind was 'on the way' to becoming us. Each fitted the life they lived.",
+   "description": "So far we have met Ardi, Lucy and others. Were they a line of ancestors, one after another? The fossils say no.\n\nA famous drawing from 1965 shows figures walking in a row, each a little taller and straighter, ending in a modern man. Its shape is wrong. The fossils show a bush with many twigs.\n\nAbout 1.8 million years ago, near Lake Turkana in Kenya, at least three kinds of hominin lived in the same region. One kind had huge chewing teeth and a bony ridge on top of the skull. That kind lasted about a million years and then died out.\n\nNo kind was 'on the way' to becoming us. Each fitted the life it lived.",
    "examples": [
     "The big-toothed hominins are called Paranthropus. In the biggest-toothed kind, Paranthropus boisei, the back teeth could be as much as four times the area of yours.",
     "Two kinds of early human, Homo habilis and Homo erectus, are found in the same Kenyan layers for about half a million years.",
@@ -165,10 +199,11 @@
    "context": "This card replaces the picture of a single line of marching figures with the branching bush that fossils show."
   },
   {
-   "concept": "The oldest stone tools are older than the oldest known humans, and nobody knows who made them",
+   "term": "First stone tools",
+   "concept": "The first stone tools are older than the oldest known humans.",
    "status": "debated",
    "definition": "Stone tools appear by about 2.6 million years ago, and possibly 3.3 million. Scientists disagree about which hominins made the first ones.",
-   "description": "Strike one river stone against another at the right angle, and a thin flake snaps off. A fresh flake's edge can be sharper than a steel kitchen knife. With such flakes, early hominins cut meat from bones and sliced tough plants. The oldest well-dated flakes come from Gona in Ethiopia and are about 2.6 million years old. In 2015 a team led by Sonia Harmand reported larger, rougher tools from Lomekwi in Kenya, about 3.3 million years old. The oldest fossil placed in the human group, a jaw from Ethiopia, is about 2.8 million years old. So the first toolmakers may not have been humans at all. They may have been relatives of Lucy.",
+   "description": "Some of these hominins learned to shape stone.\n\nStrike one river stone against another at the right angle, and a thin flake snaps off. A fresh flake's edge can be sharper than a steel kitchen knife. With flakes like this, early hominins cut meat from bones and sliced tough plants.\n\nThe oldest well-dated flakes come from Gona in Ethiopia and are about 2.6 million years old. In 2015 a team led by Sonia Harmand reported larger, rougher tools from Lomekwi in Kenya, about 3.3 million years old.\n\nThe oldest fossil placed in the human group, a jaw from Ethiopia, is about 2.8 million years old. So the first toolmakers may have been relatives of Lucy, not humans at all.",
    "examples": [
     "The Gona tools were found by a team led by the Ethiopian archaeologist Sileshi Semaw.",
     "The 2.8-million-year-old jaw was found in 2013 by Chalachew Seyoum, then an Ethiopian student.",
@@ -193,10 +228,35 @@
    "context": "This card describes the first stone tools and the open argument about who made them."
   },
   {
-   "concept": "The handaxe: one planned shape, made for more than a million years, also near Chennai",
+   "term": "Homo erectus",
+   "concept": "Homo erectus was the first kind of human known to leave Africa.",
+   "status": "defined",
+   "definition": "Homo erectus is an early kind of human with a body shaped much like ours. Their fossils are found in Africa from about 1.9 million years ago, and in Asia soon after.",
+   "description": "After the first tools came a new kind of early human, Homo erectus.\n\nPicture a boy with long legs and short arms, built for walking far. In 1984, near Lake Turkana, the Kenyan fossil-hunter Kamoya Kimeu found his nearly complete skeleton. The boy lived about 1.5 million years ago.\n\nHumans of this kind were also the first known to leave Africa. Their fossils lie at Dmanisi in Georgia, about 1.8 million years old, and later in Java and China.\n\nThey lasted for well over a million years. Our own kind has lasted about 3 lakh years so far.\n\nSo 'people left Africa' happened more than once. The first leaving was by a different kind of human, long before our kind was born.",
+   "examples": [
+    "The first Homo erectus fossils were found in Java in 1891 by Eugène Dubois. For decades, that find led many scientists to think humans began in Asia.",
+    "Stone tools about 2.1 million years old were reported in 2018 from Shangchen in China. If the date holds, someone had left Africa even earlier.",
+    "A skull cap found in 1982 at Hathnora, on the Narmada river in Madhya Pradesh, was first described as Homo erectus. Arun Sonakia of the Geological Survey of India found it."
+   ],
+   "perspectives": [
+    {
+     "who": "Most scientists who study early humans",
+     "explanation": "Homo erectus arose in Africa and spread into Asia on long legs, following herds of animals and open country."
+    },
+    {
+     "who": "Scientists who study the Dmanisi fossils and the small humans of Flores in Indonesia",
+     "explanation": "The Dmanisi humans were short, with small brains and plain flake tools. So the first travellers may have been an earlier, smaller kind of human. Some even ask if Homo erectus arose in Asia from such travellers and then spread back into Africa. The fossils so far cannot settle it."
+    }
+   ],
+   "art": "A map from East Africa to Java with a dotted trail, dated dots at Georgia, China and Java, and a tall long-legged skeleton beside it.",
+   "context": "This card tells of the first humans to leave Africa, who were not our own species."
+  },
+  {
+   "term": "The handaxe",
+   "concept": "A handaxe is a stone shaped to a plan, made for over a million years.",
    "status": "defined",
    "definition": "A handaxe is a stone tool chipped on both faces into a teardrop shape. Handaxes appear in Africa about 1.76 million years ago and were made for more than a million years.",
-   "description": "A flake is what falls off a stone. A handaxe is different. The maker removes flake after flake, from both faces, until a planned shape is left. That shape is like a large teardrop, with a point at one end and an edge all round. The maker must hold the finished shape in mind from the first strike. The oldest handaxes, from Kenya, are about 1.76 million years old. Handaxes of the same design are found across Africa, Europe and India. At Attirampakkam, about 60 kilometres from Chennai, the lowest layers with handaxes are about 1.5 million years old. No bones of the makers have been found there. Most scientists think the makers were Homo erectus, an early kind of human.",
+   "description": "Early humans such as Homo erectus went on to make a new kind of tool.\n\nA flake is just what falls off a stone. A handaxe is different. The maker removes flake after flake from both faces. What is left is a planned shape, a large teardrop with a point at one end and an edge all round. The maker must hold that shape in mind from the first strike.\n\nThe oldest handaxes, from Kenya, are about 1.76 million years old. Handaxes of the same design are found across Africa, Europe and India.\n\nAt Attirampakkam, about 60 kilometres from Chennai, the lowest layers with handaxes are about 1.5 million years old. No bones of the makers have been found there. Most scientists think the makers were Homo erectus.",
    "examples": [
     "In 1863 the geologist Robert Bruce Foote picked up a handaxe at Pallavaram, now part of Chennai. By the usual account it was the first found in India.",
     "Shanti Pappu and Kumar Akhilesh, of the Sharma Centre for Heritage Education in Chennai, dated the Attirampakkam layers in a study published in 2011.",
@@ -217,33 +277,11 @@
    "context": "This card explains what a handaxe is, why it shows planning, and where the oldest ones in India were found."
   },
   {
-   "concept": "Homo erectus walked out of Africa by about 1.8 million years ago, long before our own kind existed",
-   "status": "defined",
-   "definition": "Homo erectus is an early kind of human with a body shaped much like ours. Their fossils are found in Africa from about 1.9 million years ago, and in Asia soon after.",
-   "description": "Homo erectus had long legs, short arms and a body built for walking far. In 1984, near Lake Turkana, the Kenyan fossil-hunter Kamoya Kimeu found the nearly complete skeleton of a boy of this kind. The boy lived about 1.5 million years ago. Humans of this kind were also the first known to leave Africa. Their fossils lie at Dmanisi in Georgia, about 1.8 million years old, and later in Java and China. They lasted for well over a million years. Our own species has lasted about 3 lakh years so far. So 'people left Africa' happened more than once. The first leaving was by a different kind of human, long before our kind was born.",
-   "examples": [
-    "The first Homo erectus fossils were found in Java in 1891 by Eugène Dubois. For decades, that find led many scientists to think humans began in Asia.",
-    "Stone tools about 2.1 million years old were reported in 2018 from Shangchen in China. If the date holds, someone had left Africa even earlier.",
-    "A skull cap found in 1982 at Hathnora, on the Narmada river in Madhya Pradesh, was first described as Homo erectus. Arun Sonakia of the Geological Survey of India found it."
-   ],
-   "perspectives": [
-    {
-     "who": "Most scientists who study early humans",
-     "explanation": "Homo erectus arose in Africa and spread into Asia on long legs, following herds of animals and open country."
-    },
-    {
-     "who": "Scientists who study the Dmanisi fossils and the small humans of Flores in Indonesia",
-     "explanation": "The Dmanisi humans were short, with small brains and plain flake tools. So the first travellers may have been an earlier, smaller kind of human. Some even ask if Homo erectus arose in Asia from such travellers and then spread back into Africa. The fossils so far cannot settle it."
-    }
-   ],
-   "art": "A map from East Africa to Java with a dotted trail, dated dots at Georgia, China and Java, and a tall long-legged skeleton beside it.",
-   "context": "This card tells of the first humans to leave Africa, who were not our own species."
-  },
-  {
-   "concept": "When did humans begin to use fire? The traces are hard to read",
+   "term": "Early fire",
+   "concept": "Early fire is hard to tell from wildfire.",
    "status": "debated",
    "definition": "The oldest widely accepted traces of fire used by humans are about 1 million years old. Regular use of fire is clear only from about 4 lakh years ago.",
-   "description": "Lightning and dry grass make wildfires with no help from anyone. So ash in the ground does not prove a campfire. Scientists look for stronger signs: burnt bones and ash deep inside a cave, where no wildfire reaches. They also look for burnt stones in one small patch, layer after layer. Wonderwerk Cave in South Africa has burnt bone and plant ash about 30 metres inside, in a layer about 1 million years old. A lakeside site in Israel, about 7.8 lakh years old, has small clusters of burnt flint. From about 4 lakh years ago, hearths become common. Using a fire is also different from making one. For a long time people may have carried fire from wildfires and kept it alive.",
+   "description": "Early humans lived in a world with fire. When did they begin to use it?\n\nLightning and dry grass make wildfires with no help from anyone. So ash in the ground does not prove a campfire.\n\nStronger signs are burnt bones and ash deep inside a cave, where no wildfire reaches, and burnt stones in one small patch, layer after layer.\n\nWonderwerk Cave in South Africa has burnt bone and plant ash about 30 metres inside, in a layer about 1 million years old. A lakeside site in Israel, about 7.8 lakh years old, has small clusters of burnt flint. From about 4 lakh years ago, fires lit again and again in one place become common.\n\nUsing a fire is different from making one. People may long have carried wildfire and kept it alive.",
    "examples": [
     "A hearth is a place where fires were lit again and again. It leaves a lens of ash, reddened earth and cracked stones.",
     "In 2025 a team reported pieces of a mineral that gives sparks, carried to a 4-lakh-year-old site in England. They read this as the oldest sign of people making fire.",
@@ -259,7 +297,7 @@
      "explanation": "They went through the European sites one by one. Clear signs of regular fire start only about 4 lakh years ago. So humans lived in cold Europe for hundreds of thousands of years with little or no fire."
     },
     {
-     "who": "Dennis Sandgathe and Harold Dibble, who dug Neanderthal caves in France",
+     "who": "Dennis Sandgathe and Harold Dibble, who dug caves in France where Neanderthals, an older kind of human, once lived",
      "explanation": "In the layers from the coldest periods, signs of fire grow rare. They argued that those Neanderthals used fire when lightning supplied it and could not make it at will. Others answer that fuel was scarce in cold, treeless times."
     }
    ],
@@ -267,10 +305,11 @@
    "context": "This card shows how scientists tell a campfire from a wildfire, and why the date of the first fire is argued about."
   },
   {
-   "concept": "Cooking may have changed human bodies and brains, but the idea is not proven",
+   "term": "The cooking idea",
+   "concept": "Cooking may have fed bigger brains, but this is not proven.",
    "status": "idea",
    "definition": "The cooking hypothesis says that cooked food gave early humans more energy for less chewing, and that this paid for a larger brain.",
-   "description": "A brain is costly. Your brain is about 2 of every 100 parts of your weight. Yet at rest your brain uses about 20 of every 100 parts of your energy. Where did early humans get that much energy? Richard Wrangham proposed an answer in 1999: cooking. Heat softens food and breaks it open, so a body takes in more energy from the same tuber or meat. The Brazilian scientist Suzana Herculano-Houzel worked out a sum in 2012. An ape with a brain as large as ours, eating only raw food, would need to feed for more than nine hours a day. The weak point is the evidence of fire. It is thin at the time when brains began to grow.",
+   "description": "If people used fire, did cooking change our bodies? First, a puzzle: a brain is costly.\n\nYour brain is about 2 of every 100 parts of your weight. Yet at rest it uses about 20 of every 100 parts of your energy. Where did early humans find that much energy?\n\nRichard Wrangham proposed an answer in 1999: cooking. Heat softens food and breaks it open, so a body takes in more energy from the same root or meat.\n\nIn 2012 the Brazilian scientist Suzana Herculano-Houzel worked out a sum. An ape with a brain as large as ours, eating only raw food, would need to feed for more than nine hours a day.\n\nThe weak point is the evidence of fire. It is thin at the time when brains began to grow.",
    "examples": [
     "A chimpanzee spends about half of each day chewing. People who cook spend well under an hour.",
     "In 2016 Katherine Zink and Daniel Lieberman measured chewing. Eating more meat, slicing it and pounding roots with stone tools cut the chews needed by about one sixth, with no fire at all.",
@@ -290,10 +329,11 @@
    "context": "This card presents the idea that cooking fed our large brains, with the evidence and the weak points."
   },
   {
-   "concept": "Our own species, Homo sapiens, appears in Africa by about 3 lakh years ago",
+   "term": "Homo sapiens",
+   "concept": "Our own species, Homo sapiens, appears in Africa about 3 lakh years ago.",
    "status": "defined",
    "definition": "The oldest fossils that most scientists place in our species, Homo sapiens, come from Africa and are about 3 lakh years old.",
-   "description": "Every person alive today belongs to one species, named Homo sapiens. The oldest fossils with faces like ours come from Jebel Irhoud in Morocco. Miners found the first of them in 1961. In 2017 a team led by Jean-Jacques Hublin and Abdelouahed Ben-Ncer dated the layer to about 3 lakh years ago. Fossils from Ethiopia are at least 2.3 lakh years old, and a skull from South Africa is about 2.6 lakh. These early people had faces like ours. Their braincases were longer and lower than ours. So our species did not appear all at once, in a finished form. The parts of a modern skull appear at different times and in different parts of Africa.",
+   "description": "Now we reach our own kind. Every person alive today belongs to one species, named Homo sapiens.\n\nThe oldest fossils with faces like ours come from Jebel Irhoud in Morocco. Miners found the first of them in 1961. In 2017 a team led by Jean-Jacques Hublin and Abdelouahed Ben-Ncer dated the layer to about 3 lakh years ago.\n\nFossils from Ethiopia are at least 2.3 lakh years old, and a skull from South Africa is about 2.6 lakh.\n\nThese early people had braincases, the part of the skull that holds the brain, that were longer and lower than ours. So our species did not appear all at once in a finished form. The parts of a modern skull appear at different times and in different parts of Africa.",
    "examples": [
     "Morocco is in the far north-west of Africa. Ethiopia is in the east, and South Africa is in the far south. Early fossils of our species come from all three.",
     "For about 2.5 lakh of our 3 lakh years, almost all people lived in Africa.",
@@ -317,10 +357,11 @@
    "context": "This card says when and where our own species first appears, and why 'one birthplace' is now doubted."
   },
   {
-   "concept": "DNA from living people points to Africa too, and shows that all humans are close cousins",
+   "term": "DNA evidence",
+   "concept": "DNA from living people also points to Africa.",
    "status": "defined",
    "definition": "People in Africa carry more variety in their DNA than people in the rest of the world together. Any two people differ in only about one DNA letter in a thousand.",
-   "description": "DNA is copied from parents to children, and now and then a letter changes in the copying. Over time the changes add up. So a people who have lived in one region for a very long time carry many differences. A group that set off from them carries only a part of that variety. In 1987 Rebecca Cann, Mark Stoneking and Allan Wilson compared one small piece of DNA from 147 people around the world. The deepest branches of their tree were all African. Later studies of whole DNA agree. The farther a people live from Africa, along the old walking routes, the less variety they carry. This is separate evidence from the fossils, and it points the same way.",
+   "description": "Fossils are one kind of evidence. Living people carry another kind in their DNA.\n\nDNA is copied from parents to children, and now and then a letter changes in the copying. Over time the changes add up. So a people who have lived in one region for a very long time carry many differences. A group that set off from them carries only part of that variety.\n\nIn 1987 Rebecca Cann, Mark Stoneking and Allan Wilson compared one small piece of DNA from 147 people around the world. The deepest branches of their tree were all African. Later studies of whole DNA agree.\n\nThe farther a people live from Africa, along the old walking routes, the less variety they carry. This is separate evidence from the fossils, and it points the same way.",
    "examples": [
     "The piece of DNA Cann studied passes only from mother to child. All living people's copies trace back to one woman who lived in Africa, perhaps 1.5 to 2 lakh years ago. She was not the only woman alive. Many other women of her time are also your ancestors, through other pieces of DNA.",
     "One large study of whole genomes found that central African chimpanzees carry about twice as much DNA variety as people. Other chimpanzee groups carry less, so the figure is rough."
@@ -343,10 +384,11 @@
    "context": "This card gives the DNA evidence for an African origin, and the rival 'many regions' view at its strongest."
   },
   {
-   "concept": "Art and symbols began in Africa far earlier than the famous cave paintings of Europe",
+   "term": "Art and symbols",
+   "concept": "Beads, paint and patterns began in Africa long before the famous cave paintings of Europe.",
    "status": "defined",
    "definition": "A symbol is a mark or object that stands for something else. Beads, paint and engraved patterns appear in Africa by about 1 lakh years ago.",
-   "description": "A sharp flake cuts meat. A bead cuts nothing. A bead tells others who the wearer is, so it is a symbol. At Blombos Cave in South Africa, Christopher Henshilwood's team found sea-shell beads about 75,000 years old. They also found pieces of red ochre, a soft iron-rich rock, with criss-cross lines cut into them. They found shells that held a paint mixture about 1 lakh years old. Shell beads from Morocco may be about 1.4 lakh years old. The oldest known picture that tells a story is on the island of Sulawesi in Indonesia. A wild pig and three small human-like figures were painted there at least 51,200 years ago. The famous painted caves of France are younger, at about 36,000 years.",
+   "description": "People of our species did more than make tools. They also made symbols.\n\nA sharp flake cuts meat. A bead cuts nothing. A bead tells others who the wearer is, so it is a symbol.\n\nAt Blombos Cave in South Africa, Christopher Henshilwood's team found sea-shell beads about 75,000 years old. They found pieces of red ochre, a soft iron-rich rock, with criss-cross lines cut into them. They also found shells that held a paint mixture about 1 lakh years old. Shell beads from Morocco may be about 1.4 lakh years old.\n\nThe oldest known picture that tells a story is on the island of Sulawesi in Indonesia. A wild pig and three small human-like figures were painted there at least 51,200 years ago. The famous painted caves of France are younger, at about 36,000 years.",
    "examples": [
     "Bhimbetka in Madhya Pradesh has more than 700 rock shelters, many with paintings. V. S. Wakankar recognised them in 1957. The age of the oldest paintings is uncertain. About 10,000 years is often given, and some argue for much more.",
     "The Edakkal caves in Wayanad, Kerala, have figures cut into the rock. Some may be several thousand years old.",
@@ -371,10 +413,11 @@
    "context": "This card dates the beginnings of art and symbols, and shows why the old 'sudden start in Europe' story fell."
   },
   {
-   "concept": "Who painted, and who hunted? Old pictures of early life were partly guesses",
+   "term": "Who did what?",
+   "concept": "Old pictures of who hunted and who painted were partly guesses.",
    "status": "debated",
    "definition": "Bones and tools rarely show who did which work. Many drawings of early life show men hunting and painting, and that picture came from the artists' own times.",
-   "description": "Museum pictures of early people often show men with spears and women sitting by a fire. Nobody found that scene in the ground. In 2013 Dean Snow measured 32 hand stencils on cave walls in France and Spain. By the lengths of the fingers, he judged about three-quarters to be women's hands. Other scientists tested his method and got less clear results. In 2020 Randall Haas reported a 9,000-year-old grave in Peru. A young woman was buried there with a full set of stone hunting points. Marks made by small fingers in French caves show that young children also took part. What is certain is that the old picture was never tested until recently.",
+   "description": "Art leads to a question: who made it, and who did which work?\n\nMuseum pictures of early people often show men with spears and women sitting by a fire. Nobody found that scene in the ground.\n\nIn 2013 Dean Snow measured 32 hand stencils, outlines of hands made on cave walls in France and Spain. By the lengths of the fingers, he judged about three-quarters to be women's hands. Other scientists tested his method and got less clear results.\n\nIn 2020 Randall Haas reported a 9,000-year-old grave in Peru. A young woman was buried there with a full set of stone hunting points. Marks made by small fingers in French caves show that young children also took part.\n\nWhat is certain is that the old picture was never tested until recently.",
    "examples": [
     "In Rouffignac cave in France, lines drawn in soft clay were made by a child of about five. The marks are high up, so the child was held or carried.",
     "The plaque on teeth of early people holds tiny grains of cooked plants. Gathered plant food was a large part of what people ate.",
@@ -398,10 +441,11 @@
    "context": "This card asks what evidence there is for who did which work among early people, and shows a debate still running."
   },
   {
-   "concept": "How people spread from Africa to every continent, a few kilometres in each generation",
+   "term": "Spreading out",
+   "concept": "Steps of a few kilometres each generation took people round the world.",
    "status": "defined",
    "definition": "Groups of Homo sapiens left Africa several times. The ancestors of all people outside Africa today left about 70,000 to 50,000 years ago and reached every continent except Antarctica.",
-   "description": "Nobody set out to walk round the world. A group grew, and some of the young adults settled a valley or a beach farther on. If each generation moved only 25 kilometres, the edge of settlement would travel 10,000 kilometres after 400 generations. That is about 10,000 years. People reached Australia by at least 50,000 years ago, and perhaps 65,000. That journey needed boats or rafts, because deep sea always lay between Asia and Australia. People were in Europe by about 45,000 years ago. They reached the Americas by at least 15,000 years ago, and footprints in New Mexico suggest about 22,000. The last large lands to be settled were far islands. Voyagers in canoes reached New Zealand only about 750 years ago, between 1250 CE and 1300 CE.",
+   "description": "Now follow our species out of Africa.\n\nNobody set out to walk round the world. A group grew, and some of the young adults settled a valley or a beach farther on. If each generation moved only 25 kilometres, the edge of settlement would travel 10,000 kilometres after 400 generations. That is about 10,000 years.\n\nPeople reached Australia by at least 50,000 years ago, and perhaps 65,000. That needed boats or rafts, because deep sea always lay between Asia and Australia. People were in Europe by about 45,000 years ago. They reached the Americas by at least 15,000 years ago, and footprints in New Mexico suggest about 22,000.\n\nThe last large lands to be settled were far islands. Voyagers in canoes reached New Zealand only about 750 years ago, between 1250 CE and 1300 CE.",
    "examples": [
     "A jaw from Israel is about 1.8 lakh years old. So some groups left Africa early. By the DNA evidence, they left few or no descendants among people alive today.",
     "At Madjedbebe in northern Australia, tools were dated to about 65,000 years. The study was done with the Mirarr people, who are the custodians of the site. Some scientists think the true age is nearer 50,000.",
@@ -422,10 +466,11 @@
    "context": "This card traces the spread of our species across the world with dates, and shows that slow steps add up."
   },
   {
-   "concept": "When did our species first reach India? Stone tools under volcanic ash started an argument",
+   "term": "Reaching India",
+   "concept": "Scientists disagree about when our species first reached India.",
    "status": "debated",
    "definition": "Scientists disagree about when Homo sapiens first lived in India. The estimates run from about 50,000 to more than 74,000 years ago.",
-   "description": "At Jwalapuram, in the Kurnool district of Andhra Pradesh, a thick bed of ash lies in the ground. The ash came from the Toba volcano about 74,000 years ago. Ravi Korisettar, Michael Petraglia and their team dug there and reported the results in 2007. They found stone tools below the ash and very similar tools above it. So people lived there before the eruption, and people lived there soon after. The team argued that these people were Homo sapiens. Others answer that the tools could be the work of an older kind of human. No human bones lay with the tools. The oldest bones of our species found so far in South Asia come from Sri Lankan caves and are about 38,000 years old.",
+   "description": "Now bring the story to India.\n\nAt Jwalapuram, in the Kurnool district of Andhra Pradesh, a thick bed of ash lies in the ground. It came from the Toba volcano about 74,000 years ago. Ravi Korisettar, Michael Petraglia and their team dug there and reported the results in 2007.\n\nThey found stone tools below the ash and very similar tools above it. So people lived there before the eruption, and soon after. The team argued that these people were Homo sapiens.\n\nOthers answer that the tools could be the work of an older kind of human. No human bones lay with the tools. The oldest bones of our species found so far in South Asia come from Sri Lankan caves and are about 38,000 years old.",
    "examples": [
     "A 2020 study at Dhaba, in Madhya Pradesh, found similar tools from about 80,000 years ago to well after the Toba ash.",
     "At Attirampakkam near Chennai, tools made in a newer way are about 3.85 lakh years old, by a study of 2018. That is older than our species is known anywhere outside Africa. So an older kind of human probably made them.",
@@ -450,10 +495,11 @@
    "context": "This card shows the Indian evidence for the arrival of our species, and why two careful teams read it differently."
   },
   {
-   "concept": "Our species met other kinds of humans on the way, and nobody knows why only we remain",
+   "term": "Meeting other humans",
+   "concept": "Our species shared the world with other humans, and nobody knows why only we remain.",
    "status": "debated",
    "definition": "When Homo sapiens spread out of Africa, at least three or four other kinds of human were living in Europe and Asia. All of them had disappeared as separate peoples by about 40,000 years ago.",
-   "description": "The travellers did not walk into empty lands. Neanderthals lived in Europe and western Asia. Denisovans lived in eastern Asia, and are known from a finger bone, a few teeth and jaws, and their DNA. On the island of Flores in Indonesia lived humans only about 1 metre tall. Our ancestors met some of these peoples and had children with them. Most people outside Africa carry about 1 to 2 of every 100 parts of their DNA from Neanderthals. People inside Africa carry a little too, brought by groups who walked back. Then the other humans vanish from the record. Why they ended, while our kind went on, is among the least settled questions in this whole subject.",
+   "description": "Our species did not walk into empty lands.\n\nNeanderthals lived in Europe and western Asia. Denisovans lived in eastern Asia, and are known from a finger bone, a few teeth and jaws, and their DNA. On the island of Flores in Indonesia lived humans only about 1 metre tall.\n\nOur ancestors met some of these peoples and had children with them. Most people outside Africa carry about 1 to 2 of every 100 parts of their DNA from Neanderthals. People inside Africa carry a little too, brought by groups who walked back.\n\nThen the other humans vanish from the record. Why they ended, while our kind went on, is among the least settled questions in this whole subject.",
    "examples": [
     "People of Papua New Guinea and Aboriginal Australians carry the most Denisovan DNA. It is about 4 of every 100 parts in some studies, and up to 5 in others.",
     "A piece of Denisovan DNA helps many Tibetan people live well in thin mountain air.",
@@ -477,10 +523,11 @@
    "context": "This card says that our species shared the world with other humans, and gives the main ideas for why they are gone."
   },
   {
-   "concept": "Skin colour and other visible differences are recent and involve few genes. They do not sort people into kinds",
+   "term": "Skin colour",
+   "concept": "Skin colour and other visible differences are recent and do not sort people into kinds.",
    "status": "defined",
    "definition": "Differences such as skin shade took their present form in the last tens of thousands of years, and a few genes matter most. About 85 of every 100 parts of human DNA variety are found inside any one population.",
-   "description": "Skin gets its shade from a dark pigment called melanin. Melanin shields the skin from the strong sunlight near the equator. Far from the equator the sunlight is weak, and paler skin makes vitamin D more easily there. So as people settled new lands, skin shade shifted over thousands of years. The shifts happened more than once, in more than one direction. DNA from a man who lived in Britain about 10,000 years ago suggests he had dark skin. By the usual account, the pale skin common in northern Europe today spread mostly in the last 8,000 years or so. Every living people has exactly as long a history as every other. No people today is an 'early' or 'unchanged' people.",
+   "description": "We have met every kind of human. Now a question about people alive today: why do we look different?\n\nSkin gets its shade from a dark pigment called melanin. Melanin shields the skin from the strong sunlight near the equator. Far from the equator the sunlight is weak, and paler skin makes vitamin D more easily there.\n\nSo as people settled new lands, skin shade shifted over thousands of years, more than once and in more than one direction. DNA from a man who lived in Britain about 10,000 years ago suggests he had dark skin. By the usual account, the pale skin common in northern Europe today spread mostly in the last 8,000 years or so.\n\nEvery living people has exactly as long a history as every other. No people today is an 'early' or 'unchanged' people.",
    "examples": [
     "Nina Jablonski and George Chaplin mapped skin shade against sunlight in 2000. The two maps match closely.",
     "In 1972 Richard Lewontin measured how human variety is shared out. Two people from the same village often differ more in their DNA than the averages of two continents differ.",
@@ -504,10 +551,11 @@
    "context": "This card explains why peoples look different, and why those differences do not divide humans into kinds or ranks."
   },
   {
-   "concept": "What makes humans different from other animals? There is no agreed answer",
+   "term": "What sets us apart?",
+   "concept": "Scientists have no agreed answer on what sets humans apart.",
    "status": "debated",
    "definition": "Toolmaking, teaching, art and language have each been named as the mark of a human. Each has since been found, in some form, in other animals or in earlier humans.",
-   "description": "Try to make a pencil alone, starting from a tree and a rock. Nobody can. A pencil holds the knowledge of thousands of people, built up over centuries. Many scientists think this is what humans do most strongly. Each generation learns what the last one knew and adds a little. A handaxe took months to learn from a teacher. A phone holds more knowledge than any one person could gather in a lifetime. Other animals have traditions too. Groups of chimpanzees crack nuts in different ways and young ones learn from their mothers. Meerkats teach their pups to handle scorpions. So the difference may be one of amount and not of kind. Scientists disagree about this.",
+   "description": "One more question. What, if anything, sets humans apart from other animals?\n\nTry to make a pencil alone, starting from a tree and a rock. Nobody can. A pencil holds the knowledge of thousands of people, built up over centuries.\n\nMany scientists think this is what humans do most strongly. Each generation learns what the last one knew and adds a little. A handaxe took months to learn from a teacher. A phone holds more knowledge than any one person could gather in a lifetime.\n\nOther animals have traditions too. Groups of chimpanzees crack nuts in different ways, and young ones learn from their mothers. Meerkats teach their pups to handle scorpions.\n\nSo the difference may be one of amount and not of kind. Scientists disagree about this.",
    "examples": [
     "Christophe Boesch watched chimpanzee mothers in Ivory Coast place a nut and a stone hammer ready for their young.",
     "In 2006 Alex Thornton and Katherine McAuliffe showed that adult meerkats give pups dead scorpions first, then injured ones, then live ones.",
@@ -527,10 +575,11 @@
    "context": "This card asks what, if anything, sets humans apart, and shows that every proposed line has been crossed by other animals."
   },
   {
-   "concept": "There was no first human. 'Human' is a word without a sharp edge",
+   "term": "No first human",
+   "concept": "There was no first human, because 'human' has no sharp edge.",
    "status": "idea",
    "definition": "Science has no exact definition of 'human'. Each child was of the same kind as their parents, and yet over tens of thousands of generations the kind changed.",
-   "description": "Picture a strip of paper that is red at one end and blue at the other, shading slowly between. Every spot looks the same colour as the spot beside it. Still, the two ends are different colours. No line on the strip marks where red stops. Our ancestry is like that strip. No ape-like mother ever gave birth to a human child. Every child was the same kind of being as their parents. Yet across 3 lakh generations the difference is plain. So 'the first human' never existed. Scientists use the word human for members of the group Homo, and they disagree about which fossils belong in that group. The word is useful, and people chose where to draw the edge.",
+   "description": "This brings us back to the question of our beginning.\n\nPicture a strip of paper that is red at one end and blue at the other, shading slowly between. Every spot looks the same colour as the spot beside it. Still, the two ends are different colours. No line on the strip marks where red stops.\n\nOur ancestry is like that strip. No ape-like mother ever gave birth to a human child. Every child was the same kind of being as their parents. Yet across 3 lakh generations the difference is plain.\n\nSo 'the first human' never existed. Scientists use the word human for members of the group Homo, and they disagree about which fossils belong in that group. The word is useful, and people chose where to draw the edge.",
    "examples": [
     "In 1999 Bernard Wood and Mark Collard argued that Homo habilis, the 'handy human', does not belong in the human group at all.",
     "Some scientists use 'human' only for our own species. Others use the word for every member of Homo, including Neanderthals and Homo erectus.",

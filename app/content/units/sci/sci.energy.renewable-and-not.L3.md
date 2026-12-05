@@ -67,10 +67,18 @@
 - **Billion**: A thousand million. It is written 1,000,000,000, and it is 100 crore. *e.g.* The Sun is about 4.6 billion years old, which is 460 crore years.
 
 ## Explanations
-### An energy source is a place we collect energy from · *idea*
+### Energy source · *idea*
+**In short:** An energy source is a place we collect energy from.
+
 **Definition:** An energy source is anything we can collect energy from to make things move, heat up, light up or grow.
 
-Energy is what it takes to make something happen: to move, to warm, to light, to grow. We cannot make energy. We can only collect it from somewhere and pass it on. The place we collect it from is called an energy source. Rice is an energy source for your body. Cooking gas is an energy source for the stove. Sunlight is an energy source for a paddy field. Scientists can count energy and follow it from place to place. But nobody can say what energy finally is. The physicist Richard Feynman wrote that physics has no knowledge of what energy is. We know how to use the word, and the rest is an open question.
+Think of your morning. You eat idli and sambar, and then you can run and play. Something in the food made that happen.
+
+That something is energy. Energy is what it takes to make something happen: to move, to warm, to light, to grow. We cannot make energy. We can only collect it from somewhere and pass it on.
+
+The place we collect it from is called an energy source. Rice is an energy source for your body. Cooking gas is one for the stove. Sunlight is one for a paddy field.
+
+Scientists can count energy and follow it from place to place. But nobody can say what energy finally is. The physicist Richard Feynman wrote that physics has no knowledge of what energy is. We know how to use the word, and the rest is an open question.
 - e.g. Idli and sambar are the energy source for your morning run.
 - e.g. A cylinder of cooking gas is the energy source for the dosa tawa.
 - e.g. Diesel is the energy source for a bus, and electricity is the energy source for a metro train.
@@ -78,187 +86,371 @@ Energy is what it takes to make something happen: to move, to warm, to light, to
 - **Physicists, following Richard Feynman in his Lectures on Physics, volume 1, chapter 4:** Energy is a number we can calculate. When things change, the number stays the same. That rule has never failed. It does not tell us what energy is made of.
 - **Engineers who run power stations:** A source matters only if energy can be collected from it at a cost people can pay. Lightning holds a lot of energy, but nobody can catch it usefully, so engineers do not count it as a source.
 - **Yoga and Ayurveda teachers in India:** They speak of prana, the life-force carried by breath and food. This is an older idea than the physicist's energy and it is not measured in the same way. The two words should not be mixed up.
-### A fuel is a store of energy that we burn · *defined*
+### Fuel · *defined*
+**In short:** A fuel is a store of energy that we burn.
+
 **Definition:** A fuel is a material that holds stored energy and gives it out as heat and light when it burns.
 
-Many energy sources are fuels. A fuel is something we burn. Burning lets out the energy that was stored inside the fuel. Firewood, dried cow dung cakes, coal, kerosene, petrol, diesel and cooking gas are all fuels. After a fuel burns, the fuel is gone. You are left with ash, smoke and gases. The energy has not vanished. It has spread out into the room as warmth. But you cannot gather that warmth up and burn it again. So a fuel can be used only once.
+Now we know what an energy source is. Many of them are things we burn, and you have seen one burn.
+
+Watch a candle. As it burns, the wax gets shorter, and warmth and light come off the flame. The energy stored in the wax is being let out. Anything we burn for its energy is called a fuel. Firewood, dried cow dung cakes, coal, kerosene, petrol, diesel and cooking gas are all fuels.
+
+When a fuel has burnt, it is gone. You are left with ash, smoke and gases. The energy has not vanished. It has spread out into the room as warmth. But you cannot gather that warmth up and burn it again. So a fuel can be used only once.
 - e.g. One cooking gas cylinder holds about 14 kilograms of gas. A family of four uses it up in about a month or two.
 - e.g. A candle is a fuel. The wax gets shorter as it burns, because the wax is what is burning.
 - e.g. A wood fire leaves a small heap of ash. Most of the wood has gone into the air as gases you cannot see.
 - e.g. Sunlight and wind are energy sources, but they are not fuels, because nothing is burnt.
-### A renewable source comes back about as fast as we use it · *defined*
+### Renewable source · *defined*
+**In short:** A renewable source fills up again about as fast as we use it.
+
 **Definition:** A renewable energy source is one that nature replaces within days, seasons or a few years, so it can be used again and again.
 
-Some sources fill up again soon after we take from them. The Sun shines again tomorrow. The wind blows again next week. Rain fills the river again next monsoon. A field that gave rice this year can give rice next year. Sources like these are called renewable. The word means 'able to be made new again'. The important part is the time. A renewable source comes back in a time that people can wait for: a day, a season, a few years.
+We have met fuels that can be used only once. Now think of sources that come back.
+
+The Sun shines again tomorrow. The wind blows again next week. Rain fills the river again next monsoon. A field that gave rice this year can give rice next year.
+
+Sources like these are called renewable. The word means 'able to be made new again'. The important part is the time. A renewable source comes back in a time that people can wait for: a day, a season, a few years.
 - e.g. Sunlight comes back every morning.
 - e.g. A river in Kerala runs low in April and fills again by July.
 - e.g. A bamboo clump cut this year can be cut again in about three to five years.
 - e.g. Wind at Muppandal in Tamil Nadu blows hardest from May to September, every year.
-### A non-renewable source takes millions of years to form · *defined*
+### Non-renewable source · *defined*
+**In short:** A non-renewable source takes millions of years to form.
+
 **Definition:** A non-renewable energy source is one that forms so slowly that, once we use it, it will not come back for millions of years.
 
-Coal, oil and natural gas are non-renewable. They do form in nature, but very slowly. Most of India's coal took shape from forests that grew roughly 250 to 300 million years ago. People started burning coal in large amounts only about 250 years ago. So we are using in a few hundred years what took millions of years to make. That is like filling a bucket one drop each year and then emptying it with a mug. New coal is still forming in swamps today. It will be ready long after anyone we can imagine.
+Some sources do not come back in any time we can wait for. Coal, oil and natural gas are the main ones. They do form in nature, but very slowly.
+
+Picture filling a bucket one drop each year and then emptying it with a mug. That is what we are doing. Most of India's coal took shape from forests that grew roughly 250 to 300 million years ago. People started burning coal in large amounts only about 250 years ago.
+
+So we are using in a few hundred years what took millions of years to make. Such a source is called non-renewable. New coal is still forming in swamps today. It will be ready long after anyone we can imagine.
 - e.g. Coal is dug at Jharia in Jharkhand, Talcher in Odisha, Singareni in Telangana and Neyveli in Tamil Nadu.
 - e.g. Oil is pumped from under the sea at Bombay High, off Mumbai, and from the ground at Digboi in Assam, where oil was struck in 1889.
 - e.g. Petrol, diesel, kerosene and most cooking gas are all made from oil and natural gas.
 - e.g. A coal mine that is emptied stays empty. No mine has ever filled up again.
-### Coal, oil and gas are the remains of ancient living beings · *defined*
+### Fossil fuels · *defined*
+**In short:** Coal, oil and gas are the remains of ancient living beings.
+
 **Definition:** A fossil fuel is a fuel formed from the buried remains of plants and tiny sea beings that lived millions of years ago.
 
-Coal began as living plants. Long ago, tall plants grew in warm swamps. When they died, they fell into the water and were covered by mud before they could rot. More mud piled on top. Over millions of years the weight and the heat of the Earth pressed the plants into black rock, which is coal. Oil and gas began in the sea. Tiny beings floated near the surface, as they still do today. When they died they sank and were buried in mud. Heat and pressure slowly turned them into oil and gas. A fossil is a trace of ancient life kept in rock. So these three are called fossil fuels.
+The last card said coal, oil and gas form very slowly. Here is how they form. All three began as living beings.
+
+Coal began as plants. Long ago, tall plants grew in warm swamps. When they died, they fell into the water and were covered by mud before they could rot. More mud piled on top. Over millions of years the weight and the heat of the Earth pressed the plants into black rock, which is coal.
+
+Oil and gas began in the sea. Tiny beings floated near the surface, as they still do today. When they died they sank and were buried in mud. Heat and pressure slowly turned them into oil and gas.
+
+A fossil is a trace of ancient life kept in rock. So these three are called fossil fuels.
 - e.g. Miners sometimes find the print of a leaf or a piece of tree bark pressed into a slab of coal.
 - e.g. Oil did not come from dinosaurs. Most of it came from sea beings too small to see without a microscope.
 - e.g. At Neyveli in Tamil Nadu the fuel is lignite. This soft brown coal is much younger than black coal and still looks a little like wood.
 - **Geologists and chemists, since the 1800s:** Coal holds leaf prints and plant cells. Oil holds molecules that only living beings make. So both came from life.
 - **Thomas Gold, an astronomer, in the 1970s to 1990s, and some Russian and Ukrainian geologists before him:** They proposed that some oil and gas rise from deep inside the Earth and never were alive. A deep hole drilled in Sweden in the 1980s to test this found almost no oil. Nearly all geologists rejected the idea, though small amounts of gas made without life are known.
-### Renewable is about speed: a forest can run out too · *defined*
+### Renewable is about speed · *defined*
+**In short:** Take more slowly than nature gives back, and the source lasts.
+
 **Definition:** A source stays renewable only while we take from it more slowly than it comes back.
 
-Firewood is on every list of renewable sources, because trees grow again. But suppose a village cuts ten trees a year and only four grow back. Each year the forest is smaller. One day the forest is gone. The wood did not change. The speed of cutting was greater than the speed of growing. So renewable is not a kind of thing. It is a match between two speeds: how fast we take and how fast nature gives back. Take more slowly than nature gives, and the source lasts. Take faster, and even a renewable source runs out.
+Now a puzzle. Firewood is on every list of renewable sources, because trees grow again. Can it still run out?
+
+Suppose a village cuts ten trees a year and only four grow back. Each year the forest is smaller. One day the forest is gone. The wood did not change. The speed of cutting was greater than the speed of growing.
+
+So renewable is not a kind of thing. It is a match between two speeds: how fast we take and how fast nature gives back. Keep the taking slower than the giving, and the source lasts. Go faster, and even a renewable source runs out.
 - e.g. A well is refilled by rain soaking into the ground. Pump out more than the rain puts in, and the well goes dry. This has happened in parts of Punjab, Rajasthan and Tamil Nadu.
 - e.g. A lake stocked with fish gives fish for ever if people catch fewer than are born each year.
 - e.g. Peat is half-rotted swamp plants. Peat does grow back, about one millimetre a year, so people argue about which box it belongs in.
 - **School textbooks and most government lists:** They sort each source into one of two boxes by its kind. Wood, water, wind and Sun go in one box. Coal, oil and gas go in the other. This is quick to learn and mostly right.
 - **Elinor Ostrom, who won the Nobel Prize in economics in 2009:** She studied forests, fishing grounds and water channels that villages share, in Nepal and many other places. She found that many villages keep a shared source alive for hundreds of years. They do it by making their own rules about how much each family may take.
 - **Forest communities of India, such as the Bishnoi of Rajasthan:** Rules given by Guru Jambheshwar in 1485 CE forbid cutting green trees. People collect only dead wood. By such rules a dry land has kept its khejri trees for more than 500 years.
-### Nearly all our energy is sunlight, fresh or stored · *defined*
-**Definition:** Wind, rain, plants and fossil fuels all get their energy from the Sun. Only a few sources, such as the Earth's inner heat, the tides and nuclear fuel, do not.
+### Watt · *defined*
+**In short:** A watt tells how fast energy is used. More watts means faster.
 
-Follow almost any source back and you reach the Sun. Plants catch sunlight in their leaves and store it as food and wood. The Sun warms land and sea unevenly, and that makes the air move, which is wind. The Sun lifts water from the sea as vapour, the water falls as rain on the hills, and it runs down as rivers. Coal, oil and gas are sunlight that living beings caught long ago. So the real difference between coal and wind is the age of the sunlight. Wind is this week's sunlight. Coal is sunlight from before the dinosaurs.
-- e.g. Your breakfast is sunlight caught by a rice plant a few months ago.
-- e.g. The wood in a bullock cart is sunlight caught over about thirty years.
-- e.g. Three sources do not come from the Sun. Hot springs, such as those in the Puga valley in Ladakh, are heated by the inside of the Earth. Tides are raised mostly by the pull of the Moon. Nuclear fuel was made in exploding and colliding stars long before the Sun was born.
-- **Rig Veda 1.115.1, a hymn to Surya, composed more than 3,000 years ago:** The hymn calls the Sun the self of all that moves and all that stands still. The poets were praising, and they were not measuring. Still, they placed the Sun at the root of every living and moving thing.
-- **Plant scientists, since Jan Ingenhousz in 1779:** Ingenhousz showed that plants need light to do their work on the air. Later scientists measured that all the food and wood on Earth is built using energy from light.
-- **Deep-sea biologists, since 1977:** Scientists in the research submarine Alvin found communities of living beings at hot vents on the dark sea floor. Bacteria there make food using chemicals from inside the Earth. So a small part of life runs without sunlight.
-### How much sunlight reaches us: about 1,000 watts on each square metre · *defined*
+**Definition:** A watt measures how fast energy is used or arrives. The more watts, the faster the energy flows.
+
+Sunlight arrives as a stream, so we need a way to say how fast energy flows.
+
+Think of two taps filling a bucket. One runs slowly and one runs fast. Energy can flow slowly or fast in the same way.
+
+How fast is counted in watts. An LED bulb uses about 9 watts. A fan uses about 50 to 75 watts. An iron uses 1,000 watts, which is more than a hundred times the bulb. So the iron drinks energy far faster than the bulb does.
+
+We will use the watt to say how much sunlight falls on the ground, and then how much electricity we use.
+- e.g. A 9 watt LED bulb uses energy slowly. A 1,000 watt iron uses it more than a hundred times as fast.
+- e.g. A fan uses about 50 to 75 watts. An air conditioner uses 1,000 watts or more.
+### Sunlight on the ground · *defined*
+**In short:** About 1,000 watts of sunlight fall on each square metre at noon.
+
 **Definition:** On a clear day at noon, sunlight brings about 1,000 watts of power to each square metre of ground that faces the Sun.
 
-A watt measures how fast energy arrives. An LED bulb uses about 9 watts. At noon on a clear day, a patch of ground one metre long and one metre wide receives about 1,000 watts of sunlight. That is the power of more than 100 LED bulbs falling on a space the size of a small table. Now think of the whole Earth. The sunlight that arrives in one to two hours holds about as much energy as all the people of the world use in a whole year. So there is plenty of sunlight. The hard part is catching it, because it is spread thinly and stops at night.
+Now we can say how much sunlight there is. A watt tells how fast energy arrives, and sunlight arrives fast.
+
+Picture a patch of ground one metre long and one metre wide, the size of a small table. At noon on a clear day, the sunlight falling on it carries about 1,000 watts. That is the power of more than 100 LED bulbs, landing on one small table.
+
+Now think of the whole Earth. The sunlight that arrives in one to two hours holds about as much energy as all the people of the world use in a whole year.
+
+So there is plenty of sunlight. The hard part is catching it, because it is spread thinly and stops at night.
 - e.g. A black car seat left in the sun becomes too hot to touch. That heat is sunlight collected by one small surface.
 - e.g. Clothes on a line in Chennai dry in about two hours on a sunny day, with no fuel at all.
 - e.g. Much of India gets clear sunshine on roughly 250 to 300 days a year.
-### Electricity is counted in units: one unit is 1,000 watt-hours · *defined*
+### Units on your bill · *defined*
+**In short:** Your bill counts units: watts times hours.
+
 **Definition:** A unit of electricity is 1,000 watt-hours, which is the energy that a 1,000 watt machine uses in one hour.
 
-A watt tells how fast energy is used. To know how much energy is used, we also need the time. A 9 watt bulb that is on for 5 hours uses 9 times 5, which is 45 watt-hours. A watt-hour is one watt used for one hour. Your electricity bill does not count watt-hours. It counts units, and one unit is 1,000 watt-hours. A 1,000 watt iron that runs for one hour uses one unit. So does a 9 watt LED bulb that stays on for about 110 hours.
+A watt tells how fast energy is used. To know how much was used altogether, we also need the time. Go back to the tap: the water in the bucket depends on how fast it ran and for how long.
+
+A 9 watt bulb that is on for 5 hours uses 9 × 5 = 45 watt-hours. A watt-hour is one watt used for one hour.
+
+Your electricity bill does not count watt-hours. It counts units, and one unit is 1,000 watt-hours. A 1,000 watt iron that runs for one hour uses one unit. So does a 9 watt LED bulb that stays on for about 110 hours.
 - e.g. A 60 watt fan that runs for 10 hours uses 600 watt-hours, which is 0.6 of a unit.
 - e.g. A bill of 150 units for a month is 5 units a day. That is the same as a 1,000 watt iron running for 5 hours every day.
 - e.g. The meter at your home counts units. Its numbers go up faster when a hungrier machine is running.
-### Two ways to catch sunlight: as heat and as electricity · *defined*
-**Definition:** A solar cooker or solar water heater catches sunlight as heat. A solar cell turns sunlight straight into electricity.
+### Solar heat · *defined*
+**In short:** A black surface in a box in the sun gets hot. That heat can cook or warm water.
 
-The first way is to catch warmth. A black surface soaks up sunlight and gets hot. Put it in a box under clear plastic, and the heat stays in. That is a solar cooker. The second way is a solar cell. A solar cell is a thin slice made mostly of silicon, which comes from sand. When light falls on the slice, electricity flows. Nothing burns and nothing moves. Many cells joined together make a solar panel. A good panel today turns about 20 parts of every 100 parts of sunlight into electricity. The rest becomes warmth.
-- e.g. Cochin International Airport in Kerala has run fully on its own solar panels since 2015. It was the first airport in the world to do so.
-- e.g. Bhadla Solar Park in Rajasthan covers more than 50 square kilometres of desert and is one of the largest in the world.
+**Definition:** A solar cooker or solar water heater catches sunlight as heat.
+
+Now that we know how much sunlight falls on a table, let us catch it. The first way is to catch its warmth.
+
+A black surface soaks up sunlight and gets hot. Put it in a box under clear plastic, and the heat stays in. That is a solar cooker. Put a black tank of water on a roof, and the sun warms the water.
+
+Big kitchens go further. Curved mirrors gather the sunlight, make steam, and cook for thousands of people.
 - e.g. Solar water heaters sit on many roofs in Bengaluru and Pune.
 - e.g. Large kitchens at Shirdi in Maharashtra use curved mirrors to make steam and cook food for thousands of people each day.
 - **Mária Telkes, a Hungarian-born scientist, with the architect Eleanor Raymond, in 1948:** They built a house in the United States that was heated only by stored sunlight. Telkes also designed solar cookers and a solar still that made drinking water from sea water. She showed that sunlight could do daily household work.
+### Solar cell · *defined*
+**In short:** A solar cell makes electricity directly from light, with nothing burning.
+
+**Definition:** A solar cell turns sunlight straight into electricity.
+
+The second way skips the heat. It makes electricity straight from light.
+
+A solar cell is a thin slice made mostly of silicon, which comes from sand. When light falls on the slice, electricity flows. Nothing burns and nothing moves. Many cells joined together make a solar panel.
+
+How much of the sunlight becomes electricity? A good panel today turns about 20 parts of every 100 into electricity. The rest becomes warmth.
+
+This is how a panel on a roof can light a bulb, and why large parks of panels are built.
+- e.g. Cochin International Airport in Kerala has run fully on its own solar panels since 2015. It was the first airport in the world to do so.
+- e.g. Bhadla Solar Park in Rajasthan covers more than 50 square kilometres of desert and is one of the largest in the world.
 - **Daryl Chapin, Calvin Fuller and Gerald Pearson, at Bell Laboratories, in 1954:** They made the first silicon solar cell that gave a useful amount of electricity. It turned about 6 parts in every 100 of the light into electricity.
 - **The women trained at the Barefoot College in Tilonia, Rajasthan:** Since the 1990s the college has taught village women, many of whom never went to school, to build and repair solar lamps and panels. They show that this work does not need a degree.
-### Wind and falling water turn machines that make electricity · *defined*
+### Turbine and generator · *defined*
+**In short:** Wind or falling water spins a wheel, and the wheel makes electricity.
+
 **Definition:** A turbine is a wheel with blades that is spun by moving air or falling water. A generator joined to the turbine makes electricity as it spins.
 
-Moving air and moving water carry energy. People have used them for a very long time. Sails pushed boats across the Indian Ocean. Water wheels called gharats still grind grain in the hills of Uttarakhand. Today the same push turns a turbine. The spinning turbine turns a generator, a machine that makes electricity when it spins. A dam holds river water high up. When the water is let fall through pipes, it spins the turbines at the bottom. This is called hydropower.
+Sunlight is not the only thing we can catch. Moving air and moving water carry energy too, and people have used them for a very long time.
+
+Sails pushed boats across the Indian Ocean. Water wheels called gharats still grind grain in the hills of Uttarakhand.
+
+Today the same push turns a turbine, which is a wheel with blades. The spinning turbine turns a generator, a machine that makes electricity when it spins.
+
+For hydropower, a dam holds river water high up. When the water is let fall through pipes, it spins the turbines at the bottom.
 - e.g. The wind farms at Muppandal in Kanyakumari district are among the largest in India.
 - e.g. The power station at Shivanasamudra falls on the Kaveri in Karnataka opened in 1902. It sent electricity about 150 kilometres to the Kolar gold mines.
 - e.g. Windmills with upright sails were grinding grain in Sistan, in what is now Iran and Afghanistan, by about the 9th century CE. Some at Nashtifan in Iran still turn.
 - e.g. One blade of a large modern wind turbine is longer than five buses parked end to end.
-### Biomass and biogas: energy from beings that lived recently · *defined*
-**Definition:** Biomass is material from plants and other living beings that lived recently, such as wood, straw and dung. Biogas is a fuel gas made when microbes break down biomass without air.
+### Carbon dioxide and warming · *defined*
+**In short:** Burning fossil fuels adds carbon dioxide, which warms the Earth.
 
-Wood, crop stalks, coconut shells and dried dung cakes are called biomass. They are fuels made by beings who lived recently, so new ones keep coming. There is also a cleaner way to use them. Put cow dung and kitchen scraps with water in a closed tank with no air. Tiny living beings called microbes eat the waste. As they eat, they give off a gas that burns with a blue flame. This is biogas, which many people in India call gobar gas. The gas goes to the stove. What is left in the tank goes to the fields as manure.
-- e.g. A family with three or four cattle can cook most of its meals on gobar gas.
-- e.g. Sugar mills in Maharashtra and Uttar Pradesh burn bagasse, the crushed stalks left after the juice is pressed out, to make their own electricity.
-- e.g. In Kerala, coconut shells and husks are burnt to dry copra, the white flesh of the coconut.
-- **Engineers who promote biomass:** The gas given off in burning was taken from the air by the plant only a year or two ago. A new plant takes that gas back from the air. So the amount in the air stays about the same.
-- **Doctors and the World Health Organization:** Smoke from wood and dung fires inside a home harms the lungs of whoever cooks, and of small children nearby. Renewable is not the same as healthy.
-### Burning fossil fuels adds carbon dioxide to the air, and that warms the Earth · *defined*
 **Definition:** Carbon dioxide is a gas given off when anything containing carbon burns. In the air it lets sunlight in and slows the escape of heat.
 
-Ancient plants took a gas called carbon dioxide out of the air and built their bodies from it. When coal, oil or gas burns, that carbon dioxide goes back into the air, all at once. Carbon dioxide has no colour and no smell. It lets sunlight pass down to the ground. It holds back some of the heat that the warm ground gives off. So more carbon dioxide means a warmer Earth. Before factories, roughly 280 of every million parts of air were carbon dioxide. Today the number is above 420. The Earth is now a little more than 1 degree Celsius warmer than it was 150 years ago.
+Now we can see why burning fossil fuels worries people. Remember that ancient plants built their bodies from the air.
+
+They took a gas called carbon dioxide out of the air. When coal, oil or gas burns, that carbon dioxide goes back, all at once. Carbon dioxide has no colour and no smell.
+
+In the air it works like a blanket. It lets sunlight pass down to the ground. It holds back some of the heat that the warm ground gives off. So more carbon dioxide means a warmer Earth.
+
+Before factories, roughly 280 of every million parts of air were carbon dioxide. Today the number is above 420. The Earth is now a little more than 1 degree Celsius warmer than it was 150 years ago.
 - e.g. One degree sounds small. It is enough to melt glaciers in the Himalayas faster, raise the sea and make heat waves stronger.
 - e.g. Burning one litre of petrol puts about 2.3 kilograms of carbon dioxide into the air. That is more than the petrol weighed, because the carbon joins with oxygen from the air.
 - e.g. Coal smoke also carries soot and other gases that make city air unhealthy to breathe.
 - **Eunice Foote, an American scientist, in 1856:** She filled glass cylinders with different gases and stood them in the Sun. The cylinder of carbon dioxide grew warmest and stayed warm longest. She wrote that air with more of this gas would give the Earth a higher temperature.
 - **Climate scientists of the world, reporting together since 1990:** Thousands of scientists check each other's measurements and write joint reports. They agree that the warming since the 1800s is caused mainly by people burning fossil fuels.
 - **A few scientists, such as Richard Lindzen:** He accepts that carbon dioxide warms the Earth, but has argued that clouds will cancel much of the warming. Measurements since then have not supported this, and nearly all climate scientists disagree with him.
-### Renewable does not mean harmless · *debated*
+### Biomass · *defined*
+**In short:** Biomass is fuel from beings that lived recently, so more keeps coming.
+
+**Definition:** Biomass is material from plants and other living beings that lived recently, such as wood, straw and dung.
+
+Not every fuel is old. Some come from beings who lived only a year or two ago.
+
+Wood, crop stalks, coconut shells and dried dung cakes are called biomass. New plants and new cattle keep making more of it.
+
+Burning biomass gives off carbon dioxide too. But the plant took that gas from the air only recently, which is not true of coal. The views below show how people weigh this, and what else burning costs.
+- e.g. Sugar mills in Maharashtra and Uttar Pradesh burn bagasse, the crushed stalks left after the juice is pressed out, to make their own electricity.
+- e.g. In Kerala, coconut shells and husks are burnt to dry copra, the white flesh of the coconut.
+- **Engineers who promote biomass:** The gas given off in burning was taken from the air by the plant only a year or two ago. A new plant takes that gas back from the air. So the amount in the air stays about the same.
+- **Doctors and the World Health Organization:** Smoke from wood and dung fires inside a home harms the lungs of whoever cooks, and of small children nearby. Renewable is not the same as healthy.
+### Biogas · *defined*
+**In short:** Microbes can turn dung and kitchen scraps into a gas that burns.
+
+**Definition:** Biogas is a fuel gas made when microbes break down biomass without air.
+
+There is a cleaner way to use biomass than burning it directly. It uses tiny helpers.
+
+Put cow dung and kitchen scraps with water in a closed tank with no air. Tiny living beings called microbes eat the waste. As they eat, they give off a gas that burns with a blue flame.
+
+This gas goes by pipe to the stove. Many people in India call it gobar gas. What is left in the tank goes to the fields as manure.
+- e.g. A family with three or four cattle can cook most of its meals on gobar gas.
+### Nuclear energy · *debated*
+**In short:** Nuclear energy is non-renewable, but it adds almost no carbon dioxide.
+
+**Definition:** Nuclear energy is heat released when the centres of very heavy atoms, such as uranium, are split. The heat boils water, and the steam turns a turbine.
+
+So far the sources we have met either burn or use sunlight, wind and water. Here is one that does neither.
+
+Everything is made of tiny particles called atoms. The atoms of a metal called uranium are very heavy. When the centre of a uranium atom is split, a great deal of heat comes out. A nuclear power station uses that heat to boil water and turn turbines.
+
+Uranium is dug from mines and is not replaced, so it is non-renewable. But nothing is burnt, so almost no carbon dioxide goes into the air. A small amount of fuel gives a very large amount of energy.
+
+The used fuel stays dangerous for thousands of years and must be kept safely away from all living beings.
+- e.g. India has nuclear power stations at Kudankulam and Kalpakkam in Tamil Nadu, Kaiga in Karnataka, Tarapur in Maharashtra and other places.
+- e.g. The beach sands of Kerala, Tamil Nadu and Odisha hold a metal called thorium. In the 1950s Homi Bhabha planned a way for India to use thorium as nuclear fuel in three stages. The third stage is not yet working.
+- e.g. The Sun itself runs on a different nuclear process, in which very light atoms join together.
+- **Supporters, such as many engineers of India's Department of Atomic Energy:** Nuclear stations run day and night in any weather and add almost no carbon dioxide. For the same amount of electricity made, nuclear power has harmed far fewer people than coal smoke has.
+- **Opponents, such as the fishing communities who protested at Kudankulam in 2011 and 2012:** Accidents are rare but terrible, as at Chernobyl in 1986 and Fukushima in 2011. Nobody has yet shown a store for used fuel that has stayed safe for thousands of years. The people living nearest carry the risk.
+### Sunlight behind it all · *defined*
+**In short:** Follow almost any source back and you reach the Sun.
+
+**Definition:** Wind, rain, plants and fossil fuels all get their energy from the Sun. Only a few sources, such as the Earth's inner heat, the tides and nuclear fuel, do not.
+
+We have now met many sources. Let us follow them back to where their energy first came from.
+
+Plants catch sunlight in their leaves and store it as food and wood. The Sun warms land and sea unevenly, and that makes the air move, which is wind. The Sun lifts water from the sea as vapour, the water falls as rain on the hills, and it runs down as rivers.
+
+Coal, oil and gas are sunlight that living beings caught long ago. So the real difference between coal and wind is the age of the sunlight. Wind is this week's sunlight. Coal is sunlight from before the dinosaurs.
+- e.g. Your breakfast is sunlight caught by a rice plant a few months ago.
+- e.g. The wood in a bullock cart is sunlight caught over about thirty years.
+- e.g. Three sources do not come from the Sun. Hot springs, such as those in the Puga valley in Ladakh, are heated by the inside of the Earth. Tides are raised mostly by the pull of the Moon. Nuclear fuel was made in exploding and colliding stars long before the Sun was born.
+- **Rig Veda 1.115.1, a hymn to Surya, composed more than 3,000 years ago:** The hymn calls the Sun the self of all that moves and all that stands still. The poets were praising, and they were not measuring. Still, they placed the Sun at the root of every living and moving thing.
+- **Plant scientists, since Jan Ingenhousz in 1779:** Ingenhousz showed that plants need light to do their work on the air. Later scientists measured that all the food and wood on Earth is built using energy from light.
+- **Deep-sea biologists, since 1977:** Scientists in the research submarine Alvin found communities of living beings at hot vents on the dark sea floor. Bacteria there make food using chemicals from inside the Earth. So a small part of life runs without sunlight.
+### Renewable is not harmless · *debated*
+**In short:** Clean sources still change land, water and lives.
+
 **Definition:** Every way of collecting energy changes the land, the water or the lives of beings nearby. Renewable sources do this too.
 
-A big dam makes clean electricity for a hundred years. It also drowns the valley behind it: forests, fields, temples, villages. Fish who swim upriver to lay eggs find a wall. Wind turbines and solar parks need a lot of land, and the wires that carry their electricity cross the paths of birds. Solar panels and batteries need metals that are dug from mines. None of this means renewable energy is bad. It means every source has a cost that someone pays. Often the ones who pay are forest people, farmers and wild beings who do not get the electricity.
+Sources that burn nothing add little carbon dioxide. Are they harmless? Not quite.
+
+A big dam makes clean electricity for a hundred years. It also drowns the valley behind it: forests, fields, temples, villages. Fish who swim upriver to lay eggs find a wall. Wind turbines and solar parks need a lot of land, and the wires that carry their electricity cross the paths of birds. Solar panels and batteries need metals that are dug from mines.
+
+None of this means renewable energy is bad. It means every source has a cost that someone pays. Often the ones who pay are forest people, farmers and wild beings who do not get the electricity.
 - e.g. The Sardar Sarovar dam on the Narmada moved about 40,000 families by official counts. Some other counts are higher. The Narmada Bachao Andolan, led by Medha Patkar, argued for those families for decades.
 - e.g. Fewer than 200 great Indian bustards are left, mostly in Rajasthan and Gujarat. These large birds fly low and die when they hit power lines. In 2021 the Supreme Court of India ordered some lines to be put underground.
 - e.g. A worn-out solar panel holds glass, aluminium and silicon that can be used again, but only if someone collects it.
 - **Governments and power engineers:** A warming Earth harms everyone, the poorest most. Dams, wind and solar parks must be built quickly and on a large scale. Some harm to some places is the price of avoiding a greater harm to all.
 - **Medha Patkar and the Narmada Bachao Andolan, from 1985:** The people who lose their land and river to a dam are rarely asked and rarely given land of equal worth. A project that is clean for the city can be ruin for a village.
 - **Wildlife scientists at the Wildlife Institute of India:** Clean energy and wild beings can both be served. Wires can be buried or marked where rare birds fly, and parks can be built on land that is already damaged.
-### Nuclear energy: non-renewable, but it adds almost no carbon dioxide · *debated*
-**Definition:** Nuclear energy is heat released when the centres of very heavy atoms, such as uranium, are split. The heat boils water, and the steam turns a turbine.
+### Reserves · *debated*
+**In short:** Nobody can give a date when coal and oil will run out.
 
-Everything is made of tiny particles called atoms. The atoms of a metal called uranium are very heavy. When the centre of a uranium atom is split, a great deal of heat comes out. A nuclear power station uses this heat to boil water and turn turbines. Uranium is dug from mines and is not replaced, so it is non-renewable. But nothing is burnt, so almost no carbon dioxide goes into the air. A small amount of fuel gives a very large amount of energy. The used fuel stays dangerous for thousands of years and must be kept safely away from all living beings.
-- e.g. India has nuclear power stations at Kudankulam and Kalpakkam in Tamil Nadu, Kaiga in Karnataka, Tarapur in Maharashtra and other places.
-- e.g. The beach sands of Kerala, Tamil Nadu and Odisha hold a metal called thorium. In the 1950s Homi Bhabha planned a way for India to use thorium as nuclear fuel in three stages. The third stage is not yet working.
-- e.g. The Sun itself runs on a different nuclear process, in which very light atoms join together.
-- **Supporters, such as many engineers of India's Department of Atomic Energy:** Nuclear stations run day and night in any weather and add almost no carbon dioxide. For the same amount of electricity made, nuclear power has harmed far fewer people than coal smoke has.
-- **Opponents, such as the fishing communities who protested at Kudankulam in 2011 and 2012:** Accidents are rare but terrible, as at Chernobyl in 1986 and Fukushima in 2011. Nobody has yet shown a store for used fuel that has stayed safe for thousands of years. The people living nearest carry the risk.
-### When will coal and oil run out? Nobody can give a date · *debated*
 **Definition:** A reserve is the amount of a fuel that people have found and can dig up at a price worth paying. It is always smaller than the amount in the ground.
 
-People have been predicting the end of oil for a hundred years, and the date keeps moving. Why? Because the amount we can use depends on two changing things: the tools for getting it and the price people will pay. New tools reach oil that old tools could not. A higher price makes a difficult mine worth opening. So the last tonne of coal will probably never be dug. Long before then, coal will cost more than the other choices. Many scientists now say the real limit is the air. Most of the known coal must stay in the ground if the Earth is not to warm much more.
+Fossil fuels trouble the air. But will we simply run out of them? People have predicted the end of oil for a hundred years, and the date keeps moving.
+
+Why? The amount we can use depends on two things that change: the tools for getting it and the price people will pay. New tools reach oil that old tools could not. A higher price makes a difficult mine worth opening.
+
+That workable part is called a reserve, and it is smaller than all that lies underground. So the last tonne of coal will probably never be dug. Long before then, coal will cost more than the other choices.
+
+Many scientists now say the real limit is the air. Most of the known coal must stay in the ground if the Earth is not to warm much more.
 - e.g. In 1956 the geologist M. King Hubbert predicted that oil from the United States would reach its highest level around 1970 and then fall. It did fall after 1970. Then new drilling methods pushed it above the 1970 level by 2018.
 - e.g. Sheikh Ahmed Zaki Yamani was once the oil minister of Saudi Arabia. He is often said to have remarked that the Stone Age did not end because the world ran out of stone. People found better tools while there was still plenty of stone.
 - **Geologists who follow M. King Hubbert:** Every oil field gives more each year until about half is gone, and then less. Add up all the fields and the world must reach a peak. The easy fuel goes first, and what is left is deeper and dearer to reach.
 - **Economists such as Morris Adelman:** Reserves are not a fixed tank. They grow when prices rise and tools improve. Warnings of the last barrel have been wrong many times.
 - **Christophe McGlade and Paul Ekins, in the journal Nature in 2015:** They calculated how much coal can be burnt if warming is to stay under 2 degrees Celsius. More than 80 parts in every 100 of the world's known coal should not be burnt before 2050. On this view the fuel will not run out. We must choose to leave it.
-### Where India's electricity comes from today · *defined*
+### India's electricity · *defined*
+**In short:** About 7 in 10 units of India's electricity come from coal.
+
 **Definition:** In about 2024, around 7 of every 10 units of electricity made in India came from burning coal. The rest came mostly from water, Sun, wind and nuclear fuel. These shares change every year.
 
-India has a great deal of coal and few oil fields. So coal power stations made most of the country's electricity in about 2024, around 7 units in every 10. Looking at how much they can make at their best, about half of India's power stations used sources other than fossil fuels by about 2025. But they do not make half the electricity. A coal station can run all day and night. A solar park works only in daylight, and a wind farm only when the wind blows. India has promised to add no more carbon dioxide to the air, on balance, by the year 2070. These figures are from about 2024 and 2025. They change every year, so look up the latest ones.
+Now let us look at your own switchboard. India has a great deal of coal and few oil fields. So coal stations made most of the country's electricity in about 2024.
+
+Picture ten lit bulbs. About seven of them run on coal.
+
+Count by how much each station can make at its best. By about 2025, about half of India's power stations used sources other than fossil fuels. But they do not make half the electricity. A coal station can run all day and night. A solar park works only in daylight, and a wind farm only when the wind blows.
+
+India has promised to add no more carbon dioxide to the air, on balance, by the year 2070. These figures are from about 2024 and 2025. They change every year, so look up the latest ones.
 - e.g. The power station at Thoothukudi in Tamil Nadu burns coal brought by ship.
 - e.g. Tamil Nadu, Gujarat, Rajasthan and Karnataka are among the states that make the most wind and solar electricity.
 - e.g. Most of the oil India uses, more than 8 parts in every 10 in about 2024, is bought from other countries.
 - e.g. An electric scooter charged in India today still runs partly on coal, because the charging electricity comes mostly from coal.
-### The Sun sets and the wind drops, so energy must be stored · *defined*
+### Storing energy · *defined*
+**In short:** Sun and wind do not wait, so energy must be stored.
+
 **Definition:** Storing energy means putting it into a form that keeps, such as a charged battery or water pumped uphill, so it can be used later.
 
-Coal has one great advantage. It waits. A heap of coal sits beside the power station until it is needed. Sunlight and wind do not wait. People want the most electricity in the evening, just when solar panels stop. So renewable electricity needs a store. A battery is one kind of store. Another is a pair of lakes, one high and one low. At noon, spare solar electricity pumps water up to the high lake. At night the water runs back down through turbines. Building enough stores, cheaply, is one of the biggest jobs engineers have today.
+That gap leads to the next problem. Sun and wind cannot run to order.
+
+Coal has one great advantage. It waits. A heap of coal sits beside the power station until it is needed. Sunlight and wind do not wait. People want the most electricity in the evening, just when solar panels stop. So renewable electricity needs a store.
+
+A battery is one kind of store. Another is a pair of lakes, one high and one low. At noon, spare solar electricity pumps water up to the high lake. At night the water runs back down through turbines.
+
+Building enough stores, cheaply, is one of the biggest jobs engineers have today.
 - e.g. A home inverter is a small energy store. It fills a battery while the power is on and gives the energy back during a power cut.
 - e.g. A solar lantern stores the day's sunlight in a battery and gives it out at night.
 - e.g. The Kadamparai station in the hills near Coimbatore, Tamil Nadu, pumps water uphill at quiet hours and lets it down at busy hours.
 - e.g. Plants were the first to solve this. A potato and a grain of rice are sunlight stored for a dark season.
-### Using less is the quickest way to make a source last · *defined*
+### Using less · *defined*
+**In short:** Using less makes a source last, and every family can do it.
+
 **Definition:** Saving energy means getting the same light, cooking or travel from less energy.
 
-There are two ways to make a bowl of beans last. Add beans more quickly, or take them more slowly. The second way is open to every family today. An LED bulb of 9 watts gives as much light as an old glass bulb of 60 watts. So six or seven LED bulbs can shine on the energy that one old bulb used. Since 2015, more than 36 crore LED bulbs have been sold through one Indian government programme. Most of India's electricity still comes from coal, so electricity that is not used is coal that stays in the ground.
+Storing helps, but there is a simpler path open to every family today: use less.
+
+There are two ways to make a bowl of beans last. Add beans more quickly, or take them more slowly. For energy, the second way costs the least.
+
+An LED bulb of 9 watts gives as much light as an old glass bulb of 60 watts. So six or seven LED bulbs can shine on the energy that one old bulb used. Since 2015, more than 36 crore LED bulbs have been sold through one Indian government programme.
+
+Most of India's electricity still comes from coal, so electricity that is not used is coal that stays in the ground.
 - e.g. A pressure cooker cooks dal with about half the gas that an open pot needs, because the steam is kept in.
 - e.g. A lid on a pot of water brings it to the boil sooner.
 - e.g. A full bus carries fifty people on the fuel of only a few cars.
 - e.g. A fan uses about 50 to 75 watts. An air conditioner uses 1,000 watts or more.
 - **Energy engineers, such as Amory Lovins since 1976:** The cheapest and cleanest unit of energy is the one you never needed. Better bulbs, motors and buildings can do the same work with far less.
 - **William Stanley Jevons, an English economist, in 1865:** He noticed that when steam engines became better at using coal, England burnt more coal, not less, because engines became worth using for many more jobs. When something gets cheaper to run, people often use more of it.
-### Who used the old sunlight, and who should stop first? · *debated*
+### Who should cut first? · *debated*
+**In short:** Countries burnt very different amounts, so sharing the cuts is a fair question.
+
 **Definition:** Countries have burnt very different amounts of fossil fuel. People disagree about how the remaining share should be divided.
 
-The carbon dioxide in the air today was put there over 250 years, mostly by countries that grew rich first. In about 2022, each person in India added about 2 tonnes of carbon dioxide a year. The average for the world was nearly 5 tonnes. For each person in the United States it was about 15. These numbers change from year to year. But India has very many people, so India's total is the third largest in the world. Crores of Indian families still need more electricity, not less. So the question is hard. Should every country cut at the same speed? Or should the ones who burnt most cut first and help the others build clean power?
+Saving energy is something every country can try. But who should cut most?
+
+The carbon dioxide in the air today was put there over 250 years, mostly by countries that grew rich first. In about 2022, each person in India added about 2 tonnes of carbon dioxide a year. The world average was nearly 5 tonnes. For each person in the United States it was about 15. These numbers change from year to year.
+
+But India has very many people, so India's total is the third largest in the world. Crores of Indian families still need more electricity, not less.
+
+So the question is hard. Should every country cut at the same speed? Or should the ones who burnt most cut first and help the others build clean power?
 - e.g. A family that cooks on a wood fire and owns one bulb has added almost nothing to the problem, and will feel the heat waves most.
 - e.g. At world climate meetings, India argues for 'common but differentiated responsibilities', which means: everyone must act, but not equally.
 - **Anil Agarwal and Sunita Narain, of the Centre for Science and Environment in Delhi, in 1991:** In a report called 'Global Warming in an Unequal World' they argued that the air belongs equally to every person. They separated 'survival' use, such as a poor farmer's rice field, from 'luxury' use, such as a second car. Counting per person is the fair way.
 - **Governments of the United States and the European Union, at world climate meetings:** The air does not care who burns the coal. The countries whose use is growing fastest today must cut too, or no cut elsewhere will be enough.
 - **Leaders of small island countries, such as the Maldives and Tuvalu:** Their land is only a metre or two above the sea. They ask all large countries, rich and poor, to cut quickly, because their homes will go under water first.
-### Old teachings on taking from the Earth: take what can grow back · *idea*
+### Old teachings · *idea*
+**In short:** Many old teachings say: take only what can grow back.
+
 **Definition:** Many old traditions hold that people should take from land, forest and water only at a speed at which these can recover.
 
-The idea of a source that must be allowed to renew is far older than the word renewable. People who lived close to forests and rivers learnt it by living it. Many wrote it into verses, rules and customs. These teachings do not prove anything about coal or carbon dioxide. They show that people long ago had already noticed the two speeds, taking and giving back.
+The fairness question is new, but the care it asks for is very old. The idea of a source that must be allowed to renew is far older than the word renewable.
+
+People who lived close to forests and rivers learnt it by living it. Many wrote it into verses, rules and customs.
+
+These teachings do not prove anything about coal or carbon dioxide. They show that people long ago had already noticed the two speeds, taking and giving back.
 - e.g. Sacred groves are patches of forest where nobody cuts or hunts. They are called kavu in Kerala, devarakadu in Karnataka and sarna in Jharkhand. Many shelter plants and animals that are now rare elsewhere.
 - e.g. At Khejarli in Rajasthan in 1730, Amrita Devi Bishnoi and 362 other Bishnois gave their lives to stop the king's men from felling khejri trees.
 - **Atharva Veda 12.1.35, in the Hymn to the Earth:** The poet says to the Earth: whatever I dig from you, may it quickly grow again. May I not pierce your vital parts or your heart.
 - **The Haudenosaunee peoples of North America:** Their teaching, often called the seventh generation principle, asks leaders to weigh each decision by its effect on people who will be born seven generations later.
 - **Many economists, from the 1700s onward:** They describe land, coal and rivers as resources, meaning stores of wealth for people to use. This view helped build railways, hospitals and schools. It also left other living beings and future people out of the sums.
-### Even the Sun will end: renewable means renewable for us · *defined*
+### The Sun will end too · *defined*
+**In short:** Even the Sun will end, so renewable means renewable for us.
+
 **Definition:** The Sun is using up its own fuel. It is expected to shine steadily for about 5 billion more years.
 
-Is anything renewable for ever? The Sun is a star. It shines by joining very light atoms together deep inside, and this uses them up. The Sun is about 4.6 billion years old. Astronomers work out that it will shine much as it does now for about 5 billion years more. A billion is 100 crore. So the Sun is non-renewable too, on a very long clock. When we call sunlight renewable, we mean it will last far longer than any time people can plan for. Renewable and non-renewable are words about our own clock.
+We began with the Sun, so let us end with it. Is anything renewable for ever?
+
+The Sun is a star. It shines by joining very light atoms together deep inside, and this uses them up. The Sun is about 4.6 billion years old. Astronomers work out that it will shine much as it does now for about 5 billion years more. A billion is 100 crore.
+
+So the Sun is non-renewable too, on a very long clock. When we call sunlight renewable, we mean it will last far longer than any time people can plan for. Renewable and non-renewable are words about our own clock.
+
+Back to the start: every energy source is a place we collect from, and how long it lasts depends on whose clock we use.
 - e.g. For a mayfly who lives one day as an adult, a pond that dries every summer would seem to last for ever.
 - e.g. For a mountain, a forest that takes 500 years to grow back comes and goes quickly.
 
