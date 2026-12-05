@@ -75,139 +75,247 @@
 - **Mekhela chador**: The two-piece dress of Assam: a wrapped skirt called a mekhela and a long cloth over it called a chador. *e.g.* Many women in Assam wear a mekhela chador of Assam silk on Bihu.
 
 ## Explanations
-### Clothes are a covering that we put on and take off · *defined*
+### Clothes · *defined*
+**In short:** Clothes are a second skin that you can put on and take off.
+
 **Definition:** Clothes are coverings that people put on their bodies and can take off again. Most are made of cloth, such as cotton, silk or wool. Some are made of leather, fur, grass, leaves or bark.
 
-Your skin is your own covering, and you cannot take it off. Skin burns in strong Sun. It gets cold quickly in the wind, and it is scratched by thorns and rough ground. Clothes are a second covering that you can change. You can put on more when it is cold and less when it is hot. People have five main reasons for wearing clothes: the weather, safety, work, custom and comfort.
+Think of your own skin. It is a covering you cannot take off. It burns in strong Sun, chills in the wind and gets scratched by thorns and rough ground.
+
+Clothes are a second covering, and you can change this one. Put on more when it is cold and less when it is hot.
+
+People have five main reasons for wearing clothes: the weather, safety, work, the ways of their own people, and comfort. The next cards take them one at a time.
 - e.g. Chappals are clothes for the feet. They keep hot roads and sharp stones away from your skin.
 - e.g. A cap is a small patch of shade that you carry on your head.
 - e.g. A baby is wrapped in soft cloth because a small body loses heat quickly.
 - **Digambara Jain monks:** These monks wear no clothes at all. They have promised to own nothing, and a cloth is a thing to own. So for them, wearing clothes is a choice, and one can choose otherwise.
 - **People of very hot, wet forests, such as some peoples of the Andaman Islands and the Amazon:** Where the air is always warm and damp, cloth stays wet and can harm the skin. Many forest peoples have lived well with very little clothing, and used paint, leaves and ornaments instead.
-### We change our clothes with the weather · *defined*
+### Clothes for weather · *defined*
+**In short:** We wear thin cloth in heat, thick cloth in cold and waterproof cloth in rain.
+
 **Definition:** Weather is how the day is outside: how hot or cold, wet or dry, windy, cloudy or sunny it is. Different clothes suit different weather.
 
-On a hot day your body makes sweat, which is salty water that comes out of your skin. When sweat dries, it cools you. Thin, loose cotton lets air reach your skin, so the sweat dries. On a cold day you wear thick clothes, or many layers. In the rain you wear something that water cannot pass through, such as a raincoat. We call such a thing waterproof.
+Let us take the first reason, the weather. Picture a hot day. Your body makes sweat, which is salty water that comes out of your skin. When sweat dries, it cools you.
+
+Thin, loose cotton lets air reach your skin, so the sweat dries. On a cold day you wear thick clothes, or many layers.
+
+In the rain you wear something that water cannot pass through, such as a raincoat. We call such a thing waterproof.
 - e.g. In Chennai's hot, sticky summer, people choose thin cotton.
 - e.g. In Shimla's winter, people wear a sweater, a jacket, a cap and socks together.
 - e.g. The Khasi people of Meghalaya, one of the rainiest places on Earth, make a knup. A knup is a rain shield of bamboo and leaves, worn on the head and back, which leaves both hands free for work.
-### Warm clothes do not make heat. They hold the heat that your body makes · *defined*
+### Insulation · *defined*
+**In short:** Warm clothes do not make heat. They keep in the heat your body makes.
+
 **Definition:** An insulator is a material that heat passes through only slowly. Wool, thick cotton and trapped air are insulators.
 
-Your body makes heat all the time, using the energy in the food you eat. On a cold day that heat leaks away into the air. A sweater is full of tiny pockets of air, and heat passes through still air very slowly. So your own heat stays near your skin. The sweater gives you no heat of its own. Wrap the same sweater round an ice cube, and it keeps the room's heat away from the ice. The wrapped ice melts later than the bare ice.
+Now ask why thick clothes feel warm. Your body makes heat all the time, using the energy in the food you eat. On a cold day that heat leaks away into the air.
+
+A sweater is full of tiny pockets of air, and heat passes through still air very slowly. So your own heat stays near your skin. The sweater gives you no heat of its own.
+
+Try it with ice. Wrap the same sweater round an ice cube, and it keeps the room's heat away from the ice. The wrapped ice melts later than the bare ice.
 - e.g. Ice sellers wrap big blocks of ice in thick sacks, so that the ice lasts longer.
 - e.g. A steel flask keeps hot tea hot and cold buttermilk cold. The flask slows heat from passing in or out.
 - e.g. Two thin shirts are often warmer than one thick shirt, because a layer of air is held between them.
 - **Herders of the Thar desert in Rajasthan:** In great heat, many desert people wear long, loose clothes and a thick turban of many metres of cloth. The cloth keeps the Sun's heat away from the skin and the head. Covering up can be cooler than uncovering.
 - **Most of us, in the words we use at home:** We say 'a warm sweater' and 'a hot blanket', as if the heat lived in the wool. It is a handy way to talk, and it is not what happens.
-### Some clothes keep people safe at work · *defined*
+### Safety clothes · *defined*
+**In short:** Some clothes are made to guard us from one danger at work.
+
 **Definition:** Safety clothes are clothes made to protect the body from one danger, such as a knock on the head, fire, sharp tools or not being seen.
 
-A person on a scooter wears a helmet, because a hard shell spreads a knock over the whole head. A firefighter's suit does not catch fire easily. A cook wears an apron to keep hot splashes off. A road worker wears a bright vest, so that drivers see them from far away. A farmer ties a cloth round the head against the Sun. Each of these was made to solve one problem.
+Weather is not the only trouble. Some jobs bring dangers of their own, and clothes can meet them.
+
+A person on a scooter wears a helmet, because a hard shell spreads a knock over the whole head. A firefighter's suit does not catch fire easily. A cook wears an apron to keep hot splashes off.
+
+A road worker wears a bright vest, so that drivers see them from far away. A farmer ties a cloth round the head against the Sun. Each of these was made to solve one problem.
 - e.g. A nurse and a doctor wear gloves and a mask, so that germs do not pass between them and a sick person. Germs are living beings too small to see, and some of them cause illness.
 - e.g. People who catch fish wear a wide hat on the open sea, where there is no shade.
 - e.g. A school uniform is work clothing too. It is easy to move in, and it shows which school you belong to.
-### Clothes also show custom, belonging and joy · *defined*
+### Custom and joy · *defined*
+**In short:** Clothes also show where we belong and what we celebrate.
+
 **Definition:** A custom is a way of doing things that a group of people has followed for a long time.
 
-People wear new clothes for Pongal, Onam, Eid, Christmas and Bihu. A bride and a groom wear special clothes. A team wears one colour. Clothes can tell others where a person comes from, what they are celebrating and what they care about. Clothes can also be worn simply because they feel good and look good to the wearer.
+Clothes do more than protect us. Think of a festival morning. People wear new clothes for Pongal, Onam, Eid, Christmas and Bihu. A bride and a groom wear special clothes. A team wears one colour.
+
+Clothes can tell others where a person comes from, what they are celebrating and what they care about.
+
+Clothes can also be worn simply because they feel good and look good to the wearer.
 - e.g. On Onam, many people in Kerala wear cream-coloured cloth with a gold border, called kasavu.
 - e.g. A football team's shirt lets players find one another at a glance.
 - **Mohandas Gandhi, in Madurai, in September 1921:** He saw that many poor people in India could not afford more than one piece of cloth. From that day he wore only a short dhoti and a shawl, of cloth spun and woven by hand, called khadi. He used his clothes to say whose side he was on.
 - **Henry David Thoreau, in his book 'Walden', 1854:** He warned against judging a person by their clothes. He wrote that we should be wary of any work that needs new clothes, and not a new wearer of clothes.
-### Long ago in India, women wore long wrapped cloths, and clothes differed from place to place · *defined*
+### Wrapped cloth long ago · *defined*
+**In short:** Long ago, many women in India wore long wrapped cloths, and dress differed from place to place.
+
 **Definition:** A drape is a long piece of cloth that is wrapped and folded round the body, with no cutting or sewing.
 
-Old carvings and paintings show how some women in India dressed long ago. Clay figures from the Indus cities, more than 4,000 years old, wear belts or skirts, tall headdresses, necklaces and bangles. Stone carvings at Sanchi and Bharhut are about 2,000 years old. They show women in a long cloth wrapped round the hips. A second cloth lies over a shoulder or the head. Paintings at Ajanta, about 1,500 years old, show draped cloth too. The word 'sari' comes from a very old word for a strip of cloth. What women wore was different in each place and for each kind of work.
+Customs of dress are old. How far back can we see? Old carvings and paintings give clues about how some women in India dressed long ago.
+
+Clay figures from the Indus cities, more than 4,000 years old, wear belts or skirts, tall headdresses, necklaces and bangles. Stone carvings at Sanchi and Bharhut are about 2,000 years old. They show women in a long cloth wrapped round the hips. A second cloth lies over a shoulder or the head.
+
+Paintings at Ajanta, about 1,500 years old, show draped cloth too. The word 'sari' comes from a very old word for a strip of cloth. What women wore was different in each place and for each kind of work.
 - e.g. In Kerala, a mundu is a cloth tucked at the waist, and a neriyathu is a second cloth worn over it. Women there have worn the pair for a very long time.
 - e.g. Women who plant rice in wet fields tuck their saris up above the knee, so that they can move easily in the water and mud.
 - **Historians who study old carvings and paintings:** They say the carvings show some women, often rich ones, and the artist chose what to show. So nobody can know what every woman wore. They also say women's dress was never one thing. It changed with the place, the time, the work and the community.
 - **Historians who study old Sanskrit plays and poems:** They find that some old writings mention women covering the head or face, so covering is also very old in some places. They disagree about how many women did it, and about when and why it spread.
-### A rule about covering a woman's body is a choice when she makes it, and control when others force it on her · *debated*
+### Dress across India · *defined*
+**In short:** Each part of India dresses to suit its weather, its materials and its customs.
+
+**Definition:** A traditional dress is the kind of clothing that people of one place have worn for a long time.
+
+Now come forward to today. Dress in India still differs from place to place. Each dress uses what grows or lives nearby, and suits the weather there.
+
+In hot Tamil Nadu and Kerala, many people wrap a long cotton cloth round the waist, called a veshti or a mundu. Many wear a saree, one long cloth with no stitching. In cold Kashmir, people wear a phiran, a long, loose woollen gown.
+
+In Assam, many women wear the mekhela chador, often of silk made in Assam. In Rajasthan, bright long skirts and big turbans keep off the Sun and the sand.
+- e.g. In Ladakh, people wear a thick woollen robe called a goncha.
+- e.g. In Nagaland, each community weaves shawls in a pattern of their own.
+- e.g. A saree is about five to eight metres long, and it can be tied in dozens of different ways.
+### Home clothes · *defined*
+**In short:** No cloth belongs to girls only or boys only. Customs decide, and customs change.
+
+**Definition:** Home clothes are the loose, easy clothes people wear when they are at home, playing, resting or sleeping.
+
+Now look at what we wear at home, where we dress for ease. Children wear T-shirts, shorts, frocks, skirts, pavadais, pyjamas and banians. Grown-ups wear nighties, lungis, veshtis, sarees, salwar suits and kurtas.
+
+People often say 'girls wear frocks and boys wear shorts'. But look around. Girls wear shorts and trousers. Men in South India wear a veshti or a lungi, which is a wrapped skirt.
+
+The cloth does not know who is wearing it. Who wears what is a custom, and customs differ from place to place and change over time.
+- e.g. In Scotland, men wear a pleated skirt called a kilt on special days.
+- e.g. About a hundred years ago, some shops in America advised pink for boys and blue for girls. Later the custom there turned the other way round.
+- e.g. A kurta is worn by people of every age, girls and boys, women and men.
+- **Families and schools that keep separate clothes for girls and boys:** Many people feel that such customs give order and a sense of belonging, and they enjoy the difference.
+- **Schools that have chosen one uniform for all, such as some government schools in Kerala in recent years:** These schools let every child wear a shirt and trousers. They say children should run, climb and cycle with equal ease, and that clothes should not sort children into two kinds.
+### Choice and control · *debated*
+**In short:** A dress rule is a choice when the woman makes it, and control when others force it on her.
+
 **Definition:** Modest clothes are clothes that show little of the body. Every country and every religion has its own ideas about what is modest, and the ideas change over time.
 
-Many families like girls and boys to dress modestly. Many women choose to cover their heads, shoulders or faces because of their faith, their family's custom or their own wish. That is a choice. It becomes control when other people decide, and a woman is punished if she says no. Down the centuries, many rules about what women must wear were made by men who held power. Often the rules had nothing to do with the weather or the work. They decided where a woman could go, and who could see her. So who should decide what a person wears?
+If dress follows custom, who makes the custom? Many families like girls and boys to dress modestly. Many women cover their heads, shoulders or faces because of their faith, their family's custom or their own wish. That is a choice.
+
+It becomes control when other people decide, and a woman is punished if she says no.
+
+Down the centuries, many rules about what women must wear were made by men who held power. Often the rules had nothing to do with the weather or the work. They decided where a woman could go, and who could see her.
+
+So who should decide what a person wears?
 - e.g. About 200 years ago, in Travancore (now part of Kerala), women of some lower-caste communities were not allowed to cover their upper bodies in public. Nadar women were among them. Women who did cover were punished or attacked. They struggled for decades, and in about 1859 the king allowed them to cover. Here the rule forced women to uncover. It was control too, because someone else decided.
 - e.g. In 1936 the ruler of Iran banned veils, and police pulled them off women in the street. Since the 1980s the law in Iran says women must cover their heads. In both times, women lost the right to choose.
 - e.g. In some countries, such as France, a law since 2011 bans covering the face in public places.
 - **Women who cover by choice, among them many Muslim, Hindu, Sikh and Christian women:** Many women in India and in other countries cover their heads or faces because they want to. They do it for their faith, their family's custom or their own sense of dignity. They say that being forced to uncover also takes away their choice.
 - **Begum Rokeya Sakhawat Hossain, who lived in Bengal from 1880 to 1932:** She started a school for girls and wrote against strict seclusion, which kept women away from school and work. Her story 'Sultana's Dream' (1905) pictures a world where women lead and men stay at home.
 - **Campaigners for women's rights:** They say that many rules about women's clothes were made to control where women go, what work they do and what they learn. They say the test is simple: can a woman say no without being punished?
-### In Afghanistan today, women must cover their faces in public, whatever the weather · *defined*
+### A decree on dress · *defined*
+**In short:** In Afghanistan today, women must cover their faces in public, whatever the weather.
+
 **Definition:** A decree is an order from a ruler that everyone must obey, like a law.
 
-Earlier in this lesson, we saw that people choose clothes to suit the weather. In Afghanistan the rule works the other way. In May 2022, the Taliban leader ordered women to cover their faces in public. A law announced in August 2024 says women must cover their whole body and face outside the home. Women who break the rule can be punished, and so can their male relatives. The rule is the same in snowy mountain towns and in hot cities, where the heat can pass 40 degrees Celsius. Since 2021, girls there have also been stopped from going to school after Class 6. The people in power decide these rules, and the weather and the girls do not.
+Here is a place where the rule ignores the weather. Earlier in this lesson, we saw that people choose clothes to suit the weather. In Afghanistan the rule works the other way.
+
+In May 2022, the Taliban leader issued a decree: women must cover their faces in public. A law announced in August 2024 says women must cover their whole body and face outside the home. Women who break the rule can be punished, and so can their male relatives.
+
+The rule is the same in snowy mountain towns and in hot cities, where the heat can pass 40 degrees Celsius. Since 2021, girls there have also been stopped from going to school after Class 6.
+
+The people in power decide these rules, and the weather and the girls do not.
 - e.g. Think of a woman in a hot city in summer. She must cover her face at the market. The cloth makes it hard to breathe.
 - e.g. Some Afghan women have protested in the streets, and some teach girls in secret at home, even though it is dangerous.
 - **The Taliban government of Afghanistan:** Its leaders say these rules follow their reading of Islam, and that they keep women safe and respected.
 - **Many Muslim scholars and leaders in other countries:** They disagree. They say Islam does not ask a government to force these rules on women, and that a woman's faith is hers to practise. Many of them also ask that girls be allowed to go to school.
 - **Human rights experts of the United Nations:** They say the Taliban's rules on women's clothes, schooling and work are a very serious attack on women's rights. Some of them call for the world to name it 'gender apartheid'.
-### Cloth is made of threads, and threads are made of fibres · *defined*
+### Fibres, thread and cloth · *defined*
+**In short:** Cloth is made of threads, and threads are made of tiny fibres.
+
 **Definition:** A fibre is a very thin strand, like a hair. Many fibres twisted together make a thread. Threads crossed over and under one another make woven cloth.
 
-Pull one thread from the edge of an old cloth. Untwist the thread, and you will see even thinner strands. Those are fibres. Twisting fibres into thread is called spinning. Crossing threads over and under, like a mat, is called weaving. In knitting, one long thread is made into loops. A knitted T-shirt stretches because the loops can open. A woven shirt hardly stretches.
+Now let us look at the cloth itself. Pull one thread from the edge of an old cloth. Untwist the thread, and you will see even thinner strands. Those are fibres.
+
+Twisting fibres into thread is called spinning. Crossing threads over and under, like a mat, is called weaving.
+
+In knitting, one long thread is made into loops. A knitted T-shirt stretches because the loops can open. A woven shirt hardly stretches.
 - e.g. A coir mat and a palm-leaf basket are woven in the same over-and-under way as a saree.
 - e.g. Kanchipuram in Tamil Nadu and Pochampally in Telangana are famous for cloth woven on handlooms, which are weaving frames worked by hand and foot.
-### Cotton comes from a plant · *defined*
+### Cotton · *defined*
+**In short:** Cotton is the white fluff of a plant.
+
 **Definition:** Cotton is a soft white fibre that grows around the seeds of the cotton plant.
 
-The cotton plant makes a fruit called a boll. When the boll is ripe, it splits open, and a white fluff shows. The fluff is thousands of fibres, and each one grows from a seed. The fibres help the wind to carry the seeds away. People pick the fluff, pull out the seeds, spin the fibres into thread and weave the thread into cloth. Cotton soaks up sweat and lets air through, so cotton is good to wear in heat.
+Where do fibres come from? Start with cotton.
+
+The cotton plant makes a fruit called a boll. When the boll is ripe, it splits open, and a white fluff shows. The fluff is thousands of fibres, and each one grows from a seed. The fibres help the wind to carry the seeds away.
+
+People pick the fluff, pull out the seeds, spin the fibres into thread and weave the thread into cloth. Cotton soaks up sweat and lets air through, so cotton is good to wear in heat.
 - e.g. Pull apart a ball of cotton wool from a medicine box. The fine hairs you see are cotton fibres.
 - e.g. Gujarat, Maharashtra and Telangana grow much of India's cotton.
 - **The people of Mohenjo-daro, a city of the Indus valley, more than 4,000 years ago:** Bits of woven cotton cloth were found there by people who dig up old cities. So people of this land were growing, spinning and weaving cotton long before most of the world knew the plant.
 - **Herodotus, a Greek writer, about 2,400 years ago:** He had heard of India only from travellers. He wrote that trees there grow a wool more beautiful than a sheep's, and that the people make their clothes from it. Cotton was that strange to him.
-### Silk comes from a caterpillar · *defined*
+### Silk · *defined*
+**In short:** Silk is a thread spun by a caterpillar.
+
 **Definition:** Silk is a fine, strong fibre made by the caterpillars of silk moths. The caterpillars are called silkworms.
 
-A silkworm eats mulberry leaves for about a month. Then they spin a case round their own body, called a cocoon. Inside the cocoon the silkworm changes into a moth. The cocoon is one unbroken thread, hundreds of metres long. To unwind that thread whole, people put the cocoons in very hot water, and the silkworm inside dies. One silk saree takes thousands of cocoons. This is a hard fact about silk, and people feel differently about it.
+Cotton comes from a plant. Silk comes from an animal. A silkworm eats mulberry leaves for about a month. Then they spin a case round their own body, called a cocoon. Inside the cocoon the silkworm changes into a moth.
+
+The cocoon is one unbroken thread, hundreds of metres long. To unwind that thread whole, people put the cocoons in very hot water, and the silkworm inside dies. One silk saree takes thousands of cocoons.
+
+This is a hard fact about silk, and people feel differently about it.
 - e.g. Silk shines because the fibre is smooth and throws back light.
 - e.g. Assam has a golden silk called muga, made by a silk moth who lives on trees there.
 - e.g. Karnataka makes more mulberry silk than any other Indian state.
 - **Weavers of eri silk in Assam and Meghalaya:** The eri silk moth leaves the cocoon alive through an open end. The empty cocoons are then spun into thread, as cotton is. Eri silk is less shiny, and no silkworm is killed for the thread.
 - **Kusuma Rajaiah, a handloom officer in Hyderabad, from about 1990:** He worked out a way to let mulberry silk moths come out of their cocoons before the silk is taken. He called the cloth ahimsa silk. Ahimsa means not harming. The thread is broken into pieces, so the cloth costs more and is less smooth.
 - **Silk farmers and weavers of Karnataka and Tamil Nadu:** Lakhs of families earn their living from mulberry silk, and many of the workers are women. They point out that the unbroken thread gives the strongest, smoothest cloth, and that some of the silkworms are used as food for fish and hens.
-### Wool comes from the coat of a sheep · *defined*
+### Wool · *defined*
+**In short:** Wool is the thick, curly coat of a sheep.
+
 **Definition:** Wool is the thick, curly hair of sheep. The hair of some goats, yaks, camels and rabbits is also spun into warm thread.
 
-A sheep grows a thick coat. Once or twice a year the coat is cut off close to the skin. This is called shearing, and the coat grows back. Wool fibres are curly, and the curls trap a lot of air. That is why wool holds heat so well. The sheep grew that coat to hold their own heat in the same way.
+Silk comes from a caterpillar, and wool comes from a sheep. A sheep grows a thick coat. Once or twice a year the coat is cut off close to the skin. This is called shearing, and the coat grows back.
+
+Wool fibres are curly, and the curls trap a lot of air. That is why wool holds heat so well, as in the sweater. The sheep grew that coat to hold their own heat in the same way.
 - e.g. Pashmina is the very fine under-hair of the Changthangi goats of Ladakh. Herders comb the hair out in spring, when the goats shed their winter coat.
 - e.g. A woollen sweater feels a little rough because each fibre has tiny scales.
 - **Shepherds, such as the Kuruba shepherds of Karnataka:** A sheep bred for wool does not shed their coat. If nobody shears them, the coat grows too heavy and too hot. A careful shearing helps the sheep.
 - **People who speak up for animals, such as vegans:** Fast shearing can cut and frighten a sheep. Some people choose not to wear wool, silk or leather at all, so that no animal is used for their clothes.
-### Synthetic cloth is made in factories from oil, and it has costs too · *debated*
+### Synthetic cloth · *debated*
+**In short:** Synthetic cloth is made in factories from oil, and it has costs too.
+
 **Definition:** A synthetic fibre is a fibre made by people in a factory. Polyester and nylon are synthetic fibres, made from oil that is pumped out of the ground.
 
-In 1935 a team led by Wallace Carothers in America made nylon, the first cloth fibre built wholly in a factory. Synthetic cloth is strong and cheap. It dries fast and needs no ironing. But it does not soak up sweat, so it can feel sticky in heat. It melts near a flame. Each wash also shakes loose tiny threads of plastic, which flow down the drain into rivers and the sea. So which cloth is kindest to the Earth? People who study this do not agree.
+Cotton, silk and wool all come from living beings. Cloth can also be made in a factory.
+
+In 1935 a team led by Wallace Carothers in America made nylon, the first cloth fibre built wholly in a factory. Synthetic cloth is strong and cheap. It dries fast and needs no ironing.
+
+But it does not soak up sweat, so it can feel sticky in heat. It melts near a flame. Each wash also shakes loose tiny threads of plastic, which flow down the drain into rivers and the sea.
+
+So which cloth is kindest to the Earth? People who study this do not agree.
 - e.g. Raincoats, school bags, umbrellas and most sports shirts are synthetic.
 - e.g. A shirt marked 'poly-cotton' mixes polyester and cotton threads to get some of the good points of both.
 - **People who favour cotton and other natural fibres:** Natural fibres rot back into the soil and shed no plastic. They are also more comfortable in India's heat.
 - **People who point to the cost of growing cotton:** A cotton field needs a great deal of water, and many farmers spray it heavily with poisons to keep insects off. By one common estimate, the cotton for one T-shirt takes thousands of litres of water. A polyester shirt needs far less water and land.
 - **People who say the fibre matters less than the number of clothes:** They argue that the kindest shirt is the one you already own. Wearing clothes for longer, mending them and handing them on saves more than choosing one fibre over another.
-### Different parts of India dress differently, for weather, material and custom · *defined*
-**Definition:** A traditional dress is the kind of clothing that people of one place have worn for a long time.
+### Caring for clothes · *defined*
+**In short:** Wash, dry and store clothes the right way, and they last longer.
 
-In hot Tamil Nadu and Kerala, many people wrap a long cotton cloth round the waist, called a veshti or a mundu. Many wear a saree, one long cloth with no stitching. In cold Kashmir, people wear a phiran, a long, loose woollen gown. In Assam, many women wear the mekhela chador, often of silk made in Assam. In Rajasthan, bright long skirts and big turbans keep off the Sun and the sand. Each dress uses what grows or lives nearby, and suits the weather there.
-- e.g. In Ladakh, people wear a thick woollen robe called a goncha.
-- e.g. In Nagaland, each community weaves shawls in a pattern of their own.
-- e.g. A saree is about five to eight metres long, and it can be tied in dozens of different ways.
-### Clothes we wear at home, and why no cloth belongs to girls only or boys only · *defined*
-**Definition:** Home clothes are the loose, easy clothes people wear when they are at home, playing, resting or sleeping.
-
-At home, children wear T-shirts, shorts, frocks, skirts, pavadais, pyjamas and banians. Grown-ups wear nighties, lungis, veshtis, sarees, salwar suits and kurtas. People often say 'girls wear frocks and boys wear shorts'. But look around. Girls wear shorts and trousers. Men in South India wear a veshti or a lungi, which is a wrapped skirt. The cloth does not know who is wearing it. Who wears what is a custom, and customs differ from place to place and change over time.
-- e.g. In Scotland, men wear a pleated skirt called a kilt on special days.
-- e.g. About a hundred years ago, some shops in America advised pink for boys and blue for girls. Later the custom there turned the other way round.
-- e.g. A kurta is worn by people of every age, girls and boys, women and men.
-- **Families and schools that keep separate clothes for girls and boys:** Many people feel that such customs give order and a sense of belonging, and they enjoy the difference.
-- **Schools that have chosen one uniform for all, such as some government schools in Kerala in recent years:** These schools let every child wear a shirt and trousers. They say children should run, climb and cycle with equal ease, and that clothes should not sort children into two kinds.
-### Caring for cotton clothes and silk clothes · *defined*
 **Definition:** Caring for clothes means washing, drying and storing them in a way that keeps the cloth strong and clean for a long time.
 
-Cotton is tough. Wash cotton clothes in water with soap, rinse them and dry them in the Sun. Dry dark cotton inside out or in the shade, because strong Sun fades the colour. Iron cotton while it is a little damp. Silk is delicate. Wash silk gently in cold water with a mild soap, or send it to a dry cleaner. Do not twist or wring silk. Dry it in the shade. Store silk wrapped in a soft cotton cloth, in a dry place, and unfold and refold it every few months.
+Whatever the fibre, clothes last longer with care. Cotton is tough. Wash cotton clothes in water with soap, rinse them and dry them in the Sun. Dry dark cotton inside out or in the shade, because strong Sun fades the colour. Iron cotton while it is a little damp.
+
+Silk is delicate. Wash silk gently in cold water with a mild soap, or send it to a dry cleaner. Do not twist or wring silk. Dry it in the shade.
+
+Store silk wrapped in a soft cotton cloth, in a dry place, and unfold and refold it every few months.
 - e.g. Many families keep dried neem leaves among stored silk and wool. Moth caterpillars eat silk and wool, and they stay away from the smell of neem.
 - e.g. A torn seam or a lost button can be mended with a needle and thread, and the shirt lasts another year.
 - e.g. Clothes put away damp grow mould, a fungus who lives in damp, dark places. So clothes must be fully dry before they are folded.
-### Every animal has a covering, and people borrow theirs from other living beings · *idea*
-A bird has feathers, a bear has fur and a fish has scales. A person has skin with only thin hair. So people borrow coverings from others: fibre from the cotton plant, a coat from the sheep, a cocoon from the silkworm. A few other animals also put on a covering. A hermit crab moves into an empty shell and changes it for a bigger one as they grow. When did people first wear clothes, and why did our own fur become so thin? Scientists have ideas, and no sure answer.
+### Animal coverings · *idea*
+**In short:** Every animal has a covering, and people borrow theirs from other living beings.
+
+We began with skin as a covering. Other living beings have coverings too. A bird has feathers, a bear has fur and a fish has scales. A person has skin with only thin hair.
+
+So people borrow coverings from others: fibre from the cotton plant, a coat from the sheep, a cocoon from the silkworm.
+
+A few other animals also put on a covering. A hermit crab moves into an empty shell and changes it for a bigger one as they grow.
+
+When did people first wear clothes, and why did our own fur become so thin? Scientists have ideas, and no sure answer.
 - e.g. A caddisfly's young live in streams. Each one builds a tube of sand grains and bits of leaf round their soft body, and carries it about.
 - e.g. A dog sheds their thick winter coat when summer comes. That is a change of clothes that the body does without help.
 - **Scientists who think our ancestors lost their fur to stay cool:** Early people walked and ran long distances in hot, open country. Bare skin that sweats cools a body much better than fur does. Clothes came much later, when people moved to colder places.
