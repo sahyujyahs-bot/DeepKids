@@ -59,152 +59,360 @@
 - **Vibration**: A very fast shaking back and forth. *e.g.* A buzzing bee makes her flight muscles vibrate and the flower shakes with the vibration.
 
 ## Explanations
-### A flower's work is to make seeds, and a seed needs pollen · *defined*
+### Pollination · *defined*
+**In short:** A flower needs pollen from an anther to reach a stigma, or it makes no seed.
+
 **Definition:** Pollination is the moving of pollen from the part of a flower that makes it, the anther, to the part that receives it, the stigma.
 
-A flower is the part of a plant where seeds begin. Most flowers make a fine dust named pollen in small bags called anthers. Each grain of pollen carries the male cells. In the middle of the flower is a sticky tip, the stigma, and below it are the tiny beginnings of seeds, called ovules. A seed starts to grow only when a pollen grain of the same species lands on the stigma and the grain's male cells reach an ovule. With no pollen there is no seed, and usually no fruit.
+A flower is the part of a plant where seeds begin. Here is how one works.
+
+Picture a hibiscus. Touch its middle and yellow dust sticks to your finger. That dust is pollen, and each grain carries the male cells. Small bags called anthers make it.
+
+The sticky tip in the middle is the stigma. Below it, at the base, sit the tiny beginnings of seeds, called ovules.
+
+A seed starts to grow only when a grain of pollen from the same kind of plant lands on the stigma. Then its male cells must reach an ovule. With no pollen there is no seed, and usually no fruit.
 - e.g. Touch the middle of a hibiscus flower. The yellow dust on your finger is pollen, and the five velvety red tips above the anthers are the stigmas.
 - e.g. A pumpkin vine has two kinds of flower. One kind makes only pollen. The other kind has a small round swelling below the petals, which becomes the pumpkin if pollen arrives.
-### A plant cannot walk to a mate, so something must carry the pollen · *defined*
+### Self and cross pollination · *defined*
+**In short:** Plants can use their own pollen, but pollen from another plant usually helps more.
+
 **Definition:** Cross-pollination is pollination with pollen from another plant of the same species. Self-pollination is pollination with the plant's own pollen.
 
-An animal looking for a mate can walk, swim or fly. A plant is rooted. Many plants can use their own pollen, and some, such as rice and wheat, mostly do. But seeds made with pollen from another plant mix two sets of genes, and the young differ more from each other. That often helps when disease or weather changes. So most plants have ways to get pollen from somewhere else. About 9 of every 10 kinds of flowering plant are pollinated by animals, by one widely used estimate from 2011. Most of the rest use wind, and a few use water.
-- e.g. A papaya tree with only pollen flowers can never bear fruit. A tree with fruit flowers needs pollen brought from another tree.
+We know a flower needs pollen. Now ask where the pollen comes from.
+
+A plant can use its own. Rice and wheat mostly do. Pollen from another plant of the same kind, the same species, is the other choice.
+
+Why does it matter? Seeds made with pollen from another plant mix two sets of genes, the instructions for how a young plant grows. The young then differ more from each other. That often helps when disease or weather changes.
+
+So most plants have ways to get pollen from somewhere else.
 - e.g. A groundnut flower pollinates itself, often before it opens, and then pushes the young pod down into the soil.
-### Wind carries pollen for maize, bajra and the grasses · *defined*
+### Pollen carriers · *defined*
+**In short:** A rooted plant needs a carrier for its pollen: mostly animals, then wind, a few use water.
+
+**Definition:** A pollinator is an animal who carries pollen from flower to flower.
+
+A plant is rooted. It cannot walk, swim or fly to a mate as an animal can. So something must carry its pollen.
+
+An animal that does this is a pollinator. Picture a visitor leaving a flower with a dusting of pollen on its body, on its way to the next one.
+
+About 9 of every 10 kinds of flowering plant are pollinated by animals, by one widely used estimate from 2011. Most of the rest use wind, and a few use water.
+
+We meet wind first, then water, then the animals.
+- e.g. A papaya tree with only pollen flowers can never bear fruit. A tree with fruit flowers needs pollen brought from another tree.
+### Wind pollination · *defined*
+**In short:** Wind-pollinated plants make huge amounts of light pollen.
+
 **Definition:** Wind pollination is pollination in which moving air carries the pollen. Wind-pollinated flowers are usually small and dull, with no nectar and a great deal of light pollen.
 
-Wind does not aim. A pollen grain thrown into the air has a very small chance of landing on a stigma of the right kind. So wind-pollinated plants make huge amounts. The tassel at the top of one maize plant sheds a few million grains. The silks that hang from each young cob are the stigmas, one silk for each grain of corn, and each must catch a pollen grain. These flowers spend nothing on petals, colour or scent, because wind cannot see or smell. Bajra, sugarcane, bamboo, casuarina and most grasses work this way.
+Wind is the first carrier.
+
+Wind does not aim. A pollen grain thrown into the air has a very small chance of landing on a stigma of the right kind. So these plants make huge amounts.
+
+The tassel at the top of one maize plant sheds a few million grains. The silks hanging from each young cob are the stigmas, one silk for each grain of corn, and each must catch a pollen grain.
+
+These flowers spend nothing on petals, colour or scent, because wind cannot see or smell. They make no nectar, the sweet drink some flowers offer. Bajra, sugarcane, bamboo, casuarina and most grasses work this way.
 - e.g. A corn cob with gaps among the kernels shows where silks caught no pollen.
 - e.g. Farmers plant maize in blocks of several rows, and not in one long row, so that pollen blowing sideways still lands on maize.
 - e.g. Wind-blown pollen is what makes many people sneeze in certain seasons.
-### A few plants send their pollen by water · *defined*
+### Water pollination · *defined*
+**In short:** A few plants send their pollen floating on water.
+
 **Definition:** Water pollination is pollination in which pollen, or a whole pollen flower, floats to the stigma.
 
-Tape grass, called Vallisneria, grows rooted in the mud of ponds and slow rivers across India. Some plants make pollen flowers and others make seed flowers. The seed flower rises on a long thin stalk until it lies open on the water's surface, where it makes a small dimple. The pollen flowers form under water. They break off, float up and open into tiny boats, each holding its anthers up in the air. Breeze and ripples push the boats about. When one slides into the dimple, the anthers touch the stigma. Then the stalk coils like a spring and pulls the young fruit under water to ripen.
+Wind is not the only free carrier. A few plants use water.
+
+Picture tape grass, called Vallisneria, rooted in the mud of ponds and slow rivers across India. Some plants make pollen flowers and others make seed flowers.
+
+The seed flower rises on a long thin stalk until it lies open on the surface, where it makes a small dimple. The pollen flowers form under water, break off, float up and open into tiny boats, each holding its anthers in the air. Breeze and ripples push the boats about.
+
+When one slides into the dimple, the anthers touch the stigma. Then the stalk coils like a spring and pulls the young fruit under water to ripen.
 - e.g. Hydrilla, a common water weed in Indian tanks, sends up floating pollen flowers in a similar way.
 - e.g. Sea grasses in the shallow sea off Tamil Nadu release thread-like pollen that drifts in the water itself.
-### What a bee comes for: nectar and pollen · *defined*
-**Definition:** Nectar is sugary water that a flower makes. A pollinator is an animal who carries pollen from flower to flower.
+### Honeybees · *defined*
+**In short:** Honeybees live in big colonies and store honey. India has several kinds.
 
-A bee does not visit a flower to pollinate. She comes for food. Nectar is her fuel, and honeybees turn it into honey. Pollen is the protein food for the young in the nest. A bee's body is covered in branched hairs, like tiny feathers, which pollen clings to. A flying bee also picks up a small positive electric charge, while a flower carries a small negative one, so pollen may be pulled across the gap to her. As she walks about feeding, she is dusted all over. At the next flower of the same kind, some of that dust rubs off on the stigma.
-- e.g. By common estimates, bees make roughly 40 lakh flower visits to gather the nectar for one kilogram of honey.
-- e.g. A bee tends to keep to one kind of flower on each trip. The Greek thinker Aristotle noted this about 350 BCE. For the flower it means the pollen is carried to the right species.
-### India has more than 700 kinds of bee, and most are not honeybees · *defined*
-**Definition:** A honeybee is a bee who lives in a large colony and stores honey. A solitary bee is a bee who makes a small nest alone.
+**Definition:** A honeybee is a bee who lives in a large colony and stores honey.
 
-India has several kinds of honeybee. The rock bee hangs huge single combs from cliffs, tall trees and water tanks, and moves with the seasons. The Indian hive bee nests in hollows and has been kept in boxes and pots for a very long time. The dwarf bee builds a comb the size of a hand on a twig. Tiny stingless bees nest in walls and tree holes. The European honeybee was brought to India and became established in beekeeping from about the 1960s. But most of India's bees, more than 700 kinds by current counts, store no honey and live alone. Carpenter bees, leafcutter bees and blue-banded bees are some of them.
+Now we turn to animals, and the best known is the bee. Most people mean the honeybee.
+
+Picture a cliff with a huge single comb hanging from it. That is the rock bee, who moves with the seasons. The Indian hive bee nests in hollows and has been kept in boxes and pots for a very long time. The dwarf bee builds a comb the size of a hand on a twig. Tiny stingless bees nest in walls and tree holes.
+
+The European honeybee was brought to India and became established in beekeeping from about the 1960s.
+- e.g. Watch brinjal or tomato flowers on a sunny morning and listen for a bee whose buzz suddenly rises in pitch for a second.
+- **Beekeepers and honey traders:** Bees means honeybees. They can be kept, moved and counted, and they give honey and wax.
+- **Honey gatherers such as the Kurumba and Jenu Kuruba peoples of the Nilgiri hills:** The rock bees are neighbours who return to the same cliffs and trees each year. By long custom, gatherers sing to the bees, take the honey at night and leave part of the comb with the young, so that the colony lives.
+### Solitary bees · *defined*
+**In short:** Most of India's bees live alone and store no honey.
+
+**Definition:** A solitary bee is a bee who makes a small nest alone.
+
+Honeybees are only a small part of India's bees. More than 700 kinds live there by current counts, and most store no honey.
+
+Each female lives alone and makes a small nest of her own. Carpenter bees, leafcutter bees and blue-banded bees are some of them.
+
+You can find the signs near home, as the examples show. These bees do much of the pollinating.
 - e.g. A big shiny black bee tunnelling into a dead branch or a bamboo pole is a carpenter bee.
 - e.g. A neat half-circle cut from the edge of a rose leaf is the work of a leafcutter bee, lining her nest.
 - **Beekeepers and honey traders:** Bees means honeybees. They can be kept, moved and counted, and they give honey and wax.
-- **Honey gatherers such as the Kurumba and Jenu Kuruba peoples of the Nilgiri hills:** The rock bees are neighbours who return to the same cliffs and trees each year. By long custom, gatherers sing to the bees, take the honey at night and leave part of the comb with the young, so that the colony lives.
 - **Scientists who study wild bees:** The solitary bees do much of the pollinating and are hardly studied in India. Many have no common name.
-### Buzz pollination: brinjal and tomato pollen comes out only when shaken · *defined*
+### Nectar and pollen · *defined*
+**In short:** A bee visits for food, and pollen sticks to her body.
+
+**Definition:** Nectar is sugary water that a flower makes.
+
+Now we know the bees, we can ask why one visits a flower. It is not to pollinate. She comes for food.
+
+Nectar is her fuel, and honeybees turn it into honey. Pollen is the protein food for the young in the nest.
+
+Her body is covered in branched hairs, like tiny feathers, which pollen clings to. A flying bee also picks up a small positive electric charge. A flower carries a small negative one, so pollen may be pulled across the gap to her.
+
+As she walks about feeding, she is dusted all over. At the next flower of the same kind, some of that dust rubs off on the stigma.
+- e.g. By common estimates, bees make roughly 40 lakh flower visits to gather the nectar for one kilogram of honey.
+- e.g. A bee tends to keep to one kind of flower on each trip. The Greek thinker Aristotle noted this about 350 BCE. For the flower it means the pollen is carried to the right species.
+### Buzz pollination · *defined*
+**In short:** Some flowers give up pollen only when a bee shakes it out.
+
 **Definition:** Buzz pollination is the shaking of pollen out of a flower by a bee who grips the flower and vibrates her flight muscles.
 
-The anthers of a brinjal or tomato flower are closed tubes with a tiny hole at the tip, like a salt shaker. Pollen cannot be licked or brushed out. A carpenter bee or a blue-banded bee lands, grips the tubes, and shivers her flight muscles without moving her wings. The flower vibrates a few hundred times each second. Pollen shoots out of the holes on to her belly. You can hear the sound as a short high buzz, different from the hum of flying. Honeybees do not do this. About 1 in every 12 to 15 kinds of flowering plant keeps the pollen locked in this way.
+Some pollen cannot be brushed off. It has to be shaken out.
+
+Picture a salt shaker. The anthers of a brinjal or tomato flower are closed tubes with a tiny hole at the tip, so pollen cannot be licked or brushed out.
+
+A carpenter bee or a blue-banded bee lands, grips the tubes, and shivers her flight muscles without moving her wings. The flower vibrates a few hundred times each second. Pollen shoots out on to her belly. You hear a short high buzz, different from the hum of flying.
+
+Honeybees do not do this. About 1 in every 12 to 15 kinds of flowering plant keeps its pollen locked in this way.
 - e.g. Watch brinjal or tomato flowers on a sunny morning and listen for a bee whose buzz suddenly rises in pitch for a second.
 - e.g. Tomato growers with closed greenhouses buy boxes of bumblebees, who can buzz, or shake the flower stalks with a vibrating wand.
-### Bee and flower want different things from the same pollen · *defined*
+### What each side wants · *defined*
+**In short:** A bee and a flower do not want the same thing from pollen.
+
 **Definition:** A mutualism is a relationship between two species in which each gains. The two do not have to want the same thing.
 
-It is often said that bees and flowers help each other. Look closer. The plant needs pollen to reach another flower. The bee wants to take pollen home and feed it to her young. A bee is very good at this. Every few flowers she combs her body with her legs and packs the pollen into baskets on her back legs. Packed pollen is lost to the plant. Only the grains she misses, in places her legs cannot reach, can pollinate. Where it has been measured, often only a few grains in every 100 that leave a flower ever land on a stigma. So flowers have ways to protect pollen. Nectar is cheaper to make, and many flowers pay in nectar and hide the pollen.
-- e.g. The locked anthers of brinjal let out pollen a little at a time, so that no one bee can take it all.
+So far it sounds as if bees and flowers simply help each other. Look closer.
+
+The plant needs pollen to reach another flower. The bee wants to take pollen home to feed her young, and she is very good at it. Every few flowers she combs her body with her legs and packs the pollen into baskets on her back legs.
+
+Packed pollen is lost to the plant. Only grains she misses, in places her legs cannot reach, can pollinate. Where it has been measured, often only a few grains out of every hundred that leave a flower land on a stigma.
+
+So flowers protect their pollen. Nectar is cheaper to make, and many flowers pay in nectar and hide the pollen.
+- e.g. The locked anthers of brinjal let out pollen a little at a time, so that no one bee can take all the pollen.
 - e.g. Many flowers place pollen on the bee's back, or between her wings, where she cannot comb.
 - **School books for many years, and Christian Sprengel in 1793:** Flower and insect are fitted to serve each other. The flower feeds the bee, and the bee carries the pollen.
 - **Judith Bronstein and other biologists who study mutualism:** Each side takes as much as possible and gives as little as possible. The partnership is what remains when neither can win outright.
 - **Robin Wall Kimmerer, a botanist of the Potawatomi nation:** Calling it a contest is also a choice of words. One can as truly call it a gift given and returned, and that way of seeing changes how people behave towards both.
-### Cheats on both sides: nectar thieves and flowers that give nothing · *debated*
+### Nectar robbers and tricks · *debated*
+**In short:** Some visitors take without paying, and some flowers attract without paying.
+
 **Definition:** A nectar robber is an animal who takes nectar through a hole bitten in the flower, without touching the anthers or stigma. A deceptive flower is one that attracts a pollinator and gives no reward.
 
-Where each side takes what they can, some take without paying. A carpenter bee is too big to enter a narrow tube flower. She bites a slit at the base and drinks through it. Smaller bees then use her slit. The flower loses nectar and gets no pollen moved. Flowers cheat too. About a third of all kinds of orchid offer no nectar at all. Some look like flowers that do. Some smell and look like a female insect, and males try to mate with them and carry off pollen. In the Western Ghats, the lantern flowers called Ceropegia trap small flies inside for a time, often about a day, dust them with pollen, and then let them go.
+If each side takes what it can, some will take without paying.
+
+A carpenter bee is too big to enter a narrow tube flower. She bites a slit at the base and drinks through it. Smaller bees then use her slit. The flower loses nectar and gets no pollen moved.
+
+Flowers cheat too. About a third of all kinds of orchid offer no nectar at all. Some look like flowers that do. Some look and smell like a female insect. Males try to mate with them and carry off pollen.
+
+In the Western Ghats, the lantern flowers called Ceropegia trap small flies inside, often for about a day. They dust the flies with pollen and then let them go.
 - e.g. Look at the base of long tube flowers in a garden. A small brown slit on the side is a robber's hole.
 - e.g. The elephant foot yam's flower smells of rotting meat and gives off heat, drawing flies and beetles who are looking for a place to lay eggs.
 - **Charles Darwin, in the 1800s, and many after him:** Robbing harms the plant. The nectar is spent and no pollen moves.
 - **Joan Maloof and David Inouye, who reviewed the studies in 2000:** In many of the cases measured, robbed flowers set as many seeds as others, and sometimes more. Robbers may brush the flower while biting, or make honest visitors fly further between flowers.
-### A flower's signs: 'open', 'this way' and 'already visited' · *defined*
+### Flower signals · *defined*
+**In short:** Colour, scent and patterns tell visitors where to go, and when not to bother.
+
 **Definition:** A signal is something one living being produces that another senses and acts on. A flower's colour, scent, shape and pattern are signals to visitors.
 
-A flower advertises. Colour and scent say where it is. Lines and spots on the petals, often in ultraviolet that bees see and people do not, point to the nectar. Some flowers also tell visitors when not to bother. A lantana cluster has yellow flowers in the middle and pink or orange ones round the edge. The yellow ones are fresh and full of nectar. After a day or after a visit, a flower turns pink and holds almost none. Butterflies learn to go to the yellow. The old pink flowers stay on, so that the whole cluster shows from far away.
+Flowers also talk to their visitors, and a visitor must read the signs.
+
+Colour and scent say where a flower is. Lines and spots on the petals, often in ultraviolet that bees see and people do not, point to the nectar.
+
+Some signs say do not bother. Picture a lantana cluster with yellow flowers in the middle and pink or orange ones round the edge. The yellow ones are fresh and full of nectar. After a day or after a visit, a flower turns pink and holds almost none.
+
+Butterflies learn to go to the yellow. The old pink flowers stay on, so that the whole cluster shows from far away.
 - e.g. The Rangoon creeper opens white at night and turns pink, then red, over the next two days.
 - e.g. In 2013 Dominic Clarke and colleagues found that a flower's electric charge changes for a short time after a bumblebee visits, and that bumblebees can sense the difference.
-### How a honeybee tells her sisters where the flowers are · *defined*
+### The waggle dance · *defined*
+**In short:** A honeybee dances to show her sisters the direction and distance of flowers.
+
 **Definition:** The waggle dance is a movement a honeybee makes on the comb that shows other bees the direction and distance of food.
 
-A honeybee who finds a rich patch of flowers flies home and dances. She runs in a straight line, waggling her body, then circles back and runs the line again. In the 1940s the Austrian scientist Karl von Frisch worked out the code. The angle of the line from straight up matches the angle between the flowers and the Sun. The length of the waggle run shows the distance. Other bees follow her in the dark hive, touching her, and then fly out. The American scientist Adrian Wenner argued for years that the bees found the food only by its scent. In 2005 a team fixed tiny radar tags to bees who had watched a dance. They flew straight in the direction danced.
+Signals pass between bees too. A honeybee who finds a rich patch of flowers flies home and dances.
+
+Picture her running in a straight line, waggling her body, then circling back and running the line again. In the 1940s the Austrian scientist Karl von Frisch worked out the code. The angle of the line from straight up matches the angle between the flowers and the Sun. The length of the waggle run shows the distance.
+
+Other bees follow her in the dark hive, touching her, and then fly out. The American scientist Adrian Wenner argued for years that the bees found the food only by its scent. In 2005 a team fixed tiny radar tags to bees who had watched a dance. They flew straight in the direction danced.
 - e.g. The dwarf honeybee dances on the flat top of her open comb and points straight at the food.
 - e.g. At the National Centre for Biological Sciences in Bengaluru, Axel Brockmann's group compares the dances of India's honeybee species.
 - **Karl von Frisch, from the 1940s:** The dance is a symbol that other bees read. He shared a Nobel Prize for this in 1973.
 - **Adrian Wenner and Patrick Wells, from 1967:** Recruited bees search downwind for the scent the dancer carries. The dance may not be needed. The radar study settled the main point against them, but scent has turned out to matter too, for the last few metres.
-### Birds carry pollen for red and orange flowers with deep cups of nectar · *defined*
+### Bird pollination · *defined*
+**In short:** Birds carry pollen for red flowers with deep cups of nectar.
+
 **Definition:** A bird-pollinated flower is usually red or orange, sturdy, with plenty of thin nectar and little scent.
 
-Sunbirds and flowerpeckers are India's main flower birds. A sunbird's thin curved beak and long tongue reach deep into a flower, and pollen dusts the bird's forehead or throat. Birds see red well and most bees do not, so red flowers are noticed by birds and largely left alone by bees. Birds find flowers mainly by sight, so these flowers spend little on scent. The silk cotton tree, the Indian coral tree and the flame of the forest all flower on bare branches in the dry season, when their red shows from far off. Mynas, bulbuls, drongos and crows come to drink as well.
+Now to bigger visitors. Sunbirds and flowerpeckers are India's main flower birds.
+
+Picture a sunbird's thin curved beak and long tongue reaching deep into a flower. Pollen dusts the bird's forehead or throat.
+
+Birds see red well and most bees do not, so red flowers are noticed by birds and largely left alone by bees. Birds find flowers mainly by sight, so these flowers spend little on scent.
+
+The silk cotton tree, the Indian coral tree and the flame of the forest flower on bare branches in the dry season. Their red shows from far off. Mynas, bulbuls, drongos and crows come to drink as well.
 - e.g. In the Nilgiris, the ecologist Priya Davidar showed that the buds of some mistletoes stay shut until a flowerpecker or sunbird squeezes the tip. Then the flower springs open and dusts the bird with pollen.
-- e.g. In 2003 Rajesh Tandon and colleagues in Delhi studied the flame of the forest. It is pollinated by the purple sunbird. The three-striped palm squirrel also pollinates it, as the squirrel licks the nectar.
-### The night shift: moths and bats, and a moth who was predicted before anyone found one · *defined*
+- e.g. In 2003 Rajesh Tandon and colleagues in Delhi studied the flame of the forest. It is pollinated by the purple sunbird. The three-striped palm squirrel also pollinates the tree, as the squirrel licks the nectar.
+### Night flowers · *defined*
+**In short:** Pale, strongly scented flowers open at dusk for moths and bats.
+
 **Definition:** Flowers pollinated at night are usually white or pale, open at dusk and have a strong scent.
 
-At dusk a second set of flowers opens. Night jasmine, parijat and tuberose are white, which shows in dim light, and their scent carries far. Hawkmoths hover in front of them and drink through a tongue longer than their body. Fruit bats visit bigger flowers that smell musty or sour and hold a lot of nectar. Kapok, mahua, wild banana and several mangrove trees are among them. In 1862 someone sent Charles Darwin an orchid from Madagascar with a nectar tube about 30 centimetres long. He predicted that a moth with a tongue that long must live there. Many people laughed. In 1903 such a moth was found.
+Bees and birds work by day. At dusk a second set of flowers opens.
+
+Picture night jasmine, parijat and tuberose. They are white, which shows in dim light, and their scent carries far. Hawkmoths hover in front of them and drink through a tongue longer than their body.
+
+Fruit bats visit bigger flowers that smell musty or sour and hold a lot of nectar. Kapok, mahua, wild banana and several mangrove trees are among them.
 - e.g. Researchers at Madurai Kamaraj University watched kapok trees at night and found that short-nosed fruit bats and flying foxes were the main pollinators.
+### Darwin's moth · *defined*
+**In short:** A moth with a tongue 30 centimetres long was predicted, and then found.
+
+**Definition:** Darwin predicted that a moth with a tongue about 30 centimetres long must live in Madagascar, and in 1903 one was found.
+
+A long nectar tube suits a moth with a long tongue. This led to a famous prediction.
+
+In 1862 someone sent Charles Darwin an orchid from Madagascar with a nectar tube about 30 centimetres long. That is longer than a school ruler. He predicted that a moth with a tongue that long must live there. Many people laughed.
+
+In 1903 such a moth was found. A prediction that comes true is how science earns trust: say what must exist, then look.
 - e.g. Alfred Russel Wallace backed Darwin's prediction in 1867 and said the moth would be a hawkmoth. The moth was first seen drinking from the orchid in 1992, in a tent with captured moths, and first filmed doing it in the wild only in the early 2000s.
-### Flies and beetles: mango flowers are visited mostly by flies, and chocolate needs a midge · *defined*
+### Flies and midges · *defined*
+**In short:** Flies pollinate mango, and a tiny midge pollinates cocoa.
+
 **Definition:** Flies are the second most important group of pollinating insects after bees, and for some crops they are the main one.
 
-Bees get the credit, but watch a mango tree in flower. The tiny flowers have open, shallow nectar that any short tongue can reach. Most of the visitors are flies, such as house flies, blowflies and hoverflies, with ants, wasps and a few bees. One mango flower spray may hold a thousand or more flowers, and fewer than 1 in 100 becomes a mango. Cocoa, the tree that chocolate comes from, has flowers so small and twisted that only a biting midge about two millimetres long can pollinate them. A study of crops around the world, published in 2016, found that insects other than bees make roughly a quarter to a half of all visits to crop flowers.
+Bees get the credit, but other insects work too. Watch a mango tree in flower.
+
+The tiny flowers have open, shallow nectar that any short tongue can reach. Most visitors are flies, such as house flies, blowflies and hoverflies, with ants, wasps and a few bees.
+
+One mango flower spray may hold a thousand or more flowers, and fewer than 1 in 100 becomes a mango.
+
+Cocoa, the tree chocolate comes from, has flowers so small and twisted that only a biting midge about two millimetres long can pollinate them.
+
+A study of crops around the world, published in 2016, found something more. Insects other than bees make roughly a quarter to a half of all visits to crop flowers.
 - e.g. Hoverflies look like small bees or wasps but have two wings, not four, and can hang still in the air.
 - e.g. Beetles pollinated some of the earliest flowers, and still pollinate magnolias and water lilies.
-### The fig and the fig wasp: neither can have young without the other · *defined*
+### The fig and the wasp · *defined*
+**In short:** A fig and its wasp cannot have young without each other.
+
 **Definition:** An obligate mutualism is a partnership in which each species depends on the other to reproduce.
 
-A fig is not a simple fruit. It is a hollow ball lined on the inside with hundreds of tiny flowers. The only way in is a pinhole at the end. A female fig wasp, about two millimetres long, pushes through the hole, often tearing off her wings. Inside she spreads pollen that she carried from the fig where she was born. She lays eggs in some of the flowers, and dies there. Her young grow inside those flowers. The males hatch first, mate, chew an exit tunnel and die without ever leaving. The females collect pollen and fly out to find another fig. Banyan, peepal and cluster fig each have their own kind of wasp. The partnership is thought to be about 75 million years old.
+Some partnerships are so close that neither partner can have young alone. The fig is the clearest.
+
+A fig is a hollow ball lined inside with hundreds of tiny flowers. The only way in is a pinhole at the end. A female fig wasp, about two millimetres long, pushes through, often tearing off her wings. Inside she spreads pollen from the fig where she was born. She lays eggs in some flowers and dies there.
+
+Her young grow in those flowers. The males hatch first, mate, chew an exit tunnel and die. The females collect pollen and fly out to find another fig.
+
+Banyan, peepal and cluster fig each have their own wasp. The partnership is thought to be 75 million years old.
 - e.g. In Namibia, DNA tests showed that fig wasps had carried pollen between trees up to 160 kilometres apart, though each wasp lives only a day or two.
 - e.g. At the Indian Institute of Science in Bengaluru, Renee Borges's group studied fig scent. They found that a fig gives off a particular scent on the days when the flowers inside are ready. The wasps follow that scent.
 - **Most biologists:** It is the clearest case of two species who need each other. The fig feeds the wasp's young, and the wasp is the fig's only pollinator.
 - **Biologists who study the conflicts inside it, such as Edward Allen Herre:** Every flower that feeds a wasp larva is a seed the fig did not make. Figs drop fruits in which wasps laid too many eggs or carried too little pollen. The partnership is policed.
-### Which came first, flowers or pollinators? · *idea*
+### Which came first? · *idea*
+**In short:** Insects may have carried pollen before there were flowers.
+
 **Definition:** Fossils show insects carrying pollen before the first known flowers, but the early history of flowers is not settled.
 
-The oldest clear fossils of flowering plants are about 130 million years old. Soon after, flowering plants spread across the world and took many forms. Charles Darwin, in a letter of 1879, called this sudden rise 'an abominable mystery'. Insects were already at work. Fossil scorpionflies about 165 million years old have long sucking mouthparts. In amber about 99 million years old, a beetle lies with pollen of cycads, which are cone plants with no flowers. So pollen-carrying by insects seems to be older than flowers. Bees came later. They descend from hunting wasps who began feeding their young on pollen, and the oldest fossil bees are about 100 million years old.
+How old is all this? Fossils give clues.
+
+The oldest clear fossils of flowering plants are about 130 million years old. Soon after, flowering plants spread across the world and took many forms. Charles Darwin, in a letter of 1879, called this sudden rise 'an abominable mystery'.
+
+Insects were already at work. Fossil scorpionflies about 165 million years old have long sucking mouthparts. In amber about 99 million years old, a beetle lies with pollen of cycads, which are cone plants with no flowers. So pollen-carrying by insects seems older than flowers.
+
+Bees came later. They descend from hunting wasps who began feeding their young on pollen. The oldest fossil bees are about 100 million years old.
 - e.g. Cycads are still pollinated by beetles and weevils today.
-- e.g. Amber is fossil tree resin. A small animal trapped in it can keep every hair.
+- e.g. Amber is fossil tree resin. A small animal trapped in amber can keep every hair.
 - **Scientists who study fossils:** Flowers appear about 130 million years ago. Before that the rocks hold no flowers, so there were none, or very few.
 - **Scientists who compare the DNA of living plants:** The differences in DNA suggest that the flowering plant line is much older, perhaps 200 million years or more. Early flowers may have been rare and lived where fossils seldom form.
-### People pollinate by hand, and a boy of twelve showed the world how to do vanilla · *defined*
+### Hand pollination · *defined*
+**In short:** People can move pollen by hand, and have for 2,500 years.
+
 **Definition:** Hand pollination is pollination done by people, who move the pollen with a finger, a brush or a stick.
 
-People have pollinated by hand for at least 2,500 years. Date palms have pollen trees and fruit trees. Growers in ancient Iraq climbed the fruit trees and tied in sprays of pollen flowers, as the Greek writer Theophrastus described about 300 BCE. Vanilla is an orchid from Mexico, where certain bees pollinate it. Planters took vines to other countries, and the vines flowered but never set pods. In 1841, on the island of Réunion, an enslaved boy of twelve named Edmond Albius found the way. With a thin stick he lifted the small flap that separates the anther from the stigma, and pressed the two together with his thumb. Almost every vanilla pod grown outside Mexico, including India's, is still pollinated by his method, one flower at a time.
-- e.g. Albius was freed in 1848 when slavery ended on the island, and died poor in 1880. For years, others tried to claim his discovery.
+People can be pollinators too. They have pollinated by hand for at least 2,500 years.
+
+Picture a date palm. It has pollen trees and fruit trees. Growers in ancient Iraq climbed the fruit trees and tied in sprays of pollen flowers, as the Greek writer Theophrastus described about 300 BCE.
+
+The same idea is used today, with a finger, a brush or a stick, even to get more fruit.
 - e.g. Much hand pollination of cotton for hybrid seed in India has been done by girls and women for low pay. Campaigners have worked for years to end children's part in it.
 - e.g. Custard apple and pumpkin growers often pollinate by hand in the early morning to get more fruit.
-### What on your plate needed a pollinator? · *defined*
+### Vanilla and Edmond Albius · *defined*
+**In short:** A boy of twelve found how to pollinate vanilla, and his way is still used.
+
+**Definition:** Edmond Albius, an enslaved boy of twelve, found in 1841 how to pollinate vanilla by hand.
+
+Hand pollination solved a puzzle about vanilla.
+
+Vanilla is an orchid from Mexico, where certain bees pollinate it. Planters took vines to other countries, and the vines flowered but never set pods.
+
+In 1841, on the island of Réunion, an enslaved boy of twelve named Edmond Albius found the way. With a thin stick he lifted the small flap that separates the anther from the stigma, and pressed the two together with his thumb.
+
+Almost every vanilla pod grown outside Mexico, including India's, is still pollinated by his method, one flower at a time.
+- e.g. Albius was freed in 1848 when slavery ended on the island, and died poor in 1880. For years, others tried to claim his discovery.
+### Foods that need pollinators · *defined*
+**In short:** Many fruits, vegetables and oilseeds need animal pollinators, but the staple grains do not.
+
 **Definition:** A pollinator-dependent crop is one that gives less fruit or seed, or none, when animal pollinators are missing.
 
-In 2007 Alexandra-Maria Klein and colleagues went through the world's main food crops. About three-quarters of the kinds of crop give more when animals pollinate them. But those crops make up only about one-third of the weight of food grown. The reason is that the big staple grains, rice, wheat, maize and the millets, are pollinated by wind or by themselves. So without pollinators people would not starve for lack of grain. They would lose most fruits, many vegetables, nuts, oilseeds such as mustard and sunflower, coffee, cocoa and spices such as cardamom. These are the foods that carry many of the vitamins.
+We know who moves pollen. Now ask which of our foods depend on them.
+
+In 2007 Alexandra-Maria Klein and colleagues went through the world's main food crops. About three-quarters of the kinds of crop give more when animals pollinate them. But those crops make up only about one-third of the weight of food grown.
+
+The big staple grains, rice, wheat, maize and the millets, are pollinated by wind or by themselves. So without pollinators people would not starve for lack of grain.
+
+They would lose most fruits, many vegetables, nuts, oilseeds such as mustard and sunflower, coffee, cocoa and spices such as cardamom. These carry many of the vitamins.
 - e.g. Needs animals: mango, apple, guava, pumpkin, gourds, brinjal, mustard, sunflower, cardamom, coffee.
 - e.g. Does not: rice, wheat, maize, ragi, sugarcane. Banana and potato are grown from pieces of the plant, not from seed.
 - e.g. A 2015 study estimated that with no pollinators, poorer diets could cause about 14 lakh extra deaths a year worldwide.
-### Are pollinators disappearing? · *debated*
+### Pollinator decline · *debated*
+**In short:** Some pollinators are declining, but most places have never been counted.
+
 **Definition:** Scientists agree that some pollinators are declining in some places. They disagree about how widespread the decline is, because most places have never been counted.
 
-To know that a number has fallen, someone must have counted before. In Britain, the Netherlands and parts of North America, old records show that many wild bees and hoverflies are found in fewer places than fifty years ago. In India there are almost no old counts. In 2011 Parthiba Basu and colleagues in Kolkata looked at farm records. They reported that vegetables which need pollinators had stopped rising in yield, while crops which do not need them kept rising. That is a warning sign, though it is indirect. The likely causes named by scientists are loss of wild flowers and nesting places, insect-killing sprays, diseases and a changing climate.
+If foods depend on pollinators, are the pollinators fading? The honest answer starts with counting.
+
+To know a number has fallen, someone must have counted before. In Britain, the Netherlands and parts of North America, old records tell a story. Many wild bees and hoverflies are found in fewer places than fifty years ago.
+
+In India there are almost no old counts. In 2011 Parthiba Basu and colleagues in Kolkata looked at farm records. They reported that vegetables which need pollinators had stopped rising in yield. Crops which do not need them kept rising. That is a warning sign, though an indirect one.
+
+Scientists name these likely causes: loss of wild flowers and nesting places, insect-killing sprays, diseases and a changing climate.
 - e.g. The number of kept honeybee hives in the world has grown by nearly half since 1961, because more people keep bees. That says nothing about wild bees.
 - e.g. In 2018 the European Union banned outdoor use of three sprays from a group called neonicotinoids, after studies showed harm to bees.
 - **The world panel of experts on biodiversity, called IPBES, in 2016:** Wild pollinators have declined in north-west Europe and North America. For Asia, Africa and South America the data are too few to say, which is itself a danger.
 - **Scientists who are cautious about the phrase 'insect apocalypse', such as Manu Saunders:** A few studies from a few countries have been stretched into a claim about the whole world. The honest statement is that nobody knows, and counting should start now.
-### Is keeping more honeybees the way to protect pollination? · *debated*
+### Keeping more honeybees · *debated*
+**In short:** Keeping more honeybees may not protect pollination, and may harm wild pollinators.
+
 **Definition:** People disagree about whether adding honeybee hives helps pollination overall, or harms the wild pollinators who do much of the work.
 
-When people hear that bees are in trouble, many want to keep a hive. A honeybee colony is in some ways like a herd of farm animals. It is fed, moved and bred by people. In 2013 Lucas Garibaldi and about fifty colleagues compared 600 fields of 41 kinds of crop around the world. Visits by wild insects raised the amount of fruit set in every crop system. Visits by honeybees raised it in only about one in seven. A large hive also takes a great deal of nectar and pollen from the land around it.
+If pollinators are in trouble, one answer is to keep more honeybees. Is that enough?
+
+When people hear that bees are in trouble, many want to keep a hive. A honeybee colony is in some ways like a herd of farm animals. It is fed, moved and bred by people.
+
+In 2013 Lucas Garibaldi and about fifty colleagues compared 600 fields of 41 kinds of crop around the world. Visits by wild insects raised the amount of fruit set in every crop system. Visits by honeybees raised it in only about one in seven.
+
+A large hive also takes a great deal of nectar and pollen from the land around it.
 - e.g. Apple growers in Himachal Pradesh hire boxes of honeybees for the two or three weeks of flowering, and yields rise.
 - e.g. Farms with strips of wild flowers and patches of uncut land nearby tend to have more wild bees in the crop.
 - **Beekeepers and many farm advisers:** Hives can be brought to a crop exactly when the crop flowers. In large single-crop fields with no wild land near, there may be no other pollinators left.
 - **Jonas Geldmann and Juan González-Varo, writing in 2018:** Keeping honeybees is farming, and it does not conserve wild nature. Dense hives can take food from wild bees and pass on diseases. Protect wild flowers and nesting places first.
 - **Uma Partap, who studied apple valleys of the Himalaya:** Where the native hive bee is kept in the old way and wild land remains, both do well. The harm comes when one imported bee replaces everything else.
-### Engineers and farmers try to do the pollinator's job · *defined*
+### Assisted pollination · *defined*
+**In short:** People try to do the pollinator's job by hand or machine, but insects still do it best.
+
 **Definition:** Assisted pollination is any method people use to move pollen when natural pollinators are too few.
 
-In parts of Sichuan in China, people have pollinated apple and pear trees by hand for decades, climbing with pots of pollen and brushes made of chicken feathers. One person can do a few trees a day. A healthy bee colony does the same work in minutes. Engineers have tried small flying robots with sticky hairs. In 2020 Eijiro Miyako in Japan loaded soap bubbles with pear pollen and blew them at flowers with a bubble gun, and fruit formed. These methods work on a small scale. So far none comes close to the cost, speed or gentleness of an insect, and none of them makes more insects.
+When pollinators are too few, people try to step in.
+
+In parts of Sichuan in China, people have pollinated apple and pear trees by hand for decades. They climb with pots of pollen and brushes made of chicken feathers. One person can do a few trees a day. A healthy bee colony does the same work in minutes.
+
+Engineers have tried small flying robots with sticky hairs. In 2020 Eijiro Miyako in Japan loaded soap bubbles with pear pollen. He blew them at flowers with a bubble gun, and fruit formed.
+
+These methods work on a small scale. So far none comes close to the cost, speed or gentleness of an insect. None of them makes more insects. The journey of pollen from anther to stigma still depends on living pollinators.
 - e.g. Oil palm growers in Southeast Asia pollinated by hand until 1981, when a small African weevil was brought in and took over the work.
 - e.g. A simple engineering help costs almost nothing: a bundle of hollow reeds or bamboo pieces hung in a dry spot gives solitary bees a place to nest.
 - **Engineers working on pollinating machines:** Machines could be a back-up for high-value crops in greenhouses, where insects are hard to keep.

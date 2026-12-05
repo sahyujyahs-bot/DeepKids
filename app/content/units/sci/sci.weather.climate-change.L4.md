@@ -70,164 +70,338 @@
 - **Mineral**: A hard, natural material found in the ground, such as quartz or salt. Rocks are made of minerals, and some grains and foods also hold small amounts of minerals that the body needs. *e.g.* Salt is a mineral that people take from the sea and from the ground.
 
 ## Explanations
-### Weather is what the air is doing now, and climate is the pattern of weather over 30 years or more · *defined*
+### Weather and climate · *defined*
+**In short:** Weather is the air right now. Climate is the pattern over many years.
+
 **Definition:** Weather is the state of the air at one place and time: how hot, how wet, how windy. Climate is the usual pattern of weather at a place, worked out from records of 30 years or more.
 
-Today in Chennai it may be raining. That is weather, and it can change by the afternoon. Chennai also has a climate. It is hot for most of the year, and a big share of its rain comes from October to December. That pattern holds year after year, though no two years are the same. Weather is what you dress for in the morning. Climate is what you build a house for. To know a climate, people measure the weather every day for decades and look for what keeps coming back.
+Let us start with two words that people often mix up.
+
+Picture a rainy morning in Chennai. That rain is weather, and by afternoon it may be gone.
+
+Now think about Chennai over many years. It is hot for most of the year, and a big share of its rain comes from October to December. That pattern holds year after year, though no two years are the same. This lasting pattern is the climate.
+
+To know a climate, people measure the weather every day for decades and look for what keeps coming back. Weather is what you dress for in the morning. Climate is what you build a house for.
 - e.g. A sudden hailstorm in Bengaluru in April is weather. That April is usually hot and dry there with a few thunderstorms is climate.
 - e.g. A weather report says 'rain tomorrow'. A climate record says 'Kochi gets about 300 centimetres of rain in a year'.
 - **The world's weather offices, working together:** They agreed to work out climate from 30 years of records. Thirty years is long enough for odd years to even out and short enough that records exist. The number 30 was chosen by people and is a convention.
 - **Farmers of Kerala:** They know their climate through named rains. Edavappathi is the big rain that begins in the middle of the month of Edavam, around the start of June. Thulavarsham is the second rain, in the month of Thulam, around October and November. These names hold many generations of watching.
-### One odd day or one odd year does not change a climate: how an average is worked out · *defined*
+### Average · *defined*
+**In short:** An average adds the numbers and divides by how many there are.
+
 **Definition:** An average is found by adding up many measurements and dividing by how many there are. A climate is described mostly by averages, and by how far the weather usually strays from them.
 
-Suppose a town's June rain in five years was 60, 20, 45, 80 and 45 centimetres. Add them and you get 250. Divide by 5 and the average is 50 centimetres. Notice that no single year had exactly 50. The driest year had 20 and the wettest had 80. Weather offices do the same sum with 30 years. One very wet June hardly moves a 30-year average. So one flood, or one cool summer, cannot tell anyone that the climate has changed. Only a shift that shows up in the long record can do that.
+Climate needs records of 30 years or more, so we need a way to turn many numbers into one. That way is the average.
+
+Suppose a town's June rain in five years was 60, 20, 45, 80 and 45 centimetres. Add them and you get 250. Divide by 5 and the average is 50 centimetres.
+
+Notice that no single year had exactly 50. The driest year had 20 and the wettest had 80. How far the years stray from the average matters too.
+
+Weather offices do the same sum with 30 years. One very wet June hardly moves a 30-year average. So one flood, or one cool summer, cannot tell anyone that the climate has changed. Only a shift that shows up in the long record can do that.
 - e.g. A cricketer who scores 0 in one match has not become a poor player. Her average over 30 matches tells you more.
 - e.g. A climate record also keeps the extremes: the hottest day, the heaviest rain in one day and the longest dry spell.
-### Latitude: the Sun's light is spread thinner the further a place is from the Equator · *defined*
+### Latitude · *defined*
+**In short:** The nearer a place is to the Equator, the more direct its sunlight and the hotter it is.
+
 **Definition:** The Equator is the imaginary line round the middle of the Earth. Latitude is how far north or south of the Equator a place is, measured in degrees from 0 at the Equator to 90 at each pole.
 
-Shine a torch straight down on a page, and the light makes a small bright circle. Tilt the page, and the same light spreads into a long, dimmer patch. The Earth is round. Near the Equator the Sun's light strikes the ground almost straight on. Towards the poles the ground curves away, so the same light arrives at a slant and is spread over more ground. Each patch of ground there gets less heat. This is the first reason why lands near the Equator are hot and lands near the poles are cold.
+Why do climates differ from place to place? The first reason is where a place lies on the round Earth.
+
+Shine a torch straight down on a page: a small bright circle. Tilt the page, and the light spreads into a dimmer patch.
+
+Sunlight on the round Earth does the same. Near the Equator, the imaginary line round the middle of the Earth, the Sun's light strikes the ground almost straight on. Towards the poles the ground curves away, so the same light arrives at a slant and is spread over more ground.
+
+How far a place is north or south of the Equator is its latitude. Far from the Equator, each patch gets less heat. This is the first reason why lands near the Equator are hot and lands near the poles are cold.
 - e.g. Kanniyakumari, at the southern tip of India, is about 8 degrees north of the Equator. Srinagar is about 34 degrees north.
 - e.g. The Tropic of Cancer, at about 23 and a half degrees north, runs across the middle of India through eight states.
 - e.g. The Earth is also tilted, so through the year the Sun stands higher or lower at noon. That gives the seasons.
 - **Greek thinkers such as Aristotle, in about 350 BCE:** They divided the Earth into bands by latitude alone. Our word climate comes from the Greek word klima, which means slope. They held that the hot band round the Equator was too hot for anyone to live in. That was wrong, since many crores of people and other beings live there.
 - **Geographers today:** Latitude is the starting point and not the whole answer. Two places on the same latitude can have very different climates, as the next cards show.
-### Distance from the sea: water heats and cools slowly, so coasts stay even · *defined*
+### Distance from the sea · *defined*
+**In short:** The sea warms and cools slowly, so coasts stay even.
+
 **Definition:** The sea takes a long time to heat up and a long time to cool down. Land heats and cools quickly. So places near the sea have milder summers and milder winters than places far inland.
 
-Mumbai and Nagpur are at nearly the same latitude. Mumbai is on the coast and Nagpur is far inland. In May, afternoons in Nagpur often pass 42 degrees Celsius, while Mumbai stays near 33. On January nights Nagpur falls to about 13 degrees, and Mumbai stays near 18. The sea beside Mumbai has taken in heat all summer and gives it back slowly in winter. Winds from the sea carry that evenness to the coast. Nagpur has no sea nearby to do this, so its temperature swings widely.
+Two places at the same latitude can feel very different, and the sea is one reason.
+
+Picture a steel plate and a pan of water on the same flame. The plate is hot in moments. The water warms slowly and stays warm long after. The sea is like the water, and land is like the plate.
+
+Now the numbers. Mumbai and Nagpur are at nearly the same latitude. Mumbai is on the coast and Nagpur is far inland. In May, afternoons in Nagpur often pass 42 degrees Celsius, while Mumbai stays near 33. On January nights Nagpur falls to about 13 degrees, and Mumbai stays near 18.
+
+The sea beside Mumbai takes in heat all summer and gives it back slowly in winter. Winds carry that evenness to the coast. Nagpur has no sea nearby, so its temperature swings widely.
 - e.g. Kochi, Chennai and Visakhapatnam feel much the same from month to month. Delhi, far from any sea, has chilly winter mornings, sometimes near freezing, and very hot summer afternoons.
 - e.g. Coastal air also holds more water, so coasts usually feel sticky.
-### Height: the higher a place, the colder its air · *defined*
+### Height · *defined*
+**In short:** The higher a place, the colder its air.
+
 **Definition:** Air gets colder with height, by about 6 and a half degrees Celsius for every 1,000 metres climbed, on average.
 
-Ooty stands about 2,200 metres up in the Nilgiri hills. Coimbatore lies below at about 400 metres. That is a climb of about 1,800 metres, so Ooty should be about 12 degrees cooler, and it is close to that. This seems backwards, since a hilltop is nearer the Sun. But 2 kilometres is nothing beside the 15 crore kilometres to the Sun. Sunlight passes through air without heating it much. It heats the ground, and the ground heats the air above it. High up, the air is also thinner, and thin air holds less heat.
+Latitude and the sea are about where a place lies on the map. Height adds a third cause.
+
+Hill towns stay cool when the plains below are very hot.
+
+Here is the number. On average, each 1,000 metres of climb makes the air about 6 and a half degrees Celsius cooler. Ooty stands about 2,200 metres up in the Nilgiri hills, and Coimbatore lies below at about 400 metres. That is a climb of about 1,800 metres, so Ooty should be about 12 degrees cooler, and it is close to that.
+
+This seems backwards, since a hilltop is nearer the Sun. But 2 kilometres is nothing beside 15 crore kilometres. Sunlight heats the ground, and the ground heats the air above it. High up, the air is thinner, and thin air holds less heat.
 - e.g. Kodaikanal, Munnar, Shillong, Darjeeling and Shimla are hill towns that stay cool when the plains below are very hot.
 - e.g. Snow lies all year on high Himalayan peaks, though some of them are no further from the Equator than hot desert towns.
-### Mountains: they block winds and take the rain out of them · *defined*
-**Definition:** When wet wind meets a mountain range, the air is forced upwards, cools, and drops rain on that side. The far side gets drier air and little rain, and is called a rain shadow.
+### Wind and the monsoon · *defined*
+**In short:** Wind carries weather from far away. India's monsoon turns round with the seasons.
 
-In June wet winds blow from the Arabian Sea onto the Western Ghats. The air climbs, cools, and lets fall most of its water. Kochi, on the sea side, gets about 300 centimetres of rain in a year. Madurai, on the other side of the same hills, gets about 85. The Himalayas work on a larger scale. They stop the monsoon winds from passing north, so the rain falls on India. In winter they hold back the very cold winds of central Asia. Without them, the northern plains would be far colder and drier.
-- e.g. Agumbe in Karnataka, on the wet side of the Ghats, gets more than 700 centimetres of rain a year. Towns on the plateau to the east get a small part of that.
-- e.g. Ladakh lies in the rain shadow of the Himalayas, which is one reason it is so dry.
-### Wind direction: a wind brings the weather of the place it came from, and the monsoon is India's great example · *defined*
 **Definition:** A monsoon is a wind that changes direction with the season. India's summer monsoon blows from the sea to the land and brings rain. In winter the wind blows from the land towards the sea.
 
-A wind off the sea is wet. A wind off a desert is dry. From June to September, winds blow onto India from the south-west, across thousands of kilometres of ocean. They reach Kerala around the first of June and spread north. These months give India about three-quarters of its whole year's rain. From October the winds turn and blow from the north-east. Over land they are dry. But they cross the Bay of Bengal on the way to Tamil Nadu and pick up water. They give Chennai a big share of its rain, mostly from October to December.
+So far we have looked at things that stay put. Now take something that moves, the wind.
+
+A wind off the sea is wet. A wind off a desert is dry. A wind carries the weather of the place it left.
+
+India's great example is the monsoon, a wind that turns round with the seasons. From June to September, winds blow onto India from the south-west, across thousands of kilometres of ocean. They reach Kerala around the first of June and spread north. These months give India about three-quarters of its year's rain.
+
+From October the winds turn and blow from the north-east. Over land they are dry, but they cross the Bay of Bengal on the way to Tamil Nadu and pick up water. They give Chennai a big share of its rain, mostly from October to December.
 - e.g. The word monsoon comes from mausim, an Arabic word for season. Arab and Indian sailors used these winds to sail between Arabia and India.
 - e.g. Hot, dry summer winds from the desert side, called loo, blow across the northern plains in May.
-### What drives the monsoon? Scientists have more than one answer · *debated*
+### Mountains and rain shadow · *defined*
+**In short:** Mountains make wet wind rise and drop its rain on one side.
+
+**Definition:** When wet wind meets a mountain range, the air is forced upwards, cools, and drops rain on that side. The far side gets drier air and little rain, and is called a rain shadow.
+
+Winds meet mountains on their way. What happens there decides who gets the rain.
+
+Picture the wet June wind from the Arabian Sea arriving at the Western Ghats. The hills stand in its way, so the air is forced to climb. As it climbs it cools, and it lets fall most of its water.
+
+Now the numbers. Kochi, on the sea side, gets about 300 centimetres of rain in a year. Madurai, on the other side of the same hills, gets about 85. The dry side is called a rain shadow.
+
+The Himalayas work on a larger scale. They stop the monsoon winds from passing north, so the rain falls on India. In winter they hold back the very cold winds of central Asia. Without them, the northern plains would be far colder and drier.
+- e.g. Agumbe in Karnataka, on the wet side of the Ghats, gets more than 700 centimetres of rain a year. Towns on the plateau to the east get a small part of that.
+- e.g. Ladakh lies in the rain shadow of the Himalayas, which is one reason it is so dry.
+### What drives the monsoon · *debated*
+**In short:** Scientists agree the Sun's uneven heating matters, but not on the main cause.
+
 **Definition:** Scientists agree that the monsoon depends on the Sun heating land and sea differently through the year. They disagree about which part of the system matters most.
 
-The oldest explanation treats the monsoon as a very large sea breeze. In summer the land of India heats faster than the ocean. Hot air over the land rises, and wet air from the sea flows in to take its place. This fits many facts. It does not explain why the rain arrives so suddenly, or why the hottest weeks of May are dry. A newer explanation points to a belt of rising air and heavy rain that circles the Earth near the Equator. This rain belt follows the Sun north in summer, and on this view the monsoon is that belt arriving over India.
+We know where the monsoon goes. What makes it start? Scientists give more than one answer.
+
+The oldest answer treats the monsoon as a very large sea breeze. In summer the land of India heats faster than the ocean. Hot air over the land rises, and wet air from the sea flows in to take its place. This fits many facts.
+
+But it does not explain why the rain arrives so suddenly, or why the hottest weeks of May are dry.
+
+A newer answer points to a belt of rising air and heavy rain that circles the Earth near the Equator. This rain belt follows the Sun north in summer. On this view the monsoon is that belt arriving over India.
+
+The views below show who holds which idea.
 - e.g. The monsoon's arrival in Kerala can differ by a week or more from year to year, and some years bring far less rain than others.
 - e.g. A year when the Pacific Ocean near South America is unusually hot, called an El Niño year, often brings India a weaker monsoon, though not always.
 - **Edmond Halley, an English scientist, in 1686:** He proposed that the monsoon is caused by the land heating more than the sea in summer, which pulls sea air in over the land. This sea-breeze picture is still taught in many schools.
 - **Sulochana Gadgil, an Indian scientist of the monsoon, from the 1980s onwards:** In her work over many years she argued from cloud and rain records. She held that the monsoon is the yearly northward move of the Earth's equatorial rain belt over India. On this view the difference between land and sea is not the main cause.
 - **Researchers who study the Himalayas and Tibet:** For decades many held that the high Tibetan land acts as a heater in the sky that pulls the monsoon north. In 2010 William Boos and Zhiming Kuang argued from computer models that the mountains matter mainly as a wall. It keeps cold, dry northern air away from India's wet air.
-### The five causes work together: why Leh is a cold desert · *defined*
+### Five causes together · *defined*
+**In short:** A place's climate comes from five causes acting at once.
+
 **Definition:** A place's climate comes from its latitude, its distance from the sea, its height, the mountains around it and its winds, all acting at once.
 
-Take Leh in Ladakh. Leh is far north for India, at about 34 degrees. Leh is more than 1,000 kilometres from any sea. The town stands about 3,500 metres high, so its air is thin and cold. The Himalayas stand between Leh and the monsoon, so the rain winds drop their water before they arrive. Put all of this together and you get a cold desert, with about 10 centimetres of rain and snow in a year. Change any one of the five, and Leh would have a different climate.
+Each card so far gave one cause. Real places feel all of them at once.
+
+Take Leh in Ladakh and check each cause in turn. Leh is far north for India, at about 34 degrees. It is more than 1,000 kilometres from any sea. The town stands about 3,500 metres high, so its air is thin and cold. The Himalayas stand between Leh and the monsoon, so the rain winds drop their water before they arrive.
+
+Put all of this together and you get a cold desert, with about 10 centimetres of rain and snow in a year.
+
+So for any place, ask five questions. How far from the Equator? How far from the sea? How high? What mountains stand round it? Which winds blow? Change any one of the five, and Leh would have a different climate.
 - e.g. Mawsynram in Meghalaya gets nearly 1,200 centimetres of rain a year, among the most on Earth. Wet winds from the Bay of Bengal are funnelled into the Khasi hills and forced to rise.
 - e.g. Jaisalmer in the Thar gets less than 25 centimetres. The monsoon winds reaching there have already lost most of their water, and no mountains make them rise.
 - e.g. Chennai is hot all year because it is near the Equator, low, and beside a sea that never gets cold.
-### India's climate regions, and three ways of naming them · *defined*
+### Climate regions · *defined*
+**In short:** A climate region is a large area with a similar yearly pattern of heat and rain.
+
 **Definition:** A climate region is a large area where the pattern of heat and rain through the year is much the same.
 
-India holds several climates. The west coast and the north-east are hot and very wet. The Thar in the north-west is hot and dry. The northern plains have hot summers, a rainy season and cold winters. Much of the Deccan plateau, in the rain shadow, is fairly dry. The south-east coast gets its rain late in the year. The Himalayas are cold and snowy, and Ladakh is a cold desert. The islands stay hot and wet all year. These regions are useful. They are also drawn by people, and different people have drawn them differently.
+Now stand back and look at a whole country. Places that share the same causes share a climate, and we group them into climate regions.
+
+Take a journey round India in your mind. The west coast and the north-east are hot and very wet. The Thar in the north-west is hot and dry. The northern plains have hot summers, a rainy season and cold winters.
+
+Much of the Deccan plateau, in the rain shadow, is fairly dry. The south-east coast gets its rain late in the year. The Himalayas are cold and snowy, and Ladakh is a cold desert. The islands stay hot and wet all year.
+
+These regions are useful. They are also drawn by people, and different people have drawn them differently.
 - e.g. A coconut palm does well on the Kerala coast and cannot live through a Ladakh winter. Plants are often the clearest sign of a climate region.
 - e.g. Many Indian calendars count six seasons in the year and not four: spring, summer, rains, autumn, early winter and late winter.
 - **The Tamil poets of the Sangam age, about 2,000 years ago, and the old Tamil grammar Tolkappiyam:** They sorted the land into five landscapes, each with its own plants, animals, way of life and mood. Kurinji is the hills, mullai the forest, marutham the farmland, neithal the seashore and paalai the dry land.
 - **Wladimir Köppen, a scientist of Russian and German family, from the 1880s onwards:** He sorted the world's climates by numbers: the average temperature and rain of each month. He set the boundaries where the plants change. His system, with later changes, is the one most used by scientists.
 - **The India Meteorological Department:** For forecasts and records it divides the year into four seasons. They are winter, the hot weather before the monsoon, the south-west monsoon and the months after the monsoon.
-### The world's climate zones are useful lines that people draw on a smooth change · *defined*
+### World climate zones · *defined*
+**In short:** Climate zones are useful lines drawn on a smooth change.
+
 **Definition:** The tropical zone lies on both sides of the Equator and is hot all year. The polar zones round each pole are very cold. The temperate zones in between have clear hot and cold seasons. Dry zones can occur in several of these.
 
-Travel north from Kanniyakumari to the Arctic, and the climate changes little by little. There is no line on the ground where tropical stops and temperate starts. People choose where to draw it, for example where the coldest month's average falls below 18 degrees Celsius. The zones are still worth having. They let a farmer in Tamil Nadu learn from a farmer in Ghana or Brazil who has the same kind of climate. But two scientists using different rules can put the same town in different zones.
+Now zoom out from India to the whole world. There the regions are grouped into a few big zones: tropical, temperate and polar, with dry zones in several of them.
+
+Travel north from Kanniyakumari to the Arctic, and the climate changes little by little. There is no line on the ground where tropical stops and temperate starts. People choose where to draw it, for example where the coldest month's average falls below 18 degrees Celsius.
+
+The zones are still worth having. They let a farmer in Tamil Nadu learn from a farmer in Ghana or Brazil who has the same kind of climate.
+
+But two scientists using different rules can put the same town in different zones.
 - e.g. Most of southern India is tropical. The far northern hills have a climate closer to that of temperate lands.
 - e.g. Deserts are found near the Tropic of Cancer and the Tropic of Capricorn all round the world, because dry air sinks there. The Thar, the Sahara and Arabia are on this band.
-### Living beings fit their climate, and they also help to make it · *defined*
+### Living beings and climate · *defined*
+**In short:** Living beings fit their climate, and they also help to make it.
+
 **Definition:** Plants, animals and other beings are suited to the heat and rain of their home. They also change the air, the water and the ground, and so change the climate.
 
-A khejri tree in the Thar sends roots very deep to reach water. A yak in Ladakh grows a thick coat. People build to their climate too. Kerala has steep roofs to shed rain, Rajasthan has thick walls to keep heat out, and Assam has houses on stilts to stay above floods. But climate is not only something that happens to living beings. A large forest draws water up through its trees and breathes it out from their leaves. That water falls again as rain further on. So a forest helps to make the rain that keeps the forest alive.
+So far climate has acted on living beings. Now we look both ways.
+
+First, fitting in. A khejri tree in the Thar sends roots very deep to reach water. A yak in Ladakh grows a thick coat. People build to their climate too. Kerala has steep roofs to shed rain, Rajasthan has thick walls to keep heat out, and Assam has houses on stilts to stay above floods.
+
+But climate is not only something that happens to living beings. A large forest draws water up through its trees and breathes it out from their leaves. That water falls again as rain further on. So a forest helps to make the rain that keeps the forest alive.
 - e.g. The Mising people of Assam build their houses, called chang ghar, on bamboo stilts above the flood level of the Brahmaputra.
 - e.g. Tiny living beings called cyanobacteria began filling the air with oxygen more than 200 crore years ago. The air we breathe is partly their work.
 - e.g. Trees shade the ground, so a street lined with trees is cooler than a bare one.
 - **Biologists who study how beings sense their surroundings:** Living beings sense their climate and answer it. Trees time their flowering by the length of the day and the heat. A bird decides when to fly south. They argue that plants also feel, remember and decide.
 - **Biologists who prefer mechanical language:** Some scientists call these automatic responses shaped by evolution, and avoid words such as 'decide' for plants. Both groups agree on what the plants and animals do.
-### The Earth's climate has changed many times, and the Earth keeps records of it · *defined*
+### Ice ages and records · *defined*
+**In short:** The Earth's climate has changed many times, and nature keeps the records.
+
 **Definition:** An ice age is a long time when great sheets of ice cover much of the land. The Earth has passed through many ice ages, with hotter times between them.
 
-About 20,000 years ago, thick ice covered much of North America and northern Europe. So much water was locked in ice that the sea stood about 120 metres lower than today. No person wrote this down. Scientists read it from natural records. Ice in Antarctica has built up in layers for hundreds of thousands of years, and tiny bubbles in it hold samples of the old air. Trees add a ring each year, wider in good years. Mud on the sea floor holds the shells of tiny beings whose chemistry depends on the temperature of the water they lived in.
+Until now we have looked at climate as it is. It has not always been so.
+
+About 20,000 years ago, thick ice covered much of North America and northern Europe. Such a long time of great ice sheets is called an ice age. So much water was locked in ice that the sea stood about 120 metres lower than today.
+
+No person wrote this down. Scientists read it from natural records. Ice in Antarctica has built up in layers for hundreds of thousands of years, and tiny bubbles in it hold samples of the old air. Trees add a ring each year, wider in good years. Mud on the sea floor holds the shells of tiny beings whose chemistry depends on the temperature of the water they lived in.
 - e.g. Ice drilled from Antarctica reaches back about 8 lakh years.
 - e.g. Rings of old teak trees in India have been used to estimate the strength of past monsoons.
 - e.g. Some researchers think a long weakening of the monsoon about 4,000 years ago was one reason the great Harappan cities were given up. Others think rivers changing course mattered more.
 - **Milutin Milanković, a Serbian scientist, in the 1920s and 1930s:** He calculated that the Earth's path round the Sun and the tilt of the Earth change slowly over tens of thousands of years. He argued that these slow changes bring the ice ages and end them. Later records from sea-floor mud matched his timing.
 - **Climate scientists today:** The changes in the Earth's path start each shift, but they are too small alone. The changes in ice, in carbon dioxide and in the oceans that follow make the shift much bigger.
-### Some gases in the air hold back part of the Earth's heat · *defined*
+### Greenhouse gases · *defined*
+**In short:** Some gases in the air hold back part of the Earth's heat.
+
 **Definition:** A greenhouse gas is a gas that lets sunlight pass and takes in some of the heat that the ground sends back out. Water vapour, carbon dioxide and methane are greenhouse gases.
 
-Sunlight passes through the air and heats the ground. The ground then sends heat out again as a kind of light our eyes cannot see. Most of the air lets this pass. But particles of water vapour, carbon dioxide and methane take some of it in, and send it out again in all directions, including back down. So the ground stays hotter than it would otherwise. This is natural and it is needed. Without these gases the Earth's average temperature would be about 18 degrees below zero. With them it is about 15 degrees Celsius.
+Ice ages come and go. What sets the Earth's temperature at all? Part of the answer is a few gases in the air.
+
+Picture a sunny day. Sunlight passes through the air and heats the ground. The ground then sends heat out again as a kind of light our eyes cannot see.
+
+Most of the air lets this heat pass. But some gases take part of it in and send it out again in all directions, including back down. Gases that do this, such as water vapour, carbon dioxide and methane, are called greenhouse gases. So the ground stays hotter than it would otherwise.
+
+This is natural and it is needed. Without these gases the Earth's average temperature would be about 18 degrees below zero. With them it is about 15 degrees Celsius.
 - e.g. Venus has very thick air made mostly of carbon dioxide. The ground there is at about 460 degrees Celsius, hotter than on Mercury, which is nearer the Sun.
 - e.g. A cloudy winter night is usually less cold than a clear one, because water in the air holds back heat that the ground is losing.
 - e.g. The name 'greenhouse' is not exact. A glass plant house stays hot mainly because the glass stops the hot air from blowing away.
 - **Eunice Foote, an American scientist, in 1856:** She stood glass tubes of different gases in sunlight. The tube of carbon dioxide grew hottest and stayed hot longest. She wrote that air with more of this gas would give the Earth a higher temperature. Her paper was read out at a science meeting by a man and was then largely forgotten for more than a century.
 - **John Tyndall in London around 1860, and Svante Arrhenius in Sweden in 1896:** Tyndall measured in a laboratory which gases take in heat and which do not. Arrhenius worked out by hand how much hotter the Earth would get if the carbon dioxide in the air doubled. Their names became well known while Foote's did not.
-### What has been measured: more carbon dioxide in the air, and a hotter Earth · *defined*
+### Parts per million and warming · *defined*
+**In short:** Carbon dioxide in the air and the Earth's temperature have both risen.
+
 **Definition:** Parts per million is a way of counting a rare gas: how many particles of that gas there are in every ten lakh particles of air.
 
-In 1958 Charles David Keeling began measuring carbon dioxide on a mountain in Hawaii, far from any city. The air then held roughly 315 parts per million of it. The measuring has gone on ever since, and the number has risen nearly every year. It is now roughly 420 or more. Bubbles in old ice show that before about 1750, for thousands of years, it stayed near 280. Thermometers on land and on ships, and later satellites, show that the Earth's average surface temperature has risen. The rise is a little more than 1 degree Celsius since the late 1800s.
+If these gases warm the Earth, the amount of them matters. So what has been measured?
+
+Carbon dioxide is a rare gas, so we count it in parts per million. In 1958 Charles David Keeling began measuring it on a mountain in Hawaii, far from any city. The air then held roughly 315 parts per million. The number has risen nearly every year since. It is now roughly 420 or more. Bubbles in old ice show that before about 1750, for thousands of years, it stayed near 280.
+
+Now the heat. Thermometers on land and on ships, and later satellites, show that the Earth's average surface temperature has risen. The rise is a little more than 1 degree Celsius since the late 1800s.
 - e.g. One degree sounds small. The difference between today and the depth of the last ice age was only about 5 or 6 degrees on average.
 - e.g. A report by Indian scientists in 2020 found that India's average temperature rose by about 0.7 degrees Celsius between 1901 and 2018.
-### Why most climate scientists say that human burning is the main cause, and what others have argued · *defined*
+### Fossil fuels and the cause · *defined*
+**In short:** Most climate scientists say human burning is the main cause of the rise.
+
 **Definition:** Fossil fuels are coal, oil and gas, formed from living beings that died many lakhs of years ago. Burning them joins their carbon with oxygen and puts carbon dioxide into the air.
 
-Since about 1750, people have burnt ever larger amounts of coal, oil and gas, and have cleared many forests. Scientists give three main reasons for linking this to the heating. First, the extra carbon dioxide in the air carries the chemical marks of very old plant matter, which is what coal and oil are. Second, satellites have measured the Sun's output since the late 1970s, and it has not risen. Third, the lower air is heating while the air very high up is cooling. Gases that hold heat near the ground would do that. A brighter Sun would heat both.
+The carbon dioxide is rising and the Earth is heating. Where does the extra gas come from?
+
+Coal, oil and gas are called fossil fuels. Since about 1750, people have burnt ever larger amounts of them, and have cleared many forests. Scientists give three main reasons for linking this to the heating.
+
+First, the extra carbon dioxide in the air carries the chemical marks of very old plant matter, which is what coal and oil are. Second, satellites have measured the Sun's output since the late 1970s, and it has not risen.
+
+Third, the lower air is heating while the air very high up is cooling. Gases that hold heat near the ground would do that. A brighter Sun would heat both.
+
+Others have argued differently, as the views below show.
 - e.g. The world's climate scientists review the evidence together every few years. Their 2021 report said that it is beyond doubt that human activity has heated the air, sea and land.
 - e.g. Burning a litre of petrol puts more than 2 kilograms of carbon dioxide into the air, because each carbon particle joins two heavier oxygen particles.
 - **The Intergovernmental Panel on Climate Change, a body of scientists from nearly every country, including India:** Human-made greenhouse gases are the main cause of the heating since the middle of the 1900s. Natural causes such as the Sun and volcanoes cannot explain the pattern that is measured.
 - **Richard Lindzen, an American scientist of the atmosphere:** He accepts that carbon dioxide holds heat and that the Earth has got hotter. He has argued that clouds may thin out as the tropics heat and let more heat escape, so the future heating would be small. Later satellite studies have mostly not found an effect that large.
 - **Henrik Svensmark, a Danish physicist, from 1997:** He proposed that changes in the Sun alter how many fast particles from space reach the air. He said these particles help clouds to form. Experiments at the CERN laboratory found that the effect is real and far too small to explain the heating.
-### Sea, ice, hot days and heavy rain: what is changing, said carefully · *defined*
+### Climate change · *defined*
+**In short:** The usual weather of a place moves to a new pattern and stays there.
+
 **Definition:** Climate change means a lasting shift in the long-term pattern of weather. The present change includes higher average temperatures, rising seas, shrinking ice and a different pattern of rain.
 
-Some changes are measured with confidence. The sea has risen about 20 centimetres since 1900. Most of the world's glaciers, which are slow rivers of ice in high mountains, are shrinking. Very hot days come more often than they did fifty years ago. Hotter air can hold more water, so rain tends to come in heavier bursts. Records over central India show more days of very heavy rain than in the 1950s. Other things are less sure, such as how the total monsoon rain will change. And no single flood or heat wave can be blamed on climate change alone. Scientists can only say how much more likely it has become.
+If people are the main cause, what is changing? Here is what is measured with confidence, and what is less sure.
+
+The sea has risen about 20 centimetres since 1900. Most of the world's glaciers, which are slow rivers of ice in high mountains, are shrinking. Very hot days come more often than they did fifty years ago.
+
+Hotter air can hold more water, so rain tends to come in heavier bursts. Records over central India show more days of very heavy rain than in the 1950s.
+
+Other things are less sure, such as how the total monsoon rain will change. And no single flood or heat wave can be blamed on climate change alone. Scientists can only say how much more likely it has become.
 - e.g. B. N. Goswami and colleagues in Pune reported in 2006 that very heavy rain days over central India had become more frequent since the 1950s.
 - e.g. Most Himalayan glaciers are shrinking. Some in the Karakoram range have held steady or grown, which scientists are still working to explain.
 - e.g. A hot afternoon in May is weather. Many more such afternoons over thirty years, compared with the thirty years before, is a change of climate.
-### Tomorrow's weather is hard to foretell, yet a climate can be worked out decades ahead · *defined*
+### Climate models · *defined*
+**In short:** We cannot foretell one day, but computers can work out the average decades ahead.
+
 **Definition:** A climate model is a very large set of calculations run on a computer. It follows heat, air and water round the Earth using the laws of physics.
 
-Weather forecasts are useful for about a week. Beyond that, tiny differences in today's air grow into large ones. Edward Lorenz, an American scientist, showed this in 1963. So how can anyone speak of the climate in 2060? Toss a coin once, and nobody can say how it will land. Toss it a thousand times, and you can be sure that about half will be heads. In the same way, nobody can say if it will rain on a given day ten years from now. But the average of many days depends on things that can be calculated, such as the Sun's heat and the gases in the air.
+We have said what is changing. Can anyone say what comes next? Weather forecasts are useful for about a week and no more.
+
+Why? Tiny differences in today's air grow into large ones. Edward Lorenz, an American scientist, showed this in 1963.
+
+So how can anyone speak of the climate in 2060? Toss a coin once, and nobody can say how it will land. Toss it a thousand times, and you can be sure that about half will be heads.
+
+In the same way, nobody can say if it will rain on a given day ten years from now. But the average of many days depends on things that can be calculated, such as the Sun's heat and the gases in the air. Scientists do these calculations on a computer. This is a climate model.
 - e.g. You cannot say if the fifteenth of next May will be the hottest day of that month. You can say that May will be hotter than December.
 - e.g. In 1967 Syukuro Manabe and Richard Wetherald calculated how much the Earth would heat if carbon dioxide doubled. Manabe shared the Nobel Prize in Physics in 2021.
 - e.g. Scientists in Pune built the first climate model from India to be used in the worldwide climate reports.
 - **Scientists who build climate models:** Forecasts of global heating made in the 1970s and 1980s can now be checked against what happened. A review published in 2020 found that most were close.
 - **Scientists who urge caution about models:** Models agree well about the whole Earth's average temperature. They agree much less about rain in one region, such as the monsoon, because clouds and hills are smaller than a model can see clearly.
-### Who added the gases, and what is fair? People disagree · *debated*
+### Emissions and fairness · *debated*
+**In short:** Who added the gases, and what is fair, depends on how you count.
+
 **Definition:** Emissions are the greenhouse gases that people's activities put into the air. They can be counted by country, by person, or added up over history.
 
-Count by person, and the picture is very uneven. An average person in India adds about 2 tonnes of carbon dioxide a year. The world average is nearly 5 tonnes. In the United States it is about 14 tonnes. Inside every country, wealthy people add far more than poor people. A family that cooks on firewood and owns no vehicle adds very little, and is often hurt most by floods and heat. Such families are not the cause. Count by country, and India is among the largest, because India has so many people. So what is fair depends on how you count.
+Who put the extra gas into the air? The gases that people's activities add are called emissions, and counting them is not simple.
+
+Count by person, and the picture is very uneven. An average person in India adds about 2 tonnes of carbon dioxide a year. The world average is nearly 5 tonnes. In the United States it is about 14 tonnes.
+
+Inside every country, wealthy people add far more than poor people. A family that cooks on firewood and owns no vehicle adds very little, and is often hurt most by floods and heat. Such families are not the cause.
+
+Count by country, and India is among the largest, because India has so many people. So what is fair depends on how you count.
 - e.g. A return flight from Delhi to London adds about as much carbon dioxide as an average person in India adds in many months.
 - e.g. At a world meeting in Rio de Janeiro in 1992, countries agreed that all share the task. They agreed that those who added more, and can afford more, should do more.
 - **Anil Agarwal and Sunita Narain of the Centre for Science and Environment in Delhi, in 1991:** They argued that every person has an equal right to the air. The gases from a poor family's rice field or cattle are for survival, and should not be counted like the gases from luxury. Counting by country hides this.
 - **Negotiators for several wealthy countries:** The air responds to the total, whoever adds it. Countries with large and growing totals, such as China and India, must also cut soon, or the heating cannot be slowed.
 - **Climate researchers who add up each country's total over history:** Carbon dioxide stays in the air for a very long time. Countries that built their wealth by burning coal and oil for 200 years have added the most in total. So they should cut first and help others pay for cleaner energy.
-### What people are doing, in two directions: adding less gas and living with the change · *defined*
-**Definition:** Mitigation means adding less greenhouse gas to the air, or taking some out. Adaptation means changing how we live so that heat, floods and rising seas do less harm.
+### Mitigation · *defined*
+**In short:** Mitigation: put less gas into the air, or take some out.
 
-People are working on both. Electricity can be made from sunlight and wind, which burn nothing. India has built some of the world's largest solar parks, such as Bhadla in Rajasthan. It has said it will add no net greenhouse gas by 2070. Forests and mangroves take carbon dioxide out of the air and also shield the land. Cities are learning to live with heat. In 2013 Ahmedabad made a plan for very hot days, with early warnings, drinking water and cool shelters, and other Indian cities followed. How much the Earth heats depends on choices that are still being made.
-- e.g. The economist Saudamini Das studied villages in Odisha in the great cyclone of 1999. Villages with wider mangrove forests in front of them lost fewer lives.
-- e.g. Old water works such as the eri tanks of Tamil Nadu and the johads of Rajasthan catch rain when it falls in bursts. They hold it for the dry months.
+**Definition:** Mitigation means adding less greenhouse gas to the air, or taking some out.
+
+Now we know the cause, what can people do? There are two directions. The first is adding less gas.
+
+Electricity can be made from sunlight and wind, which burn nothing. India has built some of the world's largest solar parks, such as Bhadla in Rajasthan. It has said it will add no net greenhouse gas by 2070.
+
+Forests and mangroves take carbon dioxide out of the air, so keeping them also helps.
 - e.g. In Paris in 2015, nearly every country agreed to try to keep the heating well below 2 degrees Celsius.
 - **Those who put cutting emissions first:** Every tonne not added makes the future problem smaller for everyone. Adapting has limits, since a low island cannot adapt to a sea that covers it.
 - **Those who put adaptation and ending poverty first:** Some heating is already certain, and the poorest are hurt first. A family with a strong house, clean water and savings can come through a flood that would ruin a family without them. For poor countries, growing out of poverty is itself protection.
-### Is the Earth one self-steadying whole? The Gaia idea · *debated*
+### Adaptation · *defined*
+**In short:** Adaptation: change how we live so heat and floods hurt less.
+
+**Definition:** Adaptation means changing how we live so that heat, floods and rising seas do less harm.
+
+The second direction is living with the change that is already coming. We call this adaptation.
+
+Cities are learning to live with heat. In 2013 Ahmedabad made a plan for very hot days, with early warnings, drinking water and cool shelters, and other Indian cities followed. Mangroves also shield the land.
+
+How much the Earth heats depends on choices that are still being made.
+- e.g. The economist Saudamini Das studied villages in Odisha in the great cyclone of 1999. Villages with wider mangrove forests in front of them lost fewer lives.
+- e.g. Old water works such as the eri tanks of Tamil Nadu and the johads of Rajasthan catch rain when it falls in bursts. They hold it for the dry months.
+- **Those who put cutting emissions first:** Every tonne not added makes the future problem smaller for everyone. Adapting has limits, since a low island cannot adapt to a sea that covers it.
+- **Those who put adaptation and ending poverty first:** Some heating is already certain, and the poorest are hurt first. A family with a strong house, clean water and savings can come through a flood that would ruin a family without them. For poor countries, growing out of poverty is itself protection.
+### The Gaia idea · *debated*
+**In short:** Some scientists ask if life and Earth together keep the climate steady.
+
 **Definition:** The Gaia idea says that living beings and the air, sea and rocks act together as one system that keeps the Earth fit for life.
 
-The Sun has grown brighter over the Earth's long history, yet the Earth has stayed within the narrow range that life needs. In the 1970s James Lovelock, an English scientist, and Lynn Margulis, an American biologist, proposed a reason. Living beings change the air and the sea in ways that tend to steady the climate, as a body steadies its own temperature. Many biologists objected. A body is steadied by parts that evolved together, they said, and there is only one Earth, with nothing for it to evolve against. Science has no agreed definition of life, which makes it harder to say whether a planet could count as alive.
+We have seen that living beings change the climate. Could life and the Earth together keep it steady?
+
+The Sun has grown brighter over the Earth's long history, yet the Earth has stayed within the narrow range that life needs. In the 1970s James Lovelock, an English scientist, and Lynn Margulis, an American biologist, proposed a reason. Living beings change the air and the sea in ways that tend to steady the climate, as a body steadies its own temperature. This is the Gaia idea.
+
+Many biologists objected. A body is steadied by parts that evolved together, they said, and there is only one Earth, with nothing for it to evolve against. Science has no agreed definition of life, which makes it harder to say whether a planet could count as alive.
 - e.g. Lovelock made a simple computer world of dark and pale daisies. Dark daisies take in more heat and pale ones reflect it. Between them they kept their world's temperature steady without any plan.
 - e.g. Tiny sea beings give off a gas that helps clouds to form. Whether this truly steadies the climate is still being tested.
 - **James Lovelock and Lynn Margulis, from the 1970s:** Life and the planet form one system that regulates itself. The make-up of the air is so unusual that only living beings could keep it that way.

@@ -65,7 +65,7 @@
    "concept": "The nearer a place is to the Equator, the more direct its sunlight and the hotter it is.",
    "status": "defined",
    "definition": "The Equator is the imaginary line round the middle of the Earth. Latitude is how far north or south of the Equator a place is, measured in degrees from 0 at the Equator to 90 at each pole.",
-   "description": "Now we can ask why climates differ from place to place. The first reason is where a place lies on the round Earth.\n\nShine a torch straight down on a page, and the light makes a small bright circle. Tilt the page, and the same light spreads into a long, dimmer patch.\n\nThe Earth is round, so sunlight does the same. Near the Equator, the imaginary line round the middle of the Earth, the Sun's light strikes the ground almost straight on. Towards the poles the ground curves away, so the same light arrives at a slant and is spread over more ground.\n\nHow far a place is north or south of the Equator is its latitude, counted in degrees. Each patch of ground far from the Equator gets less heat. This is the first reason why lands near the Equator are hot and lands near the poles are cold.",
+   "description": "Why do climates differ from place to place? The first reason is where a place lies on the round Earth.\n\nShine a torch straight down on a page: a small bright circle. Tilt the page, and the light spreads into a dimmer patch.\n\nSunlight on the round Earth does the same. Near the Equator, the imaginary line round the middle of the Earth, the Sun's light strikes the ground almost straight on. Towards the poles the ground curves away, so the same light arrives at a slant and is spread over more ground.\n\nHow far a place is north or south of the Equator is its latitude. Far from the Equator, each patch gets less heat. This is the first reason why lands near the Equator are hot and lands near the poles are cold.",
    "examples": [
     "Kanniyakumari, at the southern tip of India, is about 8 degrees north of the Equator. Srinagar is about 34 degrees north.",
     "The Tropic of Cancer, at about 23 and a half degrees north, runs across the middle of India through eight states.",
@@ -86,10 +86,10 @@
   },
   {
    "term": "Distance from the sea",
-   "concept": "Near the sea, summers and winters are milder than far inland.",
+   "concept": "The sea warms and cools slowly, so coasts stay even.",
    "status": "defined",
    "definition": "The sea takes a long time to heat up and a long time to cool down. Land heats and cools quickly. So places near the sea have milder summers and milder winters than places far inland.",
-   "description": "Latitude is not the whole story. Two places at the same latitude can feel very different, and the sea is one reason.\n\nPicture a steel plate and a pan of water on the same flame. The plate is hot in moments. The water takes long to warm and stays warm long after. The sea is like the water, and land is like the plate.\n\nNow the numbers. Mumbai and Nagpur are at nearly the same latitude. Mumbai is on the coast and Nagpur is far inland. In May, afternoons in Nagpur often pass 42 degrees Celsius, while Mumbai stays near 33. On January nights Nagpur falls to about 13 degrees, and Mumbai stays near 18.\n\nThe sea beside Mumbai takes in heat all summer and gives it back slowly in winter. Winds from the sea carry that evenness to the coast. Nagpur has no sea nearby, so its temperature swings widely.",
+   "description": "Two places at the same latitude can feel very different, and the sea is one reason.\n\nPicture a steel plate and a pan of water on the same flame. The plate is hot in moments. The water warms slowly and stays warm long after. The sea is like the water, and land is like the plate.\n\nNow the numbers. Mumbai and Nagpur are at nearly the same latitude. Mumbai is on the coast and Nagpur is far inland. In May, afternoons in Nagpur often pass 42 degrees Celsius, while Mumbai stays near 33. On January nights Nagpur falls to about 13 degrees, and Mumbai stays near 18.\n\nThe sea beside Mumbai takes in heat all summer and gives it back slowly in winter. Winds carry that evenness to the coast. Nagpur has no sea nearby, so its temperature swings widely.",
    "examples": [
     "Kochi, Chennai and Visakhapatnam feel much the same from month to month. Delhi, far from any sea, has chilly winter mornings, sometimes near freezing, and very hot summer afternoons.",
     "Coastal air also holds more water, so coasts usually feel sticky."
@@ -104,7 +104,7 @@
    "concept": "The higher a place, the colder its air.",
    "status": "defined",
    "definition": "Air gets colder with height, by about 6 and a half degrees Celsius for every 1,000 metres climbed, on average.",
-   "description": "Latitude and the sea are about where a place lies on the map. Height adds a third cause.\n\nYou may have felt it. Hill towns stay cool when the plains below are very hot.\n\nHere is the number. On average, each 1,000 metres of climb makes the air about 6 and a half degrees Celsius cooler. Ooty stands about 2,200 metres up in the Nilgiri hills, and Coimbatore lies below at about 400 metres. That is a climb of about 1,800 metres, so Ooty should be about 12 degrees cooler, and it is close to that.\n\nThis seems backwards, since a hilltop is nearer the Sun. But 2 kilometres is nothing beside the 15 crore kilometres to the Sun. Sunlight heats the ground, and the ground heats the air above it. High up, the air is thinner, and thin air holds less heat.",
+   "description": "Latitude and the sea are about where a place lies on the map. Height adds a third cause.\n\nHill towns stay cool when the plains below are very hot.\n\nHere is the number. On average, each 1,000 metres of climb makes the air about 6 and a half degrees Celsius cooler. Ooty stands about 2,200 metres up in the Nilgiri hills, and Coimbatore lies below at about 400 metres. That is a climb of about 1,800 metres, so Ooty should be about 12 degrees cooler, and it is close to that.\n\nThis seems backwards, since a hilltop is nearer the Sun. But 2 kilometres is nothing beside 15 crore kilometres. Sunlight heats the ground, and the ground heats the air above it. High up, the air is thinner, and thin air holds less heat.",
    "examples": [
     "Kodaikanal, Munnar, Shillong, Darjeeling and Shimla are hill towns that stay cool when the plains below are very hot.",
     "Snow lies all year on high Himalayan peaks, though some of them are no further from the Equator than hot desert towns."
@@ -116,10 +116,10 @@
   },
   {
    "term": "Wind and the monsoon",
-   "concept": "A wind brings the weather of the place it came from. India's monsoon turns round with the seasons.",
+   "concept": "Wind carries weather from far away. India's monsoon turns round with the seasons.",
    "status": "defined",
    "definition": "A monsoon is a wind that changes direction with the season. India's summer monsoon blows from the sea to the land and brings rain. In winter the wind blows from the land towards the sea.",
-   "description": "So far we have looked at things that stay put: the Equator, the sea, the hills. Now take something that moves, the wind.\n\nA wind off the sea is wet. A wind off a desert is dry. A wind brings the weather of the place it came from.\n\nIndia's great example is the monsoon, a wind that turns round with the seasons. From June to September, winds blow onto India from the south-west, across thousands of kilometres of ocean. They reach Kerala around the first of June and spread north. These months give India about three-quarters of its whole year's rain.\n\nFrom October the winds turn and blow from the north-east. Over land they are dry. But they cross the Bay of Bengal on the way to Tamil Nadu and pick up water. They give Chennai a big share of its rain, mostly from October to December.",
+   "description": "So far we have looked at things that stay put. Now take something that moves, the wind.\n\nA wind off the sea is wet. A wind off a desert is dry. A wind carries the weather of the place it left.\n\nIndia's great example is the monsoon, a wind that turns round with the seasons. From June to September, winds blow onto India from the south-west, across thousands of kilometres of ocean. They reach Kerala around the first of June and spread north. These months give India about three-quarters of its year's rain.\n\nFrom October the winds turn and blow from the north-east. Over land they are dry, but they cross the Bay of Bengal on the way to Tamil Nadu and pick up water. They give Chennai a big share of its rain, mostly from October to December.",
    "examples": [
     "The word monsoon comes from mausim, an Arabic word for season. Arab and Indian sailors used these winds to sail between Arabia and India.",
     "Hot, dry summer winds from the desert side, called loo, blow across the northern plains in May."
@@ -282,7 +282,7 @@
    "concept": "Some gases in the air hold back part of the Earth's heat.",
    "status": "defined",
    "definition": "A greenhouse gas is a gas that lets sunlight pass and takes in some of the heat that the ground sends back out. Water vapour, carbon dioxide and methane are greenhouse gases.",
-   "description": "Ice ages come and go. What sets the Earth's temperature at all? Part of the answer is a few gases in the air.\n\nPicture a sunny day. Sunlight passes through the air and heats the ground. The ground then sends heat out again as a kind of light our eyes cannot see.\n\nMost of the air lets this heat pass. But some gases take part of it in and send it out again in all directions, including back down. These are the greenhouse gases: water vapour, carbon dioxide and methane. So the ground stays hotter than it would otherwise.\n\nThis is natural and it is needed. Without these gases the Earth's average temperature would be about 18 degrees below zero. With them it is about 15 degrees Celsius.",
+   "description": "Ice ages come and go. What sets the Earth's temperature at all? Part of the answer is a few gases in the air.\n\nPicture a sunny day. Sunlight passes through the air and heats the ground. The ground then sends heat out again as a kind of light our eyes cannot see.\n\nMost of the air lets this heat pass. But some gases take part of it in and send it out again in all directions, including back down. Gases that do this, such as water vapour, carbon dioxide and methane, are called greenhouse gases. So the ground stays hotter than it would otherwise.\n\nThis is natural and it is needed. Without these gases the Earth's average temperature would be about 18 degrees below zero. With them it is about 15 degrees Celsius.",
    "examples": [
     "Venus has very thick air made mostly of carbon dioxide. The ground there is at about 460 degrees Celsius, hotter than on Mercury, which is nearer the Sun.",
     "A cloudy winter night is usually less cold than a clear one, because water in the air holds back heat that the ground is losing.",
@@ -345,7 +345,7 @@
   },
   {
    "term": "Climate change",
-   "concept": "Climate change is a lasting shift in the long-term pattern of weather.",
+   "concept": "The usual weather of a place moves to a new pattern and stays there.",
    "status": "defined",
    "definition": "Climate change means a lasting shift in the long-term pattern of weather. The present change includes higher average temperatures, rising seas, shrinking ice and a different pattern of rain.",
    "description": "If people are the main cause, what is changing? Here is what is measured with confidence, and what is less sure.\n\nThe sea has risen about 20 centimetres since 1900. Most of the world's glaciers, which are slow rivers of ice in high mountains, are shrinking. Very hot days come more often than they did fifty years ago.\n\nHotter air can hold more water, so rain tends to come in heavier bursts. Records over central India show more days of very heavy rain than in the 1950s.\n\nOther things are less sure, such as how the total monsoon rain will change. And no single flood or heat wave can be blamed on climate change alone. Scientists can only say how much more likely it has become.",
@@ -412,7 +412,7 @@
   },
   {
    "term": "Mitigation",
-   "concept": "Mitigation means adding less gas to the air, or taking some out.",
+   "concept": "Mitigation: put less gas into the air, or take some out.",
    "status": "defined",
    "definition": "Mitigation means adding less greenhouse gas to the air, or taking some out.",
    "description": "Now we know the cause, what can people do? There are two directions. The first is adding less gas.\n\nElectricity can be made from sunlight and wind, which burn nothing. India has built some of the world's largest solar parks, such as Bhadla in Rajasthan. It has said it will add no net greenhouse gas by 2070.\n\nForests and mangroves take carbon dioxide out of the air, so keeping them also helps.",
@@ -429,12 +429,12 @@
      "explanation": "Some heating is already certain, and the poorest are hurt first. A family with a strong house, clean water and savings can come through a flood that would ruin a family without them. For poor countries, growing out of poverty is itself protection."
     }
    ],
-   "art": "Solar panels in a desert park beside a young mangrove forest, with a cloud of gas shrinking above them.",
+   "art": "A wide solar park and wind turbines, with a cloud of gas shrinking above them.",
    "context": "This card gives the first way people respond to climate change: adding less gas."
   },
   {
    "term": "Adaptation",
-   "concept": "Adaptation means changing how we live so heat and floods do less harm.",
+   "concept": "Adaptation: change how we live so heat and floods hurt less.",
    "status": "defined",
    "definition": "Adaptation means changing how we live so that heat, floods and rising seas do less harm.",
    "description": "The second direction is living with the change that is already coming. We call this adaptation.\n\nCities are learning to live with heat. In 2013 Ahmedabad made a plan for very hot days, with early warnings, drinking water and cool shelters, and other Indian cities followed. Mangroves also shield the land.\n\nHow much the Earth heats depends on choices that are still being made.",
@@ -452,7 +452,7 @@
      "explanation": "Some heating is already certain, and the poorest are hurt first. A family with a strong house, clean water and savings can come through a flood that would ruin a family without them. For poor countries, growing out of poverty is itself protection."
     }
    ],
-   "art": "A city street with a cool shelter and a water stand on a hot day, and a village behind a belt of mangroves.",
+   "art": "A mangrove shore sheltering a village, a shaded bus stop with drinking water and a full village tank.",
    "context": "This card gives the second way people respond to climate change: living with it."
   },
   {
