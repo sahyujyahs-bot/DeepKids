@@ -2442,7 +2442,7 @@
       "A planet crossing a star",
       "A torch beam in fog"
      ],
-     "a": "A torch beam in fog, because it shows light itself and the others use a shadow or blocked light.",
+     "a": 3,
      "why": "The sundial, chajja and planet transit all rely on light being blocked. The fog shows the light's path instead.",
      "outcome": 7
     },

@@ -2449,7 +2449,7 @@
       "A glass jar",
       "A plastic wrapper with food stains"
      ],
-     "a": "A plastic wrapper with food stains, because food stains and colours cannot be removed and plastic is harmed by heat.",
+     "a": 3,
      "why": "Metal and glass go round again and again. A stained wrapper is hard to recycle at all.",
      "outcome": 5
     },
