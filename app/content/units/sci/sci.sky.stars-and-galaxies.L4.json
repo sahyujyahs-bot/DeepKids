@@ -67,7 +67,7 @@
   },
   {
    "term": "Starlight is old",
-   "concept": "We see a star as it was when its light left.",
+   "concept": "Starlight is old, so a star is seen as it was long ago.",
    "status": "defined",
    "definition": "Because light takes time to travel, we see every star as the star was when the light left, and not as the star is now.",
    "description": "Light takes time to travel, and that has a strange result.\n\nLight from Sirius takes about 8.6 years to arrive. So tonight you see Sirius as it was about 8.6 years ago. If you are nine, that light set out soon after you were born.\n\nLight from the bright red star Betelgeuse has travelled for several hundred years. It left before anyone alive today was born. So the night sky is not one moment. It is a collection of different pasts, arriving together.\n\nIf a far star had stopped shining last year, we would go on seeing it for a long time. Astronomers use this. To learn what the universe was like long ago, they look at things very far away.",
@@ -207,7 +207,9 @@
    "status": "defined",
    "definition": "Chandrasekhar's limit is the greatest mass a white dwarf can have, about 1.4 times the mass of the Sun.",
    "description": "How heavy can a white dwarf be? In 1930 Subrahmanyan Chandrasekhar, aged 19, was sailing from India to England to study. On the ship he worked out the answer. A white dwarf heavier than about 1.4 Suns cannot hold itself up, and gravity must crush it further.\n\nIn 1935 the famous astronomer Arthur Eddington dismissed the idea in public. Chandrasekhar was right. He shared the Nobel Prize in 1983.",
-   "examples": [],
+   "examples": [
+    "The Sun is only 1 Sun in mass, well under the limit, so it will end as a white dwarf."
+   ],
    "perspectives": [
     {
      "who": "Arthur Eddington, in 1935",
@@ -240,7 +242,7 @@
    "concept": "Most of the atoms in your body were made inside stars.",
    "status": "defined",
    "definition": "Hydrogen and most helium formed when the universe began. Nearly all other kinds of atoms were made by fusion inside stars and in the explosions and collisions of dying stars. These include carbon, oxygen, calcium and iron.",
-   "description": "Stars make bigger atoms too, and your body is built from them.\n\nThe young universe had almost nothing but hydrogen and helium. So where did the carbon in a leaf, the oxygen in air and the iron in blood come from? They were made inside stars.\n\nIn its later life, a star fuses helium into carbon and oxygen. Heavy stars go on to make heavier atoms, up to iron. Still heavier ones, such as gold, form in supernova explosions and when neutron stars collide.\n\nDying stars throw these atoms out into space, into the gas clouds from which new stars and planets form. In 1957 four scientists set this out: Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle.\n\nSo the calcium in your teeth was once inside a star that died before the Sun was born.",
+   "description": "Stars make bigger atoms too, and your body is built from them.\n\nThe young universe had almost nothing but hydrogen and helium. So where did the carbon in a leaf, the oxygen in air and the iron in blood come from? They were made inside stars.\n\nIn its later life, a star fuses helium into carbon and oxygen. Heavy stars go on to make heavier atoms, up to iron. Still heavier ones, such as gold, form in supernova explosions and when neutron stars collide.\n\nDying stars throw these atoms out into space, into the gas clouds from which new stars and planets form. The account was written in 1957 by four scientists: Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle.\n\nSo the calcium in your teeth was once inside a star that died before the Sun was born.",
    "examples": [
     "The hydrogen in a glass of water is about as old as the universe. The oxygen in it was made in a star.",
     "The gold in a bangle was most likely made in a collision of neutron stars or in a supernova."
@@ -415,23 +417,11 @@
    "context": "This card tells how people learnt that our galaxy is not the whole universe."
   },
   {
-   "term": "Redshift",
-   "concept": "Light from a thing moving away shifts towards red.",
+   "term": "Redshift and expansion",
+   "concept": "Light from far galaxies is shifted to red. Space itself is stretching.",
    "status": "defined",
-   "definition": "Redshift is the stretching of light from something that moves away, which shifts it towards red. Nearly all galaxies show it.",
-   "description": "Galaxies are far away, but their light carries news of how they move. When a thing giving off light moves away, its light waves are stretched and shift towards red.\n\nFrom about 1912 the American astronomer Vesto Slipher measured this in the light of galaxies. Nearly all were shifted to red, so nearly all were moving away.",
-   "examples": [],
-   "perspectives": [],
-   "one_view": "The shift is measured directly in the light of galaxies, and astronomers agree on what it means.",
-   "art": "A row of galaxies with arrows pointing away from us, and a wave of light stretching from blue towards red.",
-   "context": "This card shows how astronomers learnt that galaxies move away."
-  },
-  {
-   "term": "Expanding space",
-   "concept": "Space itself is stretching, so galaxies move apart.",
-   "status": "defined",
-   "definition": "The farther a galaxy is, the faster it moves away from us. This is because the space between galaxies is expanding.",
-   "description": "Why are the galaxies moving away? In 1927 Georges Lemaître, a Belgian priest and physicist, showed from Einstein's equations that space itself could be expanding. In 1929 Hubble, using Leavitt's rule for distance, showed that a galaxy twice as far away moves off twice as fast.\n\nPicture it with a balloon. Draw dots on it and blow it up. Every dot moves away from every other, and no dot is the centre.",
+   "definition": "Redshift is light stretched towards red by a thing moving away. Nearly all galaxies show it. The farther a galaxy is, the faster it moves away, because the space between galaxies is expanding.",
+   "description": "Galaxies are far away, but their light carries news of how they move. When a thing giving off light moves away, its light waves are stretched and shift towards red. This is redshift.\n\nFrom about 1912 the American astronomer Vesto Slipher found that nearly all galaxies were shifted to red, so nearly all were moving away.\n\nIn 1927 Georges Lemaître, a Belgian priest and physicist, showed from Einstein's equations that space itself could be expanding. In 1929 Hubble, using Leavitt's rule for distance, showed that a galaxy twice as far away moves off twice as fast.\n\nPicture it with a balloon. Draw dots on it and blow it up. Every dot moves away from every other, and no dot is the centre.",
    "examples": [
     "A raisin cake rising in an oven carries every raisin away from every other, though no raisin moves through the dough."
    ],
@@ -441,8 +431,9 @@
      "explanation": "His own equations said the universe should be expanding or shrinking. He disliked that and added an extra term to hold it still. He later gave the term up."
     }
    ],
+   "one_view": "The redshift is measured directly in the light of galaxies, and the pattern that farther galaxies move away faster is agreed.",
    "art": "A balloon with dots drawn on it shown small and then blown up large, the dots farther apart, beside a row of galaxies with arrows that grow longer for the more distant ones.",
-   "context": "This card shows that the universe is not standing still: space is stretching."
+   "context": "This card shows that the universe is not standing still: galaxies are moving apart as space stretches."
   },
   {
    "term": "The Big Bang",
@@ -450,13 +441,16 @@
    "status": "defined",
    "definition": "The Big Bang is the hot, crowded beginning of the universe, found by running its expansion backward. It was about 1,380 crore years ago.",
    "description": "Now play the balloon backward. The dots draw closer and closer. Run the expansion back far enough, and everything was once packed hot and close.\n\nCounting how long ago that was gives the age of the universe.",
-   "examples": [],
+   "examples": [
+    "When the Sun and planets formed, roughly 460 crore years ago, the universe was already about two-thirds of its present age."
+   ],
    "perspectives": [
     {
      "who": "The steady state school: Hoyle, Bondi and Gold from 1948, with Narlikar joining Hoyle later",
      "explanation": "They proposed a 'steady state' universe that expands but has no beginning, with new matter slowly appearing. It was a serious rival until the faint glow left from the hot early universe was found in 1964. Most astronomers then gave it up."
     }
    ],
+   "one_view": "The universe is agreed to have expanded from a hot, crowded beginning. Since the faint glow left from it was found in 1964, most astronomers have given up the rival steady state idea.",
    "art": "The balloon drawn small with its dots close together, then blown up large, with an arrow of time between.",
    "context": "This card gives the beginning and the age of the universe."
   },
