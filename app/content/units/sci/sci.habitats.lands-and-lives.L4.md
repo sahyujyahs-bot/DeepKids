@@ -60,183 +60,359 @@
 - **Life**: Nobody has a final definition of this word. Biologists use a working list: take in energy, grow, respond and make more of their kind. *e.g.* A khejri, a mangrove and a goose each answer a place, and all are alive by that list.
 
 ## Explanations
-### A landform is the shape of the land, and India has many · *defined*
+### Landforms · *defined*
+**In short:** A landform is a natural shape of the land. India has many.
+
 **Definition:** A landform is a natural shape of the Earth's surface, such as a mountain, a plain, a desert or a coast.
 
-Stand anywhere and look around. The land may be flat, or it may rise steeply. It may be wet or dry. It may end at the sea. These natural shapes are called landforms. India has four that this lesson looks at closely. In the north stand the Himalaya, the highest mountains on Earth. Below them lie wide, flat plains. In the west is the Thar Desert. Along three sides runs the coast, where land meets sea. These four are not the whole of India. There are also plateaus, which are high flat lands such as the Deccan, and there are islands, forests and wetlands.
+Let us begin with the ground under your feet. Stand anywhere and look around. The land may be flat, or it may rise steeply. It may be wet or dry. It may end at the sea.
+
+These natural shapes are called landforms. India has four that this lesson looks at closely. In the north stand the Himalaya, the highest mountains on Earth. Below them lie wide, flat plains. In the west is the Thar Desert. Along three sides runs the coast, where land meets sea.
+
+These four are not the whole of India. There are also plateaus, which are high flat lands such as the Deccan, and there are islands, forests and wetlands.
 - e.g. Chennai, Kochi, Mumbai and Puri are on the coast.
 - e.g. Amritsar, Patna and Thanjavur are on plains.
 - e.g. Jaisalmer is in the Thar Desert. Leh is in a cold desert high in the mountains.
 - e.g. Ooty in the Nilgiris and Shimla in the Himalaya are in mountains.
 - e.g. Bengaluru and Hyderabad are on the Deccan plateau.
-### Three things about a land shape daily life most: its height, its water, and its heat and cold · *defined*
+### Height, rain and temperature · *defined*
+**In short:** Three facts tell you most about a place: its height, its rain, and its heat and cold.
+
 **Definition:** Height above the sea, the amount of rain and the range of temperature are the three main features of a land. People and other living beings must find an answer to each.
 
-Compare four places. Kochi is at the level of the sea and gets about 300 centimetres of rain in a year. Amritsar is on a plain and gets about 70 centimetres. Jaisalmer, in the Thar, gets less than 20 centimetres. Leh is about 3,500 metres above the sea and gets about 10 centimetres. Rain decides what can grow. Height decides how cold the air is. Heat and cold decide what a body needs from clothes and walls. Know these three things about a place, and you can already guess a good deal about its fields, its roofs and its food.
+Now that we can name the four lands, let us ask what makes them different. Compare four places.
+
+Kochi is at the level of the sea and gets about 300 centimetres of rain in a year. Amritsar is on a plain and gets about 70 centimetres. Jaisalmer, in the Thar, gets less than 20 centimetres. Leh is about 3,500 metres above the sea and gets about 10 centimetres.
+
+Rain decides what can grow. Height decides how cold the air is. Heat and cold decide what a body needs from clothes and walls.
+
+Know these three things about a place, and you can already guess a good deal about its fields, its roofs and its food.
 - e.g. If all of Kochi's yearly rain stayed where it fell, the water would be deeper than a tall grown-up. Leh's would be only as deep as your hand is wide.
 - e.g. In the Thar a summer afternoon can pass 45 degrees Celsius. In Ladakh a winter night can fall below minus 20.
 - e.g. Mawsynram in Meghalaya gets about 1,100 centimetres of rain in a year, among the highest in the world.
-### The plains: flat land built by rivers, where the soil is deep · *defined*
+### Plains and silt · *defined*
+**In short:** Rivers build flat land from the soil they carry, and deep soil feeds many people.
+
 **Definition:** A plain is a wide stretch of flat, low land. India's great northern plains were built from fine soil carried down by rivers.
 
-Rivers that start in the Himalaya carry fine grains of rock and soil, called silt. When a river reaches flat land, the water slows down and drops its silt. Flood after flood, over a very long time, the rivers Indus, Ganga and Brahmaputra laid down a plain that runs across the whole north of India. In places the silt is more than a kilometre deep. Flat land holds water, is easy to plough and is easy to build roads on. So plains can feed and hold a great many people. The same rivers also flood, and a flood can take a year's crop and many homes.
+First, the flat land. Rivers that start in the Himalaya carry fine grains of rock and soil. These grains are called silt. When a river reaches flat land, the water slows down and drops its silt.
+
+Flood after flood, over a very long time, the rivers Indus, Ganga and Brahmaputra laid down a plain that runs across the whole north of India. In places the silt is more than a kilometre deep. Where a river meets the sea, its silt builds a fan of new land called a delta.
+
+Flat land holds water, is easy to plough and is easy to build roads on. So plains can feed and hold a great many people. The same rivers also flood, and a flood can take a year's crop and many homes.
 - e.g. The plain of the Ganga is one of the most crowded farming regions on Earth.
 - e.g. In Tamil Nadu the river Kaveri built a wide delta of silt around Thanjavur. It grows so much paddy that people call it the rice bowl of the state.
 - e.g. About two thousand years ago, builders working for the Chola king Karikalan laid a long stone dam, the Kallanai, across the Kaveri. It guides her water to the fields. It is still in use.
 - e.g. Trees of the plains include banyan, peepal, neem and mango. Animals include the nilgai, the sarus crane and, in the rivers, the Ganges river dolphin.
-### Life on the Amritsar plains: wheat, maize, mustard and milk · *defined*
+### Life on a plain · *defined*
+**In short:** On the Punjab plains, deep soil and river water make farming the main work.
+
 **Definition:** Amritsar lies on the plains of Punjab, where rich, fertile soil and river water make farming the main work.
 
-Fertile soil is soil in which crops grow well. Around Amritsar the soil is deep river silt. The name Punjab means the land of five rivers. Farmers sow wheat as winter begins and cut it in April. They grow maize in the rains and mustard in the cold months. Buffaloes and cows eat the leftover stalks and give milk. So the food of a Punjab winter comes straight from the fields. Makki di roti is a flat bread of maize flour. Sarson da saag is mustard leaves cooked slowly until soft. Lassi is curd churned with water. All three are on the plate because all three grow or are made a short walk away.
+Now let us see one plain closely: Amritsar, in Punjab. The name Punjab means the land of five rivers. Around Amritsar the soil is deep river silt, so it is fertile, which means crops grow well in it.
+
+Farmers sow wheat as winter begins and cut it in April. They grow maize in the rains and mustard in the cold months. Buffaloes and cows eat the leftover stalks and give milk.
+
+So the food of a Punjab winter comes straight from the fields. Makki di roti is a flat bread of maize flour. Sarson da saag is mustard leaves cooked slowly until soft. Lassi is curd churned with water. All three are on the plate because all three grow or are made a short walk away.
 - e.g. Lohri, in the middle of January, is kept around a fire in the coldest weeks, with peanuts, jaggery sweets and popped maize.
 - e.g. Baisakhi, in the middle of April, comes when the wheat is ready to cut.
 - e.g. Phulkari, which means flower work, is embroidery that the women of Punjab stitch in bright silk thread on thick cotton cloth.
 - e.g. Many older houses are of brick with flat roofs, where families dry grain and sleep on hot summer nights.
 - e.g. Summers on the plains pass 40 degrees Celsius and winter nights come close to freezing. So the same family wears thin cotton in May and wool in January.
-### The desert: land with very little rain, hot or cold · *defined*
+### Deserts · *defined*
+**In short:** A desert is land with very little rain. It can be hot or cold.
+
 **Definition:** A desert is land that gets very little rain, usually less than 25 centimetres in a year. A desert can be hot, like the Thar, or cold, like Ladakh.
 
-What makes a desert is dryness, not heat. The Thar Desert in Rajasthan is hot. Ladakh, behind the high Himalaya, is a cold desert, because the mountains stop the rain clouds before they arrive. Dry air and bare ground change temperature quickly. With no clouds and little water in the air, the ground heats fast under the Sun and loses its heat fast after dark. So a desert day can be very hot and the night that follows can be cold. Plants are few and far apart, because each one needs a wide patch of ground to find enough water.
+Plains have plenty of river water. Now take the opposite: land with very little. What makes a desert is dryness, not heat.
+
+The Thar Desert in Rajasthan is hot. Ladakh, behind the high Himalaya, is a cold desert, because the mountains stop the rain clouds before they arrive.
+
+Dry air and bare ground change temperature quickly. With no clouds and little water in the air, the ground heats fast under the Sun and loses its heat fast after dark. So a desert day can be very hot and the night that follows can be cold.
+
+Plants are few and far apart, because each one needs a wide patch of ground to find enough water.
 - e.g. In the Thar, a winter day can be pleasant and the night can fall close to freezing.
 - e.g. The khejri tree of the Thar sends roots very deep to reach water, and stays green when everything around is dry.
 - e.g. Animals of the Thar include the camel, the chinkara and the great Indian bustard, a large bird of whom very few are left.
 - e.g. In Ladakh, yaks and pashmina goats grow thick coats, and people grow barley in the short summer.
-### Life in the Thar: every drop of water and every tree is counted · *defined*
+### Living in the Thar · *defined*
+**In short:** Thar families catch every drop of rain and make use of every tree.
+
 **Definition:** People of the Thar have worked out, over many generations, ways to catch and keep rain. They also grow food with little water, and stay cool and covered.
 
-In the Thar almost all the year's rain falls in a few weeks. So families catch it. A tanka is an underground tank that collects rain from a roof or a courtyard. A kund is a covered well with a wide sloping apron around it to gather rain. One good rain, stored with care, can last a family for months. The main grain is bajra, a millet that grows with little water. Ker berries and the beans of the khejri tree, called sangri, are dried and kept for the year. Houses have thick walls of mud or stone and small windows, so the heat of the day stays out. Clothes are long, loose and cotton. They cover the skin from the Sun and let air move.
+Let us see how people live in the hot desert. In the Thar almost all the year's rain falls in a few weeks. So families catch it.
+
+A tanka is an underground tank that collects rain from a roof or a courtyard. A kund is a covered well with a wide sloping apron around it to gather rain. One good rain, stored with care, can last a family for months.
+
+The main grain is bajra, a millet that grows with little water. Ker berries and the beans of the khejri tree, called sangri, are dried and kept for the year.
+
+Houses have thick walls of mud or stone and small windows, so the heat of the day stays out. Clothes are long, loose and cotton. They cover the skin from the Sun and let air move.
 - e.g. In 1730, at the village of Khejarli near Jodhpur, Amrita Devi of the Bishnoi community held on to a khejri tree. She wanted to stop the king's men from cutting the tree. She and 362 other Bishnois were killed protecting the trees. The Bishnois protect trees and wild animals to this day.
 - e.g. A turban of many metres of cloth shades the head and neck, and can be a rope, a pillow or a water filter when needed.
 - e.g. The writer Anupam Mishra spent years recording how the people of Rajasthan catch rain, in his book 'Rajasthan ki Rajat Boondein'.
 - e.g. Teej is a festival that welcomes the rains. Bandhani, cloth tied in tiny knots and dyed, and the songs of the Manganiyar musicians are among the arts of the Thar.
-### The coast: where the land meets the sea · *defined*
+### The coast · *defined*
+**In short:** The sea keeps the coast's temperature steady. It brings gifts and storms.
+
 **Definition:** A coast is the strip of land beside the sea. India's coast runs along the Arabian Sea, the Indian Ocean and the Bay of Bengal.
 
-The sea heats up slowly and cools down slowly. So a place beside the sea has smaller changes of temperature than a place far inland. Chennai and Kochi are hot through most of the year, and never freezing. The air holds a lot of water, and sweat dries slowly, so people feel sticky. Wind blows in from the sea by day and out from the land by night. The sea gives fish, salt and a road for boats. The same sea also sends cyclones, which are huge storms with strong winds and floods.
+From dry land we turn to the wet edge of India. The sea heats up slowly and cools down slowly. So a place beside the sea has smaller changes of temperature than a place far inland.
+
+Chennai and Kochi are hot through most of the year, and never freezing. The air holds a lot of water, and sweat dries slowly, so people feel sticky. Wind blows in from the sea by day and out from the land by night.
+
+The sea gives fish, salt and a road for boats. The same sea also sends cyclones, which are huge storms with strong winds and floods.
 - e.g. For decades, books gave the length of India's coast as about 7,500 kilometres. Measured again with finer maps, it is now given as about 11,100 kilometres. The coast did not grow. A finer ruler follows more of its bends.
 - e.g. Salt is made at Thoothukudi in Tamil Nadu and on the coast of Gujarat by letting sea water dry in shallow pans under the Sun.
 - e.g. Mangroves are trees who grow in salty mud with roots that stand above the water. Their forests line the coast at Pichavaram in Tamil Nadu and in the Sundarbans of Bengal.
 - e.g. Olive ridley turtles come ashore by the thousand on the beaches of Odisha to lay their eggs.
-### Life on the coast: knowing the sea · *defined*
+### Living on the coast · *defined*
+**In short:** Coast people read the sea, and eat, build and dress to suit warm, wet air.
+
 **Definition:** People of the coast have built their food, boats, houses and festivals around the sea, the rain and the coconut palm.
 
-Fishing families read the sea the way a farmer reads soil. They know the winds by name. Tamil fishers call the north wind vaadai and the east wind kondal. They watch the colour of the water, the birds and the stars to find fish and to get home. The food of the coast is rice with fish, cooked with coconut and something sour, such as tamarind. Fish that cannot be eaten fresh are salted and dried. Clothes are thin cotton, wrapped so that air can pass. On coasts with heavy rain, such as Kerala's, roofs are steep and tiled, and they hang far over the walls to keep them dry.
+Now see how people live beside the sea. Fishing families read the sea the way a farmer reads soil. They know the winds by name. Tamil fishers call the north wind vaadai and the east wind kondal. They watch the colour of the water, the birds and the stars to find fish and to get home.
+
+The food of the coast is rice with fish, cooked with coconut and something sour, such as tamarind. Fish that cannot be eaten fresh are salted and dried.
+
+Clothes are thin cotton, wrapped so that air can pass. On coasts with heavy rain, such as Kerala's, roofs are steep and tiled, and they hang far over the walls to keep them dry.
 - e.g. The Tamil word kattumaram means logs tied together. It names a fishing boat, and it gave English the word catamaran.
 - e.g. Onam, in Kerala, comes after the rains when the harvest is in. Long snake boats, each rowed by about a hundred people, race on the backwaters.
 - e.g. On Narali Purnima, at the end of the monsoon, Koli fishing families of Maharashtra offer coconuts to the sea before the boats go out again.
 - e.g. Fishing is stopped by law for about two months each year, so that fish can breed.
 - e.g. Arts of the coast include Kathakali dance in Kerala and Pattachitra painting in Odisha.
-### Mountains: the air gets colder as you climb, and the ground is steep · *defined*
+### Mountains and height · *defined*
+**In short:** The higher you climb, the colder the air gets.
+
 **Definition:** A mountain is land that rises high and steeply above the land around it. The higher you go, the colder and thinner the air.
 
-Climb 1,000 metres and the air is about 6 degrees Celsius colder. So a mountain has many climates stacked one above another. At the foot there may be hot forest. Higher up there are pine and deodar trees. Above them there is grass, then bare rock, then snow that never melts. Steep ground lets water and soil run downhill. So mountain farmers cut the slope into flat steps, called terraces, with a low wall at the edge of each. A terrace holds water and soil in place long enough for a crop to grow. Roads are few and winding, and a village across the valley may be a day's walk away.
+The last of the four lands is the mountain. Climb 1,000 metres and the air is about 6 degrees Celsius colder. So a mountain has many climates stacked one above another.
+
+At the foot there may be hot forest. Higher up there are pine and deodar trees. Above them there is grass, then bare rock, then snow that never melts.
 - e.g. On one day in May, the plain at the foot of the hills can be 40 degrees Celsius. Shimla, about 2,200 metres up, is near 25.
 - e.g. Ooty, in the Nilgiris of Tamil Nadu, is cool enough for tea, carrots and potatoes, a few hours' drive from very hot plains.
 - e.g. Animals of the high Himalaya include the snow leopard, the yak and the red panda. Trees include deodar, pine, oak and rhododendron.
+### Terraces on steep ground · *defined*
+**In short:** Steep ground lets soil and water run off, so mountain farmers cut flat steps.
+
+**Definition:** A terrace is a flat step cut into a slope, with a low wall at its edge, to hold water and soil for a crop.
+
+Mountains are not only cold. They are also steep. Steep ground lets water and soil run downhill, so a crop on a slope could be washed away.
+
+Mountain farmers cut the slope into flat steps, called terraces, with a low wall at the edge of each. A terrace holds water and soil in place long enough for a crop to grow.
+
+Steepness also makes travel hard. Roads are few and winding, and a village across the valley may be a day's walk away.
 - e.g. Landslides, when wet soil and rock slide down a slope, are a danger in every rainy season.
-### Life in the mountains: the Himalaya, the Nilgiris and the Khasi hills · *defined*
+### Living in the mountains · *defined*
+**In short:** Mountain people build, dress and store food to beat cold and earthquakes.
+
 **Definition:** People of the mountains have worked out houses that hold heat and bend in earthquakes, clothes of wool, and food that keeps through a long winter.
 
-In Himachal Pradesh, builders make walls of wood beams and stones laid in turn, with no cement. The style is called kath-kuni. In an earthquake such a wall shifts and settles instead of cracking. In Kashmir people wear a long woollen cloak, the pheran, and carry a small pot of hot coals called a kangri under the cloak. In the Nilgiris, the Toda people build houses shaped like half a barrel, of bamboo, cane and grass. Each has a very small door that keeps out wind and cold. In the wet hills of Meghalaya, Khasi and Jaintia people guide the roots of living rubber fig trees across streams. Over many years the roots grow into bridges that become stronger as the trees grow.
+Now see how people live on steep, cold land. In Himachal Pradesh, builders make walls of wood beams and stones laid in turn, with no cement. The style is called kath-kuni. In an earthquake such a wall shifts and settles instead of cracking.
+
+In Kashmir people wear a long woollen cloak, the pheran, and carry a small pot of hot coals called a kangri under the cloak.
+
+In the Nilgiris, the Toda people build houses shaped like half a barrel, of bamboo, cane and grass. Each has a very small door that keeps out wind and cold.
+
+In the wet hills of Meghalaya, Khasi and Jaintia people guide the roots of living rubber fig trees across streams. Over many years the roots grow into bridges that become stronger as the trees grow.
 - e.g. Food is dried or soured to last the winter. Families in the eastern Himalaya make gundruk, which is leafy greens left to turn sour and then dried.
 - e.g. Finger millet, maize, potatoes and apples grow on terraces where rice cannot.
 - e.g. Losar, the new year of Ladakh and other Himalayan peoples, comes in the quiet cold weeks when no farm work can be done.
 - e.g. Arts of the mountains include the woven shawls of Kullu, the red and black embroidery of the Toda and the painted cloth scrolls called thangka.
-### A roof follows the rain and the snow · *defined*
-**Definition:** The shape of a roof answers how much rain or snow falls on it. Steep roofs shed water quickly. Flat roofs suit places where little falls.
+### Steep roofs · *defined*
+**In short:** A steep roof sheds heavy rain and snow quickly.
 
-Water runs off a steep slope fast and off a gentle slope slowly. On a flat roof it sits. Where rain is heavy, as on the coast of Kerala or in the hills of Meghalaya, people build steep roofs. Then the water is gone before it can soak in. Where snow is heavy, as in Kashmir, steep roofs let the snow slide off before its weight breaks the beams. Where little rain falls, a flat roof is cheaper and gives a useful floor for drying food and sleeping. Jaisalmer, in the hot desert, has flat roofs. Leh, high in the mountains, has flat roofs too, because Leh is also a desert. So two lands that look nothing alike build the same roof.
+**Definition:** The shape of a roof answers how much rain or snow falls on it. Steep roofs shed water quickly.
+
+We have now met all four lands, so we can solve the roof puzzle from the start of this lesson. Water runs off a steep slope fast and off a gentle slope slowly. On a flat roof it sits.
+
+Where rain is heavy, as on the coast of Kerala or in the hills of Meghalaya, people build steep roofs. Then the water is gone before it can soak in. Where snow is heavy, as in Kashmir, steep roofs let the snow slide off before its weight breaks the beams.
 - e.g. A Kerala tiled roof slopes steeply and hangs well beyond the walls.
+- e.g. In your own roof test, you can measure how much water runs off at each tilt in ten seconds.
+### Flat roofs · *defined*
+**In short:** Where little rain falls, a flat roof is cheaper and more useful.
+
+**Definition:** Flat roofs suit places where little rain or snow falls.
+
+Steep roofs suit heavy rain and snow. Now take the other case.
+
+Where little rain falls, a flat roof is cheaper and gives a useful floor for drying food and sleeping. Jaisalmer, in the hot desert, has flat roofs. Leh, high in the mountains, has flat roofs too, because Leh is also a desert. So two lands that look nothing alike build the same roof.
 - e.g. A Ladakhi roof is flat, made of poles, twigs and packed mud. Families stack firewood and animal feed on the roof for the winter.
 - e.g. In Punjab, with moderate rain, many older houses have flat brick roofs with a slight tilt and a spout.
-- e.g. In your own roof test, you can measure how much water runs off at each tilt in ten seconds.
-### Food follows what grows, and what grows follows soil, water, heat and cold · *defined*
+### Food follows the land · *defined*
+**In short:** The land sets water and heat. They set what grows, and that becomes the food.
+
 **Definition:** Each crop needs its own amount of water and its own range of temperature. So each land grows certain foods easily, and those become the daily meal.
 
-Follow the chain. The land sets the water and the temperature. Those decide which plants grow well. Those plants become the main food. Rice needs standing water and heat, so rice is the main grain of the wet coasts and river deltas. Wheat needs a cool, dry winter, so wheat is the main grain of the northern plains. Millets such as bajra and ragi need little water, so they feed dry lands. Barley ripens in a short, cool summer, so barley feeds Ladakh. People also need to keep food for the months when nothing grows. Dry lands dry their food in the Sun. Coasts salt and dry their fish. Cold lands sour and dry their greens.
+Roofs answer the weather, and so does food. Follow the chain. The land sets the water and the temperature. Those decide which plants grow well. Those plants become the main food.
+
+Rice needs standing water and heat, so rice is the main grain of the wet coasts and river deltas. Wheat needs a cool, dry winter, so wheat is the main grain of the northern plains. Millets such as bajra and ragi need little water, so they feed dry lands. Barley ripens in a short, cool summer, so barley feeds Ladakh.
+
+People also need to keep food for the months when nothing grows. Dry lands dry their food in the Sun. Coasts salt and dry their fish. Cold lands sour and dry their greens.
 - e.g. Idli and dosa are made from rice and urad dal, both grown in the wet south.
 - e.g. Ragi mudde, a ball of cooked finger millet, is a daily food on the drier Deccan plateau of Karnataka.
 - e.g. In Ladakh, roasted barley flour is stirred into butter tea. The butter and salt give energy and replace what the body loses in dry, cold air.
 - e.g. Coconut grows on hot, damp coasts, so coconut is in almost every dish of Kerala and coastal Karnataka.
-### Clothes cover the skin from the Sun, hold body heat in the cold, or let sweat dry · *defined*
+### Clothes · *defined*
+**In short:** Clothes shade the skin, hold in warmth, or let sweat dry.
+
 **Definition:** Clothing answers what the body needs in each land. It gives shade in a hot desert, a layer of still air in the cold, and moving air on a damp coast.
 
-A body must stay near 37 degrees Celsius. In a hot, dry land the danger is the Sun on bare skin. So people wear long, loose cotton. It shades the whole body and lets air pass underneath. In the cold, the danger is losing the body's heat. Wool is full of tiny pockets of still air, and still air lets very little heat through. Several loose layers trap more air than one thick layer. On a hot, damp coast the body cools by sweating, but sweat dries slowly in wet air. So people wear thin cotton, wrapped loosely and tucked up for work.
+Clothes answer the weather too. A body must stay near 37 degrees Celsius. In a hot, dry land the danger is the Sun on bare skin. So people wear long, loose cotton. It shades the whole body and lets air pass underneath.
+
+In the cold, the danger is losing the body's heat. Wool is full of tiny pockets of still air, and still air lets very little heat through. Several loose layers trap more air than one thick layer.
+
+On a hot, damp coast the body cools by sweating, but sweat dries slowly in wet air. So people wear thin cotton, wrapped loosely and tucked up for work.
 - e.g. In the Thar, both women and men cover the head: women with a long cloth called an odhni, men with a turban.
 - e.g. In Ladakh, the goncha is a long, thick woollen robe tied at the waist.
 - e.g. On the coast of Tamil Nadu and Kerala, a cotton veshti or mundu and a thin cotton saree let air reach the skin.
 - e.g. Pashmina, the very fine wool of goats herded by the Changpa people of Ladakh, holds a great deal of still air for its weight.
-### Festivals follow the land's calendar, and art uses the land's materials · *defined*
-**Definition:** Many festivals mark the moments in a land's year that matter most, such as harvest or the coming of rain. Much art is made from what the land gives.
+### Festivals · *defined*
+**In short:** Festivals mark the moments in a land's year that matter most.
 
-A harvest festival comes when the crop of that land is ready, so different lands celebrate in different months. Pongal in Tamil Nadu comes in the middle of January, when the new rice is in. New rice is boiled with milk in a new pot until it spills over. Bihu in Assam marks sowing in April and harvest in January. In the Thar, where rain decides everything, Teej welcomes the monsoon. Art begins with what is near. On the plains of Bihar, women paint Madhubani pictures, first made on the mud walls of houses. In Tamil Nadu, women draw a kolam on the ground each morning with rice flour.
+**Definition:** Many festivals mark the moments in a land's year that matter most, such as harvest or the coming of rain.
+
+Food and clothes follow the land, and so does the calendar. A harvest festival comes when the crop of that land is ready, so different lands celebrate in different months.
+
+Pongal in Tamil Nadu comes in the middle of January, when the new rice is in. New rice is boiled with milk in a new pot until it spills over. Bihu in Assam marks sowing in April and harvest in January. In the Thar, where rain decides everything, Teej welcomes the monsoon.
 - e.g. Pongal, Lohri, Makar Sankranti and Magh Bihu all fall in the same week of January. Each marks the harvest or the turning of winter in its own land.
 - e.g. The Wangala festival of the Garo hills in Meghalaya thanks the Sun after the harvest, with the beating of a hundred drums.
 - e.g. Phool Dei in Uttarakhand marks the first flowers of spring. Children place flowers on the doorsteps of their village.
+### Art from the land · *defined*
+**In short:** Art is made from the materials near the artist.
+
+**Definition:** Much art is made from what the land gives, such as mud, rice flour, shell, wool and cloth.
+
+Festivals follow the land's seasons. Art follows what the land gives. Art begins with what is near.
+
+On the plains of Bihar, women paint Madhubani pictures, first made on the mud walls of houses. In Tamil Nadu, women draw a kolam on the ground each morning with rice flour.
 - e.g. Coast artists work with shell and palm leaf, mountain artists with wool and wood, and desert artists with dyed cloth, mirrors and thread.
-### The four lands side by side · *defined*
+### Four lands compared · *defined*
+**In short:** Put the same questions to each land, and a pattern appears.
+
 **Definition:** A comparison table sets the same questions to each land: its trees, animals, houses, clothes, food, festivals and art.
 
-Reading across the four lands shows the pattern. Each line below is a set of examples from named places. It is never the whole of a land, because every land holds many peoples and many ways of living. Try to fill the same seven boxes for the place where you live.
+Now we can put it all together. Reading across the four lands shows the pattern.
+
+Each line below is a set of examples from named places. It is never the whole of a land, because every land holds many peoples and many ways of living.
+
+Try to fill the same seven boxes for the place where you live.
 - e.g. Plains, around Amritsar and Thanjavur. Trees: banyan, neem, mango. Animals: buffalo, nilgai, sarus crane. Houses: brick or mud, often with flat roofs. Clothes: cotton in summer, wool in a northern winter. Food: wheat, rice, maize, milk. Festivals: Lohri, Baisakhi, Pongal. Art: phulkari, Madhubani, kolam.
 - e.g. Deserts, the Thar and Ladakh. Trees: khejri and ker in the Thar, willow and poplar in Ladakh. Animals: camel, chinkara, yak, pashmina goat. Houses: thick mud or stone walls, small windows, flat roofs. Clothes: long loose cotton in the Thar, thick wool in Ladakh. Food: bajra and dried beans, barley and butter tea. Festivals: Teej, Losar. Art: bandhani, Manganiyar music, thangka painting.
 - e.g. Coasts, such as Kerala, Tamil Nadu and Odisha. Trees: coconut, mangrove. Animals: fish, crabs, olive ridley turtles, sea birds. Houses: steep tiled or thatched roofs. Clothes: thin wrapped cotton. Food: rice, fish, coconut. Festivals: Onam, Narali Purnima. Art: Kathakali, Pattachitra, shell craft.
 - e.g. Mountains, such as Himachal, the Nilgiris and Meghalaya. Trees: deodar, pine, oak, rhododendron. Animals: snow leopard, red panda, Nilgiri tahr. Houses: wood and stone with sloping roofs, or the barrel-shaped Toda house. Clothes: wool in layers. Food: millet, maize, potatoes, dried and soured greens. Festivals: Losar, Wangala, Phool Dei. Art: Kullu shawls, Toda embroidery, wood carving.
-### One land holds many ways of living · *defined*
+### Many ways in one land · *defined*
+**In short:** People who share a land live in many different ways.
+
 **Definition:** People who share a land do not all live the same way. They do different work, know different things and make different choices.
 
-It is easy to say 'desert people' or 'coast people' as if each land had one kind of person. Look closely at the Thar. Bishnoi families farm and protect trees and wild animals. Raika families herd camels and sheep and know every grazing ground. Manganiyar families are musicians who carry songs hundreds of years old. Traders in Jaisalmer once ran caravans across the sand. Today, technicians look after some of the largest solar parks in the world there. All of them live in one desert. The land gives each the same Sun and the same thirst. What each does with them differs.
+A table can make each land seem to hold one kind of person. It does not. It is easy to say 'desert people' or 'coast people'. Look closely at the Thar.
+
+Bishnoi families farm and protect trees and wild animals. Raika families herd camels and sheep and know every grazing ground. Manganiyar families are musicians who carry songs hundreds of years old. Traders in Jaisalmer once ran caravans across the sand. Today, technicians look after some of the largest solar parks in the world there.
+
+All of them live in one desert. The land gives each the same Sun and the same thirst. What each does with them differs.
 - e.g. On the coast at Thoothukudi, some families fish, some make salt, some load ships at the port and some teach in schools.
 - e.g. In the Nilgiris, Toda families have herded buffaloes, and Kota families have been potters, smiths and musicians. Irula and Kurumba families have gathered honey and forest plants.
 - e.g. In every land today, a great many people live in towns and work in shops, offices, hospitals and factories.
-### Does the land decide how people live? · *debated*
+### Foods that came from afar · *defined*
+**In short:** Many foods that feel old came from far away in the last 500 years.
+
+**Definition:** Many foods that feel as old as the land were brought from far away within the last five hundred years. People tried them, kept them and made them their own.
+
+People in one land differ, and a land's ways also change over time. Many foods that feel as old as the land are newcomers.
+
+Maize, chillies, potatoes and tomatoes all come from the Americas. Nobody in India had seen them before about the year 1500 CE. Ships, many of them Portuguese, brought them to India's west coast after that.
+
+Farmers tried the new plants in their own soil and kept the ones that did well. So makki di roti, the maize bread of Punjab, cannot be more than about five hundred years old. Before chillies came, cooks in India made food hot with black pepper and long pepper.
+
+A way of life is not fixed for ever. People in every land keep testing new things against what their land allows.
+- e.g. Black pepper is native to the wet hills of Kerala, and ships came from far away to buy it.
+- e.g. The potato in a masala dosa and the tomato in rasam are both newcomers from the Americas.
+- e.g. Tea was grown in Assam and Darjeeling on a large scale only from the 1800s, and most Indian homes began to drink it in the 1900s.
+### Does the land decide? · *debated*
+**In short:** Geographers disagree: the land sets limits, but people also choose.
+
 **Definition:** Geographers have long disagreed about how much the land decides. One side says the land sets the way of life. The other says the land offers choices and people choose.
 
-The fit between lands and lives is easy to see: flat roofs where it is dry, wool where it is cold. So is the land in charge? Look again. Maize and potatoes came to India from far away, and farmers chose to grow them. A canal can carry river water into a desert. People in one valley build in wood and people in the next valley build in stone. Most geographers now say that the land sets limits and makes some things easy and others hard. People choose among what is possible, using what they know and value.
+Food has changed, which makes us ask a bigger question. We have seen a close fit between lands and lives: flat roofs where it is dry, wool where it is cold. So is the land in charge? Look again.
+
+Maize and potatoes came to India from far away, and farmers chose to grow them. A canal can carry river water into a desert. People in one valley build in wood and people in the next valley build in stone.
+
+Most geographers now say that the land sets limits and makes some things easy and others hard. People choose among what is possible, using what they know and value.
 - e.g. Ladakh and the Thar are both dry, yet one drinks butter tea and the other buttermilk. The dryness is the same. The answers differ.
 - e.g. The same Punjab plain grew millets and pulses a hundred years ago and grows mostly wheat and rice today.
 - **Ibn Khaldun, in the Muqaddimah, written in North Africa in 1377 CE:** He held that climate and the way people earn their living shape how groups behave. He wrote that the hard life of the desert makes people depend closely on each other, and that this bond weakens in the comfort of cities.
 - **Ellen Churchill Semple, an American geographer, in 'Influences of Geographic Environment', 1911:** She argued in the strongest words that people are a product of the Earth's surface. She held that the land shapes their bodies, their minds and their ways. This view is called environmental determinism.
 - **Paul Vidal de la Blache, a French geographer of the early 1900s:** He replied that the land offers possibilities and people choose among them. Two peoples in the same kind of land often live quite differently. This view is called possibilism.
 - **Most geographers today:** They hold that the land limits and nudges, and that history, trade, knowledge and choice do the rest. They also point out that the strong form of determinism was used by colonial rulers to call some peoples lesser. No evidence supports any such ranking.
-### 'Traditional' food keeps changing: maize, chilli and potato came across the sea · *defined*
-**Definition:** Many foods that feel as old as the land were brought from far away within the last five hundred years. People tried them, kept them and made them their own.
+### Lands shape each other · *defined*
+**In short:** Mountains change the rain, rivers build coasts, and people change all of them.
 
-Maize, chillies, potatoes and tomatoes all come from the Americas. Nobody in India had seen them before about the year 1500 CE. Ships, many of them Portuguese, brought them to India's west coast after that. Farmers tried the new plants in their own soil and kept the ones that did well. So makki di roti, the maize bread of Punjab, cannot be more than about five hundred years old. Before chillies came, cooks in India made food hot with black pepper and long pepper. A way of life is not fixed for ever. People in every land keep testing new things against what their land allows.
-- e.g. Black pepper is native to the wet hills of Kerala, and ships came from far away to buy it.
-- e.g. The potato in a masala dosa and the tomato in rasam are both newcomers from the Americas.
-- e.g. Tea was grown in Assam and Darjeeling on a large scale only from the 1800s, and most Indian homes began to drink it in the 1900s.
-### Lands shape each other, people shape lands, and every feature brings a benefit and a difficulty · *defined*
 **Definition:** No landform stands alone. Mountains change the rain on plains, rivers build coasts, and people change all of them.
 
-The Himalaya stop the rain clouds that blow in from the sea, so the rain falls on the plains. Their snow feeds the rivers of the plains in the dry months. The rivers carry silt down to build the deltas of the coast. Further south, the Western Ghats lift the wet wind from the Arabian Sea. Mangaluru, on the sea side, gets about 350 centimetres of rain in a year. Bengaluru, behind the hills, gets about 100 centimetres. People change lands too. Terraces turn a slope into fields. A long canal now carries Himalayan river water into the Thar. If you design a land of your own, every feature you add will change the others.
+No land stands apart from the others. The Himalaya stop the rain clouds that blow in from the sea, so the rain falls on the plains. Their snow feeds the rivers of the plains in the dry months. The rivers carry silt down to build the deltas of the coast.
+
+Further south, the Western Ghats lift the wet wind from the Arabian Sea. Mangaluru, on the sea side, gets about 350 centimetres of rain in a year. Bengaluru, behind the hills, gets about 100 centimetres.
+
+People change lands too. Terraces turn a slope into fields. A long canal now carries Himalayan river water into the Thar.
+- e.g. The canal in the Thar brought wheat and cotton fields to dry land. In some places it also left the soil soggy and salty, and took grazing land from herders.
+### A gift and a difficulty · *defined*
+**In short:** Each feature of a land gives something good and something hard.
+
+**Definition:** Every feature of a land brings a benefit and also a difficulty.
+
+Since lands shape each other, no feature comes alone. If you design a land of your own, every feature you add will change the others.
+
+It will also bring something good and something hard. Think of each land in this lesson, and ask what it gives and what it costs. The examples below set the two side by side.
 - e.g. A mountain gives rivers, cool air and shelter from wind. It also gives landslides and long, hard journeys.
 - e.g. A plain gives deep soil and easy roads. It also gives floods and summer heat.
 - e.g. A coast gives fish, salt and trade. It also gives cyclones and salty water in the wells.
 - e.g. A desert gives clear skies, strong sunshine for solar power, and salt. It also gives thirst.
-- e.g. The canal in the Thar brought wheat and cotton fields to dry land. In some places it also left the soil soggy and salty, and took grazing land from herders.
-### Where does a hill become a mountain? The four names are lines that people draw · *debated*
+### Where lines are drawn · *debated*
+**In short:** A hill becomes a mountain where people choose to draw the line.
+
 **Definition:** There is no single agreed rule for where a hill ends and a mountain begins, or where dry land becomes desert. The names are tools for thinking.
 
-The land itself changes little by little. A plain rises into low hills, and the hills into mountains, with no line on the ground. People draw the lines, and they draw them in different places. The Nilgiris are called hills, yet their highest point, Doddabetta, is about 2,600 metres high. That is about twice the height of the highest mountain in Britain. One place can also sit in two boxes at once. Ladakh is mountain and desert. The Rann of Kutch is a salt desert in the dry months and a shallow sea in the rains. So the four names help us compare, and the land does not have to obey them.
+We have used four names for the land. But the land itself changes little by little. A plain rises into low hills, and the hills into mountains, with no line on the ground. People draw the lines, and they draw them in different places.
+
+The Nilgiris are called hills, yet their highest point, Doddabetta, is about 2,600 metres high. That is about twice the height of the highest mountain in Britain.
+
+One place can also sit in two boxes at once. Ladakh is mountain and desert. The Rann of Kutch is a salt desert in the dry months and a shallow sea in the rains.
+
+So the four names help us compare, and the land does not have to obey them.
 - e.g. Anamudi in Kerala, about 2,700 metres high, is the highest point in South India. It stands in a range called the Anamalai Hills.
 - e.g. A common rule calls a place a desert if it gets less than 25 centimetres of rain a year. Some scientists also count how fast water dries up there.
 - **The United Nations Environment Programme, in a world map of mountains made in 2000:** It counts land as mountain by height together with steepness. Lower land counts only if it is steep, and very high land counts even if it is flat.
 - **The people who live in a place, in their own languages:** Local names came first and follow local use. What a Tamil speaker calls malai and an English map calls a hill may be the same ground. The people who walk the slopes named them for what they needed to say.
-### The five landscapes of old Tamil poetry: each land with its own life and its own feeling · *idea*
+### Five Tamil landscapes · *idea*
+**In short:** Old Tamil poets named five landscapes, each with its own life and feeling.
+
 **Definition:** The Tamil grammar Tolkappiyam describes five landscapes, called tinai. Each has its own people, work, plants, animals, music and mood.
 
-About two thousand years ago, Tamil poets sorted their world into five landscapes, each named after a plant that grows there. Kurinji is the mountains. Mullai is the forest and pasture. Marutam is the farmland beside rivers. Neytal is the seashore. Palai is the dry, parched land. The Tolkappiyam, in its book on the subject matter of poetry called Porulatikaram, lists what belongs to each. It names the people, their food and work, the birds, the trees, the drum, even the time of day. Each landscape also carries a feeling. The seashore carries anxious waiting. The parched land carries the pain of being apart.
+People have sorted land into kinds in many ways, not only by height or rain. About two thousand years ago, Tamil poets sorted their world into five landscapes, each named after a plant that grows there.
+
+Kurinji is the mountains. Mullai is the forest and pasture. Marutam is the farmland beside rivers. Neytal is the seashore. Palai is the dry, parched land.
+
+The Tolkappiyam, in its book on the subject matter of poetry called Porulatikaram, lists what belongs to each. It names the people, their food and work, the birds, the trees, the drum, even the time of day.
+
+Each landscape also carries a feeling. The seashore carries anxious waiting. The parched land carries the pain of being apart.
 - e.g. The kurinji shrub of the Nilgiris and Kerala's hills flowers once in about twelve years and turns whole slopes blue.
 - e.g. A poet had only to name a seashore flower, and listeners knew that the poem was about waiting for someone.
 - e.g. The Tamil epic Silappatikaram says that when the rains fail, mountain land and forest land lose their nature and take the form of palai. So the poets knew that a land can change.
 - **Tolkappiyam, Porulatikaram, in its opening chapter on the poetry of love:** Land, season and living beings belong together. To speak of a place is already to speak of the life lived there and of what people feel there.
 - **The poet and scholar A. K. Ramanujan, in 'The Interior Landscape', 1967:** He explained to modern readers that the five landscapes work as a language. The outer land is used to say what is happening inside a person.
 - **Geographers today:** They sort lands by rock, height and rainfall, which can be measured. A feeling cannot be measured in that way, so they leave it out. Their maps and the poets' maps answer different questions.
-### When the land changes, lives change: shrinking ice and a rising sea · *defined*
+### Shrinking ice, rising sea · *defined*
+**In short:** The Earth is heating up. Ice is shrinking and the sea is rising.
+
 **Definition:** Measurements show that the Earth is heating up. Mountain ice is shrinking and the sea is rising, and people in each land are working out new answers.
 
-Burning coal, oil and gas adds gases to the air that hold in the Sun's heat. The glaciers of the Himalaya, which are slow rivers of ice, are shrinking, and faster than before. Villages in Ladakh water their barley with melted ice. The seed must be sown in April, but the high ice now melts too late. The sea is rising slowly, and in the Sundarbans some islands have lost much of their land. On the plains, summers bring more days of dangerous heat. This is not the fault of any child. People in each land are using what they know to answer the change.
+Last, lands do not stay still, and lives must follow. Burning coal, oil and gas adds gases to the air that hold in the Sun's heat.
+
+The glaciers of the Himalaya, which are slow rivers of ice, are shrinking, and faster than before. Villages in Ladakh water their barley with melted ice. The seed must be sown in April, but the high ice now melts too late.
+
+The sea is rising slowly, and in the Sundarbans some islands have lost much of their land. On the plains, summers bring more days of dangerous heat.
+
+This is not the fault of any child. People in each land are using what they know to answer the change.
 - e.g. Chewang Norphel, an engineer in Ladakh, has since 1987 guided winter stream water on to shaded slopes near villages. There the water freezes into sheets of ice that melt in time for sowing.
 - e.g. In 2013 Sonam Wangchuk and his students in Ladakh began building ice stupas. Each one is a tall cone of ice, and a cone melts more slowly than a flat sheet.
 - e.g. Along the coasts of Tamil Nadu and Odisha, villages plant mangroves and other trees as a living wall against storm waves.

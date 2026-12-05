@@ -61,26 +61,48 @@
 - **emergency number**: A phone number to call when someone is badly hurt or in danger. In India it is 112. *e.g.* If a grown-up cannot wake up or a burn is big, call 112. Put the number where everyone can see it.
 
 ## Explanations
-### A tool is a helper, and every tool has a working part and a holding part · *defined*
+### Tools and their two parts · *defined*
+**In short:** A tool is a helper. It has a part that works and a part you hold.
+
 **Definition:** A tool is a thing we use to do a job that bare hands do slowly or cannot do. The working part does the job. The holding part is where the hand goes.
 
-Try to cut a carrot with your fingers. You cannot. A knife does it in one second. A knife is a tool. So are scissors, a peeler, a grater, a hammer and a stove. Each tool has two parts. The working part does the job: the edge of a knife, the blades of scissors, the flame of a stove. The holding part is made for your hand: the handle, the finger rings, the knob. Staying safe starts here. Your hand belongs on the holding part, and never on the working part.
+Let us begin in the kitchen. Try to cut a carrot with your fingers. You cannot. A knife does it in one second.
+
+A knife is a tool. So are scissors, a peeler, a grater, a hammer and a stove.
+
+Each tool has a part that does the job: the edge of a knife, the blades of scissors, the flame of a stove. It also has a part made for your hand: the handle, the finger rings, the knob.
+
+Staying safe starts here. Your hand belongs on the holding part, and never on the working part.
 - e.g. A knife: the edge is the working part and the handle is the holding part.
 - e.g. Scissors: the two blades do the work and the two rings hold your fingers.
 - e.g. A grater: the small sharp holes do the work, and you hold the frame and the far end of the carrot.
 - e.g. A gas stove: the flame does the work, and the knob is the part you touch.
-### A thin edge cuts because the whole push lands on a tiny place · *defined*
+### Pressure · *defined*
+**In short:** A thin edge cuts because the whole push lands on a tiny place.
+
 **Definition:** Pressure is how hard a push presses on each small bit of a surface. The same push on a smaller place gives more pressure.
 
-Press your palm on a ball of dough. The dough gets a dent. Now press just as hard with the edge of a steel ruler. The ruler goes right through. Your push did not change. The place it landed on did. Your palm is wide, so the push spreads out. The ruler's edge is thin, so the whole push lands on a thin line. Scientists call this pressure. A sharp knife has an edge many times thinner than one hair. So even a gentle push becomes a very big pressure on the carrot, or on a finger.
+Now we know where the hand goes, let us ask why an edge cuts. Press your palm on a ball of dough. The dough gets a dent. Now press just as hard with the edge of a steel ruler. The ruler goes right through.
+
+Your push did not change. The place it landed on did. Your palm is wide, so the push spreads out. The ruler's edge is thin, so the whole push lands on a thin line.
+
+Scientists call this pressure. A sharp knife has an edge many times thinner than one hair. So even a gentle push becomes a very big pressure on the carrot, or on a finger.
 - e.g. A sheet of paper has such a thin edge that it can cut skin. That is a paper cut.
 - e.g. A thread pulled tight cuts a block of soap or a boiled egg.
 - e.g. A drawing pin has a wide head for your thumb and a tiny point for the board. The same push is gentle on the thumb and strong on the board.
 - e.g. Lie on a mat and nothing hurts. Step on one small pebble and it does, because all your weight lands on a small place.
-### People have made sharp edges for more than a million years · *defined*
+### The first blades · *defined*
+**In short:** People have made sharp edges for more than a million years.
+
 **Definition:** A blade is a thin edge made on purpose. The first blades were made by breaking stones so that a thin edge was left.
 
-Sharp tools are much older than steel. Long ago, people hit one stone with another until a thin, sharp flake broke off. At Attirampakkam, near Chennai, the archaeologist Shanti Pappu and her team dug up stone hand-axes. In 2011 they reported that the oldest are about 15 lakh years old. Dating layers that old is hard, so scientists say 'about' and keep checking. That is long before anyone built a house or grew rice. The people who made them were not our kind of human. They were an older kind. So knowing how to make an edge, and how to hold it safely, is older than we are.
+Pressure explains why an edge cuts, but people learned to make edges long before they knew that. Sharp tools are much older than steel. People hit one stone with another until a thin, sharp flake broke off.
+
+At Attirampakkam, near Chennai, the archaeologist Shanti Pappu and her team dug up stone hand-axes. In 2011 they reported that the oldest are about 15 lakh years old. Dating layers that old is hard, so scientists say 'about' and keep checking.
+
+That is long before anyone built a house or grew rice. The people who made them were not our kind of human. They were an older kind.
+
+So knowing how to make an edge, and how to hold it safely, is older than we are.
 - e.g. In Kenya, the archaeologist Sonia Harmand's team found stone tools about 33 lakh years old in 2011 and reported them in 2015. They are among the oldest known.
 - e.g. A black volcano glass called obsidian breaks into edges thinner than a steel knife's. A few surgeons have used obsidian blades.
 - e.g. Sushruta, a surgeon of ancient India, listed 20 kinds of sharp instruments in his book.
@@ -88,102 +110,192 @@ Sharp tools are much older than steel. Long ago, people hit one stone with anoth
 - **Archaeologists such as Shanti Pappu and Sonia Harmand:** Stone tools show that making and using sharp edges began before our own kind of human lived. Tool use helped these early people get food, and it may have shaped their hands and brains over a very long time.
 - **Sushruta, in the Sushruta Samhita, Sutrasthana, chapters 8 and 9, written in ancient India:** Sushruta describes sharp instruments and says a good one is well made, well sharpened and held firmly. He tells students to practise cutting on gourds, cucumbers and watermelons before they ever treat a person. So learning to cut on vegetables first is a very old Indian idea.
 - **Scientists who study other animals, such as Jane Goodall:** In 1960 Jane Goodall watched chimpanzees in Tanzania shape twigs to fish for termites. Tools are not only a human thing. Many animals make and use them, each in their own way.
-### Which is safer, a sharp knife or a blunt knife? People disagree · *debated*
+### Sharp or blunt? · *debated*
+**In short:** A blunt knife needs a harder push. People disagree on which is safer.
+
 **Definition:** A blunt knife has a thicker, worn edge. It needs a harder push to cut the same food.
 
-A blunt knife sounds safer. Many cooks say the opposite. A blunt edge is thicker, so you must push much harder. On a smooth tomato skin, a hard push can make the knife slide sideways, towards the hand that holds the tomato. A sharp knife goes in where you put it, with a light push. But a sharp knife has a danger of its own. If it does touch skin, it cuts deeper. So far no large study has settled which kind hurts more people. What both sides agree on: use a knife that fits your hand, on a board that does not slide, with a grown-up beside you.
+Now use pressure to ask a hard question. A blunt knife sounds safer. Many cooks say the opposite.
+
+A blunt edge lands its push on a wider place, so you must lean on the knife. On a smooth tomato skin, a hard push can make the knife slide sideways, towards the hand that holds the tomato. A sharp knife goes in where you put it, with a light push.
+
+But a sharp knife has a danger of its own. If it does touch skin, it cuts deeper. So far no large study has settled which kind hurts more people.
+
+What both sides agree on: use a knife that fits your hand, on a board that does not slide, with a grown-up beside you.
 - e.g. Push a blunt butter knife into a ripe tomato and the tomato squashes before the skin breaks.
 - e.g. A knife-sharpener who comes down the street on a cycle makes old knives thin-edged again on a spinning stone wheel.
 - e.g. A wet cloth under the cutting board stops the board from sliding.
 - **Many cooks and cookery teachers:** A sharp knife is safer, because it needs only a light push and goes where you point it. Most slips happen when someone is pushing hard.
 - **Many parents and some doctors who treat hand injuries:** When a sharp knife does slip, the cut is deeper and may need stitches. For a new learner, a less sharp knife with a rounded tip gives smaller hurts while the hands are learning.
 - **Teachers who follow Maria Montessori, the Italian doctor who opened her first children's house in Rome in 1907:** Give a child a real tool that is small enough for their hand, show each movement slowly, and stay close. A child trusted with a real tool learns to respect the tool.
-### Using a knife or scissors: where the edge points, where your fingers are, and where your eyes are · *defined*
+### Safe cutting · *defined*
+**In short:** Edge away from you, fingers tucked in, eyes on the edge.
+
 **Definition:** Safe cutting means the edge moves away from your body, your fingers stay out of its path, and you watch the edge the whole time.
 
-A knife or scissors is always used with a grown-up beside you. Three things keep you safe. First, the edge. Cut down onto a board or away from your body, never towards your other hand. Second, your fingers. Curl the fingertips of the holding hand under, like a cat's paw, so the knuckles face the knife. Third, your eyes. Look at the edge while it moves. If someone calls you, put the knife down first and then look up. When you carry scissors, hold them closed by the rings, with the points down and close to your leg, and walk. Hold a knife by its handle, with the point down. To pass a knife, lay it on the table for the other person to pick up.
+Now we know why cuts happen, let us learn how to cut safely. A knife or scissors is always used with a grown-up beside you. Three things keep you safe.
+
+First, the edge. Cut down onto a board or away from your body, never towards your other hand. Second, your fingers. Curl the fingertips of the holding hand under, like a cat's paw, so the knuckles face the knife. Third, your eyes. Look at the edge while it moves. If someone calls you, put the knife down first and then look up.
+
+When you carry scissors, hold them closed by the rings, with the points down and close to your leg, and walk. Hold a knife by its handle, with the point down. To pass a knife, lay it on the table for the other person to pick up.
 - e.g. Start with soft food and a plastic knife: a banana, a boiled potato, paneer, a cucumber cut in half so it lies flat.
 - e.g. A round carrot rolls. Ask a grown-up to cut it in half first, so the flat side sits on the board.
 - e.g. A knife left in a sink full of soapy water cannot be seen. Leave it beside the sink.
 - e.g. A falling knife has no handle. Step back and let it fall. Never try to catch it.
 - **Professional chefs and cookery teachers:** They teach the curled 'claw' grip and passing a knife by laying it down. In a busy kitchen a person carrying a knife calls out so that nobody turns into the blade.
 - **Whittlers and scout leaders:** They teach a 'safety circle'. Hold your arm out and turn around. If you can touch anyone, you are too close to use a blade.
-### The aruvamanai: a tool where the blade stays still and the food moves · *defined*
+### The aruvamanai · *defined*
+**In short:** A fixed blade: the blade stays still and the food moves.
+
 **Definition:** An aruvamanai is a tool for cutting food in which the blade stays still and the cook moves the food against it.
 
-A knife is one answer to the question 'how do I cut food?'. Many Indian kitchens found a different one, the aruvamanai. Its curved blade stands fixed upright on a wooden board. The cook sits on the floor and holds the board down with one foot. Both hands hold the vegetable and push it against the blade. The blade never moves, so it cannot slip or fall. In Bengal the same kind of tool is called a boti, in Maharashtra a vili and in Telugu homes a kathipeeta. A fixed blade has its own rule. Nobody walks near it, and it is laid on its side when the work is done.
+A knife moves while the food stays still. Here is the other way round. Many Indian kitchens found a different answer to 'how do I cut food?'. It is the aruvamanai.
+
+Its curved blade stands fixed upright on a wooden board. The cook sits on the floor and holds the board down with one foot. Both hands hold the vegetable and push it against the blade.
+
+The blade never moves, so it cannot slip or fall. In Bengal the same kind of tool is called a boti, in Maharashtra a vili and in Telugu homes a kathipeeta.
+
+A fixed blade has its own rule. Nobody walks near it, and it is laid on its side when the work is done.
 - e.g. A grater and a peeler follow the same idea: the sharp part stays still and the food moves across it.
 - e.g. A fish-seller in Kolkata cuts a whole fish on a large boti, using both hands to guide the fish.
 - e.g. A paper cutter in a photocopy shop has a blade on a hinge, so it can only move one way.
 - **Cooks who grew up using the aruvamanai or boti:** Two hands on the food give more control than one hand on a knife. The cook's body weight holds the tool still, and the cook can see the whole edge.
 - **Cooks who prefer a knife and a board:** A knife can be put away in a drawer and used standing at a counter. An upright blade on the floor is a danger to a toddler who walks into the kitchen.
-### Skin is your body's cover, and a cut is an opening in it · *defined*
+### Skin and a cut · *defined*
+**In short:** Skin is your body's cover, and a cut is a gap in it.
+
 **Definition:** Skin is the soft, stretchy cover over your whole body. A cut is a place where the skin has been opened.
 
-Your skin covers every part of you. It keeps water and blood in. It keeps dust and germs out. Germs are living beings too small to see, and some of them can make you ill. The top layer of skin is thin and has no blood in it. That is why a light scratch turns white and does not bleed. Under it is a thicker layer full of very thin blood tubes and nerve endings. Nerve endings are the body's sensors. They send a message to your brain, and you feel it as pain. A cut that reaches this layer bleeds and hurts. The pain is useful. It tells you where the opening is.
+Now think about what an edge cuts when it slips: your skin.
+
+Your skin covers every part of you. It keeps water and blood in. It keeps dust and germs out. Germs are living beings too small to see, and some of them can make you ill.
+
+The top layer of skin is thin and has no blood in it. That is why a light scratch turns white and does not bleed. Under it is a thicker layer full of very thin blood tubes and nerve endings.
+
+Nerve endings are the body's sensors. They send a message to your brain, and you feel it as pain. A cut that reaches this layer bleeds and hurts. The pain is useful. It tells you where the opening is.
 - e.g. A paper cut is shallow but stings, because fingertips have very many nerve endings.
 - e.g. The skin on your heel is thick. The skin on your eyelid is as thin as a few sheets of paper.
 - e.g. A scraped knee is skin rubbed away over a wide place. A cut is skin opened along a line.
-### Your blood closes a cut by itself, using platelets · *defined*
+### Platelets and clotting · *defined*
+**In short:** Your blood closes a cut by itself.
+
 **Definition:** Platelets are tiny pieces of cells that float in blood. At a cut, they stick together into a plug called a clot.
 
-Watch a small cut. It bleeds, and after a few minutes the bleeding stops. Nobody told the cut to stop. Floating in your blood are tiny pieces of cells called platelets. One small drop of blood holds millions of them. When skin opens, the platelets nearby sense the torn edge. They change shape, grow sticky and pile up into a plug. Then thin threads form a net over the plug. This is a clot. The clot dries into a scab. Under the scab, skin cells divide and crawl across the gap until they meet. One day the scab falls off, and new skin is there.
+The skin is now open, so what does the body do next? Watch a small cut. It bleeds, and after a few minutes the bleeding stops. Nobody told the cut to stop.
+
+Floating in your blood are platelets. One small drop of blood holds millions of them. When skin opens, the platelets nearby sense the torn edge. They change shape, grow sticky and pile up into a plug.
+
+Then thin threads form a net over the plug. This is a clot. The clot dries into a scab.
+
+Under the scab, skin cells divide and crawl across the gap until they meet. One day the scab falls off, and new skin is there.
 - e.g. A scab that itches is a sign that new skin is growing under it. Picking the scab opens the cut again.
 - e.g. A bruise is bleeding under skin that did not open. The colour changes over days as the body clears the blood away.
 - e.g. Children's cuts usually close faster than grandparents' cuts.
 - **Giulio Bizzozero, a doctor in Turin, Italy, in 1882:** He watched blood flowing inside living animals under a microscope. He saw tiny pieces stick to a damaged place and showed that they start the clot. Others had seen these pieces before him and thought they were dust or broken cells.
 - **Scientists who study how cells sense and decide:** Platelets sense a torn edge, change their own shape and call other platelets with chemical signals. Platelets sense and respond, as every living cell does. Some scientists prefer to call this an automatic chemical reaction.
-### After a small cut: press, wash, cover · *defined*
+### First aid for a cut · *defined*
+**In short:** Press, wash, cover. See a doctor if it is deep or dirty.
+
 **Definition:** First aid is the first help given to a hurt person, before any doctor is needed or arrives.
 
-Tell a grown-up at once. Then three steps. Press: hold a clean cloth firmly on the cut for five minutes, and do not lift it to peep. Pressing helps the platelets build their plug. Wash: when the bleeding slows, hold the cut under clean running water to carry dirt and germs away. Cover: put on a clean plaster or cloth. Go to a doctor if the blood still flows after ten minutes of pressing. Go too if the cut is deep or gaping, or if it came from something dirty or from an animal's bite. A cut on the face also needs a doctor.
+Now we know how a cut closes, we can help it along. This help is called first aid. Tell a grown-up at once. Then three steps.
+
+Press: hold a clean cloth firmly on the cut for five minutes, and do not lift it to peep. Pressing helps the platelets build their plug. Wash: when the bleeding slows, hold the cut under clean running water to carry dirt and germs away. Cover: put on a clean plaster or cloth.
+
+Go to a doctor if the blood still flows after ten minutes of pressing. Go too if the cut is deep or gaping, or if it came from something dirty or from an animal's bite. A cut on the face also needs a doctor.
 - e.g. Holding a cut finger up, higher than your heart, slows the bleeding.
 - e.g. Blowing on a cut or licking it puts mouth germs on it.
 - e.g. A plaster is changed when it gets wet or dirty.
 - **Grandmothers in Indian homes, with Ayurvedic texts:** Turmeric powder is pressed on a small cut. Ayurvedic texts list turmeric among the plants used on wounds. In laboratories, a substance in turmeric called curcumin has helped wounds heal in animals.
 - **Most doctors today:** Wash first with clean water. Turmeric from the kitchen box is not germ-free, and there are few careful studies on people. Powder in a deep cut also makes it harder for a doctor to see and clean.
 - **George Winter, a British scientist, in 1962:** People used to say a cut should be left open 'to breathe' and dry. Winter covered some wounds on young pigs and left others open. The covered, moist wounds grew new skin about twice as fast. Most doctors now keep a cut covered.
-### Why a dirty cut needs a doctor: tetanus bacteria live in soil, not in rust · *defined*
+### Tetanus · *defined*
+**In short:** Tetanus comes from bacteria in soil, not from rust.
+
 **Definition:** Tetanus is a serious illness caused by bacteria that live in soil and dung. They can enter the body through a deep or dirty cut.
 
-People say a rusty nail gives you tetanus. Rust does not. Rust is only iron that has joined with oxygen from air and water. Tetanus comes from bacteria, who are living beings too small to see. These bacteria live in soil, dust and animal dung. They do badly in fresh air, so they wait as tough, sleeping forms called spores. A deep cut with little air in it suits them. A nail that has lain in the mud carries soil, and it makes a deep, narrow hole. That is the real reason for the warning. A tetanus injection teaches your body to stop the poison these bacteria make. So a deep or dirty cut means a visit to the doctor.
+A dirty cut needs more than a plaster. Why? People say a rusty nail gives you tetanus. Rust does not.
+
+Rust is only iron that has joined with oxygen, a gas in the air, and water. Tetanus comes from bacteria, who are living beings too small to see. Their home is soil, dust and the dung of animals. They do badly in fresh air, so they wait as tough, sleeping forms called spores.
+
+A deep cut with little air in it suits them. A nail that has lain in the mud carries soil, and it makes a deep, narrow hole. That is the real reason for the warning.
+
+A tetanus injection teaches your body to stop the poison these bacteria make. So a deep or dirty cut means a visit to the doctor.
 - e.g. A clean, shiny nail that has been in the mud can carry tetanus spores. A rusty spoon kept in a dry kitchen almost never does.
 - e.g. Babies in India get tetanus protection in their first injections, and children get boosters as they grow.
 - e.g. A thorn prick in a garden is a small, deep hole with soil in it, so it counts as a dirty wound.
 - **Kitasato Shibasaburo, a Japanese scientist working in Berlin, in 1889:** He was the first to grow the tetanus bacteria alone, away from other germs. With Emil von Behring he showed in 1890 that blood from a protected animal could protect another. The first Nobel Prize in Medicine, in 1901, went to Behring alone, for this kind of treatment with blood from protected animals. Kitasato was left out.
-### Heat moves from a hot thing into a cooler thing, fast through metal and slowly through wood · *defined*
-**Definition:** Heat always moves from a hotter thing to a cooler thing that touches it. A conductor is a material that heat moves through quickly. An insulator is a material that heat moves through slowly.
+### How heat moves · *defined*
+**In short:** Heat moves from a hot thing into a cooler thing that touches it.
 
-Everything is made of particles far too small to see, and they never stop jiggling. In a hot thing they jiggle fast. In a cool thing they jiggle slowly. When a hot pan touches your cooler skin, the fast particles knock the slow ones and speed them up. That is heat moving into you. Heat moves quickly along metal. A steel spoon left in hot sambar soon has a hot handle. Heat moves slowly through wood, cloth and many plastics. That is why a ladle has a wooden handle, and why a cook uses a thick, dry cloth to lift a hot pot.
-- e.g. A steel tumbler of hot milk is too hot to hold. The same milk in a clay cup is easy to hold.
-- e.g. A wet cloth is a poor pot-holder. Water carries heat faster than dry cloth, and the hot pot turns the water to steam.
+**Definition:** Heat always moves from a hotter thing to a cooler thing that touches it.
+
+Cuts are one danger at home. Burns are the next, and every burn starts with heat. Everything is made of particles far too small to see, and they never stop jiggling. In a hot thing they jiggle fast. In a cool thing they jiggle slowly.
+
+When a hot pan touches your cooler skin, the fast particles knock the slow ones and speed them up. That is heat moving into you.
+
+You cannot see that a pan is hot, and it stays hot long after the flame is off.
 - e.g. A pan stays hot long after the flame is off. You cannot see that a pan is hot.
-- e.g. A pressure cooker's handles are a hard plastic that heat moves through slowly.
 - **Physicists today:** Heat is energy on the move from a hotter thing to a cooler one. Physicists can measure energy very exactly. They have no final answer to what energy is. The physicist Richard Feynman wrote in his Lectures on Physics that we have no knowledge of what energy is.
 - **Scientists until about 200 years ago:** Many believed heat was an invisible liquid, called caloric, that flowed out of hot things. In 1798 Benjamin Thompson watched cannons being drilled. The rubbing made heat without end. A liquid would have run out, so heat had to be a kind of motion.
-### Hot water and steam burn skin, even with no flame · *defined*
+### Conductors and insulators · *defined*
+**In short:** Metal passes heat fast. Wood and cloth pass it slowly.
+
+**Definition:** A conductor is a material that heat moves through quickly. An insulator is a material that heat moves through slowly.
+
+Heat does not move through every material at the same speed. Heat moves quickly along metal. A steel spoon left in hot sambar soon has a hot handle. Metals are conductors.
+
+Heat moves slowly through wood, cloth and many plastics. These are insulators. That is why a ladle has a wooden handle, and why a cook uses a thick, dry cloth to lift a hot pot.
+- e.g. A steel tumbler of hot milk is too hot to hold. The same milk in a clay cup is easy to hold.
+- e.g. A wet cloth is a poor pot-holder. Water carries heat faster than dry cloth, and the hot pot turns the water to steam.
+- e.g. A pressure cooker's handles are a hard plastic that heat moves through slowly.
+### Scalds · *defined*
+**In short:** Hot liquid and steam burn skin, even with no flame.
+
 **Definition:** A scald is a burn made by a hot liquid or by steam.
 
-You do not need a fire to get a burn. Tea, milk, dal, bath water and steam all carry heat. A burn from a hot liquid or steam is called a scald. In 1947 two American doctors, Alan Moritz and Frederick Henriques, measured how fast hot water harms skin. Water at 60 degrees Celsius can burn a grown-up's skin deeply in about 5 seconds. Fresh tea is hotter than that. A child's skin is thinner, so it burns sooner. In many countries, hot liquids burn more young children than flames do. Steam burns too. It gives out extra heat as it turns back into water on your skin.
+Heat can reach your skin without any flame. Tea, milk, dal, bath water and steam all carry heat, and the burns they cause have a name: scalds.
+
+In 1947 two American doctors, Alan Moritz and Frederick Henriques, measured how fast hot water harms skin. Water at 60 degrees Celsius can burn a grown-up's skin deeply in about 5 seconds. Fresh tea is hotter than that.
+
+A child's skin is thinner, so it burns sooner. In many countries, hot liquids burn more young children than flames do.
+
+Steam burns too. It gives out extra heat as it turns back into water on your skin.
 - e.g. A cup of tea at the edge of a table can be pulled down by a small child or a trailing cloth.
 - e.g. Lift the lid of a pot with the far side up first, so the steam goes away from your face.
 - e.g. The steam from a pressure cooker's whistle comes out hotter than boiling water.
 - e.g. Frying oil can be about 180 degrees Celsius. Boiling water is 100. So a splash of oil burns deeper.
 - e.g. For a bucket bath, the cold water goes in first and the hot water after, and a grown-up tests it.
-### Your skin has heat sensors, and your hand pulls back before you think · *defined*
+### Reflex and pain · *defined*
+**In short:** Your hand pulls back before you think. Pain is the body's alarm.
+
 **Definition:** A reflex is a very fast movement the body makes to protect itself, before the brain has time to think about it.
 
-Touch something very hot, and your hand jumps away. You feel the pain a moment after. Skin has nerve endings that sense heat. When they sense dangerous heat, they send a signal up the arm to the spinal cord, the thick bundle of nerves inside your backbone. The spinal cord sends back an order to the arm muscles: pull away. This loop is called a reflex. The message to the brain arrives a little later, and then you feel 'ouch'. Pain is the body's alarm, and it works for you. A reflex cannot do everything. It only starts after the touch.
+A scald happens fast, and so does the body's answer. Touch something very hot, and your hand jumps away. You feel the pain a moment after.
+
+Skin has nerve endings that sense heat. When they sense dangerous heat, they send a signal up the arm to the spinal cord, the thick bundle of nerves inside your backbone. The spinal cord sends back an order to the arm muscles: pull away.
+
+This loop is called a reflex. The message to the brain arrives a little later, and then you feel 'ouch'.
+
+Pain is the body's alarm, and it works for you. A reflex cannot do everything. It only starts after the touch.
 - e.g. In 1997 the scientist David Julius found the heat sensor in nerve endings by using the chemical that makes chillies hot. A chilli feels 'hot' because it switches on the same sensor that a hot pan does.
 - e.g. A few people are born unable to feel pain. They get many burns and cuts without knowing, which shows what pain is for.
 - e.g. Fingertips sense heat quickly. The thick skin of a heel is slower.
 - **Many parents and teachers, in daily talk:** Pain is a bad thing to be stopped as fast as possible.
 - **Doctors who study pain, such as Patrick Wall and Ronald Melzack in 1965:** Pain is a message the nervous system builds to protect the body, and the brain can turn it up or down. The same hurt can feel bigger when you are frightened and smaller when you are busy.
 - **Scientists who study plants, starting with Jagadish Chandra Bose in Kolkata in the early 1900s:** Plants sense heat and wounds too, and send signals through their bodies. Bose measured these signals. Plants feel and respond. Some scientists say that without nerves this should not be called feeling.
-### After a burn: cool it under running water for about 20 minutes · *defined*
+### First aid for a burn · *defined*
+**In short:** Cool a burn under running water for about 20 minutes.
+
 **Definition:** A burn is skin harmed by heat. Cooling a burn means carrying the heat out of the skin with cool running water.
 
-A burn keeps burning after you pull away, because the heat is still inside the skin. So the first job is to take the heat out. Tell a grown-up. Hold the burn under cool running tap water for about 20 minutes. That is a long time, as long as about five songs. Take off rings or bangles near the burn before the skin swells. Then cover the burn loosely with a clean cloth. Do not use ice, which can harm skin a second time. Do not put on toothpaste, butter, ghee or flour. They hold the heat in and carry germs. See a doctor if the burn is bigger than your palm, has blisters, or is on the face or hands.
+After a burn, the heat is still inside the skin, so the burn keeps burning after you pull away. The first job is to take the heat out. Tell a grown-up.
+
+Hold the burn under cool running tap water for about 20 minutes. That is a long time, as long as about five songs. Take off rings or bangles near the burn before the skin swells. Then cover the burn loosely with a clean cloth.
+
+Do not use ice, which can harm skin a second time. Do not put on toothpaste, butter, ghee or flour. They hold the heat in and carry germs.
+
+See a doctor if the burn is bigger than your palm, has blisters, or is on the face or hands.
 - e.g. If no tap is near, pour cool clean water from a mug again and again.
 - e.g. A blister is the body's own cover over a burn. Popping it lets germs in.
 - e.g. Cloth stuck to a burn is left alone for a doctor to remove.
@@ -191,10 +303,18 @@ A burn keeps burning after you pull away, because the heat is still inside the s
 - **Burn doctors today:** Studies of burned children found that cooling with running water straight away helped. In one hospital in Vietnam, 33 in every 100 children who were cooled at once had deep burns. Of those not cooled, 49 in every 100 had deep burns. Cooling still helps if it starts some minutes late. Grease and paste trap heat.
 - **Sushruta, in the Sushruta Samhita, Sutrasthana, chapter 12:** Sushruta sorted burns into four kinds by how deep they go. The mildest only changes the skin's colour. The deepest reaches the flesh. Doctors today also sort burns by depth.
 - **People who use aloe vera gel:** Some small studies suggest aloe gel helps a small burn heal, after it has been cooled with water. The studies are small, and doctors say it never replaces the water.
-### A fire needs fuel, air and heat, and it stops when one is taken away · *defined*
+### Fuel, air and heat · *defined*
+**In short:** A fire needs fuel, air and heat. Take one away and it stops.
+
 **Definition:** Burning needs three things together: something to burn, called fuel, the oxygen in air, and enough heat to start.
 
-A flame needs three things at once. It needs fuel, such as cooking gas, oil, wood or cloth. It needs oxygen, a gas in the air. It needs heat to get started. Take away any one and the fire stops. Turning the stove knob takes away the fuel. A lid on a burning pan takes away the air. Water on burning wood takes away the heat. Never pour water on burning oil. The water sinks under the oil, turns to steam in an instant and throws burning oil out. A grown-up slides a lid on. If your clothes catch fire, stop, drop to the floor and roll.
+Many burns come from fire, so how does a fire work? Think of a stool with three legs. The legs are fuel, air and heat.
+
+Fuel can be cooking gas, oil, wood or cloth. The air gives oxygen, a gas the flame needs. Heat gets the fire started. Take away any one leg and the fire stops.
+
+Turning the stove knob takes away the fuel. A lid on a burning pan takes away the air. Water on burning wood takes away the heat.
+
+Never pour water on burning oil. The water sinks under the oil, turns to steam in an instant and throws burning oil out. A grown-up slides a lid on. If your clothes catch fire, stop, drop to the floor and roll.
 - e.g. Cooking gas has no smell of its own. Gas companies add a strong-smelling chemical so that a leak can be noticed.
 - e.g. Cooking gas from a cylinder is heavier than air and sinks to the floor. After a leak, grown-ups open doors and windows and touch no switch, because a switch makes a tiny spark.
 - e.g. A long dupatta, a loose sleeve or long open hair is kept away from the flame.
@@ -202,28 +322,52 @@ A flame needs three things at once. It needs fuel, such as cooking gas, oil, woo
 - **Antoine Lavoisier and Marie-Anne Paulze Lavoisier, in Paris in the 1770s:** Before them, scientists believed burning things gave out a substance called phlogiston. The Lavoisiers weighed things before and after burning and showed that a burning thing takes in a gas from the air, which Antoine named oxygen. Marie-Anne translated the papers, drew the equipment and kept the notes.
 - **The Rig Veda, book 1, hymn 1, and many other hymns to Agni:** Fire is addressed as Agni, the household priest who carries offerings upward. The hymns treat fire as someone to be welcomed, fed and respected, and never left untended.
 - **Chemists today:** A flame is hot, glowing gas in which fuel and oxygen are joining. A flame takes in fuel, grows and spreads, and still chemists do not count a flame as alive. Where exactly to draw the line around 'alive' is not settled in science.
-### Tools with a plug: electricity can pass through water and through you · *defined*
+### Electricity and shocks · *defined*
+**In short:** Electricity can pass through water and through you, so keep hands dry.
+
 **Definition:** Electricity is a flow of tiny charged particles through a wire. An electric shock is that flow passing through a body.
 
-A mixer, an iron, a kettle and a toaster are tools with a plug. Electricity flows through their wires to do the work. Electricity can also flow through your body, and that is an electric shock. It can stop muscles from working, and the heart is a muscle. Tap water carries electricity because of the salts dissolved in it. Wet hands carry it more easily than dry hands. So a plug is touched only with dry hands, and a grown-up does it. The mixer is unplugged before any hand or spoon goes in. An iron stays hot for many minutes after it is switched off.
+Heat is not the only hidden danger from tools. Some tools have a plug. A mixer, an iron, a kettle and a toaster are like this. Electricity flows through their wires to do the work.
+
+Electricity can also flow through your body, and that is an electric shock. It can stop muscles from working, and the heart is a muscle.
+
+Tap water carries electricity because of the salts dissolved in it. Wet hands carry it more easily than dry hands. So a plug is touched only with dry hands, and a grown-up does it.
+
+The mixer is unplugged before any hand or spoon goes in. An iron stays hot for many minutes after it is switched off.
 - e.g. A mixer blade spins many thousands of times each minute and keeps spinning for a moment after the switch is off.
 - e.g. A frayed wire with copper showing is told to a grown-up and never touched.
 - e.g. On an induction stove the pan gets hot, and the hot pan then heats the glass under it.
 - e.g. A plug is pulled out by holding the plug, never by tugging the wire.
-### A heavy thing is pulled hard by the Earth, so a dropped one hits hard · *defined*
+### Gravity and weight · *defined*
+**In short:** The Earth pulls everything down. How hard it pulls is the weight.
+
 **Definition:** Weight is how hard the Earth pulls a thing downwards. The pull is called gravity.
 
-Hold a steel tumbler in one hand and a full water bottle in the other. The bottle pushes down harder on your hand. The Earth pulls everything towards itself. This pull is called gravity, and the size of the pull on a thing is called its weight. A thing with more matter in it is pulled harder. Let go, and gravity speeds the thing up all the way down. A heavy thing that falls from a high shelf lands with a great deal of push, on a small place such as a toe. So heavy things live on low shelves. Scientists can measure gravity very exactly. They still argue about why it exists.
+The third danger is heavy things. Hold a steel tumbler in one hand and a full water bottle in the other. The bottle pushes down harder on your hand.
+
+The Earth pulls everything towards itself, and we call that pull gravity. A thing with more stuff in it is pulled harder. The size of the pull on it is its weight.
+
+Let go, and gravity speeds the thing up all the way down. A heavy thing that falls from a high shelf lands with a great deal of push, on a small place such as a toe. So heavy things live on low shelves.
+
+Scientists can measure gravity very exactly. They still argue about why it exists.
 - e.g. A one-litre bottle of water weighs about one kilogram. A full bucket holds about fifteen.
 - e.g. A coconut falling from a tall palm can badly hurt a person, though the same coconut is easy to carry.
 - e.g. A glass jar on a high shelf is two dangers at once: heavy when it falls and sharp when it breaks.
 - **Brahmagupta, an Indian mathematician, in the Brahmasphutasiddhanta of 628 CE:** He wrote that things fall towards the Earth because it is the Earth's nature to attract them, as it is water's nature to flow.
 - **Isaac Newton, in 1687:** Every thing pulls every other thing, and the pull is stronger for more massive things. Newton could say how strong the pull is. He wrote that he could not say what causes it.
 - **Albert Einstein, in 1915:** Massive things bend the space and time around them, and other things follow the bend. This passes every test so far. Nobody has yet joined it with the science of very small particles.
-### Lifting: keep the load close, and use your legs. Scientists still test what is best · *debated*
+### Lifting a load · *debated*
+**In short:** Keep the load close to you, and use your legs.
+
 **Definition:** Lifting is raising a load against the Earth's pull. How far the load is from your body changes how hard your back must work.
 
-Hold a full water bottle against your chest. Easy. Now hold it out at arm's length. Soon your arm shakes. The bottle's weight has not changed. The farther a load is from your body, the harder your muscles must work to hold it. So the usual advice is this. Stand close. Bend your knees. Hug the load to your body and stand up using your legs. Test a thing first by tipping one corner. If it is too heavy, share it or leave it. Many loads are easier to slide, roll or wheel than to lift. Scientists are still testing which way of lifting protects a back best.
+A heavy thing is hard to hold, so how should we lift it? Hold a full water bottle against your chest. Easy. Now hold it out at arm's length. Soon your arm shakes.
+
+The bottle's weight has not changed. The farther a load is from your body, the harder your muscles must work to hold it.
+
+So the usual advice is this. Stand close. Bend your knees. Hug the load to your body and stand up using your legs. Test a thing first by tipping one corner. If it is too heavy, share it or leave it. Many loads are easier to slide, roll or wheel than to lift.
+
+Scientists are still testing which way of lifting protects a back best.
 - e.g. Two children carrying one bucket between them each hold half its weight.
 - e.g. A school bag worn on both shoulders sits close to your back. A bag hanging from one hand pulls you sideways.
 - e.g. A trolley, a ramp or a rolling pin under a box turns lifting into pushing.
@@ -231,38 +375,70 @@ Hold a full water bottle against your chest. Easy. Now hold it out at arm's leng
 - **Most safety trainers:** Bend the knees, keep the back straight and hold the load close. The big leg muscles are stronger than the small back muscles.
 - **Jos Verbeek and other researchers who reviewed many studies, in 2011:** Workers who were taught the 'correct' way to lift had about as much back pain as workers who were not. Lifting aids did not clearly help either. So no single way of lifting is proven to protect backs, and the question is still open.
 - **Geoffrey Maloiy and Norman Heglund, who studied women in Kenya in 1986:** They measured Kikuyu and Luo women who carry loads on their heads. The women carried loads up to one-fifth of their body weight using no extra energy. Later researchers measured other head-carriers and did not always find this, so the question is open. Women across India carry water pots the same way.
-### A thing that is heavy at the top tips over easily · *defined*
+### Balance and tipping · *defined*
+**In short:** A tall thing with its weight high up tips over at a small push.
+
 **Definition:** The balance point of a thing is the place where all its weight seems to act. A thing falls over when its balance point moves past the edge of its base.
 
-Stand a pencil on its flat end and blow. Over it goes. Lay it down and blow. It stays. A thing stays up as long as its weight is over its base. A tall thing with a small base, or with heavy things near the top, tips with a small push. Pull out the drawers of a tall cupboard and climb them, and the weight moves forward past the base. The whole cupboard can fall on the climber. This hurts many children every year. So nobody climbs shelves or drawers. Heavy things go at the bottom. Tall cupboards are fixed to the wall.
+Weight can also bring a thing down on you, by tipping it over. Stand a pencil on its flat end and blow. Over it goes. Lay it down and blow. It stays.
+
+A thing stays up as long as its balance point is over its base. A tall thing with a small base, or with heavy things near the top, tips with a small push.
+
+Pull out the drawers of a tall cupboard and climb them, and the weight moves forward past the base. The whole cupboard can fall on the climber. This hurts many children every year.
+
+So nobody climbs shelves or drawers. Heavy things go at the bottom. Tall cupboards are fixed to the wall.
 - e.g. The Thanjavur thalaiyatti bommai is a clay doll with a heavy, round bottom. Push the doll over and the doll rocks back up, because the weight is so low.
 - e.g. A bus is built with its heavy engine and floor low down, so it does not tip on a bend.
 - e.g. A stool for reaching a shelf has legs spread wider than its seat. A chair with wheels rolls away under you.
 - e.g. A television on a narrow stand is top-heavy and can be pulled over by a toddler.
-### Other animals use sharp tools too, and their young take years to learn · *defined*
+### Tools in other animals · *defined*
+**In short:** Other animals use sharp tools too, and their young learn slowly.
+
 **Definition:** Tool use means an animal picks up or shapes something, such as a stick or a stone, and uses the tool to do a job.
 
-Humans are not the only animals with tools and sharp parts. A cat has eighteen claws, curved and sharp. A resting cat keeps the claws drawn back into the paws. The cat puts them out for climbing, scratching or hunting. In West Africa, chimpanzees crack hard nuts with a stone hammer on a stone anvil. The scientist Tetsuro Matsuzawa watched them for many years in Bossou, Guinea. Young chimpanzees sit beside their mothers and watch. They need about three to five years of trying before they crack a nut. Nobody rushes them. Learning a tool slowly, beside someone skilled, is how many animals do it.
+People are not the only ones with sharp parts and tools. A cat has eighteen claws, curved and sharp. A resting cat keeps the claws drawn back into the paws. The cat puts them out for climbing, scratching or hunting.
+
+In West Africa, chimpanzees crack hard nuts with a stone hammer on a stone anvil. The scientist Tetsuro Matsuzawa watched them for many years in Bossou, Guinea.
+
+Young chimpanzees sit beside their mothers and watch. They need about three to five years of trying before they crack a nut. Nobody rushes them.
+
+Learning a tool slowly, beside someone skilled, is how many animals do it.
 - e.g. Sea otters float on their backs and break open shellfish on a stone held on the chest.
 - e.g. New Caledonian crows shape twigs into hooks to pull grubs out of wood.
 - e.g. A porcupine carries thousands of sharp quills and lays them flat when calm.
 - e.g. A rose has prickles, and a lemon tree has thorns. Plants carry sharp parts too.
 - **Scientists who study animal learning, such as Tetsuro Matsuzawa:** Young chimpanzees learn by watching for a long time and then trying, with their mothers nearby and patient. He calls it 'education by master and apprentice'.
 - **Some other scientists:** They ask if a young chimpanzee is truly taught, or learns alone by trial and error while happening to sit near the mother. The watching is clear. What goes on in the learner's mind is harder to test.
-### Can a home be made completely safe, and should it be? People disagree · *debated*
+### Risk · *debated*
+**In short:** Risk is how likely harm is, and how bad it would be.
+
 **Definition:** A risk is the chance that something will cause harm. Risk has two parts: how likely the harm is, and how bad it would be.
 
-You could lock away every knife and never let a child near a stove. Would that child be safe? For today, yes. But one day they will meet a knife with nobody beside them. Some researchers say children need small, real risks to learn judgement. Others answer that injuries are a leading cause of serious harm to children, and that a careful home saves lives. Both are right about something. A useful way to think is to ask two questions about any risk. How likely is the harm? How bad would it be? A small cut heals and teaches. A pot of boiling water can harm for life. These two risks are not treated alike.
+We have met many dangers. Could a home be made free of all of them? You could lock away every knife and never let a child near a stove. Would that child be safe? For today, yes. But one day they will meet a knife with nobody beside them.
+
+Some researchers say children need small, real risks to learn judgement. Others answer that injuries are a leading cause of serious harm to children, and that a careful home saves lives. Both are right about something.
+
+A useful way to think is to ask two questions about any risk. How likely is the harm? How bad would it be?
+
+A small cut heals and teaches. A pot of boiling water can harm for life. These two risks are not treated alike.
 - e.g. Cutting a banana with a small knife beside a grown-up: the harm is unlikely, and small if it happens.
 - e.g. Lifting a pot of boiling water: the harm is likely for a child, and very bad. This stays a grown-up's job.
 - e.g. Climbing a low wall teaches balance. Climbing a cupboard can bring it down on you.
 - **Ellen Sandseter, a Norwegian researcher, since 2007:** She studied children's 'risky play', such as climbing, speed and using real tools. She argues that children who get small, thrilling risks learn to judge danger and grow less fearful.
 - **The World Health Organization, in its 2008 report on child injuries:** Burns, falls and other injuries harm very large numbers of children, and most of the deaths are in low- and middle-income countries. Guards, safer stoves and close watching prevent many of these.
 - **Families in many farming and craft communities in India:** Children help with real work from early on: shelling peas, then peeling, then cutting, each step beside an elder. The tool is given when the child's hands are ready, and that differs from child to child.
-### Engineers make tools safer by designing the danger out · *defined*
+### Safer by design · *defined*
+**In short:** A well-made tool keeps you safe even on the day you forget.
+
 **Definition:** Safety design means shaping a tool so that the dangerous part cannot easily reach a body, even when the user makes a mistake.
 
-Everybody makes mistakes, including careful grown-ups. So engineers do not rely only on care. They change the tool. They ask three questions, in order. Can we take the danger away? Can we put a guard between the danger and the body? Only then: what must the user remember? School scissors have rounded tips, so the point is gone. A peeler hides its blade in a slot too narrow for a finger. A pressure cooker has a safety valve that opens if the pressure climbs too high. A good design keeps you safe on the day you forget.
+If we cannot remove every risk, we can shape the tools. Everybody makes mistakes, including careful grown-ups. So engineers do not rely only on care. They change the tool.
+
+They ask three questions, in order. Can we take the danger away? Can we put a guard between the danger and the body? Only then: what must the user remember?
+
+School scissors have rounded tips, so the point is gone. A peeler hides its blade in a slot too narrow for a finger. A pressure cooker has a safety valve that opens if the pressure climbs too high.
+
+A good design keeps you safe on the day you forget. That brings us back to the knife on the counter: with care and good design, it is a helper.
 - e.g. A pressure cooker's lid cannot be opened while there is pressure inside. The first pressure cooker, made by Denis Papin in 1679, already had a safety valve.
 - e.g. A three-pin plug has a longer earth pin that connects first and carries stray electricity safely away.
 - e.g. A gas stove with a flame-failure valve shuts off the gas if the flame blows out.
