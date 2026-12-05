@@ -21,10 +21,11 @@
  ],
  "explanations": [
   {
-   "concept": "A mixture is two or more materials together, and each one is still itself",
+   "term": "Mixtures",
+   "concept": "A mixture is two or more materials together, and each one stays itself.",
    "status": "defined",
    "definition": "A mixture is two or more materials put together. Each material stays the same material, and can be taken out again without changing into something else.",
-   "description": "Tip a cup of rice into a cup of toor dal and stir. You now have a mixture. Every grain of rice is still rice, and every grain of dal is still dal. Nothing new was made. You could sit and pick the two apart, and you would have the same cup of rice and the same cup of dal. The parts of a mixture can be in any amounts. One spoon of dal in a sack of rice is a mixture, and so is half and half. The parts can be solids, liquids or gases. Salt water is a solid mixed into a liquid. Air is several gases mixed together.",
+   "description": "This lesson is about taking mixtures apart, so first we need to know what a mixture is.\n\nTip a cup of rice into a cup of toor dal and stir. Every grain of rice is still rice, and every grain of dal is still dal. Nothing new was made. You could sit and pick the two apart, and get back the same cup of rice and the same cup of dal.\n\nThat is a mixture. The parts can be in any amounts. One spoon of dal in a sack of rice is a mixture, and so is half and half.\n\nThe parts can be solids, liquids or gases. Salt water is a solid mixed into a liquid. Air is several gases mixed together.",
    "examples": [
     "Sambar powder is a mixture of ground chilli, coriander seed, dal, fenugreek and other spices. Each family chooses different amounts.",
     "Soil is a mixture of sand, clay, bits of dead leaves, water, air and many small living beings.",
@@ -45,10 +46,11 @@
    "context": "This card says what a mixture is, which is the word the whole lesson stands on."
   },
   {
-   "concept": "A material keeps its own properties inside a mixture",
+   "term": "Properties in a mixture",
+   "concept": "Inside a mixture, each material still behaves the way it always did.",
    "status": "defined",
    "definition": "A property is something a material does or has, such as its colour, its taste, or being attracted by a magnet. In a mixture, each material generally keeps the properties it had before.",
-   "description": "Mix iron pins into a bowl of sand. Hold a magnet over the bowl, and the pins jump to it just as they did before. Being mixed with sand did not change the iron. Stir salt into water until you cannot see it. The water tastes salty, because the salt is still salt. This is why separating is possible at all. A method can only pull a material out if that material still behaves in its own way. Scientists say 'generally' because the whole mixture can show something new. Salt water freezes at a lower temperature than plain water does. Neither the salt nor the water does that alone.",
+   "description": "Now that we know what a mixture is, ask what each part is like once it is mixed in.\n\nMix iron pins into a bowl of sand. Hold a magnet over the bowl, and the pins jump to it just as they did before. Being mixed with sand did not change the iron. Stir salt into water until you cannot see it. The water still tastes salty, because the salt is still salt.\n\nThis is why separating is possible at all. A method can only pull a material out if that material still behaves in its own way.\n\nScientists say 'generally' because the whole mixture can show something new. Salt water freezes at a lower temperature than plain water does. Neither the salt nor the water does that alone.",
    "examples": [
     "A raisin in a bowl of poha is still sweet and still soft.",
     "Sugar stirred into tea has lost its white colour and its crunch, but it has kept its sweetness.",
@@ -73,10 +75,11 @@
    "context": "This card shows why a mixture can be taken apart: each part still behaves as itself."
   },
   {
-   "concept": "Mixing that makes a new material is not a mixture any more",
+   "term": "Mixture or new material",
+   "concept": "If you can get the same things back, it was a mixture.",
    "status": "defined",
    "definition": "When materials join and change into a new material, a chemical change has happened. The new material cannot be taken apart by picking, sieving, a magnet, filtering or evaporation.",
-   "description": "Squeeze lemon juice into warm milk. The milk breaks into white lumps and a thin yellow-green liquid. You cannot get smooth milk back. Something new was made. Compare that with salt in water. Leave salt water in a plate in the sun, and the same salt comes back. So here is a test you can use. Ask: 'Can I get the same things back?' If yes, it was a mixture. If the things have changed into something else, a chemical change happened. Many things in the kitchen are both. Dosa batter starts as a mixture of ground rice, urad dal and water. Overnight, bacteria and yeasts living in the batter change part of it, and the sour taste is new.",
+   "description": "We have seen that mixed materials keep their own ways. Sometimes, though, mixing makes something new, and then the parts are gone.\n\nSqueeze lemon juice into warm milk. The milk breaks into white lumps and a thin yellow-green liquid. You cannot get smooth milk back. Something new was made.\n\nCompare that with salt in water. Leave salt water in a plate in the sun, and the same salt comes back.\n\nSo here is a test you can use. Ask: 'Can I get the same things back?' If yes, it was a mixture. If the things changed into something else, a chemical change happened.\n\nMany kitchen things are both. Dosa batter starts as a mixture of ground rice, urad dal and water. Overnight, bacteria and yeasts living in the batter change part of it, and the sour taste is new.",
    "examples": [
     "Wet sand dries back into sand. That was a mixture.",
     "Cement and water set into a hard solid that never becomes powder and water again. That was a chemical change.",
@@ -96,10 +99,11 @@
    "context": "This card marks the edge of the lesson: the methods here work on mixtures, and not on materials that have changed into new ones."
   },
   {
-   "concept": "Every way of separating uses one difference between the parts",
+   "term": "Finding the difference",
+   "concept": "Every way of separating uses one difference between the parts.",
    "status": "defined",
    "definition": "To separate a mixture, find a property in which the parts differ. Then use something that treats the parts differently because of that property.",
-   "description": "A sieve does not know what rice is. It only lets small things through and stops big things. A magnet only attracts some metals. Water only dissolves some solids. Each of these treats the parts of a mixture differently for one reason. So before you choose a method, you ask what is different about the parts. Is one bigger? Is one attracted by a magnet? Does one dissolve in water? Does one sink faster? If the parts differ in size, sieve them. If they differ in dissolving, add water. If you can find no difference at all, no method will work. Then you need a closer look, or a new instrument, to find a difference.",
+   "description": "Now we know when a mixture can be taken apart. Next: how do we choose a way to do it?\n\nA sieve does not know what rice is. It only lets small things through and stops big things. A magnet only attracts some metals. Water only dissolves some solids. Each of these treats the parts of a mixture differently for one reason.\n\nSo before you choose a method, ask what is different about the parts. Is one bigger? Is one attracted by a magnet? Does one dissolve in water? Does one sink faster?\n\nIf the parts differ in size, sieve them. If they differ in dissolving, add water. If you can find no difference at all, no method will work. Then you need a closer look, or a new instrument, to find a difference.",
    "examples": [
     "Rajma and rava differ in size, so a sieve separates them.",
     "Iron pins and brass pins look alike and are the same size. They differ in being attracted by a magnet.",
@@ -112,10 +116,11 @@
    "perspectives": []
   },
   {
-   "concept": "Picking by hand uses a difference the eyes or fingers can tell",
+   "term": "Picking",
+   "concept": "Pick out what you can see or feel, one piece at a time.",
    "status": "defined",
    "definition": "Picking, also called hand-picking, is taking one part out of a mixture one piece at a time. It uses a difference in colour, shape or size that you can see or feel.",
-   "description": "Spread a handful of rice on a steel plate. A small grey stone shows up against the white grains, and you flick it out. That is picking. It needs no tool, only a difference your senses can catch. Picking works well when the unwanted pieces are few and easy to see. It is slow when there are many, and it fails when the pieces are too small or look alike. Picking is still one of the most used methods in the world. Much of India's tea is plucked by hand, two leaves and a bud at a time. Most of the pluckers are women. Fingers can choose the young leaves from the old.",
+   "description": "The first difference to look for is the simplest one: what your eyes and fingers can tell apart.\n\nSpread a handful of rice on a steel plate. A small grey stone shows up against the white grains, and you flick it out. That is picking. It needs no tool, only a difference your senses can catch.\n\nPicking works well when the unwanted pieces are few and easy to see. It is slow when there are many, and it fails when the pieces are too small or look alike.\n\nPicking is still one of the most used methods in the world. Much of India's tea is plucked by hand, two leaves and a bud at a time. Most of the pluckers are women. Fingers can choose the young leaves from the old.",
    "examples": [
     "Taking small stones and bits of husk out of rice or dal before cooking.",
     "Sorting a mixed bag of buttons by colour.",
@@ -136,10 +141,11 @@
    "context": "This card explains the oldest and simplest method, and when it stops working."
   },
   {
-   "concept": "Sieving uses a difference in size",
+   "term": "Sieving",
+   "concept": "A sieve lets small pieces through and keeps big ones back.",
    "status": "defined",
    "definition": "A sieve is a sheet or net with holes all of one size. Sieving separates pieces smaller than the holes, which fall through, from pieces bigger than the holes, which stay on top.",
-   "description": "Shake atta in a sieve. The fine flour falls through, and the brown flakes of bran stay on the mesh. The holes of an atta sieve are less than 1 millimetre across. A piece gets through only if it is smaller than the hole. So the size of the holes decides what is separated. You choose a sieve with holes bigger than one part and smaller than the other. Sieving only works when the parts have clearly different sizes. Rava and salt are too close in size, so no kitchen sieve can part them. Shaking matters too. It gives each small piece many chances to meet a hole.",
+   "description": "Picking fails when there are too many pieces. When the parts differ in size, a sieve does the picking for us.\n\nShake atta in a sieve. The fine flour falls through, and the brown flakes of bran stay on the mesh. The holes of an atta sieve are less than 1 millimetre across. A piece gets through only if it is smaller than the hole.\n\nSo the size of the holes decides what is separated. You choose a sieve with holes bigger than one part and smaller than the other.\n\nSieving only works when the parts have clearly different sizes. Rava and salt are too close in size, so no kitchen sieve can part them. Shaking matters too. It gives each small piece many chances to meet a hole.",
    "examples": [
     "At a building site, workers throw sand against a sloping wire screen. Sand falls through, and pebbles roll down the front.",
     "A colander for washed vegetables is a sieve with large holes. Water and grit pass, and the vegetables stay.",
@@ -159,10 +165,11 @@
    "context": "This card explains sieving and why the size of the holes must sit between the sizes of the two parts."
   },
   {
-   "concept": "Winnowing uses a difference in how moving air carries the parts",
+   "term": "Winnowing",
+   "concept": "Moving air carries light pieces away and lets heavy ones drop.",
    "status": "defined",
    "definition": "Winnowing is separating light pieces from heavy ones by letting moving air carry the light pieces away while the heavy ones fall straight down.",
-   "description": "After a paddy harvest, the grain is mixed with husk, bits of straw and dust. A farmer lifts the mixture in a flat basket and pours it slowly from shoulder height while a breeze blows. The heavy grain falls almost straight down into a heap. The light husk is blown sideways and lands farther away. The air pushes on every piece. The push moves a light, flat flake much more than a heavy, compact grain. The flat winnowing basket has many names: muram in Tamil, soop in Hindi, kulo in Bengali. At home it is flicked up and down, which tosses the mixture so that the husk flies off the front edge.",
+   "description": "Sieving needs a difference in size. Sometimes the pieces are the same size, but one kind is much lighter.\n\nAfter a paddy harvest, the grain is mixed with husk, bits of straw and dust. A farmer lifts the mixture in a flat basket and pours it slowly from shoulder height while a breeze blows. The heavy grain falls almost straight down into a heap. The light husk is blown sideways and lands farther away.\n\nThe air pushes on every piece. The push moves a light, flat flake much more than a heavy, compact grain.\n\nThe flat winnowing basket has many names: muram in Tamil, soop in Hindi, kulo in Bengali. At home it is flicked up and down, which tosses the mixture so that the husk flies off the front edge.",
    "examples": [
     "Roasted peanuts rubbed between the palms shed their thin red skins. One puff of breath blows the skins away and leaves the nuts.",
     "Blowing gently across a plate of jeera to remove dust.",
@@ -182,10 +189,11 @@
    "context": "This card explains a method that uses wind, which most Indian families have seen even if they have never named it."
   },
   {
-   "concept": "Settling and pouring off use a difference in how fast the parts sink",
+   "term": "Settling and decanting",
+   "concept": "Let the heavy pieces sink, then pour off the clear liquid.",
    "status": "defined",
    "definition": "Settling, also called sedimentation, is leaving a mixture still. The heavy pieces sink to the bottom of the liquid. Tipping off the clear liquid from the top, without stirring up the bottom, is called decanting.",
-   "description": "Wash rice in a bowl of water. Swirl it, then wait a few seconds. The rice sinks. The cloudy water above carries fine dust and loose starch, and you pour it away. You have just used settling and pouring off. Large, heavy pieces sink in seconds. Fine pieces of mud can take hours, because water drags hard on small things. Some pieces are so small that they never settle by themselves. People have long added something to help. Tiny pieces of mud that touch the helper stick together into bigger clumps, and the clumps sink.",
+   "description": "Winnowing uses air. When a solid is mixed into a liquid, we can let the liquid itself do the sorting.\n\nWash rice in a bowl of water. Swirl it, then wait a few seconds. The rice sinks. The cloudy water above carries fine dust and loose starch, and you pour it away. You have just used settling and pouring off.\n\nLarge, heavy pieces sink in seconds. Fine pieces of mud can take hours, because water drags hard on small things.\n\nSome pieces are so small that they never settle by themselves. People have long added something to help. Tiny pieces of mud that touch the helper stick together into bigger clumps, and the clumps sink.",
    "examples": [
     "Muddy water left in a bucket overnight is clear at the top by morning, with a brown layer at the bottom.",
     "Water works add alum, a white mineral salt, to make fine mud clump and sink before the water is filtered.",
@@ -209,10 +217,11 @@
    "context": "This card explains what happens each time rice is washed, and names the two steps."
   },
   {
-   "concept": "Filtering holds back solid pieces and lets the liquid through",
+   "term": "Filtering",
+   "concept": "A filter is a sieve for liquids: it holds solids back and lets liquid through.",
    "status": "defined",
    "definition": "A filter is a material with holes too small for the solid pieces to pass, such as cloth or filter paper. Filtering separates a solid that has not dissolved from a liquid. The liquid that comes through is called the filtrate, and the solid left behind is called the residue.",
-   "description": "Pour tea through a strainer. The liquid runs into the cup and the leaves stay behind. A filter is a sieve for liquids, with much smaller holes. The holes in cotton cloth are too small to see easily. The holes in laboratory filter paper are about one hundredth of a millimetre across, far thinner than a hair. A filter stops only pieces bigger than its holes. Anything dissolved goes straight through with the water. Filter salty, muddy water through paper and the mud stays on the paper, but the water that drips out is still salty. That limit is important. Clear water is not always clean water.",
+   "description": "Settling is slow and leaves a little behind. A faster way to part a solid from a liquid is a filter.\n\nPour tea through a strainer. The liquid runs into the cup and the leaves stay behind. A filter is a sieve for liquids, with much smaller holes.\n\nThe holes in cotton cloth are too small to see easily. The holes in laboratory filter paper are about one hundredth of a millimetre across, far thinner than a hair.\n\nA filter stops only pieces bigger than its holes. Anything dissolved goes straight through with the water. Filter salty, muddy water through paper and the mud stays on the paper, but the water that drips out is still salty.\n\nThat limit is important. Clear water is not always clean water.",
    "examples": [
     "A South Indian coffee filter has two steel cups. Hot water drips through the ground coffee and through tiny holes, and the grounds stay in the top cup.",
     "Paneer is made by pouring curdled milk through muslin. The cloth holds the solid paneer and lets the liquid whey through.",
@@ -237,10 +246,11 @@
    "context": "This card explains filtering, names its two products, and says plainly what a filter cannot remove."
   },
   {
-   "concept": "A magnet uses a difference in being attracted",
+   "term": "Magnetic separation",
+   "concept": "A magnet pulls out iron and steel and leaves everything else.",
    "status": "defined",
    "definition": "Magnetic separation is taking a magnetic material, such as iron or steel, out of a mixture with a magnet. The magnet attracts that material and leaves the others behind.",
-   "description": "Mix steel pins into a bowl of rice. Wrap a magnet in a small plastic bag and pass it through the bowl. The pins cling to the bag and the rice does not. Lift the magnet out, hold it over an empty plate and pull the magnet out of the bag. The pins drop. A magnet strongly attracts iron, steel, nickel and cobalt. It does not attract rice, sand, plastic, wood, copper, aluminium or gold. So the method works only when one part is magnetic and the rest are not. Flour mills and spice factories pass their grain over strong magnets. A tiny chip of steel from a machine is caught before it reaches a packet.",
+   "description": "So far the parts differed in size, weight or sinking. Here is a different kind of difference: being attracted by a magnet.\n\nMix steel pins into a bowl of rice. Wrap a magnet in a small plastic bag and pass it through the bowl. The pins cling to the bag and the rice does not. Lift the magnet out, hold it over an empty plate and pull the magnet out of the bag. The pins drop.\n\nA magnet strongly attracts iron, steel, nickel and cobalt. It does not attract rice, sand, plastic, wood, copper, aluminium or gold. So the method works only when one part is magnetic and the rest are not.\n\nFlour mills and spice factories pass their grain over strong magnets. A tiny chip of steel from a machine is caught before it reaches a packet.",
    "examples": [
     "Stir a wrapped magnet through dry sand from a beach or a building site. Black grains often cling to it. They are a mineral that holds iron.",
     "In a scrap yard, a crane with a large magnet lifts steel out of a heap of mixed scrap.",
@@ -260,10 +270,11 @@
    "context": "This card explains separating with a magnet and reminds the reader that it works for only a few materials."
   },
   {
-   "concept": "Evaporation takes the water away as vapour and leaves the dissolved solid behind",
+   "term": "Evaporation",
+   "concept": "Evaporation takes the water away as vapour and leaves the dissolved solid.",
    "status": "defined",
    "definition": "Evaporation is a liquid changing into a gas. A solution is a liquid with something dissolved in it. When water evaporates from a solution, the water goes into the air as water vapour. The dissolved solid stays behind.",
-   "description": "Pour a little salt water into a steel plate and leave it on a sunny windowsill. In a day or two the water is gone, and a white crust is left. Taste it. It is the salt. The water did not vanish. It went into the air as water vapour, a gas you cannot see. Salt does not turn into a gas at these temperatures, so it could not follow. This is the method for a solid that has dissolved, where no filter can help. One litre of sea water holds about 35 grams of salt, which is about six level teaspoons. Evaporation gives you the solid and loses the water. To keep the water as well, the vapour must be cooled back into liquid. That longer method is called distillation.",
+   "description": "A filter cannot help when a solid has dissolved, because it goes through with the water.\n\nPour a little salt water into a steel plate and leave it on a sunny windowsill. In a day or two the water is gone, and a white crust is left. Taste it. It is the salt.\n\nThe water did not vanish. It went into the air as water vapour, a gas you cannot see. Salt does not turn into a gas at these temperatures, so it could not follow.\n\nOne litre of sea water holds about 35 grams of salt, which is about six level teaspoons.\n\nEvaporation gives you the solid and loses the water. To keep the water as well, the vapour must be cooled back into liquid. That longer method is called distillation.",
    "examples": [
     "In the salt pans of Thoothukudi in Tamil Nadu and the Rann of Kutch in Gujarat, salty water is let into shallow ponds. It comes from the sea or from under the ground. The Sun and the wind take the water. Gujarat makes about three quarters of India's salt.",
     "In the Salt March of 1930, Mohandas Gandhi and his companions walked about 385 kilometres to the sea at Dandi. There they picked up salt left by evaporated sea water. A law of the time said Indians could not make their own salt.",
@@ -288,10 +299,11 @@
    "context": "This card explains how to get back a solid that has dissolved and cannot be filtered out."
   },
   {
-   "concept": "Choosing a method: find the difference, decide what you want to keep, then put the steps in order",
+   "term": "Choosing a method",
+   "concept": "Find the difference, decide what to keep, then put the methods in order.",
    "status": "defined",
    "definition": "To separate a mixture of several materials, follow four steps. List the parts and decide which ones you want to keep. Find one difference for each part. Pick the method that uses that difference. Then do the dry methods before the wet ones.",
-   "description": "Think of a mixture of steel pins, rajma, sand and salt. No single method can part all four. So you use a chain. First, pass a magnet through it. Only the pins come out. Second, sieve it. The rajma stays on the sieve, and the sand and salt fall through. Third, add water and stir. Only the salt dissolves. Fourth, filter. The sand stays on the paper. Fifth, evaporate the water. The salt comes back. The order matters. A magnet and a sieve work best on dry things, so they come before the water. You also ask what you want to keep. If you want only the sand, you can pour the salty water away and skip the last step.",
+   "description": "We now have many methods. Real mixtures often hold several parts, so we must put the methods in a chain.\n\nThink of a mixture of steel pins, rajma, sand and salt. No single method can part all four. First, pass a magnet through it. Only the pins come out. Second, sieve it. The rajma stays on the sieve, and the sand and salt fall through.\n\nThird, add water and stir. Only the salt dissolves. Fourth, filter. The sand stays on the paper. Fifth, evaporate the water. The salt comes back.\n\nThe order matters. A magnet and a sieve work best on dry things, so they come before the water.\n\nAlso ask what you want to keep. If you want only the sand, you can pour the salty water away and skip the last step.",
    "examples": [
     "Rava and salt, the puzzle at the start: add water, filter through cloth so the rava stays, then evaporate the water to get the salt.",
     "Tea leaves, sugar and water in a cup of black tea: a strainer takes the leaves, and evaporation would bring back the sugar.",
@@ -315,10 +327,11 @@
    "context": "This card brings the methods together and shows how to plan a separation with more than one step."
   },
   {
-   "concept": "Chromatography separates materials that differ only a little, such as the colours in one ink",
+   "term": "Chromatography",
+   "concept": "A creeping liquid spreads out materials that differ only a little.",
    "status": "defined",
    "definition": "Chromatography is a way of separating a mixture with a liquid that creeps through paper or powder. The liquid carries each part along at its own speed, so the parts spread out into separate bands.",
-   "description": "Draw a thick dot with a black sketch pen near the bottom of a strip of filter paper or a white coffee filter. Dip only the bottom edge in water. The water climbs the paper and passes through the dot. As it climbs, the black spreads into bands of blue, pink or yellow. Many black inks are a mixture of dyes. Each dye differs a little in how strongly it clings to the paper and how well it dissolves in water. A dye that clings less travels farther. So a small difference, repeated over the whole climb, becomes a gap you can see. Chromatography is used wherever the parts are too alike for a sieve or a filter.",
+   "description": "Sometimes the parts are too alike for any method so far. Chromatography can part even these.\n\nDraw a thick dot with a black sketch pen near the bottom of a strip of filter paper or a white coffee filter. Dip only the bottom edge in water. The water climbs the paper and passes through the dot. As it climbs, the black spreads into bands of blue, pink or yellow.\n\nMany black inks are a mixture of dyes. Each dye differs a little in how strongly it clings to the paper and how well it dissolves in water. A dye that clings less travels farther. So a small difference, repeated over the whole climb, becomes a gap you can see.\n\nChromatography is used wherever the parts are too alike for a sieve or a filter.",
    "examples": [
     "Laboratories use it to check food for colours that are not allowed.",
     "Sports bodies use a form of it to test athletes' samples for banned drugs.",
@@ -338,10 +351,11 @@
    "context": "This card shows that the idea of using a difference still works when the difference is very small."
   },
   {
-   "concept": "Living beings separate mixtures all day, using the same differences",
+   "term": "Bodies as separators",
+   "concept": "Every living being separates mixtures all day, using the same differences.",
    "status": "defined",
    "definition": "Every living being takes what they need out of a mixture, such as air, water or food, and leaves or sends back the rest. Bodies do this with filters, with evaporation and with surfaces that let some materials through and stop others.",
-   "description": "You are separating a mixture as you read this. The air you breathe in is about 21 parts oxygen in every 100. The air you breathe out is about 16. Your lungs took some oxygen out of the mixture and left the rest. Your two kidneys filter your blood. Roughly 180 litres of liquid pass through their filters each day. The kidneys take back nearly all of it and send out about one and a half litres as urine. Every cell does the same on a small scale. A cell's skin lets some materials in and keeps others out. A cell chooses what to let in. Many biologists describe this as automatic chemistry, with no choosing in it.",
+   "description": "These methods are not only for kitchens and labs. Your own body uses them all day.\n\nYou are separating a mixture as you read this. The air you breathe in is about 21 parts oxygen in every 100. The air you breathe out is about 16. Your lungs took some oxygen out of the mixture and left the rest.\n\nYour two kidneys filter your blood. Roughly 180 litres of liquid pass through their filters each day. The kidneys take back nearly all of it and send out about one and a half litres as urine.\n\nEvery cell does the same on a small scale. A cell's skin lets some materials in and keeps others out. A cell chooses what to let in. Many biologists describe this as automatic chemistry, with no choosing in it.",
    "examples": [
     "A flamingo feeds with their head upside down. Their beak has rows of fine plates like a comb. Their tongue pumps water in and out, and the plates hold back tiny algae and small animals.",
     "Honey bees collect nectar, which can be more than half water. In the hive they spread it thin and fan it with their wings until enough water has evaporated. Honey is under one fifth water.",
@@ -362,10 +376,11 @@
    "context": "This card shows that separating mixtures is not only a human skill: bodies and cells do it to stay alive."
   },
   {
-   "concept": "The Earth separates mixtures too: rain, rivers and salt lakes",
+   "term": "Earth as separator",
+   "concept": "Sun, water, wind and gravity separate the Earth's materials too.",
    "status": "defined",
    "definition": "Sunlight, moving water, wind and gravity separate the Earth's materials by the same differences people use. Evaporation leaves salt behind, and flowing water sorts stones by size.",
-   "description": "The sea is salty and rain is not. The Sun warms the sea and water evaporates. The salt cannot follow, so the vapour that makes clouds is fresh. Rain is sea water that the Sun has separated. Rivers sort too. A fast mountain stream can roll large stones. As the river slows on the plain, it drops the pebbles first, then the sand, then the silt. The finest clay travels to the delta. So a river lays out its load by size, as a stack of sieves would. Where a lake has no way out to the sea, water leaves only by evaporation. The salts stay and build up year after year.",
+   "description": "Living beings are not the only ones. The Earth itself separates mixtures, with the same differences we use.\n\nThe sea is salty and rain is not. The Sun warms the sea and water evaporates. The salt cannot follow, so the vapour that makes clouds is fresh. Rain is sea water that the Sun has separated.\n\nRivers sort too. A fast mountain stream can roll large stones. As the river slows on the plain, it drops the pebbles first, then the sand, then the silt. The finest clay travels to the delta. So a river lays out its load by size, as a stack of sieves would.\n\nWhere a lake has no way out to the sea, water leaves only by evaporation. The salts stay and build up year after year.",
    "examples": [
     "Sambhar Lake in Rajasthan is India's largest salt lake away from the coast. Rivers flow in, no river flows out, and people have collected salt there for well over a thousand years.",
     "The Ganga carries boulders near Rishikesh, sand through the plains and fine silt to the Sundarbans delta.",
@@ -385,10 +400,11 @@
    "context": "This card shows the lesson's methods happening on the scale of the whole Earth, with no person doing them."
   },
   {
-   "concept": "Some mixtures look like one material: air, sea water, milk, steel and gold jewellery",
+   "term": "Uniform mixtures",
+   "concept": "Some mixtures look like one material, so looking is not a safe test.",
    "status": "defined",
    "definition": "In a uniform mixture, the parts are spread so evenly and are so small that the mixture looks the same all through. Scientists call this a homogeneous mixture. A mixture whose different parts you can see is called heterogeneous.",
-   "description": "A plate of bhel puri is plainly a mixture. You can see the puffed rice, the onion and the sev. A glass of salt water is a mixture too, but your eyes see one clear liquid. The parts are single particles, far too small to see. Air is the same. Dry air is about 78 parts nitrogen, 21 parts oxygen and 1 part argon in every 100, with a very small amount of carbon dioxide. No part of a room has its own patch of oxygen. So looking is not a safe test for a mixture. You need another test. Tasting found the salt. Evaporation would find it too.",
+   "description": "Everything so far had parts you could see or test. Now we meet mixtures whose parts you cannot see at all.\n\nA plate of bhel puri is plainly a mixture. You can see the puffed rice, the onion and the sev. A glass of salt water is a mixture too, but your eyes see one clear liquid. The parts are single particles, far too small to see.\n\nAir is the same. Dry air is about 78 parts nitrogen, 21 parts oxygen and 1 part argon in every 100, with a very small amount of carbon dioxide. No part of a room has its own patch of oxygen.\n\nSo looking is not a safe test for a mixture. You need another test. Tasting found the salt. Evaporation would find it too.",
    "examples": [
     "Gold jewellery marked 916 is 22-carat gold. It is 916 parts gold in every 1,000. The rest is copper, silver or zinc, mixed in to make the gold hard enough to wear.",
     "Milk looks like one white liquid. Under a microscope it is water with tiny floating drops of fat. Churning curd gathers that fat into butter.",
@@ -409,10 +425,11 @@
    "context": "This card warns that many things we call by one name are mixtures, and that eyes alone cannot tell."
   },
   {
-   "concept": "How pure is 'pure'? Purity is a number, and it is never quite 100",
+   "term": "Purity as a number",
+   "concept": "Nothing is perfectly pure, so purity is a number below 100.",
    "status": "defined",
    "definition": "A pure material is made of one substance only. In practice no sample is perfectly pure, so purity is given as a number that says how much of the sample is the named substance.",
-   "description": "A packet says 'pure salt'. A bottle says 'pure water'. In a shop, pure means clean and safe, with nothing added that should not be there. A chemist means something stricter: one substance and nothing else. By that meaning, hardly anything you have touched is pure. Bottled drinking water has minerals dissolved in it, and the label lists them. The purest gold bars are stamped 999, which means 999 parts gold in 1,000. The silicon used for computer chips is among the purest materials people make. Its makers reach about 99.9999999 parts in every 100. That is one stray atom among a hundred crore, and still not zero. Each cleaner grade costs more work than the last.",
+   "description": "Once we know that clear things can be mixtures, we can ask a fair question about the word 'pure'.\n\nA packet says 'pure salt'. A bottle says 'pure water'. In a shop, pure means clean and safe, with nothing added that should not be there. A chemist means something stricter: one substance and nothing else.\n\nBy that meaning, hardly anything you have touched is pure. Bottled drinking water has minerals dissolved in it, and the label lists them.\n\nThe purest gold bars are stamped 999, which means 999 parts gold in 1,000. The silicon used for computer chips is among the purest materials people make. Its makers reach about 99.9999999 parts in every 100. That is one stray atom among a hundred crore, and still not zero.\n\nEach cleaner grade costs more work than the last.",
    "examples": [
     "Table salt often has a little iodine added on purpose, to keep people healthy. It is a mixture by design.",
     "Rainwater has dissolved gases from the air and dust that the drops formed around.",
@@ -436,10 +453,11 @@
    "context": "This card looks hard at the word 'pure' and shows that it means different things in a shop and in a laboratory."
   },
   {
-   "concept": "Is water just H2O? Even one 'pure' substance is a mixture on a closer look",
+   "term": "Is water one thing?",
+   "concept": "Even 'pure' water is a mixture of kinds when you look closely.",
    "status": "debated",
    "definition": "Scientists and philosophers disagree about whether water is one substance, or a mixture of several kinds of water molecules that differ slightly.",
-   "description": "A molecule is a group of atoms joined together. School books say that water is one substance, made of molecules written H2O: two hydrogen atoms and one oxygen atom. Take water with every other material removed. Look closer, and it still holds a mixture. Hydrogen atoms come in a common light kind and a rare heavy kind. So about 1 water molecule in every 3,200 has one heavy hydrogen atom and weighs more. At any moment, about 2 molecules in every 100 crore have split into two charged pieces. The molecules also cling to each other in groups that form and break very quickly. So is water one thing, or a mixture of kinds? Scientists and philosophers of science do not agree. What would you count as 'the same kind'?",
+   "description": "Is even the cleanest water one substance?\n\nA molecule is a group of atoms joined together. School books say that water is one substance, made of molecules written H2O: two hydrogen atoms and one oxygen atom. Take water with everything else removed. Look closer, and it still holds a mixture.\n\nHydrogen atoms come in a common light kind and a rare heavy kind. So about 1 water molecule in every 3,200 has one heavy hydrogen atom and weighs more.\n\nAt any moment, about 2 molecules in every 100 crore have split into two charged pieces.\n\nSo is water one thing, or a mixture of kinds? Scientists and philosophers of science do not agree. What would you count as 'the same kind'?",
    "examples": [
     "Heavy water, in which both hydrogen atoms are the heavy kind, can be separated from ordinary water. India makes it in special plants for some of its nuclear power stations.",
     "Ice made of heavy water sinks in ordinary water, while ordinary ice floats."
@@ -462,10 +480,11 @@
    "context": "This card takes the question of purity as far down as it goes and shows that the answer depends on what we count as the same."
   },
   {
-   "concept": "Mixing happens by itself, but separating always needs work",
+   "term": "Mixing needs no work",
+   "concept": "Mixing happens by itself, but separating always needs energy.",
    "status": "defined",
    "definition": "Materials that can mix will spread into each other if left alone. Taking them apart again always needs energy, from the Sun, a fire, a motor or a body.",
-   "description": "Let one drop of blue ink fall into a tumbler of still water. Do not stir. In an hour the whole tumbler is pale blue. The ink mixed itself in, because the particles of water and ink never stop moving. Now wait for the ink to gather back into a drop. You can wait for ever. To get it out you must do something, such as evaporating all the water, and that takes energy. Every method in this lesson has such a cost. Your arm shakes the sieve. The Sun dries the salt pan. Getting drinking water from the sea shows the size of the cost. The best plants use about 3 to 4 units of electricity for every 1,000 litres. Physics sets a lowest possible cost of about 1 unit, and no machine can go below it.",
+   "description": "What does parting a mixture cost?\n\nLet one drop of blue ink fall into a tumbler of still water. In an hour the whole tumbler is pale blue. The ink mixed itself in, because the particles of water and ink never stop moving.\n\nNow wait for the ink to gather back into a drop. You can wait for ever. To get it out you must do something, such as evaporating all the water, and that takes energy.\n\nEvery method here has a cost. Your arm shakes the sieve. The Sun dries the salt pan.\n\nGetting drinking water from the sea shows the size of the cost. The best plants use about 3 to 4 units of electricity for every 1,000 litres. Physics sets a lowest possible cost of about 1 unit, and no machine can go below it.",
    "examples": [
     "The Minjur plant near Chennai opened in 2010. It makes about 10 crore litres of drinking water from sea water each day, and it uses a great deal of electricity to do so.",
     "The smell of agarbatti spreads through a room without a fan. Nobody has seen the smell gather back into the stick.",
@@ -485,10 +504,11 @@
    "context": "This card explains why unmixing is so much harder than mixing, with a real number for the cost."
   },
   {
-   "concept": "Why does mixing go only one way? Science has a partial answer and then runs out",
+   "term": "The one-way puzzle",
+   "concept": "Science explains why mixing goes one way, then runs out of answers.",
    "status": "idea",
    "definition": "Physicists can explain why mixed arrangements are far more likely than separated ones. They cannot yet explain why the universe started in an orderly state. That orderly start is what gives the world a 'before' and an 'after'.",
-   "description": "Here is the puzzle. Film two particles bumping and play the film backwards. Nothing looks wrong. The rules for single particles work the same both ways in time. Now film ink spreading in water and play it backwards. Everyone can tell it is backwards. In 1877 Ludwig Boltzmann gave a reason. There are hugely more ways for ink particles to be spread out than gathered in one drop. Moving at random, they almost surely end up spread out. But that reason needs a start. The ink had to begin as a drop. Follow that back, and the whole universe had to begin very orderly. Nobody knows why it did. Science also has no agreed definition of time itself. What do you think makes 'before' different from 'after'?",
+   "description": "Why does mixing only run one way? Science only half answers.\n\nFilm two particles bumping and play it backwards. Nothing looks wrong. Single particles follow the same rules both ways in time. Now film ink spreading in water and play it backwards. Everyone can tell it is backwards.\n\nIn 1877 Ludwig Boltzmann gave a reason. There are hugely more ways for ink particles to be spread out than gathered in one drop. Moving at random, they almost surely end up spread out.\n\nBut that reason needs a start. The ink had to begin as a drop. Follow that back, and the whole universe had to begin very orderly. Nobody knows why it did.\n\nScience also has no agreed definition of time itself. What do you think makes 'before' different from 'after'?",
    "examples": [
     "Shuffle a new pack of cards that is in order. It becomes mixed. Keep shuffling a mixed pack and it almost never returns to order, because the mixed orders hugely outnumber the sorted ones.",
     "Hot tea and cold milk make warm tea. Warm tea never sorts itself into a hot half and a cold half."
@@ -511,10 +531,11 @@
    "context": "This card says plainly what science can explain about one-way mixing and where it has no answer."
   },
   {
-   "concept": "Is 'mixed' a fact about the materials, or about what a test can tell apart?",
+   "term": "What does mixed mean?",
+   "concept": "Is 'mixed' about the materials, or about what a test can tell apart?",
    "status": "debated",
    "definition": "Scientists disagree about whether two materials count as mixed because of what they are, or only because we have a test that can tell them apart.",
-   "description": "Take two tumblers of water, one coloured red and one blue. Pour them together. They mix into purple, and you cannot easily get them back. Now take two tumblers of the same plain water and pour them together. Did mixing happen? The molecules from the two tumblers have spread among each other in just the same way. Yet no test can find any change. In the 1870s the American scientist Josiah Willard Gibbs noticed something odd in the sums. When two different gases mix, the entropy, the number that measures mixing, jumps up. The jump is the same size however small the difference between the gases. When the gases are the same, the jump is zero. So mixing seems to depend on whether a difference can be told. What do you think?",
+   "description": "What does it take for two things to count as mixed?\n\nTake two tumblers of water, one coloured red and one blue. Pour them together. They turn purple, and you cannot easily get them back.\n\nNow take two tumblers of the same plain water and pour them together. Did mixing happen? The molecules have spread among each other in just the same way. Yet no test can find any change.\n\nIn the 1870s the American scientist Josiah Willard Gibbs noticed something odd in the sums. When two different gases mix, the entropy, the number that measures mixing, jumps up. The jump is the same size however small the difference between the gases. When the gases are the same, the jump is zero.\n\nSo mixing seems to depend on whether a difference can be told. What do you think?",
    "examples": [
     "Mix white rice from two different bags of the same kind. Nobody would call the result a mixture, unless they had a test that could tell the bags apart.",
     "Before the heavy kind of hydrogen was found in 1931, a jar of water counted as one substance. Afterwards the same jar could be described as a mixture."
@@ -537,10 +558,11 @@
    "context": "This card asks a question that scientists still argue about: who or what decides that two things are different enough to be a mixture."
   },
   {
-   "concept": "Joining and parting in old Indian thought: samyoga and vibhaga",
+   "term": "Samyoga and vibhaga",
+   "concept": "Old Indian thinkers said things are made by joining and unmade by parting.",
    "status": "idea",
    "definition": "In the Vaisheshika school of Indian philosophy, samyoga means the coming together of things and vibhaga means their coming apart. The school taught that all the things we see are made and unmade by these two.",
-   "description": "The Vaisheshika thinkers asked what the world is made of. Their answer was tiny particles, called paramanu, that cannot be cut further. On their account, the things we see are made when particles come together, and end when particles come apart. The particles themselves are not made or destroyed. That is close to what this lesson found with rice and dal: the parts stay themselves through mixing and separating. The old thinkers reached their view by reasoning. They did no experiments of the kind chemists do, and their particles are not the atoms of modern science. The old Indian thinkers also disagreed with each other about what a combined thing is. What would you ask them?",
+   "description": "We end where the lesson began, with parts coming together and coming apart. Old Indian thinkers asked about this too.\n\nThe Vaisheshika thinkers asked what the world is made of. Their answer was tiny particles, called paramanu, that cannot be cut further. On their account, the things we see are made when particles come together, and end when particles come apart. The particles themselves are not made or destroyed.\n\nThat is close to what this lesson found with rice and dal: the parts stay themselves through mixing and separating.\n\nThe old thinkers reached their view by reasoning. They did no experiments of the kind chemists do, and their particles are not the atoms of modern science. They also disagreed with each other about what a combined thing is. What would you ask them?",
    "examples": [
     "Tradition says the first teacher of the school was called Kanada, which can mean 'grain eater'. He is said to have lived on grains gathered from the fields after harvest.",
     "A clay pot, in the Vaisheshika account, is a new whole that exists while its particles stay joined, and ends when they part."
