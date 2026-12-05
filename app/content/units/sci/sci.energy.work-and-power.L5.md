@@ -162,6 +162,11 @@ Two children each carry a 5-kilogram bag of rice up one floor. Each does the sam
 - e.g. In the Bottle Lift Power Test, twenty lifts of a one-kilogram bottle through one metre are 200 joules of work, done slowly or quickly. Only the watts change.
 - e.g. A small pump and a large pump can both fill the same tank. The large pump has more power, so it finishes sooner.
 - e.g. A tortoise and a hare of the same weight who climb the same hill do the same work. The hare has more power.
+### A clock counts the seconds in a power sum, but nobody can say for sure what time is · *idea*
+**Definition:** In a power sum, time means the seconds that a clock or phone timer counts while the work is done. Science has no final account of what time itself is.
+
+Power needs a number for how long the work took. We get it from a clock or a phone timer: the bottle went up in 2 seconds. That counting works very well, and every power sum in this unit uses it. But counting seconds is not the same as knowing what time is, and physicists still argue about that. For this unit, time is simply what the clock counts.
+- e.g. One bottle lift timed at 2 seconds and another at 4 seconds: the clock gives two numbers, and the power sums use them.
 ### You can work out your own power from a flight of stairs · *defined*
 **Definition:** A person's power while climbing is their weight in newtons, multiplied by the height climbed in metres, divided by the time in seconds.
 
