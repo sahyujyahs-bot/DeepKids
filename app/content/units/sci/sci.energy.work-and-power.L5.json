@@ -200,10 +200,10 @@
    "context": "This card shows what happens when a force works against a movement."
   },
   {
-   "concept": "Energy can be counted exactly, but nobody can say what energy is",
+   "concept": "We can count energy exactly, but nobody can say what energy itself is",
    "status": "idea",
-   "definition": "Energy is a number that scientists can calculate for any situation and that keeps the same total through every change. Science has no final account of what energy is.",
-   "description": "You can now count energy in joules, and follow it from a meal to a muscle to a lifted bottle. In every test ever made, the total before and the total after have matched. That is all science can say. Nobody has seen energy by itself, apart from a thing that has it. The physicist Richard Feynman told his students that physics does not know what energy is, and only knows how to calculate it. What do you think the joules are a count of? Time is in the same position. Every power sum divides by it, and a clock counts it, but what time itself is, nobody can say for sure.",
+   "definition": "Energy is something we can count in joules. When it moves from one thing to another, the total stays the same. Science has no final account of what energy itself is.",
+   "description": "You can now count energy in joules. Lift a bottle, and the bottle gains 10 joules. That energy came from your body. Count the bit that became heat as well, and the totals before and after match. Scientists have found this in every test ever made. But being able to count something is not the same as knowing what it is. Nobody has seen energy by itself, apart from a thing that has it. The physicist Richard Feynman told his students that physics does not know what energy is, only how to calculate it. What do you think the joules are a count of?",
    "examples": [
     "A raised bottle and the same bottle on the floor look identical, yet one has 10 joules more.",
     "The joule can count a lifted bottle, a hot cup of tea and a laddu, three things that seem to have nothing in common."

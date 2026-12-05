@@ -137,10 +137,10 @@ Work hands energy to a thing when the force points the way the thing moves. A fo
 - e.g. Rub your palms together hard twenty times. The work you do against friction heats your skin.
 - e.g. After a long downhill ride, a cycle's wheel rims near the brake blocks are hot. Do not touch them to check.
 - e.g. When you lower a bottle slowly from a table to the floor, your hand pushes up while the bottle moves down. Your hand takes energy out of the bottle's fall.
-### Energy can be counted exactly, but nobody can say what energy is · *idea*
-**Definition:** Energy is a number that scientists can calculate for any situation and that keeps the same total through every change. Science has no final account of what energy is.
+### We can count energy exactly, but nobody can say what energy itself is · *idea*
+**Definition:** Energy is something we can count in joules. When it moves from one thing to another, the total stays the same. Science has no final account of what energy itself is.
 
-You can now count energy in joules, and follow it from a meal to a muscle to a lifted bottle. In every test ever made, the total before and the total after have matched. That is all science can say. Nobody has seen energy by itself, apart from a thing that has it. The physicist Richard Feynman told his students that physics does not know what energy is, and only knows how to calculate it. What do you think the joules are a count of? Time is in the same position. Every power sum divides by it, and a clock counts it, but what time itself is, nobody can say for sure.
+You can now count energy in joules. Lift a bottle, and the bottle gains 10 joules. That energy came from your body. Count the bit that became heat as well, and the totals before and after match. Scientists have found this in every test ever made. But being able to count something is not the same as knowing what it is. Nobody has seen energy by itself, apart from a thing that has it. The physicist Richard Feynman told his students that physics does not know what energy is, only how to calculate it. What do you think the joules are a count of?
 - e.g. A raised bottle and the same bottle on the floor look identical, yet one has 10 joules more.
 - e.g. The joule can count a lifted bottle, a hot cup of tea and a laddu, three things that seem to have nothing in common.
 - **Richard Feynman, in his Lectures on Physics, given in the early 1960s:** Energy is a number we can calculate, and it never changes in total. It is not a description of a mechanism or of anything concrete. We have no knowledge of what energy is.
