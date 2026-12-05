@@ -80,7 +80,7 @@
   },
   {
    "term": "Cuttings",
-   "concept": "A cutting is a stem piece with nodes. Plant it and it grows roots.",
+   "concept": "A cutting is a piece of stem with nodes that grows roots when planted.",
    "status": "defined",
    "definition": "A cutting is a piece of stem with one or more nodes. It is cut from a plant and placed in soil or water, where it grows roots and becomes a new plant.",
    "description": "Now we put the node to work. Rose growers do not sow rose seeds.\n\nThey cut a healthy stem about as long as a pencil, with three or four nodes, and push the lower half into damp soil. In a few weeks roots grow from the buried nodes and leaves from the upper ones.\n\nHibiscus, jasmine, money plant, betel vine and pepper vine are all grown this way. So are two of India's largest crops. A sugarcane field is planted with pieces of cane, each with two or three buds, laid flat in a furrow. Tapioca, grown across Kerala and Tamil Nadu, is planted as stem pieces pushed upright into the soil.",
@@ -96,7 +96,7 @@
    "term": "Layering",
    "concept": "Layering makes a branch grow roots while the branch is still on the plant.",
    "status": "defined",
-   "definition": "Layering is bending a branch down and burying the middle in soil, so that the branch grows roots while it is still joined to the parent plant.",
+   "definition": "Layering is bending a branch down and burying its middle in soil. The branch grows roots while still joined to the parent.",
    "description": "A cutting is cut off first and rooted afterwards. Some plants do better when the order is turned round.\n\nPicture a low branch of a jasmine bush. Bend the branch down to the ground and bury its middle under soil, leaving the tip in the air. The parent plant keeps feeding the branch while roots form on the buried part.\n\nWhen the roots have grown, cut the branch free. It is now a new plant. This way is called layering, and it works well on plants whose cuttings fail or are slow.",
    "examples": [
     "Jasmine growers near Madurai also bend a low branch down, bury the middle under soil, and cut the branch free once the buried part has rooted. This is called layering.",
@@ -132,7 +132,7 @@
   },
   {
    "term": "Suckers",
-   "concept": "A sucker is a new shoot that comes up from the base of a plant.",
+   "concept": "A sucker is a young shoot beside the parent, ready to be dug up and planted.",
    "status": "defined",
    "definition": "A sucker is a new shoot that comes up from the base or the underground parts of the parent plant.",
    "description": "Runners spread along the ground. Other plants spread from below. Think of a banana plant.\n\nThe banana's true stem is a swollen lump underground. The 'trunk' above the ground is made of rolled leaf bases. The trunk flowers once, gives one bunch and dies.\n\nBefore that, new shoots come up around the base. These are suckers. Farmers dig up the suckers and plant them. This is how a seedless plant goes on.",
@@ -242,7 +242,7 @@
   },
   {
    "term": "Genes in every cell",
-   "concept": "Every living cell holds the full instructions for the whole plant.",
+   "concept": "Each cell carries a full plan, the genes, for the whole plant.",
    "status": "defined",
    "definition": "Every living cell of a plant holds the complete instructions for building the whole plant. These instructions are called genes.",
    "description": "We have seen pieces grow roots, shoots and leaves they did not have. How does a piece know how?\n\nA piece of mint stem has no roots, yet the cells at the cut end make them. Each cell in the stem carries a full copy of the plan for the whole plant: roots, leaves, flowers and all. We call the plan genes.\n\nA stem cell normally reads only the part about being a stem. When the stem is cut, signals inside the piece change. Some cells near the cut begin to read the instructions for roots.",
@@ -281,7 +281,7 @@
   },
   {
    "term": "Clones and inheriting",
-   "concept": "A plant grown from a piece has the same genes as its parent. It is a clone.",
+   "concept": "A plant grown from a piece is a clone: same genes, same looks, same weaknesses.",
    "status": "defined",
    "definition": "A plant grown from a piece has the same genes as the parent plant. Such a plant is called a clone of the parent. To inherit means to receive from a parent.",
    "description": "Genes also explain what a new plant looks like. A plant grown from a cutting did not get a new mix of genes from two parents.\n\nThe cutting's cells went on dividing, each time copying the genes they already had. So the new plant inherits everything the parent's genes decide. That includes the colour and scent of the flower, the taste of the fruit and the shape of the leaf. It also includes any weakness to a disease.\n\nA plant with the same genes as another is called a clone. Take ten cuttings from one red hibiscus, and you get ten red hibiscus plants with the same flower.\n\nA grower who has found one excellent plant can have a thousand more just like it. A named kind of crop that growers keep in this way is called a variety.",
@@ -388,7 +388,7 @@
    "concept": "Plants of one clone share every weakness, so one disease can take them all.",
    "status": "defined",
    "definition": "Plants of one clone share every weakness. A germ that can attack one of them can attack all of them, so a disease can spread through a whole crop.",
-   "description": "That brings a danger of its own.\n\nUntil the 1950s, nearly every banana sold between countries was one variety, called Gros Michel. Every plant was a clone.\n\nThen a fungus that lives in soil, the cause of Panama disease, spread from farm to farm. A fungus is a living being of the same broad group as moulds and mushrooms. Since every plant was the same, not one could resist.\n\nGrowers had to give up Gros Michel. They changed to another variety, the Cavendish, which that fungus could not harm. Today about half of all bananas grown in the world are Cavendish clones. A new form of the same fungus now attacks them, and it reached India in the 2010s.",
+   "description": "That brings a danger of its own.\n\nUntil the 1950s, nearly every banana sold between countries was one variety, called Gros Michel. Every plant was a clone.\n\nThen a fungus that lives in soil, the cause of Panama disease, spread from farm to farm. A fungus is a living being of the same broad group as moulds and mushrooms. Since every plant was the same, not one could resist.\n\nGrowers had to give up Gros Michel. They changed to another variety, the Cavendish, which that fungus could not harm. Today about half of all bananas grown in the world are Cavendish clones. A new form of the same fungus now attacks them. This new form reached India in the 2010s.",
    "examples": [
     "In Ireland in the 1840s, most poor families lived on one potato variety, the Lumper. A disease called blight rotted the crop for several years. About a million people died of hunger and sickness, and about a million more left the country.",
     "India grows many kinds of banana: Poovan, Nendran, Rasthali, Karpuravalli, the red banana and the small Elakki. A disease that takes one kind may spare the others.",

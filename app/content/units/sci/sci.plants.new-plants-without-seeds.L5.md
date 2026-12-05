@@ -62,166 +62,397 @@
 - **Mineral**: A plain substance from the ground, such as salt or iron, that plants take in with water. *e.g.* Plant food jelly in a laboratory contains minerals and sugar.
 
 ## Explanations
-### A new plant can grow from a piece of a plant, with no seed · *defined*
+### Growing from a piece · *defined*
+**In short:** A new plant can grow from a piece of a plant, with no seed.
+
 **Definition:** Vegetative reproduction is the growing of a new plant from a piece of one parent plant, such as a stem, a root or a leaf. No flower, pollen or seed is needed.
 
-Break a stem of mint from a bunch bought at the market. Stand the stem in a tumbler of water on a windowsill. In about a week, white roots grow from the lower end. Plant the stem in soil, and in a month you have a mint plant as bushy as the first. No seed was used. Botanists call the stem, roots and leaves the vegetative parts of a plant, which means the growing body. So this way of making new plants is called vegetative reproduction. One parent is enough, and the new plant starts as a piece of the parent's own body.
+This lesson asks one question: how can a plant make a new plant without a seed?
+
+Try it. Break a stem of mint from a bunch bought at the market and stand the stem in a tumbler of water on a windowsill. In about a week, white roots grow from the lower end.
+
+Plant the stem in soil. In a month you have a mint plant as bushy as the first, and no seed was used.
+
+Botanists call the stem, roots and leaves the vegetative parts of a plant, which means the growing body. So this way of making new plants is called vegetative reproduction. One parent is enough, and the new plant starts as a piece of the parent's own body.
 - e.g. A money plant stem with one leaf, kept in a bottle of water, grows roots and then new leaves.
 - e.g. A potato left in a basket sends out shoots that can each become a potato plant.
 - e.g. A leaf of Bryophyllum, called ranakalli in Tamil and patharchatta in Hindi, grows tiny whole plants along the edge.
 - e.g. Doob grass, called arugampul in Tamil, spreads over a whole playground from a few starting plants.
 - **Gardeners and farmers across India, for thousands of years:** People who grow plants have always shared them as cuttings, bulbs and suckers. A neighbour gives a stem of hibiscus or a few curry leaf suckers, never a seed. To a gardener this is simply how many plants are passed on.
 - **Botanists, who call it asexual reproduction:** Botanists put this beside all other ways of making young from one parent with no joining of cells. They use the same word for a bacterium dividing in two and for a hydra growing a bud.
-### A seed is the other way: sexual reproduction joins cells from two parents · *defined*
+### Growing from a seed · *defined*
+**In short:** A seed starts with two parents. A piece starts with one.
+
 **Definition:** In sexual reproduction, a male cell from a pollen grain joins an egg cell in a flower. The joined cell grows into the baby plant inside a seed, which carries instructions from both parents.
 
-Most plants you know also make flowers. In a flower, pollen is carried to the seed-making part. A male cell from a pollen grain joins an egg cell, and the joined cell grows into the baby plant inside a seed. This is called sexual reproduction. The seed has two parents, even when both are parts of one flower. So plants have two ways of making new plants. One goes through a flower and a seed and mixes two sets of instructions. The other skips the flower and grows straight from a piece. Many plants, such as potato, mint and grass, use both ways.
+Now look at the other way, the one you know best. Most plants also make flowers.
+
+Plants are built of tiny living units called cells. In a flower, pollen is carried to the seed-making part. A male cell inside a pollen grain meets an egg cell, and the joined cell becomes a baby plant packed inside a seed.
+
+This is called sexual reproduction. The seed has two parents, even when both are parts of one flower.
+
+So plants have two ways. One goes through a flower and a seed and mixes two sets of instructions. The other skips the flower and grows straight from a piece. Many plants, such as potato, mint and grass, use both ways.
 - e.g. A bean, a mustard seed, a grain of rice and a mango stone are all seeds, each made in a flower.
 - e.g. A potato plant also flowers and can make small green berries with true seeds inside. The berries are poisonous and must not be eaten. Farmers still plant pieces of potato.
 - e.g. A strawberry plant makes seeds on the outside of each fruit, and also sends out long runners that root as new plants.
-### A piece can become a plant only if it has a bud · *defined*
+### Buds and nodes · *defined*
+**In short:** A piece grows into a plant only if it holds a bud.
+
 **Definition:** A bud is a small growing point where cells keep dividing and can make new stems and leaves. On a stem, buds sit at the nodes, the places where leaves join. A piece of a plant with a bud can grow into a new plant.
 
-Cut a mint stem into pieces. Make some pieces that include the place where a pair of leaves joins the stem. That place is called a node. Make other pieces from the bare stem between two nodes. Stand them all in water. After a week or two, the pieces with a node have roots and new shoots. The bare pieces have nothing, and soon rot. The node holds a bud, a tiny group of cells that never stopped dividing. A potato's 'eye' is a bud. So is the tip of a ginger finger. Wherever a plant makes a new plant from a piece, look for the bud.
+Not every piece of a plant works. Here is a test you can do with the mint.
+
+Cut a stem into pieces. Make some pieces that include the place where a pair of leaves joins the stem. That place is called a node. Make other pieces from the bare stem between two nodes. Stand them all in water.
+
+After a week or two, the pieces with a node have roots and new shoots. The bare pieces have nothing, and soon rot.
+
+The node holds a bud, a tiny group of cells that never stopped dividing. A potato's 'eye' is a bud, and so is the tip of a ginger finger. Wherever a plant makes a new plant from a piece, look for the bud.
 - e.g. Cut a potato so that one piece has an eye and one has none. Only the piece with the eye sprouts.
 - e.g. A sugarcane stem has a ring at every joint, and on each ring sits one bud.
 - e.g. On a money plant stem, each node also has a small brown bump. The bump is the start of a root, already waiting.
-### Stems above the ground: cuttings of rose, hibiscus, sugarcane and tapioca · *defined*
+### Cuttings · *defined*
+**In short:** A cutting is a piece of stem with nodes that grows roots when planted.
+
 **Definition:** A cutting is a piece of stem with one or more nodes. It is cut from a plant and placed in soil or water, where it grows roots and becomes a new plant.
 
-Rose growers do not sow rose seeds. They cut a healthy stem about as long as a pencil, with three or four nodes. They push the lower half into damp soil. In a few weeks roots grow from the buried nodes and leaves from the upper ones. Hibiscus, jasmine, money plant, betel vine and pepper vine are all grown this way. So are two of India's largest crops. A sugarcane field is planted with pieces of cane, each with two or three buds, laid flat in a furrow. Tapioca, grown across Kerala and Tamil Nadu, is planted as stem pieces pushed upright into the soil.
+Now we put the node to work. Rose growers do not sow rose seeds.
+
+They cut a healthy stem about as long as a pencil, with three or four nodes, and push the lower half into damp soil. In a few weeks roots grow from the buried nodes and leaves from the upper ones.
+
+Hibiscus, jasmine, money plant, betel vine and pepper vine are all grown this way. So are two of India's largest crops. A sugarcane field is planted with pieces of cane, each with two or three buds, laid flat in a furrow. Tapioca, grown across Kerala and Tamil Nadu, is planted as stem pieces pushed upright into the soil.
 - e.g. A drumstick tree is often started by pushing a thick branch, as long as an arm, into the ground.
+### Layering · *defined*
+**In short:** Layering makes a branch grow roots while the branch is still on the plant.
+
+**Definition:** Layering is bending a branch down and burying its middle in soil. The branch grows roots while still joined to the parent.
+
+A cutting is cut off first and rooted afterwards. Some plants do better when the order is turned round.
+
+Picture a low branch of a jasmine bush. Bend the branch down to the ground and bury its middle under soil, leaving the tip in the air. The parent plant keeps feeding the branch while roots form on the buried part.
+
+When the roots have grown, cut the branch free. It is now a new plant. This way is called layering, and it works well on plants whose cuttings fail or are slow.
 - e.g. Jasmine growers near Madurai also bend a low branch down, bury the middle under soil, and cut the branch free once the buried part has rooted. This is called layering.
 - e.g. Guava and litchi growers wrap damp moss around a cut ring on a branch that is still on the tree. Roots grow into the moss, and then the branch is cut off and planted.
-### Runners and suckers: plants that spread by sending stems sideways · *defined*
-**Definition:** A runner is a thin stem that grows along the ground and puts down roots at its nodes, making a new plant at each one. A sucker is a new shoot that comes up from the base or the underground parts of the parent.
+### Runners · *defined*
+**In short:** A runner is a stem that creeps along the ground and roots at each node.
 
-Some plants take their own cuttings. Doob grass sends thin stems along the soil. At every node a tuft of roots goes down and a tuft of leaves comes up. If the stem between them is cut or rots, each tuft lives on alone. Mint does the same just under the soil. A banana plant spreads from below. The banana's true stem is a swollen lump underground. A banana 'trunk' is made of rolled leaf bases, flowers once, gives one bunch and dies. Before that, new shoots called suckers come up around the base. Farmers dig up the suckers and plant them. This is how a seedless plant goes on.
+**Definition:** A runner is a thin stem that grows along the ground and puts down roots at its nodes, making a new plant at each one.
+
+Some plants take their own cuttings, with no gardener at all. Look at doob grass on a playground.
+
+Doob sends thin stems along the soil. At every node a tuft of roots goes down and a tuft of leaves comes up. If the stem between them is cut or rots, each tuft lives on alone.
+
+That creeping stem is a runner. Mint does the same just under the soil.
+
+This is how a few starting plants spread over a whole lawn.
 - e.g. Vallarai, the Indian pennywort eaten as a green in Tamil Nadu, creeps by runners over damp ground.
 - e.g. Water hyacinth floats on ponds and sends out short runners with a new plant at each tip. A patch can double in about two weeks, which is how these plants cover a whole lake.
-- e.g. Curry leaf plants send up suckers from their roots, a hand-width or more from the parent.
 - **Fishing families on lakes and backwaters, such as Vembanad in Kerala and Loktak in Manipur:** To people who fish, a sheet of water hyacinth blocks boats and nets, and shades the water below. They see the plants' fast spreading as a harm.
 - **Craft groups in Assam, West Bengal and Tamil Nadu:** These groups pull the plants out and dry the stalks to weave baskets, mats and bags. They see the same fast growth as a supply that never runs out. The plants are doing one thing, and people judge the result by what they need from the water.
-### Underground stems that store food and carry buds: potato, ginger, onion and garlic · *defined*
-**Definition:** A tuber, such as a potato, is a swollen underground stem with buds called eyes. A rhizome, such as ginger, is a stem that grows sideways under the soil. A bulb, such as an onion, is a very short stem wrapped in thick, food-filled leaf bases.
+### Suckers · *defined*
+**In short:** A sucker is a young shoot beside the parent, ready to be dug up and planted.
 
-A potato farmer plants potatoes, not seeds. Each 'seed potato', or each piece with an eye or two, grows a shoot from the bud. The shoot lives on the food packed in the potato until its leaves reach the light. Later the plant swells new potatoes underground. Ginger and turmeric work the same way. A farmer breaks the rhizome into fingers with a bud each. Garlic is planted as single cloves. Each clove is one bud wrapped in food. The stored food is why these pieces can start life in dry soil, in the dark, with no leaves. A tiny seed could not do that.
+**Definition:** A sucker is a new shoot that comes up from the base or the underground parts of the parent plant.
+
+Runners spread along the ground. Other plants spread from below. Think of a banana plant.
+
+The banana's true stem is a swollen lump underground. The 'trunk' above the ground is made of rolled leaf bases. The trunk flowers once, gives one bunch and dies.
+
+Before that, new shoots come up around the base. These are suckers. Farmers dig up the suckers and plant them. This is how a seedless plant goes on.
+- e.g. Curry leaf plants send up suckers from their roots, a hand-width or more from the parent.
+### Tubers · *defined*
+**In short:** A tuber is a swollen underground stem packed with food and buds.
+
+**Definition:** A tuber, such as a potato, is a swollen underground stem with buds called eyes.
+
+Now go under the soil, where some plants keep a food store. A potato is one.
+
+A potato farmer plants potatoes, not seeds. Each 'seed potato', or each piece with an eye or two, grows a shoot from the bud. The shoot lives on the food packed in the potato until its leaves reach the light. Later the plant swells new potatoes underground.
+
+This stored food is why a piece can start life in dry soil, in the dark, with no leaves. A tiny seed could not do that.
 - e.g. One potato with eight eyes can be cut into several pieces and give several plants.
+### Rhizomes · *defined*
+**In short:** A rhizome is a stem that grows sideways under the soil and holds food.
+
+**Definition:** A rhizome, such as ginger, is a stem that grows sideways under the soil, holding food and buds.
+
+Ginger and turmeric keep their food in a stem too, but not in a lump.
+
+Pick up a piece of ginger. It has knobby fingers, and the tip of each finger holds a bud. The stem has grown sideways under the soil.
+
+A farmer breaks the rhizome into fingers with a bud each, and plants them. As with the potato, the stored food lets each finger start without leaves.
 - e.g. Turmeric growers around Erode in Tamil Nadu save part of each harvest as planting pieces for the next year.
+### Bulbs and cloves · *defined*
+**In short:** A bulb is a short stem wrapped in food-filled leaf bases. A clove is one bud.
+
+**Definition:** A bulb, such as an onion, is a very short stem wrapped in thick, food-filled leaf bases. A clove is one small bud, wrapped in food, that makes up part of a garlic bulb.
+
+A third food store is the bulb. Think of an onion.
+
+The layers of an onion are thick leaf bases full of food. They wrap around a very short stem, and a bud sits at its middle.
+
+Garlic is a bulb too. It is made of cloves, and each clove is one bud wrapped in food. Garlic is planted as single cloves, and each clove grows into a new garlic plant.
 - e.g. Nearly all garlic is grown from cloves, because most garlic plants no longer make good seed.
 - e.g. Cut an onion from top to bottom. The flat disc at the base is the stem, and the small pointed shape in the middle is the bud.
-### Roots that make new plants: sweet potato and dahlia, and the truth about a carrot top · *defined*
-**Definition:** Some plants can grow new shoots from their roots. A sweet potato is a swollen root that can sprout many shoots, and each shoot can be planted as a new plant.
+### Roots that sprout · *defined*
+**In short:** A few roots can sprout shoots. A sweet potato does.
 
-Stand a sweet potato half in water. In two or three weeks, leafy shoots rise from the top and thin roots grow from the bottom. Farmers twist off these shoots, called slips, and plant each one. Roots do not usually carry buds, so a root that can make new buds is special. Now try a carrot top in a saucer of water. Green leaves grow, and many books call this a new plant from a root. Look closer. The leaves come from the crown at the very top, which is a short piece of stem with a bud. The orange root grows no new carrot. So a carrot top regrows a shoot, which may even flower and give seeds.
+**Definition:** Some plants can grow new shoots from their roots. A sweet potato is a swollen root that can sprout many shoots, and each shoot, called a slip, can be planted as a new plant.
+
+So far the new plants came from stems. Can a root do it? Roots do not usually carry buds, so a root that can make new buds is special.
+
+Stand a sweet potato half in water. In two or three weeks, leafy shoots rise from the top and thin roots grow from the bottom.
+
+Farmers twist off these shoots, called slips, and plant each one. One sweet potato gives many slips.
 - e.g. Dahlias have a bunch of swollen roots. A root planted alone does not sprout. It must have a piece of the old stem base, where the buds are.
 - e.g. Seedless breadfruit trees, grown in Kerala, are multiplied from pieces of root that sprout shoots.
+### Carrot tops · *defined*
+**In short:** A carrot top regrows from the crown, which is stem and not root.
+
+**Definition:** The crown is the short piece of stem at the very top of a root vegetable, where its leaves grow. A carrot top in water regrows only a shoot from the crown.
+
+A carrot top in a saucer of water looks like the same trick. Try it. Green leaves grow, and many books call this a new plant from a root.
+
+Look closer. The leaves come from the crown at the very top, which is a short piece of stem with a bud. The orange root grows no new carrot.
+
+So a carrot top regrows a shoot, which may even flower and give seeds.
 - e.g. A radish top and a beetroot top in water behave like the carrot top: leaves from the crown, no new root to eat.
 - **Many school textbooks:** Textbooks often list the carrot beside the sweet potato as an example of a new plant from a root. It is a handy experiment, and leaves really do grow.
 - **Botanists and vegetable growers:** They point out that the carrot top's new growth comes from stem tissue at the crown, and that no farmer multiplies carrots this way. Carrots are grown from seed. The experiment is worth doing because it shows where the bud is.
-### Leaves that make new plants: Bryophyllum and begonia · *defined*
+### Leaves that grow plants · *defined*
+**In short:** A few leaves, such as Bryophyllum, can grow whole new plants.
+
 **Definition:** A few plants can grow whole new plants from a leaf. A Bryophyllum leaf has buds in the notches along its edge, and each bud can grow roots and leaves of its own.
 
-A Bryophyllum leaf is thick, with a wavy edge. Pluck one and lay it flat on damp soil, or pin it to a board in a bright room. In about two weeks a tiny plant appears in each notch of the edge, first with hair-thin roots and then with two small leaves. One leaf can give ten or more plants. The parent leaf feeds them and slowly shrivels. On some relatives, the little plants form while the leaf is still on the parent and then drop off. A begonia works differently. A grower cuts across the thick veins of a leaf and lays the leaf on damp soil. A new plant grows at each cut.
+The last plant part to try is the leaf. Only a few can do it.
+
+A Bryophyllum leaf is thick, with a wavy edge. Pluck one and lay it flat on damp soil, or pin it to a board in a bright room. In about two weeks a tiny plant appears in each notch of the edge, first with hair-thin roots and then with two small leaves.
+
+One leaf can give ten or more plants. The parent leaf feeds them and slowly shrivels. On some relatives, the little plants form while the leaf is still on the parent and then drop off.
+
+A begonia works differently. A grower cuts across the thick veins of a leaf and lays the leaf on damp soil. A new plant grows at each cut.
 - e.g. A Bryophyllum leaf pressed inside a notebook will often sprout plantlets in the dark, using only the water stored in the leaf.
 - e.g. The snake plant kept in many flats can be grown from a piece of leaf pushed upright into soil.
 - e.g. Most leaves cannot do this. A mango leaf or a hibiscus leaf laid on soil simply dries.
-### A piece can rebuild the whole because every living plant cell carries the full set of instructions · *defined*
-**Definition:** Every living cell of a plant holds the complete instructions for building the whole plant. These instructions are called genes. A cell that can grow into a whole new plant is called totipotent.
+### Genes in every cell · *defined*
+**In short:** Each cell carries a full plan, the genes, for the whole plant.
 
-A piece of mint stem has no roots. So how do the cells at the cut end know how to make a root? Every cell in the stem holds the complete instructions for the whole plant: roots, leaves, flowers and all. These instructions are called genes. A stem cell normally reads only the part about being a stem. When the stem is cut, signals inside the piece change. Some cells near the cut begin to read the instructions for roots. In 1958 Frederick Steward showed how far this goes. He took tiny bits of a carrot root, grew them in coconut water, and raised whole carrot plants with flowers from them.
+**Definition:** Every living cell of a plant holds the complete instructions for building the whole plant. These instructions are called genes.
+
+We have seen pieces grow roots, shoots and leaves they did not have. How does a piece know how?
+
+A piece of mint stem has no roots, yet the cells at the cut end make them. Each cell in the stem carries a full copy of the plan for the whole plant: roots, leaves, flowers and all. We call the plan genes.
+
+A stem cell normally reads only the part about being a stem. When the stem is cut, signals inside the piece change. Some cells near the cut begin to read the instructions for roots.
 - e.g. A plant signal called auxin flows down a stem and gathers at the cut end. Where it gathers, roots begin. Gardeners' rooting powder contains a similar chemical.
 - e.g. A stem cutting planted upside down still grows roots from the end that was lower on the parent. The piece keeps track of which end is which.
 - **August Weismann, a German biologist, in the 1890s:** Weismann proposed that as a body grows, each kind of cell keeps only the instructions it needs, and loses the rest. Only the cells that make eggs, pollen or sperm were thought to keep the full set. This was a reasonable guess, since a leaf cell never seems to do anything but be a leaf.
+### Totipotent cells · *defined*
+**In short:** One plant cell can grow into a whole plant. We call it totipotent.
+
+**Definition:** A cell that holds the complete instructions and can grow into a whole new plant is called totipotent.
+
+If every cell holds the full plan, could a single cell grow into a whole plant?
+
+In 1958 Frederick Steward showed how far this goes. He took tiny bits of a carrot root and grew them in coconut water. From them he raised whole carrot plants with flowers.
+
+We call a cell that can do this totipotent. It is why one cut piece can rebuild all that it lacks, and why growers can rely on pieces.
+- e.g. A cell from a carrot root, fed in coconut water, grew into a whole carrot plant.
 - **Gottlieb Haberlandt in 1902, and Frederick Steward in 1958:** Haberlandt predicted that a single plant cell could be grown into a whole plant, and tried for years without success. Steward's carrots showed he was right. Body cells keep everything. They only leave most of the instructions unread.
-### What the new plant inherits: the same genes as the parent, which makes it a clone · *defined*
+### Clones and inheriting · *defined*
+**In short:** A plant grown from a piece is a clone: same genes, same looks, same weaknesses.
+
 **Definition:** A plant grown from a piece has the same genes as the parent plant. Such a plant is called a clone of the parent. To inherit means to receive from a parent.
 
-A plant grown from a cutting did not get a new mix of genes from two parents. The cutting's cells simply went on dividing, each time copying the genes they already had. So the new plant inherits everything the parent's genes decide. That includes the colour and scent of the flower, the taste of the fruit and the shape of the leaf. It also includes any weakness to a disease. A plant with the same genes as another is called a clone. Take ten cuttings from one red hibiscus, and you get ten red hibiscus plants with the same flower. A grower who has found one excellent plant can have a thousand more just like that one.
+Genes also explain what a new plant looks like. A plant grown from a cutting did not get a new mix of genes from two parents.
+
+The cutting's cells went on dividing, each time copying the genes they already had. So the new plant inherits everything the parent's genes decide. That includes the colour and scent of the flower, the taste of the fruit and the shape of the leaf. It also includes any weakness to a disease.
+
+A plant with the same genes as another is called a clone. Take ten cuttings from one red hibiscus, and you get ten red hibiscus plants with the same flower.
+
+A grower who has found one excellent plant can have a thousand more just like it. A named kind of crop that growers keep in this way is called a variety.
 - e.g. Every sugarcane plant of one named variety is a clone, grown from pieces of pieces of one first plant.
 - e.g. All the mint in a pot grown from one stem is one clone.
 - e.g. The word clone comes from a Greek word for a twig.
-### A plant grown from seed differs from both parents, which is why mango growers do not trust the stone · *defined*
+### Seedlings differ · *defined*
+**In short:** A seed carries a new mix of genes, so a seedling differs from its parents.
+
 **Definition:** A seed carries a new mix of genes from two parents. So a plant grown from a seed is like the parents in many ways and is not the same as either.
 
-Eat the sweetest Banganapalle mango you have ever tasted, and plant the stone. A tree will grow. After many years the tree will fruit. The mangoes will almost never taste like the one you ate. They may be small, sour or full of fibre. The stone was a seed. Half of its genes came from the pollen of some other mango tree, carried in by a fly. Even the half from the mother tree was a fresh shuffle. Seeds give variety, and a grower who wants this exact mango does not want variety. The answer is to grow the next tree from a piece of the old tree.
+Now compare with a seed. Eat the sweetest Banganapalle mango you have ever tasted, and plant the stone.
+
+A young plant grown from a seed is called a seedling. After many years the tree will fruit, but the mangoes will almost never taste like the one you ate. They may be small, sour or full of fibre.
+
+The stone was a seed. Half of its genes came from the pollen of some other mango tree, carried in by a fly. Even the half from the mother tree was a fresh shuffle.
+
+Seeds give variety, and a grower who wants this exact mango does not want variety. The answer is to grow the next tree from a piece of the old tree.
 - e.g. Plant the seeds from one apple, and each seedling tree gives a different apple.
 - e.g. Children of the same two parents are different from one another for the same reason: each began from a different shuffle.
 - e.g. Now and then a seedling turns out better than the parents. Every named mango variety began once as a lucky seedling.
-### Grafting joins a piece of a chosen tree onto the roots of another · *defined*
+### Grafting · *defined*
+**In short:** Grafting joins a shoot of the tree you want onto the roots of another.
+
 **Definition:** Grafting is joining a cut shoot of one plant to the cut stem of a rooted plant so that they grow together as one. The shoot keeps its own genes and bears its own kind of fruit.
 
-A mango branch does not root easily as a cutting. So growers borrow roots. They raise a seedling from any mango stone. Then they cut a shoot from the tree they want to copy, such as an Alphonso or a Malgova. They shape the two cut ends to fit, bind them tightly together and keep them shaded. In a few weeks the water pipes and food pipes of the two join. From then on the seedling's roots feed a top that is pure Alphonso. So every Alphonso tree is a piece of one first tree, joined to roots that are someone else. Most mango, apple, orange, sapota and grape plants in India are grafted.
+Here is a problem. A mango branch does not root easily as a cutting. So growers borrow roots.
+
+They raise a seedling from any mango stone. Then they cut a shoot from the tree they want to copy, such as an Alphonso or a Malgova. They shape the two cut ends to fit, bind them tightly together and keep them shaded.
+
+In a few weeks the water pipes and food pipes of the two join. From then on the seedling's roots feed a top that is pure Alphonso.
+
+So every Alphonso tree is a piece of one first tree, joined to roots that are someone else. Most mango, apple, orange, sapota and grape plants in India are grafted.
 - e.g. A grafted mango tree often fruits in three to five years. A seedling tree may take eight years or more.
 - e.g. Some gardeners graft several varieties onto one tree, which then bears different mangoes on different branches.
 - e.g. Vegetable growers graft tomato tops onto the roots of wild brinjal relatives that stand up to soil diseases.
 - **Varahamihira, in the Brihat Samhita, in the chapter on the care of trees, written in the 6th century CE at Ujjain:** Scholars read this chapter as describing ways of joining a cut branch of one tree to another tree. If they are right, grafting was written down in India about 1,500 years ago.
 - **Mango growers of Goa and the Konkan coast, from the 1500s:** Portuguese settlers and local growers together made grafting of mangoes common on the west coast. The Alphonso is said to be named after Afonso de Albuquerque. Before grafting spread, most mango trees in India were seedlings, each with fruit of their own kind.
-### Same genes, different lives: a clone is not a copy in everything · *defined*
+### Clones can differ · *defined*
+**In short:** Same genes do not give the same plant. A changed bud makes a sport.
+
 **Definition:** Two plants with the same genes can still grow differently, because light, water, soil and chance events shape how the genes are used. Now and then one bud's genes change a little, and the branch from that bud is different. Gardeners call such a branch a sport.
 
-Plant two cuttings from one hibiscus. Keep one on a sunny balcony and one in a dim corner. In six months they do not look alike. One is short, dark and full of flowers. The other is tall, pale and has none. The genes are the same, and the lives were different. Genes are instructions, and how a plant uses them depends on what the plant meets. There is a second reason clones differ. Each time a cell divides, the genes are copied, and once in a while a copy has a small change. If that happens in a bud, the whole branch that grows from the bud carries the change.
+A clone has the same genes, but is it the same plant? Plant two cuttings from one hibiscus. Keep one on a sunny balcony and one in a dim corner.
+
+In six months they do not look alike. One is short, dark and full of flowers. The other is tall, pale and has none. The genes are the same, and the lives were different. Genes are instructions, and how a plant uses them depends on what the plant meets.
+
+There is a second reason. Each time a cell divides, the genes are copied, and once in a while a copy has a small change. If that happens in a bud, the whole branch that grows from the bud carries the change. Gardeners call such a branch a sport.
 - e.g. A hibiscus bush with red flowers may one day put out a branch with pink or streaked flowers. A cutting from that branch keeps the new colour.
 - e.g. Seedless navel oranges are said to come from one changed branch found on an orange tree in Brazil in about 1820.
 - e.g. A very old oak in Switzerland was tested in 2017. Leaves from different branches of the one tree had slightly different genes.
-### Why growers choose pieces: speed, sameness and seedless plants · *defined*
+### Why grow from pieces · *defined*
+**In short:** Growers plant pieces for sameness, speed and plants that have no seeds.
+
 **Definition:** Growers use vegetative reproduction for three reasons. The new plants are the same as a chosen parent. They grow and bear sooner than seedlings. And they can be made from plants that have no seeds.
 
-A farmer has three strong reasons to plant pieces. The first is sameness. A whole field of one potato variety ripens together, cooks alike and sells at one price. The second is speed. A piece starts with a large store of food and a ready-made bud, and a cutting from a grown plant is already grown-up enough to flower. The third is that some plants leave no choice. Shop bananas are seedless. Sugarcane and garlic seldom make good seed. A plant with no seeds can be kept going only from pieces. Gardeners add a fourth reason: it costs nothing. A cutting from a neighbour is free.
+Now we can see why farmers choose pieces. They have three strong reasons.
+
+The first is sameness. A whole field of one potato variety ripens together, cooks alike and sells at one price.
+
+The second is speed. A piece starts with a large store of food and a ready-made bud. A cutting from a grown plant is already grown-up enough to flower.
+
+The third is that some plants leave no choice. Shop bananas are seedless. Sugarcane and garlic seldom make good seed. A plant with no seeds can be kept going only from pieces.
+
+Gardeners add a fourth reason: a cutting from a neighbour is free.
 - e.g. A seed potato weighs about 40 grams. A true potato seed is smaller than a mustard seed. The piece starts with thousands of times more food.
 - e.g. A rose grown from a cutting may flower within the year. A rose grown from seed takes longer, and the flower is a surprise.
 - e.g. Tea bushes on many estates in Assam and the Nilgiris are raised from cuttings of a few chosen bushes.
-### What a seed can do that a piece cannot: travel, wait, and leave diseases behind · *defined*
+### What seeds can do · *defined*
+**In short:** Seeds can travel, wait and start clean. Pieces cannot.
+
 **Definition:** Seeds are small, dry and able to rest for a long time, so they can travel far and wait for good conditions. A piece of a plant is wet and alive, cannot wait long, and carries along any germs living inside the parent.
 
-Pieces have weaknesses. A potato or a cutting is mostly water. It cannot be kept for years, and it cannot blow away on the wind. So plants that spread only by pieces spread slowly, a step at a time. A seed is dry and tough. A seed can ride in fur, float down a river, pass through a bird, and then rest in the soil for years until rain comes. Seeds also make a fresh start with health. Many viruses that live inside a plant do not get into the seeds. A piece carries them all. Year after year of planting pieces, the viruses build up and the harvest shrinks.
+Pieces have weaknesses, and seeds cover them.
+
+A potato or a cutting is mostly water. Neither can be kept for years, and neither can blow away on the wind. So plants that spread only by pieces spread slowly, a step at a time.
+
+A seed is dry and tough. A seed can ride in fur, float down a river, pass through a bird, and then rest in the soil for years until rain comes.
+
+Seeds also make a fresh start with health. Many viruses, which are tiny germs that live inside a plant, do not get into the seeds. A piece carries them all. Year after year of planting pieces, the viruses build up and the harvest shrinks.
 - e.g. Potato farmers in the plains buy fresh 'seed potatoes' grown in cool hills, where the insects that spread potato viruses are few.
 - e.g. Seeds of the sacred lotus about 1,300 years old, dug from a dry lake bed in China, were sprouted by scientists in the 1990s.
 - e.g. A coconut can float across a sea and sprout on a far beach. No cutting could survive that.
-### When every plant is the same, one disease can take them all · *defined*
+### One disease, many plants · *defined*
+**In short:** Plants of one clone share every weakness, so one disease can take them all.
+
 **Definition:** Plants of one clone share every weakness. A germ that can attack one of them can attack all of them, so a disease can spread through a whole crop.
 
-Until the 1950s, nearly every banana sold between countries was one variety, called Gros Michel. Every plant was a clone. Then a fungus that lives in soil, the cause of Panama disease, spread from farm to farm. A fungus is a living being of the same broad group as moulds and mushrooms. Since every plant was the same, not one could resist. Growers had to give up Gros Michel. They changed to another variety, the Cavendish, which that fungus could not harm. Today about half of all bananas grown in the world are Cavendish clones. A new form of the same fungus now attacks them. This new form reached India in the 2010s.
+That brings a danger of its own.
+
+Until the 1950s, nearly every banana sold between countries was one variety, called Gros Michel. Every plant was a clone.
+
+Then a fungus that lives in soil, the cause of Panama disease, spread from farm to farm. A fungus is a living being of the same broad group as moulds and mushrooms. Since every plant was the same, not one could resist.
+
+Growers had to give up Gros Michel. They changed to another variety, the Cavendish, which that fungus could not harm. Today about half of all bananas grown in the world are Cavendish clones. A new form of the same fungus now attacks them. This new form reached India in the 2010s.
 - e.g. In Ireland in the 1840s, most poor families lived on one potato variety, the Lumper. A disease called blight rotted the crop for several years. About a million people died of hunger and sickness, and about a million more left the country.
 - e.g. India grows many kinds of banana: Poovan, Nendran, Rasthali, Karpuravalli, the red banana and the small Elakki. A disease that takes one kind may spare the others.
 - e.g. The National Research Centre for Banana at Tiruchirappalli keeps hundreds of kinds of banana plants growing, as a store of variety for the future.
 - **Large banana exporters and supermarket buyers:** One variety means every fruit ripens, ships and sells the same way. They argue that the answer to a disease is a new resistant variety, grown at the same scale.
 - **Small farmers in South India and plant scientists such as M. S. Swaminathan:** They argue that safety lies in growing many varieties side by side, as home gardens in Kerala and Tamil Nadu have always done. Swaminathan warned in the 1960s that planting huge areas with one variety invites disease.
-### Plant breeders use both ways together: a seed to make a new variety, pieces to multiply it · *defined*
+### Plant breeders · *defined*
+**In short:** Breeders use a seed to make a new variety and pieces to multiply it.
+
 **Definition:** A plant breeder crosses two parent plants to get seeds with new mixes of genes, grows many seedlings, and chooses the best. The chosen seedling is then multiplied from pieces, so that every plant of the new variety is the same.
 
-Where does a new potato or sugarcane variety come from, if farmers only plant pieces? From a seed, once. At the Sugarcane Breeding Institute in Coimbatore, founded in 1912, breeders carry pollen from one cane's flowers to another's. They sow the tiny seeds and grow thousands of seedlings, each one different. They test them for years and keep perhaps one. That one seedling is cut into pieces, and the pieces into more pieces, until there is enough to plant whole districts. Canes bred there carry names starting with 'Co', for Coimbatore. So the two ways work as a pair. Seeds make something new, and pieces keep it.
+If farmers only plant pieces, where does a new variety come from? From a seed, once.
+
+At the Sugarcane Breeding Institute in Coimbatore, founded in 1912, breeders carry pollen from one cane's flowers to another's. They sow the tiny seeds and grow thousands of seedlings, each one different. They test them for years and keep perhaps one.
+
+That one seedling is cut into pieces, and the pieces into more pieces, until there is enough to plant whole districts. Canes bred there carry names starting with 'Co', for Coimbatore.
+
+So the two ways work as a pair. Seeds make something new, and pieces keep it.
 - e.g. E. K. Janaki Ammal, a botanist from Thalassery in Kerala, worked at Coimbatore in the 1930s. She crossed sugarcanes and studied their genes to help breed sweeter canes suited to India.
 - e.g. Potato varieties bred at the Central Potato Research Institute in Shimla have names beginning with Kufri, after a village in the hills nearby.
 - e.g. A new rose or hibiscus colour begins as one seedling in a breeder's tray and reaches gardens as cuttings.
-### Tissue culture grows thousands of plants from one small shoot tip · *defined*
+### Tissue culture · *defined*
+**In short:** Tissue culture grows thousands of plants from one tiny shoot tip.
+
 **Definition:** Tissue culture is growing tiny pieces of a plant, or single cells, in clean jars. Each jar holds a jelly with food and plant signals. The pieces grow until they become whole small plants.
 
-A banana plant gives only a few suckers a year. A laboratory can do far better. A worker cuts out the growing tip of one healthy sucker, a piece smaller than a grain of rice. The tip is cleaned of all germs and placed in a jar on a jelly that holds sugar, minerals and plant signals. The tip grows into a clump of shoots. The clump is divided, and each bit is given a new jar. After several rounds, one tip has become thousands of small plants. Many banana farmers in Maharashtra, Tamil Nadu and Gujarat now buy such plants. The very tip of a shoot is usually free of viruses, so the plants start clean.
+Pieces can be made smaller still. A banana plant gives only a few suckers a year. A laboratory can do far better.
+
+A worker cuts out the growing tip of one healthy sucker, a piece smaller than a grain of rice. The tip is cleaned of all germs and placed in a jar on a jelly that holds sugar, minerals and plant signals.
+
+The tip grows into a clump of shoots. The clump is divided, and each bit is given a new jar. After several rounds, one tip has become thousands of small plants.
+
+Many banana farmers in Maharashtra, Tamil Nadu and Gujarat now buy such plants. The very tip of a shoot is usually free of viruses, so the plants start clean.
 - e.g. Orchids, which are slow to multiply, are grown by tissue culture for flower markets.
 - e.g. In 1964 Sipra Guha and S. C. Maheshwari at the University of Delhi grew whole plants from pollen grains of a datura flower. A pollen grain carries only half of the parent's set of genes, so these plants were not clones of the parent.
 - e.g. Tissue culture is used to save rare plants when only a few are left alive.
 - **Plant doctors who study crop diseases:** They welcome clean planting material, and they also warn that a laboratory can send a million plants of one clone across a country in a year. If a disease later finds that clone, the loss is as wide as the planting.
-### Other living beings copy themselves too: hydra, aphids, twins and Dolly the sheep · *defined*
+### Asexual reproduction · *defined*
+**In short:** Many animals, fungi and bacteria also make young from one parent.
+
 **Definition:** Reproduction from one parent, with no joining of cells from two, is called asexual reproduction. Many animals, fungi and all bacteria can do this.
 
-Plants are not alone in this. A hydra is a small pond animal like a thread with arms. A bump grows on the side of the hydra's body, forms a mouth and arms, and drops off as a new hydra. Yeast, the fungus in bread dough, buds in the same way. A bacterium simply grows and divides in two. In warm months, female aphids on a rose bush give birth to daughters with no father, and the daughters are clones of their mother. Humans do this too, by chance. Identical twins come from one fertilised egg that split in two. And in 1996 scientists in Scotland raised a sheep, Dolly, from one body cell of a grown ewe.
+Plants are not alone in this. Look at a hydra, a small pond animal like a thread with arms.
+
+A bump grows on the side of the hydra's body, forms a mouth and arms, and drops off as a new hydra. Yeast, the fungus in bread dough, buds in the same way. A bacterium simply grows and divides in two.
+
+In warm months, female aphids on a rose bush give birth to daughters with no father. The daughters are clones of their mother.
+
+Biologists put all of these ways under one name.
 - e.g. A flatworm called a planarian can be cut into several pieces, and each piece regrows a whole worm.
 - e.g. Some sea stars can regrow a whole body from one arm, if a part of the centre comes with the arm.
+### Twins and Dolly · *defined*
+**In short:** Even people and sheep can be clones.
+
+**Definition:** Identical twins are two people who grew from one fertilised egg that split in two. In 1996 scientists in Scotland raised a sheep, Dolly, from one body cell of a grown ewe.
+
+Clones are not only for plants and tiny beings. Humans do this too, by chance.
+
+Think of two children who look very alike and were born together. Their first cell split in two, and each half grew into a child. They have the same genes, as cuttings from one hibiscus do.
+
+In 1996 scientists in Scotland went further. They took one body cell from a grown ewe and raised a sheep, Dolly, with that ewe's genes.
 - e.g. Dolly showed that a body cell of an animal, too, keeps the full instructions. It took 277 tries to get one lamb.
-### Can a line of clones go on for ever? Biologists disagree · *debated*
+### Clone lines · *debated*
+**In short:** A clone line may weaken over time. Biologists disagree.
+
 **Definition:** A clone line is a chain of plants or animals, each grown from the one before with no mixing of genes. Biologists argue about whether such a line must weaken and die out in the end.
 
-Every time genes are copied, a few small mistakes creep in. Most do nothing, and some do harm. With seeds, the shuffle of two parents lets some young escape the harmful ones. A clone line has no shuffle. The mistakes can only pile up. So one group of biologists expects every clone line to run down in time. Another group points to clones that are very old and still healthy. Both sides have real evidence. The question matters for bananas and potatoes, and it reaches a puzzle older than farming: why did living beings begin to mix their genes at all?
+One last question about clones. Every time genes are copied, a few small mistakes creep in. Most do nothing, and some do harm.
+
+With seeds, the shuffle of two parents lets some young escape the harmful ones. A clone line has no shuffle, so the mistakes can only pile up.
+
+So one group of biologists expects every clone line to run down in time. Another group points to clones that are very old and still healthy. Both sides have real evidence.
+
+The question matters for bananas and potatoes. It also reaches a puzzle older than farming: why did living beings begin to mix their genes at all?
 - e.g. A shrub in Tasmania called King's lomatia makes no seeds. Every known plant is one clone, and fossil leaves of the same clone nearby are at least 43,000 years old.
 - e.g. Tiny pond animals called bdelloid rotifers appear to have lived without males for tens of millions of years.
 - **Hermann Muller, a geneticist, in 1964:** Muller compared a clone line to a ratchet, a wheel that turns only one way. Harmful changes can be added and never removed, so the line can only get worse. Biologists call this Muller's ratchet.
 - **Thomas Andrew Knight, an English fruit grower, in 1795:** Knight saw old apple varieties doing badly in orchards. He argued that a variety ages along with the first tree, however many times it is grafted, and must die out. Later growers found that most of the decline came from viruses, and that cleaned plants grew strongly again.
 - **Biologists who study very old clones such as King's lomatia:** They point out that plants have ways of slowing the pile-up. A harmful change in one bud stays in that branch, and a weak branch is outgrown by healthy ones. The plant sorts the cell lines inside their own body.
-### What counts as one plant? Biology has no single answer · *idea*
+### What is one plant? · *idea*
+**In short:** Biology has no single answer to where one plant ends.
+
 **Definition:** An individual is one living being counted as separate from others. For plants that spread by pieces, biologists have no agreed way of deciding where one individual ends and the next begins.
 
-In Utah in the United States there is a forest of about 47,000 aspen trunks, covering about 43 hectares. Every trunk has the same genes, and all rise from one root system. Biologists call the forest Pando and count Pando as one plant, among the heaviest living beings known. Nobody knows Pando's age. Guesses run from a few thousand years to many tens of thousands. Now think of the Great Banyan near Kolkata. The first trunk rotted and was removed in 1925. The tree lives on through thousands of prop roots that became trunks. Is the Great Banyan still the tree that sprouted more than 250 years ago? Science uses the word individual every day and cannot fully define it.
+We began with a mint stem in a tumbler. Is that new plant the same plant or another?
+
+In Utah there is a forest of about 47,000 aspen trunks, covering about 43 hectares. Every trunk has the same genes, and all rise from one root system. Biologists call the forest Pando and count Pando as one plant, among the heaviest living beings known. Nobody knows Pando's age. Guesses run from a few thousand years to many tens of thousands.
+
+Now think of the Great Banyan near Kolkata. The first trunk rotted and was removed in 1925. The tree lives on through thousands of prop roots that became trunks. Is the Great Banyan still the tree that sprouted more than 250 years ago?
+
+Science uses the word individual every day and cannot fully define it.
 - e.g. Thimmamma Marrimanu, a banyan in Anantapur district of Andhra Pradesh, spreads over nearly 2 hectares and is counted as one tree.
 - e.g. A lawn of doob grass may be a handful of plants or thousands, depending on whether you count by genes or by separate rooted tufts.
 - e.g. Every Alphonso tree could be counted as a separate tree, or all of them as one tree living in lakhs of places.
