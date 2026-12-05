@@ -22,10 +22,11 @@
  ],
  "explanations": [
   {
-   "concept": "An ecosystem is a community of living beings together with their place, and what lives there depends on what happened before",
+   "term": "Ecosystem",
+   "concept": "An ecosystem is a place and everyone living in it, each acting on the others.",
    "status": "defined",
    "definition": "An ecosystem is all the living beings of a place together with the soil, water, air and sunlight of that place, each acting on the others.",
-   "description": "A pond is water, mud and sunlight. A pond is also the algae, snails, dragonfly young, frogs and bacteria who live there. Each acts on the others, and all of them act on the water and the mud. Scientists call the whole of this an ecosystem. An ecosystem can be as small as the water held in a tree hollow, or as large as the Western Ghats. Nobody can draw an exact edge round one. An ecosystem also has a history. Which beings live there today depends on who arrived earlier, and on the fires, floods and droughts of the past. So two hillsides with the same soil and rain can hold different communities.",
+   "description": "Let us start with a place you know: a pond.\n\nPicture the water, the mud and the sunlight. Now picture the algae, snails, dragonfly young, frogs and bacteria who live there. Each acts on the others, and all act on the water and the mud. Scientists call the whole of this an ecosystem.\n\nAn ecosystem can be as small as the water held in a tree hollow, or as large as the Western Ghats. Nobody can draw an exact edge round one.\n\nEvery ecosystem also has a history. Who lives there today depends on who arrived earlier, and on the fires, floods and droughts of the past. So two hillsides with the same soil and rain can hold different communities.",
    "examples": [
     "A banyan tree is an ecosystem for fig wasps, barbets, mynas, squirrels, bats, ants and the fungi in the bark.",
     "The British scientist Arthur Tansley first used the word 'ecosystem' in print in 1935. By the usual account, his younger colleague Roy Clapham suggested the word.",
@@ -45,10 +46,11 @@
    "context": "This card says what an ecosystem is, and that every ecosystem carries a history."
   },
   {
-   "concept": "Succession: bare ground fills with life in a rough order, as the island of Krakatau showed",
+   "term": "Succession",
+   "concept": "Bare ground fills with life in a rough order, as on Krakatau.",
    "status": "defined",
    "definition": "Succession is the change in the community of a place over time, as some kinds of living beings arrive and others are replaced.",
-   "description": "In August 1883 the volcano Krakatau, between Java and Sumatra, exploded. The islands that remained were buried in hot ash many metres deep. By all the evidence, no plant or animal on them lived through the blast. Nine months later a visiting scientist searched one island and reported a single small spider. After three years, a botanist found a thin film of blue-green bacteria on the ash, and ferns and a few grasses. After about fourteen years there was tall grassland with a few small trees and shrubs. After about fifty years the island was under closed forest. Nobody had planted anything. This change, from bare ground to a full community, is called succession. The arrivals came in a rough order, and that order is seen in many places.",
+   "description": "Now let us watch an ecosystem change. In August 1883 the volcano Krakatau, between Java and Sumatra, exploded. The islands that remained were buried in hot ash many metres deep. By all the evidence, no plant or animal on them lived through the blast.\n\nThen life came back, step by step. Nine months later a visiting scientist reported a single small spider. After three years a botanist found blue-green bacteria on the ash, and ferns and a few grasses. After about fourteen years there was tall grassland with a few small trees. After about fifty years the island was under closed forest. Nobody had planted anything.\n\nThis change, from bare ground to a full community, is called succession. The arrivals came in a rough order, and that order is seen in many places.",
    "examples": [
     "The spider probably arrived by air. Young spiders of many kinds let out a silk thread and sail on the wind.",
     "The first plants on Krakatau came as light spores on the wind and as seeds that float in sea water, such as coconuts.",
@@ -62,10 +64,11 @@
    "context": "This card introduces succession through a real island where the change was recorded from the first year."
   },
   {
-   "concept": "On bare rock the first arrivals make the first soil, and this takes centuries",
+   "term": "Primary succession",
+   "concept": "On bare rock, lichens make the first soil, and it takes centuries.",
    "status": "defined",
    "definition": "Primary succession is succession that starts where there is no soil at all, such as new lava, bare rock or fresh sand.",
-   "description": "Bare rock holds no water and offers nothing to a root. So who can live there? The first to settle are usually blue-green bacteria, lichens and mosses. A lichen is a partnership. A fungus builds the body and holds water, and tiny green algae inside make food from sunlight. Lichens cling to bare rock and release weak acids that slowly loosen grains of the rock. Dust catches in them. When parts of a lichen die, they mix with the dust. That mixture is the first thin soil. Mosses and small ferns root in it and add more. This work is very slow. A layer of soil as thick as your finger can take several hundred years to form.",
+   "description": "Krakatau began as ash. Now think of ground with no soil at all, like bare rock. It holds no water and offers nothing to a root. So who can live there?\n\nThe first to settle are usually blue-green bacteria, lichens and mosses. A lichen is a partnership. A fungus builds the body and holds water, and tiny green algae inside make food from sunlight.\n\nLichens cling to rock and release weak acids that slowly loosen grains of it. Dust catches in them. When parts of a lichen die, they mix with the dust. That mixture is the first thin soil. Mosses and small ferns root in it and add more.\n\nThis work is very slow. A layer of soil as thick as your finger can take several hundred years to form.",
    "examples": [
     "The grey-green and orange patches on old temple walls, gravestones and tree trunks are lichens.",
     "Look at the walls of an old fort for this order. First bare stone, then lichen crusts, then moss in the damp joints, then a fern, then a peepal seedling.",
@@ -78,10 +81,11 @@
    "context": "This card explains how life starts on ground with no soil, and how slow that start is."
   },
   {
-   "concept": "Where soil remains, recovery is much faster, because seeds and roots are already waiting",
+   "term": "Secondary succession",
+   "concept": "Where soil remains, recovery is fast, because seeds and roots are waiting.",
    "status": "defined",
    "definition": "Secondary succession is succession on ground where the soil has survived, such as an abandoned field, a burnt hillside or a cleared plot.",
-   "description": "A field that a farmer stops ploughing is not bare in the way lava is bare. The soil is still there, and the soil is full of life. Seeds lie buried, some for years or even decades, waiting for light. Scientists call this store the soil seed bank. Roots and cut stumps send up new shoots. Birds perch on any post and drop seeds. So the change runs fast. In the first rains come quick-growing plants that people often call weeds. Within a few years there are shrubs and bamboo. In the wet hills of Northeast India, a plot left alone after farming is young forest in ten to twenty years. The same steps that took centuries on rock take decades here.",
+   "description": "Rock takes centuries. A field is different. Think of a field that a farmer stops ploughing. It is not bare in the way lava is bare. The soil is still there, and it is full of life.\n\nSeeds lie buried in it, some for years or even decades, waiting for light. Scientists call this store the soil seed bank. Roots and cut stumps send up new shoots. Birds perch on any post and drop seeds.\n\nSo the change runs fast. In the first rains come quick-growing plants that people often call weeds. Within a few years there are shrubs and bamboo. In the wet hills of Northeast India, a plot left alone after farming is young forest in ten to twenty years.\n\nThe same steps that took centuries on rock take decades here.",
    "examples": [
     "Many hill peoples of Northeast India farm by jhum. They clear a plot, grow crops for a year or two, and then leave the plot to regrow for many years.",
     "In 1879 William Beal buried bottles of seeds in Michigan, in the United States, to see how long seeds live. When a bottle was dug up in 2021, after 142 years, some seeds still sprouted.",
@@ -102,10 +106,11 @@
    "context": "This card explains why an abandoned field recovers in decades while bare rock takes centuries."
   },
   {
-   "concept": "Each stage changes the place, and so helps or blocks whoever comes next",
+   "term": "Helpers and blockers",
+   "concept": "Each stage changes the place, and that helps or blocks whoever comes next.",
    "status": "defined",
    "definition": "The plants of each stage change the soil, shade and moisture of the ground. Those changes can help later arrivals, hold them back, or make no difference to them.",
-   "description": "The first plants on open ground love full sun. As they grow, they cast shade, drop leaves and hold water in the soil. The ground under them becomes cool, damp and rich. That suits the seedlings of other kinds, who then grow up through them. In time the first plants stand in the shade of the newcomers, and their own seedlings cannot grow there. So the early plants change the place in a way that ends their own time. Some early plants do a special job. Plants of the pea family hold bacteria in their roots who take nitrogen from the air. Nitrogen is a food that plants need and that new ground lacks. But helping is not the only pattern. Some plants block others for years.",
+   "description": "So far we have watched who arrives. Now ask what each arrival does to the place.\n\nThe first plants on open ground love full sun. As they grow, they cast shade, drop leaves and hold water in the soil. The ground under them becomes cool, damp and rich. That suits the seedlings of other kinds, who grow up through them. In time the first plants stand in the shade of the newcomers, and their own seedlings cannot grow there.\n\nSome early plants do a special job. Plants of the pea family hold bacteria in their roots who take nitrogen from the air. Nitrogen is a food that plants need and that new ground lacks.\n\nBut helping is not the only pattern. Some plants block others for years.",
    "examples": [
     "In 1980 the volcano Mount St Helens in the United States buried a wide plain in ash. A purple lupin, a plant of the pea family, was among the first to grow there. Other plants later settled in the patches the lupins had enriched.",
     "On that same plain, small burrowing animals called pocket gophers had survived underground. Their digging brought old soil and fungi up through the ash.",
@@ -126,26 +131,41 @@
    "context": "This card explains what drives succession forward, and shows that helping is only one of three patterns."
   },
   {
-   "concept": "Who arrives is partly chance, and the order of arrival can change what the place becomes",
+   "term": "Chance arrivals",
+   "concept": "Seeds travel by wind, water and animals, so who arrives is partly chance.",
    "status": "defined",
    "definition": "Seeds and animals reach new ground by wind, water and the bodies of other animals. Which ones arrive, and in which order, is partly a matter of chance.",
-   "description": "Where a seed lands depends on the wind, the water and the animals who carry seeds. Light seeds with fluff or wings ride the wind. Some seeds float on rivers and seas. Sticky or hooked seeds cling to fur. Seeds inside sweet fruit travel in the gut of a bird, a bat or an elephant and come out far away. So the plants that reach a new place first are the ones with the best means of travel, and the ones who happen to live nearby. Chance matters after that too. If one kind of plant arrives first and fills the space, a later kind may never get started. Scientists call this a priority effect. Two fields side by side, left alone in the same year, can turn into different communities.",
+   "description": "Who gets to arrive at all? That depends on how seeds travel.\n\nLight seeds with fluff or wings ride the wind. Some seeds float on rivers and seas. Sticky or hooked seeds cling to fur. Seeds inside sweet fruit travel in the gut of a bird, a bat or an elephant and come out far away.\n\nSo the plants that reach a new place first are the ones with the best means of travel, and the ones who happen to live nearby. Where one seed lands and another does not is partly luck.",
    "examples": [
     "The seeds of the silk cotton tree drift on fluff. The winged seeds of many rainforest trees spin down like tiny helicopters.",
     "A coconut can float in the sea for weeks and still sprout on a new beach.",
-    "On the new volcanic island of Surtsey, near Iceland, plants were few for twenty years. Then gulls began to nest there. They carried in seeds and their droppings fed the soil, and the number of plant kinds rose quickly.",
     "Most seeds fall close to the parent plant. So bare ground beside an old forest fills far faster than bare ground a few kilometres away."
    ],
    "perspectives": [],
    "one_view": "The ways seeds travel have been counted in seed traps and droppings for a century. The effect of arrival order has been shown in planted test plots.",
    "art": "Four seeds travelling to an empty island: one on fluff in the wind, one floating on the sea, one in a bird's dropping, one stuck to a goat's fur.",
-   "context": "This card shows that chance and distance decide who starts a new community, so succession is never fully predictable."
+   "context": "This card shows how seeds reach new ground, and that distance and chance decide who starts a new community."
   },
   {
-   "concept": "Does succession have a final stage? Scientists argued for fifty years",
+   "term": "Priority effect",
+   "concept": "The kind that arrives first and fills the space can keep later kinds out.",
+   "status": "defined",
+   "definition": "A priority effect is when the kind that arrives first and fills the space stops later kinds from getting started.",
+   "description": "Chance does not stop at who arrives. It also shapes what comes next.\n\nPicture a patch of bare ground. One kind of plant arrives first and fills the space. A later kind lands there too, but finds no room, so it may never get started. Scientists call this a priority effect.\n\nSo the order of arrival can change what the place becomes. Two fields side by side, left alone in the same year, can turn into different communities.\n\nThis is why succession is never fully predictable.",
+   "examples": [
+    "On the new volcanic island of Surtsey, near Iceland, plants were few for twenty years. Then gulls began to nest there. They carried in seeds and their droppings fed the soil, and the number of plant kinds rose quickly."
+   ],
+   "perspectives": [],
+   "one_view": "The ways seeds travel have been counted in seed traps and droppings for a century. The effect of arrival order has been shown in planted test plots.",
+   "art": "Four seeds travelling to an empty island: one on fluff in the wind, one floating on the sea, one in a bird's dropping, one stuck to a goat's fur.",
+   "context": "This card shows that the order of arrival can change what a place becomes."
+  },
+  {
+   "term": "The climax debate",
+   "concept": "Scientists argued for fifty years about whether succession has a final stage.",
    "status": "debated",
    "definition": "A climax community is the name given to a stable community that was once thought to be the fixed end of succession in each climate.",
-   "description": "Leave a field alone in a rainy place and trees come. Does the change then stop? Frederic Clements said yes. In 1916 he wrote that each climate has one final community, the climax. He compared the whole community to a single living body that is born, grows up and matures. In 1926 Henry Gleason answered that this was wrong. Each kind of plant, he said, lives wherever the conditions suit that kind and the seeds happen to arrive. A community is a meeting of individuals with no plan. For about twenty years most ecologists followed Clements. Long records of real plots then showed that old forests keep changing, and that neighbouring plots often end up differently.",
+   "description": "We have seen a field turn to shrubs and then trees. Does the change ever stop?\n\nLeave a field alone in a rainy place and trees come. In 1916 Frederic Clements wrote that each climate has one final community, the climax. He compared the whole community to a single living body that is born, grows up and matures.\n\nIn 1926 Henry Gleason answered that this was wrong. Each kind of plant, he said, lives wherever the conditions suit that kind and the seeds happen to arrive. A community is a meeting of individuals with no plan.\n\nFor about twenty years most ecologists followed Clements. Long records of real plots then showed that old forests keep changing, and that neighbouring plots often end up differently.",
    "examples": [
     "A giant tree falls in an old rainforest. Sun-loving pioneers race up in the gap. So even the oldest forest holds young patches.",
     "Pollen grains kept in lake mud show that forests kept changing their mix of trees over the last 10,000 years. Each kind of tree spread at a different speed.",
@@ -169,10 +189,11 @@
    "context": "This card presents the long argument about whether succession has a fixed end, with the best evidence for each side."
   },
   {
-   "concept": "Not every place becomes a forest: grasslands, scrub and deserts are full, ancient ecosystems",
+   "term": "Grasslands are ancient",
+   "concept": "Not every place becomes a forest: grasslands are full, ancient ecosystems.",
    "status": "defined",
    "definition": "A grassland or savanna is an ecosystem of grasses with few or scattered trees. Many are thousands or millions of years old and are kept open by dry seasons, fire, frost or grazing animals.",
-   "description": "Because succession often runs towards trees, people came to think that land without trees is damaged land. That is a mistake. In the high Nilgiri and Anamalai hills, dense little forests called sholas fill the folds of the hills. The open hilltops between them are grassland. For a long time foresters thought people had cleared those hilltops. Then scientists studied peat, the wet soil that builds up over thousands of years, from Nilgiri bogs. The peat showed that grasses have covered those hilltops for more than 20,000 years. Frost and fire keep tree seedlings out. Grasslands have their own beings, who live nowhere else. Planting trees on such land destroys one ecosystem to make a poorer copy of another.",
+   "description": "Because succession often runs towards trees, people came to think that land without trees is damaged land. That is a mistake.\n\nIn the high Nilgiri and Anamalai hills, dense little forests called sholas fill the folds of the hills. The open hilltops between them are grassland. For a long time foresters thought people had cleared those hilltops.\n\nThen scientists studied peat, the wet soil that builds up over thousands of years, from Nilgiri bogs. The peat showed that grasses have covered those hilltops for more than 20,000 years. Frost and fire keep tree seedlings out.\n\nGrasslands have their own beings, who live nowhere else. Planting trees on such land destroys one ecosystem to make a poorer copy of another.",
    "examples": [
     "The Nilgiri tahr, a mountain goat of the Western Ghats, and the Nilgiri pipit, a small bird, need the open hill grasslands.",
     "The great Indian bustard, blackbuck and Indian wolf live on the dry grasslands of the Deccan and Rajasthan. Fewer than 150 great Indian bustards are thought to remain.",
@@ -193,10 +214,11 @@
    "context": "This card corrects the idea that every place is trying to become a forest."
   },
   {
-   "concept": "Animals carry the forest: most rainforest trees travel as seeds inside those who eat their fruit",
+   "term": "Seed dispersal",
+   "concept": "Animals carry the forest: most rainforest trees travel as seeds inside fruit-eaters.",
    "status": "defined",
    "definition": "Seed dispersal is the carrying of seeds away from the parent plant. In tropical forests, animals who eat fruit disperse the seeds of most kinds of trees.",
-   "description": "A tree cannot walk to an empty plot. In India's rainforests, the seeds of most kinds of trees are carried by animals. A fruit is the tree's payment for the journey. The animal eats the soft part and drops or passes the seed somewhere else. Hornbills swallow fruits whole and fly several kilometres before the seeds come out. Fruit bats carry figs across open land at night. Civets, bears, macaques and elephants all carry seeds. So when a cleared plot begins to turn back into forest, the tree seedlings mark where animals have been. A forest that has lost the large fruit-eaters still looks green. But the large-seeded trees stop spreading, and slowly the mix of trees changes.",
+   "description": "Now back to how forests move into new ground. A tree cannot walk to an empty plot. In India's rainforests, the seeds of most kinds of trees are carried by animals. A fruit is the tree's payment for the journey.\n\nThe animal eats the soft part and drops or passes the seed somewhere else. Hornbills swallow fruits whole and fly several kilometres before the seeds come out. Fruit bats carry figs across open land at night. Civets, bears, macaques and elephants all carry seeds.\n\nSo when a cleared plot begins to turn back into forest, the tree seedlings mark where animals have been.\n\nA forest that has lost the large fruit-eaters still looks green. But the large-seeded trees stop spreading, and slowly the mix of trees changes.",
    "examples": [
     "Aparajita Datta studied hornbills in Arunachal Pradesh. Under their nest and roost trees she found seeds and seedlings of dozens of kinds of forest trees.",
     "Large seeds, such as those of wild nutmeg and wild mango, fit only in the mouths of large animals.",
@@ -209,10 +231,11 @@
    "context": "This card shows how a forest moves into new ground, and leads to the idea that some beings matter far more than their numbers suggest."
   },
   {
-   "concept": "A keystone species holds a community together: the starfish experiment",
+   "term": "Keystone species",
+   "concept": "A keystone species holds a community together, as the starfish experiment showed.",
    "status": "defined",
    "definition": "A keystone species is a kind of living being whose effect on the community is very large compared with how many of them there are.",
-   "description": "In 1963 the American ecologist Robert Paine chose a stretch of rocky seashore in Washington State. Fifteen kinds of animals lived fixed or crawling on that rock: mussels, barnacles, limpets, sea snails and others. One kind of starfish hunted there, eating mostly mussels. Paine removed every starfish from one stretch, again and again, and left the next stretch alone. Within a year the number of kinds on that rock fell from fifteen to eight, as barnacles and then mussels crowded out the rest. Over five years mussels covered almost all of it. Where the starfish stayed, all fifteen kinds remained. Paine named such a being a keystone species. A keystone is the top stone of a stone arch. Take that stone out and the arch falls.",
+   "description": "Animals carry seeds, so some animals matter far more than their numbers. Here is a famous test.\n\nIn 1963 the American ecologist Robert Paine chose a stretch of rocky seashore in Washington State. Fifteen kinds of animals lived there: mussels, barnacles, limpets, sea snails and others. One kind of starfish hunted there, eating mostly mussels.\n\nPaine removed every starfish from one stretch, again and again, and left the next stretch alone. Within a year the kinds there fell from fifteen to eight, as barnacles and then mussels crowded out the rest. Over five years mussels covered almost all of it. Where the starfish stayed, all fifteen kinds remained.\n\nPaine named such a being a keystone species. A keystone is the top stone of a stone arch. Take it out and the arch falls.",
    "examples": [
     "The starfish were few. The mussels were thousands. The few controlled what the thousands could do.",
     "Paine's stretch of rock was only about 8 metres long. He pulled the starfish off by hand and threw them into deeper water.",
@@ -233,21 +256,16 @@
    "context": "This card explains what a keystone species is, using the first experiment that showed one."
   },
   {
-   "concept": "Is the tiger a keystone species? The claim is common, and the direct evidence is thin",
+   "term": "Tiger as keystone",
+   "concept": "The tiger is often called a keystone, but the direct evidence is thin.",
    "status": "debated",
    "definition": "A top predator is a hunter whom no other animal regularly hunts. Tigers are top predators, and they are often called keystone species.",
-   "description": "A tiger eats about 50 large animals a year, mostly deer and wild pigs. So tigers hold down the numbers of plant-eaters, and plant-eaters shape the forest. That is the reasoning behind calling the tiger a keystone. But nobody can remove tigers from one forest and keep them in a matching forest, as Paine did with starfish. So the evidence is indirect. One clue comes from the Andaman Islands. Spotted deer were brought there about a hundred years ago, and no large hunter lives there. On some islands the deer now eat many of the tree seedlings. Many scientists prefer another word for the tiger: an umbrella species. A tiger needs a large area with plenty of prey. Protect that, and thousands of other beings are sheltered too.",
+   "description": "Is the tiger a keystone? The claim is common, so let us test it.\n\nA tiger eats about 50 large animals a year, mostly deer and wild pigs. So tigers hold down the numbers of plant-eaters, and plant-eaters shape the forest. That is the reasoning behind the claim.\n\nBut nobody can remove tigers from one forest and keep them in a matching forest, as Paine did with starfish. So the evidence is indirect.\n\nOne clue comes from the Andaman Islands. Spotted deer were brought there about a hundred years ago, and no large hunter lives there. On some islands the deer now eat many of the tree seedlings.",
    "examples": [
-    "India's 2022 count estimated about 3,700 wild tigers, roughly three-quarters of all the wild tigers in the world.",
-    "Project Tiger began in 1973 with nine reserves. India now has more than fifty.",
     "Sariska in Rajasthan and Panna in Madhya Pradesh lost every tiger to poaching in the 2000s. Tigers were later brought back to both.",
     "Leopards and dholes, the wild dogs of Indian forests, hunt the same deer. So when tigers go, other hunters may partly take their place."
    ],
    "perspectives": [
-    {
-     "who": "Conservation groups and India's tiger programme",
-     "explanation": "The tiger sits at the top of the food web. A forest that can feed tigers must have healthy numbers of deer, enough grass and water, and little disturbance. Saving tigers has in fact protected large forests and the rivers that begin in them."
-    },
     {
      "who": "Ecologists who ask for measured evidence, such as those who study dholes and leopards",
      "explanation": "No study in India has yet shown forest plants changing because tigers were lost, with other causes ruled out. Where other hunters remain, the effect may be small. The tiger may matter most as a reason people agree to protect land."
@@ -258,13 +276,37 @@
     }
    ],
    "art": "A tiger walking through sal forest with a large faint umbrella shape above her that also covers deer, a hornbill, a frog, a stream and a termite mound.",
-   "context": "This card tests the common claim that tigers are keystone species against the evidence, and gives three views."
+   "context": "This card tests the common claim that tigers are keystone species against the evidence, and gives two views."
   },
   {
-   "concept": "Elephants reshape the land they live on: paths, clearings, water holes and seeds",
+   "term": "Umbrella species",
+   "concept": "Protect a tiger's wide home and thousands of other beings are sheltered too.",
+   "status": "defined",
+   "definition": "An umbrella species is a kind of living being whose need for a large area shelters many other beings when that area is protected.",
+   "description": "Because the keystone claim is hard to prove, many scientists prefer another word for the tiger: an umbrella species.\n\nThink of an umbrella held over a crowd. A tiger needs a large area with plenty of prey. So a forest big enough for tigers must also hold deer, grass and water, and many other beings.\n\nProtect that area, and thousands of other beings are sheltered too.",
+   "examples": [
+    "India's 2022 count estimated about 3,700 wild tigers, roughly three-quarters of all the wild tigers in the world.",
+    "Project Tiger began in 1973 with nine reserves. India now has more than fifty."
+   ],
+   "perspectives": [
+    {
+     "who": "Conservation groups and India's tiger programme",
+     "explanation": "The tiger sits at the top of the food web. A forest that can feed tigers must have healthy numbers of deer, enough grass and water, and little disturbance. Saving tigers has in fact protected large forests and the rivers that begin in them."
+    },
+    {
+     "who": "Ecologists who ask for measured evidence, such as those who study dholes and leopards",
+     "explanation": "No study in India has yet shown forest plants changing because tigers were lost, with other causes ruled out. Where other hunters remain, the effect may be small. The tiger may matter most as a reason people agree to protect land."
+    }
+   ],
+   "art": "A tiger walking through sal forest with a large faint umbrella shape above her that also covers deer, a hornbill, a frog, a stream and a termite mound.",
+   "context": "This card gives the umbrella idea, which asks less of the evidence than the keystone claim."
+  },
+  {
+   "term": "Ecosystem engineers",
+   "concept": "Elephants reshape their land: paths, clearings, water holes and seeds.",
    "status": "defined",
    "definition": "An ecosystem engineer is a living being who changes the physical place, and so makes or removes homes for many others.",
-   "description": "An Asian elephant eats about 150 kilograms of plants a day and walks many kilometres to find them. On the way she changes the land. She pushes over small trees and opens clearings where grass and seedlings get light. Her herd's paths become trails for deer, bears and people. In the dry season elephants dig in sandy river beds until water seeps in, and other animals drink there after them. An elephant's dung holds seeds, and feeds dung beetles, fungi and termites. In 1994 Clive Jones and two colleagues gave a name to beings who work on a place in this way: ecosystem engineers. How much elephants change a place depends on their numbers and on how freely they can move.",
+   "description": "Some beings matter for what they do to the land itself. Think of an elephant. An Asian elephant eats about 150 kilograms of plants a day and walks many kilometres to find them.\n\nOn the way she changes the land. She pushes over small trees and opens clearings where grass and seedlings get light. Her herd's paths become trails for deer, bears and people. In the dry season elephants dig in sandy river beds until water seeps in, and other animals drink there after them. Her dung holds seeds, and feeds dung beetles, fungi and termites.\n\nIn 1994 Clive Jones and two colleagues named beings who work on a place in this way ecosystem engineers.\n\nHow much elephants change a place depends on their numbers and on how freely they can move.",
    "examples": [
     "In West Bengal, Nitin Sekar and Raman Sukumar studied the chalta tree, also called elephant apple. Elephants ate most of the hard fruits and carried the seeds far. Smaller animals carried some seeds when the fruits softened.",
     "In the rainforests of Central Africa, many trees with large seeds are spread almost only by forest elephants.",
@@ -289,10 +331,11 @@
    "context": "This card shows how elephants act as ecosystem engineers, and why their effect depends on numbers and space."
   },
   {
-   "concept": "Many keystone beings are small or little loved: fig trees, termites and vultures",
+   "term": "Small keystones",
+   "concept": "Many keystone beings are small or little loved: figs, termites and vultures.",
    "status": "defined",
    "definition": "Keystone species are found among plants, insects, fungi and scavengers as well as among large animals.",
-   "description": "Tigers and elephants are famous. Many beings who hold communities together are not. Fig trees are one example. Most forest trees fruit in one season. Fig trees of different kinds fruit at different times, so some fig tree is in fruit in every month. In lean months, hornbills, barbets, bats and monkeys live largely on figs. Termites are another example. They eat dead wood and dry grass, and carry the goodness underground. Vultures are a third. From the 1990s, India lost more than 95 of every 100 vultures. A medicine given to cattle, called diclofenac, poisoned the vultures who ate the dead cattle. Carcasses then lay rotting, and the numbers of stray dogs rose.",
+   "description": "Tigers and elephants are famous. Many beings who hold communities together are not.\n\nFig trees are one example. Most forest trees fruit in one season. Fig trees of different kinds fruit at different times, so some fig tree is in fruit in every month. In lean months, hornbills, barbets, bats and monkeys live largely on figs.\n\nTermites are another. They eat dead wood and dry grass, and carry the goodness underground.\n\nVultures are a third. From the 1990s, India lost more than 95 of every 100 vultures. A medicine given to cattle, called diclofenac, poisoned the vultures who ate the dead cattle. Carcasses then lay rotting, and the numbers of stray dogs rose.",
    "examples": [
     "John Terborgh proposed in 1986 that figs are keystone plants, from his study of a rainforest in Peru.",
     "Each kind of fig tree is pollinated by one or a few kinds of tiny wasp, who can breed only inside that kind of fig.",
@@ -305,10 +348,11 @@
    "context": "This card shows that the beings who hold a community together are often small, plain or disliked."
   },
   {
-   "concept": "People have shaped ecosystems for thousands of years, and scientists argue about fire in the forest",
+   "term": "People and fire",
+   "concept": "People have shaped ecosystems for thousands of years, and fire in the forest is argued over.",
    "status": "debated",
    "definition": "Many ecosystems that look wild have been shaped for a very long time by the fires, farming, grazing and protection of the people living in them.",
-   "description": "The Soliga people have lived in the Biligiri Rangana hills of Karnataka for many centuries. By their own account, they used to set small ground fires in the dry leaves early each year. These cool fires cleared the forest floor and brought fresh grass. In the 1970s the hills became a wildlife sanctuary, and all fire was banned. The Soligas say that since then the foreign shrub lantana has taken over the forest floor. They also say a plant that lives on tree branches and weakens the trees has spread on the amla trees. Scientists have worked with them to test this. Some results support the Soligas, and other scientists fear that any fire harms seedlings and soil.",
+   "description": "So far we have watched nature change by itself. People have long been part of the story too.\n\nThe Soliga people have lived in the Biligiri Rangana hills of Karnataka for many centuries. By their own account, they used to set small ground fires in the dry leaves early each year. These cool fires cleared the forest floor and brought fresh grass.\n\nIn the 1970s the hills became a wildlife sanctuary, and all fire was banned. The Soligas say that since then the foreign shrub lantana has taken over the forest floor. They also say a plant that lives on tree branches and weakens the trees has spread on the amla trees.\n\nScientists have worked with them to test this. Some results support the Soligas. Other scientists fear that any fire harms seedlings and soil.",
    "examples": [
     "Sacred groves, called kavu in Kerala, devarakadu in Karnataka and kovil kaadu in Tamil Nadu, are patches of old forest that villages have protected for generations.",
     "Aboriginal peoples in Australia have burnt small patches of land in a careful pattern for tens of thousands of years.",
@@ -333,10 +377,11 @@
    "context": "This card shows that people have long been part of ecosystems, through one South Indian argument that is still open."
   },
   {
-   "concept": "A newcomer from another land can take over and hold succession in place",
+   "term": "Invasive species",
+   "concept": "A newcomer from another land can take over and hold succession in place.",
    "status": "debated",
    "definition": "An invasive species is a kind of living being who was carried by people to a new region. There she spreads and pushes out many of the beings who lived there before.",
-   "description": "Lantana is a shrub with small orange and pink flowers, and comes from the Americas. Lantana plants were brought to India as garden plants in the early 1800s. Here no insect or disease holds them back. Birds eat the berries and carry the seeds everywhere. Lantana now forms thickets taller than a person across large areas of forest. One study in 2020 found lantana in about 40 of every 100 parts of India's tiger forests. Under the thickets, grass and tree seedlings get little light. So succession stalls. Should people try to clear every lantana plant? Some say yes. Others say it cannot be done, and that the forest is becoming a new kind of ecosystem that includes lantana.",
+   "description": "The Soligas spoke of lantana. Let us look at it closely. Lantana is a shrub with small orange and pink flowers, from the Americas. It was brought to India as a garden plant in the early 1800s.\n\nHere no insect or disease holds it back. Birds eat the berries and carry the seeds everywhere. Lantana now forms thickets taller than a person across large areas of forest. One study in 2020 found it in about 40 of every 100 parts of India's tiger forests.\n\nUnder the thickets, grass and tree seedlings get little light. So succession stalls.\n\nShould people clear every lantana plant? Some say yes. Others say it cannot be done, and that the forest is becoming a new kind of ecosystem that includes lantana.",
    "examples": [
     "A thorny tree from the Americas was planted across dry parts of India for firewood and to hold sand. People call these trees seemai karuvelam in Tamil Nadu and gando baval in Gujarat. They have spread over grasslands and tank beds.",
     "Water hyacinth, a floating plant from South America, covers ponds and backwaters across India and shades the water beneath.",
@@ -361,15 +406,13 @@
    "context": "This card explains how an introduced plant can stall succession, and gives the real argument about what to do."
   },
   {
-   "concept": "A damaged ecosystem can recover, but past a certain point may settle into a different state",
+   "term": "Resilience",
+   "concept": "A healthy ecosystem can take a lot of harm and bounce back.",
    "status": "defined",
-   "definition": "Resilience is how much disturbance an ecosystem can take and still return to much the same community. A tipping point is the level of damage past which it settles into a different, lasting state.",
-   "description": "A clear lake has plants rooted on the bottom. The plants hold the mud down and shelter tiny animals who eat floating algae. Now let sewage and farm fertiliser wash in, a little more each year. For a long time the lake stays clear. Then, in one season, floating algae turn the water green. The green water shades the bottom plants, and they die. With the plants gone, mud stirs up and feeds more algae. The lake stays green even if the sewage is cut back to the old level. The lake has tipped into a second stable state. In 1973 the Canadian ecologist C. S. Holling gave the name resilience to how far a system can be pushed before this happens.",
+   "definition": "Resilience is how much disturbance an ecosystem can take and still return to much the same community.",
+   "description": "Ecosystems can recover, but not without limit. Think of a clear lake. Plants are rooted on its bottom. They hold the mud down and shelter tiny animals who eat floating algae.\n\nNow let sewage and farm fertiliser wash in, a little more each year. For a long time the lake stays clear. It takes the harm and bounces back.\n\nIn 1973 the Canadian ecologist C. S. Holling gave a name to this staying power: resilience.\n\nA coral reef shows it too. It can recover from one season of very warm water.",
    "examples": [
-    "Several lakes in Bengaluru have turned green or foamed after years of sewage flowing in.",
-    "A coral reef can recover from one season of very warm water. If warm seasons come too often, seaweeds cover the dead coral and young corals find no place to settle.",
-    "When too much of a rainforest is cut, the remaining patches dry out at the edges, burn more easily and may turn to scrub.",
-    "A tipped lake can sometimes be brought back, but usually only by cutting pollution far below the level at which the lake tipped."
+    "A coral reef can recover from one season of very warm water. If warm seasons come too often, seaweeds cover the dead coral and young corals find no place to settle."
    ],
    "perspectives": [
     {
@@ -382,13 +425,30 @@
     }
    ],
    "art": "The same lake twice: on the left clear water with rooted plants, small animals and fish, on the right thick green water with bare mud below, and a curved arrow between that is easy one way and hard the other.",
-   "context": "This card explains that recovery has limits, and that a badly damaged place may not return the way it went."
+   "context": "This card names how much harm an ecosystem can take and still return."
   },
   {
-   "concept": "Should people plant a forest, or let one grow back? Both are tried in India",
+   "term": "Tipping point",
+   "concept": "Past a certain damage, a place settles into a different, lasting state.",
+   "status": "defined",
+   "definition": "A tipping point is the level of damage past which an ecosystem settles into a different, lasting state.",
+   "description": "Resilience has a limit. What happens past it?\n\nGo back to the lake. Keep adding sewage, and then, in one season, floating algae turn the water green. The green water shades the bottom plants, and they die. With the plants gone, mud stirs up and feeds more algae.\n\nNow the lake stays green even if the sewage is cut back to the old level. It has tipped into a second stable state.\n\nThis is why a place that still looks fine may be close to its edge.",
+   "examples": [
+    "Several lakes in Bengaluru have turned green or foamed after years of sewage flowing in.",
+    "When too much of a rainforest is cut, the remaining patches dry out at the edges, burn more easily and may turn to scrub.",
+    "A tipped lake can sometimes be brought back, but usually only by cutting pollution far below the level at which the lake tipped."
+   ],
+   "perspectives": [],
+   "one_view": "Clear cases of tipping are known from lakes and some reefs, and ecologists agree that for many other ecosystems the change is gradual.",
+   "art": "The same lake twice: on the left clear water with rooted plants, small animals and fish, on the right thick green water with bare mud below, and a curved arrow between that is easy one way and hard the other.",
+   "context": "This card shows that recovery has limits, and that a badly damaged place may not return the way it went."
+  },
+  {
+   "term": "Restoration",
+   "concept": "Planting helps in some places and waiting works in others, and both are tried in India.",
    "status": "debated",
    "definition": "Restoration is work people do to help a damaged ecosystem recover. It ranges from only removing the cause of harm to planting hundreds of kinds of native plants.",
-   "description": "If a forest can grow back unaided, should people plant at all? There are real cases on each side. In the Anamalai hills near Valparai, Divya Mudappa and T. R. Shankar Raman have restored patches of damaged rainforest since about 2001. Lantana had choked those patches. The team cleared the lantana and planted seedlings of more than a hundred native kinds of tree. After some years, the planted patches held more kinds of trees than similar patches left alone. Elsewhere, where old forest stands close by and no invader blocks the ground, forest returns at almost no cost when cutting, fire and grazing stop. So the honest answer depends on the place.",
+   "description": "A damaged place may not heal alone. So should people plant a forest, or let one grow back? There are real cases on each side.\n\nIn the Anamalai hills near Valparai, Divya Mudappa and T. R. Shankar Raman have restored patches of damaged rainforest since about 2001. Lantana had choked those patches. The team cleared the lantana and planted seedlings of more than a hundred native kinds of tree. After some years, the planted patches held more kinds of trees than similar patches left alone.\n\nElsewhere, where old forest stands close by and no invader blocks the ground, forest returns at almost no cost when cutting, fire and grazing stop.\n\nSo the honest answer depends on the place.",
    "examples": [
     "At Auroville in Tamil Nadu, people began in 1968 on a bare, eroded red plateau. They first built small earth banks to hold rainwater, then planted trees. Much of the plateau is now woodland.",
     "In 1979 Jadav Payeng began planting bamboo, and then trees, on a bare sandbar of the Brahmaputra near Jorhat in Assam. The forest is reported to cover several hundred hectares now. Elephants and deer visit.",
@@ -413,10 +473,11 @@
    "context": "This card sets out the argument between planting and waiting, with Indian examples of each."
   },
   {
-   "concept": "How long does healing take? Tree cover returns in decades, and an old forest takes centuries",
+   "term": "Recovery times",
+   "concept": "Tree cover returns in decades, and an old forest takes centuries.",
    "status": "defined",
    "definition": "Different parts of an ecosystem recover at different speeds. Soil and tree cover can return in decades. The full mix of species and the largest old trees take a century or more.",
-   "description": "People ask if a forest can 'grow back'. The useful question is which part, and how soon. One large study gathered records from more than 70 regrowing tropical forests in the Americas and West Africa. Soil richness was back in about 10 years. The number of kinds of trees neared that of old forest in about 25 to 60 years. But which kinds were present still differed after 100 years, and the total weight of wood took more than 120 years. Some things take longer still. A hornbill can nest only in a hollow in a very large tree, and such a tree may be 200 years old. So a young forest and an old forest are not the same, though both look green from the road.",
+   "description": "If a forest can grow back, how long does it take? The useful question is which part, and how soon.\n\nOne large study gathered records from more than 70 regrowing tropical forests in the Americas and West Africa. Soil richness was back in about 10 years. The number of kinds of trees neared that of old forest in about 25 to 60 years. But which kinds were present still differed after 100 years, and the total weight of wood took more than 120 years.\n\nSome things take longer still. A hornbill can nest only in a hollow in a very large tree, and such a tree may be 200 years old.\n\nSo a young forest and an old forest are not the same, though both look green from the road.",
    "examples": [
     "A forest of 30-year-old trees may have as many kinds of trees as an old forest, and none of the big hollow trunks.",
     "The oldest trees in India's rainforests are thought to be several hundred years old.",
@@ -429,12 +490,12 @@
    "context": "This card gives real recovery times, and shows why a regrown forest is not yet an old one."
   },
   {
-   "concept": "'Healed', 'damaged' and 'balance of nature' are human words, and science cannot say what a place should be",
+   "term": "Healed back to what",
+   "concept": "Science can measure change, but it cannot say what a place ought to be.",
    "status": "idea",
    "definition": "Ecology can measure what lives in a place and how the community is changing. It has no measure of what a place ought to be.",
-   "description": "A doctor knows what a healed arm is, because she knows what a healthy arm does. What is a healed ecosystem? Healed back to what? A lake could be compared with last year, with a hundred years ago or with the time before people farmed nearby. Each choice gives a different target, and science cannot settle which one to pick. People once spoke of a 'balance of nature', a steady state that nature keeps. Long records show no such steady state. Numbers rise and fall, and communities shift. People also forget. Each generation takes the nature of their own childhood as normal. In 1995 the fisheries scientist Daniel Pauly named this the shifting baseline. So choosing a target for a place is a choice about what people value.",
+   "description": "Now we reach the hard part. Ecology can describe change. Can it say when a place is healed?\n\nA doctor knows what a healed arm is, because she knows what a healthy arm does. What is a healed ecosystem? Healed back to what? A lake could be compared with last year, with a hundred years ago or with the time before people farmed nearby. Each choice gives a different target, and science cannot settle which one to pick.\n\nPeople once spoke of a 'balance of nature', a steady state that nature keeps. Long records show no such steady state. Numbers rise and fall, and communities shift.\n\nSo choosing a target for a place is a choice about what people value.",
    "examples": [
-    "An elder in a fishing village may remember fish as long as her arm. Her grandchild thinks hand-sized fish are normal.",
     "The British ecologist Charles Elton wrote in 1930 that the balance of nature does not exist and perhaps never has.",
     "The Nilgiri hilltops were grassland for 20,000 years and are now planted woods that people have known for 100 years. Should they be 'restored' to grassland?",
     "After the nuclear accident at Chernobyl in 1986, people left a wide zone. Wolves, deer and wild boar are now common there. Is that land damaged, or healed?"
@@ -453,10 +514,25 @@
    "context": "This card shows where the science ends: it can describe change, and it cannot say which state of a place is the right one."
   },
   {
-   "concept": "The Sangam poets of Tamil country named a landscape that appears when two others dry out",
+   "term": "Shifting baseline",
+   "concept": "Each generation takes the nature of its own childhood as normal.",
+   "status": "defined",
+   "definition": "The shifting baseline is the way each generation takes the nature of its own childhood as normal, so slow losses go unnoticed.",
+   "description": "One reason the target keeps moving is that people forget.\n\nThink how you decide what a normal river or forest looks like. You use what you saw when you were small. Your parents used what they saw, and their parents what they saw.\n\nSo a place can lose a little in each generation, and nobody feels the loss. In 1995 the fisheries scientist Daniel Pauly named this the shifting baseline.",
+   "examples": [
+    "An elder in a fishing village may remember fish as long as her arm. Her grandchild thinks hand-sized fish are normal."
+   ],
+   "perspectives": [],
+   "one_view": "The shifting baseline was named by Daniel Pauly in 1995, from his work on fisheries, and the idea is widely used.",
+   "art": "Three framed pictures of the same valley hanging in a row, labelled 'before farms', '100 years ago' and 'when I was small', with a child looking up at all three.",
+   "context": "This card shows why people disagree about what a place should be restored to."
+  },
+  {
+   "term": "Palai, the dry land",
+   "concept": "The Sangam poets named a landscape that appears when hills and forests dry out.",
    "status": "idea",
    "definition": "Old Tamil poetry divides the land into kinds called tinai. It treats one of them, palai, as a state that other lands pass into in a harsh season.",
-   "description": "Tamil poems written about two thousand years ago sort the land into kinds. Kurinji is the hill country. Mullai is the forest and pasture. Marutham is the farmland by rivers. Neithal is the seashore. A fifth, palai, is the parched land. The old tradition says palai has no ground of its own. By the usual account, a passage in the epic Silappatikaram, written later than the early poems, says this. Hill and forest take on the form of palai when the summer sun dries them. When the rains return, palai becomes hill and forest again. So these poets did not see a landscape as fixed. They saw that one place can pass from one state to another and back. They wrote as poets, and they measured nothing.",
+   "description": "We end where Tamil poets began, with a landscape that is not fixed.\n\nTamil poems written about two thousand years ago sort the land into kinds called tinai. Kurinji is the hill country. Mullai is the forest and pasture. Marutham is the farmland by rivers. Neithal is the seashore. A fifth, palai, is the parched land.\n\nThe old tradition says palai has no ground of its own. By the usual account, a passage in the epic Silappatikaram, written later than the early poems, says this. Hill and forest take on the form of palai when the summer sun dries them. When the rains return, palai becomes hill and forest again.\n\nSo these poets saw that one place can pass from one state to another and back. They wrote as poets, and they measured nothing.",
    "examples": [
     "The kurinji shrub, who gives the hill land its name, flowers once in about twelve years and turns Nilgiri slopes blue.",
     "Each tinai in the poems has its own flower, tree, bird, animal, water source and way of earning a living.",

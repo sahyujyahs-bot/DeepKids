@@ -53,159 +53,339 @@
 - **Gene drive**: A changed gene designed to pass to nearly all the young, so that it spreads fast through a whole population. *e.g.* A gene drive could spread through all the mosquitoes in a place, which is why scientists argue about using one.
 
 ## Explanations
-### A population is all the members of one species in one place · *defined*
+### Population · *defined*
+**In short:** A population is all the living beings of one kind in one place.
+
 **Definition:** A population is all the living beings of one species who live in one place at one time.
 
-The house crows of your town are a population. So are the chital of Bandipur forest, and the tulsi plants on your street. A species is one kind of living being. Scientists have no single agreed rule for where one species ends and the next begins, but the word works for everyday counting. A population has something that no single animal has, which is a number. That number can go up, stay steady or go down. Ecologists, the scientists who study how living beings live together, spend much of their time asking why.
+Let us start the story of this lesson: how many of a living being live in one place, and why that number changes.
+
+Picture the house crows of your town. They are a population. So are the chital of Bandipur forest, and the tulsi plants on your street. A species is one kind of living being. Scientists have no single agreed rule for where one species ends and the next begins, but the word works for everyday counting.
+
+A population has something that no single animal has, which is a number. That number can go up, stay steady or go down.
+
+Ecologists, the scientists who study how living beings live together, spend much of their time asking why.
 - e.g. India counted about 3,700 tigers in 2022. That is a population spread over many forests.
 - e.g. The ants of one nest are a population you can watch from a doorstep.
 - e.g. The bacteria in one spoon of curd are a population of many crore.
-### Births and arrivals add, deaths and departures take away · *defined*
+### Births, deaths and moves · *defined*
+**In short:** Four things change a number: births, arrivals, deaths and departures.
+
 **Definition:** A population's number rises when births and arrivals are more than deaths and departures. It falls when they are fewer.
 
-Only four things can change a population's number. Young are born. Members die. Some arrive from elsewhere. Some leave. Everything else, such as food, rain, disease and hunters, works by changing one of these four. If a place has 100 rabbits, and in a year 300 are born and 280 die, with nobody coming or going, there are 120 at the end. A steady number does not mean that nothing is happening. It means births and deaths are nearly equal.
+Now that we can name a population, how does its number change?
+
+Think of a bucket with two taps and two holes. Young are born. Members die. Some arrive from elsewhere. Some leave. Everything else, such as food, rain, disease and hunters, works by changing one of these four.
+
+Take 100 rabbits in a place. In a year 300 are born and 280 die, with nobody coming or going. That is 100 + 300 - 280 = 120 at the end.
+
+A steady number does not mean that nothing is happening. It means births and deaths are nearly equal.
 - e.g. A female rabbit, called a doe, is pregnant for about 30 days and can become pregnant again within a day of giving birth.
 - e.g. Swallows and Amur falcons arrive in India each year from far north, so the local number jumps without a single birth.
 - e.g. The number of crows in a town often stays about the same for years, though hundreds hatch and hundreds die.
-### Multiplying is far faster than adding · *defined*
+### Multiplying · *defined*
+**In short:** Young grow up and have young, so a population grows faster and faster.
+
 **Definition:** A population grows by multiplying, because the young grow up and have young of their own.
 
-If a shop adds 10 pencils to a shelf each month, it has 120 more after a year. Rabbits do not grow like that. The young become parents, so each step is bigger than the last. In 1202 CE the Italian mathematician Fibonacci set a puzzle. One pair of rabbits has a new pair every month, and each new pair starts breeding after a month. How many pairs after a year? His count runs 1, 2, 3, 5, 8, 13 and ends at 377. The same number pattern had been written down in India centuries earlier, by scholars counting the rhythms of poetry.
+Births add to a population. Now ask how fast it grows.
+
+If a shop adds 10 pencils to a shelf each month, it has 120 more after a year. That is adding. Rabbits do not grow like that. The young become parents, so each step is bigger than the last.
+
+In 1202 CE the Italian mathematician Fibonacci set a puzzle. One pair of rabbits has a new pair every month, and each new pair starts breeding after a month. How many pairs after a year?
+
+His count runs 1, 2, 3, 5, 8, 13 and ends at 377. The same number pattern had been written down in India centuries earlier, by scholars counting the rhythms of poetry.
 - e.g. Virahanka, at some time between about 600 and 800 CE, described this pattern. So did Gopala and Hemachandra, in the 12th century CE. They were counting ways to arrange long and short syllables in verse.
 - e.g. Fibonacci's rabbits never die. Real rabbits do, which is why his puzzle is a sum and not a forecast.
-### Many young with little care, or few young with much care · *defined*
+### Many young or few · *defined*
+**In short:** Some species have many young with little care. Others have few young with much care.
+
 **Definition:** Some species have many young and give each little care. Others have few young and care for each for a long time.
 
-A rabbit doe may raise 20 to 30 young in a good year. A female elephant is pregnant for about 22 months and has one calf every four or five years. Both ways keep a population going. Rabbits lose most of their young to foxes, eagles, cold and disease, and make up for it with numbers. Elephants lose few, because a whole herd guards each calf. This matters for our story. A species built to replace heavy losses will multiply very fast in a place where the losses stop.
+Multiplying depends on how many young a species has. Living beings do this in two very different ways.
+
+A rabbit doe, a female rabbit, may raise 20 to 30 young in a good year. A female elephant is pregnant for about 22 months and has one calf every four or five years. Both ways keep a population going.
+
+Rabbits lose most of their young to foxes, eagles, cold and disease, and make up for it with numbers. Elephants lose few, because a whole herd guards each calf.
+
+This matters for our story. A species built to replace heavy losses will multiply very fast in a place where the losses stop.
 - e.g. The Greek writer Herodotus noted in about 430 BCE that animals who are hunted, such as hares, have many young, while a lioness has very few.
 - e.g. An olive ridley turtle on the Odisha coast lays about 100 eggs in a nest and gives no care. Perhaps one hatchling in a thousand grows up.
 - e.g. A mango tree makes thousands of seeds over the years. A coconut palm makes far fewer, each with a large store of food.
 - **Robert MacArthur and E. O. Wilson, in 1967:** Species lie between two types. One type breeds fast and suits places that are often emptied. The other breeds slowly and suits crowded, steady places.
 - **Later ecologists such as Stephen Stearns, from the 1970s:** The two-type picture is too tidy. A cod lays millions of eggs and lives for decades. A tree may live for centuries and still scatter seed like a weed. Each species has their own mix.
-### Christmas Day, 1859: how the rabbits arrived · *defined*
+### Introduced species · *defined*
+**In short:** In 1859, 24 wild rabbits were let loose in Australia, a place they had never lived.
+
 **Definition:** An introduced species is one that people have carried to a place where that species did not live before.
 
-The European rabbit comes from Spain, Portugal and nearby lands. British settlers carried tame rabbits to Australia from 1788 onwards, for meat. Those rabbits stayed near the farms. Then a wealthy settler named Thomas Austin, who missed hunting, sent to England for wild ones. A batch of 24 rabbits, mostly wild-caught, reached his estate in Victoria on Christmas Day in 1859, and he set them free. In 2022 a team led by Joel Alves read the DNA of rabbits from across Australia. Most of them trace back to that one batch. The wild-caught rabbits knew how to live in the open. The tame ones had not.
+Now to a story that shows multiplying at work, and a species carried to a new place.
+
+The European rabbit comes from Spain, Portugal and nearby lands. British settlers carried tame rabbits to Australia from 1788 onwards, for meat. Those rabbits stayed near the farms.
+
+Then a wealthy settler named Thomas Austin, who missed hunting, sent to England for wild ones. A batch of 24 rabbits, mostly wild-caught, reached his estate in Victoria on Christmas Day in 1859, and he set them free.
+
+In 2022 a team led by Joel Alves read the DNA of rabbits from across Australia. Most trace back to that one batch. The wild-caught rabbits knew how to live in the open. The tame ones had not.
 - e.g. Austin wanted the rabbits for hunting and, like most people of his time, had no way to know what they would do in a land without winter.
 - e.g. People carried rabbits to more than 800 islands around the world, often so that shipwrecked sailors would have food.
-### From two dozen to hundreds of crores · *defined*
+### The rabbit boom · *defined*
+**In short:** Within fifty years the rabbits had spread across a whole continent.
+
 **Definition:** The rabbits of Australia spread across a continent in about fifty years, one of the fastest spreads of any mammal on record.
 
-Within a few years of 1859, Austin's estate was shooting thousands of rabbits a year and not making a dent. The rabbits moved outwards at up to about 100 kilometres a year in the dry inland. By the early 1900s they had crossed the continent, a distance of thousands of kilometres. Nobody could count them. Estimates for the 1920s, which are rough, run up to about 1,000 crore. A mammal is an animal with hair who feeds their young on milk. No other mammal that people have introduced anywhere is known to have spread so far, so fast.
+Twenty-four rabbits, in a land that suited them. What happened next?
+
+Within a few years of 1859, Austin's estate was shooting thousands of rabbits a year and not making a dent. The rabbits moved outwards at up to about 100 kilometres a year in the dry inland. By the early 1900s they had crossed the continent, a distance of thousands of kilometres.
+
+Nobody could count them. Estimates for the 1920s, which are rough, run up to about 1,000 crore.
+
+A mammal is an animal with hair who feeds their young on milk. No other mammal that people have introduced anywhere is known to have spread so far, so fast.
 - e.g. India is about 3,200 kilometres from north to south. The rabbits covered more than that.
 - e.g. In the 1880s the state of New South Wales was paying for crores of rabbit scalps a year, and the numbers kept rising.
-### Why there, and not at home? What was missing in Australia · *defined*
+### Limiting factors · *defined*
+**In short:** Enemies, food and cold hold a number down. In Australia most were missing.
+
 **Definition:** A limiting factor is anything that holds a population's number down, such as too little food, enemies, disease or cold.
 
-In Spain, rabbits have lived for hundreds of thousands of years beside those who eat them. Lynx, foxes, eagles and many other hunters, more than thirty kinds in all, feed on rabbits there. Their viruses and fleas travel with them. Winter stops the breeding. In Australia most of this was missing. Winters were mild, so does bred for most of the year. Farmers had cleared forest into pasture and shot the dingoes and eagles. The rabbits' own diseases had been left behind. Each of the things that removed rabbits at home was weaker or absent. Births stayed high, deaths fell, and the number grew.
+Why did rabbits boom in Australia but not at home in Spain?
+
+Picture two rabbits. One sits in Spain, ringed by lynx, foxes, eagles and snow. The other sits on open Australian grass and sunshine.
+
+In Spain, rabbits have lived for hundreds of thousands of years beside those who eat them. Lynx, foxes, eagles and many other hunters, more than thirty kinds in all, feed on rabbits there. Their diseases and fleas travel with them. Winter stops the breeding.
+
+In Australia most of this was missing. Winters were mild, so does bred for most of the year. Farmers had cleared forest into grazing land and shot the dingoes and eagles. The rabbits' own diseases had been left behind.
+
+Births stayed high, deaths fell, and the number grew.
 - e.g. Rabbits dug into soft soil, and also moved into the burrows of wombats and other diggers.
 - e.g. A long drought could still crash the number. After rain it bounced back within a year or two.
 - **Charles Elton, in his 1958 book on invasions, and many ecologists since:** A species that leaves their enemies behind is released from them and multiplies. This is called enemy release.
 - **Ecologists who have tested the idea, such as Robert Colautti in 2004:** Enemy release is real in some cases and weak in others. Often what matters more is that people have already disturbed the land, which opens room for a newcomer.
-### What the rabbits did to the land and to others · *defined*
+### Rabbits and their neighbours · *defined*
+**In short:** When one number soars, the other living beings who share its food and space change too.
+
 **Definition:** When one population grows very large, the populations that share its food and space change too.
 
-Rabbits eat grass down to the soil, and they eat seedlings. In dry country, even a few rabbits spread over a wide area can stop some trees from ever growing back, because every seedling is eaten. With the plants gone, wind and rain carried soil away. Small native animals who ate the same plants or used the same burrows are thought to have gone hungry, and the rabbits also fed the cats and foxes who hunt them. The bilby and the burrowing bettong, both small diggers found only in Australia, vanished from most of their range, with rabbits as one of several causes. Sheep farmers lost pasture. So the rabbits' rise was a fall for many others.
+With the holding-back things gone, the rabbits boomed. Now see what that did to everything around them.
+
+Picture a bare hillside dotted with rabbit holes, and one fenced square where shrubs grow thickly. Rabbits eat grass down to the soil, and they eat seedlings. In dry country, even a few rabbits spread over a wide area can stop some trees from ever growing back, because every seedling is eaten.
+
+With the plants gone, wind and rain carried soil away. Small animals who ate the same plants or used the same burrows are thought to have gone hungry. The rabbits also fed the cats and foxes who hunt them.
+
+Sheep farmers lost grass. So the rabbits' rise was a fall for many others.
+- e.g. The bilby and the burrowing bettong, both small diggers found only in Australia, vanished from most of their range, with rabbits as one of several causes.
+- e.g. The bilby and the burrowing bettong, both small diggers found only in Australia, vanished from most of their range, with rabbits as one of several causes.
 - e.g. Foxes and cats, also brought by settlers, fed on the rabbits and grew in number. In droughts, when rabbits crashed, they turned to the small native animals.
 - e.g. Wedge-tailed eagles came to depend on rabbits for much of their food.
 - **Farmers and most conservation scientists in Australia:** The rabbit is the most costly animal ever brought to the country, for farms and for native species alike.
 - **Some Aboriginal communities of central Australia, as reported by the researcher Bruce Rose in 1995:** Rabbits are hunted and eaten, and are now thought of as belonging to the country. Many people there were glad to hunt them but said they did not want control programmes that wasted the animals.
-### Fences, guns and poison: why killing many did not work · *defined*
+### Why killing failed · *defined*
+**In short:** Kill most of the rabbits and the rest breed back, unless you destroy their burrows.
+
 **Definition:** A population that breeds fast can replace heavy losses quickly, as long as the place can still feed and shelter the survivors.
 
-Between 1901 and 1907 Western Australia built a fence 1,833 kilometres long to keep the rabbits out. They were already past it before it was finished. Shooting, trapping and poison killed crores every year. The number hardly moved. The reason is in the arithmetic. If nine rabbits in ten are killed, the tenth has ten times the grass. More of the young live, and in a year or two the number is back. What worked better was destroying the burrows, called warrens. In the Australian heat a rabbit cannot survive without a burrow. That hit the thing rabbits could not do without.
+If the rabbits did so much harm, why not just kill them? People tried.
+
+Between 1901 and 1907 Western Australia built a fence 1,833 kilometres long to keep the rabbits out. They were already past it before it was finished. Shooting, trapping and poison killed crores every year. The number hardly moved.
+
+The reason is in the arithmetic. If nine rabbits in ten are killed, the tenth has ten times the grass. More of the young live, and in a year or two the number is back.
+
+What worked better was destroying the burrows, called warrens. In the Australian heat a rabbit cannot survive without a burrow. That hit the thing rabbits could not do without.
 - e.g. In 1887 New South Wales offered a prize of 25,000 pounds for a way to end the rabbits. Louis Pasteur in France sent his nephew with a chicken disease. It was not used.
 - e.g. A lizard on your wall and a mosquito in your room follow the same rule. Remove a few and others take the space.
-### The myxoma virus, and the woman who pushed to try the virus · *defined*
+### Biological control · *defined*
+**In short:** A virus released in 1950 brought the rabbits down from 60 crore to 10 crore.
+
 **Definition:** Biological control means using one living being, or a virus, to bring down the number of another.
 
-A virus is a tiny packet of genes in a coat, who can make copies only inside a living cell. Science has no final definition of life, and viruses sit right at the edge of every definition. The myxoma virus lives in wild rabbits of South America and gives them only a small lump. In European rabbits the same virus is deadly. In the 1930s the Australian doctor Jean Macnamara saw this in a laboratory in the United States. She urged her government for years to try it. In 1950 scientists released the virus in the Murray valley. Mosquitoes carried the virus from rabbit to rabbit. Within a few years the rabbits fell from roughly 60 crore to roughly 10 crore, by the usual estimates.
+Fences and guns failed, so people tried another idea: use one living being against another.
+
+A virus is a tiny packet of genes in a coat, who can make copies only inside a living cell. Science has no final definition of life, and viruses sit right at the edge of every definition.
+
+The myxoma virus lives in wild rabbits of South America and gives them only a small lump. In European rabbits the same virus is deadly. In the 1930s the Australian doctor Jean Macnamara saw this in a laboratory in the United States. She urged her government for years to try it.
+
+In 1950 scientists released the virus in the Murray valley. Mosquitoes carried it from rabbit to rabbit. Within a few years the rabbits fell from roughly 60 crore to roughly 10 crore, by the usual estimates.
 - e.g. In 1951 people feared the virus was making humans ill. Three scientists, Frank Fenner, Macfarlane Burnet and Ian Clunies Ross, injected themselves with it to show that it was not.
 - e.g. At first the virus killed more than 99 of every 100 rabbits who caught it.
-### The virus changed, and so did the rabbits · *defined*
+### Virus and rabbit change · *defined*
+**In short:** Within a few years the virus grew milder and the rabbits grew tougher.
+
 **Definition:** When two populations affect each other's survival, each can change over generations in answer to the other.
 
-Frank Fenner did something unusual. He kept samples of the first virus and of wild rabbits, and went on testing year after year. Within three or four years, the commonest forms of the virus in the wild were milder. They killed about 70 to 95 rabbits in 100, and took longer to do it. The rabbits changed too. At one lake, wild rabbits were tested with the same strong virus each year. At first about 90 in 100 died. Seven years later about 25 in 100 did. Rabbits who happened to withstand the virus had left more young. The rabbits' number began to climb again.
+The virus worked. But did it keep working?
+
+Frank Fenner did something unusual. He kept samples of the first virus and of wild rabbits, and went on testing year after year.
+
+Within three or four years, the commonest forms of the virus in the wild were milder. They killed about 70 to 95 rabbits out of every 100, and took longer to do it.
+
+The rabbits changed too. At one lake, wild rabbits were tested with the same strong virus each year. At first about 90 out of every 100 died. Seven years later about 25 did. Rabbits who happened to withstand the virus had left more young.
+
+The rabbits' number began to climb again.
 - e.g. Fenner sorted the virus into five grades, from grade 1, the deadliest, to grade 5, the mildest. Grade 3 became the commonest.
 - e.g. The same double change was recorded in France and Britain after the virus reached Europe.
-### Why the deadliest virus lost · *debated*
+### Why mild viruses won · *debated*
+**In short:** A virus that kills too fast cannot spread, so a milder one wins.
+
 **Definition:** A virus who kills the host very fast has little time to be carried to a new host. A host is the living being a virus lives in.
 
-The myxoma virus cannot fly. A mosquito must bite a sick rabbit and then a healthy one. The deadliest virus killed a rabbit in under two weeks. A milder virus left the rabbit alive and sick for two and a half to four weeks, with many more mosquito bites in that time. So the milder virus reached more rabbits and made more copies. The very mildest forms lost as well, because they made too little virus in the skin for a mosquito to pick up. The middle forms won. In 1982 Roy Anderson and Robert May wrote this out as mathematics.
+Why did a milder virus beat the deadliest one? Think about how the virus travels.
+
+The myxoma virus cannot fly. A mosquito must bite a sick rabbit and then a healthy one. The deadliest virus killed a rabbit in under two weeks. A milder virus left the rabbit alive and sick for two and a half to four weeks, with many more mosquito bites in that time.
+
+So the milder virus reached more rabbits and made more copies. The very mildest forms lost as well, because they made too little virus in the skin for a mosquito to pick up. The middle forms won.
+
+In 1982 Roy Anderson and Robert May wrote this out as mathematics.
 - e.g. A cold virus that sent everyone straight to bed would meet fewer new people than one that lets them walk about sneezing.
 - e.g. A fire that burns a forest in a day has nothing left to spread to.
 - **Theobald Smith, an American scientist, in the early 1900s, and many doctors after him:** Given time, every disease becomes gentle, because harming the host is bad for the germ.
 - **Roy Anderson and Robert May, in 1982:** A germ does not always become gentle. Each germ settles at whatever level spreads best. For some diseases that is a deadly level.
 - **Peter Kerr, Andrew Read and colleagues, in 2017:** From the 1990s some myxoma viruses in Australia became deadlier again, in a new way that shuts down the rabbit's defences. As the rabbits get tougher, so does the virus. The contest has not settled.
-### A second virus, and where the number stands today · *defined*
+### A second virus · *defined*
+**In short:** Controlling rabbits is never finished, because the survivors and their enemies keep changing.
+
 **Definition:** Controlling a fast-breeding population is never finished, because the survivors and their enemies keep changing.
 
-By the 1990s rabbits had climbed back to tens of crores. Scientists were testing a second virus, called calicivirus, on an island off South Australia. In 1995 the virus escaped to the mainland, probably carried by flies. In the first months, in some dry regions, it killed up to nine rabbits in ten or more. Rare plants and small animals came back in places where they had not been seen for decades. Since then the rabbits have grown tougher against this virus as well. Australia today has perhaps 20 crore rabbits. That is far fewer than a century ago, and still far too many for the dry country to carry without damage.
+The first virus lost some of their force, so people tried another.
+
+By the 1990s rabbits had climbed back to tens of crores. Scientists were testing a second virus, called calicivirus, on an island off South Australia. In 1995 it escaped to the mainland, probably carried by flies.
+
+In the first months, in some dry regions, it killed up to nine rabbits in ten or more. Rare plants and small animals came back in places where they had not been seen for decades.
+
+Since then the rabbits have grown tougher against this virus as well. Australia today has perhaps 20 crore rabbits. That is far fewer than a century ago, and still far too many for the dry country to carry without damage.
 - e.g. In 1997 some farmers in New Zealand are reported to have brought the second virus into their country secretly, against the law, and spread it themselves.
 - e.g. Scientists now release new forms of the virus every few years, as the rabbits change.
-### The same rabbit is too many in Australia and too few in Spain · *defined*
+### Too many, too few · *defined*
+**In short:** The same rabbit is too many in Australia and too few in Spain.
+
 **Definition:** Whether a population is 'too many' or 'too few' is a judgement about a species in a place, made from someone's point of view.
 
-In 1952 a French doctor released the myxoma virus on his own estate to clear the rabbits. The virus spread across Europe within two years. In Spain and Portugal, the rabbits' homeland, it killed most of them, and the second virus arrived in the 1980s. The Iberian lynx eats almost nothing but rabbits. By 2002 fewer than 100 lynx were left in the world. In 2019 the European rabbit was listed as endangered in their home range. So Spain now breeds rabbits and sets them free, while Australia spends crores of rupees a year killing them. Both countries are dealing with one species.
+So far the rabbit has been a problem. Now look at it from its home.
+
+In 1952 a French doctor released the myxoma virus on his own estate to clear the rabbits. The virus spread across Europe within two years. In Spain and Portugal, the rabbits' homeland, it killed most of them, and the second virus arrived in the 1980s.
+
+The Iberian lynx eats almost nothing but rabbits. By 2002 fewer than 100 lynx were left in the world. In 2019 the European rabbit was listed as endangered, close to dying out, in their home range.
+
+So Spain now breeds rabbits and sets them free, while Australia spends crores of rupees a year killing them. Both countries are dealing with one species.
 - e.g. With rabbits bred and released, and land protected, the lynx had climbed to about 2,000 by 2023.
 - e.g. The house crow is a neighbour in India and is trapped as a harmful newcomer in parts of East Africa.
 - e.g. The blackbuck is protected in India and hunted as an introduced animal on ranches in Argentina and the United States.
-### Is it right to set a disease on an animal? · *debated*
+### Using disease on animals · *debated*
+**In short:** People disagree about whether to use disease to cut an animal's number.
+
 **Definition:** People disagree about whether, and how, humans should bring down the number of an animal that humans introduced.
 
-A rabbit with myxoma virus takes one to two weeks to die, blind and swollen. Crores of rabbits have died this way. The rabbits did not choose to come to Australia. People brought them. But without control, the bilby and many plants would be gone for ever. No answer here is free of harm. Read each view and notice what each one puts first.
+Biological control worked, but it raises a hard question: is it right?
+
+A rabbit with myxoma virus takes one to two weeks to die, blind and swollen. Crores of rabbits have died this way. The rabbits did not choose to come to Australia. People brought them.
+
+But without control, the bilby and many plants would be gone for ever. No answer here is free of harm. Read each view and notice what each one puts first.
 - e.g. A farmer, a wildlife ranger and an animal doctor could all love animals and still disagree about this.
 - **Conservation scientists such as Brian Cooke in Australia:** The viruses saved native species that fences and guns could not. Doing nothing is also a choice, and it lets other animals die out.
 - **Animal welfare groups, and thinkers on animal ethics such as the philosopher Peter Singer:** The suffering of each rabbit counts. If numbers must come down, people owe the animals the least painful way, such as methods that stop breeding.
 - **Jain teachers, and the Bishnoi people of Rajasthan:** Ahimsa means doing no harm to any living being. The Bishnoi have let blackbuck and chinkara graze their fields for about five hundred years, and accept the loss of some crop as their share.
 - **Emma Marris, a science writer, in 2011:** The old Australia cannot be brought back. People should ask which mix of species can thrive now, with the newcomers included, and stop fighting wars that cannot be won.
-### Newcomers in India, and Indian species abroad · *defined*
+### Invasive species · *defined*
+**In short:** Some newcomers grow so many that they harm the living beings already there.
+
 **Definition:** An invasive species is an introduced species whose number grows so large that it harms the species already living there.
 
-India has stories like the rabbit's. Lantana, a bush with small bright flowers, was brought from tropical America as a garden plant in about 1807. A study in 2020 found lantana growing across about four-tenths of India's tiger forests. Water hyacinth came to Bengal around 1900 for the purple flowers, and choked rivers within decades. The seeds of a weed called parthenium are thought to have arrived mixed in imported wheat in the 1950s. India has sent newcomers abroad too. In 1872 a sugar planter took nine mongooses from Kolkata to Jamaica to kill rats. The mongooses ate the island's birds and lizards as well.
+The rabbit's story has a name, and India has stories like it.
+
+Picture a forest floor thick with lantana, a bush with small bright flowers. It was brought from tropical America as a garden plant in about 1807. A study in 2020 found lantana growing across about four-tenths of India's tiger forests.
+
+Water hyacinth came to Bengal around 1900 for the purple flowers, and choked rivers within decades. The seeds of a weed called parthenium are thought to have arrived mixed in imported wheat in the 1950s.
+
+India has sent newcomers abroad too. In 1872 a sugar planter took nine mongooses from Kolkata to Jamaica to kill rats. The mongooses ate the island's birds and lizards as well.
 - e.g. Chital deer were released on the Andaman Islands about a hundred years ago and have eaten the forest floor bare in places.
 - e.g. The giant African snail in many Indian gardens is reported to descend from a pair released in a Kolkata garden in 1847.
 - e.g. The common myna, loved in India, is counted among the most harmful introduced birds in Australia.
 - **Forest managers in much of India:** Lantana must be cut out, because it crowds out the grasses that deer and elephants eat.
 - **The Soliga people of the Biligiri Rangana hills in Karnataka, and craft workers trained there:** Soliga elders say lantana spread after their yearly small fires were stopped. Since lantana is here, use the stems. They make furniture and life-sized elephants from it.
-### Is 'invasive' a fair word? · *debated*
+### Is invasive fair? · *debated*
+**In short:** Words like 'invader' are judgements. Scientists argue about what to judge.
+
 **Definition:** Scientists disagree about whether species should be judged by where they came from or by what they do.
 
-Words such as 'alien', 'invader' and 'pest' sound like facts about an animal. They are judgements made by people. A rabbit in Australia is doing exactly what a rabbit in Spain does. In 2011 the ecologist Mark Davis and 18 others wrote in the journal Nature that species should be judged on the harm or good they do, and not on their origins. A reply signed by 141 scientists said this was dangerous, because by the time harm is proven it is too late to act. The argument continues.
+The word 'invasive' sounds like a plain fact. Is it?
+
+Words such as 'alien', 'invader' and 'pest' sound like facts about an animal. They are judgements made by people. A rabbit in Australia is doing exactly what a rabbit in Spain does.
+
+In 2011 the ecologist Mark Davis and 18 others wrote in the journal Nature. They said species should be judged on the harm or good they do, and not on their origins. A reply signed by 141 scientists said this was dangerous, because by the time harm is proven it is too late to act.
+
+The argument continues.
 - e.g. Tomato, potato, chilli, guava and papaya all came to India from the Americas after about 1500 CE. Nobody calls them invaders.
 - e.g. The eucalyptus trees planted across South India came from Australia, the land that got the rabbits.
 - **Mark Davis and 18 co-authors, in 2011:** Most introduced species do no harm, and some help. Calling them all enemies wastes effort and copies the way people talk about human strangers.
 - **Daniel Simberloff and 140 other scientists, in their reply:** A small share of newcomers cause most extinctions on islands. Nobody can tell in advance which ones, so caution about every new arrival is wise.
-### Bringing in an enemy: sometimes a cure, sometimes a second problem · *defined*
+### Bringing in an enemy · *defined*
+**In short:** An enemy brought in on purpose can be a cure or a second problem.
+
 **Definition:** Biological control can work well when the enemy brought in feeds on one species only, and can fail badly when it does not.
 
-In 1935 sugar farmers in Queensland, Australia, brought about a hundred cane toads from Hawaii to eat beetles in the cane. The toads did not eat many beetles. They ate nearly everything else, and their skin poison killed the snakes and lizards who tried to eat them. There are now more than 20 crore cane toads. In India in 1984, scientists in Bengaluru released a small Mexican beetle who eats parthenium. They had first tested the beetle on many crops. The beetle has cleared parthenium from large areas. Even so, a few years later some beetles were found nibbling sunflower, and the testing had to be done again.
+The virus was one enemy brought in against rabbits. The same idea can go right or wrong.
+
+In 1935 sugar farmers in Queensland, Australia, brought about a hundred cane toads from Hawaii to eat beetles in the cane. The toads did not eat many beetles. They ate nearly everything else, and their skin poison killed the snakes and lizards who tried to eat them. There are now more than 20 crore cane toads.
+
+In India in 1984, scientists in Bengaluru released a small Mexican beetle who eats parthenium. They had first tested the beetle on many crops. The beetle has cleared parthenium from large areas.
+
+Even so, a few years later some beetles were found nibbling sunflower, and the testing had to be done again.
 - e.g. In the 1920s a small moth from Argentina cleared prickly pear cactus from an area of Australia larger than Tamil Nadu.
 - e.g. Today a new control insect is tested on dozens of related plants for years before release.
-### A bamboo that holds the rats down for 47 years, then feeds them all at once · *defined*
+### Mast years · *defined*
+**In short:** Some plants flower all together after many years, and the seed-eaters boom and crash.
+
 **Definition:** A mast year is a year when all the plants of one species in a region make seed together, after years of making little or none.
 
-Populations rise and fall without any help from people. In Mizoram, a bamboo called mautak covers much of the hills. For about 47 years these plants make no seed. In about the 48th year, all the mautak across the hills flower together, drop a huge crop of large fruit and die. The Mizo name for this is mautam. Black rats feast on the fruit and breed without pause, and their number soars. When the fruit is gone, the rats turn to the rice fields. Then the rats starve, and their number crashes. This happened in about 1911, in 1959 and from 2006 to 2008.
+So far people have moved the numbers. Now see a rise and fall that no person caused.
+
+Populations rise and fall without any help from people. In Mizoram, a bamboo called mautak covers much of the hills. For about 47 years these plants make no seed. In about the 48th year, all the mautak across the hills flower together, drop a huge crop of large fruit and die. The Mizo name for this is mautam.
+
+Black rats feast on the fruit and breed without pause, and their number soars. When the fruit is gone, the rats turn to the rice fields. Then the rats starve, and their number crashes.
+
+This happened in about 1911, in 1959 and from 2006 to 2008.
 - e.g. In 1958 Mizo elders warned that famine was coming. Officials are reported to have dismissed this as superstition. The famine of 1959 was severe.
-- e.g. The state government began preparing years before 2006. People were paid one rupee for each rat tail brought in, and farmers were encouraged to grow crops such as ginger and turmeric, which rats are said to avoid. Even so, rats still destroyed many crops.
+- e.g. The state government began preparing years before 2006. People were paid one rupee for each rat tail brought in. Farmers were encouraged to grow crops such as ginger and turmeric, which rats are said to avoid. Even so, rats still destroyed many crops.
 - **Daniel Janzen, an American ecologist, in 1976:** Flowering together overfeeds the seed-eaters. There is more seed than every rat, bird and insect can eat, so some survives. The long gap keeps the seed-eaters few.
 - **Some bamboo scientists:** The long gap may also be an accident of how the plant counts years, kept because nothing removed it. Nobody yet knows how a bamboo keeps time for half a century.
-### Locusts change their bodies when their number rises · *defined*
+### Locusts and crowding · *defined*
+**In short:** In some species, crowding itself changes how the animals look and act.
+
 **Definition:** In some species, crowding itself changes how each member looks and behaves.
 
-A desert locust living alone is green, shy and avoids other locusts. After good rain in the desert, plants spring up and locusts multiply. When the plants dry, the locusts are squeezed onto the last green patches. Stephen Simpson and his colleagues found that being bumped again and again on the back legs sets off a change. Within hours a shy locust starts seeking company. The young of crowded locusts grow up yellow and black, and march together. A swarm covering one square kilometre can hold about 4 crore locusts and eat as much in a day as 35,000 people.
+Crowding changed the rabbits' world. In some species it changes the animals themselves.
+
+A desert locust living alone is green, shy and avoids other locusts. After good rain in the desert, plants spring up and locusts multiply. When the plants dry, the locusts are squeezed onto the last green patches.
+
+Stephen Simpson and his colleagues found that being bumped again and again on the back legs sets off a change. Within hours a shy locust starts seeking company. The young of crowded locusts grow up yellow and black, and march together.
+
+A swarm covering one square kilometre can hold about 4 crore locusts and eat as much in a day as 35,000 people.
 - e.g. In 2019 and 2020, swarms reached Rajasthan, Gujarat and Madhya Pradesh, India's worst in more than 25 years.
 - e.g. India has had a Locust Warning Organisation since 1939, which watches the desert rains to forecast swarms.
-### India's vultures: a crash that raised another number · *defined*
+### India's vultures · *defined*
+**In short:** When one number crashes, another that shared its food can rise.
+
 **Definition:** When one population falls, a population that was sharing its food can rise.
 
-In the 1980s India had perhaps 4 to 5 crore vultures. In the 1990s Vibhu Prakash, counting birds at Keoladeo in Rajasthan, saw them vanishing. By 2007 the commonest kind had fallen by more than 99 in every 100. In 2004 a team working in Pakistan, led by Lindsay Oaks, found the cause. A pain medicine given to cattle, called diclofenac, stayed in the dead animals and destroyed the kidneys of vultures who fed on them. India banned its use on animals in 2006. Meanwhile dead cattle lay uneaten, and street dogs fed on them. Dogs increased by an estimated 50 lakh, and so did dog bites and the disease called rabies.
+One number can push another. India's vultures show how.
+
+In the 1980s India had perhaps 4 to 5 crore vultures. In the 1990s Vibhu Prakash, counting birds at Keoladeo in Rajasthan, saw them vanishing. By 2007 the commonest kind had fallen by more than 99 in every 100.
+
+In 2004 a team working in Pakistan, led by Lindsay Oaks, found the cause. A pain medicine given to cattle, called diclofenac, stayed in the dead animals and destroyed the kidneys of vultures who fed on them. India banned its use on animals in 2006.
+
+Meanwhile dead cattle lay uneaten, and street dogs fed on them. Dogs increased by an estimated 50 lakh, and so did dog bites and the disease called rabies.
 - e.g. A study in 2024 estimated that the loss of vultures led to about 5 lakh extra human deaths in India in five years.
 - e.g. Breeding centres at Pinjore in Haryana and elsewhere now raise vultures for release.
-### Even a simple rule can give numbers that nobody can forecast · *debated*
+### Chaos · *debated*
+**In short:** A simple fixed rule can give numbers that jump about with no pattern.
+
 **Definition:** Chaos, in mathematics, means that a simple fixed rule produces numbers that jump about so that tiny differences at the start lead to very different results.
 
-People long hoped that with enough facts, any population could be forecast. In 1976 the physicist Robert May tried the simplest rule he could write. Next year's number depends on this year's number and on how crowded it is. With slow breeding, the number settled. With faster breeding, it swung between two values, then four. With faster breeding still, it never repeated at all. The rule had no dice in it, yet the result looked random. So a population might rise and fall wildly with no change in weather, food or enemies.
+Every rise and fall so far had a cause we could name. Can a rule alone make numbers jump?
+
+People long hoped that with enough facts, any population could be forecast. In 1976 the physicist Robert May tried the simplest rule he could write. Next year's number depends on this year's number and on how crowded it is.
+
+With slow breeding, the number settled. With faster breeding, it swung between two values, then four. With faster breeding still, it never repeated at all. The rule had no dice in it, yet the result looked random.
+
+So a population might rise and fall wildly with no change in weather, food or enemies.
 - e.g. Try it: start with 0.3. Multiply it by (1 minus itself) and then by 3.9. Do the same to the answer, twenty times over. Then start with 0.31 and compare.
 - e.g. Weather forecasts fail beyond about two weeks for the same kind of reason.
 - **Many field ecologists, in the 1980s and 1990s:** Chaos is a feature of equations. Real populations are too buffered by many foods and many enemies to behave that way.
