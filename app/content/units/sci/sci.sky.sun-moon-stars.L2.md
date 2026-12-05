@@ -51,111 +51,262 @@
 - **Time**: What a clock counts. Science has no final definition of time. *e.g.* A calendar counts days, but nobody can say what time itself is.
 
 ## Explanations
-### The day sky and the night sky are one sky, seen at different times · *defined*
+### One sky · *defined*
+**In short:** Day and night, it is one sky. Only the lights we can see change.
+
 **Definition:** The sky is everything we see when we look up. Day and night, it is one sky.
 
-In the day you see the Sun, clouds and blue sky. On many days you can also see the Moon, pale and white. At night you see the Moon, stars, and a few planets. A planet is a world that goes round the Sun, as our Earth does. The sky did not change into another sky. The same sky is over you all the time. What changes is which lights are up, and how bright the sky is.
+Let us start with something you see every day: the sky above you.
+
+In the day you see the Sun, clouds and blue sky. On many days you can also see the Moon, pale and white. At night you see the Moon, stars and a few planets. A planet is a world that goes round the Sun, as our Earth does.
+
+The sky did not change into another sky. The same sky is over you all the time. What changes is which lights are up, and how bright the sky is.
+
+This lesson follows those lights one by one, starting with the brightest.
 - e.g. On most days of the month the Moon is up for part of the daytime. Look for the Moon in the afternoon sky a few days before full Moon.
 - e.g. Birds, kites, aeroplanes and clouds are close to us. The Sun, Moon and stars are very far away.
 - e.g. The planet Venus is so bright that sharp-eyed people sometimes spot Venus before the Sun has set.
-### Never look at the Sun. Watch its shadows instead · *defined*
+### Sun safety · *defined*
+**In short:** Never look at the Sun. Watch its shadows instead.
+
 **Definition:** The Sun is so bright that looking at it can burn the inside of the eye. A shadow shows where the Sun is, and a shadow is safe to look at.
 
-Never look at the Sun. Not for a second. Not through sunglasses, a phone camera, a mirror or a tube. The front of your eye gathers light to one spot at the back. Sunlight gathered like that can burn the spot. It does not hurt when it happens, so you get no warning. The harm can last for life. There is a safe way to follow the Sun. Turn your back to it and look at your shadow. Your shadow always points away from the Sun. If anyone has looked at the Sun and then sees blurry spots or a dark patch, tell a grown-up at once and see an eye doctor. In an emergency, call 112 first.
+The first light we follow is the Sun, and the first rule is about safety.
+
+Never look at the Sun. Not for a second. Not through sunglasses, a phone camera, a mirror or a tube. The front of your eye gathers light to one spot at the back. Sunlight gathered like that can burn the spot.
+
+It does not hurt when it happens, so you get no warning. The harm can last for life.
+
+There is a safe way to follow the Sun. Turn your back to it and look at your shadow. Your shadow always points away from the Sun.
+
+If anyone has looked at the Sun and then sees blurry spots or a dark patch, tell a grown-up at once and see an eye doctor. In an emergency, call 112 first.
 - e.g. During an eclipse the Sun is partly covered, but the part that shows is just as harmful to look at.
 - e.g. Scientists watch the Sun with special instruments. The observatory at Kodaikanal in Tamil Nadu has taken pictures of the Sun for more than a hundred years.
 - e.g. India's spacecraft Aditya-L1 was launched in 2023 to watch the Sun from far out in space. Nigar Shaji was its project director.
-### The Sun rises on the east side, climbs high, and sets on the west side · *defined*
+### The Sun's path · *defined*
+**In short:** The Sun rises in the east, climbs high, and sets in the west.
+
 **Definition:** The Sun's path is the line it seems to follow across the sky each day, from the east side to the west side.
 
-Each morning the Sun comes up on the east side of the sky. It climbs until the middle of the day. Then it goes down and sets on the west side. The line where the sky seems to meet the ground or the sea is called the horizon. Here is a harder fact. The Sun rises exactly in the east on only two days of the year, near 21 March and 23 September. On other days it rises a little to the north or the south of east. So the place of sunrise slides along the horizon through the year.
+Now that we can follow the Sun safely, let us see where it goes.
+
+Each morning the Sun comes up on the east side of the sky. It climbs until the middle of the day. Then it goes down and sets on the west side. The line where the sky seems to meet the ground or the sea is called the horizon.
+
+Here is a harder fact. The Sun rises exactly in the east on only two days of the year, near 21 March and 23 September. On other days it rises a little to the north or the south of east. So the place of sunrise slides along the horizon through the year.
 - e.g. In June the Sun rises to the north of east. In December it rises to the south of east.
 - e.g. From a window that faces east, you can mark where the morning light first falls on the wall. Over the weeks the mark moves. Look at the wall, never at the Sun.
 - e.g. Days are longer in May than in December in India, because the Sun's path across the sky is longer.
-### Shadows are long in the morning and evening and shortest in the middle of the day · *defined*
+### Shadows · *defined*
+**In short:** The lower the Sun, the longer the shadow.
+
 **Definition:** A shadow is the dark shape behind a thing that blocks light. The lower the Sun is in the sky, the longer the shadow.
 
-When the Sun is low, shadows are long. When the Sun is high, shadows are short. So a shadow tells you where the Sun is without your looking up. In the morning your shadow is long and points to the west. In the middle of the day it is shortest. In the evening it is long again and points to the east. On two days each year, in places such as Chennai and Bengaluru, the midday Sun is straight overhead. A pole standing straight up then has no shadow at all for a minute or so. People call this Zero Shadow Day.
+The Sun's path is also written on the ground, in shadows.
+
+When the Sun is low, shadows are long. When the Sun is high, shadows are short. So a shadow tells you where the Sun is without your looking up.
+
+In the morning your shadow is long and points to the west. In the middle of the day it is shortest. In the evening it is long again and points to the east.
+
+People have used this for a very long time to tell the time of day.
+- e.g. A sundial tells the time of day by where a shadow falls.
+### Zero Shadow Day · *defined*
+**In short:** On two days a year, some places have no shadow at noon.
+
+**Definition:** Zero Shadow Day is a day when the midday Sun is straight overhead and a standing pole has no shadow.
+
+Shadows are shortest at midday. In some places they become zero.
+
+On two days each year, in places such as Chennai and Bengaluru, the midday Sun is straight overhead. A pole standing straight up then has no shadow at all for a minute or so. People call this Zero Shadow Day.
+
+The days differ from place to place. Chennai and Bengaluru have it on about 24 April and about 18 August.
 - e.g. Zero Shadow Day in Chennai and Bengaluru comes on about 24 April and about 18 August.
 - e.g. Delhi, Jaipur and Chandigarh never have a Zero Shadow Day. The Sun is never straight overhead that far north.
-- e.g. A sundial tells the time of day by where a shadow falls.
-### The Sun seems to move, but the ground under us is turning · *defined*
+### Earth turns · *defined*
+**In short:** The Sun seems to move because the ground under us is turning.
+
 **Definition:** The Earth turns round once in about 24 hours. This turning carries us from sunlight into shadow and back, and makes day and night.
 
-The Sun looks as if it travels across the sky. But the Earth is a huge ball, and the Earth is turning. We turn with it. The turning carries us towards the Sun in the morning and away from it in the evening. Nothing shakes or pushes us, because the ground, the air and the houses all turn together. For a very long time most people held that the Sun went round a still Earth. That fitted what they saw.
+We have seen the Sun cross the sky and shadows swing round. Now ask why.
+
+The Sun looks as if it travels across the sky. But the Earth is a huge ball, and the Earth is turning. We turn with it. The turning carries us towards the Sun in the morning and away from it in the evening.
+
+Nothing shakes or pushes us, because the ground, the air and the houses all turn together. Think of sitting in a train that starts gently: the platform seems to slide backwards.
+
+For a very long time most people held that the Sun went round a still Earth. That fitted what they saw.
 - e.g. Sit in a train at a station. When the train starts gently, the platform seems to slide backwards.
 - e.g. When it is noon in India, it is the middle of the night on the other side of the Earth.
 - **Aryabhata, an astronomer in India, in his book of 499 CE:** Aryabhata wrote that the Earth turns, and that the stars only seem to move, as the river bank seems to move to someone in a boat. Many later astronomers in India and elsewhere did not agree.
 - **Most sky watchers before about 1600, in India, Greece, China and the Arab world:** The Earth feels still and the sky looks as if it turns. So they held that the Sun, Moon and stars go round us. This idea explained sunrise and sunset well, and nobody could feel the Earth move.
-### The Moon's shape changes in a pattern that takes about a month · *defined*
+### Moon phases · *defined*
+**In short:** The Moon's shape changes in a pattern that takes about a month.
+
 **Definition:** The shapes of the Moon that we see are called its phases. The Moon goes from new Moon to full Moon and back to new Moon in about 29 and a half days.
 
-Watch the Moon for a month. First there is no Moon to see. That is new Moon, called amavasya. Then a thin curve, called a crescent, shows in the evening. Night by night it grows to a half, then to a full round Moon, called purnima. Then it shrinks again, night by night, back to nothing. From one new Moon to the next takes about 29 and a half days. The Moon itself stays a round ball all the time. Only the lit part that we can see changes.
+After the Sun, the next light is the Moon, which changes its shape.
+
+Watch the Moon for a month. First there is no Moon to see. That is new Moon, called amavasya. Then a thin curve, called a crescent, shows in the evening. Night by night it grows to a half, then to a full round Moon, called purnima.
+
+Then it shrinks again, night by night, back to nothing. From one new Moon to the next takes about 29 and a half days.
+
+The Moon itself stays a round ball all the time. Only the lit part that we can see changes.
 - e.g. Growing takes about two weeks, and shrinking takes about two weeks.
 - e.g. The word 'month' comes from the word 'Moon'. In many Indian languages one word, such as 'maasa' or 'maadham', is used for a month, and it comes from an old word for the Moon.
 - e.g. People on the other side of the Earth see the same phase as you on the same night.
-### The Moon rises about 50 minutes later each day, and always shows us the same face · *defined*
+### Moonrise · *defined*
+**In short:** The Moon comes up later every day, so it is not only a night light.
+
 **Definition:** Moonrise is the moment the Moon comes up over the horizon. Each day it happens about 50 minutes later than the day before.
 
-The Sun rises at nearly the same time each day. The Moon does not. Each day the Moon rises about 50 minutes later than the day before. A full Moon rises around sunset and shines all night. A half Moon that is growing is already high at sunset. So the Moon is not only a night light. The Moon also keeps the same face turned to us. The dark patches on it never change. Many people in India, China and Japan see a rabbit in those patches. Others see a face.
+The Moon's shape is not the only thing that changes. When it comes up changes too.
+
+The Sun rises at nearly the same time each day. The Moon does not. Each day the Moon rises about 50 minutes later than the day before.
+
+So on some days the Moon is up while the Sun still shines.
+- e.g. A full Moon rises around sunset and shines all night.
+- e.g. A half Moon that is growing is already high at sunset.
+### The Moon's face · *defined*
+**In short:** The Moon always shows us the same face.
+
+**Definition:** The Moon keeps the same face turned to us, so the dark patches on it never change.
+
+The Moon's rising time moves, but its face does not.
+
+The Moon keeps the same face turned to us. The dark patches on it never change. They are wide flat plains of dark rock. The bright parts are higher ground.
+
+Many people in India, China and Japan see a rabbit in those patches. Others see a face.
 - e.g. An old Indian name for the Moon means 'the one marked with a hare'.
 - e.g. A story from the Buddhist Jataka tales tells how a kind hare came to be drawn on the Moon.
 - e.g. The dark patches are wide flat plains of dark rock. The bright parts are higher ground.
 - **Storytellers in India, China, Japan and Korea:** They see a hare or rabbit on the Moon. In some stories the rabbit is pounding rice or medicine.
 - **Storytellers in parts of Europe and Africa:** Many see a human face. Some peoples of southern Africa see a person carrying a load of sticks. The patches are the same for everyone. The picture each person sees comes from the stories they grew up with.
-### The stars are there all day. The bright sky hides them · *defined*
+### Stars by day · *defined*
+**In short:** The stars are there all day. The bright sky hides them.
+
 **Definition:** A star is a faraway sun. Stars shine all the time, but we can see them only when the sky around them is dark.
 
-The stars do not go away in the morning. They are above you at lunch time too. Sunlight bounces around in the air and makes the whole sky bright, and each star is only a tiny point of faint light. Watch the sky at dusk, and you can see the idea working. The air slowly stops glowing. The brightest dots show first, and the faint ones show later. A planet such as Venus often shows while the sky is still pale. On the Moon there is no air to glow, so the sky is black even at noon. The bright ground there can make the stars hard for eyes to see.
+Now we turn to the stars. Where do they go in the day?
+
+They do not go anywhere. They are above you at lunch time too. Sunlight bounces around in the air and makes the whole sky bright. Each star is only a tiny point of faint light, so the bright sky hides it.
+
+Watch the sky at dusk, and you can see the idea working. The air slowly stops glowing. The brightest dots show first, and the faint ones show later.
+
+On the Moon there is no air to glow, so the sky is black even at noon. The bright ground there can make the stars hard for eyes to see.
 - e.g. A torch looks bright in a dark room and weak in a sunny yard. The torch has not changed.
 - e.g. In the pinhole test, the wide holes were the last paper stars to vanish. In the real sky, the brightest dots are the first to show at dusk.
 - e.g. In a big city, street lamps make the night sky glow, and you may count only a few dozen stars.
 - e.g. Far from city lamps, on a night with no Moon, a person can see about 2,000 to 3,000 stars at once.
-### Not every bright dot at night is a star · *defined*
+### Stars, planets and satellites · *defined*
+**In short:** Not every bright dot at night is a star.
+
 **Definition:** Stars are faraway suns that make their own light. Planets are worlds that shine with sunlight. Satellites are machines that people have sent up to go round the Earth.
 
-Some of the brightest dots at night are planets. Venus is the brightest of all. Venus shows soon after sunset or before sunrise, and never in the middle of the night. Stars twinkle a lot. Planets twinkle less and shine more steadily. The stars keep their patterns night after night. The planets slowly change their places among the stars. A dot that glides smoothly across the sky in a few minutes and does not blink is a satellite. A dot that blinks red or green is an aeroplane.
+Look at the night sky again. Some of the bright dots are not stars.
+
+Some of the brightest are planets. Venus is the brightest of all. Venus shows soon after sunset or before sunrise, and never in the middle of the night. A planet such as Venus often shows while the sky is still pale.
+
+Stars twinkle a lot. Planets twinkle less and shine more steadily. The stars keep their patterns night after night. The planets slowly change their places among the stars.
+
+A dot that glides smoothly across the sky in a few minutes and does not blink is a satellite. A dot that blinks red or green is an aeroplane.
 - e.g. The word 'planet' comes from a Greek word for 'wanderer'. In India the planets were called 'graha' long ago.
 - e.g. Venus is called Shukra in many Indian languages, and Velli in Tamil.
 - e.g. Like the Sun, the stars rise on the east side and set on the west side, because the Earth turns.
-### Calendars come from the sky, and twelve Moons do not quite make a year · *defined*
+### Day, month and year · *defined*
+**In short:** One day, one Moon cycle and one round of seasons make our units of time.
+
 **Definition:** A calendar is a way of counting days into months and years, made by watching the sky.
 
-People made calendars by watching the sky. One sunrise to the next is a day. One new Moon to the next is a month, about 29 and a half days. One round of the seasons is a year, about 365 days. Now do the sum. Twelve Moon months make about 354 days. That is about 11 days short of a year. So Moon months and Sun years do not fit together. Calendar makers in every land had to deal with those 11 days, and they chose different ways. A calendar counts time. Nobody has a final answer to what time itself is.
+The Sun, Moon and stars gave people a way to count time.
+
+People made calendars by watching the sky. We count three kinds of time this way, and the examples below give each one.
+
+So a calendar counts time. Nobody has a final answer to what time itself is.
+- e.g. One sunrise to the next is a day.
+- e.g. A month is one round of the Moon's shapes, about 29 and a half days.
+- e.g. One round of the seasons is a year, about 365 days.
+### The calendar puzzle · *defined*
+**In short:** Twelve Moon months fall about 11 days short of a year.
+
+**Definition:** Twelve Moon months make about 354 days, which is about 11 days short of a Sun year of about 365 days.
+
+Now do a sum with those counts.
+
+Twelve Moon months make about 354 days. A year is about 365 days. That is about 11 days short. So Moon months and Sun years do not fit together.
+
+Calendar makers in every land had to deal with those 11 days, and they chose different ways. Some follow the Moon only, some follow the Sun, and some keep both.
 - e.g. The Islamic calendar follows the Moon only. So Eid comes about 11 days earlier each year, and moves slowly through all the seasons.
 - e.g. Many Indian calendars follow the Moon but add one extra month about every two and a half to three years. This keeps each festival in its season.
 - e.g. The Tamil and Malayalam calendars follow the Sun. So Pongal falls on 14 or 15 January every year.
 - **Makers of Moon calendars, such as the Islamic calendar:** The Moon is a calendar anyone can read by looking up. No sums are needed. It does not matter that festivals move through the seasons.
 - **Makers of Sun calendars, such as the Tamil calendar and the one used worldwide for dates:** Farming follows the seasons, and the seasons follow the Sun. So dates should stay in step with the Sun, even if the Moon's shape no longer matches the date.
 - **Makers of Moon-and-Sun calendars, in much of India, in China and among Jewish people:** Keep the Moon months and add an extra month when needed. It takes more sums, but it honours both the Moon and the seasons.
-### Many festivals are set by the Moon's shape or the Sun's place · *defined*
+### Festivals and the sky · *defined*
+**In short:** Many festivals are set by the Moon's shape or the Sun's place.
+
 **Definition:** Some festivals fall on a full Moon or a new Moon. Others fall on the day the Sun reaches a certain place in its yearly path.
 
-Look up on a festival night and you can often tell how its date was chosen. Deepavali falls on a new Moon night, when the sky is darkest. That is one reason lamps are lit. Holi, Buddha Purnima and Guru Nanak Jayanti fall on full Moon days. Eid begins when the first thin curve of the new Moon is seen in the evening sky. Pongal, Makara Sankranti, Vishu, Tamil New Year and Bihu follow the Sun. Easter and the Mid-Autumn Festival of China are also set by the Moon. People of many faiths have looked at the same sky to choose their special days.
+Calendars decide the dates of festivals, so the sky decides them too.
+
+Look up on a festival night and you can often tell how its date was chosen. Deepavali falls on a new Moon night, when the sky is darkest. That is one reason lamps are lit. Holi, Buddha Purnima and Guru Nanak Jayanti fall on full Moon days.
+
+Eid begins when the first thin curve of the new Moon is seen in the evening sky. Pongal, Makara Sankranti, Vishu, Tamil New Year and Bihu follow the Sun. Easter and the Mid-Autumn Festival of China are also set by the Moon.
+
+People of many faiths have looked at the same sky to choose their special days.
 - e.g. Onam is set by both: a month of the Sun, and the star group the Moon is near.
 - e.g. Because Eid waits for the Moon to be seen, the day can differ by one between two countries, or between two towns under cloud.
 - e.g. On Karthigai Deepam in Tamil Nadu, lamps are lit on a full Moon night.
-### Farmers and sailors read the sky to know when to sow and which way to steer · *defined*
-**Definition:** Before clocks and maps on phones, people used the Sun, Moon and stars to tell the season, the hour and the direction.
+### Farmers and the sky · *defined*
+**In short:** Farmers watch the sky to know when to sow.
 
-A farmer must know when the rains are near. For thousands of years farmers watched which stars rose before dawn, and where the Sun rose. In Kerala, farmers plant by the Sun's place among the star groups, a count called Njattuvela. An old Tamil saying tells farmers to sow in the month of Aadi. A sailor far from land must know which way is north. Sailors of the Indian Ocean are reported to have measured the height of the Pole Star with a small wooden card on a knotted string. It was called a kamal. The reports name sailors from Arabia and from the coasts of India. Sailors of the Pacific Ocean learned the rising places of many stars by heart.
-- e.g. In 1976, Mau Piailug, a master sailor from a small Pacific island, guided a canoe from Hawaii to Tahiti with no instruments at all. He used stars, waves and birds.
+**Definition:** Before clocks and phones, farmers used the Sun and stars to tell the season.
+
+Festivals are not the only thing the sky helps to time. Food is another.
+
+A farmer must know when the rains are near. For thousands of years farmers watched which stars rose before dawn, and where the Sun rose.
+
+In Kerala, farmers plant by the Sun's place among the star groups, a count called Njattuvela. An old Tamil saying tells farmers to sow in the month of Aadi.
 - e.g. Many fishing families on India's coasts still know the stars that rise in each season.
 - e.g. Fishers plan by the Moon as well, because the tides are highest near full Moon and new Moon.
-### Astronomy and astrology both look at the sky, but they are different things · *defined*
+### Sailors and the sky · *defined*
+**In short:** Sailors read the sky to know which way to steer.
+
+**Definition:** Before maps on phones, sailors used the Sun, Moon and stars to tell the direction.
+
+The sky also guides people who have no land in sight.
+
+A sailor far from land must know which way is north. Sailors of the Indian Ocean are reported to have measured the height of the Pole Star with a small wooden card on a knotted string. It was called a kamal. The reports name sailors from Arabia and from the coasts of India.
+
+Sailors of the Pacific Ocean learned the rising places of many stars by heart.
+- e.g. In 1976, Mau Piailug, a master sailor from a small Pacific island, guided a canoe from Hawaii to Tahiti with no instruments at all. He used stars, waves and birds.
+### Astronomy and astrology · *defined*
+**In short:** Astronomy tests the sky by measuring. Astrology is an old tradition.
+
 **Definition:** Astronomy is the science of the Sun, Moon, stars and planets: what they are and how they move. Astrology is an old tradition that says their places in the sky can tell about a person's nature or future.
 
-Astronomy's answers are tested by measuring. It can say years ahead when the Moon will be full, to the minute. Astrology says that the places of the Sun, Moon and planets at a person's birth tell about that person's nature and future. Long ago the same people did both. Many families in India and other lands use astrology to choose days for weddings and other events. Scientists have tested whether astrology can tell things about people. In careful tests, the answers were right only about as often as guesses. So scientists do not count astrology as a science. People can still value it as a tradition.
+People who watch the sky have also asked what it means for us. Two answers grew up, and they are different things.
+
+Astronomy's answers are tested by measuring. It can say years ahead when the Moon will be full, to the minute. Astrology says that the places of the Sun, Moon and planets at a person's birth tell about that person's nature and future. Long ago the same people did both.
+
+Many families in India and other lands use astrology to choose days for weddings and other events.
+
+Scientists have tested astrology in careful tests. The answers were right only about as often as guesses. So scientists do not count astrology as a science. People can still value it as a tradition.
 - e.g. In about 2008, Jayant Narlikar and colleagues in Pune gave birth charts to astrologers. They asked the astrologers to match each chart to the right kind of student. The astrologers did about as well as tossing a coin.
 - e.g. Varahamihira, who lived in Ujjain about 1,500 years ago, wrote books on both astronomy and astrology.
 - e.g. The Sun and Moon do affect life on Earth in ways that are measured: day and night, seasons and tides.
 - **Astronomers, such as Jayant Narlikar:** A claim about the world should be tested. When astrology's claims about people are tested fairly, they do no better than chance. The planets are too far away to pull on a baby more than the people in the room do.
 - **Families and astrologers who follow jyotisha and other traditions:** Astrology is an old practice handed down over many generations. For many people it gives a way to mark important days and to think about their lives. They do not look to it for laboratory proof.
 - **Historians of science, such as Kim Plofker:** The need to cast charts and fix festival days paid for much careful sky watching in India, Babylon, Greece and the Arab world. So astrology helped astronomy to grow, even though the two later parted.
-### People in every land have watched the sky, and many who did so in India are named here · *defined*
+### Sky watchers · *defined*
+**In short:** Sky watching belongs to every people, and still goes on.
+
 **Definition:** An astronomer is a person who studies the sky carefully. An observatory is a place built for watching the sky.
 
-Sky watching is among the oldest sciences, and it belongs to every people. In India, Aryabhata wrote in 499 CE that the Moon shines with the Sun's light. In about 1400 CE, Madhava and other scholars in Kerala found very exact sums for the paths of the Sun and Moon. From the late 1720s to 1734, King Sawai Jai Singh had huge stone instruments built at Jaipur, called the Jantar Mantar. Its great sundial is about 27 metres tall. Babylonians, Chinese, Maya, Greeks and Arabs kept careful records too. Each learned from others. The work goes on today.
+We end where we began, with people looking up at one sky.
+
+Sky watching is among the oldest sciences, and it belongs to every people. In India, Aryabhata wrote in 499 CE that the Moon shines with the Sun's light. In about 1400 CE, Madhava and other scholars in Kerala found very exact sums for the paths of the Sun and Moon.
+
+From the late 1720s to 1734, King Sawai Jai Singh had huge stone instruments built at Jaipur, called the Jantar Mantar. Its great sundial is about 27 metres tall.
+
+Babylonians, Chinese, Maya, Greeks and Arabs kept careful records too. Each learned from others. The work goes on today.
 - e.g. The scholar al-Biruni travelled in India between 1017 CE and 1030 CE and wrote a careful book about Indian astronomy for Arabic readers.
 - e.g. Annapurni Subramaniam, an astronomer who studies stars, leads the Indian Institute of Astrophysics in Bengaluru.
 - e.g. In 2023, India's Chandrayaan-3 landed near the south pole of the Moon.
