@@ -786,7 +786,7 @@
   {
    "term": "Community",
    "meaning": "All the populations of different species who live in the same place and affect one another.",
-   "example": "A fig tree in fruit with its birds, bats, ants and wasps is a community.",
+   "example": "A fig tree in fruit with the birds, bats, ants and wasps that come to it is a community.",
    "art": "A fig tree with a barbet, a bat, ants and a tiny wasp."
   },
   {
@@ -1059,7 +1059,7 @@
     }
    ],
    "record": "Fill in the table. Draw each tumbler at the start and after 24 hours, showing the water level and anything inside the bag. Then write three sentences: what I think, what I saw, why.",
-   "context": "In this experiment you set up a small world in a tumbler and leave it for a day. You find out whether a tumbler with a living plant in the water keeps its water, or lets the water leave.",
+   "context": "In this experiment you set up a small world in a tumbler and leave it for a day. You find out whether a tumbler with a living plant in the water keeps the water in, or lets the water leave.",
    "safety": "Keep the tumblers well back from the edge of a window, and never lean out of a window. Do not tip oil down the sink afterwards. Wipe it with paper and put the paper in the bin.",
    "setup": [
     {

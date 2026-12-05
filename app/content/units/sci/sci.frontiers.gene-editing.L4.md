@@ -218,7 +218,7 @@ Such crops are often called 'pest-proof'. 'Pest' is only our name for an animal 
 Farmers, including organic farmers, have sprayed Bt bacteria on crops since the 1930s. In the 1980s scientists put the Bt gene into plants, so that every leaf made the protein. Bt cotton and Bt maize went on sale in 1996. A caterpillar who bites the plant stops feeding within hours.
 - e.g. The bollworm caterpillar bores into the cotton boll, where sprays cannot reach. A protein made inside the plant can.
 - e.g. In Hawaii in the 1990s a virus was destroying papaya orchards. Dennis Gonsalves bred a papaya carrying a piece of the virus's own gene, which protected the trees much as a vaccine would.
-- **Agricultural scientists:** A plant that makes the protein only in its own tissues harms only the insects who eat that plant. Spraying a field harms many more kinds of insects.
+- **Agricultural scientists:** A plant that makes the protein only in the plant's own tissues harms only the insects who eat that plant. Spraying a field harms many more kinds of insects.
 - **Ecologists and organic farmers:** A spray is used now and then. A Bt crop makes the protein all season on crores of plants, which pushes the insects to become resistant much faster and could spoil Bt for everyone.
 ### Bt cotton in India · *debated*
 **In short:** Bt cotton has twenty years of Indian evidence, and careful people read it differently.
@@ -522,7 +522,7 @@ A young woman in a cotton sari stopped at the table and picked up the white brin
 
 Thangam had learned about this. 'With the protein that cuts?'
 
-'With that. Rice has about forty crore letters. There is one gene where, if I change a few letters, the plant holds on to its water better in a dry year. I send in a guide twenty letters long. It finds that one place and no other. A few seasons later, the seed is ready.'
+'With that. Rice has about forty crore letters. There is one gene where, if I change a few letters, the plant holds on to water better in a dry year. I send in a guide twenty letters long. It finds that one place and no other. A few seasons later, the seed is ready.'
 
 'A few seasons,' said Devaki ammal. 'My salt-water rice took my family two hundred years.'
 

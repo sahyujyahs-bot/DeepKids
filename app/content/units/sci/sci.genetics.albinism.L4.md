@@ -1025,8 +1025,8 @@ The white seedling was leaning, very slightly, to the east.
 
 ## Videos
 - **Why Are Some People Albino?** (Seeker, 3 min) id `cHRM2S_fBOk`: Shows how a changed gene stops the body making melanin, the card on what the gene does. *Check:* 
-- **Are White Tigers Albino?** (Turpentine Creek Wildlife Refuge, 4 min) id `vPobgOmMF9w`: Explains that a white tiger keeps its black stripes and blue eyes, so it is not albino. *Check:* 
-- **How Does A Seed Become A Plant?** (SciShow Kids, 4 min) id `tkFPyue5X3Q`: Shows a young plant living on its seed store before its first leaves make food, like the pale seedling card. *Check:* 
+- **Are White Tigers Albino?** (Turpentine Creek Wildlife Refuge, 4 min) id `vPobgOmMF9w`: Explains that a white tiger keeps black stripes and blue eyes, so the tiger is not albino. *Check:* 
+- **How Does A Seed Become A Plant?** (SciShow Kids, 4 min) id `tkFPyue5X3Q`: Shows a young plant living on the seed store before the first leaves make food, like the pale seedling card. *Check:* 
 
 ## Quiz
 1. (mcq) Which is true about white things in general?  

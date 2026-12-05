@@ -1010,7 +1010,7 @@ Mariyam akka lifted her oars and let the boat drift. 'I have asked myself that a
 ## Videos
 - **How do lungs work?** (TED-Ed, 3 min) id `8NUxvJS-_0k`: To see the path air takes into the lungs, and the tiny air sacs at the end of it. *Check:* 
 - **Why Do We Breathe Faster When We Run?** (Super Simple Science Stories, 8 min) id `gJUwh5-Yjmo`: To see why breathing speeds up during exercise, which the card explains with carbon dioxide. *Check:* 
-- **How Do Fish Breathe? | Animal Science for Kids** (SciShow Kids, 3 min) id `zj5v3n6Nlm8`: To see how a fish takes oxygen from water through its gills. *Check:* 
+- **How Do Fish Breathe? | Animal Science for Kids** (SciShow Kids, 3 min) id `zj5v3n6Nlm8`: To see how a fish takes oxygen from water through the gills. *Check:* 
 
 ## Quiz
 1. (mcq) A speck of dust gets past the nose hairs. What catches it next?  

@@ -861,7 +861,7 @@ Thenmozhi drew a new box in her notebook and left it empty. Beside it she wrote 
    **Answer:** Examples: what makes people care for a place they will never own, or how many city mini-forests survive for twenty years. A good answer says what could be watched, counted or compared.. *Why:* A strong answer is a real open question and names something that could be observed or counted to begin to answer it.
 
 ## Videos
-- **LEAF TRANSPIRATION Experiment (what is transpiration?)** (Kids Fun Science, 4 min) id `YeOw-wJR9fc`: To see water leaving a leaf in a simple experiment, and why a plant needs its roots to replace the water its leaves lose. *Check:* 
+- **LEAF TRANSPIRATION Experiment (what is transpiration?)** (Kids Fun Science, 4 min) id `YeOw-wJR9fc`: To see water leaving a leaf in a simple experiment, and why plants need their roots to replace the water their leaves lose. *Check:* 
 - **A day in History: Chipko Movement** (DD News, 2 min) id `Hqwns1tyN0M`: To hear how villagers, many of them women, hugged the trees to stop them being cut down in the Himalaya. *Check:* 
 - **This Beach Was Covered in Waste - 1000+ Volunteers Changed That in 2 Hours!** (Green Guardians (YuWaah - Generation Unlimited India), 4 min) id `NCYte4jXq34`: To see volunteers in India clearing a beach together, and what a shared place needs to stay clean. *Check:* 
 

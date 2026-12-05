@@ -106,7 +106,7 @@ Picture one bacterium that divides every 30 minutes. After 5 hours there are abo
 
 The name for this quiet time is the incubation period. It is different for each disease. Cold germs need about one to three days. Chickenpox germs need about two weeks.
 
-Some people never feel ill at all, and yet carry the germ and can pass it on. This is why an illness can spread through a class before anyone knows it has arrived.
+Some people never feel ill at all, and yet carry the germ and can pass it along to others. This is why an illness can spread through a class before anyone knows it has arrived.
 - e.g. A child visits a cousin on Sunday and starts sneezing on Tuesday. The cold was caught on Sunday.
 - e.g. With chickenpox, a child can pass the virus on for a day or two before the first spot appears.
 - e.g. A mango with one bruise looks fine for two days and is soft all through on the fourth. The mould was growing from the first day.
@@ -143,7 +143,7 @@ This is why a doctor must first find out which kind of germ is there.
 ### Cause or symptom · *defined*
 **In short:** Some medicines remove the germ. Others ease the illness while the body does the rest.
 
-**Definition:** A medicine may act on the germ itself, or on a symptom such as fever, pain or loss of water. Both kinds are real medicines with different jobs.
+**Definition:** A medicine may act on the germ directly, or on a symptom such as fever, pain or loss of water. Both kinds are real medicines with different jobs.
 
 So some medicines aim at the germ. But medicines do a second job too.
 

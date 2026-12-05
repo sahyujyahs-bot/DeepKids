@@ -337,7 +337,7 @@ Bhuvan's mind went white. 'Nine... eight... I do not know.'
 
 'Your address, then.'
 
-He did not know the door number either. 'We live behind the ration shop,' he said. 'Near the big neem tree with the handpump under it. On Kottur road.'
+He did not know the door number either. 'We live behind the ration shop,' he said. 'Near the big neem tree, the one standing over the handpump. On Kottur road.'
 
 Noorjahan frowned. 'I come from Udumalpet. I do not know Kottur road.' She called across to the sugarcane juice stall. 'Raju! Is there a ration shop on Kottur road?'
 

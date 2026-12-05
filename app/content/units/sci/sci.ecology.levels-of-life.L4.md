@@ -19,7 +19,7 @@
 - **Organism**: One living being who feeds, grows and responds as a whole. *e.g.* A house crow, a neem tree and a person are each one organism.
 - **Population**: All the living beings of one species who live in one place at one time. *e.g.* The Asiatic lions of Gir are a population.
 - **Species**: One kind of living being, such as the house crow or the neem tree. *e.g.* The house crow is one species and the myna is another.
-- **Community**: All the populations of different species who live in the same place and affect one another. *e.g.* A fig tree in fruit with its birds, bats, ants and wasps is a community.
+- **Community**: All the populations of different species who live in the same place and affect one another. *e.g.* A fig tree in fruit with the birds, bats, ants and wasps that come to it is a community.
 - **Ecosystem**: A community of living beings together with the non-living things around them, such as water, air, soil, light and heat, all acting on each other. *e.g.* A village tank with its lotus, fish, mud, water and sunlight is an ecosystem.
 - **Biosphere**: The part of the Earth where living beings are found, together with all those living beings. *e.g.* The biosphere reaches from the deep sea floor to the sky where geese fly.
 - **Ecologist**: A scientist who studies how living beings live together and with their surroundings. *e.g.* An ecologist counts the crabs in a mangrove creek.

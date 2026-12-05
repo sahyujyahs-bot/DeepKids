@@ -70,7 +70,7 @@
    "concept": "After a germ gets in, you feel well for a while. The germs are multiplying.",
    "status": "defined",
    "definition": "The incubation period is the time from a germ entering the body to the first sign of illness.",
-   "description": "Once a germ is inside a host, you might expect to feel ill at once. You do not.\n\nPicture one bacterium that divides every 30 minutes. After 5 hours there are about a thousand, and after 10 hours about a million. All this time the person feels well, because the germs must multiply first.\n\nThe name for this quiet time is the incubation period. It is different for each disease. Cold germs need about one to three days. Chickenpox germs need about two weeks.\n\nSome people never feel ill at all, and yet carry the germ and can pass it on. This is why an illness can spread through a class before anyone knows it has arrived.",
+   "description": "Once a germ is inside a host, you might expect to feel ill at once. You do not.\n\nPicture one bacterium that divides every 30 minutes. After 5 hours there are about a thousand, and after 10 hours about a million. All this time the person feels well, because the germs must multiply first.\n\nThe name for this quiet time is the incubation period. It is different for each disease. Cold germs need about one to three days. Chickenpox germs need about two weeks.\n\nSome people never feel ill at all, and yet carry the germ and can pass the illness on to others. This is why an illness can spread through a class before anyone knows it has arrived.",
    "examples": [
     "A child visits a cousin on Sunday and starts sneezing on Tuesday. The cold was caught on Sunday.",
     "With chickenpox, a child can pass the virus on for a day or two before the first spot appears.",
@@ -123,7 +123,7 @@
    "term": "Cause or symptom",
    "concept": "Some medicines remove the germ. Others ease the illness while the body does the rest.",
    "status": "defined",
-   "definition": "A medicine may act on the germ itself, or on a symptom such as fever, pain or loss of water. Both kinds are real medicines with different jobs.",
+   "definition": "A medicine may act on the germ directly, or on a symptom such as fever, pain or loss of water. Both kinds are real medicines with different jobs.",
    "description": "So some medicines aim at the germ. But medicines do a second job too.\n\nThink of a house with a leaking roof in the rain. One person mends the roof. Another mops the floor so that nobody slips. Both help, in different ways.\n\nAn antibiotic for typhoid acts on the bacteria, which is like mending the roof. A fever medicine such as paracetamol touches no germ. It lowers the body's temperature setting for some hours so that the person can rest and drink.\n\nFor most colds and many fevers caused by viruses there is no medicine for the cause. The body's own defences clear the virus in some days, and the medicines only ease the wait.",
    "examples": [
     "A cough syrup may soothe the throat. It does not shorten the cold.",
@@ -508,7 +508,7 @@
    "claim": "Diseases come from bad air, and germs are only a result of illness and not the cause.",
    "who": "Most physicians before the 1860s, and Antoine Béchamp in France, who opposed Pasteur",
    "for": "Disease was worst in foul-smelling places. Healthy people often carry germs without illness, which seemed to show the germ was not the cause.",
-   "against": "Koch and others grew a single kind of germ, gave it to a healthy animal and produced the same disease, again and again. Vaccines and antibiotics that target the germ prevent and cure the disease.",
+   "against": "Koch and others grew a single kind of germ, gave those germs to a healthy animal and produced the same disease, again and again. Vaccines and antibiotics that target the germ prevent and cure the disease.",
    "status": "rejected",
    "context": "The older view was reasonable for its time and is now set aside. The part of it about living conditions survives inside modern public health."
   }

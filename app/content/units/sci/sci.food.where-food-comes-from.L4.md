@@ -476,7 +476,7 @@ You counted eleven kinds of human work behind one plate, and then the worms, mic
 
 ## Deep and big questions
 - *deep:* A rice seed can be sown or eaten, but never both. Who decides which grains become food and which become next year's field, and what happens if nobody decides? (hint: Think about what a farmer must keep back after harvest, even in a hungry year.)
-- *deep:* Early farmers chose rice plants that held their grain. Rice now grows wherever people plant it. Did people change rice, or did rice change people? (hint: List what each side gained and what each side had to give up or do differently.)
+- *deep:* Early farmers chose rice plants that held their grain. Rice now grows wherever people plant rice. Did people change rice, or did rice change people? (hint: List what each side gained and what each side had to give up or do differently.)
 - *deep:* If a crow eats the rice you left on your plate, was that rice wasted? (hint: Decide first what you think 'wasted' means. Then see if your meaning still works for the crow.)
 - *big:* The people who do the heaviest work in a grain's journey are often paid the least. What would a fair share look like, and who should decide it? (hint: Try dividing ten rupees among the workers on your list, and notice which choices are hard.)
 - *big:* Is it more respectful to finish everything on your plate, or to stop when your body says it has had enough? (hint: Ask what is being respected in each case, and whether a third choice exists before the food reaches the plate.)

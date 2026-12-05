@@ -200,7 +200,7 @@ Bats are shy and do not attack people. A bat can carry germs, as any wild animal
 
 **Definition:** A street tree is a tree growing beside a road. One large tree gives shelter and food to many living beings, and lowers the heat of the street.
 
-The flying foxes rest in tall trees. So let us look at the tree itself.
+The flying foxes rest in tall trees. So let us look at the tree.
 
 Count the lives in one big tree. Birds nest in the branches. Squirrels and bats eat the fruit. Bees visit the flowers. Caterpillars eat the leaves, and birds eat the caterpillars. Ants run on the bark, and fungi live in the dead wood.
 
