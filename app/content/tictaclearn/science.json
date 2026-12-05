@@ -1,0 +1,430 @@
+{
+ "checked": "2026-12-05",
+ "source": "TicTacLearn English (Central Square Foundation with Google.org): free, curriculum-based animated videos. A video is added only when its title names the unit's topic and its class is no more than one above the unit's level.",
+ "units": {
+  "sci.weather.clouds-and-rain.L2": {
+   "videos": [
+    {
+     "title": "Clouds and Rain",
+     "channel": "TicTacLearn English",
+     "youtube": "M3maZcissFM",
+     "mins": 5,
+     "pitch": "older: watch together",
+     "matches": "How clouds form and rain falls.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    }
+   ]
+  },
+  "sci.weather.clouds-and-rain.L3": {
+   "videos": [
+    {
+     "title": "Clouds and Rain",
+     "channel": "TicTacLearn English",
+     "youtube": "M3maZcissFM",
+     "mins": 5,
+     "pitch": "on level",
+     "matches": "How clouds form and rain falls.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    }
+   ]
+  },
+  "sci.water.saving-water.L5": {
+   "videos": [
+    {
+     "title": "Water conservation (part 1 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "Rhs0RWmvSPw",
+     "mins": 12,
+     "pitch": "on level",
+     "matches": "Why water must be saved and how families and villages do it.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    },
+    {
+     "title": "Water conservation (part 2 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "xCs-hpK-6bw",
+     "mins": 11,
+     "pitch": "on level",
+     "matches": "Why water must be saved and how families and villages do it.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    }
+   ]
+  },
+  "sci.planet-earth.volcanoes-and-earthquakes.L4": {
+   "videos": [
+    {
+     "title": "Earthquakes",
+     "channel": "TicTacLearn English",
+     "youtube": "veKCDQuyG9E",
+     "mins": 15,
+     "pitch": "older: watch together",
+     "matches": "What an earthquake is and how people stay safe in one.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    }
+   ]
+  },
+  "sci.seeds-and-life-cycles.seeds-and-germination.L4": {
+   "videos": [
+    {
+     "title": "Seed to Plant (part 1 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "L3_TTFnJ-dk",
+     "mins": 10,
+     "pitch": "older: watch together",
+     "matches": "How a seed sprouts and grows into a plant.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    },
+    {
+     "title": "Seed to Plant (part 2 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "LgHyEeEakEs",
+     "mins": 14,
+     "pitch": "older: watch together",
+     "matches": "How a seed sprouts and grows into a plant.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    }
+   ]
+  },
+  "sci.seeds-and-life-cycles.seeds-and-germination.L5": {
+   "videos": [
+    {
+     "title": "Seed to Plant (part 1 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "L3_TTFnJ-dk",
+     "mins": 10,
+     "pitch": "on level",
+     "matches": "How a seed sprouts and grows into a plant.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    },
+    {
+     "title": "Seed to Plant (part 2 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "LgHyEeEakEs",
+     "mins": 14,
+     "pitch": "on level",
+     "matches": "How a seed sprouts and grows into a plant.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    }
+   ]
+  },
+  "sci.animals.birds.L4": {
+   "videos": [
+    {
+     "title": "Different Birds (part 1 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "9QpQHXpd7pI",
+     "mins": 7,
+     "pitch": "on level",
+     "matches": "Birds of different kinds and how they live.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    },
+    {
+     "title": "Different Birds (part 2 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "VqHUR6I0FTc",
+     "mins": 8,
+     "pitch": "on level",
+     "matches": "Birds of different kinds and how they live.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    }
+   ]
+  },
+  "sci.food.balanced-diet.L5": {
+   "videos": [
+    {
+     "title": "What is a balanced diet?",
+     "channel": "TicTacLearn English",
+     "youtube": "BEKK_SUpyUc",
+     "mins": 1,
+     "pitch": "older: watch together",
+     "matches": "What a balanced diet is, in one minute.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    }
+   ]
+  },
+  "sci.day-night-seasons.seasons.L2": {
+   "videos": [
+    {
+     "title": "Introduction to Seasons (part 1 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "LoYrJ2QHS6I",
+     "mins": 7,
+     "pitch": "on level",
+     "matches": "The seasons and how they change through the year.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    },
+    {
+     "title": "Introduction to Seasons (part 2 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "0pxGxEqcQ7k",
+     "mins": 7,
+     "pitch": "on level",
+     "matches": "The seasons and how they change through the year.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    }
+   ]
+  },
+  "sci.day-night-seasons.seasons.L3": {
+   "videos": [
+    {
+     "title": "Introduction to Seasons (part 1 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "LoYrJ2QHS6I",
+     "mins": 7,
+     "pitch": "on level",
+     "matches": "The seasons and how they change through the year.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    },
+    {
+     "title": "Introduction to Seasons (part 2 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "0pxGxEqcQ7k",
+     "mins": 7,
+     "pitch": "on level",
+     "matches": "The seasons and how they change through the year.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    }
+   ]
+  },
+  "sci.day-night-seasons.seasons.L5": {
+   "videos": [
+    {
+     "title": "Introduction to Seasons (part 1 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "LoYrJ2QHS6I",
+     "mins": 7,
+     "pitch": "on level",
+     "matches": "The seasons and how they change through the year.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    },
+    {
+     "title": "Introduction to Seasons (part 2 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "0pxGxEqcQ7k",
+     "mins": 7,
+     "pitch": "on level",
+     "matches": "The seasons and how they change through the year.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    }
+   ]
+  },
+  "sci.waste.compost-and-disposal.L5": {
+   "videos": [
+    {
+     "title": "Garbage In, Garbage Out (part 1 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "gQnTZUHon2s",
+     "mins": 7,
+     "pitch": "older: watch together",
+     "matches": "Where garbage goes, and what can become compost.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    },
+    {
+     "title": "Garbage In, Garbage Out (part 2 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "FlH2OeEAn1g",
+     "mins": 5,
+     "pitch": "older: watch together",
+     "matches": "Where garbage goes, and what can become compost.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    }
+   ]
+  },
+  "sci.ecology.interdependence.L3": {
+   "videos": [
+    {
+     "title": "Web Of Life",
+     "channel": "TicTacLearn English",
+     "youtube": "pC3QiUZFS58",
+     "mins": 4,
+     "pitch": "on level",
+     "matches": "How living things depend on each other.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    }
+   ]
+  },
+  "sci.ecology.interdependence.L4": {
+   "videos": [
+    {
+     "title": "Web Of Life",
+     "channel": "TicTacLearn English",
+     "youtube": "pC3QiUZFS58",
+     "mins": 4,
+     "pitch": "on level",
+     "matches": "How living things depend on each other.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    }
+   ]
+  },
+  "sci.ecology.interdependence.L5": {
+   "videos": [
+    {
+     "title": "Web Of Life",
+     "channel": "TicTacLearn English",
+     "youtube": "pC3QiUZFS58",
+     "mins": 4,
+     "pitch": "on level",
+     "matches": "How living things depend on each other.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    }
+   ]
+  },
+  "sci.planet-earth.maps-and-directions.L3": {
+   "videos": [
+    {
+     "title": "Maps (part 1 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "gxkIEij1MCw",
+     "mins": 8,
+     "pitch": "on level",
+     "matches": "Reading maps.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    },
+    {
+     "title": "Maps (part 2 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "8v2gJ3ZrBng",
+     "mins": 6,
+     "pitch": "on level",
+     "matches": "Reading maps.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    }
+   ]
+  },
+  "sci.planet-earth.maps-and-directions.L4": {
+   "videos": [
+    {
+     "title": "Maps (part 1 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "gxkIEij1MCw",
+     "mins": 8,
+     "pitch": "on level",
+     "matches": "Reading maps.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    },
+    {
+     "title": "Maps (part 2 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "8v2gJ3ZrBng",
+     "mins": 6,
+     "pitch": "on level",
+     "matches": "Reading maps.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    }
+   ]
+  },
+  "sci.senses.more-senses.L4": {
+   "videos": [
+    {
+     "title": "Animal Senses (part 1 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "uwc3Z68x9tM",
+     "mins": 8,
+     "pitch": "older: watch together",
+     "matches": "The senses animals use, some of them beyond our five.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    },
+    {
+     "title": "Animal Senses (part 2 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "oj3R05v3Yio",
+     "mins": 13,
+     "pitch": "older: watch together",
+     "matches": "The senses animals use, some of them beyond our five.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    }
+   ]
+  },
+  "sci.magnets.magnets-and-materials.L5": {
+   "videos": [
+    {
+     "title": "Fun With Magnets",
+     "channel": "TicTacLearn English",
+     "youtube": "UDupgqzQQ24",
+     "mins": 8,
+     "pitch": "older: watch together",
+     "matches": "What magnets pull, and what they do not.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    }
+   ]
+  },
+  "sci.body.bones-and-joints.L5": {
+   "videos": [
+    {
+     "title": "Body Movements (part 1 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "nT-KjjH68WY",
+     "mins": 7,
+     "pitch": "older: watch together",
+     "matches": "How bones and joints let the body move.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    },
+    {
+     "title": "Body Movements (part 2 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "ZE-ZMQVmK7s",
+     "mins": 6,
+     "pitch": "older: watch together",
+     "matches": "How bones and joints let the body move.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    }
+   ]
+  },
+  "sci.making-things.cloth.L5": {
+   "videos": [
+    {
+     "title": "Fibre To Fabric (part 1 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "YjC2BhLlQH0",
+     "mins": 7,
+     "pitch": "older: watch together",
+     "matches": "How fibres become thread and cloth.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    },
+    {
+     "title": "Fibre To Fabric (part 2 of 2)",
+     "channel": "TicTacLearn English",
+     "youtube": "yTBwi_dzwyQ",
+     "mins": 6,
+     "pitch": "older: watch together",
+     "matches": "How fibres become thread and cloth.",
+     "confidence": "high",
+     "check": "Id and channel confirmed with YouTube; the video's title names this topic and its class suits the level. A parent should preview it first."
+    }
+   ]
+  }
+ }
+}

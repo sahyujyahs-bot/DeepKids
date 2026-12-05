@@ -15,6 +15,12 @@ const { chromium } = require("playwright");
       n: (u.khan || []).length,
       own: u.videos.length,
       none: (none.khan || []).length,
+      tt: ((await (await fetch("units/sci.weather.clouds-and-rain.L3.json")).json()).khan || []).filter((v) =>
+        v.channel.startsWith("TicTacLearn"),
+      ).length,
+      links: ((await (await fetch("units/sci.ecology.food-chains.L3.json")).json()).links || []).filter(
+        (l) => l.kind === "video",
+      ).length,
       card: (u.khan || [])[0] ? fxVidCard(u.khan[0], "More to watch") : "",
     };
   });
@@ -29,6 +35,8 @@ const { chromium } = require("playwright");
     "",
   );
   check("a unit with no good match carries none", r.none === 0, r.none);
+  check("a unit whose topic matches a TicTacLearn video carries it", r.tt > 0, r.tt);
+  check("curated videos from the library show in the unit's links", r.links > 0, r.links);
   let bad = 0;
   for (const x of out) {
     if (!x.ok) bad++;

@@ -148,6 +148,13 @@ for _f in sorted(glob.glob(os.path.join(APP, 'content', 'khan', '*.json'))): KHA
 for _f in sorted(glob.glob(os.path.join(APP, 'content', 'explainers', '*.json'))):
     for _id, _e in json.load(open(_f))['units'].items():
         if _e.get('videos') and not KHAN.get(_id, {}).get('videos'): KHAN[_id] = _e
+# TicTacLearn English videos, added only where the video's title names the unit's topic (app/content/tictaclearn)
+# curated worksheets, experiments, activities and videos from other sites, strictly about the unit's topic (app/content/curated/*.json)
+CURATED = {}
+for _f in sorted(glob.glob(os.path.join(APP, 'content', 'curated', '[!_]*.json'))):
+    for _id, _L in json.load(open(_f))['units'].items(): CURATED.setdefault(_id, []).extend(_L)
+TICTAC = {}
+for _f in sorted(glob.glob(os.path.join(APP, 'content', 'tictaclearn', '*.json'))): TICTAC.update(json.load(open(_f))['units'])
 for f in sorted(glob.glob(os.path.join(APP, 'content', 'units', '*', '*.json'))):
     if f.endswith(('.art.json', '.photos.json', '.models.json')): continue
     u = json.load(open(f)); t = TL.get(u['id']); CUR = CURS.get(u['id'].split('.')[0], {})
@@ -170,7 +177,9 @@ for f in sorted(glob.glob(os.path.join(APP, 'content', 'units', '*', '*.json')))
             if not any(x['j'].startswith(q[:30]) for x in u['jokes']):
                 u['jokes'].append({"j": q + ('?' if ans else ''), "a": ans, "src": ik})
     # free Khan Academy videos that teach the same concept (app/content/khan), shown after the unit's own three
+    u['links'] = u.get('links', []) + [l for l in CURATED.get(u['id'], []) if l['url'] not in {x.get('url') for x in u.get('links', [])}]
     kv = KHAN.get(u['id'], {}).get('videos', [])
+    kv = kv + [x for x in TICTAC.get(u['id'], {}).get('videos', []) if x['youtube'] not in {y['youtube'] for y in kv}]
     if kv: u['khan'] = [{"title": x['title'], "channel": x['channel'], "youtube": x['youtube'], "mins": x['mins'], "why": x['matches'] + (" Pitched older: best watched together." if x['pitch'].startswith('older') else "")} for x in kv]
     # the full unit is its own file (app/units/<id>.json, loaded when opened); data.json keeps a small index entry
     os.makedirs(os.path.join(APP, 'units'), exist_ok=True)
