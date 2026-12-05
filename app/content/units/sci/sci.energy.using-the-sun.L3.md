@@ -53,152 +53,323 @@
 - **pigment**: A coloured substance that absorbs some colours of light and reflects the rest. *e.g.* A green leaf reflects green light and absorbs mostly red and blue light. Its pigment is called chlorophyll.
 
 ## Explanations
-### Sunlight carries energy from the Sun to the Earth · *defined*
+### Sunlight carries energy · *defined*
+**In short:** Sunlight brings energy from the Sun to us, and our skin feels it as warmth.
+
 **Definition:** Sunlight is energy that travels from the Sun to the Earth as light. Some of it we can see, and some we cannot see.
 
-The Sun is about 15 crore kilometres away, and the space in between is almost empty. Sunlight crosses that space in about 8 minutes. When it lands on your skin, your skin gets warm. That warming shows that sunlight carries energy. Part of sunlight is the light our eyes see. Part is infrared, a kind of light our eyes cannot see. Infrared carries about half of the Sun's energy that reaches the ground. Our skin senses sunlight only as warmth. The warmth appears when the light is taken in. So what do people do with all this arriving energy?
+This lesson starts with something you feel every day. Step into the Sun on a cold morning and your skin warms at once.
+
+The Sun is about 15 crore kilometres away, and the space between is almost empty. Sunlight still crosses it in about 8 minutes. The warmth on your skin shows that sunlight carries energy.
+
+Sunlight has two parts. One part is the light our eyes see. The other is infrared, a kind of light our eyes cannot see. Infrared carries about half of the Sun's energy that reaches the ground. Our skin senses sunlight only as warmth, and the warmth appears when the light is taken in.
+
+So what do people do with all this arriving energy?
 - e.g. A black scooter seat parked in the sun at noon is too hot to sit on. No flame and no wire ever touched it.
 - e.g. On a clear winter morning in Delhi or Shillong the air is cold, yet your face feels warm the moment the Sun's light falls on it.
-### How much energy arrives: about 1,000 watts on every square metre at noon · *defined*
-**Definition:** A watt measures how quickly energy arrives or is used. At noon on a clear day, about 1,000 watts of sunlight fall on each square metre of ground that faces the Sun.
+### The watt · *defined*
+**In short:** A watt tells how fast energy is used or arrives.
 
-A watt tells you how quickly energy is arriving or being used. A small LED bulb uses about 10 watts. Now mark a square on a sunny terrace, 1 metre long and 1 metre wide. At noon on a clear day, sunlight brings about 1,000 watts to that square. That is as much as 100 of those bulbs use. In the early morning, or under cloud, far less arrives, because the light passes through more air or is scattered by the cloud. Every way of using the Sun starts from this number. A bigger catching area catches more watts. What happens to those watts when they land?
+**Definition:** A watt measures how quickly energy arrives or is used.
+
+To ask how much energy the Sun gives, we first need a way to say how fast energy moves.
+
+Think of a small LED bulb in your room. It keeps using a little energy every second while it glows. A bulb for a bigger room uses more in the same time.
+
+We count this speed in watts. A small LED bulb uses about 10 watts.
+
+On the next card we use the watt to count sunlight.
+- e.g. A small LED bulb uses about 10 watts, so 100 of them use about 1,000 watts.
+### Sunlight on a square metre · *defined*
+**In short:** At noon, about 1,000 watts of sunlight fall on each square metre.
+
+**Definition:** At noon on a clear day, about 1,000 watts of sunlight fall on each square metre of ground that faces the Sun.
+
+Now we can count the sunlight. Mark a square on a sunny terrace, 1 metre long and 1 metre wide.
+
+At noon on a clear day, sunlight brings about 1,000 watts to that square. That is as much as 100 small LED bulbs use.
+
+In the early morning, or under cloud, far less arrives. The light passes through more air, or the cloud scatters it.
+
+Every way of using the Sun starts from this number. A bigger catching area catches more watts.
+
+What happens to those watts when they land?
 - e.g. A rooftop solar panel is about 2 square metres. At noon about 2,000 watts of sunlight fall on it.
 - e.g. A newspaper spread open in the sun covers about half a square metre, so roughly 500 watts fall on it at noon.
-### People have used the Sun's heat and light directly for thousands of years · *defined*
+### Using the Sun directly · *defined*
+**In short:** For thousands of years, families have used sunlight itself to dry, warm and light.
+
 **Definition:** Using the Sun directly means letting sunlight itself do a job, such as drying, warming or lighting, with no fuel and no machine.
 
-Long before solar panels, families used sunlight to do work. Wet clothes on a line dry because sunlight gives the water the energy to leave as vapour. Vadam, papad, red chillies and fish are dried in the sun so that they keep for months. At the salt pans of Thoothukudi and Kutch, sunlight dries sea water until only salt is left. A window is a way of using the Sun's light, so no lamp is needed by day. None of these needs a box or a wire. They all need time, open sky and someone who knows the Sun's hours. Could sunlight also do a hotter job, such as cooking rice?
+Now we know how much energy arrives. Families have used it for thousands of years, long before solar panels.
+
+Wet clothes on a line dry because sunlight gives the water the energy to leave as vapour. Vadam, papad, red chillies and fish are dried in the sun so that they keep for months. At the salt pans of Thoothukudi and Kutch, sunlight dries sea water until only salt is left.
+
+A window also uses the Sun's light, so no lamp is needed by day.
+
+None of these needs a box or a wire. They all need time, open sky and someone who knows the Sun's hours.
+
+Could sunlight also do a hotter job, such as cooking rice?
 - e.g. One litre of sea water holds about 35 grams of salt. In a salt pan the Sun removes the water and leaves the salt behind.
 - e.g. Mango pickle jars are set in the sun for some days in many homes, from Andhra Pradesh to Punjab.
 - **Engineers who design solar machines:** They often begin the story of solar energy with the first solar cell in 1954. On that view, solar technology is new.
 - **Women who dry food and salt workers across India:** They choose the days, spread the food thin, turn it, and cover it from dew and crows. This is skilled solar work that is thousands of years old, and it is seldom called technology.
-### Sunlight turns into heat only where it is absorbed · *defined*
+### Absorb and reflect · *defined*
+**In short:** Light that a surface takes in becomes heat. Light it sends away does not.
+
 **Definition:** To absorb light is to take it in. To reflect light is to send it away again. Light that a surface absorbs turns into heat in that surface.
 
-Light that lands on a surface can do two things. The surface can absorb it, which means take it in. Or the surface can reflect it, which means send it away again. Absorbed light turns into heat. In a solar cell or a leaf, part of it does other work, as later cards show. Reflected light keeps travelling as light and heats nothing here. A dull black surface absorbs nearly all the light that falls on it. A shiny surface, such as kitchen foil, reflects most of it. So a person building a solar cooker uses both. Black goes where the heat is wanted. Shiny goes where light must be sent somewhere else. But a black pot in the open sun still does not boil. Why not?
+Sunlight warms a thing only when the thing takes the light in. Walk from a white line on a road onto the black tar beside it, and your feet feel the difference.
+
+A dull black surface takes in nearly all the light that falls on it. A shiny surface, such as kitchen foil, sends most of it away. Light that is taken in turns into heat. In a solar cell or a leaf, part of it does other work, as later cards show. Light that is sent away keeps travelling as light and heats nothing here.
+
+So a person building a solar cooker uses both. Black goes where the heat is wanted. Shiny goes where light must be sent somewhere else.
+
+But a black pot in the open sun still does not boil. Why not?
 - e.g. Walk barefoot from a white painted line on a road to the black tar beside it at noon. The tar is far hotter under the same sunlight.
 - e.g. Many terraces in Chennai and Ahmedabad are painted white so that the rooms below stay cooler.
 - **Scientists who study how bees and butterflies see:** Many insects see ultraviolet light, which we cannot see. A flower that looks plain white to us may absorb ultraviolet in patches and look patterned to a bee. So 'black' and 'white' describe what our eyes receive, and other eyes sort surfaces differently.
 - **Physicists measuring infrared:** Fresh snow reflects most visible light, yet it absorbs infrared very well. A surface can be 'white' for one kind of light and 'black' for another.
-### A thing gets hotter only while heat comes in faster than it leaves · *defined*
+### Heat in, heat out · *defined*
+**In short:** A thing gets hotter only while heat comes in faster than it leaves.
+
 **Definition:** The temperature of a thing rises while more heat enters it each second than leaves it. When the two are equal, the temperature stays steady.
 
-A black tumbler of water in the open sun warms up, and then it stops at about the warmth of bath water. The Sun is still shining on it. So why does it stop? As the water warms, it loses heat faster. Moving air carries heat away. The warm tumbler also sends out its own infrared. Soon heat is leaving as fast as sunlight brings it in, and the temperature stays where it is. This gives two ways to make the water hotter. You can bring more sunlight in. Or you can make the heat leave more slowly. A solar cooker does both.
+The black pot does not boil because of a second rule. Picture a black tumbler of water in the open sun.
+
+It warms up, and then it stops at about the warmth of bath water, though the Sun is still shining on it. As the water warms, it loses heat faster. Moving air carries heat away. The warm tumbler also sends out its own infrared. Soon heat leaves as fast as sunlight brings it in, and the temperature stays where it is.
+
+This gives two ways to make the water hotter. You can bring more sunlight in. Or you can make the heat leave more slowly. A solar cooker does both.
 - e.g. Fill a bucket from a tap while its drain hole is open. The water level rises only until water leaves as fast as it enters.
 - e.g. A parked car with its windows shut gets much hotter inside than the air outside. The glass lets the Sun in and keeps the warm air from leaving.
-### A solar box cooker does three jobs: it gathers sunlight, absorbs it and keeps the heat in · *defined*
+### The solar box cooker · *defined*
+**In short:** A box cooker gathers sunlight, absorbs it and keeps the heat in.
+
 **Definition:** A solar box cooker is a box that cooks food with sunlight. It has a shiny flap to send in extra light and a black inside to turn light into heat. A clear lid and thick walls slow the heat's escape.
 
-A solar box cooker can be made from a wooden or cardboard box. Each part has one job. The inside and the pot are black, so they absorb sunlight and turn it into heat. A clear cover of glass or plastic lets sunlight in and stops the warm air from blowing away. A mirror or a flap covered in aluminium foil reflects extra sunlight down into the box. Thick walls, or crumpled newspaper packed around the box, slow the heat passing out through the sides. With all three jobs done, a good box cooker reaches roughly 100 to 150 degrees Celsius. It cooks rice and dal in about two to three hours.
+Now we can build a cooker from the last two ideas. A box cooker can be made from a wooden or cardboard box, and each part has one job.
+
+To gather: a mirror or a flap covered in aluminium foil reflects extra sunlight down into the box. To absorb: the inside and the pot are black, so they take in sunlight and turn it into heat. To keep the heat in: a clear cover of glass or plastic lets sunlight in and stops the warm air from blowing away. Thick walls, or crumpled newspaper packed around the box, slow the heat passing out through the sides.
+
+With all three jobs done, a good box cooker reaches roughly 100 to 150 degrees Celsius. It cooks rice and dal in about two to three hours.
 - e.g. Take away the lid, and wind carries the warm air off. Take away the black, and the light bounces out again. Take away the foil flap, and less light comes in. Each missing part makes the box cooler.
 - e.g. A box cooker is aimed so that its own shadow falls straight behind it. Then the Sun is shining straight in.
-### What the clear lid really does: it mostly stops the warm air from escaping · *defined*
+### The clear lid · *defined*
+**In short:** The clear lid mostly stops the warm air from escaping.
+
 **Definition:** The clear lid of a hot box lets sunlight in. It keeps the box hot mainly by holding the warmed air inside, and partly by absorbing the infrared that the hot pot sends out.
 
-For a long time books said one thing about a glass lid. Sunlight passes through glass, they said, but the infrared from the hot pot cannot pass back out, so the heat is caught. In 1909 the American physicist Robert Wood tested this. He made two small hot boxes. One had a lid of glass. The other had a lid of rock salt, which lets infrared pass straight through. Both boxes reached nearly the same temperature. So the main job of a lid is to stop the warmed air from rising away and being replaced by cool air. Blocking infrared helps too, by a smaller amount.
+The last card gave the clear lid a job. What does it really do?
+
+For a long time books said that sunlight passes through glass. The infrared from the hot pot, they said, cannot pass back out, so the heat is caught. In 1909 the American physicist Robert Wood tested this. He made two small hot boxes. One had a lid of glass. The other had a lid of rock salt, which lets infrared pass straight through. Both boxes reached nearly the same temperature.
+
+So the main work of a lid is to keep the warmed air from rising away and being replaced by cool air. Blocking infrared helps too, by a smaller amount.
 - e.g. A clear plastic sheet lets a lot of infrared pass, yet a box covered with it still gets hot. This fits what Wood found.
 - e.g. Lift the lid of a hot box for ten seconds and the temperature inside drops at once, because the warm air leaves.
 - **Horace-Bénédict de Saussure of Geneva, in the 1760s and 1770s:** He built the first well-tested hot boxes, with several layers of glass, and found each extra layer made the box hotter. He took this to mean that glass holds back the heat.
 - **Robert W. Wood, in the Philosophical Magazine, 1909:** His glass box and his rock-salt box came out almost equally hot. He concluded that trapped air matters far more than trapped infrared in a small box.
 - **Physicists who have repeated the test since:** With more careful boxes they find that blocking infrared does add some warmth. Both effects are real. In a small box the trapped air is the larger one. For the whole Earth, which has no lid and loses heat to space only as infrared, the infrared effect is the one that matters.
-### A dish cooker uses a curved mirror to bring a wide area of sunlight to one spot · *defined*
+### The dish cooker · *defined*
+**In short:** A curved mirror brings a wide patch of sunlight to one small spot.
+
 **Definition:** A dish cooker is a bowl-shaped mirror that reflects all the sunlight falling on it towards one small place, called the focus, where the pot sits.
 
-A box cooker keeps heat in. A dish cooker works the other way and brings more light in. Its mirror is shaped like a bowl, in a curve called a parabola. Every ray of sunlight that hits the bowl is reflected to one small place, the focus. A dish 1.5 metres wide gathers the sunlight of nearly 2 square metres onto the bottom of one pot. The pot gets hot enough to fry and to boil water quickly. The dish must be turned every few minutes to follow the Sun. In Shirdi in Maharashtra, rows of large dishes on a kitchen roof make steam that cooks food for tens of thousands of people a day.
+A box cooker keeps heat in. A dish cooker works the other way and brings more light in.
+
+Try a steel serving spoon in the sun. Its inside is a small curved mirror.
+
+A dish cooker's mirror is shaped like a bowl, in a curve called a parabola. Every ray that hits the bowl goes to one small place, the focus. A dish 1.5 metres wide gathers the sunlight of nearly 2 square metres onto the bottom of one pot. The pot gets hot enough to fry and to boil water quickly. The dish must be turned every few minutes to follow the Sun.
+
+In Shirdi in Maharashtra, rows of large dishes on a kitchen roof make steam that cooks food for tens of thousands of people a day.
 - e.g. The inside of a steel serving spoon is a small curved mirror. In sunlight it throws a bright patch onto your palm that is smaller and brighter than the spoon.
 - e.g. The bright spot of a dish cooker can burn skin and harm eyes, so nobody looks at the focus or puts a hand there.
 - **Diocles, a Greek mathematician, about 200 BCE, and Ibn Sahl of Baghdad, about 984 CE:** Diocles proved that a parabola-shaped mirror sends all the Sun's rays to one point. Ibn Sahl wrote a book on burning mirrors and lenses that carried the mathematics further.
 - **Bronze workers of ancient China, more than 2,000 years ago:** They cast bowl-shaped bronze mirrors called yangsui and used them to light fires from the Sun. An old book of court duties, the Zhouli, names an official whose work was to take fire from the Sun with such a mirror. They found the shape by making and trying, without the mathematics.
 - **Wolfgang Scheffler, with Deepak and Shirin Gadhia of Valsad, Gujarat, from the 1980s:** Scheffler designed a dish that turns with the Sun while its hot spot stays in one place. That lets the cook stand indoors, in the shade. The Gadhias helped build such dishes across India. Women trained at the Barefoot College in Tilonia, Rajasthan, build dish cookers too.
-### A solar cooker has real limits, and people disagree about how useful it is · *debated*
+### Limits of solar cookers · *debated*
+**In short:** A solar cooker is free to run, but people disagree about how well it fits real kitchens.
+
 **Definition:** A solar cooker needs clear sunshine and cooks slowly in the middle of the day. Whether that fits real kitchens is still argued.
 
-A solar cooker burns nothing, so it costs nothing to run and makes no smoke. Smoke from wood and dung fires harms the lungs of the people who cook, who are mostly women, and of the children near them. Yet many families who were given solar cookers stopped using them. A box cooker is slow. It cooks at noon, and many families eat their hot meal after dark. It cannot make a roti or a dosa, which need a very hot pan. It does little in the monsoon. So is the solar cooker a good answer that needs better design, or a poor fit for how people cook?
+Both cookers cost nothing to run, so why is there a debate?
+
+A solar cooker burns nothing, so it costs nothing to run and makes no smoke. Smoke from wood and dung fires harms the lungs of the people who cook, who are mostly women, and of the children near them.
+
+Yet many families who were given solar cookers stopped using them. A box cooker is slow. It cooks at noon, and many families eat their hot meal after dark. It cannot make a roti or a dosa, which need a very hot pan. It does little in the monsoon.
+
+So is the solar cooker a good answer that needs better design, or a poor fit for how people cook?
 - e.g. A family that leaves for the fields at 7 in the morning cannot turn a cooker towards the Sun at 11.
 - e.g. A large kitchen that cooks rice and dal at fixed hours every day, such as a hostel or a temple kitchen, fits solar steam well.
 - **India's government solar programmes and many engineers, from the 1980s onward:** They point to the lakhs of box cookers sold with government help, the fuel saved and the smoke avoided. They hold that better designs and stored heat will widen their use.
 - **Theresa Beltramo and David Levine, who ran a careful trial of solar ovens with families in Senegal, published in 2013:** Families who were given solar ovens did not burn less wood over the following months, so the smoke did not fall either. The oven was too small for their large shared meals, so the fire stayed lit beside it.
 - **Cooks who use them every sunny day:** Many say the cooker is worth having beside a stove, though it cannot replace one. Food does not burn or need stirring, so it frees an hour for other work.
-### A solar water heater: black tubes under glass, with a wrapped tank above · *defined*
+### The solar water heater · *defined*
+**In short:** A solar water heater is a hot box that water runs through.
+
 **Definition:** A solar water heater is a rooftop device that heats water with sunlight, in black tubes or behind a black plate. A wrapped tank keeps the hot water hot.
 
-A solar water heater is a solar hot box with water running through it. On the roof sits a slanted panel that faces the Sun. Inside it, water flows through black tubes, or behind a black metal plate, under a glass cover. The black absorbs sunlight and turns it into heat, and the heat passes into the water. Many heaters use glass tubes with two walls and no air between the walls, like a thermos flask. With no air there, very little heat can leak out. The hot water collects in a tank wrapped in a thick insulator, which is a material that heat passes through only slowly. The water reaches about 60 to 80 degrees Celsius and stays hot until the next morning.
+Sunlight can heat water for a bath too. A hose left full in the sun warms its water. A solar water heater is that idea, built well.
+
+On the roof sits a slanted panel that faces the Sun. Inside it, water flows through black tubes, or behind a black metal plate, under a glass cover. The black absorbs sunlight and turns it into heat, and the heat passes into the water. Many heaters use glass tubes with two walls and no air between them, like a thermos flask, so very little heat can leak out.
+
+The hot water collects in a tank wrapped in a thick insulator, a material that heat passes through only slowly. The water reaches about 60 to 80 degrees Celsius and stays hot until the next morning.
 - e.g. A garden hose left full of water in the sun gives hot water for the first few seconds. A solar water heater is that hose, made black, covered and connected to a tank.
 - e.g. Rooftops in Bengaluru, Pune and Shimla carry rows of slanted glass tubes with a round tank across the top.
-### Why the tank sits above the tubes: warm water rises without a pump · *defined*
+### Warm water rises · *defined*
+**In short:** Warm water is lighter, so it rises by itself and the tank sits on top.
+
 **Definition:** Warm water is a little lighter than the same amount of cold water. In a solar water heater, the warmed water rises into the tank and colder water sinks into the tubes to take its place.
 
-Most rooftop solar water heaters have no pump, yet water keeps moving through them all day. When water warms, it spreads out a little. A litre of warm water weighs slightly less than a litre of cold water. So the warmed water in the tubes is pushed upward by the heavier cold water beside it. It rises into the tank. Cold water from the bottom of the tank sinks down into the tubes to be heated in its turn. The water goes round and round with only the Sun driving it. This works only if the tank is higher than the tubes. That is why the tank is always at the top.
+Most rooftop heaters have no pump, yet the water keeps moving all day. How does it find its way up into the tank?
+
+Slide into a pond on a sunny afternoon. The top layer is warm, and colder water lies below.
+
+When water warms, it spreads out a little. A litre of warm water weighs slightly less than a litre of cold water. So the warmed water in the tubes is pushed upward by the heavier cold water beside it, and it rises into the tank. Cold water from the bottom of the tank sinks down into the tubes to be heated in its turn. The Sun alone keeps the water going round.
+
+This works only if the tank is higher than the tubes. That is why the tank is always at the top.
 - e.g. Slide into a pond or a still swimming pool on a sunny afternoon. The top layer is warm, and your feet find colder water below.
 - e.g. Drop a little ink into the bottom of a clear tumbler of water that stands on a warm surface. The ink climbs up the middle and drifts down the sides.
-### A solar cell turns light straight into electricity, with no heating and no moving part · *defined*
+### The solar cell · *defined*
+**In short:** A solar cell turns light straight into electricity.
+
 **Definition:** A solar cell is a thin slice of material, most often silicon, that gives an electric current when light falls on it. Electric current is a flow of tiny charged particles called electrons through a wire.
 
-A cooker and a water heater turn sunlight into heat. A solar cell does something different. It turns light straight into electricity. Electricity in a wire is a flow of electrons, which are tiny charged particles found in every atom. A solar cell is a thin, dark blue or black slice, usually of silicon. Silicon is made from quartz, the hard mineral in most sand. When light falls on the cell, electrons start to move through the wires joined to it. Nothing in the cell turns, burns or boils. Many cells joined side by side under glass make a solar panel. How can light push electrons?
+A cooker and a water heater turn sunlight into heat. A solar cell does something different, with no heating step at all.
+
+You may have seen one on a pocket calculator, in the small dark strip above the screen. Without light on that strip, the calculator stops.
+
+Electrons are tiny charged particles found in every atom. Their flow through a wire is called a current, and that is electricity. The slice is dark blue or black. Silicon is made from quartz, the hard mineral in most sand. When light falls on the cell, electrons start to move through the wires joined to it. Nothing in the cell turns, burns or boils.
+
+Many cells joined side by side under glass make a solar panel. How can light push electrons?
 - e.g. A pocket calculator with a small dark strip above its screen runs on a solar cell. Cover the strip with your thumb and the numbers fade.
 - e.g. A solar street lamp has a panel on top that fills a battery by day, and the battery lights the lamp at night.
-### Inside a solar cell: each packet of light knocks one electron loose · *defined*
+### How a solar cell works · *defined*
+**In short:** Each packet of light that is absorbed knocks one electron loose.
+
 **Definition:** Light arrives in tiny packets of energy called photons. In a solar cell, a photon that is absorbed frees one electron, and the two layers of the cell push the freed electrons in one direction.
 
-In silicon, most electrons are held in place between the atoms. When a photon is absorbed, its energy knocks one electron loose. A solar cell is made of two thin layers of silicon. Each layer has a tiny amount of a different element mixed in. Where the two layers meet, loose electrons are pushed one way and cannot go back. So they travel out through a wire, through a bulb or a fan, and round to the other side of the cell. More light means more photons, more loose electrons and a larger current. In the dark no electrons are freed, and the current stops.
+How can light push electrons? The answer is that light comes in tiny packets of energy called photons.
+
+In silicon, most electrons are held in place between the atoms. When a photon is absorbed, its energy knocks one electron loose.
+
+A solar cell is made of two thin layers of silicon. Each layer has a tiny amount of a different element mixed in. Where the two layers meet, loose electrons are pushed one way and cannot go back. So they travel out through a wire, through a bulb or a fan, and round to the other side of the cell.
+
+More light means more photons, more loose electrons and a larger current. In the dark no electrons are freed, and the current stops.
 - e.g. Shade half of a small solar cell with a card. About half as many photons land, and the current drops to about half.
 - e.g. In one second at noon, about 3 followed by 17 zeros of photons hit a piece of cell the size of a fingernail. Each one frees a single electron. Together they make a steady current.
 - **Edmond Becquerel, in Paris in 1839:** At the age of 19 he found that light falling on metal plates in a liquid made a small electric current. He could measure it and could not explain it.
 - **Physicists of the 1800s, who had shown that light is a wave:** A wave spreads its energy out smoothly. On that view a dim light should need some time to shake an electron loose, and any colour should do if it is bright enough. Experiments did not show this.
 - **Albert Einstein, in 1905:** He proposed that light delivers its energy in separate packets, and that one packet frees one electron. This fitted the measurements. Light still behaves as a wave in other tests, so physicists use both descriptions.
-### A solar cell uses the light and not the heat, and it turns about one fifth of the light into electricity · *defined*
-**Definition:** A good rooftop solar panel turns about 20 parts in every 100 of the sunlight energy that lands on it into electricity. A hot panel gives less electricity than a cool one in the same light.
+### Solar cell efficiency · *defined*
+**In short:** A good panel turns about one fifth of the light into electricity.
 
-Here is a surprise. A solar cooker wants to be hot. A solar panel works better cool. Of every 100 parts of sunlight energy that land on a good rooftop panel, about 20 come out as electricity. A few are reflected. The rest turn into heat in the panel and do no useful work. The heat even harms the output, because warm silicon pushes its electrons less strongly. A panel at 65 degrees Celsius on a May afternoon gives roughly 15 parts in every 100 less than the same panel at 25 degrees. So panels are mounted with a gap underneath for air to pass. A cold, clear, bright day is a solar panel's best day.
-- e.g. Solar panels in the cold, high desert of Ladakh give more electricity for the same sunlight than panels on the hot plains.
+**Definition:** A good rooftop solar panel turns about 20 parts in every 100 of the sunlight energy that lands on it into electricity.
+
+Now a number for the cell. Picture 100 equal parts of sunlight landing on a good rooftop panel.
+
+About 20 of them come out as electricity. A few are reflected. The rest turn into heat in the panel and do no useful work. So a good panel is about one fifth efficient.
+
+Early cells did far worse. Researchers still ask how far the share can rise.
 - e.g. The first working silicon solar cell, made in 1954, turned about 6 parts in every 100 of the light into electricity.
-### Solar electricity in India, and the problem of the night · *defined*
+### Cool panels work better · *defined*
+**In short:** A solar cell uses the light and not the heat, so a hot panel gives less.
+
+**Definition:** A hot panel gives less electricity than a cool one in the same light.
+
+Here is a surprise. A solar cooker wants to be hot, but a solar panel works better cool.
+
+The heat in a panel harms its output, because warm silicon pushes its electrons less strongly. A panel at 65 degrees Celsius on a May afternoon gives roughly 15 parts in every 100 less than the same panel at 25 degrees.
+
+So panels are mounted with a gap underneath for air to pass. A cold, clear, bright day is a solar panel's best day.
+- e.g. Solar panels in the cold, high desert of Ladakh give more electricity for the same sunlight than panels on the hot plains.
+### Solar electricity in India · *defined*
+**In short:** India makes a growing share of its power from the Sun, but panels give nothing at night.
+
 **Definition:** A solar park is a big field of solar panels. It sends electricity into the wires that serve a whole region. Panels work only in daylight, so power for the night must be stored or made another way.
 
-India gets strong sunlight on most days of the year, and now makes a growing share of its electricity with solar panels. The Bhadla Solar Park in the Thar desert of Rajasthan covers about 56 square kilometres. The airport at Kochi in Kerala has run on its own solar panels since 2015. Modhera in Gujarat has a Sun temple built in about 1026 CE. In 2022 the village was declared India's first to run on solar power day and night. The night is the hard part. Panels give nothing after sunset, when homes switch their lights on. So the day's electricity must be kept in large batteries, or another power station must take over.
+Panels work, so how is the power used on a large scale? India gets strong sunlight on most days of the year, and now makes a growing share of its electricity with solar panels.
+
+The Bhadla Solar Park in the Thar desert of Rajasthan covers about 56 square kilometres. The airport at Kochi in Kerala has run on its own solar panels since 2015. Modhera in Gujarat has a Sun temple built in about 1026 CE. In 2022 the village was declared India's first to run on solar power day and night.
+
+The night is the hard part. Panels give nothing after sunset, when homes switch their lights on. So the day's electricity must be kept in large batteries, or another power station must take over.
 - e.g. A solar lantern charges for a whole day and then gives light for a few hours. Its battery sets how long the evening lasts.
 - e.g. In the monsoon a panel under thick cloud may give only a tenth to a quarter of what it gives on a clear day.
-### Living beings used sunlight first: basking bodies, bowl-shaped flowers and leaves · *defined*
+### Living beings and sunlight · *defined*
+**In short:** Many living beings use the Sun's warmth and light, long before any machine.
+
 **Definition:** Many living beings take in sunlight on purpose. Some use the Sun's heat to warm their bodies. Plants, algae and some bacteria use the Sun's light to make food.
 
-A garden lizard climbs a wall in the early morning and turns their side to the Sun. They are warming up, and they move to the shade when warm enough. A butterfly opens their dark wings to the Sun before flying, because flight muscles work only when warm. In the Arctic, some flowers are shaped like small bowls and turn to face the Sun all day. The middle of the flower is a few degrees warmer than the air, and insects come to sit in the warmth. Plants do something no cooker does. Their leaves catch light and use it to build sugar from air and water. A field of crops stores about 1 part in every 100 of the sunlight that falls on it.
+People are not the first to use the Sun. A garden lizard climbs a wall in the early morning and turns their side to the Sun. They are warming up, and they move to the shade when warm enough.
+
+A butterfly opens their dark wings to the Sun before flying, because flight muscles work only when warm. In the Arctic, some flowers are shaped like small bowls and turn to face the Sun all day. The middle of the flower is a few degrees warmer than the air, and insects come to sit in the warmth.
+
+Plants do something no cooker does. Their leaves catch light and use it to build sugar from air and water. A field of crops stores about 1 part in every 100 of the sunlight that falls on it.
 - e.g. Crows, mynas and sparrows sometimes spread their wings flat on a sunny roof and stay still for a minute. Scientists think the heat helps them deal with tiny animals living in their feathers.
 - e.g. A cat or a street dog moves through the day from one sunny patch to the next in winter and from shade to shade in summer.
 - **Solar engineers:** A panel turns about 20 parts in every 100 of sunlight into electricity and a crop stores about 1 part in every 100. By this count the panel uses sunlight far better.
 - **Robert Blankenship and a group of plant and solar scientists, in the journal Science, 2011:** They wrote that the two numbers measure different things. A panel gives electricity that must be used at once or stored in something else. A plant builds, repairs and copies themself, and stores the energy as food, all from the same light.
 - **Peter Kevan, who measured Arctic flowers in 1975:** He found that bowl-shaped Arctic flowers that follow the Sun are warmer inside than the air, and that insects warm themselves there. He described the flowers as dishes that gather the Sun's warmth. Whether the plant gains mainly by warming their own seeds or by drawing insects is still studied.
-### Is solar energy clean and free? It has costs, and people disagree about who should bear them · *debated*
+### Costs of solar energy · *debated*
+**In short:** Sunlight is free, but making panels and finding land have costs that people argue about.
+
 **Definition:** Sunlight costs nothing and using it makes no smoke. Making the machines and finding the land for them has costs to people, other living beings and places.
 
-Sunlight arrives free, and a working solar panel gives off no smoke. Many people call solar energy clean for that reason. The whole story is longer. Silicon for panels is purified in very hot furnaces, and most of those run on electricity from coal. A panel repays that energy in about one to three years, and then works for about 25 years. After that, the old panel must be taken apart or it becomes waste. Large solar parks need land. In western Rajasthan that land was grazing ground for herders' animals. It is also the home of the great Indian bustard, a large bird with fewer than 200 left. Bustards die when they fly into power lines.
+Panels run on free sunlight, so are they truly clean and free?
+
+Sunlight arrives free, and a working solar panel gives off no smoke. Many people call solar energy clean for that reason. The whole story is longer.
+
+Silicon for panels is purified in very hot furnaces, and most of those run on electricity from coal. A panel repays that energy in about one to three years, and then works for about 25 years. After that, the old panel must be taken apart or it becomes waste.
+
+Large solar parks need land. In western Rajasthan that land was grazing ground for herders' animals. It is also the home of the great Indian bustard, a large bird with fewer than 200 left. Bustards die when they fly into power lines.
 - e.g. A panel on the roof of a house, a school or a railway station uses no extra land at all.
 - e.g. In 2021 the Supreme Court of India ordered power lines in the main bustard areas to go underground where possible. Power companies said this could not be done everywhere. The order was later changed.
 - **Climate scientists and India's energy planners:** Burning coal for electricity heats the whole Earth and dirties the air people breathe. Solar parks replace coal faster and at lower cost than any other choice, and deserts have the most sun.
 - **Herding communities of Jaisalmer and wildlife scientists of the Wildlife Institute of India:** The desert is not empty land. Shared grazing grounds called orans have fed animals for centuries, and the bustards have nowhere else to go. They ask for panels on roofs, canals and land that is already built on.
 - **Engineers who study the whole life of a panel:** They count the mining, making, transport and waste. Even so, solar electricity harms the air many times less than coal electricity. But they warn that old panels will pile up as waste unless recycling is planned now.
-### Where the Sun's energy comes from: hydrogen joining into helium · *defined*
+### What powers the Sun · *defined*
+**In short:** The Sun shines because hydrogen at its centre joins into helium.
+
 **Definition:** In the centre of the Sun, the centres of hydrogen atoms are pressed together so hard that they join to make helium. Each joining gives out energy, which leaves the Sun as light.
 
-Every solar cooker is fed from one place, the centre of the Sun. The Sun is mostly hydrogen, the lightest kind of atom. The astronomer Cecilia Payne showed this in 1925, when most astronomers thought the Sun was made much like the Earth. At the Sun's centre the temperature is about 1.5 crore degrees Celsius. There the centres of hydrogen atoms are pressed together and join to make helium. The helium weighs a tiny bit less than the hydrogen that made it. The missing matter has become energy. The Sun turns about 40 lakh tonnes of matter into energy every second. It has enough hydrogen to keep shining for roughly 500 crore years more.
+Every cooker, heater and panel in this lesson is fed from one place, the centre of the Sun. What makes the Sun shine?
+
+The Sun is mostly hydrogen, the lightest kind of atom. The astronomer Cecilia Payne showed this in 1925, when most astronomers thought the Sun was made much like the Earth.
+
+At the Sun's centre the temperature is about 1.5 crore degrees Celsius. There, hydrogen is squeezed and heated until it fuses into helium. The helium weighs a tiny bit less than the hydrogen that made it. The missing matter has become energy.
+
+The Sun turns about 40 lakh tonnes of matter into energy every second. It has enough hydrogen to keep shining for roughly 500 crore years more.
 - e.g. Picture the Sun's light as 200 crore buckets of water thrown out in every direction. The Earth catches less than one bucket, and the rest goes past into space.
 - e.g. The sunlight that reaches the Earth in under two hours carries more energy than all the people of the world use in a year.
 - **Anaxagoras, a Greek thinker, about 450 BCE:** He taught that the Sun is a huge red-hot stone, larger than the southern part of Greece. It was a careful guess from what a glowing coal looks like. The people of Athens put him on trial for saying the Sun was not a god.
 - **Scientists of the 1800s, such as Hermann von Helmholtz and Lord Kelvin:** They worked out that the Sun could shine by slowly shrinking under its own weight. That would last some crores of years. Rocks and fossils showed the Earth to be far older, so the idea failed.
 - **Cecilia Payne in 1925, and Hans Bethe in 1939:** Payne found the Sun is mostly hydrogen. Bethe worked out the steps by which hydrogen joins into helium. Tiny particles called neutrinos, which come straight from the Sun's centre and are caught in detectors on the Earth, confirm it.
-### What is energy? Science can count it and cannot yet say what it is · *idea*
+### What is energy? · *idea*
+**In short:** Science can count energy but cannot yet say what it is.
+
 **Definition:** Energy is a number that scientists can work out for anything that moves, glows, is hot or is stored. The total never changes. Science has working definitions of energy and no final one.
 
-This lesson has used the word energy on almost every card. Here is how scientists use it. They work out a number for light, a number for heat, a number for electricity and a number for movement. When sunlight heats water or drives a current, the numbers before and after add up to the same total, every time. That lets an engineer say how big a panel a house needs. But no one can point to energy itself. The physicist Richard Feynman wrote that in physics today we have no knowledge of what energy is. Confusion like this is how science grows. What do you think is travelling from the Sun to your hand?
+We have used the word energy on almost every card. What is it?
+
+Here is how scientists use it. They work out a number for light, a number for heat, a number for electricity and a number for movement. When sunlight heats water or drives a current, the numbers before and after add up to the same total, every time. That lets an engineer say how big a panel a house needs.
+
+But no one can point to energy itself. The physicist Richard Feynman wrote that in physics today we have no knowledge of what energy is. Confusion like this is how science grows.
+
+What do you think is travelling from the Sun to your hand?
 - e.g. You can measure how hot the water got and how bright the light was. You cannot take the energy out and look at it apart from the water or the light.
 - e.g. Money in a bank account is also a number that is moved and never seen. Is energy like that, or is it more real than that?
 - **Richard Feynman, in The Feynman Lectures on Physics, volume 1, chapter 4 (1963):** Energy is a number that does not change when nature goes through its changes. He called this an abstract idea and wrote that we do not know what energy is.
 - **Emmy Noether, a mathematician, in 1918:** She proved that the total energy stays the same because the laws of nature are the same today as they were yesterday. This explains why the number is kept. It does not say what the number is a number of.
 - **The Prashna Upanishad, 1.4 and 1.5:** The text says that everything comes as a pair, prana and rayi. Prana is the life-force or energy, and rayi is matter or food. It says the Sun is prana and the Moon is rayi. This is a teaching reached by reflection and not by measuring, and it is not the physicists' energy. It asks the same question from another side: is the world made of one kind of thing or two?
-### The Sun as the life of the world: what old texts in India, Egypt and China said · *idea*
+### The Sun as life-giver · *idea*
+**In short:** Old texts in India, Egypt and China called the Sun the source of life.
+
 **Definition:** Many old traditions taught that the Sun is the source of life and movement on the Earth. These are teachings from reflection and long watching, and are not measurements.
 
-In India the Prashna Upanishad says that the rising Sun gathers the life of every direction into its rays. The Chandogya Upanishad calls the Sun the honey of the gods, with its rays as the honeycomb. In Egypt, about 1340 BCE, a hymn to the Sun was carved in a tomb at Amarna. It says that when the Sun rises, birds fly, fish leap and every being wakes to their work. In China the bowl-shaped mirror that takes fire from the Sun was named yangsui, from yang, the bright and warm side of things. Science today agrees that nearly all life on the Earth's surface runs on sunlight. It does not test whether the Sun is alive or aware.
+We end with the Sun on your skin. Old traditions across the world gave it a place of honour.
+
+In India the Prashna Upanishad says that the rising Sun gathers the life of every direction into its rays. The Chandogya Upanishad calls the Sun the honey of the gods, with its rays as the honeycomb. In Egypt, about 1340 BCE, a hymn to the Sun was carved in a tomb at Amarna. It says that when the Sun rises, birds fly, fish leap and every being wakes to their work. In China the bowl-shaped fire mirror was named yangsui, from yang, the bright and warm side of things.
+
+Science today agrees that nearly all life on the Earth's surface runs on sunlight. It does not test whether the Sun is alive or aware.
 - e.g. Wind, rain and rivers are also driven by the Sun's heat. So is the food of nearly every animal, including us, through the plants that caught the light.
 - e.g. Some living communities do not run on sunlight. Deep on the sea floor, bacteria near hot vents live on chemicals from inside the Earth.
 - **Prashna Upanishad, 1.6 to 1.8:** When the Sun rises and enters the east, the text says, it holds the life-breaths of the east in its rays, and so for every direction. It calls the rising Sun the life of all beings.

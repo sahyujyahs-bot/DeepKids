@@ -70,189 +70,363 @@
 - **Chit**: A small slip of paper with a mark or a name on it, folded and drawn from a bowl so that chance decides. *e.g.* Five chits marked 1 to 5 stand for the five covers. You draw one without looking to choose the next cover.
 
 ## Explanations
-### A pollutant is something added to air, water or soil faster than the place can take it in · *defined*
+### Pollution and pollutants · *defined*
+**In short:** Pollution is too much of something in the wrong place. The thing added is a pollutant.
+
 **Definition:** Pollution is the adding of a substance or a form of energy, such as sound, to a place in an amount that harms living beings there. The thing added is called a pollutant.
 
-A little smoke from one lamp spreads out and is gone. Smoke from ten thousand engines in one valley stays and stings the eyes. A handful of leaves in a pond is food for the beings who live there. A truckload of rotting waste in the same pond uses up the pond's air. In each pair the substance is the same. The amount and the place differ. Air, water, soil and living beings can take in and change a certain amount of many things. A substance becomes a pollutant when more arrives than they can take in, or when nothing alive can break it down at all.
+This lesson is about harm that comes from too much of something, so we start with a picture.
+
+A little smoke from one lamp spreads out and is gone. Smoke from ten thousand engines in one valley stays and stings the eyes. A handful of leaves in a pond is food for the beings who live there. A truckload of rotting waste in the same pond uses up the pond's air.
+
+In each pair the substance is the same. The amount and the place differ. Air, water, soil and living beings can take in and change a certain amount of many things. A substance becomes a pollutant when more arrives than they can take in, or when nothing alive can break it down at all.
+
+So to judge a pollutant, always ask how much, and where.
 - e.g. Salt in the sea is where sea life lives. The same salt soaked into a paddy field stops the paddy from growing.
 - e.g. A pinch of soap in a bucket of bath water soaks away into soil. The soap water of a whole city in one lake makes foam.
 - e.g. Some plastics take hundreds of years to break down, because very few living beings can digest them.
 - **The anthropologist Mary Douglas, in her book Purity and Danger, 1966:** Douglas described dirt as 'matter out of place'. Soil in the garden is soil. The same soil on the bed is dirt. On her view, calling something dirty always tells us where we think it belongs.
 - **Scientists who study poisons, called toxicologists:** Toxicologists agree that the amount matters for most things. They add that a few substances, such as lead and mercury, do harm in very small amounts and have no place in a body at all. For these, 'out of place' means almost everywhere.
-### The most harmful air pollution is made of particles too small to see · *defined*
+### Particles: PM10 and PM2.5 · *defined*
+**In short:** The most harmful air pollution is made of bits too small to see.
+
 **Definition:** Particulate matter, written PM, is the mix of tiny solid bits and droplets floating in air. PM10 means particles 10 micrometres across or smaller. PM2.5 means particles 2.5 micrometres across or smaller.
 
-Smoke that you can see is made of large particles. The particles that do most harm are far too small to see one by one. Scientists sort them by size. The unit is the micrometre, which is one thousandth of a millimetre. A hair from your head is about 50 to 70 micrometres across. PM10 particles are 10 micrometres across or less. Road dust and construction dust are mostly this size. PM2.5 particles are 2.5 micrometres across or less. More than twenty of them would fit side by side across one hair. They come mostly from burning: engines, factory chimneys, cooking fires, burning garbage and burning fields.
+Now let us look at the air itself. Smoke that you can see is made of large particles. The ones that do most harm are far too small to see one by one.
+
+Scientists sort them by size, using the micrometre, which is one thousandth of a millimetre. A hair from your head is about 50 to 70 micrometres across.
+
+PM10 particles are 10 micrometres across or less. Road dust and construction dust are mostly this size. PM2.5 particles are 2.5 micrometres across or less. More than twenty of them would fit side by side across one hair. They come mostly from burning: engines, factory chimneys, cooking fires, burning garbage and burning fields.
 - e.g. A sunbeam through a window shows the largest dust as bright specks. PM2.5 is much smaller than those specks.
 - e.g. PM2.5 is so light that it can float for days and travel hundreds of kilometres on the wind.
 - e.g. Air quality stations give PM in micrograms per cubic metre: the mass of particles in a box of air one metre long, wide and high.
-### How pollutants in the air get into the body when we breathe · *defined*
+### Breathing in pollution · *defined*
+**In short:** Tiny particles slip past the nose filter and reach deep into the lungs and blood.
+
 **Definition:** The lungs end in millions of tiny air sacs with very thin walls, where oxygen passes into the blood. Particles small enough to reach the air sacs can stay there, and the very smallest can pass into the blood.
 
-You breathe in thousands of litres of air every day. Your body filters that air. Hairs in the nose catch large dust. A sticky layer called mucus, which lines the nose and windpipe, traps more. Tiny moving hairs sweep the mucus up and out, and you cough or swallow it. This filter works well down to about PM10. PM2.5 slips past. These particles reach the smallest air sacs, deep in the lungs. The walls there are very thin, so that oxygen can cross into the blood. Some of the smallest particles and many gases cross with the oxygen. The blood then carries them to the heart, the brain and every other part.
+Now follow a breath of this air into the body. You breathe in thousands of litres of air every day, and your body filters it.
+
+Hairs in the nose catch large dust. A sticky layer called mucus, which lines the nose and windpipe, traps more. Tiny moving hairs sweep the mucus up and out, and you cough or swallow it. This filter works well down to about PM10.
+
+PM2.5 slips past. These particles reach the smallest air sacs, deep in the lungs. The walls there are very thin, so that oxygen can cross into the blood. Some of the smallest particles and many gases cross with the oxygen. The blood then carries them to the heart, the brain and every other part.
 - e.g. After a ride on a dusty road, the mucus you blow out is grey. That is the filter working on large dust.
 - e.g. Children take more breaths each minute than grown-ups and are often outdoors running, so they take in more air for their size.
 - e.g. Over years, breathing dirty air raises the chance of asthma, long-lasting coughs and diseases of the heart and lungs.
-### Burning fuel also makes gases we cannot see, and some of them turn rain sour · *defined*
-**Definition:** Burning coal, petrol and diesel releases gases, including sulphur dioxide, nitrogen oxides and carbon monoxide. Sulphur dioxide and nitrogen oxides dissolve in water in the air to make acids.
+### Gases from burning fuel · *defined*
+**In short:** Burning fuel also makes gases we cannot see, and they irritate the lungs.
 
-Coal, petrol and diesel are fuels. Burning them gives heat, and it also gives off gases with no colour. Coal and some oils contain sulphur, which burns to a gas called sulphur dioxide. In the great heat of an engine, nitrogen and oxygen from the air itself join to make nitrogen oxides. Both gases irritate the lungs. Both dissolve in the tiny water droplets of clouds and make weak acids. When that water falls, it is called acid rain. Acid rain slowly eats marble and limestone, harms leaves and makes lakes too sour for fish. In sunlight, nitrogen oxides also help to form ozone near the ground, a gas that stings the chest.
+**Definition:** Burning coal, petrol and diesel releases gases, including sulphur dioxide, nitrogen oxides and carbon monoxide.
+
+Particles are not the only thing a fire gives off. Coal, petrol and diesel are fuels. Burning them gives heat, and it also gives off gases with no colour.
+
+Coal and some oils contain sulphur, which burns to a gas called sulphur dioxide. In the great heat of an engine, nitrogen and oxygen from the air itself join to make nitrogen oxides. Fuel that burns without enough air makes carbon monoxide. Sulphur dioxide and nitrogen oxides both irritate the lungs.
+
+In sunlight, nitrogen oxides also help to form ozone near the ground, a gas that stings the chest.
 - e.g. A power station that burns coal sends sulphur dioxide from its chimney unless a cleaning unit called a scrubber removes the gas first.
-- e.g. The white marble of the Taj Mahal in Agra has yellowed over the years, and polluted air is one cause.
 - e.g. Carbon monoxide comes from fuel that burns without enough air. It has no smell. This is why a generator or a coal fire is never run in a closed room.
+### Acid rain · *defined*
+**In short:** Gases from burning dissolve in cloud water and fall as sour rain.
+
+**Definition:** Sulphur dioxide and nitrogen oxides dissolve in water in the air to make acids. Rain that falls with these acids in it is called acid rain.
+
+Those same gases rise and meet the clouds. They dissolve in the tiny water droplets there and make weak acids.
+
+When that water falls, it is called acid rain. Acid rain slowly eats marble and limestone, harms leaves and makes lakes too sour for fish.
+
+The Taj Mahal shows how this plays out. Its marble is under attack from the air, and the people of Agra argued over what to do about it.
+- e.g. The white marble of the Taj Mahal in Agra has yellowed over the years, and polluted air is one cause.
 - **M. C. Mehta, a lawyer who took the case of the Taj Mahal to the Supreme Court of India:** Mehta argued that foundries, an oil refinery and other industries around Agra were damaging the marble with their gases. In 1996 the Court ordered them to use cleaner gas and not coal or coke, or to move away.
 - **Owners and workers of Agra's small foundries at the time:** Many said that the order put thousands of jobs at risk, and that the large refinery and city traffic did more harm than small workshops. Later studies found that dust and soot from many sources, including burning waste, also stain the marble. Protecting the building has meant changing many things, not one.
-### Burning tyres, plastic, polythene and garbage sends poisons into the air everyone breathes · *defined*
+### Open burning · *defined*
+**In short:** Burning tyres, plastic and garbage in the open puts poisons in the air.
+
 **Definition:** Open burning is the burning of waste in the open air at low heat, without any filter. It releases soot and poisonous chemicals that a proper furnace would destroy or trap.
 
-Tyres, plastic and polythene bags are made from oil, with other chemicals added. In an open fire they burn at low heat and with too little air. So they do not burn fully. A burning tyre gives off thick black smoke full of soot and sulphur dioxide. Plastics that contain chlorine, such as the PVC of pipes and wire covers, give off some of the most poisonous chemicals known, called dioxins. The smoke carries PM2.5, which reaches the deep parts of the lungs of everyone nearby. The ash that is left holds poisons too, and rain washes them into soil. This is harmful and is never something to try, even with a small piece.
+Burning fuel in an engine is one thing. Burning waste in the open is worse.
+
+Tyres, plastic and polythene bags are made from oil, with other chemicals added. In an open fire they burn at low heat and with too little air, so they do not burn fully. A burning tyre gives off thick black smoke full of soot and sulphur dioxide.
+
+Plastics that contain chlorine, such as the PVC of pipes and wire covers, give off some of the most poisonous chemicals known, called dioxins. The smoke carries PM2.5, which reaches the deep parts of the lungs of everyone nearby. The ash that is left holds poisons too, and rain washes them into soil.
+
+This is harmful and is never something to try, even with a small piece.
 - e.g. A heap of mixed garbage burning at a street corner on a winter morning pollutes the air of the whole lane for hours.
 - e.g. Smoke from a burning dump can make people cough far downwind, in homes that never saw the fire.
 - e.g. Where there is no regular waste collection, burning can be the only way a neighbourhood has to get rid of waste. The cure is collection, not blame.
 - **City sanitation workers and waste pickers, such as the members of the SWaCH cooperative in Pune:** Workers who handle waste point out that they recover and recycle a large share of a city's plastic and paper. Fires at dumps harm them first. They say burning happens where the system leaves waste uncollected and unsorted. They ask for sorting at home and for fair pay, not for blame.
 - **Engineers who design waste-to-energy plants:** These engineers argue that waste can be burnt safely at very high heat in a closed furnace. Filters on the chimney clean the smoke, and the heat can make electricity. Critics answer that mixed, wet Indian waste burns poorly, and that such plants have sometimes broken their pollution limits. This argument is not settled.
-### The Air Quality Index turns many measurements into one number and one colour · *defined*
+### Air Quality Index · *defined*
+**In short:** The AQI turns many readings into one number and one colour.
+
 **Definition:** The Air Quality Index, written AQI, is a number from 0 to 500 that tells how polluted the air is. In India it is worked out from up to eight pollutants, and the worst one sets the number.
 
-A monitoring station measures several pollutants every hour, including PM2.5, PM10, nitrogen dioxide, sulphur dioxide and ozone. Few people can follow eight numbers. So each one is turned into a score, and the worst score becomes the day's AQI. India's index has six bands. 0 to 50 is Good. 51 to 100 is Satisfactory. 101 to 200 is Moderate. 201 to 300 is Poor. 301 to 400 is Very Poor. 401 to 500 is Severe. On Poor days and worse, play indoors and keep hard exercise for another day. If you must go out, a well-fitted N95 mask filters most fine particles. A loose cloth mask stops very little PM2.5.
+We have met many pollutants, so how do we know how bad a day is? A monitoring station measures several every hour, including PM2.5, PM10, nitrogen dioxide, sulphur dioxide and ozone.
+
+Few people can follow eight numbers. So each one is turned into a score, and the highest score is the one reported as the day's AQI.
+
+India's index has six bands. 0 to 50 is Good. 51 to 100 is Satisfactory. 101 to 200 is Moderate. 201 to 300 is Poor. 301 to 400 is Very Poor. 401 to 500 is Severe.
+
+On Poor days and worse, play indoors and keep hard exercise for another day. If you must go out, a well-fitted N95 mask filters most fine particles. A loose cloth mask stops very little PM2.5.
 - e.g. The Central Pollution Control Board shows the AQI of hundreds of Indian stations on its website and on its Sameer app.
 - e.g. An AQI of 80 with PM10 as the worst pollutant means dusty but fair air. An AQI of 350 with PM2.5 as the worst means smoke-filled air.
 - e.g. People with asthma keep their inhaler with them on bad air days and follow the plan their doctor gave them.
 - **Public health doctors:** One number makes it easy for a family to decide about outdoor play. Many doctors add a caution. The bands can make 'Moderate' sound harmless, while studies find some harm to health even at levels the index calls Satisfactory.
 - **Residents of towns and villages with no monitoring station:** Most stations stand in big cities. Many small towns and villages near brick kilns, mines or power stations have no station at all. People there say that air which is not measured is treated as if it were clean.
-### The same smoke gives clean air on one day and choking air on another, because air can be trapped under a lid · *defined*
+### Temperature inversion · *defined*
+**In short:** Cold air held under warm air acts like a lid on smoke.
+
 **Definition:** A temperature inversion is a layer of colder air held near the ground beneath a layer of hotter air. Pollutants released under it cannot rise and spread.
 
-On most days the ground is heated by the Sun and heats the air just above. Hot air is lighter, so it rises and carries smoke up and away. On still winter nights the ground cools fast. A layer of cold, heavy air forms near the ground, with hotter air above. This is the reverse of the usual order, so it is called an inversion. The hotter layer acts like a lid. Smoke from every engine and fire stays underneath and builds up day after day. This is one reason North India has its worst air in November, December and January. The plains lie far from the sea and are walled in by the Himalayas.
+The same smoke can give clean air one day and choking air the next, and the reason is the weather. On most days the ground is heated by the Sun and heats the air just above. Hot air is lighter, so it rises and carries smoke up and away.
+
+On still winter nights the ground cools fast. Cold, heavy air settles low, and hotter air sits over it. This is the reverse of the usual order, so it is called an inversion.
+
+The hotter layer acts like a lid. Smoke from every engine and fire stays underneath and builds up day after day. This is one reason North India has its worst air in November, December and January. The plains lie far from the sea and are walled in by the Himalayas.
 - e.g. On a cold still morning, smoke from a chimney rises a little and then spreads out flat, as if it had met a ceiling.
 - e.g. Chennai, Kochi and Mumbai get a sea breeze most afternoons that carries pollution away. Their air can still be poor near busy roads and factories.
 - e.g. In October and November, smoke from burning paddy straw in Punjab and Haryana adds to the mix. Farmers have only about two to three weeks between the paddy harvest and wheat sowing, and machines that clear straw without fire cost money.
-### Sewage in a river uses up the oxygen that fish breathe · *defined*
+### Sewage and oxygen · *defined*
+**In short:** Sewage in a river uses up the oxygen that fish breathe.
+
 **Definition:** Sewage is the used water from toilets, kitchens and bathrooms. Dissolved oxygen is the oxygen gas mixed into water, which fish and other water beings breathe.
 
-Water holds a little oxygen gas mixed into it. Fish take this dissolved oxygen in through their gills. When sewage enters a river, bacteria in the water begin to eat the waste. That is useful, because it is how a river cleans itself. But the bacteria breathe oxygen as they work. A little sewage, and the river keeps up. Too much, and the bacteria use the oxygen faster than the air can put it back. Fish then die or leave. Sewage also carries germs that cause illnesses such as cholera and typhoid. Untreated sewage from cities and towns is one of the largest polluters of India's rivers. A sewage treatment plant lets the bacteria do the same work in tanks, with air pumped in, before the water goes to the river.
+Now we move from air to water. Water holds a little oxygen gas mixed into it, called dissolved oxygen. Fish breathe this oxygen through their gills.
+
+When sewage enters a river, bacteria in the water begin to eat the waste. That is useful, because it is how a river cleans itself. But the bacteria breathe oxygen as they work. A little sewage, and the river keeps up. Too much, and the bacteria use the oxygen faster than the air can put it back. Fish then die or leave.
+
+Sewage also carries germs that cause illnesses such as cholera and typhoid. Untreated sewage from cities and towns is one of the largest polluters of India's rivers. A treatment plant lets the bacteria do the same work in tanks, with air pumped in, before the water goes to the river.
 - e.g. India's rule for river water fit for bathing asks for at least 5 milligrams of dissolved oxygen in each litre.
 - e.g. The Yamuna passes through Delhi for only a small part of the river's length. Yet that stretch receives most of the river's pollution, much of it sewage.
 - e.g. A river below a town often runs dark and smelly for some kilometres. Further down the water runs clearer again, because the bacteria have finished and air has mixed back in.
 - **City water engineers:** Engineers say the answer is pipes and plants: connect every home to a sewer and treat all of the water. A 2021 report of the Central Pollution Control Board found that working plants could treat well under half of the sewage from India's cities and towns.
 - **Groups that build small local treatment systems, such as those using planted gravel beds:** These groups argue that giant plants and long sewers are costly and often fail. They treat sewage near where it is made. Beds of gravel and reeds, where bacteria and roots clean the water, do the work, and the water is reused for gardens.
-### Fertiliser and detergent in water feed algae, and too many algae leave a lake short of oxygen · *defined*
+### Algal blooms · *defined*
+**In short:** Too much plant food in water makes algae boom, then leaves fish short of oxygen.
+
 **Definition:** Eutrophication is what happens when extra plant food, such as fertiliser, enters a lake or slow river. Algae multiply, then die and rot, and the rotting uses up the dissolved oxygen.
 
-Fertiliser is plant food that farmers add to soil. Rain washes some of it off fields into streams and lakes. Many detergents also contain plant food, in the form of phosphates. Algae are tiny green beings who live in water and make their food from sunlight. With all this extra food, they multiply until the water turns green and thick. This is called an algal bloom. The thick layer blocks sunlight from the plants below. When the algae die, bacteria rot them and use up the oxygen. Fish then run short of oxygen. So a lake can be harmed by too much of something that helps life grow.
+Sewage is not the only thing that upsets the oxygen in water. Fertiliser is plant food that farmers add to soil. Rain washes some of it off fields into streams and lakes. Many detergents also contain plant food, in the form of phosphates.
+
+Algae are tiny green beings who live in water and make their food from sunlight. With all this extra food, they multiply until the water turns green and thick. This is called an algal bloom.
+
+The thick layer blocks sunlight from the plants below. When the algae die, bacteria rot them and use up the oxygen. Fish then run short of oxygen. So a lake can be harmed by too much of something that helps life grow.
 - e.g. A village pond turns bright green in summer after the fields around it are fertilised.
 - e.g. Bellandur lake in Bengaluru has thrown up heaps of white foam from detergents and sewage, and the foam has spilled onto the roads beside it.
 - e.g. The white froth seen on the Yamuna in Delhi in some months comes largely from detergents and other chemicals in untreated water.
-### Factory chemicals can make water harmful while it still looks clear · *defined*
+### Factory effluent · *defined*
+**In short:** Factory water can be harmful while it still looks clear.
+
 **Definition:** Effluent is the used water that flows out of a factory. It can carry dissolved salts, dyes, acids and metals such as chromium, lead and mercury.
 
-Dyeing cloth, tanning leather, making paper and plating metal all use a great deal of water. The used water, called effluent, carries what the work leaves behind. Dye works release colour and salt. Leather tanneries release chromium, a metal that harms living cells. Many of these substances dissolve fully, the way sugar does. The water can look clear and still do harm. Salt and metals also do not rot away as sewage does. They soak into the ground and reach wells. This is why nobody can judge water by looking, and why children never test water by tasting it. Only a laboratory test can say what is dissolved in water.
+Next, water from factories. Dyeing cloth, tanning leather, making paper and plating metal all use a great deal of water. It comes out as effluent, carrying what the work leaves behind.
+
+Dye works release colour and salt. Leather tanneries release chromium, a metal that harms living cells. Many of these substances dissolve fully, the way sugar does. The water can look clear and still do harm.
+
+Salt and metals also do not rot away as sewage does. They soak into the ground and reach wells. So nobody can judge water by looking, and children never test water by tasting it. Only a laboratory test can say what is dissolved in water.
 - e.g. Around Tiruppur in Tamil Nadu, dye water released for years into the Noyyal river made well water downstream too salty for many crops.
 - e.g. Along the Palar river near Vellore, water from tanneries spoiled farmland and wells.
 - e.g. A factory with an effluent treatment plant cleans the used water before release. Some clean it so well that they use the same water again and release none.
 - **The Vellore Citizens' Welfare Forum, which took the tanneries' pollution to the Supreme Court of India:** The Forum argued that farmers and villagers were paying for the tanneries' waste with their land and health. In 1996 the Court agreed. It ruled that the one who pollutes must pay for the harm and for the cleaning, and that this principle is part of Indian law.
 - **Owners of small dyeing and tanning units:** Many small owners said that a treatment plant cost more than their whole workshop, and that buyers would not pay a higher price. Shared treatment plants, paid for by many units together, became one way through.
-### Garbage left on land can turn living soil barren · *defined*
+### Soil pollution · *defined*
+**In short:** Garbage left on land can turn living soil barren.
+
 **Definition:** Soil pollution is the adding of waste or chemicals to soil in amounts that harm the living beings in the soil and the plants growing there. Barren soil is soil in which little or nothing will grow.
 
-A handful of good soil is alive. Earthworms, fungi and countless bacteria live there, and they turn dead leaves into food for plants. When mixed garbage is dumped on a field, several things happen. Polythene bags and wrappers form layers that stop rain from soaking in and stop roots from spreading. As the wet waste rots under the heap, a dark liquid seeps out, called leachate. It carries salts, acids and metals from batteries, paints and electronic waste down into the soil and the water below. The soil beings die or leave. After some years, crops will not grow there. The soil has become barren.
+Pollution can sit on land too. A handful of good soil is alive. Earthworms, fungi and countless bacteria live there, and they turn dead leaves into food for plants.
+
+When mixed garbage is dumped on a field, several things happen. Polythene bags and wrappers form layers that stop rain from soaking in and stop roots from spreading. As the wet waste rots under the heap, a dark liquid seeps out, called leachate. It carries salts, acids and metals from batteries, paints and electronic waste down into the soil and the water below.
+
+The soil beings die or leave. After some years, crops will not grow there.
 - e.g. A cow who feeds at a garbage heap can swallow polythene bags along with food scraps, and the plastic collects in her stomach.
 - e.g. One leaking button cell or battery in a heap adds metals that stay in the soil for a very long time.
 - e.g. Plastic in soil slowly breaks into bits smaller than 5 millimetres, called microplastics, which have now been found in farm soils in many countries.
-### Chemicals sprayed to protect crops can harm soil, water and the people who live nearby · *defined*
+### Pesticides · *defined*
+**In short:** Sprays that protect crops can harm soil, water and the people nearby.
+
 **Definition:** A pesticide is a chemical used to kill insects, fungi or unwanted plants that damage a crop. Some pesticides stay in soil and in bodies for years.
 
-Insects and fungi eat a share of every crop, and farmers use pesticides to protect the harvest. Used in the right amount, many pesticides break down within weeks. Trouble comes in three ways. Some pesticides last for years. Some farms spray far more than needed. And spraying from the air lets wind carry the chemical beyond the field. The chemical then kills bees, earthworms and other beings who were doing no harm. It washes into streams. It reaches the people who live at the field's edge, through their water and their breath. Too much fertiliser, year after year, also harms soil by leaving salts behind.
+Farm chemicals bring risks to soil and water too. Insects and fungi eat a share of every crop, and farmers use pesticides to protect the harvest. Used in the right amount, many pesticides break down within weeks.
+
+Trouble comes in three ways. Some are slow to break down and last for years. Some farms spray far more than needed. And spraying from the air lets wind carry the chemical beyond the field.
+
+The chemical then kills bees, earthworms and other beings who were doing no harm. It washes into streams. It reaches the people who live at the field's edge, through their water and their breath. Too much fertiliser, year after year, also harms soil by leaving salts behind.
 - e.g. In Kasaragod district of Kerala, helicopters sprayed a pesticide, endosulfan, over cashew plantations. This went on for more than twenty years, until about 2000. Many people in the villages below had serious health problems.
 - e.g. India's Supreme Court stopped the making and use of endosulfan across the country in 2011.
 - e.g. Sikkim stopped the use of chemical pesticides and fertilisers step by step, and declared itself a fully organic farming state in 2016.
 - **Leelakumari Amma of Kasaragod, and the village groups who joined her:** Leelakumari Amma saw how many people around her were ill, and went to court against the spraying in the late 1990s. She and others in the villages held that people who live beside a field must have a say in what is sprayed over them.
 - **Many farm scientists:** These scientists point out that pesticides, used with care, have saved harvests and helped to end famines. They ask for safer chemicals, correct doses and training, and do not want all pesticides banned.
 - **Farmers who practise natural and organic farming:** These farmers protect crops by mixing different crops together, by using neem and other plant extracts, and by keeping the insects who eat crop-eating insects. They accept somewhat lower harvests in some years as the price of living soil.
-### Noise is unwanted sound, measured in decibels · *defined*
+### Noise and decibels · *defined*
+**In short:** Noise is unwanted sound, and we count its loudness in decibels.
+
 **Definition:** Noise pollution is sound that is loud enough, or goes on long enough, to harm or disturb living beings. Loudness is measured in decibels, written dB.
 
-Sound is a to-and-fro shaking of the air that travels outward from whatever made it. The stronger the shaking, the louder the sound. Loudness is measured in decibels. A whisper is about 30 decibels. Ordinary talk is about 60. A busy road is about 80. A vehicle horn close by can pass 100. The scale has a twist. Every 10 decibels more means ten times as much sound energy. So 80 decibels carries a hundred times the energy of 60. The main causes of noise pollution are traffic and horns, loudspeakers, firecrackers, construction and factory machines, generators, aircraft and trains. Long hours at 85 decibels or more slowly damage hearing. Even quieter noise at night breaks sleep and raises stress.
+Not all pollution is a substance. Sound is a to-and-fro shaking of the air that travels outward from whatever made it. The stronger the shaking, the louder the sound.
+
+We count loudness in decibels. A whisper is about 30 decibels. Ordinary talk is about 60. A busy road is about 80. A vehicle horn close by can pass 100.
+
+The scale has a twist. Every 10 decibels more means ten times as much sound energy. So 80 decibels carries a hundred times the energy of 60.
+
+The main causes of noise pollution are traffic and horns, loudspeakers, firecrackers, construction and factory machines, generators, aircraft and trains. Long hours at 85 decibels or more slowly damage hearing. Even quieter noise at night breaks sleep and raises stress.
 - e.g. Deep inside the ear are tiny sensing cells with fine hairs. Very loud sound flattens them, and in people they do not grow back.
 - e.g. A ringing in the ears after a loud function is a sign that these cells were strained.
 - e.g. India's rules allow 55 decibels by day and 45 by night in areas where people live. Measured levels beside busy city roads are often far above this.
 - **Ear doctors and India's Noise Pollution Rules of 2000:** On this view noise is a matter of measurement. Above a set number of decibels, sound is pollution, whatever its source, and the rules set limits by area and by time of day.
 - **The Canadian composer R. Murray Schafer, who began the World Soundscape Project in the late 1960s:** Schafer argued that decibels miss half the matter. A temple bell, a call to prayer or a koel may be louder than a generator and still be loved, because people give them meaning. He asked each community to listen to its own sounds and decide which to keep.
-### Noise can be reduced in three places: at the source, on the way and at the ear · *defined*
+### Cutting noise · *defined*
+**In short:** Cut noise at the source, on the way, and at the ear.
+
 **Definition:** Noise is reduced by making less of it, by blocking or soaking it up as it travels, or by protecting the listener.
 
-Think of a sound's journey. It starts at a source, travels through the air and arrives at an ear. You can act at each place. At the source: do not honk unless there is danger, keep engines and silencers in repair, turn loudspeakers down, and choose quieter machines. This works best, because the noise is never made. On the way: distance weakens sound, walls reflect it, and soft, thick things soak it up. Curtains, carpets, shut windows and a boundary wall all help. At the ear: workers at loud machines wear ear plugs or ear muffs. Rules help too. In India, loudspeakers may not be used in the open between 10 at night and 6 in the morning. The area within 100 metres of a hospital, school or court is a silence zone.
+How do we lessen noise? Think of a sound's journey. It starts at a source, travels through the air and arrives at an ear. You can act at each place.
+
+At the source: do not honk unless there is danger, keep engines and silencers in repair, turn loudspeakers down, and choose quieter machines. This works best, because the noise is never made.
+
+On the way: distance weakens sound, walls reflect it, and soft, thick things soak it up. Curtains, carpets, shut windows and a boundary wall all help. At the ear: workers at loud machines wear ear plugs or ear muffs.
+
+Rules help too. In India, loudspeakers may not be used in the open between 10 at night and 6 in the morning. The area within 100 metres of a hospital, school or court is a silence zone.
 - e.g. A generator placed inside a lined box, on rubber pads, is far quieter than one standing bare on a concrete floor.
 - e.g. In 2020 the Mumbai police tried traffic signals that stayed red longer whenever the honking of waiting drivers passed 85 decibels.
 - e.g. A row of trees hides a road from view but stops only a little of its noise. A solid wall stops more.
 - **Sumaira Abdulali of the Awaaz Foundation in Mumbai:** Abdulali has measured noise at festivals, roads and building sites for about twenty years and taken the numbers to court. She holds that rules work only when citizens measure and report. The right to quiet, she says, belongs to everyone, including the sick and the very young.
 - **Organisers of festivals and processions:** Many organisers answer that celebrations are loud by nature and happen on a few days a year. Traffic is loud every day and is rarely fined. Some have moved to quieter drums and time limits by their own choice.
-### Other beings live by sound and darkness, and our noise and light reach them too · *defined*
+### Sound and light pollution · *defined*
+**In short:** Noise and night light disturb other beings, and stop the moment we switch them off.
+
 **Definition:** Sound and artificial light are forms of energy. When they disturb the lives of other beings, they are forms of pollution, though they leave no substance behind.
 
-Many beings use sound to find a mate, food or one another. A bird sings to hold a territory. A whale calls across many kilometres of sea. When our engines fill the same range of sound, their messages are drowned. Light at night does similar harm. Many animals tell the time and find their way by darkness, the Moon and the stars. Noise and light differ from smoke in one way. Switch off the source, and the pollution is gone at once.
+Noise harms more than our ears. Many beings use sound to find a mate, food or one another. A bird sings to hold a territory. A whale calls across many kilometres of sea. When our engines fill the same range of sound, their messages are drowned.
+
+Light at night does similar harm. Many animals tell the time and find their way by darkness, the Moon and the stars.
+
+Noise and light differ from smoke in one way. Switch off the source, and the pollution is gone at once.
 - e.g. Great tits are small songbirds of Europe. They were found to sing at a higher pitch in noisy cities than in quiet forests. A higher song is easier to hear above traffic.
 - e.g. Ships' engines fill the sea with low sound. Researchers have recorded whales changing their calls when ships are near.
 - e.g. Olive ridley turtle hatchlings on the beaches of Odisha and Chennai crawl towards the brightest horizon, which should be the sea. Street lights can lead them inland instead. Volunteers in Chennai walk the beaches at night in the nesting season to guide them to the water.
 - **Hans Slabbekoorn and Margriet Peet, who published the study of great tits in 2003:** They showed that these birds adjust to noise. Some biologists take hope from this: many beings are flexible and can live beside us.
 - **Biologists who study bats, owls and frogs:** These researchers point out that species who hunt by listening for faint sounds cannot simply sing higher. For them a noisy place is a place where they cannot find food, so they leave. A city can be full of the few species who cope and empty of the many who cannot.
-### The same technology can help and harm the place around it · *defined*
+### Technology: help and harm · *defined*
+**In short:** One technology can help and harm the same place.
+
 **Definition:** Technology is any tool, machine or method that people make to solve a problem. Its effects on the local environment can be good, bad or both together.
 
-Take one invention and list both sides. A motorbike carries a nurse to a village in minutes. It also adds exhaust and noise to that village. Plastic keeps medicines clean and is light to carry. It also lasts for centuries as litter. Chemical fertiliser has helped to feed billions of people. It also washes into lakes. A dye works gives thousands of people jobs and gives all of us coloured clothes. It can also turn a river salty. In each case the good and the bad come from the same machine. So the useful question about a technology is this: who gets the good, who gets the harm, and can the harm be designed out?
+Now we step back from single pollutants. Take one invention and list both sides. A motorbike carries a nurse to a village in minutes. It also adds exhaust and noise to that village.
+
+Plastic keeps medicines clean and is light to carry. It also lasts for centuries as litter. Chemical fertiliser has helped to feed billions of people. It also washes into lakes. A dye works gives thousands of people jobs and gives all of us coloured clothes. It can also turn a river salty.
+
+In each case the good and the bad come from the same machine. So the useful question about a technology is this: who gets the good, who gets the harm, and can the harm be designed out?
 - e.g. A borewell pump brings water up for a farm, and many pumps together can empty the groundwater of a whole village.
 - e.g. A solar panel makes electricity with no smoke, and the mines and factories that make panels have their own waste.
 - e.g. A sewage treatment plant is a technology whose whole purpose is to help the local environment.
 - **Mohandas Gandhi, in Hind Swaraj, 1909:** Gandhi warned that machinery, pursued for its own sake, would make people serve the machine and would gather wealth in a few hands. He favoured simple tools that a village could own, mend and control.
 - **Jawaharlal Nehru and the planners of India's first decades after 1947:** Nehru held that large dams, steel plants and laboratories were the fastest way out of hunger and poverty for a very poor country. He called for a 'scientific temper' in every citizen.
 - **E. F. Schumacher, in Small Is Beautiful, 1973:** Schumacher was an economist who had studied village industry in India and Burma. He argued for a middle way, which he called intermediate technology. These are tools better than the old ones, yet small, cheap and gentle on the land.
-### Pollution has been reversed when the science was heard and the rules changed · *defined*
+### The ozone layer · *defined*
+**In short:** When scientists were heard, CFCs were stopped and the ozone layer began to heal.
+
 **Definition:** A pollutant can be phased out, which means its making and use are stopped step by step under an agreed rule.
 
-Three cases show that pollution can be undone. First, the ozone layer. High in the sky a layer of ozone gas blocks much of the Sun's harmful ultraviolet light. In 1974 Mario Molina and Sherwood Rowland worked out that gases called CFCs, used in fridges and spray cans, would destroy that ozone. In 1985 a British team in Antarctica reported a large thinning. In 1987 countries signed the Montreal Protocol to stop making CFCs. The layer is now slowly healing. Second, lead. Lead was added to petrol for decades and harmed children's brains. India ended leaded petrol in 2000. Third, Delhi's buses. After a Supreme Court order in 1998, the city's buses, autos and taxis moved from diesel and petrol to cleaner natural gas by about 2002.
+Technology can bring harm, but harm can also be undone. The first case is the ozone layer. High in the sky a layer of ozone gas blocks much of the Sun's harmful ultraviolet light.
+
+In 1974 Mario Molina and Sherwood Rowland worked out that gases called CFCs, used in fridges and spray cans, would destroy that ozone. In 1985 a British team in Antarctica reported a large thinning.
+
+In 1987 countries signed the Montreal Protocol to stop making CFCs. The layer is now slowly healing.
 - e.g. Scientists expect the ozone layer to return to its earlier state around the middle of this century.
-- e.g. The last country to stop selling leaded petrol did so in 2021.
 - e.g. The gases that replaced CFCs spare the ozone layer but trap heat, so they too are now being phased out. A fix can bring a new problem that needs its own fix.
 - **Mario Molina, a chemist from Mexico, and Sherwood Rowland:** They held that when the chemistry is clear, action should not wait for the damage to be seen. For years they spoke in public about a danger that nobody had yet measured in the sky.
 - **Some makers of CFCs in the 1970s:** The companies argued at first that the idea was unproven and that changing over would cost jobs. Then the thinning over Antarctica was measured. The largest makers agreed to stop, and they found replacements faster than expected.
-### Bhopal, 1984: a factory leak, and the laws that followed · *defined*
+### Lead and Delhi's buses · *defined*
+**In short:** India also phased out leaded petrol and moved Delhi's buses to cleaner gas.
+
+**Definition:** A pollutant can be phased out, which means its making and use are stopped step by step under an agreed rule.
+
+The ozone story was worldwide. Two more cases happened in India. Lead was added to petrol for decades and harmed children's brains. India ended leaded petrol in 2000.
+
+The second case is Delhi's buses. After a Supreme Court order in 1998, the city's buses, autos and taxis moved from diesel and petrol to cleaner natural gas by about 2002.
+
+Both follow the same steps: the harm is found, a rule is made, and the pollutant is phased out.
+- e.g. The last country to stop selling leaded petrol did so in 2021.
+### Bhopal, 1984 · *defined*
+**In short:** A factory leak at Bhopal harmed thousands, and India made new laws.
+
 **Definition:** An industrial disaster is a sudden release of a harmful substance from a factory. The gas leak at Bhopal in 1984 was one of the worst in history.
 
-On the night of 2 December 1984, a poisonous gas leaked from a pesticide factory in Bhopal, in Madhya Pradesh. The factory belonged to the company Union Carbide. The gas, called methyl isocyanate, spread over the homes nearby while people slept. Thousands of people died, and several lakh people were hurt. Many of them have had breathing and eye problems ever since. Enquiries found that safety systems at the factory were not working that night. The people living nearest had not been told what was stored there, or what to do in a leak. In 1986 India passed the Environment (Protection) Act, which lets the government set limits and close a unit that breaks them. Factories that hold dangerous chemicals must now have emergency plans.
+Not every harm can be undone, and some arrive in a single night. On 2 December 1984, a poisonous gas leaked from a pesticide factory in Bhopal, in Madhya Pradesh. The factory belonged to the company Union Carbide.
+
+The gas, called methyl isocyanate, spread over the homes nearby while people slept. Thousands of people died, and several lakh people were hurt. Many of them have had breathing and eye problems ever since.
+
+Enquiries found that safety systems at the factory were not working that night. The people living nearest had not been told what was stored there, or what to do in a leak.
+
+In 1986 India passed the Environment (Protection) Act, which lets the government set limits and close a unit that breaks them. Factories that hold dangerous chemicals must now have emergency plans.
 - e.g. If there is ever a chemical smell, a leak or a fire near you, call 112. Move away with a grown-up, against the wind if you can.
 - e.g. Survivors' groups in Bhopal, many of them led by women, have kept asking for medical care, clean water and the clean-up of the old factory site.
 - e.g. Rashida Bee and Champa Devi Shukla, two survivors who led such a group, were given the Goldman Environmental Prize in 2004.
-### Polluter pays: the cost of cleaning belongs to the one who made the mess · *defined*
+### Polluter pays · *defined*
+**In short:** Whoever makes the mess should pay to clean it.
+
 **Definition:** The 'polluter pays' principle says that whoever causes pollution must bear the cost of preventing it, cleaning it and making good the harm.
 
-Cleaning dirty water costs money. A factory that lets its water go uncleaned saves that money. But the cost does not vanish. It lands on the farmer downstream whose crop fails, on the family who must buy drinking water, and on the fish. They pay, though they made nothing and sold nothing. The 'polluter pays' principle puts the cost back where it began. It applies to cities too. A municipality that pours sewage into a river is a polluter. Notice who is usually hurt most. The people nearest a dump, a drain or a highway are often the poorest, and they made the least waste. Waste pickers, who pull paper, plastic and metal out of the waste to sell for recycling, reduce pollution. They are among a city's cleaners.
+After a spill or a leak, who pays for the cleaning? Cleaning water costs money. A factory that lets its water go uncleaned saves that money. But the cost does not vanish. It lands on the farmer downstream whose crop fails, on the family who must buy drinking water, and on the fish. They pay, though they made nothing and sold nothing.
+
+The 'polluter pays' idea puts the cost back where it began. It applies to cities too. A municipality that pours sewage into a river is a polluter.
+
+Notice who is hurt most. The people nearest a dump, a drain or a highway are often the poorest, and they made the least waste. Waste pickers, who pull paper, plastic and metal out of the waste to sell for recycling, reduce pollution. They are among a city's cleaners.
 - e.g. In Pune, a cooperative of waste pickers called SWaCH collects sorted waste from homes door to door, and its members are paid for the service.
 - e.g. A factory fined a small amount for a large saving may treat the fine as a fee and carry on. The payment has to be at least as large as the harm.
 - e.g. Some things cannot be paid back at all, such as a lost species or a child's health.
 - **The economist Arthur Pigou, in The Economics of Welfare, 1920:** Pigou argued that when a factory's smoke harms its neighbours, the price of its goods is too low, because it leaves out that harm. A tax equal to the harm would make the price honest.
 - **The Supreme Court of India, in the Vellore tanneries judgment of 1996:** The Court made 'polluter pays' part of Indian law. It added a second principle: where serious harm is likely, lack of full scientific proof is no reason to delay action. This second one is called the precautionary principle.
 - **Environmental justice groups, including many Adivasi and fishing communities:** These groups warn that 'pay' can turn into 'pay and carry on'. They hold that some places and some harms must be refused at any price. The people who live there, they say, must be the ones to decide.
-### People have cleaned rivers, streams and beaches, and the work is not finished · *defined*
+### Cleaning up a river · *defined*
+**In short:** People have cleaned rivers, but the work is slow and not finished.
+
 **Definition:** River restoration is the work of bringing a polluted river back towards health by stopping what flows into it and letting the river's own life return.
 
-Clean-ups are real, and they are slow. In Varanasi, Veer Bhadra Mishra, an engineering professor who was also head priest of a temple on the river, started the Sankat Mochan Foundation in 1982. Its members tested the Ganga's water themselves and pressed for sewage treatment. In Punjab, Balbir Singh Seechewal and thousands of volunteers began in 2000 to clear the Kali Bein, a stream about 160 kilometres long, by hand. In Mumbai, the lawyer Afroz Shah and his neighbours began in 2015 to clear Versova beach, and removed thousands of tonnes of waste. The government's Ganga Action Plan began in 1986 and the Namami Gange programme in 2014. Some stretches of the Ganga are cleaner. The Yamuna in Delhi is still badly polluted, though citizens' groups and courts keep pressing.
+Laws and payment are one way. People have also cleaned rivers by hand, and it is slow work. In Varanasi, Veer Bhadra Mishra, an engineering professor who was also head priest of a temple on the river, started the Sankat Mochan Foundation in 1982. Its members tested the Ganga's water themselves and pressed for sewage treatment.
+
+The government's Ganga Action Plan began in 1986 and the Namami Gange programme in 2014. Some stretches of the Ganga are cleaner. The Yamuna in Delhi is still badly polluted, though citizens' groups and courts keep pressing.
 - e.g. London's river Thames was declared biologically dead in 1957. After decades of sewage treatment, more than a hundred kinds of fish live there again.
+### Citizens who clean · *defined*
+**In short:** Volunteers have cleared a stream, a beach and lakes by hand.
+
+**Definition:** River restoration is the work of bringing a polluted river back towards health by stopping what flows into it and letting the river's own life return.
+
+Alongside plans, ordinary people have acted. In Punjab, Balbir Singh Seechewal and thousands of volunteers began in 2000 to clear the Kali Bein by hand. This stream is about 160 kilometres long.
+
+In Mumbai, the lawyer Afroz Shah and his neighbours began in 2015 to clear Versova beach, and removed thousands of tonnes of waste.
+
+The volunteers of the Environmentalist Foundation of India have cleaned lakes and ponds in several cities.
 - e.g. Arun Krishnamurthy and the volunteers of the Environmentalist Foundation of India have cleaned and restored lakes and ponds in Chennai and other cities since 2007.
 - e.g. A clean-up lasts only if the drains that feed the river are fixed. Picking up waste while the pipe still flows has to be done again every year.
-### Is there a safe amount of pollution? Scientists and governments give different answers · *debated*
+### Standards and guidelines · *debated*
+**In short:** A legal limit and a health guideline can differ, because safety is part science and part choice.
+
 **Definition:** A standard is a legal limit for a pollutant. A guideline is the level that health scientists advise. The two are often different.
 
-How much PM2.5 is safe to breathe? In 2021 the World Health Organization advised a yearly average of no more than 5 micrograms in each cubic metre of air. India's legal standard is 40. Other countries have set other numbers. Why the gap? The health advice comes from studies of very large numbers of people. Those studies keep finding a little harm even at low levels. A legal standard also weighs what a country can reach with the money and machines available. Set the limit too loose, and people fall ill. Set it where nobody can reach it, and the rule may simply be ignored. So the number is partly science and partly a choice about what a society will pay for and whose health counts.
+Clean-ups raise a question: how clean is clean enough? How much PM2.5 is safe to breathe? In 2021 the World Health Organization advised a yearly average of no more than 5 micrograms in each cubic metre of air. India's legal standard is 40. Other countries have set other numbers.
+
+Why the gap? The health advice comes from studies of very large numbers of people. Those studies keep finding a little harm even at low levels. A legal standard also weighs what a country can reach with the money and machines available.
+
+Set the limit too loose, and people fall ill. Set it where nobody can reach it, and the rule may simply be ignored. So the number is partly science and partly a choice about what a society will pay for and whose health counts.
 - e.g. For lead in a child's blood, health agencies say no level has been found that is free of harm.
 - e.g. For noise, the limit near a hospital is lower than near a factory, because the people there differ.
 - e.g. A standard is useful only where someone measures. A strict limit with no monitoring station protects nobody.
 - **Health scientists at the World Health Organization:** They hold that for fine particles no safe threshold has been found. Every reduction saves some health, so the aim should be as low as can be reached.
 - **Government regulators in India and many other countries:** Regulators argue for limits that can be met in stages. They point out that a large share of India's dust comes from dry soil and wind, which no rule can stop. A target, they add, must be reachable to be enforced.
 - **Clean-air citizens' groups in Delhi and Mumbai:** These groups reply that 'reachable' is decided by people who can afford air purifiers. They ask that the people who breathe the worst air, such as traffic police, street vendors and children walking to school, help to set the limit.
-### Long before people, living beings changed the whole planet's air. Was that pollution? · *debated*
+### The Great Oxidation Event · *debated*
+**In short:** Early microbes filled the air with oxygen. Was that pollution?
+
 **Definition:** About 2.4 billion years ago, tiny water-living beings called cyanobacteria released so much oxygen that the air of the whole Earth changed. Scientists call this the Great Oxidation Event.
 
-We think of oxygen as the very meaning of clean air. Yet the early Earth's air had almost none. Then cyanobacteria, tiny beings who live in water, began to make food from sunlight, and they gave off oxygen as waste. Over a very long time the oxygen built up. For most microbes alive then, oxygen was a poison, and they survived only in airless mud and deep water. Much later, other beings came to use oxygen, and in time animals like us. So the gas we cannot live without began as one group's waste. Does the word 'pollution' fit? People who study this do not agree, and what you answer depends on what you think the word is for.
+To close, go back long before people. We think of oxygen as the very meaning of clean air. Yet the early Earth's air had almost none.
+
+Then cyanobacteria, tiny beings who live in water, began to make food from sunlight, and they gave off oxygen as waste. Over a very long time the oxygen built up. For most microbes alive then, oxygen was a poison, and they survived only in airless mud and deep water.
+
+Much later, other beings came to use oxygen, and in time animals like us. So the gas we cannot live without began as one group's waste.
+
+Does the word 'pollution' fit? People who study this do not agree, and it depends on what you think the word is for.
 - e.g. Many iron ore beds are bands of rust-red iron in very old rock. They formed when oxygen made by early living beings joined with iron dissolved in the sea. India's iron-ore hills in Karnataka and Odisha include such bands.
 - e.g. A volcano sends out sulphur dioxide and ash with no help from people.
 - e.g. Pollen from grasses and trees fills the air each flowering season and gives many people sneezes and wheezing.
