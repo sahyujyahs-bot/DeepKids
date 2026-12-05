@@ -23,10 +23,11 @@
  ],
  "explanations": [
   {
-   "concept": "An energy source is a place where we collect energy that already exists",
+   "term": "Energy source",
+   "concept": "An energy source is a place where energy was already waiting or flowing.",
    "status": "defined",
    "definition": "Energy cannot be made or destroyed. It can only be collected, moved and changed from one form to another. An energy source is anything we collect energy from.",
-   "description": "Energy is what makes things move, heat up, light up and make sound. Nobody has ever made energy out of nothing. A stove does not make heat. The stove lets out energy that was stored in the gas. A power station does not make energy either. It changes the energy in coal, wind or falling water into electricity. So when we ask for an energy source, we are asking: where was this energy before it reached me? Every answer in this lesson is a place where energy was already waiting or already flowing.",
+   "description": "Think of the last time something moved, lit up or got hot near you. A fan turned, a lamp glowed, a pan heated.\n\nEnergy is what makes things move, heat up, light up and make sound. Nobody has ever made energy out of nothing. A stove does not make heat. It lets out energy that was stored in the gas.\n\nA power station does not make energy either. It changes the energy in coal, wind or falling water into electricity.\n\nSo when we ask for an energy source, we ask: where was this energy before it reached me? Every answer in this lesson is a place where energy was already waiting or already flowing.",
    "examples": [
     "A cyclist's energy was in her breakfast before it was in the pedals.",
     "The heat of a gas flame was stored in the gas, deep under the ground or the sea, for millions of years.",
@@ -46,10 +47,11 @@
    "context": "This card says what an energy source is: a place where energy already was before we collected it."
   },
   {
-   "concept": "A fuel is a material that stores energy, and a home in India runs on several fuels and flows",
+   "term": "Fuels and flows",
+   "concept": "Some sources are stored, and we call them fuels. Some keep arriving, and we call them flows.",
    "status": "defined",
    "definition": "A fuel is a material that gives out energy when it is burned or changed. Some sources are fuels, which are stored. Others, such as sunlight, wind and river water, are flows, which keep arriving.",
-   "description": "Look round a home and a street. Cooking gas burns in the stove. Petrol or diesel burns in a scooter, an auto or a bus. Firewood, dung cakes or kerosene burn in many kitchens and lamps. Food is the fuel of every muscle. All of these are stored energy that you can keep in a tank, a cylinder or a sack. Sunlight on a roof, wind on a hill and water running down a river are different. They cannot be kept in a sack. They are flows, and we must catch them as they pass.",
+   "description": "Now let us look for these sources in everyday life. Look round a home and a street.\n\nCooking gas burns in the stove. Petrol or diesel burns in a scooter, an auto or a bus. Firewood, dung cakes or kerosene burn in many kitchens and lamps. Food is the fuel of every muscle. You can keep all of these in a tank, a cylinder or a sack.\n\nSunlight on a roof, wind on a hill and water running down a river are different. They cannot be kept in a sack. We must catch them as they pass.\n\nSo a home in India runs on several fuels and several flows at once.",
    "examples": [
     "A 14 kilogram cylinder of cooking gas stores energy for weeks of cooking.",
     "Wet clothes on a line in Madurai dry by the Sun and the wind, two flows nobody pays for.",
@@ -61,10 +63,11 @@
    "context": "This card names the fuels and flows that a home and a street use every day."
   },
   {
-   "concept": "Coal, petrol, diesel, kerosene and cooking gas are non-renewable: they finish once they are used",
+   "term": "Non-renewable fuels",
+   "concept": "Coal, petrol, diesel, kerosene and cooking gas finish once they are used.",
    "status": "defined",
    "definition": "A non-renewable source is one that forms so slowly that what we burn is not replaced in any time that matters to people. Coal, petroleum and natural gas are non-renewable. Together they are called fossil fuels.",
-   "description": "Coal is what is left of forests and swamp plants who lived hundreds of millions of years ago. They were buried, pressed and heated under rock until they turned black and hard. Petroleum, the thick oil pumped from under the ground and the sea, formed mostly from tiny sea beings who sank into mud. Petrol, diesel, kerosene and much of our cooking gas are made from petroleum. Burning a fuel breaks it apart into gases and ash. You cannot burn the same lump of coal twice. And the Earth needs millions of years to make more. So every tonne we burn leaves one tonne less.",
+   "description": "Some of the fuels we just named can never be replaced in our lifetimes. Picture a swamp forest hundreds of millions of years ago.\n\nCoal is what is left of forests and swamp plants who lived then. They were buried, pressed and heated under rock until they turned black and hard. Petroleum, the thick oil pumped from under the ground and the sea, formed mostly from tiny sea beings who sank into mud. Petrol, diesel, kerosene and much of our cooking gas are made from petroleum.\n\nBurning breaks a fuel apart into gases and ash. You cannot burn the same lump of coal twice. The Earth needs millions of years to make more. So every tonne we burn leaves one tonne less.",
    "examples": [
     "Large coalfields lie under Jharkhand, Odisha, Chhattisgarh, West Bengal and Telangana.",
     "Oil and gas are pumped from under the sea at Mumbai High, off the coast of Maharashtra.",
@@ -84,10 +87,11 @@
    "context": "This card explains why fossil fuels cannot be used again and again: burning breaks them, and the Earth makes them far too slowly."
   },
   {
-   "concept": "Sunlight, wind, flowing water and biogas are renewable: they keep coming back",
+   "term": "Renewable sources",
+   "concept": "Sunlight, wind, flowing water and biogas keep coming back.",
    "status": "defined",
    "definition": "A renewable source is one that is replaced about as fast as we use it. Sunlight, wind, flowing water and fuels made from recently grown plants and waste are renewable.",
-   "description": "The Sun rises every morning with a fresh supply of light. The Sun also heats the land and sea unevenly, and that makes the air move as wind. The Sun lifts water from the sea into clouds, and rain fills the rivers that run downhill. So wind and river water are sunlight in another form, and both return day after day. Plants catch sunlight too, so firewood, crop waste and dung are renewable if new plants grow as fast as the old are burned. In an hour or two, the Earth takes in from the Sun about as much energy as all people use in a year.",
+   "description": "The other kind of source comes back. Watch the morning: the Sun rises with a fresh supply of light.\n\nThe Sun also heats the land and sea unevenly, and that makes the air move as wind. The Sun lifts water from the sea into clouds, and rain fills the rivers that run downhill. So wind and river water are sunlight in another form, and both return day after day.\n\nPlants catch sunlight too. So firewood, crop waste and dung are renewable if new plants grow as fast as the old are burned.\n\nIn an hour or two, the Earth takes in from the Sun about as much energy as all people use in a year.",
    "examples": [
     "Hot springs at Manikaran in Himachal Pradesh are hot enough to cook rice. That heat comes from inside the Earth and is called geothermal energy.",
     "The rise and fall of the sea, the tides, can turn machines too. The pull of the Moon and the Sun keeps the tides coming.",
@@ -107,10 +111,11 @@
    "context": "This card names the renewable sources and shows that wind and river water are sunlight in another form."
   },
   {
-   "concept": "Electricity is a carrier of energy, made from other sources",
+   "term": "Electricity",
+   "concept": "Electricity carries energy along wires, and it is made from other sources.",
    "status": "defined",
    "definition": "Electricity is a way of carrying energy through wires. It is made from a source such as coal, falling water, wind, sunlight or uranium. It must be used almost at the moment it is made.",
-   "description": "There is no mine of electricity and no river of it. Somebody must make it from something else. In most power stations, a source spins a big wheel with blades, called a turbine. The turbine spins a generator, a machine that turns movement into electricity. Wires then carry the electricity hundreds of kilometres to your switch. In India, about seven of every ten units of electricity are still made by burning coal. So an electric fan is as clean, or as smoky, as the power station behind it.",
+   "description": "Most homes meet energy as electricity, so let us ask where it comes from. There is no mine of electricity and no river of it. Somebody must make it from something else.\n\nIn most power stations, a source spins a big wheel with blades, called a turbine. The turbine spins a generator, a machine that turns movement into electricity. Wires then carry the electricity hundreds of kilometres to your switch.\n\nIn India, about seven of every ten parts of all electricity are still made by burning coal. So an electric fan is as clean, or as smoky, as the power station behind it.",
    "examples": [
     "A dynamo on a cycle is a tiny generator: the turning wheel makes the lamp glow.",
     "An electric scooter charged in a city may be running on coal burned in another state.",
@@ -122,10 +127,40 @@
    "context": "This card shows that electricity is not a source itself. It carries energy from a source to your home."
   },
   {
-   "concept": "A coal power station turns only about one third of the coal's energy into electricity",
+   "term": "Watts",
+   "concept": "A watt tells how fast an appliance uses energy.",
+   "status": "defined",
+   "definition": "The watt measures how fast energy is used.",
+   "description": "Now we can count how much energy an appliance takes. Every appliance has a number in watts printed on it. A bigger number means the appliance takes energy faster.\n\nPicture a ceiling fan and an air conditioner side by side. The fan takes about 75 watts. The air conditioner takes about 1,500 watts, as much as 20 fans.\n\nA kilowatt is 1,000 watts, because kilo means a thousand. A phone charger takes only about 5 to 20 watts.\n\nWatts tell us how fast energy is used. They do not yet tell us how much, because that also depends on the time.",
+   "examples": [
+    "A phone charger takes only about 5 to 20 watts, so charging a phone is a very small part of a bill."
+   ],
+   "perspectives": [],
+   "one_view": "The watt and the kilowatt-hour are agreed units of measurement, so there is one view of what they mean.",
+   "art": "A fan labelled 75 W and an air conditioner labelled 1,500 W, each with a clock showing how long one unit lasts.",
+   "context": "This card teaches how to read watts and units, which is needed to compare ways of saving energy."
+  },
+  {
+   "term": "Kilowatt-hour and the unit",
+   "concept": "One unit on the bill is a 1,000 watt appliance running for one hour.",
+   "status": "defined",
+   "definition": "One unit on an electricity bill is one kilowatt-hour: the energy used by a 1,000 watt appliance in one hour.",
+   "description": "Watts tell how fast. The bill also needs to know for how long.\n\nPicture a 100 watt appliance running for 10 hours. To find the energy used, multiply the watts by the hours. That gives 1,000 watt-hours, which is 1 kilowatt-hour. The electricity bill calls this one unit.\n\nSo two things decide the bill: how many watts, and for how many hours. Saving energy means making one of those two numbers smaller.",
+   "examples": [
+    "One unit runs a 75 watt fan for about 13 hours, or a 1,500 watt air conditioner for about 40 minutes.",
+    "A 2,000 watt water heater left on for half an hour uses 1 unit."
+   ],
+   "perspectives": [],
+   "one_view": "The watt and the kilowatt-hour are agreed units of measurement, so there is one view of what they mean.",
+   "art": "A fan labelled 75 W and an air conditioner labelled 1,500 W, each with a clock showing how long one unit lasts.",
+   "context": "This card teaches how to read watts and units, which is needed to compare ways of saving energy."
+  },
+  {
+   "term": "Coal power station",
+   "concept": "A coal power station turns only about one third of the coal's energy into electricity.",
    "status": "defined",
    "definition": "In a coal power station, burning coal boils water into steam, the steam spins a turbine, and the turbine spins a generator. About two thirds of the coal's energy leaves as heat that nobody uses.",
-   "description": "Follow 3 kilograms of coal into a power station. The coal burns and boils water into steam. The steam rushes through the turbine and spins it. Then the steam must be cooled back into water. Its leftover heat goes to a river or to the air through tall cooling towers. Out of the energy in those 3 kilograms, only about 1 kilogram's worth leaves as electricity. A little more is lost as heat in the long wires. So when you waste one unit of electricity at home, about three units' worth of coal was burned for nothing.",
+   "description": "Now we can follow the coal that makes most of our electricity. Follow 3 kilograms of coal into a power station.\n\nThe coal burns and boils water into steam. The steam rushes through the turbine and spins it. Then the steam must be cooled back into water. Its leftover heat goes to a river or to the air through tall cooling towers.\n\nOut of the energy in those 3 kilograms, only about 1 kilogram's worth leaves as electricity. A little more is lost as heat in the long wires.\n\nSo when you waste one unit of electricity at home, about three units' worth of coal was burned for nothing.",
    "examples": [
     "The white clouds above the wide towers of a power station are water vapour carrying away unused heat.",
     "Wires get slightly warm as electricity passes. Over hundreds of kilometres, that heat adds up to a real loss.",
@@ -145,10 +180,11 @@
    "context": "This card follows coal through a power station to show how much energy is lost before electricity reaches a home."
   },
   {
-   "concept": "Burning fuels makes smoke and gases that harm lungs and heat the Earth",
+   "term": "Smoke and carbon dioxide",
+   "concept": "Burning fuel makes smoke that harms lungs and a gas that heats the Earth.",
    "status": "defined",
    "definition": "When coal, oil, gas or wood burns, it gives off soot, gases that hurt lungs, and carbon dioxide. Carbon dioxide is a gas that traps heat in the air, so more of it makes the whole Earth hotter.",
-   "description": "Burning joins the fuel with oxygen from the air. The energy comes out as heat and light. What is left goes up the chimney. Soot is tiny black specks that settle deep in lungs. Coal also gives off a sharp gas called sulphur dioxide, which stings the nose and makes rain acid. And every fuel with carbon in it gives off carbon dioxide. You cannot see or smell carbon dioxide. This gas lets sunlight in and then holds back some of the Earth's heat, like a blanket. For about 200 years, people have been adding carbon dioxide to the air faster than plants and seas can take it back.",
+   "description": "Burning has a cost besides wasted heat: what goes up the chimney. Burning joins the fuel with oxygen from the air. The energy comes out as heat and light.\n\nSoot is tiny black specks that settle deep in lungs. Coal also gives off a sharp gas called sulphur dioxide, which stings the nose and makes rain acid.\n\nEvery fuel with carbon in it gives off carbon dioxide. You cannot see or smell it. It lets sunlight in and then holds back some of the Earth's heat, like a blanket.\n\nFor about 200 years, people have been adding carbon dioxide to the air faster than plants and seas can take it back.",
    "examples": [
     "A white cloth hung near a busy road turns grey in a few weeks. The grey is soot from engines.",
     "Winter smog in Delhi and many other cities is partly smoke from vehicles, power stations and burning crop waste.",
@@ -168,10 +204,11 @@
    "context": "This card says what leaves the chimney when a fuel burns, and why each part matters."
   },
   {
-   "concept": "Sun, wind and flowing water make electricity with no smoke while they run",
+   "term": "Sun, wind and water power",
+   "concept": "Sun, wind and flowing water make electricity with no smoke while they run.",
    "status": "defined",
    "definition": "A solar panel, a wind turbine and a hydroelectric dam make electricity without burning anything. So they give off no smoke and no carbon dioxide as they run.",
-   "description": "A solar panel is made of solar cells, thin slices that push electricity along a wire when light falls on them. A wind turbine is a tall tower with blades. Wind turns the blades, and they turn a generator. At a hydroelectric dam, water held high behind a wall falls through pipes and spins turbines. Nothing burns in any of the three. India has built some of the largest of each. The country has said it aims for five hundred gigawatts of electricity from sources other than fossil fuels by 2030. A gigawatt is a thousand megawatts. That is more than all its power stations of every kind could make in 2020.",
+   "description": "So can we make electricity without smoke? Yes, in three ways.\n\nA solar panel is made of solar cells, thin slices that push electricity along a wire when light falls on them. A wind turbine is a tall tower with blades. Wind turns the blades, and they turn a generator. At a hydroelectric dam, water held high behind a wall falls through pipes and spins turbines.\n\nIndia has built some of the largest of each. The country has said it aims for five hundred gigawatts of electricity from sources other than fossil fuels by 2030. A gigawatt is a thousand megawatts. That is more than all its power stations of every kind could make in 2020.",
    "examples": [
     "Muppandal, near Kanyakumari in Tamil Nadu, is one of India's largest wind farms. Wind rushes through a gap in the Western Ghats there for much of the year.",
     "Bhadla Solar Park in the Thar desert of Rajasthan covers a stretch of dry land with panels that can make more than 2,000 megawatts.",
@@ -191,10 +228,35 @@
    "context": "This card explains how sun, wind and water make electricity without burning, with places in India where it is done."
   },
   {
-   "concept": "No energy source is free of cost: dams, panels and turbines have costs too",
+   "term": "Storing energy",
+   "concept": "The Sun sets and the wind drops, so clean electricity must be stored.",
+   "status": "defined",
+   "definition": "Electricity must be used almost as it is made. To use solar and wind power at night or in still air, the energy must first be stored in another form. Later it is turned back into electricity.",
+   "description": "These three sources have one problem: they do not follow our clock. A coal station can burn more coal when people want more light. Nobody can ask the Sun to shine at eight in the evening, when every home switches on.\n\nSo the energy must wait. A battery stores it in chemicals. A pumped storage station stores it in height. At noon, spare solar electricity pumps water up to a high lake. In the evening the water runs back down through turbines.\n\nBoth ways lose some energy on the way in and out, and both cost money. Finding cheap, clean storage is one of the main engineering problems of our time.",
+   "examples": [
+    "Kadamparai, in the Anamalai hills of Tamil Nadu, is a pumped storage station with a high lake and a low lake.",
+    "A solar lantern holds a small battery, which is why it can shine after dark.",
+    "Long power lines help too: when the wind is still in Tamil Nadu, the Sun may be shining in Rajasthan."
+   ],
+   "perspectives": [
+    {
+     "who": "Mark Jacobson, an engineer at Stanford University, in 2015",
+     "explanation": "Jacobson's team calculated that wind, water and sunlight, with storage, could, with storage, run the whole United States by about 2050."
+    },
+    {
+     "who": "Christopher Clack and twenty other energy scientists, in 2017",
+     "explanation": "They replied that the calculation assumed far more storage and water power than can be built. They want clean energy too. They think nuclear stations or other steady sources will be needed as well."
+    }
+   ],
+   "art": "Two lakes on a hillside joined by a pipe: by day a Sun and an arrow pumping water up, by night a Moon and water running down through a turbine to a lit village.",
+   "context": "This card explains why solar and wind power need storage, and how water and batteries store energy."
+  },
+  {
+   "term": "Costs of clean sources",
+   "concept": "No energy source is free of cost: dams, panels and turbines have costs too.",
    "status": "debated",
    "definition": "A source that makes no smoke can still harm people, other animals, rivers and land. Whether a source is called clean depends on which costs are counted.",
-   "description": "A big dam drowns the valley behind it. The Sardar Sarovar dam on the Narmada river flooded the homes and fields of tens of thousands of families, many of them Adivasi. The old town of Tehri in Uttarakhand lies under the lake of the Tehri dam. Solar panels need metals and very pure sand, which are mined, and large solar parks cover land that herders and wild animals used. Wind turbines and the power lines from them kill some birds and bats. So 'clean' is always a comparison. The useful question is: clean compared with what, and for whom?",
+   "description": "But smoke-free does not mean harmless. Picture the valley behind a big dam.\n\nA big dam drowns the valley behind it. The Sardar Sarovar dam on the Narmada river flooded the homes and fields of tens of thousands of families, many of them Adivasi. The old town of Tehri in Uttarakhand lies under the lake of the Tehri dam.\n\nSolar panels need metals and very pure sand, which are mined. Large solar parks cover land that herders and wild animals used. Wind turbines and the power lines from them kill some birds and bats.\n\nSo 'clean' is always a comparison. The useful question is: clean compared with what, and for whom?",
    "examples": [
     "The great Indian bustard is one of the heaviest flying birds, and fewer than 150 are left. Many have died flying into power lines in the deserts of Rajasthan and Gujarat, where solar and wind parks are growing.",
     "A river below a dam carries less silt and less water. Fish who swim upstream to lay eggs may no longer reach their breeding places.",
@@ -218,10 +280,11 @@
    "context": "This card shows the costs of sources that are called clean, and the people and other animals who bear them."
   },
   {
-   "concept": "Firewood and dung are renewable, but their smoke harms the people who cook",
+   "term": "Firewood and dung",
+   "concept": "Firewood and dung grow back, but their smoke harms the people who cook.",
    "status": "defined",
    "definition": "Biomass means fuel from recently living plants and animal waste, such as firewood, crop stalks and dung cakes. Biomass can be renewable, yet burning it indoors fills the kitchen with harmful smoke.",
-   "description": "Many families in India still cook on a chulha, a stove that burns wood, dung cakes or crop waste. The fuel grows back, and gathering it costs no money. But the smoke stays in the room. The person who cooks, and the small children who stay near, breathe that smoke for hours each day. The World Health Organization estimates that smoke from cooking fires leads to about 3 million early deaths in the world every year. Cooking gas is a fossil fuel and non-renewable, yet it burns with far less smoke. So 'renewable' and 'healthy' are two separate questions.",
+   "description": "Back to the kitchen. Many families in India still cook on a chulha, a stove that burns wood, dung cakes or crop waste.\n\nThe fuel grows back, and gathering it costs no money. But the smoke stays in the room. The person who cooks, and the small children who stay near, breathe that smoke for hours each day.\n\nThe World Health Organization estimates that smoke from cooking fires leads to about 3 million early deaths in the world every year.\n\nCooking gas is a fossil fuel and non-renewable, yet it burns with far less smoke. So 'renewable' and 'healthy' are two separate questions.",
    "examples": [
     "A chimney or a stove with a pipe carries much of the smoke outside, though the smoke still enters the village air.",
     "Since 2016, the Ujjwala scheme has given cooking gas connections to crores of poor households. Many families find the refill hard to afford and keep using firewood for part of their cooking.",
@@ -241,10 +304,11 @@
    "context": "This card shows that a renewable fuel can still do harm, and that cost decides what many families burn."
   },
   {
-   "concept": "Biogas: tiny living beings turn dung and kitchen waste into cooking gas",
+   "term": "Biogas",
+   "concept": "Tiny living beings turn dung and kitchen waste into cooking gas.",
    "status": "defined",
    "definition": "Biogas is a fuel gas, mostly methane, made when microbes break down dung, food scraps or plant waste in a closed tank with no air.",
-   "description": "Microbes are living beings too small to see. Some kinds of microbes live where there is no air, such as the stomach of a cow or the mud of a pond. Put dung and water in a closed tank, and these microbes feed on the waste. As they feed, they give off a gas called methane. The gas collects under a dome and travels by pipe to the stove. Methane burns with a blue flame and little smoke. What is left in the tank is a wet manure that farmers spread on fields. So the same dung cooks the food and then feeds the soil.",
+   "description": "There is a cleaner way to use dung. Microbes are living beings too small to see. Some kinds of microbes live where there is no air, such as the stomach of a cow or the mud of a pond.\n\nPut dung and water in a closed tank, and these microbes feed on the waste. As they feed, they give off a gas called methane. The gas collects under a dome and travels by pipe to the stove. Methane burns with a blue flame and little smoke.\n\nWhat is left in the tank is a wet manure that farmers spread on fields. So the same dung cooks the food and then feeds the soil.",
    "examples": [
     "A plant is topped up every day with fresh dung and water. It keeps making gas for as long as it is fed and looked after.",
     "Some city kitchens and housing societies put vegetable peels into a biogas tank instead of the dustbin.",
@@ -264,10 +328,11 @@
    "context": "This card explains how microbes make a clean cooking gas from waste, and what can go wrong."
   },
   {
-   "concept": "Nuclear energy makes no smoke, and people disagree strongly about it",
+   "term": "Nuclear energy",
+   "concept": "Splitting uranium atoms gives heat without smoke, and people disagree about it.",
    "status": "debated",
    "definition": "Nuclear energy is the energy released when the centre of a heavy atom, such as uranium, splits. A nuclear power station uses that heat to boil water and spin a turbine.",
-   "description": "Everything is made of tiny particles called atoms. The centre of a uranium atom can split in two, and each split gives out heat. A small pellet of uranium gives as much heat as about a tonne of coal. Nothing burns, so the reactor gives off no smoke and no carbon dioxide. Kudankulam in Tamil Nadu is India's largest nuclear power station. But the used fuel stays dangerous for thousands of years and must be kept away from all living beings. Uranium is also mined and will finish one day, so nuclear energy is not renewable. About 3 of every 100 units of India's electricity are nuclear.",
+   "description": "One more source makes electricity without smoke, and it is the one people argue about most.\n\nEverything is made of tiny particles called atoms. The centre of a uranium atom can split in two, and each split gives out heat. A small pellet of uranium gives as much heat as about a tonne of coal. Nothing burns, so the reactor gives off no smoke and no carbon dioxide.\n\nKudankulam in Tamil Nadu is India's largest nuclear power station. About 3 of every 100 units of India's electricity are nuclear.\n\nBut the used fuel stays dangerous for thousands of years and must be kept away from all living beings. Uranium is also mined and will finish one day, so nuclear energy is not renewable.",
    "examples": [
     "In 2011, a huge wave from an earthquake damaged the Fukushima nuclear station in Japan, and about 1.5 lakh people had to leave their homes.",
     "People of the fishing villages near Kudankulam protested for many months in 2011 and 2012 before the station started.",
@@ -291,25 +356,11 @@
    "context": "This card explains nuclear energy and sets out the reasons people give for it and against it."
   },
   {
-   "concept": "A unit of electricity is one kilowatt-hour, and watts tell how fast an appliance uses energy",
-   "status": "defined",
-   "definition": "The watt measures how fast energy is used. One unit on an electricity bill is one kilowatt-hour: the energy used by a 1,000 watt appliance in one hour.",
-   "description": "Every appliance has a number in watts printed on it. A bigger number means the appliance takes energy faster. A ceiling fan takes about 75 watts. An air conditioner takes about 1,500 watts, as much as 20 fans. To find the energy used, multiply the watts by the hours. A 100 watt appliance running for 10 hours uses 1,000 watt-hours, which is 1 kilowatt-hour. The electricity bill calls this one unit. So two things decide the bill: how many watts, and for how many hours. Saving energy means making one of those two numbers smaller.",
-   "examples": [
-    "One unit runs a 75 watt fan for about 13 hours, or a 1,500 watt air conditioner for about 40 minutes.",
-    "A 2,000 watt water heater left on for half an hour uses 1 unit.",
-    "A phone charger takes only about 5 to 20 watts, so charging a phone is a very small part of a bill."
-   ],
-   "perspectives": [],
-   "one_view": "The watt and the kilowatt-hour are agreed units of measurement, so there is one view of what they mean.",
-   "art": "A fan labelled 75 W and an air conditioner labelled 1,500 W, each with a clock showing how long one unit lasts.",
-   "context": "This card teaches how to read watts and units, which is needed to compare ways of saving energy."
-  },
-  {
-   "concept": "An efficient appliance gives the same result with less energy: bulb, tube light, CFL and LED",
+   "term": "Efficiency and lamps",
+   "concept": "An efficient appliance gives the same result with less energy.",
    "status": "defined",
    "definition": "Efficiency is the share of the energy going in that comes out as what we wanted. An efficient lamp turns more of its electricity into light and less into heat.",
-   "description": "An old filament bulb makes light by heating a thin wire until it glows. Only about one twentieth of its electricity becomes light. The rest becomes heat, which is why the bulb burns your fingers. A tube light and a CFL, which is a small folded tube light, make light from a glowing gas and a white coating. They give the same light with about a quarter of the power. An LED is a tiny solid part that glows when electricity passes through. An LED gives the same light with even less. So changing the lamp saves energy every hour, with no loss of light.",
+   "description": "Now we turn from making energy to wasting less of it. Take light. An old filament bulb makes light by heating a thin wire until it glows. Only about one twentieth of its electricity becomes light. The rest becomes heat, which is why the bulb burns your fingers.\n\nHow much of the energy becomes light is the lamp's efficiency. A tube light and a CFL, a small folded tube light, make light from a glowing gas and a white coating. They give the same light with about a quarter of the power. An LED is a tiny solid part that glows when electricity passes through. An LED gives the same light with even less.\n\nSo changing the lamp saves energy every hour, with no loss of light.",
    "examples": [
     "For about the same brightness: a filament bulb takes 60 watts, a CFL about 14 watts and an LED bulb about 9 watts.",
     "On 1 unit, the 60 watt bulb shines for about 17 hours and the 9 watt LED for about 111 hours.",
@@ -330,10 +381,11 @@
    "context": "This card explains efficiency by comparing four kinds of lamp that give the same light."
   },
   {
-   "concept": "Sharing a vehicle shares its fuel: buses, trains and cycles against personal vehicles",
+   "term": "Sharing a vehicle",
+   "concept": "A full bus uses less fuel for each person than a car or scooter.",
    "status": "defined",
    "definition": "The energy a journey costs each person is the vehicle's fuel divided by the number of people it carries. A full bus or train uses far less fuel per person than a car or scooter.",
-   "description": "A bus burns much more diesel than a car for each kilometre. But the bus carries 40 or more people. Suppose a car goes about 15 kilometres on a litre and carries one person. Suppose a bus goes about 4 kilometres on a litre and carries 40. For 40 people to travel 4 kilometres, the cars together burn nearly 11 litres, and the bus burns 1. A train does even better, because steel wheels roll on steel rails with very little friction. A cycle and a pair of feet use no fuel but food.",
+   "description": "Efficiency matters on the road too. A bus burns much more diesel than a car for each kilometre. But the bus carries 40 or more people.\n\nSuppose a car goes about 15 kilometres on a litre and carries one person. Suppose a bus goes about 4 kilometres on a litre and carries 40. For 40 people to travel 4 kilometres, the cars together burn nearly 11 litres, and the bus burns 1.\n\nA train does even better, because steel wheels roll on steel rails with very little friction. A cycle and a pair of feet use no fuel but food.",
    "examples": [
     "Mumbai's suburban trains carry about 70 lakh people on a working day.",
     "Two children who walk to school together use no petrol, and each can see more of the street.",
@@ -353,10 +405,11 @@
    "context": "This card shows with a sum why public transport saves fuel, and when it does not."
   },
   {
-   "concept": "Ways to save energy at home and at school, and why each one works",
+   "term": "Saving at home and school",
+   "concept": "We save energy by running things less, using fewer watts, and keeping heat in.",
    "status": "defined",
    "definition": "Every way of saving energy does one of three things. It cuts the hours an appliance runs, it cuts the watts it needs, or it keeps heat where we want it.",
-   "description": "Cutting hours: switch off the fan and light when you leave a room, and switch off at the plug what nobody is using. Cutting watts: use an LED. Choose a fan over an air conditioner when a fan is enough. Set an air conditioner to about 24 degrees Celsius instead of 18. Stopping wasted heat: put a lid on the pot, so that the heat stays with the food. Soak dal and rice before cooking, so that they need less time on the flame. Open the fridge door for as short a time as you can, because every opening lets the room's heat in. Use sunlight to read by and to dry clothes.",
+   "description": "We now know the two numbers that set the bill, and we know where heat is wasted. So there are three ways to save.\n\nCut the hours: switch off the fan and light when you leave a room, and switch off at the plug what nobody is using. Use sunlight to read by and to dry clothes.\n\nCut the watts: use an LED. Choose a fan over an air conditioner when a fan is enough. Set an air conditioner to about 24 degrees Celsius instead of 18.\n\nKeep heat where you want it: put a lid on the pot. Soak dal and rice before cooking, so that they need less time on the flame. Open the fridge door for as short a time as you can, because every opening lets the room's heat in.",
    "examples": [
     "A pressure cooker traps steam, so the water inside gets hotter than 100 degrees Celsius and food cooks faster on less gas.",
     "At school, a class that sits near the windows on a bright day can leave the lights off.",
@@ -377,10 +430,11 @@
    "context": "This card lists ways to save energy and sorts them by the reason each one works."
   },
   {
-   "concept": "Buildings that need less energy: courtyards, jaalis, thick walls and termite mounds",
+   "term": "Buildings that need less energy",
+   "concept": "A building shaped for shade, moving air and thick walls stays cool with little energy.",
    "status": "defined",
    "definition": "A building can be shaped so that shade, moving air and thick walls keep it cool. Then it needs little or no energy for cooling.",
-   "description": "Long before fans, builders in hot parts of India kept homes cool by design. A courtyard in the middle lets hot air rise out and pulls fresh air in through the rooms. Thick mud or stone walls take a whole day to heat through, so the inside stays cool until evening. A jaali is a stone or brick screen full of small holes. A jaali cuts the glare of the Sun and still lets the breeze pass. A house built this way saves energy every single day, with nothing to switch off. Many modern glass buildings do the opposite and need air conditioners all day.",
+   "description": "Saving can be built into a house itself. Long before fans, builders in hot parts of India kept homes cool by design.\n\nA courtyard in the middle lets hot air rise out and pulls fresh air in through the rooms. Thick mud or stone walls take a whole day to heat through, so the inside stays cool until evening. A jaali is a stone or brick screen full of small holes. A jaali cuts the glare of the Sun and still lets the breeze pass.\n\nA house built this way saves energy every single day, with nothing to switch off. Many modern glass buildings do the opposite and need air conditioners all day.",
    "examples": [
     "The Hawa Mahal in Jaipur, built in 1799, has 953 small windows that let the breeze through its rooms.",
     "Chettinad houses in Tamil Nadu have open courtyards, high ceilings and thick lime-plastered walls.",
@@ -400,10 +454,11 @@
    "context": "This card shows how the shape of a building can save energy all day, with examples from India and from termites."
   },
   {
-   "concept": "A unit saved is a unit that never had to be made",
+   "term": "A unit saved",
+   "concept": "A unit saved is a unit that never had to be made.",
    "status": "defined",
    "definition": "Energy that is not needed does the same job as energy that is produced. A saved unit has no smoke, no dam and no waste.",
-   "description": "Suppose a town needs more electricity for its lamps. One way is to build a new power station. Another way is to change every filament bulb in the town to an LED. Then the lamps give the same light, and the old power station now has units to spare. No new coal was dug and no new valley was flooded. Remember also that about three units' worth of coal is burned for every kilowatt-hour that reaches a home. So every kilowatt-hour saved at the switch saves about three at the mine. Saving has no smoke, no dam and no mine, so it harms far fewer people than making.",
+   "description": "Saving is not only a habit. It can replace making. Suppose a town needs more electricity for its lamps. One way is to build a new power station.\n\nAnother way is to change every filament bulb in the town to an LED. Then the lamps give the same light, and the old power station now has units to spare. No new coal was dug and no new valley was flooded.\n\nRemember also that about three units' worth of coal is burned for every kilowatt-hour that reaches a home. So every kilowatt-hour saved at the switch saves about three at the mine.\n\nSaving harms far fewer people than making.",
    "examples": [
     "A fridge with a good door seal keeps food as cold as a leaky one and uses less electricity to do it.",
     "A full pot cooked once with a lid uses less gas than two half pots cooked without one.",
@@ -423,10 +478,11 @@
    "context": "This card explains why saving energy can be counted as an energy source in its own right."
   },
   {
-   "concept": "Do efficient machines really make us use less? Scientists disagree",
+   "term": "The rebound effect",
+   "concept": "When machines get more efficient, people may use them more, and scientists debate how much.",
    "status": "debated",
    "definition": "When a machine becomes more efficient, using it becomes cheaper, and people may then use it more. This is called the rebound effect. Scientists debate how large it is.",
-   "description": "In 1865 the English thinker William Stanley Jevons noticed something odd. Steam engines had become much more efficient, so each engine burned less coal for the same work. Yet the country was burning more coal than ever. Cheaper steam power had been put to hundreds of new uses. The same can happen at home. A family that changes to LED lamps may leave them on longer, or put up more of them. Then some of the saving is eaten up. Nobody doubts that this happens. The debate is over how much of the saving is lost.",
+   "description": "Does saving always work? In 1865 the English thinker William Stanley Jevons noticed something odd. Steam engines had become much more efficient, so each engine burned less coal for the same work. Yet the country was burning more coal than ever. Cheaper steam power had been put to hundreds of new uses.\n\nThe same can happen at home. A family that changes to LED lamps may leave them on longer, or put up more of them. Then some of the saving is eaten up.\n\nNobody doubts that this happens. The debate is over how much of the saving is lost.",
    "examples": [
     "Cars today go farther on a litre than cars of fifty years ago, and people drive many more kilometres.",
     "Lighting has become thousands of times cheaper since the oil lamp, and cities are now lit all night.",
@@ -450,33 +506,11 @@
    "context": "This card presents a real debate: whether efficient machines lower the total energy people use."
   },
   {
-   "concept": "The Sun sets and the wind drops, so clean electricity must be stored",
-   "status": "defined",
-   "definition": "Electricity must be used almost as it is made. To use solar and wind power at night or in still air, the energy must first be stored in another form. Later it is turned back into electricity.",
-   "description": "A coal station can burn more coal when people want more light. Nobody can ask the Sun to shine at eight in the evening, when every home switches on. So the energy must wait. A battery stores it in chemicals. A pumped storage station stores it in height. At noon, spare solar electricity pumps water up to a high lake. In the evening the water runs back down through turbines. Both ways lose some energy on the way in and out, and both cost money. Finding cheap, clean storage is one of the main engineering problems of our time.",
-   "examples": [
-    "Kadamparai, in the Anamalai hills of Tamil Nadu, is a pumped storage station with a high lake and a low lake.",
-    "A solar lantern holds a small battery, which is why it can shine after dark.",
-    "Long power lines help too: when the wind is still in Tamil Nadu, the Sun may be shining in Rajasthan."
-   ],
-   "perspectives": [
-    {
-     "who": "Mark Jacobson, an engineer at Stanford University, in 2015",
-     "explanation": "Jacobson's team calculated that wind, water and sunlight, with storage, could, with storage, run the whole United States by about 2050."
-    },
-    {
-     "who": "Christopher Clack and twenty other energy scientists, in 2017",
-     "explanation": "They replied that the calculation assumed far more storage and water power than can be built. They want clean energy too. They think nuclear stations or other steady sources will be needed as well."
-    }
-   ],
-   "art": "Two lakes on a hillside joined by a pipe: by day a Sun and an arrow pumping water up, by night a Moon and water running down through a turbine to a lit village.",
-   "context": "This card explains why solar and wind power need storage, and how water and batteries store energy."
-  },
-  {
-   "concept": "Who uses how much: energy is shared very unequally",
+   "term": "Who uses how much",
+   "concept": "Energy is shared very unequally, and its harm does not fall mainly on those who use most.",
    "status": "defined",
    "definition": "People in different countries, and different families in one country, use very different amounts of energy. The harm from energy use does not fall mainly on those who use the most.",
-   "description": "Divide all the electricity India uses in a year by the number of people. Each person's share is about 1,300 units. The world's average share is nearly three times that. By the usual account, the United States uses about 12,700 units, many times India's. Inside India the gap is as wide. One home runs three air conditioners. Another has one bulb, and some have had to study by a kerosene lamp. Yet floods, heat waves and failed rains from a hotter Earth strike poor families hardest. So saving energy is a different duty for different people.",
+   "description": "So far we have talked as if everyone uses the same amount. They do not. Divide all the electricity India uses in a year by the number of people. Each person's share is about 1,300 units. The world's average share is nearly three times that.\n\nBy the usual account, the United States uses about 12,700 units, many times India's. Inside India the gap is as wide. One home runs three air conditioners. Another has one bulb, and some have had to study by a kerosene lamp.\n\nYet floods, heat waves and failed rains from a hotter Earth strike poor families hardest. So saving energy is a different duty for different people.",
    "examples": [
     "At the Barefoot College in Tilonia, Rajasthan, village women, many of them grandmothers who never went to school, train as solar engineers. They return home and light their villages with solar lamps.",
     "A solar panel gives nearly free electricity for 20 years or more, but the whole price must be paid on the first day.",
@@ -496,10 +530,11 @@
    "context": "This card looks at who uses the most energy and who bears the most harm."
   },
   {
-   "concept": "Almost every source is sunlight of a different age, and the Sun runs on fusion",
+   "term": "The Sun behind it all",
+   "concept": "Almost every source is sunlight of a different age, and the Sun runs on fusion.",
    "status": "defined",
    "definition": "Wind, river water, food, firewood, coal and oil all carry energy that first arrived as sunlight. The Sun's own energy comes from fusion. In fusion, the centres of hydrogen atoms join to make helium.",
-   "description": "Sort the sources by the age of their sunlight. A solar panel uses sunlight eight minutes old. Wind is sunlight of the last few days. A river is sunlight of the last season, which lifted the water. Rice is sunlight of a few months, and firewood of a few years. Coal is sunlight that ancient forests caught hundreds of millions of years ago. Three sources are not sunlight: the heat inside the Earth, the tides, and uranium. Uranium was made in the violent deaths of stars older than the Sun. And the Sun shines because hydrogen at its centre is squeezed into helium, losing about 4 million tonnes of matter as energy each second.",
+   "description": "Let us end where we began: the Sun. Sort the sources by the age of their sunlight. A solar panel uses sunlight eight minutes old. Wind is sunlight of the last few days. A river is sunlight of the last season, which lifted the water. Rice is sunlight of a few months, and firewood of a few years. Coal is sunlight that ancient forests caught hundreds of millions of years ago.\n\nThree sources are not sunlight: the heat inside the Earth, the tides, and uranium. Uranium was made in the violent deaths of stars older than the Sun.\n\nAnd the Sun shines because hydrogen at its centre is squeezed into helium, losing about 4 million tonnes of matter as energy each second.",
    "examples": [
     "A leaf stores only about 1 or 2 parts out of 100 of the sunlight that falls on the plant. A solar panel turns about 20 parts out of 100 into electricity.",
     "A lump of coal sometimes shows the print of a fern leaf from the forest it once was.",
