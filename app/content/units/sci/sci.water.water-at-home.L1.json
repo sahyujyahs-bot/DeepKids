@@ -21,10 +21,10 @@
  ],
  "explanations": [
   {
-   "concept": "The tap is the end of a long journey",
+   "term": "The water supply",
+   "concept": "A tap is the last door of a long journey.",
    "status": "defined",
    "definition": "A water supply is the whole chain that brings water to homes. It starts with a source, such as a river, a lake or water under the ground. Then come a cleaning works, pumps, pipes and tanks.",
-   "description": "Rain falls on hills and fields. Some of it runs into rivers and lakes, and some soaks down into the ground. A town takes water from one of these. The water is cleaned at a cleaning works. Pumps push it through big pipes under the roads, and smaller pipes carry it into buildings. When you open a tap, you open the last small door of that chain.",
    "examples": [
     "Much of Bengaluru's tap water comes from the Kaveri river, about 100 kilometres away, and pumps lift it uphill.",
     "The water in a Mumbai tap comes from lakes in the hills outside the city.",
@@ -33,13 +33,14 @@
    "perspectives": [],
    "one_view": "How piped water reaches a town is engineering that can be traced step by step, and is agreed.",
    "art": "A long picture from left to right: rain on hills, a river, a cleaning works, a pump, a pipe under a road, a building and a tap.",
-   "context": "This card shows that water has travelled a long way before it reaches a tap."
+   "context": "This card shows that water has travelled a long way before it reaches a tap.",
+   "description": "Start with something you do every day: you open a tap and water comes out. Where was that water a day ago?\n\nPicture rain falling on hills and fields. Some runs into rivers and lakes, and some soaks down into the ground. A town takes its water from one of these.\n\nThe water is cleaned at a cleaning works. Pumps push it through big pipes under the roads, and smaller pipes carry it into buildings. This whole chain is the water supply.\n\nWhen you open a tap, you open the last small door of that chain."
   },
   {
-   "concept": "Water reaches homes in many ways, and not every home has a tap",
+   "term": "Water sources",
+   "concept": "Homes get water in many ways, and not every home has a tap.",
    "status": "defined",
    "definition": "A water source for a home is the place the family gets its water from. It can be a tap, a tanker lorry, a well, a handpump, a borewell, a pond or the rain.",
-   "description": "Some homes have a tap inside. Some share a tap in the street. In many parts of Chennai and Bengaluru, a tanker lorry brings water, and people fill their pots from it. In villages, many families draw water from a well with a rope and a bucket, or work a handpump. Some catch rain from the roof. In 2019, about one village home in six in India had a tap. By 2024 the government counted about three in four.",
    "examples": [
     "A handpump lifts water from under the ground each time the handle is pushed down.",
     "A borewell is a deep, narrow hole drilled into the ground, with a pump that brings the water up.",
@@ -56,13 +57,14 @@
     }
    ],
    "art": "Five small scenes in a row: a kitchen tap, a tanker lorry with a queue of pots, a well with a rope, a handpump and a roof pipe filling a drum.",
-   "context": "This card names the different ways water arrives, so that no child thinks a tap is the only way."
+   "context": "This card names the different ways water arrives, so that no child thinks a tap is the only way.",
+   "description": "Now that we know the long chain, let us ask how the water finally reaches a home. It is not the same everywhere.\n\nSome homes have a tap inside. Some share a tap in the street. In many parts of Chennai and Bengaluru, a tanker lorry brings water, and people fill their pots from it.\n\nIn villages, many families draw water from a well with a rope and a bucket, or work a handpump. Some catch rain from the roof.\n\nIn 2019, about one village home in six in India had a tap. By 2024 the government counted about three in four."
   },
   {
-   "concept": "Why the water tank sits on the roof",
+   "term": "The roof tank",
+   "concept": "Water runs down by itself, so the tank sits high.",
    "status": "defined",
    "definition": "An overhead tank is a water tank placed higher than the taps, on a roof or a tall tower.",
-   "description": "Water flows downhill without any help. It never flows uphill unless something pushes it. So a pump pushes water up to the roof tank once, perhaps in the morning. After that, the water runs down the pipes to every tap below whenever a tap is opened. No pump is needed for that part. If the tank were on the ground, the taps upstairs would stay dry.",
    "examples": [
     "The tall water tower of a town or a railway station works in the same way for many streets.",
     "On the top floor, just under the tank, the water comes out more gently than on the ground floor."
@@ -70,13 +72,14 @@
    "perspectives": [],
    "one_view": "That water runs down from a higher tank to lower taps is plain to see and is agreed.",
    "art": "A cut-open building with a tank on the roof, a pump at the bottom pushing water up one pipe, and water running down other pipes to taps on each floor.",
-   "context": "This card explains a thing most children have seen and few have asked about: the tank on the roof."
+   "context": "This card explains a thing most children have seen and few have asked about: the tank on the roof.",
+   "description": "Many homes with a tap have a tank on the roof. Why put it up there?\n\nThink of a ball on a slope. It rolls down without a push, but it never rolls up by itself. Water is the same: it flows downhill without any help, and never uphill unless something pushes it.\n\nSo a pump pushes water up to the roof tank once, perhaps in the morning. After that, the water runs down the pipes to every tap below whenever a tap is opened. No pump is needed for that part.\n\nIf the tank were on the ground, the taps upstairs would stay dry."
   },
   {
-   "concept": "Families store water because it does not come all day",
+   "term": "Storing water",
+   "concept": "Water does not come all day, so families store it.",
    "status": "defined",
    "definition": "To store water is to keep it in a vessel or a tank so that it is there when needed.",
-   "description": "In most Indian towns, piped water comes for only a few hours a day, or once in a few days. A tanker comes when it comes. So families fill up and store. For drinking, they use a matka, which is a clay pot, or a steel or copper pot. In Tamil Nadu, the round pot carried on the hip is called a kudam. For washing, they use buckets and big plastic drums. Many buildings have a sump, an underground tank, as well as a roof tank.",
    "examples": [
     "Many families keep drinking water and washing water in separate vessels.",
     "A full bucket kept beside the tap means the family can still wash when the tap is dry."
@@ -84,13 +87,14 @@
    "perspectives": [],
    "one_view": "Storing water is a practical answer to a supply that comes and goes. No other view is needed here.",
    "art": "A corner of a home with a clay matka on a stand, a steel pot with a lid and ladle, a row of bright plastic kudams and a blue drum.",
-   "context": "This card says why homes keep water in pots, buckets and tanks."
+   "context": "This card says why homes keep water in pots, buckets and tanks.",
+   "description": "A roof tank holds water for the taps. But the water itself does not always arrive when we want it.\n\nIn most Indian towns, piped water comes for only a few hours a day, or once in a few days. A tanker comes when it comes. So families fill up and store.\n\nFor drinking, they use a matka, which is a clay pot, or a steel or copper pot. In Tamil Nadu, the round pot carried on the hip is called a kudam. For washing, they use buckets and big plastic drums.\n\nMany buildings have a sump, an underground tank, as well as a roof tank."
   },
   {
-   "concept": "A clay pot cools the water inside",
+   "term": "Evaporation",
+   "concept": "Water drying off a surface cools that surface.",
    "status": "defined",
    "definition": "To evaporate is to change from a liquid into a gas that goes into the air. When water evaporates from a surface, it takes warmth away from that surface.",
-   "description": "A matka is made of baked clay, and the clay has holes too tiny to see. A little water seeps through to the outside of the pot. There it dries into the air, or evaporates. Each bit of water that evaporates takes some warmth away with it. So the pot, and the water inside, grow cooler than the room. It works best on a hot, dry day, and less well when the air is damp.",
    "examples": [
     "The outside of a full matka feels cool and slightly damp.",
     "After a bath, you feel cold while your skin is wet. The water on your skin is evaporating and taking your warmth.",
@@ -99,13 +103,14 @@
    "perspectives": [],
    "one_view": "Cooling by evaporation has been measured and is agreed.",
    "art": "A clay pot with tiny beads of water on its outer wall and small wavy arrows of warmth leaving it into the air.",
-   "context": "This card explains how a clay pot keeps water cool with no electricity."
+   "context": "This card explains how a clay pot keeps water cool with no electricity.",
+   "description": "Of all the vessels, the clay matka has a special trick. Put your hand on a full one on a hot day: the outside feels cool.\n\nA matka is made of baked clay, and the clay has holes too tiny to see. A little water seeps through to the outside of the pot. There it dries into the air.\n\nEach bit of water that dries into the air takes some warmth with it. So the pot, and the water inside, grow cooler than the room.\n\nIt works best on a hot, dry day, and less well when the air is damp."
   },
   {
-   "concept": "Clear water is not always clean water",
+   "term": "Germs in water",
+   "concept": "Clear water can still carry germs, so keep stored water covered.",
    "status": "defined",
    "definition": "Germs are living beings too small to see. Some of them cause illness. Water that is safe to drink has had its harmful germs removed or killed.",
-   "description": "Muddy water looks dirty, and it is. But clear water can also carry germs, because germs are far too small for your eyes. So water for drinking is boiled, filtered or treated first. Then it must be kept clean. Keep the pot covered. Take water out with a ladle that has a long handle, or through a tap on the pot. Never dip a hand or a used tumbler into the pot.",
    "examples": [
     "A lid keeps out dust, lizards' droppings and insects.",
     "Fingers carry germs even when they look clean, so a dipped hand can spoil a whole pot."
@@ -113,13 +118,14 @@
    "perspectives": [],
    "one_view": "That clear water can carry harmful germs has been shown many times and is agreed. Another lesson tells how to make water safe.",
    "art": "Two tumblers of clear water that look the same, one with a magnifying glass over it showing tiny wriggling germs, and a covered pot with a long ladle beside them.",
-   "context": "This card warns that eyes alone cannot tell if water is safe, and shows how to keep stored water clean."
+   "context": "This card warns that eyes alone cannot tell if water is safe, and shows how to keep stored water clean.",
+   "description": "Stored water must be kept safe as well as cool. Muddy water looks dirty, and it is. But clear water can also be unsafe.\n\nThe reason is germs. They are far too small for your eyes, so clear water can carry them. This is why water for drinking is boiled, filtered or treated first.\n\nThen it must be kept clean. Keep the pot covered. Take water out with a ladle that has a long handle, or through a tap on the pot.\n\nNever dip a hand or a used tumbler into the pot."
   },
   {
-   "concept": "Still water left open invites mosquitoes",
+   "term": "Mosquitoes and still water",
+   "concept": "Covered and scrubbed vessels give mosquitoes no place to breed.",
    "status": "defined",
    "definition": "A mosquito is a small flying insect. A mother mosquito lays her eggs in or beside still water, and her young live in the water until they grow wings.",
-   "description": "A mother mosquito looks for quiet water for her eggs. An open drum, a bucket, a flower-pot plate or an old tyre will do. Her young grow in the water for about a week and then fly off. Some kinds of mosquito carry dengue and other fevers from one person to another. The kind that carries dengue likes clean, still water. So cover every vessel. Once a week, empty the open ones, scrub the inside walls and let them dry.",
    "examples": [
     "Look in a bucket of water that has stood for some days. You may see tiny wrigglers jerking up and down. They are young mosquitoes.",
     "A coconut shell lying in the rain holds enough water for a mosquito's eggs."
@@ -127,13 +133,14 @@
    "perspectives": [],
    "one_view": "How mosquitoes breed in stored water, and how covering and scrubbing stops them, has been tested by health workers and is agreed.",
    "art": "An open blue drum with a mosquito landing on the water and tiny wrigglers below the surface, beside a covered drum with no mosquitoes.",
-   "context": "This card gives a second reason to cover stored water, even when the water is clean."
+   "context": "This card gives a second reason to cover stored water, even when the water is clean.",
+   "description": "A lid keeps out germs, and it does a second job too. It keeps out mosquitoes.\n\nA mother mosquito looks for quiet water for her eggs. An open drum, a bucket, a flower-pot plate or an old tyre will do. Her young grow in the water for about a week and then fly off.\n\nSome kinds of mosquito carry dengue and other fevers from one person to another. The kind that carries dengue likes clean, still water.\n\nSo cover every vessel. Once a week, empty the open ones, scrub the inside walls and let them dry."
   },
   {
-   "concept": "Water that looks used can still do another job",
+   "term": "Greywater",
+   "concept": "Used water can often do one more job.",
    "status": "defined",
    "definition": "Greywater is water that has been used once for washing, such as water from rinsing rice, vegetables, hands or clothes.",
-   "description": "Water is 'dirty' only for the next job you have in mind. The water that washed rice is no good for drinking. But a plant will take the water gladly. The last rinse water from washing clothes can mop a floor or flush a toilet. So before you tip water down the drain, ask: is there one more job for this water?",
    "examples": [
     "Water used to wash vegetables can go straight into a flower pot.",
     "Water from a bucket bath can be caught in a tub and used to flush."
@@ -149,13 +156,14 @@
     }
    ],
    "art": "A steel bowl of cloudy rice water being poured onto a potted tulsi plant.",
-   "context": "This card shows that 'dirty' depends on what the water is needed for next."
+   "context": "This card shows that 'dirty' depends on what the water is needed for next.",
+   "description": "So far we have kept water clean. Now think about water after it has been used once.\n\nWater is 'dirty' only for the next job you have in mind. The water that washed rice is no good for drinking. But a plant will take that water gladly.\n\nThe last rinse water from washing clothes can mop a floor or flush a toilet.\n\nSo before you tip water down the drain, ask: is there one more job for this water?"
   },
   {
-   "concept": "Wasted water is clean water that did no job",
+   "term": "Litres in a day",
+   "concept": "A person uses over a hundred litres a day, and drinks very little.",
    "status": "defined",
    "definition": "To waste water is to let clean water run away without using it.",
-   "description": "A running tap pours out about six litres in one minute, and often more. While you rub soap on your hands, that water falls past them and goes down the drain, still clean. A mug holds less than one litre, and nearly all of it touches your hands. Both ways clean your hands equally well. So the way to save water is to stop the water that does no work.",
    "examples": [
     "Turn the tap off while you soap your hands or brush your teeth.",
     "A bucket bath uses about one bucket, 15 to 20 litres. A shower left running for five minutes can use two or three buckets.",
@@ -165,13 +173,14 @@
    "perspectives": [],
    "one_view": "How much water each way of washing uses can be measured with a bucket, as you did. It is agreed.",
    "art": "Two buckets side by side, one nearly full under a label 'tap running' and one with a little water under a label 'one mug'.",
-   "context": "This card explains the result of the Running Tap Test and gives small ways to waste less."
+   "context": "This card explains the result of the Running Tap Test and gives small ways to waste less.",
+   "description": "Now let us count how much water a person really uses in a day. Picture a big bottle of drinking water. Its size has a name, the litre.\n\nA person drinks only about two or three litres a day. But India's planners allow 135 litres a day for each person in a city. That is about seven buckets.\n\nMost of it goes to bathing, flushing the toilet, washing clothes and washing vessels. Very little is drunk.\n\nMany families get far less than 135 litres each and manage with care. Some use far more."
   },
   {
-   "concept": "How much water one person uses in a day",
+   "term": "Wasting water",
+   "concept": "Waste is clean water that did no job.",
    "status": "defined",
    "definition": "A litre is a measure of how much liquid there is. A big bottle of drinking water holds one litre.",
-   "description": "A person drinks only about two or three litres a day. But India's planners allow 135 litres a day for each person in a city. That is about seven buckets. Most of it goes to bathing, flushing the toilet, washing clothes and washing vessels. Very little is drunk. Many families get far less than 135 litres each and manage with care. Some use far more.",
    "examples": [
     "One full flush of a toilet uses about six to ten litres, as much as a person drinks in three days.",
     "For villages, the government's aim is 55 litres a person each day from a tap."
@@ -187,13 +196,14 @@
     }
    ],
    "art": "Seven buckets in a row, with one small tumbler beside them marked 'what you drink'.",
-   "context": "This card gives real numbers for a day's water, and shows how little of it is for drinking."
+   "context": "This card gives real numbers for a day's water, and shows how little of it is for drinking.",
+   "description": "Now that we can count in litres, we can see where water is wasted.\n\nA running tap pours out about six litres in one minute, and often more. While you rub soap on your hands, that water falls past them and goes down the drain, still clean.\n\nA mug holds less than one litre, and nearly all of it touches your hands. Both ways clean your hands equally well.\n\nSo the way to save water is to stop the water that does no work."
   },
   {
-   "concept": "Water is heavy, and in homes without a tap someone carries it",
+   "term": "The weight of water",
+   "concept": "A litre weighs a kilogram, so carrying water is hard work.",
    "status": "defined",
    "definition": "One litre of water weighs one kilogram. A kilogram is a measure of how heavy something is.",
-   "description": "A full kudam holds about 15 litres, so it weighs about 15 kilograms. That is about as heavy as a three-year-old child. In homes with no tap, someone carries such pots every day, sometimes from far away, and sometimes many times. Around the world, in seven out of ten such homes, the carriers are women and girls. A girl who carries water for hours may miss school. Nothing about water makes it a woman's job. Anyone with two arms can carry a pot.",
    "examples": [
     "Lift a full one-litre bottle. Now imagine fifteen of them in one pot on your hip.",
     "When a tap reaches a home, the carrier gets back hours of every day."
@@ -209,13 +219,14 @@
     }
    ],
    "art": "A girl, a boy and a man each carrying a bright plastic kudam along a lane, with a weighing scale showing 15 kilograms.",
-   "context": "This card lets you feel how heavy water is, and asks who does the carrying."
+   "context": "This card lets you feel how heavy water is, and asks who does the carrying.",
+   "description": "Water is a thing you can carry, so it has a weight. We have counted it in litres. Now let us feel it.\n\nLift a full one-litre bottle and feel it.\n\nA full kudam holds about 15 litres, so it weighs about 15 kilograms. That is about as heavy as a three-year-old child.\n\nIn homes with no tap, someone carries such pots every day, sometimes from far away, and sometimes many times. Around the world, in seven out of ten such homes, the carriers are women and girls. A girl who carries water for hours may miss school.\n\nNothing about water makes it a woman's job. Anyone with two arms can carry a pot."
   },
   {
-   "concept": "Other beings store and carry water too",
+   "term": "Other beings and water",
+   "concept": "Every living being finds, carries and stores water.",
    "status": "defined",
    "definition": "To carry water is to move it from where it is found to where it is needed.",
-   "description": "A father sandgrouse, a bird of dry lands such as the Thar, flies many kilometres to a pool. He soaks his belly feathers, flies back, and his chicks drink from the feathers. Honeybees carry water into the hive on hot days and fan it with their wings to cool the hive. Elephants dig holes in dry riverbeds with their feet and trunks to reach water under the sand. A cactus stores water in a thick green stem.",
    "examples": [
     "After elephants leave a water hole they have dug, deer, monkeys and birds come to drink from it.",
     "A banana plant's stem is full of water. Squeeze a cut piece and see."
@@ -223,13 +234,14 @@
    "perspectives": [],
    "one_view": "These ways of carrying and storing water have been watched and recorded by people who study animals and plants.",
    "art": "A sandgrouse standing while small chicks drink from his wet belly feathers, a bee at a drop of water, and an elephant digging in a sandy riverbed.",
-   "context": "This card shows that finding, carrying and storing water is the work of every living being, people included."
+   "context": "This card shows that finding, carrying and storing water is the work of every living being, people included.",
+   "description": "People are not the only ones who must find, carry and store water. Other beings do it too.\n\nA father sandgrouse, a bird of dry lands such as the Thar, flies many kilometres to a pool. He soaks his belly feathers, flies back, and his chicks drink from the feathers.\n\nHoneybees carry water into the hive on hot days and fan it with their wings to cool the hive.\n\nElephants dig holes in dry riverbeds with their feet and trunks to reach water under the sand. A cactus stores water in a thick green stem."
   },
   {
-   "concept": "People in India have stored rain for thousands of years",
+   "term": "Old water stores",
+   "concept": "Indian people have stored rain for thousands of years.",
    "status": "defined",
    "definition": "A reservoir is a large store of water made by people, such as a tank, a lake behind a wall or a deep stepped well.",
-   "description": "Rain in India falls mostly in a few months. So people learnt long ago to hold it for the dry months. At Dholavira in Kutch, a city about 4,500 years old, people cut huge reservoirs into the rock. In Tamil Nadu, villages built eris, shallow lakes held by a mud wall, joined in chains so that one overflows into the next. In Gujarat and Rajasthan, people dug stepwells, with stairs going down to the water.",
    "examples": [
     "Rani ki Vav, a stepwell at Patan in Gujarat, was built in the 11th century CE under Queen Udayamati, and its walls are covered in carvings.",
     "The Kallanai is a stone wall across the Kaveri river in Tamil Nadu. It is said to have been first built about 2,000 years ago under the Chola king Karikala. It still sends water to fields.",
@@ -238,13 +250,14 @@
    "perspectives": [],
    "one_view": "These works still stand and can be visited. Their ages are estimates by people who study old places.",
    "art": "A chain of three village lakes with mud walls, water spilling from one to the next, and a stepwell with stairs going down to green water.",
-   "context": "This card shows how people stored water for whole towns, long before pipes and pumps."
+   "context": "This card shows how people stored water for whole towns, long before pipes and pumps.",
+   "description": "Storing water is not new. For thousands of years, whole towns have stored it, long before pipes and pumps.\n\nRain in India falls mostly in a few months. So people learnt long ago to hold it for the dry months.\n\nAt Dholavira in Kutch, a city about 4,500 years old, people cut huge reservoirs into the rock. In Tamil Nadu, villages built eris, shallow lakes held by a mud wall, joined in chains so that one overflows into the next.\n\nIn Gujarat and Rajasthan, people dug stepwells, with stairs going down to the water."
   },
   {
-   "concept": "Should water at home be free, or paid for?",
+   "term": "Who pays for water?",
+   "concept": "Rain is free, but bringing water home costs money.",
    "status": "debated",
    "definition": "A water charge is the money a family pays for the water that comes to its home.",
-   "description": "Rain is free. But cleaning water, pumping it and laying pipes costs money. Some people say every family should pay for what it uses, so that nobody wastes. Others say water is needed for life, so a basic amount should be free for all. Many towns try a mix: a first amount free or cheap, and a higher price after that. People still argue about what is fair.",
    "examples": [
     "Delhi gives each home with a meter a fixed amount of water free every month.",
     "A family that buys water from tankers often pays far more for each bucket than a family with a tap."
@@ -264,7 +277,8 @@
     }
    ],
    "art": "A balance scale with a coin on one side and a pot of water on the other, and a river with fish drawn below.",
-   "context": "This card gives the sides of an open argument about who should pay for water."
+   "context": "This card gives the sides of an open argument about who should pay for water.",
+   "description": "We began with the long journey of water to a tap. That brings us to the last question: who should pay for it?\n\nRain is free. But cleaning water, pumping it and laying pipes costs money.\n\nSome people say every family should pay for what it uses, so that nobody wastes. Others say water is needed for life, so a basic amount should be free for all.\n\nMany towns try a mix: a first amount free or cheap, and a higher price after that. People still argue about what is fair."
   }
  ],
  "agreed": [
