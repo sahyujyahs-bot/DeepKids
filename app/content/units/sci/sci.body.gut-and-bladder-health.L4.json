@@ -38,7 +38,7 @@
   },
   {
    "term": "Urine",
-   "concept": "Urine is the liquid waste the kidneys take out of the blood.",
+   "concept": "Urine is the liquid the kidneys clean out of your blood.",
    "status": "defined",
    "definition": "Urine is the liquid waste that the kidneys take out of the blood. The excretory organs handle it.",
    "description": "The second path starts at the kidneys. Your two kidneys clean your blood all day. They take out waste and spare water, and this liquid is urine, or wee. It trickles down to a bag called the bladder and waits there.\n\nGetting rid of waste that the body's own work has made is called excretion. Both paths need water, and both send you signals.",
@@ -85,7 +85,7 @@
    "concept": "Stool is mostly water and bacteria, with less leftover food than people think.",
    "status": "defined",
    "definition": "About three-quarters of stool is water. Of the solid part, a quarter to a half is bacteria, living and dead. The rest is fibre, cells shed from the gut wall, and waste from the body's own work.",
-   "description": "Now we know how stool is dried and moved, so let us ask what it is made of. Many people think it is simply the part of dinner not used. Measurements show otherwise.\n\nTake 100 grams of stool. About 75 grams is water. In the 25 grams of solid matter, somewhere between a quarter and a half is bacteria. Bacteria are living beings, each one a single cell, far too small to see. Many lakh crore of them live in your large intestine and feed on what you could not digest.\n\nThe rest is fibre, the tough part of plant food, with cells that have worn off the gut wall, a little fat, and coloured waste from the blood. Even a person who eats nothing for some days still passes some stool.",
+   "description": "Now we know how stool is dried and moved, so let us ask what it is made of. Many people think it is simply the part of dinner not used. Measurements show otherwise.\n\nTake 100 grams of stool. About 75 grams is water. In the 25 grams of solid matter, somewhere between a quarter and a half is bacteria. Bacteria are living beings, each one a single cell, far too small to see. Many lakh crore of them live in your large intestine and feed on what you could not digest.\n\nThe rest is fibre, the tough part of plant food. It also holds cells that have worn off the gut wall, a little fat, and coloured waste from the blood. Even a person who eats nothing for some days still passes some stool.",
    "examples": [
     "The gut wall replaces its inner surface every few days, so millions of worn cells are shed into the tube all the time.",
     "A person who eats a lot of vegetables and dal passes more stool than a person who eats mostly maida and sweets. Fibre adds bulk, and so do the bacteria who feed on fibre."
@@ -462,7 +462,7 @@
    ],
    "perspectives": [],
    "one_view": "That living beings use each other's leftovers is seen everywhere in nature, and scientists agree on it.",
-   "art": "A dung beetle rolling a ball beside a path, with an earthworm and crumbly soil, and a ragi plant growing from it.",
+   "art": "A dung beetle rolling a ball beside a path, with an earthworm and crumbly soil, and a ragi plant growing in the soil.",
    "context": "This card asks if waste is really waste, and follows it through the soil."
   },
   {

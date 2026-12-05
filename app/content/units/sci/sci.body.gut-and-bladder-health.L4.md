@@ -67,164 +67,370 @@
 - **Hand-wash station**: A place with water and soap where people wash their hands. *e.g.* A steel mug, a bucket and a bar of soap on a stool make a hand-wash station.
 
 ## Explanations
-### The body lets out solid waste and liquid waste by two separate paths · *defined*
-**Definition:** Stool is the solid waste that leaves the end of the food tube. Urine is the liquid waste that the kidneys take out of the blood. The digestive organs handle the first and the excretory organs handle the second.
+### Stool · *defined*
+**In short:** Stool is the solid waste that leaves the end of the gut.
 
-The gut is the long food tube from the mouth to the anus, which is the opening where stool comes out. Food is broken down and taken into the blood along the way. What is left over at the end, with much else added, is stool. Many families say poo or potty. Passing stool is called a bowel movement. Urine is different. Your two kidneys clean your blood all day. They take out waste and spare water, and this liquid is urine, or wee. It trickles down to a bag called the bladder and waits there. Excretion means getting rid of waste that the body's own work has made. Both paths need water, and both send you signals.
-- e.g. After a day of playing in the heat with little to drink, there is less urine and it is darker.
+**Definition:** Stool is the solid waste that leaves the end of the food tube. The digestive organs handle it.
+
+Let us begin with the two kinds of waste the body lets go of each day. Each leaves by its own path.
+
+The first path is the gut, the long food tube from the mouth to the anus, which is the opening where stool comes out. Food is broken down and taken into the blood along the way. What is left over at the end, with much else added, is stool.
+
+Many families say poo or potty. Passing stool is called a bowel movement.
 - e.g. A baby cannot yet hold stool or urine. Learning to notice the signals and wait a little takes two to four years.
-### The large intestine takes water back, and so decides how soft or hard the stool is · *defined*
+### Urine · *defined*
+**In short:** Urine is the liquid the kidneys clean out of your blood.
+
+**Definition:** Urine is the liquid waste that the kidneys take out of the blood. The excretory organs handle it.
+
+The second path starts at the kidneys. Your two kidneys clean your blood all day. They take out waste and spare water, and this liquid is urine, or wee. It trickles down to a bag called the bladder and waits there.
+
+Getting rid of waste that the body's own work has made is called excretion. Both paths need water, and both send you signals.
+- e.g. After a day of playing in the heat with little to drink, there is less urine and it is darker.
+### The large intestine · *defined*
+**In short:** The last part of the gut takes water back, so stool grows drier the longer it stays.
+
 **Definition:** The large intestine is the last, wider part of the food tube, about 1.5 metres long in a grown-up. Its main work is to take water back into the body from what is left of the food.
 
-A grown-up's gut receives about 9 litres of liquid every day. About 2 litres come from food and drink. About 7 litres are digestive juices that the body itself pours in to break food down. The body cannot afford to lose all that. The small intestine takes most of it back. About 1.5 litres of watery mush reaches the large intestine. As the mush moves slowly along, the wall takes water out of it. By the end, only about half a tumbler of water is left in the stool. So the longer stool stays in the large intestine, the more water is taken out, and the drier and harder it gets.
+Now follow the stool to the last stretch of the gut. A grown-up's gut receives about 9 litres of liquid every day. About 2 litres come from food and drink. About 7 litres are digestive juices that the body itself pours in to break food down.
+
+The body cannot afford to lose all that, so the small intestine takes most of it back. About 1.5 litres of watery mush reaches the large intestine. As the mush moves slowly along, the wall takes water out of it. By the end, only about half a tumbler of water is left in the stool.
+
+So the longer stool stays in the large intestine, the more water is taken out, and the drier and harder it gets.
 - e.g. Squeeze a wet sponge and it gets smaller and firmer. The large intestine does this to stool, slowly.
-- e.g. In diarrhoea, the mush rushes through too fast for water to be taken back, and the stool is watery.
-### Stool is mostly water and bacteria, with less leftover food than people think · *defined*
+- e.g. In diarrhoea, which means loose, watery stool, the mush rushes through too fast for water to be taken back, and the stool is watery.
+### How the gut moves stool · *defined*
+**In short:** Rings of muscle squeeze in waves, and a meal sets off the urge to pass stool.
+
+**Definition:** The muscles of the gut wall squeeze in waves that move the contents along. Eating sets off strong waves in the large intestine, and these produce the urge to pass stool.
+
+Water is taken out as the stool travels along. But what makes it travel? Food does not fall through the gut. It is pushed.
+
+Picture fingers sliding a marble along inside a rubber tube. Rings of muscle squeeze behind the food, one after another, in waves. In the large intestine the waves are slow, and most of the time gentle.
+
+A few times a day, a strong wave sweeps stool into the last part, called the rectum. The rectum stretches, sensors in its wall signal the brain, and you feel the urge. These strong waves come most often just after a meal, and above all after the first meal of the day. That is why many people feel the urge after breakfast.
+
+The urge lasts some minutes and then fades if it is not answered.
+- e.g. A baby often fills the nappy during or just after a feed. The same signal is at work.
+- e.g. Sitting on the toilet for five to ten minutes after breakfast or after dinner, without hurry, uses the body's own timing.
+### What stool is made of · *defined*
+**In short:** Stool is mostly water and bacteria, with less leftover food than people think.
+
 **Definition:** About three-quarters of stool is water. Of the solid part, a quarter to a half is bacteria, living and dead. The rest is fibre, cells shed from the gut wall, and waste from the body's own work.
 
-It is natural to think stool is simply the part of dinner that was not used. Measurements show otherwise. Take 100 grams of stool. About 75 grams is water. In the 25 grams of solid matter, somewhere between a quarter and a half is bacteria. Bacteria are living beings, each one a single cell, far too small to see. Many lakh crore of them live in your large intestine and feed on what you could not digest. The rest of the solid part is fibre, cells that have worn off the gut wall, a little fat, and coloured waste from the blood. Even a person who eats nothing for some days still passes some stool.
+Now we know how stool is dried and moved, so let us ask what it is made of. Many people think it is simply the part of dinner not used. Measurements show otherwise.
+
+Take 100 grams of stool. About 75 grams is water. In the 25 grams of solid matter, somewhere between a quarter and a half is bacteria. Bacteria are living beings, each one a single cell, far too small to see. Many lakh crore of them live in your large intestine and feed on what you could not digest.
+
+The rest is fibre, the tough part of plant food. It also holds cells that have worn off the gut wall, a little fat, and coloured waste from the blood. Even a person who eats nothing for some days still passes some stool.
 - e.g. The gut wall replaces its inner surface every few days, so millions of worn cells are shed into the tube all the time.
 - e.g. A person who eats a lot of vegetables and dal passes more stool than a person who eats mostly maida and sweets. Fibre adds bulk, and so do the bacteria who feed on fibre.
-### The brown of stool and the yellow of urine both come from worn-out red blood cells · *defined*
+### Why stool is brown · *defined*
+**In short:** Worn-out red blood cells leave a colouring: brown in stool, yellow in urine.
+
 **Definition:** When old red blood cells are broken down, a coloured waste is left. Part of it leaves in stool and makes it brown, and part leaves in urine and makes it yellow.
 
-Red blood cells carry oxygen in your blood. Each one lasts about four months. Then the body breaks the worn cell down and saves the useful parts. One part cannot be used again. It is a yellow-green colouring. The liver, a large organ beside the stomach, sends it into the gut with a digestive juice. There, gut bacteria change the colouring into a brown one, and this leaves in the stool. A small share goes back into the blood, is taken out by the kidneys, and gives urine its yellow. So both wastes carry something that food never brought in. They carry out what is left when the body renews itself.
+The last card ended with coloured waste from the blood. It answers a question children ask: why is stool brown and urine yellow?
+
+Red blood cells carry oxygen in your blood. Each one lasts about four months. Then the body breaks the worn cell down and saves the useful parts. One part cannot be used again. It is a yellow-green colouring.
+
+The liver, a large organ beside the stomach, sends it into the gut with a digestive juice. There, gut bacteria change the colouring into a brown one, and this leaves in the stool. A small share goes back into the blood, is taken out by the kidneys, and gives urine its yellow.
+
+So both wastes carry something that food never brought in. They carry out what is left when the body renews itself.
 - e.g. A bruise turns from purple to green to yellow as the same colourings are made under the skin from blood that has leaked.
 - e.g. Beetroot can turn stool and urine reddish for a day. That is the beetroot's own colour passing through, and it is harmless.
 - e.g. Pale, clay-coloured stool or black stool, lasting more than a day or two, is a reason to see a doctor.
-### Fibre is the part of plant food that our own digestive juices cannot break down · *defined*
+### Fibre · *defined*
+**In short:** Fibre is the tough wall of plant cells. Our own juices cannot break it down.
+
 **Definition:** Fibre is the material that makes up the walls of plant cells and the tough parts of plants. Human digestive juices cannot break it down, so it reaches the large intestine.
 
-Every plant is built of tiny units called cells, and each cell has a firm wall. The walls give a carrot its crunch and a spinach stalk its strings. This wall material is fibre. Your digestive juices break down the starch, sugar, fat and protein in food, and those pass into the blood. They cannot break down fibre. So fibre travels on, mostly unchanged, to the large intestine. There are two main kinds. One kind soaks up water and turns into a soft gel. Oats, dal, fruit and isabgol are rich in it. The other kind stays stringy or flaky. The skins of vegetables and the brown outer coat of grains are rich in it. Fibre comes from plant foods. Mushrooms and seaweed carry a kind of it too. Milk, eggs, meat and fish have none.
+We have already met fibre in the stool. Now let us see what it is.
+
+Every plant is built of tiny units called cells, and each cell has a firm wall. The walls give a carrot its crunch and a spinach stalk its strings. This wall material is fibre.
+
+Your digestive juices break down the starch, sugar, fat and protein in food, and those pass into the blood. They cannot break down fibre. So fibre travels on, mostly unchanged, to the large intestine.
+
+Fibre comes from plant foods. Mushrooms and seaweed carry a kind of it too. Milk, eggs, meat and fish have none.
 - e.g. Chew a piece of sugarcane. You swallow the sweet juice and spit out a dry wad. The wad is mostly fibre.
 - e.g. The strings in a drumstick and in a banana stem are bundles of fibre.
-- e.g. Isabgol is the husk of the seeds of a plant grown mostly in Gujarat and Rajasthan. It is almost pure gel-forming fibre.
-### Fibre holds water in the stool and gives the gut wall something to push against · *defined*
-**Definition:** In the large intestine, fibre soaks up water and swells. This keeps the stool soft, bulky and easy to move.
+### Two kinds of fibre · *defined*
+**In short:** Some fibre turns into a soft gel in water. Some stays stringy.
 
-The large intestine keeps taking water out of whatever is inside it. Fibre works the other way. It soaks up water and holds on to it, so some water stays in the stool. A teaspoon of isabgol can hold about half a tumbler of water as a gel. Fibre also adds bulk. The wall of the gut is muscle, and muscle pushes best on something soft and large. A small, dry, hard lump is difficult to grip and move. Fibre also feeds the gut bacteria. They multiply, and their bodies add more soft bulk. So a stool with plenty of fibre is larger, softer and quicker to pass. Fibre can only hold water if there is water to hold.
+**Definition:** Fibre comes in two main kinds: one that soaks up water and turns into a soft gel, and one that stays stringy or flaky.
+
+Not all fibre behaves in the same way, so it helps to name the two main kinds.
+
+The first kind soaks up water. Oats, dal, fruit and isabgol are rich in it.
+
+The second kind stays stringy or flaky. The skins of vegetables and the brown outer coat of grains are rich in it.
+
+The next cards show what fibre does inside the gut.
+- e.g. Isabgol is the husk of the seeds of a plant grown mostly in Gujarat and Rajasthan. It is almost pure gel-forming fibre.
+### Fibre holds water · *defined*
+**In short:** Fibre soaks up water and swells, so stool stays soft.
+
+**Definition:** In the large intestine, fibre soaks up water and swells. This keeps the stool soft.
+
+Remember that the large intestine keeps taking water out of whatever is inside it. Fibre works the other way.
+
+Picture a dry sponge dropped into water: it swells and holds on. Fibre soaks up water and holds on to it, so some water stays in the stool. A teaspoon of isabgol can hold about half a tumbler of water as a gel.
+
+So a stool with plenty of fibre stays softer. But fibre can only hold water if there is water to hold.
 - e.g. In the Soak Test, sugar disappears into the water and holds none back. Isabgol swells into a gel and holds almost all of it.
-- e.g. Squeeze toothpaste from a nearly empty tube and then from a full one. The full tube is easier, because your fingers have something to press on.
 - e.g. Eating much more fibre without drinking more water can make stool harder, because the fibre has little water to soak up.
-### Whole plant foods are rich in fibre, and polishing and refining take it away · *defined*
+### Fibre adds bulk · *defined*
+**In short:** Fibre makes stool larger and softer, which the gut can push along easily.
+
+**Definition:** Fibre adds bulk to the stool. The gut's muscle pushes best on something soft and large, so a bulky stool is easy to move.
+
+Water is only half of what fibre does. It also adds bulk.
+
+The wall of the gut is muscle, and muscle pushes best on something soft and large. A small, dry, hard lump is difficult to grip and move.
+
+Fibre also feeds the gut bacteria. They multiply, and their bodies add more soft bulk.
+
+So a stool with plenty of fibre is larger, softer and quicker to pass.
+- e.g. Squeeze toothpaste from a nearly empty tube and then from a full one. The full tube is easier, because your fingers have something to press on.
+### Foods rich in fibre · *defined*
+**In short:** Whole plant foods have fibre. Polishing and refining take it away.
+
 **Definition:** Fibre is highest in whole grains, millets, pulses, vegetables and fruit eaten with their edible skins. Milling a grain to make it white removes most of its fibre.
 
-A grain of wheat or rice has a brown outer coat. Most of the grain's fibre is in that coat. When wheat is milled into white maida, or rice is polished white, the coat is removed. So 100 grams of whole wheat atta has about 11 grams of fibre, and 100 grams of maida has about 3. Ragi has about 11 grams, and polished white rice about 3. A child of nine does well with about 20 to 25 grams of fibre in a day. That is easy with ragi, jowar or atta, a bowl of dal or sambar, two vegetables and two fruits. It is hard with biscuits, white bread, noodles and juice.
+Now we know what fibre does, so where do we find it? Look at a grain of wheat or rice. It has a brown outer coat, and most of the grain's fibre is in that coat. When wheat is milled into white maida, or rice is polished white, the coat is removed.
+
+Here are numbers. 100 grams of whole wheat atta has about 11 grams of fibre, and 100 grams of maida has about 3. Ragi has about 11 grams, and polished white rice about 3.
+
+A child of nine does well with about 20 to 25 grams of fibre in a day. That is easy with ragi, jowar or atta, a bowl of dal or sambar, two vegetables and two fruits. It is hard with biscuits, white bread, noodles and juice.
 - e.g. A whole orange has fibre in its skins and threads. Orange juice has almost none, because the fibre is left in the squeezer.
 - e.g. A guava, a banana, a handful of roasted chana or peanuts, and a carrot are all snacks with fibre.
 - e.g. Rajma, chana, moong and other pulses are among the richest everyday sources.
 - **Many food scientists in the early 1900s:** Food value was counted as what the body takes into the blood. Fibre is not taken in, so it was called roughage and thought to be useless, or even a nuisance. White flour and white rice were seen as purer and better.
 - **Denis Burkitt and Hugh Trowell, doctors who worked in Uganda, in the 1970s:** They saw that villagers who ate a great deal of fibre passed large, soft stools and rarely had several bowel diseases common in Britain. They argued that the missing fibre was a cause. Their evidence was a comparison between peoples who differed in many other ways too.
 - **Andrew Reynolds, Jim Mann and colleagues, in 2019:** They put together 185 studies of people followed for years. Those who ate about 25 to 29 grams of fibre a day had less heart disease, less diabetes and less bowel cancer. The comparison was with people who ate little fibre.
-### The gut moves its contents in waves, and a meal sets off the urge to pass stool · *defined*
-**Definition:** The muscles of the gut wall squeeze in waves that move the contents along. Eating sets off strong waves in the large intestine, and these produce the urge to pass stool.
+### The gut's own nerves · *defined*
+**In short:** The gut has its own nerve cells, and it reacts to worry.
 
-Food does not fall through the gut. It is pushed. Rings of muscle squeeze behind it, one after another, like fingers sliding a marble along inside a rubber tube. In the large intestine the waves are slow, and most of the time gentle. A few times a day, a strong wave sweeps stool into the last part, called the rectum. The rectum stretches, sensors in its wall signal the brain, and you feel the urge. These strong waves come most often just after a meal, and above all after the first meal of the day. That is why many people feel the urge after breakfast. The urge lasts some minutes and then fades if it is not answered.
-- e.g. A baby often fills the nappy during or just after a feed. The same signal is at work.
-- e.g. Sitting on the toilet for five to ten minutes after breakfast or after dinner, without hurry, uses the body's own timing.
-### The gut has its own network of nerve cells, and it reacts to worry · *defined*
 **Definition:** The wall of the gut holds hundreds of millions of nerve cells. They sense what is inside and run the gut's movements, and they exchange signals with the brain in both directions.
 
-A nerve cell is a cell that carries signals. Most people know that the brain is made of them. Fewer know that the gut wall has its own network, with hundreds of millions. In 1899 two English scientists, William Bayliss and Ernest Starling, cut every nerve from the brain to a piece of gut. The piece of gut kept making its ordered waves. The gut senses, decides and acts. It also talks with the brain all the time. That is why fear before an exam can bring a stomach ache or a sudden urge. It is also why a child who feels shy or unsafe in a school toilet may find the urge simply stops.
+Muscles move the stool, but something must tell them when. That job belongs to nerve cells. A nerve cell is a cell that carries signals. Most people know that the brain is made of them. Fewer know that the gut wall has its own network, with hundreds of millions.
+
+In 1899 two English scientists, William Bayliss and Ernest Starling, cut every nerve from the brain to a piece of gut. The piece of gut kept making its ordered waves. The gut senses, decides and acts.
+
+It also talks with the brain all the time. That is why fear before an exam can bring a stomach ache or a sudden urge. It is also why a child who feels shy or unsafe in a school toilet may find the urge simply stops.
 - e.g. People say they have 'butterflies in the stomach' before going on stage. The feeling is real and comes from the gut's nerves and muscles.
 - e.g. Many children pass stool easily at home and not at all on a school trip.
 - **Michael Gershon, an American scientist, in his 1998 book 'The Second Brain':** The gut's nerve network is so large and so able to work alone that it deserves to be called a second brain. It senses, remembers its rhythm, and controls a complicated organ.
 - **Scientists who prefer more careful words:** The gut's network runs reflexes and rhythms very well. Calling it a brain suggests thoughts and feelings that nobody has shown it to have. They would rather say 'the gut's own nervous system'.
-### A healthy bowel movement is soft, easy and regular for you · *defined*
+### Regular bowel movements · *defined*
+**In short:** Healthy means soft, easy and steady for you. There is no one right number.
+
 **Definition:** Regular means passing stool at a steady rhythm of your own, without pain or hard pushing. For most children that is between three times a day and once every two days.
 
-There is no single correct number. Some healthy children go after every meal, and some go every other day. What matters more is what the stool is like and how easy it is to pass. In 1997 two doctors in Bristol, in England, Ken Heaton and Stephen Lewis, drew a chart of seven types. Type 1 is separate hard lumps, like goat droppings. Type 4 is a smooth, soft sausage. Type 7 is all liquid. They showed that the type matches how long the stool spent in the gut. Types 3 and 4 are the healthy middle. Types 1 and 2 mean the stool stayed too long and lost too much water. Types 6 and 7 mean it rushed through.
+Now, how can we tell if the gut is going well? There is no single correct number. Some healthy children go after every meal, and some go every other day.
+
+What matters more is what the stool is like and how easy it is to pass. In 1997 two doctors in Bristol, in England, Ken Heaton and Stephen Lewis, drew a chart of seven types. Type 1 is separate hard lumps, like goat droppings. Type 4 is a smooth, soft sausage. Type 7 is all liquid.
+
+They showed that the type matches how long the stool spent in the gut. Types 3 and 4 are the healthy middle. Types 1 and 2 mean the stool stayed too long and lost too much water. Types 6 and 7 mean it rushed through.
 - e.g. A healthy bowel movement takes a minute or two and needs no hard pushing.
 - e.g. A change that lasts, such as going far less often than is usual for you, or pain, or blood, is worth telling a grown-up about.
 - **Many families, and much advertising for stomach remedies:** A person must pass stool once every morning, and anything else is a problem to be treated. This rule is simple to remember and suits many people.
 - **Doctors who treat children's stomachs:** Healthy rhythms vary widely. They look at ease, softness and comfort first, and count the days second. A child who goes every second day with a soft stool is healthy.
-### Why regular bowel movements matter: stool that is held in gets harder, and then holding becomes a habit · *defined*
+### Constipation · *defined*
+**In short:** Holding stool in makes it harder, and then holding becomes a habit.
+
 **Definition:** Constipation means stool that is hard, dry and difficult or painful to pass, or passed much less often than usual. It often begins with holding stool in.
 
-When you ignore the urge, the rectum relaxes and the stool waits. The large intestine goes on taking water out. In a day or two the stool is dry and large. Passing it hurts, and it may tear the skin of the anus a little. A child who has been hurt once is afraid, and holds again. Now a circle has started: holding, harder stool, pain, more holding. If the rectum stays stretched for weeks, its sensors grow dull and the urge weakens. The child may feel full and tired, have a stomach ache, eat poorly, and sometimes leak soft stool round the hard lump without knowing. About one child in ten has this trouble at some time. It is common, it is nobody's fault, and a doctor can help.
+Things often go wrong by ignoring the urge. The rectum relaxes and the stool waits.
+
+The large intestine goes on taking water out. In a day or two the stool is dry and large. Passing it hurts, and it may tear the skin of the anus a little. A child who has been hurt once is afraid, and holds again. A circle has started: holding, harder stool, pain, more holding.
+
+This trouble is called constipation. If the rectum stays stretched for weeks, its sensors grow dull and the urge weakens. The child may feel full and tired, have a stomach ache, eat poorly, and sometimes leak soft stool round the hard lump without knowing.
+
+About one child in ten has this trouble at some time. It is common, it is nobody's fault, and a doctor can help.
 - e.g. Children often hold on because a game is too good to leave, the school toilet is dirty or has no door, or they are travelling.
 - e.g. The way out of the circle is soft stool: water, fibre, unhurried toilet time after meals, and medicine from a doctor if needed.
-### A full bowel crowds the bladder next to it · *defined*
-**Definition:** The rectum and the bladder lie side by side low in the belly. A rectum packed with hard stool presses on the bladder and disturbs its working.
+### The bladder · *defined*
+**In short:** The bladder is a stretchy bag that signals when it is about half full.
 
-Low in your belly, the bladder sits just in front of the rectum. There is not much spare room. When the rectum is packed with held stool, it pushes into the bladder's space. The bladder cannot fill properly, so the child needs to pass urine more often and in a hurry. It also may not empty fully, and a little urine left behind gives germs a place to grow. Doctors have found that children with constipation have more wetting accidents, more bed-wetting, and also more bladder infections. When the constipation is treated, the bladder trouble often gets better too. So the two organs in this lesson are neighbours, and the health of one depends on the other.
-- e.g. Two water balloons squeezed into one small tiffin box: fill one more, and the other is squashed.
-- e.g. A doctor who is asked about a child's bed-wetting will usually ask about stool as well.
-### The bladder is a stretchy bag that signals when it is about half full · *defined*
 **Definition:** The bladder is a hollow bag of muscle that stores urine. Sensors in its wall signal the brain as it stretches, and a ring of muscle at its outlet stays shut until you choose to let go.
 
-Urine drips into the bladder from the kidneys all day and night. The bladder wall is muscle, folded like an empty cloth bag. As it fills, the folds open out. A nine-year-old's bladder holds about 300 millilitres, which is one large tumbler. A grown-up's holds between 400 and 600. When it is about half full, stretch sensors send the first signal, and you notice a mild need. At the outlet, a ring of muscle stays tight. When you sit on the toilet and relax that ring, the bladder wall squeezes and the urine flows down a short tube and out. A healthy child passes urine about four to seven times a day.
+So far we have followed stool. Now turn to the other path, urine. It drips into the bladder from the kidneys all day and night.
+
+The bladder wall is muscle, folded like an empty cloth bag. As it fills, the folds open out. A nine-year-old's bladder holds about 300 millilitres, which is one large tumbler. A grown-up's holds between 400 and 600.
+
+When it is about half full, stretch sensors send the first signal, and you notice a mild need. At the outlet, a ring of muscle stays tight. When you sit on the toilet and relax that ring, the bladder wall squeezes and the urine flows down a short tube and out.
+
+A healthy child passes urine about four to seven times a day.
 - e.g. The need comes on faster in cold weather, because you sweat less and so more water leaves as urine.
 - e.g. A child who rushes and stops early leaves urine behind. Sitting until the flow has fully stopped empties the bladder.
-### Holding urine for long, and drinking too little, both give germs a chance · *defined*
-**Definition:** A urinary infection happens when bacteria grow in the bladder or the tubes of the urinary path. Regular emptying and enough water wash bacteria out before they can settle.
+### Bowel and bladder as neighbours · *defined*
+**In short:** A full bowel crowds the bladder next to it.
 
-The inside of a healthy bladder has almost no bacteria. A few may climb up the outlet tube from the skin outside. Most of these come from the person's own stool, because the anus is close by. Each time you pass urine, the flow washes them out. If you hold urine for many hours, they have time to multiply. If you drink little, you make little urine and wash less often. Then the bladder wall can become infected. Passing urine burns, the need comes again and again, and there may be fever. Girls get these infections more often than boys, because a girl's outlet tube is shorter and nearer the anus. About 8 out of every 100 girls and about 2 out of every 100 boys have one during childhood.
+**Definition:** The rectum and the bladder lie side by side low in the belly. A rectum packed with hard stool presses on the bladder and disturbs its working.
+
+We have met the rectum and the bladder. Now see where they sit. Low in your belly, the bladder lies just in front of the rectum. There is not much spare room.
+
+When the rectum is packed with held stool, it pushes into the bladder's space. The bladder cannot fill properly, so the child needs to pass urine more often and in a hurry. It also may not empty fully, and a little urine left behind gives germs, tiny living things that can make us ill, a place to grow.
+
+Doctors have found that children with constipation have more wetting accidents, more bed-wetting, and also more bladder infections. When the constipation is treated, the bladder trouble often gets better too.
+
+So the two organs in this lesson are neighbours, and the health of one depends on the other.
+- e.g. Two water balloons squeezed into one small tiffin box: fill one more, and the other is squashed.
+- e.g. A doctor who is asked about a child's bed-wetting will usually ask about stool as well.
+### Germs and the bladder · *defined*
+**In short:** Passing urine washes germs out. Holding on and drinking little give them time.
+
+**Definition:** Regular emptying and enough water wash bacteria out of the bladder before they can settle.
+
+We saw that urine left behind helps germs grow. Now let us see how germs reach the bladder at all. The inside of a healthy bladder has almost no bacteria. A few may climb up the outlet tube from the skin outside. Most of these come from the person's own stool, because the anus is close by.
+
+Each time you pass urine, the flow washes them out. If you hold urine for many hours, they have time to multiply. If you drink little, you make little urine and wash less often.
 - e.g. Wiping from front to back after passing stool moves the bacteria away from the urine outlet.
 - e.g. Holding on once in a while, on a bus or in a class, does no harm. The trouble comes from doing it every day.
+### Urinary infection · *defined*
+**In short:** When germs multiply in the bladder, it becomes infected and needs a doctor.
+
+**Definition:** A urinary infection happens when bacteria grow in the bladder or the tubes of the urinary path.
+
+If the germs are not washed out, they multiply and the bladder wall can become infected. Passing urine burns, the need comes again and again, and there may be fever.
+
+Girls get these infections more often than boys, because a girl's outlet tube is shorter and nearer the anus. About 8 out of every 100 girls and about 2 out of every 100 boys have one during childhood.
 - e.g. An infection needs a doctor and a short course of medicine. It does not clear with water alone.
-### How much water is enough? Thirst and the colour of urine tell you better than a fixed number · *defined*
+### Drinking enough water · *defined*
+**In short:** Thirst and the colour of your urine tell you better than a fixed number.
+
 **Definition:** The body needs enough water to make pale urine and soft stool. The amount changes with heat, play, body size and food, so the body's own signs are the best guide.
 
-You lose water all day in urine, sweat, breath and stool. A child of nine needs roughly six to eight tumblers of drink in a day. On a hot day in Chennai or after an hour of football, the body needs extra. Water is best. Buttermilk, milk, tender coconut water, rasam and the water in fruit and cooked food all count. The simplest check is the colour of your urine. Pale yellow urine, like weak lemon water, means you have enough. Dark yellow, like apple juice, with a strong smell, means drink more. When the body is short of water, the kidneys save it and the large intestine takes more from the stool. So too little water makes dark urine and hard stool together.
+Water helps on both paths, so how much should you drink? You lose water all day in urine, sweat, breath and stool. A child of nine needs roughly six to eight tumblers of drink in a day. On a hot day in Chennai or after an hour of football, the body needs extra.
+
+Water is best. Buttermilk, milk, tender coconut water, rasam and the water in fruit and cooked food all count.
+
+The simplest check is the colour of your urine. Pale yellow, like weak lemon water, means you have enough. Dark yellow, like apple juice, with a strong smell, means drink more.
+
+When the body is short of water, the kidneys save it and the large intestine takes more from the stool. So too little water makes dark urine and hard stool together.
 - e.g. The first urine of the morning is darker, because you did not drink all night. That is normal.
 - e.g. Thirst arrives a little late. On a hot day, a headache and tiredness can come before a child notices being thirsty.
 - e.g. Some vitamins and medicines turn urine bright yellow whatever you drink.
 - **The widely repeated rule 'drink eight glasses of water a day':** A fixed number is easy to remember and pushes people who drink too little to drink more.
 - **Heinz Valtin, a kidney scientist, in 2002:** He searched for the evidence behind the eight-glass rule and found none. Needs differ greatly between people and days, and the water in food and other drinks counts too. Healthy people can trust thirst and urine colour.
-### Germs in stool reach other people's mouths by fingers, flies, fields, fluids and food · *defined*
+### Diarrhoea · *defined*
+**In short:** In diarrhoea the gut loses water and salts too fast.
+
+**Definition:** Diarrhoea is frequent watery stool. The danger is the loss of water and salts.
+
+Too little water is one danger. Losing it too fast is another. Earlier we saw the large intestine take water back from the mush. Diarrhoea is what happens when that fails.
+
+Germs or their poisons make the gut pour water out and rush everything through. A small child can lose a dangerous amount of water in a day.
+
+For a long time the only treatment was to drip salt water into a vein in a hospital. Watch for warning signs: a child who is very sleepy, has a dry mouth or passes no urine needs a doctor quickly.
+- e.g. In 1959 Sambhu Nath De, working in Kolkata, showed that the cholera germ harms by making a poison. The poison makes the gut wall pour out water.
+- e.g. A child with diarrhoea who is very sleepy, has a dry mouth or passes no urine needs a doctor quickly.
+### ORS drink · *defined*
+**In short:** Sugar and salt in water carry water into the body, even during diarrhoea.
+
+**Definition:** Oral rehydration solution, called ORS, is water with measured sugar and salt that the gut can take in even while diarrhoea continues.
+
+A hospital drip is not always near. Is there a simpler way? Scientists found that the gut wall takes in salt and sugar together, as a pair, and water follows them. This still works during diarrhoea.
+
+In 1971, in crowded camps for people fleeing the war in Bangladesh, Dilip Mahalanabis, a doctor from Kolkata, ran out of drips. He had helpers give a sugar and salt drink by mouth to thousands of patients. Far fewer died.
+
+ORS packets now cost a few rupees and have saved crores of lives. The same drink can be made at home.
+- e.g. The home recipe taught by health workers is 6 level teaspoons of sugar and half a level teaspoon of salt in 1 litre of clean water.
+### How gut germs spread · *defined*
+**In short:** Germs travel from stool to mouths. Toilets and soap block the routes.
+
 **Definition:** Many illnesses of the gut spread when tiny traces of one person's stool reach another person's mouth. Safe toilets and washing hands with soap block the routes.
 
-Germs are living beings too small to see, some of which can make us ill. The stool of a person with a gut illness carries huge numbers of them. A trace too small to see is enough to pass the illness on. In 1958 two sanitation engineers, Edmund Wagner and Joseph Lanoix, drew the routes as a chart. Stool reaches fingers, flies, fields, and fluids such as well water. From these it reaches food, and then a new mouth. A toilet blocks the first step. Soap blocks the fingers. Water alone does not, because germs cling in the skin's natural oil. Soap loosens the oil, and rubbing for 20 seconds lifts the germs so that water carries them away.
+ORS cures diarrhoea, but it is better to stop it spreading. Germs are living beings too small to see, some of which can make us ill. The stool of a person with a gut illness carries huge numbers of them. A trace too small to see is enough to pass the illness on.
+
+In 1958 two sanitation engineers, Edmund Wagner and Joseph Lanoix, drew the routes as a chart. Stool reaches fingers, flies, fields, and fluids such as well water. From these it reaches food, and then a new mouth.
+
+A toilet blocks the first step. Soap blocks the fingers. Water alone does not, because germs cling in the skin's natural oil. Soap loosens the oil, and rubbing for 20 seconds lifts the germs so that water carries them away.
 - e.g. In Karachi in 2005, Stephen Luby's team gave soap to some neighbourhoods and not to others. In the soap homes, children had about half as much diarrhoea.
 - e.g. Wash with soap after the toilet, before eating, before cooking, and after cleaning a baby.
 - e.g. Where there is no soap, rubbing hands with clean ash or soil and then rinsing removes many germs, though less well.
-### When the gut loses water too fast, sugar and salt in water save lives · *defined*
-**Definition:** Diarrhoea is frequent watery stool. The danger is the loss of water and salts. Oral rehydration solution, called ORS, is water with measured sugar and salt that the gut can take in even while diarrhoea continues.
+### Using the toilet well · *defined*
+**In short:** Go when the urge comes, take your time, and clean up.
 
-In diarrhoea, germs or their poisons make the gut pour water out and rush everything through. A small child can lose a dangerous amount of water in a day. For a long time the only treatment was to drip salt water into a vein in a hospital. Then scientists found that the gut wall takes in salt and sugar together, as a pair, and water follows them. This still works during diarrhoea. In 1971, in crowded camps for people fleeing the war in Bangladesh, Dilip Mahalanabis, a doctor from Kolkata, ran out of drips. He had helpers give a sugar and salt drink by mouth to thousands of patients. Far fewer died. ORS packets now cost a few rupees and have saved crores of lives.
-- e.g. The home recipe taught by health workers is 6 level teaspoons of sugar and half a level teaspoon of salt in 1 litre of clean water.
-- e.g. In 1959 Sambhu Nath De, working in Kolkata, showed that the cholera germ harms by making a poison. The poison makes the gut wall pour out water.
-- e.g. A child with diarrhoea who is very sleepy, has a dry mouth or passes no urine needs a doctor quickly.
-### Using the toilet well: go when the urge comes, sit or squat without hurry, and clean up · *defined*
 **Definition:** Good toilet use means answering the body's signals in time and taking a position that lets the body empty fully. It also means cleaning the body the safe way and leaving the toilet fit for the next person.
 
-Go when you first feel the urge, for stool or urine. Give yourself time. For stool, the body empties best with the knees higher than the hips and the body leaning a little forward. A squat toilet gives this position by itself. On a seat toilet, a child whose feet dangle can put them on a low stool. Do not push hard or hold your breath. Let the urine finish fully. Clean with water or paper, front to back. Flush, or pour water, and look that the toilet is clean. Then wash your hands with soap. None of this is shameful. Every person and every other animal passes waste, every day.
+Now that we know why toilets and soap matter, here is how to use a toilet well. Go when you first feel the urge, for stool or urine. Give yourself time.
+
+For stool, the body empties best with the knees higher than the hips and the body leaning a little forward. A squat toilet gives this position by itself. On a seat toilet, a child whose feet dangle can put them on a low stool. Do not push hard or hold your breath.
+
+Let the urine finish fully. Clean with water or paper, front to back. Flush, or pour water, and look that the toilet is clean. Then wash your hands with soap.
+
+None of this is shameful. Every person and every other animal passes waste, every day.
 - e.g. A step stool of about 15 to 20 centimetres under the feet makes a seat toilet easier for a child.
 - e.g. Reading or playing on a phone on the toilet for a long time is not helpful. Sitting long and straining can swell the blood tubes at the anus.
 - e.g. Not every home or school has a toilet, and not every toilet is clean or has a door. If that is true for you, it is not your fault or your family's fault. If you must go outside, choose a place far from water that people drink and away from where children play. Wash your hands afterwards with soap, or with ash and water if there is no soap.
 - e.g. Everyone is owed a safe, clean toilet. If your school's toilet is broken or has no door, tell a trusted teacher. It is the school's job to mend it.
 - **Dov Sikirov, a doctor in Israel, in 2003:** He asked 28 healthy people to time their bowel movements squatting and sitting. Squatting took less than half the time and felt easier. Squatting straightens the bend at the end of the rectum.
 - **Doctors who want larger studies:** The studies of posture are small. Healthy people empty well either way, and older people or those with knee trouble are safer on a seat. A footstool gives most of the benefit of a squat.
-### Seven habits for a healthy gut and bladder · *defined*
+### Seven healthy habits · *defined*
+**In short:** Fibre, water, movement, going in time, clean hands and clean food keep the gut and bladder well.
+
 **Definition:** These organs stay healthy with enough fibre and water, movement, and answering the urge in time. Unhurried toilet time, clean hands, and clean, safe food and water also help.
 
-One: eat plant foods with their fibre at every meal, because fibre holds water in the stool. Two: drink through the day and check that your urine is pale. Three: move your body, because running and playing help the gut's waves. Four: go when the urge comes, and do not hold stool or urine for long. Five: sit without hurry after a meal, with your feet supported. Six: wash your hands with soap after the toilet and before eating, and wipe front to back. Seven: eat freshly cooked or washed food and drink clean water. Some of these need soap, clean water or a toilet. Not every family has all three, and that is not their fault. Do what you can, and ask your school or village to help.
+Here are seven habits, each with its reason.
+
+One: eat plant foods with their fibre at every meal, because fibre holds water in the stool. Two: drink through the day and check that your urine is pale. Three: move your body, because running and playing help the gut's waves. Four: go when the urge comes, and do not hold stool or urine for long.
+
+Five: sit without hurry after a meal, with your feet supported. Six: wash your hands with soap after the toilet and before eating, and wipe front to back. Seven: eat freshly cooked or washed food and drink clean water.
+
+Some of these need soap, clean water or a toilet. Not every family has all three, and that is not their fault. Do what you can, and ask your school or village to help.
 - e.g. A day that fits could be ragi dosa with sambar, a guava at school, and rice with dal and two vegetables. Add curd, a banana, and a water bottle that comes home empty.
 - e.g. A child who walks or cycles to school and plays outside for an hour is helping the gut as well as the heart.
-### Why every person needs a toilet, and who has gone without · *defined*
+### Sanitation · *defined*
+**In short:** Every person needs a safe toilet, and many have gone without.
+
 **Definition:** Sanitation means keeping human waste safely away from people, food and water. Where it is missing, gut illness spreads, and people, above all girls and women, hold on, drink less and are unsafe.
 
-The cities of the Indus valley, such as Mohenjo-daro and Lothal, had house toilets and covered brick drains about 4,500 years ago. Most of the world then forgot the idea for a very long time. Today more than 300 crore people still lack a toilet whose waste is safely dealt with. Diarrhoea kills more than 4 lakh children under five each year. A missing or filthy toilet also harms the healthy. Children at school avoid it by drinking nothing and holding on all day. In India, the work of cleaning dry toilets and sewers by hand was forced for centuries on families from particular castes. The law banned it in 1993 and again in 2013, and workers still die in sewers every year.
+The habits need a toilet and soap, and not everyone has them. The cities of the Indus valley, such as Mohenjo-daro and Lothal, had house toilets and covered brick drains about 4,500 years ago. Most of the world then forgot the idea for a very long time.
+
+Today more than 300 crore people still lack a toilet whose waste is safely dealt with. Diarrhoea kills more than 4 lakh children under five each year. A missing or filthy toilet also harms the healthy. Children at school avoid it by drinking nothing and holding on all day.
+
+In India, the work of cleaning dry toilets and sewers by hand was forced for centuries on families from particular castes. The law banned it in 1993 and again in 2013, and workers still die in sewers every year.
 - e.g. In 1970 Bindeshwar Pathak designed a low-cost toilet with two pits used in turn. While one fills, the waste in the other rests and becomes safe, soil-like compost.
 - e.g. Bezwada Wilson, born in Karnataka to a family made to do this work, has led a movement since the 1990s to end it.
 - e.g. Engineers in Kerala built a robot named Bandicoot that goes down a manhole to clear it, so that no person has to.
 - **Some older people in villages, as recorded by Diane Coffey and Dean Spears in their 2017 book 'Where India Goes':** Going in the open fields, far from the house, feels cleaner than keeping a pit of waste next to the kitchen. And a pit must one day be emptied, which caste rules made a task nobody in the family would do.
 - **Public health workers:** When a village was small and fields were wide, the open field did less harm. In a crowded village, germs from the fields reach every child by flies, feet and water. A pit toilet that rests before emptying holds safe compost.
-### Is body waste really waste? For many living beings it is food · *idea*
-**Definition:** Waste is what one living being has no more use for. The same material is food or building material for others, so whether something is waste depends on who is asked.
+### Is waste really waste? · *defined*
+**In short:** What one living being lets go of is food for another.
 
-Stool and urine are dangerous to the person next door, because of the germs. They are also rich in exactly what plants need to grow. Follow what happens outdoors. A dung beetle rolls a ball of dung away and lays an egg in it, and the young beetle eats their way out. Bacteria and fungi in soil break stool down in months into crumbly, harmless compost. Plant roots take up the nitrogen and phosphorus that urine carries. Farmers across Asia used composted human waste on fields for centuries. Today some towns turn sewage into cooking gas and fertiliser. The danger is real, and the value is real. The skill lies in keeping the germs away from mouths while giving the rest back to the soil.
+**Definition:** Waste is what one living being has no more use for. The same material is food or building material for others.
+
+So far we have treated stool and urine as something to keep away. Now ask a different question: is it really waste? Stool and urine are dangerous to the person next door, because of the germs. They are also rich in exactly what plants need to grow.
+
+Follow what happens outdoors. A dung beetle rolls a ball of dung away and lays an egg in it, and the young beetle eats their way out. Bacteria and fungi in soil break stool down in months into crumbly, harmless compost. Plant roots take up the nitrogen and phosphorus that urine carries.
 - e.g. Cow dung is dried for fuel, mixed into floors and fields, and fed into gobar gas plants that make cooking gas.
 - e.g. An earthworm's waste is so good for plants that gardeners buy it by the bag.
+### Putting waste to use · *idea*
+**In short:** The danger and the value are both real. Keep germs from mouths and return the rest to soil.
+
+**Definition:** Whether something is waste depends on who is asked.
+
+People have long put waste to use. Farmers across Asia used composted human waste on fields for centuries. Today some towns turn sewage into cooking gas and fertiliser.
+
+The danger is real, and the value is real. The skill lies in keeping the germs away from mouths while giving the rest back to the soil.
+
+Three views meet here, and all three have good reasons.
 - e.g. Scientists test a city's sewage to find out which illnesses are going round. Mumbai's sewage has long been checked for the polio virus.
 - **Sanitary engineers since the 1800s:** Human waste is a hazard first. The great gain in health came from flushing it far away from people as fast as possible. Any reuse must come after the germs are destroyed.
 - **Ecologists, and farmers who compost:** Nature has no rubbish heap. Everything one being lets go of is taken up by another. Flushing nutrients into rivers pollutes the water and starves the soil. A well-made composting toilet does both jobs.
 - **Valerie Curtis, a scientist in London who studied disgust:** The strong 'ugh' we feel at stool is not foolish. It is an old protection that keeps people and other animals away from things that carry disease. It should be respected and also understood.
-### Do curd and other fermented foods help the gut? The evidence is mixed · *debated*
+### Curd and probiotics · *debated*
+**In short:** Whether curd and fermented foods help a healthy gut is still debated.
+
 **Definition:** Fermented foods are foods changed by bacteria or yeasts, such as curd, idli batter and kanji. Probiotics are live microbes taken in the hope that they improve health. How much they help a healthy gut is debated.
 
-Curd is milk turned sour and thick by bacteria. Idli and dosa batter, dhokla, kanji and the fermented rice eaten in Tamil Nadu, Odisha and Bengal are made by microbes too. People in India have long given curd rice or buttermilk for an upset stomach. Science has tested the idea, with mixed results. Some particular bacteria, given in measured doses, shorten diarrhoea in children by about a day. But most of the bacteria you swallow pass straight through, and do not settle among the lakhs of crores already living in the gut. And each product has different microbes. So 'curd is good for the gut' is neither proved nor disproved as a general rule.
+Last, a question many families ask: does curd help the gut? Curd is milk turned sour and thick by bacteria. Idli and dosa batter, dhokla, kanji and the fermented rice eaten in Tamil Nadu, Odisha and Bengal are made by microbes too. People in India have long given curd rice or buttermilk for an upset stomach.
+
+Science has tested the idea, with mixed results. Some particular bacteria, given in measured doses, shorten diarrhoea in children by about a day. But most of the bacteria you swallow pass straight through, and do not settle among the lakhs of crores already living in the gut. And each product has different microbes.
+
+So 'curd is good for the gut' is neither proved nor disproved as a general rule. Either way, the gut still needs fibre, water and time.
 - e.g. Steaming idlis kills the microbes in the batter. The idli is still easy to digest, because the microbes have already begun breaking the food down.
 - e.g. Curd is a good food for other reasons too. It has protein and calcium.
 - **Ayurvedic tradition and many Indian families:** Buttermilk and curd in the right season and amount are held to strengthen digestion. Generations of experience stand behind the practice.
