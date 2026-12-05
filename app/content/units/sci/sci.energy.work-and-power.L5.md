@@ -77,9 +77,10 @@ Before we can count work, we need a number for the force. Rest a small lemon on 
 ### Every kilogram presses down with about 10 newtons, and this press is its weight · *defined*
 **Definition:** Every kilogram presses down with about 10 newtons. This downward press is the thing's weight.
 
-Ten lemons press about ten times as hard as one, so about 10 newtons. A one-litre bottle of water is one kilogram, and it presses down about as hard as those ten lemons, so about 10 newtons for every kilogram. This downward press has a name: the thing's weight. A 5-kilogram bag of rice presses down with 5 × 10 = 50 newtons. To lift something steadily, you must pull up with a force equal to its weight, so lifting the bag takes about 50 newtons.
+Ten lemons press about ten times as hard as one, so about 10 newtons. A one-litre bottle of water is one kilogram, and it presses down about as hard as those ten lemons, so about 10 newtons for every kilogram. This downward press has a name: the thing's weight. The press depends on how hard the place pulls things down. On the Moon, which pulls less, the same one-kilogram bottle presses down with under 2 newtons, though it is still one kilogram. A 5-kilogram bag of rice presses down with 5 × 10 = 50 newtons. To lift something steadily, you must pull up with a force equal to its weight, so lifting the bag takes about 50 newtons.
 - e.g. A child with a mass of 30 kilograms weighs roughly 300 newtons.
 - e.g. A full 20-litre water can weighs roughly 200 newtons, which is why it takes two hands.
+- e.g. On the Moon, the same one-kilogram bottle would weigh under 2 newtons, because the Moon pulls less.
 ### Work is the force multiplied by the distance moved, and is measured in joules · *defined*
 **Definition:** Work = force × distance moved in the direction of the force. One joule is the work done when a force of one newton moves something through one metre.
 
