@@ -61,172 +61,390 @@
 - **Biotechnology**: Using living beings or their parts to make products or to solve problems, from curd and cheese to medicines. *e.g.* Making curd uses bacteria, and making insulin uses engineered bacteria.
 
 ## Explanations
-### A gene is a stretch of DNA, and a change in the letters can change the living being · *defined*
-**Definition:** DNA is the long molecule in every cell that carries a living being's instructions, written in four chemical letters. A gene is a stretch of DNA that helps to build one protein or to control when other genes are used.
+### DNA and its letters · *defined*
+**In short:** DNA is the long molecule in every cell, written in four letters.
 
-DNA is written with four chemical letters, which we call A, T, G and C. A rice plant has about 40 crore letters in one set of DNA. A human has about 300 crore. Cells read genes to build proteins, the molecules that do most of the work in a body. Change the letters of a gene, and the protein may change, and with the protein a trait such as colour, height or the ability to resist a disease. Most traits depend on many genes and also on food, weather and care. Scientists do not all agree on exactly what counts as one gene, so 'gene' is a working word without one final definition.
-- e.g. A change of one single letter in one gene is the difference between typical red blood cells and the curved cells of sickle cell disease.
+**Definition:** DNA is the long molecule in every cell that carries a living being's instructions, written in four chemical letters.
+
+This lesson is about changing genes, so we start with what genes are made of.
+
+Picture a very long ribbon inside every cell, with a row of beads along it. Each bead is one of four letters, which we call A, T, G and C. Reading the ribbon is like reading a recipe book written with only four letters.
+
+The ribbon is very long. A rice plant has about 40 crore letters in one set of DNA. A human has 300 crore.
+- e.g. A change of one single letter in the DNA is the difference between typical red blood cells and the curved cells of sickle cell disease.
+### Genes and proteins · *defined*
+**In short:** A gene is a short stretch of DNA. Changing its letters can change a living being.
+
+**Definition:** A gene is a stretch of DNA that helps to build one protein or to control when other genes are used.
+
+Now look at one short stretch of the ribbon. That stretch can be a gene.
+
+Cells read genes to build proteins, the molecules that do most of the work in a body. Think of a gene as one recipe, and the protein as the dish.
+
+Change the letters of a gene, and the protein may change. With the protein may change a trait such as colour, height or the ability to resist a disease.
+
+Most traits depend on many genes and also on food, weather and care. Scientists do not all agree on exactly what counts as one gene, so 'gene' is a working word without one final definition.
 - e.g. The fragrance of basmati rice comes from a small gap in one gene. Kerala's Gandhakasala is a fragrant rice too.
 - e.g. Two mango trees with identical genes grow differently in Ratnagiri and in Salem, because soil and weather also shape a living being.
-### Genes change by themselves in every generation · *defined*
+### Mutations · *defined*
+**In short:** DNA changes a little by itself in every generation.
+
 **Definition:** A mutation is a change in the letters of DNA. Mutations happen naturally when cells copy DNA, and from sunlight, heat and chemicals.
 
-Each time a cell divides, the cell copies all of the DNA. The copying is extremely accurate and still not perfect. A human baby is born with a few dozen changes in their DNA letters that neither parent has. Most do nothing that anyone can notice. A few are harmful, and a few turn out to be useful. Over many generations, useful changes spread, because the living beings who carry them leave more young. This is how all the variety of life arose. So nature was changing genes long before people did. The questions about human gene changing are about speed, aim and who chooses.
+We said DNA is a row of letters. Is that row ever perfectly still? No.
+
+Each time a cell divides, it copies all of its DNA. The copying is extremely accurate and still not perfect. A human baby is born with a few dozen changes in their DNA letters that neither parent has. Scientists call such a change a mutation.
+
+Most changes do nothing that anyone can notice. A few are harmful, and a few turn out to be useful. Over many generations, useful changes spread, because the living beings who carry them leave more young.
+
+This is how all the variety of life arose. So nature was changing genes long before people did. The questions about human gene changing are about speed, aim and who chooses.
 - e.g. The first seedless banana, the first sweet orange and the first hornless calf were each a natural mutation that a farmer noticed and kept.
 - e.g. Bacteria divide so often that a single spoon of curd holds many bacteria with fresh mutations.
 - e.g. The ability of many grown-ups to digest milk comes from mutations that spread among cattle-herding peoples within the last 10,000 years.
-### Farmers have changed the genes of plants and animals for about 10,000 years by choosing the parents · *defined*
+### Selective breeding · *defined*
+**In short:** For about 10,000 years farmers have changed genes by choosing the parents.
+
 **Definition:** Selective breeding means choosing which plants or animals become parents of the next generation, so that chosen traits become more common.
 
-About 9,000 years ago, farmers in southern Mexico grew a wild grass called teosinte. Its ear was shorter than a finger, with about ten hard seeds. By sowing seed from the best plants each year, they and their descendants turned it into maize. In Asia, farmers did the same with wild rice. Nobody saw a gene. But choosing parents chooses genes. India's farmers, very many of them women who select and store the seed, bred many thousands of kinds of rice: for flood, for drought, for salty soil, for fragrance, for festivals. Dogs were bred from wolves, and Kangayam and Ongole cattle from wild cattle.
+Nature changes genes by itself, but slowly. People have steered the change for a very long time.
+
+About 9,000 years ago, farmers in southern Mexico grew a wild grass called teosinte. Its ear was shorter than a finger, with about ten hard seeds. By sowing seed from the best plants each year, they and their descendants turned it into maize. In Asia, farmers did the same with wild rice.
+
+Nobody saw a gene. But choosing parents chooses genes, and this is called selective breeding.
+
+India's farmers bred many thousands of kinds of rice: for flood, drought, salty soil, fragrance and festivals. Very many of them were women, who select and store the seed. Dogs were bred from wolves, and Kangayam and Ongole cattle from wild cattle.
 - e.g. Wild bananas are full of hard seeds. The banana you eat is a seedless kind that farmers have grown from side shoots for thousands of years.
 - e.g. Pokkali rice, grown in the salty backwaters of Kerala, was bred by farmers to stand salt water and to grow tall above the tide.
 - e.g. A pug and a Rajapalayam hound are both dogs. The differences were bred within a few thousand years, and some breeds now suffer from the shapes people chose for them.
 - **Plant breeders and many scientists:** Almost nothing on a dinner plate is 'natural' in the sense of unchanged by people. Gene editing continues what farmers began.
 - **Seed savers and farmers' movements, such as Navdanya and Deccan Development Society:** Farmers' breeding was slow, open and shared. Seeds were exchanged freely and suited to each place. A change made in a laboratory and owned by a company is a different kind of act.
-### Since the 1920s breeders have scrambled genes with radiation and chemicals, and nobody labels those foods · *defined*
+### Mutation breeding · *defined*
+**In short:** Breeders use radiation or chemicals to cause many random changes, then pick the useful plants.
+
 **Definition:** Mutation breeding means exposing seeds to radiation or to certain chemicals to cause many random mutations at once, and then picking out any useful plants.
 
-Natural mutations are rare, so breeders looked for a way to get more. In 1928 the American Lewis Stadler showed that X-rays cause mutations in barley and maize. Breeders began to expose seeds to X-rays or gamma rays and grow thousands of them. Most seedlings were worse, and a few were better. An international list now holds more than 3,000 crop varieties made this way. In India, the amber-grained wheat Sharbati Sonora was produced with gamma rays at the Indian Agricultural Research Institute in the 1960s. The Bhabha Atomic Research Centre in Mumbai has released dozens of such varieties of groundnut and pulses. These changes are random, and a single seed may carry many of them, in some cases hundreds or more. In most countries the resulting foods need no special approval or label.
+Choosing parents is slow, because natural mutations are rare. Breeders looked for a way to get more.
+
+In 1928 the American Lewis Stadler showed that X-rays cause mutations in barley and maize. Breeders then exposed seeds to X-rays or gamma rays and grew thousands of them. Most seedlings were worse, and a few were better.
+
+An international list now holds more than 3,000 crop varieties made this way. In India, the amber-grained wheat Sharbati Sonora came from gamma rays at the Indian Agricultural Research Institute in the 1960s. The Bhabha Atomic Research Centre in Mumbai has released dozens of such varieties of groundnut and pulses.
+
+The changes are random, and one seed may carry hundreds. In most countries these foods need no special approval or label.
 - e.g. The deep red grapefruits sold in many countries descend from buds treated with radiation in Texas.
 - e.g. The seeds are not radioactive. Radiation breaks the DNA and passes on, as a stone breaks a window without staying in the glass.
 - **Scientists who favour gene editing:** It makes little sense to regulate one planned change strictly and thousands of random changes not at all. The rules should look at the plant produced and not at the method.
 - **Organic-farming and consumer groups, such as the Coalition for a GM-Free India:** Mutation breeding has a record of about a hundred years of use. Newer tools have a short record and should earn trust in the same way, over time.
-### Nature moves genes between species too: a soil bacterium and the sweet potato · *defined*
+### Genes crossing species · *defined*
+**In short:** Nature moves genes between species too, even into the sweet potato.
+
 **Definition:** Some bacteria naturally insert pieces of their own DNA into the DNA of plants. Genes also pass between species of bacteria, and sometimes into animals.
 
-For a long time biologists thought a gene could only pass from parent to young. Then a soil bacterium, Agrobacterium, showed otherwise. These bacteria enter a wound in a plant and make the plant grow a lump. In 1977 Mary-Dell Chilton and her team in the United States proved how. The bacterium cuts out a piece of their own DNA and stitches it into the plant's DNA. In 2015 Tina Kyndt in Belgium read the DNA of nearly 300 kinds of cultivated sweet potato. Every one carried genes from Agrobacterium, put there long ago with no human help. People had been eating a naturally gene-altered crop all along.
+So far, genes passed from parent to young, with changes along the way. Nature has another trick.
+
+For a long time biologists thought a gene could only pass from parent to young. Then a soil bacterium, Agrobacterium, showed otherwise. These bacteria enter a wound in a plant and make the plant grow a lump. In 1977 Mary-Dell Chilton and her team in the United States proved how. The bacterium cuts out a piece of their own DNA and stitches the piece into the plant's DNA.
+
+In 2015 Tina Kyndt in Belgium read the DNA of nearly 300 kinds of cultivated sweet potato. Every one carried genes from Agrobacterium, put there long ago with no human help. People had been eating a naturally gene-altered crop all along.
 - e.g. Scientists learned to remove the bacterium's lump-making genes and put a chosen gene in their place. Agrobacterium became the main tool for adding genes to plants.
 - e.g. Bacteria pass genes to unrelated bacteria so often that the family tree of bacteria looks partly like a net.
 - e.g. About 8 parts in 100 of human DNA is made of leftovers of viruses that inserted themselves into our ancestors' DNA.
-### Genetic engineering began in 1973, when two scientists moved a gene from one bacterium to another · *defined*
+### Genetic engineering · *defined*
+**In short:** Genetic engineering moves a chosen gene from one living being into another.
+
 **Definition:** Genetic engineering means cutting a chosen gene out of one living being's DNA and joining it into another's, so that the second can make something new.
 
-Bacteria defend themselves against viruses with proteins that cut DNA at exact spots. Scientists learned to use these proteins as tools. In 1973 Stanley Cohen and Herbert Boyer in California cut a gene from one kind of bacterium and joined it into a small ring of DNA in another. The second bacterium read the new gene as if the gene were their own. The next year they did the same with a gene from a frog. This alarmed scientists themselves. In February 1975, about 140 of them met at Asilomar in California. They agreed on safety rules before going further, such as using weakened bacteria that cannot live outside a laboratory.
+Nature moves genes between species. In 1973 scientists learned to do it on purpose.
+
+Bacteria defend themselves against viruses with proteins that cut DNA at exact spots. Scientists learned to use these proteins as tools. In 1973 Stanley Cohen and Herbert Boyer in California cut a gene from one bacterium. They joined it into a small ring of DNA in another. The second bacterium read the new gene as if the gene were their own. The next year they did the same with a gene from a frog.
+
+This alarmed scientists themselves. In February 1975, 140 of them met at Asilomar in California. They agreed on safety rules before going further, such as using weakened bacteria that cannot live outside a laboratory.
 - e.g. The first gene-altered plants, tobacco and petunia, were made in 1983 by several teams, including Mary-Dell Chilton's.
 - e.g. Critics note that the Asilomar meeting was nearly all scientists. Farmers, patients and the public were not in the room.
-### Engineered microbes make medicines: the insulin story · *defined*
+### Medicines from microbes · *defined*
+**In short:** Bacteria and yeast with a human gene can make human medicines, such as insulin.
+
 **Definition:** A bacterium or yeast given a human gene can make the human protein. Most insulin and several vaccines are now made this way.
 
-Insulin is a protein that lets the body use sugar. People with one kind of diabetes cannot make it and must take it every day. From 1922 it was extracted from the pancreas glands of pigs and cattle from slaughterhouses. In 1978 a team in California put the human insulin gene into bacteria, and the bacteria made human insulin. It went on sale in 1982. Today nearly all insulin comes from engineered bacteria or yeast grown in steel tanks. In 1997 Shantha Biotechnics in Hyderabad used engineered yeast to make India's first home-grown hepatitis B vaccine. By the usual account this brought the price down many times over.
+Genetic engineering soon found a use that few people object to: medicine.
+
+Insulin is a protein that lets the body use sugar. People with one kind of diabetes cannot make it and must take it every day. From 1922 it was extracted from the pancreas glands of pigs and cattle from slaughterhouses.
+
+In 1978 a team in California put the human insulin gene into bacteria, and the bacteria made human insulin. It went on sale in 1982. Today nearly all insulin comes from engineered bacteria or yeast grown in steel tanks.
+
+In 1997 Shantha Biotechnics in Hyderabad used engineered yeast to make India's first home-grown hepatitis B vaccine. By the usual account this brought the price down many times over.
 - e.g. Most hard cheese in the world is set with an enzyme made by engineered microbes. Before this the enzyme came from the stomachs of calves.
 - e.g. The microbes stay in the factory tank. The insulin is purified, and the medicine contains no bacteria.
 - **Doctors and patients' groups:** Engineered insulin is purer, is the human form, and does not depend on animal glands. Few people object to this use.
 - **Medicine-access campaigners, such as Médecins Sans Frontières:** The method is cheap, yet insulin stays costly in many countries because a few companies control it. A technology can work well and still not reach those who need it.
-### The green glow of a jellyfish became a lamp for seeing inside living cells · *defined*
+### Glowing protein (GFP) · *defined*
+**In short:** A jellyfish protein that glows green can show us where a gene is working.
+
 **Definition:** Green fluorescent protein, or GFP, is a protein from a jellyfish that glows green under blue or ultraviolet light. Its gene can be joined to another gene, so that the glow shows where and when that gene is used.
 
-In 1962 the Japanese scientist Osamu Shimomura purified the glowing protein of a jellyfish. Over the years he and his family netted hundreds of thousands of jellyfish for the work. In 1992 Douglas Prasher found and copied the gene for the protein. His research money then ran out. He gave samples of the gene to two other scientists and left the field. In 1994 Martin Chalfie put the gene into a tiny worm, and chosen cells glowed green. Roger Tsien changed the protein to glow in other colours. In 2008 Shimomura, Chalfie and Tsien shared a Nobel Prize. Prasher was then driving a courtesy bus for a car dealer. The winners thanked him and paid for him to attend the ceremony.
+Engineered cells can also make a protein that glows. Its story shows how many people a discovery needs.
+
+In 1962 the Japanese scientist Osamu Shimomura purified the glowing protein of a jellyfish. Over the years he and his family netted hundreds of thousands of jellyfish. In 1992 Douglas Prasher found and copied its gene. His money then ran out, so he gave samples of the gene to two other scientists and left the field.
+
+In 1994 Martin Chalfie put the gene into a tiny worm, and chosen cells glowed green. Roger Tsien changed the protein to glow in other colours.
+
+In 2008 Shimomura, Chalfie and Tsien shared a Nobel Prize. Prasher was then driving a courtesy bus for a car dealer. The winners thanked him and paid for him to attend the ceremony.
 - e.g. Scientists join the GFP gene to a gene they are studying. Wherever the cell uses that gene, the cell lights up, so they can watch a nerve grow or a cancer cell move.
 - e.g. No electricity is involved. The protein takes in blue light and gives out green light.
-### Glowing fish: zebrafish from India's rivers, a jellyfish gene, and an argument about pets · *debated*
+### Glowing fish · *debated*
+**In short:** Glowing zebrafish are pets made with a jellyfish gene, and people argue about them.
+
 **Definition:** A glowing zebrafish carries a gene from a jellyfish or a sea anemone. The gene makes a protein that glows, so the fish glows under blue light.
 
-Zebrafish are small striped fish native to rivers and paddy fields of India, Bangladesh and Nepal. Their eggs are see-through, so laboratories everywhere study them. In 1999 Zhiyuan Gong and his team in Singapore added the GFP gene to zebrafish eggs. The fish glowed green, and so did their young. Gong's aim was a fish who would light up when the water held a pollutant, as a living warning lamp. A company saw another use. Around 2003 and 2004 glowing zebrafish went on sale as pets, among the first gene-altered animals sold to the public. The fish seem as healthy as other zebrafish. Still, what would the fish choose?
+Once the glow gene was known, someone was sure to put it into an animal.
+
+Zebrafish are small striped fish native to rivers and paddy fields of India, Bangladesh and Nepal. Their eggs are see-through, so laboratories everywhere study them. In 1999 Zhiyuan Gong and his team in Singapore added the GFP gene to zebrafish eggs. The fish glowed green, and so did their young.
+
+Gong's aim was a fish who would light up when the water held a pollutant, as a living warning lamp. A company saw another use. Around 2003 and 2004 glowing zebrafish went on sale as pets, among the first gene-altered animals sold to the public.
+
+The fish seem as healthy as other zebrafish. Still, what would the fish choose?
 - e.g. The glow is inherited, so the company breeds the fish in the ordinary way. Buyers are forbidden by contract to breed and sell them.
 - e.g. Several countries do not allow the sale of gene-altered pet fish. In 2022 glowing zebrafish were reported living wild in streams in Brazil after escaping from fish farms.
 - **The company and many fish keepers:** The fish are healthy, people enjoy them, and children who keep them get curious about genes. Dogs and goldfish were also bred for looks.
 - **Animal ethics writers such as Bernard Rollin:** Changing an animal's body only for our amusement treats a living being as a toy. A useful purpose, such as testing water for pollutants, is easier to defend than decoration.
 - **Ecologists:** A pet that escapes into rivers may breed there. The glow probably makes the fish easier for hunters to catch, but nobody can be sure of the effects beforehand.
-### Crops that protect themselves: the Bt gene from a soil bacterium · *defined*
+### Bt crops · *defined*
+**In short:** Bt crops carry a bacterium's gene that makes a protein which kills certain caterpillars.
+
 **Definition:** A Bt crop carries a gene from the soil bacterium Bacillus thuringiensis. The gene makes the plant produce a protein that kills certain caterpillars when they eat the plant.
 
-Such crops are often called 'pest-proof'. 'Pest' is only our name for an animal who eats what we planted. A soil bacterium called Bt makes a protein that is deadly to certain caterpillars and beetles. Inside the insect's gut, the protein fits onto particular docking points on the gut wall and opens holes there. Humans, birds, fish and bees do not have those docking points. Farmers, including organic farmers, have sprayed Bt bacteria on crops since the 1930s. In the 1980s scientists put the Bt gene into plants, so that every leaf made the protein. Bt cotton and Bt maize went on sale in 1996. A caterpillar who bites the plant stops feeding within hours.
+From glowing fish we turn to a use that matters for food: crops that protect themselves.
+
+Such crops are often called 'pest-proof'. 'Pest' is only our name for an animal who eats what we planted. A soil bacterium called Bt makes a protein that is deadly to certain caterpillars and beetles. Inside the insect's gut, the protein fits onto particular docking points on the gut wall and opens holes there. Humans, birds, fish and bees do not have those docking points.
+
+Farmers, including organic farmers, have sprayed Bt bacteria on crops since the 1930s. In the 1980s scientists put the Bt gene into plants, so that every leaf made the protein. Bt cotton and Bt maize went on sale in 1996. A caterpillar who bites the plant stops feeding within hours.
 - e.g. The bollworm caterpillar bores into the cotton boll, where sprays cannot reach. A protein made inside the plant can.
 - e.g. In Hawaii in the 1990s a virus was destroying papaya orchards. Dennis Gonsalves bred a papaya carrying a piece of the virus's own gene, which protected the trees much as a vaccine would.
 - **Agricultural scientists:** A plant that makes the protein only in its own tissues harms only the insects who eat that plant. Spraying a field harms many more kinds of insects.
 - **Ecologists and organic farmers:** A spray is used now and then. A Bt crop makes the protein all season on crores of plants, which pushes the insects to become resistant much faster and could spoil Bt for everyone.
-### Bt cotton in India: twenty years of evidence, read in two ways · *debated*
+### Bt cotton in India · *debated*
+**In short:** Bt cotton has twenty years of Indian evidence, and careful people read it differently.
+
 **Definition:** Bt cotton is India's only approved gene-altered crop. It was approved in 2002 and now covers more than nine-tenths of India's cotton land. Its long-term effects are disputed.
 
-Cotton farmers in Maharashtra, Gujarat, Telangana and Tamil Nadu took up Bt cotton faster than almost any crop in history. In the first years, studies found fewer sprays against bollworms and higher harvests. Then things changed. By about 2015 the pink bollworm had become resistant to the Bt proteins across much of India. Other insects that Bt does not affect, such as whiteflies, multiplied. Spraying rose again. The seed is a hybrid, so its saved seed does not grow true, and farmers must buy it afresh each year. Researchers who look at the same twenty years still disagree about whether farmers gained overall.
+Now see what happened when India grew a Bt crop on a huge scale.
+
+Cotton farmers in Maharashtra, Gujarat, Telangana and Tamil Nadu took up Bt cotton faster than almost any crop in history. In the first years, studies found fewer sprays against bollworms and higher harvests.
+
+Then things changed. By about 2015 the pink bollworm had become resistant to the Bt proteins across much of India. Other insects that Bt does not affect, such as whiteflies, multiplied. Spraying rose again.
+
+The seed is a hybrid, so seed saved from it does not grow true, and farmers must buy it afresh each year. Researchers who look at the same twenty years still disagree about whether farmers gained overall.
 - e.g. A 2012 study by Jonas Kathage and Matin Qaim followed farm households for several years and reported harvests about a quarter higher and better incomes.
 - e.g. In 2020, Keshav Kranthi and Glenn Stone reviewed the records. Kranthi once led India's cotton research institute. They found that farmers now spend more on insect sprays than before Bt cotton arrived.
 - **Matin Qaim and many agricultural economists:** Bt cotton raised harvests and incomes and cut the use of the most poisonous sprays for about a decade. Its later troubles came from poor management, such as not planting the non-Bt border rows that slow resistance.
 - **Keshav Kranthi and Glenn Stone:** Much of the rise in harvests came from more fertiliser and irrigation in the same years. The benefit against bollworms was real and short. Farmers were left with costlier seed and more spraying.
 - **Farmers' unions and seed-sovereignty groups:** Whatever the harvest, farmers became dependent on bought seed each year and lost their own cotton varieties, including the native desi cottons that suited dry land.
-### Bt brinjal, mustard and golden rice: three food crops stalled between hope and doubt · *debated*
-**Definition:** Several gene-altered food crops have been developed for South Asia and held back by public debate, court cases and government decisions.
+### Bt brinjal · *debated*
+**In short:** India stopped Bt brinjal in 2010 to wait for independent safety tests.
 
-Brinjal has grown in India for thousands of years, in more than two thousand local kinds. A Bt brinjal was ready by 2009. The environment minister, Jairam Ramesh, held public hearings in seven cities. In February 2010 he stopped its release until more independent safety studies were done. Bangladesh approved Bt brinjal in 2013, and farmers there grow it. A gene-altered mustard made by Deepak Pental's team at Delhi University was cleared for release in 2022. In 2024 two Supreme Court judges disagreed about it and the case went to a larger bench, so its future is still undecided. Golden rice carries genes that make the grain produce the yellow substance our bodies turn into vitamin A. It was first made in 2000, and is still not grown at scale anywhere. A court in the Philippines, where it had been approved, ordered a stop to its commercial planting in 2024.
+**Definition:** Bt brinjal is a gene-altered food crop developed for South Asia and held back by public debate and government decisions.
+
+Cotton is not a food. Brinjal is, and that made the debate sharper.
+
+Brinjal has grown in India for thousands of years, in more than two thousand local kinds. A Bt brinjal was ready by 2009. The environment minister, Jairam Ramesh, held public hearings in seven cities. In February 2010 he stopped its release until more independent safety studies were done.
+
+Bangladesh approved Bt brinjal in 2013, and farmers there grow it.
 - e.g. Studies in Bangladesh reported that farmers of Bt brinjal sprayed far less insecticide and earned more.
 - e.g. At the 2010 hearings, farmers of Mattu Gulla, a brinjal grown only around one village near Udupi, feared that their own variety could be lost or mixed.
-- e.g. Too little vitamin A harms the eyesight of very many children in poor regions. Critics of golden rice say that greens, papaya, eggs and vitamin drops already solve this where families can get them.
 - **Ingo Potrykus, a maker of golden rice, and many scientists:** Safe crops that could prevent blindness and poisoning by sprays have been delayed for twenty years by fear. The delay itself has harmed children and farmers.
 - **Jairam Ramesh in 2010, and scientists such as Pushpa Bhargava:** The safety tests had been done by the company that would sell the seed. India is brinjal's home, and gene flow to local kinds could not be undone. Waiting for independent tests was the careful choice.
+### Mustard and golden rice · *debated*
+**In short:** Gene-altered mustard and golden rice are still undecided or not grown at scale.
+
+**Definition:** Gene-altered mustard and golden rice are two more food crops developed for South Asia and held back by public debate, court cases and government decisions.
+
+Brinjal was not the only food crop to stall. Two more show the same pattern.
+
+A gene-altered mustard made by Deepak Pental's team at Delhi University was cleared for release in 2022. In 2024 two Supreme Court judges disagreed about it. The case went to a larger bench, so its future is still undecided.
+
+Golden rice carries genes that make the grain produce the yellow substance our bodies turn into vitamin A. It was first made in 2000, and is still not grown at scale anywhere. A court in the Philippines, where it had been approved, ordered a stop to its commercial planting in 2024.
+- e.g. Too little vitamin A harms the eyesight of very many children in poor regions. Critics of golden rice say that greens, papaya, eggs and vitamin drops already solve this where families can get them.
+- **Ingo Potrykus, a maker of golden rice, and many scientists:** Safe crops that could prevent blindness and poisoning by sprays have been delayed for twenty years by fear. The delay itself has harmed children and farmers.
 - **Food-rights campaigners in India, such as the Alliance for Sustainable and Holistic Agriculture:** Hunger and poor diets come from poverty. A varied plate and fair wages address the cause, and one altered grain does not.
-### CRISPR: a defence system of bacteria turned into a tool for editing any DNA · *defined*
+### CRISPR-Cas9 · *defined*
+**In short:** CRISPR is a bacterial defence that scientists turned into a tool for editing DNA.
+
 **Definition:** CRISPR-Cas9 is a tool taken from bacteria. A protein called Cas9 carries a short guide and cuts DNA at the place whose letters match the guide.
 
-Bacteria keep short copies of the DNA of viruses that attacked them, and use the copies to find and cut the same virus later. The Spanish scientist Francisco Mojica worked out in the early 2000s that this was a defence. In June 2012 Emmanuelle Charpentier and Jennifer Doudna, with Martin Jinek and Krzysztof Chylinski, showed that the cutting protein, Cas9, could be given any guide a scientist chose. Cas9 would then cut exactly that sequence in a test tube. In early 2013 Feng Zhang and George Church showed separately that it worked inside human and mouse cells. Editing a gene had taken months or years. Now it took days and cost little. Charpentier and Doudna won the Nobel Prize in Chemistry in 2020.
+Genetic engineering was slow and clumsy. Then a tool arrived that made editing fast.
+
+Bacteria keep short copies of the DNA of viruses that attacked them. They use the copies to find and cut the same virus later. The Spanish scientist Francisco Mojica worked out in the early 2000s that this was a defence.
+
+In June 2012 Emmanuelle Charpentier and Jennifer Doudna, with Martin Jinek and Krzysztof Chylinski, showed something new. The cutting protein, Cas9, could be given any set of letters to look for. It then cut exactly there in a test tube. In early 2013 Feng Zhang and George Church showed separately that it worked inside human and mouse cells.
+
+Editing a gene had taken months or years. Now it took days and cost little. Charpentier and Doudna won the Nobel Prize in Chemistry in 2020.
 - e.g. Virginijus Šikšnys in Lithuania reached the same result in 2012. A leading journal turned his paper away without review, and it was printed some months after Doudna and Charpentier's.
 - e.g. Two American universities fought for years in court over who owns the patent for using CRISPR in plant and animal cells.
 - **The Nobel committee, 2020:** Charpentier and Doudna turned a bacterial system into a tool that can be aimed anywhere, and that was the key step.
 - **Supporters of Feng Zhang and the Broad Institute:** Making it work in the cells of animals, including humans, was a separate invention, and that is what medicine uses.
 - **Historians of science:** The tool rests on twenty years of work by microbiologists such as Mojica, and on the food scientists who proved the defence in yoghurt bacteria. A prize for two people cannot show that.
-### How Cas9 finds one place among billions of letters, and what happens after the cut · *defined*
-**Definition:** Cas9 carries a guide of about 20 letters and cuts the DNA where those 20 letters match. The cell then repairs the cut, and the repair makes the change.
+### How Cas9 finds its place · *defined*
+**In short:** Cas9 uses a 20-letter guide, so it usually matches only one place in the DNA.
 
-The guide is a short strand of RNA, a chemical cousin of DNA, 20 letters long. Cas9 slides along the DNA, opening it a little at a time, and tests for a match. Why 20? With 4 letters to choose from, there are more than a lakh crore different 20-letter sequences. That is far more than the 300 crore letters of human DNA. So a well-chosen guide usually matches only one place. This is a simplified picture. Real Cas9 also needs a short extra signal next to the place, which this lesson leaves out. When Cas9 cuts, the cell hurries to rejoin the ends. The repair often drops or adds a letter, which switches the gene off. If scientists supply a new piece of DNA, the cell may copy that in. Sometimes Cas9 cuts at a place that matches nearly but not fully. This is called an off-target cut.
-- e.g. In the Guide Length Test, a guide of 2 letters matches many places on a strip of 240 letters, and a guide of 5 letters usually matches one or none.
+**Definition:** Cas9 carries a guide of about 20 letters and cuts the DNA where those 20 letters match.
+
+We know Cas9 cuts where a guide matches. How does it find one place among billions of letters?
+
+The guide is a short strand of RNA, a chemical cousin of DNA, 20 letters long. Cas9 slides along the DNA, opening it a little at a time, and tests for a match.
+
+Why 20? With 4 letters to choose from, there are more than a lakh crore different 20-letter sequences. That is far more than the 300 crore letters of human DNA. So a well-chosen guide usually matches only one place.
+
+This is a simplified picture. Real Cas9 also needs a short extra signal next to the place, which this lesson leaves out.
+- e.g. In the Guide Length Test, a guide of 2 letters matches many places on a strip of 240 letters.
+- e.g. In the same test, a guide of 5 letters usually matches one or none.
+### Repair and off-target cuts · *defined*
+**In short:** The cell mends the cut, and the mending makes the change. Cas9 can also cut the wrong place.
+
+**Definition:** After a cut by Cas9, the cell repairs the DNA, and the repair makes the change.
+
+Now Cas9 has found its place and cut. What happens next?
+
+The cell hurries to rejoin the ends. The repair often drops or adds a letter, which switches the gene off. If scientists supply a new piece of DNA, the cell may copy that in.
+
+Sometimes Cas9 cuts at a place that matches nearly but not fully. This is called an off-target cut, and it is the main technical risk of editing.
 - e.g. In 2016 David Liu's laboratory, with Alexis Komor, made a 'base editor' that changes a single letter without cutting through both strands of the DNA.
 - e.g. Before edited cells are used in a patient, laboratories read their DNA to look for off-target cuts. No check is perfect.
-### Edited or genetically modified? The difference, and why countries write different rules · *debated*
+### Edited or genetically modified? · *debated*
+**In short:** A GM plant carries a foreign gene. An edited plant has only some DNA letters changed.
+
 **Definition:** A transgenic or 'GM' plant carries a gene added from another species. A gene-edited plant has had some letters of the plant's own DNA changed, with nothing foreign left behind.
 
-Bt cotton holds a gene from a bacterium. A gene-edited rice has only had a few of its own letters changed or removed, as a natural mutation might do. Should the law treat them alike? Countries disagree. In 2018 Europe's highest court ruled that edited crops fall under the strict GM rules. Japan and the United States regulate them lightly. In 2022 India exempted edited plants that carry no foreign DNA from the GM rules. In May 2025 India announced its first two gene-edited rice varieties, developed at public institutes in Hyderabad and Delhi. The government said they give more grain and need less water. Critics asked for the safety data to be made public.
+Bt cotton holds a gene from a bacterium. A gene-edited rice has only had a few letters of the plant's own DNA changed or removed, as a natural mutation might do. Should the law treat them alike?
+
+Countries disagree. In 2018 Europe's highest court ruled that edited crops fall under the strict GM rules. Japan and the United States regulate them lightly.
+
+In 2022 India exempted edited plants that carry no foreign DNA from the GM rules. In May 2025 India announced its first two gene-edited rice varieties, developed at public institutes in Hyderabad and Delhi. The government said they give more grain and need less water. Critics asked for the safety data to be made public.
 - e.g. A tomato edited to hold more of a calming natural substance has been sold in Japan since 2021.
 - e.g. No laboratory test can always tell a small edit from a natural mutation, which makes labelling hard to enforce.
 - **India's agriculture ministry and many plant scientists:** An edit with no foreign gene is the same as a mutation that could arise naturally. Treating it like an ordinary new variety lets public institutes help farmers quickly.
 - **The Coalition for a GM-Free India and some scientists:** Editing can cause unintended changes, the tools are covered by foreign patents, and the public has not seen the test results. The method should decide the scrutiny.
 - **The European court in 2018:** New methods without a long record of safe use should meet the full rules until that record exists.
-### Gene editing as medicine: the first approved treatment, and who can reach it · *defined*
+### Gene editing as medicine · *defined*
+**In short:** The first CRISPR medicine treats sickle cell disease, but few can reach it.
+
 **Definition:** In gene therapy by editing, a patient's own cells are changed so that they work properly. The change stays in that person's body and is not passed to their children.
 
-Sickle cell disease is an inherited condition in which red blood cells bend into a curved shape, block small blood vessels and cause great pain. In India it is most common among Adivasi communities of central India and in parts of the Nilgiris. In late 2023, Britain and then the United States approved the first CRISPR medicine. Doctors take blood-forming cells from the patient, edit one switch in their DNA, and return them. The edited cells make a form of haemoglobin that babies make before birth, which does not sickle. Victoria Gray of Mississippi was the first person treated in the trial, in 2019, and has spoken of living without the pain. The treatment costs about 2.2 million dollars in the United States and needs weeks in a specialist hospital.
+CRISPR also works on people. The first approved medicine treats sickle cell disease.
+
+In this disease red blood cells bend into a curved shape, block small blood vessels and cause great pain. In India it is most common among Adivasi communities of central India and in parts of the Nilgiris.
+
+In late 2023, Britain and then the United States approved the first CRISPR medicine. Doctors take blood-forming cells from the patient, edit one switch in their DNA, and give them back. The edited cells make a form of haemoglobin that babies make before birth, which does not sickle. Victoria Gray of Mississippi was the first person treated in the trial, in 2019, and has spoken of living without pain.
+
+The treatment costs about 2.2 million dollars in the United States and needs weeks in a specialist hospital.
 - e.g. In 2025 doctors in Philadelphia reported treating a baby known as KJ with an editor designed for his own rare mutation and made in about six months.
 - e.g. Indian public laboratories, including a CSIR institute in Delhi, are working on lower-cost gene therapy for sickle cell disease.
 - e.g. Any question about a person's own condition or treatment is for their doctor.
 - **Patients and doctors in the trials:** For people who have lived with severe pain, a one-time treatment that ends the pain is life-changing, and more such treatments are coming.
 - **Health-equity researchers and sickle cell organisations in India and Africa:** Most people with sickle cell disease live where even basic care is hard to get. A treatment that costs crores of rupees will not reach them unless public bodies make it cheaply.
-### Changes that end with one body, and changes that are passed on: the 2018 case of edited babies · *debated*
+### Somatic and germline edits · *debated*
+**In short:** An edit in body cells ends with one person. An edit in eggs, sperm or an embryo is inherited.
+
 **Definition:** A somatic edit changes cells of one body and ends with that person. A germline edit changes eggs, sperm or an early embryo, so the change is in every cell and is inherited by that person's descendants.
 
-Editing a patient's blood cells affects one person, who has agreed to it. Editing an embryo affects a person who cannot be asked, and all of that person's descendants. In November 2018 the Chinese scientist He Jiankui announced that twin girls had been born from embryos he had edited. He had tried to switch off a gene so that they might resist HIV. Scientists around the world condemned it. The edits were incomplete, the benefit was doubtful, safer ways existed, and the parents had not been properly informed. A Chinese court sentenced him to three years in prison. Most countries, including India under its medical research guidelines, do not allow inheritable editing of humans.
+The medicine above changes one person's cells. Gene editing can also change the generations that follow.
+
+Editing a patient's blood cells affects one person, who has agreed to it. Editing an embryo, the first tiny stage of a baby, affects a person who cannot be asked, and all of that person's descendants.
+
+Most countries, including India under its medical research guidelines, do not allow inheritable editing of humans.
 - e.g. Some families carry a gene change that causes a serious disease in every child who inherits it. For them, germline editing is sometimes proposed as a way to have a child without the disease.
-- e.g. The children born in 2018 are reported to be healthy. Their privacy is protected, and little else is known.
 - **Most scientific academies, in statements from 2015 onwards:** Inheritable editing is not yet safe enough and should not be done now. It might be considered one day for serious diseases, if safety is proved and society broadly agrees.
 - **Disability-rights writers such as Rosemarie Garland-Thomson, and many deaf people and people with dwarfism:** Who decides which bodies need correcting? Many lives that others call defective are good lives. Editing them out would tell people living now that they should not exist.
 - **Philosophers such as Julian Savulescu:** If parents can safely spare a child a serious disease, they have a duty to do so. Refusing a safe treatment is also a choice with victims.
 - **Social scientists who study inequality in health:** If only rich families can buy edits, inequality could be written into DNA and inherited.
-### Gene drives: an edit designed to spread through a whole wild species · *debated*
-**Definition:** A gene drive is a genetic change built so that nearly all of an animal's young inherit the change, in place of the usual half. It could spread through a wild population within some dozens of generations.
+### The 2018 edited babies · *debated*
+**In short:** In 2018 a scientist edited embryos, and scientists around the world condemned it.
 
-Usually a gene from one parent reaches about half the young. In 2003 Austin Burt in London proposed building genes that copy themselves onto the partner chromosome, so that nearly all the young inherit them. With CRISPR this became possible. In 2014 Kevin Esvelt described how, and in the same paper he urged that no such animal be released without public discussion first. The main target is the mosquito who carries malaria, a disease that kills about six lakh people a year, most of them African children. In 2018 Andrea Crisanti's team released a drive into cages of mosquitoes. Within seven to eleven generations the caged mosquitoes laid no eggs. As far as is publicly known, no gene drive has been released in the wild.
+**Definition:** A germline edit changes eggs, sperm or an early embryo, so the change is in every cell and is inherited by that person's descendants.
+
+Here is the case that made the line famous.
+
+In November 2018 the Chinese scientist He Jiankui announced that twin girls had been born from embryos he had edited. He had tried to switch off a gene so that they might resist HIV.
+
+Scientists around the world condemned it. The edits were incomplete, the benefit was doubtful, safer ways existed, and the parents had not been properly informed. A Chinese court sentenced him to three years in prison.
+- e.g. The children born in 2018 are reported to be healthy. Their privacy is protected, and little else is known.
+- **Most scientific academies, in statements from 2015 onwards:** Inheritable editing is not yet safe enough and should not be done now. It might be considered one day for serious diseases, if safety is proved and society broadly agrees.
+- **Disability-rights writers such as Rosemarie Garland-Thomson, and many deaf people and people with dwarfism:** Who decides which bodies need correcting? Many lives that others call defective are good lives. Editing them out would tell people living now that they should not exist.
+### Gene drives · *debated*
+**In short:** A gene drive is built so that nearly all the young inherit a change, not half.
+
+**Definition:** A gene drive is a genetic change built so that nearly all of an animal's young inherit the change, in place of the usual half.
+
+Edits so far spread slowly, or not at all. A gene drive is built to spread fast.
+
+Usually a gene from one parent reaches about half the young. In 2003 Austin Burt in London proposed building genes that copy themselves onto the matching DNA from the other parent. Then nearly all the young inherit them. With CRISPR this became possible.
+
+In 2014 Kevin Esvelt described how. In the same paper he urged that no such animal be released without public discussion first.
 - e.g. A released drive would not stop at a village boundary or a national border. Mosquitoes fly, and so one country's decision becomes everyone's.
-- e.g. Bats, fish, dragonflies and birds eat mosquitoes, and some flowers are pollinated by them. What happens to these beings if one mosquito species vanishes has been studied only a little.
-- **Target Malaria, a research group working in several African countries:** Nets and medicines have stalled, and children are dying now. Removing a few of the roughly 3,500 kinds of mosquito would save lakhs of lives a year. The work is done with African scientists and village meetings.
 - **Kevin Esvelt, who described the CRISPR version of the method:** A drive is a decision for a whole shared ecosystem. Scientists have no right to make it alone, and every step should be public before it is taken.
 - **The African Centre for Biodiversity and several conservation groups:** Villagers cannot truly consent to something this new, and a species has its own place in the living world. A mistake could not be called back.
-- **A view from the mosquito's side:** The mosquito is also infected by the malaria parasite, and may be harmed by it. A drive that made mosquitoes resist the parasite, without removing the mosquitoes, would harm fewer beings.
-### Editing farm animals and pigs for organs: what is gained, and what the animals bear · *debated*
-**Definition:** Gene editing is being used to make farm animals resist disease or tolerate heat, and to make pigs whose organs a human body may accept.
+### Drives against malaria · *debated*
+**In short:** The main plan is a drive in the mosquito that carries malaria, and no drive has been released in the wild.
 
-Editing an animal raises a question that editing a plant raises less sharply, because an animal feels pain and fear in ways we recognise. Some edits may spare animals suffering. Cattle edited to be born without horns would not need their horn buds burned off. Pigs have been edited to resist a virus that kills piglets. Other edits serve us alone. In 2024 surgeons in the United States transplanted kidneys from pigs with dozens of DNA edits into living patients for the first time. Mistakes happen too. In 2019, government scientists found that a well-known hornless bull also carried a stray piece of bacterial DNA that the company had not noticed.
-- e.g. In India, tens of thousands of people wait for a kidney, and most will not get one in time.
+**Definition:** A gene drive could spread through a wild population within some dozens of generations.
+
+Why would anyone want such a thing? The main target is the mosquito who carries malaria.
+
+Malaria kills about six lakh people a year, most of them African children. In 2018 Andrea Crisanti's team released a drive into cages of mosquitoes. Within seven to eleven generations the caged mosquitoes laid no eggs.
+
+Such a drive might reach a whole wild species in a few dozen generations. As far as is publicly known, no gene drive has been released in the wild.
+- e.g. Bats, fish, dragonflies and birds eat mosquitoes, and some flowers are pollinated by them. What happens to these beings if one mosquito species vanishes has been studied only a little.
+- **Target Malaria, a research group working in several African countries:** Nets and medicines have stalled, and children are dying now. Removing a few of the roughly 3,500 kinds of mosquito would save lakhs of lives a year. The work is done with African scientists and village meetings.
+- **A view from the mosquito's side:** The mosquito is also infected by the malaria parasite, and may be harmed by it. A drive that made mosquitoes resist the parasite, without removing the mosquitoes, would harm fewer beings.
+- **The African Centre for Biodiversity and several conservation groups:** Villagers cannot truly consent to something this new, and a species has its own place in the living world. A mistake could not be called back.
+### Editing farm animals · *debated*
+**In short:** Editing animals can spare them suffering, but an animal feels pain and fear.
+
+**Definition:** Gene editing is being used to make farm animals resist disease or tolerate heat.
+
+Editing an animal raises a question that editing a plant raises less sharply. An animal feels pain and fear in ways we recognise.
+
+Some edits may spare animals suffering. Cattle edited to be born without horns would not need their horn buds burned off. Pigs have been edited to resist a virus that kills piglets.
+
+Mistakes happen too. In 2019, government scientists found that a well-known hornless bull also carried a stray piece of bacterial DNA. The company had not noticed it.
 - e.g. Some cattle carry a natural gene for a short, slick coat that keeps them cooler. Editors have copied that change into other breeds for hotter climates.
+- **Animal-welfare scientists:** Each edit should be judged by what it does to the animal's own life. Hornlessness and disease resistance may help the animal. Edits for faster growth often harm.
+- **The Jain tradition:** Every living being wishes to live, and harm to any of them is to be avoided as far as possible. A benefit to us does not cancel the harm to them.
+### Pigs for organs · *debated*
+**In short:** Pigs are edited so their organs may be accepted by a human body.
+
+**Definition:** Gene editing is being used to make pigs whose organs a human body may accept.
+
+The boldest animal edit is not for the animal at all.
+
+In 2024 surgeons in the United States transplanted kidneys from pigs with dozens of DNA edits into living patients for the first time. Other edits serve us alone, and the pigs live in sealed sterile rooms.
+
+People die waiting for organs, so this hope is large.
+- e.g. In India, tens of thousands of people wait for a kidney, and most will not get one in time.
 - **Transplant surgeons and patients on waiting lists:** People die waiting for organs. If a pig's kidney can save a life, that is a great good.
 - **Animal-rights thinkers such as Peter Singer:** These pigs live in sealed sterile rooms and are killed for their parts. A being who feels should not be turned into a spare-parts store. We should increase human organ donation instead.
 - **The Jain tradition:** Every living being wishes to live, and harm to any of them is to be avoided as far as possible. A benefit to us does not cancel the harm to them.
-- **Animal-welfare scientists:** Each edit should be judged by what it does to the animal's own life. Hornlessness and disease resistance may help the animal. Edits for faster growth often harm.
-### Who owns a seed, who decides, and who is left out? · *debated*
-**Definition:** Gene-altered seeds and gene-editing tools are covered by patents. Decisions about them are made by companies, scientists, governments and courts, and the people most affected often have the least say.
+### Seed ownership · *debated*
+**In short:** Patents let a company own a seed, but India's law lets farmers save and share seed.
 
-A farmer who saves seed owns the next crop. A patented seed must be bought each season, and the owner sets the price. India took an unusual path. Its Protection of Plant Varieties and Farmers' Rights Act of 2001 says farmers may save, sow, exchange and share seed of any variety, as long as they do not sell it under the brand. In 2019 a soft-drink company sued potato farmers in Gujarat for growing its registered potato. After protests the company withdrew the cases, and in 2021 the plant-variety authority cancelled the company's registration. Courts later set that cancellation aside, and the Supreme Court has said that farmers who are sued can use the protection in the law. Ownership of knowledge is also at stake. In 1997 India's science council had a United States patent on using turmeric to heal wounds struck down. It showed old Indian texts that described the use.
+**Definition:** Gene-altered seeds and gene-editing tools are covered by patents.
+
+Every card so far ends in one question: who has the power to decide? Start with who owns a seed.
+
+A farmer who saves seed owns the next crop. A patented seed must be bought each season, and the owner sets the price. India took an unusual path. Its Protection of Plant Varieties and Farmers' Rights Act of 2001 says farmers may save, sow, exchange and share seed of any variety. They may not sell it under the brand.
+
+In 2019 a soft-drink company sued potato farmers in Gujarat for growing its registered potato. After protests the company withdrew the cases, and in 2021 the plant-variety authority cancelled the company's registration. Courts later set that cancellation aside. The Supreme Court has said that farmers who are sued can use the protection in the law.
 - e.g. A gene that lets rice survive about two weeks under flood water was found in an old farmers' rice of Odisha. Breeders moved it into popular varieties by ordinary crossing, and lakhs of farmers now grow them.
-- e.g. Public hearings on Bt brinjal in 2010 drew thousands of farmers, scientists and consumers. It was a rare case of a technology being debated in the open before the decision.
 - **Seed and biotechnology companies:** Developing a new variety costs a great deal. Without patents nobody would invest, and farmers would have fewer choices.
 - **Vandana Shiva and seed-sovereignty movements:** Seed is a commons built by farmers over thousands of years. To patent a small change to it is to take what was freely given, and it makes farmers into customers.
+### Who decides? · *debated*
+**In short:** Companies, scientists, governments and courts decide, and those most affected often have the least say.
+
+**Definition:** Decisions about gene-altered seeds and gene-editing tools are made by companies, scientists, governments and courts, and the people most affected often have the least say.
+
+Ownership is also about knowledge. In 1997 India's science council had a United States patent on using turmeric to heal wounds struck down. It showed old Indian texts that described the use.
+
+Now ask who sits at the table when a decision like this is made. Decisions about gene-altered seeds and gene-editing tools are made by companies, scientists, governments and courts. The people most affected often have the least say.
+
+Public hearings on Bt brinjal in 2010 are a rare case of a technology being debated in the open before the decision.
+- e.g. Public hearings on Bt brinjal in 2010 drew thousands of farmers, scientists and consumers. It was a rare case of a technology being debated in the open before the decision.
 - **Scientists at public institutes, such as those who made India's edited rice:** The tools are not the problem. If public institutes do the work and release the seed without royalty, editing can serve small farmers.
 - **Adivasi communities, women seed keepers and farm labourers, who are seldom asked:** They, and future generations and the other species in the field, bear the results and are rarely at the table.
 
