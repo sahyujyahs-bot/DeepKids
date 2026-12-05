@@ -23,10 +23,11 @@
  ],
  "explanations": [
   {
-   "concept": "There is only one Earth, so climate scientists cannot run a fair test on the whole planet",
+   "term": "One Earth, no copy",
+   "concept": "We cannot test the whole Earth twice, so climate science uses other methods.",
    "status": "defined",
    "definition": "A fair test changes one thing and compares the result with a copy in which nothing was changed. The Earth has no copy, so climate science has to use other methods.",
-   "description": "To test whether a plant needs light, you grow two plants and keep one in the dark. To test whether a gas changes the climate, you would need two Earths, and there is only one. A fair test also needs repeats, and one run of the climate takes many years. So climate scientists work in three other ways. They measure the Earth as it is today, as widely and as carefully as they can. They read natural records of what the climate did in the past. And they build models, which are copies of the Earth made of maths, and run their experiments on those. Each way has weak points, and the three are checked against one another.",
+   "description": "This lesson asks how anyone can know what the climate is doing. Start with a test you know.\n\nTo test whether a plant needs light, you grow two plants and keep one in the dark. To test whether a gas changes the climate, you would need two Earths, and there is only one. A fair test also needs repeats, and one run of the climate takes many years.\n\nSo climate scientists work in three other ways. They measure the Earth as it is today, as widely and as carefully as they can. They read natural records of what the climate did in the past. And they build models, which are copies of the Earth made of maths, and run their experiments on those.\n\nEach way has weak points, so the three are checked against one another.",
    "examples": [
     "A doctor cannot make a second copy of a patient to test a medicine on. She uses measurements, the patient's history and what is known about bodies in general.",
     "Astronomers cannot do experiments on stars either. They also depend on watching, on old light and on models.",
@@ -38,10 +39,11 @@
    "context": "This card explains why climate has to be studied differently from most things in a school laboratory."
   },
   {
-   "concept": "Scientists measure the air, the sea and the ice of today from the ground, the ocean and space",
+   "term": "Measuring today",
+   "concept": "Long, patient measurements of air, sea and ice show what the climate is doing now.",
    "status": "defined",
    "definition": "Climate is the pattern of weather in a place over about thirty years. To find it, the same measurements must be made in the same way for a very long time.",
-   "description": "One hot day tells you about the weather. Thirty years of days tell you about the climate. So the most valuable measurements are the long, patient ones. Thermometers around the world have been read daily since about 1850. In 1958 Charles David Keeling began to measure the gas carbon dioxide in clean air on a mountain in Hawaii. He found roughly 315 parts of the gas in each million parts of air. The same measurement today gives more than 420. In the oceans, about 4,000 robot floats sink and rise every ten days and report the temperature of the deep water. Satellites measure the ice, the height of the sea and the heat leaving the planet.",
+   "description": "The first way is to measure the Earth as it is. One hot day tells you about the weather. Thirty years of days tell you about the climate. So the most valuable measurements are the long, patient ones.\n\nThermometers around the world have been read daily since about 1850. In 1958 Charles David Keeling began to measure the gas carbon dioxide in clean air on a mountain in Hawaii. He found roughly 315 parts of the gas in each million parts of air. The same measurement today gives more than 420.\n\nIn the oceans, about 4,000 robot floats sink and rise every ten days and report the temperature of the deep water. Satellites measure the ice, the height of the sea and the heat leaving the planet.",
    "examples": [
     "The India Meteorological Department has kept weather records since 1875.",
     "The Indian National Centre for Ocean Information Services in Hyderabad puts out and tracks India's share of the ocean floats.",
@@ -53,10 +55,11 @@
    "context": "This card shows the first way of studying climate: measuring today's Earth for a long time."
   },
   {
-   "concept": "Old ice holds bubbles of old air, so ice is a record of past climates",
+   "term": "Ice cores",
+   "concept": "Old ice holds bubbles of old air, so ice is a record of past climates.",
    "status": "defined",
    "definition": "A proxy is a natural record that stands in for a measurement nobody was there to make. An ice core is a long rod of ice drilled from an ice sheet, with the oldest ice at the bottom.",
-   "description": "Thermometer records go back less than 200 years. To see further, scientists use proxies. In Antarctica and Greenland the snow never melts. Each year's snow buries the last, and under the weight it turns to ice. Tiny bubbles of air are trapped as it does so. Scientists drill out rods of ice several kilometres long. The deepest ice from Antarctica is roughly 800,000 years old. They crush a piece in a sealed chamber and measure the old air directly. The water of the ice also carries a signal. Its atoms come in lighter and heavier kinds, and the mix depends on how cold the air was when the snow fell.",
+   "description": "Thermometer records go back less than 200 years. To see further, we read the second kind of evidence: natural records of the past, called proxies.\n\nPicture Antarctica and Greenland, where the snow never melts. Each year's snow buries the last, and under the weight it turns to ice. Tiny bubbles of air are trapped as it does so.\n\nScientists drill out rods of ice several kilometres long. The deepest ice from Antarctica is roughly 800,000 years old. They crush a piece in a sealed chamber and measure the old air directly.\n\nThe water of the ice also carries a signal. Its atoms come in lighter and heavier kinds, and the mix depends on how cold the air was when the snow fell.",
    "examples": [
     "In ice that still has yearly layers, the layers can be counted, like the pages of a diary.",
     "A layer of ash in the ice marks the year of a big volcanic eruption somewhere in the world.",
@@ -68,10 +71,11 @@
    "context": "This card shows the second way of studying climate: reading records that nature kept."
   },
   {
-   "concept": "Trees, corals, cave stones and old diaries are records of climate too, and each keeps only part of the story",
+   "term": "Tree rings and other proxies",
+   "concept": "Trees, corals, cave stones and old diaries record the climate too, and each has a weakness.",
    "status": "defined",
    "definition": "A tree ring is the layer of wood a tree adds in one year. Wide and narrow rings, and bands in corals and cave stones, record good and poor years.",
-   "description": "A tree adds one ring of wood each year, and the ring is wider in a year that suited the tree. Scientists in India read the rings of old teak trees to learn about monsoons of past centuries. In a cave, water drips for thousands of years and builds a pillar of stone called a stalagmite, one thin layer at a time. The chemistry of each layer depends on the rain above. A stalagmite from Mawmluh cave in Meghalaya records a long spell of weak monsoons about 4,200 years ago. People kept records as well. Every proxy has a weakness. A tree records what mattered to the tree, which may be rain, or heat, or both mixed together.",
+   "description": "Ice is not the only proxy. Many other things record the years as they pass.\n\nA tree adds one ring of wood each year, and the ring is wider in a year that suited the tree. Scientists in India read the rings of old teak trees to learn about monsoons of past centuries.\n\nIn a cave, water drips for thousands of years and builds a pillar of stone called a stalagmite, one thin layer at a time. The chemistry of each layer depends on the rain above. A stalagmite from Mawmluh cave in Meghalaya records a long spell of weak monsoons about 4,200 years ago. People kept records as well.\n\nEvery proxy has a weakness. A tree records what mattered to the tree, which may be rain, or heat, or both mixed together.",
    "examples": [
     "In Kyoto, Japan, the date when the cherry trees flower has been written down in court and temple diaries since the 9th century CE. Earlier flowering means a warmer spring.",
     "Corals in the sea add yearly bands, and their chemistry records the temperature of the water they lived in.",
@@ -95,10 +99,11 @@
    "context": "This card adds more records of past climate and shows why no single record is trusted alone."
   },
   {
-   "concept": "The past records show that the Earth's climate has swung between ice ages and warm times",
+   "term": "Ice ages",
+   "concept": "The records show the Earth swinging between ice ages and warm times.",
    "status": "defined",
    "definition": "An ice age is a long cold time when thick ice covers large parts of the northern continents. Small, slow changes in the Earth's path round the Sun set the timing of the ice ages.",
-   "description": "The ice cores show a rhythm. About every 100,000 years the Earth has cooled into an ice age and then come back out. At the peak of the last one, about 20,000 years ago, ice 3 kilometres thick covered Canada and northern Europe. The whole Earth was about 6 degrees Celsius colder than in recent centuries. So much water was locked in ice that the sea stood about 120 metres lower. The air then held roughly 190 parts of carbon dioxide in a million, against 280 in warm times. The trigger is known. The Earth's tilt and the shape of its path round the Sun change slowly. But these changes shift the sunlight only a little. Something must make that small push grow.",
+   "description": "Now put the ice cores and the other proxies together. They show a rhythm.\n\nAbout every 100,000 years the Earth has cooled into an ice age and then come back out. At the peak of the last one, about 20,000 years ago, ice 3 kilometres thick covered Canada and northern Europe. The whole Earth was about 6 degrees Celsius colder than in recent centuries. So much water was locked in ice that the sea stood about 120 metres lower.\n\nThe air then held roughly 190 parts of carbon dioxide in a million, against 280 in warm times.\n\nThe trigger is known. The Earth's tilt and the shape of its path round the Sun change slowly. But these changes shift the sunlight only a little. Something must make that small push grow.",
    "examples": [
     "When the sea was 120 metres lower, Sri Lanka was joined to India by dry land.",
     "A difference of about 6 degrees in the Earth's average was enough to bury whole countries under ice. So a few degrees in the average is a very large change.",
@@ -122,10 +127,11 @@
    "context": "This card shows what the past records reveal, and raises the puzzle that feedback loops answer."
   },
   {
-   "concept": "A feedback loop is a change that comes back round and acts on its own cause",
+   "term": "Feedback loops",
+   "concept": "A change can come back round and push on its own cause, making it grow or shrink.",
    "status": "defined",
    "definition": "In a feedback loop, a change in one thing causes a change in a second thing, and the second change then acts back on the first. An amplifying loop makes the first change grow. A damping loop makes it shrink.",
-   "description": "Hold a microphone near its own loudspeaker. A small sound goes in, comes out louder, goes in again and comes out louder still. In a second there is a howl. That is an amplifying loop. Now think of thirst. You get thirsty, so you drink, and the drink removes the thirst. That is a damping loop, because the result works against the cause. Engineers call the first kind positive feedback and the second kind negative feedback. Here those words do not mean good and bad. A positive loop can make a cooling grow as easily as a heating. A world with only amplifying loops would swing wildly, so the damping loops matter as much.",
+   "description": "What could make a small push grow? The answer is a loop, and we can meet one at home.\n\nHold a microphone near its own loudspeaker. A small sound goes in, comes out louder, goes in again and comes out louder still. In a second there is a howl. That is an amplifying loop.\n\nNow think of thirst. You get thirsty, so you drink, and the drink removes the thirst. That is a damping loop, because the result works against the cause.\n\nEngineers call the first kind positive feedback and the second kind negative feedback. Here those words do not mean good and bad. A positive loop can make a cooling grow as easily as a heating.\n\nA world with only amplifying loops would swing wildly, so the damping loops matter as much.",
    "examples": [
     "A rumour is an amplifying loop. Each person who hears it tells more people.",
     "Sweating is a damping loop. You get hot, you sweat, the sweat evaporates and takes heat away from your skin.",
@@ -137,10 +143,11 @@
    "context": "This card gives the main idea of the lesson, the feedback loop, before the climate examples."
   },
   {
-   "concept": "Melting ice makes the Earth take in more sunlight, which melts more ice",
+   "term": "Ice and albedo",
+   "concept": "Melting ice lets the Earth take in more sunlight, which melts more ice.",
    "status": "defined",
    "definition": "Albedo is the share of sunlight that a surface reflects. The ice-albedo feedback is the amplifying loop in which less ice means more sunlight taken in, more heating and still less ice.",
-   "description": "Fresh snow reflects about eight or nine parts in ten of the sunlight that falls on it. Dark open sea reflects less than one part in ten and takes in the rest as heat. Now follow the loop. The air gets a little hotter. Some sea ice melts and uncovers dark water. The dark water takes in more sunlight, so the sea and the air above it get hotter. More ice melts. This loop is one reason the Arctic has been heating about three to four times as fast as the Earth as a whole. The loop runs the other way too. A little cooling grows more ice, which reflects more sunlight and cools the Earth further.",
+   "description": "Here is the first climate loop. Think of how a black car seat gets hotter than a white one.\n\nFresh snow reflects about eight or nine parts in ten of the sunlight that falls on it. Dark open sea reflects less than one part in ten and takes in the rest as heat.\n\nNow follow the loop. The air gets a little hotter. Some sea ice melts and uncovers dark water. The dark water takes in more sunlight, so the sea and the air above it get hotter. More ice melts.\n\nThis loop is one reason the Arctic has been heating about three to four times as fast as the Earth as a whole.\n\nThe loop runs the other way too. A little cooling grows more ice, which reflects more sunlight and cools the Earth further.",
    "examples": [
     "On a sunny day a black car seat gets much hotter than a white one. The black seat reflects less of the sunlight.",
     "The sea ice left on the Arctic Ocean at the end of each summer now covers much less area than in 1979. Satellites began to measure it that year.",
@@ -160,12 +167,26 @@
    "context": "This card explains the best-known climate feedback, in which ice and sunlight act on each other."
   },
   {
-   "concept": "Hotter air holds more water vapour, and water vapour traps heat",
+   "term": "Greenhouse gases",
+   "concept": "Some gases let sunlight in but slow the escape of heat, so they warm the Earth.",
    "status": "defined",
    "definition": "A greenhouse gas is a gas that lets sunlight in and slows the escape of heat from the Earth. Water vapour is a greenhouse gas, and its amount rises as the air gets hotter.",
-   "description": "Water vapour is water as an invisible gas. For each degree Celsius that the air heats up, it can hold roughly 7 parts in every 100 more water vapour. Water vapour traps heat that is leaving the Earth, as carbon dioxide does. So the loop goes like this. Extra carbon dioxide heats the air a little. The hotter air takes up more water vapour from the seas. The extra vapour traps more heat. This loop roughly doubles the heating that the carbon dioxide would cause alone. Water vapour cannot start a change by itself, though. Any extra vapour falls out as rain within about ten days, unless the air has first become hotter.",
+   "description": "The next loop needs one more idea. Carbon dioxide has come up again and again, and we should say what it does.\n\nSunlight passes through the air and warms the ground. The ground sends heat back upward. Some gases in the air slow that heat on its way out, as a blanket does on a cool night.\n\nCarbon dioxide is one of these gases. Water vapour, which is water as an invisible gas, is another. Both trap heat that is leaving the Earth.",
    "examples": [
-    "A cloudy, humid night in Chennai stays warm. A clear, dry night in the Thar desert turns cold quickly, because less water vapour is there to slow the escape of heat.",
+    "A cloudy, humid night in Chennai stays warm. A clear, dry night in the Thar desert turns cold quickly, because less water vapour is there to slow the escape of heat."
+   ],
+   "perspectives": [],
+   "one_view": "That carbon dioxide and water vapour trap heat leaving the Earth has been measured, and scientists agree on it.",
+   "art": "A sheet of sunlight arrows coming down, heat arrows rising from the ground, and a few gas dots catching and turning some of them back.",
+   "context": "This card names greenhouse gases, which the loops that follow depend on."
+  },
+  {
+   "term": "Water vapour loop",
+   "concept": "Hotter air holds more water vapour, and water vapour traps heat.",
+   "status": "defined",
+   "definition": "The water vapour feedback is the amplifying loop in which hotter air holds more water vapour, which traps more heat and makes the air hotter still.",
+   "description": "Now we can follow water vapour round its loop. Remember that it traps heat, as carbon dioxide does.\n\nFor each degree Celsius that the air heats up, it can hold roughly 7 parts in every 100 more water vapour. So the loop goes like this. Extra carbon dioxide heats the air a little. The hotter air takes up more water vapour from the seas. The extra vapour traps more heat.\n\nThis loop roughly doubles the heating that the carbon dioxide would cause alone.\n\nWater vapour cannot start a change by itself, though. Any extra vapour falls out as rain within about ten days, unless the air has first become hotter.",
+   "examples": [
     "Carbon dioxide added to the air stays for centuries. That is why scientists treat it as the cause and water vapour as the loop."
    ],
    "perspectives": [],
@@ -174,10 +195,11 @@
    "context": "This card explains a second amplifying loop, the strongest one in today's climate."
   },
   {
-   "concept": "A hotter Earth loses heat to space faster, and this loop stops the others from running away",
+   "term": "Heat escaping to space",
+   "concept": "A hotter Earth loses heat faster, and this loop stops the others running away.",
    "status": "defined",
    "definition": "Every object gives off heat as invisible light, and a hotter object gives off much more. This is the main damping loop in the Earth's climate.",
-   "description": "If amplifying loops were the whole story, a small push would grow without end. It does not, because of the strongest loop of all. Everything gives off heat as a kind of light our eyes cannot see, called infrared. The hotter a thing is, the faster it gives heat off. So as the Earth heats up, it sends heat out to space faster. In time the heat going out matches the heat coming in again, and the heating stops at a new, higher level. The amplifying loops decide how much higher that level is. Climate scientists agree that the Earth is in no danger of heating without limit.",
+   "description": "So far the loops have all made a change grow. Something must hold them back, or a small push would grow without end.\n\nIt does not, because of the strongest loop of all. Everything gives off heat as a kind of light our eyes cannot see, called infrared. The hotter a thing is, the faster it gives heat off.\n\nSo as the Earth heats up, it sends heat out to space faster. In time the heat going out matches the heat coming in again, and the heating stops at a new, higher level. The amplifying loops decide how much higher that level is.\n\nClimate scientists agree that the Earth is in no danger of heating without limit.",
    "examples": [
     "A steel tumbler of very hot milk cools quickly at first, and then ever more slowly as it nears the temperature of the room.",
     "Hold your palm near a hot iron pan, without touching, after the stove is off. You feel heat coming off it through the air, and less of it as the pan cools.",
@@ -189,10 +211,11 @@
    "context": "This card explains why amplifying loops make the climate change more but do not make it run away."
   },
   {
-   "concept": "Clouds can cool the Earth or heat it, and how they will change is the biggest unknown",
+   "term": "Clouds",
+   "concept": "Clouds can cool or heat the Earth, and how they will change is the biggest unknown.",
    "status": "debated",
    "definition": "Low, thick clouds mostly cool the Earth by reflecting sunlight. High, thin clouds mostly heat it by trapping heat. The cloud feedback is how the mix of clouds changes as the Earth gets hotter.",
-   "description": "A cloud does two opposite things. Its white top reflects sunlight back to space, which cools the Earth. It also traps heat rising from below, which heats the Earth. For low, thick clouds the cooling wins. For high, thin clouds the heating wins. Today, taken all together, clouds cool the planet. The question is what happens to them as the Earth heats. If low clouds thin out, the heating grows. If they thicken or spread, it shrinks. Clouds are hard to study because one cloud is a few kilometres wide, and the drops that form it are smaller than a grain of flour. Most evidence now points to a small amplifying effect, but the range is wide.",
+   "description": "One loop is still not settled: the one made by clouds. Look up on a cloudy day and think of what the cloud is doing.\n\nA cloud does two opposite things. Its white top reflects sunlight back to space, which cools the Earth. It also traps heat rising from below, which heats the Earth.\n\nFor low, thick clouds the cooling wins. For high, thin clouds the heating wins. Today, taken all together, clouds cool the planet.\n\nThe question is what happens to them as the Earth heats. If low clouds thin out, the heating grows. If they thicken or spread, it shrinks.\n\nClouds are hard to study because one cloud is a few kilometres wide, and the drops that form it are smaller than a grain of flour. Most evidence now points to a small amplifying effect, but the range is wide.",
    "examples": [
     "A cloudy day is cooler than a clear day. A cloudy night is warmer than a clear night. The same cloud does both jobs.",
     "Ships leave long white lines of cloud behind them, called ship tracks, where drops form on the particles in their smoke."
@@ -215,10 +238,11 @@
    "context": "This card explains the feedback that scientists are least sure about, and gives the main views."
   },
   {
-   "concept": "Living beings are part of the climate's loops",
+   "term": "Living beings and the climate",
+   "concept": "Living beings take part in the climate's loops, some damping and some amplifying.",
    "status": "debated",
    "definition": "Plants, plankton and microbes take in and give out the gases that set the Earth's temperature. So living beings change the climate, and the climate changes them.",
-   "description": "People put about 40 billion tonnes of carbon dioxide into the air each year. Only about half of it stays there. Land plants and the oceans take in the rest. So trees, grasses and the tiny drifting plants of the sea form a damping loop. Other loops with life in them amplify. Frozen ground in the far north, called permafrost, holds the remains of plants from thousands of years. When the ground thaws, microbes wake and feed on the remains. As they feed they give out carbon dioxide and methane, another greenhouse gas. How far life steadies the climate, and how far life upsets it, is argued about.",
+   "description": "There is one more set of loops, and we are part of it. Living beings take in and give out the gases we have been naming.\n\nPeople put about 40 billion tonnes of carbon dioxide into the air each year. Only about half of it stays there. Land plants and the oceans take in the rest. So trees, grasses and the tiny drifting plants of the sea form a damping loop.\n\nOther loops with life in them amplify. Frozen ground in the far north, called permafrost, holds the remains of plants from thousands of years. When the ground thaws, microbes wake and feed on the remains. As they feed they give out carbon dioxide and methane, another greenhouse gas.\n\nHow far life steadies the climate, and how far life upsets it, is argued about.",
    "examples": [
     "Satellites show that the Earth has more green leaf than it had in the 1980s. A 2019 study found that India and China had added the most, mainly through farming and tree planting.",
     "The frozen ground of the north is estimated to hold nearly twice as much carbon as all the air.",
@@ -242,10 +266,11 @@
    "context": "This card shows that the climate's loops run through living beings as well as through ice and air."
   },
   {
-   "concept": "Climate sensitivity sums up all the loops in one number, and experts still give a range",
+   "term": "Climate sensitivity",
+   "concept": "One number sums up all the loops: the heating from a doubling of carbon dioxide.",
    "status": "debated",
    "definition": "Climate sensitivity is how much hotter the Earth becomes, once it has settled, if the carbon dioxide in the air is doubled.",
-   "description": "Scientists want one number that sums up all the loops. They ask how much the Earth would heat if the carbon dioxide in the air doubled, starting at 280 parts in a million and reaching 560. With no feedback loops at all, the answer is a little more than 1 degree Celsius. The amplifying loops raise it. In 1979 a group of American scientists led by Jule Charney gave a range of 1.5 to 4.5 degrees. Forty years of work have narrowed it. The world's climate scientists, reporting together in 2021, gave a likely range of 2.5 to 4 degrees, with 3 as the best estimate. The range is still wide, mostly because of clouds.",
+   "description": "With all the loops in view, scientists want one number that sums them up.\n\nThey ask how much the Earth would heat if the carbon dioxide in the air doubled, starting at 280 parts in a million and reaching 560. With no feedback loops at all, the answer is a little more than 1 degree Celsius. The amplifying loops raise it.\n\nIn 1979 a group of American scientists led by Jule Charney gave a range of 1.5 to 4.5 degrees. Forty years of work have narrowed it. The world's climate scientists, reporting together in 2021, gave a likely range of 2.5 to 4 degrees, with 3 as the best estimate.\n\nThe range is still wide, mostly because of clouds.",
    "examples": [
     "Svante Arrhenius of Sweden worked out the first estimate by hand in 1896. He got 5 to 6 degrees.",
     "In a paper model of ice and sea, change the strength of one loop from a half to one. A push of one step then grows to seven steps in place of one and a half. Small changes in a loop's strength give large changes in the result.",
@@ -269,10 +294,11 @@
    "context": "This card gives the number scientists use to sum up the loops, and shows honestly how far experts differ."
   },
   {
-   "concept": "A climate model is the Earth rebuilt in maths and divided into boxes",
+   "term": "Climate models",
+   "concept": "A climate model rebuilds the Earth in maths, in boxes, and runs it forward.",
    "status": "defined",
    "definition": "A climate model is a computer program. It cuts the air, sea and land into boxes. Then it uses the laws of physics to work out, step by step through time, how heat, air and water move between the boxes.",
-   "description": "A climate model does not learn from past weather the way a person learns a pattern. It starts from laws of physics that were tested in laboratories, such as how air moves when it is heated. The model cuts the globe into boxes, each about 100 kilometres wide, stacked in many layers up through the air and down through the sea. For each box, it works out what happens in the next small step of time, often about half an hour. Then it does it again, for a hundred years of steps. This takes a supercomputer weeks. About fifty teams around the world have built such models. They run the same experiments and compare results, so that the mistakes of one model can be seen against the others.",
+   "description": "The third way to study the climate is to build a model. We now have the loops, and a model puts them together.\n\nA climate model does not learn from past weather the way a person learns a pattern. It starts from laws of physics that were tested in laboratories, such as how air moves when it is heated.\n\nThe model cuts the globe into boxes, each about 100 kilometres wide, stacked in many layers up through the air and down through the sea. For each box, it works out what happens in the next small step of time, often about half an hour. Then it does it again, for a hundred years of steps. This takes a supercomputer weeks.\n\nAbout fifty teams around the world have built such models. They run the same experiments and compare results, so that the mistakes of one model can be seen against the others.",
    "examples": [
     "In 1922 the English scientist Lewis Fry Richardson tried the method by hand for one small region. It took him weeks to forecast six hours, and the answer was wrong. He imagined a hall of 64,000 people doing the sums together.",
     "Syukuro Manabe, born in Japan, built the first models that gave a believable answer for carbon dioxide in the 1960s. He shared the Nobel Prize in Physics in 2021.",
@@ -284,10 +310,11 @@
    "context": "This card shows the third way of studying climate: experiments on a copy of the Earth made of maths."
   },
   {
-   "concept": "Models are tested against the past and against events they did not know were coming",
+   "term": "Testing a model",
+   "concept": "A model earns trust by getting known past events right, especially surprises.",
    "status": "defined",
    "definition": "A model is tested by giving it the conditions of a known time and checking its answer against what really happened.",
-   "description": "Nobody should trust a model only because it is complicated. Models are tested in three ways. First, a model is started in 1850 and run forward to today. Its result is compared with the thermometer record. Second, it is asked to copy very different climates, such as the last ice age, and compared with the proxies. Third, and best, it is tested on a surprise. In June 1991 the volcano Pinatubo in the Philippines threw millions of tonnes of gas high into the air. The gas formed a haze that dimmed the Sun. Within months James Hansen's team used their model to predict that the Earth would cool by about half a degree. It did.",
+   "description": "Why should anyone trust a model? Nobody should trust it only because it is complicated.\n\nModels are tested in three ways. First, a model is started in 1850 and run forward to today. Its result is compared with the thermometer record. Second, it is asked to copy very different climates, such as the last ice age, and compared with the proxies.\n\nThird, and best, it is tested on a surprise. In June 1991 the volcano Pinatubo in the Philippines threw millions of tonnes of gas high into the air. The gas formed a haze that dimmed the Sun.\n\nWithin months James Hansen's team used their model to predict that the Earth would cool by about half a degree. It did.",
    "examples": [
     "A 2020 study led by Zeke Hausfather checked 17 model forecasts made between 1970 and 2007 against the heating that followed. Most of them were close.",
     "Where a model fails a test, the failure shows which part of the model needs work.",
@@ -299,10 +326,11 @@
    "context": "This card explains why scientists trust models for some things: they have been tested."
   },
   {
-   "concept": "Models cannot see anything smaller than their boxes, and they do worst on local rain",
+   "term": "What models get wrong",
+   "concept": "Models cannot see anything smaller than their boxes, and they do worst on local rain.",
    "status": "debated",
    "definition": "A model can only work out directly what is larger than one of its boxes. Smaller things, such as single clouds and steep hills, are put in as rough rules.",
-   "description": "A box 100 kilometres wide gets one temperature, one wind and one amount of cloud. But a thunderstorm is 10 kilometres wide. The Western Ghats rise and fall within one box. So the model cannot make a real cloud or a real hillside. Its builders write rules that stand in for them, such as 'when the air in a box is this damp, this much cloud forms'. Different teams choose different rules, and that is a main reason the models disagree. Models do well on the temperature of the whole Earth. They do less well on rain, and worst on the rain of one region. Many of them still cannot copy the Indian monsoon closely.",
+   "description": "A tested model is still not perfect. Look again at its boxes.\n\nA box 100 kilometres wide gets one temperature, one wind and one amount of cloud. But a thunderstorm is 10 kilometres wide. The Western Ghats rise and fall within one box. So the model cannot make a real cloud or a real hillside.\n\nIts builders write rules that stand in for them, such as 'when the air in a box is this damp, this much cloud forms'. Different teams choose different rules, and that is a main reason the models disagree.\n\nModels do well on the temperature of the whole Earth. They do less well on rain, and worst on the rain of one region. Many of them still cannot copy the Indian monsoon closely.",
    "examples": [
     "Some of the newest models gave much more heating than the evidence from past climates supports. In 2022 a group of scientists advised that these 'hot models' be given less weight.",
     "A photograph made of large squares shows that there is a face and cannot show the eyelashes.",
@@ -326,10 +354,11 @@
    "context": "This card says plainly what climate models cannot do, and gives the argument about how much that matters."
   },
   {
-   "concept": "Nobody can forecast the weather of one day far ahead, but the average can still be worked out",
+   "term": "Weather and climate",
+   "concept": "One day's weather cannot be forecast far ahead, but the average can still be known.",
    "status": "defined",
    "definition": "Weather is chaotic, which means that a tiny difference at the start grows into a large difference later. An average over many years does not depend on those tiny differences.",
-   "description": "In about 1961 the American scientist Edward Lorenz ran a small weather model twice. The second time he typed a starting number with three decimal places in place of six. After a while in the model, the two runs showed completely different weather. That is why no forecast of a single day can reach much past two weeks. So how can anyone speak about 2050? The answer is that the two questions are different. Toss a coin, and nobody can say how it will land. Toss it a thousand times, and you can say that close to five hundred will be heads. Climate is the thousand tosses. A model cannot say if it will rain in Madurai on a given day in 2050. It can describe a typical year in the 2050s.",
+   "description": "If models have limits, how can anyone speak about 2050? The answer starts with weather.\n\nIn about 1961 the American scientist Edward Lorenz ran a small weather model twice. The second time he typed a starting number with three decimal places in place of six. After a while in the model, the two runs showed completely different weather. That is why no forecast of a single day can reach much past two weeks.\n\nBut the two questions are different. Toss a coin, and nobody can say how it will land. Toss it a thousand times, and you can say that close to five hundred will be heads. Climate is the thousand tosses.\n\nA model cannot say if it will rain in Madurai on a given day in 2050. It can describe a typical year in the 2050s.",
    "examples": [
     "Nobody can say what the temperature in Delhi will be on the 10th of next May. Everybody can say that May in Delhi will be hotter than January.",
     "Modellers run the same model many times with tiny changes at the start. The single days differ in every run, and the thirty-year averages come out nearly the same."
@@ -340,10 +369,11 @@
    "context": "This card answers a fair objection: if next month's weather is unknown, how can the climate of 2050 be studied?"
   },
   {
-   "concept": "A climate projection is an answer to 'what if', because part of the future is people's choices",
+   "term": "Forecast and projection",
+   "concept": "A projection answers 'what if', because part of the future is up to people.",
    "status": "defined",
    "definition": "A forecast says what will happen. A projection says what would happen if a stated condition were true. Climate models give projections for different amounts of greenhouse gas.",
-   "description": "A weather forecast says that it will rain tomorrow. A climate model cannot speak that way about 2100, because the largest unknown is outside the model. It is how much greenhouse gas people will put into the air. So scientists write several possible stories of the future, called scenarios. In one, the world stops adding the gases within a few decades. In another, it adds more every year. The model is run for each. In the 2021 world report, the lowest scenario ended the century about 1.4 degrees hotter than the late 1800s. The highest ended about 4.4 degrees hotter. The choices countries have made so far point to somewhere between 2.5 and 3 degrees.",
+   "description": "So models describe typical years. But a typical year in 2100 depends on something no model can know.\n\nA weather forecast says that it will rain tomorrow. A climate model cannot speak that way about 2100, because the largest unknown is outside the model. It is how much greenhouse gas people will put into the air.\n\nSo scientists write several possible stories of the future, called scenarios. In one, the world stops adding the gases within a few decades. In another, it adds more every year. The model is run for each.\n\nIn the 2021 world report, the lowest scenario ended the century about 1.4 degrees hotter than the late 1800s. The highest ended about 4.4 degrees hotter. The choices countries have made so far point to somewhere between 2.5 and 3 degrees.",
    "examples": [
     "A doctor says, 'If you keep eating this much sugar, this is likely. If you cut down, that is likely.' She is not forecasting what you will choose.",
     "Many scientists now think the very highest scenario is unlikely, because solar and wind power have become cheap faster than expected.",
@@ -355,10 +385,11 @@
    "context": "This card explains why climate models give several futures and not one."
   },
   {
-   "concept": "Each possible cause of heating leaves its own pattern, and the pattern found matches greenhouse gases",
+   "term": "Fingerprints of the cause",
+   "concept": "Each cause of heating leaves its own pattern, and the pattern found matches greenhouse gases.",
    "status": "defined",
    "definition": "A fingerprint is a pattern of change that only one cause would produce. Scientists compare the patterns seen in the climate with the pattern each cause should leave.",
-   "description": "The Earth has become hotter. Several things could do that, such as a brighter Sun, fewer volcanoes or more greenhouse gas. Each would leave a different pattern. A brighter Sun would heat the air at every height. Greenhouse gases should heat the lower air and cool the air high above it, because they hold the heat in below. Weather balloons and satellites find exactly that: the lower air has heated and the high air has cooled. Satellites have also measured the Sun's brightness directly since about 1978, and it has not risen. Evidence of this kind is why nearly all climate scientists agree that people's greenhouse gases are the main cause of the heating since 1950.",
+   "description": "Projections look ahead. Fingerprints look back, to ask what caused the heating that has happened.\n\nThe Earth has become hotter. Several things could do that, such as a brighter Sun, fewer volcanoes or more greenhouse gas. Each would leave a different pattern.\n\nA brighter Sun would heat the air at every height. Greenhouse gases should heat the lower air and cool the air high above it, because they hold the heat in below. Weather balloons and satellites find exactly that: the lower air has heated and the high air has cooled.\n\nSatellites have also measured the Sun's brightness directly since about 1978, and it has not risen.\n\nEvidence of this kind is why nearly all climate scientists agree that people's greenhouse gases are the main cause of the heating since 1950.",
    "examples": [
     "If your room is hot, you can tell the cause from the pattern. If the wall facing the Sun is hot, it is the Sun. If the air near the stove is hot, it is the stove.",
     "Nights have heated up faster than days in many places, which also fits a gas that holds heat in.",
@@ -378,10 +409,11 @@
    "context": "This card shows how scientists work out the cause of a change they cannot test in a laboratory."
   },
   {
-   "concept": "Some changes may pass a point where they keep going by themselves, and scientists argue about where those points are",
+   "term": "Tipping points",
+   "concept": "Some changes may pass a point where they keep going by themselves.",
    "status": "debated",
    "definition": "A tipping point is a level of change beyond which an amplifying loop keeps a part of the climate changing even if the first push stops.",
-   "description": "Push a tumbler slowly towards the edge of a table. For a long time it only slides. Then at one point it tips and falls, and pulling your finger back does not help. Some scientists think parts of the climate behave like this. The great ice sheet of Greenland is one example. As its surface melts and gets lower, the top of the ice sits in warmer air and melts faster. Past some point the loss may continue for centuries even if the air stops heating. Other parts of the climate are less likely to tip. Model studies find that Arctic sea ice can grow back fairly fast if the Earth cools. The sea freezes again each winter.",
+   "description": "Now we come back to the amplifying loops, and ask how far they can go.\n\nPush a tumbler slowly towards the edge of a table. For a long time it only slides. Then at one point it tips and falls, and pulling your finger back does not help.\n\nSome scientists think parts of the climate behave like this. The great ice sheet of Greenland is one example. As its surface melts and gets lower, the top of the ice sits in warmer air and melts faster. Past some point the loss may continue for centuries even if the air stops heating.\n\nOther parts of the climate are less likely to tip. Model studies find that Arctic sea ice can grow back fairly fast if the Earth cools. The sea freezes again each winter.",
    "examples": [
     "Five parts are most often named. They are the ice sheets of Greenland and West Antarctica, the Amazon forest, the coral reefs and a great current in the Atlantic Ocean.",
     "The ice sheets would take hundreds to thousands of years to melt, even after passing such a point."
@@ -400,10 +432,11 @@
    "context": "This card explains the idea of a tipping point and the disagreement about how much weight to put on it."
   },
   {
-   "concept": "What should be done is a question about fairness and values as well as science",
+   "term": "Choices and fairness",
+   "concept": "Science says what is likely under each choice, but fairness and values decide which choice.",
    "status": "debated",
    "definition": "Science can say what is likely to happen under each choice. It cannot say which choice is right, because that depends on what people value and what they think is fair.",
-   "description": "A model can say that a certain amount of gas gives a certain amount of heating. It cannot say who should cut their gas first, or how much to spend now for the sake of people not yet born. Those are questions of fairness. A person in India puts about 2 tonnes of carbon dioxide into the air each year, on average. The world average is nearly 5, and in the United States it is about 14. A family that cooks on firewood and travels by bus has added very little. So countries argue about how to share the task. They also argue about how much effort to put into cutting the gases. Some effort can go into adapting instead. Adapting means preparing for the heat, floods and droughts that will come anyway.",
+   "description": "Science can now say a good deal. What it cannot say is what to do. Hold that thought.\n\nA model can say that a certain amount of gas gives a certain amount of heating. It cannot say who should cut their gas first, or how much to spend now for the sake of people not yet born. Those are questions of fairness.\n\nA person in India puts about 2 tonnes of carbon dioxide into the air each year, on average. The world average is nearly 5, and in the United States it is about 14. A family that cooks on firewood and travels by bus has added very little.\n\nSo countries argue about how to share the task. They also argue about how much effort to put into cutting the gases. Some effort can go into adapting instead. Adapting means preparing for the heat, floods and droughts that will come anyway.",
    "examples": [
     "In 2015, in Paris, nearly every country agreed to try to hold the heating well below 2 degrees. Each country sets its own plan.",
     "India has said it will reach net zero by 2070. Net zero means adding no more greenhouse gas to the air than is taken out.",
@@ -431,10 +464,11 @@
    "context": "This card separates what science can answer from what people must decide, and gives several fair views."
   },
   {
-   "concept": "One kind of geoengineering takes carbon dioxide back out of the air",
+   "term": "Taking carbon out",
+   "concept": "Geoengineering by removal takes carbon dioxide back out of the air, with limits.",
    "status": "debated",
    "definition": "Geoengineering means changing the Earth's climate on purpose. Carbon dioxide removal is the kind that takes the gas out of the air and stores it in plants, soil, rock or the sea.",
-   "description": "There are several ways to take carbon dioxide out of the air. Trees and mangroves do it as they grow, and store carbon in wood and mud. Crushed rock spread on fields slowly reacts with the gas and locks it away. Machines with fans and filters can catch the gas and pump it underground. Each way has limits. Forests need land and water, and they can burn. The machines work, but they need a lot of energy. The largest can catch only tens of thousands of tonnes a year at most, while the world adds billions. Most of the world report's pathways to 1.5 or 2 degrees include some removal. Some scientists fear that the promise of removing the gas later will become an excuse for not cutting it now.",
+   "description": "If people choose to act, one option is to change the climate on purpose. The first kind takes the gas back out of the air.\n\nThere are several ways to do it. Trees and mangroves do it as they grow, and store carbon in wood and mud. Crushed rock spread on fields slowly reacts with the gas and locks it away. Machines with fans and filters can catch the gas and pump it underground.\n\nEach way has limits. Forests need land and water, and they can burn. The machines work, but they need a lot of energy. The largest can catch only tens of thousands of tonnes a year at most, while the world adds billions.\n\nMost of the world report's pathways to 1.5 or 2 degrees include some removal. Some scientists fear that the promise of removing the gas later will become an excuse for not cutting it now.",
    "examples": [
     "The mangrove forests of the Sundarbans in West Bengal and Pichavaram in Tamil Nadu store a great deal of carbon in their mud.",
     "In 2009 Indian and German scientists on a research ship added iron to a patch of the Southern Ocean, to feed the drifting plants there. The plants multiplied, but small animals ate most of them, and little carbon sank to the deep sea.",
@@ -458,10 +492,11 @@
    "context": "This card explains the first kind of geoengineering and the argument about depending on it."
   },
   {
-   "concept": "The other kind of geoengineering dims the sunlight, and it carries serious risks",
+   "term": "Dimming the sunlight",
+   "concept": "Solar geoengineering dims the sunlight, and it carries serious risks.",
    "status": "debated",
    "definition": "Solar geoengineering means reflecting a small part of the Sun's light back to space, to cool the Earth. One way is to spread a fine haze high in the air.",
-   "description": "The eruption of Pinatubo in 1991 showed that a haze high in the air can cool the Earth. The cooling was about half a degree, for a year or two. So some scientists have proposed making such a haze on purpose, with aircraft. It would be fast and fairly cheap. The risks are large. The haze treats the heat and leaves the gas, so the seas would go on turning more acid. It must be renewed every year. If it stopped suddenly, decades of heating would arrive within a few years. Models suggest it could weaken the monsoon rains of Asia and Africa. And no rule yet says who would decide how cool to make a planet that everyone shares.",
+   "description": "The second kind of geoengineering does not touch the gas. It turns down the sunlight. Remember Pinatubo.\n\nThe eruption of 1991 showed that a haze high in the air can cool the Earth. The cooling was about half a degree, for a year or two. So some scientists have proposed making such a haze on purpose, with aircraft. It would be fast and fairly cheap.\n\nThe risks are large. The haze treats the heat and leaves the gas, so the seas would go on turning more acid. It must be renewed every year. If it stopped suddenly, decades of heating would arrive within a few years.\n\nModels suggest it could weaken the monsoon rains of Asia and Africa. And no rule yet says who would decide how cool to make a planet that everyone shares.",
    "examples": [
     "In 1815 the volcano Tambora in Indonesia erupted. The next year crops failed in Europe and North America, and people called it the year without a summer.",
     "Another idea is to spray sea water into low clouds over the ocean to make them whiter. It has been tried only on a very small scale.",

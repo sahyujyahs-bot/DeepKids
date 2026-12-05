@@ -22,70 +22,88 @@
  ],
  "explanations": [
   {
-   "concept": "The day sky and the night sky are one sky, seen at different times",
+   "term": "One sky",
+   "concept": "Day and night, it is one sky. Only the lights we can see change.",
    "status": "defined",
    "definition": "The sky is everything we see when we look up. Day and night, it is one sky.",
-   "description": "In the day you see the Sun, clouds and blue sky. On many days you can also see the Moon, pale and white. At night you see the Moon, stars, and a few planets. A planet is a world that goes round the Sun, as our Earth does. The sky did not change into another sky. The same sky is over you all the time. What changes is which lights are up, and how bright the sky is.",
+   "description": "Let us start with something you see every day: the sky above you.\n\nIn the day you see the Sun, clouds and blue sky. On many days you can also see the Moon, pale and white. At night you see the Moon, stars and a few planets. A planet is a world that goes round the Sun, as our Earth does.\n\nThe sky did not change into another sky. The same sky is over you all the time. What changes is which lights are up, and how bright the sky is.\n\nThis lesson follows those lights one by one, starting with the brightest.",
    "examples": [
     "On most days of the month the Moon is up for part of the daytime. Look for the Moon in the afternoon sky a few days before full Moon.",
     "Birds, kites, aeroplanes and clouds are close to us. The Sun, Moon and stars are very far away.",
     "The planet Venus is so bright that sharp-eyed people sometimes spot Venus before the Sun has set."
    ],
    "perspectives": [],
-   "one_view": "What can be seen in the day and at night is plain to anyone who looks, and people everywhere agree on it.",
    "art": "A blue afternoon sky with a pale half Moon above a school building and a crow on a wire.",
-   "context": "This card lists what we see by day and by night, and says it is all one sky."
+   "context": "This card lists what we see by day and by night, and says it is all one sky.",
+   "one_view": "What can be seen in the day and at night is plain to anyone who looks, and people everywhere agree on it."
   },
   {
-   "concept": "Never look at the Sun. Watch its shadows instead",
+   "term": "Sun safety",
+   "concept": "Never look at the Sun. Watch its shadows instead.",
    "status": "defined",
    "definition": "The Sun is so bright that looking at it can burn the inside of the eye. A shadow shows where the Sun is, and a shadow is safe to look at.",
-   "description": "Never look at the Sun. Not for a second. Not through sunglasses, a phone camera, a mirror or a tube. The front of your eye gathers light to one spot at the back. Sunlight gathered like that can burn the spot. It does not hurt when it happens, so you get no warning. The harm can last for life. There is a safe way to follow the Sun. Turn your back to it and look at your shadow. Your shadow always points away from the Sun. If anyone has looked at the Sun and then sees blurry spots or a dark patch, tell a grown-up at once and see an eye doctor. In an emergency, call 112 first.",
+   "description": "The first light we follow is the Sun, and the first rule is about safety.\n\nNever look at the Sun. Not for a second. Not through sunglasses, a phone camera, a mirror or a tube. The front of your eye gathers light to one spot at the back. Sunlight gathered like that can burn the spot.\n\nIt does not hurt when it happens, so you get no warning. The harm can last for life.\n\nThere is a safe way to follow the Sun. Turn your back to it and look at your shadow. Your shadow always points away from the Sun.\n\nIf anyone has looked at the Sun and then sees blurry spots or a dark patch, tell a grown-up at once and see an eye doctor. In an emergency, call 112 first.",
    "examples": [
     "During an eclipse the Sun is partly covered, but the part that shows is just as harmful to look at.",
     "Scientists watch the Sun with special instruments. The observatory at Kodaikanal in Tamil Nadu has taken pictures of the Sun for more than a hundred years.",
     "India's spacecraft Aditya-L1 was launched in 2023 to watch the Sun from far out in space. Nigar Shaji was its project director."
    ],
    "perspectives": [],
-   "one_view": "Eye doctors everywhere agree that looking at the Sun can harm the eye. There is no other honest view.",
    "art": "A child standing with their back to the Sun, pointing at their own long shadow on the ground.",
-   "context": "This card gives the one safety rule of sky watching and the safe way to follow the Sun."
+   "context": "This card gives the one safety rule of sky watching and the safe way to follow the Sun.",
+   "one_view": "Eye doctors everywhere agree that looking at the Sun can harm the eye. There is no other honest view."
   },
   {
-   "concept": "The Sun rises on the east side, climbs high, and sets on the west side",
+   "term": "The Sun's path",
+   "concept": "The Sun rises in the east, climbs high, and sets in the west.",
    "status": "defined",
    "definition": "The Sun's path is the line it seems to follow across the sky each day, from the east side to the west side.",
-   "description": "Each morning the Sun comes up on the east side of the sky. It climbs until the middle of the day. Then it goes down and sets on the west side. The line where the sky seems to meet the ground or the sea is called the horizon. Here is a harder fact. The Sun rises exactly in the east on only two days of the year, near 21 March and 23 September. On other days it rises a little to the north or the south of east. So the place of sunrise slides along the horizon through the year.",
+   "description": "Now that we can follow the Sun safely, let us see where it goes.\n\nEach morning the Sun comes up on the east side of the sky. It climbs until the middle of the day. Then it goes down and sets on the west side. The line where the sky seems to meet the ground or the sea is called the horizon.\n\nHere is a harder fact. The Sun rises exactly in the east on only two days of the year, near 21 March and 23 September. On other days it rises a little to the north or the south of east. So the place of sunrise slides along the horizon through the year.",
    "examples": [
     "In June the Sun rises to the north of east. In December it rises to the south of east.",
     "From a window that faces east, you can mark where the morning light first falls on the wall. Over the weeks the mark moves. Look at the wall, never at the Sun.",
     "Days are longer in May than in December in India, because the Sun's path across the sky is longer."
    ],
    "perspectives": [],
-   "one_view": "The Sun's daily path and its slow slide through the year are measured and agreed.",
    "art": "A horizon with three dotted arcs of the Sun's path, a high one for June, a middle one for March and a low one for December, each starting at a different spot.",
-   "context": "This card describes the Sun's daily path and adds that sunrise is exactly east on only two days a year."
+   "context": "This card describes the Sun's daily path and adds that sunrise is exactly east on only two days a year.",
+   "one_view": "The Sun's daily path and its slow slide through the year are measured and agreed."
   },
   {
-   "concept": "Shadows are long in the morning and evening and shortest in the middle of the day",
+   "term": "Shadows",
+   "concept": "The lower the Sun, the longer the shadow.",
    "status": "defined",
    "definition": "A shadow is the dark shape behind a thing that blocks light. The lower the Sun is in the sky, the longer the shadow.",
-   "description": "When the Sun is low, shadows are long. When the Sun is high, shadows are short. So a shadow tells you where the Sun is without your looking up. In the morning your shadow is long and points to the west. In the middle of the day it is shortest. In the evening it is long again and points to the east. On two days each year, in places such as Chennai and Bengaluru, the midday Sun is straight overhead. A pole standing straight up then has no shadow at all for a minute or so. People call this Zero Shadow Day.",
+   "description": "The Sun's path is also written on the ground, in shadows.\n\nWhen the Sun is low, shadows are long. When the Sun is high, shadows are short. So a shadow tells you where the Sun is without your looking up.\n\nIn the morning your shadow is long and points to the west. In the middle of the day it is shortest. In the evening it is long again and points to the east.\n\nPeople have used this for a very long time to tell the time of day.",
    "examples": [
-    "Zero Shadow Day in Chennai and Bengaluru comes on about 24 April and about 18 August.",
-    "Delhi, Jaipur and Chandigarh never have a Zero Shadow Day. The Sun is never straight overhead that far north.",
     "A sundial tells the time of day by where a shadow falls."
    ],
    "perspectives": [],
-   "one_view": "How shadows follow the Sun is measured and agreed.",
    "art": "The same pole drawn three times with a long morning shadow, a tiny midday shadow and a long evening shadow pointing the other way.",
-   "context": "This card shows how shadows tell where the Sun is, and tells about Zero Shadow Day."
+   "context": "This card shows how shadows tell where the Sun is.",
+   "one_view": "How shadows follow the Sun is measured and agreed."
   },
   {
-   "concept": "The Sun seems to move, but the ground under us is turning",
+   "term": "Zero Shadow Day",
+   "concept": "On two days a year, some places have no shadow at noon.",
+   "status": "defined",
+   "definition": "Zero Shadow Day is a day when the midday Sun is straight overhead and a standing pole has no shadow.",
+   "description": "Shadows are shortest at midday. In some places they become zero.\n\nOn two days each year, in places such as Chennai and Bengaluru, the midday Sun is straight overhead. A pole standing straight up then has no shadow at all for a minute or so. People call this Zero Shadow Day.\n\nThe days differ from place to place. Chennai and Bengaluru have it on about 24 April and about 18 August.",
+   "examples": [
+    "Zero Shadow Day in Chennai and Bengaluru comes on about 24 April and about 18 August.",
+    "Delhi, Jaipur and Chandigarh never have a Zero Shadow Day. The Sun is never straight overhead that far north."
+   ],
+   "perspectives": [],
+   "art": "A tall pole at noon with no shadow, beside a pole in a northern city that still has a short shadow.",
+   "context": "This card tells about Zero Shadow Day, where the midday Sun is straight overhead.",
+   "one_view": "How shadows follow the Sun is measured and agreed."
+  },
+  {
+   "term": "Earth turns",
+   "concept": "The Sun seems to move because the ground under us is turning.",
    "status": "defined",
    "definition": "The Earth turns round once in about 24 hours. This turning carries us from sunlight into shadow and back, and makes day and night.",
-   "description": "The Sun looks as if it travels across the sky. But the Earth is a huge ball, and the Earth is turning. We turn with it. The turning carries us towards the Sun in the morning and away from it in the evening. Nothing shakes or pushes us, because the ground, the air and the houses all turn together. For a very long time most people held that the Sun went round a still Earth. That fitted what they saw.",
+   "description": "We have seen the Sun cross the sky and shadows swing round. Now ask why.\n\nThe Sun looks as if it travels across the sky. But the Earth is a huge ball, and the Earth is turning. We turn with it. The turning carries us towards the Sun in the morning and away from it in the evening.\n\nNothing shakes or pushes us, because the ground, the air and the houses all turn together. Think of sitting in a train that starts gently: the platform seems to slide backwards.\n\nFor a very long time most people held that the Sun went round a still Earth. That fitted what they saw.",
    "examples": [
     "Sit in a train at a station. When the train starts gently, the platform seems to slide backwards.",
     "When it is noon in India, it is the middle of the night on the other side of the Earth."
@@ -104,25 +122,42 @@
    "context": "This card says that the Sun's daily path comes from the Earth turning, and that people once thought otherwise."
   },
   {
-   "concept": "The Moon's shape changes in a pattern that takes about a month",
+   "term": "Moon phases",
+   "concept": "The Moon's shape changes in a pattern that takes about a month.",
    "status": "defined",
    "definition": "The shapes of the Moon that we see are called its phases. The Moon goes from new Moon to full Moon and back to new Moon in about 29 and a half days.",
-   "description": "Watch the Moon for a month. First there is no Moon to see. That is new Moon, called amavasya. Then a thin curve, called a crescent, shows in the evening. Night by night it grows to a half, then to a full round Moon, called purnima. Then it shrinks again, night by night, back to nothing. From one new Moon to the next takes about 29 and a half days. The Moon itself stays a round ball all the time. Only the lit part that we can see changes.",
+   "description": "After the Sun, the next light is the Moon, which changes its shape.\n\nWatch the Moon for a month. First there is no Moon to see. That is new Moon, called amavasya. Then a thin curve, called a crescent, shows in the evening. Night by night it grows to a half, then to a full round Moon, called purnima.\n\nThen it shrinks again, night by night, back to nothing. From one new Moon to the next takes about 29 and a half days.\n\nThe Moon itself stays a round ball all the time. Only the lit part that we can see changes.",
    "examples": [
     "Growing takes about two weeks, and shrinking takes about two weeks.",
     "The word 'month' comes from the word 'Moon'. In many Indian languages one word, such as 'maasa' or 'maadham', is used for a month, and it comes from an old word for the Moon.",
     "People on the other side of the Earth see the same phase as you on the same night."
    ],
    "perspectives": [],
-   "one_view": "The Moon's phases and their length have been counted for thousands of years, and everyone gets the same number.",
    "art": "A row of eight Moons from new, through a thin curve, half and full, and back to a thin curve, with 'about 29 and a half days' written under the row.",
-   "context": "This card gives the order of the Moon's shapes and how long the whole pattern takes."
+   "context": "This card gives the order of the Moon's shapes and how long the whole pattern takes.",
+   "one_view": "The Moon's phases and their length have been counted for thousands of years, and everyone gets the same number."
   },
   {
-   "concept": "The Moon rises about 50 minutes later each day, and always shows us the same face",
+   "term": "Moonrise",
+   "concept": "The Moon comes up later every day, so it is not only a night light.",
    "status": "defined",
    "definition": "Moonrise is the moment the Moon comes up over the horizon. Each day it happens about 50 minutes later than the day before.",
-   "description": "The Sun rises at nearly the same time each day. The Moon does not. Each day the Moon rises about 50 minutes later than the day before. A full Moon rises around sunset and shines all night. A half Moon that is growing is already high at sunset. So the Moon is not only a night light. The Moon also keeps the same face turned to us. The dark patches on it never change. Many people in India, China and Japan see a rabbit in those patches. Others see a face.",
+   "description": "The Moon's shape is not the only thing that changes. When it comes up changes too.\n\nThe Sun rises at nearly the same time each day. The Moon does not. Each day the Moon rises about 50 minutes later than the day before.\n\nSo on some days the Moon is up while the Sun still shines.",
+   "examples": [
+    "A full Moon rises around sunset and shines all night.",
+    "A half Moon that is growing is already high at sunset."
+   ],
+   "perspectives": [],
+   "art": "A row of three evenings, with the Moon a little lower each night at the same hour.",
+   "context": "This card adds that the Moon rises later each day.",
+   "one_view": "The Moon's phases and their length have been counted for thousands of years, and everyone gets the same number."
+  },
+  {
+   "term": "The Moon's face",
+   "concept": "The Moon always shows us the same face.",
+   "status": "defined",
+   "definition": "The Moon keeps the same face turned to us, so the dark patches on it never change.",
+   "description": "The Moon's rising time moves, but its face does not.\n\nThe Moon keeps the same face turned to us. The dark patches on it never change. They are wide flat plains of dark rock. The bright parts are higher ground.\n\nMany people in India, China and Japan see a rabbit in those patches. Others see a face.",
    "examples": [
     "An old Indian name for the Moon means 'the one marked with a hare'.",
     "A story from the Buddhist Jataka tales tells how a kind hare came to be drawn on the Moon.",
@@ -139,13 +174,14 @@
     }
    ],
    "art": "A full Moon with its dark patches, and beside it the same Moon with a rabbit outline traced over the patches.",
-   "context": "This card adds two exact facts about the Moon: it rises later each day, and it shows one face."
+   "context": "This card adds that the Moon shows one face, and that people see different pictures in it."
   },
   {
-   "concept": "The stars are there all day. The bright sky hides them",
+   "term": "Stars by day",
+   "concept": "The stars are there all day. The bright sky hides them.",
    "status": "defined",
    "definition": "A star is a faraway sun. Stars shine all the time, but we can see them only when the sky around them is dark.",
-   "description": "The stars do not go away in the morning. They are above you at lunch time too. Sunlight bounces around in the air and makes the whole sky bright, and each star is only a tiny point of faint light. Watch the sky at dusk, and you can see the idea working. The air slowly stops glowing. The brightest dots show first, and the faint ones show later. A planet such as Venus often shows while the sky is still pale. On the Moon there is no air to glow, so the sky is black even at noon. The bright ground there can make the stars hard for eyes to see.",
+   "description": "Now we turn to the stars. Where do they go in the day?\n\nThey do not go anywhere. They are above you at lunch time too. Sunlight bounces around in the air and makes the whole sky bright. Each star is only a tiny point of faint light, so the bright sky hides it.\n\nWatch the sky at dusk, and you can see the idea working. The air slowly stops glowing. The brightest dots show first, and the faint ones show later.\n\nOn the Moon there is no air to glow, so the sky is black even at noon. The bright ground there can make the stars hard for eyes to see.",
    "examples": [
     "A torch looks bright in a dark room and weak in a sunny yard. The torch has not changed.",
     "In the pinhole test, the wide holes were the last paper stars to vanish. In the real sky, the brightest dots are the first to show at dusk.",
@@ -153,30 +189,48 @@
     "Far from city lamps, on a night with no Moon, a person can see about 2,000 to 3,000 stars at once."
    ],
    "perspectives": [],
-   "one_view": "Astronomers agree that stars shine by day as by night. Telescopes can pick out bright stars in the daytime.",
    "art": "The same patch of sky drawn twice, once blue with faint dotted outlines where the stars are, and once dark with the same stars shining.",
-   "context": "This card answers why stars show only at night, which the pinhole test lets the child see for themselves."
+   "context": "This card answers why stars show only at night, which the pinhole test lets the child see for themselves.",
+   "one_view": "Astronomers agree that stars shine by day as by night. Telescopes can pick out bright stars in the daytime."
   },
   {
-   "concept": "Not every bright dot at night is a star",
+   "term": "Stars, planets and satellites",
+   "concept": "Not every bright dot at night is a star.",
    "status": "defined",
    "definition": "Stars are faraway suns that make their own light. Planets are worlds that shine with sunlight. Satellites are machines that people have sent up to go round the Earth.",
-   "description": "Some of the brightest dots at night are planets. Venus is the brightest of all. Venus shows soon after sunset or before sunrise, and never in the middle of the night. Stars twinkle a lot. Planets twinkle less and shine more steadily. The stars keep their patterns night after night. The planets slowly change their places among the stars. A dot that glides smoothly across the sky in a few minutes and does not blink is a satellite. A dot that blinks red or green is an aeroplane.",
+   "description": "Look at the night sky again. Some of the bright dots are not stars.\n\nSome of the brightest are planets. Venus is the brightest of all. Venus shows soon after sunset or before sunrise, and never in the middle of the night. A planet such as Venus often shows while the sky is still pale.\n\nStars twinkle a lot. Planets twinkle less and shine more steadily. The stars keep their patterns night after night. The planets slowly change their places among the stars.\n\nA dot that glides smoothly across the sky in a few minutes and does not blink is a satellite. A dot that blinks red or green is an aeroplane.",
    "examples": [
     "The word 'planet' comes from a Greek word for 'wanderer'. In India the planets were called 'graha' long ago.",
     "Venus is called Shukra in many Indian languages, and Velli in Tamil.",
     "Like the Sun, the stars rise on the east side and set on the west side, because the Earth turns."
    ],
    "perspectives": [],
-   "one_view": "How to tell stars, planets and satellites apart is agreed and can be checked with a telescope.",
    "art": "A night sky with labelled dots: a twinkling star, steady bright Venus near the horizon, a satellite with a straight dotted trail and an aeroplane with red and green lights.",
-   "context": "This card helps the child sort the lights of the night sky into stars, planets, satellites and aeroplanes."
+   "context": "This card helps the child sort the lights of the night sky into stars, planets, satellites and aeroplanes.",
+   "one_view": "How to tell stars, planets and satellites apart is agreed and can be checked with a telescope."
   },
   {
-   "concept": "Calendars come from the sky, and twelve Moons do not quite make a year",
+   "term": "Day, month and year",
+   "concept": "One day, one Moon cycle and one round of seasons make our units of time.",
    "status": "defined",
    "definition": "A calendar is a way of counting days into months and years, made by watching the sky.",
-   "description": "People made calendars by watching the sky. One sunrise to the next is a day. One new Moon to the next is a month, about 29 and a half days. One round of the seasons is a year, about 365 days. Now do the sum. Twelve Moon months make about 354 days. That is about 11 days short of a year. So Moon months and Sun years do not fit together. Calendar makers in every land had to deal with those 11 days, and they chose different ways. A calendar counts time. Nobody has a final answer to what time itself is.",
+   "description": "The Sun, Moon and stars gave people a way to count time.\n\nPeople made calendars by watching the sky. We count three kinds of time this way, and the examples below give each one.\n\nSo a calendar counts time. Nobody has a final answer to what time itself is.",
+   "examples": [
+    "One sunrise to the next is a day.",
+    "A month is the time from one new Moon to the next, about 29 and a half days.",
+    "One round of the seasons is a year, about 365 days."
+   ],
+   "perspectives": [],
+   "art": "A sunrise, a row of Moon shapes and a circle of seasons, marked day, month and year.",
+   "context": "This card shows where the day, month and year come from.",
+   "one_view": "Days, months and years are counted from the sky, and anyone who watches long enough gets the same counts."
+  },
+  {
+   "term": "The calendar puzzle",
+   "concept": "Twelve Moon months fall about 11 days short of a year.",
+   "status": "defined",
+   "definition": "Twelve Moon months make about 354 days, which is about 11 days short of a Sun year of about 365 days.",
+   "description": "Now do a sum with those counts.\n\nTwelve Moon months make about 354 days. A year is about 365 days. That is about 11 days short. So Moon months and Sun years do not fit together.\n\nCalendar makers in every land had to deal with those 11 days, and they chose different ways. Some follow the Moon only, some follow the Sun, and some keep both.",
    "examples": [
     "The Islamic calendar follows the Moon only. So Eid comes about 11 days earlier each year, and moves slowly through all the seasons.",
     "Many Indian calendars follow the Moon but add one extra month about every two and a half to three years. This keeps each festival in its season.",
@@ -197,43 +251,59 @@
     }
    ],
    "art": "A row of twelve Moons adding up to 354 days beside a circle of seasons marked 365 days, with a gap of 11 days shaded between them.",
-   "context": "This card shows where the day, month and year come from, and why calendar makers had a puzzle to solve."
+   "context": "This card shows why calendar makers had a puzzle to solve."
   },
   {
-   "concept": "Many festivals are set by the Moon's shape or the Sun's place",
+   "term": "Festivals and the sky",
+   "concept": "Many festivals are set by the Moon's shape or the Sun's place.",
    "status": "defined",
    "definition": "Some festivals fall on a full Moon or a new Moon. Others fall on the day the Sun reaches a certain place in its yearly path.",
-   "description": "Look up on a festival night and you can often tell how its date was chosen. Deepavali falls on a new Moon night, when the sky is darkest. That is one reason lamps are lit. Holi, Buddha Purnima and Guru Nanak Jayanti fall on full Moon days. Eid begins when the first thin curve of the new Moon is seen in the evening sky. Pongal, Makara Sankranti, Vishu, Tamil New Year and Bihu follow the Sun. Easter and the Mid-Autumn Festival of China are also set by the Moon. People of many faiths have looked at the same sky to choose their special days.",
+   "description": "Calendars decide the dates of festivals, so the sky decides them too.\n\nLook up on a festival night and you can often tell how its date was chosen. Deepavali falls on a new Moon night, when the sky is darkest. That is one reason lamps are lit. Holi, Buddha Purnima and Guru Nanak Jayanti fall on full Moon days.\n\nEid begins when the first thin curve of the new Moon is seen in the evening sky. Pongal, Makara Sankranti, Vishu, Tamil New Year and Bihu follow the Sun. Easter and the Mid-Autumn Festival of China are also set by the Moon.\n\nPeople of many faiths have looked at the same sky to choose their special days.",
    "examples": [
     "Onam is set by both: a month of the Sun, and the star group the Moon is near.",
     "Because Eid waits for the Moon to be seen, the day can differ by one between two countries, or between two towns under cloud.",
     "On Karthigai Deepam in Tamil Nadu, lamps are lit on a full Moon night."
    ],
    "perspectives": [],
-   "one_view": "How each festival's date is worked out is written in each community's calendar rules, and the rules are well known.",
    "art": "A dark new Moon sky over a row of clay lamps, beside a full Moon sky over people throwing colours, beside a rising Sun over a pot of boiling Pongal.",
-   "context": "This card connects festivals the child knows to the Moon's shape or the Sun's place."
+   "context": "This card connects festivals the child knows to the Moon's shape or the Sun's place.",
+   "one_view": "How each festival's date is worked out is written in each community's calendar rules, and the rules are well known."
   },
   {
-   "concept": "Farmers and sailors read the sky to know when to sow and which way to steer",
+   "term": "Farmers and the sky",
+   "concept": "Farmers watch the sky to know when to sow.",
    "status": "defined",
-   "definition": "Before clocks and maps on phones, people used the Sun, Moon and stars to tell the season, the hour and the direction.",
-   "description": "A farmer must know when the rains are near. For thousands of years farmers watched which stars rose before dawn, and where the Sun rose. In Kerala, farmers plant by the Sun's place among the star groups, a count called Njattuvela. An old Tamil saying tells farmers to sow in the month of Aadi. A sailor far from land must know which way is north. Sailors of the Indian Ocean are reported to have measured the height of the Pole Star with a small wooden card on a knotted string. It was called a kamal. The reports name sailors from Arabia and from the coasts of India. Sailors of the Pacific Ocean learned the rising places of many stars by heart.",
+   "definition": "Before clocks and phones, farmers used the Sun and stars to tell the season.",
+   "description": "Festivals are not the only thing the sky helps to time. Food is another.\n\nA farmer must know when the rains are near. For thousands of years farmers watched which stars rose before dawn, and where the Sun rose.\n\nIn Kerala, farmers plant by the Sun's place among the star groups, a count called Njattuvela. An old Tamil saying tells farmers to sow in the month of Aadi.",
    "examples": [
-    "In 1976, Mau Piailug, a master sailor from a small Pacific island, guided a canoe from Hawaii to Tahiti with no instruments at all. He used stars, waves and birds.",
     "Many fishing families on India's coasts still know the stars that rise in each season.",
     "Fishers plan by the Moon as well, because the tides are highest near full Moon and new Moon."
    ],
    "perspectives": [],
-   "one_view": "That farmers and sailors used the sky is recorded in many lands. The details of some old methods are less well recorded and are given as reported.",
-   "art": "A farmer looking at stars low in the dawn sky over a paddy field, and a sailor on a wooden ship holding a small card on a string up to a star.",
-   "context": "This card shows how sky watching fed people and guided ships, in India and elsewhere."
+   "art": "A farmer looking at stars low in the dawn sky over a paddy field.",
+   "context": "This card shows how sky watching helped farmers.",
+   "one_view": "That farmers and sailors used the sky is recorded in many lands. The details of some old methods are less well recorded and are given as reported."
   },
   {
-   "concept": "Astronomy and astrology both look at the sky, but they are different things",
+   "term": "Sailors and the sky",
+   "concept": "Sailors read the sky to know which way to steer.",
+   "status": "defined",
+   "definition": "Before maps on phones, sailors used the Sun, Moon and stars to tell the direction.",
+   "description": "The sky also guides people who have no land in sight.\n\nA sailor far from land must know which way is north. Sailors of the Indian Ocean are reported to have measured the height of the Pole Star with a small wooden card on a knotted string. It was called a kamal. The reports name sailors from Arabia and from the coasts of India.\n\nSailors of the Pacific Ocean learned the rising places of many stars by heart.",
+   "examples": [
+    "In 1976, Mau Piailug, a master sailor from a small Pacific island, guided a canoe from Hawaii to Tahiti with no instruments at all. He used stars, waves and birds."
+   ],
+   "perspectives": [],
+   "art": "A sailor on a wooden ship holding a small card on a string up to a star.",
+   "context": "This card shows how sky watching guided ships.",
+   "one_view": "That farmers and sailors used the sky is recorded in many lands. The details of some old methods are less well recorded and are given as reported."
+  },
+  {
+   "term": "Astronomy and astrology",
+   "concept": "Astronomy tests the sky by measuring. Astrology is an old tradition.",
    "status": "defined",
    "definition": "Astronomy is the science of the Sun, Moon, stars and planets: what they are and how they move. Astrology is an old tradition that says their places in the sky can tell about a person's nature or future.",
-   "description": "Astronomy's answers are tested by measuring. It can say years ahead when the Moon will be full, to the minute. Astrology says that the places of the Sun, Moon and planets at a person's birth tell about that person's nature and future. Long ago the same people did both. Many families in India and other lands use astrology to choose days for weddings and other events. Scientists have tested whether astrology can tell things about people. In careful tests, the answers were right only about as often as guesses. So scientists do not count astrology as a science. People can still value it as a tradition.",
+   "description": "People who watch the sky have also asked what it means for us. Two answers grew up, and they are different things.\n\nAstronomy's answers are tested by measuring. It can say years ahead when the Moon will be full, to the minute. Astrology says that the places of the Sun, Moon and planets at a person's birth tell about that person's nature and future. Long ago the same people did both.\n\nMany families in India and other lands use astrology to choose days for weddings and other events.\n\nScientists have tested astrology in careful tests. The answers were right only about as often as guesses. So scientists do not count astrology as a science. People can still value it as a tradition.",
    "examples": [
     "In about 2008, Jayant Narlikar and colleagues in Pune gave birth charts to astrologers. They asked the astrologers to match each chart to the right kind of student. The astrologers did about as well as tossing a coin.",
     "Varahamihira, who lived in Ujjain about 1,500 years ago, wrote books on both astronomy and astrology.",
@@ -257,19 +327,20 @@
    "context": "This card says plainly and respectfully how astronomy and astrology differ, and that they began together."
   },
   {
-   "concept": "People in every land have watched the sky, and many who did so in India are named here",
+   "term": "Sky watchers",
+   "concept": "Sky watching belongs to every people, and still goes on.",
    "status": "defined",
    "definition": "An astronomer is a person who studies the sky carefully. An observatory is a place built for watching the sky.",
-   "description": "Sky watching is among the oldest sciences, and it belongs to every people. In India, Aryabhata wrote in 499 CE that the Moon shines with the Sun's light. In about 1400 CE, Madhava and other scholars in Kerala found very exact sums for the paths of the Sun and Moon. From the late 1720s to 1734, King Sawai Jai Singh had huge stone instruments built at Jaipur, called the Jantar Mantar. Its great sundial is about 27 metres tall. Babylonians, Chinese, Maya, Greeks and Arabs kept careful records too. Each learned from others. The work goes on today.",
+   "description": "We end where we began, with people looking up at one sky.\n\nSky watching is among the oldest sciences, and it belongs to every people. In India, Aryabhata wrote in 499 CE that the Moon shines with the Sun's light. In about 1400 CE, Madhava and other scholars in Kerala found very exact sums for the paths of the Sun and Moon.\n\nFrom the late 1720s to 1734, King Sawai Jai Singh had huge stone instruments built at Jaipur, called the Jantar Mantar. Its great sundial is about 27 metres tall.\n\nBabylonians, Chinese, Maya, Greeks and Arabs kept careful records too. Each learned from others. The work goes on today.",
    "examples": [
     "The scholar al-Biruni travelled in India between 1017 CE and 1030 CE and wrote a careful book about Indian astronomy for Arabic readers.",
     "Annapurni Subramaniam, an astronomer who studies stars, leads the Indian Institute of Astrophysics in Bengaluru.",
     "In 2023, India's Chandrayaan-3 landed near the south pole of the Moon."
    ],
    "perspectives": [],
-   "one_view": "These people and places are part of recorded history. Some dates are given as 'about' because old records are not exact.",
    "art": "The great stone sundial at Jaipur with its long stair and curved wings, and small figures of sky watchers from several lands along the bottom.",
-   "context": "This card names sky watchers from India and elsewhere, old and new, so the child sees that this science belongs to everyone."
+   "context": "This card names sky watchers from India and elsewhere, old and new, so the child sees that this science belongs to everyone.",
+   "one_view": "These people and places are part of recorded history. Some dates are given as 'about' because old records are not exact."
   }
  ],
  "agreed": [

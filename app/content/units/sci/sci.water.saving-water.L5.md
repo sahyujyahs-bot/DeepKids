@@ -88,182 +88,352 @@
 - **Life**: Scientists have no single agreed meaning for this word. A working meaning is a being that takes in energy, keeps itself going and makes more of its kind. *e.g.* All the beings that we call alive need water.
 
 ## Explanations
-### Water is never used up, so saving water means keeping clean fresh water close by · *defined*
+### Saving water · *defined*
+**In short:** Water is never used up. Saving it means keeping clean water near, for when it is needed.
+
 **Definition:** Conserving water means using fresh, clean water with care, so that enough remains nearby for people and other living beings.
 
-When water goes down a drain, it still exists. It flows to a sewer, a river and the sea, and one day rises again as vapour. The Earth has held about the same amount of water for billions of years. So what do we lose when we waste water? We lose three things. The water was clean, and now it is mixed with dirt. It was near, in a tank above your head, and now it is far away. And it was there at the right time, in the dry month when it was needed. Getting those three back costs work, money and energy.
+Start with a simple question. When water goes down a drain, where does it go?
+
+It does not vanish. It flows to a sewer, a river and the sea, and one day rises again as vapour. The Earth has held about the same amount of water for billions of years.
+
+So what do we lose when we waste water? We lose three things. The water was clean, and now it is mixed with dirt. It was near, in a tank above your head, and now it is far away. And it was there at the right time, in the dry month when it was needed.
+
+Getting those three back costs work, money and energy. That is why this lesson is about saving water.
 - e.g. A motor lifts water to a rooftop tank. If that water runs straight down the drain, the work of lifting it is lost too.
 - e.g. Chennai has built plants that take the salt out of sea water. This takes much more electricity than cleaning lake water.
 - e.g. Rain that falls in July cannot help in April unless something holds it: a tank, the soil, or the rock underground.
-### A slow drip adds up: timing drops for a minute shows the loss for a day · *defined*
+### A slow drip adds up · *defined*
+**In short:** A slow drip adds up. Time the drops for one minute, and you can find the loss for a whole day.
+
 **Definition:** A rate is how much of something happens in a set time, such as drops per minute or litres per day.
 
-Count the drops from a dripping tap for one minute. Suppose you count 60. A day has 1,440 minutes, so that tap lets go of 86,400 drops in a day. How much water is that? Drops from a tap differ in size, so you must measure. Catch the drips in a tumbler for ten minutes and measure the water with a tablespoon, which holds 15 millilitres. Multiply by the number of ten-minute lots in a day, which is 144. For a tap dripping once a second, the answer usually comes to between about 4 and 20 litres a day. That is somewhere between a small pot and a full bucket.
+Now let us see how much a small leak loses. Look at a dripping tap in your home.
+
+Count the drops for one minute. Suppose you count 60. A day has 1,440 minutes, so that tap lets go of 86,400 drops in a day. How much water is that? Drops from a tap differ in size, so you must measure.
+
+Catch the drips in a tumbler for ten minutes. Measure the water with a tablespoon, which holds 15 millilitres. Then multiply by the number of ten-minute lots in a day, which is 144.
+
+For a tap dripping once a second, the answer usually comes to between about 4 and 20 litres a day. That is somewhere between a small pot and a full bucket.
 - e.g. If ten minutes of dripping gives 6 tablespoons, that is 90 millilitres. In a day it is 90 × 144, which is 12,960 millilitres, or about 13 litres.
 - e.g. A tap left dripping for a whole month at that rate loses nearly 400 litres.
 - e.g. A thin steady stream, no thicker than a pencil lead, loses far more than a drip, often a hundred litres or more in a day.
-### Most lost water is lost where nobody is looking: in pipes under the road · *defined*
+### Leaks and lost water · *defined*
+**In short:** Most lost water is lost where nobody is looking, in pipes under the road.
+
 **Definition:** A leak is an unplanned escape of water from a pipe, tank or tap. Water engineers call water that is supplied but never reaches a paying user 'non-revenue water'.
 
-A dripping tap at home can be seen and fixed. A city's water travels through thousands of kilometres of pipes buried under roads. Old pipes crack, and joints loosen. The water seeps into the ground, and nobody sees it. By official estimates, in many Indian cities about a third or more of the water put into the pipes is lost or cannot be accounted for. It never reaches a tap. So a city can run short even when enough water was sent out. Finding leaks is skilled work, and it saves more than most new supply projects.
+A dripping tap at home can be seen and fixed. But what about the leaks nobody sees?
+
+A city's water travels through thousands of kilometres of pipes buried under roads. Old pipes crack, and joints loosen. The water seeps into the ground, and nobody sees it.
+
+By official estimates, in many Indian cities about a third or more of the water put into the pipes is lost or cannot be accounted for. It never reaches a tap. So a city can run short even when enough water was sent out.
+
+Finding leaks is skilled work, and it saves more than most new supply projects.
 - e.g. Leak-finders walk the pipeline at night, when the streets are quiet, and listen for the hiss of escaping water with a listening rod.
 - e.g. A water meter on each pipe line lets engineers compare what went in with what came out.
 - e.g. A toilet cistern can leak silently into the bowl. A few drops of food colour in the cistern show it: if colour appears in the bowl without flushing, there is a leak.
 - **City water engineers:** Fix the pipes first. Every litre saved from a leak is a litre that need not be pumped from a distant river.
 - **Groundwater scientists in cities such as Bengaluru:** Leaked pipe water does soak into the ground and refill wells nearby. So it is not gone from the city. But it was cleaned and pumped at great cost, and it returns unclean.
-### Where a home's water goes: bathing, flushing and washing take far more than drinking and cooking · *defined*
+### Where home water goes · *defined*
+**In short:** Bathing, flushing and washing take far more water than drinking and cooking.
+
 **Definition:** India's planning norm for a city home with a sewer connection is 135 litres of water for each person each day.
 
-A person drinks about 2 to 3 litres of water a day. Cooking takes a few litres more. Yet the planning figure for a city home is 135 litres a person. Where does the rest go? By the government's own breakdown, bathing takes the most, about 55 litres. Flushing the toilet takes about 30 litres. Washing clothes takes about 20, and washing vessels and the house about 10 each. So the largest savings are in the bathroom, and not in the drinking glass. Many families manage on far less than 135 litres, because that is all that reaches them.
+We have seen water lost in pipes. Now let us see where it goes once it reaches a home.
+
+A person drinks about 2 to 3 litres of water a day. Cooking takes a few litres more. Yet the planning figure for a city home is 135 litres a person. Where does the rest go?
+
+By the government's own breakdown, bathing takes the most, about 55 litres. Flushing the toilet takes about 30 litres. Washing clothes takes about 20, and washing vessels and the house about 10 each.
+
+So the largest savings are in the bathroom, and not in the drinking glass. Many families manage on far less than 135 litres, because that is all that reaches them.
 - e.g. A bucket bath uses about 15 to 20 litres. A shower running for ten minutes can use 80 litres or more.
 - e.g. An older flush tank uses about 10 litres or more each time. A dual-flush tank has a small button that uses about 3 litres.
 - e.g. Water used to rinse rice, dal and vegetables can be given to plants.
 - **The World Health Organization:** A person needs about 50 to 100 litres a day to meet basic needs for health. Below about 20 litres, washing and cleanliness suffer, and illness rises.
 - **Families who receive water for an hour a day, or from a tanker or a shared tap:** For them, saving is not a choice or a campaign. Every pot is already counted. The advice to 'save water' is aimed mostly at homes that have plenty.
-### Most fresh water is used to grow food, so water is hidden inside what we eat and wear · *defined*
+### Water inside food · *defined*
+**In short:** Most fresh water grows our food, so water is hidden inside what we eat and wear.
+
 **Definition:** Virtual water is the water used to grow or make a thing, which is not seen in the finished thing.
 
-Homes use only a small part of a country's water. In India, about four-fifths or more of all the fresh water taken from rivers and wells goes to farms. Factories and homes share the rest. A crop drinks through the whole season, and most of that water leaves through the leaves into the air. So every food carries a hidden amount of water. By common estimates, a kilogram of rice takes a few thousand litres to grow, and a cotton shirt takes about 2,500 litres. Wasting food or clothes also wastes the water inside them.
+A home uses water we can see. But there is a much bigger use that we cannot see.
+
+In India, about four-fifths or more of all the fresh water taken from rivers and wells goes to farms. Factories and homes share the rest. A crop drinks through the whole season, and most of that water leaves through the leaves into the air.
+
+So every food carries a hidden amount of water. By common estimates, a kilogram of rice takes a few thousand litres to grow, and a cotton shirt takes about 2,500 litres.
+
+Wasting food or clothes also wastes the water inside them.
 - e.g. Sugarcane and rice need far more water than ragi, jowar and bajra for the same weight of harvest.
 - e.g. When Punjab sends rice to other states, the water of Punjab's wells travels with it, hidden in the grain.
 - e.g. Drip irrigation gives water only at the roots and can cut a field's water use by a third or more.
 - **Tony Allan, the British geographer who named 'virtual water' in 1993:** Dry countries already bring in water without knowing it, inside the grain they buy. Seeing this helps a dry region decide what to grow and what to buy.
 - **Farmers:** A farmer grows what will sell and what the land and loans allow. Telling farmers to change crops is fair only if someone will buy the new crop at a price they can live on.
-### Water is shared unequally: some turn a tap, and some walk for an hour · *defined*
+### Who gets water · *defined*
+**In short:** Water is shared unequally. Some people turn a tap, and some walk for an hour.
+
 **Definition:** Access to water means how near, how regular, how clean and how affordable a person's water supply is.
 
-In one building, water comes from a tap all day. Two streets away, families queue at a public tap that runs for an hour at dawn. In many villages, someone walks to a well or hand pump and carries the water home on their head. Around the world, in most homes without water on the premises, that someone is a woman or a girl. The hours spent walking and waiting are hours not spent in school, at paid work or at rest. None of this is the fault of the families. It follows from where pipes were laid, who could pay, and where the rain and rivers are.
+So far we have counted litres. Now let us ask who gets them.
+
+In one building, water comes from a tap all day. Two streets away, families queue at a public tap that runs for an hour at dawn. In many villages, someone walks to a well or hand pump and carries the water home on their head.
+
+Around the world, in most homes without water on the premises, that someone is a woman or a girl. The hours spent walking and waiting are hours not spent in school, at paid work or at rest.
+
+None of this is the fault of the families. It follows from where pipes were laid, who could pay, and where the rain and rivers are.
 - e.g. A full pot of water holds about 15 litres and weighs about 15 kilograms, as much as a small child.
 - e.g. Since 2019, the Jal Jeevan Mission has been laying pipes to bring a tap to every village home in India.
 - e.g. In a dry year, tanker lorries sell water by the drum, and the families with the least money often pay the most for each litre.
 - **UNICEF and the World Health Organization, in a report of 2023:** In about 7 out of 10 homes without a water supply on the premises, women and girls do the fetching. A tap at home changes a girl's day more than almost any other single thing.
 - **Villagers who manage their own wells and tanks:** A pipe from far away can stop when a pump fails or a bill is unpaid. A source that the village itself looks after can be more reliable. Many places need both.
-### Groundwater is one shared store under many owners, and it is being pumped faster than rain refills it · *defined*
+### Groundwater · *defined*
+**In short:** Groundwater is one store under many owners, and it is pumped faster than rain refills it.
+
 **Definition:** Groundwater is water held in the gaps of soil and rock below the ground. An aquifer is a layer of rock, sand or gravel that holds groundwater. The water table is the top level of that water.
 
-Rain that soaks into the ground trickles down until it fills the gaps in sand and cracked rock. A well or borewell is a hole that reaches this water. The aquifer does not follow fences. It runs under a whole neighbourhood or many villages. So when one pump draws water, the level drops a little in every well nearby. India pumps more groundwater than any other country, about a quarter of all that the world pumps. In many districts the water table sinks further each year, because more is taken out than the rain puts back.
+Many families get their water from a well or borewell. Where does that water come from?
+
+Imagine rain soaking into the ground. It trickles down until it fills the gaps in sand and cracked rock. A well or borewell is a hole that reaches this water.
+
+The layer that holds it does not follow fences. It runs under a whole neighbourhood or many villages. So when one pump draws water, the level drops a little in every well nearby.
+
+India pumps more groundwater than any other country, about a quarter of all that the world pumps. In many districts the water table sinks further each year, because more is taken out than the rain puts back.
 - e.g. An open well dug by hand reaches about 10 to 20 metres. Many borewells drilled today go down 200 metres or more to find water.
 - e.g. When the water table falls below the bottom of a well, the well goes dry, though the pump next door, which is deeper, still runs.
 - e.g. In Bengaluru, families of traditional well-diggers, the Mannu Vaddars, are digging thousands of recharge wells that lead rainwater back into the shallow aquifer.
 - **The law in most of India, since British times:** Whoever owns the land may pump the water beneath it. This treats groundwater as private property.
 - **Hydrogeologists such as Himanshu Kulkarni, who study groundwater:** An aquifer is a common pool. It can only be looked after by all the users together, village by village, with a shared count of what goes in and what comes out.
-### Rain arithmetic: one millimetre of rain on one square metre is one litre · *defined*
+### Rain arithmetic · *defined*
+**In short:** One millimetre of rain on one square metre of ground is one litre.
+
 **Definition:** Rainfall is measured as the depth of water that would stand on flat ground, in millimetres. One millimetre of rain falling on one square metre gives one litre of water.
 
-This one fact lets you work out the rain on any roof. Measure the roof's length and width in metres and multiply them to get its area. Multiply the area by the year's rainfall in millimetres. The answer is in litres. Chennai gets about 1,400 millimetres of rain in a year. A roof 10 metres long and 10 metres wide has an area of 100 square metres. So about 1,40,000 litres of rain fall on that one roof each year. Not all can be caught, but most can. Rain is far more water than it looks.
+We have seen that wells are running down. What refills them is rain, so let us count the rain.
+
+This one fact lets you work out the rain on any roof. Measure the roof's length and width in metres and multiply them to get its area. Multiply the area by the year's rainfall in millimetres. The answer is in litres.
+
+Chennai gets about 1,400 millimetres of rain in a year. A roof 10 metres long and 10 metres wide has an area of 100 square metres. So about 1,40,000 litres of rain fall on that one roof each year.
+
+Not all can be caught, but most can. Rain is far more water than it looks.
 - e.g. Bengaluru gets about 970 millimetres a year, so the same roof there receives about 97,000 litres.
 - e.g. Jaisalmer in the Thar desert gets under 200 millimetres. Even so, a 100 square metre roof receives nearly 20,000 litres.
 - e.g. Mawsynram in Meghalaya gets about 11,800 millimetres, among the highest in the world. Yet nearby hill towns run short in the dry months, because the rain runs straight off the slopes.
-### Rainwater harvesting catches rain where it falls, to store it or to refill the ground · *defined*
+### Rainwater harvesting · *defined*
+**In short:** Rainwater harvesting catches rain where it falls, to store it or to refill the ground.
+
 **Definition:** Rainwater harvesting is collecting rain from roofs or land and either storing it in a tank or leading it into the ground. Water led into the ground refills the groundwater, which is called recharge.
 
-A harvesting system has four parts. A catchment, such as a clean roof, receives the rain. Pipes carry it down. A filter of gravel and sand removes leaves and dust. Then the water goes one of two ways. It may fill a covered tank for use in the dry months. Or it may flow into a recharge pit or an old well and soak down to the aquifer. Harvesting helps in several ways at once. It adds to the supply. It raises the water table. It reduces flooding in the street, because less rain runs off. It works with no pump at all, since rain arrives at roof height.
+Now that we can count the rain on a roof, we can ask how to catch it.
+
+A harvesting system has four parts. A catchment, such as a clean roof, receives the rain. Pipes carry it down. A filter of gravel and sand removes leaves and dust. Then the water goes one of two ways.
+
+It may fill a covered tank for use in the dry months. Or it may flow into a recharge pit or an old well and soak down to the aquifer.
+
+Harvesting helps in several ways at once. It adds to the supply. It raises the water table. It reduces flooding in the street, because less rain runs off. It works with no pump at all, since rain arrives at roof height.
 - e.g. The first rain of the season washes dust and bird droppings off the roof, so a valve lets the first few minutes of flow run away. This is called the first flush.
 - e.g. Tamil Nadu made rainwater harvesting compulsory for buildings in 2003. Surveys in Chennai in the following years reported that the water in many wells had risen.
 - e.g. In old houses of Chettinad in Tamil Nadu, the tiled roofs slope inward to an open courtyard, where rain was collected in large vessels.
 - **Supporters of storage tanks:** Stored roof water is in your own hands. You know how much you have, and it needs little cleaning for washing and gardening.
 - **Supporters of recharge:** A tank fills in the first big storm and the rest overflows. The ground can take far more, and it shares the water with every well in the area.
-### Tanks in a chain: South India's eris pass their overflow from one village to the next · *defined*
+### Tanks in a chain · *defined*
+**In short:** South India's eris are tanks in a chain, each passing its overflow to the next village.
+
 **Definition:** A tank is a wide, shallow reservoir. People make one by building a curved earth bank across a gentle slope, to hold monsoon rain. It is an eri in Tamil, a kere in Kannada and a cheruvu in Telugu.
 
-Much of South India has hard rock below the soil and rain for only a few months. For well over a thousand years, people there have built tanks. An earth bank, the bund, holds the water. A sluice in the bund lets measured water out to the fields. A stone overflow wall, called a kalingu in Tamil, lets surplus water out when the tank is full. That surplus runs down a channel into the next tank lower down. So tanks form chains of ten, twenty or more. Water that seeps from each tank refills the wells around it.
+People in India caught rain long before modern pipes. Let us look at one old way in the south.
+
+Much of South India has hard rock below the soil and rain for only a few months. For well over a thousand years, people there have built tanks. An earth bank, the bund, holds the water. A sluice in the bund lets measured water out to the fields.
+
+A stone overflow wall, called a kalingu in Tamil, lets surplus water out when the tank is full. That surplus runs down a channel into the next tank lower down. So tanks form chains of ten, twenty or more.
+
+Water that seeps from each tank refills the wells around it.
 - e.g. Stone inscriptions at Uthiramerur in Tamil Nadu, from about 920 CE, record a village committee. Its duty was to look after the tank and remove the silt each year.
 - e.g. Silt dug from the tank bed in summer was spread on fields as manure, so the tank and the soil were kept up by one job.
 - e.g. In many Tamil villages, a water manager called the neerkatti, often from a Dalit family, opened the sluices and shared the water field by field.
 - **Historians of water such as Anil Agarwal and Sunita Narain, in 'Dying Wisdom', 1997:** These systems worked because the village owned and repaired them. When governments took over the tanks, local care faded, and many tanks filled with silt or were built over.
 - **Researchers on caste and water:** The old systems were not fair to everyone. The people who did the hardest repair work often had the least right to the water. Reviving tanks must not revive that unfairness.
-### Stepwells: stairs that follow the groundwater down as the dry season goes on · *defined*
+### Stepwells · *defined*
+**In short:** Stepwells are stairs that follow the groundwater down as the dry season goes on.
+
 **Definition:** A stepwell is a well with long flights of steps leading down to the water. It is called a vav in Gujarat and a baoli or baori in Rajasthan and Delhi.
 
-In the dry lands of Gujarat and Rajasthan, the water table rises after the monsoon and sinks through the hot months. An ordinary well then needs a longer and longer rope. A stepwell solves this with stairs. People walk down to wherever the water stands that month. The deep, shaded shaft keeps the water cool and slows its drying up. The landings were resting places for travellers. Many stepwells were paid for by queens and by merchant women, and built by stonecutters whose names are mostly lost.
+Tanks hold water on the surface. In the dry west, people also went down to find it.
+
+In Gujarat and Rajasthan, the water table rises after the monsoon and sinks through the hot months. An ordinary well then needs a longer and longer rope.
+
+A stepwell solves this with stairs. People walk down to wherever the water stands that month. The deep, shaded shaft keeps the water cool and slows its drying up.
+
+The landings were resting places for travellers. Many stepwells were paid for by queens and by merchant women, and built by stonecutters whose names are mostly lost.
 - e.g. Rani ki Vav at Patan in Gujarat was built in about 1063 CE by Queen Udayamati. It has seven levels of carved stairs, and its picture is on the 100 rupee note.
 - e.g. Chand Baori at Abhaneri in Rajasthan, about 1,200 years old, has about 3,500 narrow steps arranged in a criss-cross pattern on three sides.
 - e.g. In the South, stepped temple tanks do a similar job. The stepped tank at Hampi in Karnataka was fed by a stone water channel.
 - **Water engineers:** A stepwell does not make new water. It gives access to groundwater and stores some rain. When borewells nearby pull the water table far down, the stepwell goes dry.
 - **Conservation groups reviving old stepwells in Jodhpur, Delhi and Hyderabad:** A cleaned stepwell can again hold lakhs of litres and recharge the ground, and it gives a neighbourhood a reason to protect its water.
-### Johads: small earth dams that helped rivers in Rajasthan flow again · *defined*
+### Johads · *defined*
+**In short:** Johads are small earth dams that helped rivers in Rajasthan flow again.
+
 **Definition:** A johad is a crescent-shaped earth bank built across a slope to stop monsoon runoff, so that the water soaks into the ground.
 
-In the 1980s, the wells in many villages of Alwar district in Rajasthan were dry, and people were leaving. In 1985 a young man named Rajendra Singh came to the village of Gopalpura to start a clinic. An elder, Mangu Lal Meena, told him the village needed water more than medicine, and showed him the old silted johads. The villagers, women and men, dug them out with their own labour. After the next rains the wells rose. Village after village followed. Over the years thousands of johads were built, and several small rivers, including the Arvari, began to flow through the year again.
+Old ways can also be brought back. Here is a story from Rajasthan in our own time.
+
+In the 1980s, the wells in many villages of Alwar district were dry, and people were leaving. In 1985 a young man named Rajendra Singh came to the village of Gopalpura to start a clinic. An elder, Mangu Lal Meena, told him the village needed water more than medicine, and showed him the old silted johads.
+
+The villagers, women and men, dug them out with their own labour. After the next rains the wells rose. Village after village followed.
+
+Over the years thousands of johads were built, and several small rivers, including the Arvari, began to flow through the year again.
 - e.g. A johad holds water for some weeks. Its real work is underground, where the soaked water raises the water table for kilometres around.
 - e.g. In 1999 the villages along the Arvari formed a river parliament, to agree on rules such as which crops could be grown.
 - e.g. Rajendra Singh and the group Tarun Bharat Sangh received the Stockholm Water Prize in 2015.
 - **The villagers of Alwar and Tarun Bharat Sangh:** Water caught where it falls, by the people who need it, brought back farming, forests and families who had left.
 - **Hydrologists such as Charles Batchelor, in a study of Indian watersheds in 2003:** Water held in the upper part of a river basin does not reach the lower part. When harvesting is done everywhere upstream, tanks and villages downstream can receive less. So harvesting needs a count for the whole basin.
-### Each region of India invented water systems that fit its own rain, rock and slope · *defined*
+### Water systems of each region · *defined*
+**In short:** Each region of India invented water systems that fit its own rain, rock and slope.
+
 **Definition:** A traditional water system is a way of catching, storing or leading water that a community has developed for its own land over many generations.
 
-There is no single best design, because no two places have the same water problem. In the Thar desert the groundwater is salty. There, people catch rain on a plastered patch of ground and store it in a covered underground tank called a kund or tanka. In the wet hills of Meghalaya, the problem is leading water across slopes, so farmers use split bamboo pipes. In Kasaragod in Kerala, people dig long narrow tunnels called surangams into laterite hills until water seeps out. In Ladakh, where the fields need water before the glaciers melt, villagers store winter water as ice.
+Tanks, stepwells and johads are three answers. India has many more.
+
+There is no single best design, because no two places have the same water problem. In the Thar desert the groundwater is salty. There, people catch rain on a plastered patch of ground and store it in a covered underground tank called a kund or tanka.
+
+In the wet hills of Meghalaya, the problem is leading water across slopes, so farmers use split bamboo pipes. In Kasaragod in Kerala, people dig long narrow tunnels called surangams into laterite hills until water seeps out.
+
+In Ladakh, where the fields need water before the glaciers melt, villagers store winter water as ice.
 - e.g. At Dholavira in Kutch, a Harappan city of about 4,500 years ago, people cut large stone reservoirs to hold the rain of a dry land.
 - e.g. The engineer Chewang Norphel of Ladakh began building 'artificial glaciers' in 1987. He slows stream water in the shade so that it freezes. Sonam Wangchuk's ice stupas, from 2013, freeze water into tall cones that melt slowly in spring.
 - e.g. In 1993 the writer Anupam Mishra recorded the water knowledge of Rajasthan's villages in his book 'Aaj Bhi Khare Hain Talaab'. He let anyone copy it for free.
 - **Anupam Mishra:** These systems were built by ordinary people without engineering degrees, and many still stand. He held that the knowledge was a society's shared wealth, and that respect for it must come before any plan to improve it.
 - **Engineers planning for crowded modern towns:** Old systems were made for small populations. A town of ten lakh people needs them and also needs pipes, treatment plants and large stores.
-### A watershed is all the land that drains to one point, and it is the natural unit for planning water · *defined*
+### Watersheds · *defined*
+**In short:** A watershed is all the land that drains to one point, and it is the natural unit for planning water.
+
 **Definition:** A watershed, also called a catchment, is the whole area of land from which rain flows to the same stream, tank or river.
 
-Pour water on a crumpled sheet of paper, and it runs along the folds and gathers in the low places. Land behaves the same way. Each stream has its own bowl of land that feeds it. That bowl is the watershed. Whatever happens anywhere in it affects the water at the bottom. So good water planning starts at the top, called the ridge, and works down to the valley. Trees and trenches on the ridge slow the first runoff. Bunds on the fields hold the next. Check dams in the stream hold what is left. By the time the water reaches the village, most of it has soaked in.
+Each of these systems works because of how rain runs over land. Picture that run.
+
+Pour water on a crumpled sheet of paper. It runs along the folds and gathers in the low places. Land behaves the same way. Each stream has its own bowl of land that feeds it, and whatever happens anywhere in it affects the water at the bottom.
+
+So good water planning starts at the top, called the ridge, and works down to the valley. Trees and trenches on the ridge slow the first runoff. Bunds on the fields hold the next. Check dams in the stream hold what is left.
+
+By the time the water reaches the village, most of it has soaked in.
 - e.g. In Hiware Bazar in Maharashtra, villagers treated their whole watershed from the 1990s. They agreed together to limit water-hungry crops and deep borewells. Wells that had been dry filled again.
 - e.g. The Ganga's watershed covers about a quarter of India's land.
 - e.g. A city sits in a watershed too. Bengaluru's old lakes were linked along the valleys of the land, each overflowing into the next.
-### Big dams store a river's water for millions of people, and their costs are still argued over · *debated*
+### Big dams · *debated*
+**In short:** Big dams store a river's water for millions of people, and their costs are still argued over.
+
 **Definition:** A dam is a wall built across a river to hold back water in a large lake called a reservoir.
 
-India has more than 5,000 large dams. A dam holds monsoon river water for the dry months. Canals lead that water to fields and cities far away. Falling water turns machines that make electricity. Dams can also hold back a flood. These are large gains. The costs are large too. A reservoir drowns the valley behind it, with its villages, forests and fields. The people moved out are very often Adivasi and farming families. The river below the dam carries less water and less silt, and fish can no longer swim up to breed.
+Small works catch rain in a watershed. A dam is the largest way of holding a river.
+
+India has more than 5,000 large dams. A dam holds monsoon river water for the dry months. Canals lead that water to fields and cities far away. Falling water turns machines that make electricity. Dams can also hold back a flood.
+
+These are large gains. The costs are large too. A reservoir drowns the valley behind it, with its villages, forests and fields. The people moved out are very often Adivasi and farming families.
+
+The river below the dam carries less water and less silt, and fish can no longer swim up to breed.
 - e.g. The Mettur dam on the Kaveri, completed in 1934, waters the paddy fields of the delta in Tamil Nadu.
 - e.g. The Bhakra dam on the Sutlej and the Nagarjuna Sagar dam on the Krishna changed farming over huge areas.
 - e.g. The Sardar Sarovar dam on the Narmada brings water to dry Kutch and Saurashtra, and its reservoir displaced tens of thousands of families.
 - **Jawaharlal Nehru and India's dam engineers in the 1950s:** Nehru called big dams the temples of modern India. Only large stores, they held, could protect a country of this size from famine and bring electricity to factories.
 - **Medha Patkar and the Narmada Bachao Andolan, from the 1980s:** The people who lose their land are seldom the people who gain the water. They asked for a full count of the costs, proper new land for every family, and smaller local works in place of some dams.
 - **The World Commission on Dams, in its report of 2000:** After studying dams worldwide, it found real benefits. It also found that displaced people and rivers had often paid too high a price, and that the price was poorly counted. It advised that affected people must agree before a dam is built.
-### How a city plans its water: several sources, storage, recharge, reuse and careful use together · *defined*
+### Particles, microbes, chemicals · *defined*
+**In short:** Water can be unfit in three ways: particles, microbes and dissolved chemicals.
+
+**Definition:** A particle is a small solid bit, such as mud. A microbe is a living being too small to see. A dissolved substance is one that has spread through the water so finely that it cannot be seen or filtered by cloth, such as salt.
+
+Water we catch or store must still be clean to drink. Let us see what can be wrong with it.
+
+Water can be unfit to drink in three different ways, and no single home method deals with all three. Mud and sand are particles. They settle if the water stands, and a filter of cloth or sand catches them.
+
+Microbes pass through cloth and sand. Heat, chlorine or strong ultraviolet light is needed to kill them. Dissolved chemicals, such as salt, fluoride or arsenic, pass through filters and are not removed by boiling at all. Only special filters take them out.
+
+So clear water is not the same as safe water. Water that looks perfect may carry microbes or chemicals.
+- e.g. In parts of West Bengal and Bihar, groundwater naturally carries arsenic from the rock. In parts of Rajasthan, Telangana and Andhra Pradesh, it carries too much fluoride. Neither can be seen, smelt or tasted.
+- e.g. A city treatment plant uses all the steps in order: settling, sand filtering, then chlorine to kill microbes.
+- e.g. A reverse osmosis filter pushes water through a very fine sheet that holds back dissolved salts. It sends a share of the water, often more than half, down the drain.
+### Boiling and cloth · *defined*
+**In short:** Boiling kills microbes, and folded cloth removes many of them.
+
+**Definition:** Boiling is heating water until large bubbles rise steadily through it. A rolling boil kills the bacteria, viruses and other microbes that cause illness.
+
+Now let us see what a home can do about the first two problems.
+
+Boiling is the surest home method against microbes. The World Health Organization advises bringing water to a rolling boil and letting it cool in the same covered vessel. Boiling is done by a grown-up. Children never handle the stove or hot water.
+
+Boiling does not remove mud, salt, fluoride or arsenic.
+
+Pouring water through clean cloth folded several times removes mud. It also removes many microbes that ride on tiny water animals and plant bits.
+
+Filtering through cloth lowers the risk and does not by itself make doubtful water safe to drink.
+- e.g. Between 1999 and 2002, the microbiologist Rita Colwell and her colleague Anwar Huq worked in villages of Bangladesh. They asked women to filter pond water through old sari cloth folded at least four times. Cholera cases fell by about half.
+- e.g. Old cotton cloth worked better than new cloth, because washing had made the threads fluffy and the gaps smaller.
+- e.g. A ceramic candle filter in a steel container traps mud and most bacteria. A grown-up scrubs and boils the candle regularly.
+- **Public health scientists:** No home method is perfect, and the best one is the one a family will really use every day. A small steady reduction in microbes prevents a great deal of illness.
+- **Families who cook on firewood or costly gas:** Boiling all drinking water takes fuel, time and smoke. This cost is one reason safe piped water matters so much.
+### Reusing used water · *defined*
+**In short:** Used water can be cleaned and used again, by machines or by wetlands.
+
+**Definition:** Wastewater is water that has been used. Greywater is used water from bathing and washing. Sewage is water from toilets. A sewage treatment plant cleans wastewater so that it can be released or reused.
+
+Water that is used does not have to be thrown away. It can be cleaned again.
+
+Most of the water that enters a home leaves it again as wastewater. In a treatment plant, the solids settle out first. Then huge numbers of bacteria are given air, and they eat the dissolved waste. The cleaned water can go to parks, factories or lakes, or be cleaned further.
+
+Nature does similar work. In a wetland, sunlight, algae, bacteria, plants and fish clean the water as it slowly passes.
+
+Reuse means the same water serves two or three times before it leaves the city. How clean reused water must be for each purpose is still being worked out.
+- e.g. The East Kolkata Wetlands receive much of Kolkata's sewage. In shallow ponds, sunlight, algae and fish clean the sewage, and the ponds give the city fish and vegetables. The engineer Dhrubajyoti Ghosh showed how this works in the 1980s and fought to protect it.
+- e.g. Singapore cleans its used water so thoroughly that it is added back to the city's supply.
+- e.g. Greywater from a washing machine or a bath can water a garden or flush a toilet.
+- **City engineers in Bengaluru:** Since 2018, treated wastewater from the city has been pumped to refill hundreds of dry tanks in Kolar district. Wells there have risen, and farmers are growing crops again.
+- **Scientists at the Indian Institute of Science and some Kolar farmers:** They have asked for closer testing, because wastewater treated only part of the way may carry metals and chemicals into the groundwater. They support reuse and want the cleaning to be more thorough.
+### Planning a city's water · *defined*
+**In short:** A city plans its water with many sources, storage, recharge, reuse and careful use together.
+
 **Definition:** Water planning is deciding in advance where a place's water will come from. It also decides how the water will be stored, cleaned and shared, and how much can be used.
 
-A large city cannot depend on one source. Chennai draws from four rain-fed lakes and from the Veeranam tank far to the south. It also draws from the Krishna river through a long canal, from groundwater, and from plants that remove salt from sea water. In June 2019, after poor rains, all four lakes ran dry. Water came by train and by tanker. Since then the city has pushed harder on every part of the plan. It is restoring lakes and temple tanks, checking that buildings harvest rain, cleaning used water for factories, and fixing leaks. A plan has to cover both the wet years and the dry ones.
+Now we can put the pieces together, as a city must.
+
+A large city cannot depend on one source. Chennai draws from four rain-fed lakes and from the Veeranam tank far to the south. It also draws from the Krishna river through a long canal, from groundwater, and from plants that remove salt from sea water.
+
+In June 2019, after poor rains, all four lakes ran dry. Water came by train and by tanker.
+
+Since then the city has pushed harder on every part of the plan. It is restoring lakes and temple tanks, checking that buildings harvest rain, cleaning used water for factories, and fixing leaks. A plan has to cover both the wet years and the dry ones.
 - e.g. Bengaluru has no large river nearby. Much of its water is pumped from the Kaveri, about 100 kilometres away and several hundred metres lower.
 - e.g. Many cities now give each building a water meter, and charge more for each litre above a basic amount.
 - e.g. In a dry year, cities announce cuts in supply. Hospitals and drinking water come first, and gardens and car washing come last.
 - **Planners who favour new supply:** A growing city must find more water: a new reservoir, a longer pipeline, another plant to remove salt from sea water.
 - **Water researchers such as S. Vishwanath of Bengaluru:** A city should first use the rain that falls on it, the lakes it has, and its own used water, cleaned. Bringing water from farther away each decade takes it from someone else.
-### Who should look after shared water? Three answers, each with evidence · *debated*
+### Looking after shared water · *debated*
+**In short:** Who should look after shared water? There are three answers, each with evidence.
+
 **Definition:** A commons is something many people use and nobody owns alone, such as a lake, an aquifer, a grazing ground or the air.
 
-If everyone pumps as much as they like from one aquifer, the aquifer empties, and everyone loses. How can that be prevented? One answer is rules made by a government, with fines. A second is a price, so that each litre costs money and people use less. A third is that the users themselves meet, agree on rules and watch each other. Each answer has worked in some places and failed in others. Which is right for water is one of the large open questions of our time.
+A plan needs someone to keep it. Who should look after water that belongs to everyone?
+
+Picture one aquifer with many pumps. If everyone pumps as much as they like, the aquifer empties, and everyone loses. How can that be prevented?
+
+One answer is rules made by a government, with fines. A second is a price, so that each litre costs money and people use less. A third is that the users themselves meet, agree on rules and watch each other.
+
+Each answer has worked in some places and failed in others. Which is right for water is one of the large open questions of our time.
 - e.g. The eri committees of Uthiramerur and the Arvari river parliament are users making their own rules.
 - e.g. A water meter with a rising price for each block of use is the price answer.
 - e.g. A ban on new borewells in a sinking district is the government answer.
 - **Garrett Hardin, an American ecologist, in 'The Tragedy of the Commons', 1968:** Each user gains by taking a little more, while the harm is spread over all. So a commons left open will be ruined. Only private ownership or strong government control can save it.
 - **Elinor Ostrom, who won the Nobel Prize in economics in 2009, the first woman to do so:** She studied real commons, including farmer-run irrigation canals in Nepal. Many had lasted for centuries. Users can govern a commons well when they know each other, make their own rules, and can see who is breaking them.
 - **The Dublin Statement on Water of 1992, and the United Nations General Assembly in 2010:** The Dublin Statement said water has an economic value and should be treated as an economic good, so that it is not wasted. In 2010 the United Nations declared that safe drinking water is a human right. Many countries try to honour both: a basic amount for everyone, and a price above it.
-### Cleaning water means removing three different things: particles, microbes and dissolved chemicals · *defined*
-**Definition:** A particle is a small solid bit, such as mud. A microbe is a living being too small to see. A dissolved substance is one that has spread through the water so finely that it cannot be seen or filtered by cloth, such as salt.
+### Where Earth's water came from · *idea*
+**In short:** Nobody knows for certain where the Earth's water came from.
 
-Water can be unfit to drink in three different ways, and no single home method deals with all three. Mud and sand are particles. They settle if the water stands, and a filter of cloth or sand catches them. Microbes pass through cloth and sand. Heat, chlorine or strong ultraviolet light is needed to kill them. Dissolved chemicals, such as salt, fluoride or arsenic, pass through filters and are not removed by boiling at all. Only special filters take them out. So clear water is not the same as safe water. Water that looks perfect may carry microbes or chemicals.
-- e.g. In parts of West Bengal and Bihar, groundwater naturally carries arsenic from the rock. In parts of Rajasthan, Telangana and Andhra Pradesh, it carries too much fluoride. Neither can be seen, smelt or tasted.
-- e.g. A city treatment plant uses all the steps in order: settling, sand filtering, then chlorine to kill microbes.
-- e.g. A reverse osmosis filter pushes water through a very fine sheet that holds back dissolved salts. It sends a share of the water, often more than half, down the drain.
-### Boiling kills microbes, and folded cloth removes many of them: what each home method can and cannot do · *defined*
-**Definition:** Boiling is heating water until large bubbles rise steadily through it. A rolling boil kills the bacteria, viruses and other microbes that cause illness.
-
-Boiling is the surest home method against microbes. The World Health Organization advises bringing water to a rolling boil and letting it cool in the same covered vessel. Boiling is done by a grown-up. Children never handle the stove or hot water. Boiling does not remove mud, salt, fluoride or arsenic. Pouring water through clean cloth folded several times removes mud, and it also removes many microbes that ride on tiny water animals and plant bits. Filtering through cloth lowers the risk and does not by itself make doubtful water safe to drink.
-- e.g. Between 1999 and 2002, the microbiologist Rita Colwell and her colleague Anwar Huq worked in villages of Bangladesh. They asked women to filter pond water through old sari cloth folded at least four times. Cholera cases fell by about half.
-- e.g. Old cotton cloth worked better than new cloth, because washing had made the threads fluffy and the gaps smaller.
-- e.g. A ceramic candle filter in a steel container traps mud and most bacteria. A grown-up scrubs and boils the candle regularly.
-- **Public health scientists:** No home method is perfect, and the best one is the one a family will really use every day. A small steady reduction in microbes prevents a great deal of illness.
-- **Families who cook on firewood or costly gas:** Boiling all drinking water takes fuel, time and smoke. This cost is one reason safe piped water matters so much.
-### Used water can be cleaned and used again, by machines or by wetlands · *defined*
-**Definition:** Wastewater is water that has been used. Greywater is used water from bathing and washing. Sewage is water from toilets. A sewage treatment plant cleans wastewater so that it can be released or reused.
-
-Most of the water that enters a home leaves it again as wastewater. In a treatment plant, the solids settle out first. Then huge numbers of bacteria are given air, and they eat the dissolved waste. The cleaned water can go to parks, factories or lakes, or be cleaned further. Nature does similar work. In a wetland, sunlight, algae, bacteria, plants and fish clean the water as it slowly passes. Reuse means the same water serves two or three times before it leaves the city. How clean reused water must be for each purpose is still being worked out.
-- e.g. The East Kolkata Wetlands receive much of Kolkata's sewage. In shallow ponds, sunlight, algae and fish clean the sewage, and the ponds give the city fish and vegetables. The engineer Dhrubajyoti Ghosh showed how this works in the 1980s and fought to protect it.
-- e.g. Singapore cleans its used water so thoroughly that it is added back to the city's supply.
-- e.g. Greywater from a washing machine or a bath can water a garden or flush a toilet.
-- **City engineers in Bengaluru:** Since 2018, treated wastewater from the city has been pumped to refill hundreds of dry tanks in Kolar district. Wells there have risen, and farmers are growing crops again.
-- **Scientists at the Indian Institute of Science and some Kolar farmers:** They have asked for closer testing, because wastewater treated only part of the way may carry metals and chemicals into the groundwater. They support reuse and want the cleaning to be more thorough.
-### Nobody knows for certain where the Earth's water came from · *idea*
 **Definition:** The origin of Earth's water is the question of how and when our planet got the water of its seas, ice, air and rocks.
 
-Every drop you measured today is very old. But scientists do not agree on how water first came to the Earth, more than 4 billion years ago. The young Earth formed close to the Sun, where it was too hot for ice. One idea is that icy rocks from farther out crashed into the Earth later and brought water. Another idea is that the rocks the Earth was built from already held enough hydrogen to make water. Scientists test these ideas by comparing a heavy kind of hydrogen in sea water with the same kind in comets and space rocks. What would you want to measure?
+We began by saying that water is never used up. So where did it come from in the first place?
+
+Every drop you measured today is very old. But scientists do not agree on how water first came to the Earth, more than 4 billion years ago. The young Earth formed close to the Sun, where it was too hot for ice.
+
+One idea is that icy rocks from farther out crashed into the Earth later and brought water. Another idea is that the rocks the Earth was built from already held enough hydrogen to make water.
+
+Scientists test these ideas by comparing a heavy kind of hydrogen in sea water with the same kind in comets and space rocks. What would you want to measure?
 - e.g. In 2014 the Rosetta spacecraft measured the water of one comet and found about three times as much heavy hydrogen as in Earth's seas. So comets like that one are unlikely to be the main source.
 - e.g. Some meteorites, which are rocks fallen from space, hold water with a mix much closer to the Earth's.
 - **Scientists who favour delivery by asteroids, such as Conel Alexander:** Water-rich rocks from the outer asteroid belt match the hydrogen mix of Earth's seas, and enough of them struck the young Earth.
