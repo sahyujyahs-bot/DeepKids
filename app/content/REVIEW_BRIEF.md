@@ -18,6 +18,7 @@ You are also the child's curious older friend: you notice when something is bori
 
 1. Read the packet's section 1 (the script's findings), 2 (what the unit must cover) and 3 (the writer's notes).
 2. Read the whole unit, section 4, in order, as the parent. Do not skim. Mark every place you stumble.
+   Then do the order check from `WRITER_BRIEF.md` section G2: list each explanation card with what it assumes, and fix any card that uses a word or idea no earlier card has taught. Every card needs a short `term` heading, steps in short paragraphs and a link to the card before it. Keep every point; reorder and rewrite, never delete.
 3. Apply the tests A to H below to every part.
 4. **Fix what you can directly in the unit file**: wording, headings, order, missing context lines, repeated points, unclear questions, weak jokes, vague perspective names, years without an era, long sentences. Keep every id, keep the meaning, keep the JSON valid, use the same JSON style (`json.dumps(u, ensure_ascii=False, indent=1)`), and write plainly. Never fix by deleting depth.
 5. Run `python3 app/build/validate_unit.py <file>` and fix every finding unless you can say why it is wrong. Then `python3 app/build/unit_to_md.py <json> <md>`.

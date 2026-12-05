@@ -72,7 +72,7 @@ and may have `art`.
 | 2 | `intro` | `{hook, text, art}`: a 2-minute way in (a puzzle, an object, a surprise) | card |
 | 3 | `outcomes` | `["By the end I can ..."]`, 4–8 | the quiz and worksheets tag their items to these |
 | 4 | `terms` | `[{term, meaning, example, art}]` | flashcards, also printable |
-| 5 | `explanations` | `[{concept, status, definition, description, examples[], perspectives:[{who, explanation}], art}]` | `status`: `defined` (an agreed definition exists), `idea` (we only have ideas, say so), `debated` (give every explanation in `perspectives`) |
+| 5 | `explanations` | `[{term, concept, status, definition, description, examples[], perspectives:[{who, explanation}], art}]`. `term` is the short heading (1 to 4 plain words); `concept` is the one-line takeaway; `description` is short paragraphs separated by a blank line, in teaching order (`WRITER_BRIEF.md` G2) | `status`: `defined` (an agreed definition exists), `idea` (we only have ideas, say so), `debated` (give every explanation in `perspectives`) |
 | 6 | `agreed` | `[{text, evidence}]`: what most scientists agree on, and how we know | card |
 | 7 | `challenging` | `[{claim, who, for, against, status}]`: views that challenge the usual story | `status`: accepted / debated / minority / rejected |
 | 8 | `big_questions` | `[{q, kind, hint}]`: `kind` is `deep` (goes down into the idea) or `big` (goes out to life and the universe); open-ended | card |

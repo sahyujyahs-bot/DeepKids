@@ -58,189 +58,343 @@
 - **Wu wei**: A Chinese phrase from the Tao Te Ching that means acting without forcing. *e.g.* The Tao Te Ching praises water, which is soft and yet can overcome what is hard and strong.
 
 ## Explanations
-### In science, work is done only when a force makes something move · *defined*
+### Work · *defined*
+**In short:** In science, work means a force moving something.
+
 **Definition:** Work is done on a thing when a force acts on that thing and the thing moves in the direction of the force.
 
-A force is a push or a pull. In science, work needs two things together. A force must act on something, and that thing must move the way the force is pushing. Pull a drawer open, and you do work on the drawer. Lift a school bag onto your shoulder, and you do work on the bag. The everyday word is much wider. People call reading, planning and waiting at a counter 'work'. Science does not say those are unimportant. It has borrowed the word and given it one exact meaning, so that work can be measured.
+Let us start with a word you already use. In daily life, 'work' means any effort: homework, a job, cooking, reading, waiting at a counter. Science does not say those are unimportant. It has borrowed the word and given it one exact meaning, so that work can be measured.
+
+Here is that meaning. A force is a push or a pull. Work needs two things together: a force must act on something, and that thing must move the way the force is pushing.
+
+Try it on two cases. Pull a drawer open: your pull is the force and the drawer moves, so you do work on the drawer. Lift a school bag onto your shoulder: the bag moves up, so you do work on the bag. The examples below test this meaning in more places.
 - e.g. Drawing a bucket of water up from a well: the rope pulls up, the bucket moves up, so work is done on the bucket.
 - e.g. Rolling out a chapati: the rolling pin pushes the dough, and the dough spreads, so work is done on the dough.
 - e.g. Kicking a football: your foot pushes the ball while they touch, and the ball moves off, so work is done on the ball.
 - e.g. Sitting and learning a poem by heart: no force moves anything, so in the science sense no work is done on any thing.
 - **Dictionaries of English, Tamil, Hindi and most languages:** Work is any effort made for a purpose: a job, a duty, a task. A teacher, a cook and a writer all work. This meaning is thousands of years older than the science one.
 - **Gaspard-Gustave de Coriolis, a French engineer, in 1829:** He chose the French word for work, 'travail', for the quantity found by multiplying a force by the distance it moves something. Engineers needed one number to compare what different machines could do. The name stayed.
-### A force is measured in newtons: a small lemon presses with about 1 newton · *defined*
+### Force and the newton · *defined*
+**In short:** We count a force in newtons. A small lemon presses with about 1 newton.
+
 **Definition:** The newton is the unit of force. A small lemon resting on your hand presses down with about 1 newton.
 
-Before we can count work, we need a number for the force. Rest a small lemon on your flat palm. It presses down on your hand, and that press is a force. Everything is pulled down in this way, which is why a dropped spoon falls. Scientists measure force in newtons. The press of a small lemon, or of a 100-gram bar of soap, is about 1 newton.
+Work depends on the force, so before we can count work we need a number for the force.
+
+Start by feeling one. Rest a small lemon on your flat palm. It presses down on your hand, and that press is a force. Everything is pulled down in this way, which is why a dropped spoon falls.
+
+Now the number. Scientists measure force in a unit called the newton. The press of a small lemon, or of a 100-gram bar of soap, is about 1 newton.
 - e.g. A 100-gram bar of soap on your palm presses down with about 1 newton.
 - e.g. Ten lemons in a bag press down with about 10 newtons.
-### Every kilogram presses down with about 10 newtons, and this press is its weight · *defined*
+### Weight · *defined*
+**In short:** A kilogram presses down with about 10 newtons. That press is its weight.
+
 **Definition:** Every kilogram presses down with about 10 newtons. This downward press is the thing's weight.
 
-Ten lemons press about ten times as hard as one, so about 10 newtons. A one-litre bottle of water is one kilogram, and it presses down about as hard as those ten lemons, so about 10 newtons for every kilogram. This downward press has a name: the thing's weight. The press depends on how hard the place pulls things down. On the Moon, which pulls less, the same one-kilogram bottle presses down with under 2 newtons, though it is still one kilogram. A 5-kilogram bag of rice presses down with 5 × 10 = 50 newtons. To lift something steadily, you must pull up with a force equal to its weight, so lifting the bag takes about 50 newtons.
+Now go from the lemon to bigger things. Ten lemons press about ten times as hard as one, so about 10 newtons. A one-litre bottle of water is one kilogram, and it presses down about as hard as those ten lemons, so about 10 newtons for every kilogram.
+
+This downward press has a name: the thing's weight. The press depends on how hard the place pulls things down. On the Moon, which pulls less, the same one-kilogram bottle presses down with under 2 newtons, though it is still one kilogram.
+
+Here is how we will use it. A 5-kilogram bag of rice presses down with 5 × 10 = 50 newtons. To lift something steadily, you must pull up with a force equal to its weight, so lifting the bag takes about 50 newtons.
 - e.g. A child with a mass of 30 kilograms weighs roughly 300 newtons.
 - e.g. A full 20-litre water can weighs roughly 200 newtons, which is why it takes two hands.
 - e.g. On the Moon, the same one-kilogram bottle would weigh under 2 newtons, because the Moon pulls less.
-### Work is the force multiplied by the distance moved, and is measured in joules · *defined*
+### The work sum and the joule · *defined*
+**In short:** Multiply the force by the distance moved. The answer is the work, in joules.
+
 **Definition:** Work = force × distance moved in the direction of the force. One joule is the work done when a force of one newton moves something through one metre.
 
-To find how much work was done, multiply the force by the distance the thing moved. The answer is in joules. One joule is one newton moving something one metre. Lift a small lemon from the floor to a table one metre high, and you do about one joule of work. Lift a one-kilogram bottle the same height. The force is about 10 newtons and the distance is one metre, so the work is 10 × 1 = 10 joules. Lift it two metres, and the work is 20 joules. Twice the force or twice the distance gives twice the work.
+Now we have a number for the force, we can count work. Here is the rule: work is the force multiplied by the distance the thing moved, in the direction of the force. The answer is in joules.
+
+One joule is small. Lift a small lemon from the floor to a table one metre high, and you do about one joule of work.
+
+Now a bigger sum. Lift a one-kilogram bottle the same height. The force is about 10 newtons and the distance is one metre, so the work is 10 × 1 = 10 joules. Lift it two metres, and the work is 20 joules. Twice the force or twice the distance gives twice the work.
 - e.g. A 5-kilogram bag of rice lifted onto a shelf 2 metres up: 50 newtons × 2 metres = 100 joules.
 - e.g. A 30-kilogram child climbing one floor of stairs, about 3 metres up: 300 newtons × 3 metres = 900 joules.
 - e.g. Pushing a chair 4 metres across a floor with a steady push of 20 newtons: 20 × 4 = 80 joules.
 - e.g. A pump lifting 1,000 litres of water to a tank 9 metres up: 10,000 newtons × 9 metres = 90,000 joules.
-### Work puts energy into a thing: 10 joules of work gives the bottle 10 joules of energy · *defined*
+### Energy · *defined*
+**In short:** Work puts energy into a thing.
+
 **Definition:** Energy is what lets a thing move, heat up or change. When work is done on a thing, the thing gains that much energy. Energy is counted in joules too.
 
-Lift a bottle from the floor onto a table one metre high. You do 10 joules of work on it. What changed? The bottle looks the same, but it is higher, and now it can fall. Knock it off, and it speeds up and lands with a thud. We call what the bottle gained energy. The work you did went into the bottle as 10 joules of energy, stored because it is raised. The same happens elsewhere. Push a cycle from rest, and the cycle gains energy of movement. So work is how you put energy into a thing.
+Ask the next question: where do those 10 joules go? Lift a bottle from the floor onto a table one metre high, and you do 10 joules of work on it. What changed? The bottle looks the same, but it is higher, and now it can fall. Knock it off, and it speeds up and lands with a thud.
+
+We call what the bottle gained energy. The work you did went into the bottle as 10 joules of energy, stored because it is raised. That is why energy is counted in joules too.
+
+The same happens elsewhere. Push a cycle from rest, and the cycle gains energy of movement. So work is how you put energy into a thing.
 - e.g. Winding a toy car's spring is work done on the spring. The spring stores it and then drives the car.
 - e.g. Pulling a swing back and up is work done on the swing. Let go, and the swing turns the stored energy into movement.
 - e.g. A pump does work lifting water to a rooftop tank. Hours later the stored energy pushes water out of your tap.
-### Work and energy are different: a thing has energy, and work is energy handed over by a force · *defined*
+### Work versus energy · *defined*
+**In short:** A thing has energy. Work is energy being handed over.
+
 **Definition:** Energy is something a thing has. Work is something that happens: energy handed from one thing to another by a force that moves something.
 
-People often mix up work and energy, because both are counted in joules. A raised bottle has energy, and so do a rolling ball and a laddu. Work is not something a thing has. Work is the handing over. When you lift a bottle, your body hands energy to the bottle, and the amount handed over is the work. Money gives a rough picture. Energy is the money in your purse. Work is a payment.
+Both are counted in joules, so people often mix them up. Keep them apart like this.
+
+Energy is something a thing has. A raised bottle has energy, and so do a rolling ball and a laddu.
+
+Work is not something a thing has. Work is the handing over. When you lift a bottle, your body hands energy to the bottle, and the amount handed over is the work.
+
+Money gives a rough picture. Energy is the money in your purse. Work is a payment.
 - e.g. A stretched rubber band has energy. When the band flings a paper pellet, the band does work on the pellet.
 - e.g. A full overhead tank has energy because of its height. No work is being done while the water sits there.
 - e.g. A laddu has a great deal of energy. The laddu does no work on anything while it lies on a plate.
 - e.g. We say 'the bottle has 10 joules of energy', but never 'the bottle has 10 joules of work'.
 - **Many school textbooks:** Energy is defined as 'the ability to do work'. This is a useful first idea, because it ties the two words together and is easy to remember.
 - **Physics teachers such as Robert Lehrman, who wrote on this in 1973:** The definition is not fully true. The air in a room has a great deal of heat energy, yet almost none of that energy can be made to do work. So some energy has no ability to do work. They prefer to say that energy is a quantity that stays the same in total, and that work is one way it moves.
-### If nothing moves, no work is done, however hard the push · *defined*
+### No movement, no work · *defined*
+**In short:** If nothing moves, no work is done, however hard you push.
+
 **Definition:** When a force acts on a thing and the thing does not move, the distance is zero, so the work done on that thing is zero.
 
-Push a wall with all your strength. The force is large. The wall moves zero metres. Any number multiplied by zero is zero, so the work done on the wall is zero joules. The same is true when you hold a heavy bucket still, or sit on a chair. A child's weight presses on the chair with roughly 300 newtons all day, and no work is done, because nothing moves. No force also means no work. A ball rolling freely across a very smooth floor moves a long way, but nobody is pushing it along, so nobody is doing work on it.
+Go back to the rule: work is force × distance. What if the distance is zero?
+
+Push a wall with all your strength. The force is large, but the wall moves zero metres. Any number multiplied by zero is zero, so the work done on the wall is zero joules.
+
+The same is true when you hold a heavy bucket still, or sit on a chair. A child's weight presses on the chair with roughly 300 newtons all day, and no work is done, because nothing moves.
+
+It works the other way too. No force also means no work. A ball rolling freely across a very smooth floor moves a long way, but nobody is pushing it along, so nobody is doing work on it.
 - e.g. A pillar pushes up on a roof with a huge force for a hundred years. The roof never moves, so the pillar does no work on it.
 - e.g. A bus stuck in mud: six people push and the bus stays put, so they do no work on the bus.
 - e.g. A book lying on a shelf is pressed up by the shelf with a steady force, and no work is done.
 - e.g. The moment the stuck bus starts to roll, the same push begins to do work.
-### Holding a load still tires you, because work is being done inside your muscles · *defined*
+### Why holding a load tires you · *defined*
+**In short:** No work is done on the load, but your muscles are working inside.
+
 **Definition:** A muscle holding a load still does no work on the load. Inside the muscle, tiny fibres keep pulling, letting go and pulling again, which uses the energy of food and gives out heat.
 
-A table can hold a bottle for years and use nothing. Your arm tires in a minute. If no work is done on the bottle, why? Look closer. A muscle is made of very thin fibres. To keep a pull going, tiny parts inside each fibre grip, tug, let go and grip again, many times each second. Each tiny tug is a force moving something a very short way. So work is being done inside your arm, and it all ends as heat. The bottle gains nothing. A table's legs do not have to keep re-gripping. They simply stay as they are.
+That raises a puzzle. Hold a full bottle at arm's length, and no work is done on it. Yet your arm tires in a minute. A table can hold the same bottle for years and use nothing. Why?
+
+Look closer. A muscle is made of very thin fibres. To keep a pull going, tiny parts inside each fibre grip, tug, let go and grip again, many times each second. Each tiny tug is a force moving something a very short way.
+
+So work is being done inside your arm, and it all ends as heat. The bottle gains nothing. A table's legs do not have to keep re-gripping. They simply stay as they are.
 - e.g. Hold a full bottle at arm's length for one minute. Your shoulder should begin to ache and feel warm.
 - e.g. Hang the same bottle from a hook on the wall. The hook holds it without using any energy.
 - e.g. A person standing guard in one spot all day does almost no work on anything outside the body, and is truly tired by evening.
-### Only the part of a force that points along the movement does work · *defined*
+### The direction of the force · *defined*
+**In short:** Only the part of the force that points along the movement does work.
+
 **Definition:** Work is counted using the force in the direction of the movement. A force at right angles to the movement does no work.
 
-A porter at Chennai Central lifts a suitcase onto her head. Her upward push moves the case upward, so she does work on the case. Now she walks along the level platform. She is still pushing up on the case, to stop it falling. But the case is moving sideways, not up. The upward force and the sideways movement are at right angles. So, by the definition, that force does no work on the case. When she climbs the footbridge stairs, the case rises again, and she does work on the case once more.
+The rule needs one more thing: the force must point the way the thing moves.
+
+A porter at Chennai Central lifts a suitcase onto her head. Her upward push moves the case upward, so she does work on the case.
+
+Now she walks along the level platform. She is still pushing up on the case, to stop it falling. But the case is moving sideways, not up. The upward force and the sideways movement are at right angles. So, by the definition, that force does no work on the case.
+
+When she climbs the footbridge stairs, the case rises again, and she does work on the case once more.
 - e.g. Carrying a school bag along a level corridor: your shoulder pushes up, the bag moves forward, so that force does no work on the bag.
 - e.g. Carrying the same bag up the stairs: the bag rises, so work is done on the bag.
 - e.g. The Earth pulls the Moon towards itself, and the Moon moves across that pull. So the Earth's pull does almost no work on the Moon, and the Moon keeps going round.
 - **Physics textbooks:** Carrying a load at a steady speed along level ground does zero work on the load. This is correct for the load, and it is the answer school examinations expect.
 - **Scientists who study how bodies move, such as Giovanni Cavagna in Milan:** Real walking is not perfectly level. At every step the body, and the load with it, rises a little and falls a little, and speeds up and slows down. So small amounts of work are done on the load at each step. The body also uses energy to keep muscles pulling. The textbook answer describes an ideal, smooth carry.
-### A force that points against the movement takes energy away, as friction and brakes do · *defined*
+### Forces against the movement · *defined*
+**In short:** A force that points against the movement takes energy out, as friction and brakes do.
+
 **Definition:** When a force acts against the direction in which a thing is moving, the force takes energy out of the movement. Friction is such a force, and the energy it takes becomes heat.
 
-Work hands energy to a thing when the force points the way the thing moves. A force that points against the movement does the opposite: it takes energy out. Slide a book across the floor and let go. The book slows and stops. Friction, the rubbing force between the book and the floor, pushed backward while the book moved forward. Scientists call this negative work. The energy is not lost. It becomes heat in the book and the floor. Brakes use this on purpose. A cycle's brake blocks rub the wheel rim, take the energy of the moving cycle, and turn it to heat.
+So far the force pointed along the movement, or sideways. The third case is a force pointing against the movement.
+
+Work hands energy to a thing when the force points the way the thing moves. A force that points against the movement does the opposite: it takes energy out.
+
+Slide a book across the floor and let go. The book slows and stops. Friction, the rubbing force between the book and the floor, pushed backward while the book moved forward. Scientists call this negative work.
+
+The energy is not lost. It becomes heat in the book and the floor. Brakes use this on purpose. A cycle's brake blocks rub the wheel rim, take the energy of the moving cycle, and turn it to heat.
 - e.g. Rub your palms together hard twenty times. The work you do against friction heats your skin.
 - e.g. After a long downhill ride, a cycle's wheel rims near the brake blocks are hot. Do not touch them to check.
 - e.g. When you lower a bottle slowly from a table to the floor, your hand pushes up while the bottle moves down. Your hand takes energy out of the bottle's fall.
-### We can count energy exactly, but nobody can say what energy itself is · *idea*
+### Counting energy · *idea*
+**In short:** We can count energy exactly, but nobody can say what energy itself is.
+
 **Definition:** Energy is something we can count in joules. When it moves from one thing to another, the total stays the same. Science has no final account of what energy itself is.
 
-You can now count energy in joules. Lift a bottle, and the bottle gains 10 joules. That energy came from your body. Count the bit that became heat as well, and the totals before and after match. Scientists have found this in every test ever made. But being able to count something is not the same as knowing what it is. Nobody has seen energy by itself, apart from a thing that has it. The physicist Richard Feynman told his students that physics does not know what energy is, only how to calculate it. What do you think the joules are a count of?
+By now you have followed energy from your body to a bottle, and from a moving book into heat.
+
+You can count energy in joules. Lift a bottle, and the bottle gains 10 joules. That energy came from your body. Count the bit that became heat as well, and the totals before and after match. Scientists have found this in every test ever made.
+
+But being able to count something is not the same as knowing what it is. Nobody has seen energy by itself, apart from a thing that has it. The physicist Richard Feynman told his students that physics does not know what energy is, only how to calculate it. What do you think the joules are a count of?
 - e.g. A raised bottle and the same bottle on the floor look identical, yet one has 10 joules more.
 - e.g. The joule can count a lifted bottle, a hot cup of tea and a laddu, three things that seem to have nothing in common.
 - **Richard Feynman, in his Lectures on Physics, given in the early 1960s:** Energy is a number we can calculate, and it never changes in total. It is not a description of a mechanism or of anything concrete. We have no knowledge of what energy is.
 - **The Samkhya school of Indian philosophy:** This old school teaches that the world's material nature, called prakriti, is always active. All doing belongs to nature, and not to the self who watches. It is a teaching about who acts, not a physics of joules. It asks a question physics leaves alone: what is it that does the work?
-### A machine never reduces the work: it lets you use a smaller force over a longer distance · *defined*
+### Machines: ramps, levers and pulleys · *defined*
+**In short:** A machine never reduces the work. It trades a smaller force for a longer distance.
+
 **Definition:** A simple machine, such as a ramp, a lever or a set of pulleys, changes the size or direction of a force. The work needed stays the same or becomes a little more, because the smaller force must move through a longer distance.
 
-Lifting a 50-kilogram drum straight up onto a lorry one metre high needs a force of 500 newtons. That is 500 joules of work. Roll the drum up a plank 4 metres long, and the push needed is only roughly 125 newtons. But you push for 4 metres. 125 × 4 is still 500 joules. The ramp made the job easier, and did not make the work less. Friction on the plank adds a little more. Every simple machine makes this trade. You gain in force and pay in distance.
+Now use the work sum on machines. Lifting a 50-kilogram drum straight up onto a lorry one metre high needs a force of 500 newtons. That is 500 joules of work.
+
+Roll the drum up a plank 4 metres long, and the push needed is only roughly 125 newtons. But you push for 4 metres. 125 × 4 is still 500 joules.
+
+The ramp made the job easier. It did not make the work less. Friction on the plank adds a little more. Every simple machine makes this trade: you gain in force and pay in distance.
 - e.g. A ghat road up to Ooty or Munnar winds in hairpin bends. The long gentle road lets an engine climb with a smaller force.
 - e.g. A single pulley over a well changes the direction of the pull. Pulling down is easier for a body than pulling up, and the work is the same.
 - e.g. A long spanner turns a tight nut with a small force, and your hand moves in a big circle.
 - e.g. A wheelchair ramp is a machine: a long slope in place of a high step.
 - **Archimedes of Syracuse, about the 3rd century BCE:** He worked out the rule of the lever: a small weight far from the turning point balances a large weight near it. He is said to have claimed that with a place to stand and a long enough lever he could move the Earth.
 - **Farmers of Tamil Nadu and Andhra Pradesh who used the yetram:** The yetram is a long pole pivoted on a post, with a bucket at one end and a weight or a walking person at the other. For many centuries it lifted well water to the fields. The users knew the trade by practice: a long, easy movement at one end gives a short, strong lift at the other.
-### Power is how fast work is done, and is measured in watts · *defined*
+### Power and the watt · *defined*
+**In short:** Power is how fast the work is done.
+
 **Definition:** Power is the work done, or the energy passed on, in each second. Power = work ÷ time. One watt is one joule each second.
 
-Two children each carry a 5-kilogram bag of rice up one floor. Each does the same work, roughly 150 joules. One takes 5 seconds and the other takes 15. The work is equal, but something differs. The first child did the work three times as fast. How fast work is done is called power. To find it, divide the work by the time taken. The unit is the watt, which is one joule each second. The first child's power on the bag was 150 ÷ 5 = 30 watts. The second child's was 150 ÷ 15 = 10 watts.
+Work tells you how much was done. It does not tell you how fast. Two children each carry a 5-kilogram bag of rice up one floor. Each does the same work, roughly 150 joules. One takes 5 seconds and the other takes 15. The work is equal, but something differs: the first child did the work three times as fast.
+
+How fast work is done is called power. To find it, divide the work by the time taken. The unit is the watt, which is one joule each second.
+
+The first child's power on the bag was 150 ÷ 5 = 30 watts. The second child's was 150 ÷ 15 = 10 watts.
 - e.g. In the Bottle Lift Power Test, twenty lifts of a one-kilogram bottle through one metre are 200 joules of work, done slowly or quickly. Only the watts change.
 - e.g. A small pump and a large pump can both fill the same tank. The large pump has more power, so it finishes sooner.
 - e.g. A tortoise and a hare of the same weight who climb the same hill do the same work. The hare has more power.
-### A clock counts the seconds in a power sum, but nobody can say for sure what time is · *idea*
+### Time in a power sum · *idea*
+**In short:** In a power sum, time is what a clock counts, though nobody can say for sure what time is.
+
 **Definition:** In a power sum, time means the seconds that a clock or phone timer counts while the work is done. Science has no final account of what time itself is.
 
-Power needs a number for how long the work took. We get it from a clock or a phone timer: the bottle went up in 2 seconds. That counting works very well, and every power sum in this lesson uses it. But counting seconds is not the same as knowing what time is, and physicists still argue about that. In this lesson, time is simply what the clock counts.
+Power divides by time, so here is one honest note about the word.
+
+Power needs a number for how long the work took. We get it from a clock or a phone timer: the bottle went up in 2 seconds. That counting works very well, and every power sum in this lesson uses it.
+
+But counting seconds is not the same as knowing what time is, and physicists still argue about that. In this lesson, time is simply what the clock counts.
 - e.g. One bottle lift timed at 2 seconds and another at 4 seconds: the clock gives two numbers, and the power sums use them.
-### You can work out your own power from a flight of stairs · *defined*
+### Your own power on the stairs · *defined*
+**In short:** Your power = your weight × the height you climb ÷ the time you take.
+
 **Definition:** A person's power while climbing is their weight in newtons, multiplied by the height climbed in metres, divided by the time in seconds.
 
-Take a child with a mass of 30 kilograms. Her weight is roughly 300 newtons. One floor of stairs is about 3 metres high. Climbing it lifts the child's own body, so the work is 300 × 3 = 900 joules. If the walk up takes 9 seconds, the power is 900 ÷ 9 = 100 watts. If a brisk climb takes 6 seconds, the power is 150 watts. A person can keep up about 75 to 100 watts of useful power for a long time. For a few seconds, a strong sprinter or cyclist can give more than 1,000 watts, and then must slow down. Bigger or smaller, stronger or weaker, every body has its own numbers, and none is better. The sum only shows how weight, height and time fit together.
+Try the power sum on a child with a mass of 30 kilograms. Her weight is roughly 300 newtons. One floor of stairs is about 3 metres high. Climbing it lifts the child's own body, so the work is 300 × 3 = 900 joules.
+
+If the walk up takes 9 seconds, the power is 900 ÷ 9 = 100 watts. If a brisk climb takes 6 seconds, the power is 150 watts.
+
+What is normal? A person can keep up about 75 to 100 watts of useful power for a long time. For a few seconds, a strong sprinter or cyclist can give more than 1,000 watts, and then must slow down. Bigger or smaller, stronger or weaker, every body has its own numbers, and none is better. The sum only shows how weight, height and time fit together.
 - e.g. 100 watts is about the power of an old-style filament bulb, and about eleven 9-watt LED bulbs.
 - e.g. A trained racing cyclist can hold a few hundred watts for an hour. Most people cannot hold that for a minute.
 - e.g. In 1979 the cyclist Bryan Allen pedalled a very light aircraft, the Gossamer Albatross, across the English Channel, on the power of his legs alone.
-### Horsepower: an older unit of power that came from selling steam engines · *defined*
+### Horsepower · *defined*
+**In short:** Horsepower is an older unit of power, a little under a kilowatt.
+
 **Definition:** One horsepower is a unit of power equal to roughly 746 watts. The Scottish engineer James Watt set it in the late 1700s to compare his steam engines with the horses they replaced.
 
-In the late 1700s, mills and mines used horses walking in circles to turn their machines. James Watt wanted to sell steam engines to the owners. They asked how many horses one engine could replace. So Watt worked out how fast a strong mill horse does work over a full shift, and called that rate one horsepower. It equals roughly 746 watts. The unit of power, the watt, was later named after him. In India, water pumps and motors are still sold by horsepower. A half-horsepower pump has a power of roughly 373 watts.
+Before the watt, power was counted in horses. In the late 1700s, mills and mines used horses walking in circles to turn their machines. James Watt wanted to sell steam engines to the owners. They asked how many horses one engine could replace.
+
+So Watt worked out how fast a strong mill horse does work over a full shift, and called that rate one horsepower. It equals roughly 746 watts. The unit of power, the watt, was later named after him.
+
+In India, water pumps and motors are still sold by horsepower. A half-horsepower pump has a power of roughly 373 watts.
 - e.g. A half-horsepower pump, working perfectly, would lift 1,000 litres to a tank 9 metres up in about 4 minutes. A real pump takes longer, because some energy becomes heat and sound.
 - e.g. A small scooter engine gives about 7 or 8 horsepower.
 - e.g. A person working steadily gives about one-tenth of a horsepower.
 - **James Watt, in the 1780s:** One horsepower is what a good horse can keep up hour after hour. It was a fair number for mill owners planning a day's work.
 - **Biologists who have measured horses at full effort, such as R. D. Stevenson and Richard Wassersug in 1993:** A horse straining for a few seconds can give far more than one horsepower, by their estimate close to fifteen. So one horsepower is a horse's steady pace, not a horse's best.
-### The watts on an appliance tell you how fast it uses energy · *defined*
+### Watts on an appliance · *defined*
+**In short:** The watts on a label tell you how fast the appliance uses energy.
+
 **Definition:** The watt rating printed on an electrical appliance is the electrical energy the appliance takes in each second while it runs.
 
-Look at the box of an LED bulb, or the label plate on a fan or a mixer. You will find a number followed by W, for watts. A 9-watt LED bulb takes in 9 joules of electrical energy each second. An ordinary ceiling fan takes roughly 75 watts. A mixer takes roughly 500 to 750 watts, an electric iron roughly 1,000, and a water-heating geyser about 2,000. The number tells you the rate, and not the total. A geyser left on for ten minutes can use less energy than a fan left on all night. Read labels with your eyes only, and never touch plugs, sockets or wires.
+Power is printed on things in your own home. Look at the box of an LED bulb, or the label plate on a fan or a mixer. You will find a number followed by W, for watts.
+
+What does it mean? A 9-watt LED bulb takes in 9 joules of electrical energy each second. An ordinary ceiling fan takes roughly 75 watts. A mixer takes roughly 500 to 750 watts, an electric iron roughly 1,000, and a water-heating geyser about 2,000.
+
+The number tells you the rate, and not the total. A geyser left on for ten minutes can use less energy than a fan left on all night. To get the total, we also need the time, which is the next step.
+
+Read labels with your eyes only, and never touch plugs, sockets or wires.
 - e.g. A 9-watt LED bulb gives about as much light as an old 40- to 60-watt filament bulb.
 - e.g. A newer kind of ceiling fan, sold as BLDC, moves the same air on about 30 watts.
 - e.g. A phone charger is marked in watts too, often between 10 and 30.
 - e.g. In India, the Bureau of Energy Efficiency puts a star label on fridges, fans and air conditioners. More stars mean less energy for the same job.
-### Energy used is power multiplied by time, and one unit on the bill is one kilowatt-hour · *defined*
+### Kilowatt-hour: the 'unit' on the bill · *defined*
+**In short:** Energy used = power × time. One unit on the bill is one kilowatt-hour.
+
 **Definition:** Energy used = power × time. A kilowatt-hour is the energy used by 1,000 watts running for one hour. It equals 3,600,000 joules, and is the 'unit' on an Indian electricity bill.
 
-The watts say how fast energy is used. To find how much was used, multiply by the time. The joule is too small for a household, so the bill uses a bigger measure. A kilowatt is 1,000 watts. Run 1,000 watts for one hour, and you have used one kilowatt-hour. This is the 'unit' on the electricity bill. One unit is 3,600,000 joules. A 2,000-watt geyser uses one unit in half an hour. A 9-watt LED bulb takes about 111 hours to use one unit. You would have to lift a one-kilogram bottle through one metre 3,60,000 times to do one unit of work.
+The label gives the rate. The bill needs the total, so multiply by the time: energy used = power × time.
+
+The joule is too small for a household, so the bill uses a bigger measure. A kilowatt is 1,000 watts. Run 1,000 watts for one hour, and you have used one kilowatt-hour. This is the 'unit' on the electricity bill. One unit is 3,600,000 joules.
+
+Try some. A 2,000-watt geyser uses one unit in half an hour. A 9-watt LED bulb takes about 111 hours to use one unit. You would have to lift a one-kilogram bottle through one metre 3,60,000 times to do one unit of work.
 - e.g. A 75-watt fan running 10 hours uses 750 watt-hours, which is three-quarters of a unit.
 - e.g. A 30-watt fan running the same 10 hours uses 300 watt-hours, under a third of a unit.
 - e.g. The meter outside a home counts kilowatt-hours, not watts.
-### No machine turns all the energy it takes in into the work we want · *defined*
+### Efficiency · *defined*
+**In short:** No machine turns all its energy into the work we want. Some becomes heat or sound.
+
 **Definition:** The efficiency of a machine is the share of the energy put in that comes out as the useful job wanted. The share is always less than the whole, because some energy becomes unwanted heat or sound.
 
-A ceiling fan takes in electrical energy to move air. A fan that has run for hours is warm at the motor. A grown-up can check this once the fan is switched off and still. Some of the energy became that heat, and some became the hum you hear. The share that does the wanted job is called the efficiency. An old filament bulb turned less than a tenth of its energy into light. An LED bulb turns several times more into light, which is why 9 watts can do the job of an old 40- to 60-watt bulb. Your own muscles turn about a fifth to a quarter of the food energy they use into work.
+Not all the energy a machine takes in does the job we want. Look at a ceiling fan. It takes in electrical energy to move air. A fan that has run for hours is warm at the motor. A grown-up can check this once the fan is switched off and still. Some of the energy became that heat, and some became the hum you hear.
+
+The share that does the wanted job is called the efficiency. An old filament bulb turned less than a tenth of its energy into light. An LED bulb turns several times more into light, which is why 9 watts can do the job of an old 40- to 60-watt bulb.
+
+Your own muscles turn about a fifth to a quarter of the food energy they use into work.
 - e.g. A petrol engine turns only about a quarter to a third of the fuel's energy into movement. The rest leaves as heat.
 - e.g. A good electric motor turns more than eight-tenths of its electrical energy into movement.
 - e.g. A cycle with a clean, oiled chain passes nearly all the work of the legs to the wheel.
-### Nobody has ever built a machine that gives out more work than the energy put in · *defined*
+### Perpetual motion · *defined*
+**In short:** Nobody has built a machine that gives out more work than the energy put in.
+
 **Definition:** A perpetual motion machine is an imagined machine that would keep working for ever with no energy supplied. Every design tested has failed. The law that energy keeps the same total says none can work.
 
-For about a thousand years people have tried to build a machine that runs for ever and gives work for nothing. One of the oldest written designs is from India. About 1150 CE, the mathematician Bhaskara the Second described a wheel with curved spokes half filled with mercury, a heavy liquid metal. He thought the shifting mercury would keep one side heavier, so the wheel would turn by itself. It does not. The heavy side is always balanced by more spokes on the other side. In 1775 the Academy of Sciences in Paris announced that it would stop examining such machines. Not one has ever worked.
+If some energy always escapes as heat, could a machine ever give out more than it takes in? For about a thousand years people have tried to build a machine that runs for ever and gives work for nothing.
+
+One of the oldest written designs is from India. About 1150 CE, the mathematician Bhaskara the Second described a wheel with curved spokes half filled with mercury, a heavy liquid metal. He thought the shifting mercury would keep one side heavier, so the wheel would turn by itself. It does not. The heavy side is always balanced by more spokes on the other side.
+
+In 1775 the Academy of Sciences in Paris announced that it would stop examining such machines. Not one has ever worked.
 - e.g. A toy 'drinking bird' that dips for hours is not perpetual motion. It takes heat from the air of the room.
 - e.g. A swinging pendulum slows and stops, because friction and air turn its energy to heat.
 - e.g. Videos of wheels that turn for ever have, where checked, had a hidden motor or cell.
 - **Bhaskara the Second, and later inventors in the Arab world and in Europe, from about 1150 CE to the 1700s:** A cleverly unbalanced wheel should fall for ever towards its heavy side. This seemed reasonable when nobody yet had the idea that energy keeps a fixed total.
 - **Physicists since the mid-1800s, following Julius Robert Mayer, James Joule and Hermann von Helmholtz:** Energy is never made from nothing and never vanishes. A machine can only pass on what it receives, less what turns to heat. This rule has passed every test, though it rests on testing and cannot be proved for all time.
-### All of a piece of work can become heat, but heat can only partly be turned back into work · *defined*
+### Heat and work · *defined*
+**In short:** All of a piece of work can become heat, but heat can only partly become work.
+
 **Definition:** Work can be turned completely into heat, for example by friction. An engine that turns heat into work must always pass some of the heat on, unused, to something cooler.
 
-Rub your palms, and all of that work becomes heat. Going the other way is harder. A steam engine or a car engine takes heat from burning fuel and turns some of it into work. It can never turn all of it. Some heat must always flow out to cooler surroundings, through the exhaust and the radiator. In 1824 a young French engineer, Sadi Carnot, worked out that this is not a fault of poor design. It is a limit set by nature. So work and heat are two ways for energy to move, and they are not equal partners.
+Heat is another way energy moves. Rub your palms, and all of that work becomes heat. Going the other way is harder.
+
+A steam engine or a car engine takes heat from burning fuel and turns some of it into work. It can never turn all of it. Some heat must always flow out to cooler surroundings, through the exhaust and the radiator.
+
+In 1824 a young French engineer, Sadi Carnot, worked out that this is not a fault of poor design. It is a limit set by nature. So work and heat are two ways for energy to move, and they are not equal partners.
 - e.g. In 1798 Count Rumford, boring cannon barrels in Munich, found that the work of drilling kept making heat for as long as the drilling went on.
 - e.g. In the 1840s James Joule in England let falling weights turn paddles in water. The work of the weights heated the water by an amount he could predict.
 - e.g. A power station that burns coal turns only about a third of the heat into electricity. The rest leaves through cooling towers.
-### Twice the speed means four times the energy, so four times the work to stop · *defined*
+### Energy of movement · *defined*
+**In short:** Twice the speed means four times the energy, and four times the work to stop.
+
 **Definition:** The energy of a moving thing depends on its mass and on its speed multiplied by itself. Doubling the speed makes the energy four times as large.
 
-How much energy does a moving thing have? For years, thinkers argued. Around 1720 a Dutch teacher, Willem 's Gravesande, dropped brass balls into soft clay. A ball that hit at twice the speed did not sink twice as deep. It sank about four times as deep. In 1740 the French scientist Émilie du Châtelet used his results to settle the argument. The energy of movement goes up with the speed multiplied by itself. This matters on the road. A bus at 60 kilometres per hour has four times the energy of the same bus at 30. The brakes must do four times the work to stop it.
+One more question about energy: how much does a moving thing have? For years, thinkers argued.
+
+Around 1720 a Dutch teacher, Willem 's Gravesande, dropped brass balls into soft clay. A ball that hit at twice the speed did not sink twice as deep. It sank about four times as deep. In 1740 the French scientist Émilie du Châtelet used his results to settle the argument. The energy of movement goes up with the speed multiplied by itself.
+
+This matters on the road. A bus at 60 kilometres per hour has four times the energy of the same bus at 30. The brakes must do four times the work to stop it.
 - e.g. A cycle going twice as fast needs about four times the distance to stop with the same braking force.
 - e.g. A cricket ball bowled at 140 kilometres per hour has nearly twice the energy of one bowled at 100.
 - e.g. This is one reason speed limits are low near schools and markets.
 - **René Descartes and the followers of Isaac Newton, in the 1600s and early 1700s:** The 'amount of motion' in a moving thing is its mass multiplied by its speed. Double the speed, and you have double the motion. This quantity, now called momentum, is real and is still used.
 - **Gottfried Leibniz in the 1680s, and Émilie du Châtelet in her book of 1740:** What a moving thing can do, such as denting clay or rising against gravity, grows with the mass multiplied by the speed twice over. The clay tests showed it. Both quantities exist. They answer different questions, and du Châtelet made clear which one measures what we now call energy.
-### Living beings do work with muscles, hearts and wings, at very different powers · *defined*
+### Work in living bodies · *defined*
+**In short:** Hearts, muscles and wings do work, at very different powers.
+
 **Definition:** Animals do mechanical work when their muscles move their bodies or other things. The power ranges from a tiny part of a watt in an ant to thousands of watts in a large animal at full effort.
 
-Work and power are not only about machines. Your heart is a pump. At rest, your heart does roughly one joule of work with each beat, pushing blood round the body. That is a power of about one watt, kept up day and night for a whole life. An ant carrying a grain of sugar up a wall does work on the grain. A bar-headed goose flying over the Himalayas does work on the air with every wingbeat. Each animal's body sets the power they can give, and for how long.
+Work and power are not only about machines.
+
+Your heart is a pump. At rest, your heart does roughly one joule of work with each beat, pushing blood round the body. That is a power of about one watt, kept up day and night for a whole life.
+
+An ant carrying a grain of sugar up a wall does work on the grain. A bar-headed goose flying over the Himalayas does work on the air with every wingbeat. Each animal's body sets the power they can give, and for how long.
 - e.g. Leafcutter ants can carry loads about eight times their own weight. Being small helps, because a small body weighs very little compared with the strength of its muscles.
 - e.g. An elephant lifting a 200-kilogram log one metre does about 2,000 joules of work on the log.
 - e.g. A person's whole body at rest uses about 80 to 100 watts. Nearly all of it leaves as heat and very little as work on other things.
-### The science word 'work' leaves out most of what people mean by work · *idea*
+### What science leaves out of 'work' · *idea*
+**In short:** The science word 'work' leaves out most of what people mean by work.
+
 **Definition:** The physics meaning of work counts only energy passed on by a force that moves something. Thinking, caring, teaching, planning and waiting are work in everyday life. The physics meaning does not count them.
 
-Your brain uses about 20 watts while you solve a sum. It moves nothing, so by the physics meaning it does no work on anything. A person who watches a sick child all night lifts very little. A cook who decides what forty people will eat does the hardest part while standing still. Physics chose a narrow meaning on purpose, because a narrow thing can be measured. That choice says nothing about what is valuable. So which kinds of work should be counted, and who decides? This is a real question, and people answer it differently.
+We began with the everyday word and the science word. Now we come back to the difference.
+
+Your brain uses about 20 watts while you solve a sum. It moves nothing, so by the physics meaning it does no work on anything. A person who watches a sick child all night lifts very little. A cook who decides what forty people will eat does the hardest part while standing still.
+
+Physics chose a narrow meaning on purpose, because a narrow thing can be measured. That choice says nothing about what is valuable. So which kinds of work should be counted, and who decides? This is a real question, and people answer it differently.
 - e.g. A chess player sitting for five hours can be worn out, though the pieces moved weigh a few grams.
 - e.g. Remembering which child needs what, and when, is work that leaves no joules behind.
 - e.g. A security guard, a lifeguard and a night nurse are paid to be ready, not to move things.

@@ -4284,6 +4284,11 @@ html:has(.fxdlg[open]) {
 .fxtxt h2 {
   font-size: var(--fs-6);
 }
+.fxtake {
+  font-size: var(--fs-4);
+  font-style: italic;
+  color: var(--muted);
+}
 .fxtxt h3 {
   font-size: var(--fs-5);
   margin-top: 6px;

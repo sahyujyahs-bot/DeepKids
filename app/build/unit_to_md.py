@@ -21,7 +21,8 @@ w("## Learning outcomes"); [w(f"{i}. {x}") for i, x in enumerate(u["outcomes"])]
 w("\n## Terms"); [w(f"- **{t['term']}**: {t['meaning']} *e.g.* {t['example']}") for t in u["terms"]]
 w("\n## Explanations")
 for x in u["explanations"]:
-    w(f"### {x['concept']} · *{x['status']}*")
+    w(f"### {x.get('term', x['concept'])} · *{x['status']}*")
+    if x.get("term"): w(f"**In short:** {x['concept']}\n")
     if x.get("definition"): w(f"**Definition:** {x['definition']}\n")
     w(x.get("description", "")); [w(f"- e.g. {e}") for e in x["examples"]]
     [w(f"- **{p['who']}:** {p['explanation']}") for p in x.get("perspectives", [])]

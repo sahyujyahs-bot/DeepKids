@@ -104,6 +104,9 @@ def parent_test(u):
     # one idea per card: a long explanation is usually three ideas heaped into one (found in review of the speed unit)
     heaped = [f"'{e.get('concept', '')[:50]}' ({len(e.get('description', '').split())} words)" for e in u.get("explanations", []) if len(e.get("description", "").split()) > 140]
     if heaped: W.append("explanations that carry more than one idea (over 140 words): split each into cards that each make one point, in the order a learner needs them: " + " | ".join(heaped[:4]))
+    # every explanation card has a short heading, so the family can see what is being taught (WRITER_BRIEF.md G2)
+    noterm = [f"'{e.get('concept', '')[:40]}'" for e in u.get("explanations", []) if not (e.get("term") and len(e["term"].split()) <= 6)]
+    if noterm: W.append(f"{len(noterm)} explanations have no short `term` heading (1 to 4 plain words, WRITER_BRIEF.md G2): " + " | ".join(noterm[:3]))
     # the shopping list must cover what the hands-on parts need (found in review: one item for a unit with eleven hands-on parts)
     hands = sum(len(u.get(k, [])) for k in FLOW)
     if hands >= 4 and len(u.get("buy", [])) < 5: W.append(f"the shopping list has {len(u.get('buy', []))} items for {hands} hands-on parts: list everything a family may need to buy or find (tools, materials, printing), with ₹ prices and cheap alternatives (WRITER_BRIEF.md, `buy`)")

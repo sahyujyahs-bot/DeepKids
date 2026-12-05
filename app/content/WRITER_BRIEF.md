@@ -26,6 +26,7 @@ Every section is written with care, thoroughly, thought through and free of bias
 13. **Roots tell the child how understanding this concept brings them closer to who they are, what life is and what this world is** (section J).
 14. **Spotted and applications connect the concept to the child's everyday life,** never a shallow list to fill the page (section K).
 15. **Say where science runs out.** Where a unit uses a word that sounds defined but is not (energy, time, space, life, consciousness, matter, gravity), tell the child plainly that science has no final definition, how we use the word, and what nobody yet knows. Confusion and questions are what build science (principle 6, section B).
+16. **Teach the explanation cards like a patient teacher, one step at a time.** Read the cards in order as a parent who knows only basic science. Every card must follow section G2.
 
 Where the words "lesson" and "unit" appear: families only ever read "this lesson", "this idea" or the name of the thing. "Unit" and "topic" are our filing words and never go into text a family reads.
 
@@ -198,6 +199,19 @@ Every question anywhere (quiz, refresher, worksheet, check, game, fill-in, match
 - **Depth: follow the idea all the way out.** From the child's hands out to atoms and electrons, energy and heat, the Earth and the cosmos, living bodies, and what nobody knows yet, honestly marked `idea` or `debated`. The founder's Gravity chapter runs from jumping and Jenga to spacetime and gravitons. Children find these ideas intuitive. Tell them simply and honestly.
 - **Life and philosophy.** Big questions connect the science to life, fairness and how we know things.
 - **Realistic time.** Each part's minutes must be doable by a real family. Do not overload a day.
+
+
+### G2. Explanation cards: teach in order, never dump (found in the Work and power review)
+
+A card list that is correct but reads like an information dump fails. Write every `explanations` list this way:
+
+- **A short heading for every card (`term`).** One to four plain words, the name of the thing being taught: "Force and the newton", "Weight", "Work", "Energy", "Average speed", "Relative speed". It is the heading the family sees and looks for. The old sentence goes into `concept` as the one-line takeaway, in the simplest words possible. Every named idea gets its own card and its own `term`. Never bury "instantaneous speed" or "kilowatt-hour" inside another card.
+- **One idea, one card, in the order a learner needs them.** Before writing, list the cards and, for each, what it assumes. Nothing may be assumed that an earlier card (or the child's everyday life) has not built. A word is never used before the card that teaches it. If a card would need a word the lesson has not taught, move that card later or add a card before it.
+- **Hand-hold with steps.** Inside `description`, use short paragraphs separated by a blank line. First a link back ("Now that we can count a force, we can count work"), then something the child can feel or picture, then the name, then a number or a sum, then how we use it. A parent with no science beyond the basics must be able to follow without skipping.
+- **Link every card to the one before it.** The first sentence of a card says where we are in the story of the lesson. The last card closes the loop back to the opening.
+- **Examples play into the idea.** Each example applies the idea just taught, with the same words. An example that needs a new idea belongs on a later card.
+- **Add ideas only in a flow.** A new idea, such as the Moon weighing less, is welcome when it drives the point home and comes after what it leans on. Never remove a true, useful point to make a card simpler.
+- **Check:** the validator flags a card without `term`. The reviewer reads the cards aloud in order and lists, for each card, what it assumes; any assumption no earlier card builds is fixed.
 
 ---
 
