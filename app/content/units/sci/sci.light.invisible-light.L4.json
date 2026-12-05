@@ -40,7 +40,7 @@
   },
   {
    "term": "The spectrum",
-   "concept": "Waves longer than red and shorter than violet exist too. Together they make the spectrum.",
+   "concept": "Red and violet are only the middle of a much longer range of light. We call it the spectrum.",
    "status": "defined",
    "definition": "The electromagnetic spectrum is the whole family of light waves, from the longest to the shortest. The parts run from radio waves to gamma rays.",
    "description": "Red and violet are only the ends of what our eyes can see. Waves longer than red exist, and waves shorter than violet exist too.\n\nThe whole range is called the electromagnetic spectrum. People have named seven parts. From longest to shortest they are radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays.\n\nThey are not seven different things. They are one kind of wave at different lengths. In empty space they all travel at the same speed, about 3 lakh kilometres each second.\n\nPeople drew the borders for convenience. Nothing in nature marks where infrared becomes microwave. Picture the spectrum as a road from Kanyakumari to Kashmir. Visible light is much less than one step of it.",
@@ -167,7 +167,7 @@
   },
   {
    "term": "The ozone layer",
-   "concept": "A layer of ozone high in the air absorbs most of the Sun's harmful ultraviolet.",
+   "concept": "A layer of ozone gas high up shields us from most of the Sun's harmful ultraviolet.",
    "status": "defined",
    "definition": "Ozone is a gas whose molecule is made of three oxygen atoms. A layer of air rich in ozone, about 15 to 35 kilometres above the ground, absorbs most of the Sun's shorter-wavelength ultraviolet.",
    "description": "If ultraviolet is so harmful, why are we not burned all the time? The Sun sends out much more than reaches your skin.\n\nHigh in the air is a layer of a gas called ozone. It absorbs most of the stronger ultraviolet before it gets down. Life on land depends on it.\n\nIn 1974 the chemists Mario Molina, from Mexico, and Sherwood Rowland warned that gases then used in fridges and spray cans would break ozone apart. Some companies said they were wrong.\n\nIn 1985 three British scientists, Joseph Farman, Brian Gardiner and Jonathan Shanklin, reported that ozone over Antarctica thinned badly each spring. In 1987 countries signed an agreement at Montreal to stop making those gases. India joined later.\n\nThe layer is now slowly recovering, and is expected to take several more decades.",
@@ -348,7 +348,7 @@
    "concept": "Air lets visible light and radio waves through and stops most other light. Eyes fit what gets through.",
    "status": "defined",
    "definition": "The Earth's atmosphere is transparent to visible light and to many radio waves. It absorbs most ultraviolet, X-rays, gamma rays and much of the infrared.",
-   "description": "Why are some telescopes on mountains or in space? The reason is the air.\n\nAir looks perfectly clear. To visible light and radio waves, it nearly is. To most other light it is like a thick curtain. Ozone and oxygen absorb most ultraviolet. X-rays and gamma rays from space are stopped high up. Water vapour absorbs much of the infrared. So telescopes for those are sent into space, or put on high, dry mountains such as Hanle in Ladakh.\n\nThis also explains our eyes. The Sun's strongest light is visible, and the air lets it through. Water does too, and blocks nearly everything else. The first eyes are thought to have formed in the sea. So eyes are tuned to the light that was plentiful where living beings were. A being under a different star might have a different 'visible'.",
+   "description": "Air looks perfectly clear. To visible light and radio waves, it nearly is. To most other light it is like a thick curtain. Ozone and oxygen absorb most ultraviolet. X-rays and gamma rays from space are stopped high up. Water vapour absorbs much of the infrared. So telescopes for those are sent into space, or put on high, dry mountains such as Hanle in Ladakh.\n\nThis also explains our eyes. The Sun's strongest light is visible, and the air lets it through. Water does too, and blocks nearly everything else. The first eyes are thought to have formed in the sea. So eyes are tuned to the light that was plentiful where living beings were. A being under a different star might have a different 'visible'.",
    "examples": [
     "The James Webb Space Telescope observes infrared from far out in space, where no air or heat from the Earth gets in the way.",
     "Deep in the sea only blue-green light remains, and many deep-sea animals have eyes tuned to blue-green."
@@ -368,7 +368,7 @@
   },
   {
    "term": "Fluorescence",
-   "concept": "Some materials take in ultraviolet and give out visible light.",
+   "concept": "Fluorescence turns unseen ultraviolet into light we can see.",
    "status": "defined",
    "definition": "Fluorescence is when a material absorbs light of a short wavelength and at once gives out light of a longer wavelength.",
    "description": "Now we can see how unseen ultraviolet can be made to show itself. Light does not always leave a thing at the wavelength at which it arrived.\n\nSome materials absorb ultraviolet and give out visible light. This is fluorescence.\n\nInside a tube light, electricity makes a gas give off ultraviolet. A white coating on the glass absorbs it and gives out visible light, which is the light you see.",
