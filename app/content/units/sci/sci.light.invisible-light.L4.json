@@ -23,10 +23,11 @@
  ],
  "explanations": [
   {
-   "concept": "Light is a wave, and every wave has a wavelength",
+   "term": "Light as a wave",
+   "concept": "Light is a wave, and its wavelength is the length of one ripple.",
    "status": "defined",
    "definition": "The wavelength of a wave is the distance from one crest to the next crest. Light is a wave of electric and magnetic force that can travel through empty space. Such a wave is called an electromagnetic wave.",
-   "description": "Drop a pebble into still water and ripples spread out. The distance from the top of one ripple to the top of the next is the wavelength. Light also travels as a wave. It is not a wave of water or air. It is a wave of electric and magnetic force, and it can cross empty space. Its wavelengths are very small. They are measured in nanometres. One nanometre is a millionth of a millimetre. Violet light has a wavelength of close to 400 nanometres. Red light has close to 700 nanometres. The other colours lie in between. So about 1,400 waves of red light, laid end to end, would cross one millimetre. Divide 700 into 1,000,000 nanometres to get that number. Your eye reads different wavelengths as different colours.",
+   "description": "Think of a pebble dropped in still water. Ripples spread out, and the distance from the top of one ripple to the top of the next is the wavelength.\n\nLight travels as a wave too, though not a wave of water or air. It is a wave of electric and magnetic force, and it can cross empty space.\n\nLight's waves are tiny, so we count them in nanometres. One nanometre is a millionth of a millimetre. Violet light is close to 400 nanometres long, red close to 700, and the other colours lie between.\n\nDivide 700 into 1,000,000 nanometres and you get about 1,400. So 1,400 red waves, end to end, would cross one millimetre. Your eye reads each wavelength as a different colour.",
    "examples": [
     "Ripples in a steel tumbler of water tapped on the side have wavelengths of a few millimetres.",
     "Green light, in the middle of the rainbow, has a wavelength of close to 550 nanometres.",
@@ -38,10 +39,11 @@
    "context": "This card explains wavelength, the one measure that tells all the kinds of light apart."
   },
   {
-   "concept": "The electromagnetic spectrum is one thing, cut into parts by us",
+   "term": "The spectrum",
+   "concept": "Waves longer than red and shorter than violet exist too. Together they make the spectrum.",
    "status": "defined",
    "definition": "The electromagnetic spectrum is the whole family of light waves, from the longest to the shortest. The parts run from radio waves to gamma rays.",
-   "description": "Wavelengths do not stop at red and violet. Waves longer than red exist, and waves shorter than violet exist. The full range is called the electromagnetic spectrum. People have named seven parts of it. From longest to shortest they are radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays. These are not seven different things. They are one kind of wave at different lengths. In empty space they all travel at the same speed, about 3 lakh kilometres each second. The borders between the parts are fixed by people for convenience. Nothing in nature marks the spot where infrared becomes microwave. Visible light is a very thin slice. If the spectrum were a road from Kanyakumari to Kashmir, visible light would be much less than one step of it.",
+   "description": "Red and violet are only the ends of what our eyes can see. Waves longer than red exist, and waves shorter than violet exist too.\n\nThe whole range is called the electromagnetic spectrum. People have named seven parts. From longest to shortest they are radio waves, microwaves, infrared, visible light, ultraviolet, X-rays and gamma rays.\n\nThey are not seven different things. They are one kind of wave at different lengths. In empty space they all travel at the same speed, about 3 lakh kilometres each second.\n\nPeople drew the borders for convenience. Nothing in nature marks where infrared becomes microwave. Picture the spectrum as a road from Kanyakumari to Kashmir. Visible light is much less than one step of it.",
    "examples": [
     "A radio wave from an FM station is about 3 metres long.",
     "A wave of light from a TV remote is a little under one thousandth of a millimetre long.",
@@ -61,10 +63,11 @@
    "context": "This card lays out the whole spectrum in order and shows that its seven names are labels on one continuous thing."
   },
   {
-   "concept": "The shorter the wavelength, the more energy each packet of light carries",
+   "term": "Photons and energy",
+   "concept": "Light comes in packets called photons. Shorter waves carry more energy in each packet.",
    "status": "defined",
    "definition": "Light arrives in tiny packets called photons. A photon of short-wavelength light carries more energy than a photon of long-wavelength light.",
-   "description": "Light acts like a wave when it travels. When it arrives, it delivers its energy in tiny packets. A packet of light is called a photon. Energy is a number physicists calculate that stays the same in total when things change. Science has no final account of what energy is, but the number works. Here is the rule that matters for this lesson. The shorter the wavelength, the more energy in each photon. A photon of violet light carries nearly twice the energy of a photon of red light. An X-ray photon carries thousands of times more. A radio photon carries far less. This one rule explains why sunshine through a window is safe to sit in, and why too much ultraviolet or X-ray light is not.",
+   "description": "We have seen light as a wave. It has a second side, which shows when light arrives. Light delivers its energy in tiny packets. A packet of light is called a photon.\n\nThe rule that matters for this lesson is simple. The shorter the wavelength, the more energy in each photon. A violet photon carries nearly twice the energy of a red one. An X-ray photon carries thousands of times more. A radio photon carries far less.\n\nEnergy is a number physicists calculate that stays the same in total when things change. Science has no final account of what energy is, but the number works.\n\nThis one rule explains why sunshine through a window is safe to sit in, and why too much ultraviolet or X-ray light is not.",
    "examples": [
     "A dim violet lamp and a bright red lamp: the red lamp sends more photons, but each violet photon carries more energy.",
     "Photographic paper in old darkrooms was handled under a dim red lamp, because it did not react to red light. Red photons carry too little energy to change it."
@@ -83,10 +86,11 @@
    "context": "This card gives the rule that decides which kinds of light can harm living cells: shorter waves carry more energy in each packet."
   },
   {
-   "concept": "Infrared is light just longer than red, and it carries heat to your skin",
+   "term": "Infrared",
+   "concept": "Infrared is light just longer than red. Your skin feels it as warmth.",
    "status": "defined",
    "definition": "Infrared is electromagnetic waves with wavelengths longer than red light and shorter than microwaves. When a thing absorbs infrared, the thing gets hotter.",
-   "description": "In 1800 the astronomer William Herschel, in England, split sunlight into colours with a glass prism. He put a thermometer in each colour. Then he put one just beyond the red end, where no light could be seen. That thermometer rose too, and by more than the ones in the colours. Something from the Sun was landing there. It is now called infrared, which means 'below red'. Infrared is light with waves a little longer than red. Your eyes do not detect it. Your skin does, as heat, because skin absorbs infrared and gets hotter. So infrared is not heat itself. It is light that heats whatever absorbs it. About half of the Sun's energy that reaches the ground arrives as infrared.",
+   "description": "The spectrum has a part just beyond red, and its discovery began with a thermometer.\n\nIn 1800 the astronomer William Herschel, in England, split sunlight into colours with a glass prism. He put a thermometer in each colour. Then he put one just beyond the red end, where no light could be seen. It rose too, and by more than the ones in the colours.\n\nSomething from the Sun was landing there. It is now called infrared, which means 'below red'. Your eyes do not detect it, but your skin does, as heat.\n\nSo infrared is not heat itself. It is light that heats whatever absorbs it. About half of the Sun's energy that reaches the ground arrives as infrared.",
    "examples": [
     "Hold your palm near a wall that has stood in the afternoon sun, without touching it. You feel its warmth across the gap, and most of that warmth arrives as infrared.",
     "A TV remote sends its commands as flashes of infrared light.",
@@ -106,10 +110,11 @@
    "context": "This card tells how infrared was found beyond the red end of the rainbow, and what it does."
   },
   {
-   "concept": "Every thing glows, and the temperature decides the wavelength",
+   "term": "Everything glows",
+   "concept": "Every thing glows because of its temperature. Hotter things glow with shorter waves.",
    "status": "defined",
    "definition": "Every object gives off electromagnetic waves because of its temperature. The hotter the object, the shorter the wavelength at which it glows most strongly.",
-   "description": "A lamp glows. So does a stone, a tree and you. Every thing sends out light because of its temperature. Cool things send long waves, and hot things send shorter ones. Your body is at about 37 degrees Celsius. You glow most strongly in infrared, at a wavelength of about one hundredth of a millimetre. Nobody sees the glow, but a thermal camera does. An iron rod in a blacksmith's fire starts dark, then glows dull red, then orange, then yellow-white as it gets hotter. The surface of the Sun is at about 5,500 degrees Celsius. At that temperature the strongest glow falls in the visible range. So the light our eyes are tuned to is the light the Sun gives most of.",
+   "description": "Infrared has a surprise. The Sun is not the only thing that sends it. A lamp glows. So does a stone, a tree and you.\n\nEvery thing sends out light because of its temperature. Cool things send long waves, and hot things send shorter ones.\n\nYour body is at about 37 degrees Celsius. You glow most strongly in infrared, at about one hundredth of a millimetre. Nobody sees this glow, but a thermal camera, which sees infrared, does.\n\nAn iron rod in a blacksmith's fire starts dark, then glows dull red, orange, then yellow-white as it gets hotter. The Sun's surface, at about 5,500 degrees Celsius, glows most strongly in the visible range. So our eyes are tuned to the light the Sun gives most.",
    "examples": [
     "A forehead thermometer reads the infrared glow of your skin and works out your temperature without touching you.",
     "Fire services use thermal cameras to find people in smoke, because infrared passes through smoke better than visible light does.",
@@ -129,10 +134,11 @@
    "context": "This card shows that all things give off light, mostly infrared, and that hotter things glow at shorter wavelengths."
   },
   {
-   "concept": "Ultraviolet is light just shorter than violet, and it can change molecules",
+   "term": "Ultraviolet",
+   "concept": "Ultraviolet is light just shorter than violet. Its packets can change molecules in skin.",
    "status": "defined",
    "definition": "Ultraviolet, or UV, is electromagnetic waves with wavelengths shorter than violet light and longer than X-rays. Its photons carry enough energy to change some molecules in living cells.",
-   "description": "In 1801, a year after Herschel, the German scientist Johann Ritter tested the other end of the rainbow. He used a chemical that darkens in light. It darkened fastest just beyond the violet, where nothing could be seen. That unseen light is called ultraviolet, which means 'beyond violet'. Sunlight carries a little of it. Ultraviolet photons have more energy than visible ones. They carry enough to change molecules in skin. Some of that change is useful. Your skin uses ultraviolet to make vitamin D, which bones need. Too much is harmful. It burns skin and can damage DNA, the long molecule in each cell that holds the cell's information. Skin of every shade can be harmed. Darker skin has more of a pigment called melanin, which gives some protection but not complete protection.",
+   "description": "Now to the other end of the rainbow. In 1801, a year after Herschel, the German scientist Johann Ritter used a chemical that darkens in light. It darkened fastest just beyond the violet, where nothing could be seen.\n\nThat unseen light is called ultraviolet, which means 'beyond violet'. Sunlight carries a little of it.\n\nBy our rule, its photons carry more energy than visible ones, enough to change molecules in skin. Some change is useful: skin uses ultraviolet to make vitamin D, which bones need.\n\nToo much is harmful. It burns skin and can damage DNA, the long molecule in each cell that holds the cell's information. Skin of every shade can be harmed. Darker skin has more melanin, a pigment that gives some protection, but not complete protection.",
    "examples": [
     "Clothes and posters left in a sunny window fade, because ultraviolet breaks the molecules of the dyes.",
     "People who walk on snow in Ladakh wear dark glasses, because snow reflects ultraviolet into the eyes.",
@@ -144,10 +150,11 @@
    "context": "This card tells how ultraviolet was found beyond the violet end of the rainbow, and why it both helps and harms skin."
   },
   {
-   "concept": "Staying safe from ultraviolet: shade, cloth, a hat, sunscreen, and never looking at the Sun",
+   "term": "Staying safe from UV",
+   "concept": "Ultraviolet is strongest at midday. Shade, cloth, sunscreen and glasses protect you.",
    "status": "defined",
    "definition": "The UV index is a number that says how strong the ultraviolet from the Sun is at a place and time. The higher the number, the faster unprotected skin and eyes are harmed.",
-   "description": "Ultraviolet from the Sun is strongest in the middle of the day, when the Sun is high. It is stronger in the mountains, where there is less air above you. Thin cloud does not stop it, so you can burn on a cloudy day. Four things protect you. Shade is the first. Cloth is the second: a cotton shirt with sleeves and a hat with a brim. Sunscreen on bare skin is the third, put on again after swimming or sweating. Sunglasses that block ultraviolet are the fourth. One rule has no exceptions. Never look at the Sun, with or without sunglasses, and never through a lens, binoculars or a telescope. The Sun's light can damage the back of the eye in seconds, and it does not hurt while it happens.",
+   "description": "Since ultraviolet can harm, we need to know when it is strong. The UV index is a number for exactly that.\n\nUltraviolet from the Sun is strongest at midday, when the Sun is high. It is stronger in the mountains, where there is less air above you. Thin cloud does not stop it, so you can burn on a cloudy day.\n\nFour things protect you. First, shade. Second, cloth: a cotton shirt with sleeves and a hat with a brim. Third, sunscreen on bare skin, put on again after swimming or sweating. Fourth, sunglasses that block ultraviolet.\n\nOne rule has no exceptions. Never look at the Sun, with or without sunglasses, or through a lens, binoculars or a telescope. It can damage the back of the eye in seconds, and it does not hurt while it happens.",
    "examples": [
     "Most of India has a high UV index around midday for much of the year.",
     "Playing outside before about 10 in the morning or after about 4 in the afternoon gives much less ultraviolet than playing at noon.",
@@ -159,10 +166,11 @@
    "context": "This card gives the plain safety rules for ultraviolet light and for the Sun."
   },
   {
-   "concept": "The ozone layer high in the air stops most of the Sun's harmful ultraviolet",
+   "term": "The ozone layer",
+   "concept": "A layer of ozone high in the air absorbs most of the Sun's harmful ultraviolet.",
    "status": "defined",
    "definition": "Ozone is a gas whose molecule is made of three oxygen atoms. A layer of air rich in ozone, about 15 to 35 kilometres above the ground, absorbs most of the Sun's shorter-wavelength ultraviolet.",
-   "description": "The Sun sends out much more ultraviolet than reaches your skin. High in the air is a layer with a gas called ozone. Ozone absorbs most of the stronger ultraviolet before it gets down. Life on land depends on this layer. In 1974 the chemists Mario Molina, from Mexico, and Sherwood Rowland warned that gases then used in fridges and spray cans would break ozone apart. Some companies said they were wrong. In 1985 three British scientists, Joseph Farman, Brian Gardiner and Jonathan Shanklin, reported that the ozone over Antarctica had thinned badly each spring. In 1987 countries signed an agreement at Montreal to stop making those gases. India joined later. The ozone layer is now slowly recovering, and is expected to take several more decades.",
+   "description": "If ultraviolet is so harmful, why are we not burned all the time? The Sun sends out much more than reaches your skin.\n\nHigh in the air is a layer of a gas called ozone. It absorbs most of the stronger ultraviolet before it gets down. Life on land depends on it.\n\nIn 1974 the chemists Mario Molina, from Mexico, and Sherwood Rowland warned that gases then used in fridges and spray cans would break ozone apart. Some companies said they were wrong.\n\nIn 1985 three British scientists, Joseph Farman, Brian Gardiner and Jonathan Shanklin, reported that ozone over Antarctica thinned badly each spring. In 1987 countries signed an agreement at Montreal to stop making those gases. India joined later.\n\nThe layer is now slowly recovering, and is expected to take several more decades.",
    "examples": [
     "The gases that harmed ozone are called CFCs. New fridges and air conditioners no longer use them.",
     "Molina and Rowland shared a Nobel Prize in 1995 with Paul Crutzen for their work on ozone."
@@ -173,10 +181,11 @@
    "context": "This card explains what shields living things from most ultraviolet, and tells how people nearly damaged that shield and then acted."
   },
   {
-   "concept": "Many other beings see ultraviolet, so a flower looks different to a bee",
+   "term": "Seeing ultraviolet",
+   "concept": "Bees and many birds see ultraviolet, so a flower looks different to them.",
    "status": "defined",
    "definition": "The range of wavelengths an eye can detect differs from one kind of animal to another. Bees, many birds and many other insects detect ultraviolet, which human eyes do not.",
-   "description": "The word 'visible' means visible to humans. Other eyes have other ranges. A honeybee's eye detects ultraviolet, blue and green. She does not detect red, so a red hibiscus may look dark to her. Many flowers have marks that show only in ultraviolet. To us a yellow flower may look plain all over. To a bee the same flower can have a dark centre with lines leading in, pointing to the nectar. Many birds also see ultraviolet, and some have feather patterns that only other birds can see. So which is the true look of the flower: ours, or the bee's? Each eye reports a different part of the same light. No eye reports all of it.",
+   "description": "We said the Sun's ultraviolet is unseen. It is unseen by us. Other beings see it.\n\nThe word 'visible' means visible to humans. A honeybee's eye detects ultraviolet, blue and green. She does not detect red, so a red hibiscus may look dark to her.\n\nMany flowers have marks that show only in ultraviolet. To us a yellow flower may look plain all over. To a bee the same flower can have a dark centre with lines leading in, pointing to the nectar. Many birds also see ultraviolet, and some have feather patterns only other birds can see.\n\nSo which is the true look of the flower: ours, or the bee's? Each eye reports a different part of the same light. No eye reports all of it.",
    "examples": [
     "A sunflower photographed with a camera that records ultraviolet shows a dark ring at the centre that our eyes miss.",
     "Scorpions glow blue-green under an ultraviolet lamp. Scientists are still testing ideas about why.",
@@ -196,10 +205,11 @@
    "context": "This card shows that the edge of 'visible' is different for different animals, and asks whose view of a flower is the true one."
   },
   {
-   "concept": "X-rays pass through skin and muscle and are stopped by bone",
+   "term": "X-rays",
+   "concept": "X-rays pass through skin and muscle but bone stops them, so they make shadow pictures.",
    "status": "defined",
    "definition": "X-rays are electromagnetic waves with wavelengths roughly a thousand times shorter than visible light. They pass through soft parts of the body and are absorbed more by dense parts such as bone and metal.",
-   "description": "In November 1895 the German physicist Wilhelm Röntgen was passing electricity through a glass tube with the air pumped out. The tube was wrapped in black card. A coated screen across the dark room began to glow. Something unseen was passing through the card. He did not know what it was, so he called it X, as in an unknown number. X-rays turned out to be light of very short wavelength. They pass easily through skin and muscle. Bone, which is denser and has calcium, absorbs more of them. So an X-ray picture is a shadow picture. The bones cast a shadow on the detector and show up pale. One of the first X-ray pictures was of the hand of Anna Bertha Röntgen, his wife, with her ring.",
+   "description": "Beyond ultraviolet the waves get shorter still, and we reach X-rays.\n\nIn November 1895 the German physicist Wilhelm Röntgen was passing electricity through a glass tube with the air pumped out. The tube was wrapped in black card. A coated screen across the dark room began to glow. Something unseen was passing through the card. He called it X, as in an unknown number.\n\nX-rays turned out to be light of very short wavelength. They pass easily through skin and muscle. Bone, which is denser and has calcium, absorbs more of them.\n\nSo an X-ray picture is a shadow picture. Bones cast a shadow on the detector and show up pale. One of the first was of the hand of Anna Bertha Röntgen, his wife, with her ring.",
    "examples": [
     "A doctor uses an X-ray picture to see where a bone has cracked.",
     "A dentist's X-ray shows a cavity hidden between teeth.",
@@ -219,10 +229,11 @@
    "context": "This card tells how X-rays were found and why they make a shadow picture of bones."
   },
   {
-   "concept": "X-ray safety: a small dose, only when needed, and never at home",
+   "term": "X-ray safety",
+   "concept": "X-ray packets can damage cells, so X-rays are used only when needed, in small doses.",
    "status": "defined",
    "definition": "Ionising radiation is light with enough energy in each photon to knock electrons out of atoms. X-rays, gamma rays and the shortest ultraviolet are ionising. Ionising radiation can damage the DNA in living cells.",
-   "description": "An X-ray photon carries thousands of times the energy of a visible one. It can knock an electron right out of an atom. Light that can do this is called ionising. In a living cell, that can break DNA. The cell repairs most breaks, but not always correctly. So X-rays are used with care. A medical X-ray uses a very small dose for a fraction of a second. The radiographer, who takes many each day, stands behind a screen. Parts of your body that are not being pictured may be covered with a heavy apron. A doctor asks for an X-ray only when the picture is worth the small risk. Nobody makes X-rays at home, and there is no safe way to try. The early workers did not know the danger, and some were badly hurt.",
+   "description": "An X-ray photon carries thousands of times the energy of a visible one, so X-rays need care. They can knock an electron right out of an atom. Light that can do this is called ionising.\n\nIn a living cell, that can break DNA. The cell repairs most breaks, but not always correctly.\n\nSo a medical X-ray uses a very small dose for a fraction of a second. The radiographer, who takes many each day, stands behind a screen. Parts of your body that are not being pictured may be covered with a heavy apron. A doctor asks for an X-ray only when the picture is worth the small risk.\n\nNobody makes X-rays at home, and there is no safe way to try. The early workers did not know the danger, and some were badly hurt.",
    "examples": [
     "Clarence Dally, who tested X-ray tubes for the inventor Thomas Edison, was burned by years of exposure and died in 1904. Edison is said to have stopped his X-ray work after that.",
     "During the First World War, Marie Curie fitted cars with X-ray machines and drove them to field hospitals. Her daughter Irène helped her. Surgeons used the pictures to find bullets.",
@@ -234,25 +245,40 @@
    "context": "This card says plainly why X-rays can harm cells and how hospitals keep people safe."
   },
   {
-   "concept": "X-rays show the shapes of molecules and the hottest places in space",
+   "term": "X-ray crystallography",
+   "concept": "X-rays bounce off a crystal in a pattern that shows where its atoms sit.",
    "status": "defined",
-   "definition": "X-ray crystallography is a method that finds how atoms are arranged in a crystal from the pattern X-rays make when they bounce off it. X-ray astronomy studies the X-rays that come from very hot gas in space.",
-   "description": "An X-ray's wavelength is about the size of the gap between atoms. So when X-rays pass through a crystal, the rows of atoms scatter them into a pattern of spots. From the spots, scientists work back to where the atoms sit. William and Lawrence Bragg, a father and son, began this about 1912. Dorothy Hodgkin in England used it to find the shapes of penicillin and insulin. In Chennai, then called Madras, G. N. Ramachandran and Gopinath Kartha used it in 1954 to work out the shape of collagen, the protein of skin and tendon. X-rays also come from space, from gas at millions of degrees. The air blocks them, so the telescopes must go above it. India's AstroSat, launched in 2015, observes in X-rays and ultraviolet.",
+   "definition": "X-ray crystallography is a method that finds how atoms are arranged in a crystal from the pattern X-rays make when they bounce off it.",
+   "description": "X-rays are good at more than shadows. Their wavelength is about the size of the gap between atoms.\n\nSo when X-rays pass through a crystal, the rows of atoms scatter them into a pattern of spots. From the spots, scientists work back to where the atoms sit.\n\nWilliam and Lawrence Bragg, a father and son, began this about 1912. Dorothy Hodgkin in England used it to find the shapes of penicillin and insulin. In Chennai, then called Madras, G. N. Ramachandran and Gopinath Kartha used it in 1954 to work out the shape of collagen, the protein of skin and tendon.",
    "examples": [
     "In 1952 Rosalind Franklin and her student Raymond Gosling, in London, took an X-ray picture of DNA known as Photo 51. It later helped Watson and Crick build their model of DNA. Franklin's part was little noticed for years.",
-    "An American X-ray telescope in space is named Chandra, after the Indian-born astrophysicist Subrahmanyan Chandrasekhar.",
     "A grain of salt is a crystal. The Braggs found that its atoms sit in a neat grid, like a kolam of dots in three directions."
    ],
    "perspectives": [],
    "one_view": "These methods and results are well tested and are used in thousands of laboratories.",
-   "art": "A beam passing through a small crystal and making a pattern of spots on a screen, beside a satellite above the Earth looking at a glowing cloud of hot gas.",
-   "context": "This card gives two uses of X-rays beyond medicine: finding the shapes of molecules and studying space, both with Indian work in them."
+   "art": "A crystal of salt with X-rays going in on one side and a pattern of spots on a screen behind it.",
+   "context": "This card shows how X-rays reveal the shapes of molecules."
   },
   {
-   "concept": "Gamma rays have the shortest wavelengths and come from the nucleus of the atom",
+   "term": "X-rays from space",
+   "concept": "Very hot gas in space gives out X-rays. The air blocks them, so telescopes go above it.",
+   "status": "defined",
+   "definition": "X-ray astronomy studies the X-rays that come from very hot gas in space.",
+   "description": "Turn from crystals to the sky. By our earlier rule, the hottest things glow with the shortest waves. Gas at millions of degrees in space gives out X-rays.\n\nThe air blocks X-rays, so the telescopes must go above it. India's AstroSat, launched in 2015, observes in X-rays and ultraviolet.",
+   "examples": [
+    "An American X-ray telescope in space is named Chandra, after the Indian-born astrophysicist Subrahmanyan Chandrasekhar."
+   ],
+   "perspectives": [],
+   "one_view": "These methods and results are well tested and are used in thousands of laboratories.",
+   "art": "A telescope satellite above the clouds, looking at a glowing cloud of hot gas.",
+   "context": "This card shows where X-rays come from in space and why telescopes must leave the air."
+  },
+  {
+   "term": "Gamma rays",
+   "concept": "Gamma rays are the shortest waves. They come from the nucleus of an atom and can kill cells.",
    "status": "defined",
    "definition": "Gamma rays are electromagnetic waves with wavelengths shorter than X-rays. They are given off by the nucleus, the tiny centre of an atom, and by the most violent events in space.",
-   "description": "Beyond X-rays, at the short end of the spectrum, are gamma rays. Their waves are smaller than an atom. They come from the nucleus, the centre of an atom, when it changes or settles. The French scientist Paul Villard found them in 1900 while studying the rays from radium. Gamma photons carry the most energy of all and are strongly ionising. So they can kill living cells. Hospitals use that on purpose. Narrow beams of gamma rays are aimed at a cancer from many directions. The cancer receives a large dose, and the healthy parts around it a small one. Gamma rays are also used to kill germs on sealed medical supplies and on some spices. The Earth's air stops the gamma rays that come from space.",
+   "description": "At the very short end of the spectrum are gamma rays. Their waves are smaller than an atom. They come from the nucleus, the tiny centre of an atom, when it changes or settles. The French scientist Paul Villard found them in 1900 while studying rays from radium.\n\nGamma photons carry the most energy of all and are strongly ionising, so they can kill living cells. Hospitals use that on purpose.\n\nNarrow beams of gamma rays are aimed at a cancer from many directions. The cancer receives a large dose, and the healthy parts around it a small one. Gamma rays also kill germs on sealed medical supplies and on some spices.\n\nThe Earth's air stops the gamma rays that come from space.",
    "examples": [
     "Syringes and bandages are often sterilised with gamma rays after they are sealed in their packets.",
     "Exploding stars and colliding dead stars send out bursts of gamma rays that satellites detect."
@@ -263,10 +289,11 @@
    "context": "This card completes the short end of the spectrum with gamma rays and their use in hospitals."
   },
   {
-   "concept": "Microwaves are waves from a millimetre to about a foot long, used for cooking and for phones",
+   "term": "Microwaves",
+   "concept": "Microwaves are waves from a millimetre to a foot long. They heat food and carry phone signals.",
    "status": "defined",
    "definition": "Microwaves are electromagnetic waves with wavelengths from about one millimetre to about 30 centimetres, between infrared and radio waves.",
-   "description": "Now go the other way from visible light, past infrared. The waves get longer. Waves from about a millimetre to about 30 centimetres are called microwaves. A microwave oven fills its metal box with waves about 12 centimetres long. Water molecules in the food are tugged to and fro by the waves, billions of times each second. That jostling heats the food. The oven's door has a metal sheet with small holes. Visible light is short enough to pass through the holes, so you can look in. The 12 centimetre waves are far too long to fit through, so they stay inside. Mobile phones, Wi-Fi and Bluetooth also use microwaves, at very much lower power. Never use an oven whose door is damaged or does not shut.",
+   "description": "Now go the other way from visible light, past infrared. The waves get longer. Waves from about a millimetre to about 30 centimetres are called microwaves.\n\nA microwave oven fills its metal box with waves about 12 centimetres long. They tug the water molecules in food to and fro, billions of times each second. That jostling heats the food.\n\nThe door has a metal sheet with small holes. Visible light is short enough to pass through them, so you can look in. The 12-centimetre waves are too long to fit, so they stay inside.\n\nMobile phones, Wi-Fi and Bluetooth also use microwaves, at very much lower power. Never use an oven whose door is damaged or does not shut.",
    "examples": [
     "The story goes that Percy Spencer, an American engineer, once felt a sweet melt in his pocket near radar equipment. He then designed the first microwave oven, about 1945.",
     "Weather radar sends out microwaves and times the echo from raindrops to map a coming storm.",
@@ -278,10 +305,11 @@
    "context": "This card explains microwaves, including why you can see into a microwave oven but the waves cannot get out."
   },
   {
-   "concept": "Radio waves are the longest light, and Jagadish Chandra Bose was among the first to master them",
+   "term": "Radio waves",
+   "concept": "Radio waves are the longest light. They pass through walls and carry radio and TV.",
    "status": "defined",
    "definition": "Radio waves are electromagnetic waves with the longest wavelengths, from about a third of a metre to many kilometres.",
-   "description": "The longest waves of all are radio waves. In about 1887 the German physicist Heinrich Hertz made the first ones on purpose, with sparks, and detected them across a room. He proved Maxwell's prediction right. In 1895, in Kolkata, Jagadish Chandra Bose gave a public demonstration. Accounts say he sent short radio waves through walls to ring a bell and set off a small charge of gunpowder in another room. His waves were only millimetres long, and he built new detectors to catch them. He chose not to patent most of his work. The Italian inventor Guglielmo Marconi built a business on radio and shared a Nobel Prize in 1909. Radio waves pass through walls and bend round hills, so they carry radio, television and many other signals.",
+   "description": "Longer still are radio waves, the longest of all. In about 1887 the German physicist Heinrich Hertz made the first ones on purpose, with sparks, and detected them across a room. He proved Maxwell's prediction right.\n\nIn 1895, in Kolkata, Jagadish Chandra Bose gave a public demonstration. Accounts say he sent short radio waves through walls to ring a bell and set off a small charge of gunpowder in another room. His waves were only millimetres long, and he built new detectors to catch them. He chose not to patent most of his work.\n\nThe Italian inventor Guglielmo Marconi built a business on radio and shared a Nobel Prize in 1909.\n\nRadio waves pass through walls and bend round hills, so they carry radio, television and many other signals.",
    "examples": [
     "An FM radio station broadcasts waves about 3 metres long. A medium-wave AM station uses waves hundreds of metres long.",
     "Fishing boats off the coasts of Kerala and Tamil Nadu use radio to call for help and to receive storm warnings.",
@@ -301,10 +329,11 @@
    "context": "This card describes radio waves and gives a careful account of who first made and used them, including J. C. Bose."
   },
   {
-   "concept": "Radio telescopes hear the sky, and India has one of the largest",
+   "term": "Radio telescopes",
+   "concept": "Radio telescopes collect radio waves from space. India has one of the largest.",
    "status": "defined",
    "definition": "A radio telescope is a large dish or set of dishes that collects radio waves coming from space.",
-   "description": "Stars, gas clouds and galaxies send out radio waves as well as visible light. In about 1932 the American engineer Karl Jansky was hunting for the cause of crackle on telephone links. He found a hiss that came from the centre of our galaxy. That began radio astronomy. Radio waves are long, so a radio telescope must be very wide to make a sharp picture. Near Pune in Maharashtra stands the Giant Metrewave Radio Telescope, built by a team led by Govind Swarup. It has 30 dishes, each 45 metres wide, spread across about 25 kilometres and working as one. Earlier, in 1970, Swarup's team built a long radio telescope on a hillside at Ooty in Tamil Nadu, tilted to match the turning of the Earth.",
+   "description": "Radio waves come from the sky too. Stars, gas clouds and galaxies send them out as well as visible light.\n\nIn about 1932 the American engineer Karl Jansky was hunting for the cause of crackle on telephone links. He found a hiss from the centre of our galaxy. That began radio astronomy.\n\nRadio waves are long, so a radio telescope must be very wide to make a sharp picture. Near Pune in Maharashtra stands the Giant Metrewave Radio Telescope, built by a team led by Govind Swarup. It has 30 dishes, each 45 metres wide, spread across about 25 kilometres and working as one.\n\nEarlier, in 1970, Swarup's team built a long radio telescope on a hillside at Ooty in Tamil Nadu, tilted to match the turning of the Earth.",
    "examples": [
     "In 1967 Jocelyn Bell, a student in England, noticed a radio signal from the sky that ticked every 1.3 seconds. She had found the first pulsar, a spinning dead star. The Nobel Prize for it went to her supervisor in 1974 and not to her.",
     "Radio waves pass through cloud, so a radio telescope can work in the monsoon and in daylight."
@@ -315,10 +344,11 @@
    "context": "This card shows how radio waves from space are collected, with India's own great radio telescopes."
   },
   {
-   "concept": "The air lets some light through and stops the rest, and eyes fit the light that gets through",
+   "term": "Air and eyes",
+   "concept": "Air lets visible light and radio waves through and stops most other light. Eyes fit what gets through.",
    "status": "defined",
    "definition": "The Earth's atmosphere is transparent to visible light and to many radio waves. It absorbs most ultraviolet, X-rays, gamma rays and much of the infrared.",
-   "description": "Air looks perfectly clear. To visible light and radio waves, it nearly is. To most other light it is like a thick curtain. Ozone and oxygen absorb most ultraviolet. X-rays and gamma rays from space are stopped high up. Water vapour absorbs much of the infrared. So telescopes for those kinds of light are sent into space, or put on high, dry mountains such as Hanle in Ladakh. This also points to a fact about eyes. The Sun's strongest light is visible light. The air lets it through. Water lets it through too, and blocks nearly everything else, and the first eyes are thought to have formed in the sea. So eyes are tuned to the light that was plentiful where living beings were. A being under a different star might have a different 'visible'.",
+   "description": "Why are some telescopes on mountains or in space? The reason is the air.\n\nAir looks perfectly clear. To visible light and radio waves, it nearly is. To most other light it is like a thick curtain. Ozone and oxygen absorb most ultraviolet. X-rays and gamma rays from space are stopped high up. Water vapour absorbs much of the infrared. So telescopes for those are sent into space, or put on high, dry mountains such as Hanle in Ladakh.\n\nThis also explains our eyes. The Sun's strongest light is visible, and the air lets it through. Water does too, and blocks nearly everything else. The first eyes are thought to have formed in the sea. So eyes are tuned to the light that was plentiful where living beings were. A being under a different star might have a different 'visible'.",
    "examples": [
     "The James Webb Space Telescope observes infrared from far out in space, where no air or heat from the Earth gets in the way.",
     "Deep in the sea only blue-green light remains, and many deep-sea animals have eyes tuned to blue-green."
@@ -337,25 +367,40 @@
    "context": "This card explains why telescopes for invisible light go to space, and why eyes detect the range that they do."
   },
   {
-   "concept": "Some things take in one wavelength and give out another: fluorescence and the Raman effect",
+   "term": "Fluorescence",
+   "concept": "Some materials take in ultraviolet and give out visible light.",
    "status": "defined",
-   "definition": "Fluorescence is when a material absorbs light of a short wavelength and at once gives out light of a longer wavelength. The Raman effect is a tiny change in the wavelength of light when it bounces off molecules.",
-   "description": "Light does not always leave a thing at the wavelength at which it arrived. Some materials absorb ultraviolet and give out visible light. This is fluorescence. It is how unseen ultraviolet can be made to show itself. Inside a tube light, electricity makes a gas give off ultraviolet. A white coating on the glass absorbs it and gives out visible light. In 1928, in Kolkata, C. V. Raman and K. S. Krishnan found a far fainter change. When light of a single colour passes through a clear liquid, a very small part of the scattered light comes out with a slightly changed wavelength. The size of the change is different for each kind of molecule. So the changed light works like a signature of the molecule. Raman won the Nobel Prize in 1930.",
+   "definition": "Fluorescence is when a material absorbs light of a short wavelength and at once gives out light of a longer wavelength.",
+   "description": "Now we can see how unseen ultraviolet can be made to show itself. Light does not always leave a thing at the wavelength at which it arrived.\n\nSome materials absorb ultraviolet and give out visible light. This is fluorescence.\n\nInside a tube light, electricity makes a gas give off ultraviolet. A white coating on the glass absorbs it and gives out visible light, which is the light you see.",
    "examples": [
     "Indian bank notes have marks and threads that glow under an ultraviolet lamp, to help tell real notes from false ones.",
-    "Highlighter ink looks so bright because it turns some ultraviolet from daylight into extra visible light.",
+    "Highlighter ink looks so bright because it turns some ultraviolet from daylight into extra visible light."
+   ],
+   "perspectives": [],
+   "one_view": "Both effects are measured and used every day in laboratories and industry.",
+   "art": "A tube light cut open, with ultraviolet arrows hitting the white coating and visible light coming out.",
+   "context": "This card shows how invisible ultraviolet is turned into visible light."
+  },
+  {
+   "term": "The Raman effect",
+   "concept": "Light bounced off a molecule changes wavelength a little, and the change names the molecule.",
+   "status": "defined",
+   "definition": "The Raman effect is a tiny change in the wavelength of light when it bounces off molecules.",
+   "description": "Fluorescence changes light a lot. A far fainter change also exists. In 1928, in Kolkata, C. V. Raman and K. S. Krishnan found it.\n\nWhen light of a single colour passes through a clear liquid, a very small part of the scattered light comes out with a slightly changed wavelength.\n\nThe size of the change is different for each kind of molecule. So the changed light works like a signature of the molecule.\n\nRaman won the Nobel Prize in 1930.",
+   "examples": [
     "Instruments using the Raman effect identify minerals, medicines and paints without harming the sample. India marks 28 February as National Science Day in memory of the discovery."
    ],
    "perspectives": [],
    "one_view": "Both effects are measured and used every day in laboratories and industry.",
-   "art": "A bank note under a violet lamp with a glowing thread and number, beside a clear liquid in a glass cell with one strong beam going in and a faint beam of a slightly different colour coming out sideways.",
-   "context": "This card shows two ways light changes wavelength, one that lights our rooms and one found in India that identifies molecules."
+   "art": "A beam of single-colour light through a glass of clear liquid, with a faint beam of a slightly different colour coming out to the side.",
+   "context": "This card shows how a small change in scattered light identifies molecules."
   },
   {
-   "concept": "Pictures made with invisible light are translations into colours we can see",
+   "term": "False colour",
+   "concept": "Colours in pictures of invisible light are chosen by people. The shapes and brightness are measured.",
    "status": "idea",
    "definition": "A false-colour image is a picture in which wavelengths the eye cannot detect are shown using colours the eye can detect.",
-   "description": "You have seen pictures of a glowing galaxy in infrared, or a body in a thermal camera, in vivid colours. Those colours are not in the light. Infrared has no colour, because colour is something an eye and brain make from visible wavelengths. A detector measures how much invisible light arrives at each spot. Then people choose a visible colour to stand for each wavelength or each strength. Often longer waves are shown as red and shorter as blue. The shapes and brightness in such a picture are real measurements. The colours are a code that people chose. Is such a picture a true picture? It is true in the way a map is true. It shows what is there in a form our senses can take in.",
+   "description": "We have met many kinds of invisible light. Pictures made with them often come in vivid colours, such as a glowing galaxy in infrared, or a body in a thermal camera.\n\nThose colours are not in the light. Infrared has no colour, because colour is something an eye and brain make from visible wavelengths.\n\nA detector measures how much invisible light arrives at each spot. Then people choose a visible colour to stand for each wavelength or strength. Often longer waves are shown as red and shorter as blue.\n\nThe shapes and brightness in such a picture are real measurements. The colours are a code that people chose. Is it a true picture? It is true in the way a map is true. It shows what is there in a form our senses can take in.",
    "examples": [
     "In a weather report, a thermal picture of a cyclone over the Bay of Bengal may show the coldest, highest clouds in red. The map-maker chooses that colour.",
     "A hospital X-ray is shown in black and white, though X-rays are neither black nor white."
@@ -374,10 +419,11 @@
    "context": "This card explains how we can have pictures made from light that no eye can see, and how far to trust their colours."
   },
   {
-   "concept": "The oldest light in the universe has been stretched into microwaves",
+   "term": "The oldest light",
+   "concept": "The oldest light has stretched into microwaves and fills the whole sky.",
    "status": "defined",
    "definition": "The cosmic microwave background is a faint glow of microwaves that comes evenly from every direction of the sky. It is light left from the hot early universe.",
-   "description": "In 1964 two American radio engineers, Arno Penzias and Robert Wilson, could not get rid of a faint hiss in their antenna. It came from every direction, day and night. They even cleaned out pigeon droppings to be sure. The hiss was light from the young universe. Long ago the universe was hot and glowing all through. That glow began as visible and infrared light. Since then space itself has stretched, and the waves of that light have stretched with it, to about a thousand times their first length. Today they are microwaves, about a millimetre or two long. This shows the deepest link of all between the parts of the spectrum. Stretch a wave of visible light enough, and it is a microwave.",
+   "description": "Now the longest journey of any light. In 1964 two American radio engineers, Arno Penzias and Robert Wilson, could not get rid of a faint hiss in their antenna. It came from every direction, day and night. They even cleaned out pigeon droppings to be sure.\n\nThe hiss was light from the young universe. Long ago the universe was hot and glowing all through. That glow began as visible and infrared light.\n\nSince then space itself has stretched, and the waves have stretched with it, to about a thousand times their first length. Today they are microwaves, about a millimetre or two long.\n\nThis shows the deepest link of all between the parts of the spectrum. Stretch a wave of visible light enough, and it is a microwave.",
    "examples": [
     "A small part of the 'snow' on an old television with no station tuned in came from this ancient light.",
     "Penzias and Wilson shared a Nobel Prize in 1978."
@@ -388,10 +434,11 @@
    "context": "This card shows that one kind of light can become another simply by being stretched, using the oldest light there is."
   },
   {
-   "concept": "What is light? A wave and a packet, and nobody has a single picture",
+   "term": "What is light?",
+   "concept": "Light acts like a wave and like a packet. Nobody has one picture that covers both.",
    "status": "idea",
    "definition": "Light acts like a wave when it travels and like a particle when it is absorbed or given out. Quantum physics, the physics of very small things, predicts both. It gives no everyday picture that covers both.",
-   "description": "This lesson called light a wave, and also said it arrives as packets called photons. Both are needed. Light bends round edges and makes patterns of bright and dark bands, as only waves do. Light also arrives one whole packet at a time, as only particles do. Quantum physics gives sums that predict exactly what will happen in every test. But a wave is spread out and a particle is in one place, and nothing in daily life is both. So physicists can calculate everything about light and still disagree about what light is. That is not a failure. It marks the place where our everyday pictures stop working, and where new ideas may grow. In physics, an 'observer' of light means any detector that measures it, and not a mind.",
+   "description": "Let us close the loop. This lesson called light a wave, and also said it arrives as packets called photons. Both are needed.\n\nLight bends round edges and makes bands of bright and dark, as only waves do. Light also arrives one whole packet at a time, as only particles do.\n\nQuantum physics gives sums that predict exactly what will happen in every test. But a wave is spread out and a particle is in one place, and nothing in daily life is both.\n\nSo physicists can calculate everything about light and still disagree about what light is. That is not a failure. It marks where our everyday pictures stop working, and where new ideas may grow.\n\nIn physics, an 'observer' of light means any detector that measures it, and not a mind.",
    "examples": [
     "Send light through two narrow slits one photon at a time. Each photon lands at one spot. After thousands, the spots build up a pattern of bands that only a wave passing through both slits would make.",
     "A solar panel works because photons knock electrons loose one at a time."

@@ -59,163 +59,317 @@
 - **evidence**: Something we can see, measure or test that helps to show whether an idea is right or wrong. *e.g.* The ages of meteorites are evidence for how old the solar system is. Anyone with the right laboratory can measure them again.
 
 ## Explanations
-### The Sun, the planets and the moons were all made together, about 4.6 billion years ago · *defined*
+### One birthday for all · *defined*
+**In short:** The Sun, planets and moons share one birthday, about 4.6 billion years ago.
+
 **Definition:** The solar system is the Sun and everything that goes round it. Its parts formed together from one cloud about 4.6 billion years ago.
 
-The Sun looks nothing like the Earth, and the Earth looks nothing like the Moon. Yet they are the same age. Rocks from the Moon, rocks that fell from space and the oldest grains on the Earth all give ages close to 4.5 or 4.6 billion years. Nothing found in the solar system is older than about 4.6 billion years. The one exception is tiny grains of dust that were made before the Sun. So the solar system has a birthday, and everything in it shares that birthday.
+This lesson asks how our solar system began. First, a clue: all its parts share one age.
+
+The Sun looks nothing like the Earth, and the Earth looks nothing like the Moon. Yet they are the same age. Rocks from the Moon, rocks that fell from space and the oldest grains on the Earth all give ages close to 4.5 or 4.6 billion years.
+
+Nothing found in the solar system is older than about 4.6 billion years. The one exception is tiny grains of dust that were made before the Sun.
+
+So the solar system has a birthday, and everything in it shares that birthday.
 - e.g. A billion is a thousand million, or one hundred crore. So 4.6 billion years is 460 crore years.
 - e.g. The planets are not small suns. They give off no light of their own. We see them because sunlight falls on them and bounces to our eyes.
 - e.g. Moon rocks brought back by astronauts and by robot craft have been dated in many laboratories. The oldest are close to 4.5 billion years old.
 - **Aryabhata, in the Aryabhatiya, written in 499 CE:** Aryabhata taught, as translators read his verses, that the Moon and the planets have no light of their own and shine because the Sun lights them. So he saw them as lit worlds and not as lamps. He did not write about how they were made.
 - **Astronomers and rock scientists today:** The shared age is the strongest clue that these very different bodies had one beginning. If they had been made at different times in different places, their oldest rocks would give different ages.
-### How long 4.6 billion years is · *defined*
+### How long is a billion years · *defined*
+**In short:** 4.6 billion years is far longer than we can easily picture.
+
 **Definition:** 4.6 billion years is 4,600,000,000 years, far longer than people, animals with bones, or even the continents in their present shapes have existed.
 
-Big numbers are easy to say and hard to feel. Try this. If you counted one number each second, without sleeping, you would need about 146 years to count to 4.6 billion. Now shrink the whole age of the solar system into one year. The Sun and planets form on 1 January. On that scale, the first humans like us appear in the last hour of 31 December. Everything in written history fits in the last minute. One word of care: science has no final definition of time. We use the word for what clocks and calendars count, and this lesson reads a clock that rocks carry inside them.
+We just met a very big number, so let us feel how big it is.
+
+Big numbers are easy to say and hard to feel. If you counted one number each second, without sleeping, you would need about 146 years to count to 4.6 billion.
+
+Now shrink the whole age of the solar system into one year. The Sun and planets form on 1 January. On that scale, the first humans like us appear in the last hour of 31 December. Everything in written history fits in the last minute.
+
+One word of care: science has no final definition of time. We use the word for what clocks and calendars count, and this lesson reads a clock that rocks carry inside them.
 - e.g. One year has about 3 crore 15 lakh seconds. 4.6 billion divided by that number is about 146 years.
 - e.g. The dinosaurs that were not birds died out about 66 million years ago. On the one-year scale, that is around 26 December.
 - **The Puranas, old Indian texts that count time in very long ages:** The Puranas describe a kalpa, called a day of Brahma, that lasts 4.32 billion years. This number comes from a way of counting ages, and not from measuring rocks. It shows that people in India were at ease with spans of billions of years long before modern science measured such spans.
 - **Geologists, who measure ages from rocks:** Their 4.6 billion years comes from counting atoms in rocks, as a later card explains. Two very different roads reached numbers of nearly the same size. Most scholars see the match as chance, because the Puranic number was never measured from rocks.
-### It began as a cold cloud of gas and dust, called a nebula · *defined*
+### The nebula · *defined*
+**In short:** Before the Sun, there was a huge, cold cloud of gas and dust.
+
 **Definition:** A nebula is a huge cloud of gas and dust in the space between the stars.
 
-Before there was a Sun, there was a cloud. It was far wider than the whole solar system is today. Most of it was hydrogen and helium, the two lightest gases. A small part, about one or two parts in a hundred, was dust: grains of rock, metal and ice smaller than grains of flour. That dust had been made inside older stars, which threw it out when they died. So the cloud was already second-hand material.
+Now we go back to before the birthday. What was there before the Sun?
+
+A cloud. It was far wider than the whole solar system is today. Most of it was hydrogen and helium, the two lightest gases. Astronomers call a cloud like this a nebula.
+
+A small part, about one or two parts in a hundred, was dust: grains of rock, metal and ice smaller than grains of flour. That dust had been made inside older stars, which threw it out when they died. So the cloud was already second-hand material.
 - e.g. On a clear, dark night you can find the three stars of Orion's belt. Below them, the middle 'star' of the short line called the sword looks fuzzy. That is the Orion Nebula, a cloud about 1,300 light years away where stars are forming now.
 - e.g. Smoke from an incense stick is tiny solid grains floating in gas. The dust of a nebula is something like that, but spread far, far thinner.
-### Gravity made the cloud fall in on itself · *defined*
+### Gravity · *defined*
+**In short:** Gravity pulled the cloud together, bit by bit.
+
 **Definition:** Gravity is the attraction that every bit of matter has for every other bit of matter. It made the cloud shrink towards its own middle.
 
-Every grain and every atom in the cloud attracted every other. The attraction of one grain is far too weak to notice. But the cloud held an enormous amount of material, and the attractions added up. Once one part of the cloud became a little denser than the rest, it attracted more gas, which made it denser still. The cloud began to fall inward, slowly at first. Scientists can describe very exactly how gravity acts. What gravity finally is, nobody can yet say.
+The cloud did not stay a cloud. Something pulled it together.
+
+Drop a spoon and it falls, because the Earth pulls it. That pull is gravity. Every grain and every atom in the cloud attracted every other.
+
+The pull of one grain is far too weak to notice. But the cloud held an enormous amount of material, and the pulls added up. Once one part of the cloud became a little denser than the rest, it attracted more gas, which made it denser still. The cloud began to fall inward, slowly at first.
+
+Scientists can describe very exactly how gravity acts. What gravity finally is, nobody can yet say.
 - e.g. A mango falls because the Earth and the mango attract each other. The same attraction, between gas and gas, pulled the cloud together.
 - e.g. The cloud took perhaps a hundred thousand years to fall in. That is slow for us and quick for a star.
 - **Astronomers who study old meteorites:** Some meteorites hold traces of a kind of atom that is made in exploding stars and lasts only a short while. This suggests that a star exploded nearby and its blast squeezed our cloud, which started the fall. It is an idea with some evidence, and it is not settled.
 - **Astronomers who model clouds on computers:** A large cold cloud can start to fall in with no push at all, once it is dense enough. On this view no neighbour star is needed.
-### As the cloud shrank, it spun faster and went flat · *defined*
+### Spinning and flattening · *defined*
+**In short:** A shrinking cloud spins faster and flattens into a disc.
+
 **Definition:** A turning thing spins faster when its material moves closer to the middle. A spinning cloud also flattens into a disc.
 
-The cloud was turning very slowly from the start. As it shrank, the turning speeded up. A skater does the same thing: she spins slowly with her arms out, and fast when she pulls them in. The spin also changed the cloud's shape. Gas could fall freely towards the middle from above and below. Gas going round the middle was held out by its own circling. So the ball of cloud sank into a flat, wide disc, like a dosa, turning round a bulge at the centre.
+The cloud was falling inward. Now we ask what its turning did.
+
+The cloud was turning very slowly from the start. As it shrank, the turning speeded up. A skater does the same thing: she spins slowly with her arms out, and fast when she pulls them in.
+
+The spin also changed the cloud's shape. Gas could fall freely towards the middle from above and below. Gas going round the middle was held out by its own circling.
+
+So the ball of cloud sank into a flat, wide disc, like a dosa, turning round a bulge at the centre.
 - e.g. Sit on a chair that turns, hold your arms out and ask someone to spin you gently. Pull your arms in and you should turn faster.
 - e.g. All eight planets go round the Sun the same way, and nearly in one flat sheet. The Sun also spins that same way. This is what a flat spinning disc would leave behind.
 - e.g. A cook who spins roomali roti dough in the air uses the same effect. The spinning dough spreads out wide and flat.
-### The middle of the disc became the Sun · *defined*
+### The Sun is born · *defined*
+**In short:** The middle of the disc grew hot enough to shine. It became the Sun.
+
 **Definition:** A star is a huge ball of gas. Its centre is so hot and squeezed that hydrogen atoms join to make helium, and that gives out light and heat.
 
-Nearly all of the cloud ended up in the middle. As gas piled on, the centre was squeezed harder and harder, and squeezing a gas heats it. When the centre reached about one crore degrees Celsius, hydrogen atoms began to join into helium. That joining gives out energy, and the ball began to shine. A star was born. The Sun holds about 99.8 parts in every 100 of all the matter in the solar system. All the planets, moons and other bodies together are the remaining crumbs.
+Nearly all of the cloud ended up in the middle of the disc. What happened there?
+
+As gas piled on, the centre was squeezed harder and harder, and squeezing a gas heats it. When the centre reached about one crore degrees Celsius, hydrogen atoms began to join into helium. That joining gives out energy, and the ball began to shine. A star was born.
+
+The Sun holds about 99.8 parts in every 100 of all the matter in the solar system. All the planets, moons and other bodies together are the remaining crumbs.
 - e.g. Pump a cycle tyre quickly and feel the bottom of the pump. It gets hot, because squeezed air heats up.
 - e.g. If the whole solar system weighed 1,000 kilograms, the Sun would be about 998 kilograms and Jupiter about 1 kilogram of the rest.
 - e.g. Never look straight at the Sun, with eyes or through anything. Its light can damage the eye in moments.
-### In the disc, dust stuck to dust and grew into small worlds · *defined*
+### Accretion and planetesimals · *defined*
+**In short:** Dust stuck to dust and grew into lumps called planetesimals.
+
 **Definition:** Accretion is growth by gathering: small pieces collide, stick and build bigger pieces.
 
-While the Sun was forming, the disc around it was full of dust grains going round together. Grains moving at nearly the same speed bumped gently and stuck, as dust under a bed gathers into fluff. Fluff grew into pebbles. Pebbles gathered into lumps a few kilometres wide, called planetesimals, which means 'tiny planets'. This kind of growth is called accretion. In perhaps a few million years the disc held many thousands of planetesimals.
+The Sun had its own light. But the disc around it still held dust. How do grains of dust become worlds?
+
+While the Sun was forming, the disc was full of dust grains going round together. Grains moving at nearly the same speed bumped gently and stuck, as dust under a bed gathers into fluff.
+
+Fluff grew into pebbles. Pebbles gathered into lumps a few kilometres wide, called planetesimals, which means 'tiny planets'. This kind of growth is called accretion.
+
+In perhaps a few million years the disc held many thousands of planetesimals.
 - e.g. Dust under a cupboard collects into soft balls with nobody shaping them. The grains simply meet and cling.
 - e.g. A planetesimal a few kilometres wide is about the size of a small town or a hill.
 - **Scientists who test dust in laboratories and in space stations:** Tiny grains do stick well. In lab tests, lumps the size of a cricket ball bounce off each other or break apart. How growth gets past that size is still argued about.
 - **Anders Johansen, Andrew Youdin and others, since about 2005:** Pebbles drifting in the gas can crowd into dense swarms. A swarm's own gravity then pulls it together into a planetesimal in one step, with no need for sticking. Many scientists now favour this idea.
-### Bigger clumps grow faster, so a few winners became planets · *defined*
+### Gravity picks winners · *defined*
+**In short:** Bigger lumps pull harder, so a few grew into planets.
+
 **Definition:** The more matter a body has, the stronger its gravity, so the more material it can gather.
 
-Once a lump is kilometres wide, its gravity begins to matter. It no longer waits for pebbles to hit. It pulls them in from the sides. A bigger lump pulls from farther away, so it grows faster, which makes it bigger still. In each part of the disc, a few lumps ran ahead and swept up most of the rest. These were the young planets. The last stage was violent. Bodies as big as the Moon and Mars crashed together, and the heat of the crashes melted them.
+Planetesimals were now kilometres wide. What came next?
+
+Once a lump is that wide, its gravity begins to matter. It no longer waits for pebbles to hit. It pulls them in from the sides. A bigger lump pulls from farther away, so it grows faster, which makes it bigger still.
+
+In each part of the disc, a few lumps ran ahead and swept up most of the rest. These were the young planets.
+
+The last stage was violent. Bodies as big as the Moon and Mars crashed together, and the heat of the crashes melted them.
 - e.g. In the puffed rice test, the bigger sticky ball should pick up more pieces on each roll, because more of it touches the plate. A planet has that advantage and the advantage of gravity as well.
 - e.g. The Earth took perhaps a few tens of millions of years to reach nearly its full size.
 - e.g. A melted planet sorts itself. Heavy iron sinks to the middle and lighter rock floats above, which is why the Earth has an iron core.
-### Where a planet formed decided what it was made of · *defined*
+### The frost line · *defined*
+**In short:** Near the Sun only rock stayed solid. Far out, ice helped giants grow.
+
 **Definition:** The frost line is the distance from the young Sun beyond which it was cold enough for water to freeze into ice grains.
 
-Near the young Sun the disc was hot. Only rock and metal could stay solid there, and there is not much rock and metal in a cloud. So the inner planets, Mercury, Venus, Earth and Mars, are small and rocky. Farther out, past a distance called the frost line, water and other gases froze into ice grains. Ice is plentiful, so the bodies there grew large quickly. The largest grew heavy enough to hold on to hydrogen and helium gas and swelled into giants.
+The young planets did not all grow alike. Where they grew mattered.
+
+Near the young Sun the disc was hot. Only rock and metal could stay solid there, and there is not much rock and metal in a cloud. So the inner planets, Mercury, Venus, Earth and Mars, are small and rocky.
+
+Farther out, past a distance called the frost line, water and other gases froze into ice grains. Ice is plentiful, so the bodies there grew large quickly.
+
+The largest grew heavy enough to hold on to hydrogen and helium gas and swelled into giants.
 - e.g. Jupiter is more than 300 times as heavy as the Earth, and most of it is hydrogen and helium.
 - e.g. The frost line was between where Mars and Jupiter are today. The asteroids lie near it.
-### The gas blew away, and planet-making ended · *defined*
+### The gas clears · *defined*
+**In short:** A young star blows its leftover gas away, and planet-making ends.
+
 **Definition:** A young star sends out strong light and a stream of fast particles. Together they clear the leftover gas from its disc.
 
-Planets could gather gas only while there was gas. Astronomers look at young stars of different ages and find that the gas discs are nearly always gone after about one crore years. The young star's strong light and its outflow of particles push the gas away. So the giant planets had to finish growing fast. After the gas left, what remained was the Sun, the planets, their moons and a great many leftover lumps of rock and ice.
+The giants needed gas to grow. But the gas did not last.
+
+Planets could gather gas only while there was gas. Astronomers look at young stars of different ages and find that the gas discs are nearly always gone after about one crore years. The young star's light and its outflow of particles push the gas away.
+
+So the giant planets had to finish growing fast. After the gas left, what remained was the Sun, the planets, their moons and a great many leftover lumps of rock and ice.
 - e.g. Jupiter and Saturn must have gathered their gas within the first few million years, before it was gone.
 - e.g. Uranus and Neptune are much smaller than Jupiter. One idea is that they grew slowly, far out, and the gas ran out before they could take much.
-### Asteroids are leftover building blocks that never became a planet · *defined*
+### Asteroids · *defined*
+**In short:** Asteroids are rocky leftovers that never became a planet.
+
 **Definition:** An asteroid is a body of rock or metal, smaller than a planet, that goes round the Sun. Most lie between Mars and Jupiter.
 
-Between Mars and Jupiter there is no planet. There is a wide ring of rocky and metal lumps, the asteroids. They are planetesimals and broken pieces of planetesimals. Jupiter's strong gravity kept stirring this zone, so the lumps hit each other too hard to stick. Many were thrown out altogether. What is left is small. All the asteroids in this belt together have much less matter than our Moon. Because they never grew into a planet and melted, many have hardly changed since the beginning.
+Not every lump became a planet. Let us look at the leftovers, starting with the rocky ones.
+
+Between Mars and Jupiter there is no planet. There is a wide ring of rocky and metal lumps, the asteroids. They are planetesimals and broken pieces of planetesimals.
+
+Jupiter's strong gravity kept stirring this zone, so the lumps hit each other too hard to stick. Many were thrown out altogether.
+
+What is left is small. All the asteroids in this belt together have much less matter than our Moon. Because they never grew into a planet and melted, many have hardly changed since the beginning.
 - e.g. Ceres, the largest body in the belt, is about 940 kilometres wide, roughly the distance from Chennai to Hyderabad and half-way back.
 - e.g. Japan's Hayabusa2 craft brought back grains from the asteroid Ryugu in 2020. The United States craft OSIRIS-REx brought back pieces of the asteroid Bennu in 2023. Both samples hold minerals that formed in water.
-### Comets are icy leftovers kept in the far cold · *defined*
+### Comets and the Oort cloud · *defined*
+**In short:** Comets are icy leftovers kept in the far cold.
+
 **Definition:** A comet is a lump of ice mixed with dust and rock that comes from the cold outer parts of the solar system.
 
-Beyond the frost line the leftover lumps were icy. Many were swallowed by the giant planets. Many more were flung outward by the giants' gravity. Some now go round the Sun in a wide belt beyond Neptune, called the Kuiper belt. Pluto is one of the largest bodies there. Astronomers think a far larger swarm lies much farther out, called the Oort cloud. Nobody has seen the Oort cloud. It is worked out from the paths of comets that fall in from all directions.
+The icy leftovers are the other family of small bodies.
+
+Beyond the frost line the leftover lumps were icy. Many were swallowed by the giant planets. Many more were flung outward by the giants' gravity.
+
+Some now go round the Sun in a wide belt beyond Neptune, called the Kuiper belt. Pluto is one of the largest bodies there.
+
+Astronomers think a far larger swarm lies much farther out, called the Oort cloud. Nobody has seen the Oort cloud. It is worked out from the paths of comets that fall in from all directions.
 - e.g. Halley's comet comes near the Sun about every 76 years. It was last seen in 1986 and should return in 2061.
 - e.g. The Irish astronomer Kenneth Edgeworth wrote about a belt beyond Neptune in the 1940s, before Gerard Kuiper did. Some astronomers call it the Edgeworth-Kuiper belt for that reason.
 - **Jan Oort, a Dutch astronomer, in 1950:** Comets with very long paths arrive from every direction, and from about the same great distance. So there must be a round swarm of them far beyond the planets.
 - **Astronomers who ask for direct evidence:** The Oort cloud fits the comet paths very well, but no telescope has yet shown a body sitting in it. Until one does, it remains a well-supported idea and not something seen.
-### How did the Earth get its Moon? The leading idea is a giant crash · *debated*
+### The Moon's birth · *debated*
+**In short:** The Moon probably formed from a giant crash into the young Earth.
+
 **Definition:** The giant impact idea says that a body about the size of Mars hit the young Earth, and the Moon gathered from the material thrown out.
 
-The Moon is odd. It is very large for a planet as small as the Earth, and it has only a small iron core. The leading idea is that a body about as big as Mars struck the Earth about 4.5 billion years ago. Scientists have named that body Theia. The crash threw melted and vaporised rock into a ring round the Earth, and the ring gathered into the Moon. The crash has not been proved, and the details are argued about.
+The Earth's own Moon needs a story too. Where did it come from?
+
+The Moon is odd. It is very large for a planet as small as the Earth, and it has only a small iron core.
+
+The leading idea is that a body about as big as Mars struck the Earth about 4.5 billion years ago. Scientists have named that body Theia. The crash threw melted and vaporised rock into a ring round the Earth, and the ring gathered into the Moon.
+
+The crash has not been proved, and the details are argued about.
 - e.g. Astronauts of the Apollo missions brought back 382 kilograms of Moon rock between 1969 and 1972. In one important measure, the kinds of oxygen atoms they hold, Moon rocks and Earth rocks are almost the same.
 - e.g. The rover of India's Chandrayaan-3 measured the soil near the Moon's south pole. Scientists at the Physical Research Laboratory in Ahmedabad read the results as a fit with an old idea. The idea is that the young Moon was once covered by an ocean of melted rock.
 - **William Hartmann and Donald Davis in 1975, and Alastair Cameron and William Ward in 1976:** A giant crash explains the Moon's small iron core, because mostly rock from the outer layers was thrown out. It also explains why the Moon was once melted. From 2001 onward, Robin Canup's computer models showed that such a crash can make a Moon of the right size.
 - **George Darwin, in the late 1800s:** The young Earth spun so fast that a piece flew off and became the Moon. This explains why Moon rock is like Earth rock. Most scientists gave it up because the Earth could not have spun fast enough.
 - **Supporters of capture, in the early and middle 1900s:** The Moon formed elsewhere and was caught by the Earth's gravity as it passed. This is very hard to do without something to slow the Moon down, and a Moon from elsewhere should not match Earth rock so closely.
 - **Sarah Stewart and Simon Lock, in 2018:** A plain crash should make a Moon mostly from Theia, and Theia should differ from the Earth. So they proposed a harder crash. It turned the Earth into a spinning cloud of rock vapour, and the Moon formed in that cloud. The vapour mixed everything, which would explain the close match.
-### Meteorites are time capsules from the birth of the solar system · *defined*
+### Meteorites · *defined*
+**In short:** Meteorites are nearly unchanged rock from the birth of the solar system.
+
 **Definition:** A meteorite is a piece of rock or metal from space that has fallen to the ground. Most are broken bits of asteroids.
 
-The Earth has melted, stirred and worn down its first rocks, so they are gone. Many asteroids never melted. When a piece of one falls to the ground as a meteorite, we hold rock that has hardly changed since the planets were forming. Inside some meteorites are small pale lumps that were among the first solids to form in the hot disc. They have been dated to about 4.567 billion years. That number is where the age of the solar system comes from.
+We said the solar system is 4.6 billion years old. How do we know? The answer starts with rocks that fall from the sky.
+
+The Earth has melted, stirred and worn down its first rocks, so they are gone. Many asteroids never melted. When a piece of one falls to the ground as a meteorite, we hold rock that has hardly changed since the planets were forming.
+
+Inside some meteorites are small pale lumps that were among the first solids to form in the hot disc. They have been dated to about 4.567 billion years. That number is where the age of the solar system comes from.
 - e.g. In 1969 a meteorite fell near the village of Allende in Mexico, and pieces weighing over two tonnes were collected. Much of what we know about the first solids comes from this meteorite.
 - e.g. The Murchison meteorite fell in Australia in 1969. In 2020 scientists reported that some dust grains inside it are older than the Sun, perhaps by a billion years or more. They are grains from earlier stars.
 - e.g. Lonar lake in Maharashtra lies in a round crater about 1.8 kilometres wide, made when a meteorite struck long ago. Scientists do not agree on how long ago.
-### A rock's age is read from atoms that change at a steady rate · *defined*
+### Radioactive clocks · *defined*
+**In short:** Some atoms change at a steady rate, so a rock can carry a clock.
+
 **Definition:** Some kinds of atom are radioactive: they change into another kind of atom at a fixed, steady rate. Counting both kinds in a rock gives the rock's age.
 
-Uranium atoms slowly change into lead atoms. The rate is steady and has been measured. Half of any amount of the common kind of uranium turns into lead in about 4.5 billion years. Heat, cold and squeezing do not change this rate. So a grain that formed with uranium and no lead is a clock. Count the uranium left and the lead made, and you can work out how long the clock has run. Scientists check one such clock against others that use different atoms.
+So how is a rock's age read? A meteorite carries a clock inside it.
+
+Uranium atoms slowly change into lead atoms. The rate is steady and has been measured. Half of any amount of the common kind of uranium turns into lead in about 4.5 billion years. That time is called its half-life.
+
+Heat, cold and squeezing do not change this rate. So a grain that formed with uranium and no lead is a clock. Count the uranium left and the lead made, and you can work out how long the clock has run.
+
+Scientists check one such clock against others that use different atoms.
 - e.g. In 1956 the American scientist Clair Patterson measured the lead in a meteorite. He found that the Earth and the meteorites are about 4.55 billion years old. Later work has changed that number very little.
 - e.g. To do this, Patterson had to build one of the first ultra-clean laboratories, because lead from petrol fumes was getting into every sample. He then spent years warning the world about lead in petrol.
 - e.g. Radioactive materials are handled only in special laboratories. We never try this at home.
 - **Rock scientists who use this method:** Different radioactive clocks, in different minerals, measured in different countries, agree with each other. That agreement is why the ages are trusted.
 - **Careful doubters inside science:** A clock is right only if no uranium or lead leaked in or out of the grain. So scientists choose very tough grains, test for leaks, and throw away samples that fail. The age is a measurement with a small uncertainty, and not a guess.
-### The Earth has wiped away its own baby pictures · *defined*
+### The Earth's lost rocks · *defined*
+**In short:** The Earth keeps remaking its surface, so its first rocks are gone.
+
 **Definition:** The Earth's surface is always being melted, pushed down, worn away and made again, so rocks from its first days have not lasted.
 
-If the Earth is 4.5 billion years old, why not date an Earth rock? Because the Earth is an active planet. Its outer shell moves, sinks, melts and comes up again, and rain and rivers wear down what is on top. The first crust has been remade many times. The oldest bits of the Earth found so far are tiny, tough crystals called zircons from Western Australia, about 4.4 billion years old. The Moon and the asteroids are quiet, so their old rocks have survived.
+If meteorites hold the age, why not just date a rock from the Earth itself?
+
+The Earth is an active planet. Its outer shell moves, sinks, melts and comes up again, and rain and rivers wear down what is on top. The first crust has been remade many times.
+
+The oldest bits of the Earth found so far are tiny, tough crystals called zircons from Western Australia, about 4.4 billion years old.
+
+The Moon and the asteroids are quiet, so their old rocks have survived.
 - e.g. The grey banded rock in Lalbagh garden in Bengaluru is about three billion years old. It is very old rock that you can touch in a city garden, and it is still much younger than the Earth.
 - e.g. In 2018 scientists reported zircon crystals about 4.2 billion years old in rock from the Singhbhum region of Odisha. The rock itself is younger, about 3.4 billion years, so the crystals are older grains that it carries inside.
-### We can watch other solar systems being born · *defined*
+### Baby solar systems · *defined*
+**In short:** Telescopes show young stars with discs, where planets are being made.
+
 **Definition:** A protoplanetary disc is the flat disc of gas and dust around a newly formed star, in which planets grow.
 
-For about 200 years the spinning cloud was a clever idea that nobody could check. Now it can be checked. Telescopes have photographed flat discs of gas and dust around many young stars. In 2014 a group of radio dishes in the desert of Chile, called ALMA, made a sharp picture of a disc. It circles a very young star named HL Tauri, roughly 450 light years away. The disc has bright rings with dark gaps between them. Many astronomers think young planets are sweeping those gaps clear.
+All this was worked out from old rocks. Can we also watch it happen today?
+
+For about 200 years the spinning cloud was a clever idea that nobody could check. Now it can be checked. Telescopes have photographed flat discs of gas and dust around many young stars.
+
+In 2014 a group of radio dishes in the desert of Chile, called ALMA, made a sharp picture of a disc. It circles a very young star named HL Tauri, roughly 450 light years away.
+
+The disc has bright rings with dark gaps between them. Many astronomers think young planets are sweeping those gaps clear.
 - e.g. In the 1990s the Hubble Space Telescope showed dark, flat discs round young stars in the Orion Nebula.
 - e.g. More than 5,000 planets have now been found going round other stars. Planet-making is common.
 - **Most astronomers who study discs:** A growing planet clears a lane in the dust, as a child running round a dusty field clears a track. The gaps are where planets are.
 - **Astronomers who urge caution:** Gaps can also form where a gas freezes and changes how dust sticks, with no planet there. In a few discs a young planet has been photographed inside a gap. In most, nobody has seen one yet.
-### Other planet families look different from ours, so did our planets move? · *debated*
+### Planet migration · *debated*
+**In short:** Planets may move after they form, so our own may have moved.
+
 **Definition:** Migration means a planet changing its distance from its star after it has formed.
 
-The neat story, rock near the Sun and giants far away, was written with only one example. In 1995 Michel Mayor and Didier Queloz found a planet going round another star. It is about half as heavy as Jupiter. It goes round in about four days, far closer to its star than Mercury is to the Sun. A giant cannot form there, because it is much too hot for ice. It must have formed far out and moved inward. If planets can move, did ours move too?
+Other star systems raise a new question, because they do not all look like ours.
+
+The neat story, rock near the Sun and giants far away, was written with only one example. In 1995 Michel Mayor and Didier Queloz found a planet going round another star. It is about half as heavy as Jupiter. It goes round in about four days, far closer to its star than Mercury is to the Sun.
+
+A giant cannot form there, because it is much too hot for ice. It must have formed far out and moved inward. If planets can move, did ours move too?
 - e.g. Venus spins backwards compared with the other planets, and Uranus lies almost on its side. Giant crashes or strong pulls in the early days may be the cause. Nobody is sure.
 - e.g. The Moon has huge old craters. Some scientists read them as a late burst of crashes, set off when the giant planets shifted. Others think the crashes simply tailed off slowly.
 - **Alessandro Morbidelli and colleagues at Nice in France, since 2005:** Their computer models have the giant planets starting closer together and then shifting. This would scatter the comets outward and explain the shapes of the outer planets' paths.
 - **Scientists who doubt a big rearrangement:** Models with many adjustable starting points can be made to fit almost anything. They ask for evidence from rocks, such as crater ages, and that evidence is still disputed.
-### Where did the Earth's water come from? · *debated*
+### Earth's water · *debated*
+**In short:** The Earth is made in a hot place, yet it has oceans. Where did they come from?
+
 **Definition:** The Earth formed inside the frost line, where it was too hot for ice grains, so the source of its oceans needs explaining.
 
-The Earth grew in the hot inner disc, where water could not freeze into grains. Yet about seven-tenths of its surface is ocean. So where did the water come from? Scientists compare water from different places using a heavy kind of hydrogen atom. The share of this heavy hydrogen works like a fingerprint. Earth's sea water matches the water in many asteroids quite well. It does not match some comets.
+One more puzzle comes from the frost line: the Earth's water.
+
+The Earth grew in the hot inner disc, where water could not freeze into grains. Yet about seven-tenths of its surface is ocean. So where did the water come from?
+
+Scientists compare water from different places using a heavy kind of hydrogen atom. The share of this heavy hydrogen works like a fingerprint. Earth's sea water matches the water in many asteroids quite well. It does not match some comets.
 - e.g. In 2014 the European craft Rosetta measured the water of a comet called 67P. Kathrin Altwegg's team found about three times as much heavy hydrogen as in Earth's oceans.
 - e.g. Chandrayaan-1, India's first Moon mission, carried a NASA instrument called the Moon Mineralogy Mapper. It helped to show in 2009 that even the Moon's dry-looking surface holds a little water.
 - **Scientists who favour asteroids:** Water-bearing asteroids from beyond the frost line struck the young Earth and brought the water. The fingerprint match is their main evidence.
 - **Scientists who favour comets as a part of the answer:** Not all comets are alike. A few have water closer to the Earth's, so comets may have brought some share.
 - **Laurette Piani and colleagues, in 2020:** Meteorites of the kind that built the Earth hold more hydrogen than was thought. The Earth may have had most of the makings of its water from the start.
-### What this science answers, and what origin stories answer · *idea*
+### Science and origin stories · *idea*
+**In short:** Science and origin stories answer different questions.
+
 **Definition:** Science answers questions that evidence can test, such as when and how the planets formed. An origin story answers a people's questions about why there is a world and how to live in it.
 
-People everywhere have told how the world began. These stories are much older than telescopes, and they were not made by measuring rocks. They ask who or what is behind the world, and what our place in it is. The science in this lesson starts with a cloud that was already there. It cannot say why there was a cloud, or why there is anything. So the two do not have to fight. A family can hold a story dear and still ask what the meteorites show.
+We end by asking what all this does and does not tell us.
+
+People everywhere have told how the world began. These stories are much older than telescopes, and they were not made by measuring rocks. They ask who or what is behind the world, and what our place in it is.
+
+The science in this lesson starts with a cloud that was already there. It cannot say why there was a cloud, or why there is anything. So the two do not have to fight.
+
+A family can hold a story dear and still ask what the meteorites show.
 - e.g. A meteorite's age can be measured again by anyone with the right laboratory. That is what makes it science.
 - e.g. Try asking, 'Why is there a world at all?' No measurement can test that. It stays a question for thinkers, storytellers and each of us.
 - **The Nasadiya hymn of the Rig Veda:** The hymn asks what there was before there was anything, and ends in doubt. Perhaps the one who watches from the highest place knows how it began, it says, or perhaps even that one does not know.
 - **Jain teachers:** The universe was never created and will never end. It has no first day. It only changes its forms through endless cycles of time.
 - **The Chinese story of Pangu, and the Maori story of Rangi and Papa:** In the Chinese story, the world begins as an egg. Pangu grows inside it and pushes the sky and the earth apart. In the Maori story of Aotearoa New Zealand, Sky Father and Earth Mother lie pressed together. Their children push them apart to let in light.
 - **The Book of Genesis in the Bible, and the Quran:** Genesis tells of God making the heavens, the earth and living beings in six days. The Quran speaks of the heavens and the earth as once joined together and then parted.
-### The making has not completely stopped · *defined*
+### Still changing · *defined*
+**In short:** The solar system is still changing, slowly.
+
 **Definition:** The solar system is still changing slowly: bodies still collide, dust still falls, and paths still shift.
 
-It is tempting to think the solar system was made and then finished. It is quieter now, but the same processes go on. Dust and small stones from space fall on the Earth every day. Most burn up high in the air as shooting stars. Now and then a larger piece arrives. The Moon is moving away from the Earth by about 3.8 centimetres a year, about as fast as your fingernails grow. The Sun is about half-way through the time for which it will shine as it does now.
+Our story began long ago, but it has not ended. It reaches into today.
+
+It is tempting to think the solar system was made and then finished. It is quieter now, but the same processes go on. Dust and small stones from space fall on the Earth every day. Most burn up high in the air as shooting stars. Now and then a larger piece arrives.
+
+The Moon is moving away from the Earth by about 3.8 centimetres a year, about as fast as your fingernails grow. The Sun is about half-way through the time for which it will shine as it does now.
 - e.g. In 2017 a meteorite fell at Mukundpura village near Jaipur. It is of a rare kind that holds water-bearing minerals and carbon.
 - e.g. Scientists time laser light bounced off mirrors that astronauts left on the Moon. That is how they know the Moon's distance grows each year.
 
