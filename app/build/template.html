@@ -27687,17 +27687,16 @@ let voxQ = [],
   _vv = null;
 const VOX_FEM =
     /female|woman|veena|heera|neerja|kajal|aditi|swara|lekha|priya|isha|kalpana|raveena|samantha|zira|susan|karen|moira|tessa|fiona|victoria|jenny|aria|google/i,
-  VOX_MALE = /\bmale\b|rishi|ravi|prabhat|hemant|madhur|kumar|daniel|alex|fred|david|mark|guy|ryan|tom|aaron|arthur/i,
-  VOX_INDIAN = /^(hi|bn|ta|te|mr|gu|kn|ml|pa|ur)\b/i;
+  VOX_MALE = /\bmale\b|rishi|ravi|prabhat|hemant|madhur|kumar|daniel|alex|fred|david|mark|guy|ryan|tom|aaron|arthur/i;
 const voxGender = (v) =>
   VOX_MALE.test(v.name) ? "male" : VOX_FEM.test(v.name) && !/google/i.test(v.name) ? "female" : "";
-// the voices this phone has that read English or an Indian language: Indian English first
+// the English voices this phone has, Indian English first
 function voxVoices() {
   if (!("speechSynthesis" in window)) return [];
-  const rank = (v) => (/en[-_]IN/i.test(v.lang) ? 0 : VOX_INDIAN.test(v.lang) ? 1 : 2);
+  const rank = (v) => (/en[-_]IN/i.test(v.lang) ? 0 : 1);
   return speechSynthesis
     .getVoices()
-    .filter((v) => /^en/i.test(v.lang) || VOX_INDIAN.test(v.lang))
+    .filter((v) => /^en/i.test(v.lang))
     .sort((x, y) => rank(x) - rank(y) || x.name.localeCompare(y.name));
 }
 function pickVoice() {
@@ -27898,14 +27897,14 @@ function voiceCard() {
       [1.2, "A little higher"],
       [1.4, "Higher"],
     ],
-    nIn = V.filter((v) => /en[-_]IN/i.test(v.lang) || VOX_INDIAN.test(v.lang)).length;
+    nIn = V.filter((v) => /en[-_]IN/i.test(v.lang)).length;
   if (!V.length) return `<p class="sm">This phone's browser has no reading voices to choose from.</p>`;
   return `<label class="xs muted" for="voxVoice">Voice</label>
-  <select class="inp" id="voxVoice" data-vset="voiceName">${grpOpt("Indian English", (v) => /en[-_]IN/i.test(v.lang))}${grpOpt("Hindi and other Indian languages", (v) => VOX_INDIAN.test(v.lang))}${grpOpt("Other English", (v) => !/en[-_]IN/i.test(v.lang) && !VOX_INDIAN.test(v.lang))}</select>
+  <select class="inp" id="voxVoice" data-vset="voiceName">${grpOpt("Indian English", (v) => /en[-_]IN/i.test(v.lang))}${grpOpt("Other English", (v) => !/en[-_]IN/i.test(v.lang))}</select>
   <label class="xs muted" for="voxSpeed">Speed</label>${pick("voxSpeed", "voiceRate", speeds, near(voxRate(), speeds))}
   <label class="xs muted" for="voxPitch">Pitch</label>${pick("voxPitch", "voicePitch", pitches, near(S.voicePitch ?? 1.05, pitches))}
   <button class="btn soft sm self-start" data-act="voxtry">🔊 Hear it</button>
-  <p class="xs muted">${nIn ? "" : "This phone has no Indian voices yet. "}The voices come from your phone, so they change from phone to phone. For more, add a voice in your phone's Settings, under text-to-speech (on Android: Google text-to-speech, English (India) or Hindi).</p>`;
+  <p class="xs muted">${nIn ? "" : "This phone has no Indian voices yet. "}The voices come from your phone, so they change from phone to phone. For more, add a voice in your phone's Settings, under text-to-speech (on Android: Google text-to-speech, English (India)).</p>`;
 }
 // a change in one of the voice lists above
 function voiceSet(el) {

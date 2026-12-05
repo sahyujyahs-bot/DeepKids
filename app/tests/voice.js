@@ -17,7 +17,7 @@ const { chromium } = require("playwright");
         { name: "Samantha", lang: "en-US", voiceURI: "sam" },
         { name: "Microsoft Ravi Online", lang: "en-IN", voiceURI: "ravi" },
         { name: "Microsoft Neerja Online", lang: "en-IN", voiceURI: "neerja" },
-        { name: "Google हिन्दी", lang: "hi-IN", voiceURI: "hi" },
+        { name: "Google Hindi", lang: "hi-IN", voiceURI: "hi" },
       ];
     s.speak = (u) => window.__u.push({ text: u.text, v: u.lang, r: u.rate, pi: u.pitch });
     s.getVoices = () => V;
@@ -54,20 +54,24 @@ const { chromium } = require("playwright");
   });
   await p.waitForTimeout(400);
   const opts = await p.$$eval("#voxVoice option", (o) => o.map((x) => x.textContent));
-  check("voices listed, Indian English first", opts.length === 4 && /Neerja|Ravi/.test(opts[0]), opts.concat(opened));
+  check(
+    "only English voices listed, Indian English first",
+    opts.length === 3 && /Neerja|Ravi/.test(opts[0]),
+    opts.concat(opened),
+  );
   check("gender shown", opts.some((t) => /female/.test(t)) && opts.some((t) => /male/.test(t) && !/female/.test(t)));
-  await p.selectOption("#voxVoice", "hi");
+  await p.selectOption("#voxVoice", "ravi");
   await p.selectOption("#voxSpeed", "1");
   await p.selectOption("#voxPitch", "0.8");
   await p.waitForTimeout(100);
   const u = await p.evaluate(() => window.__u.pop());
   check(
     "preview uses the new voice, speed and pitch",
-    u && u.v === "hi-IN" && u.r === 1 && Math.abs(u.pi - 0.8) < 0.01,
+    u && u.v === "en-IN" && u.r === 1 && Math.abs(u.pi - 0.8) < 0.01,
     u,
   );
   const saved = await p.evaluate(() => [S.voiceName, S.voiceRate, S.voicePitch]);
-  check("saved", saved.join() === "hi,1,0.8", saved);
+  check("saved", saved.join() === "ravi,1,0.8", saved);
   check("no page errors", !errs.length, errs);
   out.forEach((o) => console.log((o.ok ? "ok   " : "FAIL ") + o.name + (o.ok ? "" : " " + JSON.stringify(o.extra))));
   await p.screenshot({ path: process.env.TMPDIR ? process.env.TMPDIR + "/voice.png" : "/tmp/voice.png" });
