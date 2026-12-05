@@ -126,5 +126,9 @@
  "term.9": {
   "src": "media/img/sci.weather.clouds-and-rain.L3/term.9.webp",
   "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.weather.clouds-and-rain.L3/summary.webp",
+  "credit": "NASA/Expedition 40 crew member · Public domain · Wikimedia Commons"
  }
 }
