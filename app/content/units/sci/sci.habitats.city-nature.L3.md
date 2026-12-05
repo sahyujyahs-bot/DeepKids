@@ -298,7 +298,7 @@ The beings harmed most are the urban adapters and avoiders, while the exploiters
 - **People for whom kite flying is a loved festival tradition:** Uttarayan and Sankranti kites are hundreds of years old, and they bring whole neighbourhoods onto the rooftops. The tradition does not need glass string. Plain cotton string keeps the festival and spares the birds.
 - **Scientists who study light at night:** A city needs light for people's safety. Lamps that point downwards, have a dimmer orange colour and switch off when not needed give that safety with far less harm.
 ### Big animals at the edge · *defined*
-**In short:** Large wild animals live beside big cities, mostly unseen.
+**In short:** Leopards and other big animals share the edges of our cities.
 
 **Definition:** Some large wild animals live inside or beside big cities, mostly unseen.
 

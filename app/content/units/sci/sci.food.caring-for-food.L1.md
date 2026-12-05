@@ -41,45 +41,85 @@
 - **Cycle**: A cycle is something that goes round and round, so the end of one turn is the start of the next. *e.g.* A peel feeds the soil. The soil feeds a plant. The plant makes a fruit. The fruit gives a new peel.
 
 ## Explanations
-### Food is wasted when good food is thrown away and nobody eats it · *defined*
+### Wasted food · *defined*
+**In short:** Wasted food is good food that is thrown away before anyone eats it.
+
 **Definition:** Wasted food is food that was good to eat, and was thrown away before anyone ate it.
 
-Think of three spoons of rice left on a plate. The plate is washed, and the rice goes down the drain. The rice was good food. Nobody ate it. That is wasted food. Three spoons looks small. Now count. Three spoons each day for thirty days is ninety spoons. Ninety spoons would fill a big cooking pot. Small leftovers add up.
+This lesson is about caring for food, so we start with what it means to waste it.
+
+Picture three spoons of rice left on a plate. The plate is washed, and the rice goes down the drain. The rice was good, and nobody ate it.
+
+That is wasted food. Three spoons looks small. Now count: three spoons a day for thirty days is ninety spoons, enough to fill a big cooking pot.
+
+So small leftovers add up. Every card that follows is about ways to waste less.
 - e.g. Half a glass of milk poured into the sink.
 - e.g. A banana with one brown spot, thrown away though the inside is good.
 - e.g. A roti torn into bits and left on the plate.
 - e.g. A peel or a mango stone is not wasted food. People do not eat those parts.
-### Many people worked to bring one plate of food to you · *defined*
+### Helpers behind a meal · *defined*
+**In short:** Many people worked to bring one plate of food to you.
+
 **Definition:** Every food was grown by someone, carried by someone, sold by someone and cooked by someone.
 
-Take one spoon of rice. A farmer sowed the seed in wet mud. She looked after the rice plants for about four months. Workers cut the plants and took out the grain. A mill took the brown coat off each grain. A driver carried the sacks in a lorry. A shopkeeper weighed the rice. Then someone washed and cooked it. That is at least six kinds of helpers for one spoon.
+Now that we know what wasted food is, let us see what is lost when food is thrown away: the work of many people.
+
+Take one spoon of rice and follow it back. A farmer sowed the seed in wet mud. She looked after the rice plants for about four months. Workers cut the plants and took out the grain. A mill took the brown coat off each grain.
+
+A driver carried the sacks in a lorry. A shopkeeper weighed the rice. Then someone washed and cooked it.
+
+That is at least six kinds of helpers for one spoon.
 - e.g. A glass of milk has many helpers. A cow or a buffalo makes the milk. A person milks her, another person carries the milk, and a grown-up boils it.
 - e.g. A fish curry: a fisher who went out in a boat before sunrise, a seller at the market, and a cook.
 - e.g. An idli: a rice farmer, an urad dal farmer, a person who ground the batter, and a person who steamed it.
 - e.g. At school, the cooks of the midday meal start work long before the lunch bell.
-### The Sun, the rain, the soil and many small living beings worked too · *defined*
+### Sun, rain and soil · *defined*
+**In short:** People are not the only helpers. The Sun, rain, soil and small living beings work too.
+
 **Definition:** A food plant grows with light from the Sun, water, soil, and the help of other living beings.
 
-A farmer cannot make a grain of rice. Only a rice plant can. The plant uses sunlight, water and air to make food. Earthworms and tiny living beings in the soil keep the soil rich. Bees and other insects visit the flowers of pumpkin, brinjal and mango. Without those visits, many of these plants would make few fruits. So your plate holds the work of people and of many other beings.
+People are not the only helpers. Now look at the field itself.
+
+A farmer cannot make a grain of rice. Only a rice plant can. The plant uses sunlight, water and air to make food.
+
+Under the ground, earthworms and tiny living beings keep the soil rich. Above it, bees and other insects visit the flowers of pumpkin, brinjal and mango. Without those visits, many of these plants would make few fruits.
+
+So your plate holds the work of people and of many other beings.
 - e.g. One rice seed can grow into a plant with hundreds of grains.
 - e.g. A rice field needs standing water for many weeks. That water came as rain or from a river.
 - e.g. A bee who visits a pumpkin flower carries the yellow dust called pollen. A pumpkin can then grow.
 - **Farming families in Tamil Nadu at Pongal:** At Pongal in January, people cook new rice in a pot and thank the Sun. The next day, Mattu Pongal, is for thanking the cattle who worked in the fields.
 - **The Garo people of Meghalaya at Wangala, and people of western Odisha at Nuakhai:** Both are harvest festivals. At Nuakhai, families eat the first new rice of the year together. At Wangala, people give thanks for the Sun and the harvest with drums and dancing.
 - **Scientists who study plants:** They describe the same thing in another way. A plant builds grain from sunlight, water and a gas in the air. They measure how much of each a plant uses.
-### Take a little first, because your tummy answers more slowly than your eyes · *defined*
+### Take a little first · *defined*
+**In short:** Take a small helping first, because your tummy is slower than your eyes.
+
 **Definition:** Your eyes choose food in a moment. Your body needs some minutes to feel how much food has arrived.
 
-When you are hungry, a big heap looks right. Your eyes decide in one second. But your tummy is slow to tell you that food has come. The feeling of being full takes some minutes. So a big first helping is a guess. A small first helping is a test. Eat it, wait a little, and ask your tummy. If you are still hungry, take more. You never have to eat when you are full.
+If food holds so much work, we should take only what we will eat. Here is a way to do it.
+
+When you are hungry, a big heap looks right. Your eyes decide in one second. But your tummy is slow to tell you that food has come, and feeling full takes some minutes.
+
+So take a small helping, eat it, wait a little, and ask your tummy.
+
+If you are still hungry, take more. You never have to eat when you are full.
 - e.g. Take two spoons of rice, not four. If you want more after that, take one more.
 - e.g. At a feast, take a little of each dish first. You can go back for the one you liked.
 - e.g. If you are full and food is left, say so. A grown-up can save the clean food. Your tummy is not a bin.
 - **People who serve meals on banana leaves in South India:** The servers put a small amount of each dish on the leaf. Then they walk round again and ask who wants more. Nobody has to guess their hunger at the start.
 - **Elders on the islands of Okinawa in Japan:** They have a saying, 'hara hachi bu'. It means: stop eating when your tummy is eight parts full out of ten. The last two parts fill up by themselves a little later.
-### People show respect for food in many ways · *defined*
+### Respect for food · *defined*
+**In short:** We show respect for food with our hands, our words and our thanks.
+
 **Definition:** Respect for food means treating it as something precious: handling it with care, not spoiling it, and remembering who made it.
 
-You show respect with your hands and your words. You wash your hands before you eat. You do not throw food or play with it. You do not call anyone's food 'yuck'. You can say 'no, thank you'. Many people stop for a moment before eating and think of who made the meal. There is no single right way. Here are some ways people have chosen.
+Taking a small helping is one way to care for food. Respect is a wider way.
+
+You show respect with your hands and your words. You wash your hands before you eat. You do not throw food or play with it. You do not call anyone's food 'yuck'. You can say 'no, thank you'.
+
+Many people stop for a moment before eating and think of who made the meal.
+
+There is no single right way. Here are some ways people have chosen.
 - e.g. If a food falls on a clean plate or table, pick it up and eat it or save it.
 - e.g. If you do not like a food, try one small bite. Then say kindly that you do not want more.
 - e.g. Say thank you to the person who cooked, in any words you like.
@@ -87,74 +127,155 @@ You show respect with your hands and your words. You wash your hands before you 
 - **Sikh gurdwaras, since the time of Guru Nanak about 500 years ago:** In the langar, the shared kitchen, everyone sits in rows on the floor and eats the same meal. It is free for anyone who comes. People take what they can eat, and volunteers cook and serve.
 - **The Quran, chapter 7, verse 31:** It tells people to eat and drink, and not to waste. Many Muslim families share food with neighbours when they break the fast in the month of Ramzan.
 - **People in Japan:** Before eating, many say 'itadakimasu', which means 'I humbly receive'. They also have a word, 'mottainai', for the sad feeling when something useful is wasted.
-### Every home eats in its own way, and no way is better than another · *defined*
+### Every home is different · *defined*
+**In short:** Homes eat in different ways, and food is precious in every one.
+
 **Definition:** Families differ in what they eat, how they eat and how much they cook. Caring for food works the same way in all of them.
 
-Some homes eat rice, some roti, some ragi balls. Some eat fish, eggs or meat, and some eat none. Some people eat with their fingers, some with spoons, some with chopsticks. Some homes cook three times a day. Some cook once. Some bring food from a shop, a canteen or a neighbour. On some days a home has plenty. On some days there is little. On every one of those days, the food on the plate is precious.
+Respect for food means respect for every home too, because homes differ.
+
+Some eat rice, some roti, some ragi balls. Some eat fish, eggs or meat, and some eat none. Some eat with their fingers, some with spoons, some with chopsticks.
+
+Some homes cook three times a day, and some cook once. Some bring food from a shop, a canteen or a neighbour.
+
+On some days a home has plenty, and on some days there is little. On every one of those days, the food on the plate is precious.
 - e.g. A ragi ball with sambar in Karnataka, fish and rice in Kerala and Bengal, thepla in Gujarat, and momos in Sikkim are all good meals.
 - e.g. A plain meal of rice and curd is a full meal.
 - e.g. A child who eats the school meal and a child who brings a dabba are both cared for by cooks.
-### Clean leftover food can be eaten later, if a grown-up keeps it safely · *defined*
+### Leftovers and microbes · *defined*
+**In short:** Clean leftovers can be the next meal, if a grown-up keeps them safe.
+
 **Definition:** Leftover food is food that was cooked and not eaten. It stays safe only if it is clean, covered, kept cool and eaten soon.
 
-Food left in the pot is not waste. It can be the next meal. But tiny living beings called microbes also like cooked food. They grow fast in food that sits in a hot kitchen. So a grown-up covers the food and puts it in a cool place. A fridge is one cool place, if a home has one. Cooked food that has sat out for more than about two hours on a hot day is not saved. Before eating, a grown-up heats the food until it steams. If food smells or looks odd, nobody eats it.
+Homes cook different amounts, so some food is left in the pot. What do we do with it?
+
+Leftover food is not waste. It can be the next meal. But tiny living beings called microbes also like cooked food, and they grow fast in a hot kitchen.
+
+So a grown-up covers the food and puts it in a cool place. A fridge is one, if a home has one. Cooked food that has sat out for more than about two hours on a hot day is not saved.
+
+Before eating, a grown-up heats the food until it steams. If it smells or looks odd, nobody eats it.
 - e.g. Yesterday's idlis are crumbled and cooked with onion and mustard seeds into idli upma.
 - e.g. In Maharashtra, leftover rice is fried with spices as phodnicha bhaat.
 - e.g. Dry rotis are torn and cooked into a soft dish with curd or dal.
-- e.g. Food from a plate that someone has already eaten from is not saved for people. A grown-up decides if the food goes to an animal or to the compost pot.
+- e.g. Food from a plate that someone has already eaten from is not saved for people. A grown-up decides if the food goes to an animal or to a pot where scraps turn to soil.
 - **Cooks in Tamil Nadu, Kerala, Odisha, Bengal and Assam:** For a very long time they have covered leftover rice with water in a pot overnight. By morning the rice is a little sour. It is eaten with curd, onion or chilli. It is called pazhaya soru, pazhankanji, pakhala, panta bhat or poita bhat.
 - **Food scientists:** They say the sourness slows many harmful microbes. They also say the pot and the water must be clean, and the rice should be eaten the next morning and not kept longer.
-### Extra food can be shared with people, with care and with respect · *defined*
+### Sharing food · *defined*
+**In short:** Extra clean food can be shared, so that nobody feels small.
+
 **Definition:** Sharing food means giving good, clean food that nobody has eaten from, in a way that respects the person who receives it.
 
-Sometimes a home cooks more than it can eat. That food can feed someone else. Three things matter. The food is fresh and clean, the same food you would eat yourself. A grown-up does the giving. And you ask first: 'Would you like some?' Sharing is something neighbours do for each other. The one who gives today may receive tomorrow. Nobody is smaller for receiving food.
+If there is more food than your home can eat, the next step is to share it.
+
+Sometimes a home cooks more than it can eat. That food can feed someone else. Three things matter. The food is fresh, the same food you would eat yourself. A grown-up does the giving. And you ask first: 'Would you like some?'
+
+Sharing is something neighbours do for each other. The one who gives today may receive tomorrow. Nobody is smaller for receiving food.
 - e.g. Neighbours send each other a bowl of payasam, biryani or sweets at festivals.
 - e.g. Many temples, gurdwaras, mosques and churches cook meals that anyone may eat.
 - e.g. In some cities, people have set up shared fridges on the street. Anyone can put good food in, and anyone can take it.
-### Some leftovers are safe for other animals, and some make them ill · *debated*
+### Feeding animals · *debated*
+**In short:** Some leftovers are safe for other animals, and some make them ill.
+
 **Definition:** Other animals have bodies that differ from ours. A food that is good for a person can harm a dog, a bird or a cow.
 
-A crow, a dog or a cow may eat what you leave. But their bodies are not like yours. Chocolate, grapes and onions can make a dog very ill. Salty, spicy and oily food is hard on birds. Cooked and salty leftovers are not good for street dogs and cows either, so we do not put them out. Ask a grown-up before you feed any animal. Never put food out inside a plastic bag. A hungry cow may swallow the bag with the food, and the plastic stays in her stomach. Put plain food in a bowl or on a leaf, and wash your hands after.
+Extra food can also go to other animals, but their bodies are not like ours.
+
+A crow, a dog or a cow may eat what you leave. Chocolate, grapes and onions can make a dog very ill. Salty, spicy and oily food is hard on birds. Cooked and salty leftovers are not good for street dogs and cows either, so we do not put them out.
+
+Ask a grown-up before you feed any animal. Never put food out inside a plastic bag. A hungry cow may swallow the bag with the food, and the plastic stays in her stomach.
+
+Put plain food in a bowl or on a leaf, and wash your hands after.
 - e.g. A small handful of plain, unsalted grain on a clean ledge for sparrows, if a grown-up says it suits them.
 - e.g. Clean vegetable peels for a cow or a goat, given by the person who looks after them.
 - e.g. A bowl of clean water in summer helps birds and street dogs more than most food.
 - **People in South India who draw kolam with rice flour:** A kolam drawn at the door with rice flour feeds ants and small birds through the morning. Many families see feeding other beings as part of running a home.
 - **Scientists who study wild animals:** They ask people not to feed wild animals such as monkeys. Monkeys who are fed learn to come close to people and take food from hands and bags. The monkeys and the people can both get hurt.
 - **Animal doctors, called vets:** They say feeding street dogs and cows can help them, if the food suits their bodies and is given at one clean place. They ask people to check which foods are safe first.
-### Food in the bin goes to a dump, where it rots and makes a gas that heats the air · *defined*
+### Food in the dump · *defined*
+**In short:** Food in the bin rots in a dump and makes methane, a gas that traps heat.
+
 **Definition:** Food buried in a rubbish dump rots without fresh air and gives off a gas called methane. Methane in the air traps the Sun's heat.
 
-Food in the bin does not vanish. A lorry takes the rubbish to a big heap called a dump. The food is buried under more rubbish. No fresh air reaches it. Microbes still eat it, slowly. As they eat, they give off a gas called methane. You cannot see or smell methane. Methane rises into the air. There, methane holds on to the Sun's heat like a blanket. More methane means hotter air for everyone. The Sun heats the ground, and the ground sends some of that heat back up. Methane catches some of it on the way out.
+Food that nobody eats, shares or feeds to an animal goes in the bin. Where does it go from there?
+
+A lorry takes the rubbish to a big heap called a dump. The food is buried under more rubbish, and no fresh air reaches it. Microbes still eat it, slowly. Their slow eating makes a gas called methane. You cannot see or smell it.
+
+Methane rises into the air. There it holds on to the Sun's heat like a blanket. The Sun heats the ground, and the ground sends some of that heat back up. Methane catches some of it on the way out.
+
+More methane means hotter air for everyone.
 - e.g. A dump on the edge of a big city can be taller than a house.
 - e.g. Wasted food also wastes the water, the soil and the work that went into growing it.
-### Nobody knows exactly how much food is wasted, but every count says it is a great deal · *debated*
+### Counting wasted food · *debated*
+**In short:** Nobody knows exactly how much food is wasted, but every count says it is a great deal.
+
 **Definition:** The amount of food wasted in the world is an estimate. An estimate is a careful guess worked out from measurements.
 
-Nobody can weigh every bin in the world. So scientists weigh the food waste in some homes, shops and eating places. Then they work out a number for everyone. Different teams count in different ways, so their numbers differ. One well-known count says about one spoon in every three never gets eaten. Another count says about one in five is wasted in homes, shops and eating places. Both say the heap is huge.
+So how big is the heap of wasted food? Nobody can say exactly.
+
+Nobody can weigh every bin in the world. So scientists weigh the food waste in some homes, shops and eating places. Then they work out a number for everyone.
+
+Different teams count in different ways, so their numbers differ. One well-known count says about one spoon in every three never gets eaten. Another says about one in five is wasted in homes, shops and eating places.
+
+Both say the heap is huge.
 - e.g. If your home wasted one spoon in every five, a meal of ten spoons would lose two.
 - e.g. Peels, bones and shells are counted by some teams and left out by others. That changes the number.
 - **Jenny Gustavsson and her team in Sweden, writing for the United Nations food organisation in 2011:** They added up food lost on farms, in storage, in shops and in homes. Their estimate was that about one-third of the food grown for people is lost or wasted.
 - **The United Nations environment programme, in its food waste report of 2024:** This team counted only food thrown away in homes, shops and eating places. They estimated about one-fifth of the food that reaches people. They say more is lost earlier, on the way from the farm.
-### Food is also lost before it reaches any plate, and people long ago found ways to save it · *defined*
-**Definition:** Food can spoil in the field, in storage or on the road. Drying, salting and pickling keep food good for months.
+### Food lost on the way · *defined*
+**In short:** Food is lost on the farm, in storage and on the road before it reaches any plate.
 
-Waste does not start at your plate. Grain gets wet in the rain. Tomatoes get squashed in a lorry. Mangoes all ripen in the same few weeks. So people learned to save extra food. Much of this knowledge was kept and passed on by women in their kitchens and yards. They dried food in the Sun. The microbes who spoil food need water. Dry food gives them none, so it keeps.
+**Definition:** Food can spoil in the field, in storage or on the road.
+
+The counts in the last card include food lost before it reaches anyone's plate.
+
+Waste does not start at your plate. It starts on the farm, in a store and on a lorry. Food can spoil there before any family has a chance to eat it.
+
+So saving food means caring for it all along its path, not only at the table.
+- e.g. Grain gets wet in the rain.
+- e.g. Tomatoes get squashed in a lorry.
+- e.g. Mangoes all ripen in the same few weeks.
+### Drying and saving food · *defined*
+**In short:** Drying, salting and pickling keep food good for months.
+
+**Definition:** Drying removes the water that spoiling microbes need; salting and pickling also keep food good for months.
+
+Food lost on the way is a loss, so people long ago learned to save extra food. Much of this knowledge was kept and passed on by women in their kitchens and yards.
+
+They dried food in the Sun. The microbes who spoil food need water. Dry food gives them none, so it keeps.
+
+Salting and pickling save food too.
 - e.g. Rice vadam and sun-dried vegetables called vathal in Tamil Nadu, and papad across India.
 - e.g. Raw mango cut and dried into amchur, or salted and oiled into pickle that lasts a year.
 - e.g. Fish salted and dried on the beaches of Kerala, Goa and Odisha.
 - e.g. Today engineers build cold rooms and tall metal grain bins to do the same job for whole towns.
-### Riddles, rhymes and songs are another way people care for food · *defined*
+### Riddles and rhymes · *defined*
+**In short:** People make riddles, rhymes and songs about food to keep food in mind.
+
 **Definition:** A riddle gives clues about a thing without saying its name. A rhyme uses words that end with the same sound.
 
-People sing while they plant paddy, grind grain and cook. Songs make the work lighter and keep food in mind. You can make your own. For a riddle, pick a food. Give three clues: the colour, the shape and how you eat it. Do not say the name. For a rhyme, find two words that end alike, such as 'plate' and 'wait'.
+We have seen many ways to care for food. Here is one more, and it is fun.
+
+People sing while they plant paddy, grind grain and cook. Songs make the work lighter and keep food in mind. You can make your own.
+
+For a riddle, pick a food. Give three clues: the colour, the shape and how you eat it. Do not say the name.
+
+For a rhyme, find two words that end alike, such as 'plate' and 'wait'.
 - e.g. A riddle: I am white, soft and round. I am steamed, not fried. I sit beside sambar. Who am I? (An idli.)
 - e.g. A riddle: I wear a yellow coat. You peel me before you eat me. Monkeys like me too. Who am I? (A banana.)
 - e.g. A rhyme: A small, small helping on my plate. I can ask for more, so I can wait.
 - e.g. At Pongal, when the pot of new rice boils over, people in Tamil Nadu call out 'Pongalo Pongal!'
-### Is food that nobody ate always 'waste'? It depends on who is looking · *idea*
+### Compost and the cycle · *idea*
+**In short:** Food nobody ate is waste only when it is locked away from every eater.
+
 **Definition:** Compost is dark, crumbly matter made when microbes, worms and other small beings eat peels and food scraps. It feeds the soil.
 
-A peel is no use to you. To an earthworm, the peel is dinner. Put peels and scraps in a pot with soil, and small living beings eat them. In some weeks or months the scraps become compost. Compost feeds new plants. In a forest, every fallen fruit is eaten by someone. Nothing is left over. Food becomes waste when it is locked away from every eater, as in a plastic bag in a dump.
+Now we come back to the opening question: is food that nobody ate always waste?
+
+A peel is no use to you. To an earthworm, the peel is dinner. Put peels and scraps in a pot with soil, and small living beings eat them. In some weeks or months the scraps become compost. Compost feeds new plants.
+
+In a forest, every fallen fruit is eaten by someone. Nothing is left over.
+
+Food becomes waste when it is locked away from every eater, as in a plastic bag in a dump. So the answer depends on who is looking.
 - e.g. A fallen mango under a tree is eaten by ants, flies, a squirrel and fungi within days.
 - e.g. Banana peels in a compost pot turn dark and crumbly, and feed a tomato plant.
 - e.g. The same peel tied in a plastic bag stays shut away from the soil for years.

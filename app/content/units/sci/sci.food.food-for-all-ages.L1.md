@@ -49,79 +49,152 @@
 - **Fossil**: A bone, shell or footprint of a living being from very long ago, which has turned to stone or been kept in rock. *e.g.* Scientists measure the teeth in a fossil jaw to see what the being ate.
 
 ## Explanations
-### Every body needs food, and each age gives food a different job · *defined*
+### Food for every age · *defined*
+**In short:** Every age needs food, but the job the food does changes.
+
 **Definition:** Food gives a body material to build with and energy to work with.
 
-A baby's main job is to grow. A baby weighs twice as much at about five months as on the day of birth. A child of six grows about five to six centimetres taller each year, and also runs, climbs and learns all day. A grown-up has stopped growing taller, but a grown-up body still works and mends itself every day. An older person's body mends too, a little more slowly. So all of them need food, and the job the food has to do changes with age.
+Every day you eat, and so does everyone around you. This lesson asks what food does for a baby, a child, a grown-up and an older person.
+
+Picture four people in a row. A baby weighs twice as much at about five months as on the day of birth. A child of six grows about five to six centimetres taller each year, and also runs, climbs and learns all day.
+
+A grown-up has stopped growing taller, but a grown-up body still works and mends itself every day. An older person's body mends too, a little more slowly.
+
+So all of them need food, and the job the food has to do changes with age.
 - e.g. A cut on your knee closes in about a week. The new skin was built from your food.
 - e.g. Hair and nails keep growing at every age, in a baby and in a person of ninety.
 - e.g. A sick person of any age needs extra building food to mend.
-### A new baby's only food is milk · *defined*
+### A baby's milk · *defined*
+**In short:** A new baby drinks only milk for about six months.
+
 **Definition:** For about the first six months, milk is all the food and drink that a baby needs.
 
-A new baby has no teeth. A new baby can suck and swallow, and cannot yet chew or sit up. So a new baby's food has to be a drink. Many babies drink breastmilk at the breast. Some drink breastmilk from a cup or a bottle. Some drink milk given by another mother. Some drink infant formula, which is a milk powder made specially for babies. Each of these babies is being fed and cared for. A baby's milk holds water, sugar, fat and building material in the amounts that a baby needs. Ordinary cow's milk, tea or biscuits cannot take the place of milk for a small baby.
+Let us begin at the start of life. A new baby has no teeth. A new baby can suck and swallow, and cannot yet chew or sit up. So a new baby's food has to be a drink.
+
+Many babies drink breastmilk at the breast. Some drink breastmilk from a cup or a bottle. Some drink milk given by another mother. Some drink infant formula, which is a milk powder made specially for babies. Each of these babies is being fed and cared for.
+
+A baby's milk holds water, sugar, fat and building material in the amounts that a baby needs. Ordinary cow's milk, tea or biscuits cannot take the place of milk for a small baby.
 - e.g. A new baby's stomach is very small, so a new baby drinks a little milk many times in a day and a night.
 - e.g. Formula must be mixed with clean, boiled water in the exact amounts on the tin. A grown-up does this.
 - **The World Health Organization and the Indian Academy of Pediatrics:** They advise breastmilk alone for about the first six months where this is possible. After that, breastmilk can go on beside other foods for two years or longer.
 - **Families and doctors who use infant formula:** Not every baby can be breastfed. A mother may be ill, may have too little milk, may be away at work, or may not be there. A baby may be adopted. Formula that is mixed carefully feeds these babies well.
-### From about six months, soft food joins the milk · *defined*
+### First soft foods · *defined*
+**In short:** At about six months, soft mashed food joins the milk.
+
 **Definition:** At about six months, a baby begins to eat soft, mashed food as well as milk.
 
-At about six months a baby can sit with help, hold the head steady and reach for food. The first teeth often appear about now. Milk alone is no longer enough for such a fast-growing body. So the baby begins on soft food. It is smooth at first, then lumpy, and then in small soft pieces by about the first birthday. Milk goes on beside it. A grown-up always feeds the baby or sits right beside the baby. One food must wait. Honey is not given before a baby's first birthday, not even a taste. Honey can carry the sleeping form of a germ. An older child's gut stops these germs from growing. A small baby's gut cannot yet do that, and the baby can fall ill.
+Milk is enough for a few months. Then the baby changes. At about six months a baby can sit with help, hold the head steady and reach for food. The first teeth often appear about now.
+
+Milk alone is no longer enough for such a fast-growing body. So the baby begins on soft food. It is smooth at first, then lumpy, and then in small soft pieces by about the first birthday. Milk goes on beside it.
+
+A grown-up always feeds the baby or sits right beside the baby.
 - e.g. In Karnataka and Tamil Nadu, many babies begin with thin ragi porridge.
 - e.g. In Bengal, Odisha and Assam, many babies begin with soft rice mashed with dal.
-### Teeth cut and grind food so that food can be swallowed · *defined*
+### No honey for babies · *defined*
+**In short:** Honey waits until a baby is one year old.
+
+**Definition:** Honey is not given to a baby before the first birthday, because honey can carry the sleeping form of a germ.
+
+One food must wait, even though it is soft and sweet. Honey is not given before a baby's first birthday, not even a taste.
+
+Here is why. Honey can carry the sleeping form of a germ. An older child's gut, the long tube that food travels through, stops these germs from growing. A small baby's gut cannot yet do that, and the baby can fall ill.
+
+So when you help at a baby's meal, leave the honey on the shelf.
+- e.g. Even a single taste of honey waits until after the first birthday.
+### Teeth and chewing · *defined*
+**In short:** Teeth cut and grind food, and spit wets it, so it can be swallowed.
+
 **Definition:** Chewing breaks food into small, wet pieces that can slide down the throat safely.
 
-Your front teeth cut, like scissors. Your back teeth grind, like two stones. While you chew, your mouth makes spit, and the spit wets the food. A dry lump would stick in the throat. A small, wet, soft ball slides down. A baby is born with no teeth showing. By about three years, a child has 20 milk teeth. From about six years, the milk teeth loosen and fall out one by one, and bigger teeth grow in their place. A grown-up can have up to 32. Some older people keep every tooth, and some have lost many.
+Soft food still needs a mouth to work on it, and teeth are the tools. Feel your own. Your front teeth cut, like scissors. Your back teeth grind, like two stones.
+
+While you chew, your mouth makes spit, and the spit wets the food. A dry lump would stick in the throat. A small, wet, soft ball slides down.
+
+Now count teeth. A baby is born with no teeth showing. By about three years, a child has 20 milk teeth. From about six years, the milk teeth loosen and fall out one by one, and bigger teeth grow in their place. A grown-up can have up to 32. Some older people keep every tooth, and some have lost many.
 - e.g. Try to swallow a bite of dry rusk at once, and you cannot. Your mouth makes you chew and wet the rusk first.
 - e.g. A cow chews her food, swallows, brings the food back up and chews again, for many hours each day.
 - e.g. A hen has no teeth. She swallows small stones, and a strong muscle bag in her body, called the gizzard, grinds the grain against them.
 - e.g. A person who has lost teeth may wear a made set, called dentures.
-### Cooking, grinding and mashing do part of the chewing before food reaches the mouth · *defined*
+### Cooking and grinding · *defined*
+**In short:** Heat, stone and hands can do some of the chewing first.
+
 **Definition:** Cooking softens food with heat. Grinding and mashing break food up with stone, steel or hands.
 
-A grain of raw rice is so hard that you can hardly crack it with your teeth. Boil the rice, and you can squash a grain between two fingers. The heat has done work that your teeth would have had to do. A grinding stone or a mixie turns hard dal and coconut into paste. A spoon pressed on a plate turns a boiled potato into mash. So a person with no teeth can still eat rice, dal and potato. Someone has chewed the food first, with fire, stone and hands. As far as we know, humans are the only animals who cook.
+Teeth are not the only way to break food up. Take a grain of raw rice. It is so hard that you can hardly crack it with your teeth. Boil the rice, and you can squash a grain between two fingers. The heat has done work that your teeth would have had to do.
+
+A grinding stone or a mixie turns hard dal and coconut into paste. A spoon pressed on a plate turns a boiled potato into mash.
+
+So a person with no teeth can still eat rice, dal and potato. Someone has chewed the food first, with fire, stone and hands. As far as we know, humans are the only animals who cook.
 - e.g. Soaking dal or chana overnight softens them before they are cooked.
 - e.g. Idli batter is left overnight. Tiny living beings in the batter begin to break the rice and dal down, and the idli comes out soft and airy.
 - e.g. A pressure cooker makes tough beans soft in minutes.
 - e.g. The ammi and the attukal of South Indian kitchens are grinding stones that have done this work for hundreds of years.
-### A child needs building food, because a child is still being built · *defined*
+### Food for a growing child · *defined*
+**In short:** A growing child needs building food and energy food.
+
 **Definition:** A growing body uses food to make new bone, muscle, blood and teeth.
 
-Right now, inside your jaw, new big teeth are being made. Your bones are getting longer. Your muscles are getting thicker. All of this is built from what you eat. Building foods include dal, sundal, groundnuts, milk, curd, egg, fish and meat. Ragi and green leaves help to build bone and blood. No child needs all of these. A child can grow well on a plate with no meat or fish, and on a plate that has them. A child also needs energy food, such as rice, roti or millets, in order to run and think. A child's stomach is small, so a child needs to eat more often than a grown-up.
+Now think of yourself. Right now, inside your jaw, new big teeth are being made. Your bones are getting longer. Your muscles are getting thicker. All of this is built from what you eat.
+
+Building foods include dal, sundal, groundnuts, milk, curd, egg, fish and meat. Ragi and green leaves help to build bone and blood. No child needs all of these. A child can grow well on a plate with no meat or fish, and on a plate that has them.
+
+A child also needs energy food, such as rice, roti or millets, in order to run and think. A child's stomach is small, so a child needs to eat more often than a grown-up.
 - e.g. A handful of sundal after play is building food and energy food together.
 - e.g. Ragi has a lot of calcium, the mineral that bones and teeth are made of.
 - e.g. A child who is ill often loses weight, and then eats more for some days to catch up.
-### Many older people need softer and wetter food, and the reason is the mouth and throat, not the birthday · *defined*
+### Food for older people · *defined*
+**In short:** Many older people want softer, wetter food. Ask them, and do not guess from age.
+
 **Definition:** Soft, moist food suits a person who has few teeth, a dry mouth or a weak swallow, at any age.
 
-As the years go by, some people lose teeth. Many make less spit, often because of the medicines they take. The muscles that swallow can grow weaker. Many older people also feel hunger and thirst less sharply, so they may eat and drink too little without noticing. Yet an older body mends itself every day, and needs building food as much as ever. Soft, moist foods help: kanji, curd rice, soft idli, dal, ragi porridge, well-cooked vegetables, soft egg or fish. But many people of eighty chew murukku and sugarcane with ease. So ask a person what suits them. Do not guess from their age.
+Now move to the other end of life. As the years go by, some people lose teeth. Many make less spit, often because of the medicines they take. The muscles that swallow can grow weaker.
+
+Many older people also feel hunger and thirst less sharply, so they may eat and drink too little without noticing. Yet an older body mends itself every day, and needs building food as much as ever.
+
+Soft, moist foods help: kanji, curd rice, soft idli, dal, ragi porridge, well-cooked vegetables, soft egg or fish. But many people of eighty chew murukku and sugarcane with ease. So ask a person what suits them. Do not guess from their age.
 - e.g. A tumbler of water or buttermilk kept within reach helps a person who seldom feels thirsty.
 - e.g. Dal poured over rice wets the rice and adds building food in one go.
 - e.g. A child with a sore throat or a missing front tooth also wants soft food for a few days.
 - **Doctors who care for older people:** Soft should not mean thin. A person who lives on kanji alone gets too little building food, and their muscles shrink. Dal, curd, egg or fish should be in the soft food.
 - **Older people speaking for themselves:** Taste and smell fade for many people with age, so they may want food with more flavour, not less. They want to choose their own food, as they always have.
-### Two pipes share one throat, so food can go the wrong way · *defined*
+### Two pipes, one throat · *defined*
+**In short:** Food and air share one throat, so food can go the wrong way.
+
 **Definition:** Choking happens when food blocks the windpipe, the pipe that carries air to the lungs.
 
-At the back of your mouth, two pipes begin. The food pipe goes to the stomach. The windpipe goes to the lungs. Each time you swallow, a small flap folds over the windpipe and shuts it. You cannot breathe and swallow at the same moment. Try it. If you laugh, talk or run with food in your mouth, the flap may be open when the food arrives. Then the food goes the wrong way, and you cough. A cough is your body blowing the food back out. So sit down to eat. Take small bites. Chew well. Swallow before you speak. If a person cannot cough, speak or breathe, fetch a grown-up at once. The grown-up helps and calls 112.
+Whatever the food, it must be swallowed, and swallowing can go wrong. At the back of your mouth, two pipes begin. The food pipe goes to the stomach. The windpipe goes to the lungs.
+
+Each time you swallow, a small flap folds over the windpipe and shuts it. You cannot breathe and swallow at the same moment. Try it. If you laugh, talk or run with food in your mouth, the flap may be open when the food arrives. Then the food goes the wrong way, and you cough. A cough is your body blowing the food back out.
+
+So sit down to eat. Take small bites. Chew well. Swallow before you speak. If a person cannot cough, speak or breathe, fetch a grown-up at once. The grown-up helps and calls 112.
 - e.g. When water 'goes down the wrong way' and you splutter, a little went into the windpipe.
 - e.g. Throwing a groundnut in the air and catching it in your mouth sends the nut straight to the back of the throat.
 - e.g. A person who is coughing loudly is clearing their own throat. Stay with them and let them cough.
 - **Philip Lieberman, an American scientist of speech, from the 1970s:** In humans the voice box sits low in the throat. This gives us room to shape the many sounds of speech. It also makes choking easier. On this view, the risk is the price that humans pay for talking.
 - **Tecumseh Fitch and other scientists who study animal voices:** Deer, lions and other animals also lower the voice box when they call. So a low voice box may not be special to humans or to speech, and the 'price of talking' idea is doubted.
-### Some foods are risky for babies and small children, and a grown-up feeds a baby · *defined*
+### Choking foods · *defined*
+**In short:** Some foods can block a small windpipe, so a grown-up feeds a baby.
+
 **Definition:** A choking food is one that is small, round, hard or slippery, and about as wide as a small child's windpipe.
 
-A small child's windpipe is about as wide as a drinking straw. A whole grape, a groundnut, a piece of roasted chana or a hard sweet can plug it like a cork. These are good foods. Only their shape and hardness are the risk. So for babies and small children, grown-ups change the shape. They cut grapes into four long pieces. They grind nuts to powder. They cook and mash carrot. They take out seeds. A baby cannot tell you that something is stuck. So a grown-up feeds a baby. You can help by fetching the bowl, by singing, or by eating where the baby can watch you. Never put food, a sweet or any small thing into a baby's mouth. If you see a baby with a small thing in the mouth, call a grown-up straight away.
+A small child's windpipe is about as wide as a drinking straw. A whole grape, a groundnut, a piece of roasted chana or a hard sweet can plug it like a cork. These are good foods. Only their shape and hardness are the risk.
+
+So for babies and small children, grown-ups change the shape. They cut grapes into four long pieces. They grind nuts to powder. They cook and mash carrot. They take out seeds.
+
+A baby cannot tell you that something is stuck, so a grown-up feeds a baby. You can help by fetching the bowl, by singing, or by eating where the baby can watch you. Never put food, a sweet or any small thing into a baby's mouth. If a baby has a small thing in the mouth, call a grown-up straight away.
 - e.g. Popcorn, whole nuts, hard toffees and raw carrot rounds are kept for children who chew well, usually after about five years.
 - e.g. Fruit seeds, such as those of lychee, ber and tamarind, are taken out before a small child eats the fruit.
 - e.g. Coins, buttons, beads and small toy parts are kept off the floor where a baby crawls.
-### Being fed is care, at every age · *defined*
+### Being fed · *defined*
+**In short:** Being fed is care, at every age.
+
 **Definition:** Feeding means giving food to someone who cannot yet, or cannot now, feed themselves.
 
-Every person alive was fed by someone for their first years. A baby is fed. A small child learns to feed themselves over about two messy years. After that, most people feed themselves most of the time. But at any age a person may need to be fed again. It may be someone who is ill, or someone with a broken arm. It may be someone whose hands or muscles work differently, or someone who is very old. Some people take their food through a thin tube. Being fed does not make anyone a baby. A good helper asks first, sits at the same height, gives small spoonfuls and lets the person set the speed.
+Feeding a baby leads to a wider idea. Every person alive was fed by someone for their first years. A baby is fed. A small child learns to feed themselves over about two messy years. After that, most people feed themselves most of the time.
+
+But at any age a person may need to be fed again. It may be someone who is ill, or someone with a broken arm. It may be someone whose hands or muscles work differently, or someone who is very old. Some people take their food through a thin tube.
+
+Being fed does not make anyone a baby. A good helper asks first, sits at the same height, gives small spoonfuls and lets the person set the speed.
 - e.g. Crow parents carry food to their chicks for weeks after the chicks hatch.
 - e.g. Pigeon parents, both the mother and the father, make a soft food in their throats and feed it to their chicks.
 - e.g. Worker ants and honeybees pass food to each other mouth to mouth.
@@ -129,38 +202,62 @@ Every person alive was fed by someone for their first years. A baby is fed. A sm
 - **Disabled people's groups in India and elsewhere:** The person being fed is in charge of the meal. They choose what to eat, how fast, and when to stop. The helper lends hands and takes no decisions.
 - **Sarah Blaffer Hrdy, an American scientist, in her book 'Mothers and Others' of 2009:** Human babies have long been fed by many people, and not by mothers alone. Fathers, grandparents, older children and neighbours all took part. She argues that this sharing shaped how humans understand each other.
 - **Biologists who follow William Hamilton's work of 1964:** Animals feed their young because the young carry copies of the parents' genes. Genes that lead to feeding get passed on. On this view, feeding needs no other explanation.
-### Families feed each other in different ways, and bodies grow well on many kinds of plates · *defined*
+### Many kinds of plates · *defined*
+**In short:** Bodies grow well on many kinds of plates.
+
 **Definition:** There is no single correct plate. Many different sets of foods give a body what a body needs.
 
-Some families eat with their hands, some with spoons and some with chopsticks. Some sit on the floor and some at a table. Some eat from a banana leaf and some from a steel plate. Some families eat no meat, fish or egg. Some eat all of them. Some leave out certain foods because of custom, belief or health. Families also differ in what they can buy. A plain plate of rice or ragi with dal and a green vegetable does the same work in the body as costly food does. So no one should call another family's food strange, and no child should feel small about what is on their plate.
+Every family feeds its people, but not in the same way. Some families eat with their hands, some with spoons and some with chopsticks. Some sit on the floor and some at a table. Some eat from a banana leaf and some from a steel plate.
+
+Some families eat no meat, fish or egg. Some eat all of them. Some leave out certain foods because of custom, belief or health. Families also differ in what they can buy.
+
+A plain plate of rice or ragi with dal and a green vegetable does the same work in the body as costly food does. So no one should call another family's food strange, and no child should feel small about what is on their plate.
 - e.g. Rice left in water overnight is a breakfast in Tamil Nadu, Odisha, Bengal and Assam. It costs little and feeds well.
 - e.g. Ragi balls with a thin curry are a full meal in the south of Karnataka.
 - e.g. Roasted gram flour mixed with water, called sattu, is a filling drink in Bihar and Jharkhand.
 - **The National Institute of Nutrition in Hyderabad:** Its guidelines for Indians ask for variety. They name a grain or millet, a dal or other building food, vegetables and fruit, and some milk or curd where a family uses them. Many different plates meet this.
 - **Families who keep food customs, such as Jain families and families who fast on certain days:** Food is more than fuel. What a family eats and avoids carries their care for other living beings, their memories and their beliefs.
 - **People who have a food allergy, or who cannot digest milk:** A food that builds one body can make another body ill. Many grown-ups across the world cannot digest the sugar in milk. So even 'good food' is not good for everyone.
-### Each region of India has everyday foods of its own, because each grows different crops · *defined*
+### Staple foods · *defined*
+**In short:** Each region of India has its own everyday grain, because each grows different crops.
+
 **Definition:** A staple is the main food that people of a region eat on most days. It is usually the grain that grows best there.
 
-Rice plants need a lot of water. So rice is the staple where rain is heavy or rivers are wide: Tamil Nadu, Kerala, Andhra Pradesh, Odisha, Bengal and Assam. Wheat likes a cool, dry winter, so wheat is the staple in Punjab, Haryana and Uttar Pradesh. Millets grow with little rain. Ragi is eaten in the south of Karnataka, jowar in Maharashtra, and bajra in Rajasthan and Gujarat. Along the coasts, people eat fish and coconut. In Ladakh, where it is cold and dry, the grain is barley. The soft foods for babies and older people are made from the same staple.
+Plates also differ from place to place, and the land explains why. Rice plants need a lot of water. So rice grows where rain is heavy or rivers are wide: Tamil Nadu, Kerala, Andhra Pradesh, Odisha, Bengal and Assam. Wheat likes a cool, dry winter. So it grows in Punjab, Haryana and Uttar Pradesh.
+
+Millets grow with little rain. Ragi is eaten in the south of Karnataka, jowar in Maharashtra, and bajra in Rajasthan and Gujarat. Along the coasts, people eat fish and coconut. In Ladakh, where it is cold and dry, the grain is barley.
+
+So each region has its own staple. The soft foods for babies and older people are made from the same staple.
 - e.g. A baby's first porridge is ragi in Mysuru, rice in Kolkata and broken wheat in Ludhiana.
 - e.g. Kanji in Tamil Nadu, pej in Maharashtra and jau in Assam are all thin rice porridge by different names.
 - e.g. A family that moves to a new state often carries its own staple food along.
 - **Farmers of each region:** People eat what their land and rain allow them to grow. The plate follows the field.
 - **K. T. Achaya, a food scientist from Karnataka, in 'Indian Food: A Historical Companion' of 1994:** Regional food keeps changing. Chilli, potato and tomato all came to India from the Americas after about 1500 CE, and are now cooked in almost every Indian kitchen.
-### The tongue and nose taste food differently at different ages · *defined*
+### Taste through life · *defined*
+**In short:** A baby, a child and an older person may taste the same food differently.
+
 **Definition:** How strongly a person tastes sweet, bitter and other flavours changes through life, and differs from person to person.
 
-A baby is born liking sweet tastes. Milk is sweet. A baby is also born disliking bitter tastes. Many children taste bitter foods, such as bitter gourd and methi, more strongly than grown-ups do. In wild plants, a bitter taste is often a sign of poison. So a strong dislike of bitter may keep a small body safe. For many older people, taste and smell grow fainter, and food seems plain. So when a child pushes away bitter gourd and an older person enjoys the same dish, their tongues may truly be telling them different things.
+Even the same dish can taste different at different ages. A baby is born liking sweet tastes. Milk is sweet. A baby is also born disliking bitter tastes.
+
+Many children taste bitter foods, such as bitter gourd and methi, more strongly than grown-ups do. In wild plants, a bitter taste is often a sign of poison. So a strong dislike of bitter may keep a small body safe.
+
+For many older people, taste and smell grow fainter, and food seems plain. So when a child pushes away bitter gourd and an older person enjoys the same dish, their tongues may truly be telling them different things.
 - e.g. Many children come to enjoy bitter gourd, coffee or strong pickle years later.
 - e.g. A blocked nose makes food taste of very little, because much of a flavour is smell.
 - e.g. Some older people add more salt or chilli because they taste less of it.
 - **Linda Bartoshuk, an American scientist of taste, from the 1990s:** People differ at every age. Some have many more taste buds on the tongue than others, and taste bitter far more strongly all their lives. She named them supertasters.
 - **Paul Rozin, an American psychologist, who studied families in a Mexican village about 1980:** Liking is also learnt. Children there did not like the burn of chilli at first. They came to like it over a few years, by eating small amounts with their families.
-### One pot can feed every age, and a shared meal joins people · *defined*
+### Sharing one pot · *defined*
+**In short:** One pot can feed every age, and a shared meal joins people.
+
 **Definition:** A shared meal is food from the same cooking, eaten together.
 
-The same pot of rice and dal can suit every mouth at the meal. For a baby, a grown-up mashes the food smooth. A child eats it as it is. For a person who cannot chew well, more dal is poured on to make it softer. People who eat together also learn from each other. A baby is more willing to try a food after watching others eat that food. People share meals outside the home too. For hundreds of years, caste rules kept many people in India from eating together. Shared meals have been one way of ending that.
+We end where we began, with every age at one meal. The same pot of rice and dal can suit every mouth. For a baby, a grown-up mashes the food smooth. A child eats it as it is. For a person who cannot chew well, more dal is poured on to make it softer.
+
+People who eat together also learn from each other. A baby is more willing to try a food after watching others eat that food.
+
+People share meals outside the home too. For hundreds of years, caste rules kept many people in India from eating together. Shared meals have been one way of ending that.
 - e.g. In a Sikh langar, everyone sits in the same row and eats the same food, whoever they are.
 - e.g. In the 1950s Tamil Nadu began giving school lunches to children, and other states followed.
 - e.g. At an anganwadi, a village or neighbourhood centre, workers serve cooked food to small children and to expecting and new mothers.
