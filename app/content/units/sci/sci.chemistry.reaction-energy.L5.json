@@ -23,10 +23,11 @@
  ],
  "explanations": [
   {
-   "concept": "In a chemical reaction atoms change partners, and energy always goes out or comes in",
+   "term": "Chemical reaction",
+   "concept": "In a reaction, atoms swap partners, and heat moves out or in.",
    "status": "defined",
    "definition": "In a chemical reaction, atoms let go of some partners and join new ones, so new substances are made. Almost every reaction either gives energy to the things around it or takes energy from them.",
-   "description": "Vinegar and baking soda are two substances. Mix them and you get a gas, water and a salt, which are three different substances. No atom was made and no atom was lost. The atoms only changed partners. Chemists found that changing partners always changes the energy of the substances. So some energy moves. Most often the energy moves as heat. Heat is energy passing from a hotter thing to a colder thing. So a reaction leaves the things around it hotter, or leaves them colder. A few reactions move so little heat that nobody can feel it.",
+   "description": "Let us begin with something you have seen in a kitchen. Vinegar and baking soda are two substances.\n\nMix them and they fizz. What is left is a gas, water and a salt, which are three different substances. No atom was made and no atom was lost. The atoms only changed partners.\n\nChemists call this a chemical reaction. They found that changing partners always changes the energy of the substances, so some energy moves. Most often it moves as heat. Heat is energy passing from a hotter thing to a colder thing.\n\nSo a reaction leaves the things around it hotter, or leaves them colder. A few reactions move so little heat that nobody can feel it.",
    "examples": [
     "Cooking gas burns with the oxygen in air. The products are carbon dioxide and water vapour, and a lot of heat goes into the pan.",
     "A cut apple turns brown as substances in the apple join with oxygen. A tiny amount of heat is given out, far too little to feel.",
@@ -38,10 +39,11 @@
    "context": "This card says what a chemical reaction is and adds the fact the rest of the lesson stands on: energy always moves when atoms change partners."
   },
   {
-   "concept": "Exothermic reactions give out heat",
+   "term": "Exothermic reactions",
+   "concept": "Some reactions give out heat, and most of them have no flame.",
    "status": "defined",
    "definition": "An exothermic reaction is a reaction that gives heat to the things around it, so they get hotter. 'Exo' means out and 'thermic' means heat.",
-   "description": "Burning is the exothermic reaction everyone knows. Wood, cooking gas, kerosene and candle wax all join with oxygen and give out heat and light. Many exothermic reactions have no flame at all. Iron rusting gives out heat, so slowly that the gate never feels hot. The heat leaves as fast as it is made. Put the same reaction in a small packet with iron powder, and it becomes a hand warmer that stays hot for hours. The reaction in your own cells that joins food with oxygen is exothermic too. It keeps your body near 37 degrees Celsius on a cold morning in Ooty.",
+   "description": "Now we can sort reactions by which way the heat goes. Start with burning, the one everyone knows.\n\nWood, cooking gas, kerosene and candle wax all join with oxygen and give out heat and light.\n\nChemists call a reaction that gives heat out exothermic. Many exothermic reactions have no flame at all. Iron rusting gives out heat, so slowly that the gate never feels hot. The heat leaves as fast as it is made.\n\nPut the same reaction in a small packet with iron powder, and it becomes a hand warmer that stays hot for hours. The reaction in your own cells that joins food with oxygen is exothermic too. It keeps your body near 37 degrees Celsius on a cold morning in Ooty.",
    "examples": [
     "Fresh chuna, which is quicklime, gets very hot when water is poured on it. Whitewash workers know this well. It can burn skin and eyes, so this is one to read about and never to try.",
     "A compost heap gets hot in the middle. Microbes in the heap are breaking down leaves and peels, and their reactions give out heat.",
@@ -54,10 +56,11 @@
    "context": "This card names the reactions that give out heat and shows that most of them have no flame."
   },
   {
-   "concept": "Endothermic reactions take heat in",
+   "term": "Endothermic reactions",
+   "concept": "Some reactions take heat in, so things around them get colder.",
    "status": "defined",
    "definition": "An endothermic reaction is a reaction that takes heat from the things around it, so they get colder. 'Endo' means in.",
-   "description": "Baking soda fizzing in vinegar is endothermic. The reaction needs energy, and takes that energy as heat from the liquid, the tumbler and your fingers. So the tumbler feels cold. Some endothermic reactions take so much heat that they only go while you keep heating them. Baking soda in a hot oven breaks down into washing soda, water vapour and carbon dioxide. The carbon dioxide puffs up the cake. Take the heat away and the reaction stops. One of the biggest endothermic reactions on Earth happens in leaves, and in algae in the sea. They take in the energy of sunlight to join carbon dioxide and water into sugar.",
+   "description": "Heat can also go the other way. Think again of the fizzing tumbler.\n\nBaking soda fizzing in vinegar needs energy, and takes that energy as heat from the liquid, the tumbler and your fingers. So the tumbler feels cold.\n\nA reaction that takes heat in is called endothermic. Some take in so much heat that they only go while you keep heating them. Baking soda in a hot oven breaks down into washing soda, water vapour and carbon dioxide. The carbon dioxide puffs up the cake. Take the heat away and the reaction stops.\n\nOne of the biggest endothermic reactions on Earth happens in leaves, and in algae in the sea. They take in the energy of sunlight to join carbon dioxide and water into sugar.",
    "examples": [
     "Lemon juice or citric acid crystals with baking soda in water also fizz and get colder.",
     "Limestone is heated in a kiln to make chuna. The limestone takes in a great deal of heat as each piece breaks down and lets out carbon dioxide.",
@@ -69,10 +72,11 @@
    "context": "This card names the reactions that take heat in, which most people have never noticed because nothing looks cold."
   },
   {
-   "concept": "Cold is heat leaving: the reaction and everything around it share one account of energy",
+   "term": "System and surroundings",
+   "concept": "Cold is heat leaving. Heat that leaves one thing goes into another.",
    "status": "defined",
    "definition": "Energy is never made or destroyed in a reaction. Whatever heat the reacting substances gain, the things around them lose, and the other way round.",
-   "description": "When the tumbler turns cold, no 'coldness' is being made. Heat is leaving your fingers and going into the reaction. Your skin senses heat leaving, and you call that feeling cold. Chemists call the reacting substances the system. They call everything else the surroundings: the tumbler, the air, your hand. In an endothermic reaction the system gains energy and the surroundings lose exactly that much. In an exothermic reaction the system loses energy and the surroundings gain exactly that much. Add both sides and the total never changes. So 'heat given out' always means given to something, and 'heat taken in' always means taken from something.",
+   "description": "Now let us ask where the heat goes. When the tumbler turns cold, no 'coldness' is being made.\n\nHeat is leaving your fingers and going into the reaction. Your skin senses heat leaving, and you call that feeling cold.\n\nChemists give names to the two sides. The reacting substances are the system. Everything else is the surroundings: the tumbler, the air, your hand.\n\nIn an endothermic reaction the system gains energy and the surroundings lose exactly that much. In an exothermic reaction the system loses energy and the surroundings gain exactly that much. Add both sides and the total never changes.\n\nSo 'heat given out' always means given to something, and 'heat taken in' always means taken from something.",
    "examples": [
     "If you wrap the fizzing tumbler in a thick towel, your hand stays out of the account. The reaction then takes more of its heat from the liquid, so the liquid should get colder than it does without the towel.",
     "A gas flame under an idli steamer: the burning gas loses energy, and the water, the steel and the kitchen air gain it.",
@@ -92,10 +96,11 @@
    "context": "This card shows that the heat of a reaction always comes from somewhere or goes somewhere, and introduces the words system and surroundings."
   },
   {
-   "concept": "Not every hot or cold change is a chemical reaction: melting, drying and dissolving move heat too",
+   "term": "Physical changes",
+   "concept": "Melting, drying and dissolving move heat too, with no new substance made.",
    "status": "defined",
    "definition": "A physical change, such as melting, evaporating or dissolving, changes how the particles are arranged without making new substances. Physical changes also take heat in or give it out.",
-   "description": "Ice melting in your palm takes heat from your skin. Melting one gram of ice takes a little over 330 joules. A joule is a small unit of energy: lifting a small apple one metre takes about 1 joule. Sweat cools you in the same way, because water takes in heat as each drop evaporates. Water in a clay pot stays cool because a little water seeps through the clay and evaporates. An instant cold pack from a first-aid box works by dissolving. Inside are water and a salt such as urea or ammonium nitrate, kept apart. Squeezing the pack mixes them, and the dissolving takes in heat. No burning and no fizzing happens in any of these.",
+   "description": "Heat moves in changes that are not reactions too. Ice melting in your palm takes heat from your skin.\n\nMelting one gram of ice takes a little over 330 joules. A joule is a small unit of energy: lifting a small apple one metre takes about 1 joule.\n\nSweat cools you in the same way, because water takes in heat as each drop evaporates. Water in a clay pot stays cool because a little water seeps through the clay and evaporates.\n\nAn instant cold pack from a first-aid box works by dissolving. Inside are water and a salt such as urea or ammonium nitrate, kept apart. Squeezing the pack mixes them, and the dissolving takes in heat. No burning and no fizzing happens in any of these.",
    "examples": [
     "Steam gives out a lot of heat when it turns back into water. That is why steam from a pressure cooker burns worse than hot water does.",
     "Common salt dissolving in water takes in only a tiny amount of heat. You will not feel a change.",
@@ -115,10 +120,11 @@
    "context": "This card shows that not every hot or cold change is a reaction. It also shows where chemists argue about the line."
   },
   {
-   "concept": "What is energy? Science can count it, and cannot yet say what it is",
+   "term": "What energy is",
+   "concept": "Science can count energy very well. It cannot yet say what energy is.",
    "status": "idea",
    "definition": "",
-   "description": "The word energy has been used in every card so far. Scientists use it as a number they can work out for anything. It might be a moving ball, a hot pan or a lump of sugar with the oxygen it could burn in. When things change, the numbers move from one place to another, and the total stays the same. That rule has never failed in any test. But a rule for counting something does not tell you what the something is. Science has no final answer to that. Energy ready to come out in a reaction is called chemical energy. What do you think is being stored? Matter is another word like this. We use it for whatever you can weigh and that takes up room. What matter is at the deepest level is still an open question.",
+   "description": "We have used the word energy in every card. Scientists use it as a number they can work out for anything. It might be a moving ball, a hot pan, or a lump of sugar with the oxygen it could burn in.\n\nWhen things change, the numbers move from one place to another, and the total stays the same. That rule has never failed in any test.\n\nBut a rule for counting something does not tell you what the something is. Science has no final answer to that. Energy ready to come out in a reaction is called chemical energy. What do you think is being stored?\n\nMatter is another word like this. We use it for whatever you can weigh and that takes up room. What matter is at the deepest level is still an open question.",
    "examples": [
     "A stretched rubber band, a lifted stone and a litre of kerosene with air all 'have energy'. Nothing you can see is the same in the three of them. Only the number is.",
     "You can measure energy in joules or in calories, the way you can measure length in centimetres or in inches."
@@ -137,10 +143,11 @@
    "context": "This card stops to say plainly that energy is a number science counts very well and cannot yet define."
   },
   {
-   "concept": "Breaking a bond always takes energy, and making a bond always gives energy out",
+   "term": "Breaking and making bonds",
+   "concept": "Breaking a bond takes energy in. Making a bond gives energy out.",
    "status": "defined",
    "definition": "A chemical bond is the hold between two atoms that are joined. Pulling bonded atoms apart always takes energy in. Atoms joining into a bond always give energy out.",
-   "description": "Hold two magnets that are stuck together. To pull them apart, you must do work. Let them snap together, and you hear a click and feel a small jolt. Energy came out. Bonds between atoms behave the same way. Atoms that are bonded are in a lower-energy, more settled state than the same atoms apart. So separating them always costs energy. There is no bond anywhere that gives out energy when it breaks. This is where many books and videos slip. They say 'energy is released when the bonds in a fuel are broken'. That is the wrong way round. The energy comes out later, when new bonds are made.",
+   "description": "To see where the heat of a reaction comes from, look at what holds atoms together. Those holds are called bonds.\n\nPicture two magnets stuck together. To pull them apart, you must put in effort. Let them snap together, and you hear a click and feel a small jolt. Energy came out.\n\nBonds between atoms behave the same way. Atoms that are bonded are in a lower-energy, more settled state than the same atoms apart. So separating them always costs energy. There is no bond anywhere that gives out energy when it breaks.\n\nThis is where many books and videos slip. They say 'energy is released when the bonds in a fuel are broken'. That is the wrong way round. The energy comes out later, when new bonds are made.",
    "examples": [
     "Breaking the bond in 2 grams of hydrogen gas, so that every atom is single, takes about 436 kilojoules. A kilojoule is 1,000 joules. When the single atoms join back into pairs, exactly 436 kilojoules come out again.",
     "Water does not fall apart by itself. Its bonds must be broken with electricity or very strong heating, and both of those put energy in."
@@ -151,10 +158,11 @@
    "context": "This card gives the one rule about bonds and energy, and corrects the very common saying that breaking bonds releases energy."
   },
   {
-   "concept": "A reaction is exothermic when the new bonds give out more energy than breaking the old bonds took",
+   "term": "Adding up a reaction's heat",
+   "concept": "The heat of a reaction is the energy from new bonds minus the energy to break old bonds.",
    "status": "defined",
    "definition": "The heat of a reaction is the energy given out by all the bonds made, minus the energy taken in by all the bonds broken. If more comes out than went in, the reaction is exothermic. If less comes out, it is endothermic.",
-   "description": "Take hydrogen burning in oxygen to make water. Think of 4 grams of hydrogen and 32 grams of oxygen. First, old bonds must break. Breaking all the hydrogen pairs and all the oxygen pairs takes about 1,370 kilojoules. Then the atoms join as water, with each oxygen atom holding two hydrogen atoms. Making all those new bonds gives out about 1,850 kilojoules. The difference, about 480 kilojoules, leaves as heat. This is for water made as steam. Water made as liquid gives out a little more, because steam turning into liquid gives out heat too. About 480 kilojoules can bring more than a litre of tap water to the boil. Three bonds broke and four formed, and the four give back more than the three cost. The heat is the difference.",
+   "description": "Now we can add up the heat of a real reaction. Take 4 grams of hydrogen burning in 32 grams of oxygen to make water. A kilojoule is 1,000 joules.\n\nFirst, old bonds must break. Breaking all the hydrogen pairs and all the oxygen pairs takes about 1,370 kilojoules. Then the atoms join as water, with each oxygen atom holding two hydrogen atoms. Making all those new bonds gives out about 1,850 kilojoules.\n\nThe difference, about 480 kilojoules, leaves as heat. Three bonds broke and four formed, and the four give back more than the three cost.\n\nThis is for water made as steam. Water made as liquid gives out a little more, because steam turning into liquid gives out heat too. About 480 kilojoules can bring more than a litre of tap water to the boil.",
    "examples": [
     "In an endothermic reaction the sums go the other way. Breaking the old bonds costs more than the new, weaker bonds pay back, and the shortfall is taken from the surroundings as heat.",
     "Run the water reaction backwards and split 36 grams of water vapour. You must now put in the same 480 kilojoules that came out."
@@ -165,10 +173,11 @@
    "context": "This card does the sum for one real reaction, so the child sees heat as the difference between two amounts."
   },
   {
-   "concept": "A fuel alone holds no heat: the energy belongs to the fuel and the oxygen together",
+   "term": "Fuel and oxygen",
+   "concept": "A fuel alone holds no heat. The heat comes from the fuel and the oxygen together.",
    "status": "defined",
    "definition": "The chemical energy of a fuel is the energy that would come out if the fuel reacted with oxygen. It is a property of the two together, and of the products they would make.",
-   "description": "We say 'petrol is full of energy' and 'rice gives you energy'. Seal petrol in a tin with no air and it gives nothing, for ever. The heat of burning comes from the new bonds made when fuel atoms join with oxygen atoms. Together they give out far more energy than breaking the old bonds cost. Oxygen matters as much as the fuel. The two atoms of an oxygen pair are held by a bond that is easy to break. Afterwards each oxygen atom makes several bonds with carbon or hydrogen, and together those give back much more. So half of every fire is the air. The same is true of food. A spoon of sugar gives your cells most of its energy only because you also breathe in oxygen every few seconds.",
+   "description": "Let us look again at fuel. We say 'petrol is full of energy' and 'rice gives you energy'. Seal petrol in a tin with no air and it gives nothing, for ever.\n\nThe heat of burning comes from the new bonds made when fuel atoms join with oxygen atoms. Together they give out far more energy than breaking the old bonds cost.\n\nOxygen matters as much as the fuel. The two atoms of an oxygen pair are held by a bond that is easy to break. Afterwards each oxygen atom makes several bonds with carbon or hydrogen, and together those give back much more.\n\nSo half of every fire is the air. The same is true of food. A spoon of sugar gives your cells most of its energy only because you also breathe in oxygen every few seconds.",
    "examples": [
     "A candle under an upturned tumbler goes out while most of the wax is still there. The wax did not run out of energy. The pair ran out of one partner.",
     "On the Moon there is no air. A rocket there must carry its own oxygen as well as its fuel.",
@@ -188,10 +197,11 @@
    "context": "This card corrects the picture of fuel and food as tanks of energy, and gives oxygen its share of the credit."
   },
   {
-   "concept": "The energy hill: a drawing that shows where a reaction starts and ends",
+   "term": "Energy diagram",
+   "concept": "A drawing with height for energy shows where a reaction starts and ends.",
    "status": "defined",
    "definition": "An energy diagram is a drawing with energy going up the page. It shows the energy of the starting substances, called reactants, and of the new substances, called products.",
-   "description": "Chemists draw a reaction as a path across a landscape. Height on the page means energy held by the substances. For an exothermic reaction, the reactants stand on a high ledge and the products stand on a lower one. The drop between the ledges is the heat given out. For an endothermic reaction, the products stand higher than the reactants. The climb is the heat taken in. The drawing makes one thing easy to see. Run any reaction backwards and the same height is crossed the other way. A reaction that gives out 480 kilojoules going forward takes in 480 kilojoules going back.",
+   "description": "We can put all this in a picture. Chemists draw a reaction as a path across a landscape. Height on the page means energy held by the substances.\n\nFor an exothermic reaction, the starting substances stand on a high ledge and the new substances stand on a lower one. The drop between the ledges is the heat given out.\n\nFor an endothermic reaction, the new substances stand higher. The climb is the heat taken in.\n\nThe drawing makes one thing easy to see. Run any reaction backwards and the same height is crossed the other way. A reaction that gives out 480 kilojoules going forward takes in 480 kilojoules going back.",
    "examples": [
     "Hydrogen and oxygen sit on the high ledge, and water sits 480 kilojoules lower.",
     "Carbon dioxide and water sit on a low ledge. Sugar and oxygen sit higher. A leaf climbs that step using sunlight."
@@ -202,10 +212,11 @@
    "context": "This card teaches the picture chemists use for reaction energy, which the next cards need."
   },
   {
-   "concept": "Activation energy: even a downhill reaction has a hump to get over first",
+   "term": "Activation energy",
+   "concept": "Even a downhill reaction needs a push to get over a hump first.",
    "status": "defined",
    "definition": "Activation energy is the smallest amount of energy that colliding particles need before they can react. On the energy drawing it is a hump between the reactants and the products.",
-   "description": "Cooking gas and air can mix in a kitchen and do nothing. The reaction between them is strongly exothermic, but it does not begin. The reason is the rule about bonds. Old bonds must start to break before new ones can form, and breaking costs energy first. So between the high ledge and the low ledge there is a hump. Particles must hit each other hard enough to get over it. At room temperature, almost no gas and oxygen molecules hit that hard. A spark makes a few molecules move very fast, and they get over. The Swedish chemist Svante Arrhenius gave this hump its name in 1889.",
+   "description": "The drawing shows only the start and the end, but something is missing. Cooking gas and air can mix in a kitchen and do nothing. Their reaction is strongly exothermic, yet it does not begin.\n\nThe reason is the rule about bonds. Old bonds must start to break before new ones can form, and breaking costs energy first. So between the high ledge and the low ledge there is a hump.\n\nParticles must hit each other hard enough to get over it. At room temperature, almost no gas and oxygen molecules hit that hard. A spark makes a few molecules move very fast, and they get over.\n\nThe Swedish chemist Svante Arrhenius named this hump the activation energy in 1889.",
    "examples": [
     "A matchstick head holds substances that react and give out heat. Rubbing the head on the rough strip makes a little heat by friction. That small push takes the first particles over the hump.",
     "A sheet of newspaper sits in air for years without burning. Touch a flame to one corner and it burns.",
@@ -217,10 +228,11 @@
    "context": "This card explains why reactions that give out a lot of heat can still sit and wait until something starts them."
   },
   {
-   "concept": "A fire keeps itself going because its own heat pushes the next molecules over the hump",
+   "term": "Reactions that keep going",
+   "concept": "One push starts a chain, because the heat of each step pushes the next.",
    "status": "defined",
    "definition": "A reaction is self-sustaining when the heat it gives out is enough to supply the activation energy for the reactants that have not reacted yet.",
-   "description": "You strike a match once, and the whole stick burns. Nobody keeps pushing. The first molecules to react give out far more heat than the push they needed. That heat makes the molecules beside them move fast enough to cross the hump. Those give out heat in turn. So one small push starts a chain that runs until the fuel or the oxygen is gone. This is why exothermic reactions with a high hump are both useful and dangerous. They wait quietly, and then they run by themselves. An endothermic reaction cannot do this. It gives out nothing to push the next molecules, so it stops the moment you stop feeding it heat.",
+   "description": "A hump seems a problem for fire, yet one push is enough. You strike a match once, and the whole stick burns. Nobody keeps pushing.\n\nThe first molecules to react give out far more heat than the push they needed. That heat makes the molecules beside them move fast enough to cross the hump. Those give out heat in turn.\n\nSo one small push starts a chain that runs until the fuel or the oxygen is gone. A reaction that does this is called self-sustaining.\n\nThis is why exothermic reactions with a high hump are both useful and dangerous. They wait quietly, and then they run by themselves. An endothermic reaction cannot do this. It gives out nothing to push the next molecules, so it stops the moment you stop feeding it heat.",
    "examples": [
     "To put out a fire, firefighters take away one of three things: the fuel, the oxygen, or the heat. Water works mainly by taking heat away, so the next molecules cannot get over the hump.",
     "A gas stove lighter makes one small spark, and the burner then stays lit for an hour.",
@@ -232,10 +244,11 @@
    "context": "This card answers why some reactions need only one push and then run alone."
   },
   {
-   "concept": "Some reactions need no push because their hump is low, and enzymes lower humps inside living bodies",
+   "term": "Catalysts and enzymes",
+   "concept": "A catalyst lowers the hump. Enzymes are the catalysts inside living bodies.",
    "status": "defined",
    "definition": "A catalyst is a substance that gives a reaction an easier path with a lower activation energy, and is not used up. An enzyme is a catalyst made by a living cell. Nearly all enzymes are proteins.",
-   "description": "An iron nail left in damp air rusts with no spark. The hump for rusting is low enough that ordinary collisions at room temperature get a few particles over every second. So the reaction starts alone and goes slowly. Baking soda and vinegar have an even lower hump and go at once. Your body has a harder problem. Sugar and oxygen have a high hump, which is why sugar sits safely in a jar. Yet your cells must combine them at 37 degrees Celsius. Cells do this with enzymes. Each enzyme holds the reacting molecules in just the right position, so much less energy is needed to begin. Enzymes do not change the two ledges. They only lower the hump between.",
+   "description": "Some reactions need no push at all, because their hump is low. An iron nail left in damp air rusts with no spark. Ordinary collisions at room temperature get a few particles over every second, so the reaction starts alone and goes slowly. Baking soda and vinegar have an even lower hump and go at once.\n\nYour body has a harder problem. Sugar and oxygen have a high hump, which is why sugar sits safely in a jar. Yet your cells must combine them at 37 degrees Celsius.\n\nCells do this with enzymes, a kind of catalyst. Each enzyme holds the reacting molecules in just the right position, so much less energy is needed to begin.\n\nEnzymes do not change the two ledges. They only lower the hump between.",
    "examples": [
     "The enzymes in your saliva begin breaking down the starch in rice while you chew. With no enzymes, that would take a very long time at body temperature.",
     "The catalytic converter in a car's exhaust pipe uses a thin layer of metals such as platinum. The metals lower the hump for turning poisonous exhaust gases into less harmful ones."
@@ -246,10 +259,11 @@
    "context": "This card explains why rusting and fizzing start alone, and how living cells run reactions that would otherwise need a flame."
   },
   {
-   "concept": "Respiration: your cells get energy from the same reaction as burning, taken in many small steps",
+   "term": "Respiration",
+   "concept": "Your cells get energy from the same reaction as burning, in many small steps.",
    "status": "defined",
    "definition": "Cellular respiration is the set of reactions in which a cell joins glucose with oxygen to make carbon dioxide and water. It is exothermic, and the cell captures part of the energy to do the cell's work.",
-   "description": "Glucose is a sugar. When 180 grams of glucose join with oxygen, about 2,800 kilojoules are given out. This is true in a flame and it is true in a cell. The start and the end are the same, so the drop between the ledges is the same. The path is very different. A flame goes down in one leap, and all the energy becomes heat and light. A cell goes down a staircase of more than twenty small steps, each with an enzyme of its own. At several steps the cell catches some of the energy in a carrier molecule called ATP. Roughly a third is caught in this way. The rest becomes the heat that keeps you at 37 degrees Celsius.",
+   "description": "Enzymes let your cells burn food gently. Glucose is a sugar. When 180 grams of glucose join with oxygen, about 2,800 kilojoules are given out.\n\nThis is true in a flame and it is true in a cell. The start and the end are the same, so the drop between the ledges is the same.\n\nThe path is very different. A flame goes down in one leap, and all the energy becomes heat and light. A cell goes down a staircase of more than twenty small steps, each with an enzyme of its own.\n\nAt several steps the cell catches some of the energy in a carrier molecule called ATP. Roughly a third is caught in this way. The rest becomes the heat that keeps you at 37 degrees Celsius.",
    "examples": [
     "A grown-up sitting still gives out heat at about the rate of an old 100-watt light bulb. A room full of people gets hot for this reason.",
     "When you run, your muscle cells respire faster. You get hot, and you breathe faster to bring in the oxygen partner.",
@@ -269,10 +283,11 @@
    "context": "This card shows that body heat comes from an exothermic reaction, the same one as burning, run slowly by enzymes."
   },
   {
-   "concept": "Photosynthesis runs the same reaction uphill, using light",
+   "term": "Photosynthesis",
+   "concept": "Photosynthesis runs the same reaction uphill, using light.",
    "status": "defined",
    "definition": "Photosynthesis is the set of reactions in which plants, algae and some bacteria use light to make glucose from carbon dioxide and water, giving out oxygen. It is endothermic.",
-   "description": "Write respiration backwards and you have photosynthesis. Carbon dioxide and water go in, and glucose and oxygen come out. Going this way the path climbs, by the same 2,800 kilojoules for every 180 grams of glucose. Heat from the air could never drive this climb. The plant takes the energy from sunlight, using the green substance chlorophyll to catch the light. So a leaf lifts atoms from the low ledge to the high ledge. Later an animal, a fungus or the plant themselves lets the atoms come back down, and uses the drop. Almost all the heat in every living body on Earth was sunlight first.",
+   "description": "Now turn that staircase around. Write respiration backwards and you have photosynthesis. Carbon dioxide and water go in, and glucose and oxygen come out.\n\nGoing this way the path climbs, by the same 2,800 kilojoules for every 180 grams of glucose. Heat from the air could never drive this climb. The plant takes the energy from sunlight, using the green substance chlorophyll to catch the light.\n\nSo a leaf lifts atoms from the low ledge to the high ledge. Later an animal, a fungus or the plant themselves lets the atoms come back down, and uses the drop.\n\nAlmost all the heat in every living body on Earth was sunlight first.",
    "examples": [
     "A ragi plant stores glucose as starch in the grain. When you eat ragi mudde and breathe, the climb the plant made is undone inside you.",
     "Wood is built from sugar made in leaves. A wood fire gives back, in an hour, sunlight that the tree took in over many years.",
@@ -284,10 +299,11 @@
    "context": "This card sets photosynthesis beside respiration as the same reaction run uphill, and traces body heat back to sunlight."
   },
   {
-   "concept": "The puzzle: a reaction that takes in heat should not go by itself, yet it does",
+   "term": "Why changes happen",
+   "concept": "Some changes go by themselves even though they take in heat.",
    "status": "defined",
    "definition": "A spontaneous change is one that goes by itself once started, with nothing driving it from outside. Some spontaneous changes are endothermic.",
-   "description": "A ball rolls downhill by itself and never uphill. So it seems fair to guess that reactions go by themselves only when they go down in energy and give out heat. In the middle of the 1800s two leading chemists, Julius Thomsen in Denmark and Marcellin Berthelot in France, said exactly this. The rule fitted burning, rusting and most reactions they knew. But it fails in your tumbler. Baking soda and vinegar react with no push at all, and they take heat in. The reaction climbs the energy hill by itself. Ice does the same on your palm. Ice melts with nobody helping, and takes in heat as it melts. So giving out heat cannot be the whole reason that changes happen.",
+   "description": "So far, giving out heat looks like the reason reactions go. Picture a ball. A ball rolls downhill by itself and never uphill. So it seems fair to guess that reactions go by themselves only when they go down in energy.\n\nIn the middle of the 1800s two leading chemists, Julius Thomsen in Denmark and Marcellin Berthelot in France, said exactly this. The rule fitted burning, rusting and most reactions they knew.\n\nBut it fails in your tumbler. Baking soda and vinegar react with no push at all, and they take heat in. Ice does the same on your palm. Ice melts with nobody helping, and takes in heat as it melts.\n\nSo giving out heat cannot be the whole reason that changes happen.",
    "examples": [
     "Water evaporates from wet clothes on a line by itself, though evaporating takes heat in.",
     "A cold pack gets cold by itself once the salt and the water touch."
@@ -298,10 +314,11 @@
    "context": "This card sets out the puzzle that the fizzing tumbler raises: why would anything go uphill in energy with no help?"
   },
   {
-   "concept": "The missing half: perfume spreads through a room, and chemists call that kind of spreading entropy",
+   "term": "Entropy",
+   "concept": "Matter and energy tend to spread out, and entropy counts that spreading.",
    "status": "defined",
    "definition": "Entropy is a measure of how many different ways the particles of a thing, and their energy, can be arranged. Spread-out matter and spread-out energy have more ways, so they have higher entropy. In any change that goes by itself, the total entropy of the system and the surroundings goes up.",
-   "description": "Open a bottle of perfume in one corner and soon the whole room smells of it. The molecules are not pushed. They move at random, and there are far more ways to be spread through a room than to be packed in a bottle. So spreading is what random motion gives, almost every time. Look again at the tumbler. Solid baking soda and liquid vinegar turn partly into a gas, carbon dioxide. A gas takes up hundreds of times more room than a solid. The bubbles rise and the gas spreads into the kitchen. That great gain in spreading is why the reaction goes, even though it must take in heat to do so.",
+   "description": "If heat is not the whole reason, what is the missing half? Open a bottle of perfume in one corner and soon the whole room smells of it.\n\nThe molecules are not pushed. They move at random, and there are far more ways to be spread through a room than to be packed in a bottle. So spreading is what random motion gives, almost every time. That spreading has a name: entropy.\n\nNow look again at the tumbler. Solid baking soda and liquid vinegar turn partly into a gas, carbon dioxide. A gas takes up hundreds of times more room than a solid. The bubbles rise and the gas spreads into the kitchen.\n\nThat great gain in spreading is why the reaction goes, even though it must take in heat to do so.",
    "examples": [
     "A drop of ink in a tumbler of still water spreads through all the water and never gathers back into a drop.",
     "Hot tea in a steel tumbler cools as its heat spreads into the room. The room's heat never gathers itself into the tea.",
@@ -321,10 +338,11 @@
    "context": "This card gives the second thing that drives changes, the spreading out of matter and energy, and names it entropy."
   },
   {
-   "concept": "Free energy: one score that counts both the heat and the spreading",
+   "term": "Free energy",
+   "concept": "Free energy is one score that weighs both the heat and the spreading.",
    "status": "defined",
    "definition": "Free energy is a quantity worked out from the heat a change gives out or takes in, the entropy it gains or loses, and the temperature. A change can go by itself only if the free energy goes down.",
-   "description": "Two things push a change forward: giving out heat, and spreading matter out. Sometimes they agree. Sometimes they pull against each other, as in the cold tumbler. The American scientist Josiah Willard Gibbs worked out how to weigh them, in papers published in the 1870s. His score is called free energy. Temperature decides how much the spreading counts. The hotter things are, the more the spreading wins. Ice shows this. Below 0 degrees Celsius the heat side wins and water freezes. Above 0 the spreading side wins and ice melts. At exactly 0 the two balance. So the same change can go one way on a hot day and the other way on a cold one.",
+   "description": "We now have two pushes: giving out heat, and spreading matter out. Sometimes they agree. Sometimes they pull against each other, as in the cold tumbler.\n\nThe American scientist Josiah Willard Gibbs worked out how to weigh them, in papers published in the 1870s. His score is called free energy.\n\nTemperature decides how much the spreading counts. The hotter things are, the more the spreading wins. Ice shows this. Below 0 degrees Celsius the heat side wins and water freezes. Above 0 the spreading side wins and ice melts. At exactly 0 the two balance.\n\nSo the same change can go one way on a hot day and the other way on a cold one.",
    "examples": [
     "Limestone sits unchanged for millions of years in the open. Heated in a kiln above about 850 degrees Celsius, it gives off carbon dioxide gas. The gas spreading out wins, and the limestone turns into chuna.",
     "Burning has both pushes on its side. It gives out heat and it turns solids and liquids into spreading gases. That is why fires do not un-burn.",
@@ -336,10 +354,11 @@
    "context": "This card joins heat and spreading into one score, free energy, and shows that temperature decides which side wins."
   },
   {
-   "concept": "'Can go by itself' does not mean 'goes fast'",
+   "term": "Spontaneous is not fast",
+   "concept": "'Can go by itself' does not mean 'goes fast'.",
    "status": "defined",
    "definition": "Free energy tells us whether a reaction can go by itself. Activation energy tells us how fast the reaction goes. The two are separate questions.",
-   "description": "Chemists use the word spontaneous for any change whose free energy goes down. The word misleads people, because it sounds like 'sudden'. Paper burning in air is spontaneous in the chemist's sense. Yet a book sits on the shelf for a hundred years, because the hump is high and nothing pushes the first molecules over. A diamond is another case. At ordinary pressure, graphite, the grey material in pencils, is the more settled form of carbon. So a diamond turning into graphite would lower the free energy. The hump is so high that no diamond in a ring has ever been seen to do it. The two ledges say where a reaction is able to go. The hump says how long the trip takes.",
+   "description": "Free energy says which way a change can go, not how soon. Chemists use the word spontaneous for any change whose free energy goes down.\n\nThe word misleads people, because it sounds like 'sudden'. Paper burning in air is spontaneous in the chemist's sense. Yet a book sits on the shelf for a hundred years, because the hump is high and nothing pushes the first molecules over.\n\nA diamond is another case. At ordinary pressure, graphite, the grey material in pencils, is the more settled form of carbon. So a diamond turning into graphite would lower the free energy. The hump is so high that no diamond in a ring has ever been seen to do it.\n\nThe two ledges say where a reaction is able to go. The hump says how long the trip takes.",
    "examples": [
     "Sugar in a jar with air could react and give out heat. With no enzyme or flame, the sugar stays as sugar for years.",
     "Rusting is spontaneous and slow. A firecracker bursting is spontaneous and very fast. The difference is in the humps and in how finely the substances are mixed."
@@ -350,10 +369,11 @@
    "context": "This card separates two questions that are easy to mix up: can this reaction happen, and how soon?"
   },
   {
-   "concept": "Living cells drive uphill reactions by joining them to downhill ones",
+   "term": "Coupled reactions",
+   "concept": "Cells pay for uphill reactions by joining them to downhill ones.",
    "status": "defined",
    "definition": "A coupled reaction is a pair of reactions run together. The free energy lost by one pays for the free energy gained by the other.",
-   "description": "Your body builds proteins, bone and new skin every day. Each of these is an uphill reaction. Small molecules are joined into large ordered ones, which lowers spreading, and energy must go in. Such reactions cannot go by themselves. A cell runs each one together with a downhill reaction that drops further than the uphill one climbs. The downhill partner is almost always the reaction of ATP with water. People often say ATP has a 'high-energy bond' that releases energy when broken. By the rule you have learnt, that cannot be right. Breaking that bond costs energy, like any bond. The drop in free energy comes from the whole reaction. The products, ADP and phosphate, are more settled than ATP and water, partly because they link up with water more strongly.",
+   "description": "Now we can solve a puzzle of life. Your body builds proteins, bone and new skin every day. Each is an uphill reaction. Small molecules are joined into large ordered ones, which lowers spreading, and energy must go in.\n\nSuch reactions cannot go by themselves. So a cell runs each one together with a downhill reaction that drops further than the uphill one climbs. The downhill partner is almost always the reaction of ATP with water.\n\nPeople often say ATP has a 'high-energy bond' that releases energy when broken. By the rule you have learnt, that cannot be right. Breaking that bond costs energy, like any bond.\n\nThe drop in free energy comes from the whole reaction. The products, ADP and phosphate, are more settled than ATP and water, partly because they link up with water more strongly.",
    "examples": [
     "A water wheel can lift a small bucket of water up, as long as a bigger stream is falling down past the wheel.",
     "A green leaf couples the uphill building of sugar to the catching of light.",
@@ -373,10 +393,11 @@
    "context": "This card shows how life gets uphill reactions done, and fixes the common wrong saying about ATP's bond."
   },
   {
-   "concept": "Engineers choose reactions for the heat they give or take",
+   "term": "Putting heat to work",
+   "concept": "Engineers pick reactions for the heat they give out or take in.",
    "status": "defined",
    "definition": "Engineers pick an exothermic change where heat is wanted and an endothermic change where cooling is wanted, and control how fast it goes.",
-   "description": "Once you know which way the heat goes and how high the hump is, you can put a reaction to work. A hand warmer holds iron powder, salt, water and charcoal in a pouch. Air gets in when the wrapper is opened, and the iron rusts fast enough to stay hot for hours. Railway workers join steel rails with a mixture of aluminium powder and iron oxide. Once lit, the reaction is so exothermic that it makes molten iron, which flows into the gap between two rails and sets. Indian Railways uses this method on its tracks. It is a job for trained welders with shields, never for anyone else. A sports cold pack uses a heat-taking change to cool a sprained ankle at the edge of a field.",
+   "description": "Now you can see why people choose reactions on purpose. Once you know which way the heat goes and how high the hump is, you can put a reaction to work.\n\nA hand warmer holds iron powder, salt, water and charcoal in a pouch. Air gets in when the wrapper is opened, and the iron rusts fast enough to stay hot for hours. A sports cold pack uses a heat-taking change to cool a sprained ankle at the edge of a field.\n\nRailway workers join steel rails with a mixture of aluminium powder and iron oxide. Once lit, the reaction is so exothermic that it makes molten iron, which flows into the gap between two rails and sets. Indian Railways uses this method on its tracks. It is a job for trained welders with shields, never for anyone else.",
    "examples": [
     "Some ready meals for trekkers and soldiers come with a pouch holding a metal that reacts with water. The heat cooks the food with no flame.",
     "A cooking-gas burner is designed to mix just enough air with the gas. Too little air leaves some bonds unmade and wastes heat as soot.",
@@ -388,10 +409,11 @@
    "context": "This card shows where people use heat-giving and heat-taking changes on purpose."
   },
   {
-   "concept": "How does heat change a substance? An old Indian debate about a clay pot turning red",
+   "term": "The clay pot debate",
+   "concept": "Heat turns a grey pot red, and old Indian thinkers argued over how.",
    "status": "defined",
    "definition": "A grey clay pot turns red in the kiln because the heat lets iron in the clay join with oxygen. The red colour is an iron oxide, close kin to rust.",
-   "description": "A potter in Tamil Nadu shapes a pot from grey clay and fires the pot in a kiln. The pot comes out red and hard, and stays so for ever. More than a thousand years ago, Indian thinkers used this very pot to argue about what heat does. They agreed that heat was the cause of the change. They disagreed about where the change takes place. Today a chemist says that heat supplies the activation energy, and iron in the clay then joins with oxygen. Both old schools were asking the right question: does a new property of a whole thing begin in its smallest parts?",
+   "description": "Let us end with a pot. A potter in Tamil Nadu shapes a pot from grey clay and fires the pot in a kiln. The pot comes out red and hard, and stays so for ever.\n\nMore than a thousand years ago, Indian thinkers used this very pot to argue about what heat does. They agreed that heat was the cause of the change. They disagreed about where the change takes place.\n\nToday a chemist says that heat supplies the activation energy, and iron in the clay then joins with oxygen. Both old schools were asking the right question: does a new property of a whole thing begin in its smallest parts?",
    "examples": [
     "A clay pot turning from grey to red in the potter's fire was the favourite example in these debates.",
     "Pots fired with very little air come out black, because the iron joins with less oxygen."

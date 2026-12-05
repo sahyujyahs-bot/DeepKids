@@ -60,17 +60,33 @@
 - **Cobalt**: A hard, silvery metal. A special kind of cobalt gives off electrons as it changes. *e.g.* Cobalt is used in some magnets and in the blue colour of old pottery.
 
 ## Explanations
-### A moving thing is harder to stop when it is heavier, and also when it is faster · *defined*
+### Hard to stop · *defined*
+**In short:** A mover is harder to stop if it is heavier, and also if it is faster.
+
 **Definition:** How hard a moving thing is to stop depends on two things together: how much mass it has and how fast it is going.
 
-Roll an empty steel tumbler across the floor and stop it with one finger. Fill the tumbler with rice and roll it at the same speed. Now your finger feels a harder push. The speed is the same, so the extra must come from the rice. Next, roll the empty tumbler twice as fast. Again your finger feels more. So two things decide how hard a moving thing is to stop. One is how heavy it is. The other is how fast it goes. A slow truck and a fast cricket ball can both be hard to stop, for different reasons.
+This lesson starts with something your hand already knows. Some moving things are easy to stop and some are not.
+
+Roll an empty steel tumbler across the floor and stop it with one finger. Now fill the tumbler with rice and roll it at the same speed. Your finger feels a harder push. The speed is the same, so the extra comes from the rice.
+
+Next, roll the empty tumbler twice as fast. Again your finger feels more.
+
+So two things decide how hard a mover is to stop: how heavy it is, and how fast it goes. A slow truck and a fast cricket ball can both be hard to stop, for different reasons. Next we join these two things into one number.
 - e.g. A loaded lorry on the highway needs a far longer stretch of road to stop than a cycle moving at the same speed.
 - e.g. A table-tennis ball and a cricket ball bowled at the same speed feel very different in the hand.
 - e.g. A big ship coming into Kochi harbour starts slowing far out at sea. A huge mass moving even slowly takes a long time to stop.
-### Momentum is mass multiplied by velocity · *defined*
+### Momentum · *defined*
+**In short:** Momentum is mass times velocity: how much movement a thing carries.
+
 **Definition:** Momentum is the mass of a thing multiplied by its velocity. We measure mass in kilograms and velocity in metres per second. So momentum is measured in kilogram metres per second.
 
-Physicists join the two things into one number. Mass is the amount of material in a thing, measured in kilograms. Velocity is speed together with the direction of travel. Multiply mass by velocity and you get momentum. A rider and cycle of 50 kilograms moving at 4 metres per second have a momentum of 50 times 4, which is 200. A loaded truck of 20,000 kilograms at 10 metres per second has 2,00,000. That is a thousand times as much. A cricket ball of 0.16 kilograms bowled at 40 metres per second has only 6.4. The ball is fast, but its mass is small.
+Now we join heaviness and speed into one number.
+
+Mass is the amount of material in a thing, counted in kilograms. Velocity is speed together with the direction of travel. Physicists multiply the two, and the answer is called momentum.
+
+Try a rider and cycle of 50 kilograms moving at 4 metres per second. The momentum is 50 × 4, which is 200. A loaded truck of 20,000 kilograms at 10 metres per second has 2,00,000. That is a thousand times as much.
+
+A cricket ball of 0.16 kilograms bowled at 40 metres per second has only 6.4. The ball is fast, but its mass is small.
 - e.g. A child of 30 kilograms running at 5 metres per second has a momentum of 150 kilogram metres per second.
 - e.g. The same child walking at 1 metre per second has a momentum of 30.
 - e.g. Double the mass and the momentum doubles. Double the speed and the momentum also doubles.
@@ -78,81 +94,181 @@ Physicists join the two things into one number. Mass is the amount of material i
 - **Ibn Sina, in Persia, in about 1020 CE:** Ibn Sina wrote of mayl, an 'inclination' that a thrower gives to a thing. He held that it would last for ever if nothing opposed it.
 - **Jean Buridan, in Paris, in the 1300s CE:** Buridan called it impetus and said it grows with both the amount of matter and the speed. That is close to the modern sum.
 - **Isaac Newton, in his 'Principia' of 1687:** Newton defined the 'quantity of motion' as mass multiplied by velocity, with a direction, and built his laws of motion on it. The word momentum came into use for it later.
-### Momentum has a direction, so two momentums can add up or cancel · *defined*
+### Momentum has a direction · *defined*
+**In short:** Momentum points the way the thing moves, so opposite momentums cancel.
+
 **Definition:** Momentum points the way the thing is moving. Momentums in the same direction add, and momentums in opposite directions take away from each other.
 
-Speed has no direction, but momentum does. Call movement to the right 'plus' and movement to the left 'minus'. Two toy trolleys of the same mass roll towards each other at the same speed. One has a momentum of plus 2 and the other minus 2. Add them, and the total is zero. Now let the trolleys meet and stick together with a lump of dough. They stop dead. The total was zero before, and it is zero after. If both trolleys roll to the right, their momentums add to plus 4, and after sticking they roll on together. Direction changes everything in the sum.
+Velocity includes direction, so momentum does too. Speed alone has no direction.
+
+Call movement to the right 'plus' and movement to the left 'minus'. Two toy trolleys of the same mass roll towards each other at the same speed. One has a momentum of plus 2 and the other minus 2. Add them, and the total is zero.
+
+Now let the trolleys meet and stick together with a lump of dough. They stop dead. The total was zero before, and it is zero after.
+
+If both trolleys roll to the right, their momentums add to plus 4, and after sticking they roll on together. Direction changes everything in the sum.
 - e.g. Two kabaddi players of equal mass running into each other at equal speeds from opposite sides stop where they meet.
 - e.g. A ball that bounces straight back off a wall has turned its momentum from plus to minus, which is a bigger change than just stopping.
 - e.g. Two children of equal mass on a see-saw are a different matter: that is balance of weight, and not momentum, because nothing is moving.
-### A parked truck has no momentum, and a flying mosquito has some · *defined*
+### Momentum at rest · *defined*
+**In short:** A thing at rest has no momentum, however heavy it is.
+
 **Definition:** Momentum is zero for anything at rest, however massive, because its velocity is zero.
 
-People often say a truck has 'a lot of momentum' because a truck is heavy. But momentum is mass multiplied by velocity. A parked truck has a velocity of zero. Twenty thousand multiplied by zero is zero. So the parked truck has no momentum at all. A mosquito has a tiny mass, but in flight they have a small momentum, and that is more than the parked truck has. Momentum is not the same as weight. It is something a body has only while moving. And like every velocity, it is measured compared with something, usually the ground.
+Since momentum needs velocity, a thing that is not moving has none.
+
+People often say a truck has 'a lot of momentum' because a truck is heavy. But take the sum: mass times velocity. A parked truck has a velocity of zero, and 20,000 × 0 is 0. So the parked truck has no momentum at all.
+
+A mosquito has a tiny mass. Yet a mosquito in flight has a small momentum, and that is more than the parked truck has.
+
+Momentum is not the same as weight. A body has it only while moving. And like every velocity, it is measured against something, usually the ground.
 - e.g. A boulder sitting on a hillside has no momentum. The same boulder rolling down has a great deal.
 - e.g. A passenger asleep in a moving train has no momentum compared with the seat and a large momentum compared with the platform.
 - e.g. A cricket ball held in a bowler's hand before the run-up has zero momentum compared with the pitch.
-### Momentum is not force. A force is what changes momentum · *defined*
+### Force and momentum · *defined*
+**In short:** A force changes momentum. A moving thing carries momentum, not a force.
+
 **Definition:** A force is a push or a pull acting on a thing. Momentum is what the moving thing has. A force acting for some time changes the momentum.
 
-Force and momentum are easy to mix up. A force is a push or a pull that one thing gives another. It is measured in newtons. Momentum is what a moving thing carries. A ball flying through the air carries momentum, but the ball does not carry a force. Nobody is pushing it forward any more. Force comes in when the momentum changes. The bat gives the ball a force, and the ball's momentum changes. The fielder's hands give a force, and the momentum drops to zero. If there is no force, the momentum stays as it is. So a force is the cause, and a change in momentum is the result.
+Now we must separate momentum from a word you already know, force.
+
+A force is a push or a pull that one thing gives another, counted in newtons. A ball flying through the air carries momentum. But nobody is pushing it forward any more, so the ball carries no force.
+
+Force comes in when the momentum changes. The bat gives the ball a force, and the ball's momentum changes. The fielder's hands give a force, and the momentum drops to zero.
+
+If there is no force, the momentum stays as it is. So a force is the cause, and a change in momentum is the result.
 - e.g. A carrom coin sliding across the board after the strike is not being pushed by anything. It is carrying momentum, and friction with the board is slowly taking it away.
 - e.g. A spacecraft far from any planet keeps its momentum for years with its engines off.
 - e.g. When a commentator says a ball 'hit the pad with great force', the ball arrived with momentum, and the force appeared only during the hit.
-### A big force for a short time and a small force for a long time can make the same change in momentum · *defined*
+### Impulse · *defined*
+**In short:** Force times time is the change in momentum. This is called impulse.
+
 **Definition:** The change in a thing's momentum equals the force on it multiplied by the time the force acts. Physicists call force multiplied by time the impulse.
 
-To change a momentum, a force must act for some time. The change equals the force multiplied by the time. Take the cricket ball with a momentum of 6.4. To stop the ball, the fielder must take away all 6.4. Suppose the hands stop the ball in one-hundredth of a second. Then the force on the hands is 640 newtons, which hurts. Now suppose the fielder lets the hands move back with the ball, and the stop takes one-tenth of a second. The force drops to 64 newtons. The change in momentum is the same. A longer time makes a gentler force.
+We know a force changes momentum. Now we ask how much, and the answer has time in it.
+
+To change a momentum, a force must act for some time. Take the cricket ball with a momentum of 6.4. To stop the ball, the fielder must take away all 6.4.
+
+Suppose the hands stop the ball in one-hundredth of a second. Then the force on the hands is 640 newtons, which hurts. Now let the hands move back with the ball, so the stop takes one-tenth of a second. The force drops to 64 newtons.
+
+The change in momentum is the same both times. A longer time makes a gentler force.
 - e.g. A good fielder draws the hands back while catching, and a beginner who holds the hands stiff gets stung.
 - e.g. A person who jumps from a low wall bends the knees on landing, which spreads the stop over a longer time.
 - e.g. A batter follows through with the bat so that the bat stays on the ball a little longer and gives the ball more momentum.
-### Seat belts, helmets and airbags protect you by making the stop take longer · *defined*
+### Seat belts and helmets · *defined*
+**In short:** Safety gear makes a stop last longer, so the force on the body is smaller.
+
 **Definition:** Safety equipment makes a crash gentler. It lengthens the time over which the body's momentum falls to zero, and it spreads the force over a wider area.
 
-When a car stops suddenly, the people inside keep their momentum. They go on moving forward at the car's old speed until something stops them. Without a seat belt, that something is the dashboard or the windscreen, and the stop takes almost no time. The force is enormous. A seat belt is made to stretch a little. It stops the body over a longer time and spreads the force across the chest and hips, which are strong. An airbag and the foam inside a helmet do the same job by squashing. This is why every person in a car wears a seat belt, in the back seat too. It is also why every rider on a two-wheeler wears a strapped helmet. In an emergency, call 112.
+A longer stop means a gentler force. Cars and two-wheelers use this to keep people safe.
+
+When a car stops suddenly, the people inside keep their momentum. They go on moving forward at the car's old speed until something stops them. Without a seat belt, that something is the dashboard or the windscreen, and the stop takes almost no time.
+
+A seat belt stretches a little. It stops the body over a longer time and spreads the force across the chest and hips, which are strong. An airbag and the foam inside a helmet do the same by squashing.
+
+So every person in a car wears a seat belt, in the back seat too. Every rider on a two-wheeler wears a strapped helmet. In an emergency, call 112.
 - e.g. Suppose a child of 30 kilograms is in a car moving at 15 metres per second. The child's momentum is 450. A stop in one-hundredth of a second needs a force of about 45,000 newtons. A stop over one-tenth of a second needs about 4,500.
 - e.g. An egg dropped onto a folded towel often survives a fall that would break it on a stone floor. The towel gives way, so the stop takes longer.
 - e.g. The sand in a long-jump pit and the thick mats under a high jump lengthen the landing.
-### When things push only on each other, their total momentum stays the same · *defined*
+### Conservation of momentum · *defined*
+**In short:** When things push only on each other, their total momentum stays the same.
+
 **Definition:** The law of conservation of momentum says that the total momentum of a group of things does not change. This holds as long as no force from outside the group acts on them. 'Conserved' means the total stays the same through every change.
 
-Slide one coin into another coin of the same kind, straight on. The first coin stops and the second moves off at nearly the first coin's speed. The momentum has passed from one coin to the other. Add up the momentum before the hit and after the hit, and the two totals match. This always holds when things push only on each other. One may lose momentum, but another gains exactly as much. The total is conserved. 'Conserved' is a special word in science. It means the amount stays the same through every change, however the amount is shared out.
+Now we can ask what happens to momentum when two things meet.
+
+Slide one coin into another coin of the same kind, straight on. The first coin stops and the second moves off at nearly the first coin's speed. The momentum has passed from one coin to the other.
+
+Add up the momentum before the hit and after the hit, and the two totals match. One may lose momentum, but another gains exactly as much.
+
+This always holds when things push only on each other. So we say the total is conserved, however it is shared out.
 - e.g. On a carrom board, a striker that hits a coin straight on slows down sharply, and the coin leaves with the momentum the striker lost.
 - e.g. Two ice skaters who push each other apart from rest move off in opposite directions, and their momentums add to zero, as before the push.
 - e.g. On a table, friction is a force from outside the coins, so the coins slowly lose momentum to the table. The law still holds once the table and the Earth are counted.
-### Recoil: when you push something forward, you are pushed backward · *defined*
+### Recoil · *defined*
+**In short:** Push something forward and you are pushed backward by an equal momentum.
+
 **Definition:** Recoil is the backward movement of a thing that has pushed something else forward. The forward and backward momentums are equal and opposite.
 
-Step from a small boat onto a jetty. As you step forward, the boat slides backward. Before the step, you and the boat were still, so the total momentum was zero. After the step, the total must still be zero. You have forward momentum, so the boat must have exactly as much backward momentum. This backward movement is called recoil. The boat is lighter than a big barge, so the same momentum gives the small boat more speed. Step off a heavy barge and the barge hardly moves, though the barge has just as much backward momentum.
+Conservation of momentum explains a push that you can feel in your body.
+
+Step from a small boat onto a jetty. As you step forward, the boat slides backward. Before the step, you and the boat were still, so the total momentum was zero. After the step, the total must still be zero. So the boat has exactly as much backward momentum as you have forward.
+
+This backward movement is called recoil.
+
+A lighter boat gets more speed from the same momentum. Step off a heavy barge and the barge hardly moves, though the barge has just as much backward momentum.
 - e.g. Let go of a blown-up balloon without tying it. Air rushes out one way and the balloon shoots off the other way.
 - e.g. A squid swims by squeezing water out of a tube in their body. The water goes one way and the squid goes the other.
 - e.g. A frog who leaps from a floating leaf sends the leaf skimming backward across the pond.
 - e.g. A garden hose turned on full will jerk backward if nobody is holding the nozzle end.
-### A rocket moves by throwing gas backward, and needs no air to push against · *defined*
+### How a rocket works · *defined*
+**In short:** A rocket throws gas backward and is pushed forward, even in empty space.
+
 **Definition:** A rocket gains forward momentum equal to the backward momentum of the gas it throws out. This works in empty space.
 
-A rocket is recoil kept up for minutes on end. The engine burns fuel and throws hot gas out of the back at great speed. The gas has backward momentum. So the rocket gains the same amount of forward momentum. Many people think the gas pushes against the air or the ground. It does not. The rocket and its gas push on each other, and that is enough. In empty space a rocket works even better, because no air gets in the way. The rocket that carried Chandrayaan-3 from Sriharikota in July 2023 had a lift-off mass of 640 tonnes, give or take a few. Most of that mass was fuel to be thrown backward.
+A rocket is recoil kept up for minutes on end.
+
+The engine burns fuel and throws hot gas out of the back at great speed. The gas has backward momentum, so forward momentum builds up in the rocket by the same amount.
+
+Many people think the gas pushes against the air or the ground. It does not. The rocket and its gas push on each other, and that is enough. In empty space a rocket works even better, because no air gets in the way.
+
+The rocket that carried Chandrayaan-3 from Sriharikota in July 2023 had a lift-off mass of 640 tonnes, give or take a few. Most of that mass was fuel to be thrown backward.
 - e.g. In 1920 a well-known American newspaper wrote that Robert Goddard's rocket could never work in space, because it would have nothing to push against. The paper printed a correction in 1969, as people were on their way to the Moon.
 - e.g. India's first rocket launch for science went up from Thumba in Kerala in 1963.
 - e.g. An astronaut on a spacewalk who throws a spanner one way drifts slowly the other way.
-### On a carrom board, a straight hit and a glancing hit share out the momentum differently · *defined*
+### Collisions on a carrom board · *defined*
+**In short:** In any collision the total momentum stays the same. How it is shared depends on mass and angle.
+
 **Definition:** In any collision the total momentum, counted with its directions, is the same after as before. How it is shared depends on the masses and on the angle of the hit.
 
-A carrom striker is heavier than a carrom coin. Hit a coin straight on, and the coin shoots forward while the striker follows more slowly. The striker keeps some momentum because of its extra mass. Now hit the coin off-centre. The coin leaves at an angle to one side, and the striker goes off to the other side. Before the hit, there was no sideways momentum at all. So after the hit, the sideways momentum of the coin and the sideways momentum of the striker must cancel. Good players use this without doing any sums. They know that a thin cut sends the coin wide and lets the striker run on.
+Conservation works in every collision, so we can try it on a carrom board.
+
+A carrom striker is heavier than a carrom coin. Hit a coin straight on, and the coin shoots forward while the striker follows more slowly. The striker keeps some momentum because of its extra mass.
+
+Now hit the coin off-centre. The coin leaves at an angle to one side, and the striker goes off to the other side. Before the hit, there was no sideways momentum at all. So after it, the sideways momentum of the coin and of the striker must cancel.
+
+Good players use this without doing any sums. They know that a thin cut sends the coin wide and lets the striker run on.
 - e.g. A marble that hits another marble of the same size straight on stops, and the second marble takes over the motion.
 - e.g. A heavy bat meeting a light cricket ball hardly slows, and the ball leaves faster than the bat was moving.
 - e.g. A table-tennis ball thrown at a football bounces straight back, and the football barely moves, though the football has gained a little forward momentum.
-### In bouncy and in sticky collisions momentum is conserved, but the energy of movement is not always kept · *defined*
-**Definition:** Kinetic energy is the energy a thing has because it is moving. Momentum is conserved in every collision. Kinetic energy is kept only in a perfectly bouncy collision. In any other, some of it becomes heat, sound and bending.
+### Kinetic energy · *defined*
+**In short:** A moving thing carries energy of movement, called kinetic energy.
 
-A moving thing has energy because of its movement. This is called kinetic energy. Throw two balls of wet clay at each other at the same speed. They meet, stick and stop. Their momentums were equal and opposite, so the total was zero before and is zero after. Momentum is conserved. But the kinetic energy has gone from the movement. Both balls were moving, and now nothing is. The energy has not vanished. It went into squashing the clay and heating it slightly. Two steel balls would bounce apart and keep nearly all their kinetic energy. In every kind of collision the momentum total holds. The kinetic energy total holds only in a perfect bounce.
-- e.g. A dropped ball of atta dough lands with a thud and stays down. A rubber ball dropped from the same height bounces most of the way back.
+**Definition:** Kinetic energy is the energy a thing has because it is moving.
+
+Momentum is not the only thing a mover carries. We need one more idea about movement.
+
+A moving thing can change other things. A rolling ball can knock over a stump, and a speeding car can bend a gate. Something in the moving thing makes that possible.
+
+That something is energy of movement, called kinetic energy.
+
+It does not vanish when the thing stops. It turns into other kinds of energy, such as heat, sound and bending. A crashed car is warm and bent afterwards, and that is where its kinetic energy went.
 - e.g. Two cars that crash and crumple together are warm and bent afterwards, which is where the kinetic energy went.
+### Bouncy and sticky collisions · *defined*
+**In short:** Momentum is kept in every collision. Kinetic energy is kept only in a perfect bounce.
+
+**Definition:** Momentum is conserved in every collision. Kinetic energy is kept only in a perfectly bouncy collision. In any other, some of it becomes heat, sound and bending.
+
+Now we can compare momentum with kinetic energy in a collision.
+
+Throw two balls of wet clay at each other at the same speed. They meet, stick and stop. Their momentums were equal and opposite, so the total was zero before and is zero after. Momentum is conserved.
+
+But both balls were moving, and now nothing is. So the kinetic energy has gone from the movement. It went into squashing the clay and heating it slightly.
+
+Two steel balls would bounce apart and keep nearly all their kinetic energy.
+- e.g. A dropped ball of atta dough lands with a thud and stays down. A rubber ball dropped from the same height bounces most of the way back.
 - e.g. The click you hear when two carrom coins meet is a little kinetic energy leaving as sound.
-### Momentum is not energy: one mover has both numbers, and they grow differently with speed · *defined*
+### Momentum versus kinetic energy · *defined*
+**In short:** Double the speed: momentum doubles, but kinetic energy becomes four times as large.
+
 **Definition:** Momentum is mass multiplied by velocity and has a direction. Kinetic energy is half the mass multiplied by the speed multiplied by the speed again, and has no direction.
 
-A moving car has momentum and kinetic energy at the same time. They are different numbers. Double the car's speed, and its momentum doubles. But its kinetic energy becomes four times as large, because the speed is multiplied in twice. This matters on the road. Brakes take away kinetic energy. A car going twice as fast needs about four times the distance to stop. Momentum also has a direction, and kinetic energy has none. Two equal cars driving at each other have a total momentum of zero. They still have plenty of kinetic energy between them, which a crash would turn to heat and damage.
+Both numbers belong to one mover, so let us set them side by side.
+
+A moving car has momentum and kinetic energy at the same time. Double the car's speed, and its momentum doubles. But its kinetic energy becomes four times as large, because the speed is multiplied in twice.
+
+This matters on the road. Brakes take away kinetic energy, so a car going twice as fast needs about four times the distance to stop.
+
+Momentum also has a direction, and kinetic energy has none. Two equal cars driving at each other have a total momentum of zero. They still have plenty of kinetic energy between them, which a crash would turn to heat and damage.
 - e.g. A car at 60 kilometres per hour has twice the momentum of the same car at 30, and four times the kinetic energy.
 - e.g. A slow, heavy roller and a fast, light ball can have the same momentum while the ball has much more kinetic energy.
 - e.g. A ball dropped from four times the height lands at about twice the speed, and makes a dent in soft clay about four times as deep.
@@ -160,63 +276,129 @@ A moving car has momentum and kinetic energy at the same time. They are differen
 - **Gottfried Leibniz, in Germany, in 1686:** Leibniz said Descartes had the wrong measure. The 'living force' of a mover, he argued, is its mass multiplied by its speed twice over. That is what decides how high a thrown thing can rise.
 - **Émilie du Châtelet, in France, in 1740:** Du Châtelet backed Leibniz with an experiment by the Dutch scientist Willem 's Gravesande. He dropped brass balls into soft clay, and a ball moving twice as fast sank about four times as deep. Her book helped to change minds across Europe.
 - **Physicists since the middle of the 1700s:** Both sides had found something real. Mass multiplied by velocity, counted with direction, is conserved. So is energy, once heat is counted. They are two separate conserved quantities, and the long quarrel was about which one to call 'the amount of motion'.
-### The row of hanging steel balls: why one ball in means one ball out · *defined*
+### Newton's cradle · *defined*
+**In short:** In a row of steel balls, one ball swinging in means one ball swinging out.
+
 **Definition:** In a row of equal hanging steel balls, as many balls swing out as swung in, at the same speed. Only this keeps both the total momentum and the total kinetic energy the same.
 
-A Newton's cradle is a row of equal steel balls hanging from threads. Lift one ball and let go. It strikes the row and stops. One ball swings out from the far end. Why not two balls at half the speed? Count it. Say one ball arrives with mass 1 and speed 2. Its momentum is 2. Its kinetic energy number, half of 1 times 2 times 2, is also 2. Two balls leaving at speed 1 would have a momentum of 2, which is fine. But their kinetic energy would be only 1. Half the energy would be missing. Steel balls waste very little energy, so that cannot happen. Only one ball at speed 2 keeps both totals.
+Now we can use momentum and kinetic energy together on a toy you may have seen.
+
+A Newton's cradle is a row of equal steel balls hanging from threads. Lift one ball and let go. It strikes the row and stops, and one ball swings out from the far end. Why not two balls at half the speed?
+
+Count it. Say one ball arrives with mass 1 and speed 2. Its momentum is 2. Its kinetic energy number, half of 1 × 2 × 2, is also 2.
+
+Two balls leaving at speed 1 would have a momentum of 2, which is fine. But their kinetic energy would be only 1, so half would be missing. Steel balls waste very little, so only one ball at speed 2 keeps both totals.
 - e.g. Lift two balls and let go, and two balls should swing out from the other end.
 - e.g. A row of coins on a smooth table shows the same pattern: slide one in and one leaves, slide two in together and two leave.
 - e.g. This is a simplified picture. In a real cradle the balls squash slightly and pass the push along like a very fast wave, and the middle balls do shiver a little.
 - **Edme Mariotte, in France, in the 1670s:** Mariotte hung rows of balls from threads and studied how the motion passed along them, long before the toy existed. The toy was given Newton's name when it went on sale in the 1960s. Newton did not invent it.
 - **Physicists who have filmed the cradle with fast cameras:** They find that the two conservation laws alone do not fully fix what happens when there are three or more balls. The way steel squashes and springs back also matters. The simple account gives the right answer for the cradle but is not the whole story.
-### When you jump, the Earth moves too · *defined*
+### The Earth moves too · *defined*
+**In short:** When you jump, the Earth moves the other way by a tiny amount.
+
 **Definition:** When a person pushes off the Earth, the Earth gains momentum equal and opposite to the person's. The Earth's mass is so large that its change of speed is far too small to measure.
 
-Jump straight up. Your feet push the floor down, and the floor pushes you up. You gain upward momentum. Conservation says something must gain the same momentum downward. That something is the whole Earth. So why do we not notice? Take a child of 30 kilograms who leaves the ground at 3 metres per second. The child's momentum is 90. The Earth's mass is about 6 followed by 24 zeros, in kilograms. Divide 90 by that mass. The Earth's speed comes out so small that no instrument could ever detect it. But the law says it is not zero. The same happens with every step you take.
+Recoil and conservation reach further than boats. Try them on the biggest thing we know.
+
+Jump straight up. Your feet push the floor down, and the floor pushes you up, so you gain upward momentum. Conservation says something must gain the same momentum downward. That something is the whole Earth.
+
+Take a child of 30 kilograms who leaves the ground at 3 metres per second. The child's momentum is 90. The Earth's mass is about 6 followed by 24 zeros, in kilograms. Divide 90 by that mass, and the Earth's speed is far too small for any instrument to detect.
+
+But the law says it is not zero. The same happens with every step you take.
 - e.g. Walking forward means pushing the Earth backward with each foot.
 - e.g. A bus that brakes passes its forward momentum through its tyres to the road, and so to the Earth.
 - e.g. When you land from the jump, you give the Earth's momentum back, and the two of you are as you were.
-### When a rolling ball stops, its momentum has gone into the floor and the Earth · *defined*
+### Friction and stopping · *defined*
+**In short:** A rolling ball's momentum passes through friction into the floor and the Earth.
+
 **Definition:** Friction is a force between a moving thing and the surface it touches. It passes the mover's momentum to the surface. The momentum is shared out, never destroyed.
 
-Roll a ball across the floor. The ball slows down and stops. It looks as if the momentum has simply ended. For a very long time people believed that motion dies away by its own nature. But the law says momentum cannot disappear. So where did it go? The floor rubbed on the ball. That rubbing force, called friction, slowed the ball. At the same time the ball rubbed on the floor and pushed the floor forward. The floor is fixed to the building, and the building to the Earth. So the ball's momentum went into the Earth. The share for each bit of the Earth is too small to see.
+If momentum is conserved, a puzzle appears. Roll a ball across the floor, and it slows down and stops. It looks as if the momentum has simply ended.
+
+For a very long time people believed that motion dies away by its own nature. But the law says momentum cannot disappear. So where did it go?
+
+The floor rubbed on the ball. That rubbing force is called friction, and it slowed the ball. At the same time the ball rubbed on the floor and pushed the floor forward.
+
+The floor is fixed to the building, and the building to the Earth. So the ball's momentum went into the Earth. The share for each bit of the Earth is too small to see.
 - e.g. A boat that stops gliding has passed its momentum to the water, and you can see the ripples carrying it away.
 - e.g. A ball rolled on a rug stops sooner than on a tiled floor, because the rug takes the momentum away faster.
 - e.g. On an air-hockey table, where a cushion of air removes most of the friction, a puck keeps its momentum right across the table.
 - **Aristotle, in Greece, in the 300s BCE:** Aristotle taught that a moving thing stops when the push on it stops, because rest is its natural state. This fitted what everyone saw: carts stop when the bullocks stop pulling.
 - **Galileo Galilei, in Italy, in the early 1600s:** Galileo rolled balls on smoother and smoother slopes and saw them go further each time. He reasoned that with no friction at all a ball would never stop. Stopping is caused by friction and is not in the nature of motion.
-### 'Conserved' is one of the biggest ideas in science: energy, momentum and electric charge · *defined*
+### Conserved quantities · *defined*
+**In short:** Nature keeps energy, momentum and electric charge the same in total.
+
 **Definition:** A conserved quantity is one whose total never changes in any process. Energy, momentum and electric charge are three of the best tested.
 
-Momentum is not the only quantity that nature keeps the same. Energy is conserved. It changes from one form to another, and the total stays the same. Electric charge is conserved. Charge can be moved from a balloon to your hair, but the total charge does not change. Spin is conserved too, in a quantity called angular momentum. These laws are powerful because they need no details. A physicist may not know what happens inside a collision. She still knows the totals afterwards. If the totals do not match, something has been missed, and the search for the missing piece often leads to a discovery.
+Momentum is not the only quantity that nature keeps the same.
+
+Energy is conserved. It changes from one form to another, and the total stays the same. Electric charge is conserved. Charge can be moved from a balloon to your hair, but the total does not change. Spin is conserved too, in a quantity called angular momentum.
+
+These laws are powerful because they need no details. A physicist may not know what happens inside a collision. She still knows the totals afterwards.
+
+If the totals do not match, something has been missed, and the search for the missing piece often leads to a discovery.
 - e.g. A swing at the top of its arc has stored energy and no speed. At the bottom it has speed and less stored energy. The total of the two is the same.
 - e.g. When you rub a balloon on your hair, the balloon gains exactly as much negative charge as your hair loses.
 - e.g. A spinning skater who pulls in her arms turns faster, because her angular momentum has to stay the same.
-### Some missing momentum and energy led physicists to a particle nobody had seen · *defined*
+### The neutrino · *defined*
+**In short:** A missing share of momentum and energy led physicists to the neutrino.
+
 **Definition:** A neutrino is a very light particle with no electric charge that passes through ordinary matter almost without a trace. It was predicted from conservation laws before it was found.
 
-In the 1920s physicists studied atoms that throw out a fast electron. They added up the energy and momentum before and after. The totals did not match. Some was missing every time. The great physicist Niels Bohr wondered if energy might not be conserved inside atoms. In 1930 Wolfgang Pauli made a different guess. He proposed that a small unseen particle was carrying the missing share away. He worried that nobody would ever detect it. The particle was named the neutrino. In 1956 Clyde Cowan and Frederick Reines detected neutrinos coming from a nuclear reactor. The conservation laws had been right, and they had pointed to something new.
+A missing total is a clue. Here is a famous case.
+
+In the 1920s physicists studied atoms that throw out a fast electron. They added up the energy and momentum before and after. The totals did not match. Some was missing every time.
+
+The great physicist Niels Bohr wondered if energy might not be conserved inside atoms. In 1930 Wolfgang Pauli made a different guess. He proposed that a small unseen particle was carrying the missing share away. He worried that nobody would ever detect it.
+
+The particle was named the neutrino. In 1956 Clyde Cowan and Frederick Reines detected neutrinos coming from a nuclear reactor. The conservation laws had been right, and they had pointed to something new.
 - e.g. In 1965 a team deep in the Kolar gold mines in Karnataka was among the first to detect neutrinos made by cosmic rays in the air.
 - e.g. Vast numbers of neutrinos from the Sun pass through your thumbnail every second without touching anything.
-### Light has no mass, and still carries momentum · *defined*
+### Light has momentum · *defined*
+**In short:** Light has no mass, but it still carries momentum.
+
 **Definition:** Light carries momentum even though it has no mass. So 'mass multiplied by velocity' is the right sum for everyday things, and a simplification of a wider rule.
 
-Here is a case where the simple sum breaks. Light has no mass. Mass multiplied by velocity would give zero. Yet light carries momentum. When light strikes a surface, it gives the surface a very small push. The push is far too small to feel in sunshine. In space, with nothing to get in the way, it adds up. So 'mass times velocity' is true for balls, trucks and planets, and it is not the full rule. Einstein's physics gives a wider one, in which momentum is tied to energy. A thing with energy and no mass can still carry momentum. The law of conservation still holds when light is counted.
+Our sum for momentum has one limit, and light shows it.
+
+Light has no mass. Mass multiplied by velocity would give zero. Yet when light strikes a surface, it gives the surface a very small push. In sunshine the push is far too small to feel. In space, with nothing to get in the way, it adds up.
+
+That sum works for balls, trucks and planets, but it is a simple version of a wider rule. Einstein's physics gives the wider one, in which momentum is tied to energy. A thing with energy and no mass can still carry momentum.
+
+The law of conservation still holds when light is counted.
 - e.g. In 2010 the Japanese spacecraft IKAROS opened a thin sail in space and was pushed along by sunlight alone.
 - e.g. Sunlight helps to push the dust of a comet's tail away from the Sun.
 - e.g. Laboratories use tightly focused beams of light to hold and move single living cells without touching them.
-### Why is anything conserved? Emmy Noether found that each conservation law comes from a sameness in nature · *defined*
+### Noether's theorem · *defined*
+**In short:** Each conservation law comes from a sameness in nature. Emmy Noether found this.
+
 **Definition:** Noether's theorem shows that each conserved quantity matches a symmetry: a way in which the laws of nature stay the same when something is changed.
 
-In about 1915 the German mathematician Emmy Noether proved something that surprised physicists. Every conservation law is tied to a sameness in the laws of nature. Do an experiment here, and then do it again one metre to the left. The laws of physics are the same in both places. Noether showed that this sameness from place to place is the reason momentum is conserved. The laws are also the same today as tomorrow. That sameness through time is the reason energy is conserved. And the laws are the same in every direction you face, which gives the conservation of spin. So conservation is not a separate rule. It follows from the evenness of space and time.
+Why should anything be conserved? Emmy Noether found an answer.
+
+In about 1915 this German mathematician proved something that surprised physicists. Every conservation law is tied to a sameness in the laws of nature.
+
+Do an experiment here, and then do it again one metre to the left. The laws of physics are the same in both places. Noether showed that this sameness from place to place is the reason momentum is conserved.
+
+The laws are also the same today as tomorrow. That sameness through time is the reason energy is conserved. And the laws are the same in every direction you face, which gives the conservation of spin.
+
+So conservation follows from the evenness of space and time.
 - e.g. A carrom shot works the same on a board in Chennai as on a board in Shillong. Noether's theorem ties that plain fact to conservation of momentum.
 - e.g. At the time, the university at Göttingen did not pay women to teach. For some years Noether lectured without pay, with her classes listed under a male colleague's name.
 - **Physicists before Noether:** They treated each conservation law as a separate fact found by experiment. The laws were trusted because they had never failed, and nobody could say why they held.
 - **Emmy Noether and physicists since:** The conservation laws follow from symmetries by strict mathematics. Today physicists often start from a symmetry and work out what must be conserved. Albert Einstein praised her as a mathematical genius.
-### Physicists long thought that left-right sameness was conserved, and one experiment showed it is not · *defined*
+### A law that failed · *defined*
+**In short:** Physicists once trusted a left-right law of nature. A 1957 test showed it fails.
+
 **Definition:** Physicists once held that nature makes no difference between left and right. So they thought a 'mirror' quantity called parity was conserved. In 1957 an experiment showed that in one kind of atomic change it is not.
 
-Not every believed conservation law has survived. Until 1956 physicists were sure that nature treats left and right alike. If you watched any process in a mirror, the mirror version should be just as possible. This gave a conserved quantity called parity. Two physicists, Tsung-Dao Lee and Chen-Ning Yang, pointed out that nobody had tested this for one kind of atomic change. Chien-Shiung Wu, an expert experimenter who had come from China to work in the United States, did the test. She cooled a kind of cobalt to near the lowest possible temperature and watched which way its atoms threw out electrons. They favoured one direction. The mirror version did not happen equally. Parity was not conserved.
+Not every believed conservation law has survived. Here is one that failed a test.
+
+Until 1956 physicists were sure that nature treats left and right alike. If you watched any process in a mirror, the mirror version should be just as possible. This gave a conserved quantity called parity.
+
+Two physicists, Tsung-Dao Lee and Chen-Ning Yang, pointed out that nobody had tested this for one kind of atomic change. Chien-Shiung Wu, an expert experimenter who had come from China to work in the United States, did the test.
+
+She cooled a kind of cobalt to near the lowest possible temperature and watched which way its atoms threw out electrons. They favoured one direction. The mirror version did not happen equally.
 - e.g. Lee and Yang were given the Nobel Prize in 1957. Wu, whose experiment proved the point, was not included, and many physicists have called that unjust.
 - e.g. Energy, momentum and charge have been tested just as sharply since, and have passed every time.
 

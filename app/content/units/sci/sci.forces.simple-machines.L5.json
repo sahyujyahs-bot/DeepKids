@@ -27,7 +27,7 @@
    "concept": "A lever is a stiff bar that turns about a fixed point.",
    "status": "defined",
    "definition": "The fixed point is called the fulcrum. The force you put in is the effort. The force the lever works against is the load. The effort arm is the distance from the fulcrum to the effort, and the load arm is the distance from the fulcrum to the load.",
-   "description": "Start with something you have used. Slide a steel spoon handle under the tight lid of a tin and press down on the bowl of the spoon. The lid pops up.\n\nThe spoon is a lever, a stiff bar that turns about a fixed point. The rim of the tin, where the spoon rests and turns, is the fulcrum. Your push on the spoon is the effort. The grip of the lid is the load.\n\nNow look at two distances. From the rim to your hand is long: that is the effort arm. From the rim to the lid's edge is very short: that is the load arm.\n\nEverything a lever does depends on these two arms.",
+   "description": "Start with something you have used. Slide a steel spoon handle under the tight lid of a tin and press down on the bowl of the spoon. The lid pops up.\n\nThe spoon is a lever. The rim of the tin, where the spoon rests and turns, is the fulcrum. Your push on the spoon is the effort. The grip of the lid is the load.\n\nNow look at two distances. From the rim to your hand is long: that is the effort arm. From the rim to the lid's edge is very short: that is the load arm.\n\nEverything a lever does depends on these two arms.",
    "examples": [
     "On a see-saw, the middle stand is the fulcrum and the two halves of the plank are the two arms.",
     "A door is a lever. The hinges are the fulcrum, and your hand at the handle is the effort.",
@@ -371,7 +371,7 @@
    "concept": "A pulley and a gear are also levers that keep turning.",
    "status": "defined",
    "definition": "A pulley is a wheel that turns about its centre with a rope over it. A gear is a wheel with teeth, and each tooth is a small lever pushing the next.",
-   "description": "The wheel and axle is one round lever. Two more machines are round levers too.\n\nA pulley wheel on a well turns about its centre. The rope on each side hangs at the same distance from the centre, so a single fixed pulley is an equal-armed lever.\n\nA gear is a wheel with teeth. Each tooth is a small lever pushing the next.",
+   "description": "The wheel and axle is one round lever. Two more machines are round levers too.\n\nThink of a pulley wheel on a well, with a rope over it. The wheel turns about its centre, and both sides of the rope hang the same way.\n\nA single fixed pulley is therefore an equal-armed lever.\n\nA gear is a wheel with teeth. Each tooth is a small lever pushing the next.",
    "examples": [
     "A pulley wheel on a well turns about its centre. The rope on each side hangs at the same distance from the centre, so a single fixed pulley is an equal-armed lever."
    ],
@@ -465,7 +465,7 @@
    "term": "Tiny levers",
    "concept": "Inside the body, levers work at the smallest sizes.",
    "status": "defined",
-   "definition": "Three tiny ear bones form a chain of levers, and the myosin molecules that make a muscle pull each have a swinging part that works as a lever.",
+   "definition": "Three tiny ear bones form a chain of levers. The myosin molecules that make a muscle pull each have a swinging part that works as a lever.",
    "description": "Now go from the biggest lever to the smallest.\n\nInside your ear, three tiny bones, each only a few millimetres long, form a chain of levers. They pass the trembling of the eardrum on to the inner ear with a slightly bigger force.\n\nAnd inside every muscle are molecules called myosin. Each of them has a part that swings like a tiny lever to drag the muscle shorter.",
    "examples": [
     "The ear's chain of bones multiplies the force by about 1.3 times, by the usual account.",

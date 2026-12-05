@@ -67,180 +67,393 @@
 - **Model**: A drawing or a made object that shows how something works, using things we can handle. *e.g.* A card arm with a string for the muscle is a model of your arm.
 
 ## Explanations
-### A lever is a stiff bar that turns about a fixed point called the fulcrum · *defined*
+### Lever and fulcrum · *defined*
+**In short:** A lever is a stiff bar that turns about a fixed point.
+
 **Definition:** The fixed point is called the fulcrum. The force you put in is the effort. The force the lever works against is the load. The effort arm is the distance from the fulcrum to the effort, and the load arm is the distance from the fulcrum to the load.
 
-Slide a steel spoon handle under the tight lid of a tin and press down on the bowl of the spoon. The lid pops up. The spoon is the lever. The rim of the tin, where the spoon rests and turns, is the fulcrum. Your push on the spoon is the effort. The grip of the lid is the load. Now look at two distances. From the rim to your hand is long. That is the effort arm. From the rim to the lid's edge is very short. That is the load arm. Everything a lever does depends on these two arms.
+Start with something you have used. Slide a steel spoon handle under the tight lid of a tin and press down on the bowl of the spoon. The lid pops up.
+
+The spoon is a lever. The rim of the tin, where the spoon rests and turns, is the fulcrum. Your push on the spoon is the effort. The grip of the lid is the load.
+
+Now look at two distances. From the rim to your hand is long: that is the effort arm. From the rim to the lid's edge is very short: that is the load arm.
+
+Everything a lever does depends on these two arms.
 - e.g. On a see-saw, the middle stand is the fulcrum and the two halves of the plank are the two arms.
 - e.g. A door is a lever. The hinges are the fulcrum, and your hand at the handle is the effort.
 - e.g. A bar that bends is a poor lever, because the bending uses up your push. That is why a crowbar is thick steel.
-### The turning effect of a force grows with its distance from the fulcrum · *defined*
+### Turning effect · *defined*
+**In short:** The farther a push is from the fulcrum, the better it turns the lever.
+
 **Definition:** The turning effect of a force is the force multiplied by its distance from the fulcrum. Scientists call this the moment of the force.
 
-A force on a lever does not simply push. The force tries to turn the lever round the fulcrum. How well it turns depends on two things: how big the force is, and how far from the fulcrum it acts. Double the distance, and the same force turns twice as well. That is why the door was hard to open near the hinges. Your finger was perhaps 5 centimetres from the fulcrum. At the handle of a usual home door your finger is about 80 centimetres away, sixteen times farther. So the same push has sixteen times the turning effect.
+Now we know the parts, we can ask why the long effort arm matters.
+
+A force on a lever does not simply push. It tries to turn the lever round the fulcrum. How well it turns depends on two things: how big the force is, and how far from the fulcrum it acts.
+
+Think of a door. Push near the hinges and it is hard to move. Push at the handle and it swings easily. Double the distance, and the same force turns twice as well.
+
+Now the numbers. Near the hinges your finger may be 5 centimetres from the fulcrum. At the handle of a usual home door it is about 80 centimetres away, sixteen times farther. So the same push has sixteen times the turning effect.
 - e.g. A long spanner loosens a tight nut that a short spanner cannot move.
 - e.g. A tap with a long handle is easier to turn than a tap with a small round knob.
 - e.g. Door handles are fixed at the edge far from the hinges. A handle in the middle would need twice the push.
-### The rule of the lever: weight multiplied by distance is the same on both sides · *defined*
+### Rule of the lever · *defined*
+**In short:** A lever balances when weight times distance is the same on both sides.
+
 **Definition:** A lever balances when its two sides match. On each side, multiply the weight by its distance from the fulcrum. The two answers must be equal.
 
-Rest a ruler across a pencil so that it balances. Stack 3 coins of the same kind 4 centimetres from the pencil. Where must 1 coin go on the other side to balance them? The 3 coins have a turning effect of 3 times 4, which is 12. One coin needs the same 12, so it must sit at 12 centimetres. Two coins would balance at 6 centimetres, and four coins at 3. The lighter side always sits farther out. The rule never asks which side is heavier. It asks which side has the bigger weight times distance.
+Now we can ask when a lever stays level.
+
+Rest a ruler across a pencil so that it balances. Stack 3 coins of the same kind 4 centimetres from the pencil. Where must 1 coin go on the other side to balance them?
+
+The 3 coins have a turning effect of 3 times 4, which is 12. One coin needs the same 12, so it must sit at 12 centimetres. Two coins would balance at 6 centimetres, and four coins at 3.
+
+So the lighter side always sits farther out. The rule never asks which side is heavier. It asks which side has the bigger weight times distance.
 - e.g. A child of 20 kilograms sitting 3 metres from the middle of a see-saw balances an adult of 60 kilograms sitting 1 metre from the middle. 20 times 3 equals 60 times 1.
 - e.g. If the lighter child slides inward, the see-saw tips towards the adult, though nobody's weight has changed.
 - e.g. The ruler itself has weight. Balancing the empty ruler first puts equal ruler on each side, so the ruler's own weight cancels.
 - **Archimedes of Syracuse, in 'On the Equilibrium of Planes', about 250 BCE:** Archimedes wrote the rule down and proved it from simple starting points. One of them was that equal weights at equal distances balance. He is said to have declared: give me a place to stand, and I shall move the Earth. A later writer, Pappus, recorded that saying about 500 years after Archimedes lived.
 - **The Mohists of China, followers of the teacher Mozi, about the 4th to 3rd century BCE:** Their book, the Mo Jing, is read as describing a balance beam. It notes that a weight hung farther along the beam pulls the beam down more than the same weight hung near the middle. They seem to have reached the idea separately from the Greeks.
-### Weighing uses the lever rule: the balance and the steelyard · *defined*
-**Definition:** A balance compares two weights at equal distances from the fulcrum. A steelyard has unequal arms, so one small weight slid along the long arm can weigh many different loads.
+### The balance · *defined*
+**In short:** A two-pan balance is a lever with equal arms.
 
-A balance with two pans is a lever with equal arms. When the beam is level, the weights in the two pans are equal, because the distances are equal. This is one of the oldest uses of the lever. A steelyard is cleverer. The load hangs from a hook close to the fulcrum. One small weight slides along the long arm until the beam is level. The farther out the small weight sits, the heavier the load must be. The long arm is marked with numbers, so the seller reads the weight straight off the beam.
+**Definition:** A balance compares two weights at equal distances from the fulcrum.
+
+The lever rule gives us a way to weigh things. This is one of the oldest uses of the lever.
+
+Picture a balance with two pans. Its two arms are equal in length. Put goods in one pan and known weights in the other.
+
+When the beam is level, the weights in the two pans are equal, because the distances are equal. The rule tells us so.
 - e.g. Vegetable sellers in many Indian markets still use a hand-held balance, called a tarazu or a tharasu.
 - e.g. At Harappan cities such as Dholavira in Gujarat, about 4,500 years ago, traders used sets of stone cubes as weights. In the smaller sizes, each cube weighs about double the one before.
 - e.g. A balance works the same on the Moon, because the Moon's weaker pull acts equally on both pans.
 - **Thiruvalluvar, in the Thirukkural, the couplet on the balance beam:** The poet uses the balance as a picture of a fair mind. Like a beam that stays level and weighs truly, a wise person does not lean to one side. The balance was so trusted that it became the sign of justice in many cultures.
 - **Buyers in old markets, and the inspectors who check weights today:** A balance is only as honest as its arms. A seller who secretly makes one arm slightly longer gives short weight every time. So a careful buyer asks for the goods and the weights to be swapped between the pans. A true balance stays level both ways.
-### How many times a lever multiplies your force: the mechanical advantage · *defined*
+### The steelyard · *defined*
+**In short:** A steelyard slides one small weight along a long arm to weigh many loads.
+
+**Definition:** A steelyard has unequal arms, so one small weight slid along the long arm can weigh many different loads.
+
+A balance with equal arms only compares. A steelyard is cleverer, because its arms are not equal.
+
+The load hangs from a hook close to the fulcrum. One small weight slides along the long arm until the beam is level.
+
+This is the lever rule again: a small weight far out balances a big weight close in. The farther out the small weight sits, the heavier the load must be.
+
+The long arm is marked with numbers, so the seller reads the weight straight off the beam.
+- e.g. With a steelyard, a small weight slid far out along the long arm balances a heavy load, and slid close in it balances a light one.
+### Mechanical advantage · *defined*
+**In short:** A lever can multiply your force. The multiplier is its mechanical advantage.
+
 **Definition:** The mechanical advantage of a machine is the load divided by the effort. For a lever, it equals the effort arm divided by the load arm.
 
-Force is measured in newtons. A mass of 1 kilogram weighs about 10 newtons on Earth. Now take a crowbar 110 centimetres long. Rest it on a brick 10 centimetres from the end that goes under a heavy stone. The load arm is 10 centimetres and the effort arm is 100 centimetres. 100 divided by 10 is 10. So the crowbar multiplies your force by 10. Push down with 200 newtons, and the end under the stone pushes up with about 2,000 newtons. That is enough to lift 200 kilograms. The number 10 is the crowbar's mechanical advantage.
+Now we can put a number on how much a lever helps.
+
+Force is measured in newtons. A mass of 1 kilogram weighs about 10 newtons on Earth.
+
+Take a crowbar 110 centimetres long. Rest it on a brick 10 centimetres from the end that goes under a heavy stone. The load arm is 10 centimetres and the effort arm is 100 centimetres.
+
+100 divided by 10 is 10, so the crowbar multiplies your force by 10. The number 10 is the crowbar's mechanical advantage. Push down with 200 newtons, and the end under the stone pushes up with about 2,000 newtons. That is enough to lift 200 kilograms.
 - e.g. A bottle opener with an effort arm of 9 centimetres and a load arm of 1 centimetre multiplies your force by 9.
 - e.g. A mechanical advantage of less than 1 means the lever makes your force smaller. Tweezers are like this.
 - e.g. Moving the brick closer to the stone makes the load arm shorter and the mechanical advantage bigger.
-### What the lever makes you pay: your hand must move farther, so the work stays the same · *defined*
+### Work stays the same · *defined*
+**In short:** A lever gives a bigger force over a shorter distance, never more work.
+
 **Definition:** Work is force multiplied by the distance moved. A lever can make the force bigger only by making the distance smaller by the same number of times. The work that comes out is never more than the work put in.
 
-Watch the crowbar from the last card again. Your end moves down 30 centimetres. The stone's end moves up only 3 centimetres. Your force was multiplied by 10, and your distance was divided by 10. Multiply force by distance on each side. Your side: 200 newtons times 30 centimetres. The stone's side: 2,000 newtons times 3 centimetres. Both come to 6,000. This product is called work, and it measures the energy passed on. The lever changed the shape of your work, from a small force over a long way to a large force over a short way. The lever added no energy of its own. Physicists use the word energy for the amount that stays the same through every change, and science cannot yet say what energy finally is.
-- e.g. To lift the stone 30 centimetres with this crowbar, you would have to push down 3 metres in all, in many small strokes.
+A force ten times bigger sounds like something for nothing. Let us check the price.
+
+Watch the crowbar again. Your end moves down 30 centimetres. The stone's end moves up only 3 centimetres. Your force was multiplied by 10, and your distance was divided by 10.
+
+Now multiply force by distance on each side. Your side: 200 newtons times 30 centimetres. The stone's side: 2,000 newtons times 3 centimetres. Both come to 6,000.
+
+This product is called work, and it measures the energy passed on. The lever changed the shape of your work, from a small force over a long way to a large force over a short way. It added no energy of its own.
 - e.g. A car jack lets one person lift a car, and the handle must be turned many times for the car to rise a little.
 - e.g. A lever turned the other way round gives a small force and a big movement, which is useful too.
 - **The unknown writer of the 'Mechanical Problems', from the school of Aristotle in Greece, about 300 BCE:** This writer was amazed that a small force could move a great weight, and called such devices a way of winning against nature. The Greek word for machine also meant a clever trick.
 - **Galileo Galilei, in his book on mechanics written about 1600:** Galileo argued that nature cannot be tricked. Whatever a machine gains in force, it loses in distance, speed or time. A machine is a way of making an exchange, never a way of getting something for nothing.
-### First-class levers have the fulcrum in the middle · *defined*
+### Energy and the lever · *defined*
+**In short:** Energy is what stays the same through every change.
+
+**Definition:** Energy is the amount that stays the same through every change. The work put into a lever is energy passed on.
+
+The crowbar sum leaves one big question: what is it that stayed the same?
+
+Physicists use the word energy for the amount that stays the same through every change. The work you put in is energy passed on, and the lever hands it on without adding to it.
+
+Science cannot yet say what energy finally is. We can count it, and we can follow it as it moves. That is why a lever never gives out more than it takes in.
+- e.g. To lift the stone 30 centimetres with this crowbar, you would have to push down 3 metres in all, in many small strokes.
+### First-class levers · *defined*
+**In short:** In a first-class lever, the fulcrum is in the middle.
+
 **Definition:** In a first-class lever, the fulcrum lies between the effort and the load. The two ends move in opposite directions.
 
-Push down on one end of a see-saw and the other end goes up. That reversal marks a first-class lever. The fulcrum is in between, the effort is on one side and the load is on the other. A first-class lever can do three different jobs, depending on where the fulcrum sits. With the fulcrum near the load, it multiplies force, like a crowbar. With the fulcrum in the middle, it only compares, like a balance. With the fulcrum near the effort, it multiplies distance and speed.
+Now we can sort levers by where the three parts sit. The first sort puts the fulcrum in the middle.
+
+Push down on one end of a see-saw and the other end goes up. That reversal marks a first-class lever. The effort is on one side and the load is on the other.
+
+A first-class lever can do three different jobs, depending on where the fulcrum sits. Near the load, it multiplies force, like a crowbar. In the middle, it only compares, like a balance. Near the effort, it multiplies distance and speed.
 - e.g. Scissors are two first-class levers joined at the screw. Cut thick card near the screw, where the load arm is shortest.
 - e.g. Pliers and a pakkad, the kitchen tongs that grip a hot vessel by its rim, are pairs of first-class levers.
 - e.g. The etram of South India, called a picottah by the British and a dhenkli in the north, lifts water from a well. It is a long beam on a post, with a bucket at one end and a weight at the other.
 - e.g. A hand pump handle is a first-class lever: you push the long end down and the short end lifts the rod and the water.
-### Second-class levers have the load in the middle and always multiply force · *defined*
+### Second-class levers · *defined*
+**In short:** In a second-class lever, the load is in the middle, so the force is multiplied.
+
 **Definition:** In a second-class lever, the load lies between the fulcrum and the effort. The effort arm is always longer than the load arm, so the force is always multiplied.
 
-Think of a wheelbarrow. The wheel at the front is the fulcrum. The load of sand sits in the middle. Your hands lift at the far end of the handles. Your hands are farther from the wheel than the sand is, so you lift with less force than the sand weighs. This is true of every second-class lever, because the effort is always at the far end. The effort and the load move in the same direction. The price is the usual one: your hands rise farther than the load does.
+Next, move the load into the middle.
+
+Think of a wheelbarrow. The wheel at the front is the fulcrum. The load of sand sits in the middle. Your hands lift at the far end of the handles.
+
+Your hands are farther from the wheel than the sand is, so you lift with less force than the sand weighs. This is true of every second-class lever, because the effort is always at the far end.
+
+The effort and the load move in the same direction. The price is the usual one: your hands rise farther than the load does.
 - e.g. A nutcracker has a hinge at one end, the nut in the middle and the hand at the far end. So does the adakka kathi, or sarota, that cuts areca nut.
 - e.g. A bottle opener rests its tip on top of the cap, catches the edge of the cap just behind, and is lifted at the handle.
 - e.g. The wheelbarrow was in use in China about 1,800 years ago, long before it reached Europe.
 - e.g. Load a wheelbarrow close to the wheel. The shorter the load arm, the lighter the barrow feels.
-### Third-class levers have the effort in the middle and always make the force smaller · *defined*
+### Third-class levers · *defined*
+**In short:** In a third-class lever, the effort is in the middle, so the force gets smaller.
+
 **Definition:** In a third-class lever, the effort lies between the fulcrum and the load. The effort arm is always shorter than the load arm. So the force at the load is smaller than the effort. The load end moves farther and faster.
 
-Hold a broom to sweep. Your top hand stays nearly still and acts as the fulcrum. Your lower hand, in the middle, gives the effort. The bristles at the far end are the load. Your lower hand moves a little, and the bristles sweep a wide arc across the floor. You push harder than the bristles do, and in return the bristles travel far and fast. Tweezers, kitchen tongs called chimta or idukki, and a fishing rod all work this way. People choose a third-class lever when they want reach, speed or a gentle touch more than force.
+Last, put the effort in the middle.
+
+Hold a broom to sweep. Your top hand stays nearly still and acts as the fulcrum. Your lower hand, in the middle, gives the effort. The bristles at the far end are the load.
+
+Your lower hand moves a little, and the bristles sweep a wide arc across the floor. You push harder than the bristles do, and in return the bristles travel far and fast.
+
+Tweezers, kitchen tongs called chimta or idukki, and a fishing rod all work this way. People choose a third-class lever when they want reach, speed or a gentle touch more than force.
 - e.g. Tweezers let you pick up a tiny splinter gently, because the lever makes your squeeze smaller.
 - e.g. Your own forearm is a third-class lever too, as the cards on the body show.
 - e.g. A fishing rod turns a small flick of the wrist into a long, quick swing of the tip.
 - **School textbooks of the last century:** Many books said that a third-class lever works at a 'mechanical disadvantage', as if it were a poor machine. The name counts only force.
 - **Engineers and sports scientists:** A lever that divides the force multiplies the speed by the same number. For a bat, a broom or a fishing rod, speed is the whole purpose. So they call these levers speed multipliers.
-### The class belongs to the arrangement, so one tool can be a lever of different classes · *defined*
+### One tool, many classes · *defined*
+**In short:** The class belongs to how a tool is used, not to the tool.
+
 **Definition:** The class of a lever depends only on the order of fulcrum, load and effort. The same tool held or used in a different way can change class.
 
-Take a spade. Push the blade into the soil and press the handle down over the edge of the hole. The edge of the hole is the fulcrum in the middle, so the spade is a first-class lever. Now lift the soil and throw it. Your top hand is the fulcrum, your lower hand lifts in the middle and the soil is at the far end. The same spade has become a third-class lever. So we cannot say what class a spade is. We can only say how the spade is being used at this moment.
+We have three classes. Now notice that a tool does not always stay in one class.
+
+Take a spade. Push the blade into the soil and press the handle down over the edge of the hole. The edge of the hole is the fulcrum in the middle, so the spade is a first-class lever.
+
+Now lift the soil and throw it. Your top hand is the fulcrum, your lower hand lifts in the middle and the soil is at the far end. The same spade has become a third-class lever.
+
+So we cannot say what class a spade is. We can only say how the spade is being used at this moment.
 - e.g. A nail cutter is two levers working together. The handle you press multiplies your squeeze, and the jaws then cut the nail.
 - e.g. A long spoon scooping thick payasam is third class. The same spoon opening a tin lid is first class.
 - e.g. An oar is argued over. Seen from the boat, the oarlock is the fulcrum. Seen from the shore, the blade held by the water is the fulcrum.
 - **A rower sitting in the boat:** The oar turns about the oarlock on the side of the boat, with the hands on one side and the water on the other. That makes the oar a first-class lever.
 - **A watcher standing on the bank:** The blade stays almost still in the water while the boat moves past. So the blade is the fulcrum, the boat at the oarlock is the load in the middle, and the oar is a second-class lever. Both descriptions give the right forces. The class depends on what you treat as standing still.
-### Your elbow is a third-class lever when the biceps bends it · *defined*
+### The elbow lever · *defined*
+**In short:** Your elbow is a third-class lever when the biceps bends it.
+
 **Definition:** When you bend your arm, the elbow joint is the fulcrum. The biceps muscle pulls on the forearm just below the elbow, and that pull is the effort. Whatever is in your hand is the load.
 
-A joint is a place where two bones meet and can move. Bend your arm and feel the front of your upper arm bulge. That is the biceps muscle. A second muscle under it, the brachialis, helps. A muscle is joined to a bone by a tough cord called a tendon. The tendon of the biceps is fixed to your forearm about 5 centimetres below the elbow in an adult. The hand is about 30 centimetres or more from the elbow. So the load arm is roughly six times the effort arm. To hold a 1 kilogram packet of sugar, which weighs about 10 newtons, the biceps must pull with roughly 60 newtons.
+Now find a lever inside your own body.
+
+A joint is a place where two bones meet and can move. Bend your arm and feel the front of your upper arm bulge. That is the biceps muscle. A second muscle under it, the brachialis, helps.
+
+A muscle is joined to a bone by a tough cord called a tendon. In an adult, the tendon of the biceps is fixed to the forearm about 5 centimetres below the elbow. The hand is about 30 centimetres or more from the elbow.
+
+So the load arm is roughly six times the effort arm. To hold a 1 kilogram packet of sugar, which weighs about 10 newtons, the biceps must pull with roughly 60 newtons.
 - e.g. Hold a book in your hand with your arm bent, and put the fingers of your other hand in the bend of the elbow. You can feel the tendon stand out like a tight cord.
 - e.g. Carry a heavy bag in the crook of your elbow in place of your hand. It feels lighter, because the load arm is much shorter.
 - e.g. When the muscle shortens by 1 centimetre, the hand moves about 6 centimetres in the same time.
-### Muscles can only pull, so they work in pairs, and straightening the elbow is a first-class lever · *defined*
+### Muscles in pairs · *defined*
+**In short:** Muscles only pull, so each joint needs a pair.
+
 **Definition:** A muscle makes a force only by getting shorter, so it can pull and cannot push. Each joint needs at least two muscles pulling opposite ways. The triceps, which straightens the elbow, works as a first-class lever.
 
-The biceps bends your arm. The biceps cannot straighten it again, because a muscle cannot push. For that, a second muscle called the triceps runs along the back of the upper arm. Its tendon passes behind the elbow and grips the very tip of the forearm bone, the bony point you lean on. So now the elbow joint is in the middle, the pull is on one side of it and the hand is on the other. That is a first-class lever. One joint, two muscles and two different classes of lever.
+The biceps bends your arm. Who straightens it again?
+
+The biceps cannot, because a muscle cannot push. For that, a second muscle called the triceps runs along the back of the upper arm. Its tendon passes behind the elbow and grips the very tip of the forearm bone, the bony point you lean on.
+
+So now the elbow joint is in the middle, the pull is on one side of it and the hand is on the other. That is a first-class lever.
+
+One joint, two muscles and two different classes of lever.
 - e.g. Push down on a table with your palm and feel the back of your upper arm go hard. That is the triceps working.
 - e.g. Nodding your head is a first-class lever too. The top of the backbone is the fulcrum, the neck muscles pull down behind and the weight of the face is in front.
 - e.g. When you fall asleep sitting up, the neck muscles relax and the head drops forward, because the heavier side wins.
-### The knee is a lever, and the kneecap makes the effort arm longer · *defined*
+### The knee lever · *defined*
+**In short:** The knee is a lever, and the kneecap lengthens the effort arm.
+
 **Definition:** When you straighten your leg, the knee joint is the fulcrum. The big thigh muscle pulls on the shin bone just below the knee, and that pull is the effort. The weight of the lower leg and foot is the load. This is a third-class lever. The kneecap holds the tendon farther from the joint, which increases its turning effect.
 
-Sit on a chair and slowly straighten one leg. The muscle on the front of your thigh goes hard. Its tendon runs down over the front of the knee and grips the shin bone a few centimetres below the joint. The foot is far away at the other end. So the effort is close to the fulcrum and the load is far, as in the elbow. Inside the tendon sits a small round bone, the kneecap. The kneecap lifts the tendon away from the centre of the joint. A longer distance from the fulcrum means a bigger turning effect for the same pull.
+The knee is the next joint to try.
+
+Sit on a chair and slowly straighten one leg. The muscle on the front of your thigh goes hard. Its tendon runs down over the front of the knee and grips the shin bone a few centimetres below the joint. The foot is far away at the other end.
+
+So the effort is close to the fulcrum and the load is far, as in the elbow.
+
+Inside the tendon sits a small round bone, the kneecap. The kneecap lifts the tendon away from the centre of the joint. A longer distance from the fulcrum means a bigger turning effect for the same pull.
 - e.g. Feel your kneecap with your leg relaxed: it slides a little under your fingers, because it sits inside the tendon.
 - e.g. A footballer's thigh muscle shortens a little and the foot swings through a long, fast arc into the ball.
 - e.g. Squatting and standing up again are hard work because the thigh muscle works through a short effort arm against your whole body weight.
-### Standing on tiptoe: second-class lever or first-class? Anatomists disagree · *debated*
+### Standing on tiptoe · *debated*
+**In short:** Which class of lever is a foot on tiptoe? Experts disagree.
+
 **Definition:** When you rise on your toes, the calf muscle pulls up on the heel bone. The body's weight presses down through the ankle, and the ball of the foot rests on the ground. Textbooks disagree about which class of lever this is.
 
-Stand and rise slowly onto your toes. Feel the muscle at the back of your lower leg, the calf, go hard. It pulls your heel up through the thick tendon above the heel. Most school books call the foot a second-class lever. The ball of the foot is the fulcrum. The body's weight comes down through the ankle in the middle. The calf pulls at the far end. Some anatomists point out a problem. The calf muscle belongs to your own leg. It pulls the leg down as hard as it pulls the heel up. They say the true fulcrum is the ankle.
+Next comes a lever where the experts do not agree.
+
+Stand and rise slowly onto your toes. Feel the muscle at the back of your lower leg, the calf, go hard. It pulls your heel up through the thick tendon above the heel.
+
+Most school books call the foot a second-class lever. The ball of the foot is the fulcrum. The body's weight comes down through the ankle in the middle. The calf pulls at the far end.
+
+Some anatomists point out a problem. The calf muscle belongs to your own leg. It pulls the leg down as hard as it pulls the heel up. They say the true fulcrum is the ankle.
 - e.g. A dancer in Bharatanatyam or ballet who rises on the toes holds the whole body weight through this lever.
 - e.g. A wheelbarrow is a clear second-class lever because the person lifting stands on the ground outside the barrow. The calf muscle is part of the body that is being lifted.
 - **Most school textbooks and many physiotherapy courses:** With the toes as the fulcrum, the load is between the fulcrum and the effort. That is the second class, and it explains why the calf can lift the whole body.
 - **Anatomists who work out all the forces on the foot:** Treat the ankle as the fulcrum. Then the calf pulls up behind the ankle and the ground pushes up on the toes in front of it. That is a first-class lever, and on this view the calf must pull with more than the body's weight.
 - **Biomechanics researchers:** Both pictures give the same forces when the sums are done fully. The class is a label that depends on which point you treat as fixed. They prefer to work with turning effects and leave the labels aside.
-### Why bodies use levers that lose force: they gain speed, reach and a slim limb · *defined*
+### Why limbs lose force · *defined*
+**In short:** Limbs give up force to gain speed, reach and a slim shape.
+
 **Definition:** Most levers in animal limbs have the muscle fixed close to the joint. The muscle must pull hard, and in return the end of the limb moves far and fast while the muscle shortens only a little.
 
-A muscle can shorten by only a small part of its own length, and not very fast. If your biceps were fixed at the wrist, your arm would be strong and slow, and the muscle would stretch across the bend like a bowstring. Fixed near the elbow, the muscle stays tucked along the bone. A small, slow shortening becomes a wide, quick movement of the hand. That is what an animal needs to throw, catch, run and strike. Where an animal needs force more than speed, the lever is built differently.
+We have seen that arms and legs use levers that lose force. Why would a body build them so?
+
+A muscle can shorten by only a small part of its own length, and not very fast. Suppose your biceps were fixed at the wrist. Your arm would be strong and slow, and the muscle would stretch across the bend like a bowstring.
+
+Fixed near the elbow, the muscle stays tucked along the bone. A small, slow shortening becomes a wide, quick movement of the hand. That is what an animal needs to throw, catch, run and strike.
+
+Where an animal needs force more than speed, the lever is built differently.
 - e.g. You bite hardest with your back teeth. They are closer to the hinge of the jaw, so the load arm is shorter. Try a hard seed at the front and then at the back.
 - e.g. A horse has the big muscles high up near the body and long, light lower legs. The hooves swing fast for a small movement of the muscles.
 - e.g. A mole, who digs for a living, has short, thick arm bones with muscles fixed far from the joint. A mole's arms are slow and very strong.
 - e.g. The peacock mantis shrimp, studied by the biologist Sheila Patek in 2004, stores energy in a springy part of their arm. A lever system then swings a club at about 80 kilometres per hour to crack snail shells.
 - **Biologists who study how bodies evolved, following Charles Darwin and Alfred Russel Wallace:** Over many generations, animals whose limbs suited their way of living left more young. So a runner's legs and a digger's arms came to have different lever arms. On this view no one chose the design.
 - **Biologists who study how bones and muscles adapt to load:** Living bodies also adjust themselves within one life. A bone grows thicker where a muscle pulls hard on it, and a muscle grows with use. So a body is not only a fixed machine handed down. The body senses the loads on it and rebuilds itself to meet them.
-### A wheel and axle, a pulley and a gear are levers that keep on turning · *defined*
+### Wheel and axle · *defined*
+**In short:** A wheel and axle is a lever that can keep turning.
+
 **Definition:** A wheel fixed to an axle is a lever that can turn all the way round. The centre is the fulcrum, the rim of the wheel is one arm and the rim of the axle is the other.
 
-A lever can only swing a little before it must be reset. Fix a big wheel to a thin rod, called an axle, and the lever never runs out. Turn the rim of the big wheel, and the axle turns with a bigger force. Look at a screwdriver. The fat handle is the wheel and the thin shaft is the axle. A handle 3 centimetres across turning a shaft half a centimetre across multiplies your turning force by 6. A tap, a door knob and a steering wheel are the same machine. A gear is a wheel with teeth, and each tooth is a small lever pushing the next.
+A lever can only swing a little before it must be reset. Can we make one that never runs out?
+
+Fix a big wheel to a thin rod, called an axle. Turn the rim of the big wheel, and the axle turns with a bigger force.
+
+Look at a screwdriver. The fat handle is the wheel and the thin shaft is the axle. A handle 3 centimetres across turning a shaft half a centimetre across multiplies your turning force by 6.
+
+A tap, a door knob and a steering wheel are the same machine.
 - e.g. Try to turn a screwdriver by its thin shaft. Then turn it by the handle. The handle is far easier.
 - e.g. The wooden handle of a hand-turned flour mill, a chakki, sits near the edge of the heavy top stone, far from its centre. A light push then turns the stone.
+### Pulley and gear · *defined*
+**In short:** A pulley and a gear are also levers that keep turning.
+
+**Definition:** A pulley is a wheel that turns about its centre with a rope over it. A gear is a wheel with teeth, and each tooth is a small lever pushing the next.
+
+The wheel and axle is one round lever. Two more machines are round levers too.
+
+Think of a pulley wheel on a well, with a rope over it. The wheel turns about its centre, and both sides of the rope hang the same way.
+
+A single fixed pulley is therefore an equal-armed lever.
+
+A gear is a wheel with teeth. Each tooth is a small lever pushing the next.
 - e.g. A pulley wheel on a well turns about its centre. The rope on each side hangs at the same distance from the centre, so a single fixed pulley is an equal-armed lever.
-### Real machines lose some of your work to friction · *defined*
+### Friction and efficiency · *defined*
+**In short:** Real machines lose some of your work to friction.
+
 **Definition:** In every real machine, parts rub, and friction turns some of the work put in into heat. The efficiency of a machine is the share of the work put in that comes out as useful work. It is always less than the whole.
 
-The lever rule describes a perfect lever. A real one has a hinge or a resting point where surfaces rub. Friction is the force that works against sliding. Some of your push goes into overcoming that rubbing, and it ends up as heat in the joint. So the useful work that comes out is a little less than the work you put in. A good lever on a sharp edge may waste only a tiny part. A screw jack wastes more than half. That is why machines are oiled, and why wheels turn on smooth ball bearings.
+So far the lever has been perfect. A real one is not.
+
+A real lever has a hinge or a resting point where surfaces rub. Friction is the force that works against sliding. Some of your push goes into overcoming that rubbing, and it ends up as heat in the joint.
+
+So the useful work that comes out is a little less than the work you put in. A good lever on a sharp edge may waste only a tiny part. A screw jack wastes more than half.
+
+That is why machines are oiled, and why wheels turn on smooth ball bearings.
 - e.g. A rusty pair of scissors is hard to use, and a drop of oil at the screw makes cutting easy again.
 - e.g. The fluid in your elbow and knee joints is a very good oil. Healthy joints lose very little work to friction.
 - e.g. Friction is not always the enemy: a screw jack stays up under a car only because friction stops the screw from turning back.
-### No machine gives out more energy than is put in, though people have tried for centuries · *defined*
+### Perpetual motion · *defined*
+**In short:** No machine gives out more energy than it takes in.
+
 **Definition:** A perpetual motion machine is an imagined machine that would keep running for ever, or give out more work than is put in. No such machine has ever worked, and the conservation of energy says that none can.
 
-If a lever can multiply force, could a clever set of levers and wheels multiply energy and run for ever? Many people have thought so. About 1150 CE the great Indian mathematician Bhaskara II described a wheel with curved spokes half filled with mercury. He reasoned that the liquid would always be farther from the centre on one side. That side would always be heavier, so the wheel would keep turning. But the lever rule counts every weight with its distance. Added up properly, the two sides balance exactly, and friction soon stops the wheel.
+If a lever can multiply force, could a clever set of levers and wheels multiply energy and run for ever? Many people have thought so.
+
+About 1150 CE the great Indian mathematician Bhaskara II described a wheel with curved spokes half filled with mercury. He reasoned that the liquid would always be farther from the centre on one side. That side would always be heavier, so the wheel would keep turning.
+
+But the lever rule counts every weight with its distance. Added up properly, the two sides balance exactly, and friction soon stops the wheel.
 - e.g. In 1775 the Royal Academy of Sciences in Paris announced that it would no longer examine any design for perpetual motion.
 - e.g. Videos of 'free energy' wheels still appear every year. Each one that has been checked carefully has had a hidden battery, a hidden push or a wrong measurement.
 - e.g. A good bicycle wheel spun in the air turns for a long time and then stops, because friction and air slowly take its energy away.
 - **Bhaskara II, in the Siddhanta Shiromani, about 1150 CE:** Bhaskara offered his wheel as a machine that should turn by itself. The idea is said to have travelled to the Arab world and then to Europe, where builders tried versions of it for 500 years. His question was a good one, and trying to answer it taught people a great deal.
 - **Physicists since Hermann von Helmholtz in 1847:** Energy can be changed from one form to another and never made from nothing. Every test for more than 170 years has agreed. So a machine that gives more than it takes is ruled out as firmly as anything in science.
-### Why is the lever rule true? Thinkers have given different reasons · *debated*
+### Why the rule holds · *debated*
+**In short:** Thinkers give different reasons why the lever rule holds.
+
 **Definition:** Everyone agrees that the lever rule matches every measurement. Thinkers disagree about what the deepest reason for it is.
 
-It is one thing to find a rule with coins and a ruler. It is another to say why the world follows that rule. Archimedes tried to prove it from the idea of sameness: if both sides are exactly alike, neither has a reason to go down. From that he built up the full rule step by step. Much later, others said his proof quietly assumed the answer. Today most physicists explain the rule through energy. If a lever is balanced and tips a tiny bit, the work lost by one side equals the work gained by the other.
+We found the lever rule with coins and a ruler. Now we can ask why the world follows it.
+
+Archimedes tried to prove it from the idea of sameness: if both sides are exactly alike, neither has a reason to go down. From that he built up the full rule step by step.
+
+Much later, others said his proof quietly assumed the answer.
+
+Today most physicists explain the rule through energy. If a lever is balanced and tips a tiny bit, the work lost by one side equals the work gained by the other.
 - e.g. Two equal coins at equal distances balance. Nobody feels a need to explain that, and Archimedes started from there.
 - e.g. Replace one coin at 12 centimetres with two half-weight coins at 8 and 16 centimetres. The balance stays level. Archimedes used moves like this one.
 - **Archimedes, about 250 BCE:** The rule follows from sameness and pure reasoning. A balanced lever stays balanced if you spread a weight out evenly about its own centre. From that single idea, the whole rule can be worked out without any experiment.
 - **Ernst Mach, an Austrian physicist, in 'The Science of Mechanics', 1883:** Mach argued that the proof hides an assumption. Only experience can supply it: that the turning effect depends on weight times distance and on nothing else. He held that the rule rests on experiment, not on reasoning alone.
 - **Emmy Noether, a German mathematician, in 1918:** Noether proved that each conservation rule in physics comes from a kind of sameness in nature. Energy is conserved because the laws do not change from one moment to the next. So sameness and energy, the two explanations, turn out to be linked.
-### Levers from the very large to the very small: cranes, ear bones and molecules · *defined*
+### Cranes · *defined*
+**In short:** A tower crane is the coin and ruler again, on a huge scale.
+
 **Definition:** The lever rule works at every size, from a tower crane to the tiny bones of the ear and the molecules that make a muscle pull.
 
-A tower crane on a building site has a long arm that carries the load and a short arm that carries a block of concrete. The concrete is very heavy and sits close to the tower. A lighter load hangs far out. The crane is the coin and ruler again. Inside your ear, three tiny bones, each only a few millimetres long, form a chain of levers. They pass the trembling of the eardrum on to the inner ear with a slightly bigger force. And inside every muscle are molecules called myosin. Each of them has a part that swings like a tiny lever to drag the muscle shorter.
+The lever rule works at every size. Start with the biggest.
+
+A tower crane on a building site has a long arm that carries the load and a short arm that carries a block of concrete. The concrete is very heavy and sits close to the tower. A lighter load hangs far out.
+
+It is the coins and the ruler again: weight times distance on each side.
 - e.g. A crane driver must not carry a heavy load far out along the arm. The load's weight times its distance could beat the concrete block's, and the crane would tip.
+### Tiny levers · *defined*
+**In short:** Inside the body, levers work at the smallest sizes.
+
+**Definition:** Three tiny ear bones form a chain of levers. The myosin molecules that make a muscle pull each have a swinging part that works as a lever.
+
+Now go from the biggest lever to the smallest.
+
+Inside your ear, three tiny bones, each only a few millimetres long, form a chain of levers. They pass the trembling of the eardrum on to the inner ear with a slightly bigger force.
+
+And inside every muscle are molecules called myosin. Each of them has a part that swings like a tiny lever to drag the muscle shorter.
 - e.g. The ear's chain of bones multiplies the force by about 1.3 times, by the usual account.
 - e.g. Billions of myosin molecules pull together when you lift a cup. They are far too small to see, and their swinging parts are called lever arms by the scientists who study them.
-### Choosing a lever is a design decision: force, speed, reach and who will use it · *defined*
+### Choosing a lever · *defined*
+**In short:** Choosing a lever is a design decision about force, reach and the user.
+
 **Definition:** An engineer chooses the lengths of a lever's arms to suit the job and the user. A longer effort arm gives more force. It also needs more room, and the hand must move farther.
 
-Suppose you must design a hand pump for a village. A longer handle means less force, so a child or an older person can pump. But a longer handle swings through a bigger arc, costs more steel and can bend. A shorter handle is cheap and strong, and only a strong adult can work it. There is no single right answer. The engineer must ask who will use the pump, how deep the water is and how much steel the village can pay for. Every door handle, pair of scissors and brake lever is a decision of this kind.
+Now we can use the lever rule to design things.
+
+Suppose you must design a hand pump for a village. A longer handle means less force, so a child or an older person can pump. But a longer handle swings through a bigger arc, costs more steel and can bend.
+
+A shorter handle is cheap and strong, and only a strong adult can work it.
+
+There is no single right answer. The engineer must ask who will use the pump, how deep the water is and how much steel the village can pay for. Every door handle, pair of scissors and brake lever is a decision of this kind.
 - e.g. The India Mark II hand pump was designed in India in the 1970s to be worked easily and to survive hard use by a whole village. It is now used in many countries.
 - e.g. A lever-type door handle can be opened with an elbow or a weak grip. A round knob cannot. So lever handles suit hospitals and homes of older people.
 - e.g. At the Brihadisvara temple in Thanjavur, finished about 1010 CE, builders raised huge granite blocks about 60 metres high. People have long said that they used a very long ramp. Historians are not sure of the method.
 - **Women and girls in villages across India, who often do the pumping and carrying of water:** A pump that an engineer finds easy may be tiring for a girl of ten who fills ten pots. They ask that tools be tested by the people who will truly use them.
 - **Engineers who must keep costs low:** Every extra centimetre of steel is paid for by the village or the government. A design that is a little harder to use and half the price may reach twice as many villages.
-### The list of six simple machines is a human choice, and 'machine' has no sharp definition · *idea*
+### What is a machine? · *idea*
+**In short:** The list of six simple machines is a human choice.
+
 **Definition:** Schoolbooks list six simple machines: lever, wheel and axle, pulley, inclined plane, wedge and screw. The list is a custom. Scientists and engineers have no single agreed definition of what counts as a machine.
 
-About 2,000 years ago, Hero of Alexandria listed five devices that move a heavy load with a small force. Later writers in Europe added the sloping ramp and made six. But the six are not six separate things. A wheel and a pulley are round levers. A screw is a ramp wound round a rod, and a wedge is a moving ramp. So some people say there are only two: the lever and the ramp. And where does 'machine' end? Your arm follows the lever rule exactly. So does a crow's beak. Are these machines?
+Back to where we began. Is a lever a machine, and what counts as one?
+
+About 2,000 years ago, Hero of Alexandria listed five devices that move a heavy load with a small force. Later writers in Europe added the sloping ramp and made six.
+
+But the six are not six separate things. A wheel and a pulley are round levers. A screw is a ramp wound round a rod, and a wedge is a moving ramp. So some people say there are only two: the lever and the ramp.
+
+And where does 'machine' end? Your arm follows the lever rule exactly. So does a crow's beak. Are these machines?
 - e.g. A crow who holds a twig in her beak to pull a grub out of a hole is using a tool. Her beak and neck are levers.
 - e.g. A tree bending in the wind is a lever fixed at the ground. The trunk is thickest at the bottom, where the turning effect is biggest.
 - e.g. A computer has almost no moving levers, and people call it a machine too.

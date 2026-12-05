@@ -22,10 +22,11 @@
  ],
  "explanations": [
   {
-   "concept": "Every force that has ever been measured comes from one of four forces",
+   "term": "Four fundamental forces",
+   "concept": "Every force we know comes from one of four basic forces.",
    "status": "defined",
    "definition": "A fundamental force is a force that cannot be explained as the result of some other force. Physicists know four: gravity, the electromagnetic force, the strong force and the weak force.",
-   "description": "A force is a push or a pull. You know many by name: friction, weight, the stretch of a spring, the pull of a magnet, the push of wind. For each one, physicists asked where it comes from. Friction comes from the tiny particles of two surfaces pulling on each other. So friction is not a starting point. Something deeper causes it. When they followed every force down like this, the trail has so far always ended at one of four. These four are called the fundamental forces. Fundamental means that nothing deeper has been found beneath them so far. Two reach across rooms and across space. Two reach only across the centre of an atom.",
+   "description": "This lesson asks where every push and pull comes from. A force is a push or a pull.\n\nThink of the forces you know: friction, weight, the stretch of a spring, the pull of a magnet, the push of wind. Take friction. It comes from the tiny particles of two surfaces pulling on each other. So friction is not a starting point, because something deeper causes it.\n\nPhysicists followed every force down in this way. So far the trail has always ended at one of four. We call these the fundamental forces, as nothing deeper has been found beneath them.\n\nTwo of the four reach across rooms and across space. Two reach only across the centre of an atom. The next cards take them one at a time.",
    "examples": [
     "A falling mango: gravity.",
     "A fridge magnet holding a drawing: the electromagnetic force.",
@@ -50,10 +51,11 @@
    "context": "This card gives the main idea of the lesson: the many forces we name all come from only four."
   },
   {
-   "concept": "Gravity: every thing that has mass attracts every other thing that has mass",
+   "term": "Gravity",
+   "concept": "Every thing with mass pulls on every other thing, and we count the pull in newtons.",
    "status": "defined",
    "definition": "Gravity is the attraction between any two things that have mass. Mass is the amount of matter in a thing, measured in kilograms. The more mass, the stronger the attraction. The farther apart, the weaker.",
-   "description": "The Earth attracts a mango, and the mango falls. That is gravity. But gravity is not something only the Earth does. Every thing with mass attracts every other thing with mass. Your water bottle attracts your pencil. You never see the pencil slide to the bottle, because the attraction between small things is extremely weak. Gravity becomes easy to notice only when one of the two things is huge, like the Earth. The Earth pulls a 1 kilogram bag of rice with a force of about 10 newtons. A newton is the unit for measuring force. Gravity also weakens with distance, but never drops to nothing. So gravity holds the Moon near the Earth and the Earth near the Sun.",
+   "description": "We start with the force you know best, the one that drops a mango.\n\nThe Earth pulls the mango, and it falls. But the Earth is not special. Your water bottle pulls on your pencil too. You never see the pencil slide across, because the pull between small things is extremely weak. We notice gravity only when one thing is huge, like the Earth.\n\nNow a number. We count force in a unit called the newton. The Earth pulls a 1 kilogram bag of rice with a force of about 10 newtons.\n\nGravity weakens as things move apart, but it never drops to nothing. So it holds the Moon near the Earth and the Earth near the Sun.",
    "examples": [
     "The Moon's gravity pulls on the sea, and this is the main cause of the tides at Marina Beach and at Kovalam.",
     "On the Moon, which has much less mass than the Earth, you would weigh about one-sixth of what you weigh here.",
@@ -77,25 +79,11 @@
    "context": "This card describes the first of the four forces, gravity, and shows that it acts between all things and not only towards the Earth."
   },
   {
-   "concept": "Gravity is by far the weakest of the four forces",
-   "status": "defined",
-   "definition": "Between two tiny particles, gravity is weaker than the electric force by a number with about 36 zeros.",
-   "description": "Gravity feels strong. It holds you to the floor and breaks a dropped cup. But think about what is doing the pulling: the whole Earth, about 6 followed by 24 zeros kilograms of rock and metal. Now rub a plastic comb on dry hair and hold it over a scrap of paper. The scrap jumps up. One small comb has out-pulled a planet. Physicists compared the two forces between two protons, which are particles found in the centre of every atom. The electric push between them is stronger than their gravity by about 1 followed by 36 zeros. Gravity wins in the sky for one reason only. It always adds up, and never cancels. The next card shows why the electric force usually cancels.",
-   "examples": [
-    "A fridge magnet the size of a coin holds up a steel paper clip against the pull of the entire Earth.",
-    "When you jump, your leg muscles beat the Earth's gravity for a moment. Muscles work by electric forces between molecules.",
-    "A gecko walking on the ceiling is held up by electric attraction between her toes and the ceiling."
-   ],
-   "perspectives": [],
-   "one_view": "The strengths of gravity and the electric force have been measured many times and agree. Why gravity is so much weaker is an open question, given in a later card.",
-   "art": "A balance scale with a tiny comb on one side lifting paper scraps and the whole Earth on the other side, the comb's side winning.",
-   "context": "This card shows with a comb and a magnet that gravity, which feels strong, is the weakest force."
-  },
-  {
-   "concept": "Electric charge comes in two kinds, and that is why the electric force can cancel",
+   "term": "Electric charge",
+   "concept": "Charge has two kinds, so electric pushes and pulls can cancel.",
    "status": "defined",
    "definition": "Electric charge is a property of some particles that makes them attract or repel each other. There are two kinds, called positive and negative. Two like charges repel. Two unlike charges attract.",
-   "description": "Everything is made of atoms. An atom has a tiny centre called the nucleus, with even smaller particles called electrons around it. The nucleus carries positive charge. Electrons carry negative charge. To attract means to pull closer, and to repel means to push away. Positive attracts negative. Positive repels positive, and negative repels negative. An ordinary atom has equal amounts of both kinds, so from a distance its pulls and pushes cancel. That is why you do not notice electric forces from a wall. Rubbing a comb on hair moves some electrons from the hair to the comb. Now the comb has a little extra negative charge, and its force no longer cancels. Gravity has only one kind of mass, so gravity can never cancel like this.",
+   "description": "Gravity only ever pulls. The next force can push as well, and it can switch itself off.\n\nPicture an atom. It has a tiny centre called the nucleus, with even smaller particles called electrons around it. The nucleus holds particles called protons. Protons carry positive charge, and electrons carry negative charge.\n\nTo attract means to pull closer, and to repel means to push away. Positive attracts negative. Positive repels positive, and negative repels negative.\n\nAn ordinary atom has equal amounts of both kinds, so from a distance its pulls and pushes cancel. That is why you do not notice electric forces from a wall.\n\nRub a comb on hair and some electrons move to the comb. Now its force no longer cancels. Gravity has only one kind of mass, so it can never cancel like this.",
    "examples": [
     "A rubbed balloon sticks to a wall on a dry day.",
     "Dry hair stands up and follows the comb, because hair and comb now carry unlike charges.",
@@ -115,10 +103,11 @@
    "context": "This card explains positive and negative charge, and why most things show no electric force though they are full of charge."
   },
   {
-   "concept": "Electricity and magnetism are one force, called the electromagnetic force",
+   "term": "Electromagnetic force",
+   "concept": "Electricity, magnetism and light are one force.",
    "status": "defined",
    "definition": "The electromagnetic force is the force between particles that have electric charge. It includes electric forces, magnetic forces and light.",
-   "description": "For a long time people took electricity and magnetism to be separate. A rubbed comb did one thing and a magnet did another. In 1820 the Danish scientist Hans Christian Ørsted saw a compass needle swing when electric current flowed in a wire nearby. So moving charge makes magnetism. In 1831 Michael Faraday in London showed the reverse: a moving magnet makes current flow in a wire. In the 1860s the Scottish physicist James Clerk Maxwell wrote one set of equations that covered both. His equations also said that a wave of electric and magnetic force could travel through empty space, at a speed that matched the speed of light. So light belongs to this force too. Two forces, and light, turned out to be one thing.",
+   "description": "Electric charge pushes and pulls. Magnets push and pull too. For a long time people took the two to be separate.\n\nIn 1820 the Danish scientist Hans Christian Ørsted saw a compass needle swing when electric current flowed in a wire nearby. So moving charge makes magnetism. In 1831 Michael Faraday in London showed the reverse: a moving magnet makes current flow in a wire.\n\nIn the 1860s the Scottish physicist James Clerk Maxwell wrote one set of equations that covered both. His equations also said that a wave of electric and magnetic force could travel through empty space, at the speed of light. So light belongs to this force too.\n\nTwo forces, and light, turned out to be one thing.",
    "examples": [
     "An electromagnet made from a nail, wire and a cell is magnetic only while current flows.",
     "A cycle dynamo turns a magnet near a coil of wire and lights the lamp.",
@@ -130,10 +119,27 @@
    "context": "This card tells how two forces that looked separate, electricity and magnetism, were found to be one."
   },
   {
-   "concept": "Touch is electric: your hand never truly meets the table",
+   "term": "Gravity is weak",
+   "concept": "Gravity is far weaker than the electric force. It wins in the sky because it never cancels.",
+   "status": "defined",
+   "definition": "Between two tiny particles, gravity is weaker than the electric force by a number with about 36 zeros.",
+   "description": "Now we can compare the two forces we have met.\n\nGravity feels strong. It holds you to the floor and breaks a dropped cup. But the whole Earth is doing the pulling, about 6 followed by 24 zeros kilograms of rock and metal.\n\nNow rub a plastic comb on dry hair and hold it over a scrap of paper. The scrap jumps up. One small comb has out-pulled a planet.\n\nPhysicists compared the two forces between two protons, found in the centre of every atom. The electric push between them beats their gravity by about 1 followed by 36 zeros.\n\nGravity wins in the sky for one reason. Electric forces cancel, as the charge card showed, and gravity always adds up.",
+   "examples": [
+    "A fridge magnet the size of a coin holds up a steel paper clip against the pull of the entire Earth.",
+    "When you jump, your leg muscles beat the Earth's gravity for a moment. Muscles work by electric forces between molecules.",
+    "A gecko walking on the ceiling is held up by electric attraction between her toes and the ceiling."
+   ],
+   "perspectives": [],
+   "one_view": "The strengths of gravity and the electric force have been measured many times and agree. Why gravity is so much weaker is an open question, given in a later card.",
+   "art": "A balance scale with a tiny comb on one side lifting paper scraps and the whole Earth on the other side, the comb's side winning.",
+   "context": "This card shows with a comb and a magnet that gravity, which feels strong, is the weakest force."
+  },
+  {
+   "term": "Touch",
+   "concept": "Touch is electric: your hand never truly meets the table.",
    "status": "defined",
    "definition": "A contact force is a force we feel when two things touch. At the level of atoms, contact forces come from the electromagnetic force between the electrons of the two things.",
-   "description": "Press your palm on the table. The outside of every atom is made of electrons. The electrons in your skin come close to the electrons in the table. Like charges repel, so they push each other away. A rule of quantum physics, the physics of very small things, also stops electrons from crowding into the same place. Together these make the firm push you feel. Your atoms and the table's atoms never press together like two bricks. The push begins while there is still a tiny gap. So the solid feel of a table is the electromagnetic force at work. The same is true of a chair holding you up, a bat hitting a ball, and a nail going into wood.",
+   "description": "Now use the electromagnetic force on something you do all day: touching.\n\nPress your palm on the table. The outside of every atom is made of electrons. The electrons in your skin come close to the electrons in the table. Like charges repel, so they push each other away.\n\nA rule of quantum physics, the physics of very small things, also stops electrons from crowding into the same place. Together these make the firm push you feel.\n\nYour atoms and the table's atoms never press together like two bricks. The push begins while there is still a tiny gap.\n\nThe same is true of a chair holding you up, a bat hitting a ball, and a nail going into wood.",
    "examples": [
     "A book resting on a shelf is held up by electric repulsion between the atoms of the book and the atoms of the shelf.",
     "A rubber band is made of long molecules. When you stretch it, they straighten, and then they coil up again by themselves. The forces that hold molecules together and move them are electromagnetic.",
@@ -153,10 +159,11 @@
    "context": "This card shows that the push of a table, and every contact force, is the electromagnetic force between electrons."
   },
   {
-   "concept": "Almost every force of daily life is either gravity or the electromagnetic force",
+   "term": "Everyday forces",
+   "concept": "In daily life you meet only two of the four: gravity and the electromagnetic force.",
    "status": "defined",
    "definition": "Friction, tension, upthrust, air resistance, spring force and muscle force are all results of the electromagnetic force between atoms and molecules. Weight is gravity.",
-   "description": "Now sort the forces you know. Weight is gravity. Friction is surfaces gripping, and the grip is electric attraction between their molecules. The stretch of a spring is electric. The push of wind is air molecules striking you, and each strike is electric repulsion. Upthrust in water is water molecules pushing. Your muscles pull because protein molecules inside them slide and grip by electric forces. Burning, cooking, digesting and rusting are atoms swapping and sharing electrons, which is electric too. So from morning to night, you deal with only two of the four forces. Gravity pulls everything down. The electromagnetic force does nearly everything else.",
+   "description": "Now sort the forces you know, using the two we have met.\n\nWeight is gravity. Friction is surfaces gripping, and the grip is electric attraction between their molecules. The stretch of a spring is electric too.\n\nThe push of wind is air molecules striking you, and each strike is electric repulsion. Upthrust in water is water molecules pushing. Your muscles pull because protein molecules inside them slide and grip by electric forces.\n\nBurning, cooking, digesting and rusting are atoms swapping and sharing electrons, which is electric as well.\n\nSo from morning to night, you deal with only two of the four forces. Gravity pulls everything down. The electromagnetic force does nearly everything else.",
    "examples": [
     "A dosa sticking to an unoiled tava: electromagnetic.",
     "A coconut dropping from a palm: gravity.",
@@ -169,10 +176,11 @@
    "context": "This card sorts the everyday forces from earlier lessons into just two of the four fundamental forces."
   },
   {
-   "concept": "The puzzle inside the atom: protons repel each other, yet the nucleus holds",
+   "term": "Inside the nucleus",
+   "concept": "Protons push each other apart, yet the nucleus holds together.",
    "status": "defined",
    "definition": "The nucleus is the tiny centre of an atom. It is made of protons, which have positive charge, and neutrons, which have no charge.",
-   "description": "The nucleus of an atom is very small. If an atom were as wide as a cricket ground, the nucleus would be about the size of a grain of sand at the centre. Inside it are two kinds of particle. Protons carry positive charge. Neutrons carry no charge. An atom of carbon has 6 protons. An atom of gold has 79. Here is the puzzle. Like charges repel, and the closer they are, the harder they repel. The protons in a nucleus are packed closer than anything else you can name. The electric push between them is enormous. Gravity between them is far too weak to help. So what stops every nucleus from flying apart? Physicists asked this in the 1930s, and the answer was a new force.",
+   "description": "So far every force has been gravity or the electromagnetic force. Now go to the centre of an atom, where they meet a puzzle.\n\nPicture an atom as wide as a cricket ground. The nucleus would be a grain of sand at the centre. Inside sit protons and neutrons. An atom of carbon has 6 protons. An atom of gold has 79.\n\nLike charges repel, and the closer they are, the harder they push. The protons in a nucleus are packed closer than anything else you can name. Their electric push is enormous. Gravity between them is far too weak to help.\n\nSo what stops every nucleus from flying apart? Physicists asked this in the 1930s, and the answer was a new force.",
    "examples": [
     "The simplest atom, hydrogen, has one proton, so it has no problem.",
     "Helium has two protons pressed together, pushing apart very hard, and still stays whole.",
@@ -184,10 +192,11 @@
    "context": "This card sets up the puzzle that led to the third force: why the centre of an atom does not burst."
   },
   {
-   "concept": "The strong force holds the nucleus together, and reaches only across a nucleus",
+   "term": "Strong force",
+   "concept": "The strong force glues the nucleus together, but reaches only across a nucleus.",
    "status": "defined",
    "definition": "The strong force is the force that holds protons and neutrons together in the nucleus. Its range is about the width of a nucleus.",
-   "description": "The answer is a third force, named the strong force. It attracts protons and neutrons to one another. At the tiny distances inside a nucleus, it is roughly a hundred times stronger than the electric push between protons. So it wins, and the nucleus holds. But the strong force has a very short reach. Its range is about a millionth of a billionth of a metre. Beyond that distance it fades to almost nothing. That is why you never notice it. Two nuclei in your hand are much too far apart to pull on each other this way. In 1935 the Japanese physicist Hideki Yukawa worked out how such a short-range force could act. He predicted a new particle that carries it, and the particle was found in 1947.",
+   "description": "The answer is a third force, named the strong force. It attracts protons and neutrons to one another.\n\nAt the tiny distances inside a nucleus, it is roughly a hundred times stronger than the electric push between protons. So it wins, and the nucleus holds.\n\nBut its reach is very short, about a millionth of a billionth of a metre. Beyond that distance it fades to almost nothing. That is why you never notice it. Two nuclei in your hand are much too far apart to pull on each other this way.\n\nIn 1935 the Japanese physicist Hideki Yukawa worked out how such a short-range force could act. He predicted a new particle that carries it, and the particle was found in 1947.",
    "examples": [
     "Without the strong force, the only atom that could exist would be hydrogen, with its single proton.",
     "A very large nucleus, such as uranium with 92 protons, is so wide that the strong force can only just hold it, and sometimes it breaks.",
@@ -207,10 +216,11 @@
    "context": "This card introduces the third force, the strong force, which holds the centre of every atom together."
   },
   {
-   "concept": "Protons and neutrons are made of quarks, held by the strong force",
+   "term": "Quarks and gluons",
+   "concept": "Protons and neutrons are each made of three quarks, held by the strong force.",
    "status": "defined",
    "definition": "A quark is a particle smaller than a proton. Each proton and each neutron is made of three quarks, held together by the strong force. The particles that carry the strong force between quarks are called gluons.",
-   "description": "Protons and neutrons are not the smallest pieces. In 1964 Murray Gell-Mann and George Zweig each suggested that a proton is made of three smaller particles. These were named quarks. Later tests that fired electrons into protons found hard points inside, as predicted. The strong force is what holds the quarks together. This force behaves strangely. Pull two quarks apart, and the force between them does not get weaker. So no one has ever found a quark alone. There is a second surprise. The three quarks add up to only a small part of a proton's mass. Most of the mass comes from the energy of the strong force holding them. So most of the mass of your body comes from the energy of this force, by the usual way of counting.",
+   "description": "Protons and neutrons are not the smallest pieces. In 1964 Murray Gell-Mann and George Zweig each suggested that a proton is made of three smaller particles. These were named quarks.\n\nLater tests that fired electrons into protons found hard points inside, as predicted.\n\nThe strong force holds the quarks together, and it behaves strangely. Pull two quarks apart, and the force between them does not get weaker. So no one has ever found a quark alone.\n\nThere is a second surprise. The three quarks add up to only a small part of a proton's mass. Most of the mass comes from the energy of the strong force holding them. So, by the usual way of counting, most of the mass of your body comes from the energy of this force.",
    "examples": [
     "A proton is two 'up' quarks and one 'down' quark. A neutron is one 'up' and two 'down'.",
     "The word 'gluon' comes from 'glue', because gluons hold quarks together.",
@@ -222,10 +232,11 @@
    "context": "This card goes one step deeper than the nucleus, to quarks, and shows where most of your mass comes from."
   },
   {
-   "concept": "The weak force changes one kind of particle into another",
+   "term": "Weak force",
+   "concept": "The weak force changes one kind of particle into another.",
    "status": "defined",
    "definition": "The weak force is the force that can turn one kind of particle into another, for example a neutron into a proton. Its range is even shorter than that of the strong force.",
-   "description": "The first three forces push and pull. The fourth does something different. It changes what a particle is. A neutron left alone outside a nucleus lasts about 15 minutes on average. Then the neutron turns into a proton. Two light particles fly out as this happens: an electron, and a neutrino, which is a particle with almost no mass and no charge. Nothing pushed the neutron. One of its quarks changed type, and the weak force did that. It is called weak because it acts much more slowly and gently than the strong and electromagnetic forces. Its reach is about a thousand times shorter than the strong force's. Some atoms have a nucleus that changes like this by itself. Such atoms are called radioactive.",
+   "description": "The first three forces push and pull. The fourth does something different. It changes what a particle is.\n\nA neutron left alone outside a nucleus lasts about 15 minutes on average. Then it turns into a proton. Two light particles fly out: an electron, and a neutrino, which has almost no mass and no charge.\n\nNothing pushed the neutron. One of its quarks changed type, and the weak force did that. It is called weak because it acts much more slowly and gently than the strong and electromagnetic forces.\n\nIts reach is about a thousand times shorter than the strong force's. Some atoms have a nucleus that changes like this by itself. Such atoms are called radioactive.",
    "examples": [
     "A banana has potassium, and a very small share of potassium atoms are radioactive. In one banana, about fifteen of these atoms change every second. This is natural and harmless.",
     "Carbon-14 is a radioactive kind of carbon. Half of any amount changes in about 5,700 years, so scientists use the amount left to find the age of old wood, cloth and bone.",
@@ -245,10 +256,11 @@
    "context": "This card introduces the fourth force, the weak force, which does not push or pull but changes one particle into another."
   },
   {
-   "concept": "The weak force lets the Sun shine",
+   "term": "Weak force and the Sun",
+   "concept": "The weak force lets the Sun shine.",
    "status": "defined",
    "definition": "In the Sun, hydrogen nuclei join to make helium, and energy is given out. The first step needs a proton to change into a neutron, which only the weak force can do.",
-   "description": "The weak force sounds unimportant, but life on Earth depends on it. The Sun is mostly hydrogen, whose nucleus is one proton. Deep inside the Sun, protons are pressed together until they join. Joining nuclei is called fusion, and it gives out the energy that becomes sunlight. But two protons cannot stay joined. One of them must first change into a neutron. Only the weak force can make that change. Because the weak force acts so slowly, the Sun uses up its hydrogen slowly. That is why the Sun has shone steadily for about 4.6 billion (460 crore) years. So one sunbeam on a paddy field needs all four forces. Gravity presses the Sun together. The weak and strong forces join the nuclei. The electromagnetic force carries the light to the leaf.",
+   "description": "The weak force sounds unimportant, but life on Earth depends on it.\n\nThe Sun is mostly hydrogen, whose nucleus is one proton. Deep inside the Sun, protons are pressed together until they join. Joining nuclei is called fusion, and it gives out the energy that becomes sunlight.\n\nBut two protons cannot stay joined. One of them must first change into a neutron, and only the weak force can make that change. Because it acts so slowly, the Sun uses up its hydrogen slowly. That is why the Sun has shone steadily for about 4.6 billion (460 crore) years.\n\nSo one sunbeam on a paddy field needs all four forces. Gravity presses the Sun together. The weak and strong forces join the nuclei. The electromagnetic force carries the light to the leaf.",
    "examples": [
     "Part of the heat inside the Earth, which drives volcanoes and moves the continents, comes from radioactive atoms in the rock changing over time.",
     "Doctors use small amounts of radioactive atoms to make pictures of the thyroid gland and the heart."
@@ -259,10 +271,11 @@
    "context": "This card shows what the weak force is good for: without it the Sun could not shine."
   },
   {
-   "concept": "The weak force can tell left from right, as Chien-Shiung Wu showed",
+   "term": "Left and right",
+   "concept": "The weak force can tell left from right, as Chien-Shiung Wu showed.",
    "status": "defined",
    "definition": "The weak force treats a process and its mirror image differently. The other three forces do not.",
-   "description": "Look at a top spinning in a mirror. The mirror top spins the other way. Physicists once took for granted that nature has no favourite between a thing and its mirror image. In 1956 two physicists in the United States, Tsung-Dao Lee and Chen-Ning Yang, pointed out that nobody had checked this for the weak force. Chien-Shiung Wu, a physicist born in China, did the test with her team. She cooled radioactive cobalt to very near the coldest possible temperature and lined up its nuclei with a magnet. Then she counted which way the electrons flew out. More flew out one way than the other, so a mirror world would look different. Lee and Yang won the Nobel Prize in 1957. Wu was not included, and many physicists have said she should have been.",
+   "description": "The weak force has one more surprise. It can tell a thing from its mirror image.\n\nA top spinning in a mirror seems to spin the other way. Physicists once took for granted that nature has no favourite between a thing and its mirror image.\n\nIn 1956 Tsung-Dao Lee and Chen-Ning Yang, in the United States, pointed out that nobody had checked this for the weak force. Chien-Shiung Wu, a physicist born in China, did the test.\n\nShe cooled radioactive cobalt almost to the coldest possible temperature and lined up its nuclei with a magnet. Then she counted which way the electrons flew out. More flew out one way, so a mirror world would look different.\n\nLee and Yang won the Nobel Prize in 1957. Wu was not included, and many physicists have said she should have been.",
    "examples": [
     "Your left and right hands are mirror images, and a left glove will not fit a right hand. The weak force treats particles in a similar one-sided way.",
     "Gravity, the electromagnetic force and the strong force have passed every mirror test so far."
@@ -281,10 +294,11 @@
    "context": "This card tells how Chien-Shiung Wu found that the weak force is different from the other three in a surprising way."
   },
   {
-   "concept": "The four forces compared: how strong, and how far each reaches",
+   "term": "Four forces compared",
+   "concept": "Each force rules a different size of thing.",
    "status": "defined",
    "definition": "Gravity and the electromagnetic force reach across any distance, getting weaker as they go. The strong and weak forces act only across distances smaller than an atom's nucleus.",
-   "description": "Compare the four. Take the strong force inside a nucleus as 1. On that scale the electromagnetic force is about one hundredth. The weak force is about one millionth. This number depends on how the forces are compared, and sources differ widely, so 'about one millionth' is a rough guide only. Gravity is about 1 divided by a number with 38 zeros. Now look at reach. The strong force works across about one nucleus. The weak force works across a thousandth of that. The electromagnetic force and gravity reach without limit. So each force rules a different size of thing. The strong force rules the nucleus. The electromagnetic force rules atoms, molecules, rocks and living bodies. Gravity, the weakest, rules planets, stars and galaxies, because at that size all the electric charges have cancelled and mass keeps adding up.",
+   "description": "Now put all four side by side.\n\nTake the strong force inside a nucleus as 1. On that scale the electromagnetic force is about one hundredth. The weak force is about one millionth. Gravity is about 1 divided by a number with 38 zeros. Sources differ widely on these numbers, so they are a rough guide only.\n\nNow look at reach. The strong force works across about one nucleus. The weak force works across a thousandth of that. The electromagnetic force and gravity reach without limit.\n\nSo each force rules a different size of thing. The strong force rules the nucleus. The electromagnetic force rules atoms, molecules, rocks and living bodies. Gravity rules planets, stars and galaxies, because at that size the electric charges have cancelled and mass keeps adding up.",
    "examples": [
     "A nucleus: the strong force rules.",
     "A grain of salt, a neem leaf, an elephant: the electromagnetic force gives each one their shape.",
@@ -296,10 +310,11 @@
    "context": "This card compares the four forces in one picture: which is strongest, and which reaches farthest."
   },
   {
-   "concept": "How a force crosses a gap: the field",
+   "term": "Field",
+   "concept": "A field is how a force fills the space around a thing.",
    "status": "idea",
    "definition": "A field is the way physicists describe a force that fills the space around a thing. At each point in space, the field says how hard and which way a particle there would be pushed.",
-   "description": "A magnet moves a pin without touching it. The Earth pulls the Moon across empty space. How does a force get across a gap? This troubled Newton himself. In the 1800s Michael Faraday offered a picture. A magnet changes the space around it, and the pin responds to the space where the pin is. He called this changed space a field. You can see the shape of a magnet's field with iron filings on paper. Today physicists describe every force with a field, and their sums built on fields match experiments very closely. But ask what a field is made of, and there is no final answer. A field is described only by what it does. Some physicists take fields to be the most real things there are. Others treat them as a tool for sums.",
+   "description": "We have named four forces. Now ask how a force crosses a gap.\n\nA magnet moves a pin without touching it. The Earth pulls the Moon across empty space. This troubled Newton himself.\n\nIn the 1800s Michael Faraday offered a picture. A magnet changes the space around it, and the pin responds to the space where the pin is. He called this changed space a field. Iron filings on paper show its shape.\n\nToday physicists describe every force with a field, and their sums match experiments very closely. But ask what a field is made of, and there is no final answer. A field is described only by what it does. Some physicists take fields to be the most real things there are. Others treat them as a tool for sums.",
    "examples": [
     "A compass anywhere on Earth turns, because the Earth's magnetic field is present at that spot.",
     "Your phone finds a signal because electromagnetic fields from a tower reach it."
@@ -322,10 +337,11 @@
    "context": "This card asks how a force can act across empty space, and gives the idea physicists use, the field."
   },
   {
-   "concept": "Each force has carrier particles, and they are called bosons after Satyendra Nath Bose",
+   "term": "Carrier particles",
+   "concept": "Forces act by passing carrier particles, which belong to the family of bosons.",
    "status": "defined",
    "definition": "In quantum physics, a force acts when particles exchange a carrier particle. The photon carries the electromagnetic force, gluons carry the strong force, and the W and Z particles carry the weak force.",
-   "description": "Quantum physics adds a second picture of forces. Two charged particles push on each other by passing a carrier particle between them. A rough picture is two skaters throwing a ball to and fro and drifting apart. The picture is only rough, because it cannot show attraction. Each force has its own carrier. The electromagnetic force has the photon, which is also the particle of light. The strong force has gluons. The weak force has two heavy carriers named W and Z, found in 1983 at CERN, a laboratory on the border of Switzerland and France. All force carriers belong to a family of particles called bosons. The name honours Satyendra Nath Bose. In 1924, at Dhaka University, he found a new way of counting photons and sent his paper to Einstein, who had it published.",
+   "description": "Fields are one picture of forces. Quantum physics adds a second.\n\nTwo charged particles push on each other by passing a carrier particle between them. A rough picture is two skaters throwing a ball to and fro and drifting apart. The picture is only rough, because it cannot show attraction.\n\nLight is a stream of photons, the carriers of the electromagnetic force. The gluons met earlier carry the strong force. The weak force needs two heavy carriers, W and Z, found in 1983 at CERN, a laboratory on the border of Switzerland and France.\n\nAll force carriers belong to a family of particles called bosons. The name honours Satyendra Nath Bose. In 1924, at Dhaka University, he found a new way of counting photons and sent his paper to Einstein, who had it published.",
    "examples": [
     "Light from a torch is a stream of photons.",
     "The W and Z particles are heavy, each about 85 to 100 times the mass of a proton. That is why the weak force reaches such a short distance."
@@ -344,10 +360,11 @@
    "context": "This card gives the quantum picture of forces as an exchange of carrier particles, and tells where the word boson comes from."
   },
   {
-   "concept": "Two of the four are already one: the electroweak force",
+   "term": "Electroweak force",
+   "concept": "At very high energy, the electromagnetic and weak forces act as one.",
    "status": "defined",
    "definition": "At very high energies, the electromagnetic force and the weak force behave as a single force, called the electroweak force.",
-   "description": "The joining of forces did not stop with Maxwell. In the 1960s three physicists worked on a bolder idea. They were Sheldon Glashow and Steven Weinberg of the United States, and Abdus Salam. Salam was born in Punjab in British India and later worked for Pakistan and in Italy. They proposed that the electromagnetic force and the weak force are two sides of one force. In today's cool universe they look very different. At very high energies, like those just after the universe began, they act as one. The theory predicted the W and Z particles and their masses before anyone had seen them. When they were found in 1983, the theory was confirmed. The three shared the Nobel Prize in 1979. So the count of four forces is already, in one sense, three.",
+   "description": "Forces have joined before: electricity and magnetism became one. Now two more join.\n\nIn the 1960s three physicists worked on a bolder idea. They were Sheldon Glashow and Steven Weinberg of the United States, and Abdus Salam. Salam was born in Punjab in British India and later worked for Pakistan and in Italy.\n\nThey proposed that the electromagnetic force and the weak force are two sides of one force. In today's cool universe they look very different. In the huge energy just after the universe began, the two acted as one.\n\nThe theory predicted the W and Z particles and their masses before anyone had seen them. When they were found in 1983, the theory was confirmed. The three shared the Nobel Prize in 1979.\n\nSo the count of four forces is already, in one sense, three.",
    "examples": [
     "Water, ice and steam look like three things and are one substance at different temperatures. In a similar way, one force can show two faces at low energy.",
     "A particle called the Higgs boson, found at CERN in 2012, is part of the explanation for why the two forces look different today."
@@ -358,10 +375,11 @@
    "context": "This card shows that the number four is not fixed: two of the four forces are known to be one at high energy."
   },
   {
-   "concept": "Is gravity a force at all? Einstein's bent space and time",
+   "term": "Bent space and time",
+   "concept": "Einstein described gravity as bent space and time, not a pull.",
    "status": "debated",
    "definition": "In Einstein's theory of 1915, called general relativity, mass and energy bend space and time, and things move along the bends. What we call the force of gravity is the result. Science has no final definition of space or time. We use the words for what rulers and clocks measure.",
-   "description": "Newton treated gravity as a pull. Einstein described it differently. Stretch a bedsheet tight and put a heavy ball in the middle. A marble rolled past curves towards the ball, with nothing pulling it. In Einstein's theory, mass bends space and time rather like this, and planets follow the bends. The sheet is only a model, because real space bends in more directions than a sheet can show. Einstein's theory has passed every test. In 1919, starlight was seen to bend near the Sun. In 2015 the LIGO detectors in the United States caught ripples in space itself, from two black holes colliding far away. A similar detector is being built in Maharashtra. So is gravity a force, or the shape of space and time? Physicists use both descriptions, and argue about which runs deeper.",
+   "description": "We have called gravity a pull. Newton did too. Einstein described it differently.\n\nStretch a bedsheet tight and put a heavy ball in the middle. A marble rolled past curves towards the ball, with nothing pulling it. In Einstein's theory, mass bends space and time rather like this, and planets follow the bends. The sheet is only a model, because real space bends in more directions than a sheet can show.\n\nEinstein's theory has passed every test. In 1919, starlight was seen to bend near the Sun. In 2015 the LIGO detectors in the United States caught ripples in space itself, from two black holes colliding far away. A similar detector is being built in Maharashtra.\n\nSo is gravity a force, or the shape of space and time? Physicists use both descriptions, and argue about which runs deeper.",
    "examples": [
     "Satellite navigation must correct its clocks for gravity, because clocks run a little faster high above the Earth than on the ground.",
     "A black hole is a place where space and time are bent so much that light cannot leave."
@@ -384,10 +402,11 @@
    "context": "This card gives Einstein's description of gravity and the open argument about what gravity really is."
   },
   {
-   "concept": "Gravity does not yet fit with quantum physics",
+   "term": "Gravity and quantum",
+   "concept": "Nobody has yet joined gravity with quantum physics.",
    "status": "idea",
    "definition": "Quantum physics describes three of the forces. General relativity describes gravity. No tested theory joins the two.",
-   "description": "Science has two great theories of forces. Quantum physics covers the electromagnetic, strong and weak forces, and works for very small things. General relativity covers gravity, and works for very large things. Each has passed every test in its own area. But the two are written in different mathematical languages, and when physicists try to combine them, the sums give answers that make no sense. This matters in places where things are both tiny and extremely heavy: the centre of a black hole, and the first moment of the universe. For those, science has no working account. Physicists have been searching for a theory of quantum gravity for about ninety years. They have serious candidates, and no experiment yet that can choose among them.",
+   "description": "Einstein's picture of gravity leaves a gap. Science has two great theories of forces.\n\nQuantum physics works for very small things, and covers the electromagnetic, strong and weak forces. General relativity works for very large things, and covers gravity. Each has passed every test in its own area.\n\nBut the two are written in different mathematical languages. When physicists try to combine them, the sums give answers that make no sense.\n\nThis matters in places where things are both tiny and extremely heavy: the centre of a black hole, and the first moment of the universe. For those, science has no working account.\n\nPhysicists have been searching for a theory of quantum gravity for about ninety years. They have serious candidates, and no experiment yet that can choose among them.",
    "examples": [
     "String theory proposes that every particle is a tiny vibrating string. The Indian physicist Ashoke Sen is one of its leading workers.",
     "Loop quantum gravity proposes that space itself is made of tiny grains. It grew from mathematics found in the 1980s by Abhay Ashtekar, who was born in Maharashtra."
@@ -410,10 +429,11 @@
    "context": "This card says plainly where science stops: nobody has a tested theory that joins gravity with the other three forces."
   },
   {
-   "concept": "Why four? And could there be a fifth?",
+   "term": "Why four?",
+   "concept": "Nobody knows why there are four forces, or whether a fifth is waiting.",
    "status": "idea",
    "definition": "No accepted theory explains why nature has these four forces with these strengths. Searches for a fifth force have found no confirmed sign of one.",
-   "description": "Four is what has been found. Nothing in physics says it had to be four. Nobody can yet explain why gravity is so weak, or why the forces have the strengths they have. Many physicists suspect that all four are faces of a single force, which separated as the young universe cooled. That is a hope and not a result. Others ask whether we have missed a force. Stars at the edges of galaxies move faster than visible matter can explain. The stretching of the universe is speeding up, as two teams found in 1998. Both facts might point to unseen matter and energy, or to gravity working differently over great distances, or to a new force. Laboratories keep testing gravity at tiny distances with very fine balances. So far, the count stays at four.",
+   "description": "We began by asking where every push and pull comes from. Four is what has been found. Nothing in physics says it had to be four.\n\nNobody can yet explain why gravity is so weak, or why each force has its strength. Many physicists suspect that all four are faces of a single force, which separated as the young universe cooled. That is a hope and not a result.\n\nOthers ask whether we have missed a force. Stars at the edges of galaxies move faster than visible matter can explain. The stretching of the universe is speeding up, as two teams found in 1998. Both might point to unseen matter and energy, to gravity working differently over great distances, or to a new force.\n\nLaboratories keep testing gravity at tiny distances. So far, the count stays at four.",
    "examples": [
     "In 1986 a physicist named Ephraim Fischbach and colleagues reported signs of a fifth force in old data. Careful new experiments did not find it.",
     "If gravity were a little stronger, stars would burn out much faster. Small changes in the strengths of the forces would make a very different universe."
