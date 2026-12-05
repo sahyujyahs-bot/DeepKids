@@ -84,7 +84,7 @@
    "concept": "A cell turned the other way cancels some of the push.",
    "status": "defined",
    "definition": "A cell placed backwards in a row pushes in the opposite direction round the loop. Its voltage is taken away from the total.",
-   "description": "A push has a direction. So what if one cell faces backwards?\n\nTurn one of two cells round, so that bump faces bump. The two pushes point against each other. They are equal, so they cancel. 1.5 take away 1.5 is zero, and the bulb stays dark. Neither cell is empty. Put either one in a circuit alone and it lights the bulb.\n\nNow try three cells with one turned round. Two push one way and one pushes the other. 3 take away 1.5 leaves 1.5 volts, and the bulb glows as it does on one cell.\n\nSo a bulb answers to the push that is left over when all the pushes round the loop are added, with their directions counted.",
+   "description": "A push has a direction. So what if one cell faces backwards?\n\nTurn one of two cells round, so that bump faces bump. The two pushes face each other. Being equal, they cancel. 1.5 take away 1.5 is zero, and the bulb stays dark. Neither cell is empty. Put either one in a circuit alone and it lights the bulb.\n\nNow try three cells with one turned round. Two push one way and one pushes the other. 3 take away 1.5 leaves 1.5 volts, and the bulb glows as it does on one cell.\n\nSo a bulb answers to the push that is left over when all the pushes round the loop are added, with their directions counted.",
    "examples": [
     "A torch that will not light after new cells are put in often has one cell backwards.",
     "Two equal teams in a tug of war pull as hard as they can, and the rope does not move."
@@ -112,7 +112,7 @@
    "term": "Current and the ampere"
   },
   {
-   "concept": "More push gives more current and more light, until the bulb burns out.",
+   "concept": "A bigger push gives a bigger current and brighter light, until the bulb burns out.",
    "status": "defined",
    "definition": "A larger voltage across a bulb drives a larger current through its filament, and the filament glows hotter and brighter. Every bulb is made for a certain voltage, printed on it, and much more than that melts the filament.",
    "description": "Now we can join the three ideas: push, flow and light.\n\nA filament glows because the current heats it. On one cell, a 2.5 volt torch bulb carries a small current and glows dull orange. On two cells the current is larger. The filament reaches about 2,500 degrees Celsius, and the light is bright and white.\n\nOn three cells the current is larger still. The filament gets hotter than it was built for. It is made of a metal called tungsten, which melts at about 3,400 degrees. Somewhere along its length a thin spot gets there first, melts, and breaks the loop. The bulb flashes and goes dark for good.\n\nSo look at the metal base of a bulb before you use it. The voltage stamped there is the push it was made for.",
@@ -351,7 +351,7 @@
    "concept": "Electric eels stack thousands of living cells in a row to make hundreds of volts.",
    "status": "defined",
    "definition": "Electric fish have organs built of flat living cells stacked in rows. Each cell gives a tiny voltage, and the rows add them up.",
-   "description": "People were not the first to put cells in a row. Some fish did it long ago.\n\nEvery living cell keeps a small voltage across its outer skin. In a nerve cell it is about 0.07 volts. That is how nerves carry signals.\n\nElectric eels, who live in the rivers of South America, have turned this into a weapon and a sense. Most of an eel's long body is filled with thousands of flat cells stacked in rows, like coins. Each gives about 0.15 volts. When the eel's brain gives the signal, all the cells in a row fire at the same moment, facing the same way. The voltages add. One kind has been measured at 860 volts.\n\nElectric rays, who live in warm seas including those round India, stack their cells in the same way.",
+   "description": "People were not the first to put cells in a row. Some fish did the same long ago.\n\nEvery living cell keeps a small voltage across its outer skin. In a nerve cell it is about 0.07 volts. That is how nerves carry signals.\n\nElectric eels, who live in the rivers of South America, have turned this into a weapon and a sense. Most of an eel's long body is filled with thousands of flat cells stacked in rows, like coins. Each gives about 0.15 volts. When the eel's brain gives the signal, all the cells in a row fire at the same moment, facing the same way. The voltages add. One kind has been measured at 860 volts.\n\nElectric rays, who live in warm seas including those round India, stack their cells in the same way.",
    "examples": [
     "When Alessandro Volta built his stack of discs in 1800, he compared it to the electric organ of a ray. He called it an artificial electric organ.",
     "A heart doctor's machine records the tiny voltages that spread across the heart at each beat."

@@ -66,147 +66,331 @@
 - **Insulator**: A material that does not let charge pass easily, such as plastic, rubber or dry wood. *e.g.* Plastic covers a wire so that no charge leaks out of the sides.
 
 ## Explanations
-### A circuit is a loop of components, and changing the number of components changes what each one does · *defined*
+### Circuit and components · *defined*
+**In short:** A circuit is a loop of parts that electricity goes round.
+
 **Definition:** A circuit is a complete loop that electricity can go round. A component is any working part in the loop, such as a cell, a bulb, a switch, a buzzer or a motor.
 
-A cell is the small metal cylinder that many people call a battery. A torch bulb is a small glass bulb with a very thin wire inside, called the filament, which glows when electricity passes through it. Join one end of a cell to a bulb with a wire. Then join the bulb back to the other end of the cell with a second wire. The bulb lights. That loop is a circuit, and the cell, the bulb and the wires are its components. Add a second cell, or a second bulb, and the first bulb changes its brightness, though nobody has touched it. This lesson is about that change. Use only cells for these tests. Never use a wall socket.
+Let us start with a torch.
+
+A cell is the small metal cylinder that many people call a battery. A torch bulb is a small glass bulb with a very thin wire inside, called the filament, which glows when electricity passes through it. Join one end of a cell to the bulb with a wire. Join the bulb back to the other end of the cell with a second wire. The bulb lights.
+
+That loop is a circuit, and the cell, the bulb and the wires are its components. Now add a second cell, or a second bulb. The first bulb changes its brightness, though nobody has touched it. This lesson is about that change.
+
+Use only cells for these tests. Never use a wall socket.
 - e.g. A torch is a circuit in a case: cells, a bulb, a switch and metal strips for wires.
 - e.g. A door bell, a toy car and a wall clock are circuits too. They have a buzzer, a motor and a tiny clock motor in place of the bulb.
 - e.g. Engineers draw circuits with simple signs: a long and a short line for a cell, and a circle with a cross for a bulb.
-### A cell pushes charge round the loop, and the strength of the push is measured in volts · *defined*
+### Cell and voltage · *defined*
+**In short:** A cell pushes charge round the loop. We count the push in volts.
+
 **Definition:** Voltage is the strength of the push that a cell gives to electric charge. It is measured in volts. An ordinary AA cell gives 1.5 volts.
 
-Wires and filaments are full of tiny particles called electrons. An electron is far too small to see, and each one carries a little electric charge. Electric charge is what electricity is made of. Electrons are in the metal all the time, cell or no cell. A cell does not add them. Chemicals inside the cell push electrons out of the flat end, marked minus, and take them back at the end with the bump, marked plus. So a cell is a pusher. Look at the label of an AA cell and you will read 1.5 V. That number is the strength of the push. A bigger cell of the same kind, such as a fat D cell, also gives 1.5 volts. It pushes no harder. It simply lasts longer.
+Now, what makes the bulb light? Something must push.
+
+Wires and filaments are full of tiny particles called electrons. An electron is far too small to see, and each one carries a little electric charge. Electric charge is what electricity is made of. The electrons are in the metal all the time. A cell does not add them.
+
+Inside the cell, chemicals push electrons out of the flat end, marked minus, and take them back at the end with the bump, marked plus. So a cell is a pusher.
+
+Look at the label of an AA cell and you will read 1.5 V. That number tells you how hard it pushes. A bigger cell of the same kind, such as a fat D cell, also gives 1.5 volts. It pushes no harder. It simply lasts longer.
 - e.g. A watch cell is tiny and gives 1.5 or 3 volts. A fat D cell gives 1.5 volts. Size tells you how long a cell lasts, and the label tells you how hard it pushes.
 - e.g. The volt is named after Alessandro Volta, who built the first battery in Italy in 1800.
 - **Luigi Galvani and Lucia Galeazzi Galvani, in Bologna in the 1780s:** They found that a dead frog's leg kicked when touched with two different metals. Luigi Galvani concluded that animals make their own electricity, stored in the muscles. Lucia worked beside him in the experiments.
 - **Alessandro Volta, in the 1790s:** He argued that the push came from the two different metals meeting through the wet leg, and that the leg only showed it. To prove it he stacked metal discs with wet card between them and got a steady current with no animal at all.
 - **Scientists today:** Both were partly right. Two metals in salty liquid do make a cell, as Volta said. And nerves and muscles do work by electricity of their own, as Galvani said.
-### Cells in a row, all facing the same way, add their pushes together · *defined*
+### Cells in a row · *defined*
+**In short:** Cells facing the same way add their pushes together.
+
 **Definition:** When cells are joined in a row, with the plus end of one touching the minus end of the next, their voltages add. Two 1.5 volt cells give 3 volts, and three give 4.5 volts.
 
-Lay two cells end to end, bump to flat. Each cell pushes in the same direction round the loop. The second cell takes the charge that the first has pushed and pushes it again. So the pushes add up: 1.5 and 1.5 make 3 volts. A third cell makes 4.5 volts. Put a bulb marked 2.5 V on one cell and its filament glows a dull orange. Put the same bulb on two cells and it shines bright and white. The bulb has not changed. The push across it has doubled. When Volta built his stack of discs in 1800, he found the same thing: the taller the stack, the stronger the effect.
+One cell gives 1.5 volts. What do two give?
+
+Lay two cells end to end, bump to flat. Each cell pushes the same way round the loop. The second cell takes the charge that the first has pushed and pushes it again. So the pushes add up: 1.5 and 1.5 make 3 volts. A third cell makes 4.5 volts.
+
+See it with a bulb marked 2.5 V. On one cell, its filament glows a dull orange. On two cells, it shines bright and white. The bulb has not changed. The push across it has doubled.
+
+When Volta built his stack of discs in 1800, he found the same thing: the taller the stack, the stronger the effect.
 - e.g. A two-cell torch runs its bulb on 3 volts. A big torch with four cells runs on 6 volts.
 - e.g. A snake boat in a Kerala boat race has about a hundred rowers in a row, all pulling the same way. Their pulls add up.
-### A cell turned the other way pushes against the rest and cancels one of them · *defined*
+### A cell turned round · *defined*
+**In short:** A cell turned the other way cancels some of the push.
+
 **Definition:** A cell placed backwards in a row pushes in the opposite direction round the loop. Its voltage is taken away from the total.
 
-A push has a direction. Turn one of two cells round, so that bump faces bump, and the two pushes point against each other. They are equal, so they cancel. 1.5 take away 1.5 is zero, and the bulb stays dark. Neither cell is empty. Put either one in a circuit alone and it lights the bulb. Now try three cells with one turned round. Two push one way and one pushes the other. 3 take away 1.5 leaves 1.5 volts, and the bulb glows as it does on one cell. So what a bulb answers to is the push that is left over when all the pushes round the loop are added, with their directions counted.
+A push has a direction. So what if one cell faces backwards?
+
+Turn one of two cells round, so that bump faces bump. The two pushes face each other. Being equal, they cancel. 1.5 take away 1.5 is zero, and the bulb stays dark. Neither cell is empty. Put either one in a circuit alone and it lights the bulb.
+
+Now try three cells with one turned round. Two push one way and one pushes the other. 3 take away 1.5 leaves 1.5 volts, and the bulb glows as it does on one cell.
+
+So a bulb answers to the push that is left over when all the pushes round the loop are added, with their directions counted.
 - e.g. A torch that will not light after new cells are put in often has one cell backwards.
 - e.g. Two equal teams in a tug of war pull as hard as they can, and the rope does not move.
-### Current is how much charge passes a point each second, and it is measured in amperes · *defined*
+### Current and the ampere · *defined*
+**In short:** Current is how much charge passes each second. We count it in amps.
+
 **Definition:** Electric current is the flow of charge round a circuit. It is measured in amperes, or amps for short. A torch bulb carries about 0.3 amps.
 
-When the loop is complete, the cell's push sets the electrons moving, all round the loop at once. Current is the measure of how much charge goes past any one point each second. In a torch bulb it is about 0.3 amps. That is a huge number of electrons each second, more than a million million million. Here is a surprise. Each electron moves slowly, less than a millimetre in a second. Yet the bulb lights the moment you close the loop. The wire is already full of electrons from end to end. When the cell pushes, they all start to shuffle together, like a full pipe of water when the tap is opened.
+The cell's push sets charge moving. How much moves?
+
+When the loop is complete, the push sets the electrons moving all round the loop at once. Current counts how much charge goes past any one point each second. In a torch bulb it is about 0.3 amps. That is a huge number of electrons each second, more than a million million million.
+
+Here is a surprise. Each electron moves slowly, less than a millimetre in a second. Yet the bulb lights the moment you close the loop. The wire is already full of electrons from end to end. When the cell pushes, they all start to shuffle together, like a full pipe of water when the tap is opened.
 - e.g. Push one end of a long row of marbles in a groove, and the marble at the far end moves at once. Each marble has barely moved.
 - e.g. A phone charger gives about 1 to 3 amps. A mixer-grinder in a kitchen takes about 3 amps from the wall.
 - e.g. The ampere is named after André-Marie Ampère, a French scientist who studied electric currents in the 1820s.
-### More push through the same bulb means more current, so more light, up to the bulb's limit · *defined*
+### Voltage, current and brightness · *defined*
+**In short:** A bigger push gives a bigger current and brighter light, until the bulb burns out.
+
 **Definition:** A larger voltage across a bulb drives a larger current through its filament, and the filament glows hotter and brighter. Every bulb is made for a certain voltage, printed on it, and much more than that melts the filament.
 
-A filament glows because the current heats it. On one cell, a 2.5 volt torch bulb carries a small current and its filament glows dull orange. On two cells the current is larger, the filament reaches about 2,500 degrees Celsius, and the light is bright and white. On three cells, the current is larger still. The filament gets hotter than it was built for. It is made of a metal called tungsten, which melts at about 3,400 degrees. Somewhere along its length a thin spot gets there first, melts, and breaks the loop. The bulb flashes and goes dark for good. So look at the metal base of a bulb before you use it. The voltage stamped there is the push it was made for.
+Now we can join the three ideas: push, flow and light.
+
+A filament glows because the current heats it. On one cell, a 2.5 volt torch bulb carries a small current and glows dull orange. On two cells the current is larger. The filament reaches about 2,500 degrees Celsius, and the light is bright and white.
+
+On three cells the current is larger still. The filament gets hotter than it was built for. It is made of a metal called tungsten, which melts at about 3,400 degrees. Somewhere along its length a thin spot gets there first, melts, and breaks the loop. The bulb flashes and goes dark for good.
+
+So look at the metal base of a bulb before you use it. The voltage stamped there is the push it was made for.
 - e.g. A bulb marked 2.5 V suits two cells. A bulb marked 3.8 V suits three. A bulb marked 6 V will barely glow on two.
 - e.g. House bulbs in India are made for 230 volts. Torch bulbs must never be connected to a wall socket, and neither must anything else in these tests.
-### A loop with no bulb in it is a short circuit, and a fuse is a thin wire made to melt first · *defined*
+### Short circuit · *defined*
+**In short:** A wire straight across a cell makes a huge current. It is dangerous.
+
 **Definition:** A short circuit is a path from one end of a cell to the other with almost nothing to hold the current back. The current becomes very large, and the wire and the cell heat up.
 
-A bulb holds the current back. Take it away and join the two ends of a cell with only a wire, and the cell drives a current many times larger. The wire gets hot enough to burn a finger, and the cell is spoiled within minutes. This is a short circuit. With the small cells in this lesson it is a burn hazard. With the large batteries of an inverter or a vehicle, or with a wall socket, it starts fires. Engineers protect circuits with a fuse. A fuse is a short piece of thin wire put into the loop on purpose. If the current grows too large, the fuse melts before anything else can, and the loop is broken.
+A bulb holds the current back. What if there is no bulb?
+
+Take the bulb away and join the two ends of a cell with only a wire. The cell drives a current many times larger. The wire gets hot enough to burn a finger, and the cell is spoiled within minutes.
+
+This is a short circuit. With the small cells in this lesson it is a burn hazard. With the large batteries of an inverter or a vehicle, or with a wall socket, it starts fires.
 - e.g. A loose coin or key touching both ends of a cell in a bag can make a short circuit. Keep spare cells in their packet.
-- e.g. Most Indian homes now have switches called circuit breakers in a box near the meter. They do a fuse's job and can be switched back on.
 - e.g. Never join the two ends of a cell with a wire alone, even to see what happens.
-### Resistance is how strongly a component holds the current back, and it is measured in ohms · *defined*
+### Fuse · *defined*
+**In short:** A fuse is a thin wire that melts first and breaks the loop.
+
+**Definition:** A fuse is a short piece of thin wire put into the loop on purpose. If the current grows too large, the fuse melts before anything else can, and the loop is broken.
+
+A short circuit is dangerous, so engineers build a weak spot into the loop.
+
+Think of a chain with one thin link. If the pull grows too great, that link gives way first, and the rest of the chain is saved. The fuse is that thin link for the current. It gives way first, and the current stops.
+- e.g. Most Indian homes now have switches called circuit breakers in a box near the meter. They do a fuse's job and can be switched back on.
+### Resistance and the ohm · *defined*
+**In short:** Resistance is how hard a part makes it for current to pass. We count it in ohms.
+
 **Definition:** Resistance is the measure of how hard it is to push current through something. It is measured in ohms. For the same push, more resistance means less current.
 
-Electrons moving through a metal keep bumping into the metal's atoms. An atom is one of the tiny particles that all materials are built of. The bumping holds the electrons back and heats the metal. A thick copper wire has very little resistance, so it stays cool. A filament is extremely thin and long, coiled up to fit in the bulb. It has much more resistance, about 8 ohms in a lit torch bulb. That is why the filament gets hot and the wires do not. In 1827 the German teacher Georg Ohm published a simple rule from his measurements. Double the push across a piece of wire, and the current doubles.
+A bulb held the current back. How much, and why?
+
+Electrons moving through a metal keep bumping into the metal's atoms. An atom is one of the tiny particles that all materials are built of. The bumping holds the electrons back and heats the metal. This holding back is called resistance.
+
+A thick copper wire has very little resistance, so it stays cool. A filament is extremely thin and long, coiled up to fit in the bulb. It has much more, about 8 ohms in a lit torch bulb. That is why the filament gets hot and the wires do not.
+
+In 1827 the German teacher Georg Ohm published a simple rule from his measurements. Double the push across a piece of wire, and the current doubles.
 - e.g. The glowing coil in an electric heater or an iron is a wire with high resistance.
 - e.g. Drinking a thick lassi through a narrow straw is hard work. A wide straw lets it through easily. A thin wire is the narrow straw.
 - **Georg Ohm, in 1827:** For a given piece of wire at a steady temperature, current rises in step with voltage. Many scientists in his own country dismissed the work at first. It was honoured in Britain in 1841 and is now among the first rules every electrician learns.
 - **Engineers who design bulbs:** A filament does not follow Ohm's simple rule. A cold filament has about one-tenth of the resistance of a white-hot one. So doubling the cells does not double the current in a bulb. Ohm's rule describes many materials and is not a law for every component.
-### Adding bulbs in a row adds resistance, so the current falls and every bulb is dimmer · *defined*
+### Bulbs in a row · *defined*
+**In short:** Each extra bulb in the row makes every bulb dimmer.
+
 **Definition:** Bulbs in a row, one after another in a single loop, add their resistances. With the same cells, the current through the loop is smaller, and each bulb glows less.
 
-Make a loop with two cells and one bulb. It shines brightly. Now open the loop and put a second bulb in the row, so the current must pass through one filament and then the other. Both bulbs glow dimly. The current now has two thin filaments to get through, and the cells push no harder than before. So less charge passes each second. Add a third bulb and all three may show no glow at all. Nothing has been taken from the cells. The loop has simply become harder to push through. Bulbs can also be joined side by side, each on a path of its own, and then they behave differently.
+Now we can change the loop's resistance. Add a second bulb.
+
+Make a loop with two cells and one bulb. It shines brightly. Now open the loop and put a second bulb in the row, so the current must pass through one filament and then the other. Both bulbs glow dimly. The current now has two thin filaments to get through, and the cells push no harder than before. So less charge passes each second.
+
+Add a third bulb and all three may show no glow at all. Nothing has been taken from the cells. The loop has simply become harder to push through.
+
+Bulbs can also be joined side by side, each on a path of its own, and then they behave differently.
 - e.g. Some old strings of festival lights have all their tiny bulbs in a row. Each bulb is made for a few volts, and together they share 230.
 - e.g. Squeezing a garden hose in two places lets less water through than squeezing it in one.
-### In a single loop every bulb carries the same current, so the first bulb does not use it up · *defined*
+### Same current everywhere · *defined*
+**In short:** In a single loop the current is the same everywhere. The first bulb does not use it up.
+
 **Definition:** In a loop with no branches, the current is the same at every point. Charge does not pile up anywhere and is not used up by a bulb.
 
-Many people expect the bulb nearest the cell to be brighter. The thinking is that it gets the electricity first and leaves less for the next one. Test it. Put two bulbs of the same kind in a row. They are equally bright. Swap their places, and nothing changes. The reason is that a loop is like a bicycle chain. Every link moves at the same rate, and no link is used up as it passes over the wheel. The same number of electrons leave a bulb each second as enter it. What the bulb takes from them is energy, which it gives out as light and heat. In 1845 Gustav Kirchhoff, then a student of 21, wrote this down as a rule.
+Does the first of two bulbs in a row use the current up?
+
+Many people expect the bulb nearest the cell to be brighter. The thinking is that it gets the electricity first and leaves less for the next one. Test it. Put two bulbs of the same kind in a row. They are equally bright. Swap their places, and nothing changes.
+
+The reason is that a loop is like a bicycle chain. Every link moves at the same rate, and no link is used up as it passes over the wheel. The same number of electrons leave a bulb each second as enter it.
+
+What the bulb takes from them is energy, which it gives out as light and heat. In 1845 Gustav Kirchhoff, then a student of 21, wrote this down as a rule.
 - e.g. A meter that measures current reads the same before the first bulb, between the bulbs and after the last one.
 - e.g. If two bulbs in a row differ in brightness, the bulbs themselves are different. Swap them and the dim one stays dim, wherever it sits.
 - **School pupils studied by Roger Osborne in New Zealand in 1983 and David Shipstone in England in 1984:** Many pupils, including teenagers who had studied circuits, pictured current as being used up along the way, so that less comes back to the cell. Others pictured two currents leaving both ends of the cell and meeting in the bulb. These ideas are natural, because cells do run down.
 - **Physicists, following Gustav Kirchhoff:** The current that returns to the cell is exactly the current that left. What runs down in a cell is its store of chemicals able to push. The charge itself only goes round.
-### The cells' total push is shared among the bulbs in the row, so brightness follows cells per bulb · *defined*
+### Sharing the push · *defined*
+**In short:** The cells' push is shared among the bulbs. Brightness follows cells per bulb.
+
 **Definition:** In a single loop, the voltages across the bulbs add up to the total voltage of the cells. Equal bulbs share it equally.
 
-Put the two rules together. Two cells give 3 volts. One bulb in the loop has all 3 volts across it. Two equal bulbs in a row have 1.5 volts across each. That is what one bulb has on one cell. So two cells with two bulbs light each bulb about as brightly as one cell lights one bulb. Three cells with three bulbs do the same. For equal bulbs in a row, you can predict the brightness by dividing: the number of cells by the number of bulbs. Two cells for each bulb is bright. One cell for each bulb is dull. Half a cell for each bulb is very dim or dark.
+Now put the cell rule and the bulb rule together.
+
+Two cells give 3 volts. One bulb in the loop has all 3 volts across it. Two equal bulbs in a row have 1.5 volts across each. That is what one bulb has on one cell. So two cells with two bulbs light each bulb about as brightly as one cell lights one bulb. Three cells with three bulbs do the same.
+
+For equal bulbs in a row, you can predict the brightness by dividing the number of cells by the number of bulbs. Two cells for each bulb is bright. One cell for each bulb is dull. Half a cell for each bulb is very dim or dark.
 - e.g. Three cells, one turned round, and one bulb: the push left over is 1.5 volts for one bulb, so the bulb glows dully.
 - e.g. Four cells and two 2.5 volt bulbs in a row: two cells for each bulb, so both shine brightly and safely.
-### A dark bulb is not proof of no current · *defined*
-**Definition:** A filament gives visible light only when it is very hot. A small current can pass through a bulb without making it hot enough to glow.
+### Buzzers and motors · *defined*
+**In short:** A buzzer sounds louder and a motor spins faster on more cells.
 
-Put three bulbs in a row on one cell. None of them glows. It looks as if the circuit is broken. It is not. A current is going round, far less than what one bulb alone would carry. Each filament warms a little, far below the temperature at which it would glow. You can prove the loop is complete. Leave everything joined and add a second and a third cell in the row. The same three bulbs now light. So 'the bulb is dark' and 'no current flows' are different statements. A bulb is a rough detector. Scientists use meters, which respond to currents thousands of times too small to light a bulb.
-- e.g. A filament starts to glow a dull red when it reaches 500 to 600 degrees Celsius. Below that it gives off heat that eyes cannot see.
-- e.g. An LED tester can show a current too small to light a torch bulb.
-### A longer or thinner path holds the current back more, and that is how a dimmer works · *defined*
-**Definition:** The resistance of a piece of material grows with its length and shrinks with its thickness. A component whose resistance can be changed by hand is called a variable resistor.
-
-Graphite, the dark core of a pencil, lets electricity through, though far less easily than copper. Take the lead from a soft pencil, or sharpen a pencil at both ends. Put it into a loop with two cells and a bulb, touching one wire to each end. The bulb glows faintly. Now slide one wire along the lead towards the other. The bulb brightens as the path through the graphite gets shorter. You have made a dimmer. The volume knob of an old radio and the regulator box of an old ceiling fan work this way. Turning the knob changes how much resistance the current has to pass.
-- e.g. A thick extension cable is used for a heater, because a thin one would have too much resistance and get hot.
-- e.g. Power lines that carry electricity across a state are as thick as a wrist.
-### Brightness depends on the energy a bulb gives out each second, measured in watts · *defined*
-**Definition:** Power is the energy a component uses each second. It is measured in watts. For any component, the watts are the volts across it multiplied by the amps through it.
-
-A bulb turns the energy carried by the current into light and heat. How much it turns over each second is its power. A torch bulb with 2.5 volts across it and 0.3 amps through it uses 2.5 times 0.3, which is 0.75 watts. More volts or more amps means more watts. But watts do not tell you the light. A filament bulb turns only about 5 parts out of every 100 of its energy into light, and the rest into heat. An LED lamp of 9 watts gives about as much light as an old filament bulb of 60 watts. Energy is a word that science counts with great care and has never finally defined. Nobody can say what energy is made of.
-- e.g. Touch the glass of a torch bulb that has been on for a minute and it is warm. That warmth is most of the energy.
-- e.g. Since 2015 a government scheme in India has given out LED lamps by the crore, because each one saves about 50 watts whenever it is on.
-### A brighter circuit runs its cells down sooner · *defined*
-**Definition:** A cell holds a fixed store of chemicals that can push charge. The larger the current drawn from it, the sooner that store is spent.
-
-Nothing in a circuit is free. A cell pushes by using up chemicals inside it. A fresh AA cell can keep a torch bulb's current of 0.3 amps going for several hours. The same cell can run a wall clock, which takes thousands of times less current, for a year. So when you add cells to make a bulb brighter, the larger current empties all of them faster. When you add bulbs in a row, the current falls and the cells last longer. There is also a way to make cells last without changing the brightness. Join two cells side by side, plus to plus and minus to minus. The push stays 1.5 volts, and the two share the work.
-- e.g. A torch left on its brightest setting dies in an evening. On its dim setting it lasts for nights.
-- e.g. A used cell rests and recovers a little. A torch that has faded may light again briefly the next day.
-### A buzzer, a motor and an LED each answer extra cells in their own way · *defined*
 **Definition:** Different components turn electrical energy into different things, and each has its own response to a change in voltage.
 
-Swap the bulb for other components and repeat the tests. A buzzer sounds louder with two cells than with one. A small toy motor spins faster. An LED is different in two ways. LED stands for light-emitting diode. It is a tiny chip that gives light without a hot filament. First, an LED lets current through in one direction only. Turn it round and it stays dark. Second, an LED needs a certain push before it gives any light at all, about 2 volts for red and about 3 volts for white. So a white LED on one 1.5 volt cell gives nothing, and on two cells it shines. Its brightness does not rise step by step from zero.
-- e.g. Nick Holonyak made the first LED that gave visible light in 1962. It was red. Isamu Akasaki, Hiroshi Amano and Shuji Nakamura made blue LEDs in Japan in the early 1990s. Blue LEDs made white LED lamps possible.
+So far every test used a bulb. Other parts answer to the push too.
+
+Swap the bulb for a buzzer and repeat the tests. It sounds louder with two cells than with one. Swap in a small toy motor, and it spins faster.
+
+So the cell rule is not only about light. A bigger push gives a bigger response from a buzzer or a motor, just as it does from a bulb.
 - e.g. A toy car with fresh cells races. With tired cells that push less, the same motor crawls.
-### A battery is several cells joined together, from a 9 volt block to a solar panel · *defined*
+### The LED · *defined*
+**In short:** An LED works one way round and needs a minimum push before it lights.
+
+**Definition:** An LED is a tiny chip that gives light. It lets current through one way only and needs a minimum voltage before it glows.
+
+One more part behaves in a new way. It is the LED.
+
+LED stands for light-emitting diode. Unlike a bulb, it has no hot filament. It differs from a bulb in two ways.
+
+First, an LED lets current through in one direction only. Turn it round and it stays dark.
+
+Second, an LED needs a certain push before it gives any light at all, about 2 volts for red and about 3 volts for white. So a white LED on one 1.5 volt cell gives nothing, and on two cells it shines. Its brightness does not rise step by step from zero.
+- e.g. Nick Holonyak made the first LED that gave visible light in 1962. It was red. Isamu Akasaki, Hiroshi Amano and Shuji Nakamura made blue LEDs in Japan in the early 1990s. Blue LEDs made white LED lamps possible.
+### A dark bulb · *defined*
+**In short:** A dark bulb can still have current flowing.
+
+**Definition:** A filament gives visible light only when it is very hot. A small current can pass through a bulb without making it hot enough to glow.
+
+A dark bulb seems to say there is no current. Is that true?
+
+Put three bulbs in a row on one cell. None of them glows. It looks as if the circuit is broken. It is not. A current is going round, far less than what one bulb alone would carry. Each filament warms a little, far below the temperature at which it would glow.
+
+You can prove the loop is complete. Leave everything joined and add a second and a third cell in the row. The same three bulbs now light.
+
+So 'the bulb is dark' and 'no current flows' are different statements. A bulb is a rough detector. Scientists use meters, which respond to currents thousands of times too small to light a bulb.
+- e.g. A filament starts to glow a dull red when it reaches 500 to 600 degrees Celsius. Below that it gives off heat that eyes cannot see.
+- e.g. An LED tester can show a current too small to light a torch bulb.
+### Length, thickness and dimmers · *defined*
+**In short:** Resistance grows with length and shrinks with thickness. This makes a dimmer.
+
+**Definition:** The resistance of a piece of material grows with its length and shrinks with its thickness. A component whose resistance can be changed by hand is called a variable resistor.
+
+So far we changed the cells and the bulbs. There is a third way to change the brightness.
+
+Graphite, the dark core of a pencil, lets electricity through, though far less easily than copper. Take the lead from a soft pencil, or sharpen a pencil at both ends. Put it into a loop with two cells and a bulb, touching one wire to each end. The bulb glows faintly.
+
+Now slide one wire along the lead towards the other. The bulb brightens as the path through the graphite gets shorter. You have made a dimmer.
+
+The volume knob of an old radio and the regulator box of an old ceiling fan work this way. Turning the knob changes how much resistance the current has to pass.
+- e.g. A thick extension cable is used for a heater, because a thin one would have too much resistance and get hot.
+- e.g. Power lines that carry electricity across a state are as thick as a wrist.
+### Power and the watt · *defined*
+**In short:** Power is the energy used each second. We count it in watts.
+
+**Definition:** Power is the energy a component uses each second. It is measured in watts. For any component, the watts are the volts across it multiplied by the amps through it.
+
+Now ask what a bulb does with the current that passes through it.
+
+A bulb turns the energy carried by the current into light and heat. How much it turns over each second is its power. Take a torch bulb with 2.5 volts across it and 0.3 amps through it. It uses 2.5 times 0.3, which is 0.75 watts.
+
+More volts or more amps means more watts.
+- e.g. Touch the glass of a torch bulb that has been on for a minute and it is warm. That warmth is most of the energy.
+### Watts are not light · *defined*
+**In short:** Watts do not tell you how bright a lamp is. An LED gives more light for fewer watts.
+
+**Definition:** A lamp's brightness depends on how much of its energy becomes light. A filament bulb turns only about 5 parts out of every 100 of its energy into light.
+
+Power sounds like brightness, but it is not the same. A bulb with the same watts as another may give much less light.
+
+The rest of a filament bulb's energy becomes heat. An LED lamp of 9 watts gives about as much light as an old filament bulb of 60 watts.
+
+Energy is a word that science counts with great care and has never finally defined. Nobody can say what energy is made of.
+- e.g. Since 2015 a government scheme in India has given out LED lamps by the crore, because each one saves about 50 watts whenever it is on.
+### Cells run down · *defined*
+**In short:** A brighter circuit empties its cells sooner.
+
+**Definition:** A cell holds a fixed store of chemicals that can push charge. The larger the current drawn from it, the sooner that store is spent.
+
+A brighter bulb costs something. Nothing in a circuit is free.
+
+A cell pushes by using up chemicals inside it. A fresh AA cell can keep a torch bulb's current of 0.3 amps going for several hours. The same cell can run a wall clock, which takes thousands of times less current, for a year.
+
+So when you add cells to make a bulb brighter, the larger current empties all of them faster. When you add bulbs in a row, the current falls and the cells last longer.
+
+There is also a way to make cells last without changing the brightness. Join two cells side by side, plus to plus and minus to minus. The push stays 1.5 volts, and the two share the work.
+- e.g. A torch left on its brightest setting dies in an evening. On its dim setting it lasts for nights.
+- e.g. A used cell rests and recovers a little. A torch that has faded may light again briefly the next day.
+### Battery · *defined*
+**In short:** A battery is cells joined in a row, to give a machine the volts it needs.
+
 **Definition:** In science a battery means two or more cells joined to work as one. Joining cells in a row raises the voltage to what a machine needs.
 
-No single cell gives a large voltage. The chemicals inside set the push, and for common kinds it is between 1 and 4 volts. So engineers do what you did in the test. They join cells in a row. A rectangular 9 volt battery holds six small 1.5 volt cells. A car battery holds six cells of about 2 volts each, making 12. One cell of a rooftop solar panel gives only about half a volt in sunlight, so a panel has 60 or 72 cells in a row. An electric car joins hundreds or thousands of cells to reach close to 400 volts. In every case, each cell must face the right way.
+Cells in a row raise the push. Engineers use this every day.
+
+No single cell gives a large voltage. The chemicals inside set the push, and for common kinds it is between 1 and 4 volts. So engineers do what you did in the test: they join cells in a row.
+
+A rectangular 9 volt battery holds six small 1.5 volt cells. A car battery holds six cells of about 2 volts each, making 12. One cell of a rooftop solar panel gives only about half a volt in sunlight, so a panel has 60 or 72 cells in a row. An electric car joins hundreds or thousands of cells to reach close to 400 volts.
+
+In every case, each cell must face the right way.
 - e.g. A phone has a single cell of about 3.7 volts. A laptop has several.
 - e.g. If one cell in a row fails, the whole row is weakened, which is why battery makers test and match every cell.
-### Some fish stack thousands of living cells in a row to make hundreds of volts · *defined*
+### Electric fish · *defined*
+**In short:** Electric eels stack thousands of living cells in a row to make hundreds of volts.
+
 **Definition:** Electric fish have organs built of flat living cells stacked in rows. Each cell gives a tiny voltage, and the rows add them up.
 
-Every living cell keeps a small voltage across its outer skin. In a nerve cell it is about 0.07 volts. That is how nerves carry signals. Electric eels, who live in the rivers of South America, have turned this into a weapon and a sense. Most of an electric eel's long body is filled with thousands of flat cells stacked in rows, like coins. Each gives about 0.15 volts. When the eel's brain gives the signal, all the cells in a row fire at the same moment, facing the same way. The voltages add. One kind of electric eel has been measured at 860 volts. Electric rays, who live in warm seas including those round India, stack their cells in the same way.
+People were not the first to put cells in a row. Some fish did the same long ago.
+
+Every living cell keeps a small voltage across its outer skin. In a nerve cell it is about 0.07 volts. That is how nerves carry signals.
+
+Electric eels, who live in the rivers of South America, have turned this into a weapon and a sense. Most of an eel's long body is filled with thousands of flat cells stacked in rows, like coins. Each gives about 0.15 volts. When the eel's brain gives the signal, all the cells in a row fire at the same moment, facing the same way. The voltages add. One kind has been measured at 860 volts.
+
+Electric rays, who live in warm seas including those round India, stack their cells in the same way.
 - e.g. When Alessandro Volta built his stack of discs in 1800, he compared it to the electric organ of a ray. He called it an artificial electric organ.
 - e.g. A heart doctor's machine records the tiny voltages that spread across the heart at each beat.
 - **Scientists who study electric fish:** The eel uses weak pulses to sense the surroundings in muddy water and strong pulses to stun prey and warn off attackers. The eel chooses which to use and aims the shock. Some scientists describe this as an automatic response to prey.
 - **Engineers who copy the electric eel:** Researchers have built a soft power source from small blobs of gel set in rows, so that their tiny voltages add up like the eel's cells. It is still a laboratory idea, and it gives far less power than a real eel.
-### Your eyes are not a fair meter of brightness · *defined*
+### Judging brightness · *defined*
+**In short:** Our eyes are poor meters. Use paper sheets or a light meter to compare.
+
 **Definition:** The eye and brain judge brightness by comparing, and they respond less and less to each added amount of light. So 'twice as bright' to the eye is not twice the light.
 
-In this lesson you judged brightness by looking. That is good enough to say brighter or dimmer. It is poor for saying how much. In a dark room, one bulb looks dazzling. In sunlight, the same bulb looks feeble. Your pupils open and close, and your eye's sensors reset themselves to the light around them. And when light doubles, it does not look doubled. To compare fairly, use something that does not adjust. Count how many sheets of thin white paper you must stack over the bulb before the glow disappears. Or use the light sensor of a phone with a free light meter app, held at the same distance each time.
+All lesson long we judged brightness by looking. How good is that?
+
+It is good enough to say brighter or dimmer. It is poor for saying how much. In a dark room, one bulb looks dazzling. In sunlight, the same bulb looks feeble. Your pupils open and close, and your eye's sensors reset themselves to the light around them. And when light doubles, it does not look doubled.
+
+To compare fairly, use something that does not adjust. Count how many sheets of thin white paper you must stack over the bulb before the glow disappears. Or use the light sensor of a phone with a free light meter app, held at the same distance each time.
 - e.g. Stars are in the sky all day. Eyes set for daylight cannot pick them out.
 - e.g. A bulb that needs eight sheets of paper to hide it is giving much more light than one that needs four. It may not look twice as bright.
 - **Gustav Fechner, in Germany in 1860:** He proposed that each time the light is multiplied by the same amount, the feeling of brightness goes up by one equal step. So going from 1 lamp to 2 feels like the same step as going from 2 to 4.
 - **S. S. Stevens, in the United States in 1957:** He asked people to give numbers to how bright lights looked, and found a different curve. For brightness, the feeling grows roughly as the cube root of the light. Scientists still discuss which rule describes sensing better, and when.
-### Water in pipes, a loop of rope, and fields in space: each picture of a circuit helps and each one fails somewhere · *idea*
+### Models of a circuit · *idea*
+**In short:** Pictures of a circuit help us think. Each one fails somewhere.
+
 **Definition:** A model is a picture or comparison that helps us think about something we cannot see. No single model of a circuit matches everything a circuit does.
 
-Nobody can see charge moving in a wire. So people think with pictures. In the water picture, the cell is a pump, the wires are pipes and the bulb is a narrow place. It explains push, flow and resistance well. It fails when a wire is cut, because water would spill out and charge does not. In the rope picture, a loop of rope runs through everybody's hands and one person pulls it round. It explains why all bulbs respond at once and why current is the same everywhere. It does not explain cells running down. Physicists use a third picture, in which the energy travels through the space around the wires. Each picture is a tool, and it helps to know where each one breaks.
+How do we think about charge that nobody can see?
+
+People think with pictures. In the water picture, the cell is a pump, the wires are pipes and the bulb is a narrow place. It explains push, flow and resistance well. It fails when a wire is cut, because water would spill out and charge does not.
+
+In the rope picture, a loop of rope runs through everybody's hands and one person pulls it round. It explains why all bulbs respond at once and why current is the same everywhere. It does not explain cells running down.
+
+Physicists use a third picture, in which the energy travels through the space around the wires. Each picture is a tool, and it helps to know where each one breaks.
 - e.g. Try the rope loop with three people. One pulls the rope round. The others grip it lightly and feel their hands warm, like bulbs.
 - e.g. Ask of any picture: what does it explain, and what would it predict wrongly?
 - **Teachers who use the water model, which goes back to the 1800s:** Pressure, flow and narrow pipes match voltage, current and resistance closely, and children know water. It is the best first picture.
 - **Physics teachers in Britain who developed the rope loop model:** The rope shows what water hides: the whole loop moves together, nothing is used up, and energy is handed over wherever the rope is gripped.
 - **John Henry Poynting in 1884, and physicists since:** The sums show the energy moving from the cell to the bulb through the electric and magnetic fields in the space around the wires. A field is the region round a charge or magnet where its push or pull acts. The wires guide the fields. Many people find this hard to picture, and argue about how early to teach it.
-### What is electric charge? Science can say what it does, and cannot say what it is · *idea*
+### Electric charge · *idea*
+**In short:** We know how charge behaves. We do not know what it is.
+
 **Definition:** Electric charge is a basic property of particles such as the electron. It comes in two kinds, called plus and minus. Science describes exactly how charges behave and has no deeper account of what charge is.
 
-This whole lesson has spoken of charge being pushed round a loop. So what is charge? Scientists know a great deal about how it behaves. Two charges of the same kind push each other away, and two of different kinds pull together. Charge is never made or destroyed. Every electron carries exactly the same amount. The names plus and minus were chosen by Benjamin Franklin in the 1740s, and he could as well have chosen them the other way round. But ask what charge is made of, or why it comes in exactly this amount, and there is no answer yet. Charge is one of the properties that science starts from. It is used to explain other things, and nothing so far explains it.
+The last card returns to the start. All lesson long, charge has been pushed round a loop. So what is charge?
+
+Scientists know a great deal about how it behaves. Two charges of the same kind push each other away, and two of different kinds pull together. Charge is never made or destroyed. Every electron carries exactly the same amount. The names plus and minus were chosen by Benjamin Franklin in the 1740s, and he could as well have chosen them the other way round.
+
+But ask what charge is made of, or why it comes in exactly this amount, and there is no answer yet. Charge is one of the properties that science starts from. It is used to explain other things, and nothing so far explains it.
 - e.g. The electron was found by J. J. Thomson in 1897, almost a hundred years after Volta's battery. People built working circuits for a century without knowing what was moving in them.
 - e.g. Because of Franklin's choice, electrons are called minus, and they move round a circuit from the minus end of the cell to the plus end. Circuit drawings still show current going from plus to minus.
 - **Most working physicists:** Charge is a basic property, like mass. A basic property is one that explanations start from. Asking what it is made of may have no answer, and the theory works to many decimal places without one.
