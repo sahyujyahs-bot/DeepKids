@@ -22,49 +22,80 @@
  ],
  "explanations": [
   {
-   "concept": "A clock counts a change that repeats, and one second is now 9,192,631,770 beats of a caesium atom",
+   "term": "Clock",
+   "concept": "A clock counts something that repeats steadily.",
    "status": "defined",
-   "definition": "A clock is anything that repeats a change steadily and counts the repeats. Since 1967, one second has been defined as 9,192,631,770 beats of the light given out by a caesium atom.",
-   "description": "Every clock has two parts: something that repeats, and something that counts. A pendulum swings and a wheel counts the swings. For a long time the repeating thing was the Earth itself. One second was one part in 86,400 of a day. But the Earth's spin is a little unsteady, and it is slowly getting slower. So in 1967 the countries of the world chose a steadier beat. Atoms of a metal called caesium give out a kind of light that beats exactly 9,192,631,770 times each second. A clock that counts these beats is called an atomic clock. Louis Essen and Jack Parry built the first accurate one in England in 1955.",
+   "definition": "A clock is anything that repeats a change steadily and counts the repeats.",
+   "description": "This lesson is about time, so we begin with the thing that measures it.\n\nLook at a pendulum clock. The pendulum swings to and fro, and a wheel counts the swings. Every clock has these two parts: something that repeats, and something that counts.\n\nFor a long time the repeating thing was the Earth itself. One second was one part in 86,400 of a day. But the Earth's spin is a little unsteady, and it is slowly getting slower.\n\nSo people looked for a steadier beat, and the next card shows what they chose.",
    "examples": [
     "A day today is about 2 thousandths of a second longer than a day one hundred years ago, mainly because the tides slow the Earth's spin.",
-    "To keep clocks in step with the turning Earth, an extra 'leap second' was added 27 times between 1972 and 2016.",
+    "To keep clocks in step with the turning Earth, an extra 'leap second' was added 27 times between 1972 and 2016."
+   ],
+   "perspectives": [],
+   "one_view": "That the Earth's spin is a little unsteady and slowly getting slower has been measured, and the leap seconds were added because of it.",
+   "art": "A pendulum swinging beside a wheel that counts the swings, and a turning Earth marked as one day.",
+   "context": "This card says what a clock is and why the spinning Earth is not steady enough."
+  },
+  {
+   "term": "The atomic second",
+   "concept": "One second is now a fixed number of beats of a caesium atom.",
+   "status": "defined",
+   "definition": "Since 1967, one second has been defined as 9,192,631,770 beats of the light given out by a caesium atom.",
+   "description": "The Earth's spin is not steady, so a steadier beat was needed.\n\nPicture an atom giving out light, and the light beating over and over, far faster than any pendulum. Atoms of a metal called caesium give out a kind of light with a very exact beat. In 1967 the countries of the world chose it to define the second.\n\nA clock that counts these beats is called an atomic clock. It must count more than 9 billion beats to reach one second.\n\nLouis Essen and Jack Parry built the first accurate one in England in 1955. Atomic clocks now keep the time we all share.",
+   "examples": [
     "India's official time is kept by caesium atomic clocks at the National Physical Laboratory in New Delhi.",
     "The best clocks today would gain or lose less than one second in the whole age of the universe, about 13.8 billion years."
    ],
    "perspectives": [],
    "one_view": "How a second is defined is an agreement between countries, written down and used by every laboratory. What the clocks are measuring is a harder question, and it has its own card.",
-   "art": "A pendulum clock, a spinning Earth and a small glowing atom side by side, each with a counter under it.",
-   "context": "This card says what a clock is and how exactly a second is counted, before the lesson asks if all clocks agree."
+   "art": "A caesium atom giving out light that beats like a very fast pulse, beside a small atomic clock.",
+   "context": "This card gives the steady beat that now defines the second."
   },
   {
-   "concept": "Felt time stretches and shrinks, and living bodies keep clocks of their own",
+   "term": "Felt time",
+   "concept": "How long a minute feels depends on you, not on the clock.",
    "status": "defined",
-   "definition": "Felt time is how long something seems to last to the one living through it. A body clock is the daily rhythm that a living being keeps inside, even with no Sun or clock to look at.",
-   "description": "A minute waiting for the dosa feels long. A minute of play feels short. The wall clock counts the same sixty seconds both times. So there are two things we call time. One is felt time, which changes with mood, fear, boredom and age. The other is clock time, which good clocks agree on. Living bodies also keep time without any clock. In 1729 the French scientist Jean-Jacques de Mairan kept a touch-me-not plant in a dark cupboard. The plant still opened their leaves each morning and folded them each evening. The plant was keeping time inside. People, fruit flies, fungi and many bacteria have such a body clock. A small group of genes switch each other on and off about once a day, and that sets the clock.",
+   "definition": "Felt time is how long something seems to last to the one living through it.",
+   "description": "An atomic clock counts exactly, but our own sense of time does not.\n\nA minute waiting for the dosa feels long. A minute of play feels short. The wall clock counts the same sixty seconds both times.\n\nSo there are two things we call time. One is felt time, which changes with mood, fear, boredom and age. The other is clock time, which good clocks agree on.\n\nThat is why science measures time with clocks and not with feelings.",
    "examples": [
-    "After a long flight across the world your body clock still runs on home time for some days. You are hungry and sleepy at odd hours.",
-    "People kept in caves or bunkers without clocks, in tests in the 1960s, went on sleeping and waking in a rhythm close to a day. It was about 24 to 25 hours in those early tests. Later tests with the lamps controlled found about 24 hours and 10 minutes.",
     "Many people say that time seemed to slow during a fall or an accident. Tests suggest the memory of the moment is extra rich, and that this makes the moment seem longer afterwards."
    ],
    "perspectives": [
-    {
-     "who": "Scientists who study body clocks, such as Jeffrey Hall, Michael Rosbash and Michael Young",
-     "explanation": "They found the genes that run the daily clock in fruit flies, and shared a Nobel Prize in 2017. On this view felt time and body time are things bodies do, and they can be measured against clock time."
-    },
     {
      "who": "Henri Bergson, a French philosopher, in 1889 and after",
      "explanation": "Bergson argued that time as we live it, flowing and never cut into equal pieces, is the real time. Clock time, he said, is a useful picture that lays time out in a line as if it were a length."
     }
    ],
-   "art": "A touch-me-not plant in a dark cupboard with leaves open beside a small sun symbol and leaves folded beside a moon symbol.",
-   "context": "This card separates the time we feel from the time clocks count, and shows that living beings keep clocks inside them."
+   "one_view": "That a minute can feel long or short while the clock counts the same sixty seconds is part of everyone's daily life.",
+   "art": "Two children, one bored at a counter and one playing, with the same wall clock behind each.",
+   "context": "This card separates the time we feel from the time clocks count."
   },
   {
-   "concept": "The time on India's clocks is an agreement, and people argue about it",
+   "term": "Body clock",
+   "concept": "Living beings keep a daily rhythm inside, without any clock.",
+   "status": "defined",
+   "definition": "A body clock is the daily rhythm that a living being keeps inside, even with no Sun or clock to look at.",
+   "description": "Felt time is in the mind, but living bodies also keep time without any clock.\n\nIn 1729 the French scientist Jean-Jacques de Mairan kept a touch-me-not plant in a dark cupboard. The plant still opened their leaves each morning and folded them each evening. The plant was keeping time inside.\n\nPeople, fruit flies, fungi and many bacteria have such a body clock. A small group of genes switch each other on and off about once a day, and that sets the clock.\n\nYou feel yours after a long flight, as the first example shows.",
+   "examples": [
+    "After a long flight across the world your body clock still runs on home time for some days. You are hungry and sleepy at odd hours.",
+    "People kept in caves or bunkers without clocks, in tests in the 1960s, went on sleeping and waking in a rhythm close to a day. It was about 24 to 25 hours in those early tests. Later tests with the lamps controlled found about 24 hours and 10 minutes."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists who study body clocks, such as Jeffrey Hall, Michael Rosbash and Michael Young",
+     "explanation": "They found the genes that run the daily clock in fruit flies, and shared a Nobel Prize in 2017. On this view felt time and body time are things bodies do, and they can be measured against clock time."
+    }
+   ],
+   "one_view": "That living beings keep a daily rhythm of their own has been found in plants, flies, fungi, bacteria and people.",
+   "art": "A touch-me-not plant in a dark cupboard, with leaves open on one side for morning and folded on the other for evening.",
+   "context": "This card shows that living beings keep their own clocks."
+  },
+  {
+   "term": "Time zones",
+   "concept": "A time zone is a region that agrees to keep the same time.",
    "status": "debated",
    "definition": "A time zone is a region where everyone agrees to set clocks to the same time. Indian Standard Time is the one time used across India.",
-   "description": "The Sun reaches its highest point at different moments in different places. In Dong, a village in Arunachal Pradesh, the Sun rises about two hours before it rises in the far west of Kutch in Gujarat. Long ago each town set its clock by its own Sun. Trains made that a muddle, because a timetable needs one time. So from 1906 India began to use one Indian Standard Time, set by a line on the map that runs near Mirzapur in Uttar Pradesh. This kind of 'same time for everyone' is a choice people made. Some scientists and leaders in the Northeast want a second time zone. Others want to keep one.",
+   "description": "Body clocks keep a rhythm by themselves, but the time on a wall clock is something people agree on.\n\nThe Sun reaches its highest point at different moments in different places. In Dong, a village in Arunachal Pradesh, the Sun rises about two hours before it rises in the far west of Kutch in Gujarat.\n\nLong ago each town set its clock by its own Sun. Trains made that a muddle, because a timetable needs one time. So from 1906 India began to use one Indian Standard Time, set by a line on the map that runs near Mirzapur in Uttar Pradesh.\n\nThis 'same time for everyone' is a choice people made. Some scientists and leaders in the Northeast want a second time zone. Others want to keep one.",
    "examples": [
     "Tea gardens in Assam have long used 'chai bagan time', which is one hour ahead of Indian Standard Time, so that work starts with the daylight.",
     "By the usual account, Kolkata kept its own time until 1948 and Mumbai until 1955.",
@@ -84,10 +115,11 @@
    "context": "This card shows that the time on the clock is partly an agreement between people, before the lesson asks if nature has one time for everyone."
   },
   {
-   "concept": "What is time? Science uses the word every day and has no final definition of it",
+   "term": "What is time?",
+   "concept": "Science uses the word time every day and cannot say what it is.",
    "status": "debated",
    "definition": "Scientists use 'time' to mean what clocks measure. Science has no final definition of what time is.",
-   "description": "Ask a physicist what time is, and the honest answer is 'what a clock measures'. That is enough for building rockets and phones. It does not say what time is. In 1687, Isaac Newton wrote that true time flows the same for everyone, everywhere, and nothing can change it. His rival Gottfried Leibniz disagreed. He said time is only the order in which things happen. Take away all the happenings and no time is left. Thinkers in India were debating what time is long before Newton and Leibniz. This question is still open, and people have changed their minds about it more than once. What do you think time is? What could you do to test your idea?",
+   "description": "We now have clocks, feelings and agreements about time. But what is time itself?\n\nAsk a physicist what time is, and the honest answer is 'what a clock measures'. That is enough for building rockets and phones. It does not say what time is.\n\nIn 1687, Isaac Newton wrote that true time flows the same for everyone, everywhere, and nothing can change it. His rival Gottfried Leibniz disagreed. He said time is only the order in which things happen. Take away all the happenings and no time is left.\n\nThinkers in India were debating what time is long before Newton and Leibniz. This question is still open, and people have changed their minds about it more than once. What do you think time is? What could you do to test your idea?",
    "examples": [
     "Augustine, a thinker in North Africa in about 400 CE, wrote that he knew what time was until someone asked him to explain it.",
     "Try to describe an hour without naming any change at all: no Sun, no clock, no heartbeat, no thought. Many people find they cannot.",
@@ -119,10 +151,11 @@
    "context": "This card says plainly that nobody has a final definition of time, and gives the main views from India and elsewhere."
   },
   {
-   "concept": "Light travels at the same speed for every watcher, and this one fact tests Newton's idea of time",
+   "term": "Light's speed",
+   "concept": "Light has the same speed for every watcher.",
    "status": "defined",
    "definition": "In empty space, light always travels at 299,792 kilometres each second, which is close to 3 lakh kilometres. Every watcher measures this same speed, however fast the watcher or the lamp is moving.",
-   "description": "Throw a ball forward from a moving train, and the ball's speed over the ground is the train's speed plus your throw. Speeds add up. Light breaks this rule. Shine a torch forward from a moving train. The light does not go faster. Someone on the train and someone on the platform both measure the same speed for it, 299,792 kilometres each second. In 1887, Albert Michelson and Edward Morley in the United States looked for a change in light's speed as the Earth moved round the Sun. They found none. Every test since has agreed. Now think what speed is: a distance divided by a time. If two watchers agree on the speed but not on the distance, they cannot agree on the time.",
+   "description": "Newton said time is the same for everyone. Light puts that idea to the test. We call anyone who measures something a watcher.\n\nThrow a ball forward from a moving train, and the ball's speed over the ground is the train's speed plus your throw. Speeds add up.\n\nLight breaks this rule. Shine a torch forward from a moving train. The light does not go faster. Someone on the train and someone on the platform both measure the same speed for it.\n\nIn 1887, Albert Michelson and Edward Morley in the United States looked for a change in light's speed as the Earth moved round the Sun. They found none. Every test since has agreed.\n\nNow think what speed is: a distance divided by a time. If two watchers agree on the speed but not on the distance, they cannot agree on the time.",
    "examples": [
     "The Earth moves round the Sun at about 30 kilometres each second. Light from a star ahead of us and from a star behind us arrives at exactly the same speed.",
     "Light from a lamp on a fast aircraft reaches the ground no sooner than light from a lamp on a hill."
@@ -133,12 +166,26 @@
    "context": "This card gives the one measured fact about light from which the slowing of clocks follows."
   },
   {
-   "concept": "A clock made of light shows why a moving clock ticks more slowly",
+   "term": "The light clock",
+   "concept": "A flash bouncing between mirrors makes a clock, and a moving one takes a longer path.",
    "status": "defined",
-   "definition": "A light clock is an imagined clock in which a flash of light bounces between two mirrors, and each bounce is one tick. Time dilation means that a clock moving past you ticks more slowly than a clock at rest beside you.",
-   "description": "Picture a clock made of two mirrors, one above the other, with a flash of light bouncing between them. Each crossing is one tick. Draw the mirrors 4 squares apart on squared paper. When the clock stands still, the light goes straight up: 4 squares for one tick. Now let the clock slide sideways 3 squares during one crossing. The light must go up 4 and across 3, on a slant. Measure the slant. It is 5 squares. Light cannot speed up to cover the extra distance, because its speed is the same for every watcher. So the tick of the moving clock takes longer. The still clock ticks 5 times while the moving one ticks 4.",
+   "definition": "A light clock is an imagined clock in which a flash of light bounces between two mirrors, and each bounce is one tick.",
+   "description": "Since light's speed is the same for every watcher, we can build a clock out of light.\n\nPicture two mirrors, one above the other, with a flash bouncing between them. Draw the mirrors 4 squares apart on squared paper. When the clock stands still, the light goes straight up: 4 squares for one tick.\n\nNow let the clock slide sideways 3 squares during one crossing. The light must go up 4 and across 3, on a slant. Measure the slant. It is 5 squares.\n\nLight cannot speed up to cover the extra distance, because its speed is the same for every watcher. So the tick of the moving clock takes longer.",
    "examples": [
-    "In this drawing the clock slides 3 squares while the light covers 5. So the clock is moving at three-fifths of the speed of light.",
+    "In this drawing the clock slides 3 squares while the light covers 5. So the clock is moving at three-fifths of the speed of light."
+   ],
+   "perspectives": [],
+   "one_view": "The slant of 5 squares from 4 up and 3 across is plain measuring on squared paper, and light's speed being the same for every watcher is measured.",
+   "art": "Two mirrors on squared paper, one flash going straight up, and a second flash on a slant of 5 squares while the clock slides 3 squares sideways.",
+   "context": "This card builds a clock from light and shows the moving clock's longer path."
+  },
+  {
+   "term": "Time dilation",
+   "concept": "A clock moving past you ticks more slowly than one beside you.",
+   "status": "defined",
+   "definition": "Time dilation means that a clock moving past you ticks more slowly than a clock at rest beside you.",
+   "description": "The light clock gives a result that sounds strange, and the result has a name.\n\nCount the ticks. The still clock ticks 5 times while the moving one ticks 4. So the moving clock runs slow. We call this time dilation.\n\nIt is not a trick of light clocks. Every other clock on board, and every body, slows in the same way, as the examples show.",
+   "examples": [
     "Slide the clock further for each tick, and the slant grows longer. The faster a clock moves, the slower it ticks.",
     "A person riding with the moving clock sees its light go straight up and down, and notices nothing odd. Their heartbeat, their thoughts and every other clock on board slow down in the same way."
    ],
@@ -153,13 +200,14 @@
     }
    ],
    "art": "Squared paper with two light clocks: a still one with a straight path of 4 squares, and a moving one with a slanted path of 5 squares across a sideways shift of 3.",
-   "context": "This card uses a drawing with real measurements to show where the slowing of a moving clock comes from."
+   "context": "This card names time dilation and says that every clock and body on board slows alike."
   },
   {
-   "concept": "At everyday speeds the slowing is far too small to notice, and near light's speed it is huge",
+   "term": "How big the slowing is",
+   "concept": "The slowing is tiny at everyday speeds and huge near light's speed.",
    "status": "defined",
    "definition": "The slowing of a moving clock depends on its speed compared with the speed of light. It is tiny at the speeds of cars and planes, and grows without limit as the speed nears the speed of light.",
-   "description": "Nobody noticed moving clocks running slow for thousands of years, because everything people rode was so slow compared with light. From its speed alone, a clock on a passenger plane would lose about one second in ninety thousand years. The International Space Station goes round the Earth at about 28,000 kilometres an hour. An astronaut who stays there for six months comes home about five thousandths of a second younger than if they had stayed on the ground. At three-fifths of light's speed, a clock ticks 4 times for every 5 ticks at home. At 99 per cent of light's speed, one year passes on board for every seven years at home.",
+   "description": "Time dilation depends on one thing: how fast a clock moves compared with light. Einstein's theory gives a formula, and with it we can work out numbers.\n\nNobody noticed moving clocks running slow for thousands of years, because everything people rode was so slow compared with light. From its speed alone, a clock on a passenger plane would lose about one second in ninety thousand years.\n\nThe International Space Station goes round the Earth at about 28,000 kilometres an hour. An astronaut who stays there for six months comes home about five thousandths of a second younger than if they had stayed on the ground.\n\nNow go faster. At three-fifths of light's speed, a clock ticks 4 times for every 5 ticks at home. At 99 per cent of light's speed, one year passes on board for every seven years at home.",
    "examples": [
     "Shubhanshu Shukla of India spent about 18 days on the Space Station in 2025. By the usual sum, his clock fell behind clocks on the ground by about half a thousandth of a second.",
     "Rakesh Sharma, the first Indian in orbit, spent nearly eight days in orbit in 1984. By the same sum, his clock fell behind by about a fifth of a thousandth of a second.",
@@ -171,10 +219,11 @@
    "context": "This card gives the size of the effect, from a plane to a spacecraft near light's speed, so the reader sees why it went unnoticed."
   },
   {
-   "concept": "Tiny particles from the sky show that moving clocks really run slow",
+   "term": "Muons",
+   "concept": "Muons last too briefly to reach the ground unless their clocks run slow.",
    "status": "defined",
    "definition": "A muon is a tiny particle, like a heavy electron, that breaks up into other particles about 2 millionths of a second after it forms. Muons are made high in the air by cosmic rays, which are fast particles arriving from beyond the Earth.",
-   "description": "Fast particles from far beyond the Earth, called cosmic rays, strike the air about 15 kilometres up. They make particles called muons. A muon lasts only about 2 millionths of a second before breaking up. Even at nearly the speed of light, a muon should cover only about 660 metres in that time. Yet muons reach the ground in great numbers. About one passes through each fingernail-sized patch of your body every minute. How do they survive a trip more than twenty times too long? They move so fast that their own clocks run about twenty or more times slower than ours. In 1940 and 1941, Bruno Rossi and David Hall counted muons on a mountain in Colorado and lower down. Far more survived than Newton's time would allow.",
+   "description": "Everyday speeds hide the slowing. Is there any natural speed fast enough to show it? Yes: tiny particles from the sky.\n\nCosmic rays strike the air about 15 kilometres up. They make particles called muons. A muon lasts only about 2 millionths of a second before breaking up.\n\nEven at nearly the speed of light, a muon should cover only about 660 metres in that time. Yet muons reach the ground in great numbers. About one passes through each fingernail-sized patch of your body every minute.\n\nHow do they survive a trip more than twenty times too long? They move so fast that their own clocks run about twenty or more times slower than ours. In 1940 and 1941, Bruno Rossi and David Hall counted muons on a mountain in Colorado and lower down. Far more survived than Newton's time would allow.",
    "examples": [
     "In 1977, scientists at the CERN laboratory in Europe sent muons round a ring at very nearly light's speed. The muons lasted about 29 times longer than muons at rest, as the formula predicts.",
     "In about 1941, Bibha Chowdhuri and Debendra Mohan Bose of Kolkata reported tracks of such cosmic particles. They used photographic plates left on high ground near Darjeeling. Better plates could not be had in wartime, and the war stopped their work. The Nobel Prize for this kind of work went to Cecil Powell in 1950.",
@@ -194,10 +243,11 @@
    "context": "This card gives the first strong evidence that a moving clock runs slow, using particles that fall on us all the time."
   },
   {
-   "concept": "The best clocks now show the slowing at the speed of a bicycle",
+   "term": "Optical clocks",
+   "concept": "Even at the speed of a bicycle, a clock runs slow.",
    "status": "defined",
    "definition": "An optical clock is an atomic clock that counts the beats of visible light from an atom. These beats are about a hundred thousand times quicker than caesium's, so the clock is far more exact.",
-   "description": "Muons move near the speed of light. Does the slowing also happen at ordinary speeds? In 2010, Chin-wen Chou, David Wineland and others in the United States used two clocks, each built round a single atom of aluminium. These clocks count the beats of visible light, which are much faster than caesium's beats. They set the atom in one clock rocking to and fro at about 10 metres each second, the speed of a quick bicycle. That clock ran slower than its twin, by the tiny amount the formula predicts. So the slowing is not something special to tiny, fast particles. It happens to you on a bicycle. It is only too small for any ordinary clock to show.",
+   "description": "Muons move near the speed of light. Does the slowing also happen at ordinary speeds?\n\nIn 2010, Chin-wen Chou, David Wineland and others in the United States used two clocks, each built round a single atom of aluminium. These clocks count the beats of visible light, which are much faster than caesium's beats.\n\nThey set the atom in one clock rocking to and fro at about 10 metres each second, the speed of a quick bicycle. That clock ran slower than its twin, by the tiny amount the formula predicts.\n\nSo the slowing is not something special to tiny, fast particles. It happens to you on a bicycle. It is only too small for any ordinary clock to show.",
    "examples": [
     "In 1971, clocks flown round the world on passenger planes came back disagreeing with clocks left behind by a few hundred billionths of a second.",
     "An optical clock counts about a million billion beats each second, so one missing beat is a very small error.",
@@ -209,10 +259,11 @@
    "context": "This card shows that moving clocks run slow at everyday speeds too, once clocks are good enough to measure it."
   },
   {
-   "concept": "Each watcher finds the other's clock slow, and the twin puzzle shows how that can be",
+   "term": "The twin puzzle",
+   "concept": "If each clock looks slow to the other, the twin who turns round is younger.",
    "status": "defined",
    "definition": "The twin puzzle asks who is younger when two twins meet again, if one of them flew fast to a star and back. Each twin sees the other's clock run slow on the way. The traveller is younger.",
-   "description": "Two spacecraft pass each other. Each crew measures the other crew's clock as running slow. That sounds impossible, but while they keep moving apart they can never set the two clocks side by side to check. In 1911 the French physicist Paul Langevin asked what happens if one comes back. Take twins. One stays at home. The other flies to a star at three-fifths of light's speed and returns. Ten years pass at home, and eight on the ship. When they meet, the traveller really is two years younger. The twins are not equal partners. The traveller fired engines, turned round and changed direction. The twin at home did not. That difference decides whose clock shows less.",
+   "description": "Time dilation seems to lead to a puzzle. Two spacecraft pass each other, and each crew measures the other crew's clock as running slow.\n\nThat sounds impossible, but while they keep moving apart they can never set the two clocks side by side to check.\n\nIn 1911 the French physicist Paul Langevin asked what happens if one comes back. Take twins. One stays at home. The other flies to a star at three-fifths of light's speed and returns. Ten years pass at home, and eight on the ship. When they meet, the traveller really is two years younger.\n\nThe twins are not equal partners. The traveller fired engines, turned round and changed direction. The twin at home did not. That difference decides whose clock shows less.",
    "examples": [
     "Astronaut Scott Kelly spent 340 days on the Space Station in 2015 and 2016 while his twin brother Mark stayed on Earth. By a simple sum Scott came back about 8 thousandths of a second younger than he would otherwise have been. Reports quote different figures.",
     "If neither spacecraft ever turns round, the question 'whose clock is really slow?' has no answer. Each crew is right by its own measurements."
@@ -231,10 +282,11 @@
    "context": "This card deals with the natural objection 'but who is really moving?' and shows how the twin puzzle is resolved."
   },
   {
-   "concept": "Two things that happen 'at the same moment' for you may not for someone moving past",
+   "term": "Same moment",
+   "concept": "Two events at the same moment for you may not be for someone moving past.",
    "status": "defined",
    "definition": "Two events are simultaneous for a watcher if that watcher measures them as happening at the same time. Watchers who move past each other do not agree on which events are simultaneous.",
-   "description": "Stand in the middle of a long train carriage and switch on a lamp. The light reaches the front door and the back door at the same moment, because both are equally far from you. Now ask a friend on the platform, as the train rushes by. For her the light also moves at the one speed of light in both directions. But while it travels, the back door moves towards the light and the front door moves away. So she measures the light reaching the back door first. Neither of you has made a mistake. So there is no single 'now' that stretches across the whole universe for everyone.",
+   "description": "The twin puzzle shows that watchers can disagree about clocks. They can disagree about 'now' too.\n\nStand in the middle of a long train carriage and switch on a lamp. The light reaches the front door and the back door at the same moment, because both are equally far from you.\n\nNow ask a friend on the platform, as the train rushes by. For her the light also moves at the one speed of light in both directions. But while it travels, the back door moves towards the light and the front door moves away. So she measures the light reaching the back door first.\n\nNeither of you has made a mistake. So there is no single 'now' that stretches across the whole universe for everyone.",
    "examples": [
     "The question 'what is happening on a far star right now?' has slightly different answers for two people walking past each other in opposite directions.",
     "The order of two events can differ between watchers only when no signal, not even light, had time to get from one event to the other. So a cause always comes before its effect for everyone."
@@ -245,10 +297,11 @@
    "context": "This card shows that 'at the same time' depends on who is measuring, which is harder to accept than slow clocks."
   },
   {
-   "concept": "A clock nearer a big mass ticks more slowly than a clock higher up",
+   "term": "Gravity and clocks",
+   "concept": "A clock nearer a big mass ticks more slowly than one higher up.",
    "status": "defined",
    "definition": "Mass is the amount of matter in a thing. Gravitational time dilation means that a clock closer to a big mass, such as the Earth, runs slower than a clock farther from it.",
-   "description": "Speed is not the only thing that slows a clock. Einstein worked out between 1907 and 1915 that a clock near a big mass also runs slow. Mass means how much matter a thing has. Matter is a word science uses for what things are made of, and it has no final definition yet. The Earth is a big mass. So a clock on the floor ticks a little more slowly than a clock on the roof. A clock on top of Mount Everest gains about 30 millionths of a second each year over a clock at the seashore. Your head is higher than your feet, so your head is very slightly older than your feet. Over a whole lifetime the difference is less than a millionth of a second.",
+   "description": "Speed is not the only thing that slows a clock. Einstein worked out between 1907 and 1915 that a clock near a big mass also runs slow.\n\nMass means how much matter a thing has. Matter is a word science uses for what things are made of, and it has no final definition yet.\n\nThe Earth is a big mass. So a clock on the floor ticks a little more slowly than a clock on the roof. A clock on top of Mount Everest gains about 30 millionths of a second each year over a clock at the seashore.\n\nYour head is higher than your feet, so your head is very slightly older than your feet. Over a whole lifetime the difference is less than a millionth of a second.",
    "examples": [
     "A family living on the tenth floor ages a few millionths of a second more in a lifetime than a family on the ground floor.",
     "The centre of the Earth is deeper in the Earth's gravity than the surface. A calculation in 2016 found that the centre is about two and a half years younger than the surface.",
@@ -268,10 +321,11 @@
    "context": "This card gives the second way a clock can be slowed: by sitting closer to a big mass such as the Earth."
   },
   {
-   "concept": "How we know: clocks one millimetre apart in height have been caught disagreeing",
+   "term": "Clocks at different heights",
+   "concept": "Clocks at different heights really have been caught disagreeing.",
    "status": "defined",
    "definition": "The slowing of clocks by gravity has been measured directly, by comparing clocks or beams of light at different heights.",
-   "description": "In 1959, Robert Pound and Glen Rebka used a tower 22.5 metres tall at Harvard University in the United States. They sent gamma rays, a kind of light, up the tower. The beat of the rays at the top differed from the beat at the bottom by just the amount Einstein predicted. In 1976 a rocket carried an atomic clock about 10,000 kilometres up, and its clock ran faster than a twin on the ground. In 2010, two optical clocks in one laboratory disagreed when one was lifted by 33 centimetres. In 2022, Jun Ye's team in Colorado measured the difference between the top and the bottom of a cloud of atoms one millimetre tall. In 2020, Hidetoshi Katori's team carried a clock up the Tokyo Skytree tower, 450 metres high, and found the same.",
+   "description": "Is this slowing by gravity real? Yes, and it has been measured many times.\n\nIn 1959, Robert Pound and Glen Rebka used a tower 22.5 metres tall at Harvard University in the United States. They sent gamma rays, a kind of light, up the tower. The beat of the rays at the top differed from the beat at the bottom by just the amount Einstein predicted.\n\nIn 1976 a rocket carried an atomic clock about 10,000 kilometres up, and its clock ran faster than a twin on the ground. In 2010, two optical clocks in one laboratory disagreed when one was lifted by 33 centimetres.\n\nIn 2020, Hidetoshi Katori's team carried a clock up the Tokyo Skytree tower, 450 metres high, and found the same. In 2022, Jun Ye's team in Colorado measured the difference between the top and the bottom of a cloud of atoms one millimetre tall.",
    "examples": [
     "Engineers hope to use such clocks to measure height. A clock that runs slightly fast must be slightly higher, so clocks could map hills and the slow rise and fall of the ground.",
     "Light climbing away from a star loses a little of its beat, and astronomers see this as a small change of colour."
@@ -282,10 +336,11 @@
    "context": "This card gives the evidence that height changes the rate of a clock, from a tower in 1959 to a millimetre in 2022."
   },
   {
-   "concept": "Satellite navigation would fail within a day without both corrections",
+   "term": "Satellite navigation",
+   "concept": "Navigation satellites need both kinds of slowing corrected, or they fail within a day.",
    "status": "defined",
    "definition": "A navigation satellite carries an atomic clock and broadcasts the time. A phone receives the time from several satellites. It works out where it is from the tiny differences between those times.",
-   "description": "A phone finds its place by listening to several satellites. Each one sends out the time from its atomic clock. The signal travels at light's speed, so a time error of one millionth of a second is a distance error of about 300 metres. Now both kinds of slowing matter. The satellites of the American system, called GPS, fly about 20,200 kilometres up at about 14,000 kilometres an hour. Their speed slows their clocks by about 7 millionths of a second each day. Their height, far from the Earth's mass, speeds the clocks up by about 45. The total is about 38 millionths of a second fast each day. Left alone, that would put the map wrong by about 11 kilometres after one day. So the clocks are adjusted for it.",
+   "description": "These tiny differences matter in daily life, because a phone uses them every time it finds its place.\n\nA phone listens to several satellites. Each one sends out the time from its atomic clock. The signal travels at light's speed, so a time error of one millionth of a second is a distance error of about 300 metres.\n\nNow both kinds of slowing matter. The satellites of the American system, called GPS, fly about 20,200 kilometres up at about 14,000 kilometres an hour. Their speed slows their clocks by about 7 millionths of a second each day. Their height, far from the Earth's mass, speeds the clocks up by about 45.\n\nThe total is about 38 millionths of a second fast each day. Left alone, that would put the map wrong by about 11 kilometres after one day. So the clocks are adjusted for it.",
    "examples": [
     "India's own system is called NavIC. Its satellites sit about 36,000 kilometres up and their clocks need the same kinds of correction.",
     "Several atomic clocks bought from abroad failed on an early NavIC satellite in about 2016 and 2017. A satellite launched in 2023 carried an atomic clock made in India.",
@@ -297,10 +352,11 @@
    "context": "This card shows an everyday use: maps on phones work only because engineers allow for both kinds of clock slowing."
   },
   {
-   "concept": "Near a black hole, time slows enormously",
+   "term": "Black holes",
+   "concept": "Near a black hole, time slows enormously.",
    "status": "defined",
    "definition": "A black hole is a place where so much mass is packed so closely that nothing that falls in, not even light, can come out. Its edge is called the event horizon.",
-   "description": "The more mass, and the closer you are to it, the slower your clock runs. A black hole is the extreme case. So much mass is packed together that not even light can leave from inside its edge. That edge is called the event horizon. Suppose a brave explorer hovers just outside it and sends you a flash each second by their own watch. You, far away, receive the flashes hours or years apart. For the explorer, nothing about time feels strange. At the centre of our galaxy sits a black hole with the mass of about four million Suns. In 2018 a star named S2 swung close past it. Two teams, led by Reinhard Genzel and by Andrea Ghez, measured the star's light being stretched as predicted.",
+   "description": "The more mass, and the closer you are to it, the slower your clock runs. A black hole is the extreme case.\n\nSuppose a brave explorer hovers just outside its edge and sends you a flash each second by their own watch. You, far away, receive the flashes hours or years apart. For the explorer, nothing about time feels strange.\n\nThe edge is called the event horizon, and not even light can leave from inside it.\n\nAt the centre of our galaxy sits a black hole with the mass of about four million Suns. In 2018 a star named S2 swung close past it. Two teams, led by Reinhard Genzel and by Andrea Ghez, measured the star's light being stretched as predicted.",
    "examples": [
     "Andrea Ghez shared the Nobel Prize in Physics in 2020 for this work. She was the fourth woman to win that prize.",
     "C. V. Vishveshwara, who later worked in Bengaluru, showed in 1970 that a disturbed black hole settles down by 'ringing' like a struck bell. That ringing was detected in 2015.",
@@ -320,10 +376,11 @@
    "context": "This card takes the slowing of clocks by mass to its extreme, and gives the evidence from the centre of our galaxy."
   },
   {
-   "concept": "Space and time are joined, and what they are made of is not known",
+   "term": "Spacetime",
+   "concept": "Space and time are joined into one thing, and no one yet knows what they are made of.",
    "status": "debated",
    "definition": "Spacetime is the name for space and time treated together as one thing with four directions: three of space and one of time. Science has no final definition of space or of time.",
-   "description": "In 1908, Hermann Minkowski, who had been one of Einstein's teachers, showed a tidy way to hold all this together. Treat time as a fourth direction, beside length, width and height. The four together are called spacetime. Two watchers who move past each other slice spacetime differently into 'space' and 'time'. That is why they disagree about lengths and about clock readings, and still agree on what happened. Mass bends spacetime, and clocks reveal the bending. This picture has passed every test. But it describes how space and time behave. It does not say what they are. Science has no final definition of space, just as it has none of time. Many physicists now suspect that both are built from something deeper.",
+   "description": "Speed and gravity both change time, and they do it through space. So a tidy picture joins the two.\n\nIn 1908, Hermann Minkowski, who had been one of Einstein's teachers, showed a tidy way to hold all this together. Treat time as a fourth direction, beside length, width and height. The four together are called spacetime.\n\nTwo watchers who move past each other slice spacetime differently into 'space' and 'time'. That is why they disagree about lengths and about clock readings, and still agree on what happened. Mass bends spacetime, and clocks reveal the bending.\n\nThis picture has passed every test. But it describes how space and time behave. It does not say what they are. Science has no final definition of space, just as it has none of time. Many physicists now suspect that both are built from something deeper.",
    "examples": [
     "To meet a friend you need four numbers: three to say where, and one to say when.",
     "In 2015, detectors in the United States felt a ripple in spacetime made by two black holes joining more than a billion light years away."
@@ -350,14 +407,28 @@
    "context": "This card joins space and time into one picture, and says honestly that nobody knows what either is made of."
   },
   {
-   "concept": "Why does time run only one way? The best answer so far leaves a deeper puzzle",
+   "term": "The arrow of time",
+   "concept": "Things change one way only: hot cools, eggs break and do not unbreak.",
    "status": "idea",
-   "definition": "The arrow of time is the fact that things change in one direction only: hot things cool, eggs break and do not unbreak. Entropy is a measure of how spread out and mixed up things are.",
-   "description": "A tumbler of hot rasam left on the table cools. Heat flows from the rasam into the air, and never the other way. A dropped egg breaks, and the pieces never leap back together. Yet the laws that govern single atoms work equally well forwards and backwards. A film of two atoms bouncing looks fine run either way. So where does the one-way direction come from? In the 1870s, Ludwig Boltzmann in Austria gave an answer. There are vastly more ways for things to be spread out and mixed than tidy. So change almost always goes from tidy to mixed. But this needs the universe to have started out extremely tidy. Nobody knows why it did.",
+   "definition": "The arrow of time is the fact that things change in one direction only: hot things cool, eggs break and do not unbreak.",
+   "description": "Time is joined to space, but it also seems to have a direction, and space does not.\n\nA tumbler of hot rasam left on the table cools. Heat flows from the rasam into the air, and never the other way. A dropped egg breaks, and the pieces never leap back together.\n\nYet the laws that govern single atoms work equally well forwards and backwards. A film of two atoms bouncing looks fine run either way.\n\nSo where does the one-way direction come from? The British astronomer Arthur Eddington called this one-way direction 'time's arrow' in 1927.",
    "examples": [
-    "A drop of ink spreads through a glass of water in minutes. You could watch for longer than the age of the universe and never see the ink gather back into a drop.",
     "We remember yesterday and not tomorrow. Many physicists think this, too, comes from the same one-way spreading, but the details are not agreed.",
     "The British astronomer Arthur Eddington named this 'time's arrow' in 1927."
+   ],
+   "perspectives": [],
+   "one_view": "That hot things cool and eggs do not unbreak is seen in every kitchen and laboratory. Where the direction comes from is the next card.",
+   "art": "A tumbler of hot rasam cooling, and a dropped egg that breaks, with an arrow pointing one way along a line of time.",
+   "context": "This card shows that change runs one way although the laws of single atoms do not."
+  },
+  {
+   "term": "Entropy",
+   "concept": "Change runs from tidy to mixed, because there are far more mixed ways.",
+   "status": "idea",
+   "definition": "Entropy is a measure of how spread out and mixed up things are.",
+   "description": "Boltzmann's idea answers the puzzle of the last card.\n\nThink of a deck of cards. There is one tidy order and a huge number of mixed-up ones. A shuffle almost always lands on a mixed one.\n\nIn the 1870s, Ludwig Boltzmann in Austria gave this answer for all things. There are vastly more ways for things to be spread out and mixed than tidy. So change almost always goes from tidy to mixed.\n\nBut this needs the universe to have started out extremely tidy. Nobody knows why it did.",
+   "examples": [
+    "A drop of ink spreads through a glass of water in minutes. You could watch for longer than the age of the universe and never see the ink gather back into a drop."
    ],
    "perspectives": [
     {
@@ -373,14 +444,15 @@
      "explanation": "The puzzle is the beginning. The young universe was tidy in one special way that has to do with gravity, and present theories do not explain why."
     }
    ],
-   "art": "A tumbler of steaming rasam cooling in three steps, and beside it a film strip of two bouncing atoms with arrows pointing both ways.",
-   "context": "This card asks why time has a direction, gives the leading explanation, and shows the question it leaves open."
+   "art": "A tidy row of marbles beside a huge crowd of scattered marbles, with the words 'few ways' and 'very many ways'.",
+   "context": "This card gives Boltzmann's answer about spreading and the open question of the tidy start."
   },
   {
-   "concept": "Did time have a beginning? Scientists and old traditions give different answers",
+   "term": "Did time begin?",
+   "concept": "Some say time began with the Big Bang, others say it has no first moment.",
    "status": "idea",
    "definition": "The Big Bang is the hot, dense early state from which the universe has been expanding for about 13.8 billion years. Whether time began then is not known.",
-   "description": "The universe has been expanding and cooling for about 13.8 billion years. Run the film backwards and everything crowds together into a state so hot and dense that Einstein's theory stops giving answers. Was that the beginning of time? Some physicists say yes, and that asking what came 'before' makes no sense. Others think the universe was shrinking before it began to expand, or that it has gone through endless rounds. No measurement can yet choose between them. Many Indian traditions have long pictured time as running in vast repeating cycles with no first moment. A hymn in the Rig Veda about the beginning of everything ends by asking whether anyone truly knows how it began.",
+   "description": "If time runs one way, we can ask where it started.\n\nThe universe has been expanding and cooling for about 13.8 billion years. Run the film backwards and everything crowds together into a state so hot and dense that Einstein's theory stops giving answers.\n\nWas that the beginning of time? Some physicists say yes, and that asking what came 'before' makes no sense. Others think the universe was shrinking before it began to expand, or that it has gone through endless rounds. No measurement can yet choose between them.\n\nMany Indian traditions have long pictured time as running in vast repeating cycles with no first moment. A hymn in the Rig Veda about the beginning of everything ends by asking whether anyone truly knows how it began.",
    "examples": [
     "By the usual reckoning in the Puranas, one day of the creator Brahma lasts 4.32 billion years. This is close in size to the age of the Earth, about 4.5 billion years. The match is a coincidence, since the number was reached by counting cycles and not by measurement.",
     "Jain teaching describes a wheel of time that turns for ever through rising and falling ages, with no creation and no end."
@@ -407,10 +479,11 @@
    "context": "This card sets out what is and is not known about a beginning of time, with scientific ideas and old Indian views kept apart."
   },
   {
-   "concept": "Does time really flow, or do past, present and future all exist together?",
+   "term": "Block universe",
+   "concept": "Does time flow, or do past, present and future all exist together?",
    "status": "debated",
    "definition": "The 'block universe' is the view that all moments, past, present and future, are equally real, like the frames of a film reel. 'Presentism' is the view that only the present moment exists.",
-   "description": "We feel time passing. The present seems real, the past gone and the future not yet made. But remember that watchers moving past each other do not share one 'now'. If there is no single now for everyone, what could it mean for 'the now' to move forward? Many physicists conclude that all moments exist together, like all the pages of a book. They say the passing is something we feel and not something the world does. Late in his life, Einstein wrote to a friend's family that for physicists the split between past, present and future is only a stubborn illusion. Others think this throws away the most obvious fact about being alive. The debate is far from over.",
+   "description": "We have met no single 'now' for everyone, so we can ask what the flow of time really is.\n\nWe feel time passing. The present seems real, the past gone and the future not yet made. But watchers moving past each other do not share one 'now'. If there is no single now for everyone, what could it mean for 'the now' to move forward?\n\nMany physicists conclude that all moments exist together, like all the pages of a book. They say the passing is something we feel and not something the world does.\n\nLate in his life, Einstein wrote to a friend's family that for physicists the split between past, present and future is only a stubborn illusion. Others think this throws away the most obvious fact about being alive. The debate is far from over.",
    "examples": [
     "A film reel holds every frame at once. The story 'happens' only when the frames are shown one after another.",
     "If the future already exists, can you still choose what you will do tomorrow? Thinkers disagree about that too."
@@ -437,10 +510,11 @@
    "context": "This card presents the debate over whether the passing of time is a feature of the world or of our experience."
   },
   {
-   "concept": "Travel to the future is real but tiny, and travel to the past is argued over",
+   "term": "Time travel",
+   "concept": "Travel to the future is real but tiny, and travel to the past is argued over.",
    "status": "debated",
    "definition": "Time travel to the future means coming back to find that more time has passed for others than for you. Time travel to the past would mean arriving at a moment before you set out.",
-   "description": "Every astronaut who returns has travelled a sliver of a second into the future, because less time passed for them than for people at home. Go fast enough, or hover near a black hole, and you could return to find years gone. That is allowed and has been measured in small amounts. Going back is another matter. In 1949 the mathematician Kurt Gödel found that Einstein's equations permit a strange spinning universe in which a traveller could return to their own past. Ours is not that universe. In 1988, Kip Thorne and colleagues showed that a tunnel through spacetime, called a wormhole, might serve as a time machine if one could exist. Nobody has found one.",
+   "description": "Last, we can ask the question everyone asks: can we travel in time?\n\nEvery astronaut who returns has travelled a sliver of a second into the future, because less time passed for them than for people at home. Go fast enough, or hover near a black hole, and you could return to find years gone. That is allowed and has been measured in small amounts.\n\nGoing back is another matter. In 1949 the mathematician Kurt Gödel found that Einstein's equations permit a strange spinning universe in which a traveller could return to their own past. Ours is not that universe.\n\nIn 1988, Kip Thorne and colleagues showed that a tunnel through spacetime, called a wormhole, might serve as a time machine if one could exist. Nobody has found one.",
    "examples": [
     "If you went back and stopped your grandparents from meeting, you would never be born, and so could not go back. Puzzles like this are the main reason many physicists doubt the past can be reached.",
     "In 2009, Stephen Hawking held a party for time travellers and sent out the invitations only afterwards. Nobody came."

@@ -23,25 +23,40 @@
  ],
  "explanations": [
   {
-   "concept": "We find our way in space with three directions and a ruler",
+   "term": "Space and three dimensions",
+   "concept": "Any place can be given by three numbers, so space has three dimensions.",
    "status": "defined",
    "definition": "Space is where things are and where they move. Any place in space can be given by three measurements, which is why space is said to have three dimensions.",
-   "description": "To tell a friend where a lizard is on the wall, you need two numbers: how far along and how far up. To say where a fly is in the room, you need a third number: how far out from the wall. No fourth number is needed. A dimension is a direction you can measure along, and every place in a room needs three. Distance is how much space lies between two places, and we measure it with a ruler, a tape or a beam of light. All of this works so well that we rarely ask what space itself is.",
+   "description": "This lesson asks what space is. First, how do we find things in it?\n\nTo tell a friend where a lizard is on the wall, you need two numbers: how far along and how far up. To say where a fly is in the room, you need a third: how far out from the wall. No fourth number is needed.\n\nA direction you can measure along is called a dimension. Every place in a room needs three of them.\n\nThis works so well that we rarely ask what space itself is.",
    "examples": [
-    "A train seat needs one number along the track. A place on a chessboard needs two. A flat in a tall building needs three: the street, the building and the floor.",
+    "A train seat needs one number along the track. A place on a chessboard needs two. A flat in a tall building needs three: the street, the building and the floor."
+   ],
+   "perspectives": [],
+   "one_view": "That three measurements fix a place is everyday practice and is agreed. What space is comes next, and that is not agreed.",
+   "art": "A room corner with three arrows along the floor edge, the other floor edge and the wall edge, and a fly whose place is marked by three dotted lines.",
+   "context": "This card says how we say where things are, before asking what space is."
+  },
+  {
+   "term": "Distance and the light-year",
+   "concept": "Distance is the gap between two places. Far away, we count it in light-years.",
+   "status": "defined",
+   "definition": "Distance is how much space lies between two places. We measure it with a ruler, a tape or a beam of light.",
+   "description": "Now that we can name a place, we can ask how far apart two places are.\n\nThink of the gap between your seat and the door. A ruler or a tape measures it. Across the sky, a ruler is no use, so we use light instead.\n\nLight takes time to cross a gap, so a gap can be given as a time. That is the idea behind the light-year. Astronomers use it because distances in space are huge.\n\nA star whose light left it about four years ago is about four light-years away. The examples below show this.",
+   "examples": [
     "Distances in space are huge, so astronomers use the light-year, the distance light travels in one year. It is about 9.5 lakh crore kilometres.",
     "The nearest star after the Sun is about 4.2 light-years away. Its light left about four years ago."
    ],
    "perspectives": [],
    "one_view": "That three measurements fix a place is everyday practice and is agreed. What space is comes next, and that is not agreed.",
    "art": "A room corner with three arrows along the floor edge, the other floor edge and the wall edge, and a fly whose place is marked by three dotted lines.",
-   "context": "This card says how we measure where things are, before asking what space is."
+   "context": "This card says how we measure the gap between places, with a ruler or with light."
   },
   {
-   "concept": "What is space? A stage, a set of relations, or a thing that can bend",
+   "term": "What is space?",
+   "concept": "Nobody knows for sure what space is. There are three main ideas.",
    "status": "debated",
    "definition": "Scientists use 'space' to mean what rulers and light beams measure between things. Science has no final definition of what space is.",
-   "description": "Take everything out of a room: the cot, the air, even the light. Is the room's space still there? People who thought hard about this gave different answers. One answer says space is like a stage that would be there even with no actors. Another says space is only a way of speaking about how far things are from each other, so with no things there is no space. A third says space is itself a kind of thing, which can bend, ripple and stretch. The third answer has passed many tests. But it does not say what space is made of.",
+   "description": "We can measure space, but what is it? Take everything out of a room: the cot, the air, even the light. Is the room's space still there?\n\nPeople who thought hard about this gave different answers.\n\nOne answer says space is like a stage that would be there even with no actors. Another says space is only a way of speaking about how far things are from each other, so with no things there is no space. A third says space is itself a kind of thing, which can bend, ripple and stretch.\n\nThe third answer has passed many tests, as later cards show. But it does not say what space is made of.",
    "examples": [
     "Isaac Newton asked us to think of a bucket of water spinning alone in empty space. The water would still climb the sides. He said this shows the bucket is turning compared with space itself.",
     "Ernst Mach answered in 1883 that the bucket is turning compared with all the distant stars. Take the stars away, and nobody knows what the water would do."
@@ -68,10 +83,11 @@
    "context": "This card gives the main rival ideas of what space is and says honestly that the question is open."
   },
   {
-   "concept": "On a flat surface, three rules about straight lines always hold",
+   "term": "Straight lines on flat paper",
+   "concept": "On flat paper, straight lines and triangles follow three simple rules.",
    "status": "defined",
    "definition": "On a flat surface, three rules hold. The shortest path between two points is a straight line. Two straight lines that start side by side never meet. The three corners of any triangle add up to two square corners, which is 180 degrees.",
-   "description": "A straight line is the shortest path between two points. Stretch a thread tight between two pins and you get one. Lines that run side by side and never meet are called parallel, like the two rails of a railway track. A square corner is the corner of a book or a door, and it measures 90 degrees. Now draw any triangle on paper, tear off its three corners, and put the three points together. They always make a straight edge, which is two square corners. About 300 BCE, in Alexandria in Egypt, Euclid built the whole of geometry on rules like these.",
+   "description": "Let us start with a flat sheet of paper, where the rules are easy to see.\n\nStretch a thread tight between two pins. The thread is a straight line. The two rails of a railway track run side by side and never meet. Lines like that are called parallel.\n\nNow take a square corner, like the corner of a book or a door. It measures 90 degrees. Draw any triangle, tear off its three corners and put the three points together. They always make a straight edge, which is two square corners, 90 + 90 = 180 degrees.\n\nAbout 300 BCE, in Alexandria in Egypt, Euclid built the whole of geometry on rules like these.",
    "examples": [
     "A long thin triangle and a short fat triangle both give exactly 180 degrees.",
     "The Sulba Sutras of India, such as Baudhayana's, were written perhaps between 800 and 500 BCE. They give rules for laying out exact squares and square corners with a stretched rope. 'Sulba' means rope or cord.",
@@ -83,25 +99,40 @@
    "context": "This card states the flat-paper rules, so that the next card can break them."
   },
   {
-   "concept": "On a ball, straight lines meet and triangles have corners that add up to more than 180 degrees",
+   "term": "Straight lines on a ball",
+   "concept": "On a ball, the straightest paths are great circles, and they always meet.",
    "status": "defined",
-   "definition": "On the surface of a ball, the straightest possible path is part of a great circle, a circle that cuts the ball into two equal halves. Any two great circles meet, and the corners of a triangle made from them add up to more than 180 degrees.",
-   "description": "Stretch a thread tight between two points on a ball. That is the shortest path on the surface, so it is the ball's own straight line. Now start two such lines side by side at the middle of the ball, both pointing to the top. They are parallel at the start. Follow them, and they meet at the top. Next, make a triangle. Go from the top down to the middle band, a quarter of the way round the band, and back up to the top. Every corner is a square corner. Three square corners make 270 degrees. On paper that is impossible.",
+   "definition": "On the surface of a ball, the straightest possible path is part of a great circle, a circle that cuts the ball into two equal halves. Any two great circles meet.",
+   "description": "Paper is not the only surface. Take a ball, such as a globe. Stretch a thread tight between two points on it. The thread follows the shortest path along the surface, so it is the ball's own straight line.\n\nNow start two such lines side by side at the middle of the ball, both pointing to the top. They are parallel at the start. Follow them, and they meet at the top.\n\nOn paper, parallel lines never meet. So the rules of straight lines change with the shape of the surface. The examples show this on the Earth.",
    "examples": [
     "On the Earth, the lines running north from the Equator through Kochi and through Kolkata start out parallel. They meet at the North Pole.",
-    "Take the North Pole and two points on the Equator, a quarter of the way round the Earth from each other. They make a triangle with three square corners. Each side is about 10,000 kilometres long.",
     "In January 2021 an Air India crew of four women pilots, led by Captain Zoya Aggarwal, flew from San Francisco to Bengaluru over the North Pole. On a flat map this looks like a long way round. On the globe it is close to the straightest path."
    ],
    "perspectives": [],
    "one_view": "The geometry of a ball's surface has been used by sailors and astronomers for more than a thousand years, and no one disputes it.",
    "art": "A globe with a large triangle drawn from the North Pole to two points on the Equator, each corner marked with a small square-corner sign, and the total '270 degrees'.",
-   "context": "This card shows that the rules of straight lines depend on the shape of the surface."
+   "context": "This card shows that straight lines behave differently on a ball."
   },
   {
-   "concept": "A creature on a surface can discover its curve without ever leaving it",
+   "term": "Triangles on a ball",
+   "concept": "On a ball, a triangle's corners add up to more than 180 degrees.",
+   "status": "defined",
+   "definition": "A triangle made from great circles on a ball has corners that add up to more than 180 degrees.",
+   "description": "Now that straight lines meet on a ball, let us build a triangle from them.\n\nGo from the top down to the middle band, a quarter of the way round the band, and back up to the top. Every corner is a square corner.\n\nThree square corners make 3 × 90 = 270 degrees. On paper that is impossible, because there the sum is always 180.\n\nSo the corner sum of a triangle depends on the shape of the surface it is drawn on.",
+   "examples": [
+    "Take the North Pole and two points on the Equator, a quarter of the way round the Earth from each other. They make a triangle with three square corners. Each side is about 10,000 kilometres long."
+   ],
+   "perspectives": [],
+   "one_view": "The geometry of a ball's surface has been used by sailors and astronomers for more than a thousand years, and no one disputes it.",
+   "art": "A globe with a large triangle drawn from the North Pole to two points on the Equator, each corner marked with a small square-corner sign, and the total '270 degrees'.",
+   "context": "This card shows that triangles break the flat-paper rule on a ball."
+  },
+  {
+   "term": "Curvature",
+   "concept": "A surface is curved if its triangles do not add up to 180 degrees. You can test this from inside.",
    "status": "defined",
    "definition": "Curvature is how much a surface or a space differs from flat. It can be found from measurements made entirely inside the surface, such as the corners of a large triangle.",
-   "description": "Think of an ant who lives on a huge ball and can never jump off or look down from above. Can she find out that her world is curved? Yes. She can walk out a large triangle, measure its three corners and add them. If they come to more than 180 degrees, her world is curved like a ball. The German mathematician Carl Friedrich Gauss proved in 1827 that this always works. One thing makes it hard. A small triangle on a big ball is almost flat, and its extra angle is tiny. So the ant needs a very big triangle or a very fine measure.",
+   "description": "Turn the question round. If you lived on the ball, could you tell that it was curved?\n\nThink of an ant who lives on a huge ball and can never jump off or look down from above. She can walk out a large triangle, measure its three corners and add them. If they come to more than 180 degrees, her world is curved like a ball.\n\nHow far a world differs from flat has a name: curvature. The German mathematician Carl Friedrich Gauss proved in 1827 that this test always works.\n\nOne thing makes it hard. A small triangle on a big ball is almost flat, and its extra angle is tiny. So the ant needs a very big triangle or a very fine measure.",
    "examples": [
     "A triangle on the Earth with sides of 100 kilometres has corners that add up to only about six-thousandths of a degree more than 180. That is why the ground looks flat to us.",
     "A sheet of paper rolled into a tube is still flat in this sense. Triangles drawn on it still add up to 180 degrees, and it unrolls without tearing. The peel of an orange cannot be pressed flat without tearing, which shows a ball is truly curved."
@@ -120,10 +151,11 @@
    "context": "This card explains how a curve can be measured from the inside, which is the only way we can ever measure our own space."
   },
   {
-   "concept": "Surveyors' triangles on the curved Earth measured India and its highest mountain",
+   "term": "Triangulation in India",
+   "concept": "Surveyors measure far distances with a chain of triangles, and allow for the Earth's curve.",
    "status": "defined",
    "definition": "Triangulation is a way of measuring large distances by building a chain of triangles and measuring their corners. Over large distances the sums must allow for the curve of the Earth.",
-   "description": "In 1802 surveyors measured a base line about 12 kilometres long near St Thomas Mount in Chennai. From that one line they built triangle after triangle, northwards across India, measuring only the corners. This Great Trigonometrical Survey took most of the century. The triangles were so large that their corners added up to more than 180 degrees, and the surveyors had to correct every one for the Earth's curve. Even their hanging weights did not point truly down near the Himalayas, because the mass of the mountains pulled the weights slightly sideways. From these triangles the height of the world's highest peak was first worked out.",
+   "description": "The ant's test is not only a story. Surveyors in India used triangles on the curved Earth.\n\nIn 1802 they measured a base line about 12 kilometres long near St Thomas Mount in Chennai. From that one line they built triangle after triangle, northwards across India, measuring only the corners. This Great Trigonometrical Survey took most of the century.\n\nThe triangles were so large that their corners added up to more than 180 degrees, and every one had to be corrected for the Earth's curve. Even their hanging weights did not point truly down near the Himalayas. The mass of the mountains pulled the weights slightly sideways.\n\nFrom these triangles the height of the world's highest peak was first worked out.",
    "examples": [
     "By the usual account, Radhanath Sikdar worked out in about 1852 that 'Peak XV' was the highest mountain known. He was a mathematician from Bengal who worked for the Survey. The peak was later named after George Everest, a British head of the Survey.",
     "Sikdar had to correct for the bending of light in the air and for the curve of the Earth across more than 150 kilometres.",
@@ -135,10 +167,11 @@
    "context": "This card shows curved-surface geometry at work in India, and credits the people who did it."
   },
   {
-   "concept": "There is a third kind of surface, curved like a saddle, where triangles add up to less than 180 degrees",
+   "term": "The saddle shape",
+   "concept": "A third shape is curved like a saddle. Triangles there add up to less than 180 degrees.",
    "status": "defined",
    "definition": "A surface can be flat, curved like a ball, or curved like a saddle. On a saddle-like surface, lines that start parallel spread apart, and a triangle's corners add up to less than 180 degrees.",
-   "description": "For about 2,000 years after Euclid, mathematicians tried to prove that parallel lines must stay the same distance apart. They failed. Around 1830 two men, working separately, saw why. János Bolyai, a young army officer in Hungary, and Nikolai Lobachevsky, a professor in Kazan in Russia, each built a complete geometry in which parallel lines spread apart. It had no contradictions. So Euclid's rule was not the only possible one. In 1854 the German mathematician Bernhard Riemann went further. He showed how any space, with any number of dimensions, could be curved. He added that the true shape of our own space can be found only by measuring.",
+   "description": "So far we have met flat paper and the ball. Is there a third kind of surface?\n\nFor about 2,000 years after Euclid, mathematicians tried to prove that parallel lines must stay the same distance apart. They failed.\n\nAround 1830 two men, working separately, saw why. János Bolyai was a young army officer in Hungary. Nikolai Lobachevsky was a professor in Kazan in Russia. Each built a complete geometry in which parallel lines spread apart. It had no contradictions. So Euclid's rule was not the only possible one.\n\nThe shape they described is curved like a saddle. In 1854 the German mathematician Bernhard Riemann went further. He showed how any space, with any number of dimensions, could be curved. He added that the true shape of our own space can be found only by measuring.",
    "examples": [
     "The frilly edge of a kale or lettuce leaf, and of some corals, is a saddle-like surface. There is more edge than a flat sheet has room for, so the edge ruffles.",
     "In 1997 the Latvian mathematician Daina Taimina crocheted the first lasting models of this surface out of wool. She worked in the United States. Students could hold one and fold straight lines on it.",
@@ -150,10 +183,11 @@
    "context": "This card completes the set of possible shapes and credits the people who found the third one."
   },
   {
-   "concept": "Einstein's idea: gravity is the bending of space and time",
+   "term": "Gravity as bent space and time",
+   "concept": "Einstein said gravity is not a pull. Mass bends space and time, and things follow the bend.",
    "status": "defined",
    "definition": "In Einstein's general theory of relativity, of 1915, mass and energy bend space and time around them. Freely falling things and light follow the straightest paths there are in that bent space and time.",
-   "description": "Newton said gravity is a pull between any two masses. It worked superbly, but he could not say how the pull crosses empty space. Einstein gave a new answer. A mass such as the Sun changes the shape of space and time around it. A planet is not being pulled. It is going as straight as it can, as the ants on the ball did, and the bent shape turns its path into an orbit. A person in a falling lift feels no weight at all, and that was Einstein's clue. Science has no final definition of time or of matter either, only ways of measuring them.",
+   "description": "Now use bent surfaces to explain gravity. Newton said gravity is a pull between any two masses. It worked superbly, but he could not say how the pull crosses empty space.\n\nEinstein gave a new answer. A mass such as the Sun changes the shape of space and time around it. A planet is not being pulled. It is going as straight as it can, as the ants on the ball did, and the bent shape turns its path into an orbit.\n\nHis clue was that a person in a falling lift feels no weight at all.\n\nScience has no final definition of time or of matter either, only ways of measuring them.",
    "examples": [
     "Throw a ball across a room. Its curved path is the straightest path it can take through space and time bent by the Earth.",
     "Astronauts on the space station float because they are falling freely around the Earth all the time. Gravity up there is still about nine-tenths as strong as on the ground.",
@@ -177,10 +211,11 @@
    "context": "This card gives Einstein's explanation of gravity, built on the curved-surface ideas from the earlier cards."
   },
   {
-   "concept": "The rubber-sheet picture of bent space helps, and it also misleads",
+   "term": "The rubber-sheet picture",
+   "concept": "The rubber sheet is a helpful picture of bent space, but it has three faults.",
    "status": "defined",
    "definition": "The rubber-sheet model shows a heavy ball making a dip in a stretched sheet, with smaller balls rolling round the dip. It is an aid for the imagination and not a true picture of bent space and time.",
-   "description": "You may have seen this picture: a heavy ball on a stretched sheet, and marbles circling the dip. It gives the feeling of Einstein's idea, but it has three faults. First, the marbles roll into the dip only because the real Earth pulls them down. So the model uses gravity to explain gravity. Second, the sheet is a flat surface bent in a third direction. Real space is not bent 'into' anything that we know of. Third, the sheet bends only space. Near the Earth, almost all of what we feel as gravity comes from the bending of time: clocks lower down run slightly slower.",
+   "description": "You may have met a picture of Einstein's idea in books and videos. It gives the feeling of the idea, but it has three faults.\n\nFirst, the marbles roll into the dip only because the real Earth pulls them down. So the model uses gravity to explain gravity.\n\nSecond, the sheet is a flat surface bent in a third direction. Real space is not bent 'into' anything that we know of.\n\nThird, the sheet bends only space. Near the Earth, almost all of what we feel as gravity comes from the bending of time: clocks lower down run slightly slower.",
    "examples": [
     "A clock on the floor runs slower than a clock on a table by a very tiny amount, and the best clocks can now measure it. That difference in time, from place to place, is what makes a dropped mango fall.",
     "A better small picture is the two ants on the ball. Nothing pulls them, and no outside dip is needed. The shape of their surface is enough."
@@ -191,10 +226,11 @@
    "context": "This card checks a famous picture for errors, so that you do not learn a false simplification."
   },
   {
-   "concept": "Test one: starlight bends as it passes the Sun",
+   "term": "Test one: bending starlight",
+   "concept": "Light bends as it passes the Sun. In 1919 an eclipse showed it.",
    "status": "defined",
    "definition": "Light passing a large mass follows the bent space and time around it, so its path curves. Light that grazes the edge of the Sun is turned by about 1.75 arcseconds.",
-   "description": "If space is bent near the Sun, then light from a star passing close to the Sun should bend, and the star should appear slightly out of place. Stars near the Sun can be seen only during a total eclipse, when the Moon covers the Sun. On 29 May 1919, two British teams photographed such an eclipse. Arthur Eddington went to the island of Príncipe, off West Africa. Andrew Crommelin and Charles Davidson went to Sobral in Brazil. The stars were out of place by about the amount Einstein had predicted, which is twice what Newton's ideas would give. The shift is extremely small.",
+   "description": "How do we know that space bends? Einstein's idea can be tested.\n\nIf space is bent near the Sun, light from a star passing close to the Sun should bend. The star should then appear slightly out of place. Stars near the Sun can be seen only during a total eclipse, when the Moon covers the Sun.\n\nOn 29 May 1919, two British teams photographed such an eclipse. Arthur Eddington went to the island of Príncipe, off West Africa. Andrew Crommelin and Charles Davidson went to Sobral in Brazil.\n\nThe stars were out of place by about the amount Einstein had predicted, which is twice what Newton's ideas would give. The shift is extremely small, measured in arcseconds.",
    "examples": [
     "An arcsecond is one part in 3,600 of a degree. A shift of 1.75 arcseconds is the width of a one-rupee coin seen from about two and a half kilometres away.",
     "Einstein's theory also explained an old puzzle. The oval orbit of Mercury slowly swings round a little faster than Newton's law allows. The extra swing is so slight that one full extra turn would take about 30 lakh years.",
@@ -214,10 +250,11 @@
    "context": "This card gives the first famous test of bent space, with its real doubts."
   },
   {
-   "concept": "Test two: space can ripple, and the ripples have been caught",
+   "term": "Test two: ripples in space",
+   "concept": "Space can ripple, and in 2015 a ripple was caught.",
    "status": "defined",
    "definition": "A gravitational wave is a ripple in the shape of space and time. It spreads outwards at the speed of light when very large masses speed up or collide. As it passes, it stretches and squeezes distances by a very tiny amount.",
-   "description": "If space can bend, a violent event should send ripples through it. Einstein predicted this in 1916 and doubted that anyone would ever detect them. On 14 September 2015, two giant instruments in the United States, called LIGO, caught one. Each has two arms 4 kilometres long, set in an L shape, with laser light running up and down them. A passing ripple made one arm a little longer and the other a little shorter, by a length hundreds of times smaller than a proton, the tiny particle at the centre of a hydrogen atom. The ripple came from two black holes that had spiralled together about 130 crore years ago.",
+   "description": "If space can bend, a violent event should send ripples through it. Einstein predicted this in 1916 and doubted that anyone would ever detect them.\n\nOn 14 September 2015, two giant instruments in the United States, called LIGO, caught one. Each has two arms 4 kilometres long, set in an L shape, with laser light running up and down them.\n\nA passing ripple made one arm a little longer and the other a little shorter. The change was hundreds of times smaller than a proton, the tiny particle at the centre of a hydrogen atom.\n\nThe ripple came from two black holes that had spiralled together long ago, 130 crore years before today.",
    "examples": [
     "In 1970 C. V. Vishveshwara, a physicist from Bengaluru, calculated how a black hole 'rings' like a struck bell after it is disturbed. The 2015 signal ended with exactly such a ringing.",
     "Sanjeev Dhurandhar and his students in Pune worked out, from about 1990, ways to pick such a faint signal out of noise. For years many physicists thought the search was hopeless.",
@@ -229,14 +266,28 @@
    "context": "This card gives the most direct evidence that space is a thing that can move, and names the Indian scientists who made it possible."
   },
   {
-   "concept": "The universe is stretching: far galaxies are getting farther apart",
+   "term": "Redshift",
+   "concept": "Light from far galaxies arrives with its waves stretched towards red.",
+   "status": "defined",
+   "definition": "Redshift is when the waves of light from a galaxy arrive stretched longer, towards the red.",
+   "description": "Now we look at the largest scale. A galaxy is a huge family of stars.\n\nThink of light as a wave. The length of the wave sets its colour, and longer waves are nearer the red end.\n\nFrom 1912 the American astronomer Vesto Slipher measured the light of galaxy after galaxy. He found that most of it arrives with its waves stretched.\n\nThis stretching is what astronomers call redshift. The next card shows what it told them.",
+   "examples": [
+    "Milton Humason left school young, at about fourteen by most accounts. He first worked on the mountain with the mule trains that carried supplies, and later as a cleaner at the observatory. He became one of its finest observers."
+   ],
+   "perspectives": [],
+   "one_view": "That far galaxies are moving apart has been measured in several separate ways and is agreed. How best to describe it is argued in the next card.",
+   "art": "A row of galaxies at increasing distances, each with a longer arrow pointing away, and a light wave below that is drawn tighter at the near end and stretched at the far end.",
+   "context": "This card tells what Vesto Slipher found in the light of galaxies."
+  },
+  {
+   "term": "The expanding universe",
+   "concept": "Far galaxies are getting farther apart. The farther away, the faster.",
    "status": "defined",
    "definition": "The expansion of the universe means that the distances between far-apart galaxies are growing. The farther apart two galaxies are, the faster the distance between them grows.",
-   "description": "A galaxy is a huge family of stars. Light is a wave, and the length of the wave sets its colour. From 1912 the American astronomer Vesto Slipher found that the light of most galaxies arrives with its waves stretched longer, towards the red. In 1927 the Belgian priest and physicist Georges Lemaître put this together with Einstein's theory. He concluded that the universe is expanding, and he worked out the rate. Few people read his paper, which was in French. In 1929 Edwin Hubble published better measurements, using speeds that came mostly from Vesto Slipher, with a few new ones from his colleague Milton Humason. The rule became famous under Hubble's name. In 2018 astronomers voted to call it the Hubble-Lemaître law.",
+   "description": "What does the stretched light mean? In 1927 the Belgian priest and physicist Georges Lemaître put it together with Einstein's theory. He concluded that the universe is expanding, and he worked out the rate. Few people read his paper, which was in French.\n\nIn 1929 Edwin Hubble published better measurements. His speeds came mostly from Vesto Slipher, with a few new ones from his colleague Milton Humason.\n\nThe rule became famous under Hubble's name. In 2018 astronomers voted to call it the Hubble-Lemaître law.",
    "examples": [
     "At today's rate, a very long stretch of empty space grows by about 7 parts in 100 in a hundred crore years.",
-    "The distances to galaxies were measured with a method found by Henrietta Leavitt in 1912. She showed that a certain kind of pulsing star tells you its true brightness by how slowly it pulses.",
-    "Milton Humason left school young, at about fourteen by most accounts. He first worked on the mountain with the mule trains that carried supplies, and later as a cleaner at the observatory. He became one of its finest observers."
+    "The distances to galaxies were measured with a method found by Henrietta Leavitt in 1912. She showed that a certain kind of pulsing star tells you its true brightness by how slowly it pulses."
    ],
    "perspectives": [],
    "one_view": "That far galaxies are moving apart has been measured in several separate ways and is agreed. How best to describe it is argued in the next card.",
@@ -244,10 +295,11 @@
    "context": "This card tells what was found about far galaxies and who found it."
   },
   {
-   "concept": "Is space itself stretching, or are galaxies simply moving apart? And why you are not stretching",
+   "term": "What grows and what does not",
+   "concept": "Only the gaps between far galaxies grow. You, the Earth and our galaxy do not.",
    "status": "defined",
    "definition": "Things held together by their own forces, such as atoms, people, planets and galaxies, do not grow as the universe expands. Only the distances between far-apart groups of galaxies grow.",
-   "description": "Most books say that space itself stretches and carries the galaxies apart, like raisins in rising dough. This picture explains why very distant galaxies can separate faster than light travels: nothing is racing through space. But it leads to a wrong guess, that everything is swelling. Your room is not growing. Atoms are held by electric forces, and the Earth, the Sun's family and our galaxy are held by gravity. These holds are far stronger than the gentle expansion. Even the nearest large galaxy, Andromeda, is moving towards us. Only across gaps of many millions of light-years does the expansion win.",
+   "description": "If the universe is stretching, are you stretching too?\n\nMost books say that space itself stretches and carries the galaxies apart, like raisins in rising dough. This picture explains why very distant galaxies can separate faster than light travels: nothing is racing through space.\n\nBut it leads to a wrong guess, that everything is swelling. Your room is not growing. Atoms are held by electric forces. The Earth, the Sun's family and our galaxy are held by gravity. These holds are far stronger than the gentle expansion.\n\nEven the nearest large galaxy, Andromeda, is moving towards us. Only across gaps of many millions of light-years does the expansion win.",
    "examples": [
     "Andromeda is about 25 lakh light-years away and is approaching our galaxy at about 110 kilometres each second.",
     "Light crossing the expanding universe has its waves stretched on the way. Light that set out as visible light from the earliest galaxies reaches us as invisible infrared rays."
@@ -266,10 +318,11 @@
    "context": "This card says exactly what grows in an expanding universe, and shows that scientists argue about the best words for it."
   },
   {
-   "concept": "The universe is not expanding into anything that we know of",
+   "term": "Expanding into what?",
+   "concept": "The universe needs no outside to expand into.",
    "status": "idea",
    "definition": "In Einstein's theory, an expanding space needs no outside to expand into and no edge. Expansion means only that distances measured inside the space grow.",
-   "description": "A balloon swells into the air of the room. So people ask what the universe swells into. The mathematics does not need any outside. Remember the ant on the ball, who measured her curved world without leaving it. In the same way, 'expanding' is something measured from inside: yesterday's distances between far galaxies were smaller than today's. That is all the word claims. If space goes on for ever, it was endless yesterday too, and every distance in it has grown. An endless thing can still stretch. Whether anything lies 'outside' our space is not known, and no measurement has reached it.",
+   "description": "Here is a question every child asks. What is the universe expanding into?\n\nA balloon swells into the air of the room, so people expect the same here. The mathematics does not need any outside.\n\nRemember the ant on the ball, who measured her curved world without leaving it. In the same way, 'expanding' is something measured from inside: yesterday's distances between far galaxies were smaller than today's. That is all the word claims.\n\nIf space goes on for ever, it was endless yesterday too, and every distance in it has grown. An endless thing can still stretch.\n\nWhether anything lies 'outside' our space is not known, and no measurement has reached it.",
    "examples": [
     "Think of the whole numbers 1, 2, 3 and so on, for ever. Double every one, and you get 2, 4, 6 and so on. The gaps have all doubled, and the list did not need any extra room.",
     "There is no centre either. From any galaxy, all the far galaxies are seen moving away."
@@ -288,10 +341,11 @@
    "context": "This card answers the question every child asks about expansion, and says what is unknown."
   },
   {
-   "concept": "We can see things that are now about 4,600 crore light-years away, in a universe 1,380 crore years old",
+   "term": "The observable universe",
+   "concept": "We can see 4,600 crore light-years out, in a universe 1,380 crore years old.",
    "status": "defined",
    "definition": "The observable universe is the part of the universe from which light has had time to reach us. Its edge is now about 4,600 crore light-years away in every direction.",
-   "description": "The universe has been expanding for about 1,380 crore years, which is 13.8 billion years. Light travels one light-year in a year. So you might expect that the farthest thing we could see is 1,380 crore light-years away. The real figure is more than three times larger. While the oldest light was travelling towards us, the space behind it went on stretching. The places that sent out that light are now about 4,600 crore light-years away. We see them only as they were long ago. What they look like today, nobody can see. Beyond that distance there is surely more universe, whose light has not yet arrived.",
+   "description": "How far can we see? The universe has been expanding for about 1,380 crore years, which is 13.8 billion years. Light travels one light-year in a year. So you might expect the farthest thing we could see to be 1,380 crore light-years away.\n\nThe real figure is more than three times larger. While the oldest light was travelling towards us, the space behind it went on stretching. The places that sent out that light are now about 4,600 crore light-years away.\n\nWe see them only as they were long ago. What they look like today, nobody can see.\n\nBeyond that distance there is surely more universe, whose light has not yet arrived.",
    "examples": [
     "An ant walks along a rubber band towards your finger while you keep stretching the band. When she arrives, the place she started from is much farther away than the distance she actually walked.",
     "The observable universe is about 9,300 crore light-years across. By different counts it holds between about ten thousand crore and two lakh crore galaxies."
@@ -302,10 +356,11 @@
    "context": "This card deals with a number that looks like a mistake and shows why it is right."
   },
   {
-   "concept": "The overall shape of space: flat as far as anyone can measure, and nobody knows the whole",
+   "term": "The shape of space",
+   "concept": "Space looks flat as far as we can measure. Nobody knows the whole.",
    "status": "debated",
    "definition": "Space as a whole could be flat, curved like a ball or curved like a saddle. Measurements show that the part we can see is flat to better than one part in a hundred.",
-   "description": "Astronomers have done the ant's triangle test on the universe. The oldest light in the sky has a pattern of slightly hotter and cooler patches. Physics gives the true size of a typical patch, and the distance the light has travelled is known. That makes a long thin triangle with us at one corner. If space were curved like a ball, the patches would look larger than they should. If it were saddle-shaped, they would look smaller. They look just the size that flat space gives. But we have measured only the part we can see. A small enough piece of a huge ball looks flat too.",
+   "description": "What shape does space have as a whole? Astronomers have done the ant's triangle test on the universe.\n\nThe oldest light in the sky has a pattern of slightly hotter and cooler patches. Physics gives the true size of a typical patch, and the distance the light has travelled is known. That makes a long thin triangle with us at one corner.\n\nIf space were curved like a ball, the patches would look larger than they should. If it were saddle-shaped, they would look smaller. They look just the size that flat space gives.\n\nBut we have measured only the part we can see. A small enough piece of a huge ball looks flat too.",
    "examples": [
     "A telescope called BOOMERanG hung under a balloon that circled Antarctica for ten days, from late December 1998 into January 1999. Its results, published in 2000, gave the first sharp answer that space is close to flat. The Planck satellite sharpened it in 2013 and 2018.",
     "Flat space could still be finite. In a video game, a spaceship that leaves the right edge of the screen comes back on the left. Space might join up with itself like that."
@@ -328,10 +383,11 @@
    "context": "This card tells how the shape of our space was measured and where the measuring runs out."
   },
   {
-   "concept": "What is space made of? Three untested ideas",
+   "term": "What space is made of",
+   "concept": "Nobody knows what space is made of. There are three untested ideas.",
    "status": "idea",
    "definition": "Quantum gravity is the name for the theory, not yet found, that would join Einstein's theory of bent space and time with quantum physics. Several candidates say that space is not smooth or not basic.",
-   "description": "Water looks smooth, but it is made of molecules. Could space be like that? Einstein's theory treats space as perfectly smooth. Quantum physics, which rules the very small, suggests nothing is perfectly smooth. Physicists expect the two to clash at a length called the Planck length. It is about a millionth of a billionth of a billionth of a billionth of a centimetre. No instrument can look at anything so small, or anywhere near it. So there are ideas and no tests yet. Every one of these ideas says that the space we move through is built from something that is not space.",
+   "description": "Is space itself made of something? Water looks smooth, but it is made of molecules. Could space be like that?\n\nEinstein's theory treats space as perfectly smooth. Quantum physics, which rules the very small, suggests nothing is perfectly smooth. Physicists expect the two to clash at a length called the Planck length. It is about a millionth of a billionth of a billionth of a billionth of a centimetre.\n\nNo instrument can look at anything so small, or anywhere near it. So there are ideas and no tests yet.\n\nEvery one of these ideas says that the space we move through is built from something that is not space.",
    "examples": [
     "In 1986 Abhay Ashtekar, a physicist born in Maharashtra, rewrote Einstein's equations in a new form. From it grew loop quantum gravity, in which space is woven from tiny loops, and areas and volumes come in smallest possible steps.",
     "String theory says the basic things are tiny vibrating strings, and needs more dimensions of space than the three we see, curled up too small to notice.",
@@ -355,10 +411,11 @@
    "context": "This card takes the question 'what is space?' to the edge of today's physics and says plainly that nothing here is tested."
   },
   {
-   "concept": "Old Indian thinkers disagreed about space, as physicists do now",
+   "term": "Indian ideas of space",
+   "concept": "Old Indian thinkers asked what space is, and they disagreed.",
    "status": "idea",
    "definition": "Indian schools of thought used words such as akasha and dik for space, and gave different accounts of what space is.",
-   "description": "The question in this lesson is old in India, and the answers differed. The Vaisheshika school, whose founding text is credited to the sage Kanada, listed nine basic kinds of real thing. Two of them concern space: akasha, an all-filling substance, and dik, direction, by which we say east, west, near and far. The Jains held that space is a substance whose one work is to give room, and that beyond the world lies endless space where nothing can move. Many Buddhist thinkers answered that space is not a thing at all. It is only the absence of anything in the way.",
+   "description": "The question we have been asking is old in India, and the answers differed.\n\nThe Vaisheshika school, whose founding text is credited to the sage Kanada, listed nine basic kinds of real thing. Two of them concern space. Akasha is an all-filling substance. Dik is direction, by which we say east, west, near and far.\n\nThe Jains held that space is a substance whose one work is to give room. Beyond the world lies endless space where nothing can move.\n\nMany Buddhist thinkers answered that space is not a thing at all. It is only the absence of anything in the way.",
    "examples": [
     "The Jain view has two more substances beside space: one that lets things move and one that lets them rest. Outside the world these are missing, which is why nothing can travel there.",
     "The Buddhist answer, that space is not a thing, is in the spirit of Leibniz's, and it came more than a thousand years before him. The Jain and Vaisheshika answers are closer to Newton's."
@@ -381,10 +438,11 @@
    "context": "This card sets India's old debates about space beside the modern ones and shows that they ask the same question."
   },
   {
-   "concept": "Living beings build their own maps of space",
+   "term": "Living maps of space",
+   "concept": "Living beings find their way by building their own maps of space.",
    "status": "defined",
    "definition": "Animals, including humans, find their way using inner maps made by the nervous system or by other means. Different beings measure space in different ways.",
-   "description": "The space of physics is one matter, and the space a living being finds their way in is another. A desert ant in the Sahara walks a winding path to find food and then runs home in a straight line. In 2006 scientists glued tiny stilts to some ants' legs for the walk home. Those ants ran too far. Ants with shortened legs stopped too soon. The ants had been counting their steps. Honeybees tell hive-mates where flowers are by a dance that gives the direction and the distance. In the brains of rats, and of humans, special cells fire in a grid pattern as the animal moves about.",
+   "description": "The space of physics is one matter. The space a living being finds their way in is another.\n\nA desert ant in the Sahara walks a winding path to find food and then runs home in a straight line. In 2006 scientists glued tiny stilts to some ants' legs for the walk home. Those ants ran too far. Ants with shortened legs stopped too soon. The ants had been counting their steps.\n\nHoneybees tell hive-mates where flowers are by a dance that gives the direction and the distance.\n\nIn the brains of rats, and of humans, special cells fire in a grid pattern as the animal moves about. Like our three numbers and a ruler, these are ways of finding a place.",
    "examples": [
     "May-Britt Moser and Edvard Moser found the grid cells in Norway in 2005. With John O'Keefe, who had found 'place cells' in 1971, they received a Nobel Prize in 2014.",
     "A bat maps a dark cave by the echoes of the bat's own calls. A plant's root grows towards water and away from light. Whether any of them experiences space as we do, nobody knows."
