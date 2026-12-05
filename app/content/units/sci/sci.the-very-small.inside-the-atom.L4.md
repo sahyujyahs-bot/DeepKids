@@ -55,152 +55,310 @@
 - **scatter**: To send in many directions after a hit. Scientists study how a beam of particles scatters to learn what it hit. *e.g.* The few particles that bounced straight back from the gold foil told Rutherford that the nucleus is heavy.
 
 ## Explanations
-### For more than two thousand years, the atom was pictured as a hard ball with nothing inside · *defined*
+### Atom · *defined*
+**In short:** An atom is the smallest piece of a thing that is still that thing.
+
 **Definition:** An atom is the smallest piece of an element, such as gold or oxygen, that is still that element.
 
-Long ago, thinkers in India and Greece reasoned that if you keep cutting a thing, you must reach a piece that cannot be cut. They had no way to test this. The Greek word 'atomos' means 'cannot be cut'. In the early 1800s the English teacher John Dalton used atoms to explain why substances join in fixed amounts. He pictured each atom as a tiny solid ball. For nearly a hundred years after Dalton, that was the picture. An atom had no parts, by its very name.
+Start with a question: if you keep cutting a gold ring into smaller and smaller bits, does it ever stop?
+
+Long ago, thinkers in India and Greece reasoned that it must stop at a piece that cannot be cut. They had no way to test this. The Greek word 'atomos' means 'cannot be cut'.
+
+In the early 1800s the English teacher John Dalton used atoms to explain why substances join in fixed amounts. He pictured each atom as a tiny solid ball.
+
+For nearly a hundred years after Dalton, that was the picture. An atom had no parts, by its very name.
 - e.g. About ten million atoms side by side would make a line one millimetre long.
 - e.g. A gold ring is made of gold atoms. In Dalton's picture, each one was a solid ball of gold with no inside.
 - **Kanada, who started the Vaisheshika school in India, more than two thousand years ago:** Kanada taught that everything is built of paramanu, pieces too small to see that cannot be divided or destroyed. Later teachers of his school said that they join in twos and threes to make the things we see. Scholars do not agree on when he lived.
 - **Democritus of Greece, about 400 BCE:** Democritus taught that there are only atoms and empty space. Atoms differ in shape and size, and they hook together to make all things.
 - **Jain thinkers:** Jain texts also describe a smallest particle of matter, also called paramanu. They hold that such particles can combine, and that one particle takes up one point of space.
-### A rubbed comb picks up paper, which shows that matter holds electric charge · *defined*
+### Electric charge · *defined*
+**In short:** Rubbing moves electric charge, so charge must be inside matter.
+
 **Definition:** Electric charge is a property of matter that comes in two kinds, called positive and negative. Unlike charges attract each other, and like charges repel.
 
-Run a dry plastic comb through dry hair a few times, then hold it near tiny bits of paper. The paper should jump to the comb. Nothing was added to the comb that you can see. Rubbing moved something from the hair to the comb. That something is electric charge. There are two kinds. Two things with the same kind push each other away. Two things with different kinds attract. If rubbing can move charge, then charge must already be inside ordinary matter. Scientists can measure charge exactly. What charge finally is, nobody can say.
+If an atom were a plain ball, a rubbed comb would do nothing. Try it. Run a dry plastic comb through dry hair a few times, then hold it near tiny bits of paper. The paper should jump to the comb.
+
+Nothing you can see was added to the comb. Rubbing moved something from the hair to the comb. That something is electric charge.
+
+There are two kinds. Two things with the same kind push each other away. Two things with different kinds pull together.
+
+So if rubbing can move charge, charge must already be inside ordinary matter. Scientists can measure charge exactly. What charge finally is, nobody can say.
 - e.g. On a dry day, a nylon shirt pulled off over your head may crackle. That is charge jumping back.
 - e.g. The American scientist Benjamin Franklin chose the names 'positive' and 'negative' in the 1700s. The names could just as well have been the other way round.
-### J. J. Thomson found the electron, a piece far lighter than any atom · *defined*
+### The electron · *defined*
+**In short:** The electron is a tiny negative piece found inside every atom.
+
 **Definition:** An electron is a particle with a negative electric charge. It is about 1,800 times lighter than the lightest atom.
 
-In 1897, in Cambridge in England, J. J. Thomson studied a glowing beam inside a glass tube with nearly all the air pumped out. He bent the beam with magnets and with charged plates. From the bending he worked out that the beam was made of particles with negative charge. Each was far lighter than a hydrogen atom, the lightest atom there is. He got the same particles whatever metal he used in the tube. So these particles were inside every kind of atom. The atom had a part, and the 'uncuttable' was cut.
+Charge is inside matter, but where does it come from? In 1897, in Cambridge in England, J. J. Thomson studied a glowing beam inside a glass tube with nearly all the air pumped out.
+
+He bent the beam with magnets and with charged plates. From the bending he worked out that the beam was made of particles with negative charge. Each was far lighter than a hydrogen atom, the lightest atom there is.
+
+He got the same particles whatever metal he used in the tube. So these particles were inside every kind of atom.
+
+The atom had a part, and the 'uncuttable' was cut.
 - e.g. It takes about 1,836 electrons to weigh as much as one hydrogen atom.
 - e.g. Robert Millikan's laboratory in Chicago measured the charge on one electron, from about 1909. His student Harvey Fletcher worked on it too. He was left off the first paper and got little credit.
 - e.g. The charge you move to a comb by rubbing it is made of electrons.
-### Thomson's guess: the electrons sit in a soft ball of positive charge · *defined*
+### Plum pudding model · *defined*
+**In short:** Thomson guessed the electrons sit in a soft ball of positive charge.
+
 **Definition:** A model is a picture or description that scientists build to explain what they have measured. It is kept while it fits the evidence and changed when it does not.
 
-An atom as a whole has no charge. If there are negative electrons in it, there must be positive charge to balance them. Nobody knew where. In 1904 Thomson made a sensible guess. The positive charge is spread through the whole atom, like the dough of a bun, and the electrons are dotted in it like raisins. This was called the plum pudding model. It fitted everything known at the time. In the same year a physicist in Japan made a very different guess.
+Now we have electrons, so where does the positive charge sit? An atom as a whole has no charge. If negative electrons are inside it, positive charge must balance them. Nobody knew where.
+
+In 1904 Thomson made a sensible guess. The positive charge is spread through the whole atom, like the dough of a bun, and the electrons are dotted in it like raisins.
+
+This was called the plum pudding model. It fitted everything known at the time.
+
+In the same year a physicist in Japan made a very different guess.
 - e.g. In a raisin bun, the dough fills the bun and the raisins are scattered through it. Thomson's atom was soft all the way through, with no hard centre.
 - e.g. A model need not be an object. A drawing, a sum or a story can be a model, if it lets you predict what a test will show.
 - **J. J. Thomson, in 1904:** Positive charge fills the atom evenly. The electrons arrange themselves inside it in rings, held in place by the balance of attraction and repulsion.
 - **Hantaro Nagaoka, at the University of Tokyo, in 1904:** The atom has a large positive centre with electrons circling it in rings, like the rings of Saturn. Nagaoka gave up the idea a few years later because the rings would not be steady. He was closer to the truth than he knew.
-### The test: fire tiny fast particles at a very thin sheet of gold · *defined*
+### The gold foil test · *defined*
+**In short:** To look inside an atom, fire tiny fast particles at it and watch where they go.
+
 **Definition:** To find out what you cannot see, send something at it and study how that something comes back.
 
-In 1909 in Manchester, Hans Geiger and a very young student, Ernest Marsden, ran a test set by Ernest Rutherford. They aimed a narrow stream of tiny, fast, positive particles at gold foil far thinner than a hair. These particles came from a radioactive material kept in a lead box. A screen around the foil gave a tiny flash wherever a particle struck. If atoms were soft all through, as Thomson pictured, every particle should pass nearly straight through. Geiger and Marsden sat in the dark for hours and counted flashes.
+A guess needs a test, but atoms are far too small to see. So how do you look inside one? You throw things at it.
+
+In 1909 in Manchester, Hans Geiger and a very young student, Ernest Marsden, ran a test set by Ernest Rutherford. They aimed a narrow stream of tiny, fast, positive particles at gold foil far thinner than a hair. The particles came from a material in a lead box that throws them out.
+
+A screen around the foil gave a tiny flash wherever a particle struck.
+
+If atoms were soft all through, as Thomson pictured, every particle should pass nearly straight through. Geiger and Marsden sat in the dark for hours and counted flashes.
 - e.g. Throw a tennis ball at a hanging bedsheet and the ball pushes through with hardly a turn. That is what the plum pudding model predicted.
 - e.g. In the Hidden Shape test you roll marbles under a board and watch where they come out. You are doing what Geiger and Marsden did.
 - e.g. Radioactive materials are handled only in special laboratories, never at home.
-### A few particles bounced straight back, so the atom has a tiny, heavy centre · *defined*
+### The nucleus · *defined*
+**In short:** A few particles bounced back, so every atom has a tiny, heavy centre.
+
 **Definition:** The nucleus is the tiny, heavy, positively charged centre of an atom.
 
-Nearly all the particles went straight through the gold, as expected. But a very few came back towards the side they had come from. In their first careful count, about one in every 8,000 did. Rutherford said later that it was almost as surprising as firing a huge shell at tissue paper and having it come back at you. A soft bun cannot turn a fast particle round. Only something very small, very heavy and positive could do it. In 1911 Rutherford gave the answer. Almost all of an atom's matter, and all its positive charge, is packed into a tiny centre. He called it the nucleus.
+Now the result. Nearly all the particles went straight through the gold, as expected. But a very few came back towards the side they had come from. In their first careful count, about one in every 8,000 did.
+
+Rutherford said later that it was almost as surprising as firing a huge shell at tissue paper and having it come back at you.
+
+A soft bun cannot turn a fast particle round. Only something very small, very heavy and positive could do it.
+
+In 1911 Rutherford gave the answer. Almost all of an atom's matter, and all its positive charge, is packed into a tiny centre. He called it the nucleus.
 - e.g. Most particles missed the nucleus and sailed through. That showed the nucleus is a very small target.
 - e.g. The few that came back had run almost head-on into a nucleus. That showed it is heavy and repels positive particles strongly.
-### How small the nucleus is, and how heavy · *defined*
+### Size of the nucleus · *defined*
+**In short:** The nucleus is far smaller than the atom, yet it holds nearly all the weight.
+
 **Definition:** The nucleus is about ten thousand to one lakh times narrower than the atom. Yet it holds more than 99.9 per cent of the atom's mass.
 
-Picture a hydrogen atom blown up until it is as wide as a cricket ground. Its nucleus would be about the size of a mustard seed on the pitch. That seed would hold nearly all the atom's matter. The single electron, far lighter, would be spread through the rest of the ground. Matter in a nucleus is packed unbelievably tightly. A teaspoon filled with nothing but nuclei, touching each other, would weigh roughly a billion tonnes.
+How small is that centre, and how heavy? Picture a hydrogen atom blown up until it is as wide as a cricket ground.
+
+Its nucleus would be about the size of a mustard seed on the pitch. That seed would hold nearly all the atom's matter. The single electron, far lighter, would be spread through the rest of the ground.
+
+Matter in a nucleus is packed unbelievably tightly. A teaspoon filled with nothing but nuclei, touching each other, would weigh roughly a billion tonnes.
 - e.g. A hydrogen atom is about one ten-millionth of a millimetre wide. Its nucleus is roughly 60,000 times narrower still.
 - e.g. Of every 1,000 grams of your body, less than half a gram is electrons. Almost all the rest is nuclei.
-### Is an atom 'mostly empty space'? It depends what you mean by empty · *defined*
+### Is an atom empty? · *defined*
+**In short:** Mostly the nucleus holds the weight, but the rest of an atom is not empty.
+
 **Definition:** The space around the nucleus holds very little mass, but it is filled by the atom's electrons and their electric attraction and repulsion.
 
-Many books say that an atom is mostly empty space. In one way that is true. Nearly all the mass sits in the tiny nucleus. But the rest of the atom is not a hollow with nothing in it. The electrons are spread through it, and their electric charge fills it. That is a large part of why your hand does not sink through the table. The electrons at the surface of your hand and the electrons at the surface of the table repel each other. So 'empty' is a word to use with care. A word of care: science has no final definition of 'space' either. We use it for the room in which things sit and move, and physicists still argue about what space itself is.
+The nucleus is a seed in a cricket ground, so is the rest empty? Many books say an atom is mostly empty space. In one way that is true. Nearly all the weight sits in the tiny nucleus.
+
+But the rest of the atom is not a hollow with nothing in it. The electrons are spread through it, and their electric charge fills it.
+
+That is a large part of why your hand does not sink through the table. The electrons at the surface of your hand and the electrons at the surface of the table repel each other.
+
+So 'empty' is a word to use with care. Science has no final definition of 'space' either. We use it for the room in which things sit and move, and physicists still argue about what space itself is.
 - e.g. A ceiling fan that is switched off has wide gaps between its blades. Switched on, the blades are everywhere at once and nothing gets through. Do not test this with your hand.
 - e.g. When you press on a table, no atom of your finger slides in among the atoms of the table.
 - **Many school books and popular science writers:** If you count only where the mass is, an atom is more than 99.99 per cent empty. Saying so shakes our feeling that solid things are packed full.
 - **Physicists who work with atoms:** An electron is not a speck with empty road around it. Its charge is spread through the whole atom. That spread-out charge is what gives a thing its size and its hardness, so they prefer not to call it empty.
-### The nucleus holds protons, and the number of protons names the element · *defined*
+### Protons · *defined*
+**In short:** The number of protons in the nucleus decides which element an atom is.
+
 **Definition:** A proton is a particle in the nucleus with one positive charge. Every atom of the same element has the same number of protons.
 
-What is the nucleus made of? Rutherford found that the nucleus of hydrogen, the lightest atom, is a single positive particle. In 1920 he named it the proton. Other nuclei hold more protons. The number of protons is what makes an atom the element it is. One proton is always hydrogen. Six is always carbon. Eight is always oxygen. Seventy-nine is always gold. An atom with no overall charge has as many electrons outside as protons inside.
+Now look inside the nucleus. What is it made of? Rutherford found that the nucleus of hydrogen, the lightest atom, is a single positive particle. In 1920 he named it the proton. Other nuclei hold more protons.
+
+The number of protons is what makes an atom the element it is. One proton is always hydrogen. Six is always carbon. Eight is always oxygen. Seventy-nine is always gold.
+
+An atom with no overall charge has as many electrons outside as protons inside.
 - e.g. In 1913 the young English physicist Henry Moseley showed by measurement that each element has its own whole number of positive charges. He was killed in the First World War in 1915, at the age of 27.
 - e.g. Lead has 82 protons and gold has 79. To turn lead into gold you would have to take three protons out of each nucleus. This has been done for a few atoms in huge machines, at a cost far above the worth of the gold.
-### Neutrons: the particles with no charge that were missing from the count · *defined*
+### Neutrons · *defined*
+**In short:** The nucleus also holds neutrons, which have no charge.
+
 **Definition:** A neutron is a particle in the nucleus with no electric charge. It weighs about the same as a proton.
 
-There was a puzzle. A helium nucleus has two protons, but it weighs about as much as four. Rutherford guessed in 1920 that the nucleus also holds a particle with no charge. A particle with no charge is very hard to catch, because charged plates and magnets do not bend its path. In 1932 James Chadwick found it and named it the neutron. Atoms of one element can have different numbers of neutrons. These are called isotopes of the element.
+Protons are not the whole story. A helium nucleus has two protons, but it weighs about as much as four. Something was missing from the count.
+
+Rutherford guessed in 1920 that the nucleus also holds a particle with no charge. Such a particle is very hard to catch, because charged plates and magnets do not bend its path.
+
+In 1932 James Chadwick found it and named it the neutron.
+- e.g. A neutron outside a nucleus does not last. On average it changes into a proton and other particles in about 15 minutes.
+### Isotopes · *defined*
+**In short:** Same element, different neutron count: that is an isotope.
+
+**Definition:** Isotopes are atoms of one element that have different numbers of neutrons.
+
+Now we can count three parts: electrons, protons and neutrons. The proton number fixes the element. The neutron number is free to differ.
+
+Give atoms of one element different numbers of neutrons and you get isotopes.
+
+They are all the same element, because they all have the same protons.
 - e.g. Every carbon atom has 6 protons. Most have 6 neutrons as well. A few have 7, and a very few have 8. All are carbon.
 - e.g. The word 'isotope' was suggested in 1913 by Margaret Todd, a Scottish doctor and writer, to the chemist Frederick Soddy. It means 'same place', because isotopes share one place in the table of elements.
-- e.g. A neutron outside a nucleus does not last. On average it changes into a proton and other particles in about 15 minutes.
-### Protons repel each other, so something stronger must hold the nucleus together · *defined*
+### The strong force · *defined*
+**In short:** A stronger pull than electric push holds the nucleus together.
+
 **Definition:** The strong force is an attraction between the particles of a nucleus. It is far stronger than electric repulsion, but it reaches only across a nucleus.
 
-Like charges repel. So the protons squeezed into a nucleus should fly apart. They do not. There must be a stronger attraction holding them. It is called the strong force. It acts on protons and neutrons alike, and only when they are almost touching. Step a little outside the nucleus and it fades to nothing. That is why we never notice it in daily life. In 1935 the Japanese physicist Hideki Yukawa predicted that a new particle carries this force.
+Back in the nucleus there is a problem. Like charges repel, and a nucleus packs protons close together. So the protons should fly apart. They do not. Something stronger must hold them.
+
+That something is the strong force. It acts on protons and neutrons alike, and only when they are almost touching. Step a little outside the nucleus and it fades to nothing. That is why we never notice it in daily life.
+
+In 1935 the Japanese physicist Hideki Yukawa predicted that a new particle carries this force.
 - e.g. Two strong magnets held with like ends together push apart. Protons push apart in the same way, and the strong force overcomes that push.
 - e.g. In the early 1940s in Calcutta, Bibha Chowdhuri and Debendra Mohan Bose put photographic plates up in the hills near Darjeeling. They found tracks of particles like Yukawa's. Wartime shortages kept them from getting better plates. In 1947 a team in England led by Cecil Powell, using better plates, was credited with the find. Historians still discuss how far the Calcutta tracks showed the same particle. Many say that Chowdhuri's work deserves more credit.
-### The planet picture had a flaw, and Niels Bohr mended it with fixed energy levels · *defined*
+### Energy levels · *defined*
+**In short:** Electrons can have only fixed amounts of energy, like steps on a ladder.
+
 **Definition:** An energy level is one of the fixed amounts of energy that an electron in an atom can have. An electron gives out light when it drops from a higher level to a lower one.
 
-After 1911 people drew electrons circling the nucleus like planets round the Sun. But there was a flaw. By the laws known then, a circling charge must give off light, lose energy and spiral into the nucleus in an instant. Atoms plainly do not collapse. In 1913 the Danish physicist Niels Bohr proposed a new rule. An electron can have only certain fixed energies, like the steps of a ladder, with nothing in between. On a step it does not give off light. When it drops to a lower step, it gives out light of one exact colour.
+The nucleus is in the centre, so where are the electrons? After 1911 people drew them circling the nucleus like planets round the Sun. But there was a flaw.
+
+By the laws known then, a circling charge must give off light, lose energy and spiral into the nucleus in an instant. Atoms plainly do not collapse.
+
+In 1913 the Danish physicist Niels Bohr proposed a new rule. An electron can have only certain fixed energies, like the steps of a ladder, with nothing in between.
+
+On a step it does not give off light. Each drop to a lower step sends out light of one exact colour.
 - e.g. Hot sodium gives out a strong yellow light. That is why many street lamps are yellow. The colour is the size of one electron step in the sodium atom.
 - e.g. Each element gives its own set of colours, like a signature. Astronomers use these to tell what stars are made of.
 - **Niels Bohr, in 1913:** Fixed levels explain exactly the colours of light that hydrogen gives out, which no earlier model could do. Bohr could not say why only those levels are allowed.
 - **Physicists of the 1920s, such as Werner Heisenberg and Erwin Schrodinger:** Bohr's ladder is right, but his electron still runs on a track like a tiny planet. That part does not fit later tests. The levels belong to something that is not a small ball on a path.
-### An electron in an atom is better pictured as a cloud than as a ball on a track · *defined*
+### Electron cloud · *defined*
+**In short:** Today we picture an electron as a cloud of chances, not a ball on a track.
+
 **Definition:** The electron cloud is a map of where an electron is likely to be found around a nucleus. It is thick where finding the electron is likely and thin where it is unlikely.
 
-In 1926 Erwin Schrodinger wrote an equation that treats the electron in an atom as a kind of standing wave around the nucleus. The equation does not give a path. It gives the chance of finding the electron at each place. Draw that chance as shading and you get a cloud. This is the picture scientists use today, and it predicts measurements very exactly. The drawing of little balls on rings is kept because it is easy to draw. It is a simplified model.
+Bohr's ladder is right, but the little ball on a track still did not fit. What replaced it? In 1926 Erwin Schrodinger wrote an equation that treats the electron in an atom as a kind of standing wave around the nucleus.
+
+The equation does not give a path. It gives the chance of finding the electron at each place. Draw that chance as shading and you get a cloud.
+
+This is the picture scientists use today, and it predicts measurements very exactly.
+
+The drawing of little balls on rings is kept because it is easy to draw. It is a simplified model.
 - e.g. For hydrogen in its lowest level the cloud is a fuzzy ball, thickest near the nucleus.
 - e.g. A map of where a street dog is most often found tells you where to look. It does not tell you where she is this minute. The electron cloud is a map of that kind.
 - **Niels Bohr and Werner Heisenberg:** Before it is measured, the electron has no exact place. The cloud is all there is to say. In physics a 'measurement' means any meeting with a detector or another particle. It does not need a mind.
 - **Albert Einstein:** The equation works, but it must be an incomplete description. He held that a full theory would say where the electron really is.
 - **Louis de Broglie, and later David Bohm:** The electron is a real particle with a real place at every moment, and it is guided by a real wave. This picture gives the same predictions and is held by a smaller group.
-### Why atoms take up room: no two electrons in an atom can be in the same state · *defined*
+### Exclusion principle · *defined*
+**In short:** No two electrons can share one state, so electrons stack in levels.
+
 **Definition:** The exclusion principle says that two electrons cannot share exactly the same state. So the electrons of an atom must fill different levels, one above another.
 
-If attraction pulls electrons towards the nucleus, why do they not all crowd into the lowest level? In 1925 Wolfgang Pauli found the rule. No two electrons in an atom may be in exactly the same state. The lowest level takes two, and then it is full. The next electrons must go higher and farther out. This stacking gives big atoms their size, and it gives each element its own behaviour. Light is different. Any number of particles of light can share one state.
+If attraction pulls electrons towards the nucleus, why do they not all crowd into the lowest level? In 1925 Wolfgang Pauli found the rule. No two electrons in an atom may be in exactly the same state.
+
+The lowest level takes two, and then it is full. The next electrons must go higher and farther out.
+
+This stacking gives big atoms their size, and it gives each element its own behaviour.
+
+Light is different. Any number of particles of light can share one state.
 - e.g. A row of seats in a hall holds one person per seat. When the front row is full, the next person sits farther back. Electrons fill an atom in that way.
 - e.g. In 1924 Satyendra Nath Bose, teaching at Dhaka, worked out the correct way to count particles of light. He sent his paper to Albert Einstein, who had it published. Particles that can crowd into one state are now called bosons, after Bose.
-### The outermost electrons are the part of an atom that meets the world · *defined*
+### Outer electrons and ions · *defined*
+**In short:** The outer electrons are the part of an atom that meets the world.
+
 **Definition:** An ion is an atom that has lost or gained one or more electrons, so that it carries an electric charge.
 
-The nucleus is buried deep in the middle. When two atoms meet, only their outer electrons come near each other. So almost everything we notice about matter is the work of outer electrons: touch, colour, how things join, and electric current in a wire. Outer electrons can also be knocked off. An atom that has lost or gained electrons is called an ion. It is still the same element, because its protons have not changed.
+With the electrons stacked in levels, the nucleus is buried deep in the middle. When two atoms meet, only their outer electrons come near each other.
+
+So almost everything we notice about matter is the work of outer electrons: touch, colour, how things join, and electric current in a wire.
+
+Outer electrons can also be knocked off. An atom that has lost or gained electrons is called an ion. It is still the same element, because its protons have not changed.
 - e.g. When you rub a comb on hair, outer electrons move from one to the other. No nucleus is disturbed.
 - e.g. In 1920 the Bengali physicist Meghnad Saha wrote an equation for how heat knocks electrons off atoms. It lets astronomers read a star's temperature from its light. In 1925 Cecilia Payne used it to show that stars are made mostly of hydrogen.
-### Some nuclei are unstable and change on their own: radioactivity · *defined*
+### Radioactivity · *defined*
+**In short:** Some nuclei are unstable and change on their own by throwing out particles.
+
 **Definition:** Radioactivity is the change of an unstable nucleus into a different nucleus, in which it throws out particles or rays.
 
-Most nuclei last for ever, as far as anyone can tell. Some do not. A nucleus with a poor balance of protons and neutrons will, sooner or later, throw out a particle or a ray and become a different nucleus. In 1896 Henri Becquerel in Paris noticed that uranium fogs a wrapped photographic plate. Marie Curie studied this, named it radioactivity, and with Pierre Curie found two new elements, polonium and radium. The fast particles from radioactive atoms were the 'bullets' used in the gold foil test.
+So far nuclei have sat still. Most last for ever, as far as anyone can tell. Some do not.
+
+A nucleus with a poor balance of protons and neutrons will, sooner or later, throw out a particle or a ray and become a different nucleus.
+
+In 1896 Henri Becquerel in Paris noticed that uranium fogs a wrapped photographic plate. Marie Curie studied this, named it radioactivity, and with Pierre Curie found two new elements, polonium and radium.
+
+The fast particles from radioactive atoms were the 'bullets' used in the gold foil test.
 - e.g. Marie Curie is the only person to have won Nobel Prizes in two different sciences, physics in 1903 and chemistry in 1911.
 - e.g. Nobody then knew that strong radiation harms the body. Marie Curie's health suffered, and her notebooks are still kept in protective boxes.
 - e.g. A weak natural radiation is always around us, from rocks, from space and even from the potassium in a banana. Bodies have always lived with this small amount.
-### Radioactive atoms are used as clocks, medicines and a source of heat, always with care · *defined*
+### Half-life and uses · *defined*
+**In short:** Radioactive atoms change at a steady rate, so they work as clocks and tools.
+
 **Definition:** A half-life is the time in which half of the atoms of a radioactive kind have changed. Each kind has its own fixed half-life.
 
-A radioactive kind of atom changes at a steady rate that nothing ordinary can hurry or slow. Half of any amount changes in a fixed time, called the half-life. That makes a clock. A radioactive isotope of carbon has a half-life of about 5,730 years, and it is used to date things that were once alive. Doctors use other radioactive atoms to take pictures inside the body and to treat cancer. Power stations use the heat from splitting uranium nuclei to boil water and make electricity.
+A radioactive kind of atom changes at a steady rate that nothing ordinary can hurry or slow. Half of any amount changes in a fixed time, called the half-life.
+
+That makes a clock. A radioactive isotope of carbon has a half-life of about 5,730 years, and it is used to date things that were once alive.
+
+Doctors use other radioactive atoms to take pictures inside the body and to treat cancer. Power stations use the heat from splitting uranium nuclei to boil water and make electricity.
 - e.g. Charcoal from the old town dug up at Keeladi, near Madurai, was dated with carbon. In 2019 the Tamil Nadu archaeology department reported an age of about 2,600 years. Some archaeologists ask how far that one date can be applied to the whole site.
 - e.g. India has nuclear power stations at Kudankulam and Kalpakkam in Tamil Nadu and at Tarapur in Maharashtra, among other places.
 - e.g. The safety rule: a sign with three black blades on yellow means radioactive material. Never touch or go near anything that carries it, and tell a grown-up.
 - **Doctors, archaeologists and engineers who use radioactive atoms:** Used behind shielding, in measured amounts, by trained people, these atoms find illness early, date the past and make electricity without smoke.
 - **People who live near nuclear plants, and scientists who study the risks:** The waste stays harmful for a very long time and must be stored safely for thousands of years. Accidents are rare but serious. They ask that every power station be open about how safe it is, and some prefer other sources of electricity.
-### Protons and neutrons have parts too, called quarks · *defined*
+### Quarks · *defined*
+**In short:** Protons and neutrons are made of smaller pieces called quarks.
+
 **Definition:** A quark is a particle that protons and neutrons are made of. Each proton and each neutron holds three.
 
-The atom was 'uncuttable' and had parts. Could the proton have parts too? In 1964 Murray Gell-Mann and George Zweig, working separately, proposed that it does, and Gell-Mann named them quarks. In 1968 a team in California repeated Rutherford's method one level down. They fired very fast electrons at protons. Some bounced off at wide angles, as if they had struck small hard points inside. A proton holds two 'up' quarks and one 'down' quark. A neutron holds one up and two down.
+The atom was 'uncuttable' and had parts. Could the proton have parts too? In 1964 Murray Gell-Mann and George Zweig, working separately, proposed that it does, and Gell-Mann named them quarks.
+
+In 1968 a team in California repeated Rutherford's method one level down. They fired very fast electrons at protons. Some bounced off at wide angles, as if they had struck small hard points inside.
+
+A proton holds two 'up' quarks and one 'down' quark. A neutron holds one up and two down.
 - e.g. An up quark has a charge of plus two-thirds and a down quark has minus one-third. Two ups and a down add up to plus one, which is the proton's charge.
 - e.g. Nobody has ever pulled a single quark out alone. The attraction between quarks does not fade as they move apart.
-### Where an atom's mass comes from, and why nobody can yet say what matter finally is · *idea*
+### Antimatter · *defined*
+**In short:** Every particle has an opposite twin, and a meeting of twins turns into light.
+
+**Definition:** Antimatter is made of particles that match ordinary particles in mass but have the opposite charge. When a particle meets its twin, both vanish and their energy comes out as light.
+
+Quarks are strange, but there is a stranger fact about particles. In 1928 the English physicist Paul Dirac wrote an equation for the electron. It had a second answer that nobody expected: a particle like the electron with a positive charge.
+
+In 1932 Carl Anderson found it in the tracks of particles that rain on the Earth from space. It was named the positron.
+
+When an electron and a positron meet, both disappear and two rays of light fly out. Hospitals use this in a kind of body scan.
+- e.g. In the 1930s Homi Bhabha worked out how electrons and positrons bounce off each other. Physicists still call this Bhabha scattering. He later founded the Tata Institute of Fundamental Research in Mumbai.
+- e.g. A PET scan uses a safe, tiny amount of a substance that gives off positrons. The rays of light from each meeting show doctors where the substance has gone in the body.
+### Mass and matter · *idea*
+**In short:** Most of an atom's weight is energy, and nobody yet knows what matter finally is.
+
 **Definition:** Mass is the measure of how hard a thing is to speed up or slow down, and of how strongly gravity acts on it. Most of the mass of an atom comes from energy inside its protons and neutrons.
 
-You might think a proton's mass is the mass of its three quarks added up. It is not. The three quarks account for only about one part in a hundred. The rest is the energy of the quarks rushing about and of the force that holds them in. Albert Einstein showed in 1905 that energy and mass are two measures of one thing. So most of the mass of your body is energy, held in a very small space. We use the word 'matter' every day. What matter finally is, science cannot yet say.
+You might think a proton's weight is its three quarks added up. It is not. The three quarks account for only about one part in a hundred. The rest is the energy of the quarks rushing about and of the force that holds them in.
+
+Albert Einstein showed in 1905 that energy and mass are two measures of one thing. So most of the weight of your body is energy, held in a very small space.
+
+We use the word 'matter' every day. What matter finally is, science cannot yet say.
 - e.g. Wind up a spring, and it weighs a tiny bit more than before, because it now holds more energy. The difference is far too small for any kitchen scale.
 - e.g. Physicists can calculate with energy very exactly. The physicist Richard Feynman told his students that physics does not know what energy is.
 - **Most particle physicists today:** The deepest things are fields that fill all of space. What we call a particle is a small ripple in a field. On this view an electron is a ripple in the electron field.
 - **The Vaisheshika school of Kanada:** The paramanu are real, lasting things, and the world is built from them. Change is their joining and parting.
 - **Buddhist thinkers such as Nagarjuna, about the 2nd century CE:** Look for a final solid thing that exists by itself, and you do not find one. Each thing is there only in dependence on other things.
-### Every particle has an opposite twin, called antimatter · *defined*
-**Definition:** Antimatter is made of particles that match ordinary particles in mass but have the opposite charge. When a particle meets its twin, both vanish and their energy comes out as light.
+### Is there a smallest part? · *idea*
+**In short:** Three times we found parts inside the 'smallest' piece. Is there an end?
 
-In 1928 the English physicist Paul Dirac wrote an equation for the electron. It had a second answer that nobody expected: a particle like the electron with a positive charge. In 1932 Carl Anderson found it in the tracks of particles that rain on the Earth from space. It was named the positron. When an electron and a positron meet, both disappear and two rays of light fly out. Hospitals use this in a kind of body scan.
-- e.g. In the 1930s Homi Bhabha worked out how electrons and positrons bounce off each other. Physicists still call this Bhabha scattering. He later founded the Tata Institute of Fundamental Research in Mumbai.
-- e.g. A PET scan uses a safe, tiny amount of a substance that gives off positrons. The rays of light from each meeting show doctors where the substance has gone in the body.
-### Is there a smallest part? Nobody knows if electrons and quarks are made of anything · *idea*
 **Definition:** A fundamental particle is one that has no parts, as far as any test so far can tell.
 
-Three times, people thought they had reached the smallest piece. The atom had parts. The nucleus had parts. The proton had parts. Today electrons and quarks look like points with no size and no inside, in every test anyone has made. But a test can only look as closely as its machine allows. The largest machine, the Large Hadron Collider near Geneva, has found no parts in them. A larger machine might. Nobody knows.
+Look back at the ladder. Three times, people thought they had reached the smallest piece. The atom had parts. The nucleus had parts. The proton had parts.
+
+Today electrons and quarks look like points with no size and no inside, in every test anyone has made. But a test can only look as closely as its machine allows.
+
+The largest machine, the Large Hadron Collider near Geneva, has found no parts in them. A larger machine might. Nobody knows.
 - e.g. Scientists from many Indian institutes take part in the experiments at the Large Hadron Collider.
 - e.g. Each time, parts were found by the same method: throw something small and fast at the thing, and see if anything bounces off the inside.
 - **Physicists who work on string theory:** Electrons and quarks may be tiny vibrating strings, far too small for any machine built so far. There is no experimental evidence for this yet.
