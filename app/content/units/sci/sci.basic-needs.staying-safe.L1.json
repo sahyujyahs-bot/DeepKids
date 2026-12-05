@@ -22,10 +22,11 @@
  ],
  "explanations": [
   {
-   "concept": "Your body is living and soft, and it mends small hurts by itself",
+   "term": "Injury and mending",
+   "concept": "Your body is soft, and it mends small hurts by itself.",
    "status": "defined",
    "definition": "A hurt to the body is called an injury. The body can mend many small injuries without help.",
-   "description": "Your skin is soft, and so is everything under it. A hard knock, a sharp edge or strong heat can hurt it. A hurt to the body is called an injury. Your body starts to mend a small injury at once. Blood dries into a hard cover called a scab, and new skin grows under the scab. A scraped knee is usually smooth again in a week or two. Big injuries need a doctor or a nurse. Safety habits are ways of keeping injuries few and small.",
+   "description": "Let us begin with you. Your skin is soft, and so is everything under it. A hard knock, a sharp edge or strong heat can hurt it.\n\nThink of a scraped knee. Your body starts to mend at once. Blood dries into a hard cover called a scab, and new skin grows under the scab.\n\nA small scrape is usually smooth again in a week or two. Big injuries need a doctor or a nurse.\n\nSafety habits are ways of keeping injuries few and small. The next cards show how, one danger at a time.",
    "examples": [
     "Your own body makes a scab. Leave it alone, and it falls off when the new skin is ready.",
     "A house gecko who loses their tail grows a new one over some weeks.",
@@ -45,25 +46,27 @@
    "context": "This card says what an injury is and shows that the body mends small ones, which is why safety habits aim to keep injuries small."
   },
   {
-   "concept": "A sharp edge cuts because it is very thin",
+   "term": "Sharp edges",
+   "concept": "A sharp edge is very thin, so a small push can cut.",
    "status": "defined",
    "definition": "A sharp edge or point is very thin. A small push on it presses on a tiny spot of skin, and that can cut.",
-   "description": "Press your palm with the round back of a spoon. Now press, very gently, with the tip of a sharpened pencil. The push is the same, but the pencil tip puts all of the push on one tiny spot. This is how a knife, a blade, a needle or broken glass cuts skin so easily. Sharp tools are useful. They cut vegetables, cloth and paper. They are tools for grown-ups, or for you with a grown-up beside you. If something breaks, stand still and call a grown-up. Leave the pieces where they are.",
+   "description": "Now to the first danger. Press your palm with the round back of a spoon. Then press, very gently, with the tip of a sharpened pencil.\n\nThe push is the same, but the pencil tip puts all of it on one tiny spot. This is how a knife, a blade, a needle or broken glass cuts skin so easily.\n\nSharp tools are useful. They cut vegetables, cloth and paper. They are tools for grown-ups, or for you with a grown-up beside you.\n\nIf something breaks, stand still and call a grown-up. Leave the pieces where they are.",
    "examples": [
     "Carry child's scissors closed, with the points down, and walk.",
     "Pass scissors with the handle towards the other person.",
     "A thorn, a fish bone and a cat's claw are sharp for the same reason: each ends in a very thin point."
    ],
+   "perspectives": [],
    "one_view": "How a thin edge cuts is measured and agreed, so one view is given here.",
    "art": "A hand pressed by the round back of a spoon beside a hand touched lightly by a pencil tip, with a small arrow showing the same push on a tiny spot.",
-   "context": "This card explains why sharp things cut, so that the habits for knives, scissors and broken glass make sense.",
-   "perspectives": []
+   "context": "This card explains why sharp things cut, so that the habits for knives, scissors and broken glass make sense."
   },
   {
-   "concept": "Heat moves from a hot thing into your skin, and your eyes cannot see heat",
+   "term": "Heat and burns",
+   "concept": "Heat moves into your skin from a hot thing, and your eyes cannot see heat.",
    "status": "defined",
    "definition": "A burn is an injury caused when too much heat goes into the skin.",
-   "description": "Heat always moves from a hotter thing to a cooler thing. When hot milk touches your skin, heat rushes into the skin and can injure it. This injury is called a burn. Your eyes cannot see heat. A hot steel tumbler looks just like a cold one. A tawa stays hot long after the flame is off. Steam, hot oil, hot dal and an iron can all burn. So near the stove, stay an arm's length away. Ask, 'Is it hot?' If skin gets burnt, hold it under cool running water and call a grown-up.",
+   "description": "The next danger is one you cannot see. Heat always moves from a hotter thing to a cooler thing. When hot milk touches your skin, heat rushes in and can injure it.\n\nYour eyes cannot see heat. A hot steel tumbler looks just like a cold one. A tawa stays hot long after the flame is off.\n\nSteam, hot oil, hot dal and an iron can all burn. So near the stove, stay an arm's length away, and ask, 'Is it hot?'\n\nIf skin gets burnt, hold it under cool running water and call a grown-up.",
    "examples": [
     "The handle of a pan on the stove is turned inward, so that nobody knocks the pan.",
     "Tea, coffee and rasam are carried by a grown-up, and never over anyone's head.",
@@ -83,10 +86,11 @@
    "context": "This card explains what a burn is and why you cannot tell by looking whether a vessel is hot."
   },
   {
-   "concept": "Things fall down, and so can you: heavy things, high places and stairs",
+   "term": "Gravity and falls",
+   "concept": "The Earth pulls everything down, so things fall and so can you.",
    "status": "defined",
    "definition": "Gravity is the pull of the Earth that brings everything down towards the ground.",
-   "description": "Let go of a ball, and the ball goes down. The Earth pulls everything towards the ground. This pull is called gravity. Scientists can measure gravity very exactly, and they are still working out what gravity finally is. A thing that falls from high up arrives fast and hits hard. A heavy thing hits harder. So heavy things are kept on low shelves. We do not climb shelves, or pull a tablecloth to see what is on top. At a window or on a balcony, both feet stay on the floor. On stairs, hold the railing and take one step at a time.",
+   "description": "Burns come from heat, and falls come from a pull. Let go of a ball, and the ball goes down. The Earth pulls everything towards the ground.\n\nScientists can measure gravity very exactly, and they are still working out what gravity finally is.\n\nA thing that falls from high up arrives fast and hits hard. A heavy thing hits harder. So heavy things are kept on low shelves.\n\nWe do not climb shelves, or pull a tablecloth to see what is on top. At a window or on a balcony, both feet stay on the floor. On stairs, hold the railing and take one step at a time.",
    "examples": [
     "A tall bookshelf can tip over if someone climbs the shelves like a ladder.",
     "A grinding stone, a pressure cooker and a full water pot are kept low, where they have nowhere to fall.",
@@ -107,10 +111,11 @@
    "context": "This card names gravity and uses it to explain the habits for heavy things, high places and stairs."
   },
   {
-   "concept": "Medicines and cleaners can look like sweets and drinks, so only a grown-up gives them",
+   "term": "Medicines and poisons",
+   "concept": "Medicines and cleaners can look like sweets and drinks, so only a grown-up gives them.",
    "status": "defined",
    "definition": "A medicine helps the body only when the right person takes the right amount. A poison is anything that harms the body when it gets inside.",
-   "description": "A tablet can look like a sweet. A syrup can look like juice. A floor cleaner can look like a cool drink. Your eyes cannot tell them apart. A medicine helps when the right person takes the right amount at the right time. The same medicine can make another person ill. So medicines come only from the grown-up who cares for you. Cleaners, mosquito coils and kerosene are opened only by grown-ups. If you find a tablet or a bottle, do not taste. Bring a grown-up to look.",
+   "description": "Some dangers hide inside things that look harmless. A tablet can look like a sweet. A syrup can look like juice. A floor cleaner can look like a cool drink. Your eyes cannot tell them apart.\n\nA medicine helps when the right person takes the right amount at the right time. The same medicine can make another person ill.\n\nSo medicines come only from the grown-up who cares for you. Cleaners, mosquito coils and kerosene are opened only by grown-ups.\n\nIf you find a tablet or a bottle, do not taste. Bring a grown-up to look.",
    "examples": [
     "A medicine made for a grown-up can be far too much for a child's smaller body.",
     "Drink from a bottle only when a grown-up you trust has told you what is inside.",
@@ -130,28 +135,57 @@
    "context": "This card explains why medicines and cleaners are given and opened only by grown-ups."
   },
   {
-   "concept": "Water makes floors slippery, and deep water needs a grown-up within arm's reach",
+   "term": "Slippery floors",
+   "concept": "Water makes a smooth floor slippery, because it weakens the grip of your foot.",
    "status": "defined",
    "definition": "Friction is the grip between two surfaces that touch. Water between a foot and a smooth floor makes the grip much smaller.",
-   "description": "Your foot grips the floor. This grip is called friction. A thin layer of water gets between your foot and a smooth floor, and the grip becomes much smaller. So we walk slowly on a wet bathroom floor, and we wipe up spills. Deep water needs another habit. Your body needs air every minute, and water can cover the nose and mouth. A bucket, a tub, a tank, a pond, a river and the sea are all deep enough to cover a small child's face. Near any of them, a grown-up stays within arm's reach.",
+   "description": "Back to falls. Your foot grips the floor, and this grip is called friction.\n\nA thin layer of water gets between your foot and a smooth floor. Now the grip becomes much smaller, and your foot can slide.\n\nSo we walk slowly on a wet bathroom floor, and we wipe up spills.\n\nOil and soapy water work in the same way, so they get the same care.",
    "examples": [
-    "A full bucket is covered or emptied when the bath is over.",
-    "At a beach, a lake or a well, you stand where your grown-up says.",
     "Oil, soapy water and a banana peel make the grip smaller in the same way that water does."
    ],
-   "one_view": "How water lowers grip, and why a body needs air, are measured and agreed.",
-   "art": "A wet bathroom floor with a child walking slowly and holding a grown-up's hand, and a covered bucket in the corner.",
-   "context": "This card explains slipping with the idea of friction, and gives the habit for buckets, tanks, ponds and the sea.",
-   "perspectives": []
+   "perspectives": [],
+   "one_view": "How water lowers grip is measured and agreed.",
+   "art": "A wet bathroom floor with a child walking slowly and holding a grown-up's hand.",
+   "context": "This card explains slipping with the idea of friction."
   },
   {
-   "concept": "On the road, a moving vehicle cannot stop at once, and a driver cannot always see you",
+   "term": "Deep water",
+   "concept": "Deep water can cover a child's face, so a grown-up stays within arm's reach.",
+   "status": "defined",
+   "definition": "Deep water is water deep enough to cover a child's nose and mouth.",
+   "description": "Water has a second danger, and it is a deeper one. Your body needs air every minute, and water can cover the nose and mouth.\n\nA bucket, a tub, a tank, a pond, a river and the sea are all deep enough to cover a small child's face.\n\nSo near any of them, a grown-up stays within arm's reach. A full bucket is covered or emptied when the bath is over.\n\nAt a beach, a lake or a well, you stand where your grown-up says.",
+   "examples": [
+    "A full bucket is covered or emptied when the bath is over.",
+    "At a beach, a lake or a well, you stand where your grown-up says."
+   ],
+   "perspectives": [],
+   "one_view": "Why a body needs air is measured and agreed.",
+   "art": "A covered bucket in the corner of a bathroom, and a grown-up standing within arm's reach of a child beside a pond.",
+   "context": "This card gives the habit for buckets, tanks, ponds and the sea."
+  },
+  {
+   "term": "Stopping distance",
+   "concept": "A vehicle cannot stop at once, and a driver cannot always see you.",
    "status": "defined",
    "definition": "A vehicle keeps moving for some distance after the driver presses the brake.",
-   "description": "A bus is heavy and fast. When the driver presses the brake, the bus still rolls on before stopping. A driver sitting high up may not see a small child close to the front or the back. So you help the driver. Walk on the footpath, holding a grown-up's hand. Cross at a zebra crossing, or where your grown-up chooses. Stop. Look both ways, then look each way again, and listen. Traffic can come from either side, so check both. Wait until every wheel has stopped.",
+   "description": "Now we step out onto the road. A bus is heavy and fast. When the driver presses the brake, the bus still rolls on before stopping.\n\nA driver sitting high up may not see a small child close to the front or the back.\n\nSo a walker cannot count on the driver to stop in time. Keep away from the back of a car or lorry with the engine running, because the driver may be about to reverse.\n\nWe help the driver by being easy to see and easy to wait for.",
    "examples": [
     "A ball that rolls onto the road stays there until a grown-up fetches the ball.",
-    "Keep away from the back of a car or lorry with the engine running. The driver may be about to reverse.",
+    "Keep away from the back of a car or lorry with the engine running. The driver may be about to reverse."
+   ],
+   "perspectives": [],
+   "one_view": "How far a vehicle rolls on after the brake is pressed is measured and agreed.",
+   "art": "A bus stopped behind a line, and a child standing back on the footpath.",
+   "context": "This card explains why a vehicle cannot stop at once and why a driver may not see you."
+  },
+  {
+   "term": "Crossing the road",
+   "concept": "Cross where a grown-up chooses, look both ways, and wait until every wheel has stopped.",
+   "status": "defined",
+   "definition": "A zebra crossing is the marked place on a road where vehicles are meant to stop for walkers.",
+   "description": "Since a vehicle cannot stop at once, you cross with care. Walk on the footpath, holding a grown-up's hand.\n\nCross at a zebra crossing, or where your grown-up chooses. Stop. Look both ways, then look each way again, and listen.\n\nTraffic can come from either side, so check both. Wait until every wheel has stopped.\n\nOn a two-wheeler every rider wears a helmet, and in a car every rider wears a seat belt.",
+   "examples": [
+    "A ball that rolls onto the road stays there until a grown-up fetches the ball.",
     "On a two-wheeler every rider wears a helmet, and in a car every rider wears a seat belt."
    ],
    "perspectives": [
@@ -165,13 +199,14 @@
     }
    ],
    "art": "A child and a grown-up at a zebra crossing, looking right, with a bus stopped behind the line.",
-   "context": "This card explains why walkers wait for vehicles to stop, and gives the habits for crossing a road."
+   "context": "This card gives the habits for crossing a road."
   },
   {
-   "concept": "If you cannot see your grown-up in a crowd, stay where you are and ask a safe helper",
+   "term": "Being lost",
+   "concept": "If you cannot see your grown-up in a crowd, stay where you are and ask a safe helper.",
    "status": "defined",
    "definition": "Being lost means that you and your grown-up cannot find each other for a while. It ends sooner when one of you stays in one place.",
-   "description": "At a mela, a railway station or a big shop, people move like water. You can lose sight of your grown-up in a moment. This happens to many children, and it is nobody's fault. Your grown-up will come back to the place where they last saw you. If you stay there, the search ends sooner. If you both walk about, you can keep missing each other. So stop. Stay. Look for a safe helper: a person working at a counter, a guard or police officer in uniform, or a grown-up with children. Say, 'I cannot find my grown-up. Please help me.'",
+   "description": "Crowds bring another kind of trouble. At a mela, a railway station or a big shop, people move like water. You can lose sight of your grown-up in a moment.\n\nThis happens to many children, and it is nobody's fault. Your grown-up will come back to the place where they last saw you.\n\nIf you stay there, the search ends sooner. If you both walk about, you can keep missing each other.\n\nSo stop. Stay. Look for a safe helper: a person working at a counter, a guard or police officer in uniform, or a grown-up with children. Say, 'I cannot find my grown-up. Please help me.'",
    "examples": [
     "Before going into a crowd, choose a meeting spot together, such as the ticket counter or the big clock.",
     "Learn your full name and one grown-up's phone number by heart. A helper can use them to call.",
@@ -191,9 +226,10 @@
    "context": "This card explains why staying in one place helps a lost child to be found, and who a safe helper is."
   },
   {
-   "concept": "A trusted grown-up listens, helps, and never asks you to keep a secret that worries you",
+   "term": "Trusted grown-ups",
+   "concept": "A trusted grown-up listens, helps, and never asks you to keep a secret that worries you.",
    "status": "idea",
-   "description": "A trusted grown-up is a grown-up who cares for you and keeps you safe. They listen when you talk. They help, and they do not blame. It may be a parent, a grandparent, an aunt or uncle, a teacher, a neighbour or another person who looks after you. Every home is different. With the grown-up who cares for you, choose three to five trusted grown-ups. You can tell them anything: a hurt, a broken cup, a worry, or something that felt wrong. You are never in trouble for telling. If the first one is busy or does not understand, tell the next one.",
+   "description": "Being lost showed us why we need helpers. Now we look at the helpers closest to you. A trusted grown-up is a grown-up who cares for you and keeps you safe. They listen when you talk. They help, and they do not blame.\n\nIt may be a parent, a grandparent, an aunt or uncle, a teacher, a neighbour or another person who looks after you. Every home is different.\n\nWith the grown-up who cares for you, choose three to five trusted grown-ups.\n\nYou can tell them anything: a hurt, a broken cup, a worry, or something that felt wrong. You are never in trouble for telling. If the first one is busy or does not understand, tell the next one.",
    "examples": [
     "A happy surprise, such as a birthday gift, is fine to keep for a few days. A secret that makes you worried is one to tell.",
     "Your body belongs to you. If any touch or game makes you feel uneasy, you can say no, move away and tell a trusted grown-up.",
@@ -213,10 +249,11 @@
    "context": "This card says what a trusted grown-up is, and that a child is never in trouble for telling."
   },
   {
-   "concept": "Your body gives an alarm signal when something seems wrong",
+   "term": "Fear as an alarm",
+   "concept": "Your body gives an alarm signal when something seems wrong.",
    "status": "defined",
    "definition": "Fear is the body's alarm. The heart beats faster and the muscles get ready to move.",
-   "description": "Sometimes a heart thumps, a tummy feels tight, or hands feel cold. The body wants to move away. This is the body's alarm, and every animal has one. The alarm is fast. It can ring before there has been time to think. Sometimes it rings for a harmless thing, such as a dark room or a loud cracker. Sometimes it rings because something really is wrong. You do not have to work out which by yourself. When the alarm rings, move towards a trusted grown-up and tell them. Feeling scared is nothing to be ashamed of.",
+   "description": "Telling a trusted grown-up often begins with a feeling. Sometimes a heart thumps, a tummy feels tight, or hands feel cold. The body wants to move away.\n\nThis is the body's alarm, and every animal has one. The alarm is fast. It can ring before there has been time to think.\n\nSometimes it rings for a harmless thing, such as a dark room or a loud cracker. Sometimes it rings because something really is wrong.\n\nYou do not have to work out which by yourself. When the alarm rings, move towards a trusted grown-up and tell them. Feeling scared is nothing to be ashamed of.",
    "examples": [
     "A squirrel who hears a sudden noise stops still, looks, and then runs up the tree.",
     "A touch-me-not plant folds their leaves when touched, and opens them again when the touch has passed.",
@@ -236,25 +273,40 @@
    "context": "This card explains the feeling of fear as the body's alarm, and what to do when it rings."
   },
   {
-   "concept": "112 is the number to call when someone is badly hurt or in danger",
+   "term": "Emergencies and 112",
+   "concept": "In an emergency, call out for a grown-up, and if none can help, call 112.",
    "status": "defined",
    "definition": "An emergency is a time when someone needs help at once. In India the emergency number is 112.",
-   "description": "An emergency is when someone is badly hurt, very ill or in danger, and help is needed at once. First call out for a grown-up near you. If no grown-up can help, call 112 from any phone. The call is free. 112 can send the police, an ambulance or the fire service. Say your name. Say where you are, or name a big thing near you, such as a school, a temple or a shop. Say what has happened. Then stay on the phone and answer the questions. There is also 1098, called Childline. In many places this is a free helpline for children who need help or someone to talk to.",
+   "description": "Sometimes an alarm is right, and help is needed at once. An emergency is when someone is badly hurt, very ill or in danger.\n\nFirst call out for a grown-up near you. If no grown-up can help, call 112 from any phone. The call is free.\n\n112 can send the police, an ambulance or the fire service. Say your name. Say where you are, or name a big thing near you, such as a school, a temple or a shop. Say what has happened.\n\nThen stay on the phone and answer the questions.",
    "examples": [
     "Smoke filling a room, a person who has fallen and cannot get up, and a person who will not wake up are emergencies.",
-    "A lost pencil, a quarrel and a small scrape are for a grown-up at home or at school.",
-    "112 is never for a game. A false call can keep helpers away from someone who needs them."
+    "A lost pencil, a quarrel and a small scrape are for a grown-up at home or at school."
    ],
+   "perspectives": [],
    "one_view": "These numbers are set by the Government of India, so there is one view here.",
    "art": "A phone screen showing the digits 1, 1 and 2, with small pictures of a police officer, an ambulance and a fire engine beside it.",
-   "context": "This card says what an emergency is, how to call 112 and what to say.",
-   "perspectives": []
+   "context": "This card says what an emergency is, how to call 112 and what to say."
   },
   {
-   "concept": "Public places are shared, so your habits change other people's safety",
+   "term": "Childline 1098",
+   "concept": "1098 is Childline, a helpline for children who need help or someone to talk to.",
+   "status": "defined",
+   "definition": "Childline is a helpline for children, reached on 1098.",
+   "description": "112 is for danger. Some troubles are not a danger at this moment, yet a child still needs help or someone to talk to.\n\nThere is also 1098, called Childline. In many places this is a free helpline for children.\n\nA trusted grown-up can help you call it. Calling is a way of asking for help, and asking for help is always allowed.",
+   "examples": [
+    "112 is never for a game. A false call can keep helpers away from someone who needs them."
+   ],
+   "perspectives": [],
+   "one_view": "These numbers are set by the Government of India, so there is one view here.",
+   "art": "A phone showing the digits 1, 0, 9 and 8, with a friendly voice beside it.",
+   "context": "This card says what Childline is and when to call it."
+  },
+  {
+   "term": "Safe public places",
+   "concept": "Public places are shared, so your habits change other people's safety.",
    "status": "defined",
    "definition": "A public place is a place that many people share, such as a road, a bus, a shop, a park, a hospital or a railway station.",
-   "description": "In a shared place, what one person does reaches others. A peel dropped on the steps can make the next person slip. A child running in a shop can knock into someone carrying a baby. So in public places we keep habits that are kind. We stand in the queue. We walk, and keep our voices soft. We let people get off a bus or a lift before we get on. We put peels and wrappers in the bin. We give a seat to someone who needs it more. We let street dogs, cows and birds be. Each habit keeps someone safe whom you may never meet.",
+   "description": "Everything so far kept you safe. Now we turn to keeping others safe too. In a shared place, what one person does reaches others.\n\nA peel dropped on the steps can make the next person slip. A child running in a shop can knock into someone carrying a baby.\n\nSo in public places we keep habits that are kind. We stand in the queue. We walk, and keep our voices soft. We let people get off a bus or a lift before we get on.\n\nWe put peels and wrappers in the bin. We give a seat to someone who needs it more. We let street dogs, cows and birds be. Each habit keeps someone safe whom you may never meet.",
    "examples": [
     "In a hospital or a library, a soft voice helps people rest and think.",
     "Covering a cough with your elbow keeps germs from reaching the people near you.",
@@ -274,10 +326,11 @@
    "context": "This card explains why kind behaviour in shared places is also a safety habit."
   },
   {
-   "concept": "Everyone makes mistakes, so engineers build safety into things",
+   "term": "Safety by design",
+   "concept": "Everyone makes mistakes, so engineers build safety into things.",
    "status": "defined",
    "definition": "A safety design is a change to a thing or a place that protects people even when someone makes a mistake.",
-   "description": "People forget, hurry and trip. This is true of children and of grown-ups. So people who design things do not rely on care alone. They change the thing. Children's scissors have round tips. Many medicine bottles have caps that are hard for small hands to open. Stairs have railings, and balconies have grills. A pressure cooker has a safety valve, which lets steam out before the pressure gets too high. When an accident happens, the most useful question is 'What can we change?' The question 'Whose fault was it?' mends nothing.",
+   "description": "Habits depend on people remembering them. People forget, hurry and trip. This is true of children and of grown-ups.\n\nSo people who design things do not rely on care alone. They change the thing. Children's scissors have round tips. Many medicine bottles have caps that are hard for small hands to open.\n\nStairs have railings, and balconies have grills. A pressure cooker has a safety valve, which lets steam out before the pressure gets too high.\n\nWhen an accident happens, the most useful question is 'What can we change?' The question 'Whose fault was it?' mends nothing.",
    "examples": [
     "A speed breaker near a school slows every vehicle, including those whose drivers are in a hurry.",
     "A helmet and a seat belt spread a hard knock over a wider part of the body.",
@@ -297,9 +350,10 @@
    "context": "This card shows that safety is also built into things, and that after an accident we ask what to change and do not blame."
   },
   {
-   "concept": "How much risk should a child meet? People who study children disagree",
+   "term": "Risk and growing",
+   "concept": "How much risk should a child meet? People who study children disagree.",
    "status": "debated",
-   "description": "No habit can take away every risk. Climbing, cycling and cutting vegetables each carry a small risk, and each also teaches the body a skill. Some people say children should be kept away from every risk that can be avoided. Others say children need small, chosen risks, with a grown-up near, to learn what their bodies can do. Both sides want children to be safe. They disagree about the best way. Which risks do you think are worth taking, and who should decide?",
+   "description": "We began with injuries that mend, and with habits that keep them small. Now one last question. No habit can take away every risk.\n\nClimbing, cycling and cutting vegetables each carry a small risk, and each also teaches the body a skill.\n\nSome people say children should be kept away from every risk that can be avoided. Others say children need small, chosen risks, with a grown-up near, to learn what their bodies can do.\n\nBoth sides want children to be safe. They disagree about the best way. Which risks do you think are worth taking, and who should decide?",
    "examples": [
     "Learning to cycle usually brings a few scraped knees and a skill for life.",
     "Learning to use a peeler, beside a grown-up, comes before learning to use a knife."

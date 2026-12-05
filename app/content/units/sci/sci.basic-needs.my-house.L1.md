@@ -58,104 +58,188 @@
 - **Plaster**: A thick mix of mud or lime that is spread on a wall to make it smooth. *e.g.* A wall is plastered with mud before a festival.
 
 ## Explanations
-### A house is a shelter: it keeps out the Sun, the rain, the wind and the cold · *defined*
+### Shelter · *defined*
+**In short:** A house is a shelter that keeps out the Sun, rain, wind and cold.
+
 **Definition:** A shelter is a place that covers and protects a living being. A house is a shelter that people build.
 
-Stand outside at noon, and the Sun heats your head. Stand in the rain, and you get wet. Inside a house, the roof stops the Sun and the rain. The walls stop the wind. At night the house stays warmer than the street, and you can sleep safely. People, birds, ants and bees all make shelters. A house is one kind of shelter.
+Stand outside at noon, and the Sun heats your head. Stand in the rain, and you get wet.
+
+Now step inside a house. The roof stops the Sun and the rain. The walls stop the wind. At night the house stays warmer than the street, and you can sleep safely.
+
+People, birds, ants and bees all make shelters. A house is the kind of shelter that people build.
 - e.g. An umbrella is a tiny roof that you carry.
 - e.g. A bus stop has a roof and no walls. It keeps off the Sun and the rain, but the wind still reaches you.
 - e.g. A hen sits in the shade of a cart at noon. The cart is her roof for an hour.
 - **Thiruvalluvar, in the Thirukkural, chapter 9 on welcoming guests, kural 81:** The reason for keeping a home, he wrote, is to welcome guests and look after them. So a house is for more than the people who sleep in it.
 - **People who live without a house, in every Indian city:** Some people sleep on pavements, at stations or under bridges, because a house costs more than they earn. They still make a shelter, from a plastic sheet, a wall or a shop's awning. The need for shelter is the same for everyone.
-### Each part of a home has a job · *defined*
+### Rooms and their jobs · *defined*
+**In short:** Every part of a home has a job.
+
 **Definition:** A room is a part of a house with walls around it. Each room, or each corner of a room, is used for a job such as cooking, washing, sleeping or sitting together.
 
-Food is cooked where the stove and the water are. People wash where water can drain away. They sleep where it is quiet and dark. They sit together where there is space. Many homes have one room. Then the same floor is a kitchen in the morning, a study in the afternoon and a bedroom at night. The jobs are the same. Only the walls are fewer.
+A shelter is more than a roof, so let us look inside it.
+
+Think of where each thing happens. Food is cooked where the stove and the water are. People wash where water can drain away. They sleep where it is quiet and dark. They sit together where there is space.
+
+Many homes have one room. Then the same floor is a kitchen in the morning, a study in the afternoon and a bedroom at night. The jobs are the same. Only the walls are fewer.
 - e.g. A bathroom floor slopes a little, so that water runs to the drain.
 - e.g. A kitchen often has a window or a chimney near the stove, because smoke and steam need a way out.
 - e.g. Rolled-up mats and folded bedding turn a bedroom back into a sitting room each morning.
 - **Families who live in one room, in cities and in villages:** One room can do every job if things are put away after each use. Many families cook, eat, study and sleep in one room, and keep it in careful order.
 - **Builders of old houses in Tamil Nadu and Kerala:** Old Tamil houses have a thinnai, a raised seat by the front door where visitors and tired travellers can rest. Old Kerala houses have a nadumuttam, a square in the middle of the house that is open to the sky. So a room does not need four walls, or even a roof, to have a job.
-### Light comes in through openings, and it travels in straight lines · *defined*
+### Light in a house · *defined*
+**In short:** Light comes in only through openings, and it travels in straight lines.
+
 **Definition:** Light travels in straight lines. It enters a house only through openings such as windows and doors, or through things you can see through, such as glass.
 
-Sunlight cannot bend round a wall. That is why the floor near the window is bright, and the far corner is dim. A bigger window lets in more light. A window that faces the rising Sun is bright early in the day. White walls help too, because they bounce the light deeper into the room.
+A room has jobs, and most of them need light to see by. So how does light get in?
+
+Sunlight cannot bend round a wall. That is why the floor near the window is bright, and the far corner is dim.
+
+A bigger window lets in more light. A window that faces the rising Sun is bright early in the day. White walls help too, because they bounce the light deeper into the room.
 - e.g. Hold a book at the window, and then in the far corner. The words are easier to read at the window.
 - e.g. A glass tile in a tiled roof makes a bright patch on the floor, and the patch moves as the Sun moves.
 - e.g. In 2002 Alfredo Moser, a mechanic in Brazil, fixed a plastic bottle of water into a hole in his roof. The water spread sunlight into the dark room below, like a lamp. Many homes with tin roofs now use bottle lights.
-### Air comes in only if air can also go out · *defined*
+### Fresh air · *defined*
+**In short:** A closed room fills with breathed-out air, smoke and damp, so a house needs fresh air.
+
+**Definition:** Fresh air is outdoor air that has not been breathed many times, or filled with smoke and damp inside a closed room.
+
+Light is not the only thing that must reach inside a house. Air must too.
+
+Picture a closed room after a long night. With every breath out, you give off a gas called carbon dioxide. Cooking gives off smoke and steam. Baths and wet clothes put water into the air.
+
+In a closed room all of these build up. The room feels stuffy, and the walls grow damp. Mould may start to grow. Mould is a fungus, a living being who grows well in damp, still places.
+
+Moving air carries the smoke and the damp outside.
+- e.g. After a hot bath the mirror is misty. Open the window, and the mist clears.
+- e.g. A kitchen with a chulha, a stove that burns wood, needs a chimney or a wide window, because wood smoke hurts the lungs.
+- e.g. A room where several people slept with the windows shut smells stale in the morning.
+### Ventilation · *defined*
+**In short:** Air comes in only if air can also go out.
+
 **Definition:** Ventilation is the moving of fresh air through a house. It works best when there are openings on two sides, so that air enters by one and leaves by the other.
 
-A room is never empty. It is already full of air. New air can come in only when some air leaves. With one small window, most of the air inside stays where it is. Open a second window or a door on the other side, and a breeze runs through. Warm air also rises. So a small opening high on a wall lets the hot air out.
+So fresh air must get in and stale air must get out. How does a house make that happen?
+
+A room is never empty. It is already full of air. New air can come in only when some air leaves. With one small window, most of the air inside stays where it is.
+
+Open a second window or a door on the other side, and a breeze runs through. Warm air also rises. So a small opening high on a wall lets the hot air out.
 - e.g. Older Indian houses have small holes near the ceiling, called ventilators. Hot air leaves through them.
 - e.g. A jaali is a wall or screen of stone or brick with many small holes. It lets a breeze through and keeps out the harsh Sun.
 - e.g. The Hawa Mahal in Jaipur, built in 1799, has 953 small windows, so that air can pass through its rooms.
 - **Termites who build tall mounds of mud:** A termite mound can stand taller than a grown-up, and many thousands of termites live below. The mound has many passages. As the Sun warms the mound by day and the night cools it, air moves through the passages and stale air gets out. Scientists such as Scott Turner are still working out exactly how the air moves.
 - **Laurie Baker, an architect who worked in Kerala from the 1960s:** He built brick walls with gaps left in a pattern, like a jaali. The gaps let in the breeze and a soft light. He held that a house in a hot, wet place should let air pass through its walls.
-### Why a house needs fresh air · *defined*
-**Definition:** Fresh air is outdoor air that has not been breathed many times, or filled with smoke and damp inside a closed room.
+### Local materials · *defined*
+**In short:** Old houses are built from what is near.
 
-With every breath out, you give off a gas called carbon dioxide. Cooking gives off smoke and steam. Baths and wet clothes put water into the air. In a closed room all of these build up. The room feels stuffy, and the walls grow damp. Mould may start to grow. Mould is a fungus, a living being who grows well in damp, still places. Moving air carries the smoke and the damp outside.
-- e.g. After a hot bath the mirror is misty. Open the window, and the mist clears.
-- e.g. A kitchen with a chulha, a stove that burns wood, needs a chimney or a wide window, because wood smoke hurts the lungs.
-- e.g. A room where several people slept with the windows shut smells stale in the morning.
-### Houses are built from what is near · *defined*
 **Definition:** A building material is what a house is made of, such as mud, stone, wood, bamboo, brick or cement.
 
-For most of history, people could not carry heavy things very far. So they built with what lay close by. Where there is clay, people build with mud and with baked bricks. Where bamboo grows, as in Assam, they build with bamboo. In stony Ladakh they use stone and mud. On the coast, coconut and palm leaves make the roof. Today lorries carry cement and steel everywhere. So new houses in far-apart places look alike.
+We have seen what a house must do. Now: what is it made of?
+
+For most of history, people could not carry heavy things very far. So they built with what lay close by. Where there is clay, people build with mud and with baked bricks. Where bamboo grows, as in Assam, they build with bamboo. In stony Ladakh they use stone and mud. On the coast, coconut and palm leaves make the roof.
+
+Today lorries carry cement and steel everywhere. So new houses in far-apart places look alike.
 - e.g. In Kerala and coastal Karnataka, walls are often made of laterite, a red stone cut from the ground in blocks.
 - e.g. In coastal Tamil Nadu, many roofs are thatched with dried coconut or palmyra leaves.
 - e.g. In the hills of Himachal Pradesh, roofs are covered with flat pieces of a grey stone called slate.
-### Houses are shaped for the weather of their place · *defined*
+### Weather and shape · *defined*
+**In short:** A house is shaped to suit the weather of its place.
+
 **Definition:** Weather is what the air outside is doing: hot or cold, wet or dry, windy or still. A house is shaped to suit the weather of the place.
 
-Kochi gets about fifteen times as much rain in a year as Jaisalmer. So houses in Kerala have steep, sloping roofs, and the rain runs off quickly. In the dry Thar desert, roofs are flat, and people sleep on them on hot nights. Thick mud walls keep the heat out by day. Where rivers flood every year, people lift the whole house off the ground.
+Materials are one answer to a place. The sky is another.
+
+Kochi gets about fifteen times as much rain in a year as Jaisalmer. So houses in Kerala have steep, sloping roofs, and the rain runs off quickly. In the dry Thar desert, roofs are flat, and people sleep on them on hot nights. Thick mud walls keep the heat out by day.
+
+Where rivers flood every year, people lift the whole house off the ground.
 - e.g. A stilt house stands on tall legs of bamboo or wood. Floodwater passes below, and the floor stays dry.
 - e.g. In Ladakh, where winters are very cold, houses have thick walls and small windows to keep warmth in.
 - e.g. A sloping roof and a flat roof are both right. Each is right for a different sky.
 - **The Mising people of Assam:** They live beside the Brahmaputra river, which floods in the rainy season. Their house, called a chang ghar, stands on bamboo stilts. When the water rises, the family and their stored grain stay dry above it.
 - **Builders of bhunga houses in Kutch, Gujarat:** A bhunga is a round mud house with a cone-shaped thatch roof. In the great earthquake of 2001, many bhungas were still standing while many newer buildings fell. Engineers think the round wall spreads the shaking evenly.
-### Some houses move: tents and houseboats · *defined*
+### Houses that move · *defined*
+**In short:** A house can move, as a tent or a houseboat.
+
 **Definition:** A tent is a house of cloth or skin held up by poles, which can be folded and carried. A houseboat is a house that floats on water.
 
-Herders follow the grass with their animals, so they need a home they can carry. The Changpa herders of Ladakh live in tents woven from yak hair. On Dal Lake in Kashmir, families live in wooden houseboats. In Kerala, big boats called kettuvallam once carried rice, and now many carry visitors. A house does not have to stay in one place. It has to shelter the ones inside.
+So far each house has stayed in one place. Some do not.
+
+Herders follow the grass with their animals, so they need a home they can carry. The Changpa herders of Ladakh live in tents woven from yak hair. On Dal Lake in Kashmir, families live in wooden houseboats. In Kerala, big boats called kettuvallam once carried rice, and now many carry visitors.
+
+A house does not have to stay in one place. It has to shelter the ones inside.
 - e.g. People who build roads and tall buildings often live in tents or sheds beside the work, and move when the work is done.
 - e.g. A circus carries its homes from town to town.
 - **Changpa herders of Ladakh, and governments that prefer fixed villages:** Governments in many countries have asked herders to settle in fixed houses, where schools and clinics are easier to reach. Many herders answer that their animals must move with the grass, so their home must move too.
-### An igloo is a house of snow, and snow keeps warmth in · *defined*
+### Igloo · *defined*
+**In short:** Snow holds trapped air, so an igloo keeps warmth in.
+
 **Definition:** An igloo is a round shelter built from blocks of hard snow by the Inuit. The Inuit are the people of the Arctic, the frozen land around the North Pole.
 
-Snow sounds like the worst thing for a warm house. But snow is full of trapped air, and warmth passes through trapped air very slowly. Inside an igloo, the warmth of people's bodies and a small lamp stays in. The wind outside may be far below freezing, while inside a person can take off a coat. Most Inuit today live in houses of wood and other materials. Igloos were mostly shelters for winter journeys and hunting.
+Now go far from India, to a place where the only material is snow.
+
+Snow sounds like the worst thing for a warm house. But snow is full of trapped air, and warmth passes through trapped air very slowly.
+
+Inside an igloo, the warmth of people's bodies and a small lamp stays in. The wind outside may be far below freezing, while inside a person can take off a coat.
+
+Most Inuit today live in houses of wood and other materials. Igloos were mostly shelters for winter journeys and hunting.
 - e.g. A woollen blanket also works by trapping air.
 - e.g. A bird fluffs up their feathers on a cold morning. The fluffed feathers hold more air, and the bird stays warmer.
-### Other beings build houses too: the nest, the burrow and the hive · *defined*
+### Nests, burrows, hives · *defined*
+**In short:** People are one of many beings who build a home.
+
 **Definition:** A nest is a home that a bird or other animal builds for eggs and young. A burrow is a home dug into the ground. A hive is the home of a colony of honeybees.
 
-A male baya weaver bird tears thin strips from grass and knots them into a hanging nest with a long tube for a door. A female looks the nest over before she agrees to move in. A tailorbird stitches leaves together with spider silk. Rats and mongooses dig burrows that stay cool by day. Honeybees build six-sided rooms of wax. They keep the middle of the hive at about 35 degrees Celsius, by fanning their wings or by crowding together.
+People are not the only builders. Other beings make homes too, and some are very clever.
+
+A male baya weaver bird tears thin strips from grass and knots them into a hanging nest with a long tube for a door. A female looks the nest over before she agrees to move in. A tailorbird stitches leaves together with spider silk.
+
+Rats and mongooses dig burrows that stay cool by day. Honeybees build six-sided rooms of wax. They keep the middle of the hive at about 35 degrees Celsius, by fanning their wings or by crowding together.
 - e.g. A sparrow tucks dry grass into a hole in a wall.
 - e.g. Potter wasps build tiny mud pots on walls and window frames.
 - e.g. A spider's web is a home and a food trap in one.
 - **Nicholas and Elsie Collias, who studied weaver birds in the 1960s:** They found that a young male's first nests were loose and untidy, and that his nests got better with practice. A weaver bird plans, tries and improves.
 - **Scientists who explain nest building as instinct:** A bird raised alone, who has never seen a nest, still starts to build one. So these scientists say the main plan is inborn, and they would not call it thinking. Both findings are real. How much is inborn and how much is learnt is still studied.
-### Your house is also home to other beings · *defined*
+### Habitat · *defined*
+**In short:** Your house is also home to geckos, spiders and ants.
+
 **Definition:** A habitat is the place where a living being finds food, shelter and safety. One house can be a habitat for many kinds of beings.
 
-Look near the tube light at night. A house gecko waits there, because moths fly to the light. A spider keeps a web in a quiet corner and catches mosquitoes. Ants walk a line to the sugar tin. Sparrows may nest in a hole under the roof. You call the building your house. The gecko uses the same building as their own.
+Other beings build their own homes. But many also move into ours.
+
+Look near the tube light at night. A house gecko waits there, because moths fly to the light. A spider keeps a web in a quiet corner and catches mosquitoes. Ants walk a line to the sugar tin. Sparrows may nest in a hole under the roof.
+
+You call the building your house. The gecko uses the same building as their own.
 - e.g. A money plant in a bottle on the window sill lives in your house too.
 - e.g. In many towns of Gujarat, people build a chabutro, a tall bird house in the square, where birds are fed.
 - **Many households in India, by old custom:** Many families put out the first handful of cooked rice for the crows. Some leave a bowl of water on the wall, or let the sparrows keep their hole in the roof. The house is shared on purpose.
 - **Doctors and health workers:** Some beings who share a house can carry illness to people, such as mosquitoes and rats. It is sensible to keep those out with nets and covered food. Geckos and house spiders do people no harm, and they eat insects.
-### Mud house or cement house: which is better? · *debated*
+### Mud or cement · *debated*
+**In short:** Mud and cement houses each have gains and costs, and people still argue about them.
+
 **Definition:** A kutcha house is built of mud, bamboo, thatch and other things taken straight from nature. A pucca house is built of baked brick, cement and steel.
 
-A thick mud wall warms up slowly, so the room stays cool by day. Mud costs little, and an old mud wall goes back into the soil. But mud must be plastered again every year, and a flood can wash the wall away. A cement house is strong, and it stands for many years with little repair. But cement gets hot in the Sun. Making cement also gives off a great deal of carbon dioxide, a gas that is warming the Earth.
+We have met many kinds of houses. Now ask which is better, a house of mud or of cement.
+
+A thick mud wall warms up slowly, so the room stays cool by day. Mud costs little, and an old mud wall goes back into the soil. But mud must be plastered again every year, and a flood can wash the wall away.
+
+A cement house is strong, and it stands for many years with little repair. But cement gets hot in the Sun. Making cement also gives off a great deal of carbon dioxide, a gas that is warming the Earth.
 - e.g. A tin roof is cheap and keeps out rain, but the room below gets very hot at noon.
 - e.g. A coat of white lime on a roof throws back sunlight and cools the rooms below.
 - **Families who have moved from a mud house to a cement house:** Many say the cement house is safer in storms, keeps out snakes and rain, and frees them from repairing walls each year. For them it is a real gain.
 - **Architects such as Laurie Baker in Kerala and Chitra Vishwanath in Bengaluru:** They build with local brick and with pressed blocks of mud. They say such houses are cooler, cheaper and kinder to the Earth, and can be made strong with good design.
 - **The Government of India's housing schemes:** These schemes aim to give every family a pucca house, because a kutcha house is counted as less safe in storms and floods.
-### A house and a home are not the same thing · *idea*
-A house is a building. You can measure a house and count the rooms. A home is harder to pin down. For some people, home is one house. For a herder, home is wherever the tent stands. For a family who moved to a city for work, home may also be a village far away. Nobody has a test that shows what makes a place a home. What makes your place feel like home?
+### House and home · *idea*
+**In short:** A house is a building. A home is where you feel you belong.
+
+We have looked at houses from every side. One question is left: is a house the same as a home?
+
+A house is a building. You can measure a house and count the rooms. A home is harder to pin down.
+
+For some people, home is one house. For a herder, home is wherever the tent stands. For a family who moved to a city for work, home may also be a village far away.
+
+Nobody has a test that shows what makes a place a home. What makes your place feel like home?
 - e.g. A child may feel at home in two houses.
 - e.g. A family may live in a house for years and still call another town 'home'.
 - **Kaniyan Pungundranar, a Tamil poet, in Purananuru, poem 192, about 2,000 years ago:** He wrote that every town is our home town, and everyone is our kin. Home, for him, is not one address.
