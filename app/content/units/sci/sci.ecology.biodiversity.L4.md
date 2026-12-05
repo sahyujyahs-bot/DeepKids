@@ -988,7 +988,7 @@ Nobody won the argument. Thomas planted half his field with the new rice and hal
 - Which living being near you do you think holds up the most others? How could you find out?
 - If you were counting kinds of birds from your window, how many mornings would you want to count, and why?
 - A friend says a species that nobody uses can be let go. What would you ask her?
-- What did people in your area call a plant or a bird before it had a scientific name? Who might know?
+- What did people in your area call a plant or a bird before the scientific name existed? Who might know?
 - If you could add one more kind of living being to your street, which would you choose? Who else would that change things for?
 - Which is harder to protect: a tiger, or a beetle nobody has named? Why?
 

@@ -364,7 +364,7 @@ Many scientists now think our branch grew out from inside the archaea, which lea
 ### Viruses · *idea*
 **In short:** Scientists do not agree whether viruses are alive, so they do not agree they belong on the tree.
 
-**Definition:** A virus is a tiny being that can copy itself only inside a living cell.
+**Definition:** A virus is a tiny being that can make copies only inside a living cell.
 
 Viruses are a second puzzle at the edge of the tree.
 
@@ -702,7 +702,7 @@ The crow took the rice and looked at her with one bright eye. Tamizhini wondered
   *Parent does:* Draw a table with the six beings down the side and the features across the top. Choose features that split the beings. Good ones are backbone, four limbs, hair and milk, feathers, and whether the being takes in food made by others. Draw rings inside rings from the table.  
   *Parent says:* Which feature separates the plant from the others? Which separates the small animal from the animals with backbones?  
   *Child mode:* Draw the table. Draw groups inside groups. Which being leaves the rings first?
-  - Note: Expect the plant to leave first. In real trees, the fungus and the animals sit together and the plant sits apart. If you have yeast, it tests the 'takes in food made by others' column. The table cannot split every pair.
+  - Note: Expect the plant to leave first. In real trees, the fungus and the animals sit together and the plant sits apart. If you have yeast, test the 'takes in food made by others' column with the yeast. The table cannot split every pair.
 - **p1s7 (15 min)**  
   *Parent does:* Turn the rings into a tree with the six tips level. Draw the tree again with two forks swung round. Check that every pair of cousins is the same. Write the three sentences.  
   *Parent says:* In your second drawing, where is your own tip? Did any cousin change?  

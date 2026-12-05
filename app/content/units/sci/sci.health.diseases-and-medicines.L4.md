@@ -106,7 +106,7 @@ Picture one bacterium that divides every 30 minutes. After 5 hours there are abo
 
 The name for this quiet time is the incubation period. It is different for each disease. Cold germs need about one to three days. Chickenpox germs need about two weeks.
 
-Some people never feel ill at all, and yet carry the germ and can pass it along to others. This is why an illness can spread through a class before anyone knows it has arrived.
+Some people never feel ill at all, and yet carry the germ and can pass the illness on to others. This is why an illness can spread through a class before anyone knows it has arrived.
 - e.g. A child visits a cousin on Sunday and starts sneezing on Tuesday. The cold was caught on Sunday.
 - e.g. With chickenpox, a child can pass the virus on for a day or two before the first spot appears.
 - e.g. A mango with one bruise looks fine for two days and is soft all through on the fourth. The mould was growing from the first day.
@@ -209,7 +209,7 @@ Medicines can also come from old remedies.
 
 In 1969 the Chinese scientist Tu Youyou was asked to find a new medicine for malaria, an illness caused by a parasite. Her team tested hundreds of traditional herbal recipes. An extract of sweet wormwood sometimes worked and sometimes did nothing.
 
-She went back to a handbook by the physician Ge Hong, written about 340 CE. The book said to soak the plant in cold water, wring it out and drink the juice. Her team had been boiling it. She guessed that heat was destroying the part that worked.
+She went back to a handbook by the physician Ge Hong, written about 340 CE. The book said to soak the plant in cold water, wring the plant out and drink the juice. Her team had been boiling the plant. She guessed that heat was destroying the part that worked.
 
 In 1971 they used a cold method, and the extract cleared the parasites from mice and monkeys. She and two colleagues took it themselves first to check safety. She received a Nobel Prize in 2015.
 - e.g. Artemisinin medicines are now the main treatment for the most dangerous kind of malaria around the world.
@@ -431,7 +431,7 @@ So 'disease' is partly a fact about bodies and partly a line that people draw. T
   Against: Those stocks were kept in ideal conditions. Liquids, some antibiotics and insulin lose strength sooner, and a household cannot test a tablet. Regulators hold that the date is the only guarantee an ordinary user has.
 - **Diseases come from bad air, and germs are only a result of illness and not the cause.** (Most physicians before the 1860s, and Antoine Béchamp in France, who opposed Pasteur; *rejected*)  
   For: Disease was worst in foul-smelling places. Healthy people often carry germs without illness, which seemed to show the germ was not the cause.  
-  Against: Koch and others grew a single kind of germ, gave it to a healthy animal and produced the same disease, again and again. Vaccines and antibiotics that target the germ prevent and cure the disease.
+  Against: Koch and others grew a single kind of germ, gave those germs to a healthy animal and produced the same disease, again and again. Vaccines and antibiotics that target the germ prevent and cure the disease.
 
 ## Roots
 You have watched light break the colour of a turmeric strip, and learned how germs, bodies and medicines meet. Now we ask what a medicine really is.

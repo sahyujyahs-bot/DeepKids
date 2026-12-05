@@ -439,7 +439,7 @@
    "term": "Viruses",
    "concept": "Scientists do not agree whether viruses are alive, so they do not agree they belong on the tree.",
    "status": "idea",
-   "definition": "A virus is a tiny being that can copy itself only inside a living cell.",
+   "definition": "A virus is a tiny being that can make copies only inside a living cell.",
    "description": "Viruses are a second puzzle at the edge of the tree.\n\nA virus can copy themselves only inside a cell. Scientists do not agree whether viruses are alive. So they do not agree whether viruses get a branch.",
    "examples": [
     "Science has no agreed definition of 'life'. Each working definition leaves viruses just inside or just outside."
@@ -1904,7 +1904,7 @@
      "say": "Which feature separates the plant from the others? Which separates the small animal from the animals with backbones?",
      "kid": "Draw the table. Draw groups inside groups. Which being leaves the rings first?",
      "adult": false,
-     "parent": "Expect the plant to leave first. In real trees, the fungus and the animals sit together and the plant sits apart. If you have yeast, it tests the 'takes in food made by others' column. The table cannot split every pair."
+     "parent": "Expect the plant to leave first. In real trees, the fungus and the animals sit together and the plant sits apart. If you have yeast, test the 'takes in food made by others' column with the yeast. The table cannot split every pair."
     },
     {
      "id": "p1s7",
