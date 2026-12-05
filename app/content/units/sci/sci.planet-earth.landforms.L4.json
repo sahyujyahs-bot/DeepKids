@@ -23,10 +23,11 @@
  ],
  "explanations": [
   {
-   "concept": "A landform is a natural shape of the land",
+   "term": "Landform",
+   "concept": "A landform is a natural shape of the land.",
    "status": "defined",
    "definition": "A landform is a natural shape of the Earth's surface, such as a mountain, a plateau, a plain, a desert, a coast or an island.",
-   "description": "The ground is not the same everywhere. In Munnar the land rises steeply. In Thanjavur the land is flat as far as you can see. In Jaisalmer the land is dry and sandy, and at Kanyakumari the land stops and the sea begins. Each of these shapes is a landform. Geographers, the people who study the Earth's surface, sort landforms by asking three questions. How high is the land? How steep or flat is the land? How much water is on or around the land? The six landforms in this lesson are six different answers to those questions.",
+   "description": "Look out of a window, or think of a long journey. The ground is not the same everywhere.\n\nIn Munnar the land rises steeply. In Thanjavur it is flat as far as you can see. In Jaisalmer it is dry and sandy, and at Kanyakumari the land stops and the sea begins. Each of these shapes is a landform.\n\nGeographers, the people who study the Earth's surface, sort landforms with three questions. How high is the land? How steep or flat is it? How much water is on or around it?\n\nThe six landforms in this lesson are six different answers to those questions.",
    "examples": [
     "High and steep: a mountain, such as Anamudi in Kerala.",
     "High and flat on top: a plateau, such as the Deccan, where Bengaluru and Hyderabad stand.",
@@ -41,10 +42,11 @@
    "context": "This card says what a landform is and names the six that the lesson covers."
   },
   {
-   "concept": "Height is measured from the level of the sea",
+   "term": "Height above sea level",
+   "concept": "We measure the height of land from the sea.",
    "status": "defined",
    "definition": "The height of a place above sea level is how far the place stands above the average surface of the sea. It is also called altitude or elevation, and it is measured in metres.",
-   "description": "To say how high a place is, you need a starting line. A table's height starts from the floor. For land, people agreed to start from the surface of the sea, because the oceans are joined and settle to nearly one level. The sea rises and falls with tides and waves, so the average level is used. This is called mean sea level. Chennai stands only a few metres above sea level. Bengaluru stands at about 900 metres. Leh in Ladakh stands at about 3,500 metres. The top of Mount Everest, the highest point on Earth, is 8,849 metres above sea level, which is nearly 9 kilometres.",
+   "description": "Now that we can name landforms, we need a way to say how high one is.\n\nTo give a height you need a starting line. A table's height starts from the floor. For land, people agreed to start from the surface of the sea, because the oceans are joined and settle to nearly one level. The sea rises and falls with tides and waves, so the average level is used. This is called mean sea level.\n\nNow some numbers. Chennai stands only a few metres above sea level. Bengaluru stands at about 900 metres. Leh in Ladakh stands at about 3,500 metres.\n\nThe top of Mount Everest, the highest point on Earth, is 8,849 metres above sea level, which is nearly 9 kilometres.",
    "examples": [
     "Anamudi in Kerala, 2,695 metres, is the highest peak in India south of the Himalaya.",
     "Kanchenjunga, 8,586 metres, on the border of Sikkim and Nepal, is the highest peak in India.",
@@ -65,10 +67,11 @@
    "context": "This card gives the starting line for every height in the lesson, so the numbers on later cards make sense."
   },
   {
-   "concept": "A mountain is land that stands high and steep above the land around",
+   "term": "Mountain",
+   "concept": "A mountain is high, steep land that rises above the land around it.",
    "status": "defined",
    "definition": "A mountain is a landform that rises high above its surroundings, with steep sides and a top that is small compared with its base. A hill is the same shape at a smaller size. A line of mountains is called a range.",
-   "description": "A mountain rises steeply and ends in a peak or a ridge. As you climb, the air gets colder, by about 6 degrees Celsius for each 1,000 metres on average. So a high mountain can have snow on top even in a hot country. A lower, gentler rise is called a hill. But how high must a hill be to count as a mountain? There is no agreed number. People in the plains of Tamil Nadu may call a rise of 300 metres a malai, a mountain. People in Ladakh may call a rise of 300 metres a small bump. The word depends partly on the land around and on who is speaking.",
+   "description": "With a starting line for height, we can say what makes a mountain.\n\nPicture land that climbs steeply and ends in a peak or a ridge. As you climb, the air gets colder, by about 6 degrees Celsius for each 1,000 metres on average. So a high mountain can have snow on top even in a hot country.\n\nA lower, gentler rise is called a hill. But how high must a hill be to count as a mountain? There is no agreed number.\n\nPeople in the plains of Tamil Nadu may call a rise of 300 metres a malai, a mountain. People in Ladakh may call the same rise a small bump. The word depends partly on the land around and on who is speaking.",
    "examples": [
     "The Himalaya is a mountain range about 2,400 kilometres long.",
     "The Nilgiris, the 'blue mountains' of Tamil Nadu, Kerala and Karnataka, rise to more than 2,600 metres at Doddabetta.",
@@ -88,10 +91,52 @@
    "context": "This card says what a mountain is and admits that no fixed height separates a hill from a mountain."
   },
   {
-   "concept": "A plateau is high land with a wide, fairly flat top",
+   "term": "Moving plates",
+   "concept": "The Earth's outer shell is cracked into slabs, and where they push together, land crumples into mountains.",
+   "status": "defined",
+   "definition": "The Earth's outer shell is broken into large slabs called plates, which move a few centimetres each year. Fold mountains form where two plates push together and the rock between them crumples upward.",
+   "description": "Mountains do not just appear. Something has to lift them, and the answer lies deep in the Earth.\n\nPicture a cloth lying on a table. Push one end along the table, and the cloth crumples into folds. Land can crumple in the same way when two huge pieces of the Earth's outer shell push together.\n\nThese pieces are called plates. They move about the length of your finger each year. That is slow, but it never stops, and over millions of years it is enough to raise a mountain range.\n\nNext we will see this at work in the Himalaya.",
+   "examples": [
+    "Earthquakes along the Himalaya are the jolts of the two plates still pressing together."
+   ],
+   "perspectives": [],
+   "one_view": "Satellites measure how fast the plates move, and geologists agree on it. Why they move is still open, as the last card shows.",
+   "art": "Two big slabs of the Earth's shell pushing together, with a cloth crumpling into folds on a table beside them, and a small arrow on each slab.",
+   "context": "This card gives the idea of moving plates, which later cards use to explain mountains, islands and earthquakes."
+  },
+  {
+   "term": "The Himalaya",
+   "concept": "The Himalaya is young, still rising, and made from old sea floor.",
+   "status": "defined",
+   "definition": "The Himalaya is the great range of fold mountains north of India, made where the plate carrying India pushed into Asia.",
+   "description": "Now use the plates to read the Himalaya.\n\nLong ago, India was a separate piece of land far to the south, with a sea between India and Asia. The plate carrying India moved north. About 50 million years ago the two lands met. The floor of the sea between them was squeezed, folded and pushed up, like the crumpled cloth.\n\nThat is why sea shells turned to stone, called fossils, are found thousands of metres up.\n\nIndia is still pushing north, so the Himalaya is still rising by a few millimetres a year. For mountains, 50 million years is young. The Aravalli hills of Rajasthan are thought to be much older, and are worn low.",
+   "examples": [
+    "Coiled fossil shells of ammonites, sea animals related to squid, are found in the Spiti valley of Himachal Pradesh at more than 4,000 metres.",
+    "The Himalaya has three main rows of ranges. They are the high Himadri with the great peaks, the middle Himachal, and the low Shiwalik hills at the edge of the plains."
+   ],
+   "perspectives": [
+    {
+     "who": "Kalidasa, in the Kumarasambhava, canto 1, verse 1, perhaps about 1,600 years ago",
+     "explanation": "The poet calls Himalaya the king of mountains. It stretches from the eastern sea to the western sea and stands like a measuring rod of the Earth."
+    },
+    {
+     "who": "Geologists, who study rocks",
+     "explanation": "The range is a measuring rod of a different kind. Its folded sea-floor rocks and fossils record how far India travelled and how hard the two lands pressed."
+    },
+    {
+     "who": "The Sherpa, Tibetan, Lepcha and many Himalayan peoples",
+     "explanation": "The great peaks are sacred beings and guardians. Kanchenjunga is held as a protector by the people of Sikkim. The first climbers are reported to have stopped short of the very top out of respect for that."
+    }
+   ],
+   "art": "Two blocks of land pushing together with the layers between them crumpling up into high folds, a small arrow labelled 'India moving north', and a coiled fossil shell drawn large near a snowy peak.",
+   "context": "This card tells how the Himalaya was made, and why shells from the sea lie high in the mountains."
+  },
+  {
+   "term": "Plateau",
+   "concept": "A plateau is high land with a wide, fairly flat top.",
    "status": "defined",
    "definition": "A plateau is a large area of high land whose top is broad and fairly level. It is also called a tableland.",
-   "description": "Lift a table onto bricks. The top is high, and it is also flat. A plateau is land like that. Most of South India stands on one, the Deccan plateau. Bengaluru, Mysuru, Hyderabad and Pune are all on it, hundreds of metres above the sea. Yet the land round them is mostly rolling and level. Plateaus are made in different ways. The north-west of the Deccan was built by lava. About 66 million years ago, lava poured out of long cracks again and again. Each flow cooled into a flat sheet of dark rock. The layers are about 2 kilometres thick in places. The Tibetan plateau was made another way: a huge block of land was pushed up.",
+   "description": "Not all high land is a mountain. Some is high and flat.\n\nLift a table onto bricks. The top is high, and it is also flat. A plateau is land like that. Most of South India stands on one, the Deccan plateau. Bengaluru, Mysuru, Hyderabad and Pune are all on it, hundreds of metres above the sea, on land that is mostly rolling and level.\n\nPlateaus are made in different ways. The north-west of the Deccan was built by lava, which is melted rock from inside the Earth. About 66 million years ago, lava poured out of long cracks again and again. Each flow cooled into a flat sheet of dark rock. The layers are about 2 kilometres thick in places.\n\nThe Tibetan plateau was made another way: a huge block of land was pushed up.",
    "examples": [
     "The stepped hillsides near Mahabaleshwar in Maharashtra show the lava layers one above another. They are called the Deccan Traps, from a Swedish word for stairs.",
     "The Tibetan plateau, north of the Himalaya, is the highest and largest in the world. Its average height is more than 4,500 metres.",
@@ -104,10 +149,79 @@
    "context": "This card says what a plateau is and how the Deccan, where much of South India lives, was built."
   },
   {
-   "concept": "A plain is wide, low, flat land, and rivers built most of the large ones",
+   "term": "The Ghats",
+   "concept": "The Western and Eastern Ghats are the raised edges of the Deccan.",
+   "status": "defined",
+   "definition": "The Western Ghats and the Eastern Ghats are the two lines of hills and mountains along the western and eastern edges of the Deccan plateau.",
+   "description": "Back to the Deccan plateau. It is not a flat table. It is tilted, with its edges raised.\n\nIts western edge is high and its eastern edge is lower. The Western Ghats run along the high edge for about 1,600 kilometres, from Gujarat to near Kanyakumari, almost without a break. They are much older than the Himalaya.\n\nThe Eastern Ghats are lower and broken into separate hills, because big rivers have cut through them on the way to the Bay of Bengal.\n\nThe tilt sets the way the rivers run: the big rivers of the south begin near the high western edge and flow east. Next, see what the Ghats do to the rain.",
+   "examples": [
+    "Most big rivers of the south rise in the Western Ghats and flow east across the tilted plateau. The Godavari, the Krishna and the Kaveri are three of them.",
+    "The Nilgiri hills stand where the Western and Eastern Ghats come together.",
+    "The Western Ghats were named a World Heritage Site in 2012, for their very large number of plants and animals found nowhere else.",
+    "The word 'ghat' also means steps or a mountain pass, the way up from the coast to the plateau."
+   ],
+   "perspectives": [],
+   "one_view": "The shape of the Ghats is measured and agreed. How people and other beings live differently on each kind of land is a separate subject.",
+   "art": "A side view from west to east across South India: the Arabian Sea, a narrow coast, the tall Western Ghats with rain clouds piling against them, the gently sloping Deccan plateau, the low broken Eastern Ghats, a wide coast and the Bay of Bengal.",
+   "context": "This card places the two Ghats at the edges of the Deccan."
+  },
+  {
+   "term": "Rain shadow",
+   "concept": "A mountain makes one side wet and the far side dry.",
+   "status": "defined",
+   "definition": "A rain shadow is the dry area on the far side of a mountain range from the rain-bearing wind.",
+   "description": "Now see what the Ghats do to the rain.\n\nIn June, monsoon winds full of water blow in from the Arabian Sea. They meet the Western Ghats, rise, cool and drop heavy rain on the western side. The winds that cross over are much drier.\n\nSo the sea side is very wet and the land east of the Ghats is far drier.\n\nThe dry land on the far side of the mountains is said to lie in their rain shadow. A landform can decide where the rain falls.",
+   "examples": [
+    "Mangaluru, on the coast, is very wet, and the land east of the Ghats is far drier."
+   ],
+   "perspectives": [],
+   "one_view": "The rain shadow is measured and agreed.",
+   "art": "Monsoon winds with rain clouds piling against the Western Ghats, heavy rain on the sea side and a dry, sunny land on the far side.",
+   "context": "This card shows how a landform decides where rain falls."
+  },
+  {
+   "term": "Weathering and erosion",
+   "concept": "Sun, frost, water and roots break rock, and water, wind and ice carry the pieces away.",
+   "status": "defined",
+   "definition": "Weathering is the slow breaking of rock by sun, frost, water, plant roots and other living beings. Erosion is the carrying away of the broken pieces by water, wind or ice.",
+   "description": "A mountain stands tall, but the weather works on it all the time.\n\nTwo kinds of work shape the land. Forces inside the Earth push land up. Rain, rivers, wind and ice wear land down. Both go on together.\n\nPicture a seed that falls into a crack in a rock. The roots grow, and the crack widens. Rock breaking slowly like this is weathering.\n\nThen the broken pieces are picked up and moved. Wind piles sand into dunes, and rivers carry silt, which is fine soil. Carrying the pieces away is erosion.",
+   "examples": [
+    "The roots of a peepal growing in a crack widen the crack. Lichens and tiny soil beings also break rock into soil.",
+    "Wind piles the Thar's sand into dunes, and moves them a little each year."
+   ],
+   "perspectives": [
+    {
+     "who": "Tao Te Ching, chapter 78",
+     "explanation": "Nothing in the world is softer or weaker than water, yet nothing is better at wearing away the hard and strong."
+    },
+    {
+     "who": "James Hutton, a Scottish farmer and geologist, in 1788",
+     "explanation": "The slow wearing and building that we can watch today, given enough time, explains every landform. He wrote that he could find 'no vestige of a beginning, no prospect of an end'."
+    }
+   ],
+   "art": "A high peak with a peepal root in a crack, wind carrying sand into dunes, and arrows labelled 'pushed up' and 'worn down'.",
+   "context": "This card shows that landforms are not finished objects: each is being raised and worn away now."
+  },
+  {
+   "term": "Deposition and deltas",
+   "concept": "Slow water drops what it carries, and the dropped silt builds new land.",
+   "status": "defined",
+   "definition": "Deposition is the dropping of eroded pieces in a new place. A delta is new land built where a river drops its load at the sea.",
+   "description": "The pieces that are carried away do not vanish. They are dropped somewhere else.\n\nThe Ganga and the Brahmaputra together carry, by many estimates, about a billion tonnes of sand and silt out of the Himalaya each year. Where they meet the Bay of Bengal, the water slows and drops this load. The dropping is called deposition.\n\nThe dropped silt has built the largest delta in the world, shared by India and Bangladesh. The Sundarbans forest grows on it.\n\nSo a mountain peak and a delta are two stages of one journey. The rock of a peak today may be the mud of a rice field later.",
+   "examples": [
+    "The Kaveri delta in Tamil Nadu and the Godavari and Krishna deltas in Andhra Pradesh are land the rivers built."
+   ],
+   "perspectives": [],
+   "one_view": "How rivers drop their silt and build deltas is well measured and agreed. The tonnes of silt are estimates.",
+   "art": "A brown river carrying silt down from a peak and spreading into a fan-shaped delta with mangrove trees growing into the sea.",
+   "context": "This card shows where the carried pieces end up, and that a delta is new land."
+  },
+  {
+   "term": "Plain",
+   "concept": "A plain is wide, low, flat land, and rivers built the large ones.",
    "status": "defined",
    "definition": "A plain is a large area of low, nearly level land. Silt is fine soil carried by a river. Land built from silt that rivers have laid down is called an alluvial plain.",
-   "description": "A plain is low and flat for a long way. The great northern plains of India stretch for well over 2,000 kilometres, from Punjab to Assam. How did so much land become so level? Rivers did it. The Indus, the Ganga and the Brahmaputra flow down from the Himalaya carrying sand and silt. When a river reaches low ground it slows down, and slow water drops what it carries. Every flood spreads a thin new layer. Over millions of years these layers filled a long trough at the foot of the mountains. In places the river-laid soil is several kilometres deep. Such soil is rich and easy to plough, so plains feed very many people.",
+   "description": "We have seen rivers drop their silt. Now see what that does over millions of years.\n\nA plain is low and flat for a long way. The great northern plains of India stretch for well over 2,000 kilometres, from Punjab to Assam. How did so much land become so level? Rivers did it.\n\nThe Indus, the Ganga and the Brahmaputra flow down from the Himalaya carrying sand and silt. When a river reaches low ground it slows down, and slow water drops what it carries. Every flood spreads a thin new layer. Over millions of years these layers filled a long trough at the foot of the mountains. In places the river-laid soil is several kilometres deep.\n\nSuch soil is rich and easy to plough, so plains feed very many people.",
    "examples": [
     "The Kaveri plain around Thanjavur is called the rice bowl of Tamil Nadu.",
     "In the northern plains, the land between two rivers is called a doab, from words meaning 'two waters'.",
@@ -127,10 +241,11 @@
    "context": "This card says what a plain is and shows that rivers carried the northern plains down from the mountains, grain by grain."
   },
   {
-   "concept": "A desert is land that gets very little rain, whether hot or cold",
+   "term": "Desert",
+   "concept": "A desert is land with very little rain, hot or cold.",
    "status": "defined",
    "definition": "A desert is a region that receives very little rain or snow, usually less than about 250 millimetres in a year.",
-   "description": "Most people picture a desert as hot sand. The real test is dryness. A place is a desert when so little rain or snow falls that few plants can cover the ground. The Thar desert, mostly in Rajasthan, is a hot desert. Only some of it is bare moving sand dunes. The rest is rock, gravel, scrub and thorny trees. Ladakh, high in the Himalaya, is a cold desert. The mountains to its south block the rain clouds, and Leh gets only about 100 millimetres a year. The largest desert on Earth is Antarctica, which is covered in ice and receives very little new snow. A desert is also full of life that knows how to live with little water.",
+   "description": "Now think of land with almost no water.\n\nMost people picture a desert as hot sand. The real test is dryness. A place is a desert when so little rain or snow falls that few plants can cover the ground.\n\nThe Thar desert, mostly in Rajasthan, is a hot desert. Only some of it is bare moving sand dunes. The rest is rock, gravel, scrub and thorny trees.\n\nLadakh, high in the Himalaya, is a cold desert. The mountains to its south block the rain clouds, and Leh gets only about 100 millimetres a year. The largest desert on Earth is Antarctica, which is covered in ice and receives very little new snow.\n\nA desert is also full of life that knows how to live with little water.",
    "examples": [
     "The khejri tree of the Thar sends roots very deep to reach water, and stays green through the dry months.",
     "In the Thar, people built stepped ponds and underground tanks called tankas to store each year's small rain.",
@@ -150,10 +265,11 @@
    "context": "This card corrects the picture of a desert as hot sand: a desert is defined by how little rain falls."
   },
   {
-   "concept": "A coast is where land meets sea, and India has coastal plains beside both seas",
+   "term": "Coast and coastal plains",
+   "concept": "A coast is where land meets sea.",
    "status": "defined",
    "definition": "A coast is the strip of land along the edge of the sea. A coastal plain is a belt of low flat land between the sea and the higher land behind.",
-   "description": "India's mainland has the sea on three sides, so it is called a peninsula. On the west lies the Arabian Sea, on the east the Bay of Bengal and to the south the Indian Ocean. Between each sea and the plateau runs a strip of low land. These are the coastal plains, and they lie beside both seas. The western coastal plain is narrow, because the Western Ghats rise close behind the shore. Its parts include the Konkan coast and the Malabar coast. The eastern coastal plain is wider. Big rivers such as the Godavari, the Krishna and the Kaveri cross it and build broad stretches of new land where they meet the sea.",
+   "description": "Now go to the edge, where the land meets the sea.\n\nIndia's mainland has the sea on three sides, so it is called a peninsula. On the west lies the Arabian Sea, on the east the Bay of Bengal and to the south the Indian Ocean.\n\nBetween each sea and the plateau runs a strip of low land. These are the coastal plains, and they lie beside both seas.\n\nThe western coastal plain is narrow, because the Western Ghats rise close behind the shore. Its parts include the Konkan coast and the Malabar coast. The eastern coastal plain is wider. Big rivers such as the Godavari, the Krishna and the Kaveri cross it and build broad stretches of new land where they meet the sea.",
    "examples": [
     "Kochi and Mangaluru are on the narrow western coastal plain. Chennai and Visakhapatnam are on the wider eastern one.",
     "The Malabar coast of Kerala has long quiet backwaters lying just behind the beach.",
@@ -165,10 +281,11 @@
    "context": "This card places India's two coastal plains, one beside the Arabian Sea and one beside the Bay of Bengal."
   },
   {
-   "concept": "A wiggly coast has no single length: the shorter the ruler, the longer the coast",
+   "term": "Length of a coast",
+   "concept": "The shorter the ruler, the longer a wiggly coast measures.",
    "status": "defined",
    "definition": "The measured length of a wiggly line depends on the length of the ruler used. A shorter ruler follows more of the bends, so it gives a longer total.",
-   "description": "For many years books gave the length of India's coast as about 7,500 kilometres. A newer official measurement gives about 11,000 kilometres. The coast did not grow. The newer survey used finer maps that follow more of the small bays and creeks. In your Torn Coast Test the same thing should happen. A long paper strip steps straight across small wiggles and misses them. A short strip goes in and out of each one. Around the middle of the 1900s, the English scientist Lewis Fry Richardson noticed that neighbouring countries gave different lengths for the same shared border. In 1967 the mathematician Benoit Mandelbrot showed why: a coast has bends within bends, at every size.",
+   "description": "Now a puzzle about coasts: how long is one?\n\nFor many years books gave the length of India's coast as about 7,500 kilometres. A newer official measurement gives about 11,000 kilometres. The coast did not grow. The newer measurement used finer maps that follow more of the small bays and creeks.\n\nIn your Torn Coast Test the same thing should happen. A long paper strip steps straight across small wiggles and misses them. A short strip goes in and out of each one.\n\nAround the middle of the 1900s, the English scientist Lewis Fry Richardson noticed that neighbouring countries gave different lengths for the same shared border. In 1967 the mathematician Benoit Mandelbrot showed why: a coast has bends within bends, at every size.",
    "examples": [
     "A straight edge, such as the side of a notebook, should give the same length with every ruler. Only a wiggly edge changes.",
     "Spain and Portugal once gave lengths for their shared border that differed by about 200 kilometres.",
@@ -188,10 +305,11 @@
    "context": "This card explains the result of the Torn Coast Test, and why India's coast has two published lengths."
   },
   {
-   "concept": "An island has water all round, and India has two island groups in two seas",
+   "term": "Island",
+   "concept": "An island has water on every side.",
    "status": "defined",
    "definition": "An island is a piece of land with water on every side. A group or chain of islands is called an archipelago.",
-   "description": "India has two main groups of islands. The Andaman and Nicobar Islands lie in the Bay of Bengal, far to the south-east of the mainland. They form a chain of more than 500 islands, surrounded by water, running north to south for about 800 kilometres. They are the tops of a long mountain range that stands mostly under the sea. The Lakshadweep islands lie in the Arabian Sea, off the coast of Kerala. There are about 36 of them, all small and low. They are made of coral. Corals are tiny sea animals who build hard cups of limestone round their soft bodies. Over a very long time, their cups pile up into rock.",
+   "description": "A coast has the sea on one side. An island has the sea on every side.\n\nIndia has two main groups of islands. The Andaman and Nicobar Islands lie in the Bay of Bengal, far to the south-east of the mainland. They form a chain of more than 500 islands, running north to south for about 800 kilometres. They are the tops of a long mountain range that stands mostly under the sea.\n\nThe Lakshadweep islands lie in the Arabian Sea, off the coast of Kerala. There are about 36 of them, all small and low. They are made of coral. Corals are tiny sea animals who build hard cups of limestone round their soft bodies. Over a very long time, their cups pile up into rock.",
    "examples": [
     "Barren Island in the Andamans is India's only active volcano.",
     "Port Blair, now named Sri Vijaya Puram, is the capital of the Andaman and Nicobar Islands. Kavaratti is the capital of Lakshadweep.",
@@ -212,10 +330,11 @@
    "context": "This card places India's two island groups, one in each sea, and says how each was made."
   },
   {
-   "concept": "Indira Point, India's southernmost point, shows that the edge of the land can move",
+   "term": "Indira Point",
+   "concept": "Even the southern tip of India can sink.",
    "status": "defined",
    "definition": "Indira Point is the southernmost point of India. It lies on Great Nicobar Island in the Andaman and Nicobar Islands. The southernmost point of the mainland is Kanyakumari in Tamil Nadu.",
-   "description": "The southern tip of India's mainland is Kanyakumari. But India reaches further south than that. On Great Nicobar, the last large island of the Nicobar group, stands Indira Point. This is the southernmost point of the whole country. It is closer to Indonesia than to the Indian mainland. On 26 December 2004, a very large earthquake shook the sea floor nearby. It sent a tsunami, a train of huge sea waves, across the ocean. The quake also lowered the land. By most reports, the ground at Indira Point sank by about 3 to 4 metres, and the sea now stands round the base of its lighthouse. So even the line on the map that says 'India ends here' is not fixed for ever.",
+   "description": "Islands help us find the southern end of India.\n\nThe mainland ends at Kanyakumari, but India reaches further south than that. On Great Nicobar, the last large island of the Nicobar group, stands Indira Point. It is closer to Indonesia than to the Indian mainland.\n\nOn 26 December 2004, a very large earthquake shook the sea floor nearby. It sent a tsunami, a train of huge sea waves, across the ocean. The quake also lowered the land. By most reports, the ground at Indira Point sank by about 3 to 4 metres, and the sea now stands round the base of its lighthouse.\n\nSo even the line on the map that says 'India ends here' is not fixed for ever.",
    "examples": [
     "After the 2004 earthquake, parts of the Andaman coast further north rose, and coral reefs there were lifted out of the water.",
     "About 20,000 years ago, much of the world's water was frozen in ice sheets. The sea stood about 120 metres lower, and the coasts lay far out from where they are today.",
@@ -227,10 +346,11 @@
    "context": "This card names India's southernmost point and uses it to show that land can sink or rise within a day."
   },
   {
-   "concept": "India has six physical divisions, from the northern mountains to the islands",
+   "term": "Six divisions of India",
+   "concept": "India falls into six regions, each with one main landform.",
    "status": "defined",
    "definition": "A physical division is a large region of a country that has one main kind of landform. India's six are the northern mountains, the northern plains, the peninsular plateau, the Thar desert, the coastal plains and the islands.",
-   "description": "Travel across India in your mind, and you cross six kinds of land. In the far north stand the northern mountains, the Himalaya. At their foot lie the northern plains, built by the Indus, the Ganga and the Brahmaputra. South of the plains rises the peninsular plateau, the oldest land of India, which includes the Deccan. To the west, in Rajasthan, lies the Thar desert, also called the Great Indian Desert. Along both seas run the coastal plains. In the two seas lie the islands: the Andaman and Nicobar group and Lakshadweep. Every Indian state sits in one or more of these six. Kerala alone has a coastal plain, hills and the edge of the plateau within a drive of two or three hours.",
+   "description": "Now put the pieces together into one map of the country.\n\nTravel across India in your mind, and you cross six kinds of land. In the far north stand the northern mountains, the Himalaya. At their foot lie the northern plains, built by the Indus, the Ganga and the Brahmaputra. South of the plains rises the peninsular plateau, the oldest land of India, which includes the Deccan.\n\nTo the west, in Rajasthan, lies the Thar desert, also called the Great Indian Desert. Along both seas run the coastal plains. In the two seas lie the islands: the Andaman and Nicobar group and Lakshadweep.\n\nEvery Indian state sits in one or more of these six. Kerala alone has a coastal plain, hills and the edge of the plateau within a drive of two or three hours.",
    "examples": [
     "Northern mountains: Ladakh, Himachal Pradesh, Uttarakhand, Sikkim and Arunachal Pradesh lie mostly here.",
     "Northern plains: Punjab, Uttar Pradesh, Bihar, West Bengal and Assam lie mostly here.",
@@ -251,53 +371,53 @@
    "context": "This card gives the six physical divisions of India, which sort the whole country by landform."
   },
   {
-   "concept": "The Himalaya is young, still rising, and made of old sea floor",
+   "term": "The ocean floor",
+   "concept": "Most of the Earth's landforms lie under the sea.",
    "status": "defined",
-   "definition": "The Earth's outer shell is broken into large slabs called plates, which move a few centimetres each year. Fold mountains form where two plates push together and the rock between them crumples upward.",
-   "description": "Long ago, India was a separate piece of land far to the south, with a sea between India and Asia. The plate carrying India moved north, by about the length of your finger each year. About 50 million years ago the two lands met. The floor of the sea between them was squeezed, folded and pushed up, like a cloth pushed across a table. Those folds are the Himalaya. This is why sea shells turned to stone, called fossils, are found thousands of metres up. India is still pushing north, so the Himalaya is still rising by a few millimetres a year. For mountains, 50 million years is young. The Aravalli hills of Rajasthan are thought to be much older, and are worn low.",
+   "definition": "The ocean floor has landforms of its own: mountain ranges called mid-ocean ridges, wide flat plains called abyssal plains, and deep narrow valleys called trenches.",
+   "description": "So far we have stayed on land. Now look under the water.\n\nThe sea covers about seven-tenths of the Earth, and its floor is not a smooth bowl. The longest mountain range on the planet runs along the ocean floors for about 65,000 kilometres, and almost all of it is under water.\n\nThe deepest place is the Mariana Trench in the Pacific Ocean, nearly 11 kilometres down. Mount Everest would fit inside it with about 2 kilometres of water above the peak.\n\nSo the sea has its own mountain ranges, flat plains and deep valleys.",
    "examples": [
-    "Coiled fossil shells of ammonites, sea animals related to squid, are found in the Spiti valley of Himachal Pradesh at more than 4,000 metres.",
-    "The Himalaya has three main rows of ranges. They are the high Himadri with the great peaks, the middle Himachal, and the low Shiwalik hills at the edge of the plains.",
-    "Earthquakes along the Himalaya are the jolts of the two plates still pressing together."
+    "The American map-maker Marie Tharp drew the first detailed maps of the ocean floor in the 1950s, from thousands of depth readings.",
+    "The flat sea bed of the deep ocean is flatter than most plains on land."
+   ],
+   "perspectives": [],
+   "one_view": "The shapes of the ocean floor have been mapped from depth readings and are agreed.",
+   "art": "A cut-away of an ocean with the water drawn clear: a long undersea mountain ridge, a flat sea-floor plain, and a deep trench with a tiny Everest drawn inside it for scale.",
+   "context": "This card looks under the sea, where most landforms are."
+  },
+  {
+   "term": "The tallest mountain",
+   "concept": "Which mountain is tallest depends on where you start measuring.",
+   "status": "defined",
+   "definition": "A mountain's height can be measured from sea level, from its foot, or from the Earth's centre. Each gives a different tallest mountain.",
+   "description": "With mountains under the sea, an old question changes: which mountain is tallest?\n\nMeasured above sea level, it is Everest. Now try Mauna Kea in Hawaii. It stands about 4,200 metres above the sea. Measured from its foot on the sea floor, it is about 10,200 metres tall. By that measure it is taller than Everest.\n\nThere is a third way. The Earth bulges at its middle. So a mountain on the equator can be the one farthest from the Earth's centre. That is Chimborazo in Ecuador.\n\nAn island, seen this way, is the top of a mountain whose sides are under water.",
+   "examples": [
+    "Mauna Kea in Hawaii: about 4,200 metres above the sea, and about 10,200 metres from its foot on the sea floor.",
+    "The Andaman and Nicobar Islands and the hills of Myanmar are parts of one long range, with the sea covering the low parts between."
    ],
    "perspectives": [
     {
-     "who": "Kalidasa, in the Kumarasambhava, canto 1, verse 1, perhaps about 1,600 years ago",
-     "explanation": "The poet calls Himalaya the king of mountains. It stretches from the eastern sea to the western sea and stands like a measuring rod of the Earth."
+     "who": "Mountaineers and most record books",
+     "explanation": "Everest is the highest mountain, because its top is the highest point above sea level."
     },
     {
-     "who": "Geologists, who study rocks",
-     "explanation": "The range is a measuring rod of a different kind. Its folded sea-floor rocks and fossils record how far India travelled and how hard the two lands pressed."
+     "who": "Geologists who measure a mountain from its base",
+     "explanation": "Mauna Kea is the tallest mountain from foot to top. The answer depends on where you start to measure."
     },
     {
-     "who": "The Sherpa, Tibetan, Lepcha and many Himalayan peoples",
-     "explanation": "The great peaks are sacred beings and guardians. Kanchenjunga is held as a protector by the people of Sikkim. The first climbers are reported to have stopped short of the very top out of respect for that."
+     "who": "Scientists who measure from the centre of the Earth",
+     "explanation": "The Earth bulges at its middle. So the top of Chimborazo, a mountain in Ecuador near the equator, is the point of land farthest from the Earth's centre."
     }
    ],
-   "art": "Two blocks of land pushing together with the layers between them crumpling up into high folds, a small arrow labelled 'India moving north', and a coiled fossil shell drawn large near a snowy peak.",
-   "context": "This card tells how the Himalaya was made, and why shells from the sea lie high in the mountains."
+   "art": "Everest and Mauna Kea side by side, one measured from sea level and one from its foot on the sea floor, with an island shown as the tip of a huge undersea mountain.",
+   "context": "This card shows that 'tallest' depends on the starting line."
   },
   {
-   "concept": "The Western and Eastern Ghats are the raised edges of the Deccan, and they decide where the rain falls",
-   "status": "defined",
-   "definition": "The Western Ghats and the Eastern Ghats are the two lines of hills and mountains along the western and eastern edges of the Deccan plateau. A rain shadow is the dry area on the far side of a mountain range from the rain-bearing wind.",
-   "description": "The Deccan plateau is tilted. Its western edge is high and its eastern edge is lower. The Western Ghats run along the high edge for about 1,600 kilometres, from Gujarat to near Kanyakumari, almost without a break. They are much older than the Himalaya. The Eastern Ghats are lower and broken into separate hills, because big rivers have cut through them on the way to the Bay of Bengal. In June, monsoon winds full of water blow in from the Arabian Sea. They meet the Western Ghats, rise, cool and drop heavy rain on the western side. The winds that cross over are much drier. So Mangaluru, on the coast, is very wet, and the land east of the Ghats is far drier.",
-   "examples": [
-    "Most big rivers of the south rise in the Western Ghats and flow east across the tilted plateau. The Godavari, the Krishna and the Kaveri are three of them.",
-    "The Nilgiri hills stand where the Western and Eastern Ghats come together.",
-    "The Western Ghats were named a World Heritage Site in 2012, for their very large number of plants and animals found nowhere else.",
-    "The word 'ghat' also means steps or a mountain pass, the way up from the coast to the plateau."
-   ],
-   "perspectives": [],
-   "one_view": "The shape of the Ghats and the rain shadow are measured and agreed. How people and other beings live differently on each kind of land is a separate subject.",
-   "art": "A side view from west to east across South India: the Arabian Sea, a narrow coast, the tall Western Ghats with rain clouds piling against them, the gently sloping Deccan plateau, the low broken Eastern Ghats, a wide coast and the Bay of Bengal.",
-   "context": "This card places the two Ghats at the edges of the Deccan and shows how a landform decides where rain falls."
-  },
-  {
-   "concept": "Mountains have roots: the Earth's crust floats on hotter, softer rock",
+   "term": "Mountain roots",
+   "concept": "A mountain has a deep root, because the crust floats on softer rock.",
    "status": "defined",
    "definition": "The crust is the Earth's hard outer layer. Below it lies the mantle, rock that is so hot that it flows very slowly. The crust rests on the mantle in balance, a little like a block of wood floating on water. This balance is called isostasy.",
-   "description": "In the 1850s, surveyors measuring India found a puzzle. A weight hung on a string should be pulled slightly sideways by a huge mountain range nearby. Near the Himalaya, the string was pulled far less than the sums predicted. John Pratt in Kolkata and George Airy in England each looked for a reason. Airy's answer is the one mostly used today. The crust under a mountain range goes down much deeper than elsewhere, like the hidden part of a floating iceberg. This deep root is made of lighter rock than the mantle around, so the total pull is smaller than expected. The crust under the Himalaya and Tibet is about 50 to 70 kilometres thick, up to twice the usual thickness of land.",
+   "description": "We have seen mountains rise and wear down. Now ask what lies beneath them.\n\nIn the 1850s, surveyors measuring India found a puzzle. A weight hung on a string should be pulled slightly sideways by a huge mountain range nearby. Near the Himalaya, the string was pulled far less than the sums predicted. John Pratt in Kolkata and George Airy in England each looked for a reason.\n\nAiry's answer is the one mostly used today. The crust under a mountain range goes down much deeper than elsewhere, like the hidden part of a floating iceberg. This deep root is made of lighter rock than the mantle around, so the total pull is smaller than expected.\n\nThe crust under the Himalaya and Tibet is about 50 to 70 kilometres thick, up to twice the usual thickness of land.",
    "examples": [
     "A tall block of wood floating in a bucket stands higher above the water than a thin one, and also reaches deeper below.",
     "As rain and rivers wear a mountain's top away, the root slowly floats up, so old mountains keep rising a little while they wear down.",
@@ -321,60 +441,11 @@
    "context": "This card shows what lies under a mountain, a discovery that began with a surveying puzzle in India."
   },
   {
-   "concept": "Every landform is being built up and worn down at the same time",
-   "status": "defined",
-   "definition": "Weathering is the slow breaking of rock by sun, frost, water, plant roots and other living beings. Erosion is the carrying away of the broken pieces by water, wind or ice. Deposition is the dropping of those pieces in a new place. A delta is new land built where a river drops its load at the sea.",
-   "description": "Two kinds of work shape the land. Forces inside the Earth push land up. Rain, rivers, wind and ice wear land down and carry the pieces away. Both go on together. The Ganga and the Brahmaputra together carry, by many estimates, about a billion tonnes of sand and silt out of the Himalaya each year. Where they meet the Bay of Bengal, the water slows and drops this load. The dropped silt has built the largest delta in the world, shared by India and Bangladesh. The Sundarbans forest grows on it. So a mountain, a plain and a delta are three stages of one journey. The rock of a peak today may be the mud of a rice field later.",
-   "examples": [
-    "The Kaveri delta in Tamil Nadu and the Godavari and Krishna deltas in Andhra Pradesh are land the rivers built.",
-    "Wind piles the Thar's sand into dunes, and moves them a little each year.",
-    "The roots of a peepal growing in a crack widen the crack. Lichens and tiny soil beings also break rock into soil."
-   ],
-   "perspectives": [
-    {
-     "who": "Tao Te Ching, chapter 78",
-     "explanation": "Nothing in the world is softer or weaker than water, yet nothing is better at wearing away the hard and strong."
-    },
-    {
-     "who": "James Hutton, a Scottish farmer and geologist, in 1788",
-     "explanation": "The slow wearing and building that we can watch today, given enough time, explains every landform. He wrote that he could find 'no vestige of a beginning, no prospect of an end'."
-    }
-   ],
-   "art": "One long picture of a river's journey: rock breaking on a high peak, a brown river carrying it across a plain, and a fan-shaped delta with mangrove trees growing into the sea, with arrows labelled 'pushed up' and 'worn down'.",
-   "context": "This card shows that landforms are not finished objects: each is being raised and worn away now."
-  },
-  {
-   "concept": "Most of the Earth's landforms lie under the sea",
-   "status": "defined",
-   "definition": "The ocean floor has landforms of its own: mountain ranges called mid-ocean ridges, wide flat plains called abyssal plains, and deep narrow valleys called trenches.",
-   "description": "The sea covers about seven-tenths of the Earth. Its floor is not a smooth bowl. The longest mountain range on the planet runs along the ocean floors for about 65,000 kilometres, and almost all of it is under water. The deepest place is the Mariana Trench in the Pacific Ocean, nearly 11 kilometres down. Mount Everest would fit inside it with about 2 kilometres of water above the peak. This changes the question 'which mountain is tallest?' Mauna Kea in Hawaii stands about 4,200 metres above the sea. Measured from its foot on the sea floor, it is about 10,200 metres tall. By that measure it is taller than Everest. An island, seen this way, is the top of a mountain whose sides are under water.",
-   "examples": [
-    "The American map-maker Marie Tharp drew the first detailed maps of the ocean floor in the 1950s, from thousands of depth readings.",
-    "The Andaman and Nicobar Islands and the hills of Myanmar are parts of one long range, with the sea covering the low parts between.",
-    "The flat sea bed of the deep ocean is flatter than most plains on land."
-   ],
-   "perspectives": [
-    {
-     "who": "Mountaineers and most record books",
-     "explanation": "Everest is the highest mountain, because its top is the highest point above sea level."
-    },
-    {
-     "who": "Geologists who measure a mountain from its base",
-     "explanation": "Mauna Kea is the tallest mountain from foot to top. The answer depends on where you start to measure."
-    },
-    {
-     "who": "Scientists who measure from the centre of the Earth",
-     "explanation": "The Earth bulges at its middle. So the top of Chimborazo, a mountain in Ecuador near the equator, is the point of land farthest from the Earth's centre."
-    }
-   ],
-   "art": "A cut-away of an ocean with the water drawn clear: a long undersea mountain ridge, a flat sea-floor plain, a deep trench with a tiny Everest drawn inside it for scale, and an island shown as the tip of a huge undersea mountain.",
-   "context": "This card looks under the sea, where most landforms are, and shows that 'tallest' depends on the starting line."
-  },
-  {
-   "concept": "The six landforms are found across the world, shaped in the same ways",
+   "term": "Landforms of the world",
+   "concept": "The same landforms, made in the same ways, are found on every continent.",
    "status": "defined",
    "definition": "A continent is one of the seven very large areas of land on the Earth: Asia, Africa, North America, South America, Antarctica, Europe and Australia.",
-   "description": "The six landforms are found all over the world, and the ways they were made are the ones you met in India. The Andes of South America are the longest mountain range on land, about 7,000 kilometres. They were pushed up where an ocean plate slides under the land. The Great Plains of North America and the plains of northern China were laid down by rivers, like the plain of the Ganga. The Sahara and the Arabian desert lie in a dry belt of the Earth, as the Thar does. Japan, Indonesia and the Philippines are chains of islands raised where plates meet, like the Andaman and Nicobar chain. If you know how India's land was made, you can read the land of any country.",
+   "description": "Now carry what we know out of India.\n\nThe six landforms are found all over the world, and the ways they were made are the ones you met here. The Andes of South America are the longest mountain range on land, about 7,000 kilometres. They were pushed up where an ocean plate slides under the land.\n\nThe Great Plains of North America and the plains of northern China were laid down by rivers, like the plain of the Ganga. The Sahara and the Arabian desert lie in a dry belt of the Earth, as the Thar does.\n\nJapan, Indonesia and the Philippines are chains of islands raised where plates meet, like the Andaman and Nicobar chain.\n\nIf you know how India's land was made, you can read the land of any country.",
    "examples": [
     "The Ethiopian plateau in Africa was built by lava flows, like the Deccan.",
     "The delta of the Nile in Egypt and the delta of the Mekong in Vietnam were built from river silt, like the Kaveri delta.",
@@ -387,10 +458,11 @@
    "context": "This card carries the six landforms from India out to the rest of the world."
   },
   {
-   "concept": "Who measures a mountain, and who names it? Radhanath Sikdar, Nain Singh Rawat and Chomolungma",
+   "term": "Surveying and naming",
+   "concept": "People measure mountains, and someone chooses their names.",
    "status": "defined",
    "definition": "A survey is the careful measuring of land to make maps. Surveyors find distances and heights by measuring angles to far-off points and working out the triangles.",
-   "description": "In 1802, a great survey of India began with one carefully measured line near Chennai. Over the next decades it crossed the whole country in chains of triangles. In about 1852, the Bengali mathematician Radhanath Sikdar led the survey's team of calculators. He is widely credited with working out that a far-off peak, listed only as Peak XV, was the highest in the world. In 1865 the British named it Everest, after a former head of the survey who had never seen it. The mountain already had names. Tibetans call it Chomolungma, often translated as 'Goddess Mother of the World'. In Nepal it is Sagarmatha. A mountain's height is measured, and a mountain's name is chosen by whoever holds the pen.",
+   "description": "So who did the measuring, and who gave the names?\n\nIn 1802, a great survey of India began with one carefully measured line near Chennai. Over the next decades it crossed the whole country in chains of triangles.\n\nIn about 1852, the Bengali mathematician Radhanath Sikdar led the survey's team of calculators. He is widely credited with working out that a far-off peak, listed only as Peak XV, was the highest in the world.\n\nIn 1865 the British named it Everest, after a former head of the survey who had never seen it. The mountain already had names. Tibetans call it Chomolungma, often translated as 'Goddess Mother of the World'. In Nepal it is Sagarmatha.\n\nA mountain's height is measured, and a mountain's name is chosen by whoever holds the pen.",
    "examples": [
     "Nain Singh Rawat, a schoolteacher from the Kumaon hills, walked to Lhasa in Tibet in 1865 and 1866 disguised as a pilgrim. He counted every step on a string of 100 beads to measure the distance.",
     "Nain Singh found the height of Lhasa by noting the temperature at which water boiled there. Water boils at a lower temperature the higher you go.",
@@ -410,10 +482,11 @@
    "context": "This card credits the Indians who measured the Himalaya, and asks whose name for a landform ends up on the map."
   },
   {
-   "concept": "The five tinai: how the old Tamil poets sorted land by its whole life, not only its shape",
+   "term": "The five tinai",
+   "concept": "Old Tamil poets sorted land by its whole life, not only its shape.",
    "status": "idea",
    "definition": "Tinai is an old Tamil word for a kind of land together with its plants, animals, people, seasons and moods. The Tolkappiyam, the oldest Tamil book of grammar and poetry, names five.",
-   "description": "About 2,000 years ago, by some scholars' estimate, Tamil poets sorted their country into five landscapes. Kurinji is the mountains. Mullai is the forest and pasture. Marutham is the river plain with its farms. Neithal is the seashore. Paalai is the dry land that appears when hills or forests are parched. Each land was named after a flower that grows there. Each had its own trees, birds, animals, water, work, music and feelings. A poem set in kurinji was understood to be about lovers meeting, and a poem set in neithal about waiting. Modern geography sorts land by height, slope and rain. The tinai sort land by everything that lives there together. Neither way is the single correct one, which is why this card is marked as an idea.",
+   "description": "So far we have sorted land by shape. Tamil poets did it another way.\n\nAbout 2,000 years ago, by some scholars' estimate, Tamil poets sorted their country into five landscapes. Kurinji is the mountains. Mullai is the forest and pasture. Marutham is the river plain with its farms. Neithal is the seashore. Paalai is the dry land that appears when hills or forests are parched.\n\nEach was named after a flower that grows there. Each had its own trees, birds, animals, water, work, music and feelings. A poem set in kurinji was understood to be about lovers meeting, and a poem set in neithal about waiting.\n\nModern geography sorts land by height, slope and rain. The tinai sort land by everything that lives there together. Neither way is the single correct one, so this card is marked as an idea.",
    "examples": [
     "The kurinji flower of the Nilgiris and the Western Ghats blooms in great blue sheets about once in twelve years.",
     "Neithal is named after a water lily of the backwaters behind the beach.",
@@ -437,10 +510,11 @@
    "context": "This card gives an old Indian way of sorting land that includes its living beings, beside the modern way that uses shape alone."
   },
   {
-   "concept": "Other worlds have landforms too, and some are far larger than the Earth's",
+   "term": "Landforms beyond Earth",
+   "concept": "Other worlds have landforms too, some far bigger than ours.",
    "status": "defined",
    "definition": "A crater is a bowl-shaped hollow, made when a rock from space strikes the ground or when a volcano's top collapses.",
-   "description": "Mountains, plains and valleys are not special to the Earth. The Moon has wide dark plains of old lava, bright highlands and thousands of craters. In August 2023, India's Chandrayaan-3 landed near the Moon's south pole, and its small rover drove across that ground. Mars has the tallest known volcano in the Sun's family of planets. It is called Olympus Mons, and it stands about 22 kilometres high, about two and a half times the height of Everest above the sea. Mars also has dry river valleys and deltas, which tell us that water once flowed there. The same forces are at work: lava builds, falling rocks dig and flowing water carves. Some worlds lack rain or moving plates, so their landforms are different.",
+   "description": "Now look beyond the Earth.\n\nMountains, plains and valleys are not special to the Earth. The Moon has wide dark plains of old lava, bright highlands and thousands of craters. In August 2023, India's Chandrayaan-3 landed near the Moon's south pole, and its small rover drove across that ground.\n\nMars has the tallest known volcano in the Sun's family of planets. It is called Olympus Mons, and it stands about 22 kilometres high, about two and a half times the height of Everest above the sea. Mars also has dry river valleys and deltas, which tell us that water once flowed there.\n\nThe same forces are at work: lava builds, falling rocks dig and flowing water carves. Some worlds lack rain or moving plates, so their landforms are different.",
    "examples": [
     "On the Moon there is no rain or wind, so a footprint or a crater can stay sharp for millions of years.",
     "Titan, a moon of Saturn, has rivers, lakes and rain of liquid methane, and coasts shaped by them.",
@@ -452,10 +526,11 @@
    "context": "This card takes landforms beyond the Earth and shows the same forces making different shapes on other worlds."
   },
   {
-   "concept": "Why does the Earth have moving plates? Nobody knows for certain",
+   "term": "Why plates move",
+   "concept": "Nobody yet knows why the Earth has moving plates.",
    "status": "idea",
    "definition": "Plate tectonics is the slow movement of the large slabs of the Earth's outer shell. It builds mountain ranges, opens oceans and causes most earthquakes and volcanoes.",
-   "description": "Almost every landform in this lesson goes back to the moving plates. That movement has been measured with satellites and is as sure as anything in geology. The deeper questions are open. Why did the Earth's shell break into moving plates at all? Venus is nearly the Earth's size, and Mars is a rocky world too. Neither has plates that move today, as far as anyone can tell. When did the plates start moving? Some geologists read the oldest rocks as showing plates more than 3 billion years ago. Others argue for a start less than 1 billion years ago. What keeps them moving is also argued over. Science can tell you exactly how fast India moves north. It cannot yet tell you why the Earth is this kind of planet.",
+   "description": "We end with what nobody yet knows.\n\nAlmost every landform in this lesson goes back to them. That movement has been measured with satellites and is as sure as anything in geology. The deeper questions are open.\n\nWhy did the Earth's shell break into moving plates at all? Venus is nearly the Earth's size, and Mars is a rocky world too. Neither has plates that move today, as far as anyone can tell.\n\nWhen did the plates start moving? Some geologists read the oldest rocks as showing plates more than 3 billion years ago. Others argue for a start less than 1 billion years ago. What keeps them moving is also argued over.\n\nScience can tell you exactly how fast India moves north. It cannot yet tell you why the Earth is this kind of planet.",
    "examples": [
     "Some scientists think the Earth's water makes its rock slippery enough for plates to slide, and that dry Venus lacks this.",
     "Tiny hard crystals called zircons are more than 4 billion years old. Some geologists read them as signs of very early plates. Others read them as nothing of the kind."

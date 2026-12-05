@@ -74,163 +74,379 @@
 - **echo**: A sound that bounces back from a hard surface so that you hear it again. *e.g.* If you shout in a stairwell with bare walls, you hear your own voice come back.
 
 ## Explanations
-### Noise is sound that the listener does not want, so no instrument can measure it · *defined*
+### Sound and noise · *defined*
+**In short:** Noise is a sound someone does not want, so only listeners can say what is noise.
+
 **Definition:** Noise is unwanted sound. Whether a sound is noise depends on who is listening, when, and why.
 
-A sound is a vibration travelling through the air. That part is physics, and it is the same for everyone. Noise is a judgement about a sound. The mixer-grinder at seven in the morning is a useful sound to the person making chutney. It is noise to the person asleep in the next room. The vibration is the same in both rooms. So a meter can tell you how strong a sound is. No meter can tell you that a sound is noise. For that you have to ask the listeners, and they will not all agree. This is why arguments about noise are so hard to settle.
+Let us start with a word you already use. A sound is a vibration travelling through the air, and that part is the same for everyone.
+
+Noise is different: it is a judgement about a sound. The mixer-grinder at seven in the morning is a useful sound to the person making chutney. It is noise to the person asleep in the next room. The vibration is the same in both rooms.
+
+So an instrument can tell you how strong a sound is, but no instrument can tell you that a sound is noise. For that you have to ask the listeners, and they will not all agree.
+
+This is why arguments about noise are so hard to settle.
 - e.g. A film song you love, played by a neighbour at midnight, becomes noise.
 - e.g. A dripping tap is very quiet, and it can still be noise to someone trying to sleep.
 - e.g. A mridangam is music in a concert and noise during an examination next door.
 - **Sound engineers and radio engineers:** Noise is anything that gets in the way of the signal you are trying to receive. The hiss under a phone call is noise because it carries no message. On this view, noise depends on what you are listening for.
 - **R. Murray Schafer, a Canadian composer, in his book 'The Soundscape' in 1977:** Noises are the sounds we have learned to ignore. He asked people to listen to their surroundings as carefully as to a piece of music, and to decide which sounds they wish to keep.
 - **The law of India, since the Air Act was changed in 1987:** Noise is counted as a pollutant of the air, in the same law as smoke. So the law treats it as something put into shared air that can harm others, whatever the maker thinks of it.
-### Decibels do not add like ordinary numbers: two horns are 3 decibels more than one · *defined*
-**Definition:** The decibel is the unit for how strong a sound is. Every 10 decibels more means 10 times the sound energy, and doubling the energy adds about 3 decibels.
+### The decibel · *defined*
+**In short:** We count how strong a sound is in decibels. Ten more decibels is ten times the sound.
 
-Sound strength is measured in decibels, written dB. The scale is built so that each step of 10 decibels means 10 times as much sound energy reaching the ear. That gives the scale an odd arithmetic. Suppose one auto horn measures 90 decibels where you stand. Two such horns together do not make 180. They make about 93. Ten horns make 100, and a hundred horns make 110. This has a hopeful side and a hard side. The hard side is that removing half the vehicles from a road lowers the level by only 3 decibels. The hopeful side is that every 3 decibels you do remove halves the energy reaching the ear.
+**Definition:** The decibel, written dB, is the unit for how strong a sound is. Every 10 decibels more means 10 times the sound energy.
+
+Now that we know noise is a judgement, let us see how to measure the sound itself.
+
+A whisper is gentle and a shout is hard on the ear, and we need a number for that. The number is counted in decibels, written dB.
+
+The scale is built in an odd way. Each step of 10 decibels means 10 times as much sound energy reaching the ear. A whisper is about 30 decibels and ordinary talk about 60. Talk is three steps of 10 above a whisper, so it carries 10 × 10 × 10 = 1,000 times the energy.
+
+So the numbers climb slowly while the energy climbs fast. We will use them to compare places and to judge what is safe for the ear.
 - e.g. A whisper is about 30 decibels and ordinary talk about 60. Talk carries about 1,000 times the sound energy of a whisper.
 - e.g. A mixer-grinder at arm's length is often 85 to 95 decibels.
+### Adding decibels · *defined*
+**In short:** Two equal sounds together add only 3 decibels, not double the number.
+
+**Definition:** Decibels do not add like ordinary numbers. Doubling the sound energy adds about 3 decibels.
+
+Because 10 decibels means 10 times the energy, decibels do not add like ordinary numbers.
+
+Picture one auto horn on a road. Where you stand it measures 90 decibels. A second, equal horn joins in. You might expect 180. The real answer is about 93, because doubling the energy adds only about 3 decibels.
+
+Ten horns make 100, and a hundred horns make 110.
+
+This has a hard side and a hopeful side. The hard side is that removing half the vehicles from a road lowers the level by only 3 decibels. The hopeful side is that every 3 decibels you do remove halves the energy reaching the ear.
 - e.g. If a classroom of 40 children measures 80 decibels, 20 children talking the same way would measure about 77.
-### A sound-level meter listens the way a human ear does, and a phone can be one · *defined*
+### Sound-level meter · *defined*
+**In short:** A sound-level meter reads decibels the way a human ear hears them.
+
 **Definition:** A sound-level meter is a microphone joined to a display that shows decibels. Most readings are 'A-weighted', written dB(A), which means the meter counts each pitch about as strongly as a human ear hears it.
 
-A human ear does not hear every pitch equally well. We hear the pitches of speech best, and very low rumbles poorly. So most sound-level meters are set to copy this. Such a reading is called A-weighted and is written dB(A). India's noise rules use it. A phone has a microphone, and free apps turn a phone into a rough meter. In 2014 two scientists at the safety institute of the United States, Chucri Kardous and Peter Shaw, tested many such apps. A few read within about 2 decibels of a proper meter, and many were far off. So a phone is good for comparing one place with another, and poor for proving that a law was broken.
-- e.g. Hold the phone at arm's length, with the microphone end towards the sound, and read the average over 30 seconds, not the jumping number.
+Now that we have decibels, we need something to read them.
+
+Picture a microphone joined to a small screen that shows a number. That is a sound-level meter. A human ear does not hear every pitch equally well. We hear the pitches of speech best, and very low rumbles poorly.
+
+So most meters are set to copy the ear, and their readings are marked dB(A). India's noise rules use this reading.
+
+A dog hears much higher pitches than we do, which shows the limit of this way of measuring.
 - e.g. A dog hears much higher pitches than we do, so a meter set for human ears leaves out sounds that matter to a dog.
-### Deep in the ear, about 15,000 hair cells turn vibration into nerve signals · *defined*
+### Phone as a meter · *defined*
+**In short:** A phone can compare places, but it cannot prove a law was broken.
+
+**Definition:** A phone with a free app can work as a rough sound-level meter. It is good for comparing places and poor for proof.
+
+A proper meter costs money, but almost every family has a phone. A phone has a microphone, and free apps turn it into a rough meter.
+
+How good are they? In 2014 two scientists at the safety institute of the United States, Chucri Kardous and Peter Shaw, tested many such apps. A few read within about 2 decibels of a proper meter, and many were far off.
+
+So use a phone to compare one place with another, such as the kitchen and the balcony. Never rely on it as proof in a dispute about the law.
+
+The example below shows how to hold it for a fair reading.
+- e.g. Hold the phone at arm's length, with the microphone end towards the sound, and read the average over 30 seconds, not the jumping number.
+### Hair cells · *defined*
+**In short:** Deep in the ear, about 15,000 tiny hair cells turn vibration into nerve signals.
+
 **Definition:** Hair cells are sensing cells in the cochlea, the coiled part of the inner ear. Each carries a tuft of tiny stiff hairs. When sound bends the tuft, the cell sends a signal to the brain.
 
-Sound entering the ear ends its journey in the cochlea, a coiled tube about the size of a pea, filled with liquid. Along the inside stand rows of hair cells, about 15,000 in each ear. They are named for the tuft of very fine, stiff hairs on top of each cell. A sound makes the liquid move, the movement bends the tufts, and each bent cell sends a signal along a nerve. A quiet sound bends the tufts a little. A loud sound bends them a lot. A very loud sound bends them too far. Tufts go limp, break or fuse together. With enough loud sound, over minutes or over years, the hair cells themselves die.
-- e.g. The hair cells nearest the cochlea's entrance sense high pitches, and loud sound usually harms them first. People with noise damage often first lose the hearing of pitches around 4,000 hertz.
+We have measured sound outside the body. Now let us follow it inside the ear.
+
+Sound ends its journey in the cochlea, a coiled tube about the size of a pea, filled with liquid. Along the inside stand rows of cells, about 15,000 in each ear. Each has a tuft of very fine, stiff hairs on top, and so they are called hair cells.
+
+A sound makes the liquid move, the movement bends the tufts, and each bent cell sends a signal along a nerve. A quiet sound bends the tufts a little. A loud sound bends them a lot.
+
+A very loud sound bends them too far. Tufts go limp, break or fuse together. With enough loud sound, over minutes or over years, the hair cells themselves die.
+- e.g. The hair cells nearest the cochlea's entrance sense high pitches, and loud sound usually harms them first. People with noise damage often first lose the hearing of pitches around 4,000 hertz, which means 4,000 shakes a second.
 - e.g. Under a powerful microscope, healthy tufts stand in neat rows like combs, and noise-damaged ones lie flat or tangled.
-### In people, dead hair cells are not replaced. In birds and fishes, they are · *defined*
+### Hair cells and regrowth · *defined*
+**In short:** People cannot regrow hair cells, but birds, fishes and frogs can.
+
 **Definition:** Humans and other mammals are born with all the cochlear hair cells they will ever have. Birds, fishes and frogs can grow new ones.
 
-Skin heals, and bone heals. The hair cells of the human cochlea do not. You are born with about 15,000 in each ear. When one dies, a scar forms in their place. This is why hearing lost to loud sound never comes back. For a long time scientists thought that was true of all animals. In 1987 and 1988, researchers in the United States deafened young chickens and adult quail with loud sound and looked again days later. New hair cells had grown, and the birds could hear again. The work was done by Douglas Cotanche and Jeffrey Corwin, and by Brenda Ryals and Edwin Rubel. Fishes and frogs can do this too. Why mammals cannot is still being worked out.
+If loud sound can kill hair cells, can the body make new ones?
+
+Skin heals, and bone heals. The hair cells of the human cochlea do not. You are born with about 15,000 in each ear, and when one dies, a scar forms in its place. This is why hearing lost to loud sound never comes back.
+
+For a long time scientists thought that was true of all animals. In 1987 and 1988, researchers in the United States deafened young chickens and adult quail with loud sound and looked again days later. New hair cells had grown, and the birds could hear again. The work was done by Douglas Cotanche and Jeffrey Corwin, and by Brenda Ryals and Edwin Rubel.
+
+Fishes and frogs can do this too. Why mammals cannot is still being worked out.
 - e.g. A hearing aid makes sounds louder for the hair cells that remain. A cochlear implant sends electrical signals straight to the hearing nerve.
 - e.g. A zebrafish, a small striped fish from India's rivers, regrows hair cells within days, and laboratories around the world study them to learn how.
 - **Researchers trying to regrow human hair cells:** The cells beside each hair cell in a bird's ear can turn into new hair cells. Mammals have the same neighbour cells, and they stay as they are. If the switch can be found, hearing loss might one day be reversed. Trials in people have not yet restored hearing.
 - **Many Deaf people who use Indian Sign Language and other sign languages:** Being Deaf is a way of living with a full language and a community of its own. On this view deafness is not always something broken that waits to be fixed. They ask that hearing people do not assume every Deaf person wants to hear.
-### Muffled hearing and ringing after loud sound are the ear's report of overwork · *defined*
+### Muffled hearing and tinnitus · *defined*
+**In short:** Muffled hearing and ringing after loud sound mean the ear was overworked.
+
 **Definition:** After loud sound, hearing may be dulled for hours, and a ringing or buzzing may be heard that has no outside source. The ringing is called tinnitus.
 
-After a loud wedding band or a night of crackers, the world can sound as if wrapped in cotton. Quiet sounds go missing. This is called a temporary shift in hearing. The overworked hair cells respond weakly for some hours or a day, and then most recover. Often there is also a ringing, hissing or buzzing that nobody else can hear. That is tinnitus. Both are signs that the sound was more than the ear could take. If they happen again and again, the muffling stops going away. Scientists do not fully know where tinnitus is made. The leading idea is that the brain, getting less signal from the ear, turns up its own sensitivity and begins to hear its own activity.
+Not every loud sound kills hair cells at once. So what does the ear tell us first?
+
+After a loud wedding band or a night of crackers, the world can sound as if wrapped in cotton. Quiet sounds go missing. This is called a temporary shift in hearing. The overworked hair cells respond weakly for some hours or a day, and then most recover.
+
+Often there is also a ringing, hissing or buzzing that nobody else can hear. That is tinnitus. Both are signs that the sound was more than the ear could take. If they happen again and again, the muffling stops going away.
+
+Scientists do not fully know where tinnitus is made. The leading idea is that the brain, getting less signal from the ear, turns up its own sensitivity and begins to hear its own activity.
 - e.g. If you must shout to be heard by someone an arm's length away, the sound around you is strong enough to cause this.
 - e.g. For some people tinnitus never stops. There is no cure yet, though there are ways to make it easier to live with.
 - **Sushruta Samhita, Uttara Tantra, chapter 20, an Indian medical text whose oldest parts are more than 2,000 years old:** The chapter lists 28 diseases of the ear. Two of them are karnanada, a sound heard in the ear such as a ringing or a drum, and badhirya, deafness. The text explains them by a disturbance of vata, the moving principle of the body, in the channels of hearing.
 - **Hearing scientists today:** Most place the start of tinnitus in damage to the ear and its continuing in the brain. They agree that the details are not settled, and that different people's tinnitus may have different causes.
-### Hearing can come back after loud sound while hidden damage stays · *debated*
+### Hidden hearing loss · *debated*
+**In short:** Hearing can seem to come back after loud sound while hidden damage stays.
+
 **Definition:** Hidden hearing loss is the idea that loud sound can destroy the connections between hair cells and the hearing nerve. A normal hearing test can still show full recovery.
 
-If your hearing returns the next day, was any harm done? For a long time the answer given was no. In 2009 Sharon Kujawa and Charles Liberman, at a hospital in Boston in the United States, tested this in mice. They gave the mice loud sound for two hours, enough to dull their hearing for a while. Within two weeks the mice passed a hearing test again. Their hair cells were alive. But under the microscope, up to half of the connections joining those hair cells to the nerve were gone, and they did not grow back. A standard hearing test, which uses quiet beeps in a silent room, cannot detect this. It might show up instead as trouble following speech in a noisy place.
+The muffling fades, so was any harm done? For a long time the answer given was no.
+
+In 2009 Sharon Kujawa and Charles Liberman, at a hospital in Boston in the United States, tested this in mice. They gave the mice loud sound for two hours, enough to dull their hearing for a while. Within two weeks the mice passed a hearing test again, and their hair cells were alive.
+
+But under the microscope, up to half of the connections joining those hair cells to the nerve were gone, and they did not grow back.
+
+A standard hearing test, which uses quiet beeps in a silent room, cannot detect this. It might show up instead as trouble following speech in a noisy place.
 - e.g. A person may pass a hearing test and still say, 'I can hear you, but in a crowd I cannot make out the words.'
 - **Sharon Kujawa, Charles Liberman and others who study animals' ears:** The same loss of connections has been found in guinea pigs and monkeys, and in the ears of older people examined after death. So 'my hearing came back' may not mean 'no harm was done'.
 - **Garreth Prendergast and colleagues in Manchester, Britain, in 2017, and other groups testing living people:** They compared young adults who had heard a lot of loud noise with young adults who had heard little. They found no clear difference in the nerve signals or in understanding speech in noise. Human ears may be tougher than mouse ears, or the tests may be too blunt to show the loss.
-### The ear has its own guard, and a sudden bang is too quick for it · *defined*
+### The acoustic reflex · *defined*
+**In short:** The ear tightens a tiny muscle against loud sound, but a bang is too quick for it.
+
 **Definition:** The acoustic reflex is the automatic tightening of a tiny muscle in the middle ear when a loud sound arrives. It lowers the sound passed to the inner ear, but it needs about a tenth of a second to act.
 
-Behind the eardrum sit three very small bones that pass vibration inwards. A tiny muscle is attached to the last of them. When a sound louder than about 80 decibels arrives, this muscle tightens, without your choosing, and stiffens the chain of bones. Less vibration gets through, mostly of low pitches. This is the acoustic reflex. It has two weaknesses. It tires during long loud sound. And it takes about a tenth of a second to work. The bang of a cracker reaches full strength in less than a thousandth of a second. So the loudest and most sudden sounds arrive before the guard is up.
+Is the ear defenceless against loud sound? Not quite. It has a guard of its own.
+
+Behind the eardrum sit three very small bones that pass vibration inwards. A tiny muscle is attached to the last of them. When a sound louder than about 80 decibels arrives, this muscle tightens, without your choosing, and stiffens the chain of bones. Less vibration gets through, mostly of low pitches. This guard is called the acoustic reflex.
+
+It has two weaknesses. It tires during long loud sound. And it takes about a tenth of a second to work.
+
+The bang of a cracker reaches full strength in less than a thousandth of a second. So the loudest and most sudden sounds arrive before the guard is up.
 - e.g. The same muscle tightens just before you speak, which helps to stop your own voice from deafening you.
 - e.g. A single very loud bang close to the ear can cause lasting loss in one moment. Doctors call this acoustic trauma.
-### Crackers and other bangs: the law sets a limit of 125 decibels at 4 metres · *defined*
+### Crackers and the law · *defined*
+**In short:** Crackers are limited to 125 decibels at 4 metres, but children stand much closer.
+
 **Definition:** India's rules forbid making or selling a firecracker that produces more than 125 decibels of impulse sound measured 4 metres from where it bursts.
 
-A bang is a single sharp jump in air pressure. Because it is over so fast, people often think it is harmless. The ear disagrees, as the last card showed. India has had a rule about this since 1999. A cracker must not make more than 125 decibels, measured in a special way for bangs, at 4 metres from the bursting point. Now think about where people stand. A child lighting a cracker is often 1 metre away or less, where the sound is far stronger than at 4 metres. A cracker that reads 125 decibels at 4 metres would sound about 12 decibels stronger at 1 metre. In 2018 the Supreme Court of India limited the bursting of crackers on Diwali to two hours, from 8 to 10 in the evening. It also allowed only lower-smoke 'green' crackers.
+A cracker is the kind of sound the guard in the last card cannot catch.
+
+A bang is a single sharp jump in air pressure. Because it is over so fast, people often think it is harmless. The ear disagrees.
+
+India has had a rule about this since 1999. A cracker must not make more than 125 decibels, measured in a special way for bangs, at 4 metres from the bursting point.
+
+Now think about where people stand. A child lighting a cracker is often 1 metre away or less. There a cracker that reads 125 decibels at 4 metres would sound about 12 decibels stronger.
+
+In 2018 the Supreme Court of India limited the bursting of crackers on Diwali to two hours, from 8 to 10 in the evening. It also allowed only lower-smoke 'green' crackers.
 - e.g. Crackers are burst at Diwali, at weddings, at Vishu in Kerala, at Christmas and New Year, at cricket wins and at election results. The ear responds the same way at each.
 - e.g. A burst balloon close to the ear and a cap gun fired beside the head are bangs too.
 - e.g. People who make crackers, many of them in and around Sivakasi in Tamil Nadu, face the greatest risks of all, from explosions at work.
 - **Families and communities for whom crackers are part of celebration:** The sound is the joy. A festival without it feels smaller, and many people's living depends on making and selling crackers. They ask why a few nights a year should be singled out when traffic is loud every day.
 - **Ear doctors, and people who care for babies, the old, the sick and animals:** One night is enough to cause a loss that lasts for life. Babies cannot cover their ears or move away. Dogs, cats, cattle and roosting birds are terrified, and cannot know that it will end. They ask for light without the bang, or for one shared display at a distance.
-### Noise harms more than the ears: sleep, the heart and the body's alarm system · *defined*
+### Noise and the body · *defined*
+**In short:** Long-lasting noise harms sleep, the heart and the body's alarm system, even when hearing is safe.
+
 **Definition:** Long-lasting noise, even at levels too low to damage hearing, raises the body's stress responses, breaks up sleep, and is linked with heart disease.
 
-Hearing never switches off, not even in sleep. That served our ancestors well, because a sound in the night could mean danger. So when a lorry passes at night, your heart beats faster and your blood pressure rises, though you may not wake or remember it. If this happens night after night for years, the body pays. In 2018 the World Health Organization reviewed the studies for Europe. It advised that road traffic noise outside homes should average below 53 decibels over the day and below 45 at night. It judged that the evidence was strong that road noise raises the risk of heart disease. India's rule for homes, 55 by day and 45 by night, is not far from these values, though the two are measured in different ways.
+Loud bangs hurt the ear. Can quieter noise, kept up for years, still harm us?
+
+Hearing never switches off, not even in sleep. That served our ancestors well, because a sound in the night could mean danger. So when a lorry passes at night, your heart beats faster and your blood pressure rises, though you may not wake or remember it. Night after night, for years, the body pays.
+
+In 2018 the World Health Organization reviewed the studies for Europe. It judged the evidence strong that road noise raises the risk of heart disease. It advised that road traffic noise outside homes should average below 53 decibels by day and below 45 at night.
+
+India's rule for homes, 55 by day and 45 by night, is not far from these values, though the two are measured in different ways.
 - e.g. You can 'get used to' the trains passing your house and stop noticing them. Measurements show the sleeping body still responds to each one.
 - e.g. In 1859 Florence Nightingale wrote in 'Notes on Nursing' that unnecessary noise is the cruellest absence of care. She said it harms the sick and the well alike.
 - **The World Health Organization's expert group, in 2018:** The link between road noise and heart disease is strong enough to act on. The link with some other illnesses is weaker, and they said so.
 - **Scientists who urge caution about these studies:** Homes on noisy roads also have dirtier air, and the families in them are often poorer. Separating the effect of noise from the effects of smoke and of poverty is hard. Most agree that noise does harm, and disagree about how much.
-### Noise slows learning: the school beside the railway · *defined*
+### Noise and learning · *defined*
+**In short:** Noise in a classroom slows reading, and cutting the noise brings it back.
+
 **Definition:** Children taught in steadily noisy rooms often read worse than children in quiet rooms. In one New York school the gap was up to 11 months, and it closed when the noise was cut.
 
-In the 1970s, a school in New York stood beside a raised railway line. A train went past the classrooms on one side about every four and a half minutes. It measured about 89 decibels, and teachers had to stop speaking each time. The psychologist Arline Bronzaft compared the children on the railway side with the children on the quiet side of the same school. By the sixth class, the railway-side children were up to 11 months behind in reading. The city then fitted rubber pads to the track and sound-absorbing ceilings to the rooms. When Bronzaft tested again, the two sides of the school read equally well. So the cause had been the noise, and the harm could be undone.
+Noise reaches into the classroom too.
+
+In the 1970s, a school in New York stood beside a raised railway line. A train went past the classrooms on one side about every four and a half minutes. It measured about 89 decibels, and teachers had to stop speaking each time.
+
+The psychologist Arline Bronzaft compared the children on the railway side with the children on the quiet side of the same school. By the sixth class, the railway-side children were up to 11 months behind in reading.
+
+The city then fitted rubber pads to the track and sound-absorbing ceilings to the rooms. When Bronzaft tested again, the two sides of the school read equally well. So the cause had been the noise, and the harm could be undone.
 - e.g. A teacher who must stop for every passing train or horn loses many minutes of each lesson.
 - e.g. A child trying to read while a television plays must work harder to hold each sentence in mind.
-### Other animals live inside our noise, and some change their voices because of it · *defined*
+### Animals and our noise · *defined*
+**In short:** Our noise changes how animals sing, feed and cope, on land and in the sea.
+
 **Definition:** Human-made noise changes how other animals communicate, find food, and cope with stress, on land and in the sea.
 
-Most animals depend on sound more than we do. A bird's song tells other birds, 'This patch is mine,' and calls a mate. A whale's call keeps a group together across many kilometres of dark water. Our noise covers these sounds. In 2003 Hans Slabbekoorn and Margriet Peet reported something surprising in the journal Nature. Great tits, small songbirds, sing at a higher pitch in the noisy parts of a Dutch city. Traffic rumble is low, so a higher song gets through. In the sea, a team led by Rosalind Rolland was collecting dung from right whales near Canada in September 2001. Ship traffic dropped for some days, and the water became quieter. The stress chemicals in the whales' dung fell.
+We are not the only listeners. Our noise reaches other living beings too.
+
+Most animals depend on sound more than we do. A bird's song tells other birds, 'This patch is mine,' and calls a mate. A whale's call keeps a group together across many kilometres of dark water. Our noise covers these sounds.
+
+In 2003 Hans Slabbekoorn and Margriet Peet reported in the journal Nature a surprise. Great tits, small songbirds, sing at a higher pitch in the noisy parts of a Dutch city. Traffic rumble is low, so a higher song gets through.
+
+In the sea, a team led by Rosalind Rolland was collecting dung from right whales near Canada in September 2001. Ship traffic dropped for some days, and the water became quieter. The stress chemicals in the whales' dung fell.
 - e.g. In many Indian cities, magpie-robins, koels and other birds sing well before dawn, when the roads are quiet.
 - e.g. Street dogs and pet dogs hide, shake and run during cracker nights, and many are lost.
 - e.g. In 2014 Heidi Appel and Reginald Cocroft played thale cress plants the vibrations of a chewing caterpillar. The plants then made more of their defence chemicals, which make leaves harder for caterpillars to eat. So plants respond to vibration, and very little is known about what our noise does to them.
 - **Biologists who study animals in cities:** Some beings adjust: they sing higher, louder or at different hours. Others simply leave. A quieter-looking city park may have lost the birds who could not adjust.
 - **The usual way noise rules are written:** Limits are set in dB(A), which is shaped to the human ear, and are measured where people live. They take no account of the pitches other animals hear, or of forests and seas.
-### India's noise rules: four kinds of area, day and night limits, and quiet from 10 at night to 6 in the morning · *defined*
+### India's noise rules · *defined*
+**In short:** India sorts places into four kinds, each with a day limit and a night limit.
+
 **Definition:** The Noise Pollution (Regulation and Control) Rules, 2000, set limits in dB(A) for four kinds of area and forbid loudspeakers at night.
 
-India has had national noise rules since the year 2000. They sort every place into four kinds of area and give each a day limit and a night limit, in dB(A). Industrial areas: 75 by day and 70 by night. Commercial areas, such as markets: 65 and 55. Residential areas, where people live: 55 and 45. Silence zones: 50 and 40. A silence zone is the area within 100 metres of a hospital, a school or a court. Day means 6 in the morning to 10 at night. A loudspeaker needs written permission, and may not be used between 10 at night and 6 in the morning except inside a closed hall. States may relax the night hours to midnight on up to 15 days a year for festivals.
+So what does India's law say about all this?
+
+India has had national noise rules since the year 2000. They sort every place into four kinds of area and give each a day limit and a night limit, in dB(A).
+
+Industrial areas: 75 by day and 70 by night. Commercial areas, such as markets: 65 and 55. Residential areas, where people live: 55 and 45. Silence zones: 50 and 40.
+
+A silence zone is the area within 100 metres of a hospital, a school or a court. Day means 6 in the morning to 10 at night.
+
+A loudspeaker needs written permission, and may not be used between 10 at night and 6 in the morning except inside a closed hall. States may relax the night hours to midnight on up to 15 days a year for festivals.
 - e.g. A home is meant to have no more than 55 dB(A) outside the window by day. Ordinary talk at one metre is about 60.
 - e.g. Blowing a horn in a silence zone is an offence, which is why some roads near hospitals carry 'No Horn' boards.
-### Why rules alone have not made India quiet: whose sound counts? · *debated*
+### Why rules are not enough · *debated*
+**In short:** Limits are widely broken in Indian cities, and people disagree about whose sound should give way.
+
 **Definition:** Noise limits are widely exceeded in Indian cities. People disagree about why, and about whose sounds should give way.
 
-Measure a busy junction in almost any Indian city and you will often read about 80 decibels or more, well above every limit in the rules. Why? Horns are one reason, and they are a habit, not a need. Another reason is that the rules depend on someone complaining about a neighbour, a wedding, a place of worship or a political meeting. Few people want to. In Mumbai, Sumaira Abdulali began measuring noise with a meter in the early 2000s and took her numbers to the Bombay High Court. The court ordered silence zones to be marked and enforced. In 2020 the Mumbai police tried a traffic signal that stayed red for longer whenever honking at the junction went above 85 decibels.
+If the rules exist, why are our cities still loud?
+
+Measure a busy junction in almost any Indian city and you will often read about 80 decibels or more, well above every limit in the rules. Horns are one reason, and they are a habit, not a need.
+
+Another reason is that the rules depend on someone complaining about a neighbour, a wedding, a place of worship or a political meeting. Few people want to.
+
+In Mumbai, Sumaira Abdulali began measuring noise with a meter in the early 2000s and took her numbers to the Bombay High Court. The court ordered silence zones to be marked and enforced.
+
+In 2020 the Mumbai police tried a traffic signal that stayed red for longer whenever honking at the junction went above 85 decibels.
 - e.g. Think of a wedding band, a festival loudspeaker, a call from a place of worship and an election rally. Each is precious to some people and a burden to others nearby.
 - e.g. A night-shift nurse who sleeps by day has no 'quiet hours' in the rules at all.
 - **Campaigners such as Sumaira Abdulali and the Awaaz Foundation:** The limits protect health, so they should apply to every source equally, whoever is making the sound and for whatever reason. A number on a meter treats everyone the same.
 - **People who defend loud celebration and worship:** Sound in public is how a community shows that it is there. Rules, they say, are often used against the poor, street vendors and smaller communities. Traffic and construction are louder and last longer, yet they go on unchecked.
 - **Traffic researchers:** Fines for honking change little. Road design, signal timing and quieter horns change more. They point out that drivers honk because roads are shared by walkers, cycles, carts and lorries with no separate space.
-### Three ways to protect ears: make less sound, get farther or put something between, and stay for less time · *defined*
+### Three ways to protect · *defined*
+**In short:** To protect your ears, lower the source, put something in the path, or stay for less time.
+
 **Definition:** The dose of sound an ear receives depends on the level at the source, the distance and barriers in the path, and the length of time. Lowering any one protects the ear.
 
-Every plan to protect hearing uses one of three levers. The first is the source: turn it down, or choose a quieter one. The second is the path between the source and you: move away, shut a door, or wear ear protection. The third is time: stay for a shorter while, and give your ears quiet hours afterwards. Here 'time' only means how long, counted on a clock. What time itself is, nobody knows for certain, and that is a question for another day.
+If rules are slow, what can a family do today?
+
+Every plan to protect hearing uses one of three levers. The first is the source: turn it down, or choose a quieter one.
+
+The second is the path between the source and you: move away, shut a door, or wear ear protection.
+
+The third is time: stay for a shorter while, and give your ears quiet hours afterwards. Here 'time' only means how long, counted on a clock. What time itself is, nobody knows for certain, and that is a question for another day.
+
+The next cards put numbers on these levers.
 - e.g. At a loud function, sitting at the back and far from the speakers changes the level more than anything else you can do.
 - e.g. People who work with loud machines, such as road drills and factory looms, should be given ear protection by their employer.
 - e.g. A baby cannot move away or say that they are hurt, so the family must carry the baby away from the sound.
-### Ear protection in numbers: foam earplugs and ear muffs cut a lot, and cotton wool cuts very little · *defined*
+### Earplugs and ear muffs · *defined*
+**In short:** Foam earplugs and ear muffs cut a lot of sound, and cotton wool cuts very little.
+
 **Definition:** A well-fitted foam earplug or a pair of ear muffs lowers sound by about 15 to 30 decibels. Dry cotton wool lowers it by only about 5 to 7.
 
-Ear protection is worth knowing in numbers. Soft foam earplugs, rolled thin and pushed gently into the ear canal, cut sound by about 15 to 30 decibels when they fit well. Ear muffs that cover the whole ear cut about as much. A ball of dry cotton wool cuts only about 5 to 7 decibels. That is why cotton in the ears on a cracker night helps so little. Take 25 decibels off, and the sound energy that reaches your ear falls to roughly one three-hundredth. Take 6 off, as cotton does, and it falls to about one quarter.
+Take the second lever, the path. How much does ear protection really help?
+
+Soft foam earplugs, rolled thin and pushed gently into the ear canal, cut a great deal when they fit well. Ear muffs that cover the whole ear do about as much. A ball of dry cotton wool cuts far less, which is why cotton in the ears on a cracker night helps so little.
+
+Now use what you know about decibels. Take 25 decibels off, and the sound energy that reaches your ear falls to roughly one three-hundredth. Take 6 off, as cotton does, and it falls to about one quarter.
 - e.g. A foam earplug that sits loosely cuts far less than one that fits snugly, so the fit matters as much as the kind.
 - e.g. Earplugs do not make a friend's voice vanish. They make everything softer, so you can still follow talk beside you.
-### Earphones put the source inside the ear, so volume and hours both count · *defined*
+### Earphones · *defined*
+**In short:** Earphones put the sound inside the ear, so volume and hours both count.
+
 **Definition:** Earphones deliver sound straight into the ear canal with no distance to weaken it. Safe listening depends on both the level and the total hours each week.
 
-With earphones, two of the three levers disappear. There is no distance and no barrier. Only the volume and the time are left. Some phones at full volume can send more than 100 decibels into the ear. The World Health Organization gives a simple weekly allowance. For an adult it is 80 decibels for up to 40 hours a week. For a child it is 75 decibels for up to 40 hours. Every 3 decibels above that halves the safe hours. The World Health Organization estimates that more than one billion young people in the world are at risk of hearing loss from unsafe listening. A practical rule is to keep the volume at or below 60 per cent. You should also be able to hear someone speaking to you at arm's length.
+Now the hardest case for the three levers: earphones.
+
+With earphones, two of the three levers disappear. There is no distance and no barrier. Only the volume and the time are left. Some phones at full volume can send more than 100 decibels into the ear.
+
+The World Health Organization gives a weekly allowance. For an adult it is 80 decibels for up to 40 hours a week. For a child it is 75 decibels for up to 40 hours. Every 3 decibels above that halves the safe hours.
+
+The World Health Organization estimates that more than one billion young people in the world are at risk of hearing loss from unsafe listening. A practical rule is to keep the volume at or below 60 per cent. You should also be able to hear someone speaking at arm's length.
 - e.g. In a noisy bus people turn the volume up to beat the engine, so earphones in traffic are riskier than the same earphones at home.
 - e.g. Many phones can show your listening level for the week, and can be set to limit the maximum.
-### Engineering quiet: block it, soak it up, or cancel it with its own mirror image · *defined*
-**Definition:** Engineers reduce noise in three ways. Barriers reflect sound, soft materials absorb it, and active cancelling uses a speaker that plays the opposite of the incoming sound wave.
+### Blocking and absorbing · *defined*
+**In short:** Walls block sound, and soft things soak it up.
 
-A wall beside a flyover reflects traffic sound back. A heavy, solid barrier that hides the road from view can lower the level behind it by 5 to 10 decibels. Soft, porous things such as thick curtains, mats and foam soak sound up. Their many small air spaces turn the vibration into a tiny amount of heat. The cleverest method adds sound to remove sound. A sound wave is a pattern of air squeezed and stretched. If a speaker plays the exact opposite pattern, stretched where the noise is squeezed, the two cancel. The German physicist Paul Lueg patented the idea in the 1930s. In 1978 the engineer Amar Bose, whose father had come to the United States from Bengal, sketched a headphone using it during a flight. His company sold the first such headsets to pilots in 1989.
-- e.g. Cancelling works best on steady, low sounds such as an aeroplane's engine drone. It works poorly on sudden or high sounds such as a horn.
+**Definition:** Barriers reflect sound, and soft porous materials absorb it. Both make the space behind or inside them quieter.
+
+Besides protecting ears, engineers can make a place itself quieter.
+
+A wall beside a flyover reflects traffic sound back. A heavy, solid barrier that hides the road from view can lower the level behind it by 5 to 10 decibels.
+
+Soft, porous things such as thick curtains, mats and foam soak sound up. Their many small air spaces turn the vibration into a tiny amount of heat.
+
+That is why a bare room echoes and a furnished room does not. A belt of trees also helps, but it must be thick and dense.
 - e.g. A room with bare walls and floor echoes. The same room with mattresses, curtains and people in it sounds much quieter.
 - e.g. A belt of trees hides a road well, but it must be thick and dense to lower the measured level by much.
-### Some sounds are loud on purpose: what makes a good warning · *defined*
+### Noise cancelling · *defined*
+**In short:** A speaker can cancel noise by playing the opposite pattern.
+
+**Definition:** Active cancelling uses a speaker that plays the opposite of the incoming sound wave, so the two waves cancel.
+
+The cleverest method adds sound to remove sound.
+
+A sound wave is a pattern of air squeezed and stretched. If a speaker plays the exact opposite pattern, stretched where the noise is squeezed, the two cancel.
+
+The German physicist Paul Lueg patented the idea in the 1930s. In 1978 the engineer Amar Bose, whose father had come to the United States from Bengal, sketched a headphone using it during a flight. His company sold the first such headsets to pilots in 1989.
+- e.g. Cancelling works best on steady, low sounds such as an aeroplane's engine drone. It works poorly on sudden or high sounds such as a horn.
+### Warning sounds · *defined*
+**In short:** A good warning stands out, can be found, and has a meaning people have learned.
+
 **Definition:** A warning sound is made to be noticed over everything else, to show where it comes from, and to carry a meaning that listeners have learned.
 
-Sound is the best carrier for a warning. It travels round corners, works in the dark, and reaches people who are looking the other way or asleep. A good warning does three things. It stands out: engineers aim for a warning about 15 decibels above the background sound. It can be located: a siren that sweeps up and down in pitch is easier for two ears to place than one steady note. And it has a meaning people have been taught. A pressure cooker's whistle says the steam inside has reached full pressure. A train's horn says keep off the track. An ambulance siren says move aside. A sound with no agreed meaning warns nobody.
+Not all loud sound is unwanted. Some is loud on purpose.
+
+Sound is the best carrier for a warning. It travels round corners, works in the dark, and reaches people who are looking the other way or asleep.
+
+A good warning does three things. It stands out: engineers aim for a warning about 15 decibels above the background sound. It can be located: a siren that sweeps up and down in pitch is easier for two ears to place than one steady note.
+
+And it has a meaning people have been taught. A pressure cooker's whistle says the steam inside has reached full pressure. A train's horn says keep off the track. An ambulance siren says move aside. A sound with no agreed meaning warns nobody.
 - e.g. In coastal villages of Odisha and Tamil Nadu, sirens on towers warn of cyclones, and some also warn of tsunamis.
 - e.g. A smoke alarm is made shrill and unpleasant on purpose, so that nobody can sleep through it.
 - e.g. Deaf people are warned by other means: flashing lights, or a pad under the pillow that shakes.
-### Other animals give warnings too, and scientists argue about what their calls mean · *debated*
+### Alarm calls · *debated*
+**In short:** Many animals give alarm calls, and scientists argue about what the calls mean.
+
 **Definition:** Many animals give alarm calls when they detect danger. Some species use different calls for different dangers, and listeners respond differently to each.
 
-In an Indian forest, a langur high in a tree sees a tiger and gives a harsh bark. The chital deer grazing below cannot see the tiger. They run at once. The deer have learned the monkeys' alarm, and the monkeys in turn heed the deer's. In Kenya in 1980, Robert Seyfarth, Dorothy Cheney and Peter Marler studied vervet monkeys. These monkeys give one call for a leopard, another for an eagle and another for a snake. The scientists hid a loudspeaker and played recorded calls when no danger was near. At the leopard call the monkeys ran up trees. At the eagle call they looked up and dived into bushes. At the snake call they stood up and searched the grass.
+People are not the only ones who warn each other with sound.
+
+In an Indian forest, a langur high in a tree sees a tiger and gives a harsh bark. The chital deer grazing below cannot see the tiger. They run at once. The deer have learned the monkeys' alarm, and the monkeys in turn heed the deer's.
+
+In Kenya in 1980, Robert Seyfarth, Dorothy Cheney and Peter Marler studied vervet monkeys. These monkeys give one call for a leopard, another for an eagle and another for a snake.
+
+The scientists hid a loudspeaker and played recorded calls when no danger was near. At the leopard call the monkeys ran up trees. At the eagle call they looked up and dived into bushes. At the snake call they stood up and searched the grass.
 - e.g. Forest guides in tiger reserves such as Bandipur, Kanha and Periyar find a tiger by listening for the alarm calls of deer, langurs and peafowl.
 - e.g. A babbler's alarm sends a whole mixed flock of different bird species into cover.
 - **Seyfarth, Cheney and Marler, in the journal Science in 1980:** The calls work like words. Each one stands for a particular kind of danger, and a listener who has seen nothing knows what to do from the call alone.
 - **Michael Owren and Drew Rendall, in the 1990s and 2000s:** A call may work by startling and stirring up the listener, as a scream does, and not by naming anything. The different responses could be learned links between a sound and an escape, without any meaning being passed.
 - **Toshitaka Suzuki, a Japanese biologist, in 2016:** Japanese tits join two calls in a fixed order, and listening tits respond properly only to that order. He argues that this is a simple grammar, which goes beyond a mere startle.
-### Too many warnings become noise, and a vehicle with no sound is a danger too · *defined*
+### When warnings fail · *defined*
+**In short:** A warning fails when it sounds too often, or when it does not sound at all.
+
 **Definition:** Alarm fatigue is the dulled response of people who hear warnings too often. A warning protects only if it is rare enough to be believed and present when it is needed.
 
-A warning that sounds all the time stops being a warning. In hospital wards, machines beside each bed beep whenever a number crosses a line. Studies find that most of these alarms need no action. Nurses, hearing hundreds in a shift, begin to tune them out, and now and then a real one is missed. This is called alarm fatigue. The horn on an Indian road has gone the same way. It is used so often that it tells nobody anything. The opposite problem also exists. Electric cars and scooters are nearly silent at low speed, and people who are blind, and anyone stepping off a kerb, rely on hearing a vehicle. So since 2019 the European Union has required new kinds of electric cars to make an artificial sound at low speeds.
+Warnings can fail in two ways.
+
+The first is too many. In hospital wards, machines beside each bed beep whenever a number crosses a line. Studies find that most of these alarms need no action. Nurses, hearing hundreds in a shift, begin to tune them out, and now and then a real one is missed. This is called alarm fatigue.
+
+The horn on an Indian road has gone the same way. It is used so often that it tells nobody anything.
+
+The second is too few. Electric cars and scooters are nearly silent at low speed, and people who are blind, and anyone stepping off a kerb, rely on hearing a vehicle. So since 2019 the European Union has required new kinds of electric cars to make an artificial sound at low speeds.
 - e.g. The reversing beep of a lorry is heard streets away by people it does not concern. Deborah Withington at the University of Leeds in Britain helped develop a 'shh-shh' reversing alarm. It is easy to find when you are near and fades quickly with distance.
 - e.g. A car alarm that goes off every time a lorry passes is soon ignored by the whole street.
-### Is there such a thing as silence? · *idea*
+### Is there silence · *idea*
+**In short:** No hearing person has ever found complete silence.
+
 **Definition:** Silence is usually taken to mean no sound. In practice, a hearing person has never been found to experience a complete absence of sound.
 
-The opposite of noise seems to be silence. But try to find it. In 1951 the American composer John Cage went into a special room at Harvard University. Its walls had deep foam wedges, so that no sound came in and nothing echoed. He expected to hear nothing. He heard two sounds, one high and one low. The engineer told him that the low one was his blood moving and the high one was his nervous system. Some hearing scientists think the high sound was more likely a faint tinnitus, which many people have. Cage concluded that silence does not exist for a living listener. Indian thinkers had examined the same inner sound long before, as something to attend to and not as a fault.
+We began with noise. So what is its opposite, silence?
+
+In 1951 the American composer John Cage went into a special room at Harvard University. Its walls had deep foam wedges, so that no sound came in and nothing echoed. He expected to hear nothing. He heard two sounds, one high and one low.
+
+The engineer told him that the low one was his blood moving and the high one was his nervous system. Some hearing scientists think the high sound was more likely a faint tinnitus, which many people have.
+
+Cage concluded that silence does not exist for a living listener. Indian thinkers had examined the same inner sound long before, as something to attend to and not as a fault.
 - e.g. Press your palms gently over your ears in a quiet room. You will hear a low rumble, made partly by the tiny shaking of the muscles in your own hands, arms and head.
 - e.g. The quietest rooms ever built measure below zero decibels. Zero on the scale is only the faintest sound a young human ear can hear, not the absence of sound.
 - **John Cage, whose piece 4'33" was first performed in 1952:** In the piece the performer plays nothing for 4 minutes and 33 seconds. The music is whatever the audience hears in that time: rain, coughs, their own breath. For Cage, what we call silence is only the sounds we did not intend.
