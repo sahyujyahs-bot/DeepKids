@@ -69,7 +69,7 @@
   },
   {
    "term": "The shape of water",
-   "concept": "A water molecule is bent, so one end is slightly negative and the other slightly positive.",
+   "concept": "Water is bent, so it has a slightly negative end and a slightly positive end.",
    "status": "defined",
    "definition": "The three atoms of a water molecule form a bent shape with an angle of about 104 degrees. The oxygen end is slightly negative and the hydrogen end slightly positive. A molecule with such charged ends is called polar.",
    "description": "Now we can build the water molecule and ask what shape it takes.\n\nYou might build water as a straight line: H, O, H. The real molecule is bent, like a wide letter V, with oxygen at the point. The two arms open about 104 degrees apart.\n\nThe shape matters because the sharing in each bond is unequal. Oxygen attracts the shared electrons more strongly than hydrogen does. Electrons carry negative electric charge, so they gather a little nearer the oxygen.\n\nIf the molecule were straight, the two sides would cancel out. Because it is bent, one end is slightly negative and the other slightly positive. We call such a molecule polar.",

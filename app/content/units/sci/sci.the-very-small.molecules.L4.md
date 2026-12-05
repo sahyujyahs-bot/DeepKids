@@ -60,144 +60,332 @@
 - **Energy**: The word for what makes things move, heat or shine. Science has no final definition of it, only rules for calculating it. *e.g.* Burning hydrogen gives out energy as heat and light.
 
 ## Explanations
-### A molecule is two or more atoms joined together, and water is H2O · *defined*
+### What a molecule is · *defined*
+**In short:** A molecule is a small group of atoms joined together. Water is H2O.
+
 **Definition:** A molecule is a group of two or more atoms joined together, which moves about as one piece. A water molecule is two hydrogen atoms joined to one oxygen atom. Its formula is H2O.
 
-Everything you can touch is made of atoms, which are far too small to see. Atoms are seldom found alone. Most of them are joined to other atoms in small groups. Such a group is called a molecule. The smallest piece of water is a molecule made of three atoms: two of hydrogen and one of oxygen. Chemists write this as H2O. H stands for hydrogen, O for oxygen, and the small 2 says there are two hydrogens. Take a water molecule apart, and what you have is no longer water. You have hydrogen and oxygen, which are both gases.
+Look at anything near you: a spoon, a glass, your hand. All of it is made of atoms, which are far too small to see.
+
+Atoms are seldom found alone. Most of them are joined to other atoms in small groups. Such a group is called a molecule.
+
+The smallest piece of water is a molecule made of three atoms. Chemists write this as H2O. H stands for hydrogen, O for oxygen, and the small 2 says there are two hydrogens.
+
+Take a water molecule apart, and what you have is no longer water. You have hydrogen and oxygen, which are both gases.
 - e.g. Carbon dioxide, the gas you breathe out, is CO2: one carbon atom and two oxygen atoms.
 - e.g. Table sugar is C12H22O11: 12 carbon atoms, 22 hydrogen atoms and 11 oxygen atoms in every molecule, 45 atoms in all.
-### Molecules are so small that one drop of water holds a number with 22 digits · *defined*
+### How small molecules are · *defined*
+**In short:** Molecules are so small that one drop of water holds more than we can picture.
+
 **Definition:** A single drop of water contains about 17 followed by 20 zeros of water molecules, which is a number with 22 digits.
 
-A water molecule is about a third of a millionth of a millimetre across. Numbers like that are hard to picture, so count instead. One drop of water from a dropper holds about 17 followed by 20 zeros of molecules. Here is a comparison that helps. Fill a tumbler with water. Now imagine filling tumblers with all the water of all the oceans. There are more molecules in your one tumbler than there would be tumblers of water in the oceans. About 1,500 times more. So a tumbler of water has far more molecules in it than the sea has tumblers.
+Now that we know what a molecule is, we can ask how big one is.
+
+A water molecule is about a third of a millionth of a millimetre across. Numbers like that are hard to picture, so count instead.
+
+Even one drop from a dropper holds more molecules than anyone could count by hand.
+
+Here is a comparison that helps. Fill a tumbler with water. Now imagine filling tumblers with all the water of all the oceans. There are more molecules in your one tumbler than there would be tumblers of water in the oceans. About 1,500 times more.
 - e.g. If every person on Earth counted one molecule a second, counting the molecules in a single drop would take them thousands of years.
 - e.g. The smell of a jasmine flower reaches you as molecules from the flower. Far fewer than are in a drop of water are enough for you to notice a strong smell.
-### Atoms join by sharing electrons, and each kind of atom makes a set number of joins · *defined*
+### Bonds · *defined*
+**In short:** Atoms join by sharing electrons, and each kind of atom makes a set number of joins.
+
 **Definition:** A covalent bond is a join between two atoms made by a pair of electrons that the two atoms share. Hydrogen makes 1 bond, oxygen 2, nitrogen 3 and carbon 4.
 
-An atom has a tiny centre with light particles called electrons around it. When two atoms come close, they can share a pair of their outer electrons. The shared pair is attracted to both centres at once, and that holds the atoms together. This join is called a covalent bond. Each kind of atom shares a set number of pairs. Hydrogen makes one bond. Oxygen makes two. Nitrogen makes three. Carbon makes four. This is the whole rule you need to build models. In clay, give each hydrogen ball one stick, each oxygen ball two, and each carbon ball four. Water obeys the rule: oxygen uses its two bonds, one for each hydrogen.
+Next, what holds the atoms of a molecule together?
+
+An atom has a tiny centre with light particles called electrons around it. When two atoms come close, they can share a pair of their outer electrons. The shared pair is attracted to both centres at once, and that holds the atoms together.
+
+This join is called a covalent bond. Each kind of atom shares a set number of pairs, and that count is the whole rule you need to build models.
+
+Try it in clay. Give each hydrogen ball one stick, each oxygen ball two, and each carbon ball four. Water obeys the rule: oxygen uses its two bonds, one for each hydrogen.
 - e.g. Methane, the main gas in gobar gas, is CH4: one carbon with four hydrogens, one on each of carbon's four bonds.
 - e.g. In carbon dioxide, each oxygen is joined to the carbon by two bonds at once, called a double bond. Carbon still has four in all.
-### A water molecule is bent, and its two ends carry slight opposite charges · *defined*
+### The shape of water · *defined*
+**In short:** Water is bent, so it has a slightly negative end and a slightly positive end.
+
 **Definition:** The three atoms of a water molecule form a bent shape with an angle of about 104 degrees. The oxygen end is slightly negative and the hydrogen end slightly positive. A molecule with such charged ends is called polar.
 
-You might build water as a straight line: H, O, H. The real molecule is bent, like a wide letter V, with oxygen at the point. The angle between the two arms is about 104 degrees. The shape matters because the sharing in each bond is unequal. Oxygen attracts the shared electrons more strongly than hydrogen does. Electrons carry negative electric charge. So the oxygen end of the molecule is slightly negative, and the end with the two hydrogens is slightly positive. If the molecule were straight, the two sides would cancel out. Because it is bent, the molecule has a positive end and a negative end.
+Now we can build the water molecule and ask what shape it takes.
+
+You might build water as a straight line: H, O, H. The real molecule is bent, like a wide letter V, with oxygen at the point. The two arms open about 104 degrees apart.
+
+The shape matters because the sharing in each bond is unequal. Oxygen attracts the shared electrons more strongly than hydrogen does. Electrons carry negative electric charge, so they gather a little nearer the oxygen.
+
+If the molecule were straight, the two sides would cancel out. Because it is bent, one end is slightly negative and the other slightly positive. We call such a molecule polar.
 - e.g. On a dry day, a comb rubbed on dry hair can pull a thin stream of tap water sideways. The charged comb attracts the charged ends of the water molecules. In damp weather this often fails.
 - e.g. Carbon dioxide is a straight molecule. Its two sides cancel, and it has no charged ends.
-### Water molecules hold on to each other, which is why water domes on a coin · *defined*
+### Hydrogen bonds · *defined*
+**In short:** Water molecules hold on to each other, so water domes on a coin.
+
 **Definition:** The positive end of one water molecule attracts the negative end of the next. This attraction is called a hydrogen bond. At the surface it pulls the water inward like a stretched skin, an effect called surface tension.
 
-Opposite charges attract. So the positive hydrogen end of one water molecule is attracted to the negative oxygen end of its neighbour. Every water molecule is held by several neighbours in this way. Inside the drop, the pulls come from all sides and balance. At the surface there are no neighbours above, so the molecules there are pulled sideways and inward. The surface behaves like a stretched skin. That skin holds the dome on your coin, and it rounds a raindrop. It also explains an odd fact. A very similar molecule, hydrogen sulphide, is a gas that boils at 60 degrees below zero. Water, held together by its hydrogen bonds, is a liquid.
+We now have a molecule with a positive end and a negative end. What happens when many of them meet?
+
+Opposite charges attract. So the hydrogen end of one water molecule is drawn to the oxygen end of its neighbour. Every water molecule is held by several neighbours this way.
+
+Inside a drop, the pulls come from all sides and balance. At the surface there are no neighbours above, so the molecules there are pulled sideways and inward. The surface behaves like a stretched skin.
+
+That skin holds the dome on your coin, and it rounds a raindrop.
+
+Hydrogen bonds also explain an odd fact. A very similar molecule, hydrogen sulphide, is a gas that boils at 60 degrees below zero. Water, held together by its hydrogen bonds, is a liquid.
 - e.g. A water strider, a small insect of ponds, stands on the surface. Their feet dent the skin without breaking it.
 - e.g. A steel needle laid flat and gently on water can rest on the surface, though steel is far denser than water.
-### A soap molecule has two different ends, and that breaks the water's skin · *defined*
+### Soap · *defined*
+**In short:** Soap has a water-loving head and a water-shy tail, so it breaks water's skin.
+
 **Definition:** A soap molecule has a head that is attracted to water and a long tail that is attracted to oil and not to water. Soap molecules crowd the surface of water and weaken its surface tension.
 
-Add a little soap to the water and the coin holds far fewer drops. A soap molecule is long, with two different ends. Its head carries a charge and is attracted to water. Its tail is a chain of carbon and hydrogen atoms with no charged ends. The tail is not attracted to water. So soap molecules gather at the surface with their tails sticking out, and get between the water molecules there. The skin weakens, and the dome collapses. The same molecule does the washing. The tails bury themselves in a spot of oil, the heads stay in the water, and the oil is lifted away in tiny wrapped droplets.
+The skin of water can be broken. Add a little soap and the coin holds far fewer drops.
+
+A soap molecule is long, with two different ends. Its head carries a charge, so water attracts it. Its tail is a chain of carbon and hydrogen atoms with no charged ends, so water does not attract it.
+
+So soap molecules gather at the surface with their tails sticking out, and get between the water molecules there. The skin weakens, and the dome collapses.
+
+The same molecule does the washing. The tails bury themselves in a spot of oil, the heads stay in the water, and the oil is lifted away in tiny wrapped droplets.
 - e.g. Sprinkle pepper on a plate of water and touch the middle with a soapy finger. The pepper rushes to the rim, carried by the surface skin as it gives way in the middle.
 - e.g. Many viruses are wrapped in a thin coat of fat. Soap tails push into that coat and pull it apart, which is one reason washing hands with soap works so well.
-### Ice floats because its molecules lock into an open pattern · *defined*
+### Why ice floats · *defined*
+**In short:** Ice floats because its molecules lock into an open pattern.
+
 **Definition:** When water freezes, each molecule holds four neighbours in a fixed, open, six-sided pattern. The molecules sit farther apart than in liquid water, so ice is less dense than water and floats.
 
-Almost every substance shrinks when it freezes, and the solid sinks in the liquid. Water does the opposite. In liquid water, molecules tumble past one another and can crowd close. As water freezes, each molecule locks on to four neighbours at fixed angles, set by its bent shape. The pattern that results is full of six-sided hollows. The molecules now take up about one tenth more room. So ice is less dense than water, and floats. This matters a great deal to living beings. A lake in Ladakh freezes from the top down. The ice lid keeps the water below from freezing, and fish live through the winter under the ice.
+Water molecules do one more odd thing when they get cold.
+
+Almost every substance shrinks when it freezes, and the solid sinks in the liquid. Water does the opposite. In liquid water, molecules tumble past one another and can crowd close.
+
+As water freezes, each molecule locks on to four neighbours at fixed angles, set by its bent shape. The pattern that results is full of six-sided hollows. The molecules now take up about one tenth more room.
+
+So ice is less dense than water, and floats.
+
+This matters a great deal to living beings. A lake in Ladakh freezes from the top down. The ice lid keeps the water below from freezing, and fish live through the winter under the ice.
 - e.g. Snowflakes grow in six-sided shapes, because the pattern of molecules in ice is six-sided.
 - e.g. A full, capped bottle of water left in a freezer can split, because the water expands as it freezes. Leave space at the top.
-### Not everything is made of molecules: salt, metals, diamond and argon · *defined*
+### Not all molecules · *defined*
+**In short:** Salt, metals, diamond and argon are not made of separate molecules.
+
 **Definition:** Many substances are not made of separate molecules. Salt is a regular stack of charged atoms. A metal is a stack of atoms that share their outer electrons widely. Diamond is one continuous network. Some gases are single atoms.
 
-It is common to hear that everything is made of molecules. That is not true. Look at a grain of salt. It has no separate salt molecules. It is a regular stack of charged atoms, sodium and chlorine in turn, in every direction. Each one is held by all its neighbours. A copper vessel is a stack of copper atoms whose outer electrons wander through the whole piece. A diamond is a network of carbon atoms, each bonded to four others, with no break. You could call a diamond one giant molecule. And some atoms join with nothing. About one hundredth of the air is argon, a gas of single atoms.
+So far everything we have looked at was made of molecules. Now a warning. It is common to hear that everything is. That is not true.
+
+Look at a grain of salt. It has no separate salt molecules. It is a regular stack of charged atoms, sodium and chlorine in turn, in every direction. Each one is held by all its neighbours.
+
+A copper vessel is a stack of copper atoms whose outer electrons wander through the whole piece. A diamond is a network of carbon atoms, each bonded to four others, with no break. You could call a diamond one giant molecule.
+
+And some atoms join with nothing. About one hundredth of the air is argon, a gas of single atoms.
 - e.g. When salt dissolves in rasam, the stack comes apart into separate charged atoms spread through the water.
 - e.g. The helium in a party balloon is made of single atoms. Helium atoms do not join even to each other.
-### An element can form molecules by itself: the oxygen we breathe is O2, and ozone is O3 · *defined*
+### One-element molecules · *defined*
+**In short:** Atoms of one kind can join too: the oxygen we breathe is O2, and ozone is O3.
+
 **Definition:** Atoms of one element can join to each other. Two oxygen atoms make an oxygen molecule, O2. Three make ozone, O3, which is a different substance.
 
-A molecule does not need two kinds of atom. The oxygen in the air is not single atoms. It is pairs of oxygen atoms, joined by a double bond, written O2. Nitrogen in the air is also pairs, N2. About 78 of every 100 molecules in air are nitrogen and about 21 are oxygen. Now join three oxygen atoms. The result is ozone, O3. Ozone is made of the very same kind of atom as the oxygen you breathe, and it is a different substance. It has a sharp smell, and it harms lungs. High above the Earth, a thin layer of ozone absorbs most of the Sun's harmful ultraviolet light.
+A molecule does not need two kinds of atom.
+
+The oxygen in the air is not single atoms. It is pairs of oxygen atoms, joined by two bonds, written O2. Nitrogen in the air is also pairs, N2. About 78 of every 100 molecules in air are nitrogen and about 21 are oxygen.
+
+Now join three oxygen atoms instead of two. You get ozone, written O3. It is made of the very same kind of atom as the oxygen you breathe, yet it is a different substance.
+
+Ozone has a sharp smell, and it harms lungs. High above the Earth, a thin layer of ozone absorbs most of the Sun's harmful ultraviolet light.
 - e.g. The sharp smell near an old photocopier or after a lightning storm is partly ozone.
 - e.g. Hydrogen gas is also pairs, H2. A single hydrogen atom on Earth soon finds a partner.
-### A chemical reaction joins the same atoms in a new way, and no atom is made or lost · *defined*
+### Chemical reaction · *defined*
+**In short:** In a chemical reaction the same atoms are joined in a new way.
+
 **Definition:** In a chemical reaction, bonds break and new bonds form, so the atoms end up in different molecules. The number of each kind of atom is the same before and after.
 
-Build two hydrogen molecules and one oxygen molecule in clay. Now pull every stick out and rejoin the balls as water. You can make exactly two water molecules, and no ball is left over. That is what happens when hydrogen burns. Bonds break, new bonds form, and the same atoms come out joined in a new way. In the 1780s in Paris, Antoine Lavoisier weighed everything before and after many reactions, in sealed vessels. The total never changed. His wife and partner in the work, Marie-Anne Paulze Lavoisier, kept the laboratory records, drew the apparatus and translated English chemistry for him.
+We have built molecules. Now we can take them apart.
+
+Build two hydrogen molecules and one oxygen molecule in clay. Now pull every stick out and rejoin the balls as water. You can make exactly two water molecules, and no ball is left over.
+
+That is what happens when hydrogen burns. The same atoms come out joined in a new way. A change like this is a chemical reaction.
+
+In the 1780s in Paris, Antoine Lavoisier weighed everything before and after many reactions, in sealed vessels. The total never changed.
+
+His wife and partner in the work, Marie-Anne Paulze Lavoisier, kept the laboratory records, drew the apparatus and translated English chemistry for him.
 - e.g. The upper stage of India's LVM3 rocket burns hydrogen with oxygen. What comes out of the engine is steam.
 - e.g. A burning candle makes water. Only a grown-up should try this: hold a cold steel plate well above the flame for two seconds, and the plate mists over. Children should never light candles.
-### The same atoms, joined differently, make a different substance · *defined*
+### Isomers · *defined*
+**In short:** The same atoms joined differently make a different substance.
+
 **Definition:** Isomers are molecules that contain exactly the same atoms, joined in different arrangements. Isomers are different substances with different properties.
 
-Take 2 carbon balls, 6 hydrogen balls and 1 oxygen ball. Remember the rule: carbon makes four bonds, oxygen two, hydrogen one. There are two ways to join them all. In one, the two carbons are joined to each other, and the oxygen sits at the end with a hydrogen on it. That molecule is ethanol, the liquid in hand sanitiser. In the other, the oxygen sits in the middle with a carbon on each side. That molecule is dimethyl ether, a gas used to push spray out of cans. Not one atom differs between them. One is a liquid that boils at 78 degrees Celsius. The other boils at 24 degrees below zero.
+Reactions rejoin atoms, so the way atoms are joined must matter. Test it with clay.
+
+Take 2 carbon balls, 6 hydrogen balls and 1 oxygen ball. Remember the rule: carbon makes four bonds, oxygen two, hydrogen one. There are two ways to join them all.
+
+In one, the two carbons are joined to each other, and the oxygen sits at the end with a hydrogen on it. That molecule is ethanol, the liquid in hand sanitiser. In the other, the oxygen sits in the middle with a carbon on each side. That molecule is dimethyl ether, a gas used to push spray out of cans.
+
+Not one atom differs between them. One is a liquid that boils at 78 degrees Celsius. The other boils at 24 degrees below zero. Pairs like this are called isomers.
 - e.g. Glucose, the sugar in your blood, and fructose, the sugar in ripe mangoes and honey, are both C6H12O6. Fructose tastes sweeter.
 - e.g. With 4 carbons and 10 hydrogens you can build two different molecules: a straight chain and a branched one. Both are found in cooking gas.
-### Mirror-image molecules: the same atoms and the same joins, and still not the same · *defined*
+### Mirror-image molecules · *defined*
+**In short:** Some molecules and their mirror images are different, like a left and a right hand.
+
 **Definition:** Some molecules come in two forms that are mirror images of each other, like a left and a right hand. Living bodies can tell the two forms apart.
 
-Hold up your two hands. They have the same parts, joined in the same order. Yet a left glove will not fit a right hand. Some molecules are like that. A molecule called carvone exists in a left-handed and a right-handed form. The atoms are the same, and every bond joins the same partners. One form is the smell of spearmint. The other is the smell of caraway seeds. Your nose can tell them apart, because the sensors in your nose are themselves handed. In 1848 the young Louis Pasteur discovered such pairs. He sorted two kinds of tiny mirror-image crystals by hand, with tweezers, under a magnifying glass.
+Isomers differ in which atoms are joined to which. There is a quieter kind of difference.
+
+Hold up your two hands. They have the same parts, joined in the same order. Yet a left glove will not fit a right hand.
+
+Some molecules are like that. A molecule called carvone exists in a left-handed and a right-handed form. The atoms are the same, and every bond joins the same partners.
+
+One form is the smell of spearmint. The other is the smell of caraway seeds. Your nose can tell them apart, because the sensors in your nose are themselves handed.
+
+In 1848 the young Louis Pasteur discovered such pairs. He sorted two kinds of tiny mirror-image crystals by hand, with tweezers, under a magnifying glass.
 - e.g. Nearly all the amino acids that living beings use to build proteins are the left-handed form. Nearly all the sugars in DNA and in food are the right-handed form.
 - e.g. Amino acids found inside a meteorite that fell at Murchison in Australia in 1969 showed a small excess of the left-handed form.
-### A clay model tells some truths about a molecule and leaves others out · *defined*
+### Models of molecules · *defined*
+**In short:** A clay model tells some truths about a molecule and leaves others out.
+
 **Definition:** A model of a molecule shows chosen features, such as which atoms are joined and at what angles. It is not a small copy. Real atoms have no colour, bonds are not sticks, and real molecules never stop moving.
 
-Your clay water molecule is true in three ways. It has the right atoms, the right joins and nearly the right angle. It is untrue in others. Atoms have no colour. The colours are a code. It began in 1865, when the chemist August Wilhelm Hofmann built models from croquet balls: black for carbon, white for hydrogen, red for oxygen. A bond is not a stick. It is a region where shared electrons are likely to be. Atoms are not hard balls with gaps between. And a real molecule is never still. In steam, a water molecule flies at about 650 metres each second, spinning and bouncing off others, and its bonds stretch and bend all the time.
+We have used clay models all along. How far can we trust them?
+
+Your clay water molecule is true in three ways. It has the right atoms, the right joins and nearly the right angle. It is untrue in others.
+
+First, colour. Atoms have none, so the colours are a code. It began in 1865, when the chemist August Wilhelm Hofmann built models from croquet balls: black for carbon, white for hydrogen, red for oxygen.
+
+Second, a bond is not a stick. It is a region where shared electrons are likely to be. Atoms are not hard balls with gaps between.
+
+Third, a real molecule is never still. In steam, a water molecule flies at about 650 metres each second, spinning and bouncing off others. Its bonds stretch and bend all the time.
 - e.g. A ball-and-stick model shows the joins clearly. A space-filling model, with the balls pushed into one another, shows better how much room the molecule takes up. Chemists pick whichever answers their question.
 - e.g. A formula such as H2O is also a model. It shows what is in the molecule and nothing about its shape.
 - **Chemists who build and use models, from Hofmann in 1865 to today:** A model is a tool for thinking. It is judged by whether it helps predict what the substance will do, and several different models of one molecule can all be useful.
 - **The physicist and philosopher Ernst Mach, about 1900:** Pictures of tiny balls are a convenience and may mislead. He held that science should describe what can be measured and be wary of believing in its own drawings.
-### What is a bond, and is water simply H2O? · *debated*
+### What a bond is · *debated*
+**In short:** Chemists use bonds every day, but nobody agrees what a bond really is.
+
 **Definition:** Chemists use the idea of a bond every day. They disagree about whether a bond is a real thing in nature or a helpful way of describing how electrons are spread. Liquid water is also more complicated than the formula H2O suggests.
 
-Nobody has trouble using bonds. But what is one? Quantum physics describes a molecule as several atomic centres inside one shared cloud of electrons. It does not mark off separate sticks. Chemists draw the sticks because the picture works so well. Liquid water raises a second puzzle. Now and then a hydrogen centre hops from one water molecule to its neighbour. For a moment one molecule has three hydrogens and another has only one. This happens again and again throughout a tumbler of water. So the hydrogens in your tumbler do not stay with one oxygen. The formula H2O is exact as an average. It does not describe each molecule at each moment.
+Our models draw bonds as sticks. Nobody has trouble using them. But what is a bond?
+
+Quantum physics, the physics of the very small, describes a molecule as several atomic centres inside one shared cloud of electrons. It does not mark off separate sticks. Chemists draw the sticks because the picture works so well.
+
+Liquid water raises a second puzzle. Now and then a hydrogen centre hops from one water molecule to its neighbour. For a moment one molecule has three hydrogens and another has only one.
+
+This happens again and again throughout a tumbler of water. So the hydrogens in your tumbler do not stay with one oxygen. The formula H2O is exact as an average. It does not describe each molecule at each moment.
 - e.g. Mix ordinary water with 'heavy water', whose hydrogens are a heavier kind. Very soon most molecules have one hydrogen of each kind. That could not happen unless hydrogens were swapping between molecules.
 - e.g. This hopping of hydrogen centres is how water carries a small electric current.
 - **Gilbert Lewis in 1916, and Linus Pauling in the 1930s:** A bond is a shared pair of electrons between two atoms. This simple idea explains the make-up and shape of a vast number of molecules, and so it captures something real.
 - **The theoretical chemist Charles Coulson, in the 1950s:** He said that a chemical bond is not a real thing that anyone has seen. It is an idea we invented, and a very useful one.
 - **The philosopher of science Hasok Chang, in his 2012 book 'Is Water H2O?':** The formula was the winner among several workable systems in the 1800s. It is true within a framework that people chose. He argues that science does better when it keeps more than one framework alive.
-### Carbon's four bonds build chains and rings: cooking gas, sugar and plastics · *defined*
+### Carbon chains and rings · *defined*
+**In short:** Carbon makes four bonds, so it builds chains and rings of almost any size.
+
 **Definition:** A carbon atom makes four bonds and bonds readily to other carbon atoms. So carbon forms chains, branches and rings of almost any length. Most known substances are carbon compounds.
 
-Carbon is the great builder among atoms. It makes four bonds, and it is happy to bond to more carbon. So carbon atoms link into chains, branches and rings. One carbon with four hydrogens is methane, the gas from a gobar gas plant. Three carbons in a chain make propane and four make butane. These two are the gases in a cooking cylinder. Six carbons in a chain with oxygens attached make glucose. Join many thousands of small units end to end and you have a plastic such as polythene. More than 20 crore different substances are now on record. The great majority are built on a frame of carbon.
+We have met carbon and its four bonds. Now see what they allow.
+
+Carbon is the great builder among atoms. It is happy to bond to more carbon, so carbon atoms link into chains, branches and rings.
+
+One carbon with four hydrogens is methane, the gas from a gobar gas plant. Three carbons in a chain make propane and four make butane. These two are the gases in a cooking cylinder.
+
+Six carbons in a chain with oxygens attached make glucose. Join many thousands of small units end to end and you have a plastic such as polythene.
+
+More than 20 crore different substances are now on record. The great majority are built on a frame of carbon.
 - e.g. The fats in coconut oil are chains of mostly 12 to 14 carbon atoms, hung in threes on a small frame.
 - e.g. The chemist Asima Chatterjee worked in Kolkata. She spent her career finding the structures of molecules made by Indian medicinal plants. In 1944 she became the first woman to earn a Doctor of Science degree from an Indian university.
-### The giant molecules of life: proteins and DNA · *defined*
+### Proteins and DNA · *defined*
+**In short:** Living cells build giant molecules: proteins and DNA.
+
 **Definition:** Living cells build very large molecules. A protein is a long chain of smaller units that folds into an exact shape. DNA are long paired chains that carry the cell's instructions.
 
-The molecules in a living cell can be enormous. Haemoglobin, the protein who carries oxygen in your blood, has more than 9,000 atoms. A protein is a chain of small units called amino acids. The chain folds into a shape, and the shape lets proteins do their work. DNA are longer still. The DNA of the largest human chromosome, stretched out, would be about 8 centimetres long, though far too thin to see. In 1954, at the University of Madras, G. N. Ramachandran and Gopinath Kartha worked out the structure of collagen, the protein who gives skin and tendons their strength. They showed that collagen is three chains wound together like a rope.
+Carbon chains can grow very long, and the molecules in a living cell can be enormous.
+
+Haemoglobin, the protein who carries oxygen in your blood, has more than 9,000 atoms. A protein is a chain of small units called amino acids. The chain folds into a shape, and the shape lets proteins do their work.
+
+DNA are longer still. The DNA of the largest human chromosome, stretched out, would be about 8 centimetres long, though far too thin to see.
+
+In 1954, at the University of Madras, G. N. Ramachandran and Gopinath Kartha worked out the structure of collagen, the protein who gives skin and tendons their strength. They showed that collagen is three chains wound together like a rope.
 - e.g. In 1963 Ramachandran, with C. Ramakrishnan and V. Sasisekharan, drew a chart of which twists a protein chain can and cannot take. Scientists everywhere still use the Ramachandran plot to check protein structures.
 - e.g. About a quarter to a third of all the protein in your body is collagen.
 - **G. N. Ramachandran and Gopinath Kartha, Madras, 1954 and 1955:** Collagen is a triple helix, three chains coiled round one another, held by two hydrogen bonds for every three units.
 - **Alexander Rich and Francis Crick, Cambridge, 1955:** They accepted the triple helix and argued that some atoms in the Madras version sat too close together. They published a version with one hydrogen bond for every three units. For years many textbooks credited their version. Later work found extra links through water molecules, which some scientists see as partly supporting the Madras view.
-### Molecules carry messages: smell, ripening fruit and plants that warn each other · *defined*
+### Molecules as messages · *defined*
+**In short:** Living beings sense molecules in the air and answer them.
+
 **Definition:** Living beings sense particular molecules and respond to them. Smell is the sensing of molecules in the air. Plants also release and sense airborne molecules.
 
-A smell is molecules arriving. A jasmine flower lets go of several kinds of small molecule. They drift on the air into your nose, where sensors with matching shapes catch them. People have about 400 kinds of smell sensor. Dogs have about twice as many kinds, and African elephants about 2,000. Plants send molecular messages too. A ripening banana gives off a small gas molecule called ethylene, and nearby fruit sense the gas and ripen faster. When caterpillars chew a leaf, many plants release airborne molecules. Neighbouring plants sense these and begin making bitter substances before the caterpillars reach them.
+Molecules do more than build bodies. They also carry messages.
+
+A smell is molecules arriving. A jasmine flower lets go of several kinds of small molecule. They drift on the air into your nose, where sensors with matching shapes catch them.
+
+People have about 400 kinds of smell sensor. Dogs have about twice as many kinds, and African elephants about 2,000.
+
+Plants send molecular messages too. A ripening banana gives off a small gas molecule called ethylene, and nearby fruit sense the gas and ripen faster.
+
+When caterpillars chew a leaf, many plants release airborne molecules. Neighbouring plants sense these and begin making bitter substances before the caterpillars reach them.
 - e.g. Put an unripe mango in a paper bag with a ripe banana. The mango usually ripens a day or two sooner than one left alone.
 - e.g. An ant who finds food lays a line of molecules on the way home. Other ants follow the line with their antennae.
 - **Linda Buck and Richard Axel, who found the smell sensors in 1991:** Each sensor fits certain molecular shapes, and the brain reads the pattern of sensors that fire. This is the accepted account.
 - **Luca Turin, from 1996:** Shape alone cannot explain why some molecules of very different shape smell alike. He proposed that the nose also senses how a molecule's bonds vibrate. Tests of this have given mixed results, and most researchers are not persuaded.
-### How the shapes of molecules were found: X-rays and patient women · *defined*
-**Definition:** X-ray crystallography is a method of finding where the atoms sit in a crystal, from the pattern of spots that X-rays make after passing through it.
+### Doubting molecules · *defined*
+**In short:** For a hundred years, many scientists doubted that molecules were real.
 
-Nobody could see a molecule, so how do we know the shapes? From 1913, William Bragg and his son Lawrence Bragg developed a method. Shine X-rays through a crystal, and the rays scatter off the rows of atoms into a pattern of spots. From the spots, with long calculation, the positions of the atoms can be worked out. In 1929 Kathleen Lonsdale used the method to prove that a ring of six carbon atoms is flat. Dorothy Hodgkin found the structures of penicillin, of vitamin B12 and, after 35 years of work, of insulin. In 1952 Rosalind Franklin, with her student Raymond Gosling, took the X-ray picture that revealed the double coil of DNA.
-- e.g. Franklin's picture was shown to James Watson without her knowledge. He and Francis Crick used it to build their DNA model. She died in 1958, four years before the Nobel Prize for that work was given to three men.
-- e.g. In 2009 a team in Zurich used a very fine probe to feel a single flat molecule. Their picture shows each of its five carbon rings.
-### For a hundred years, many scientists doubted that molecules were real · *defined*
 **Definition:** The idea of molecules was proposed in 1811 and widely accepted only after 1908, when measurements of jiggling specks in water allowed molecules to be counted.
 
-In 1808 John Dalton in England revived the idea of atoms. He thought water was one hydrogen joined to one oxygen: HO. In 1811 the Italian Amedeo Avogadro argued, from how gases combine, that the gases are made of small groups of atoms. He called the groups molecules, and his reasoning gives H2O. He was ignored for fifty years. Even in 1900, respected scientists such as Wilhelm Ostwald held that atoms and molecules were only a useful story. Then, in 1905, Albert Einstein showed how the jiggling of tiny specks in water could be used to count the unseen molecules that knock them about. Jean Perrin did the measurements in 1908, and Ostwald changed his mind.
+Molecules shape our bodies and our air, yet the idea of them was long doubted.
+
+In 1808 John Dalton in England revived the idea of atoms. He thought water was one hydrogen joined to one oxygen: HO.
+
+In 1811 the Italian Amedeo Avogadro argued, from how gases combine, that the gases are made of small groups of atoms. He called the groups molecules, and his reasoning gives H2O. He was ignored for fifty years.
+
+Even in 1900, respected scientists such as Wilhelm Ostwald held that atoms and molecules were only a useful story.
+
+Then, in 1905, Albert Einstein showed how the jiggling of tiny specks in water could be used to count the unseen molecules that knock them about. Jean Perrin did the measurements in 1908, and Ostwald changed his mind.
 - e.g. In 1860 Stanislao Cannizzaro handed out a pamphlet explaining Avogadro's idea at a meeting of chemists in Karlsruhe. One of those who read it on the train home wrote that the scales fell from his eyes.
 - e.g. You can see the jiggling yourself in a video of smoke specks or of fat droplets in diluted milk under a microscope.
 - **The Vaisheshika school of India, in the commentary of Prashastapada, about the 6th century CE:** Atoms do not stay single. Two join to make a pair, called a dvyanuka, and pairs join into triads. Things we can see are built up from such joined groups.
 - **Jain thinkers, as in Umasvati's Tattvartha Sutra:** Atoms join into clusters, called skandhas, because of two opposite qualities, described as smooth and rough. Atoms that differ enough in these qualities bind together. This is an early statement that joining depends on a difference between the partners.
 - **Wilhelm Ostwald and Ernst Mach, about 1900:** No one had observed a molecule. Chemistry's laws could be written in terms of energy and measured weights alone, so the tiny particles were a hypothesis that science did not need.
-### Can a substance be fully worked out from its atoms? · *debated*
+### Finding molecule shapes · *defined*
+**In short:** X-rays that pass through a crystal show where its atoms sit.
+
+**Definition:** X-ray crystallography is a method of finding where the atoms sit in a crystal, from the pattern of spots that X-rays make after passing through it.
+
+Once molecules were accepted, a new question came up. Nobody could see a molecule, so how do we know the shapes?
+
+From 1913, William Bragg and his son Lawrence Bragg developed a method, now called X-ray crystallography. Shine X-rays through a crystal, and the rays scatter off the rows of atoms into a pattern of spots. From the spots, with long calculation, the positions of the atoms can be worked out.
+
+Others then used the method. In 1929 Kathleen Lonsdale proved that a ring of six carbon atoms is flat. Dorothy Hodgkin found the structures of penicillin, of vitamin B12 and, after 35 years of work, of insulin.
+
+In 1952 Rosalind Franklin, with her student Raymond Gosling, took the X-ray picture that revealed the double coil of DNA.
+- e.g. Franklin's picture was shown to James Watson without her knowledge. He and Francis Crick used it to build their DNA model. She died in 1958, four years before the Nobel Prize for that work was given to three men.
+- e.g. In 2009 a team in Zurich used a very fine probe to feel a single flat molecule. Their picture shows each of its five carbon rings.
+### Parts and wholes · *debated*
+**In short:** Can we work out a substance fully from its atoms? Scientists hold two views.
+
 **Definition:** Reductionism is the view that a whole can be fully explained by the laws of its parts. Emergence is the view that wholes have behaviour that must be studied in its own right. Scientists hold both views.
 
-A single water molecule is not wet. It has no temperature, no surface and no dome. Those belong only to very many molecules together. So here is a question. If you knew everything about hydrogen and oxygen atoms, could you work out, with pencil and paper, that water would dome on a coin? Could you work out that ice would float? In 1929 the physicist Paul Dirac wrote that the laws needed for the whole of chemistry were now completely known. The only difficulty, he said, was that the equations are too hard to solve. In 1972 another physicist, Philip Anderson, answered with an article called 'More is different'. He argued that each level of size brings behaviour that cannot be guessed from the level below.
+Look back at all we built from atoms. One question remains.
+
+A single water molecule is not wet. It has no temperature, no surface and no dome. Those belong only to very many molecules together.
+
+So here is the question. If you knew everything about hydrogen and oxygen atoms, could you work out, with pencil and paper, that water would dome on a coin? Could you work out that ice would float?
+
+In 1929 the physicist Paul Dirac wrote that the laws needed for the whole of chemistry were now completely known. The only difficulty, he said, was that the equations are too hard to solve.
+
+In 1972 another physicist, Philip Anderson, answered with an article called 'More is different'. He argued that each level of size brings behaviour that cannot be guessed from the level below.
 - e.g. Even today, the largest computers cannot predict all the properties of liquid water from quantum physics alone. One example is the exact temperature at which water is densest.
 - e.g. Since 2020, computer programs trained on known structures have become good at predicting how a protein chain will fold. They do it by learning patterns, and not by solving the equations of physics.
 - **Paul Dirac, 1929, and reductionists since:** There are no extra laws for chemistry. Everything a molecule or a liquid does follows from the physics of its electrons and atomic centres. What we lack is only the power to calculate.
 - **Philip Anderson, 1972:** Knowing the basic laws does not let you rebuild the world from them. At each level of size, new kinds of order appear, and understanding them takes new ideas and new experiments.
-### Molecules in space, and the argument over where the Earth's water came from · *debated*
+### Molecules in space · *debated*
+**In short:** Molecules exist far beyond the Earth, and where Earth's water came from is debated.
+
 **Definition:** More than 300 kinds of molecule have been detected in space, including water. Scientists disagree about how the Earth got its water.
 
-Molecules are not only an Earthly thing. In the cold clouds of gas and dust between the stars, astronomers have detected more than 300 kinds, including water, alcohol and simple sugars. They find them by the radio waves each molecule gives out as it spins. In 2009, instruments on India's Chandrayaan-1 spacecraft, among them NASA's Moon Mineralogy Mapper, found signs of water molecules on the Moon. So where did the Earth's oceans come from? The young Earth formed hot, close to the Sun, where water could hardly gather. One view holds that icy bodies from farther out brought the water later. Another holds that the rock which built the Earth already had enough water locked inside.
+The story ends far from the tumbler. Molecules are not only an Earthly thing.
+
+In the cold clouds of gas and dust between the stars, astronomers have detected more than 300 kinds, including water, alcohol and simple sugars. They find them by the radio waves each molecule gives out as it spins.
+
+In 2009, instruments on India's Chandrayaan-1 spacecraft, among them NASA's Moon Mineralogy Mapper, found signs of water molecules on the Moon.
+
+So where did the Earth's oceans come from? The young Earth formed hot, close to the Sun, where water could hardly gather. One view holds that icy bodies from farther out brought the water later. Another holds that the rock which built the Earth already had enough water locked inside.
+
+That brings us back to a tumbler of water, where we began.
 - e.g. Glycine, the smallest amino acid, was detected in the gas around a comet by the Rosetta spacecraft in 2016.
 - e.g. Some of the water molecules in your tumbler are older than the Sun. They formed in the cloud from which the Solar System was made.
 - **Researchers who favour delivery by asteroids:** Water in certain stony meteorites has the same balance of ordinary and heavy hydrogen as the Earth's oceans. Most comets measured so far do not.

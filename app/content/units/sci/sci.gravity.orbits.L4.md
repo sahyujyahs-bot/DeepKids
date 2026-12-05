@@ -55,147 +55,327 @@
 - **Seed**: The small package from which a plant grows, holding a tiny plant and some food. *e.g.* A moong seed swells in water and sends out a root in about a day.
 
 ## Explanations
-### 'Down' means towards the centre of the Earth, so down is a different direction in different places · *defined*
+### Down · *defined*
+**In short:** 'Down' means towards the centre of the Earth, wherever you stand.
+
 **Definition:** Gravity pulls every thing towards the centre of the Earth. 'Down' is the name for that direction at the place where you stand.
 
-Drop a key in Chennai and it falls down. Drop a key in Mexico, a long way round the other side of the Earth, and it also falls down. But the two keys move in roughly opposite directions. Each one is falling towards the centre of the Earth. So 'down' is not one direction in space. It is the direction to the Earth's centre from wherever you are. About 1,500 years ago, the astronomer Aryabhata gave a picture for this. He wrote that living beings cover the round Earth on all sides, as small blossoms cover the round head of a kadamba flower.
+Start with a word we all use without thinking: down. Everything we let go of falls down.
+
+Drop a key in Chennai and it falls down. Drop a key in Mexico, a long way round the other side of the Earth, and it also falls down. Yet the two keys move in roughly opposite directions.
+
+Each key is falling towards the centre of the Earth. So 'down' is not one fixed direction in space. It changes as you go round the Earth.
+
+About 1,500 years ago, the astronomer Aryabhata gave a picture for this. He wrote that living beings cover the round Earth on all sides, as small blossoms cover the round head of a kadamba flower.
 - e.g. A person in Kochi and a person in Quito, in Ecuador, stand with their feet pointing in roughly opposite directions, through the Earth.
 - e.g. A plumb line, which is a weight on a string, hangs along 'down'. Builders in every country use it, and each line points to the Earth's centre.
-### A thing thrown sideways falls just as fast as a thing dropped · *defined*
+### Falling sideways · *defined*
+**In short:** A thing thrown sideways falls just as fast as a thing dropped.
+
 **Definition:** The sideways motion of a thing and its falling motion do not disturb each other. Gravity makes it fall the same distance in the same time, whatever its sideways speed.
 
-Put one coin at the edge of a table and knock a second coin off sideways at the same moment. One drops straight down. The other flies out and lands far away. Listen. You hear one thud, because they land together. Knock harder, and the flying coin lands farther off, yet still at the same moment. Sideways speed does not hold a thing up, not even a little. In its first second of falling, any thing near the ground drops about 5 metres, if air does not get in the way. A bullet fired level and a bullet dropped from the same height would hit level ground together.
+Now that we know what down means, let us watch things fall. Put one coin at the edge of a table and knock a second coin off sideways at the same moment.
+
+One drops straight down. The other flies out and lands far away. Listen. You hear one thud, because they land together. Knock harder, and the flying coin lands farther off, yet still at the same moment.
+
+So sideways speed does not hold a thing up, not even a little. Each motion goes on as if the other were not there.
+
+Here is a number. In its first second of falling, any thing near the ground drops about 5 metres, if air does not get in the way. A bullet fired level and a bullet dropped from the same height would hit level ground together.
 - e.g. A ball rolled fast off a table and a ball nudged gently off the same table take the same time to reach the floor.
 - e.g. Water from a hose held level curves down. Open the tap more and the water goes farther before it lands, but it is falling at the same rate all the way.
 - **Aristotle, about 350 BCE, and many scholars for centuries after:** A thrown thing first moves by the force of the throw, in a straight line. Only when that force is used up does the thing begin to fall.
 - **Galileo Galilei, in his book 'Two New Sciences', 1638:** Both motions go on together from the first moment. A steady sideways motion added to a quickening fall gives the curved path that we see.
-### Newton's mountain: throw fast enough and the ground curves away as fast as you fall · *defined*
+### Orbit and Newton's mountain · *defined*
+**In short:** Throw fast enough, and the ground curves away as fast as you fall.
+
 **Definition:** An orbit is the path of a thing that moves sideways so fast that the curved ground drops away as much as the thing falls.
 
-Isaac Newton imagined a cannon on a very high mountain, firing level. A slow ball lands near the foot of the mountain. A faster ball lands farther away. But the Earth is round, so the ground far away curves downward. Along the Earth's surface, the ground drops about 5 metres for every 8 kilometres you travel. A ball also falls about 5 metres in one second. So suppose the ball travels 8 kilometres in that second. It falls 5 metres, the ground drops away 5 metres, and the ball is no nearer the ground than before. It keeps falling, and keeps missing. That speed, about 8 kilometres each second, is more than 28,000 kilometres per hour.
+Now put the two coins on a round Earth. Isaac Newton imagined a cannon on a very high mountain, firing level.
+
+A slow ball lands near the foot of the mountain. A faster ball lands farther away. But the Earth is round, so the ground far away curves downward. Along the Earth's surface, the ground drops about 5 metres for every 8 kilometres you travel.
+
+A ball also falls about 5 metres in one second. So suppose the ball travels 8 kilometres in that second. It falls 5 metres, the ground drops away 5 metres, and the ball is no nearer the ground than before. It keeps falling, and keeps missing. That is an orbit.
+
+That speed, about 8 kilometres each second, is more than 28,000 kilometres per hour.
 - e.g. At 8 kilometres each second, you would cross from Chennai to Bengaluru in about 36 seconds.
 - e.g. The picture of the cannon on the mountain is in Newton's 'A Treatise of the System of the World'. It was printed in 1728, the year after he died.
-### Why a satellite must be above the air, and how near that is · *defined*
+### Satellites and the air · *defined*
+**In short:** A satellite must fly above the air, and that height is not far.
+
 **Definition:** A satellite is a thing in orbit round a bigger thing. A satellite of the Earth must fly above nearly all the air, because air would slow it and burn it up.
 
-Newton's ball could not really orbit at the height of a mountain. At 8 kilometres each second, the air would heat the ball until it glowed and broke apart, as a meteor does. So spacecraft are lifted above nearly all the air first, and only then given their sideways speed. The space station flies about 400 kilometres up. That sounds far. But it is roughly the distance from Chennai to Madurai. If a road went straight up, a car at highway speed would reach the station's height in about four hours. Space is close. What is hard is the sideways speed.
+Newton's cannon was only a thought. Could a real ball orbit at the height of a mountain? No. At 8 kilometres each second, the air would heat the ball until it glowed and broke apart, as a meteor does.
+
+So spacecraft are lifted above nearly all the air first, and only then given their sideways speed. Anything that stays in orbit this way is called a satellite.
+
+How high is that? The space station flies about 400 kilometres up. That sounds far, but it is roughly the distance from Chennai to Madurai. If a road went straight up, a car at highway speed would reach the station's height in about four hours.
+
+Space is close. What is hard is the sideways speed.
 - e.g. A rocket spends most of its fuel on going sideways fast enough. Only a small part goes on climbing.
 - e.g. From the station's height, an astronaut can see only a small cap of the Earth at once, about a thirtieth of the whole surface.
-### Gravity at the space station is nearly nine-tenths as strong as on the ground · *defined*
+### Gravity up high · *defined*
+**In short:** At the space station, gravity is still nearly nine-tenths as strong as on the ground.
+
 **Definition:** The Earth's gravity grows weaker with distance from the Earth's centre, but slowly. At 400 kilometres up, it still pulls each kilogram with about 8.7 newtons, against 9.8 newtons on the ground.
 
-Many people think that there is no gravity in space. Check with numbers. A newton is the unit of force. On the ground, the Earth pulls each kilogram with about 9.8 newtons. The ground is about 6,400 kilometres from the Earth's centre. The space station is only 400 kilometres higher. At that height, the pull on each kilogram is about 8.7 newtons. An astronaut whose weight is 600 newtons on the ground still has a weight of roughly 530 newtons up there. If gravity really stopped at that height, the station would fly off in a straight line and never come round again.
+Many people think that there is no gravity in space. Let us check with numbers.
+
+A force is a push or a pull, and its unit is the newton. The pull of the Earth on a thing is the thing's weight. On the ground, the Earth pulls each kilogram with about 9.8 newtons.
+
+The ground is about 6,400 kilometres from the Earth's centre. The space station is only 400 kilometres higher. So the pull is only a little weaker there, about 8.7 newtons on each kilogram.
+
+An astronaut whose weight is 600 newtons on the ground still has a weight of roughly 530 newtons up there. If gravity really stopped at that height, the station would fly off in a straight line and never come round again.
 - e.g. Suppose the station stood on a tower 400 kilometres tall. The astronauts would walk about on its floor, feeling only a little lighter than at home.
 - e.g. Even at the Moon's distance, the Earth's gravity has not ended. It is 3,600 times weaker than on the ground, and it is what holds the Moon.
-### Astronauts float because they and their spacecraft are falling together · *defined*
+### Free fall · *defined*
+**In short:** Astronauts float because they and their spacecraft are falling together.
+
 **Definition:** Free fall is the state of a thing that only gravity acts on. In free fall a person feels no weight, because nothing pushes up on them. The person still has weight, which is the pull of gravity on them.
 
-You feel your weight through the push of the floor on your feet. Jump off a low step with a loaded school bag on your back. While you are in the air, the straps go slack on your shoulders. The bag has not lost its weight. You and the bag are falling together, so the bag cannot press on you. The space station is falling round the Earth all the time. The astronauts inside fall with it, at the same rate. So the floor does not push on their feet, and a spoon let go stays beside the hand. Scientists call this state free fall. 'Zero gravity' is a wrong name for it.
+If gravity is still there, why do astronauts float? You feel your weight through the push of the floor on your feet.
+
+Jump off a low step with a loaded school bag on your back. While you are in the air, the straps go slack on your shoulders. The bag has not lost its weight. You and the bag are falling together, so the bag cannot press on you.
+
+The space station is falling round the Earth all the time, as Newton's ball does. The astronauts inside fall with it, at the same rate. So the floor does not push on their feet, and a spoon let go stays beside the hand.
+
+Scientists call this state free fall. 'Zero gravity' is a wrong name for it.
 - e.g. Each second the station falls about 4 metres towards the Earth and travels more than 7 kilometres sideways.
 - e.g. Aircraft that fly a steep hill-shaped path give the people inside about 20 seconds of free fall at a time. Space agencies use them for training.
 - **Isaac Newton's picture:** Gravity is a force pulling the astronaut down. The astronaut floats in the cabin because the cabin is pulled down in exactly the same way.
 - **Albert Einstein, from 1907, in what he called the happiest thought of his life:** A person in free fall feels no force at all. So free fall is the natural, undisturbed state. It is the person standing on the ground who is being pushed, by the floor, off the path they would otherwise follow.
-### What months of free fall do to a body · *defined*
+### Months in free fall · *defined*
+**In short:** Months without a push from the floor change bones, blood and balance.
+
 **Definition:** A body in free fall for a long time changes. Bones and muscles lose strength, body fluid moves towards the head, and the sense of balance must relearn its job.
 
-A human body is built by its life on the ground. Bones stay thick because they carry weight every day. In free fall they carry none, and the body begins to take them apart. Astronauts lose about one hundredth of the bone in their hips and legs each month. So they exercise for about two hours every day, pulling against springs and straps. Blood and other fluid that gravity used to draw to the legs moves up, and faces puff. The spine stretches, and a person can grow a few centimetres taller. In the inner ear, small grains that tell the brain which way is down have nothing to press on. Many astronauts feel sick for the first days.
+Now think of a longer stay in free fall, as astronauts have.
+
+A human body is built by its life on the ground. Bones stay thick because they carry weight every day. In free fall they carry none, and the body begins to take them apart. Astronauts lose about one hundredth of the bone in their hips and legs each month. So they exercise for about two hours every day, pulling against springs and straps.
+
+Fluid changes too. Blood and other fluid that gravity used to draw to the legs moves up, and faces puff. The spine stretches, and a person can grow a few centimetres taller.
+
+In the inner ear, small grains that tell the brain which way is down have nothing to press on. Many astronauts feel sick for the first days.
 - e.g. Sunita Williams lived on the station for about nine months, from June 2024 to March 2025.
 - e.g. Shubhanshu Shukla flew to the station in June 2025. Rakesh Sharma, in 1984, was the first Indian citizen in orbit.
 - e.g. A candle flame in free fall is a dim blue ball, because hot gas no longer rises.
-### A seed in orbit still sprouts, and shows how plants sense which way is down · *defined*
+### Plants in free fall · *defined*
+**In short:** Plants sense which way is down, and they still sprout in orbit.
+
 **Definition:** Plants sense gravity. In free fall they still sprout and grow, and their roots take direction from light, moisture and touch.
 
-On the ground, a root grows down and a shoot grows up, even in the dark. Plants sense gravity with tiny heavy grains of starch inside certain cells near the root tip. The grains settle on the lower side of each cell, and the root reads this and decides which way to grow. In free fall the grains do not settle. Seeds still sprout. The shoot grows towards light, and the roots wander and follow moisture. In January 2025, cowpea seeds sent up by the Indian Space Research Organisation sprouted in a small closed box in orbit within about four days.
+Bodies are not the only ones that live by the direction of gravity. Plants do too.
+
+On the ground, a root grows down and a shoot grows up, even in the dark. Plants sense gravity with tiny heavy grains of starch inside certain cells near the root tip. The grains settle on the lower side of each cell, and the root reads this and decides which way to grow.
+
+In free fall the grains do not settle. Seeds still sprout. The shoot grows towards light, and the roots wander and follow moisture.
+
+In January 2025, cowpea seeds sent up by the Indian Space Research Organisation sprouted in a small closed box in orbit within about four days.
 - e.g. Astronauts on the station have grown and eaten lettuce, radish and chillies.
 - e.g. Lay a pot with a bean seedling on the pot's side at home. Within a day the stem bends upward again.
-### The Moon is falling too: about 1.4 millimetres each second · *defined*
+### The Moon's fall · *defined*
+**In short:** The Moon is falling too, about 1.4 millimetres each second.
+
 **Definition:** The Moon moves sideways at about 1 kilometre each second. In each second the Earth's gravity pulls it about 1.4 millimetres away from the straight line it would otherwise follow.
 
-The Moon is about 3,84,000 kilometres away. It moves sideways at about 1 kilometre each second. If no force acted on it, the Moon would go straight on and leave us. The Earth's gravity bends its path. In each second, the Moon ends about 1.4 millimetres nearer the Earth than the straight line would have taken it. That is the Moon's fall. It is tiny. But second after second it bends the path into a closed loop round the Earth. One loop takes about 27 days. The Moon has been falling like this for more than 400 crore years.
+So far we have fallen with a spoon and a station. Now think of the Earth's own satellite, the Moon.
+
+The Moon is about 3,84,000 kilometres away. It moves sideways at about 1 kilometre each second. If no force acted on it, the Moon would go straight on and leave us.
+
+The Earth's gravity bends its path. In each second, the Moon ends about 1.4 millimetres nearer the Earth than the straight line would have taken it. That is the Moon's fall. It is tiny.
+
+But second after second it bends the path into a closed loop round the Earth. One loop takes about 27 days. The Moon has been falling like this for more than 400 crore years.
 - e.g. 1.4 millimetres is about the thickness of a one-rupee coin.
 - e.g. In the same second in which the Moon falls 1.4 millimetres, a dropped lime near the ground falls about 5 metres.
-### Newton's Moon test: the same gravity that pulls an apple holds the Moon · *defined*
+### Newton's Moon test · *defined*
+**In short:** The same gravity that pulls an apple holds the Moon.
+
 **Definition:** Newton proposed that gravity grows weaker with the square of the distance from the Earth's centre. At 60 times the distance, the pull is 60 × 60 = 3,600 times weaker. The Moon's fall matches this.
 
-Is the Moon held by the same gravity that pulls an apple? Newton found a way to check. The Moon is about 60 times as far from the Earth's centre as an apple on a tree. Suppose gravity weakens as the distance times itself. Then at the Moon it should be 60 × 60 times weaker, which is 3,600 times. An apple falls about 4.9 metres in its first second. Divide 4.9 metres by 3,600. The answer is about 1.4 millimetres. That is the Moon's measured fall in one second. Two falls, one in an orchard and one in the sky, fitted one rule.
+Now we have two falls: an apple's and the Moon's. Are they one gravity? Newton found a way to check.
+
+The Moon is about 60 times as far from the Earth's centre as an apple on a tree. Suppose gravity weakens as the distance times itself. Then at the Moon it should be 3,600 times weaker, because 60 × 60 is 3,600.
+
+An apple falls about 4.9 metres in its first second. Divide 4.9 metres by 3,600. The answer is about 1.4 millimetres.
+
+That is the Moon's measured fall in one second. Two falls, one in an orchard and one in the sky, fitted one rule.
 - e.g. 4.9 metres is 4,900 millimetres. 4,900 ÷ 3,600 is about 1.36.
 - e.g. When Newton first tried this sum in the 1660s, he had a poor figure for the Earth's size, and the match was only rough. With a better figure it came out closely.
 - **Robert Hooke, in letters to Newton in 1679 and 1680:** Hooke proposed that a planet's path is a straight motion bent by a pull towards the Sun. He said the pull weakens as the square of the distance. He believed Newton owed him credit for the rule.
 - **Isaac Newton and many later historians:** Hooke guessed the rule and could not prove what it leads to. Newton showed mathematically that this rule gives the orbits that astronomers observe. Newton removed nearly every mention of Hooke from his book, and historians still argue over how much Hooke was owed.
-### An orbit is an oval, and the Moon's distance changes every month · *defined*
-**Definition:** An ellipse is a stretched circle, an oval of an exact kind. Orbits are ellipses. A thing in orbit moves fastest where it is nearest and slowest where it is farthest.
+### Ellipse · *defined*
+**In short:** An orbit is an oval called an ellipse, not a circle.
 
-For about 2,000 years, astronomers in Greece, India and the Arab world built their models of the sky from circles. Circles seemed the perfect shape for the heavens. In 1609 Johannes Kepler broke with this. He had the best measurements of Mars ever made, taken over twenty years by Tycho Brahe and his helpers. His sister Sophia Brahe is known to have helped with some of his observations. No circle fitted them. An oval called an ellipse did. The Moon's path is an ellipse too. At its nearest the Moon is about 3,63,000 kilometres away, and at its farthest about 4,06,000. When it is near, it moves faster and looks a little larger.
-- e.g. A full Moon at its very nearest can look up to about 14 per cent wider than a full Moon at its very farthest.
+**Definition:** An ellipse is a stretched circle, an oval of an exact kind. Orbits are ellipses.
+
+Newton's rule explains why the Moon loops round. But what shape is the loop? For about 2,000 years, astronomers in Greece, India and the Arab world built their models of the sky from circles. Circles seemed the perfect shape for the heavens.
+
+In 1609 Johannes Kepler broke with this. He had the best measurements of Mars ever made, taken over twenty years by Tycho Brahe and his helpers. Tycho's sister Sophia Brahe is known to have helped with some of the observations.
+
+No circle fitted them. An oval called an ellipse did. The Moon's path is an ellipse too.
 - e.g. A comet on a long, thin ellipse spends years far from the Sun and only weeks rushing round close to it.
-### Nilakantha of Kerala had five planets going round the Sun before Europe did · *defined*
+### The Moon's changing distance · *defined*
+**In short:** On its oval path, the Moon is sometimes nearer and moves faster.
+
+**Definition:** A thing in orbit moves fastest where it is nearest and slowest where it is farthest.
+
+The Moon's path is an ellipse, so the Moon is not always the same distance away.
+
+At its nearest the Moon is about 3,63,000 kilometres away, and at its farthest about 4,06,000.
+
+When it is near, it moves faster and looks a little larger. When it is far, it moves slower.
+- e.g. A full Moon at its very nearest can look up to about 14 per cent wider than a full Moon at its very farthest.
+### Nilakantha's planets · *defined*
+**In short:** Nilakantha of Kerala had five planets going round the Sun before Europe did.
+
 **Definition:** In about 1500 CE, Nilakantha Somayaji of Kerala described five planets going round the Sun. In his plan, the Sun itself went round the Earth.
 
-Who goes round whom? Most early models put the Earth at the centre, with everything circling it. In about 1500 CE, Nilakantha Somayaji worked at Trikkandiyur in Kerala. He was part of a school of astronomers and mathematicians begun by Madhava of Sangamagrama. From careful sums on where the planets appear, Nilakantha arrived at a new plan. In it the five planets seen by eye go round the Sun, and the Sun goes round the Earth. Tycho Brahe in Denmark proposed much the same plan about 80 years later. Copernicus, in 1543, had gone a step further and put the Sun at the centre.
+Now widen the view to the planets. Who goes round whom? Most early models put the Earth at the centre, with everything circling it.
+
+In about 1500 CE, Nilakantha Somayaji worked at Trikkandiyur in Kerala. He was part of a school of astronomers and mathematicians begun by Madhava of Sangamagrama.
+
+From careful sums on where the planets appear, Nilakantha arrived at a new plan. In it the five planets seen by eye go round the Sun, and the Sun goes round the Earth.
+
+Tycho Brahe in Denmark proposed much the same plan about 80 years later. Copernicus, in 1543, had gone a step further and put the Sun at the centre.
 - e.g. Nilakantha's plan gave better positions for Mercury and Venus than the older Indian models did.
 - e.g. His work is in the Tantrasangraha and in his commentary on Aryabhata's book.
 - **K. Ramasubramanian, M. D. Srinivas and M. S. Sriram, in a paper of 1994:** Nilakantha's revision was a real change of picture, in which the planets go round the Sun. It deserves a place beside Tycho's model in the history of astronomy.
 - **Historians who read the texts more cautiously:** Nilakantha changed the method of calculating. How far he meant it as a statement about what truly moves round what is harder to prove from the verses.
-### The Earth and the Moon both go round a shared balance point · *defined*
+### The balance point · *defined*
+**In short:** The Earth and the Moon both go round a shared balance point.
+
 **Definition:** The barycentre is the balance point of two bodies that orbit each other. Both bodies go round it. For the Earth and the Moon it lies inside the Earth, about 4,700 kilometres from the centre.
 
-The lesson has said that the Moon goes round the Earth. That is a useful short way to say it, and it is not exact. The Moon pulls the Earth just as hard as the Earth pulls the Moon. So the Earth moves as well. Picture a grown-up and a small child holding hands and whirling. The child makes a wide circle. The grown-up makes a small one. Both circle a point between them. The Earth has 81 times the Moon's mass, so the point is close to the Earth. It lies about 1,700 kilometres below the Earth's surface. The Earth swings round that point once a month.
+Back to the Moon. We have said that the Moon goes round the Earth. That is a useful short way to say it, and it is not exact.
+
+The Moon pulls the Earth just as hard as the Earth pulls the Moon. So the Earth moves as well. Picture a grown-up and a small child holding hands and whirling. The child makes a wide circle. The grown-up makes a small one. Both circle a point between them. This point is called the barycentre.
+
+The Earth has 81 times the Moon's mass, so the point is close to the Earth. It lies about 1,700 kilometres below the Earth's surface. The Earth swings round that point once a month.
 - e.g. Pluto and its largest moon, Charon, are closer in mass. Their balance point lies in the space between them.
 - e.g. Astronomers find planets round other stars by watching a star wobble round its balance point.
-### The Moon is slowly moving away, and the Earth's day is growing longer · *defined*
+### The Moon drifting away · *defined*
+**In short:** The Moon is slowly moving away, and the Earth's day is growing longer.
+
 **Definition:** The Moon's distance grows by about 3.8 centimetres each year. The same tug that pushes the Moon outward slows the Earth's spin.
 
-The Moon's pull raises two bulges in the oceans, which we meet as tides. The spinning Earth drags these bulges a little ahead of the Moon. The bulges pull the Moon forward along its path, and that widens its orbit. The Moon pulls back on the bulges, and that slows the Earth's spin. Scientists fire laser pulses at mirrors left on the Moon and time the echo. The Moon is moving away by about 3.8 centimetres a year, about as fast as a fingernail grows. The day is lengthening by about 2 thousandths of a second each century.
+An orbit can change slowly. The Moon's pull raises two bulges in the oceans, which we meet as tides.
+
+The spinning Earth drags these bulges a little ahead of the Moon. The bulges pull the Moon forward along its path, and that widens its orbit. The Moon pulls back on the bulges, and that slows the Earth's spin.
+
+Scientists fire laser pulses at mirrors left on the Moon and time the echo. The Moon is moving away by about 3.8 centimetres a year, about as fast as a fingernail grows.
+
+The day is lengthening by about 2 thousandths of a second each century.
 - e.g. In 1963 John Wells counted daily growth lines in fossil corals about 40 crore years old. He found roughly 400 lines to a year, so the day then was about 22 hours long.
 - e.g. The lander of Chandrayaan-3, which touched down near the Moon's south pole in August 2023, carries a small mirror array for laser ranging.
-### A bigger orbit takes longer, by a fixed pattern · *defined*
+### Bigger orbits, longer times · *defined*
+**In short:** The bigger the orbit, the longer one lap takes.
+
 **Definition:** The farther a satellite is from the Earth's centre, the slower it moves and the longer one orbit takes. Kepler found the exact pattern in 1619.
 
-Far from the Earth, gravity is weaker, so a slower sideways speed is enough to keep missing the ground. The path is also longer. So high satellites take much longer to go round. The space station, about 400 kilometres up, goes round in about 93 minutes. A satellite about 36,000 kilometres up takes 24 hours. The Earth turns once in the same time, so such a satellite seems to hang over one spot. Television dishes on rooftops point at satellites like these. The Moon, far higher still, takes about 27 days.
+We have met two laps: the Moon's 27 days and the station's much shorter one. Is there a pattern?
+
+Far from the Earth, gravity is weaker, so a slower sideways speed is enough to keep missing the ground. The path is also longer. So high satellites take much longer to go round.
+
+The space station, about 400 kilometres up, goes round in about 93 minutes. The Moon, far higher, takes about 27 days. In 1619 Kepler found the exact pattern that links the size of an orbit to its time.
 - e.g. The astronauts on the station see about 16 sunrises every 24 hours.
+### Staying over one spot · *defined*
+**In short:** A satellite 36,000 kilometres up takes 24 hours, so it seems to hang over one spot.
+
+**Definition:** A satellite in a 24-hour orbit, about 36,000 kilometres up, keeps pace with the turning Earth and so stays over one spot.
+
+Between the station and the Moon lies a special height. A satellite about 36,000 kilometres up takes 24 hours to go round.
+
+The Earth turns once in the same time. So such a satellite seems to hang over one spot in the sky.
+
+Television dishes on rooftops point at satellites like these. They need not turn to follow the satellite.
 - e.g. India's NavIC navigation satellites are in 24-hour orbits, so they stay in view over India.
-### An orbit needs no engine, but a low one slowly decays · *defined*
+### Orbits without engines · *defined*
+**In short:** An orbit needs no engine, but a low one slowly sinks.
+
 **Definition:** Above the air, nothing slows a satellite, so it keeps orbiting with engines off. At a few hundred kilometres there is still a trace of air, which slowly lowers the orbit.
 
-A car needs its engine all the time, because friction and air keep slowing it. A satellite well above the air meets nothing that slows it. So it needs no push to keep going. The Moon has no engine. But at 400 kilometres there is still a very thin trace of air. It takes a little speed from the space station on every lap. The station sinks by about 2 kilometres a month, and visiting spacecraft push it back up. A satellite that is not pushed back up sinks faster and faster, and most of it burns up in the thicker air.
+What keeps a satellite going? A car needs its engine all the time, because friction and air keep slowing it. A satellite well above the air meets nothing that slows it. So it needs no push to keep going. The Moon has no engine.
+
+But at 400 kilometres there is still a very thin trace of air. It takes a little speed from the space station on every lap. The station sinks by about 2 kilometres a month, and visiting spacecraft push it back up.
+
+A satellite that is not pushed back up sinks faster and faster, and most of it burns up in the thicker air.
 - e.g. The American space station Skylab came down in July 1979. Most of it burnt up, and pieces fell on a thinly peopled part of Western Australia.
 - e.g. A satellite 36,000 kilometres up meets almost no air, and can stay in orbit for lakhs of years.
-### Where two pulls balance: Aditya-L1 and the Lagrange points · *defined*
+### Lagrange points · *defined*
+**In short:** Between two pulls there are spots where a spacecraft can keep step with both.
+
 **Definition:** A Lagrange point is a place near two orbiting bodies where a small spacecraft can keep step with them. The first Lagrange point of the Sun and the Earth is about 15 lakh kilometres from the Earth, towards the Sun.
 
-A spacecraft nearer the Sun than the Earth should go round the Sun faster than the Earth does, and drift ahead. But at one spot on the line to the Sun, the Earth's pull back cancels just enough of the Sun's pull. A spacecraft there goes round the Sun in exactly one year, in step with the Earth. Joseph-Louis Lagrange worked out such points in 1772. India's Sun-watching spacecraft, Aditya-L1, reached this spot in January 2024. It is about 15 lakh kilometres away, four times as far as the Moon. From there the Sun is never hidden by the Earth.
+So far each orbit has had one big pull. Now look at a place where two pulls meet.
+
+A spacecraft nearer the Sun than the Earth should go round the Sun faster than the Earth does, and drift ahead. But at one spot on the line to the Sun, the Earth's pull back cancels just enough of the Sun's pull.
+
+A spacecraft there goes round the Sun in exactly one year, in step with the Earth. Joseph-Louis Lagrange worked out such points in 1772.
+
+India's Sun-watching spacecraft, Aditya-L1, reached this spot in January 2024. It is about 15 lakh kilometres away, four times as far as the Moon. From there the Sun is never hidden by the Earth.
 - e.g. The project director of Aditya-L1 was Nigar Shaji, an engineer from Sengottai in Tamil Nadu.
 - e.g. The James Webb Space Telescope sits near the second such point, 15 lakh kilometres away on the side facing away from the Sun.
-### Three bodies pulling on each other: a problem with no general formula · *debated*
+### The three-body problem · *debated*
+**In short:** With three bodies pulling, there is no general formula.
+
 **Definition:** The three-body problem asks how three bodies move under each other's gravity. Unlike the two-body case, it has no general exact formula. Tiny changes at the start can give very different futures.
 
-For two bodies, such as one planet and the Sun, Newton's rule gives a neat ellipse for all time. Add a third body, and the neatness ends. In the 1880s the French mathematician Henri Poincaré showed that no simple formula can give the motion of three bodies in general. A tiny change at the start can grow into a huge change later. This is now called chaos. The Solar System has eight planets, all pulling on one another. Computers can follow them forward for crores of years. Beyond that, the answers depend on details too small to measure. So nobody can say for certain whether the planets' orbits will stay as they are.
+Lagrange's points came from two pulls. Add more pulls, and trouble starts.
+
+For two bodies, such as one planet and the Sun, Newton's rule gives a neat ellipse for all time. Add a third body, and the neatness ends.
+
+In the 1880s the French mathematician Henri Poincaré showed that no simple formula can give the motion of three bodies in general. A tiny change at the start can grow into a huge change later. This is now called chaos.
+
+The Solar System has eight planets, all pulling on one another. Computers can follow them forward for crores of years. Beyond that, the answers depend on details too small to measure. So nobody can say for certain whether the planets' orbits will stay as they are.
 - e.g. In 2009 Jacques Laskar and Mickaël Gastineau ran the Solar System on computers. In 1 run out of every 100, Mercury's orbit went wild within 500 crore years.
 - e.g. The Moon's own path is a three-body problem, with the Earth and the Sun. Working it out well enough to predict eclipses took astronomers centuries.
 - **Pierre-Simon Laplace, about 1800:** Newton's rule fixes the future completely. With the positions and speeds of all bodies at one moment, a mind that was vast enough could work out all that will ever happen.
 - **Henri Poincaré, about 1890, and Jacques Laskar from 1989:** The rule may fix the future, but we can never measure the present finely enough to work it out. For the planets, prediction fades after some crores of years.
-### Einstein's picture: an orbit is the straightest path through bent space and time · *idea*
+### Einstein's picture · *idea*
+**In short:** Einstein saw an orbit as the straightest path through bent space and time.
+
 **Definition:** In Einstein's general relativity, a mass bends the space and time around it, and a thing in free fall follows the straightest path available. Science has no final answer to what gravity is.
 
-Newton's rule says how strongly gravity pulls. Newton did not say what gravity is. In 1915 Albert Einstein gave a different picture. The Earth's mass bends space and time nearby. The Moon is not pulled off a straight line. It travels as straight as it can through bent space and time, and that straightest path comes round in a loop. Einstein's picture explained a small puzzle that Newton's rule could not. The oval of Mercury's orbit slowly turns, a little faster than Newton's rule allows. Einstein's sums gave the exact extra amount. Still, nobody knows why mass bends space and time. Gravity is one of the words science uses every day without a final definition.
+Newton's rule says how strongly gravity pulls. Newton did not say what gravity is.
+
+In 1915 Albert Einstein gave a different picture. The Earth's mass bends space and time nearby. The Moon is not pulled off a straight line. It travels as straight as it can through bent space and time, and that straightest path comes round in a loop.
+
+Einstein's picture explained a small puzzle that Newton's rule could not. The oval of Mercury's orbit slowly turns, a little faster than Newton's rule allows. Einstein's sums gave the exact extra amount.
+
+Still, nobody knows why mass bends space and time. Gravity is one of the words science uses every day without a final definition.
 - e.g. For spacecraft going to the Moon, Newton's rule is accurate enough. For the clocks on navigation satellites, engineers must use Einstein's.
 - e.g. An ant walking 'straight ahead' on a ball ends up going round it.
 - **Isaac Newton, 1687:** Gravity is a force between masses, acting along the line that joins them. He gave the rule and made no claim about the cause.
 - **Albert Einstein, 1915:** Gravity is the shape of space and time. Free fall is motion with no force at all.
 - **Physicists who study quantum gravity today:** Einstein's picture and quantum physics do not fit together. A deeper theory is needed, and none has yet been confirmed by experiment.
-### Where did the Moon come from? The giant impact and its problems · *debated*
+### Where the Moon came from · *debated*
+**In short:** Most scientists think a planet-sized body struck the young Earth and made the Moon.
+
 **Definition:** Most scientists think the Moon formed from rock thrown into orbit when a planet-sized body struck the young Earth roughly 450 crore years ago. The details are argued.
 
-How did the Earth come to have so large a Moon? In 1975 William Hartmann and Donald Davis proposed that a body about the size of Mars struck the young Earth. Molten rock was thrown into orbit, and it gathered into the Moon. This explains why the Moon has little iron and why its rocks were once melted. But there is a puzzle. Rocks brought back from the Moon match the Earth's rocks very closely in the kinds of oxygen atoms they hold. Other bodies, such as Mars, do not match the Earth like that. If much of the Moon came from the body that struck, its rocks should differ more.
+We have followed the Moon's orbit. Where did the Moon itself come from? How did the Earth come to have so large a Moon?
+
+In 1975 William Hartmann and Donald Davis proposed that a body about the size of Mars struck the young Earth. Molten rock was thrown into orbit, and it gathered into the Moon. This explains why the Moon has little iron and why its rocks were once melted.
+
+But there is a puzzle. Rocks brought back from the Moon match the Earth's rocks very closely in the kinds of oxygen atoms they hold. Other bodies, such as Mars, do not match the Earth like that.
+
+If much of the Moon came from the body that struck, its rocks should differ more.
 - e.g. Astronauts of the Apollo missions brought back 382 kilograms of Moon rock between 1969 and 1972. Scientists are still studying it.
 - e.g. Chandrayaan-3's rover measured sulphur and other elements in the soil near the Moon's south pole in 2023.
 - **William Hartmann and Donald Davis, 1975, and Alastair Cameron and William Ward, 1976:** One slanting blow from a Mars-sized body threw up a ring of rock, mostly from the body that struck, and the ring became the Moon.
 - **Simon Lock and Sarah Stewart, 2018:** The blow was far more violent. It turned the Earth into a huge spinning cloud of rock vapour, and the Moon formed inside that cloud. That would mix the material thoroughly and explain the close match.
 - **Researchers such as Raluca Rufu, in 2017:** There may have been many smaller blows, each making a small moon, and these later joined into one.
-### Living beings keep time by the Moon's orbit · *defined*
+### The Moon as a clock · *defined*
+**In short:** Many living beings keep time by the Moon's orbit.
+
 **Definition:** The Moon's orbit sets the cycle of moonlight and the rhythm of the tides. Many living beings time their lives by one or both.
 
-The Moon takes about 27 days to go round the Earth against the stars. Seen against the Sun, the cycle from one full Moon to the next is about 29 and a half days. Many beings live by this. On the Great Barrier Reef of Australia, corals of many kinds release their eggs together on a few nights after a full Moon each year. Crabs and shore snails feed by the tides, which follow the Moon. Some dung beetles roll their dung balls in a straight line by reading the pattern of moonlight in the sky. People across India count months and set festivals by the same cycle.
+Last, come back to the Moon's loop round the Earth. It also works as a clock for life.
+
+The Moon takes about 27 days to go round the Earth against the stars. Seen against the Sun, the cycle from one full Moon to the next is about 29 and a half days.
+
+Many beings live by this. On the Great Barrier Reef of Australia, corals of many kinds release their eggs together on a few nights after a full Moon each year. Crabs and shore snails feed by the tides, which follow the Moon. Some dung beetles roll their dung balls in a straight line by reading the pattern of moonlight in the sky.
+
+People across India count months and set festivals by the same cycle.
 - e.g. The mass spawning of reef corals was first described by scientists in the early 1980s.
 - e.g. Pongal follows the Sun's year. Deepavali, Eid, Buddha Purnima and Guru Nanak Jayanti follow the Moon.
 
