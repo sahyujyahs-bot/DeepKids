@@ -69,165 +69,395 @@
 - **Molecule**: A group of atoms joined together. A water molecule has two hydrogen atoms and one oxygen atom. *e.g.* A drop of water holds a vast number of water molecules.
 
 ## Explanations
-### A wire carrying an electric current turns a compass needle · *defined*
+### Current and the compass · *defined*
+**In short:** A wire carrying a current turns a compass needle, so a current makes a magnetic field.
+
 **Definition:** An electric current is a flow of electric charge through a wire. A current makes a magnetic field in the space round the wire. A magnetic field is the region round a magnet or a current where a compass needle is turned and iron is attracted.
 
-A compass needle is a small magnet that is free to turn. Left alone, it settles pointing north and south. In 1820, Hans Christian Ørsted, a teacher in Denmark, was showing his students an electric circuit. A compass happened to lie near the wire. When he joined the circuit, the needle swung aside. When he broke the circuit, the needle swung back. The wire was copper, which is not a magnetic metal. No magnet had been brought near. The only new thing was the current. So a flowing current does what a magnet does: it makes a magnetic field round itself. This was the first sure link between electricity and magnetism.
+This lesson asks how electricity makes a magnet. Start with a compass needle: a small magnet, free to turn, that settles pointing north and south.
+
+In 1820, Hans Christian Ørsted, a teacher in Denmark, was showing his students an electric circuit. A compass happened to lie near the wire. When he joined the circuit, the needle swung aside. When he broke it, the needle swung back.
+
+The wire was copper, which is not a magnetic metal, and no magnet was near. The only new thing was the current. So a flowing current does what a magnet does. It makes a magnetic field round itself.
+
+This was the first sure link between electricity and magnetism.
 - e.g. Lay a wire over a compass along the needle, and touch the wire's ends to a cell for two seconds. The needle should swing aside and then return.
 - e.g. The wire attracts no pins by itself in this test. The field of one straight wire is real and very weak.
 - e.g. A wire with no current in it does nothing to the needle.
 - **Hans Christian Ørsted, 1820:** He had long suspected that all the forces of nature were linked, and had looked for the effect before. He published it in July 1820, and scientists across Europe repeated it within weeks.
 - **Gian Domenico Romagnosi, an Italian lawyer, 1802:** He reported in a newspaper that an electric pile moved a magnetic needle. Hardly anyone took notice, and historians still argue about what exactly he saw. A discovery counts only when others hear of it and can repeat it.
-### The magnetic field goes round the wire in circles, and turns round when the current is reversed · *defined*
+### The field round a wire · *defined*
+**In short:** The field goes round the wire in circles, and flips when the current is reversed.
+
 **Definition:** The magnetic field of a straight current-carrying wire forms circles round the wire. Its direction depends on which way the current flows.
 
-Ørsted moved his compass to different places round the wire. Above the wire, the needle turned one way. Below the wire, the needle turned the opposite way. Step by step, the needle's direction traced a circle round the wire. Every other pull or push then known acted straight towards a thing or straight away from it. This one went round. When Ørsted swapped the connections on his battery, so that the current flowed the other way, each needle turned to face the opposite way. The field also fades quickly with distance. A few centimetres from a wire joined to one small cell, a compass hardly moves. To make a useful magnet from a current, the weak circles have to be gathered together.
+Now we ask what shape this new field has. Ørsted moved his compass to different places round the wire.
+
+Above the wire, the needle turned one way. Below the wire, it turned the opposite way. Step by step, the needle's direction traced a circle round the wire. Every other pull or push then known acted straight towards a thing or straight away from it. This one went round.
+
+When Ørsted swapped the connections on his battery, so that the current flowed the other way, each needle turned to face the opposite way.
+
+The field also fades quickly with distance. A few centimetres from a wire joined to one small cell, a compass hardly moves. To make a useful magnet from a current, the weak circles have to be gathered together.
 - e.g. Iron filings sprinkled on a card, with a current-carrying wire passing up through a hole in the card, arrange themselves in rings round the wire.
 - e.g. Hold your right hand as if gripping the wire, with the thumb along the current. Your curled fingers show the way the field circles.
 - e.g. Two wires side by side with currents flowing the same way attract each other. André-Marie Ampère showed this in Paris in 1820.
-### Coiling the wire adds the fields of every turn together · *defined*
+### The coil · *defined*
+**In short:** Coiling the wire adds the fields of every turn together.
+
 **Definition:** A coil is a wire wound into many loops, called turns. A long, even coil is called a solenoid. A solenoid with a current has a magnetic field like that of a bar magnet. It has a north pole at one end and a south pole at the other.
 
-Bend the wire into a loop. Inside the loop, the circling fields from every part of the wire point the same way, so they add up. Now wind many loops side by side. Each turn adds its field to the others. Inside the coil the field is many times stronger than beside a single wire. Seen from outside, the coil behaves like a bar magnet. One end acts as a north pole and the other as a south pole, and a compass brought near will show which is which. André-Marie Ampère worked this out within months of Ørsted's news. A coil of copper wire with a current in it is already a magnet, though still a weak one.
+Weak circles must be gathered, and a coil does this. Bend the wire into a loop. Inside the loop, the circling fields from every part of the wire point the same way, so they add up.
+
+Now wind many loops side by side. Each turn adds its field to the others. Inside the coil the field is many times stronger than beside a single wire.
+
+Seen from outside, the coil behaves like a bar magnet. One end acts as a north pole and the other as a south pole, and a compass brought near will show which is which.
+
+André-Marie Ampère worked this out within months of Ørsted's news. A coil of copper wire with a current in it is already a magnet, though still a weak one.
 - e.g. A coil of 30 turns with no nail inside should turn a nearby compass strongly. It will usually lift no pins, or one very small one.
 - e.g. The coil must be wound the same way all along. A turn wound backwards makes a field that cancels the turn before.
 - e.g. The wire must have a coat of plastic or enamel. If bare turns touch, the current takes the short path across them and skips the loops.
-### An iron core makes the coil's magnetism many times stronger: this is an electromagnet · *defined*
+### Iron core and the electromagnet · *defined*
+**In short:** An iron core makes the coil's magnetism many times stronger.
+
 **Definition:** An electromagnet is a coil of insulated wire wound round a core of iron, which acts as a magnet while a current flows through the coil. The core is the piece of iron inside the coil.
 
-Slide an iron nail into the coil, and the weak magnet becomes a strong one. Iron is made of very many tiny regions, each of which is already a small magnet. In a plain nail these regions point in all directions, and their effects cancel. The coil's field turns many of them to face one way. Now the iron's own magnetism adds to the coil's, and the total can be hundreds of times stronger than the coil alone. In about 1824, William Sturgeon made the first electromagnet. He was a shoemaker's son and former soldier in England who had taught himself science. He bent an iron bar into a horseshoe, varnished it and wound about 18 turns of bare copper wire round it. It weighed about two hundred grams and lifted about four kilograms.
+A coil alone is weak, so now we give it something to push against. Slide an iron nail into the coil, and the weak magnet becomes a strong one.
+
+Iron is made of very many tiny regions, each of which is already a small magnet. In a plain nail these regions point in all directions, and their effects cancel. The coil's field turns many of them to face one way.
+
+Now the iron's own magnetism adds to the coil's, and the total can be hundreds of times stronger than the coil alone.
 - e.g. A nail with 40 turns of wire joined to one cell should lift a small bunch of steel pins. The same coil wound on a pencil should lift none, or nearly none.
-- e.g. The American teacher Joseph Henry wrapped his wire in silk so that he could wind hundreds of turns in layers. By about 1831 his magnets lifted hundreds of kilograms.
 - e.g. A core of copper, wood or plastic adds nothing, because these materials are not made of tiny magnets that the coil can line up.
-### Two ways to make a magnet: the stroke method and the electrical method · *defined*
+### The first electromagnets · *defined*
+**In short:** Sturgeon made the first electromagnet in about 1824, and Henry made far stronger ones.
+
+**Definition:** Sturgeon's electromagnet was an iron horseshoe with about 18 turns of copper wire round it.
+
+Who first built such a magnet? In about 1824, William Sturgeon made the first electromagnet. He was a shoemaker's son and former soldier in England who had taught himself science.
+
+He bent an iron bar into a horseshoe, varnished it and wound about 18 turns of bare copper wire round it. It weighed about two hundred grams and lifted about four kilograms.
+
+Others soon made them stronger, as the example below shows.
+- e.g. The American teacher Joseph Henry wrapped his wire in silk so that he could wind hundreds of turns in layers. By about 1831 his magnets lifted hundreds of kilograms.
+### Two ways to make a magnet · *defined*
+**In short:** You can line up the tiny magnets in steel by stroking it, or by using a coil.
+
 **Definition:** In the stroke method, a piece of steel is rubbed many times in one direction with one pole of a magnet. In the electrical method, a piece of iron or steel is placed inside a coil that carries a current.
 
-You can turn a steel needle into a magnet with no electricity at all. Lay the needle flat. Stroke it from eye to point with one end of a magnet. Lift the magnet away in a wide arc, and stroke again the same way, about 40 times. Each stroke pulls more of the steel's tiny magnets into line. The needle should now lift a pin or two, and should go on doing so tomorrow. This is the stroke method. The electrical method is the one you used on the nail: a coil and a current. Both methods do the same thing inside the metal. They line up tiny magnets that were already there. The stroke method needs a magnet to begin with. The electrical method needs only a current.
+We have just seen that a coil can line up the tiny magnets in iron. There is an older way that needs no electricity at all.
+
+Lay a steel needle flat. Stroke it from eye to point with one end of a magnet. Lift the magnet away in a wide arc, and stroke again the same way, about 40 times. Each stroke pulls more of the steel's tiny magnets into line. The needle should now lift a pin or two, and should go on doing so tomorrow.
+
+This is the stroke method. The electrical method is the one you used on the nail: a coil and a current.
+
+Both methods do the same thing inside the metal. The stroke method needs a magnet to begin with. The electrical method needs only a current.
 - e.g. Float a stroked needle on a small piece of leaf in a bowl of water. The needle should turn slowly to lie north and south, and you have made a compass.
 - e.g. Rubbing back and forth does not work well, because the return stroke undoes part of the forward stroke.
 - e.g. Many factories magnetise permanent magnets by the electrical method, with a short, very large pulse of current through a coil.
 - **Shen Kuo, a Chinese scholar, in his 'Dream Pool Essays' of 1088 CE:** He described how experts rubbed the point of a needle with a lodestone, a natural magnetic rock, so that the needle pointed south. He also noted that the needle does not point exactly south. This is one of the oldest clear accounts of the stroke method.
 - **The Sushruta Samhita, an old Indian book of surgery:** It is reported to list the magnet, called ayaskanta, among the ways a surgeon may draw out an iron arrowhead lodged in the body. If so, people in India knew the magnet's pull and put it to practical use very early.
-### Switch off the current, and the nail stops being a magnet: an electromagnet is a temporary magnet · *defined*
-**Definition:** A temporary magnet is magnetic only while something else keeps it so. A permanent magnet keeps its magnetism by itself. Soft iron is iron that loses its magnetism easily. Hard steel keeps it.
+### A temporary magnet · *defined*
+**In short:** Switch off the current, and the nail stops being a magnet.
 
-Lift the wire off the cell, and the pins fall. With no current, the coil's field is gone, and most of the tiny magnets in the iron nail drift out of line again. Iron that behaves this way is called soft iron. 'Soft' here is about magnetism and not about how the metal feels. Steel is iron with a little carbon mixed in. In hard steel the tiny magnets are held more firmly. They are harder to line up, and once lined up they stay. That is why a stroked steel needle stays a magnet, and an iron nail in a coil does not. Engineers choose soft iron for electromagnets on purpose. A magnet that lets go the moment you switch it off is exactly what a crane or a bell needs.
-- e.g. After the current stops, one or two pins may still cling to the nail. Most nails are a mild steel that keeps a little magnetism.
+**Definition:** A temporary magnet is magnetic only while something else keeps it so. A permanent magnet keeps its magnetism by itself.
+
+Here is a gift that a stroked needle does not have. Lift the wire off the cell, and the pins fall. With no current, the coil's field is gone, and most of the tiny magnets in the nail drift out of line again.
+
+So an electromagnet is a temporary magnet. It is a magnet only while the current flows.
+
+Engineers use this on purpose. A magnet that lets go the moment you switch it off is exactly what a crane or a bell needs. A scrapyard crane switches on to lift iron and switches off to drop it.
 - e.g. A scrapyard crane lowers a large electromagnet onto a heap, switches on, lifts the iron, swings it over a lorry and switches off to drop it.
 - e.g. An electric door lock holds a steel plate while the current flows, and frees the door when a button cuts the current.
-### Three ways to make an electromagnet stronger: more turns, more current, an iron core · *defined*
+### Soft iron and hard steel · *defined*
+**In short:** Soft iron lets go of its magnetism easily. Hard steel keeps it.
+
+**Definition:** Soft iron is iron that loses its magnetism easily. Hard steel keeps it.
+
+Why does the nail let go, when a stroked needle does not? The answer lies in the metal.
+
+Iron of this kind is named soft iron. 'Soft' here is about magnetism and not about how the metal feels.
+
+Steel is iron with a little carbon mixed in. In hard steel the tiny magnets are held more firmly. They are harder to line up, and once lined up they stay. That is why a stroked steel needle stays a magnet, and an iron nail in a coil does not.
+
+This is why engineers choose soft iron for the cores of electromagnets.
+- e.g. After the current stops, one or two pins may still cling to the nail. Most nails are a mild steel that keeps a little magnetism.
+### Making it stronger · *defined*
+**In short:** More turns, more current and an iron core each make an electromagnet stronger.
+
 **Definition:** The strength of an electromagnet grows with the number of turns in the coil and with the size of the current. An iron core greatly increases it.
 
-In the Nail Magnet Test you change one thing at a time. First, the turns. A nail with 40 turns should lift more pins than the same nail with 20, because each turn adds its field. Second, the current. Two cells joined in a line push a larger current through the wire than one cell, and a larger current makes a stronger field. Third, the core. Iron inside the coil multiplies the field, as you saw. The result is not perfectly tidy. Forty turns need a longer wire, and a longer wire lets a little less current through. So doubling the turns usually gives less than double the pins. A fair test changes only one of the three and keeps the other two the same.
+Now we can ask how to make our magnet stronger. In the Nail Magnet Test you change one thing at a time.
+
+First, the turns. A nail with 40 turns should lift more pins than the same nail with 20, because each turn adds its field.
+
+Second, the current. Two cells joined in a line push a larger current through the wire than one cell, and a larger current makes a stronger field.
+
+Third, the core. Iron inside the coil multiplies the field, as you saw.
+
+The result is not perfectly tidy. Forty turns need a longer wire, and a longer wire lets a little less current through. So doubling the turns usually gives less than double the pins. A fair test changes only one of the three and keeps the other two the same.
 - e.g. Count the pins three times for each coil and take the middle count, because one try can be a fluke.
 - e.g. A fresh cell gives a larger current than a tired one, so use the same cell and rest it between tries.
 - e.g. Winding the turns close together and in neat layers near the tip of the nail usually helps more than spreading them along the whole nail.
-### There is a ceiling: once the iron's tiny magnets are all lined up, more current adds little · *defined*
+### The ceiling: saturation · *defined*
+**In short:** Once the iron's tiny magnets are all lined up, more current adds little.
+
 **Definition:** Saturation is the state of a piece of iron when nearly all of its tiny magnets point the same way. It then cannot be magnetised much further.
 
-It would be easy to think that a thousand turns and a huge current would make a small nail lift a car. They would not. The iron core helps because its tiny magnets turn to line up with the coil's field. Once nearly all of them are lined up, the iron has given all it can. This is called saturation. After that, extra current adds only the coil's own weak field, and it heats the wire. So a stronger electromagnet needs a bigger core, a better core material, or a completely different design. Some of the strongest magnets in the world use no iron core at all. They use enormous currents in special wires, as a later card describes.
+Can we keep making it stronger for ever? It would be easy to think that a thousand turns and a huge current would make a small nail lift a car. They would not.
+
+The iron core helps because its tiny magnets turn to line up with the coil's field. Once nearly all of them are lined up, the iron has given all it can. This is called saturation.
+
+After that, extra current adds only the coil's own weak field, and it heats the wire.
+
+So a stronger electromagnet needs a bigger core, a better core material, or a completely different design. Some of the strongest magnets in the world use no iron core at all. They use enormous currents in special wires, as a later card describes.
 - e.g. Suppose 20 turns lift a few pins and 40 turns lift about twice as many. Then 400 turns on the same small nail will usually lift far fewer than twenty times as many.
 - e.g. A thick bolt can lift more than a thin nail with the same coil, because the bolt has more iron to line up.
 - e.g. Engineers pick special soft iron and steel mixtures for cores that saturate at higher strengths.
-### Turn the cell round, and the electromagnet's north and south poles swap · *defined*
+### Swapping the poles · *defined*
+**In short:** Turn the cell round, and the electromagnet's north and south poles swap.
+
 **Definition:** The poles of an electromagnet are set by the direction of the current in the coil. Reversing the current reverses the poles.
 
-A bar magnet's poles are fixed. The end marked north stays north. An electromagnet is different. Bring a compass near the tip of your nail while the current flows, and note which end of the needle swings towards the tip. Now turn the cell round, so that the current flows through the coil the other way, and test again. The other end of the needle should swing towards the tip. The pole at the tip has changed from north to south, or from south to north. The nail still lifts pins just as well, because either pole attracts iron. This quick swapping of poles is what makes electric motors possible. A magnet whose poles can be flipped many times a second can be made to push and pull without stopping.
+A bar magnet's poles are fixed. The end marked north stays north. An electromagnet is different.
+
+Bring a compass near the tip of your nail while the current flows, and note which end of the needle swings towards the tip. Now turn the cell round, so that the current flows through the coil the other way, and test again. The other end of the needle should swing towards the tip.
+
+The pole at the tip has changed from north to south, or from south to north. The nail still lifts pins just as well, because either pole attracts iron.
+
+This quick swapping of poles is what makes electric motors possible. A magnet whose poles can be flipped many times a second can be made to push and pull without stopping.
 - e.g. Winding the coil the opposite way round the nail also swaps the poles, even with the cell left as it was.
 - e.g. The electricity in the wires of a home in India goes back and forth 50 times each second, so it changes direction 100 times a second. An electromagnet run from it swaps poles that often. This is one reason some machines hum.
 - e.g. Home experiments use cells only, never the wall socket.
-### The coil gets hot, so home electromagnets use small cells for a few seconds, and never the wall socket · *defined*
+### Keeping safe · *defined*
+**In short:** The coil gets hot, so use small cells for a few seconds, and never the wall socket.
+
 **Definition:** A current flowing through a wire heats the wire. A short circuit is a path with very little to hold the current back, so that a very large current flows.
 
-A current heats any wire it flows through. In a torch, a thin filament or a small chip uses the current and limits it. Your coil is only a length of copper wire, which lets a large current through. That is good for the magnet and hard on the cell and the wire. The wire grows hot and the cell runs down fast. So hold the wire to the cell for about five seconds, then rest for half a minute. Use ordinary 1.5-volt cells, one or two. Never use the wall socket, an inverter, or the battery of a car, a scooter, a phone or a power bank. These can drive currents large enough to burn skin, start a fire or stop a heart.
+Before you build more, a word about safety. A current heats any wire it flows through.
+
+In a torch, a thin filament or a small chip uses the current and limits it. Your coil is only a length of copper wire, which lets a large current through. That is good for the magnet and hard on the cell and the wire.
+
+So hold the wire to the cell for about five seconds, then rest for half a minute. Use ordinary 1.5-volt cells, one or two.
+
+Never use the wall socket, an inverter, or the battery of a car, a scooter, a phone or a power bank. These can drive currents large enough to burn skin, start a fire or stop a heart.
 - e.g. If the wire or the cell feels hot, let go at once and wait until it cools.
 - e.g. A grown-up scrapes the coating off the last two centimetres of each wire end, so that bare metal touches the cell.
 - e.g. If anyone ever gets a shock from house wiring, call 112 first. Do not touch the person with bare hands. A grown-up switches off the main switch.
-### Magnets in everyday objects: some are permanent magnets and some are electromagnets · *defined*
+### Magnets at home · *defined*
+**In short:** Some magnets in everyday things are permanent, and some are electromagnets.
+
 **Definition:** A permanent magnet is used where a steady pull is needed with no supply of electricity. An electromagnet is used where the pull must be switched on and off, changed in strength or reversed.
 
-A home holds dozens of magnets, most of them hidden. Some are permanent magnets. The soft strip round a fridge door is one, and it holds the door shut. A cupboard catch, the clasp of a pencil box or a bag, and a compass needle are others. So is the dark ring at the back of a loudspeaker. Some are electromagnets. A ceiling fan, a mixer, a water pump and a washing machine each have coils of wire on iron cores inside their motors. An electric bell has one. Many things use both kinds together. In a speaker or an earphone, a small coil sits beside a permanent magnet. The changing current of the music makes the coil push and pull against the magnet, and that movement makes the sound.
+Now we can sort the magnets around us. A home holds dozens of magnets, most of them hidden.
+
+Some are permanent magnets. The soft strip round a fridge door holds the door shut. A cupboard catch, the clasp of a pencil box or a bag, and a compass needle are others. So is the dark ring at the back of a loudspeaker.
+
+Some are electromagnets. A ceiling fan, a mixer, a water pump and a washing machine each have coils of wire on iron cores inside their motors. An electric bell has one.
+
+Many things use both kinds together. In a speaker or an earphone, a small coil sits beside a permanent magnet. The changing current of the music makes the coil push and pull against the magnet, and that movement makes the sound.
 - e.g. Test for a hidden permanent magnet by bringing a steel pin near. Never bring a strong magnet close to a phone, a bank card or a watch.
 - e.g. An induction cooktop has a flat coil under the glass. Its rapidly changing magnetic field heats a steel or iron vessel directly.
 - e.g. The dark stripe on the back of an older bank card holds its record as a pattern of tiny magnetised patches.
 - e.g. A hospital MRI scanner is a very strong electromagnet that a person lies inside, used to take pictures of the inside of the body.
-### An electromagnet lets a small current do work far away: the bell, the relay and the telegraph · *defined*
+### The electric bell · *defined*
+**In short:** An electromagnet can make something happen at the far end of a long wire.
+
+**Definition:** An electric bell uses an electromagnet that switches itself on and off. Each time the current stops, a spring pulls the iron arm back.
+
+We said a bell needs a magnet that lets go. Here is how one works.
+
+In an old electric bell, pressing the button sends a current to an electromagnet. The magnet pulls an iron arm, so that its hammer strikes the gong.
+
+The movement of the arm also breaks the circuit. The magnet lets go, a spring pulls the arm back, the circuit joins again, and the hammer strikes once more. This repeats many times a second.
+
+Because an electromagnet works only while the current flows, it can be controlled from the other end of a long wire.
+- e.g. In the early 1830s, Joseph Henry rang a bell through a very long wire, hundreds of metres long and by some accounts a mile.
+### The telegraph · *defined*
+**In short:** The telegraph sent messages along a wire as clicks made by an electromagnet.
+
+**Definition:** A telegraph is a machine that sends a message along a wire as short and long clicks of an electromagnet.
+
+If a bell can ring far away, so can a click. The telegraph grew from the long-wire bell.
+
+An operator tapped a key in one city, and an electromagnet clicked in another. For the first time, a message travelled faster than a horse or a ship could carry a letter.
+- e.g. Morse code spelled each letter as a pattern of short and long clicks made by an electromagnet.
+### The relay · *defined*
+**In short:** A relay lets a small current switch a big current.
+
 **Definition:** A relay is a switch worked by an electromagnet. A small current in the electromagnet's coil pulls an iron arm that opens or closes another circuit.
 
-Because an electromagnet works only while the current flows, it can be controlled from the other end of a long wire. In an old electric bell, pressing the button sends a current to an electromagnet, which pulls an iron arm so that its hammer strikes the gong. The movement of the arm also breaks the circuit. The magnet lets go, a spring pulls the arm back, the circuit joins again, and the hammer strikes once more. This repeats many times a second. In the early 1830s, Joseph Henry rang a bell through a very long wire, hundreds of metres long and by some accounts a mile. The telegraph grew from this. An operator tapped a key in one city, and an electromagnet clicked in another. For the first time, a message travelled faster than a horse or a ship could carry a letter.
+The click of the telegraph points to a bigger idea: a small current can control a large one.
+
+A relay is built for this. A small current in a coil pulls an iron arm, and the arm joins or breaks a second circuit that carries much more current.
+
+In a car or a scooter, the starter button works a relay, as the first example shows.
 - e.g. In a car or a scooter, the small current from the starter button works a relay. The relay switches on the very large current for the starter motor.
 - e.g. Railway signals in India have long used relays, so that a signal can show green only when the track ahead is clear.
-- e.g. Morse code spelled each letter as a pattern of short and long clicks made by an electromagnet.
-### A motor spins because an electromagnet keeps swapping its poles · *defined*
+### The electric motor · *defined*
+**In short:** A motor spins because an electromagnet keeps swapping its poles.
+
 **Definition:** An electric motor is a machine that uses the push and pull between magnets, at least one of them an electromagnet, to turn a shaft.
 
-Like poles repel and unlike poles attract. Put an electromagnet on a shaft, between the poles of a fixed magnet. Switch on, and the electromagnet swings round until its north pole faces the fixed south pole. There it would stop. But just before it gets there, the motor reverses the current in the coil. The poles of the electromagnet swap. What was attracted is now repelled, and the coil is pushed onward for another half turn. Then the current reverses again. By swapping poles at the right moment, turn after turn, the motor never reaches a resting place and keeps spinning. Fans, mixers, pumps, electric scooters and metro trains use this idea in their motors.
+We saw that the poles can swap. A motor uses this to spin. Like poles repel and unlike poles attract.
+
+Put an electromagnet on a shaft, between the poles of a fixed magnet. Switch on, and the electromagnet swings round until its north pole faces the fixed south pole. There it would stop.
+
+But just before it gets there, the motor reverses the current in the coil. The poles of the electromagnet swap. What was attracted is now repelled, and the coil is pushed onward for another half turn.
+
+Then the current reverses again. By swapping poles at the right moment, turn after turn, the motor never reaches a resting place and keeps spinning. Fans, mixers, pumps, electric scooters and metro trains use this idea.
 - e.g. A small toy motor has a ring-shaped permanent magnet in its case and coils on the spinning part. Two metal strips rubbing on the shaft reverse the current twice in each turn.
 - e.g. A ceiling fan usually has no permanent magnet. Its coils are fed by the house supply, which changes direction 100 times a second by itself.
 - e.g. An electric scooter's motor is built into the wheel, with magnets in the rim and coils fixed at the centre.
-### The other way round: a moving magnet makes an electric current · *defined*
-**Definition:** Electromagnetic induction is the making of an electric current in a coil by a changing magnetic field. For example, you can move a magnet in or out of the coil. A generator is a machine that makes current in this way.
+### A moving magnet makes a current · *defined*
+**In short:** Moving a magnet through a coil makes a current. This is induction.
 
-If a current makes a magnet, can a magnet make a current? Scientists tried for about ten years by placing strong magnets beside wires. Nothing happened. In 1831, Michael Faraday in London found the missing step. A magnet resting inside a coil does nothing. A magnet moving into the coil makes a current flow for as long as it moves. Pulling the magnet out makes a current the other way. The field has to be changing. Faraday had left school at about thirteen to work for a bookbinder, and had taught himself science from the books he bound. Most of the electricity people use is made by his method. In a power station, steam, falling water or wind turns a shaft, and magnets and coils spin past each other.
-- e.g. A bicycle dynamo has a small magnet that spins beside a coil when the wheel turns, and it lights the lamp with no cell.
-- e.g. At a dam such as Mettur in Tamil Nadu or Idukki in Kerala, falling water turns large generators.
+**Definition:** Electromagnetic induction is the making of an electric current in a coil by a changing magnetic field. For example, you can move a magnet in or out of the coil.
+
+A current makes a magnet. Can a magnet make a current? Scientists tried for about ten years by placing strong magnets beside wires. Nothing happened.
+
+In 1831, Michael Faraday in London found the missing step. A magnet resting inside a coil does nothing. A magnet moving into the coil makes a current flow for as long as it moves. Pulling the magnet out makes a current the other way. The field has to be changing.
+
+Faraday had left school at about thirteen to work for a bookbinder, and had taught himself science from the books he bound.
 - e.g. A motor and a generator are built alike. Turn a small toy motor's shaft by hand, and a current flows from its two wires.
 - **Michael Faraday, 1831:** He pictured lines of magnetic force filling the space round a magnet. A current appears when a wire cuts across these lines, or when the number of lines through a coil changes.
 - **Joseph Henry, in the United States, at about the same time:** He saw the same effect in his own large electromagnets, but he published later. Science gives the credit to the one who prints first, so the discovery carries Faraday's name. The unit for a related quantity is named the henry.
-### Electricity and magnetism are two sides of one force, called electromagnetism, and light is its wave · *defined*
-**Definition:** Electromagnetism is the single force that includes both electric and magnetic effects. An electromagnetic wave is a pattern of changing electric and magnetic fields that travels through space. Light is such a wave.
+### The generator · *defined*
+**In short:** A generator uses induction to turn motion into electricity.
 
-A current makes a magnetic field. A changing magnetic field makes a current. In the 1860s, the Scottish physicist James Clerk Maxwell wrote these facts as a small set of equations. They showed something nobody had expected. A changing electric field makes a changing magnetic field, which makes a changing electric field again. The pattern moves off through empty space as a wave. Maxwell worked out how fast such a wave must travel. The answer matched the measured speed of light. So light is a travelling pattern of electric and magnetic fields. Radio waves, microwaves and X-rays are the same kind of wave with different lengths. Two subjects that had filled separate books for 2,000 years became one.
+**Definition:** A generator is a machine that makes current in this way.
+
+Induction is how we make electricity on a large scale. Most of the electricity people use is made by Faraday's method.
+
+In a power station, steam, falling water or wind turns a shaft, and magnets and coils spin past each other. Such a machine is the generator.
+
+A motor uses a current to make motion. A generator does the opposite.
+- e.g. A bicycle dynamo has a small magnet that spins beside a coil when the wheel turns, and it lights the lamp with no cell.
+- e.g. At a dam such as Mettur in Tamil Nadu or Idukki in Kerala, falling water turns large generators.
+### Electromagnetism · *defined*
+**In short:** Electricity and magnetism are two sides of one force.
+
+**Definition:** Electromagnetism is the single force that includes both electric and magnetic effects.
+
+We have gone both ways: a current makes a field, and a changing field makes a current. In the 1860s, the Scottish physicist James Clerk Maxwell wrote these facts as a small set of equations.
+
+They showed something nobody had expected. A changing electric field makes a changing magnetic field, which makes a changing electric field again.
+- e.g. Two subjects that had filled separate books for 2,000 years became one.
+### Light as a wave · *defined*
+**In short:** Light is the same kind of wave as radio waves and X-rays.
+
+**Definition:** An electromagnetic wave is a pattern of changing electric and magnetic fields that travels through space. Light is such a wave.
+
+Maxwell's fields do not stay in place. The pattern moves off through empty space as a wave.
+
+Maxwell worked out how fast such a wave must travel. The answer matched the measured speed of light. So light is a travelling pattern of electric and magnetic fields.
+
+Radio waves, microwaves and X-rays are the same kind of wave with different lengths.
 - e.g. In 1887 and 1888, Heinrich Hertz in Germany made and detected radio waves, which Maxwell's equations had predicted.
 - e.g. By the usual account, in 1895 in Kolkata, Jagadish Chandra Bose sent very short radio waves through walls. They rang a bell and set off a small charge of gunpowder in another room. Some say the waves passed through the body of the Lieutenant Governor, who was present.
 - e.g. A phone, a radio, a microwave oven and the light of the Sun all work by electromagnetic waves.
-### The same push is called magnetic by one watcher and electric by another · *defined*
+### One push, two names · *defined*
+**In short:** The same push is called magnetic by one watcher and electric by another.
+
 **Definition:** Whether a force on a charge is described as electric or magnetic depends on how the watcher is moving compared with the charge. The total effect is the same for every watcher.
 
-A magnetic field pushes only on a charge that is moving. Picture a small charged speck flying along beside a wire that carries a current. The speck is pushed sideways. You, standing still, call this a magnetic force. Now ride along with the speck. From your seat the speck is at rest, and a resting charge feels no magnetic force. Yet the speck is still pushed sideways. When the sums are done from your moving seat, the wire turns out to carry a slight electric charge. You call the push an electric force. Both watchers agree on what the speck does. They disagree only on the name. In 1905, Albert Einstein began his famous paper on relativity with a puzzle of this kind, about a magnet and a coil.
+Here is a puzzle that follows from one force. A magnetic field pushes only on a charge that is moving.
+
+Picture a small charged speck flying along beside a wire that carries a current. The speck is pushed sideways. You, standing still, call this a magnetic force.
+
+Now ride along with the speck. From your seat the speck is at rest, and a resting charge feels no magnetic force. Yet the speck is still pushed sideways. When the sums are done from your moving seat, the wire turns out to carry a slight electric charge. You call the push an electric force.
+
+Both watchers agree on what the speck does. They disagree only on the name. In 1905, Albert Einstein began his famous paper on relativity with a puzzle of this kind, about a magnet and a coil.
 - e.g. Move a magnet towards a coil, or move the coil towards the magnet at the same speed. The same current flows, though the older explanations for the two cases were different.
 - e.g. Because of this, physicists speak of one electromagnetic field, which each watcher splits into an electric part and a magnetic part in their own way.
 - **Physicists before 1905, following Hendrik Lorentz:** There is one special state of rest, fixed by an invisible medium that fills space. Electric and magnetic fields are separate real things measured against it.
 - **Albert Einstein, in 'On the Electrodynamics of Moving Bodies', 1905:** No watcher's view is special. Electric and magnetic fields are one thing seen from different states of motion, and only what all watchers agree on is real.
-### A permanent magnet has no cell inside: its magnetism comes from its electrons · *defined*
+### Where a magnet's magnetism comes from · *defined*
+**In short:** A permanent magnet has no cell inside. Its magnetism comes from its electrons.
+
 **Definition:** An atom is a tiny particle of matter, far too small to see. An electron is a still smaller particle that carries electric charge and is part of every atom. Each electron behaves as a tiny magnet. This built-in magnetism is called spin.
 
-Your nail was a magnet because a current flowed. What flows inside a fridge magnet? In the 1820s Ampère guessed that every particle of iron holds a tiny current that circles for ever. Atoms do contain electrons, which carry charge and move. But in 1919, the Dutch physicist Hendrika van Leeuwen proved in her doctoral work that something was missing. Moving charges that obey the older laws of physics could give matter no lasting magnetism at all. In 1925 the missing part was found: each electron is itself a tiny magnet. Physicists named this property spin. In iron, the electrons of neighbouring atoms line up their spins, and the tiny magnets add. The name suggests a spinning ball, but an electron is not turning like a top in any ordinary sense. Why electrons have spin, nobody can say.
+Your nail was a magnet because a current flowed. What flows inside a fridge magnet?
+
+In the 1820s Ampère guessed that every particle of iron holds a tiny current that circles for ever. Atoms do contain electrons, which carry charge and move. But in 1919, the Dutch physicist Hendrika van Leeuwen proved in her doctoral work that something was missing. Moving charges that obey the older laws of physics could give matter no lasting magnetism at all.
+
+In 1925 the missing part was found: each electron is itself a tiny magnet. Physicists named this property spin. In iron, the electrons of neighbouring atoms line up their spins, and the tiny magnets add.
+
+The name suggests a spinning ball, but an electron is not turning like a top in any ordinary sense. Why electrons have spin, nobody can say.
 - e.g. Break a magnet in two and each piece has a north and a south pole. Every electron in both pieces is still a complete tiny magnet.
 - e.g. Heat a magnet strongly and the shaking of the atoms knocks the spins out of line, so the magnetism is lost.
 - e.g. Copper and aluminium have electrons too, but in them the spins pair off in opposite directions and cancel.
 - **André-Marie Ampère, in the 1820s:** All magnetism is electricity in motion. A permanent magnet is full of tiny circling currents that never stop.
 - **Niels Bohr in 1911 and Hendrika van Leeuwen in 1919:** By the physics known before quantum theory, the effects of such circling charges cancel exactly. So a fridge magnet cannot be explained without the newer physics of the very small.
 - **Quantum physicists, since George Uhlenbeck and Samuel Goudsmit in 1925:** Spin is a basic property of the electron, like its charge. It can be measured to many decimal places. What it 'is', beyond the numbers, has no agreed picture.
-### The Earth is a giant electromagnet · *defined*
+### The Earth as a magnet · *defined*
+**In short:** The Earth is a giant electromagnet, made by currents in its liquid iron.
+
 **Definition:** The Earth's magnetic field is made by electric currents in the Earth's outer core, a deep layer of liquid iron and nickel. The process that keeps these currents going is called a dynamo.
 
-A compass points north because the whole Earth is a magnet. For a long time people supposed there was a huge lump of permanent magnet inside. That cannot be so. The inside of the Earth is far too hot, and heat destroys permanent magnetism. Deep down, below about 2,900 kilometres, lies a layer of liquid iron. In 1936 the Danish scientist Inge Lehmann showed, from earthquake records, that a solid inner core sits at the centre of this liquid. Heat flowing out of the core keeps the liquid iron churning, and the Earth's spin twists the flow. Moving liquid metal carries electric currents, and currents make a magnetic field. So the Earth's magnetism is made by flowing currents, like the magnetism of your nail.
+A compass points north because the whole Earth is a magnet. For a long time people supposed there was a huge lump of permanent magnet inside. That cannot be so. The inside of the Earth is far too hot, and heat destroys permanent magnetism.
+
+Deep down, below about 2,900 kilometres, lies a layer of liquid iron. In 1936 the Danish scientist Inge Lehmann showed, from earthquake records, that a solid inner core sits at the centre of this liquid.
+
+Heat flowing out of the core keeps the liquid iron churning, and the Earth's spin twists the flow. Moving liquid metal carries electric currents, and currents make a magnetic field.
+
+So the Earth's magnetism is made by flowing currents, like the magnetism of your nail.
 - e.g. The Earth's magnetic north pole wanders. In recent years it has been moving from Canada towards Siberia by tens of kilometres a year.
 - e.g. Old lava flows keep a record of the field at the time they cooled. They show that north and south have swapped places many times. The last full swap was roughly three-quarters of a million years ago.
 - e.g. The Earth's field turns aside most of the fast charged particles that stream from the Sun. Near the poles some reach the upper air and make it glow, as the auroras.
 - **William Gilbert, physician to Queen Elizabeth I of England, in 'De Magnete', 1600:** He carved a ball from lodestone and showed that small needles on it behaved like compasses on the Earth. He concluded that the Earth itself is a great magnet, which was right. He took it to be a permanent one, which was wrong.
 - **Walter Elsasser and Edward Bullard, from the 1940s:** They worked out how the churning liquid iron could act as a self-feeding dynamo. Computer models built since then produce fields that wander and flip, as the real one does.
-### Living bodies run on tiny electric currents, so they make tiny magnetic fields · *defined*
+### Magnetism in living bodies · *defined*
+**In short:** Living bodies run on tiny electric currents, so they make tiny magnetic fields.
+
 **Definition:** Nerve and muscle cells work by moving charged particles in and out through their walls. These movements are small electric currents, and every current makes a magnetic field.
 
-Each beat of your heart is set off by a wave of electric current that sweeps through the heart muscle. Your nerves carry messages as moving pulses of charge. Wherever a current flows, a magnetic field goes with it. So your heart makes a magnetic field that reaches out beyond your chest. This field is about a million times weaker than the Earth's, which is why no compass turns towards you. In the 1960s, scientists built detectors sensitive enough to pick it up. The brain's field is weaker still, and that too can now be mapped from outside the head, with no wire touching the person. The rule that worked for the nail holds in a living body.
+The same rule reaches into living things. Each beat of your heart is set off by a wave of electric current that sweeps through the heart muscle. Your nerves carry messages as moving pulses of charge.
+
+Wherever a current flows, a magnetic field goes with it. So your heart makes a magnetic field that reaches out beyond your chest. This field is about a million times weaker than the Earth's, which is why no compass turns towards you.
+
+In the 1960s, scientists built detectors sensitive enough to pick it up. The brain's field is weaker still, and that too can now be mapped from outside the head, with no wire touching the person.
+
+The rule that worked for the nail holds in a living body.
 - e.g. Doctors can record the heart's magnetic field in a shielded room. This shows the heart's rhythm without any wires on the skin.
 - e.g. Many animals sense the Earth's magnetic field. Sea turtles, pigeons and some migrating songbirds use this sense to find their way over long distances.
 - e.g. Some bacteria build chains of tiny magnetic crystals inside themselves, and use them to tell up from down in mud.
 - **Franz Anton Mesmer, a physician in Vienna and Paris in the 1770s and 1780s:** He claimed that a magnetic fluid in living bodies could be directed by a healer to cure illness. In 1784 a commission that included Benjamin Franklin and Antoine Lavoisier tested patients without telling them when the 'magnetism' was applied. The effects followed what the patients expected. The commission found no evidence of such a fluid.
 - **Physiologists today:** The body's magnetic fields are real, and far too weak to push anything about. They are a by-product of the electric currents of life. Magnets sold as cures have not been shown to work in careful trials.
-### How strong can a magnet be? The tesla scale and superconducting electromagnets · *defined*
-**Definition:** The strength of a magnetic field is measured in teslas. A superconductor is a material that carries an electric current with no resistance when it is cold enough. The current then makes no heat.
+### The tesla · *defined*
+**In short:** Magnetic strength is measured in teslas.
 
-Magnetic strength is measured in a unit called the tesla, after the engineer Nikola Tesla. The Earth's field is about 0.00005 tesla. A fridge magnet is about 0.005 tesla at its surface. Most hospital MRI scanners are about 1.5 to 3 teslas. Iron cores saturate at about 2 teslas, so stronger magnets cannot rely on iron. They need huge currents, and huge currents would melt an ordinary coil. In 1911 the Dutch physicist Heike Kamerlingh Onnes found that some metals, cooled to nearly the lowest temperature possible, lose all electrical resistance. A coil of such metal carries an enormous current and stays cool. MRI scanners use such coils. So does the Large Hadron Collider in Europe, whose magnets reach about 8 teslas.
-- e.g. India's Raja Ramanna Centre for Advanced Technology in Indore supplied small superconducting magnets and precision supports for the Large Hadron Collider.
+**Definition:** The strength of a magnetic field is measured in teslas.
+
+Now that we have met many magnets, how do we compare them? Magnetic strength is measured in a unit called the tesla, after the engineer Nikola Tesla.
+
+The Earth's field is about 0.00005 tesla. A fridge magnet is about 0.005 tesla at its surface. Most hospital MRI scanners are about 1.5 to 3 teslas.
+
+Iron cores saturate at about 2 teslas, so stronger magnets cannot rely on iron. They need huge currents, and huge currents would melt an ordinary coil.
 - e.g. A laboratory in Florida has run a steady magnet of about 45 teslas since 1999. Newer test coils have reached a little higher.
+### Superconducting electromagnets · *defined*
+**In short:** A superconducting coil carries a huge current without heating, so it makes very strong magnets.
+
+**Definition:** A superconductor is a material that carries an electric current with no resistance when it is cold enough. The current then makes no heat.
+
+So how do engineers pass the limit of iron? They use a coil that does not heat up.
+
+In 1911 the Dutch physicist Heike Kamerlingh Onnes found that some metals, cooled to nearly the lowest temperature possible, lose all electrical resistance. A coil of such metal carries an enormous current and stays cool.
+
+MRI scanners use such coils. So does the Large Hadron Collider in Europe, whose magnets reach about 8 teslas.
+- e.g. India's Raja Ramanna Centre for Advanced Technology in Indore supplied small superconducting magnets and precision supports for the Large Hadron Collider.
 - e.g. A maglev train floats above its track on electromagnets and touches no rail. A Japanese test train reached 603 kilometres per hour in 2015.
-### What is a magnetic field? Science can measure it exactly, and cannot finally say what it is · *idea*
+### What a field is · *idea*
+**In short:** Science can measure a magnetic field exactly, and cannot finally say what it is.
+
 **Definition:** Physicists use the word field for a quantity that has a value at every point in space. An example is the direction and strength of the push a compass needle would feel there. There is no agreed statement of what a field is made of.
 
-Your nail lifted a pin across a small gap with nothing in between. To describe this, we say the nail has a magnetic field in the space round it. The field can be mapped, measured and calculated to many decimal places. But is the field a real thing sitting in empty space, or only a way of doing sums? Scientists have answered both ways. Today many physicists hold that fields are the most basic things there are, and that particles such as electrons are ripples in them. That still leaves open what a field is. The same is true of the word energy, which fields are said to carry. Physicists can calculate energy, and they have no final statement of what it is. What do you think is in the gap?
+Your nail lifted a pin across a small gap with nothing in between. To describe this, we say the nail has a magnetic field in the space round it.
+
+The field can be mapped, measured and calculated to many decimal places. But is the field a real thing sitting in empty space, or only a way of doing sums? Scientists have answered both ways.
+
+Today many physicists hold that fields are the most basic things there are, and that particles such as electrons are ripples in them. That still leaves open what a field is.
+
+The same is true of the word energy, which fields are said to carry. Physicists can calculate energy, and they have no final statement of what it is. What do you think is in the gap?
 - e.g. Iron filings on a card over a magnet make a pattern of lines. The lines are a picture of the field. The space between the lines has just as much field in it.
 - e.g. A magnetic field passes through paper, wood, glass and your hand as if they were hardly there.
 - **Kanada, in the Vaisheshika Sutra 5.1.15:** This old Indian text on nature lists the movement of a needle towards a lodestone among the motions whose cause is adrishta, which means 'unseen'. It is often cited in this way. Kanada did not pretend to know the cause. He gave it an honest name.
