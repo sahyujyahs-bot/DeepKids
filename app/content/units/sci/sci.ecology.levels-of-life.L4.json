@@ -93,7 +93,7 @@
    "concept": "You are one organism, and also a home for many tiny living beings.",
    "status": "defined",
    "definition": "The microbiome is all the bacteria and other tiny living beings who live on and inside a larger living being.",
-   "description": "We have asked when many make one. Now ask the opposite: how many live inside one?\n\nIn 2016 Ron Sender, Shai Fuchs and Ron Milo counted the cells in a human body. An adult has about 30 lakh crore cells of their own. The same body carries about 38 lakh crore bacteria, mostly in the gut. Together the bacteria weigh only about 200 grams, because each one is so small.\n\nThey belong to hundreds of species. They digest parts of food you cannot digest, make some vitamins, and train your body's defences. We call this crowd your microbiome. So you are one organism, and also a place where many other living beings live.",
+   "description": "We have asked when many make one. Now ask the opposite: how many live inside one?\n\nIn 2016 Ron Sender, Shai Fuchs and Ron Milo counted the cells in a human body. An adult has about 30 lakh crore cells of their own. The same body carries about 38 lakh crore bacteria, mostly in the gut. Together the bacteria weigh only roughly 200 grams, because each one is so small.\n\nThey belong to hundreds of species. They digest parts of food you cannot digest, make some vitamins, and train your body's defences. We call this crowd your microbiome. So you are one organism, and also a place where many other living beings live.",
    "examples": [
     "A termite cannot digest wood. Microbes living in the termite's gut do it.",
     "A cow gets most of her food from what the microbes in her first stomach make out of grass.",
@@ -115,16 +115,16 @@
   {
    "term": "Species",
    "concept": "A species is one kind of living being.",
-   "status": "debated",
+   "status": "defined",
    "definition": "A species is one kind of living being, though scientists have no single agreed rule for where one species ends.",
-   "description": "Before we climb to the next level, we need one word. A house crow and a myna are plainly different kinds of bird. Each kind is a species.\n\nAn Asiatic lion is one species, and a neem tree is another. We use the word whenever we ask about all of one kind together.\n\nWhere one species ends and the next begins is not settled, and scientists still argue about it. The next card uses the word at once.",
+   "description": "Before we climb to the next level, we need one word. A house crow and a myna are plainly different kinds of bird. Each kind is a species.\n\nA tiger is one species, and a banyan is another. We use the word whenever we ask about all of one kind together.\n\nWhere one species ends and the next begins is not settled, and scientists still argue about it. The next card uses the word at once.",
    "examples": [
     "A house crow is one species and a myna is another.",
     "An Asiatic lion is one species and a neem tree is another."
    ],
    "perspectives": [],
    "one_view": "Ecologists use the word species every day, and it is the working word for counting kinds of living beings.",
-   "art": "A house crow, a myna, an Asiatic lion and a neem tree, each labelled with its own kind.",
+   "art": "A house crow, a myna, an Asiatic lion and a neem tree, each labelled with their own kind.",
    "context": "This card names the species, which the next level needs."
   },
   {
@@ -313,9 +313,9 @@
    "concept": "Plants are most of the weight of life, and animals are a tiny part.",
    "status": "defined",
    "definition": "Biomass is the weight of living beings. Scientists compare groups by the weight of carbon in their bodies.",
-   "description": "We have seen where life lives. Now ask how much of it there is, and who makes it up. Scientists answer by weighing, and call the weight of living beings biomass.\n\nIn 2018 Yinon Bar-On, Rob Phillips and Ron Milo added up the best estimates for every group of living beings. Of all the weight of life on Earth, plants are about 82 parts in 100. Bacteria are about 13. All animals together are less than half of 1 part. All eight hundred crore humans are about one part in ten thousand.\n\nNow look only at mammals, the animals with hair who feed their young on milk. About 60 parts in 100 of all the mammal weight are farm animals such as cattle and pigs. About 36 are humans. About 4 are every wild mammal, from mice to whales.",
+   "description": "We have seen where life lives. Now ask how much of it there is, and who makes it up. Scientists answer by weighing, and call the weight of living beings biomass.\n\nIn 2018 Yinon Bar-On, Rob Phillips and Ron Milo added up the best estimates for every group of living beings. Of all the weight of life on Earth, plants are about 82 out of every 100. Bacteria are about 13. All animals together are less than half of 1 part. All eight hundred crore humans are about one in ten thousand.\n\nNow look only at mammals, the animals with hair who feed their young on milk. About 60 out of every 100 of all the mammal weight are farm animals such as cattle and pigs. About 36 are humans. About 4 are every wild mammal, from mice to whales.",
    "examples": [
-    "Of the weight of all birds on Earth, about 70 parts in 100 are farm chickens and other poultry.",
+    "Of the weight of all birds on Earth, about 70 out of every 100 are farm chickens and other poultry.",
     "The fungi of the world weigh about six times as much as all the animals."
    ],
    "perspectives": [],
@@ -359,7 +359,7 @@
    "concept": "A sealed copy of the biosphere showed how hard one is to build.",
    "status": "defined",
    "definition": "A closed ecosystem is one that is sealed so that no air, water or food goes in or out. Only light and heat cross its walls.",
-   "description": "If we understand the biosphere, can we build one? People tried.\n\nIn 1991 eight people, four women and four men, were sealed inside a huge glass building in the Arizona desert, named Biosphere 2. Biosphere 1 is the Earth. Inside were a small rainforest, a sea with a coral reef, a desert, a farm and about 3,800 species. The plan was to live for two years on what the building recycled.\n\nWithin sixteen months the oxygen had fallen from 21 parts in 100 to about 14, like the air on a high mountain. Microbes in the rich soil were using it up, and the concrete walls soaked up the carbon dioxide they made. Oxygen had to be pumped in. Many of the pollinating insects died. Ants and cockroaches multiplied.",
+   "description": "If we understand the biosphere, can we build one? People tried.\n\nIn 1991 eight people, four women and four men, were sealed inside a huge glass building in the Arizona desert, named Biosphere 2. Biosphere 1 is the Earth. Inside were a small rainforest, a sea with a coral reef, a desert, a farm and about 3,800 species. The plan was to live for two years on what the building recycled.\n\nWithin sixteen months the oxygen had fallen from 21 out of every 100 to about 14, like the air on a high mountain. Microbes in the rich soil were using it up, and the concrete walls soaked up the carbon dioxide they made. Oxygen had to be pumped in. Many of the pollinating insects died. Ants and cockroaches multiplied.",
    "examples": [
     "In 1960 an Englishman, David Latimer, planted a spiderwort in a large glass bottle. He is reported to have last watered the bottle in 1972 and then sealed it, and the plant has gone on growing.",
     "The International Space Station recycles most of its water, but food is still sent up from Earth.",
@@ -380,10 +380,10 @@
   },
   {
    "term": "Biome",
-   "concept": "A biome is a large type of ecosystem, such as rainforest or desert.",
+   "concept": "A biome is a group of alike ecosystems, such as all the rainforests.",
    "status": "defined",
    "definition": "A biome is a large type of ecosystem, such as tropical rainforest or hot desert.",
-   "description": "We have met ecosystems of every size, and the biosphere as the largest. Some books add one more step between them.\n\nThink of a rainforest in the Western Ghats and a rainforest in the Amazon. They are different ecosystems, yet they are alike in kind. A group of alike ecosystems is a biome.\n\nSo the Thar desert and the Sahara belong to one biome, hot desert. Some books put the biome between ecosystem and biosphere, and others leave it out.",
+   "description": "We have met ecosystems of every size, and the biosphere as the largest. Some books add one more step between them.\n\nThink of a rainforest in the Western Ghats and a rainforest in the Amazon. They are different ecosystems, yet they are alike in kind. A group of alike ecosystems is a biome.\n\nSo the Thar desert and the Sahara belong to one biome, hot desert. Where it fits in the list of levels is taken up two cards on.",
    "examples": [
     "The Thar desert and the Sahara are both hot deserts."
    ],
@@ -424,7 +424,7 @@
    "concept": "We know only one biosphere, so we cannot yet say how common they are.",
    "status": "idea",
    "definition": "No life has yet been found anywhere except on Earth, so every idea about biospheres rests on a single example.",
-   "description": "The last level is special. For organisms, populations, communities and ecosystems, scientists can compare many. For the biosphere they have exactly one.\n\nThis makes some questions very hard. Is a biosphere common on planets, or a rare accident? Must life be built on water and carbon? Nobody can say from one case.\n\nSo astronomers study the air of far planets for gases that living beings might make. In 2025 a team led by Nikku Madhusudhan, an astrophysicist born in India, reported signs of such a gas on a planet called K2-18b. It is a very long way off, about 124 light-years. Other teams studied the same measurements and did not find the signal convincing.",
+   "description": "The last level is special. For organisms, populations, communities and ecosystems, scientists can compare many. For the biosphere they have exactly one.\n\nThis makes some questions very hard. Is a biosphere common on planets, or a rare accident? Must life be built on water and carbon? Nobody can say from one case.\n\nSo astronomers study the air of far planets for gases that living beings might make. In 2025 a team led by Nikku Madhusudhan, an astrophysicist born in India, reported signs of such a gas on a planet called K2-18b. It is a very long way off, roughly 124 light-years. Other teams studied the same measurements and did not find the signal convincing.",
    "examples": [
     "Spacecraft are looking for signs of past life on Mars and studying the hidden oceans of Europa and Enceladus, which are moons of Jupiter and Saturn.",
     "A light-year is the distance light travels in a year, about 9.5 lakh crore kilometres."

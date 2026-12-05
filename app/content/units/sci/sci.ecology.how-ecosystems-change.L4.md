@@ -57,113 +57,228 @@
 - **pressure**: A push on a surface or on a living community that pushes it in some direction. *e.g.* A hunter who eats mussels puts pressure on mussels, and heavy grazing puts pressure on grass.
 
 ## Explanations
-### An ecosystem is a community of living beings together with their place, and what lives there depends on what happened before · *defined*
+### Ecosystem · *defined*
+**In short:** An ecosystem is a place and everyone living in it, each acting on the others.
+
 **Definition:** An ecosystem is all the living beings of a place together with the soil, water, air and sunlight of that place, each acting on the others.
 
-A pond is water, mud and sunlight. A pond is also the algae, snails, dragonfly young, frogs and bacteria who live there. Each acts on the others, and all of them act on the water and the mud. Scientists call the whole of this an ecosystem. An ecosystem can be as small as the water held in a tree hollow, or as large as the Western Ghats. Nobody can draw an exact edge round one. An ecosystem also has a history. Which beings live there today depends on who arrived earlier, and on the fires, floods and droughts of the past. So two hillsides with the same soil and rain can hold different communities.
+Let us start with a place you know: a pond.
+
+Picture the water, the mud and the sunlight. Now picture the algae, snails, dragonfly young, frogs and bacteria who live there. Each acts on the others, and all act on the water and the mud. Scientists call the whole of this an ecosystem.
+
+An ecosystem can be as small as the water held in a tree hollow, or as large as the Western Ghats. Nobody can draw an exact edge round one.
+
+Every ecosystem also has a history. Who lives there today depends on who arrived earlier, and on the fires, floods and droughts of the past. So two hillsides with the same soil and rain can hold different communities.
 - e.g. A banyan tree is an ecosystem for fig wasps, barbets, mynas, squirrels, bats, ants and the fungi in the bark.
 - e.g. The British scientist Arthur Tansley first used the word 'ecosystem' in print in 1935. By the usual account, his younger colleague Roy Clapham suggested the word.
 - e.g. The puddle that forms in the same dip every monsoon has algae, mosquito young and water beetles within days.
 - **Arthur Tansley, in 1935:** Tansley argued that living beings cannot be studied apart from the soil, water and weather they live in. The whole system is the thing to study. He chose a word that sounds like physics, because he wanted to stop people describing a forest as if it were one giant living being.
 - **The Tolkappiyam, the old Tamil book of grammar and poetry:** The Tolkappiyam describes several kinds of land, each called a tinai. For each land the book lists the season, the trees, the birds, the animals, the water, the people's work and the mood of its poems. A place and those who live there are named as one thing. Scholars date the book very differently. Some place it before the common era and some a few centuries after. About two thousand years ago is a rough guide, and it was long before the word 'ecosystem'.
-### Succession: bare ground fills with life in a rough order, as the island of Krakatau showed · *defined*
+### Succession · *defined*
+**In short:** Bare ground fills with life in a rough order, as on Krakatau.
+
 **Definition:** Succession is the change in the community of a place over time, as some kinds of living beings arrive and others are replaced.
 
-In August 1883 the volcano Krakatau, between Java and Sumatra, exploded. The islands that remained were buried in hot ash many metres deep. By all the evidence, no plant or animal on them lived through the blast. Nine months later a visiting scientist searched one island and reported a single small spider. After three years, a botanist found a thin film of blue-green bacteria on the ash, and ferns and a few grasses. After about fourteen years there was tall grassland with a few small trees and shrubs. After about fifty years the island was under closed forest. Nobody had planted anything. This change, from bare ground to a full community, is called succession. The arrivals came in a rough order, and that order is seen in many places.
+Now let us watch an ecosystem change. In August 1883 the volcano Krakatau, between Java and Sumatra, exploded. The islands that remained were buried in hot ash many metres deep. By all the evidence, no plant or animal on them lived through the blast.
+
+Then life came back, step by step. Nine months later a visiting scientist reported a single small spider. After three years a botanist found blue-green bacteria on the ash, and ferns and a few grasses. After about fourteen years there was tall grassland with a few small trees. After about fifty years the island was under closed forest. Nobody had planted anything.
+
+This change, from bare ground to a full community, is called succession. The arrivals came in a rough order, and that order is seen in many places.
 - e.g. The spider probably arrived by air. Young spiders of many kinds let out a silk thread and sail on the wind.
 - e.g. The first plants on Krakatau came as light spores on the wind and as seeds that float in sea water, such as coconuts.
 - e.g. Fig trees arrived later, as seeds in the droppings of birds and fruit bats who flew about 40 kilometres across the sea.
 - e.g. Today the islands hold more than two hundred kinds of plants. That is still fewer than the forests of nearby Java.
 - e.g. In this lesson 'life' means living beings, from lichens to elephants. Scientists have no single agreed definition of life, and a few cases, such as viruses, sit on the edge.
-### On bare rock the first arrivals make the first soil, and this takes centuries · *defined*
+### Primary succession · *defined*
+**In short:** On bare rock, lichens make the first soil, and it takes centuries.
+
 **Definition:** Primary succession is succession that starts where there is no soil at all, such as new lava, bare rock or fresh sand.
 
-Bare rock holds no water and offers nothing to a root. So who can live there? The first to settle are usually blue-green bacteria, lichens and mosses. A lichen is a partnership. A fungus builds the body and holds water, and tiny green algae inside make food from sunlight. Lichens cling to bare rock and release weak acids that slowly loosen grains of the rock. Dust catches in them. When parts of a lichen die, they mix with the dust. That mixture is the first thin soil. Mosses and small ferns root in it and add more. This work is very slow. A layer of soil as thick as your finger can take several hundred years to form.
+Krakatau began as ash. Now think of ground with no soil at all, like bare rock. It holds no water and offers nothing to a root. So who can live there?
+
+The first to settle are usually blue-green bacteria, lichens and mosses. A lichen is a partnership. A fungus builds the body and holds water, and tiny green algae inside make food from sunlight.
+
+Lichens cling to rock and release weak acids that slowly loosen grains of it. Dust catches in them. When parts of a lichen die, they mix with the dust. That mixture is the first thin soil. Mosses and small ferns root in it and add more.
+
+This work is very slow. A layer of soil as thick as your finger can take several hundred years to form.
 - e.g. The grey-green and orange patches on old temple walls, gravestones and tree trunks are lichens.
 - e.g. Look at the walls of an old fort for this order. First bare stone, then lichen crusts, then moss in the damp joints, then a fern, then a peepal seedling.
 - e.g. In 2016 Toby Spribille reported that many lichens hold a third partner, a yeast, which had been missed for over 140 years.
 - e.g. Scientists call these first settlers pioneer species.
-### Where soil remains, recovery is much faster, because seeds and roots are already waiting · *defined*
+### Secondary succession · *defined*
+**In short:** Where soil remains, recovery is fast, because seeds and roots are waiting.
+
 **Definition:** Secondary succession is succession on ground where the soil has survived, such as an abandoned field, a burnt hillside or a cleared plot.
 
-A field that a farmer stops ploughing is not bare in the way lava is bare. The soil is still there, and the soil is full of life. Seeds lie buried, some for years or even decades, waiting for light. Scientists call this store the soil seed bank. Roots and cut stumps send up new shoots. Birds perch on any post and drop seeds. So the change runs fast. In the first rains come quick-growing plants that people often call weeds. Within a few years there are shrubs and bamboo. In the wet hills of Northeast India, a plot left alone after farming is young forest in ten to twenty years. The same steps that took centuries on rock take decades here.
+Rock takes centuries. A field is different. Think of a field that a farmer stops ploughing. It is not bare in the way lava is bare. The soil is still there, and it is full of life.
+
+Seeds lie buried in it, some for years or even decades, waiting for light. Scientists call this store the soil seed bank. Roots and cut stumps send up new shoots. Birds perch on any post and drop seeds.
+
+So the change runs fast. In the first rains come quick-growing plants that people often call weeds. Within a few years there are shrubs and bamboo. In the wet hills of Northeast India, a plot left alone after farming is young forest in ten to twenty years.
+
+The same steps that took centuries on rock take decades here.
 - e.g. Many hill peoples of Northeast India farm by jhum. They clear a plot, grow crops for a year or two, and then leave the plot to regrow for many years.
 - e.g. In 1879 William Beal buried bottles of seeds in Michigan, in the United States, to see how long seeds live. When a bottle was dug up in 2021, after 142 years, some seeds still sprouted.
 - e.g. An empty plot in an Indian city goes from rubble to waist-high plants in one monsoon.
 - e.g. After a forest fire, many trees sprout again from roots that the soil protected.
 - **British forest officers in India in the 1800s, and many officials since:** They saw jhum as wasteful destruction of forest and tried to stop the practice. A cleared and burnt slope looked to them like ruin.
 - **P. S. Ramakrishnan, an Indian ecologist who studied jhum in Meghalaya from the 1970s:** He measured soil and regrowth on plots left for different numbers of years. Where a plot rested long enough, about ten years or more, soil and forest recovered well. The harm came when land ran short and the rest fell to four or five years. So he argued the method works with succession, and the trouble lies in the length of the rest.
-### Each stage changes the place, and so helps or blocks whoever comes next · *defined*
+### Helpers and blockers · *defined*
+**In short:** Each stage changes the place, and that helps or blocks whoever comes next.
+
 **Definition:** The plants of each stage change the soil, shade and moisture of the ground. Those changes can help later arrivals, hold them back, or make no difference to them.
 
-The first plants on open ground love full sun. As they grow, they cast shade, drop leaves and hold water in the soil. The ground under them becomes cool, damp and rich. That suits the seedlings of other kinds, who then grow up through them. In time the first plants stand in the shade of the newcomers, and their own seedlings cannot grow there. So the early plants change the place in a way that ends their own time. Some early plants do a special job. Plants of the pea family hold bacteria in their roots who take nitrogen from the air. Nitrogen is a food that plants need and that new ground lacks. But helping is not the only pattern. Some plants block others for years.
+So far we have watched who arrives. Now ask what each arrival does to the place.
+
+The first plants on open ground love full sun. As they grow, they cast shade, drop leaves and hold water in the soil. The ground under them becomes cool, damp and rich. That suits the seedlings of other kinds, who grow up through them. In time the first plants stand in the shade of the newcomers, and their own seedlings cannot grow there.
+
+Some early plants do a special job. Plants of the pea family hold bacteria in their roots who take nitrogen from the air. Nitrogen is a food that plants need and that new ground lacks.
+
+But helping is not the only pattern. Some plants block others for years.
 - e.g. In 1980 the volcano Mount St Helens in the United States buried a wide plain in ash. A purple lupin, a plant of the pea family, was among the first to grow there. Other plants later settled in the patches the lupins had enriched.
 - e.g. On that same plain, small burrowing animals called pocket gophers had survived underground. Their digging brought old soil and fungi up through the ash.
 - e.g. A thick mat of grass or of the shrub lantana can stop tree seeds from reaching the soil for many years.
 - e.g. Sun-loving trees such as the fast-growing macaranga come early in a forest gap. Shade-tolerant trees grow up slowly beneath them.
 - **Frederic Clements, an American plant scientist, in 1916:** Each stage prepares the ground for the next, in a fixed order, as a child grows into an adult. On his view the early plants exist to make way for the later ones.
 - **Joseph Connell and Ralph Slatyer, in 1977:** They went through the published studies and found three patterns. Sometimes early plants help later ones. Sometimes they hold later ones back until they die. Sometimes later ones simply grow more slowly and would have come anyway. No single rule fits every place.
-### Who arrives is partly chance, and the order of arrival can change what the place becomes · *defined*
+### Chance arrivals · *defined*
+**In short:** Seeds travel by wind, water and animals, so who arrives is partly chance.
+
 **Definition:** Seeds and animals reach new ground by wind, water and the bodies of other animals. Which ones arrive, and in which order, is partly a matter of chance.
 
-Where a seed lands depends on the wind, the water and the animals who carry seeds. Light seeds with fluff or wings ride the wind. Some seeds float on rivers and seas. Sticky or hooked seeds cling to fur. Seeds inside sweet fruit travel in the gut of a bird, a bat or an elephant and come out far away. So the plants that reach a new place first are the ones with the best means of travel, and the ones who happen to live nearby. Chance matters after that too. If one kind of plant arrives first and fills the space, a later kind may never get started. Scientists call this a priority effect. Two fields side by side, left alone in the same year, can turn into different communities.
+Who gets to arrive at all? That depends on how seeds travel.
+
+Light seeds with fluff or wings ride the wind. Some seeds float on rivers and seas. Sticky or hooked seeds cling to fur. Seeds inside sweet fruit travel in the gut of a bird, a bat or an elephant and come out far away.
+
+So the plants that reach a new place first are the ones with the best means of travel, and the ones who happen to live nearby. Where one seed lands and another does not is partly luck.
 - e.g. The seeds of the silk cotton tree drift on fluff. The winged seeds of many rainforest trees spin down like tiny helicopters.
 - e.g. A coconut can float in the sea for weeks and still sprout on a new beach.
-- e.g. On the new volcanic island of Surtsey, near Iceland, plants were few for twenty years. Then gulls began to nest there. They carried in seeds and their droppings fed the soil, and the number of plant kinds rose quickly.
 - e.g. Most seeds fall close to the parent plant. So bare ground beside an old forest fills far faster than bare ground a few kilometres away.
-### Does succession have a final stage? Scientists argued for fifty years · *debated*
+### Priority effect · *defined*
+**In short:** The kind that arrives first and fills the space can keep later kinds out.
+
+**Definition:** A priority effect is when the kind that arrives first and fills the space stops later kinds from getting started.
+
+Chance does not stop at who arrives. It also shapes what comes next.
+
+Picture a patch of bare ground. One kind of plant arrives first and fills the space. A later kind lands there too, but finds no room, so it may never get started. Scientists call this a priority effect.
+
+So the order of arrival can change what the place becomes. Two fields side by side, left alone in the same year, can turn into different communities.
+
+This is why succession is never fully predictable.
+- e.g. On the new volcanic island of Surtsey, near Iceland, plants were few for twenty years. Then gulls began to nest there. They carried in seeds and their droppings fed the soil, and the number of plant kinds rose quickly.
+### The climax debate · *debated*
+**In short:** Scientists argued for fifty years about whether succession has a final stage.
+
 **Definition:** A climax community is the name given to a stable community that was once thought to be the fixed end of succession in each climate.
 
-Leave a field alone in a rainy place and trees come. Does the change then stop? Frederic Clements said yes. In 1916 he wrote that each climate has one final community, the climax. He compared the whole community to a single living body that is born, grows up and matures. In 1926 Henry Gleason answered that this was wrong. Each kind of plant, he said, lives wherever the conditions suit that kind and the seeds happen to arrive. A community is a meeting of individuals with no plan. For about twenty years most ecologists followed Clements. Long records of real plots then showed that old forests keep changing, and that neighbouring plots often end up differently.
+We have seen a field turn to shrubs and then trees. Does the change ever stop?
+
+Leave a field alone in a rainy place and trees come. In 1916 Frederic Clements wrote that each climate has one final community, the climax. He compared the whole community to a single living body that is born, grows up and matures.
+
+In 1926 Henry Gleason answered that this was wrong. Each kind of plant, he said, lives wherever the conditions suit that kind and the seeds happen to arrive. A community is a meeting of individuals with no plan.
+
+For about twenty years most ecologists followed Clements. Long records of real plots then showed that old forests keep changing, and that neighbouring plots often end up differently.
 - e.g. A giant tree falls in an old rainforest. Sun-loving pioneers race up in the gap. So even the oldest forest holds young patches.
 - e.g. Pollen grains kept in lake mud show that forests kept changing their mix of trees over the last 10,000 years. Each kind of tree spread at a different speed.
 - e.g. Many old textbooks still draw succession as a staircase ending in one final forest.
 - **Frederic Clements, in his book 'Plant Succession', 1916:** The plants of a region act together like the organs of one body. Succession is that body growing up. Given time, every site in one climate reaches the same final community. His best evidence was the wide, even grasslands and forests of North America, which looked the same over hundreds of kilometres.
 - **Henry Gleason, in 1926:** No two patches of plants are quite alike. Each kind of plant spreads and survives by the needs of that kind alone. What we call a community is the overlap of many separate kinds at one spot. His best evidence was that plant kinds change gradually along a slope, each at a different point, with no sharp borders between communities.
 - **Most ecologists today:** Gleason was nearer the truth about how communities are put together. Clements was right that living beings change their place in ways that affect one another strongly. A forest is not one body, and a forest is also far more than a crowd of strangers.
-### Not every place becomes a forest: grasslands, scrub and deserts are full, ancient ecosystems · *defined*
+### Grasslands are ancient · *defined*
+**In short:** Not every place becomes a forest: grasslands are full, ancient ecosystems.
+
 **Definition:** A grassland or savanna is an ecosystem of grasses with few or scattered trees. Many are thousands or millions of years old and are kept open by dry seasons, fire, frost or grazing animals.
 
-Because succession often runs towards trees, people came to think that land without trees is damaged land. That is a mistake. In the high Nilgiri and Anamalai hills, dense little forests called sholas fill the folds of the hills. The open hilltops between them are grassland. For a long time foresters thought people had cleared those hilltops. Then scientists studied peat, the wet soil that builds up over thousands of years, from Nilgiri bogs. The peat showed that grasses have covered those hilltops for more than 20,000 years. Frost and fire keep tree seedlings out. Grasslands have their own beings, who live nowhere else. Planting trees on such land destroys one ecosystem to make a poorer copy of another.
+Because succession often runs towards trees, people came to think that land without trees is damaged land. That is a mistake.
+
+In the high Nilgiri and Anamalai hills, dense little forests called sholas fill the folds of the hills. The open hilltops between them are grassland. For a long time foresters thought people had cleared those hilltops.
+
+Then scientists studied peat, the wet soil that builds up over thousands of years, from Nilgiri bogs. The peat showed that grasses have covered those hilltops for more than 20,000 years. Frost and fire keep tree seedlings out.
+
+Grasslands have their own beings, who live nowhere else. Planting trees on such land destroys one ecosystem to make a poorer copy of another.
 - e.g. The Nilgiri tahr, a mountain goat of the Western Ghats, and the Nilgiri pipit, a small bird, need the open hill grasslands.
 - e.g. The great Indian bustard, blackbuck and Indian wolf live on the dry grasslands of the Deccan and Rajasthan. Fewer than 150 great Indian bustards are thought to remain.
 - e.g. From the 1800s, foreign wattle, eucalyptus and pine were planted over large parts of the Nilgiri grasslands.
 - e.g. In old land records in India, grasslands and scrub were often entered as 'wasteland'.
 - **Colonial foresters, and tree-planting programmes since:** Open land is land that has lost its forest, or land that is not yet used. Planting trees there improves it, gives timber and holds the soil. This view shaped a century of planting in India.
 - **Ecologists such as Jayashree Ratnam, Mahesh Sankaran and Abi Vanak, who study India's grasslands and savannas:** Fossil grass, old soils and the many grassland animals found nowhere else show that these lands are ancient. They store carbon below ground in deep roots, safe from fire. Calling them wasteland has let them be planted, ploughed and built over faster than any forest.
-### Animals carry the forest: most rainforest trees travel as seeds inside those who eat their fruit · *defined*
+### Seed dispersal · *defined*
+**In short:** Animals carry the forest: most rainforest trees travel as seeds inside fruit-eaters.
+
 **Definition:** Seed dispersal is the carrying of seeds away from the parent plant. In tropical forests, animals who eat fruit disperse the seeds of most kinds of trees.
 
-A tree cannot walk to an empty plot. In India's rainforests, the seeds of most kinds of trees are carried by animals. A fruit is the tree's payment for the journey. The animal eats the soft part and drops or passes the seed somewhere else. Hornbills swallow fruits whole and fly several kilometres before the seeds come out. Fruit bats carry figs across open land at night. Civets, bears, macaques and elephants all carry seeds. So when a cleared plot begins to turn back into forest, the tree seedlings mark where animals have been. A forest that has lost the large fruit-eaters still looks green. But the large-seeded trees stop spreading, and slowly the mix of trees changes.
+Now back to how forests move into new ground. A tree cannot walk to an empty plot. In India's rainforests, the seeds of most kinds of trees are carried by animals. A fruit is the tree's payment for the journey.
+
+The animal eats the soft part and drops or passes the seed somewhere else. Hornbills swallow fruits whole and fly several kilometres before the seeds come out. Fruit bats carry figs across open land at night. Civets, bears, macaques and elephants all carry seeds.
+
+So when a cleared plot begins to turn back into forest, the tree seedlings mark where animals have been.
+
+A forest that has lost the large fruit-eaters still looks green. But the large-seeded trees stop spreading, and slowly the mix of trees changes.
 - e.g. Aparajita Datta studied hornbills in Arunachal Pradesh. Under their nest and roost trees she found seeds and seedlings of dozens of kinds of forest trees.
 - e.g. Large seeds, such as those of wild nutmeg and wild mango, fit only in the mouths of large animals.
 - e.g. Ants carry small seeds underground, and squirrels bury seeds and forget some of them.
 - e.g. A fence post in an open field often has a ring of seedlings round it, sown by perching birds.
-### A keystone species holds a community together: the starfish experiment · *defined*
+### Keystone species · *defined*
+**In short:** A keystone species holds a community together, as the starfish experiment showed.
+
 **Definition:** A keystone species is a kind of living being whose effect on the community is very large compared with how many of them there are.
 
-In 1963 the American ecologist Robert Paine chose a stretch of rocky seashore in Washington State. Fifteen kinds of animals lived fixed or crawling on that rock: mussels, barnacles, limpets, sea snails and others. One kind of starfish hunted there, eating mostly mussels. Paine removed every starfish from one stretch, again and again, and left the next stretch alone. Within a year the number of kinds on that rock fell from fifteen to eight, as barnacles and then mussels crowded out the rest. Over five years mussels covered almost all of it. Where the starfish stayed, all fifteen kinds remained. Paine named such a being a keystone species. A keystone is the top stone of a stone arch. Take that stone out and the arch falls.
+Animals carry seeds, so some animals matter far more than their numbers. Here is a famous test.
+
+In 1963 the American ecologist Robert Paine chose a stretch of rocky seashore in Washington State. Fifteen kinds of animals lived there: mussels, barnacles, limpets, sea snails and others. One kind of starfish hunted there, eating mostly mussels.
+
+Paine removed every starfish from one stretch, again and again, and left the next stretch alone. Within a year the kinds there fell from fifteen to eight, as barnacles and then mussels crowded out the rest. Over five years mussels covered almost all of it. Where the starfish stayed, all fifteen kinds remained.
+
+Paine named such a being a keystone species. A keystone is the top stone of a stone arch. Take it out and the arch falls.
 - e.g. The starfish were few. The mussels were thousands. The few controlled what the thousands could do.
 - e.g. Paine's stretch of rock was only about 8 metres long. He pulled the starfish off by hand and threw them into deeper water.
 - e.g. In the Aleutian Islands of Alaska, sea otters eat sea urchins. James Estes compared islands with and without otters in the 1970s. Without otters, urchins grazed the underwater kelp forests down to bare rock.
 - e.g. Paine first used the word 'keystone' for this in 1969.
 - **Robert Paine, in papers of 1966 and 1969:** A hunter who eats the strongest competitor stops that competitor from taking all the space. So a hunter can raise the number of kinds in a community. This turned the common view upside down.
 - **L. Scott Mills, Michael Soulé and Daniel Doak, in 1993:** They warned that 'keystone' was being used for almost any animal people cared about. A being's effect can be large in one place and small in another. They asked that the word be kept for cases where the effect has been measured.
-### Is the tiger a keystone species? The claim is common, and the direct evidence is thin · *debated*
+### Tiger as keystone · *debated*
+**In short:** The tiger is often called a keystone, but the direct evidence is thin.
+
 **Definition:** A top predator is a hunter whom no other animal regularly hunts. Tigers are top predators, and they are often called keystone species.
 
-A tiger eats about 50 large animals a year, mostly deer and wild pigs. So tigers hold down the numbers of plant-eaters, and plant-eaters shape the forest. That is the reasoning behind calling the tiger a keystone. But nobody can remove tigers from one forest and keep them in a matching forest, as Paine did with starfish. So the evidence is indirect. One clue comes from the Andaman Islands. Spotted deer were brought there about a hundred years ago, and no large hunter lives there. On some islands the deer now eat many of the tree seedlings. Many scientists prefer another word for the tiger: an umbrella species. A tiger needs a large area with plenty of prey. Protect that, and thousands of other beings are sheltered too.
-- e.g. India's 2022 count estimated about 3,700 wild tigers, roughly three-quarters of all the wild tigers in the world.
-- e.g. Project Tiger began in 1973 with nine reserves. India now has more than fifty.
+Is the tiger a keystone? The claim is common, so let us test it.
+
+A tiger eats about 50 large animals a year, mostly deer and wild pigs. So tigers hold down the numbers of plant-eaters, and plant-eaters shape the forest. That is the reasoning behind the claim.
+
+But nobody can remove tigers from one forest and keep them in a matching forest, as Paine did with starfish. So the evidence is indirect.
+
+One clue comes from the Andaman Islands. Spotted deer were brought there about a hundred years ago, and no large hunter lives there. On some islands the deer now eat many of the tree seedlings.
 - e.g. Sariska in Rajasthan and Panna in Madhya Pradesh lost every tiger to poaching in the 2000s. Tigers were later brought back to both.
 - e.g. Leopards and dholes, the wild dogs of Indian forests, hunt the same deer. So when tigers go, other hunters may partly take their place.
-- **Conservation groups and India's tiger programme:** The tiger sits at the top of the food web. A forest that can feed tigers must have healthy numbers of deer, enough grass and water, and little disturbance. Saving tigers has in fact protected large forests and the rivers that begin in them.
 - **Ecologists who ask for measured evidence, such as those who study dholes and leopards:** No study in India has yet shown forest plants changing because tigers were lost, with other causes ruled out. Where other hunters remain, the effect may be small. The tiger may matter most as a reason people agree to protect land.
 - **People who live in and beside tiger forests, and scholars such as Ramachandra Guha:** Many tiger reserves were made by moving out villages of Adivasi and other forest peoples. These scholars ask why a forest's health should be judged by one animal. They also ask why people who lived beside tigers for centuries were treated as the problem.
-### Elephants reshape the land they live on: paths, clearings, water holes and seeds · *defined*
+### Umbrella species · *defined*
+**In short:** Protect a tiger's wide home and thousands of other beings are sheltered too.
+
+**Definition:** An umbrella species is a kind of living being whose need for a large area shelters many other beings when that area is protected.
+
+Because the keystone claim is hard to prove, many scientists prefer another word for the tiger: an umbrella species.
+
+Think of an umbrella held over a crowd. A tiger needs a large area with plenty of prey. So a forest big enough for tigers must also hold deer, grass and water, and many other beings.
+
+Protect that area, and thousands of other beings are sheltered too.
+- e.g. India's 2022 count estimated about 3,700 wild tigers, roughly three-quarters of all the wild tigers in the world.
+- e.g. Project Tiger began in 1973 with nine reserves. India now has more than fifty.
+- **Conservation groups and India's tiger programme:** The tiger sits at the top of the food web. A forest that can feed tigers must have healthy numbers of deer, enough grass and water, and little disturbance. Saving tigers has in fact protected large forests and the rivers that begin in them.
+- **Ecologists who ask for measured evidence, such as those who study dholes and leopards:** No study in India has yet shown forest plants changing because tigers were lost, with other causes ruled out. Where other hunters remain, the effect may be small. The tiger may matter most as a reason people agree to protect land.
+### Ecosystem engineers · *defined*
+**In short:** Elephants reshape their land: paths, clearings, water holes and seeds.
+
 **Definition:** An ecosystem engineer is a living being who changes the physical place, and so makes or removes homes for many others.
 
-An Asian elephant eats about 150 kilograms of plants a day and walks many kilometres to find them. On the way she changes the land. She pushes over small trees and opens clearings where grass and seedlings get light. Her herd's paths become trails for deer, bears and people. In the dry season elephants dig in sandy river beds until water seeps in, and other animals drink there after them. An elephant's dung holds seeds, and feeds dung beetles, fungi and termites. In 1994 Clive Jones and two colleagues gave a name to beings who work on a place in this way: ecosystem engineers. How much elephants change a place depends on their numbers and on how freely they can move.
+Some beings matter for what they do to the land itself. Think of an elephant. An Asian elephant eats about 150 kilograms of plants a day and walks many kilometres to find them.
+
+On the way she changes the land. She pushes over small trees and opens clearings where grass and seedlings get light. Her herd's paths become trails for deer, bears and people. In the dry season elephants dig in sandy river beds until water seeps in, and other animals drink there after them. Her dung holds seeds, and feeds dung beetles, fungi and termites.
+
+In 1994 Clive Jones and two colleagues named beings who work on a place in this way ecosystem engineers.
+
+How much elephants change a place depends on their numbers and on how freely they can move.
 - e.g. In West Bengal, Nitin Sekar and Raman Sukumar studied the chalta tree, also called elephant apple. Elephants ate most of the hard fruits and carried the seeds far. Smaller animals carried some seeds when the fruits softened.
 - e.g. In the rainforests of Central Africa, many trees with large seeds are spread almost only by forest elephants.
 - e.g. Rainwater collects in elephant footprints, and frogs have been found breeding in these small pools.
@@ -171,18 +286,34 @@ An Asian elephant eats about 150 kilograms of plants a day and walks many kilome
 - **The Arthashastra, a book on running a kingdom, by the usual account about two thousand years old:** The book tells a king to set aside elephant forests at the borders of the kingdom and to guard them. Killing an elephant there was to be punished most severely. The reason given was the army's need for elephants. The effect was to protect large forests.
 - **Ahimsa Campos-Arceiz and Steve Blake, in a review of 2011:** They called elephants the 'megagardeners of the forest'. Elephants move more seeds, of more kinds, over longer distances than any other land animal. Where elephants are lost, some trees may slowly disappear.
 - **Farmers who live beside elephant forests in Assam, Odisha, Karnataka and Tamil Nadu:** An elephant herd can eat a family's whole crop in one night, and people and elephants both die in these meetings every year. For these families the elephant is a daily danger as well as a wonder. Any plan to protect elephants has to be fair to them.
-### Many keystone beings are small or little loved: fig trees, termites and vultures · *defined*
+### Small keystones · *defined*
+**In short:** Many keystone beings are small or little loved: figs, termites and vultures.
+
 **Definition:** Keystone species are found among plants, insects, fungi and scavengers as well as among large animals.
 
-Tigers and elephants are famous. Many beings who hold communities together are not. Fig trees are one example. Most forest trees fruit in one season. Fig trees of different kinds fruit at different times, so some fig tree is in fruit in every month. In lean months, hornbills, barbets, bats and monkeys live largely on figs. Termites are another example. They eat dead wood and dry grass, and carry the goodness underground. Vultures are a third. From the 1990s, India lost more than 95 of every 100 vultures. A medicine given to cattle, called diclofenac, poisoned the vultures who ate the dead cattle. Carcasses then lay rotting, and the numbers of stray dogs rose.
+Tigers and elephants are famous. Many beings who hold communities together are not.
+
+Fig trees are one example. Most forest trees fruit in one season. Fig trees of different kinds fruit at different times, so some fig tree is in fruit in every month. In lean months, hornbills, barbets, bats and monkeys live largely on figs.
+
+Termites are another. They eat dead wood and dry grass, and carry the goodness underground.
+
+Vultures are a third. From the 1990s, India lost more than 95 of every 100 vultures. A medicine given to cattle, called diclofenac, poisoned the vultures who ate the dead cattle. Carcasses then lay rotting, and the numbers of stray dogs rose.
 - e.g. John Terborgh proposed in 1986 that figs are keystone plants, from his study of a rainforest in Peru.
 - e.g. Each kind of fig tree is pollinated by one or a few kinds of tiny wasp, who can breed only inside that kind of fig.
 - e.g. In the 1990s the scientist Vibhu Prakash counted vultures at Bharatpur in Rajasthan and saw them collapse. In 2004 a team led by Lindsay Oaks showed that diclofenac was the cause.
 - e.g. India banned diclofenac for animals in 2006. One study in 2024 estimated that losing the vultures caused about 1 lakh extra human deaths a year for several years. It pointed to diseases spread from carcasses and dogs. This estimate is disputed.
-### People have shaped ecosystems for thousands of years, and scientists argue about fire in the forest · *debated*
+### People and fire · *debated*
+**In short:** People have shaped ecosystems for thousands of years, and fire in the forest is argued over.
+
 **Definition:** Many ecosystems that look wild have been shaped for a very long time by the fires, farming, grazing and protection of the people living in them.
 
-The Soliga people have lived in the Biligiri Rangana hills of Karnataka for many centuries. By their own account, they used to set small ground fires in the dry leaves early each year. These cool fires cleared the forest floor and brought fresh grass. In the 1970s the hills became a wildlife sanctuary, and all fire was banned. The Soligas say that since then the foreign shrub lantana has taken over the forest floor. They also say a plant that lives on tree branches and weakens the trees has spread on the amla trees. Scientists have worked with them to test this. Some results support the Soligas, and other scientists fear that any fire harms seedlings and soil.
+So far we have watched nature change by itself. People have long been part of the story too.
+
+The Soliga people have lived in the Biligiri Rangana hills of Karnataka for many centuries. By their own account, they used to set small ground fires in the dry leaves early each year. These cool fires cleared the forest floor and brought fresh grass.
+
+In the 1970s the hills became a wildlife sanctuary, and all fire was banned. The Soligas say that since then the foreign shrub lantana has taken over the forest floor. They also say a plant that lives on tree branches and weakens the trees has spread on the amla trees.
+
+Scientists have worked with them to test this. Some results support the Soligas. Other scientists fear that any fire harms seedlings and soil.
 - e.g. Sacred groves, called kavu in Kerala, devarakadu in Karnataka and kovil kaadu in Tamil Nadu, are patches of old forest that villages have protected for generations.
 - e.g. Aboriginal peoples in Australia have burnt small patches of land in a careful pattern for tens of thousands of years.
 - e.g. One of the emperor Ashoka's pillar edicts, from about 243 BCE, orders that forests must not be burnt without good reason or to kill living beings.
@@ -190,10 +321,18 @@ The Soliga people have lived in the Biligiri Rangana hills of Karnataka for many
 - **Soliga elders, and researchers such as Nitin Rai and Siddappa Setty who have worked with them:** Frequent small fires kept fuel low and held back lantana and tree parasites. Stopping all fire let dry matter and lantana build up, so the rare fires that now happen are fierce. People who have lived in a forest for centuries are part of how that forest works.
 - **Forest departments, and ecologists who study fire damage:** Repeated fire kills tree seedlings, burns the leaf layer that feeds the soil and favours a few fire-hardy plants. Lantana itself burns hot and regrows well after fire. With more people and drier years, lighting fires on purpose is too risky.
 - **William Cronon, an American historian, in an essay of 1995:** The idea of 'wilderness', a place untouched by people, is a recent invention. Almost every such place had people living in it who were moved out. He argued that asking nature to be untouched makes us blind to the nature we live in.
-### A newcomer from another land can take over and hold succession in place · *debated*
+### Invasive species · *debated*
+**In short:** A newcomer from another land can take over and hold succession in place.
+
 **Definition:** An invasive species is a kind of living being who was carried by people to a new region. There she spreads and pushes out many of the beings who lived there before.
 
-Lantana is a shrub with small orange and pink flowers, and comes from the Americas. Lantana plants were brought to India as garden plants in the early 1800s. Here no insect or disease holds them back. Birds eat the berries and carry the seeds everywhere. Lantana now forms thickets taller than a person across large areas of forest. One study in 2020 found lantana in about 40 of every 100 parts of India's tiger forests. Under the thickets, grass and tree seedlings get little light. So succession stalls. Should people try to clear every lantana plant? Some say yes. Others say it cannot be done, and that the forest is becoming a new kind of ecosystem that includes lantana.
+The Soligas spoke of lantana. Let us look at it closely. Lantana is a shrub with small orange and pink flowers, from the Americas. It was brought to India as a garden plant in the early 1800s.
+
+Here no insect or disease holds lantana back. Birds eat the berries and carry the seeds everywhere. Lantana now forms thickets taller than a person across large areas of forest. One study in 2020 found it in about 40 of every 100 parts of India's tiger forests.
+
+Under the thickets, grass and tree seedlings get little light. So succession stalls.
+
+Should people clear every lantana plant? Some say yes. Others say it cannot be done, and that the forest is becoming a new kind of ecosystem that includes lantana.
 - e.g. A thorny tree from the Americas was planted across dry parts of India for firewood and to hold sand. People call these trees seemai karuvelam in Tamil Nadu and gando baval in Gujarat. They have spread over grasslands and tank beds.
 - e.g. Water hyacinth, a floating plant from South America, covers ponds and backwaters across India and shades the water beneath.
 - e.g. Most plants and animals carried to new lands do not take over. Tomatoes, chillies and potatoes all came to India from the Americas.
@@ -201,20 +340,48 @@ Lantana is a shrub with small orange and pink flowers, and comes from the Americ
 - **Daniel Simberloff, an American ecologist, and most managers of protected forests:** Invasive species are among the main causes of extinction, above all on islands. Where a newcomer is spreading, early removal is cheap and later removal is nearly impossible. Giving up means losing beings who live nowhere else.
 - **Richard Hobbs, an Australian ecologist, and the writer Emma Marris:** Some changed places can never be returned to what they were. They are 'novel ecosystems', new mixtures that still shelter life and do useful work. Money is limited, so people should choose where to fight and where to accept the new mixture.
 - **Ecologists who study lantana in India, such as Ninad Mungi and Ankila Hiremath:** Clearing lantana works only if native plants are helped to return at once. Otherwise lantana or another invader fills the gap within a few years. The question to ask of any clearing plan is what will grow there afterwards.
-### A damaged ecosystem can recover, but past a certain point may settle into a different state · *defined*
-**Definition:** Resilience is how much disturbance an ecosystem can take and still return to much the same community. A tipping point is the level of damage past which it settles into a different, lasting state.
+### Resilience · *defined*
+**In short:** A healthy ecosystem can take a lot of harm and bounce back.
 
-A clear lake has plants rooted on the bottom. The plants hold the mud down and shelter tiny animals who eat floating algae. Now let sewage and farm fertiliser wash in, a little more each year. For a long time the lake stays clear. Then, in one season, floating algae turn the water green. The green water shades the bottom plants, and they die. With the plants gone, mud stirs up and feeds more algae. The lake stays green even if the sewage is cut back to the old level. The lake has tipped into a second stable state. In 1973 the Canadian ecologist C. S. Holling gave the name resilience to how far a system can be pushed before this happens.
-- e.g. Several lakes in Bengaluru have turned green or foamed after years of sewage flowing in.
+**Definition:** Resilience is how much disturbance an ecosystem can take and still return to much the same community.
+
+Ecosystems can recover, but not without limit. Think of a clear lake. Plants are rooted on its bottom. They hold the mud down and shelter tiny animals who eat floating algae.
+
+Now let sewage and farm fertiliser wash in, a little more each year. For a long time the lake stays clear. It takes the harm and bounces back.
+
+In 1973 the Canadian ecologist C. S. Holling gave a name to this staying power: resilience.
+
+A coral reef shows it too.
 - e.g. A coral reef can recover from one season of very warm water. If warm seasons come too often, seaweeds cover the dead coral and young corals find no place to settle.
-- e.g. When too much of a rainforest is cut, the remaining patches dry out at the edges, burn more easily and may turn to scrub.
-- e.g. A tipped lake can sometimes be brought back, but usually only by cutting pollution far below the level at which the lake tipped.
 - **C. S. Holling, in 1973, and Marten Scheffer, a Dutch lake scientist, since the 1990s:** Ecosystems do not always change smoothly. They can absorb harm for years with little sign and then switch quickly. So a place that looks fine may be close to a tipping point.
 - **Ecologists who are cautious about tipping points, such as those who reviewed the evidence in 2020 and later:** Clear cases are known from lakes and some reefs. For many other ecosystems the change is gradual, with no sudden switch. They warn that speaking of tipping points everywhere can lead people to think nothing matters until the edge is reached.
-### Should people plant a forest, or let one grow back? Both are tried in India · *debated*
+### Tipping point · *defined*
+**In short:** Past a certain damage, a place settles into a different, lasting state.
+
+**Definition:** A tipping point is the level of damage past which an ecosystem settles into a different, lasting state.
+
+Resilience has a limit. What happens past it?
+
+Go back to the lake. Keep adding sewage, and then, in one season, floating algae turn the water green. The green water shades the bottom plants, and they die. With the plants gone, mud stirs up and feeds more algae.
+
+Now the lake stays green even if the sewage is cut back to the old level. It has tipped into a second stable state.
+
+This is why a place that still looks fine may be close to its edge.
+- e.g. Several lakes in Bengaluru have turned green or foamed after years of sewage flowing in.
+- e.g. When too much of a rainforest is cut, the remaining patches dry out at the edges, burn more easily and may turn to scrub.
+- e.g. A tipped lake can sometimes be brought back, but usually only by cutting pollution far below the level at which the lake tipped.
+### Restoration · *debated*
+**In short:** Planting helps in some places and waiting works in others, and both are tried in India.
+
 **Definition:** Restoration is work people do to help a damaged ecosystem recover. It ranges from only removing the cause of harm to planting hundreds of kinds of native plants.
 
-If a forest can grow back unaided, should people plant at all? There are real cases on each side. In the Anamalai hills near Valparai, Divya Mudappa and T. R. Shankar Raman have restored patches of damaged rainforest since about 2001. Lantana had choked those patches. The team cleared the lantana and planted seedlings of more than a hundred native kinds of tree. After some years, the planted patches held more kinds of trees than similar patches left alone. Elsewhere, where old forest stands close by and no invader blocks the ground, forest returns at almost no cost when cutting, fire and grazing stop. So the honest answer depends on the place.
+A damaged place may not heal alone. So should people plant a forest, or let one grow back? There are real cases on each side.
+
+In the Anamalai hills near Valparai, Divya Mudappa and T. R. Shankar Raman have restored patches of damaged rainforest since about 2001. Lantana had choked those patches. The team cleared the lantana and planted seedlings of more than a hundred native kinds of tree. After some years, the planted patches held more kinds of trees than similar patches left alone.
+
+Elsewhere, where old forest stands close by and no invader blocks the ground, forest returns at almost no cost when cutting, fire and grazing stop.
+
+So the honest answer depends on the place.
 - e.g. At Auroville in Tamil Nadu, people began in 1968 on a bare, eroded red plateau. They first built small earth banks to hold rainwater, then planted trees. Much of the plateau is now woodland.
 - e.g. In 1979 Jadav Payeng began planting bamboo, and then trees, on a bare sandbar of the Brahmaputra near Jorhat in Assam. The forest is reported to cover several hundred hectares now. Elephants and deer visit.
 - e.g. Akira Miyawaki, a Japanese botanist, taught a method of planting native saplings very close together, three or more to each square metre. Many Indian cities now have such plots.
@@ -222,28 +389,62 @@ If a forest can grow back unaided, should people plant at all? There are real ca
 - **Robin Chazdon, an American forest ecologist:** Across the tropics, forests that regrow unaided recover many of their kinds of trees within decades, at a small fraction of the cost of planting. Planted trees often die for lack of care. Where seed sources are near, the best help is to protect the land and wait.
 - **Restoration teams such as the Nature Conservation Foundation in the Anamalais:** Small patches far from old forest, or smothered by invaders, do not recover unaided in a human lifetime. Careful planting of many native kinds, matched to the place, restarts the process. The planted trees then draw in birds who bring more seeds.
 - **Critics of fast city forests, including several Indian ecologists:** Dense planting gives quick green cover, and that has value in a city. But the method is costly, and long-term results are little studied. In dry regions whose natural cover is open scrub or grassland, a dense thicket is the wrong aim.
-### How long does healing take? Tree cover returns in decades, and an old forest takes centuries · *defined*
+### Recovery times · *defined*
+**In short:** Tree cover returns in decades, and an old forest takes centuries.
+
 **Definition:** Different parts of an ecosystem recover at different speeds. Soil and tree cover can return in decades. The full mix of species and the largest old trees take a century or more.
 
-People ask if a forest can 'grow back'. The useful question is which part, and how soon. One large study gathered records from more than 70 regrowing tropical forests in the Americas and West Africa. Soil richness was back in about 10 years. The number of kinds of trees neared that of old forest in about 25 to 60 years. But which kinds were present still differed after 100 years, and the total weight of wood took more than 120 years. Some things take longer still. A hornbill can nest only in a hollow in a very large tree, and such a tree may be 200 years old. So a young forest and an old forest are not the same, though both look green from the road.
+If a forest can grow back, how long does it take? The useful question is which part, and how soon.
+
+One large study gathered records from more than 70 regrowing tropical forests in the Americas and West Africa. Soil richness was back in about 10 years. The number of kinds of trees neared that of old forest in about 25 to 60 years. But which kinds were present still differed after 100 years, and the total weight of wood took more than 120 years.
+
+Some things take longer still. A hornbill can nest only in a hollow in a very large tree, and such a tree may be 200 years old.
+
+So a young forest and an old forest are not the same, though both look green from the road.
 - e.g. A forest of 30-year-old trees may have as many kinds of trees as an old forest, and none of the big hollow trunks.
 - e.g. The oldest trees in India's rainforests are thought to be several hundred years old.
 - e.g. Thick, spongy forest soil with a deep layer of rotting leaves takes many decades to rebuild after a slope is cleared.
 - e.g. This is the reason scientists say that protecting an old forest is worth far more than planting a new one of the same size.
-### 'Healed', 'damaged' and 'balance of nature' are human words, and science cannot say what a place should be · *idea*
+### Healed back to what · *idea*
+**In short:** Science can measure change, but it cannot say what a place ought to be.
+
 **Definition:** Ecology can measure what lives in a place and how the community is changing. It has no measure of what a place ought to be.
 
-A doctor knows what a healed arm is, because she knows what a healthy arm does. What is a healed ecosystem? Healed back to what? A lake could be compared with last year, with a hundred years ago or with the time before people farmed nearby. Each choice gives a different target, and science cannot settle which one to pick. People once spoke of a 'balance of nature', a steady state that nature keeps. Long records show no such steady state. Numbers rise and fall, and communities shift. People also forget. Each generation takes the nature of their own childhood as normal. In 1995 the fisheries scientist Daniel Pauly named this the shifting baseline. So choosing a target for a place is a choice about what people value.
-- e.g. An elder in a fishing village may remember fish as long as her arm. Her grandchild thinks hand-sized fish are normal.
+Now we reach the hard part. Ecology can describe change. Can it say when a place is healed?
+
+A doctor knows what a healed arm is, because she knows what a healthy arm does. What is a healed ecosystem? Healed back to what? A lake could be compared with last year, with a hundred years ago or with the time before people farmed nearby. Each choice gives a different target, and science cannot settle which one to pick.
+
+People once spoke of a 'balance of nature', a steady state that nature keeps. Long records show no such steady state. Numbers rise and fall, and communities shift.
+
+So choosing a target for a place is a choice about what people value.
 - e.g. The British ecologist Charles Elton wrote in 1930 that the balance of nature does not exist and perhaps never has.
 - e.g. The Nilgiri hilltops were grassland for 20,000 years and are now planted woods that people have known for 100 years. Should they be 'restored' to grassland?
 - e.g. After the nuclear accident at Chernobyl in 1986, people left a wide zone. Wolves, deer and wild boar are now common there. Is that land damaged, or healed?
 - **Aldo Leopold, an American forester, in an essay published in 1949:** Leopold held that land has health as a body has. A thing is right, he wrote, when it tends to keep the wholeness, stability and beauty of the living community. He would call a pond with frogs, fish and reeds well, and the same pond choked by sewage, with only 1 or 2 kinds left, sick. So there is a real difference between a well and a sick land, even if it is hard to measure.
 - **Daniel Botkin, an American ecologist, in a book of 1990:** Nature never stood still, so there is no single natural state to return to. People must decide what they want from a place and say so openly. Pretending that nature gives the answer hides a human choice.
-### The Sangam poets of Tamil country named a landscape that appears when two others dry out · *idea*
+### Shifting baseline · *defined*
+**In short:** Each generation takes the nature of its own childhood as normal.
+
+**Definition:** The shifting baseline is the way each generation takes the nature of its own childhood as normal, so slow losses go unnoticed.
+
+One reason the target keeps moving is that people forget.
+
+Think how you decide what a normal river or forest looks like. You use what you saw when you were small. Your parents used what they saw, and their parents what they saw.
+
+So a place can lose a little in each generation, and nobody feels the loss. In 1995 the fisheries scientist Daniel Pauly named this the shifting baseline.
+- e.g. An elder in a fishing village may remember fish as long as her arm. Her grandchild thinks hand-sized fish are normal.
+### Palai, the dry land · *idea*
+**In short:** The Sangam poets named a landscape that appears when hills and forests dry out.
+
 **Definition:** Old Tamil poetry divides the land into kinds called tinai. It treats one of them, palai, as a state that other lands pass into in a harsh season.
 
-Tamil poems written about two thousand years ago sort the land into kinds. Kurinji is the hill country. Mullai is the forest and pasture. Marutham is the farmland by rivers. Neithal is the seashore. A fifth, palai, is the parched land. The old tradition says palai has no ground of its own. By the usual account, a passage in the epic Silappatikaram, written later than the early poems, says this. Hill and forest take on the form of palai when the summer sun dries them. When the rains return, palai becomes hill and forest again. So these poets did not see a landscape as fixed. They saw that one place can pass from one state to another and back. They wrote as poets, and they measured nothing.
+We end where Tamil poets began, with a landscape that is not fixed.
+
+Tamil poems written about two thousand years ago sort the land into kinds called tinai. Kurinji is the hill country. Mullai is the forest and pasture. Marutham is the farmland by rivers. Neithal is the seashore. A fifth, palai, is the parched land.
+
+The old tradition says palai has no ground of its own. By the usual account, a passage in the epic Silappatikaram, written later than the early poems, says this. Hill and forest take on the form of palai when the summer sun dries them. When the rains return, palai becomes hill and forest again.
+
+So these poets saw that one place can pass from one state to another and back. They wrote as poets, and they measured nothing.
 - e.g. The kurinji shrub, who gives the hill land its name, flowers once in about twelve years and turns Nilgiri slopes blue.
 - e.g. Each tinai in the poems has its own flower, tree, bird, animal, water source and way of earning a living.
 - e.g. A dry deciduous forest in Tamil Nadu looks grey and leafless in April and deep green in November.

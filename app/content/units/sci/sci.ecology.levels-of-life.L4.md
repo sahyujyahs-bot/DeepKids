@@ -57,151 +57,304 @@
 - **Reflection**: What you see when light bounces back from a smooth surface. *e.g.* You see your face in the water of a still tank, as a reflection.
 
 ## Explanations
-### Five levels, each one inside the next · *defined*
+### Five levels of life · *defined*
+**In short:** Life can be studied at five sizes, each one inside the next.
+
 **Definition:** The levels of life are five sizes at which ecologists study living beings: organism, population, community, ecosystem and biosphere.
 
-Take one house crow in Chennai. Alone, the crow is an organism, which means one living being. With all the other house crows of the city, the crow is part of a population. With the mynas, the neem trees, the squirrels, the ants and the moulds of the city, the crow is part of a community. Add the air, the rain, the soil, the sunshine and the heat of the city, and you have an ecosystem. Add every ecosystem on Earth, and you have the biosphere. Each level contains the one before, as a district contains a town.
+Think of the address you wrote on a slip of paper: street, town, state, country. Each line sits inside the next one. Life has an address like this too.
+
+Take one house crow in Chennai. Alone, the crow is an organism, which means one living being. With all the other house crows of the city, the crow is part of a population. With the mynas, the neem trees, the squirrels, the ants and the moulds of the city, the crow is part of a community. Add the air, the rain, the soil, the sunshine and the heat of the city, and you have an ecosystem. Add every ecosystem on Earth, and you have the biosphere.
+
+The next cards take these five one at a time. Each level contains the one before, as a district contains a town.
 - e.g. One chital, the chital herd of Bandipur, all the living beings of Bandipur, Bandipur forest with its soil and streams, the living Earth.
 - e.g. One coconut palm, the palms of one Kerala village, the village's plants, animals and microbes, the village with its backwater and monsoon, the living Earth.
-### An organism is one living being, and 'one' is not always easy to count · *debated*
+### Organism · *debated*
+**In short:** An organism is one living being, but counting "one" is not always easy.
+
 **Definition:** An organism is a single living being who feeds, grows and responds as a whole. Science has no final definition of life, and no final rule for what counts as one organism.
 
-One crow is plainly one. Now look at Thimmamma Marrimanu, a banyan in Anantapur district of Andhra Pradesh. Their crown covers about 19,000 square metres, which is more than two football fields, held up by thousands of prop roots that look like separate trunks. The banyan is counted as one tree. In Utah, in the United States, a grove of about 47,000 aspen trunks grows from one shared root system, and scientists count that as one organism too. A coral is a colony of thousands of tiny animals joined by living tissue. Is a coral one, or many?
+We start at the smallest level. One crow is plainly one organism. But nature is not always so tidy.
+
+Picture Thimmamma Marrimanu, a banyan in Anantapur district of Andhra Pradesh. Their crown covers about 19,000 square metres, which is more than two football fields. Thousands of prop roots hold it up and look like separate trunks. Yet the banyan is counted as one tree.
+
+In Utah, in the United States, a grove of about 47,000 aspen trunks grows from one shared root system. Scientists count that as one organism too. A coral is a colony of thousands of tiny animals joined by living tissue. Is a coral one, or many?
 - e.g. A lichen on a rock looks like one being. Each lichen is a fungus and an alga living as one body, and in 2016 Toby Spribille found a yeast, a third partner, in many of them.
 - e.g. Ginger and turmeric spread by underground stems. A whole patch may be one plant.
 - e.g. A honeybee cannot live alone for more than a few days. The hive feeds, breathes, keeps a steady heat and has young as a unit.
 - **Most school books:** One body with one skin is one organism. This works for crows, cats and people, and it is where the idea came from.
 - **William Morton Wheeler, an American insect scientist, in 1911:** An ant colony behaves as one organism. The workers are like the colony's cells, and the queen is like the part that makes eggs. He called this a superorganism.
 - **Botanists who study plants that spread by roots and runners:** They use two words. A 'genet' is everything grown from one seed, however many trunks. A 'ramet' is one trunk or shoot. Asking which is the real organism has no single answer.
-### Some living beings move between being one and being many · *defined*
+### One cell or one body · *defined*
+**In short:** Some living beings are many single cells at one time and one body at another.
+
 **Definition:** A slime mould is a living being whose single cells live apart when food is plentiful and join into one moving body when food runs out.
 
-In forest soil lives a slime mould named Dictyostelium. For most of their life, each one is a single cell, creeping about alone and eating bacteria. Each is an organism. When the food runs out, the cells send out a chemical call. As many as a lakh of them stream together and form one slug a millimetre or two long. The slug crawls towards light as a single body. Then the slug rises into a thin stalk with a ball of spores on top. About a fifth of the cells form the stalk and die, and the rest are carried off as spores.
+Now take the puzzle further. Some living beings turn from many ones into one body.
+
+In forest soil lives a slime mould named Dictyostelium. For most of their life, each one is a single cell, creeping about alone and eating bacteria. Each is an organism.
+
+When the food runs out, the cells send out a chemical call. As many as a lakh of them stream together and form one slug a millimetre or two long. The slug crawls towards light as a single body.
+
+Then the slug rises into a thin stalk with a ball of spores on top. About a fifth of the cells form the stalk and die. The rest are carried off as spores.
 - e.g. The American biologist John Tyler Bonner filmed this in the 1940s, and went on studying slime moulds for about seventy years.
 - e.g. Your own body began as one cell and is now many lakh crore cells who cannot live apart.
 - **Biologists who study how bodies of many cells first arose:** The slime mould shows the step from one-celled life to many-celled bodies still happening today. The line between a crowd and a body can be crossed in a few hours.
 - **Biologists who study cheating, such as Joan Strassmann and David Queller:** The slug is a crowd with conflicts. Some strains push others into the dying stalk and take the spore places. So the slug is less of a single being than a crow is.
-### You are one organism who carries a community · *defined*
+### Microbiome · *defined*
+**In short:** You are one organism, and also a home for many tiny living beings.
+
 **Definition:** The microbiome is all the bacteria and other tiny living beings who live on and inside a larger living being.
 
-Count the cells in a human body, as Ron Sender, Shai Fuchs and Ron Milo did in 2016. An adult has about 30 lakh crore cells of their own. The same body carries about 38 lakh crore bacteria, mostly in the gut. Together the bacteria weigh only about 200 grams, because each one is so small. They belong to hundreds of species. They digest parts of food you cannot digest, make some vitamins, and train your body's defences. So at the first level you are one organism. Look closer, and you are also a place where populations live.
+We have asked when many make one. Now ask the opposite: how many live inside one?
+
+In 2016 Ron Sender, Shai Fuchs and Ron Milo counted the cells in a human body. An adult has about 30 lakh crore cells of their own. The same body carries about 38 lakh crore bacteria, mostly in the gut. Together the bacteria weigh only roughly 200 grams, because each one is so small.
+
+They belong to hundreds of species. They digest parts of food you cannot digest, make some vitamins, and train your body's defences. We call this crowd your microbiome. So you are one organism, and also a place where many other living beings live.
 - e.g. A termite cannot digest wood. Microbes living in the termite's gut do it.
 - e.g. A cow gets most of her food from what the microbes in her first stomach make out of grass.
 - e.g. A spoon of curd adds crores of living bacteria to the community in your gut.
 - **Lynn Margulis, an American biologist, in 1991:** A host and all their microbes should be thought of as one unit of life. She called it a holobiont.
 - **Critics such as Nancy Moran and Daniel Sloan, in 2015:** Most gut bacteria are picked up fresh in each life and can live elsewhere. They have their own interests. Calling host and microbes one unit hides this.
-### A population: all of one species in one place · *defined*
+### Species · *defined*
+**In short:** A species is one kind of living being.
+
+**Definition:** A species is one kind of living being, though scientists have no single agreed rule for where one species ends.
+
+Before we climb to the next level, we need one word. A house crow and a myna are plainly different kinds of bird. Each kind is a species.
+
+A tiger is one species, and a banyan is another. We use the word whenever we ask about all of one kind together.
+
+Where one species ends and the next begins is not settled, and scientists still argue about it. The next card uses the word at once.
+- e.g. A house crow is one species and a myna is another.
+- e.g. An Asiatic lion is one species and a neem tree is another.
+### Population · *defined*
+**In short:** A population is all of one species in one place.
+
 **Definition:** A population is all the living beings of one species who live in one place at one time.
 
-The second level gathers together everyone of one kind. A species is one kind of living being, though scientists have no single agreed rule for where one species ends. All the Asiatic lions of India, in the Gir forest and the land around it in Gujarat, are a population. They were counted as 674 in 2020 and 891 in 2025. A population has features that no single lion has. It has a number. It has a birth rate and a death rate. It has a mix of ages. It can grow or shrink while every lion simply lives a lion's life.
+Now we can climb to the second level. Gather everyone of one species in one place, and you have a population.
+
+All the Asiatic lions of India, in the Gir forest and the land around it in Gujarat, are a population. They were counted as 674 in 2020 and 891 in 2025.
+
+A population has features that no single lion has. It has a number. It has a birth rate and a death rate. It has a mix of ages. It can grow or shrink while every lion simply lives a lion's life.
 - e.g. The tulsi plants of one street, the house sparrows of one village, the mosquitoes of one pond.
 - e.g. The Nilgiri tahr live in several separate hill ranges of the Western Ghats, so they form several populations.
 - e.g. A zoologist who asks 'how does this lion hunt?' studies an organism. One who asks 'why are there 891?' studies a population.
-### A community: all the populations living together · *defined*
+### Community · *defined*
+**In short:** A community is every species living together in one place.
+
 **Definition:** A community is all the populations of different species who live in the same place and affect one another.
 
-The third level gathers every kind. In 1877 the German zoologist Karl Möbius was asked why some oyster beds in the North Sea gave fewer oysters. He found he could not answer by studying oysters alone. Each bed also held mussels, crabs, worms, starfish, seaweeds and far more. They ate each other, sheltered each other and competed for room. He gave this living whole a name, which in English is 'community'. One fig tree shows the same thing. A banyan in fruit feeds barbets, mynas, koels, bats, squirrels and monkeys, and houses ants, tiny fig wasps, moulds and bacteria.
+A population holds only one kind of living being. The third level gathers every kind.
+
+In 1877 the German zoologist Karl Möbius was asked why some oyster beds in the North Sea gave fewer oysters. He found he could not answer by studying oysters alone. Each bed also held mussels, crabs, worms, starfish, seaweeds and far more. They ate each other, sheltered each other and competed for room.
+
+He gave this living whole a name, which in English is 'community'.
+
+One fig tree shows the same thing. A banyan in fruit feeds barbets, mynas, koels, bats, squirrels and monkeys. It also houses ants, tiny fig wasps, moulds and bacteria.
 - e.g. A rock pool on the Goa coast: barnacles, limpets, small fish, seaweeds, crabs, and the bacteria on every surface.
 - e.g. A handful of garden soil holds a community of thousands of species, nearly all too small to see.
-### Is a community a real unit, or a crowd that happens to share a place? · *debated*
+### Community: unit or crowd? · *debated*
+**In short:** Scientists argue whether a community is one real whole or a crowd that overlaps.
+
 **Definition:** Ecologists have disagreed for a century about whether the species of a community belong together as a unit or simply overlap.
 
-Walk up a hill in the Western Ghats. Low down you find one set of trees. Higher up there is another set, and on top there is grassland with small patches of forest called sholas. Do these sets have edges, like countries? Or does each species thin out at their own height, so that the sets blur into each other? Two American botanists gave opposite answers, and the argument shaped ecology.
+We have called a community a living whole. Is it really one?
+
+Walk up a hill in the Western Ghats. Low down you find one set of trees. Higher up there is another set, and on top there is grassland with small patches of forest called sholas.
+
+Do these sets have edges, like countries? Or does each species thin out at their own height, so that the sets blur into each other?
+
+Two American botanists gave opposite answers, and the argument shaped ecology. Their views are set out below.
 - e.g. A sharp edge: the line between a shola forest and the grassland beside it is often only a few steps wide.
 - e.g. A blur: walking from wet Kerala to dry Tamil Nadu across a pass, the trees change little by little over many kilometres.
 - **Frederic Clements, in 1916:** A plant community is like one great organism. It is born, grows, matures and has parts that belong together.
 - **Henry Gleason, in 1926:** Each species spreads wherever the conditions suit them. A community is whatever happens to overlap in one spot. His paper was largely ignored for years, and most ecologists came round to his side only decades later.
 - **Robert Whittaker, in the 1950s:** He measured trees all the way up mountain slopes in the United States. Mostly, each species rose and faded at a different height, as Gleason said. But some species do depend closely on others, so a few sharp groupings are real.
-### An ecosystem: the community together with its non-living surroundings · *defined*
+### Ecosystem · *defined*
+**In short:** An ecosystem is a community together with the non-living things around it.
+
 **Definition:** An ecosystem is a community of living beings together with the non-living things around them, such as water, air, soil, light and heat, all acting on each other.
 
-The fourth level adds what is not alive. A fish cannot be understood without water, or a tree without soil and light. In the early 1930s the English botanist Arthur Tansley wanted one word for living beings and their surroundings taken as a single working whole. He asked a younger colleague, Roy Clapham, to think of one. Clapham suggested 'ecosystem', and Tansley put it in print in 1935. An ecosystem can be any size. A puddle is one. So are a village tank, the Sundarbans and the Thar desert.
+A community is only the living beings. The fourth level adds what is not alive.
+
+A fish cannot be understood without water, or a tree without soil and light. In the early 1930s the English botanist Arthur Tansley wanted one word for living beings and their surroundings taken as a single working whole. He asked a younger colleague, Roy Clapham, to think of one. Clapham suggested 'ecosystem', and Tansley put it in print in 1935.
+
+An ecosystem can be any size. A puddle is one. So are a village tank, the Sundarbans and the Thar desert.
 - e.g. A village tank, called an eri in Tamil Nadu: lotus, fish, frogs, kingfishers and algae, with the water, the mud, the sunlight and the bund that people built.
 - e.g. A cup of rainwater held in a hollow of a tree, with mosquito larvae, bacteria and rotting leaves, is a complete small ecosystem.
 - e.g. The difference from a community: the community is who lives there. The ecosystem is who lives there and what they live in.
-### Ecosystems sit inside ecosystems, and none has a wall · *defined*
+### Open ecosystems · *defined*
+**In short:** Ecosystems sit inside ecosystems, and none has a wall.
+
 **Definition:** An ecosystem is open. Water, air, energy and living beings cross its edges all the time.
 
-A tree hollow is inside a forest, the forest is inside a river valley, and the valley is inside the Western Ghats. Each is an ecosystem, and where one stops is decided by the person studying it. Tansley wrote that we separate ecosystems in our minds in order to study them. Nothing in nature seals them off. Every year, wind carries dust from the Sahara desert in Africa across the Atlantic Ocean. About 22,000 tonnes of phosphorus, a mineral that plants need, lands on the Amazon rainforest in that dust. That is about as much as the rain and rivers wash out of the forest each year. A desert feeds a forest an ocean away.
+Since an ecosystem can be any size, ecosystems fit inside each other. A tree hollow is inside a forest, the forest is inside a river valley, and the valley is inside the Western Ghats. Each is an ecosystem, and where one stops is decided by the person studying it.
+
+Tansley wrote that we separate ecosystems in our minds in order to study them. Nothing in nature seals them off.
+
+Every year, wind carries dust from the Sahara desert in Africa across the Atlantic Ocean. About 22,000 tonnes of phosphorus, a mineral that plants need, lands on the Amazon rainforest in that dust. That is about as much as the rain and rivers wash out of the forest each year. A desert feeds a forest an ocean away.
 - e.g. Amur falcons breed in Siberia and northern China, rest in Nagaland by the lakh each October, and fly on over India and the Arabian Sea to southern Africa.
 - e.g. The monsoon lifts water from the Indian Ocean and drops it on a ragi field in Karnataka.
 - e.g. A river carries soil from Himalayan slopes to the mangroves of the Sundarbans.
 - **Ecologists who study one lake or one forest:** Drawing an edge is useful. Inside it they can measure what comes in, what goes out and what goes round.
 - **Fishing, herding and forest peoples, such as the Irular fishers of Pichavaram:** A place is known by what flows through it: the tides, the seasons, the fish that come and go. A place and its flows are not two things.
-### Tinai: five landscapes in Tamil poetry, about 2,000 years ago · *defined*
+### Tinai · *defined*
+**In short:** Tamil poets sorted the land into five landscapes about 2,000 years ago.
+
 **Definition:** Tinai is the old Tamil way of dividing the land into five kinds of landscape, each with its own plants, animals, waters, seasons and ways of living.
 
-Long before the word 'ecosystem', Tamil poets of the Sangam age sorted the land into five tinai. Kurinji is the mountains. Mullai is the forest and pasture. Marutham is the farmland by rivers. Neythal is the seashore. Paalai is the dry wasteland. Each is named after a flower that grows there. The old grammar book called the Tolkappiyam lists what belongs to each one. It names the trees, the birds, the animals, the water sources, the food, the work people do, the season and the time of day. A poet who named a bird had told the listener the whole landscape.
+The word 'ecosystem' is recent, but the idea of a landscape as a whole is far older. Long before the word, Tamil poets of the Sangam age sorted the land into five tinai.
+
+Kurinji is the mountains. Mullai is the forest and pasture. Marutham is the farmland by rivers. Neythal is the seashore. Paalai is the dry wasteland. Each is named after a flower that grows there.
+
+The old grammar book called the Tolkappiyam lists what belongs to each one. It names the trees, the birds, the animals, the water sources, the food, the work people do, the season and the time of day. A poet who named a bird had told the listener the whole landscape.
 - e.g. Kurinji is named after the kurinji flower of the high hills, which blooms once in twelve years.
 - e.g. Neythal has the shark, the sea crow, the screwpine, salt pans and fishing people.
 - e.g. Marutham has the buffalo, the heron, the lotus, the river, the paddy field and farming people.
 - **The Sangam poets and the Tolkappiyam:** People, their work and even their feelings belong to the landscape, along with its plants and animals. Each tinai has its own mood in a poem.
 - **Modern ecologists:** An ecosystem is described by what can be measured: species, water, minerals, energy. For a long time ecologists studied places as if people stood outside them. Many now say that was a mistake.
-### A city is an ecosystem too · *defined*
+### Urban ecosystem · *defined*
+**In short:** A city is an ecosystem too, with people as one of its species.
+
 **Definition:** An urban ecosystem is a town or city studied as an ecosystem, with people as one of its species.
 
-It is easy to think ecosystems are far away, in forests and seas. The ecologist Harini Nagendra has spent years studying Bengaluru as one. The old city was built around hundreds of tanks, joined in chains so that one overflowed into the next. The tanks held rain, fed wells, cooled the air, and gave homes to fish, birds and water plants. As tanks were filled in and built over, floods and summer heat both grew worse. Where neighbours joined to bring a lake back, as at Kaikondrahalli lake, the birds and fish returned within a few years.
+So far our examples were forests, tanks and seas. It is easy to think ecosystems are far away. But the place where you live is one too.
+
+The ecologist Harini Nagendra has spent years studying Bengaluru as an ecosystem. The old city was built around hundreds of tanks, joined in chains so that one overflowed into the next. The tanks held rain, fed wells, cooled the air, and gave homes to fish, birds and water plants.
+
+As tanks were filled in and built over, floods and summer heat both grew worse. Where neighbours joined to bring a lake back, as at Kaikondrahalli lake, the birds and fish returned within a few years.
 - e.g. A city's crows, rats, dogs, pigeons, peepal trees and people form a community that is found in almost no forest.
 - e.g. A street with large trees can be several degrees cooler on a hot afternoon than a street with none.
-### The biosphere: every place on Earth where life is found · *defined*
+### Biosphere · *defined*
+**In short:** The biosphere is all the places on Earth where life is found.
+
 **Definition:** The biosphere is the part of the Earth where living beings are found, together with all those living beings.
 
-The fifth level has only one member. In 1875 the Austrian geologist Eduard Suess needed a word for the zone of the Earth's surface where life dwells. He called it the biosphere, and used the word only briefly. In 1926 the Russian scientist Vladimir Vernadsky gave it its full meaning. He argued that living beings are not passengers on the planet. Taken together, they are a force that reshapes its rocks, air and water, as strong as volcanoes or rivers. The biosphere includes the air where birds fly, all the oceans, the soil, and rock far below ground.
+The fifth level has only one member: all the ecosystems together.
+
+In 1875 the Austrian geologist Eduard Suess needed a word for the zone of the Earth's surface where life dwells. He called it the biosphere, and used the word only briefly.
+
+In 1926 the Russian scientist Vladimir Vernadsky gave it its full meaning. He argued that living beings are not passengers on the planet. Taken together, they are a force that reshapes its rocks, air and water, as strong as volcanoes or rivers.
+
+The biosphere includes the air where birds fly, all the oceans, the soil, and rock far below ground.
 - e.g. Limestone hills are built from the shells of sea animals who lived long ago.
 - e.g. Scientists also name the non-living layers: the atmosphere (air), the hydrosphere (water) and the lithosphere (rock). The biosphere runs through all three.
-### The biosphere reaches into places with no sunlight at all · *defined*
+### How far life reaches · *defined*
+**In short:** Life is found from high in the sky to deep in rock and the deepest sea.
+
+**Definition:** The biosphere reaches from the high air to the deepest sea and deep into the rock.
+
+How big is the biosphere? Let us see how far life reaches.
+
+In 1973 a vulture struck an aeroplane about 11,300 metres above West Africa. Small shrimp-like animals live at the bottom of the deepest ocean trench, nearly 11 kilometres down. Microbes live in tiny cracks in rock several kilometres below the ground.
+
+So life fills a layer that runs from the high air to deep underground. Set beside the size of the Earth, that layer is thin, as the examples show.
+- e.g. Bar-headed geese have been tracked crossing the Himalayas at about 7,000 metres on their way to and from India.
+- e.g. Top to bottom, the biosphere is about 20 kilometres thick. The Earth is about 12,700 kilometres across.
+### Chemosynthesis · *defined*
+**In short:** Some bacteria make food from chemicals, so life can live without sunlight.
+
 **Definition:** Chemosynthesis is the making of food using the energy in chemicals, with no light needed. Some bacteria do this.
 
-How far does life reach? In 1973 a vulture struck an aeroplane about 11,300 metres above West Africa. Small shrimp-like animals live at the bottom of the deepest ocean trench, nearly 11 kilometres down. Microbes live in tiny cracks in rock several kilometres below the ground. In 1977 the little submarine Alvin dived 2.5 kilometres down near the Galápagos Islands to look at hot springs on the sea floor. Everyone on the team was a geologist. They expected bare rock. They found tube worms two metres long, clams and crabs, in total darkness. A student named Colleen Cavanaugh worked out how in 1981. Bacteria inside the worms make food from chemicals in the hot water.
-- e.g. Bar-headed geese have been tracked crossing the Himalayas at about 7,000 metres on their way to and from India.
+You might think all life needs sunlight. In 1977 the little submarine Alvin dived 2.5 kilometres down near the Galápagos Islands to look at hot springs on the sea floor. Everyone on the team was a geologist. They expected bare rock.
+
+Instead they found tube worms two metres long, clams and crabs, in total darkness.
+
+A student named Colleen Cavanaugh worked out how in 1981. Bacteria inside the worms make food from chemicals in the hot water. This is called chemosynthesis.
 - e.g. By some estimates, microbes living deep in rock and under the sea floor are a large share of all the bacteria on Earth.
-- e.g. Top to bottom, the biosphere is about 20 kilometres thick. The Earth is about 12,700 kilometres across.
-### Who makes up the biosphere, by weight · *defined*
+### Biomass · *defined*
+**In short:** Plants are most of the weight of life, and animals are a tiny part.
+
 **Definition:** Biomass is the weight of living beings. Scientists compare groups by the weight of carbon in their bodies.
 
-In 2018 Yinon Bar-On, Rob Phillips and Ron Milo added up the best estimates for every group of living beings. Of all the weight of life on Earth, plants are about 82 parts in 100. Bacteria are about 13. All animals together are less than half of 1 part. All eight hundred crore humans are about one part in ten thousand. Now look only at mammals, the animals with hair who feed their young on milk. About 60 parts in 100 of all the mammal weight are farm animals such as cattle and pigs. About 36 are humans. About 4 are every wild mammal, from mice to whales.
-- e.g. Of the weight of all birds on Earth, about 70 parts in 100 are farm chickens and other poultry.
+We have seen where life lives. Now ask how much of it there is, and who makes it up. Scientists answer by weighing, and call the weight of living beings biomass.
+
+In 2018 Yinon Bar-On, Rob Phillips and Ron Milo added up the best estimates for every group of living beings. Of all the weight of life on Earth, plants are about 82 out of every 100. Bacteria are about 13. All animals together are less than half of 1 part. All eight hundred crore humans are about one in ten thousand.
+
+Now look only at mammals, the animals with hair who feed their young on milk. About 60 out of every 100 of all the mammal weight are farm animals such as cattle and pigs. About 36 are humans. About 4 are every wild mammal, from mice to whales.
+- e.g. Of the weight of all birds on Earth, about 70 out of every 100 are farm chickens and other poultry.
 - e.g. The fungi of the world weigh about six times as much as all the animals.
-### Is an ecosystem a someone? Rivers as persons in law · *debated*
+### Rivers as persons · *debated*
+**In short:** Some laws now treat a river as a person, and people disagree about it.
+
 **Definition:** Some countries and courts have given a river or a forest the rights of a person in law. People disagree about whether this is right and whether it works.
 
-The levels are a scientist's list. Many peoples have long treated a river, a mountain or a forest as a living someone. Some laws now do the same. In 2008 Ecuador wrote the rights of nature into its constitution. In March 2017 New Zealand's parliament made the Whanganui River a person in law, after the Māori people of the river had asked for this for well over a century. That same month the High Court of Uttarakhand declared the Ganga and the Yamuna to be legal persons. India's Supreme Court put that order on hold a few months later.
+We have weighed the biosphere like a thing. But is an ecosystem a someone? Many peoples have long treated a river, a mountain or a forest as a living someone. Some laws now do the same.
+
+In 2008 Ecuador wrote the rights of nature into its constitution. In March 2017 New Zealand's parliament made the Whanganui River a person in law. The Māori people of the river had asked for this for well over a century.
+
+That same month the High Court of Uttarakhand declared the Ganga and the Yamuna to be legal persons. India's Supreme Court put that order on hold a few months later. Four views follow.
 - e.g. A Māori saying of the Whanganui people is 'I am the river, and the river is me'.
 - e.g. Sacred groves, called kaavu in Kerala and devarakadu in Karnataka, have been protected as the home of a deity for centuries, and often hold trees found nowhere else nearby.
 - **The Whanganui iwi, the Māori people of the river:** The river is an ancestor and a living whole, from the mountains to the sea. The law has only caught up with what was always so.
 - **Christopher Stone, an American law professor, in 1972:** Companies and ships are already persons in law. Giving a river that standing lets someone speak for it in court when it is harmed.
 - **The Uttarakhand state government, in its appeal:** If a river is a person, who answers when the river floods and people die? And a river that crosses several states cannot be looked after by one state's officers.
 - **Many scientists:** An ecosystem has no edge, as an earlier card showed. A person in law needs a clear body. Protection is better written as rules about what people may do.
-### People tried to build a second biosphere, and learned how hard it is · *defined*
+### Biosphere 2 · *defined*
+**In short:** A sealed copy of the biosphere showed how hard one is to build.
+
 **Definition:** A closed ecosystem is one that is sealed so that no air, water or food goes in or out. Only light and heat cross its walls.
 
-In 1991 eight people, four women and four men, were sealed inside a huge glass building in the Arizona desert, named Biosphere 2. Biosphere 1 is the Earth. Inside were a small rainforest, a sea with a coral reef, a desert, a farm and about 3,800 species. The plan was to live for two years on what the building recycled. Within sixteen months the oxygen in the air had fallen from 21 parts in 100 to about 14, like the air on a high mountain. Microbes in the rich soil were using it up, and the carbon dioxide they made was soaked up by the concrete walls. Oxygen had to be pumped in. Many of the pollinating insects died. Ants and cockroaches multiplied.
+If we understand the biosphere, can we build one? People tried.
+
+In 1991 eight people, four women and four men, were sealed inside a huge glass building in the Arizona desert, named Biosphere 2. Biosphere 1 is the Earth. Inside were a small rainforest, a sea with a coral reef, a desert, a farm and about 3,800 species. The plan was to live for two years on what the building recycled.
+
+Within sixteen months the oxygen had fallen from 21 out of every 100 to about 14, like the air on a high mountain. Microbes in the rich soil were using it up, and the concrete walls soaked up the carbon dioxide they made. Oxygen had to be pumped in. Many of the pollinating insects died. Ants and cockroaches multiplied.
 - e.g. In 1960 an Englishman, David Latimer, planted a spiderwort in a large glass bottle. He is reported to have last watered the bottle in 1972 and then sealed it, and the plant has gone on growing.
 - e.g. The International Space Station recycles most of its water, but food is still sent up from Earth.
 - e.g. In 2017 and 2018, student volunteers in Beijing lived for 370 days in a sealed cabin called Lunar Palace 1, growing much of their own food.
 - **Journalists and scientists who judged Biosphere 2 in the early 1990s:** Biosphere 2 was showmanship, and pumping in oxygen meant it had failed.
 - **Scientists who later studied its records, and crew members such as Jane Poynter:** The surprises were the result. Nobody had predicted the oxygen loss. It showed how much the real biosphere does that we have not yet understood.
-### The list of levels is a tool that people made · *debated*
+### Biome · *defined*
+**In short:** A biome is a group of alike ecosystems, such as all the rainforests.
+
+**Definition:** A biome is a large type of ecosystem, such as tropical rainforest or hot desert.
+
+We have met ecosystems of every size, and the biosphere as the largest. Some books add one more step between them.
+
+Think of a rainforest in the Western Ghats and a rainforest in the Amazon. They are different ecosystems, yet they are alike in kind. A group of alike ecosystems is a biome.
+
+So the Thar desert and the Sahara belong to one biome, hot desert. Where it fits in the list of levels is taken up two cards on.
+- e.g. The Thar desert and the Sahara are both hot deserts.
+### Levels are a tool · *debated*
+**In short:** People made the list of levels, because each level suits a different question.
+
 **Definition:** The levels of life are a way of sorting that helps scientists ask questions. Scientists disagree about how many levels there are and how real they are.
 
-Open three science books and you may find three lists. Some add levels below the organism: cell, tissue, organ. Some add 'biome' or 'landscape' between ecosystem and biosphere. A biome is a large type of ecosystem, such as tropical rainforest or hot desert. The five in this lesson are the commonest. This tells you something. Nature did not hand us the list. People made it, because each level suits a different kind of question. Whether the levels are also real divisions in nature is argued.
+Now we have all the levels. Did nature give us the list, or did people draw it?
+
+Open three science books and you may find three lists. Some add levels below the organism: cell, tissue, organ. Some add the biome between ecosystem and biosphere. The five in this lesson are the commonest.
+
+This tells you something. Nature did not hand us the list. People made it, because each level suits a different kind of question. Whether the levels are also real divisions in nature is argued.
 - e.g. 'Why did this frog die?' is a question about an organism. 'Why are frogs vanishing from this hill?' is about a population. 'What happens to the insects when the frogs go?' is about a community.
 - e.g. A lichen does not fit: one body, yet a community of at least two species.
 - **Eugene Odum, whose 1953 textbook taught the levels to generations of students:** The levels are real steps. At each one, new features appear that the level below does not have.
 - **Timothy Allen and Thomas Starr, in 1982:** Levels depend on the observer. What you see depends on the size of your measuring frame and how long you watch.
 - **Angela Potochnik and Brian McGill, in 2012:** The neat ladder misleads. A whale and a bacterium are both organisms, yet a whale is home to whole ecosystems of bacteria. Nature is not stacked as tidily as the diagram.
-### We know of only one biosphere · *idea*
+### Only one biosphere · *idea*
+**In short:** We know only one biosphere, so we cannot yet say how common they are.
+
 **Definition:** No life has yet been found anywhere except on Earth, so every idea about biospheres rests on a single example.
 
-For organisms, populations, communities and ecosystems, scientists can compare many. For the biosphere they have exactly one. This makes some questions very hard. Is a biosphere common on planets, or a rare accident? Must life be built on water and carbon? Nobody can say from one case. So astronomers study the air of far planets for gases that living beings might make. In 2025 a team led by Nikku Madhusudhan, an astrophysicist born in India, reported signs of such a gas on a planet called K2-18b, about 124 light-years away. Other teams studied the same measurements and did not find the signal convincing.
+The last level is special. For organisms, populations, communities and ecosystems, scientists can compare many. For the biosphere they have exactly one.
+
+This makes some questions very hard. Is a biosphere common on planets, or a rare accident? Must life be built on water and carbon? Nobody can say from one case.
+
+So astronomers study the air of far planets for gases that living beings might make. In 2025 a team led by Nikku Madhusudhan, an astrophysicist born in India, reported signs of such a gas on a planet called K2-18b. It is a very long way off, roughly 124 light-years. Other teams studied the same measurements and did not find the signal convincing.
 - e.g. Spacecraft are looking for signs of past life on Mars and studying the hidden oceans of Europa and Enceladus, which are moons of Jupiter and Saturn.
 - e.g. A light-year is the distance light travels in a year, about 9.5 lakh crore kilometres.
 - **Nikku Madhusudhan and his team at Cambridge:** The planet's light shows hints of a gas that, on Earth, is made only by living beings such as sea algae. More observing time can test it.
 - **Other astronomers who re-examined the measurements:** The hint is too weak to count, the gas could be another one, and such gases might form without life.
-### Old pictures of worlds within worlds · *idea*
+### Worlds within worlds · *idea*
+**In short:** Old traditions also pictured wholes nested inside wholes.
+
 **Definition:** Many traditions have described the world as nested wholes in which each part holds or reflects the rest.
 
-The idea that a small thing sits inside a larger whole, and depends on it, is much older than ecology. Each tradition drew the picture in its own way. Read them beside the scientist's five levels. Notice what each one includes that the others leave out.
+We end where we began, with things inside bigger things, like an address. The idea that a small thing sits inside a larger whole, and depends on it, is much older than ecology.
+
+Each tradition drew the picture in its own way. Read them beside the scientist's five levels. Notice what each one includes that the others leave out.
 - e.g. A ripple in a pond has its own shape, yet it is made of the pond's water.
 - **The Avatamsaka Sutra, a Buddhist text loved by the Huayan school of China from about the 7th century CE:** It gives the picture of Indra's net. The net stretches without end, with a jewel at every knot, and every jewel reflects all the others.
 - **The Maha Upanishad:** It holds the well-known line that, for those of generous heart, the whole world is one family.
