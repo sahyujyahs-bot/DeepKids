@@ -21,10 +21,11 @@
  ],
  "explanations": [
   {
-   "concept": "A sound starts when something shakes",
+   "term": "Vibration",
+   "concept": "Every sound starts when something shakes.",
    "status": "defined",
    "definition": "A vibration is a quick shaking to and fro. Every sound starts with a vibration.",
-   "description": "Hit a drum, and the skin shakes to and fro, too quickly to count. Pluck a stretched rubber band, and the band becomes a blur. A quick shaking to and fro is called a vibration. When the shaking stops, the sound stops. Rest a finger on a ringing steel tumbler, and the ring ends at once. So to find where a sound comes from, look for the thing that is vibrating.",
+   "description": "Think of the last loud sound you heard. Something made it, and that something was moving.\n\nHit a drum, and the skin shakes to and fro, too quickly to count. Pluck a stretched rubber band, and it becomes a blur. Rest a finger on a ringing steel tumbler, and the ring ends at once.\n\nThat quick shaking has a name, a vibration. When the shaking stops, the sound stops.\n\nSo to find where a sound comes from, look for the thing that is vibrating.",
    "examples": [
     "A few grains of rice on a drum skin jump when the drum is struck.",
     "A bee's hum comes from wings beating very quickly.",
@@ -36,10 +37,11 @@
    "perspectives": []
   },
   {
-   "concept": "The shake is passed along by the air, and the air stays where it is",
+   "term": "How sound travels",
+   "concept": "The shake is passed along by the air, and the air stays where it is.",
    "status": "defined",
    "definition": "Sound travels when each bit of air pushes the next. The push moves on, and the air does not travel with it.",
-   "description": "The vibrating drum skin pushes the air beside it. That air pushes the air next to it, and the push goes on like this, all the way to your ear. Inside your ear a thin skin called the eardrum vibrates in the same pattern. The air from the drum does not fly to you. Only the push travels. Think of a row of children holding hands. One squeezes the next hand, and the squeeze runs down the row while every child stays in place. Sound needs something to pass the push along. Where there is nothing, there is no sound.",
+   "description": "Now we know a drum skin vibrates. How does that shake get to your ear?\n\nThe skin pushes the air beside it. That air pushes the air next to it, and the push goes on like this, all the way to you. Think of a row of children holding hands. One squeezes the next hand, and the squeeze runs down the row while every child stays in place.\n\nInside your ear, a thin skin called the eardrum vibrates in the same pattern. The air from the drum does not fly to you. Only the push travels.\n\nSound needs something to pass the push along. Where there is nothing, there is no sound.",
    "examples": [
     "On the Moon there is almost no air, so astronauts standing side by side talk by radio.",
     "About 1660, in England, Robert Boyle and Robert Hooke pumped the air out of a glass jar with a ticking watch inside. The ticking faded away.",
@@ -59,25 +61,40 @@
    "context": "This card explains how a vibration gets from a drum to an ear, and why sound needs air or some other matter."
   },
   {
-   "concept": "Sound takes time to travel: about 340 metres each second in air",
+   "term": "Speed of sound",
+   "concept": "Sound takes time to travel: about 340 metres each second in air.",
    "status": "defined",
    "definition": "In air, sound travels about 340 metres in one second.",
-   "description": "Passing a push along takes time. In air, sound covers about 340 metres each second. That is about the length of three football fields. Light is far quicker. So you see a far-off cracker burst first, and you hear the bang a moment later. Count the seconds between a flash of lightning and the thunder. Every three seconds means that the lightning was about one kilometre away. Here 'time' means what a clock measures. Science has no final definition of what time itself is, and that is still an open question.",
+   "description": "Passing a push along takes time, so sound does not arrive at once.\n\nPicture a cracker bursting far away. You see the flash first, and you hear the bang a moment later. Light is far quicker than sound.\n\nIn air, sound covers about 340 metres each second. That is about the length of three football fields.\n\nThis is why, at a cricket ground, you see the bat hit the ball before you hear the knock.",
    "examples": [
-    "From the far side of a cricket ground, you see the bat hit the ball before you hear the knock.",
+    "From the far side of a cricket ground, you see the bat hit the ball before you hear the knock."
+   ],
+   "one_view": "The speed of sound in air has been measured many times, and scientists agree on it.",
+   "art": "A far-off cracker flash on a cricket ground, and the bang arriving a moment later at a child in the stands.",
+   "context": "This card gives the speed of sound in air.",
+   "perspectives": []
+  },
+  {
+   "term": "Counting to lightning",
+   "concept": "Count the seconds from flash to thunder, and every three seconds is about one kilometre.",
+   "status": "defined",
+   "definition": "Every three seconds between a lightning flash and its thunder means the lightning was about one kilometre away.",
+   "description": "We can now put the speed of sound to use. Lightning and thunder happen at the same moment, but light reaches you first.\n\nCount the seconds between the flash and the thunder. In three seconds, sound goes about one kilometre, since 3 × 340 is a little over 1,000 metres. So a count of six means about two kilometres away.\n\nHere 'time' means what a clock measures. Science has no final definition of what time itself is, and that is still an open question.",
+   "examples": [
     "A jet plane high in the sky is often ahead of the place its sound seems to come from.",
     "Sound travels a little faster in hot air than in cold air."
    ],
    "one_view": "The speed of sound in air has been measured many times, and scientists agree on it.",
    "art": "A lightning flash far away, a child counting 'one, two, three' on her fingers, and the word 'thunder' arriving after.",
-   "context": "This card gives the speed of sound in air and shows how to use it to judge how far away lightning is.",
+   "context": "This card shows how to use the speed of sound to judge how far away lightning is.",
    "perspectives": []
   },
   {
-   "concept": "Sound travels through solid things, often better than through air",
+   "term": "Sound in solids",
+   "concept": "Sound travels through solid things, often better than through air.",
    "status": "defined",
    "definition": "A solid, such as wood, steel or a tight string, passes sound on faster than air does.",
-   "description": "Put your ear on a wooden table and scratch the far end with a fingernail. The scratch is loud. In a solid, the tiny bits are packed close and held together. A push passes along quickly and loses little on the way. In steel, sound travels more than fifteen times as fast as in air. A string telephone works in this way. The voice shakes the cup, the cup shakes the tight string, and the string shakes the far cup. If the string hangs loose, the shake dies out.",
+   "description": "So far sound has gone through air. Does it need air only? Try a solid.\n\nPut your ear on a wooden table and scratch the far end with a fingernail. The scratch is loud. In a solid, the tiny bits are packed close and held together, so a push passes along quickly and loses little on the way.\n\nIn steel, sound travels more than fifteen times as fast as in air.\n\nA string telephone uses this. The voice shakes the cup, the cup shakes the tight string, and the string shakes the far cup. If the string hangs loose, the shake dies out.",
    "examples": [
     "A doctor's stethoscope carries the soft sounds of the heart and lungs through a tube to the doctor's ears. René Laennec in France made the first one in 1816.",
     "A knock on a wall or a water pipe can be heard in the next flat.",
@@ -97,10 +114,11 @@
    "context": "This card shows that solids carry sound, and explains how a string telephone works."
   },
   {
-   "concept": "Sound travels through water, faster than through air",
+   "term": "Sound in water",
+   "concept": "Sound travels through water, faster than through air.",
    "status": "defined",
    "definition": "In water, sound travels about 1,500 metres each second, more than four times as fast as in air.",
-   "description": "Press a plastic bag full of water against one ear, and ask someone to scratch the far side. The scratch comes through clearly. Water passes sound on very well. In water, sound covers about 1,500 metres each second. Light fades quickly in muddy or deep water, and sound keeps going. So many water animals depend on sound more than on sight. Whales sing, and the low songs of some large whales can be picked up hundreds of kilometres away.",
+   "description": "Water is the next carrier to try.\n\nPress a plastic bag full of water against one ear, and ask someone to scratch the far side. The scratch comes through clearly. Water passes sound on very well.\n\nThe number to remember is about 1,500 metres each second, more than four times as fast as in air.\n\nLight fades quickly in muddy or deep water, and sound keeps going. So many water animals depend on sound more than on sight. Whales sing, and the low songs of some large whales can be picked up hundreds of kilometres away.",
    "examples": [
     "The Ganges river dolphin lives in muddy rivers and can hardly see. They find their way and their food by sound.",
     "Many fish grunt, click or drum, and fish have ears inside their heads.",
@@ -113,48 +131,11 @@
    "perspectives": []
   },
   {
-   "concept": "Sound gets fainter as it spreads, and soft things soak it up",
-   "status": "defined",
-   "definition": "To absorb a sound is to soak up its shake. Soft, thick things absorb sound. Hard, smooth things send it back.",
-   "description": "As a sound spreads outwards, its push is shared over more air, so each ear gets less. Things in the way change the sound too. Curtains, cushions, mattresses and a crowd of people soak up the shake. To absorb means to soak up. An empty room with bare walls is loud and ringing. The same room with furniture and curtains is quieter. People use this to make quiet rooms on purpose.",
-   "examples": [
-    "A recording studio has soft, lumpy panels on the walls to absorb sound.",
-    "A thick forest is quieter than an open road, because leaves, bark and soil absorb sound.",
-    "Cupping a hand behind your ear gathers more of a faint sound, as an elephant's large ear flap does."
-   ],
-   "one_view": "How sound spreads and is absorbed is measured and agreed.",
-   "art": "Two rooms side by side: a bare room with sound lines bouncing everywhere, and a furnished room with sound lines sinking into curtains and cushions.",
-   "context": "This card explains the two reasons a sound gets fainter: spreading out and being absorbed.",
-   "perspectives": []
-  },
-  {
-   "concept": "An echo is a sound that has bounced back",
-   "status": "defined",
-   "definition": "An echo is a sound that reflects off a hard surface and reaches you again after the first sound.",
-   "description": "Sound bounces off a hard, large surface, as a ball bounces off a wall. To bounce back is to reflect. If the wall is far enough away, the reflected sound reaches you after the first sound has ended, and you hear your own shout again. The wall needs to be about 17 metres away or more. In a small room the bounced sounds come back too quickly to hear apart, and they only make the room ring. Inside the great dome of Gol Gumbaz in Vijayapura, Karnataka, a clap comes back many times.",
-   "examples": [
-    "A ship can measure the depth of the sea by sending a sound down and timing the echo from the sea floor.",
-    "A doctor's ultrasound scan uses echoes of very high sound to make a picture of a baby before birth.",
-    "Shout towards a far cliff or a big empty building, and your voice may come back a moment later."
-   ],
-   "perspectives": [
-    {
-     "who": "Bat researchers, such as Donald Griffin",
-     "explanation": "A bat flying at night sends out calls and listens to the echoes. From the echoes they know the place, size and movement of a moth. This is called echolocation, and for a bat an echo is a way of seeing."
-    },
-    {
-     "who": "The builders of Gol Gumbaz, whose work stopped in 1656 CE",
-     "explanation": "They made a round gallery under the dome where a whisper travels along the curved wall to the far side. Nobody has found a record that says if they planned the echo or found it afterwards."
-    }
-   ],
-   "art": "A child clapping inside a huge dome with curved arrows going to the wall and coming back, and a bat with curved lines bouncing off a moth.",
-   "context": "This card explains what an echo is, how far the wall must be, and how bats and people use echoes."
-  },
-  {
-   "concept": "A bigger shake makes a louder sound",
+   "term": "Loudness",
+   "concept": "A bigger shake makes a louder sound.",
    "status": "defined",
    "definition": "Loudness is how strong a sound is. It is measured in decibels.",
-   "description": "Tap a steel plate gently, and the plate shakes a little. Hit the plate hard, and it shakes more, pushes the air harder and sounds louder. How loud a sound is depends on the size of the shake when it reaches your ear. So loudness also depends on how far away you are. Loudness is measured in units called decibels. A whisper is about 30 decibels. Talking is about 60. Heavy traffic is about 85.",
+   "description": "We know what a sound is and how it travels. Now let us look at what makes it soft or loud.\n\nTap a steel plate gently, and the plate shakes a little. Hit it hard, and it shakes more and pushes the air harder.\n\nHow loud a sound is depends on the size of the shake when it reaches your ear. So loudness also depends on how far away you are.\n\nWe measure loudness in decibels. A whisper is about 30 decibels. Talking is about 60. Heavy traffic is about 85.",
    "examples": [
     "A louder sound is the same kind of shake, only bigger. It does not travel faster.",
     "A mridangam player uses soft and hard strokes on the same skin to make quiet and loud beats.",
@@ -166,10 +147,11 @@
    "perspectives": []
   },
   {
-   "concept": "A faster shake makes a higher sound",
+   "term": "Pitch",
+   "concept": "A faster shake makes a higher sound.",
    "status": "defined",
    "definition": "Pitch is how high or low a sound is. A faster vibration gives a higher pitch.",
-   "description": "A mosquito's wings beat several hundred times each second, and you hear a high whine. A big drum skin shakes far more slowly, and you hear a low boom. How high or low a sound is, is called its pitch. Pitch depends on how many times the thing shakes each second. Loud and high are different things. A sound can be high and soft, like a mosquito's whine, or low and loud, like thunder. Your eardrum has to shake at the same rate as the sound: quickly for a whistle and slowly for a drum.",
+   "description": "Loudness is about how big the shake is. There is a second thing to notice, which is how fast it shakes.\n\nA mosquito's wings beat several hundred times each second, and you hear a high whine. A big drum skin shakes far more slowly, and you hear a low boom.\n\nPitch depends on how many times the thing shakes each second. Your eardrum has to shake at the same rate as the sound: quickly for a whistle and slowly for a drum.\n\nLoud and high are different things. A sound can be high and soft, like a mosquito's whine, or low and loud, like thunder.",
    "examples": [
     "Stretch a rubber band tighter and pluck it. The band shakes faster, and the note goes up.",
     "Children can usually hear higher sounds than grown-ups can.",
@@ -189,10 +171,51 @@
    "context": "This card says what makes a sound high or low, and shows that pitch and loudness are different."
   },
   {
-   "concept": "The same sound is heard differently in different places",
+   "term": "Fading and absorbing",
+   "concept": "Sound gets fainter as it spreads, and soft things soak it up.",
+   "status": "defined",
+   "definition": "To absorb a sound is to soak up its shake. Soft, thick things absorb sound. Hard, smooth things send it back.",
+   "description": "Now that we can say what loud is, we can ask why a sound grows fainter.\n\nAs a sound spreads outwards, its push is shared over more air, so each ear gets less.\n\nThings in the way change the sound too. Curtains, cushions, mattresses and a crowd of people soak up the shake. An empty room with bare walls is loud and ringing. The same room with furniture and curtains is quieter.\n\nPeople use this to make quiet rooms on purpose.",
+   "examples": [
+    "A recording studio has soft, lumpy panels on the walls to absorb sound.",
+    "A thick forest is quieter than an open road, because leaves, bark and soil absorb sound.",
+    "Cupping a hand behind your ear gathers more of a faint sound, as an elephant's large ear flap does."
+   ],
+   "one_view": "How sound spreads and is absorbed is measured and agreed.",
+   "art": "Two rooms side by side: a bare room with sound lines bouncing everywhere, and a furnished room with sound lines sinking into curtains and cushions.",
+   "context": "This card explains the two reasons a sound gets fainter: spreading out and being absorbed.",
+   "perspectives": []
+  },
+  {
+   "term": "Echo",
+   "concept": "An echo is a sound that has bounced back.",
+   "status": "defined",
+   "definition": "An echo is a sound that reflects off a hard surface and reaches you again after the first sound.",
+   "description": "Soft things soak sound up. Hard things do the opposite.\n\nSound bounces off a hard, large surface, as a ball bounces off a wall. To bounce back is to reflect. If the wall is far enough away, the reflected sound reaches you after the first sound has ended, and you hear your own shout again.\n\nThe wall needs to be about 17 metres away or more. In a small room the bounced sounds come back too quickly to hear apart, and they only make the room ring.\n\nInside the great dome of Gol Gumbaz in Vijayapura, Karnataka, a clap comes back many times.",
+   "examples": [
+    "A ship can measure the depth of the sea by sending a sound down and timing the echo from the sea floor.",
+    "A doctor's ultrasound scan uses echoes of very high sound to make a picture of a baby before birth.",
+    "Shout towards a far cliff or a big empty building, and your voice may come back a moment later."
+   ],
+   "perspectives": [
+    {
+     "who": "Bat researchers, such as Donald Griffin",
+     "explanation": "A bat flying at night sends out calls and listens to the echoes. From the echoes they know the place, size and movement of a moth. This is called echolocation, and for a bat an echo is a way of seeing."
+    },
+    {
+     "who": "The builders of Gol Gumbaz, whose work stopped in 1656 CE",
+     "explanation": "They made a round gallery under the dome where a whisper travels along the curved wall to the far side. Nobody has found a record that says if they planned the echo or found it afterwards."
+    }
+   ],
+   "art": "A child clapping inside a huge dome with curved arrows going to the wall and coming back, and a bat with curved lines bouncing off a moth.",
+   "context": "This card explains what an echo is, how far the wall must be, and how bats and people use echoes."
+  },
+  {
+   "term": "Place and path",
+   "concept": "The same sound is heard differently in different places.",
    "status": "defined",
    "definition": "The path a sound takes, and the place it is in, change what reaches the ear.",
-   "description": "Sing in the bathroom, and your voice sounds big and rich. Hard tiles reflect the sound again and again. Sing in an open field, and your voice sounds thin, because little comes back. Through a closed door you hear the thump of a drum and lose the jingle of the bells. Low sounds pass through walls more easily than high sounds do. So what you hear is never the shake alone. The path has added some things and taken some away.",
+   "description": "Absorbing and reflecting both change a sound on its way. So the same sound can reach you in different ways.\n\nSing in the bathroom, and your voice sounds big and rich. Hard tiles reflect the sound again and again. Sing in an open field, and your voice sounds thin, because little comes back.\n\nThrough a closed door you hear the thump of a drum and lose the jingle of the bells. Low sounds pass through walls more easily than high sounds do.\n\nSo what you hear is never the shake alone. The path has added some things and taken some away.",
    "examples": [
     "A spoon tapped in the air goes 'clink'. The same spoon heard through a string pressed beside your ears sounds like a big bell.",
     "A temple hall, a mosque dome, a church and a concert hall are each shaped so that a voice carries in a chosen way.",
@@ -212,10 +235,11 @@
    "context": "This card explains why one sound is heard differently in different places: the path changes it."
   },
   {
-   "concept": "Different beings hear different parts of the same sound",
+   "term": "Different ears",
+   "concept": "Different beings hear different parts of the same sound.",
    "status": "defined",
    "definition": "Each kind of ear, and each person's ear, senses only some of the vibrations that reach it.",
-   "description": "No ear catches everything. A human ear hears shakes from about 20 each second to about 20,000 each second. Bats and dolphins hear far higher sounds. Elephants and pigeons hear far lower ones. People's ears differ too. Some people are deaf or hard of hearing. Many of them sense sound as a buzz on the skin, in the chest or through the floor. Sound is a shake, and ears are one kind of sensor for it. A room full of listeners shares one sound, and each takes a different part.",
+   "description": "The path changes a sound. The listener changes it too.\n\nNo ear catches everything. A human ear hears shakes from about 20 each second to about 20,000 each second. Bats and dolphins hear far higher sounds. Elephants and pigeons hear far lower ones.\n\nPeople's ears differ too. Some people are deaf or hard of hearing. Many of them sense sound as a buzz on the skin, in the chest or through the floor.\n\nSound is a shake, and ears are one kind of sensor for it. A room full of listeners shares one sound, and each takes a different part.",
    "examples": [
     "Many moths have ears that hear a bat's calls, and they dive away when they hear one.",
     "A snake has no ear openings, and senses shakes in the ground through the jaw.",
@@ -235,10 +259,11 @@
    "context": "This card shows that each being senses only part of a sound, and that ears are not the only way to sense it."
   },
   {
-   "concept": "Very loud sound can harm ears, and distance is the best protection",
+   "term": "Protecting ears",
+   "concept": "Very loud sound can harm ears, and distance is the best protection.",
    "status": "defined",
    "definition": "Deep inside each ear are tiny hair cells that sense vibrations. Very loud sound can damage them.",
-   "description": "Deep inside each ear, thousands of tiny hair cells sense the shakes and send signals to the brain. A very loud sound shakes them too hard. A loud sound that goes on for a long time does the same. In humans, hair cells that are lost do not grow back. So we look after them. Step away from a loud sound, because each step back makes it softer. Cover your ears with your palms near crackers, drums and loudspeakers. Ear muffs made for loud noise help even more. Keep earphones low enough to hear someone talking to you. Never shout into anyone's ear, and never push anything into an ear.",
+   "description": "Since ears are so useful, we should look after them.\n\nDeep inside each ear, thousands of tiny hair cells send signals to the brain. A very loud sound shakes them too hard. A loud sound that goes on for a long time does the same. In humans, hair cells that are lost do not grow back.\n\nStep away from a loud sound, because each step back makes it softer. Cover your ears with your palms near crackers, drums and loudspeakers. Ear muffs made for loud noise help even more.\n\nKeep earphones low enough to hear someone talking to you. Never shout into anyone's ear, and never push anything into an ear.",
    "examples": [
     "A ringing in the ears after a loud noise is a sign that the hair cells were strained and need quiet.",
     "Birds and fish can grow new hair cells. Scientists are studying how, in the hope of helping human ears.",
@@ -250,9 +275,10 @@
    "perspectives": []
   },
   {
-   "concept": "Is sound the shake, or the hearing of it? People use the word both ways",
+   "term": "Two meanings of sound",
+   "concept": "People use the word 'sound' in two ways.",
    "status": "debated",
-   "description": "A tree falls in a forest where no ear is near. The air shakes. Is there a sound? A physicist says yes, because a sound is a vibration travelling through air, water or a solid. A person who studies hearing may say no, because a sound is what a listener experiences. The definition used by sound engineers gives both meanings. So the word 'sound' has two uses, and nobody can prove that one of them is the real one. Which meaning do you use?",
+   "description": "We end where we began. We said every sound starts with a shake. Is the shake the sound?\n\nA tree falls in a forest where no ear is near. The air shakes. Is there a sound?\n\nA physicist says yes, because a sound is a vibration travelling through air, water or a solid. A person who studies hearing may say no, because a sound is what a listener experiences. The definition used by sound engineers gives both meanings.\n\nSo the word has two uses, and nobody can prove that one of them is the real one. Which meaning do you use?",
    "examples": [
     "A dog whistle shakes the air, and no human hears anything.",
     "In a dream a person can hear a voice when no air is shaking."
