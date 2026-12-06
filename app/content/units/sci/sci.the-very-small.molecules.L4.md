@@ -206,7 +206,7 @@ Molecules are not only an Earthly thing. In the cold clouds of gas and dust betw
 ## Mostly agreed
 - Water is made of two gases and can be split back into them. *How we know:* In 1800 William Nicholson and Anthony Carlisle passed an electric current through water. They collected hydrogen at one wire and oxygen at the other. The hydrogen took up twice the volume of the oxygen, as the formula H2O needs.
 - Water is densest at about 4 degrees Celsius, not at its freezing point. *How we know:* Careful measurements of volume against temperature show that water shrinks as it cools to about 4 degrees. Then it expands again. So the water at the bottom of a deep, cold lake stays at about 4 degrees.
-- The molecules of a gas are far apart, and the molecules of a liquid touch. *How we know:* A litre of water boils into about 1,700 litres of steam at ordinary pressure. The number of molecules has not changed, so nearly all of the steam's volume is empty space between them.
+- The molecules of a gas are far apart, and the molecules of a liquid are packed close together. *How we know:* A litre of water boils into about 1,700 litres of steam at ordinary pressure. The number of molecules has not changed, so nearly all of the steam's volume is empty space between them.
 - Most of the molecules in a human body are water molecules. *How we know:* Water is about 60 per cent of an adult's weight. A water molecule is very small and light compared with a protein or a fat. So about 99 of every 100 molecules in the body are water.
 
 ## How we found out

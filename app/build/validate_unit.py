@@ -164,6 +164,7 @@ def playtest(u):
 # ---- Writer's kit checks (app/content/WRITER_BRIEF.md): the principles a script can see ----
 # Each rule is (id, kind, message). `ERR` rules stop a unit; the rest are to-dos until the existing units are fixed.
 FALSE_SIMPLE = re.compile(r"(?<!and )(?<!or )\b(?:five|5|six|6) (?:main |basic |only )?senses\b|\b(?:only|just|merely) a theory\b|\bjust a theory\b", re.I)
+ATOM_TOUCH = re.compile(r"\batoms? (?:of [^.]{0,60})?(?:really |actually |just )?(?:touch|touches|stick|sticks)\b|\bsticking atoms\b|\bmore (?:of their )?atoms (?:touch|stick)\b", re.I)   # atoms never truly touch: their electrons push apart (WRITER_BRIEF.md 'Truthful')
 HEDGE = re.compile(r"\b(?:not|never|myth|really|thousands|hundreds|dozens|more than|often called|we say|people say|people often|often say|called|wrong|simplif\w+|so far|old|believed|counted|spoke of|best-known|best known|well-known|exactly)\b|\baristotle\b|\blisted\b|\?\s*$|\bmy (?:five|5) senses\b|\bfive senses,? by\b|\bfive days, five senses\b", re.I)
 AGE_GATE = re.compile(r"too (?:advanced|hard|difficult|complicated) for (?:you|children|kids|your age|now|young|a child|this class)\b|(?:learn|understand|ready|know|answer|find out)\b[^.?!]*\bwhen you(?:'re| are) (?:older|bigger|grown)|when you(?:'re| are) (?:older|bigger|grown)\b[^.?!]*\b(?:learn|understand|ready|know|answer|find out)|when you grow up\b[^.?!]*\b(?:learn|understand|know|answer)|(?:you|we)(?:'ll| will) learn (?:this|that|more|about (?:it|this|that)) (?:later|in (?:a few|higher|bigger|class|school|college|secondary|senior)|when)|(?:in|at) (?:higher|senior|secondary) (?:classes|school)|too much for (?:now|you)|beyond (?:this class|your class|your level)|(?:leave|save) (?:this|that|it) for (?:later|when)", re.I)
 FAMILY_WORD = re.compile(r"\b(?:this|next|each|every|another) (?:unit|topic)\b|\bin the unit\b|\bthe topic\b", re.I)
@@ -197,7 +198,7 @@ def writers_kit(u, path):
     E, T = [], []
     text = shown_text(u)
     # 1. truthful: no half-truths used to simplify
-    bad = sentences_with(FALSE_SIMPLE, text, HEDGE)
+    bad = sentences_with(FALSE_SIMPLE, text, HEDGE) + sentences_with(ATOM_TOUCH, text, HEDGE)
     if bad: E.append(f"half-truth used to simplify ({len(bad)}): say what we know and that it is simplified, e.g. the body has thousands of kinds of sensors, and a scientific theory is our best tested explanation. See: '{bad[0]}' (WRITER_BRIEF.md 'Truthful')")
     # 2. no gatekeeping by age
     gate = sentences_with(AGE_GATE, text)

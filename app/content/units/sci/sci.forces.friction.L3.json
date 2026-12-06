@@ -183,7 +183,7 @@
     },
     {
      "who": "Scientists today",
-     "explanation": "Both ideas are partly right. Two surfaces really touch only at the tips of their tiny bumps. At those tips, atoms of one surface stick to atoms of the other. As the surfaces slide, those little joins are torn apart again and again. Exactly how this happens is still being studied."
+     "explanation": "Both ideas are partly right. Two surfaces come really close only at the tips of their tiny bumps. At those tips, the atoms of the two surfaces get as close as atoms can. Their electrons push each other away, so the atoms never truly touch. But the atoms also pull on each other a little. As the surfaces slide, those tiny pulls are broken and made again and again. Exactly how this happens is still being studied."
     }
    ],
    "art": "Two magnified surfaces like mountain ranges touching at a few peaks; at one peak, a close-up of atoms holding hands across the gap.",
@@ -193,7 +193,7 @@
    "concept": "Starting is harder than keeping going",
    "status": "defined",
    "definition": "It is harder to start something sliding than to keep it sliding. The grip that stops things starting is called static friction. Once a thing is sliding, the grip is a little weaker. That weaker grip is called sliding friction.",
-   "description": "When two surfaces rest together, their tiny bumps settle into each other, and more of their atoms stick. So at the start, you have to pull hard to break them free. Once the thing is sliding, the bumps have no time to settle. So the grip drops a little, and pulling gets easier. The graph shows this. A forcemeter, a spring tool that measures pulls, is pulling a shoe across the floor. The pull rises while the shoe stays still. The moment the shoe starts to slide, the pull drops. Then it stays about the same.",
+   "description": "When two surfaces rest together, their tiny bumps settle into each other, and more of their atoms come close enough to pull on each other. So at the start, you have to pull hard to break them free. Once the thing is sliding, the bumps have no time to settle. So the grip drops a little, and pulling gets easier. The graph shows this. A forcemeter, a spring tool that measures pulls, is pulling a shoe across the floor. The pull rises while the shoe stays still. The moment the shoe starts to slide, the pull drops. Then it stays about the same.",
    "examples": [
     "Pushing a heavy box: the very first shove is the hardest. After that it gets a little easier.",
     "Pull a shoe with a forcemeter. The number climbs, then drops back a little the moment the shoe starts to slide."
@@ -350,7 +350,7 @@
    "concept": "Friction is really electricity between atoms",
    "status": "defined",
    "definition": "All friction comes from electric pushes and pulls between the atoms of two surfaces. Scientists call this the electromagnetic force.",
-   "description": "Zoom in to where two surfaces touch, and keep zooming. You reach atoms. The outer parts of atoms are electrons, which carry electric charge. Electrons of the two surfaces push each other away. Atoms of the two surfaces also tug on each other and hold on for a moment. Sliding means breaking those little holds again and again. This same electric force makes the floor push up on you, so you don't sink into it. It also makes a rubbed balloon stick to a wall. Gravity pulls you down. Electric forces between atoms hold you up and give you grip.",
+   "description": "Zoom in to where two surfaces touch, and keep zooming. You reach atoms. The outer parts of atoms are electrons, which carry electric charge. Electrons of the two surfaces push each other away, so the atoms never truly touch. Atoms of the two surfaces also tug on each other and hold on for a moment. Sliding means breaking those little holds again and again. This same electric force makes the floor push up on you, so you don't sink into it. It also makes a rubbed balloon stick to a wall. Gravity pulls you down. Electric forces between atoms hold you up and give you grip.",
    "examples": [
     "The floor holding you up and your shoe gripping the floor are the same kind of force.",
     "Press two thin fridge magnets face to face and slide one. You feel a clicky, sticky slide. This is a large model of what atoms do. They attract each other and let go, again and again."
@@ -1562,21 +1562,21 @@
       },
       {
        "who": "Scientists today",
-       "says": "Both are partly right. Surfaces touch only at the tips of their bumps. At those tips, atoms of one surface stick to atoms of the other."
+       "says": "Both are partly right. Surfaces come really close only at the tips of their bumps. At those tips, the atoms of the two surfaces get as close as atoms can, and pull on each other a little. Their electrons also push apart, so the atoms never truly touch."
       }
      ],
      "ask": "Which idea do you find most convincing? Give a piece of evidence. Then say what the other idea explains that yours does not.",
      "lines": 5,
      "a": "A strong answer picks an idea and gives evidence, for example that sandpaper grips better than paper, which fits the bumps idea. It answers back, for example that very smooth, clean surfaces can stick even harder, which the bumps idea cannot explain. The best answers see why scientists today combine them.",
-     "why": "Each idea explains some results. Bumps explain why rough things grip. Sticking atoms explain why very smooth things can grip too. That is why the modern view uses both."
+     "why": "Each idea explains some results. Bumps explain why rough things grip. The pull between atoms explains why very smooth things can grip too. That is why the modern view uses both."
     },
     {
      "t": "write",
      "p": "How could you design a test to find out which idea matters more?",
      "lines": 4,
-     "a": "For example: take two pieces of the same material. Make one very rough, and polish the other very smooth. Pull each with a forcemeter. If the rough piece grips more, bumps matter more. If the very polished piece grips more, sticking atoms matter more.",
+     "a": "For example: take two pieces of the same material. Make one very rough, and polish the other very smooth. Pull each with a forcemeter. If the rough piece grips more, bumps matter more. If the very polished piece grips more, the pull between atoms matters more.",
      "why": "A good test changes only one thing, here the roughness, and keeps everything else the same.",
-     "context": "Scientists have had two ideas about why surfaces grip. One idea is that tiny bumps catch on each other, like the teeth of two combs. The other is that the atoms of the two surfaces stick together."
+     "context": "Scientists have had two ideas about why surfaces grip. One idea is that tiny bumps catch on each other, like the teeth of two combs. The other is that the atoms of the two surfaces pull on each other."
     },
     {
      "t": "write",
@@ -2468,7 +2468,7 @@
      "parent": "Good answers: a balloon that sticks to a wall after you rub it, a small spark from a nylon sweater, and a table pushing up on your hand. All of these come from the electric force between atoms."
     }
    ],
-   "context": "This activity uses two thin fridge magnets. Sliding them over each other gives you a hand-sized model of how atoms grab and let go when surfaces slide.",
+   "context": "This activity uses two thin fridge magnets. Sliding them over each other gives you a hand-sized model of how the pulls between atoms are broken and made again when surfaces slide.",
    "setup": [
     {
      "art": "Two flat flexible fridge magnets held face to face between a child's fingers, one sliding over the other.",
@@ -2480,7 +2480,7 @@
     },
     {
      "art": "Two rows of tiny balls (atoms) on two surfaces, linked by short lines, some lines breaking.",
-     "caption": "3. Real atoms grab and let go like this, but far smaller."
+     "caption": "3. Real atoms pull on each other and let go like this, but far smaller."
     }
    ],
    "problem": "Real friction comes from atoms of two surfaces tugging on each other with electric force. We cannot see atoms. Two fridge magnets give a large model, because they grab and let go as you slide them, a little like atoms do."
@@ -3076,7 +3076,7 @@
     "Glass is magnetic"
    ],
    "a": 0,
-   "why": "When surfaces are very smooth, many more atoms touch, and they pull on each other with electric force. Picking 'hidden glue' looks for something extra. The grip comes from the atoms themselves.",
+   "why": "When surfaces are very smooth, many more atoms come close, and they pull on each other with electric force. Picking 'hidden glue' looks for something extra. The grip comes from the atoms themselves.",
    "outcome": 6
   },
   {
