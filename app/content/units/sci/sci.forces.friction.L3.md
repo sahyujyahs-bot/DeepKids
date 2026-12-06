@@ -92,12 +92,18 @@ You might think scientists worked out long ago why ice is slippery. They have no
 Zoom in to where two surfaces touch, and keep zooming. You reach atoms. The outer parts of atoms are electrons, which carry electric charge. Electrons of the two surfaces push each other away, so the atoms never truly touch. Atoms of the two surfaces also tug on each other and hold on for a moment. Sliding means breaking those little holds again and again. This same electric force makes the floor push up on you, so you don't sink into it. It also makes a rubbed balloon stick to a wall. Gravity pulls you down. Electric forces between atoms hold you up and give you grip.
 - e.g. The floor holding you up and your shoe gripping the floor are the same kind of force.
 - e.g. Press two thin fridge magnets face to face and slide one. You feel a clicky, sticky slide. This is a large model of what atoms do. They attract each other and let go, again and again.
-### Where the movement goes: jiggling atoms, and why time goes one way · *idea*
-Heat is really atoms jiggling. Think of a box sliding across the floor. All its atoms move together, neatly, in one direction. Friction takes that neat movement and spreads it out. It becomes the messy jiggling of countless atoms in the box and the floor. Spreading movement out is easy. Gathering it back is almost impossible. A warm floor never pushes a box back across the room by itself. Physicists agree on this rule. They call it the second law of thermodynamics. Many think it is also why time only seems to go one way, forwards. That bigger idea is still argued about.
-- e.g. Film a box sliding to a stop, then play it backwards. It looks wrong straight away.
+### Where the movement goes: from neat to mess · *defined*
+**Definition:** The second law of thermodynamics says: in any change, the total amount of mess in the world stays the same or goes up. It never goes down by itself. Scientists call this mess entropy.
+
+Heat is really atoms jiggling. A sliding box has all its atoms moving together, neatly, in one direction. Friction passes that movement to the atoms of the box and the floor, and they jiggle in every direction. That is the mess. To push the box back, all those atoms would have to jiggle the same way at the same moment. There are countless ways for atoms to jiggle in a mess, and almost none for them all to jiggle together. So it never happens. Nothing forbids it. It is just far too unlikely to ever be seen. Can mess turn back into order? Yes, but only with energy, and never for free. Making the order gives out heat, which adds more mess than the order took away. So the world's total still goes up.
+- e.g. Rub your hands together fast. The neat movement of your hands becomes warmth in your skin. The warmth spreads into the air and never turns back into your hands moving.
+- e.g. Shake 100 coins in a tray. They land in a mix of heads and tails. All heads is just one way out of a number with thirty zeros. Atoms are far more numerous than coins.
+- e.g. Tidying a shelf of books makes order. Your muscles burn food to do it, and your body gives out heat. The room gains more mess than the shelf lost.
+- e.g. A fridge makes neat crystals of ice. It needs electricity, and its back gives out warm air. The kitchen gains more mess than the ice lost.
+- e.g. A plant grows into a neat, organised leaf. It is paid for by sunlight, and the plant gives out heat and water vapour.
 - e.g. Stir milk into tea. It never un-mixes by itself.
-- **Most physicists:** Time seems to go one way because things always spread from neat order into mess. Friction is one of the ways that happens.
-- **Other physicists and philosophers:** Things spreading from order into mess explains which way things change. It does not explain what time itself is. That question is still open.
+- **Rudolf Clausius, a German physicist, in 1850 and 1865, and Ludwig Boltzmann, an Austrian physicist, in 1877:** Clausius saw that heat always flows from hot to cold by itself, and he named entropy. Boltzmann showed what it is. It is a count of how many different ways the atoms could be arranged while everything looks the same to us. Mess wins because there are far more messy arrangements than neat ones.
+- **Some physicists today:** 'Mess' is only a picture, and it can mislead. The real measure is the count of arrangements. Shake oil and water together and they separate into neat layers by themselves. The count still goes up, because the water molecules have more room to move.
 ### Zero friction exists: superfluids · *defined*
 **Definition:** A superfluid is a liquid that flows with no friction at all. Scientists make one by cooling helium to about 271 degrees below zero.
 
@@ -122,6 +128,16 @@ Living things are very good at controlling friction. Your knee joints rub every 
 - **The old idea:** Fingerprint ridges help us grip, like the tread on a tyre.
 - **Peter Warman and Roland Ennos, two scientists in England, in 2009:** They tested fingers on smooth, dry surfaces. The ridges actually lowered the grip a little, because less skin touched the surface.
 - **Other scientists:** Ridges may help on wet or rough surfaces, by letting water escape. They may also mainly help us feel textures, because they vibrate as we touch things. The question is still open.
+### Why time seems to go only one way · *idea*
+**Definition:** Almost every basic rule of physics works the same forwards and backwards. The second law is the one that gives time a direction: the future is the way in which the world's total mess is higher.
+
+Film two carrom coins hitting each other, and play the film backwards. It looks fine, because the rule for one small bump works both ways. Now film a box sliding to a stop, and play it backwards. It looks wrong at once, because the floor's atoms would have to jiggle together and push the box back. Each tiny bump in that backwards film is allowed. What never happens is all of them lining up. So with many things, the second law gives a direction. Before is the side with less mess. After is the side with more. Most physicists give this as the reason time seems to go one way. Many also think it is why we remember the past and not the future. Every memory is a record, and making a record gives out heat, which adds mess.
+- e.g. Film a box sliding to a stop, then play it backwards. It looks wrong straight away.
+- e.g. A broken egg, a cooled cup of tea and a melted ice cream all come after the whole egg, the hot tea and the frozen ice cream.
+- e.g. A footprint in wet sand is a record of a foot that came before. There is no footprint that records a foot that has not come yet.
+- e.g. Ink spreads in water. It never gathers itself back into a drop.
+- **Most physicists:** Time seems to go one way because the universe began in a very neat state, and has been getting messier ever since. Nobody knows why it began so neat. That is one of the biggest open questions in science.
+- **Other physicists and philosophers:** Scientists use the word 'time' for what clocks measure. Rising mess explains which way things change. It does not explain what time itself is, and science has no final answer to that.
 
 ## Mostly agreed
 - Friction acts where two surfaces touch, and it works against sliding. *How we know:* On Earth, every sliding thing slows down unless something keeps pushing it. In space, with nothing to rub on, a pushed thing keeps moving.

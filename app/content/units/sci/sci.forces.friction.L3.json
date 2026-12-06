@@ -360,25 +360,30 @@
    "context": "This card zooms in, far past anything a microscope can show. It finds out what friction really is, deep down."
   },
   {
-   "concept": "Where the movement goes: jiggling atoms, and why time goes one way",
-   "status": "idea",
-   "description": "Heat is really atoms jiggling. Think of a box sliding across the floor. All its atoms move together, neatly, in one direction. Friction takes that neat movement and spreads it out. It becomes the messy jiggling of countless atoms in the box and the floor. Spreading movement out is easy. Gathering it back is almost impossible. A warm floor never pushes a box back across the room by itself. Physicists agree on this rule. They call it the second law of thermodynamics. Many think it is also why time only seems to go one way, forwards. That bigger idea is still argued about.",
+   "concept": "Where the movement goes: from neat to mess",
+   "status": "defined",
+   "description": "Heat is really atoms jiggling. A sliding box has all its atoms moving together, neatly, in one direction. Friction passes that movement to the atoms of the box and the floor, and they jiggle in every direction. That is the mess. To push the box back, all those atoms would have to jiggle the same way at the same moment. There are countless ways for atoms to jiggle in a mess, and almost none for them all to jiggle together. So it never happens. Nothing forbids it. It is just far too unlikely to ever be seen. Can mess turn back into order? Yes, but only with energy, and never for free. Making the order gives out heat, which adds more mess than the order took away. So the world's total still goes up.",
    "examples": [
-    "Film a box sliding to a stop, then play it backwards. It looks wrong straight away.",
+    "Rub your hands together fast. The neat movement of your hands becomes warmth in your skin. The warmth spreads into the air and never turns back into your hands moving.",
+    "Shake 100 coins in a tray. They land in a mix of heads and tails. All heads is just one way out of a number with thirty zeros. Atoms are far more numerous than coins.",
+    "Tidying a shelf of books makes order. Your muscles burn food to do it, and your body gives out heat. The room gains more mess than the shelf lost.",
+    "A fridge makes neat crystals of ice. It needs electricity, and its back gives out warm air. The kitchen gains more mess than the ice lost.",
+    "A plant grows into a neat, organised leaf. It is paid for by sunlight, and the plant gives out heat and water vapour.",
     "Stir milk into tea. It never un-mixes by itself."
    ],
    "perspectives": [
     {
-     "who": "Most physicists",
-     "explanation": "Time seems to go one way because things always spread from neat order into mess. Friction is one of the ways that happens."
+     "who": "Rudolf Clausius, a German physicist, in 1850 and 1865, and Ludwig Boltzmann, an Austrian physicist, in 1877",
+     "explanation": "Clausius saw that heat always flows from hot to cold by itself, and he named entropy. Boltzmann showed what it is. It is a count of how many different ways the atoms could be arranged while everything looks the same to us. Mess wins because there are far more messy arrangements than neat ones."
     },
     {
-     "who": "Other physicists and philosophers",
-     "explanation": "Things spreading from order into mess explains which way things change. It does not explain what time itself is. That question is still open."
+     "who": "Some physicists today",
+     "explanation": "'Mess' is only a picture, and it can mislead. The real measure is the count of arrangements. Shake oil and water together and they separate into neat layers by themselves. The count still goes up, because the water molecules have more room to move."
     }
    ],
-   "art": "A box sliding and stopping, then a 'rewind' panel with a red cross: the floor can't push it back.",
-   "context": "This card follows the movement that friction takes away. It links it to one of the biggest questions in science: why time only goes forwards."
+   "art": "Three panels: a sliding box with its atoms drawn as neat arrows all pointing one way; the same atoms after friction, as messy arrows in every direction, in the box and the floor; a red cross on a floor trying to push the box back.",
+   "context": "This card follows the movement that friction takes away. It states the rule behind it, the second law of thermodynamics.",
+   "definition": "The second law of thermodynamics says: in any change, the total amount of mess in the world stays the same or goes up. It never goes down by itself. Scientists call this mess entropy."
   },
   {
    "concept": "Zero friction exists: superfluids",
@@ -468,6 +473,30 @@
    ],
    "art": "A magnified fingertip with ridges touching glass at a few lines; a knee joint with cartilage and fluid glowing; a gecko on a window.",
    "context": "Your body is full of parts that rub against each other. This card looks at how living things control friction, and at a surprise about fingerprints."
+  },
+  {
+   "concept": "Why time seems to go only one way",
+   "status": "idea",
+   "definition": "Almost every basic rule of physics works the same forwards and backwards. The second law is the one that gives time a direction: the future is the way in which the world's total mess is higher.",
+   "description": "Film two carrom coins hitting each other, and play the film backwards. It looks fine, because the rule for one small bump works both ways. Now film a box sliding to a stop, and play it backwards. It looks wrong at once, because the floor's atoms would have to jiggle together and push the box back. Each tiny bump in that backwards film is allowed. What never happens is all of them lining up. So with many things, the second law gives a direction. Before is the side with less mess. After is the side with more. Most physicists give this as the reason time seems to go one way. Many also think it is why we remember the past and not the future. Every memory is a record, and making a record gives out heat, which adds mess.",
+   "examples": [
+    "Film a box sliding to a stop, then play it backwards. It looks wrong straight away.",
+    "A broken egg, a cooled cup of tea and a melted ice cream all come after the whole egg, the hot tea and the frozen ice cream.",
+    "A footprint in wet sand is a record of a foot that came before. There is no footprint that records a foot that has not come yet.",
+    "Ink spreads in water. It never gathers itself back into a drop."
+   ],
+   "perspectives": [
+    {
+     "who": "Most physicists",
+     "explanation": "Time seems to go one way because the universe began in a very neat state, and has been getting messier ever since. Nobody knows why it began so neat. That is one of the biggest open questions in science."
+    },
+    {
+     "who": "Other physicists and philosophers",
+     "explanation": "Scientists use the word 'time' for what clocks measure. Rising mess explains which way things change. It does not explain what time itself is, and science has no final answer to that."
+    }
+   ],
+   "art": "Two film strips: carrom coins colliding, which looks right played either way; and a box sliding to a stop, with a red cross on the backwards version. A long arrow along the bottom is labelled 'more mess' and points to 'later'.",
+   "context": "This card uses the rule from the card before to ask why time only goes forwards. It is one of the biggest questions in science, and scientists still argue about parts of it."
   }
  ],
  "agreed": [

@@ -236,5 +236,19 @@
   "priority": 2,
   "why": "Mery pours from on top of the sledge into a big puddle. The story has her walking at the front and pouring a thin curl onto the sand, just damp, not a puddle.",
   "new_art": "Mery, a ten-year-old girl, walking in front of the sledge's front runners, tipping a clay jar to pour a thin curl of water onto the sand in its path, the sand just damp and darker, no puddle; the sledge glides behind her with the pullers leaning together."
+ },
+ {
+  "unit": "sci.forces.friction.L3",
+  "key": "expl.8",
+  "priority": 2,
+  "why": "The card now explains the second law: neat movement of a sliding box becomes messy jiggling of atoms. The old picture shows two children, a box and a big red cross, and does not show the idea.",
+  "new_art": "Three panels in a row: a cardboard box sliding on a floor with its atoms drawn as neat arrows all pointing one way; the same box stopped, with the atoms in the box and the floor drawn as messy arrows in every direction and a warm glow; a red cross over an arrow trying to push the box back. No text."
+ },
+ {
+  "unit": "sci.forces.friction.L3",
+  "key": "expl.13",
+  "priority": 1,
+  "why": "New card 'Why time seems to go only one way'. It has no picture yet.",
+  "new_art": "Two film strips in a row, in a watercolour notebook style: carrom coins colliding, which looks right played either way; and a box sliding to a stop, with a red cross on the backwards version. A long arrow along the bottom is labelled 'more mess' and points to 'later'."
  }
 ]
