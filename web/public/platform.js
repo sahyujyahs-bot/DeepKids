@@ -268,12 +268,14 @@
 
   /* ---------- load the app ---------- */
   function load(src){return new Promise((res,rej)=>{const s=document.createElement("script");s.src=src;s.onload=res;s.onerror=()=>rej(new Error("load "+src));document.head.appendChild(s)})}
-  // a lesson page links here as /?unit=<id>: keep the unit on this device (the Google sign-in drops the address) so Today can offer it
-  function keepLessonLink(){try{const q=new URLSearchParams(location.search),u=q.get("unit");if(!u)return;
-    if(/^[a-z0-9.-]{3,80}$/i.test(u))localStorage.setItem("dk-from-unit",u);
-    q.delete("unit");history.replaceState(null,"",location.pathname+(q.size?"?"+q:"")+location.hash)}catch(e){}}
+  // a lesson page or a shared unit links here as /?unit=<id>: keep the unit on this device (the Google sign-in drops the address) so Today can offer it.
+  // A shared link (&shared=1) also asks the app to open the unit at once. Returns true for a unit link: a visitor with one reads it as a guest, with no sign-in screen first
+  function keepLessonLink(){try{const q=new URLSearchParams(location.search),u=q.get("unit");if(!u)return false;
+    const ok=/^[a-z0-9.-]{3,80}$/i.test(u);
+    if(ok){localStorage.setItem("dk-from-unit",u);if(q.get("shared"))localStorage.setItem("dk-open-unit","1")}
+    q.delete("unit");q.delete("shared");history.replaceState(null,"",location.pathname+(q.size?"?"+q:"")+location.hash);return ok}catch(e){return false}}
   async function boot(){
-    keepLessonLink();
+    const unitLink=keepLessonLink();
     // the content is the big download: start it now, while signing in happens. Its version changes only when the
     // lessons change, so after the first visit it comes from the phone's cache
     const v="?v="+(window.DK_DATAV||window.DK_BUILD||""),getJSON=u=>fetch(u+v).then(r=>{if(!r.ok)throw new Error("load data");return r.json()});
@@ -286,7 +288,7 @@
       if(session){try{localStorage.removeItem("dk-guest")}catch(e){}
         uid=session.user.id;if(location.search.includes("code="))history.replaceState(null,"",location.pathname);
         sb.auth.onAuthStateChange((ev,s)=>{if(ev==="SIGNED_OUT")location.reload();if(s)session=s})}
-      else if(wantGuest&&!guestOver()){GUEST=true;guestSince()}
+      else if((wantGuest||unitLink)&&!guestOver()){GUEST=true;try{localStorage.setItem("dk-guest","1")}catch(e){}guestSince()}
       else return signInScreen(guestOver()?"Your 3-day try-out is over. Sign in with Google to keep your plan and start your free week.":new URLSearchParams(location.search).get("error_description")||"")}
     if(GUEST)installGuest();else{await plusStatus();if(plus.loaded&&!memberOn())await paywall();install()}await startSW();
     const wait=document.getElementById("dkLoading");if(wait)wait.textContent="Getting your lessons ready…";

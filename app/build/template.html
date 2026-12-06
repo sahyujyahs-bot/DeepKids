@@ -4876,7 +4876,10 @@ dialog .fxfab {
   background: hsl(var(--h) 80% 93%);
   border: 2px solid hsl(var(--h) 55% 75%);
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   place-items: center;
+  min-width: 0;
+  overflow: hidden;
   text-align: center;
   cursor: pointer;
   transition: transform 0.15s;
@@ -4886,9 +4889,14 @@ dialog .fxfab {
   box-shadow: 0 6px 16px #0003;
   border-color: var(--tang);
 }
+.fxpc .pcf,
+.fxpc .pcb {
+  min-width: 0;
+}
 .fxpc .pcf img {
   display: block;
   width: 100%;
+  max-width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: contain;
   border-radius: 10px;
@@ -6875,6 +6883,12 @@ header.top #backTop {
   top: calc(env(safe-area-inset-top, 0) + 24px);
   right: 28px;
 }
+.fxhd .fxround.fxshare {
+  right: 82px;
+}
+.fxguest {
+  margin-top: 6px;
+}
 .fxcover {
   padding: calc(env(safe-area-inset-top, 0) + 12px) 16px 0;
 }
@@ -7304,6 +7318,9 @@ header.top #backTop {
   .fxhd .fxround {
     top: 12px;
     right: 14px;
+  }
+  .fxhd .fxround.fxshare {
+    right: 68px;
   }
   .fxcover {
     padding: 0;
@@ -8687,6 +8704,7 @@ const ICONS = {
   exps: '<path d="M12 21v-8M12 13c0-4-3-6.5-7.5-6.5 0 4.2 3 6.5 7.5 6.5zM12 11c0-3.5 2.4-6.5 7-6.5 0 3.5-2.4 6.5-7 6.5z"/>',
   check: '<path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.4"/>',
   close: '<path d="M6 6l12 12M18 6L6 18"/>',
+  share: '<path d="M12 15V4M8 8l4-4 4 4M5 12v7h14v-7"/>',
   filter: '<path d="M4 6h16M7 12h10M10 18h4"/>',
   plus: '<path d="M12 5v14M5 12h14"/>',
   again: '<path d="M4.5 12a7.5 7.5 0 1 0 2.4-5.5M4.5 4v4.5H9"/>',
@@ -12936,18 +12954,19 @@ function chapterView() {
 const videoLinks = (V) =>
   V.map(
     (v) =>
-      `<a class="res" href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener"><b>${esc(v.title)}</b><br><span class="xs muted">${esc(v.channel)} · ${v.mins} min${v.why ? " · " + esc(v.why) : ""}</span></a>`,
+      `<div class="res"><b>${esc(v.title)}</b><div class="fxvid" data-yt="${esc(v.id)}" style="background-image:url('https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg')"><button class="fxb" data-act="playvid">▶ Play here</button></div><span class="xs muted">${esc(v.channel)} · ${v.mins} min${v.why ? " · " + esc(v.why) : ""} · <a href="https://www.youtube.com/watch?v=${esc(v.id)}" target="_blank" rel="noopener">Open on YouTube</a></span></div>`,
   ).join("");
 const chapterVideos = (V) =>
-  `<section class="card"><span class="eyebrow">Watch together</span><p class="xs muted">Videos made for this chapter. They open on YouTube.</p>${videoLinks(V)}</section>`;
+  `<section class="card"><span class="eyebrow">Watch together</span><p class="xs muted">Videos made for this chapter. Play them here, or open them on YouTube.</p>${videoLinks(V)}</section>`;
 // videos about the same topic, by other makers: said plainly not to be made for this book
 const topicVideos = (V, also) =>
-  `<section class="card"><span class="eyebrow">${also ? "More videos on the same topic" : "Watch together: same topic"}</span><p class="xs muted">Not made for this exact book or syllabus, but about the same topic. They open on YouTube.</p>${videoLinks(V)}</section>`;
+  `<section class="card"><span class="eyebrow">${also ? "More videos on the same topic" : "Watch together: same topic"}</span><p class="xs muted">Not made for this exact book or syllabus, but about the same topic. Play them here, or open them on YouTube.</p>${videoLinks(V)}</section>`;
 const moreFromOtherSites = (M) =>
   `<section class="card"><span class="eyebrow">Worksheets, games and activities from other sites</span><p class="xs muted">Made by others for this topic, not always for this exact book. They open on their own site.</p>${M.map((w) => `<a class="res" href="${esc(w.url)}" target="_blank" rel="noopener"><b>${esc(w.title)}</b><br><span class="xs muted">${esc(w.publisher)}${w.kind ? " · " + esc(w.kind) : ""}${w.age ? " · " + esc(w.age) : ""}${w.what ? " · " + esc(w.what) : ""}</span></a>`).join("")}</section>`;
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
 Object.assign(ACT, {
+  playvid: (b) => ytPlay(b),
   pstep(b, e, a, k) {
     ui.sheet.i = Math.max(0, ui.sheet.i + +b.dataset.d);
     sfx("tap");
@@ -16927,6 +16946,11 @@ function fxHowTo(u, SL, TR) {
   };
   return `<section class="fxway"><h2>You don't have to do everything</h2><ul>${line("req", "The core: Learn, one experiment, one activity and the check, plus any part the quiz asks about.")}${line("rec", "The deepest thinking: Roots, Think questions and terms. Best when there is time and mood.")}${line("opt", "Stories, games, projects, worksheets and more. Pick by interest.")}</ul><p class="fxsm">Doing the whole unit gives more ways to meet the same ideas.</p><button class="link xs" data-fx="way">Hide this</button></section>`;
 }
+// a video's thumbnail becomes the YouTube player (unit cards and chapter pages)
+function ytPlay(b) {
+  const v = b.parentNode;
+  v.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.dataset.yt)}?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Video"></iframe>`;
+}
 // a video card: the player when we have the video, a YouTube search when we only know what to look for
 function fxVidCard(v, eyebrow) {
   return `<div class="fxtxt"><span class="fxeb">${eyebrow}</span><h2>${esc(v.title)}</h2>${v.youtube ? `<div class="fxvid" data-yt="${esc(v.youtube)}" style="background-image:url('https://i.ytimg.com/vi/${esc(v.youtube)}/hqdefault.jpg')"><button class="fxb" data-fx="play">▶ Play here</button></div><a class="fxsm" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=${esc(v.youtube)}">Open on YouTube</a>` : `<a class="fxb" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent(v.title + " " + v.channel)}">Find it on YouTube</a>`}<p class="fxsm">${esc(v.why)}</p></div>`;
@@ -16967,11 +16991,12 @@ function fxDraw(open, cards) {
       : `<li class="fxpart ${st}" data-s="${i}" style="--kc:${kc}"><button class="fxph" data-fx="sec" data-s="${i}" aria-expanded="false">${head}</button></li>`;
   };
   const d =
-    fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd"><button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxImg(u, "summary", u.summary.art, "fxhero")}</div>
+    fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd"><button class="fxround fxshare" data-fx="share" aria-label="Share this unit">${icon("share")}</button><button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxImg(u, "summary", u.summary.art, "fxhero")}</div>
     <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Class ${cls}</span><h1>${esc(u.title)}</h1>${fxBuildsOn(u)}<span class="fxlab">About this unit</span><p class="fxsum">${esc(u.summary.text)}</p><button class="link sm" data-fx="sum">Read all</button>
     <div class="fxtiles"><span><b>${SD}</b>${it ? "session" : "day"}${SD === 1 ? "" : "s"}</span><span><b>${SL.length}</b>parts</span><span><b>${done}</b>done</span>${fxStar()}</div>${ref ? `<p class="fxmeta">${esc(ref)}</p>` : ""}</div></header>
     <div class="fxcols"><div class="fxcol">${fxLearn(u)}${fxHowTo(u, SL, TR)}${done || spent ? `<div class="fxbar"><i style="width:${(100 * done) / SL.length}%"></i></div><p class="fxsm">${done} of ${SL.length} parts done · ${fxMin(spent)} spent. ${fxScore(u)}</p>` : ""}
     <p class="fxsm">${rank[fxUnitSt("unit|" + u.id)] >= 2 ? "✓ This unit counts as done and comes back in the refresher. " : ""}<button class="link xs" data-fx="unitdone">${fxSt().done[u.id]?.["unit:man"] ? "Undo mark as done" : "Already know this? Mark the unit done"}</button></p>
+    ${window.DK_PLATFORM?.guest ? `<p class="fxsm fxguest">Reading as a guest. <button class="link xs" data-fx="signin">Sign in free to keep your progress</button></p>` : ""}
     ${cont >= 0 && cont < SL.length ? `<button class="btn big fxstart" data-fx="sec" data-s="${cont}" data-c="${pos.c || 0}">${icon("play")}Continue: ${fxKC(SL[cont].kind)[0]}</button>` : `<button class="btn big fxstart" data-fx="sec" data-s="0">${icon("play")}Start</button>`}
     <div class="fxjump">${groups.map((g) => `<button data-fx="jump" data-g="${g}" style="--kc:${FXKC[g][2]}">${icon(FXKC[g][3])}${FXKC[g][4]}</button>`).join("")}</div>
     ${groups
@@ -17109,6 +17134,34 @@ function fxGo(si, ci) {
   return r;
 }
 // back is true when the family closed the unit itself (the close button, Escape, back): the sheet it was opened from comes back
+// Share a unit: the phone's own share sheet, or the link copied. Whoever opens it lands in the unit as a guest (platform.js)
+async function fxShare(u) {
+  const url = `${location.origin}/?unit=${encodeURIComponent(u.id)}&shared=1`;
+  try {
+    if (navigator.share) return await navigator.share({ title: u.title, text: `${u.title} on DeepKids`, url });
+    await navigator.clipboard.writeText(url);
+    toast("Link copied. Send it to anyone: they can read this unit without signing in.");
+  } catch (e) {
+    if (e?.name !== "AbortError") toast("Couldn't share just now. Try again.");
+  }
+}
+// a guest who wants to keep their progress: sign in, and this unit is waiting on Today afterwards
+function fxSignIn(u) {
+  try {
+    localStorage.setItem("dk-from-unit", u.id);
+  } catch (e) {}
+  window.DK_PLATFORM.signOut();
+}
+// a unit opened from a shared link opens at once, once, before anything else on the screen
+function fxSharedOpen() {
+  const id = lessonLinkId();
+  let go = false;
+  try {
+    go = !!localStorage.getItem("dk-open-unit");
+    localStorage.removeItem("dk-open-unit");
+  } catch (e) {}
+  if (id && go) fxOpen(id);
+}
 function fxClose(back) {
   clearInterval(FXTICK);
   save();
@@ -17466,6 +17519,8 @@ function fxClick(e) {
     d = document.getElementById("fxDlg");
   if (a === "close") return fxClose(true);
   // a link to another unit opens it; its Back button returns here
+  if (a === "share") return fxShare(u);
+  if (a === "signin") return fxSignIn(u);
   if (a === "goto") return fxOpen(b.dataset.u, false, u.id);
   if (a === "backunit") return fxOpen(b.dataset.u);
   if (a === "unitdone") {
@@ -17549,11 +17604,7 @@ function fxClick(e) {
     const nx = sec.nextElementSibling;
     return nx && setTimeout(() => fxScrollTo(nx), 250);
   }
-  if (a === "play") {
-    const v = b.parentNode;
-    v.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.dataset.yt)}?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Video"></iframe>`;
-    return;
-  }
+  if (a === "play") return ytPlay(b);
   if (a === "m3d") {
     const v = b.parentNode;
     v.innerHTML = `<iframe src="https://sketchfab.com/models/${encodeURIComponent(v.dataset.sk)}/embed?autostart=1&ui_infos=0&ui_hint=2" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen title="3D model"></iframe>`;
@@ -17676,7 +17727,7 @@ function fxDaySteps(u, n) {
 // The DeepKids track opens every unit (TRACKS.md "Who can see what").
 const onDkTrack = () => ["combined", "none"].includes(S.board);
 function dkUnitOpen(id) {
-  if (onDkTrack() || tab === "newunits") return true;
+  if (onDkTrack() || tab === "newunits" || id === lessonLinkId()) return true;
   const B = boardsOn();
   return unitChapters(id).some((i) => B.includes(i.board));
 }
@@ -29911,6 +29962,7 @@ document.addEventListener("visibilitychange", trackVisibleTime);
 // To finish: units show all parts and the core path separately
 boot().then(() => {
   newUnitsFromLink();
+  fxSharedOpen();
   loadReady();
   playEnter();
 });

@@ -1017,6 +1017,7 @@ document.addEventListener("visibilitychange", trackVisibleTime);
 // To finish: units show all parts and the core path separately
 boot().then(() => {
   newUnitsFromLink();
+  fxSharedOpen();
   loadReady();
   playEnter();
 });

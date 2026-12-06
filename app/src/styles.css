@@ -4870,7 +4870,10 @@ dialog .fxfab {
   background: hsl(var(--h) 80% 93%);
   border: 2px solid hsl(var(--h) 55% 75%);
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   place-items: center;
+  min-width: 0;
+  overflow: hidden;
   text-align: center;
   cursor: pointer;
   transition: transform 0.15s;
@@ -4880,9 +4883,14 @@ dialog .fxfab {
   box-shadow: 0 6px 16px #0003;
   border-color: var(--tang);
 }
+.fxpc .pcf,
+.fxpc .pcb {
+  min-width: 0;
+}
 .fxpc .pcf img {
   display: block;
   width: 100%;
+  max-width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: contain;
   border-radius: 10px;
@@ -6869,6 +6877,12 @@ header.top #backTop {
   top: calc(env(safe-area-inset-top, 0) + 24px);
   right: 28px;
 }
+.fxhd .fxround.fxshare {
+  right: 82px;
+}
+.fxguest {
+  margin-top: 6px;
+}
 .fxcover {
   padding: calc(env(safe-area-inset-top, 0) + 12px) 16px 0;
 }
@@ -7298,6 +7312,9 @@ header.top #backTop {
   .fxhd .fxround {
     top: 12px;
     right: 14px;
+  }
+  .fxhd .fxround.fxshare {
+    right: 68px;
   }
   .fxcover {
     padding: 0;

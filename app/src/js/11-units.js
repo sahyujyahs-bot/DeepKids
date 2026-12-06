@@ -1253,11 +1253,12 @@ function fxDraw(open, cards) {
       : `<li class="fxpart ${st}" data-s="${i}" style="--kc:${kc}"><button class="fxph" data-fx="sec" data-s="${i}" aria-expanded="false">${head}</button></li>`;
   };
   const d =
-    fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd"><button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxImg(u, "summary", u.summary.art, "fxhero")}</div>
+    fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd"><button class="fxround fxshare" data-fx="share" aria-label="Share this unit">${icon("share")}</button><button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxImg(u, "summary", u.summary.art, "fxhero")}</div>
     <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Class ${cls}</span><h1>${esc(u.title)}</h1>${fxBuildsOn(u)}<span class="fxlab">About this unit</span><p class="fxsum">${esc(u.summary.text)}</p><button class="link sm" data-fx="sum">Read all</button>
     <div class="fxtiles"><span><b>${SD}</b>${it ? "session" : "day"}${SD === 1 ? "" : "s"}</span><span><b>${SL.length}</b>parts</span><span><b>${done}</b>done</span>${fxStar()}</div>${ref ? `<p class="fxmeta">${esc(ref)}</p>` : ""}</div></header>
     <div class="fxcols"><div class="fxcol">${fxLearn(u)}${fxHowTo(u, SL, TR)}${done || spent ? `<div class="fxbar"><i style="width:${(100 * done) / SL.length}%"></i></div><p class="fxsm">${done} of ${SL.length} parts done · ${fxMin(spent)} spent. ${fxScore(u)}</p>` : ""}
     <p class="fxsm">${rank[fxUnitSt("unit|" + u.id)] >= 2 ? "✓ This unit counts as done and comes back in the refresher. " : ""}<button class="link xs" data-fx="unitdone">${fxSt().done[u.id]?.["unit:man"] ? "Undo mark as done" : "Already know this? Mark the unit done"}</button></p>
+    ${window.DK_PLATFORM?.guest ? `<p class="fxsm fxguest">Reading as a guest. <button class="link xs" data-fx="signin">Sign in free to keep your progress</button></p>` : ""}
     ${cont >= 0 && cont < SL.length ? `<button class="btn big fxstart" data-fx="sec" data-s="${cont}" data-c="${pos.c || 0}">${icon("play")}Continue: ${fxKC(SL[cont].kind)[0]}</button>` : `<button class="btn big fxstart" data-fx="sec" data-s="0">${icon("play")}Start</button>`}
     <div class="fxjump">${groups.map((g) => `<button data-fx="jump" data-g="${g}" style="--kc:${FXKC[g][2]}">${icon(FXKC[g][3])}${FXKC[g][4]}</button>`).join("")}</div>
     ${groups
@@ -1395,6 +1396,34 @@ function fxGo(si, ci) {
   return r;
 }
 // back is true when the family closed the unit itself (the close button, Escape, back): the sheet it was opened from comes back
+// Share a unit: the phone's own share sheet, or the link copied. Whoever opens it lands in the unit as a guest (platform.js)
+async function fxShare(u) {
+  const url = `${location.origin}/?unit=${encodeURIComponent(u.id)}&shared=1`;
+  try {
+    if (navigator.share) return await navigator.share({ title: u.title, text: `${u.title} on DeepKids`, url });
+    await navigator.clipboard.writeText(url);
+    toast("Link copied. Send it to anyone: they can read this unit without signing in.");
+  } catch (e) {
+    if (e?.name !== "AbortError") toast("Couldn't share just now. Try again.");
+  }
+}
+// a guest who wants to keep their progress: sign in, and this unit is waiting on Today afterwards
+function fxSignIn(u) {
+  try {
+    localStorage.setItem("dk-from-unit", u.id);
+  } catch (e) {}
+  window.DK_PLATFORM.signOut();
+}
+// a unit opened from a shared link opens at once, once, before anything else on the screen
+function fxSharedOpen() {
+  const id = lessonLinkId();
+  let go = false;
+  try {
+    go = !!localStorage.getItem("dk-open-unit");
+    localStorage.removeItem("dk-open-unit");
+  } catch (e) {}
+  if (id && go) fxOpen(id);
+}
 function fxClose(back) {
   clearInterval(FXTICK);
   save();
@@ -1752,6 +1781,8 @@ function fxClick(e) {
     d = document.getElementById("fxDlg");
   if (a === "close") return fxClose(true);
   // a link to another unit opens it; its Back button returns here
+  if (a === "share") return fxShare(u);
+  if (a === "signin") return fxSignIn(u);
   if (a === "goto") return fxOpen(b.dataset.u, false, u.id);
   if (a === "backunit") return fxOpen(b.dataset.u);
   if (a === "unitdone") {
@@ -1958,7 +1989,7 @@ function fxDaySteps(u, n) {
 // The DeepKids track opens every unit (TRACKS.md "Who can see what").
 const onDkTrack = () => ["combined", "none"].includes(S.board);
 function dkUnitOpen(id) {
-  if (onDkTrack() || tab === "newunits") return true;
+  if (onDkTrack() || tab === "newunits" || id === lessonLinkId()) return true;
   const B = boardsOn();
   return unitChapters(id).some((i) => B.includes(i.board));
 }
