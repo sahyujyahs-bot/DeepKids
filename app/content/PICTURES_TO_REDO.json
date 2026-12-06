@@ -222,5 +222,19 @@
   "priority": 2,
   "why": "The new picture shows a letter Y written on the magnet instead of N or S.",
   "new_art": "A boy writing the letter N at one end of a bar magnet on taped-down paper."
+ },
+ {
+  "unit": "sci.forces.friction.L3",
+  "key": "story.0",
+  "priority": 1,
+  "why": "Hapu pours a puddle at the side of the sledge, away from its path. The story says he pours a thin curl of water on the sand in front of the sledge's runners, never enough to make mud.",
+  "new_art": "Hapu, a man, walking in front of the sledge's curved front runners, pouring a thin steady curl of water from a clay jar onto the pale sand right in the sledge's path; the sand just in front of the runners is a little darker, no puddle. The giant stone statue lies on the wooden sledge behind him with lines of pullers, a wide desert and the river far away."
+ },
+ {
+  "unit": "sci.forces.friction.L3",
+  "key": "story.3",
+  "priority": 2,
+  "why": "Mery pours from on top of the sledge into a big puddle. The story has her walking at the front and pouring a thin curl onto the sand, just damp, not a puddle.",
+  "new_art": "Mery, a ten-year-old girl, walking in front of the sledge's front runners, tipping a clay jar to pour a thin curl of water onto the sand in its path, the sand just damp and darker, no puddle; the sledge glides behind her with the pullers leaning together."
  }
 ]
