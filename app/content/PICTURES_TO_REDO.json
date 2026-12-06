@@ -239,13 +239,6 @@
  },
  {
   "unit": "sci.forces.friction.L3",
-  "key": "expl.8",
-  "priority": 2,
-  "why": "The old picture shows two children, a box and a huge red cross in a doorway. It does not show where the movement goes. It is unlinked in the app until a new one is drawn.",
-  "new_art": "One picture, left to right in three steps, no words: (1) a cardboard box sliding on a floor, with its atoms drawn as neat little arrows all pointing the same way; (2) the box stopped, and the atoms in the box and the floor drawn as messy little arrows pointing every way, with a soft warm glow; (3) a child's hand on the warm floor, feeling the heat. No red crosses and no big symbols."
- },
- {
-  "unit": "sci.forces.friction.L3",
   "key": "expl.13",
   "priority": 1,
   "why": "New card 'Why time seems to go only one way'. It has no picture yet.",

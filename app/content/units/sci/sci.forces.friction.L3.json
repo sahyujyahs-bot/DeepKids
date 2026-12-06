@@ -381,7 +381,7 @@
      "explanation": "'Mess' is only a picture, and it can mislead. The real measure is the count of arrangements. Shake oil and water together and they separate into neat layers by themselves. The count still goes up, because the water molecules have more room to move."
     }
    ],
-   "art": "One picture, left to right in three steps, no words: (1) a cardboard box sliding on a floor, with its atoms drawn as neat little arrows all pointing the same way; (2) the box stopped, and the atoms in the box and the floor drawn as messy little arrows pointing every way, with a soft warm glow; (3) a child's hand on the warm floor, feeling the heat. No red crosses and no big symbols.",
+   "art": "A three-panel diagram drawn in code. 1: a box sliding, with a zoom circle where every atom has an arrow pointing the same way. 2: the box stopped on a warm floor, with a zoom circle where the atoms' arrows point every way. 3: a hand touching the slightly warm floor.",
    "context": "Friction stops the box. This card answers the question that follows: where did the movement go? It also states the rule behind the answer, the second law of thermodynamics.",
    "definition": "It does not vanish. Friction changes it into heat, which is the jiggling of countless tiny atoms in the box and the floor."
   },
