@@ -241,8 +241,8 @@
   "unit": "sci.forces.friction.L3",
   "key": "expl.8",
   "priority": 2,
-  "why": "The card now explains the second law: neat movement of a sliding box becomes messy jiggling of atoms. The old picture shows two children, a box and a big red cross, and does not show the idea.",
-  "new_art": "Three panels in a row: a cardboard box sliding on a floor with its atoms drawn as neat arrows all pointing one way; the same box stopped, with the atoms in the box and the floor drawn as messy arrows in every direction and a warm glow; a red cross over an arrow trying to push the box back. No text."
+  "why": "The old picture shows two children, a box and a huge red cross in a doorway. It does not show where the movement goes. It is unlinked in the app until a new one is drawn.",
+  "new_art": "One picture, left to right in three steps, no words: (1) a cardboard box sliding on a floor, with its atoms drawn as neat little arrows all pointing the same way; (2) the box stopped, and the atoms in the box and the floor drawn as messy little arrows pointing every way, with a soft warm glow; (3) a child's hand on the warm floor, feeling the heat. No red crosses and no big symbols."
  },
  {
   "unit": "sci.forces.friction.L3",

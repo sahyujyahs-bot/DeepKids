@@ -360,9 +360,9 @@
    "context": "This card zooms in, far past anything a microscope can show. It finds out what friction really is, deep down."
   },
   {
-   "concept": "Where the movement goes: from neat to mess",
+   "concept": "Where does a sliding box's movement go?",
    "status": "defined",
-   "description": "Heat is really atoms jiggling. A sliding box has all its atoms moving together, neatly, in one direction. Friction passes that movement to the atoms of the box and the floor, and they jiggle in every direction. That is the mess. To push the box back, all those atoms would have to jiggle the same way at the same moment. There are countless ways for atoms to jiggle in a mess, and almost none for them all to jiggle together. So it never happens. Nothing forbids it. It is just far too unlikely to ever be seen. Can mess turn back into order? Yes, but only with energy, and never for free. Making the order gives out heat, which adds more mess than the order took away. So the world's total still goes up.",
+   "description": "Heat is really atoms jiggling. A sliding box has all its atoms moving together, neatly, in one direction. Friction stops the box, but the movement does not vanish. Friction hands it to the atoms of the box and the floor, and they jiggle in every direction. That jiggling is the heat you feel when you rub your hands.\n\nWhy can't the jiggling push the box back? All the atoms would have to jiggle the same way at the same moment. There are countless messy ways to jiggle and almost none that line up, so it never happens. Nothing forbids it. It is just far too unlikely to be seen.\n\nScientists call this the second law of thermodynamics: in any change, the total mess in the world (they call it entropy) stays the same or goes up. It never goes down by itself. Mess can become order again, but only with energy, never for free. Making the order gives out heat, which adds more mess than was removed.",
    "examples": [
     "Rub your hands together fast. The neat movement of your hands becomes warmth in your skin. The warmth spreads into the air and never turns back into your hands moving.",
     "Shake 100 coins in a tray. They land in a mix of heads and tails. All heads is just one way out of a number with thirty zeros. Atoms are far more numerous than coins.",
@@ -381,9 +381,9 @@
      "explanation": "'Mess' is only a picture, and it can mislead. The real measure is the count of arrangements. Shake oil and water together and they separate into neat layers by themselves. The count still goes up, because the water molecules have more room to move."
     }
    ],
-   "art": "Three panels: a sliding box with its atoms drawn as neat arrows all pointing one way; the same atoms after friction, as messy arrows in every direction, in the box and the floor; a red cross on a floor trying to push the box back.",
-   "context": "This card follows the movement that friction takes away. It states the rule behind it, the second law of thermodynamics.",
-   "definition": "The second law of thermodynamics says: in any change, the total amount of mess in the world stays the same or goes up. It never goes down by itself. Scientists call this mess entropy."
+   "art": "One picture, left to right in three steps, no words: (1) a cardboard box sliding on a floor, with its atoms drawn as neat little arrows all pointing the same way; (2) the box stopped, and the atoms in the box and the floor drawn as messy little arrows pointing every way, with a soft warm glow; (3) a child's hand on the warm floor, feeling the heat. No red crosses and no big symbols.",
+   "context": "Friction stops the box. This card answers the question that follows: where did the movement go? It also states the rule behind the answer, the second law of thermodynamics.",
+   "definition": "It does not vanish. Friction changes it into heat, which is the jiggling of countless tiny atoms in the box and the floor."
   },
   {
    "concept": "Zero friction exists: superfluids",

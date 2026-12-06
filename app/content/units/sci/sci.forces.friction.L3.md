@@ -92,10 +92,14 @@ You might think scientists worked out long ago why ice is slippery. They have no
 Zoom in to where two surfaces touch, and keep zooming. You reach atoms. The outer parts of atoms are electrons, which carry electric charge. Electrons of the two surfaces push each other away, so the atoms never truly touch. Atoms of the two surfaces also tug on each other and hold on for a moment. Sliding means breaking those little holds again and again. This same electric force makes the floor push up on you, so you don't sink into it. It also makes a rubbed balloon stick to a wall. Gravity pulls you down. Electric forces between atoms hold you up and give you grip.
 - e.g. The floor holding you up and your shoe gripping the floor are the same kind of force.
 - e.g. Press two thin fridge magnets face to face and slide one. You feel a clicky, sticky slide. This is a large model of what atoms do. They attract each other and let go, again and again.
-### Where the movement goes: from neat to mess · *defined*
-**Definition:** The second law of thermodynamics says: in any change, the total amount of mess in the world stays the same or goes up. It never goes down by itself. Scientists call this mess entropy.
+### Where does a sliding box's movement go? · *defined*
+**Definition:** It does not vanish. Friction changes it into heat, which is the jiggling of countless tiny atoms in the box and the floor.
 
-Heat is really atoms jiggling. A sliding box has all its atoms moving together, neatly, in one direction. Friction passes that movement to the atoms of the box and the floor, and they jiggle in every direction. That is the mess. To push the box back, all those atoms would have to jiggle the same way at the same moment. There are countless ways for atoms to jiggle in a mess, and almost none for them all to jiggle together. So it never happens. Nothing forbids it. It is just far too unlikely to ever be seen. Can mess turn back into order? Yes, but only with energy, and never for free. Making the order gives out heat, which adds more mess than the order took away. So the world's total still goes up.
+Heat is really atoms jiggling. A sliding box has all its atoms moving together, neatly, in one direction. Friction stops the box, but the movement does not vanish. Friction hands it to the atoms of the box and the floor, and they jiggle in every direction. That jiggling is the heat you feel when you rub your hands.
+
+Why can't the jiggling push the box back? All the atoms would have to jiggle the same way at the same moment. There are countless messy ways to jiggle and almost none that line up, so it never happens. Nothing forbids it. It is just far too unlikely to be seen.
+
+Scientists call this the second law of thermodynamics: in any change, the total mess in the world (they call it entropy) stays the same or goes up. It never goes down by itself. Mess can become order again, but only with energy, never for free. Making the order gives out heat, which adds more mess than was removed.
 - e.g. Rub your hands together fast. The neat movement of your hands becomes warmth in your skin. The warmth spreads into the air and never turns back into your hands moving.
 - e.g. Shake 100 coins in a tray. They land in a mix of heads and tails. All heads is just one way out of a number with thirty zeros. Atoms are far more numerous than coins.
 - e.g. Tidying a shelf of books makes order. Your muscles burn food to do it, and your body gives out heat. The room gains more mess than the shelf lost.
