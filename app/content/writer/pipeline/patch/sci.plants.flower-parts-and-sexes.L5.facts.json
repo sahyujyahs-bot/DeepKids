@@ -1,0 +1,65 @@
+{
+ "unit": "sci.plants.flower-parts-and-sexes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.perspectives.2.who",
+   "value": "Kapilar, a Tamil poet of the Sangam age, about 1,800 to 2,000 years ago"
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "A worker bee is female. She comes to a flower for two foods. Nectar gives her sugar, and pollen gives her protein for the young in the nest. As she pushes into the flower, pollen catches in the branched hairs all over her body. She may visit dozens of flowers on one trip, sometimes hundreds, and she usually keeps to one kind of flower on that trip. So pollen from one mustard flower reaches another mustard flower. India has many kinds of bee. The rock bee builds a single big comb under a cliff or a water tank. The small Indian hive bee nests in hollows. Tiny stingless bees nest in walls."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "A brinjal or tomato flower holds pollen inside anthers with a small hole at the tip. A carpenter bee grips the flower and buzzes her flight muscles, and the pollen shakes out. Honeybees usually do not do this."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.0.explanation",
+   "value": "Sprengel watched flowers for years and wrote that their colours, scents and nectar exist to bring insects, who carry the pollen. His book was ignored for decades, until Charles Darwin read it and tested the idea."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "A pollen grain has no legs or tail, and the egg cell is deep inside the ovary. So how do the two meet? The grain grows. On the stigma the grain drinks sugary liquid and swells. Then a thin tube pushes out through a weak spot in the coat. The tube grows down between the cells of the style, fed by the style on the way. The two male cells ride inside, near the tip. In a hibiscus the tube must grow several centimetres, which is hundreds of times the width of the grain. The ovule gives off chemical signals, and the tip of the tube steers towards them."
+  },
+  {
+   "op": "set",
+   "path": "terms.29.example",
+   "value": "In a hibiscus the tube must grow several centimetres."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.problem",
+   "value": "A pollen grain is about 0.1 millimetre across. Suppose the pollen tube of a hibiscus grows 5 centimetres (real tubes vary from flower to flower). How many times longer than the grain is the tube? If the grain were as tall as you, 1 metre 20 centimetres, how long would the tube be?"
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.say",
+   "value": "A pollen grain is about a tenth of a millimetre across. Our chickpea is 100 times bigger, about a centimetre. Suppose a hibiscus tube is 5 centimetres. How long is the tube on our model?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.p",
+   "value": "A hibiscus egg cell lies several centimetres below the stigma. How does the male cell get there?"
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "In 1996 Roger Seymour and Paul Schultze-Motel measured lotus flowers in a garden. The flowers held their temperature at about 30 to 36 degrees Celsius for days, even when the night air fell to 10 degrees. The plant burns stored food to make the heat. The warmth is thought to help the beetles and bees who shelter inside overnight."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.perspectives.2.who",
+   "value": "Jain thinkers, in the Tattvartha Sutra, chapter 2, roughly 1,600 to 1,800 years ago"
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a very long time most scholars held that plants have no sexes. It fitted what they saw. Plants do not move, do not seek a mate, and most flowers look alike. Farmers knew better in practice. Date growers in West Asia dusted fruit-bearing palms with flowers from other palms more than 2,500 years ago. Theophrastus wrote about it in about 300 BCE. Still, nobody tested the idea. In the 1670s and 1680s Nehemiah Grew in England suggested that stamens are the male parts, and he credited the thought to Thomas Millington, a professor at Oxford. In 1694 Rudolf Jakob Camerarius in Tübingen, Germany, did the experiments. He cut the tassels off maize plants, and the cobs set no grain. He removed the pollen flowers from castor plants, and the seed pods stayed empty. He kept a seed-bearing mulberry tree far from any pollen-bearing tree, and the berries held no living seed. So pollen was needed. In 1793 Christian Konrad Sprengel showed that insects carry it. In 1823 Giovanni Battista Amici saw the pollen tube. In 1898 Sergei Nawaschin saw the two male cells join two cells in the ovule."
+  }
+ ]
+}

@@ -42,7 +42,7 @@
      "explanation": "They studied plants in which a few genes were not working. Genes are instructions kept inside every cell. In those plants, petals grew where stamens should be, or every ring grew as green leaves. So a small set of genes tells each ring of leaves what to become. Goethe's idea held up."
     },
     {
-     "who": "Kapilar, a Tamil poet of the Sangam age, about 2,000 years ago",
+     "who": "Kapilar, a Tamil poet of the Sangam age, about 1,800 to 2,000 years ago",
      "explanation": "Kapilar's poem Kurinjipattu names 99 different flowers, one after another. Tamil poets of that time knew each flower by its place and season. They named whole landscapes after flowers: kurinji for the mountains, mullai for the forest and neythal for the seashore."
     }
    ],
@@ -163,16 +163,16 @@
    "concept": "Bees carry pollen while collecting food, and many kinds of bee do this work in India",
    "status": "defined",
    "definition": "A bee visits flowers to collect nectar and pollen as food. Pollen sticks to her hairy body and rubs off on the stigma of the next flower she visits.",
-   "description": "A worker bee is female. She comes to a flower for two foods. Nectar gives her sugar, and pollen gives her protein for the young in the nest. As she pushes into the flower, pollen catches in the branched hairs all over her body. She may visit 50 to 100 flowers on one trip, and she usually keeps to one kind of flower on that trip. So pollen from one mustard flower reaches another mustard flower. India has many kinds of bee. The rock bee builds a single big comb under a cliff or a water tank. The small Indian hive bee nests in hollows. Tiny stingless bees nest in walls.",
+   "description": "A worker bee is female. She comes to a flower for two foods. Nectar gives her sugar, and pollen gives her protein for the young in the nest. As she pushes into the flower, pollen catches in the branched hairs all over her body. She may visit dozens of flowers on one trip, sometimes hundreds, and she usually keeps to one kind of flower on that trip. So pollen from one mustard flower reaches another mustard flower. India has many kinds of bee. The rock bee builds a single big comb under a cliff or a water tank. The small Indian hive bee nests in hollows. Tiny stingless bees nest in walls.",
    "examples": [
-    "A brinjal or tomato flower holds pollen inside anthers with a small hole at the tip. A carpenter bee grips the flower and buzzes her flight muscles, and the pollen shakes out. Honeybees do not do this.",
+    "A brinjal or tomato flower holds pollen inside anthers with a small hole at the tip. A carpenter bee grips the flower and buzzes her flight muscles, and the pollen shakes out. Honeybees usually do not do this.",
     "Cardamom growers in Kerala and Karnataka depend on honeybees. Coffee bushes set more berries when bees visit.",
     "Sunflower, mustard, apple, litchi, coriander and onion grown for seed all give much more when bees come."
    ],
    "perspectives": [
     {
      "who": "Christian Konrad Sprengel, a schoolteacher in Germany, in 1793",
-     "explanation": "Sprengel watched flowers for years and wrote that their colours, scents and nectar exist to bring insects, who carry the pollen. His book was ignored for about sixty years, until Charles Darwin read it and tested the idea."
+     "explanation": "Sprengel watched flowers for years and wrote that their colours, scents and nectar exist to bring insects, who carry the pollen. His book was ignored for decades, until Charles Darwin read it and tested the idea."
     },
     {
      "who": "Beekeepers and honey gatherers, such as the Kurumba people of the Nilgiris",
@@ -286,7 +286,7 @@
    "concept": "After landing, a pollen grain grows a tube down the style to an ovule",
    "status": "defined",
    "definition": "A pollen grain that lands on a matching stigma takes in water and grows a thin tube. The tube grows down through the style into the ovary and enters an ovule. The male cells travel down inside the tube.",
-   "description": "A pollen grain has no legs or tail, and the egg cell is deep inside the ovary. So how do the two meet? The grain grows. On the stigma the grain drinks sugary liquid and swells. Then a thin tube pushes out through a weak spot in the coat. The tube grows down between the cells of the style, fed by the style on the way. The two male cells ride inside, near the tip. In a hibiscus the tube must grow about 5 centimetres, which is about five hundred times the width of the grain. The ovule gives off chemical signals, and the tip of the tube steers towards them.",
+   "description": "A pollen grain has no legs or tail, and the egg cell is deep inside the ovary. So how do the two meet? The grain grows. On the stigma the grain drinks sugary liquid and swells. Then a thin tube pushes out through a weak spot in the coat. The tube grows down between the cells of the style, fed by the style on the way. The two male cells ride inside, near the tip. In a hibiscus the tube must grow several centimetres, which is hundreds of times the width of the grain. The ovule gives off chemical signals, and the tip of the tube steers towards them.",
    "examples": [
     "In maize the tube grows down the whole silk thread, which can be 20 centimetres long, in about a day.",
     "Pollen dropped into weak sugar water will often start growing tubes within an hour. With a school microscope you can watch them lengthen.",
@@ -461,7 +461,7 @@
      "explanation": "They wrote that plants respond through chemistry that took millions of years to shape. Words such as choose and decide, they said, suggest an inner experience, and nobody has shown that in plants."
     },
     {
-     "who": "Jain thinkers, in the Tattvartha Sutra, chapter 2, about 1,800 years ago",
+     "who": "Jain thinkers, in the Tattvartha Sutra, chapter 2, roughly 1,600 to 1,800 years ago",
      "explanation": "The text counts plants among living beings who have a self and who sense the world through touch. On this view the question was never whether a plant is aware, only how."
     }
    ],
@@ -480,7 +480,7 @@
   },
   {
    "text": "The sacred lotus keeps the inside of the flower warm.",
-   "evidence": "In 1996 Roger Seymour and Paul Schultze-Motel measured lotus flowers in a garden. The flowers held their temperature at about 30 to 35 degrees Celsius for days, even when the night air fell to 10 degrees. The plant burns stored food to make the heat. The warmth is thought to help the beetles and bees who shelter inside overnight."
+   "evidence": "In 1996 Roger Seymour and Paul Schultze-Motel measured lotus flowers in a garden. The flowers held their temperature at about 30 to 36 degrees Celsius for days, even when the night air fell to 10 degrees. The plant burns stored food to make the heat. The warmth is thought to help the beetles and bees who shelter inside overnight."
   }
  ],
  "challenging": [
@@ -607,7 +607,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For a very long time most scholars held that plants have no sexes. It fitted what they saw. Plants do not move, do not seek a mate, and most flowers look alike. Farmers knew better in practice. Date growers in West Asia dusted fruit-bearing palms with flowers from other palms more than 2,500 years ago. Theophrastus wrote about it in about 300 BCE. Still, nobody tested the idea. In 1682 Nehemiah Grew in England suggested that stamens are the male parts, and he credited the thought to a doctor, Thomas Millington. In 1694 Rudolf Jakob Camerarius in Tübingen, Germany, did the experiments. He cut the tassels off maize plants, and the cobs set no grain. He removed the pollen flowers from castor plants, and the seed pods stayed empty. He kept a seed-bearing mulberry tree far from any pollen-bearing tree, and the berries held no living seed. So pollen was needed. In 1793 Christian Konrad Sprengel showed that insects carry it. In 1823 Giovanni Battista Amici saw the pollen tube. In 1898 Sergei Nawaschin saw the two male cells join two cells in the ovule.",
+  "story": "For a very long time most scholars held that plants have no sexes. It fitted what they saw. Plants do not move, do not seek a mate, and most flowers look alike. Farmers knew better in practice. Date growers in West Asia dusted fruit-bearing palms with flowers from other palms more than 2,500 years ago. Theophrastus wrote about it in about 300 BCE. Still, nobody tested the idea. In the 1670s and 1680s Nehemiah Grew in England suggested that stamens are the male parts. He credited the thought to Thomas Millington, a professor at Oxford. In 1694 Rudolf Jakob Camerarius in Tübingen, Germany, did the experiments. He cut the tassels off maize plants, and the cobs set no grain. He removed the pollen flowers from castor plants, and the seed pods stayed empty. He kept a seed-bearing mulberry tree far from any pollen-bearing tree, and the berries held no living seed. So pollen was needed. In 1793 Christian Konrad Sprengel showed that insects carry it. In 1823 Giovanni Battista Amici saw the pollen tube. In 1898 Sergei Nawaschin saw the two male cells join two cells in the ovule.",
   "who": "Date growers of West Asia, Theophrastus, Nehemiah Grew, Thomas Millington, Rudolf Jakob Camerarius, Christian Konrad Sprengel, Giovanni Battista Amici, Sergei Nawaschin",
   "when": "About 500 BCE to 1898",
   "wrong_idea": "Plants have no sexes, and flowers are only decoration. It was believable because plants do not move or seek a mate, and the pollen's journey is too small to see without a microscope."
@@ -712,35 +712,9 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The cards assume the child has opened real flowers before reading them. Hibiscus is the best first flower because every part is large. A marigold will confuse a child unless the card on many-flowered heads is read first. Cutting an ovary needs a blade and an adult. Children whose noses react to pollen should not sniff the anthers closely.",
+  "note": "Deep fields only. The cards assume the child has opened real flowers before reading them. Hibiscus is the best first flower because every part is large. A marigold will confuse a child unless the card on many-flowered heads is read first. Cutting an ovary needs a blade and an adult. Children whose noses react to pollen should not sniff the anthers closely.\n\nFact check 8 Dec 2026: 25 items checked: 18 fine, 2 corrected (lotus flower temperature range 30 to 36 degrees; Grew's date), 5 softened (Kapilar's date, bee flowers per trip, honeybees and buzzing, hibiscus pollen tube length, Tattvartha Sutra date), 0 removed, 0 still unverified.",
   "main_investigation": "Open Three Flowers: which ones have both parts? The child takes apart a hibiscus and two other flowers from a flower seller, a roadside or a vegetable plant, sorts the parts into four rings on paper, lifts pollen with sticky tape, has an adult cut the ovary, and decides for each flower whether it has stamens, a carpel or both. Works in a city flat in any season with bought flowers. Backup if no hibiscus: a bhindi flower, a brinjal flower, a lily or a gulmohar.",
-  "verify": [
-   "Kapilar's Kurinjipattu names 99 flowers. Date given as about 2,000 years ago.",
-   "More than seven in ten flowering plant species have flowers with both parts, and about one in twenty species keep the sexes on separate plants.",
-   "A honeybee visits about 50 to 100 flowers on one trip.",
-   "Carpenter bees buzz-pollinate brinjal and tomato, and honeybees do not.",
-   "Fruit bats visit kapok, mahua and wild banana flowers in India. The dawn bat pollinates durian.",
-   "Flies are major pollinators of mango. Midges pollinate cocoa.",
-   "Ollerton and others 2009: syndromes predicted the most common visitor for about one-third of species, in six places.",
-   "Custard apple stigmas ripen before the pollen. Cabbage and radish are self-incompatible. Tall coconut pollen flowers usually finish before the buttons are receptive.",
-   "Herbert Baker 1955 and G. Ledyard Stebbins 1957, as summarised.",
-   "Amici saw the pollen tube in 1823. Nawaschin saw double fertilisation in 1898 in lilies.",
-   "Hibiscus pollen tube length of about 5 centimetres. Maize pollen tube grows the length of the silk in about a day.",
-   "Theophrastus, Enquiry into Plants, describes hanging wild figs in fig orchards and the dusting of date palms. Check book and chapter.",
-   "Cobra lilies (Arisaema) change from pollen-making to seed-making with size. Male papaya plants sometimes bear fruit.",
-   "Edmond Albius, aged 12 and enslaved, found the hand method for vanilla on Réunion in 1841.",
-   "E. K. Janaki Ammal was born in Thalassery in 1897 and crossed sugarcane at Coimbatore in the 1930s.",
-   "C. T. Patel released hybrid cotton H-4 in Gujarat in 1970.",
-   "Hand pollination of fruit trees in parts of Sichuan since the 1980s.",
-   "Neelakurinji flowered in 2006 and 2018. The Muthuvan people counted age by flowerings. Mizoram bamboo flowers about every 48 years.",
-   "Tattvartha Sutra chapter 2 counts plants as one-sensed living beings. Age given as about 1,800 years.",
-   "Klein and others 2007: 87 of 115 leading crops, and about 35 percent of food by weight.",
-   "Lotus flower temperature of 30 to 35 degrees Celsius, Seymour and Schultze-Motel 1996.",
-   "European honeybee established in India in the 1960s.",
-   "Nehemiah Grew 1682 credited Thomas Millington. Camerarius's 1694 experiments used maize, castor and mulberry.",
-   "Linnaeus's sexual system dated 1735. Goethe's Metamorphosis of Plants dated 1790. Hofmeister 1851.",
-   "Pineapples become seedy where hummingbirds pollinate them."
-  ],
+  "verify": [],
   "flashcard_words": [
    "flower",
    "bud",
@@ -962,7 +936,7 @@
   {
    "term": "Pollen tube",
    "meaning": "The thin tube that a pollen grain grows down through the style to reach an ovule.",
-   "example": "In a hibiscus the tube must grow about 5 centimetres.",
+   "example": "In a hibiscus the tube must grow several centimetres.",
    "art": "A pollen grain on a stigma with a thin tube growing down to an ovule."
   },
   {
@@ -1297,7 +1271,7 @@
    "why_maths": "The number of seeds is the least number of grains. A division that does not come out exactly shows why we round up when a visit cannot be split."
   },
   {
-   "problem": "A pollen grain is about 0.1 millimetre across. The pollen tube of a hibiscus grows about 5 centimetres. How many times longer than the grain is the tube? If the grain were as tall as you, 1 metre 20 centimetres, how long would the tube be?",
+   "problem": "A pollen grain is about 0.1 millimetre across. Suppose the pollen tube of a hibiscus grows 5 centimetres (real tubes vary from flower to flower). How many times longer than the grain is the tube? If the grain were as tall as you, 1 metre 20 centimetres, how long would the tube be?",
    "answer": "500 times. About 600 metres.",
    "explain": "5 centimetres is 50 millimetres. 50 ÷ 0.1 = 500, so the tube is 500 times as long as the grain. If the grain were 1.2 metres, the tube would be 500 × 1.2 = 600 metres.",
    "math_unit": "math.measurement-basics.scale-models.L5",
@@ -1985,7 +1959,7 @@
      "id": "a3s1",
      "mins": 5,
      "do": "Measure out 5 metres of thread. Tie one end to a chickpea. Mark a paper dot with the word ovule and put it at the other end.",
-     "say": "A pollen grain is about a tenth of a millimetre across. Our chickpea is 100 times bigger, about a centimetre. A real hibiscus tube is about 5 centimetres. How long is the tube on our model?",
+     "say": "A pollen grain is about a tenth of a millimetre across. Our chickpea is 100 times bigger, about a centimetre. Suppose a hibiscus tube is 5 centimetres. How long is the tube on our model?",
      "kid": "Tie the thread to the chickpea. Measure 5 metres. Put the ovule at the other end.",
      "adult": false,
      "parent": "The sum is 5 centimetres times 100, which is 500 centimetres, or 5 metres. The numbers are approximate. Real grains and tubes vary from one flower to another."
@@ -3140,7 +3114,7 @@
   },
   {
    "t": "mcq",
-   "p": "A hibiscus egg cell lies 5 centimetres below the stigma. How does the male cell get there?",
+   "p": "A hibiscus egg cell lies several centimetres below the stigma. How does the male cell get there?",
    "opts": [
     "It swims through the air inside the flower",
     "The grain grows a tube down through the style",

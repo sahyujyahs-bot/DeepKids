@@ -1,0 +1,140 @@
+{
+ "unit": "sci.planet-earth.soil-and-crops.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Soil is made from the rock of a place, by the weather of that place. So India has several great soils. Alluvial soil fills the plains of the Ganga and Brahmaputra and the deltas of the Kaveri, Krishna and Godavari. It is deep and fertile. Black soil covers much of Maharashtra, western Madhya Pradesh, Gujarat and northern Karnataka. It formed from lava, holds water for weeks, and cracks wide when dry. Red soil covers much of Tamil Nadu, southern Karnataka, Andhra Pradesh and Odisha. Laterite lies on the rainy hills of Kerala, coastal Karnataka and parts of the Northeast. Desert soil in Rajasthan is sandy, and mountain soils change with the height."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.1.who",
+   "value": "Tamil Sangam poets and the grammar Tolkappiyam, from the early centuries of Tamil writing, roughly 1,500 to 2,000 years ago"
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.2.explanation",
+   "value": "Tamil farmers call black cotton soil karisal, from kari, which means black. Such local names often carry what to grow there and when to plough."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "A farmer cannot grow anything anywhere. Rice needs warm weather and a lot of water, so rice suits rainy deltas with clayey soil that holds a pool. Wheat needs a cool growing season and bright sun when ripening, and does well with about 50 to 75 centimetres of rain. Cotton needs about seven months without frost and loves black soil. Tea needs heavy rain through the year on sloping land where water drains away. Ragi and bajra manage with little rain on thin red or sandy soils. Match the crop to the place, and less has to be added."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "A farmer cannot grow anything anywhere. Rice needs heat, about 25 degrees Celsius or more, and a lot of water, so rice suits rainy deltas with clayey soil that holds a pool. Wheat needs a cool growing season and bright sun when ripening, and does well with moderate rain. Cotton needs about seven months without frost and loves black soil. Tea needs heavy rain through the year on sloping land where water drains away. Ragi and bajra manage with little rain on thin red or sandy soils. Match the crop to the place, and less has to be added."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "A farmer cannot grow anything anywhere. Rice needs heat, about 25 degrees Celsius or more, and a lot of water, so rice suits rainy deltas with clayey soil that holds a pool. Wheat needs a cool growing season and bright sun when ripening, and does well with about 50 to 75 centimetres of rain. Cotton needs a long warm season without frost and loves black soil. Tea needs heavy rain through the year on sloping land where water drains away. Ragi and bajra manage with little rain on thin red or sandy soils. Match the crop to the place, and less has to be added."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.2",
+   "value": "In Assam, sali rice grows through the rains and is harvested in early winter."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "Tiruvalluvar listed the jobs long ago, perhaps 1,500 to 2,000 years ago, in the Tirukkural, kural 1038. He said that manuring does more good than ploughing. After weeding, he said, guarding the crop does more good than watering."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.who",
+   "value": "Kautilya's Arthashastra, book 2, the chapter on the superintendent of agriculture, an old text whose date scholars debate, around 2,000 years ago"
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "It advises treating seeds before sowing, for example with honey, ghee and cow dung, with different treatments for different kinds of seed. So seed treatment is an old practice in India."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "A small seed such as mustard is sown about 2 to 3 centimetres deep. A large seed such as groundnut goes about 5 centimetres deep."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "Farmers in Karnataka and the Telugu states have long used a seed drill pulled by bullocks. In Telugu it is called a gorru."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.1.explanation",
+   "value": "By his estimate, nitrogen fertiliser from factories helps grow the food of a very large share of the people alive today, perhaps close to half. Without it, far more land would be needed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.0",
+   "value": "The Kallanai, or Grand Anicut, is a stone weir across the Kaveri in Tamil Nadu. It is traditionally credited to the Chola king Karikala, about 1,800 to 2,000 years ago, though scholars debate who built it. It still sends water into the delta's canals."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "The soil of a field holds thousands of seeds of other plants, waiting. When the farmer waters and manures the crop, these plants grow too, often faster than the crop. If they are left, the harvest can fall by a tenth or more, and in a very weedy field by much more. So they are pulled by hand, cut with a hoe, or buried by a tool run between the rows. Some farmers spray chemicals called herbicides. The word 'weed' describes a plant's place and not the plant's kind. The same plant can be unwanted in one field and sown on purpose in the next."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "Many greens sold in Tamil Nadu markets, such as ponnanganni, also grow unsown at field edges."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.1.explanation",
+   "value": "Watch the field first and count the crop-eaters and their hunters. Spray only when the count passes a set level, and only on the affected patch. In many farmer training programmes, farmers sprayed less and kept their harvests."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "A raindrop hits bare soil hard enough to knock grains loose. Running water then carries them downhill. At first the water takes a thin, even sheet of soil, which nobody notices. Next it cuts finger-wide channels called rills. Over years the rills deepen into gullies too wide to cross. In dry places, wind lifts loose soil and carries it away as dust. What is lost is the topsoil, the most fertile part. A layer of soil one centimetre thick can take hundreds of years to form. A few heavy storms can wash away that much from a bare slope."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.2",
+   "value": "By one often-quoted Indian estimate, about 5 billion tonnes of soil are moved by erosion in India each year."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.2",
+   "value": "The Apatani people of the Ziro valley in Arunachal Pradesh farm rice, with fish in the water, in carefully levelled, bunded fields, and put farm waste back to keep the soil fertile."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.who",
+   "value": "The ecologist P. S. Ramakrishnan, who studied jhum in the Northeast"
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.explanation",
+   "value": "With a rest of ten years or more, the soil and forest recover well, and the mixed crops lose little soil. The harm appeared when less land for more people forced the rest period down to a few years."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "Indigenous peoples of the Amazon made deep black soils, beginning about 2,000 years ago or earlier, by adding charcoal, broken pots, bones and waste. These soils, called terra preta, are still far more fertile than the pale soil around them."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "In 2020 K. R. Kranthi and Glenn Davis Stone reviewed twenty years of records. They found that the bollworm had become resistant, other insects had increased, and spending on sprays had risen again."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "The calcium in your bones and the iron in your blood were once in soil. A root took them in, a plant was eaten, and now they are you. The words 'human' and 'humus' may come from one old root word meaning earth, though word scholars are not sure. So learning about soil is learning about what your body is made of."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "He said that the ultimate goal of farming is not the growing of crops, but the cultivation and perfection of human beings."
+  },
+  {
+   "op": "set",
+   "path": "terms.34.example",
+   "value": "A bullock-drawn seed drill is called a gorru in Telugu."
+  }
+ ]
+}

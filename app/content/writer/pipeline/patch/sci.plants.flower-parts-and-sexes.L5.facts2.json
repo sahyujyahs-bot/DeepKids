@@ -1,0 +1,10 @@
+{
+ "unit": "sci.plants.flower-parts-and-sexes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a very long time most scholars held that plants have no sexes. It fitted what they saw. Plants do not move, do not seek a mate, and most flowers look alike. Farmers knew better in practice. Date growers in West Asia dusted fruit-bearing palms with flowers from other palms more than 2,500 years ago. Theophrastus wrote about it in about 300 BCE. Still, nobody tested the idea. In the 1670s and 1680s Nehemiah Grew in England suggested that stamens are the male parts. He credited the thought to Thomas Millington, a professor at Oxford. In 1694 Rudolf Jakob Camerarius in Tübingen, Germany, did the experiments. He cut the tassels off maize plants, and the cobs set no grain. He removed the pollen flowers from castor plants, and the seed pods stayed empty. He kept a seed-bearing mulberry tree far from any pollen-bearing tree, and the berries held no living seed. So pollen was needed. In 1793 Christian Konrad Sprengel showed that insects carry it. In 1823 Giovanni Battista Amici saw the pollen tube. In 1898 Sergei Nawaschin saw the two male cells join two cells in the ovule."
+  }
+ ]
+}
