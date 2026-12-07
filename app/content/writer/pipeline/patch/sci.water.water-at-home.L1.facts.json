@@ -1,0 +1,65 @@
+{
+ "unit": "sci.water.water-at-home.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.examples.1",
+   "value": "Most of the water in a Mumbai tap comes from lakes in the hills outside the city."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "Since 2014 Delhi has given each home with a working meter a fixed amount of water free every month."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "In many Indian towns, piped water comes for only a few hours a day, or once in a few days. A tanker comes when it comes. So families fill up and store. For drinking, they use a matka, which is a clay pot, or a steel or copper pot. In Tamil Nadu, the round pot carried on the hip is called a kudam. For washing, they use buckets and big plastic drums. Many buildings have a sump, an underground tank, as well as a roof tank."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "A mother mosquito looks for quiet water for her eggs. An open drum, a bucket, a flower-pot plate or an old tyre will do. Her young grow in the water for about a week and then fly off. Some kinds of mosquito carry dengue and other fevers from one person to another. The kind that carries dengue often lays her eggs in still water kept in containers around homes, even clean water. So cover every vessel. Once a week, empty the open ones, scrub the inside walls and let them dry."
+  },
+  {
+   "op": "set",
+   "path": "terms.19.example",
+   "value": "A dengue mosquito often lays her eggs in still water kept in a container, even clean water."
+  },
+  {
+   "op": "set",
+   "path": "terms.41.example",
+   "value": "A cloth filter catches mud and larger specks from pond water, but the water still needs boiling or treating to be safe."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.2",
+   "value": "A tap that drips once a second can fill a bucket in a day or two. A new washer, a small rubber ring inside the tap, stops the drip."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.parent",
+   "value": "One litre of water weighs about one kilogram. The metric system began this way in France in the 1790s: a kilogram was meant to be the mass of one litre of water."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "Sandgrouse are birds of dry lands, and some kinds live in the Thar. In the kinds that have been studied, the father flies many kilometres to a pool. He soaks his belly feathers, flies back, and his chicks drink from the feathers. Honeybees carry water into the hive on hot days and fan it with their wings to cool the hive. Elephants dig holes in dry riverbeds with their feet and trunks to reach water under the sand. A cactus stores water in a thick green stem."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Rain in India falls mostly in a few months. So people learnt long ago to hold it for the dry months. At Dholavira in Kutch, a city about 4,500 years old, people built huge stone-lined reservoirs. In Tamil Nadu, villages built eris, shallow lakes held by a mud wall, joined in chains so that one overflows into the next. In Gujarat and Rajasthan, people dug stepwells, with stairs going down to the water."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "A full kudam holds about 15 litres, so it weighs about 15 kilograms. That is about as heavy as a three-year-old child. In homes with no tap, someone carries such pots every day, sometimes from far away, and sometimes many times. Around the world, in seven out of ten such homes, it is mostly women and girls aged 15 and over who fetch the water. A girl who carries water for hours may miss school. Nothing about water makes it a woman's job. Anyone with two arms can carry a pot."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For centuries, people in many countries believed that fevers rose from the bad air of swamps. The word malaria means 'bad air' in Italian. The idea fitted what people saw, because the fevers were worst near still water. In 1881 Carlos Finlay, a doctor in Havana, Cuba, said that a mosquito carries yellow fever from person to person. For nearly twenty years most doctors did not believe him. In India, Ronald Ross, an army doctor born in Almora, spent two years cutting open mosquitoes under a microscope. He was helped by Indian assistants, among them Mahomed Bux, who worked as his assistant. A patient named Husein Khan agreed to be bitten. On 20 August 1897, in Secunderabad, Ross found the tiny living beings who cause malaria. They were inside the stomach of a mosquito who had bitten Husein Khan. In 1900 a team in Cuba tested Finlay's idea and found that he had been right all along. Now people knew what to do: cover stored water and drain puddles, so that mosquitoes cannot breed."
+  }
+ ]
+}

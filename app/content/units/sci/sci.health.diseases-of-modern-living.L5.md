@@ -212,7 +212,7 @@ For decades India's answer to anaemia has been iron tablets. Yet the figures hav
 ### Who gets enough iron: girls need more, and the order of eating matters · *defined*
 **Definition:** The amount of iron a body needs depends on growth and on blood lost. Girls and women who have monthly periods lose iron with the blood and need more of it.
 
-Once a girl's periods begin, she loses some blood each month, and iron with it. India's guide advises about 28 milligrams of iron a day for girls of ten to twelve, against about 16 for boys. A woman carrying a baby needs still more. So girls and women need the most iron. A national survey of 2011 to 2012 found that in about one in four Indian households, by custom, women eat after the men have eaten, and the share was higher in earlier years. They get what is left. A greater need and a smaller share is one reason for a gap. Anaemia is more than twice as common in Indian women as in Indian men. Nothing in the female body makes anaemia certain. The plate can be changed.
+Once a girl's periods begin, she loses some blood each month, and iron with it. India's guide advises about 28 milligrams of iron a day for girls of ten to twelve, against about 16 for boys. A woman carrying a baby needs still more. So girls and women need the most iron. A national survey of 2011 to 2012 found a custom in about one in four Indian households. There, women eat after the men have eaten. The share was higher in earlier years. They get what is left. A greater need and a smaller share is one reason for a gap. Anaemia is more than twice as common in Indian women as in Indian men. Nothing in the female body makes anaemia certain. The plate can be changed.
 - e.g. Government schools give teenagers a weekly blue tablet of iron and folate.
 - e.g. Scientists at the National Institute of Nutrition in Hyderabad developed a salt that carries both iodine and iron.
 - e.g. A family that sits down and eats together gives everyone the same plate at the same time.
@@ -271,7 +271,7 @@ You have watched tea grip iron and lemon free it. You have learnt how blood suga
 
 **Deep truth.** In the Tea and Iron Test, tea simmered in an iron pan should turn much darker, because tea grips iron tightly. A squeeze of lemon should make the tea paler again, because lemon loosens the grip. Inside you, the iron in a meal is gripped or freed in the same way. So the iron you get depends on the whole plate, and a plate is planned by a household, a market and a season. Low iron belongs to a way of eating that many people share, as well as to one body.  
 *Habit it breaks:* We say 'her anaemia' and 'his diabetes', as if an illness were a thing one person owns and carries inside. The habit makes us look for the cause, and the blame, in that one body. It hides the kitchen, the job, the street and the custom that the body lives in.  
-*Evidence:* The same tea should stay brown in the steel vessel and usually turns inky in the iron pan, and the dark tea usually turns paler with lemon. Try it and see what your own pan does. What happened to the iron depended on what was put with it.
+*Evidence:* The same tea should stay brown in the steel vessel. It usually turns inky in the iron pan. The dark tea usually turns paler with lemon. Try it and see what your own pan does. What happened to the iron depended on what was put with it.
 
 - *who am i:* Your blood sugar this evening depends on what was cooked, whether you walked and when you sleep. Others had a hand in each of those. So your body is yours, and it is also a record of your household, your school and your street. To know yourself, you have to look at them too.
 - *what is life:* Science has no final definition of life or of time. Here we mean by life a being who takes in food, keeps herself steady and passes on her kind. A living body keeps sugar, pressure and iron within narrow limits, hour after hour, by constant small corrections. The body can do this only within the conditions it was shaped for. Life is a balance that a body and its surroundings hold together.
@@ -772,7 +772,7 @@ Lying awake, Tamizhini wondered what seat she herself was in without knowing it,
 
 ## Applications
 - At health camps and clinics, a cuff on the arm and a finger-prick test check blood pressure and blood sugar. Ask a health worker what the two numbers of blood pressure mean.
-- A weekly blue tablet of iron and folate is given to teenagers in government schools. Ask your school if this happens.
+- Ask your school whether teenagers there get a weekly blue tablet of iron and folate, and what the school does to remind them.
 - Cooking sour, wet food, such as rasam or tomato curry, in an iron kadai adds a little iron to the food. Look at what your kitchen cooks in.
 - A short walk after the evening meal is a custom in some families. Ask a neighbour what short walks they take.
 - Doctors measure the waist as well as weight, because fat deep in the belly is linked with type 2 diabetes. Ask at a clinic how they measure it.

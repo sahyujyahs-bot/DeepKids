@@ -1,0 +1,15 @@
+{
+ "unit": "sci.health.diseases-of-modern-living.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Once a girl's periods begin, she loses some blood each month, and iron with it. India's guide advises about 28 milligrams of iron a day for girls of ten to twelve, against about 16 for boys. A woman carrying a baby needs still more. So girls and women need the most iron. A national survey of 2011 to 2012 found a custom in about one in four Indian households. There, women eat after the men have eaten. The share was higher in earlier years. They get what is left. A greater need and a smaller share is one reason for a gap. Anaemia is more than twice as common in Indian women as in Indian men. Nothing in the female body makes anaemia certain. The plate can be changed."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "The same tea should stay brown in the steel vessel. It usually turns inky in the iron pan. The dark tea usually turns paler with lemon. Try it and see what your own pan does. What happened to the iron depended on what was put with it."
+  }
+ ]
+}

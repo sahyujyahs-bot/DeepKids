@@ -1,0 +1,100 @@
+{
+ "unit": "sci.body.inside-a-tooth.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "A mineral is a hard, non-living substance of the kind that rocks are made of. Enamel is about 95 parts mineral in every 100. The mineral is a kind of calcium phosphate, and its crystals are packed in long thin rods. This makes enamel harder than bone and harder than an iron nail. At its thickest, on the bumps of a molar, it is about 2.5 millimetres thick. Enamel was built before the tooth came through the gum, by a layer of cells who worked from the inside outward. When the tooth came through, those builder cells were lost. So enamel is a finished thing. It feels nothing, because it has no nerves."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Bacteria are living beings, each one a single cell, far too small to see. Hundreds of kinds live in a human mouth. Scientists have listed about 600 to 700 kinds in all, though one person carries fewer. Within minutes of brushing, a thin coat from your saliva covers the enamel. Bacteria settle on that coat. They multiply and build a slime that glues them down and shelters them. This living layer is plaque. It is the furry feeling on your teeth in the morning. A speck of plaque the size of a pinhead can hold many lakh bacteria. Most of them do no harm, and some keep harmful germs out."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "In the 1940s an American scientist, Robert Stephan, put a tiny acid meter into the plaque on people's teeth. He gave them a sugar rinse. Within a few minutes the plaque turned acid enough to dissolve enamel. It took about half an hour or more to return to normal, and the time depends on the food. In this lesson we use half an hour as a simple round number. Now compare two children. One eats five sweets together after lunch. Her teeth face one acid attack of about half an hour. The other eats the same five sweets one at a time through the afternoon. His teeth face five attacks, perhaps two and a half hours in all. Same sugar, five times the harm."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.0.explanation",
+   "value": "It advises cleaning the teeth every day with a fresh twig from a tree with a bitter, sharp or drying taste. The twig is crushed at one end and used without hurting the gums. It treats mouth care as a daily duty for staying well."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.2.who",
+   "value": "The World Health Organization and other health bodies"
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.2.explanation",
+   "value": "They recommend a soft brush with fluoride toothpaste as the method with the strongest evidence. The World Health Organization has also said that chewing sticks can help clean teeth where they are the custom, and has asked for more study of them."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "A few small trials found less plaque and fewer of some bacteria after two weeks or more of swishing with sesame or coconut oil. Other trials found no clear difference."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.0",
+   "value": "Teeth found in graves at Mehrgarh, in present-day Pakistan, show neat drilled holes made between about 9,000 and 7,500 years ago. They are among the oldest known signs of dental work."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "Rafiuddin Ahmed opened what is often called India's first dental college in Kolkata in 1920."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Two sets of teeth is only one plan. A shark's teeth sit in rows, like a moving belt. When a front tooth is lost, the one behind moves up. A shark may use thousands in a lifetime. Crocodiles, such as the mugger of India, also replace each tooth many times. A squirrel or a rat has front teeth that never stop growing. Gnawing wears them down as fast as they grow. An elephant has six sets of huge grinding teeth, which move forward one after another through life. A tusk is a front tooth that keeps growing. A cow has no upper front teeth, only a hard pad to press grass against. Birds have no teeth, and grind food in a muscular stomach."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "Losing a tooth is strange and a little frightening, and people everywhere have marked it. In many homes in India and Korea, a fallen tooth is thrown onto the roof, and in some places the rule is different for an upper tooth and a lower tooth. Often a bird or a mouse is asked to bring a better one. In Spain and many Spanish-speaking countries, a mouse named Ratoncito Pérez takes the tooth from under the pillow. A story written in 1894 for a young king made him the mouse who collects teeth. In the United States and Britain a tooth fairy leaves a coin. The fairy is only a little over a hundred years old. None of these customs changes the tooth. They change how a child feels about a small loss."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.perspectives.0.who",
+   "value": "Families in India, Korea, Spain and the United States who keep a tooth custom"
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.examples.0",
+   "value": "Scientists such as Tanya Smith have counted the daily lines in ancient children's teeth to work out roughly how old the children were when they died."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "The World Health Organization's 2022 fact sheet on mouth health gave these estimates. Roughly 200 crore people have decay in their adult teeth. Roughly 52 crore children have decay in their milk teeth."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.text",
+   "value": "Cavities were less common before farming, and rose when farming began and again in the 1800s."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "People who study ancient skeletons count the decayed teeth. Many groups who hunted and gathered had few, though a group that ate a lot of starchy wild foods could have many. Cavities rose when people began farming and eating cooked grains, and rose again in the 1800s when factory-made sugar became cheap."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For thousands of years, people in Mesopotamia, India, China and Europe held that toothache was caused by a small worm gnawing inside the tooth. It was easy to believe. A decayed tooth has a hole like a worm hole in fruit, and the nerve of a pulled tooth looks like a tiny worm. In 1728 the French dentist Pierre Fauchard wrote that he had looked with a microscope and found no worms, and he blamed sugar. In 1890 Willoughby Miller, an American working in Berlin, showed that mouth bacteria turn sugars into acid and that the acid dissolves teeth. In 1960 Paul Keyes showed with hamsters that cavities need bacteria and sugar, as well as a tooth for them to attack. Part of what we know about sweets between meals comes from a study in Sweden in the 1940s and 1950s. Patients in a hospital for people with mental disabilities were fed large amounts of sticky toffees, and many got more cavities. The findings are still used, and the study is now taught as a wrong done to people who were in no position to agree or refuse."
+  },
+  {
+   "op": "set",
+   "path": "sources.science.4",
+   "value": "science: World Health Organization, oral health fact sheet, 2022."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.a",
+   "value": "Answers vary. A strong answer notes that a datun has no fluoride and the studies are few and short. The World Health Organization has said a chewing stick can help where it is the custom."
+  }
+ ]
+}

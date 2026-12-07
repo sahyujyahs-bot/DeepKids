@@ -78,7 +78,7 @@
    "concept": "Enamel is the hardest part of your body, and it has no living cells in it",
    "status": "defined",
    "definition": "Enamel is the white outer layer of the crown. It is made almost wholly of tightly packed mineral crystals, and it contains no cells, blood or nerves.",
-   "description": "A mineral is a hard, non-living substance of the kind that rocks are made of. Enamel is about 96 parts mineral in every 100. The mineral is a kind of calcium phosphate, and its crystals are packed in long thin rods. This makes enamel harder than bone and harder than an iron nail. At its thickest, on the bumps of a molar, it is about 2.5 millimetres thick. Enamel was built before the tooth came through the gum, by a layer of cells who worked from the inside outward. When the tooth came through, those builder cells were lost. So enamel is a finished thing. It feels nothing, because it has no nerves.",
+   "description": "A mineral is a hard, non-living substance of the kind that rocks are made of. Enamel is about 95 parts mineral in every 100. The mineral is a kind of calcium phosphate, and its crystals are packed in long thin rods. This makes enamel harder than bone and harder than an iron nail. At its thickest, on the bumps of a molar, it is about 2.5 millimetres thick. Enamel was built before the tooth came through the gum, by a layer of cells who worked from the inside outward. When the tooth came through, those builder cells were lost. So enamel is a finished thing. It feels nothing, because it has no nerves.",
    "examples": [
     "A dentist's scraping tool on healthy enamel does not hurt, because enamel has no nerves.",
     "Enamel is hard and also brittle, like glass. Biting a stone in rice or cracking a nut with your teeth can chip it.",
@@ -157,7 +157,7 @@
    "concept": "Plaque is a living layer of bacteria that grows on every tooth",
    "status": "defined",
    "definition": "Plaque is a soft, sticky, pale film on the teeth. It is made of bacteria living together in a slime that they make themselves.",
-   "description": "Bacteria are living beings, each one a single cell, far too small to see. Hundreds of kinds live in a human mouth. About 700 kinds have been found in all, though one person carries fewer. Within minutes of brushing, a thin coat from your saliva covers the enamel. Bacteria settle on that coat. They multiply and build a slime that glues them down and shelters them. This living layer is plaque. It is the furry feeling on your teeth in the morning. A speck of plaque the size of a pinhead can hold many lakh bacteria. Most of them do no harm, and some keep harmful germs out.",
+   "description": "Bacteria are living beings, each one a single cell, far too small to see. Hundreds of kinds live in a human mouth. Scientists have listed about 600 to 700 kinds in all, though one person carries fewer. Within minutes of brushing, a thin coat from your saliva covers the enamel. Bacteria settle on that coat. They multiply and build a slime that glues them down and shelters them. This living layer is plaque. It is the furry feeling on your teeth in the morning. A speck of plaque the size of a pinhead can hold many lakh bacteria. Most of them do no harm, and some keep harmful germs out.",
    "examples": [
     "Scrape a fingernail gently along a back tooth near the gum before brushing. The white paste on the nail is plaque.",
     "In 1683 Antonie van Leeuwenhoek, a cloth merchant in the Netherlands, looked at scrapings from his own teeth through a lens he had made. He wrote of many tiny living creatures moving about. It was among the first times anyone saw bacteria.",
@@ -187,7 +187,7 @@
    "concept": "How often you eat sweet things matters more than how much",
    "status": "defined",
    "definition": "After each sugary bite or sip, plaque stays acid for about 30 minutes or more. So the number of times in a day decides how long the teeth spend under acid.",
-   "description": "In the 1940s an American scientist, Robert Stephan, put a tiny acid meter into the plaque on people's teeth. He gave them a sugar rinse. Within a few minutes the plaque turned acid enough to dissolve enamel. It took about 30 to 60 minutes to return to normal. Now compare two children. One eats five sweets together after lunch. Her teeth face one acid attack of about half an hour. The other eats the same five sweets one at a time through the afternoon. His teeth face five attacks, perhaps two and a half hours in all. Same sugar, five times the harm.",
+   "description": "In the 1940s an American scientist, Robert Stephan, put a tiny acid meter into the plaque on people's teeth. He gave them a sugar rinse. Within a few minutes the plaque turned acid enough to dissolve enamel. It took about half an hour or more to return to normal, and the time depends on the food. In this lesson we use half an hour as a simple round number. Now compare two children. One eats five sweets together after lunch. Her teeth face one acid attack of about half an hour. The other eats the same five sweets one at a time through the afternoon. His teeth face five attacks, perhaps two and a half hours in all. Same sugar, five times the harm.",
    "examples": [
     "Sipping a sweet drink slowly for an hour keeps the acid attack going the whole hour.",
     "Sticky sweets such as toffee, chikki and soan papdi cling in the grooves and feed the bacteria for longer than a sweet that is washed away.",
@@ -285,15 +285,15 @@
    "perspectives": [
     {
      "who": "The Charaka Samhita, an early Indian medical text, in the chapter on daily routine in its first section",
-     "explanation": "It advises cleaning the teeth each morning with a fresh twig from a tree with a bitter, sharp or drying taste. The twig is crushed at one end and used without hurting the gums. It treats mouth care as a daily duty for staying well."
+     "explanation": "It advises cleaning the teeth every day with a fresh twig from a tree with a bitter, sharp or drying taste. The twig is crushed at one end and used without hurting the gums. It treats mouth care as a daily duty for staying well."
     },
     {
      "who": "Researchers who have compared chewing sticks with toothbrushes",
      "explanation": "Small trials have found that a chewing stick used carefully can remove about as much plaque as a brush. They also found that neem and miswak slow some mouth bacteria. The trials are few and short, and a stick gives no fluoride."
     },
     {
-     "who": "The World Health Organization and national dental associations",
-     "explanation": "They recommend a soft brush with fluoride toothpaste as the method with the strongest evidence. Many accept a properly used chewing stick where it is the custom or where brushes are hard to get."
+     "who": "The World Health Organization and other health bodies",
+     "explanation": "They recommend a soft brush with fluoride toothpaste as the method with the strongest evidence. The World Health Organization has also said that chewing sticks can help clean teeth where they are the custom, and has asked for more study of them."
     }
    ],
    "art": "A soft toothbrush and a neem twig with one frayed end, side by side, and a zoom-in showing bristles sweeping a layer of bacteria off enamel.",
@@ -327,8 +327,8 @@
    "definition": "A dentist is a doctor for teeth, gums and the mouth. Most of a dentist's work with children is finding trouble early and preventing it.",
    "description": "At a check-up, a dentist looks at every tooth with a small mirror and a bright light. They check the gums and the way the teeth meet. An X-ray picture may be taken to see between teeth and under the gum. Hardened plaque that a brush cannot shift is scraped off. Deep grooves in the new molars can be painted with a thin plastic coat called a sealant, so food cannot lodge there. Weak spots can be painted with a strong fluoride varnish. If there is a hole, the dentist numbs the tooth, removes the soft decayed part, and fills the space. A check-up every six months to a year catches trouble at the painless stage.",
    "examples": [
-    "Teeth found in graves at Mehrgarh, in present-day Pakistan, show neat drilled holes made between about 9,000 and 7,500 years ago. They are the oldest known signs of dental work.",
-    "Rafiuddin Ahmed opened India's first dental college in Kolkata in 1920.",
+    "Teeth found in graves at Mehrgarh, in present-day Pakistan, show neat drilled holes made between about 9,000 and 7,500 years ago. They are among the oldest known signs of dental work.",
+    "Rafiuddin Ahmed opened what is often called India's first dental college in Kolkata in 1920.",
     "An orthodontist is a dentist who straightens teeth with braces."
    ],
    "perspectives": [],
@@ -340,7 +340,7 @@
    "concept": "Other animals have teeth that keep coming, keep growing, or are missing altogether",
    "status": "defined",
    "definition": "Animals' teeth differ in number, shape, and above all in how they are replaced. Each pattern fits what the animal eats and how long the animal lives.",
-   "description": "Two sets of teeth is only one plan. A shark's teeth sit in rows, like a moving belt. When a front tooth is lost, the one behind moves up. A shark may use thousands in a lifetime. A mugger crocodile also replaces each tooth many times. A squirrel or a rat has front teeth that never stop growing. Gnawing wears them down as fast as they grow. An elephant has six sets of huge grinding teeth, which move forward one after another through life. A tusk is a front tooth that keeps growing. A cow has no upper front teeth, only a hard pad to press grass against. Birds have no teeth, and grind food in a muscular stomach.",
+   "description": "Two sets of teeth is only one plan. A shark's teeth sit in rows, like a moving belt. When a front tooth is lost, the one behind moves up. A shark may use thousands in a lifetime. Crocodiles, such as the mugger of India, also replace each tooth many times. A squirrel or a rat has front teeth that never stop growing. Gnawing wears them down as fast as they grow. An elephant has six sets of huge grinding teeth, which move forward one after another through life. A tusk is a front tooth that keeps growing. A cow has no upper front teeth, only a hard pad to press grass against. Birds have no teeth, and grind food in a muscular stomach.",
    "examples": [
     "A garden snail has a ribbon-like tongue set with thousands of tiny teeth, and scrapes food with it.",
     "Shark teeth have a great deal of fluoride built into their hard outer layer.",
@@ -385,14 +385,14 @@
    "concept": "The roof, the mouse and the fairy: what families do with a fallen milk tooth",
    "status": "defined",
    "definition": "Almost every culture has a custom for a child's fallen milk tooth. The customs differ, and most carry a wish for a strong new tooth.",
-   "description": "Losing a tooth is strange and a little frightening, and people everywhere have marked it. In many homes in India, Korea and Greece, a lower tooth is thrown onto the roof and an upper tooth is buried or thrown down. Often a mouse, a squirrel or a sparrow is asked to bring a better one. In Spain and many Spanish-speaking countries, a mouse named Ratoncito Pérez takes the tooth from under the pillow. He first appeared in a story written in 1894. In the United States and Britain a tooth fairy leaves a coin. The fairy is only about a hundred years old. None of these customs changes the tooth. They change how a child feels about a small loss.",
+   "description": "Losing a tooth is strange and a little frightening, and people everywhere have marked it. In many homes in India and Korea, a fallen tooth is thrown onto the roof, and in some places the rule is different for an upper tooth and a lower tooth. Often a bird or a mouse is asked to bring a better one. In Spain and many Spanish-speaking countries, a mouse named Ratoncito Pérez takes the tooth from under the pillow. A story written in 1894 for a young king made him the mouse who collects teeth. In the United States and Britain a tooth fairy leaves a coin. The fairy is only a little over a hundred years old. None of these customs changes the tooth. They change how a child feels about a small loss.",
    "examples": [
     "Why a mouse, in so many places? Some people who study folk customs suggest it is because a mouse's front teeth never stop growing. It may be a wish for teeth like that.",
     "Some families now keep milk teeth in a small box."
    ],
    "perspectives": [
     {
-     "who": "Families in India, Korea, Greece, Spain and the United States who keep a tooth custom",
+     "who": "Families in India, Korea, Spain and the United States who keep a tooth custom",
      "explanation": "The custom turns a wobbly, sometimes painful moment into a small celebration of growing up. It ties a child to grandparents and to other children who did the same."
     },
     {
@@ -409,7 +409,7 @@
    "definition": "Enamel is laid down in thin daily layers and is never rebuilt. So a tooth holds marks from the time it formed, and scientists can read them.",
    "description": "Because enamel never changes after it is made, it works like a diary that cannot be rewritten. Under a microscope, a thin slice of enamel shows fine lines, about one for each day of growth. Milk teeth begin to harden before a baby is born. The shock of birth leaves one darker line in them, called the birth line. A long illness or a time of hunger in early childhood can leave a line too. The enamel also holds traces of the water a child drank, which differ from place to place. So a tooth can show roughly where a person grew up. Teeth also outlast every other part of a body, even bones.",
    "examples": [
-    "Scientists such as Tanya Smith have counted the daily lines in ancient children's teeth to work out how old the children were to the week.",
+    "Scientists such as Tanya Smith have counted the daily lines in ancient children's teeth to work out roughly how old the children were when they died.",
     "Hardened plaque on thousand-year-old teeth still holds tiny grains of the food people ate and traces of their mouth bacteria."
    ],
    "perspectives": [],
@@ -421,11 +421,11 @@
  "agreed": [
   {
    "text": "Tooth decay is among the most common diseases in the world.",
-   "evidence": "The World Health Organization's 2022 report on mouth health gave these estimates. Roughly 200 crore people have decay in their adult teeth. Roughly 51 crore children have decay in their milk teeth."
+   "evidence": "The World Health Organization's 2022 fact sheet on mouth health gave these estimates. Roughly 200 crore people have decay in their adult teeth. Roughly 52 crore children have decay in their milk teeth."
   },
   {
-   "text": "Cavities were rare before farming, and rose sharply twice.",
-   "evidence": "People who study ancient skeletons count the decayed teeth. Groups who hunted and gathered had few. Cavities rose when people began farming and eating cooked grains, and rose again in the 1800s when factory-made sugar became cheap."
+   "text": "Cavities were less common before farming, and rose when farming began and again in the 1800s.",
+   "evidence": "People who study ancient skeletons count the decayed teeth. Many groups who hunted and gathered had few, though a group that ate a lot of starchy wild foods could have many. Cavities rose when people began farming and eating cooked grains, and rose again in the 1800s when factory-made sugar became cheap."
   },
   {
    "text": "Plaque that is left in place hardens into a crust that brushing cannot remove.",
@@ -444,7 +444,7 @@
   {
    "claim": "Swishing oil in the mouth each morning cleans the teeth and prevents cavities.",
    "who": "Followers of the Ayurvedic practices called kavala and gandusha, and many people who have taken up 'oil pulling' in recent years",
-   "for": "A few small trials found less plaque and fewer of some bacteria after two weeks or more of swishing with sesame or coconut oil.",
+   "for": "A few small trials found less plaque and fewer of some bacteria after two weeks or more of swishing with sesame or coconut oil. Other trials found no clear difference.",
    "against": "The trials were small and short, and none showed fewer cavities. Dental associations say it may do no harm and cannot replace brushing with fluoride.",
    "status": "minority",
    "context": "This old Indian practice is widely discussed. It is here so families can see what has been tested and what has not."
@@ -552,7 +552,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For thousands of years, people in Mesopotamia, India, China and Europe held that toothache was caused by a small worm gnawing inside the tooth. It was easy to believe. A decayed tooth has a hole like a worm hole in fruit, and the nerve of a pulled tooth looks like a tiny worm. In 1728 the French dentist Pierre Fauchard wrote that he had looked with a microscope and found no worms, and he blamed sugar. In 1890 Willoughby Miller, an American working in Berlin, showed that mouth bacteria turn sugars into acid and that the acid dissolves teeth. In 1960 Paul Keyes showed with hamsters that cavities need three things together: a tooth, the bacteria and sugar. Part of what we know about sweets between meals comes from a study in Sweden from 1945 to 1954. Patients in a hospital for people with mental disabilities were fed sticky toffees without their consent, and many lost teeth. The findings are still used, and the study is now taught as a wrong done to people who could not refuse.",
+  "story": "For thousands of years, people in Mesopotamia, India, China and Europe held that toothache was caused by a small worm gnawing inside the tooth. It was easy to believe. A decayed tooth has a hole like a worm hole in fruit, and the nerve of a pulled tooth looks like a tiny worm. In 1728 the French dentist Pierre Fauchard wrote that he had looked with a microscope and found no worms, and he blamed sugar. In 1890 Willoughby Miller, an American working in Berlin, showed that mouth bacteria turn sugars into acid and that the acid dissolves teeth. In 1960 Paul Keyes showed with hamsters that cavities need bacteria and sugar, as well as a tooth for them to attack. Part of what we know about sweets between meals comes from a study in Sweden in the 1940s and 1950s. Patients in a hospital for people with mental disabilities were fed large amounts of sticky toffees, and many got more cavities. The findings are still used, and the study is now taught as a wrong done to people who were in no position to agree or refuse.",
   "who": "Pierre Fauchard, Willoughby Miller, Paul Keyes, and the patients of the Vipeholm hospital in Sweden",
   "when": "1728 to 1960",
   "wrong_idea": "A worm inside the tooth causes toothache and holes. It was believable because the hole looks like a worm hole in fruit and the nerve of a pulled tooth looks like a small worm."
@@ -645,7 +645,7 @@
    "science: Willoughby D. Miller, 1890, on mouth bacteria and acid. Robert Stephan, 1940s, on acid in plaque after sugar. Paul Keyes, 1960, on the conditions needed for decay.",
    "science: Walter Loesche, 1976, and Philip Marsh, 1994, on the two accounts of plaque and decay.",
    "science: Frederick McKay and H. Trendley Dean on fluoride and teeth. World Health Organization guideline for fluoride in drinking water. National Environmental Engineering Research Institute, Nagpur, on the Nalgonda technique.",
-   "science: World Health Organization, Global Oral Health Status Report, 2022.",
+   "science: World Health Organization, oral health fact sheet, 2022.",
    "science: Alfredo Coppa and colleagues, 2006, on drilled teeth from Mehrgarh. Moya Smith and Michael Coates on the origin of teeth. Tanya Smith on growth lines in teeth.",
    "science: United States National Toxicology Program, 2024, review of fluoride and children's thinking scores.",
    "texts: Charaka Samhita, Sutrasthana, chapter 5. Udana 1.1. Thirukkural 948. Tattvartha Sutra 5.21."
@@ -2610,7 +2610,7 @@
       }
      ],
      "ask": "Which would you choose, and what would you want tested?",
-     "a": "Answers vary. A strong answer notes that a datun has no fluoride and the studies are few and short. Many dentists accept a chewing stick used with care where brushes are hard to get.",
+     "a": "Answers vary. A strong answer notes that a datun has no fluoride and the studies are few and short. The World Health Organization has said a chewing stick can help where it is the custom.",
      "why": "Both are real. Rubbing is what removes plaque, and fluoride adds protection that a stick does not give.",
      "outcome": 5
     },

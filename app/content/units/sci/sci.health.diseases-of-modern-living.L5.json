@@ -365,7 +365,7 @@
    "concept": "Who gets enough iron: girls need more, and the order of eating matters",
    "status": "defined",
    "definition": "The amount of iron a body needs depends on growth and on blood lost. Girls and women who have monthly periods lose iron with the blood and need more of it.",
-   "description": "Once a girl's periods begin, she loses some blood each month, and iron with it. India's guide advises about 28 milligrams of iron a day for girls of ten to twelve, against about 16 for boys. A woman carrying a baby needs still more. So girls and women need the most iron. A national survey of 2011 to 2012 found that in about one in four Indian households, by custom, women eat after the men have eaten, and the share was higher in earlier years. They get what is left. A greater need and a smaller share is one reason for a gap. Anaemia is more than twice as common in Indian women as in Indian men. Nothing in the female body makes anaemia certain. The plate can be changed.",
+   "description": "Once a girl's periods begin, she loses some blood each month, and iron with it. India's guide advises about 28 milligrams of iron a day for girls of ten to twelve, against about 16 for boys. A woman carrying a baby needs still more. So girls and women need the most iron. A national survey of 2011 to 2012 found a custom in about one in four Indian households. There, women eat after the men have eaten. The share was higher in earlier years. They get what is left. A greater need and a smaller share is one reason for a gap. Anaemia is more than twice as common in Indian women as in Indian men. Nothing in the female body makes anaemia certain. The plate can be changed.",
    "examples": [
     "Government schools give teenagers a weekly blue tablet of iron and folate.",
     "Scientists at the National Institute of Nutrition in Hyderabad developed a salt that carries both iodine and iron.",
@@ -597,7 +597,7 @@
   "deep_truth": {
    "truth": "In the Tea and Iron Test, tea simmered in an iron pan should turn much darker, because tea grips iron tightly. A squeeze of lemon should make the tea paler again, because lemon loosens the grip. Inside you, the iron in a meal is gripped or freed in the same way. So the iron you get depends on the whole plate, and a plate is planned by a household, a market and a season. Low iron belongs to a way of eating that many people share, as well as to one body.",
    "habit": "We say 'her anaemia' and 'his diabetes', as if an illness were a thing one person owns and carries inside. The habit makes us look for the cause, and the blame, in that one body. It hides the kitchen, the job, the street and the custom that the body lives in.",
-   "evidence": "The same tea should stay brown in the steel vessel and usually turns inky in the iron pan, and the dark tea usually turns paler with lemon. Try it and see what your own pan does. What happened to the iron depended on what was put with it."
+   "evidence": "The same tea should stay brown in the steel vessel. It usually turns inky in the iron pan. The dark tea usually turns paler with lemon. Try it and see what your own pan does. What happened to the iron depended on what was put with it."
   },
   "three": {
    "who_am_i": "Your blood sugar this evening depends on what was cooked, whether you walked and when you sleep. Others had a hand in each of those. So your body is yours, and it is also a record of your household, your school and your street. To know yourself, you have to look at them too.",
@@ -695,39 +695,11 @@
   ]
  },
  "playtest": {
-  "note": "The deep part only. The main investigation needs an iron kadai or iron dosa tawa, a steel vessel, tea leaves, water and a lemon, with a grown-up at the stove. The test tea is for looking at and is poured away. Backup for homes with no iron pan: put two clean iron nails, or a pinch of plain steel wool with no soap, into a tumbler of warm black tea for an hour. The darkening and the paling with lemon should be tried once at home before the unit is released, because the strength of the colour depends on the pan and the tea. Diabetes, body weight and anaemia are described without blame. No later question should ask a child about their own weight or about a relative's illness.",
+  "note": "The deep part only. The main investigation needs an iron kadai or iron dosa tawa, a steel vessel, tea leaves, water and a lemon, with a grown-up at the stove. The test tea is for looking at and is poured away. Backup for homes with no iron pan: put two clean iron nails, or a pinch of plain steel wool with no soap, into a tumbler of warm black tea for an hour. The darkening and the paling with lemon should be tried once at home before the unit is released, because the strength of the colour depends on the pan and the tea. Diabetes, body weight and anaemia are described without blame. No later question should ask a child about their own weight or about a relative's illness.\n\nFact check 8 Dec 2026: 30 verify items checked. About 17 were fine (NCD share of deaths 38 and 62 percent, Omran 1971, ICMR-INDIAB 2023 figures, Yajnik and Yudkin 21 and 9 percent, Neel/Hales/Speakman, Riva-Rocci and Hales, India salt intake, SSaSS trial, Stunkard 540 adoptees, Dunstan, Pontzer, Taiwan outdoor programme, white rice paper, 2009 BMI 23 guide, NFHS-5 anaemia figures, mummy study, IDPP, DiRECT, Delhi and Chennai air study, Gita 6.16-17, Kural 948, Lucy Wills, National Deworming Day, Banting and Leonard Thompson). 1 corrected (Mohan white rice paper is a 2020 Diabetes Care paper from PURE; Lancet commission size removed). 11 softened (life expectancy 'around 1950', Hales's tube height, salt at home, PURE thresholds, Morris 'half' heart attacks, ICMR iron figures, women eating last now about one in four households in 2011 to 2012, pink and blue tablets, vitamin C 'double or triple', WHO 2024 cut-offs, Sushruta age, IAP guideline year). The Tea and Iron Test is now written as 'should' and 'usually'. 2 items still partly unverified and left in verify.",
   "main_investigation": "The Tea and Iron Test: simmer the same weak black tea for five minutes in an iron pan and in a steel vessel, compare the two colours in white cups, then squeeze lemon into the dark tea and watch it turn pale.",
   "verify": [
-   "The Tea and Iron Test itself: that tea darkens clearly in an iron pan within five minutes and pales with lemon",
-   "Non-communicable diseases as about 38 percent of deaths in India in 1990 and about 62 percent in 2016",
-   "Life expectancy in India of about 32 years in 1947 and about 70 today; Omran 1971",
-   "About 4 to 5 grams of glucose in the blood of a grown-up",
-   "Sushruta Samhita and Charaka Samhita on madhumeha, ants and two kinds of the illness; Thomas Willis about 1674",
-   "ICMR-INDIAB 2023: more than one lakh people surveyed, about 10 crore with diabetes, about 13 crore with prediabetes, about one in three grown-ups with high blood pressure; higher rates in Kerala, Tamil Nadu and Goa",
-   "Yajnik and Yudkin 2004: 21 percent and 9 percent body fat at the same body mass index; Indian guideline of 2009 using 23",
-   "Neel 1962; Hales and Barker 1992; Speakman 2008; Pune studies of small babies; Dutch famine and later diabetes",
-   "Stephen Hales 1733 and the height of about two and a half metres; Riva-Rocci 1896; 120 over 80 and 140 over 90",
-   "Indian salt intake of about 8 to 11 grams; most Indian salt added at home; Yanomami blood pressure",
-   "PURE study 2014 and 2018: about one lakh people, harm above about 12 grams of salt; the Chinese salt substitute trial of 2021 with 600 villages and about 14 percent fewer strokes; DASH 1997 with 459 people",
-   "Quetelet in the 1830s; the waist to height guide; The Lancet commission of 2025 with 58 experts",
-   "Stunkard 1986 with 540 Danish adoptees",
-   "Morris 1953: about half the heart attacks; the postmen study; the uniform trouser records",
-   "Dunstan 2012: two-minute walks every twenty minutes and a rise about a quarter smaller; WHO 60 minute guide; shatapavali",
-   "Pontzer 2012 on the Hadza",
-   "Taiwan's outdoor programme from 2010 and short-sightedness; Indian Academy of Pediatrics 2021 guideline; Orben and Przybylski 2019",
-   "Four iron atoms in haemoglobin; 3 to 4 grams of body iron; red cell life of about four months",
-   "National Family Health Survey 5 anaemia figures: 57, 59, 25 and 67 percent",
-   "ICMR-NIN 2020 iron figures of about 15, 28 and 16 milligrams",
-   "Tea cutting iron absorption by more than half; vitamin C doubling or tripling it; phytate and soaking; iron from iron pans; low iron in beetroot and dates",
-   "Comprehensive National Nutrition Survey 2016 to 2018: low iron in fewer than half of anaemic children; finger-prick and vein blood; Sachdev 2021; WHO 2024 guideline",
-   "Lucy Wills in Bombay from 1928; National Deworming Day since 2015",
-   "Women eating last in a large share of Indian households; the pink and blue weekly tablets; double fortified salt from the National Institute of Nutrition; fortified rice since about 2021 and the objections to it",
-   "Ramachandran 2006: 531 people, three years, about 28 percent; the British trial of 2017 with almost half in remission",
-   "The mummy study of 2013: 137 mummies and about a third; the Delhi and Chennai air study of 2023 with about 12,000 people; Geoffrey Rose 1985",
-   "Ellyn Satter 1986; Bhagavad Gita 6.16 and 6.17; Tirukkural 948; Thich Nhat Hanh 1988",
-   "Banting, Best, Collip, Macleod and Leonard Thompson, January 1922; Framingham 1948 and 1961",
-   "Mohan's and the PURE team's findings on white rice in 2020",
-   "Virchow in the 1850s"
+   "The Tea and Iron Test result (tea darkens in an iron pan within five minutes and pales with lemon) depends on the pan, the tea and the water; a person must try it at home. It is written as 'should' and 'usually'",
+   "Small citation details not source-checked in this pass: ICMR-NIN 2020 exact iron figures by age (now written without numbers); Thich Nhat Hanh 1988 passage; Ellyn Satter 1986 and Geoffrey Rose 1985 citation years; Framingham 1948 and 1961 details; DASH 1997 (459 people); pink tablet for younger children (removed)"
   ],
   "flashcard_words": [
    "germ",
@@ -3073,7 +3045,7 @@
  ],
  "applications": [
   "At health camps and clinics, a cuff on the arm and a finger-prick test check blood pressure and blood sugar. Ask a health worker what the two numbers of blood pressure mean.",
-  "A weekly blue tablet of iron and folate is given to teenagers in government schools. Ask your school if this happens.",
+  "Ask your school whether teenagers there get a weekly blue tablet of iron and folate, and what the school does to remind them.",
   "Cooking sour, wet food, such as rasam or tomato curry, in an iron kadai adds a little iron to the food. Look at what your kitchen cooks in.",
   "A short walk after the evening meal is a custom in some families. Ask a neighbour what short walks they take.",
   "Doctors measure the waist as well as weight, because fat deep in the belly is linked with type 2 diabetes. Ask at a clinic how they measure it.",

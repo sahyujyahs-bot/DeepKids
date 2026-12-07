@@ -73,9 +73,9 @@ Look round at a family meal. The baby is on someone's lap with a bowl of mashed 
 - e.g. A caterpillar eats leaves all day. After becoming a butterfly, the same being only sips sweet liquid from flowers.
 - e.g. A tadpole scrapes green slime from stones. As a frog, the same being catches insects.
 ### A new baby has no teeth and a stomach about the size of a marble · *defined*
-**Definition:** A newborn's stomach holds about one teaspoon of milk on the first day. Within two weeks it holds about as much as a hen's egg.
+**Definition:** A newborn's stomach is very small. A widely quoted estimate is about one teaspoon of milk on the first day, and about as much as a hen's egg within two weeks.
 
-A new baby cannot chew, because no teeth have come up yet. A new baby cannot sit, and can only suck and swallow. And the stomach is tiny. On the first day it holds about one teaspoon. In about ten days it holds about as much as a hen's egg. A stomach that small empties fast. So a new baby feeds 8 to 12 times in a day and night. The food has to be liquid, easy to use, and ready at any hour. Milk is all of these.
+A new baby cannot chew, because no teeth have come up yet. A new baby cannot sit, and can only suck and swallow. And the stomach is tiny. On the first day it holds about one teaspoon, an often-quoted estimate (some newer measurements find a little more). In about ten days it holds about as much as a hen's egg. A stomach that small empties fast. So a new baby feeds 8 to 12 times in a day and night. The food has to be liquid, easy to use, and ready at any hour. Milk is all of these.
 - e.g. A new baby wakes at night to feed, because a teaspoon of milk does not last long.
 - e.g. A new calf stands and drinks from the mother within about an hour of being born.
 - e.g. A baby kangaroo is the size of a bean at birth, and drinks milk inside the mother's pouch for months.
@@ -107,7 +107,7 @@ A new baby's body has not yet learned to fight germs. The mother's body has. She
 **Definition:** A mammal is an animal whose mothers make milk for their young. Humans, cows, bats, whales and mice are all mammals.
 
 A cow makes milk for her calf. A whale makes milk for her calf under the sea. A bat makes milk hanging upside down. Animals who do this are called mammals, and humans are mammals. But the milks are not alike. A hooded seal pup lives on ice and must grow fat fast. The mother's milk is more than half fat, and she feeds the pup for only about four days. A human baby grows slowly for years. Human milk is thin and sweet, with little fat. Each mother's milk suits the way her own baby lives.
-- e.g. A blue whale calf drinks very rich milk and gains about 90 kilograms in a day.
+- e.g. A blue whale calf drinks very rich milk and gains up to about 90 kilograms in a day.
 - e.g. A platypus mother has no nipples. Milk seeps out of her skin and the young lap it from her fur.
 - e.g. Pigeons are birds, not mammals. Yet the father and the mother both make a thick 'crop milk' in the throat and feed it to their chicks.
 - e.g. A father emperor penguin can also make a milky food in his throat for a newly hatched chick.
@@ -128,8 +128,8 @@ Some mothers are ill. Some make too little milk. Some babies have lost their mot
 Why six months, and not six days? Three things change. First, the baby can now sit up with a little help and hold the head steady. Second, a young baby's tongue pushes out anything solid, and by about six months this stops. Third, a baby is born with a store of iron. Iron is something the blood needs, and food supplies it. Mother's milk has only a little. The store runs low at about six months. So the baby needs food that brings iron, such as ragi, dal, egg or greens. Milk continues alongside.
 - e.g. A baby who is ready often watches other people's food closely and reaches out a hand.
 - e.g. The first tooth usually appears at about six months too, though first foods do not need chewing.
-- **Ashvalayana Grihya Sutra 1.16, an old Indian book of household customs, from before the Common Era:** It places the ceremony of the baby's first solid food in the sixth month. Families in India still hold it, as annaprashan, mukhe bhaat in Bengal and choroonu in Kerala. The old custom and the present medical advice agree on the month.
-- **Kashyapa Samhita, an old Ayurveda book about the care of children:** It advises fruit juice at about six months and cooked grain a few months later. So the old books did not all give the same timetable.
+- **The Grihya Sutras, old Indian books of household customs, such as the Shankhayana Grihya Sutra:** These books place the ceremony of the baby's first solid food in the sixth month. Families in India still hold it, as annaprashan, mukhe bhaat in Bengal and choroonu in Kerala. The old custom and the present medical advice agree on the month.
+- **Kashyapa Samhita, an old Ayurveda book about the care of children:** It advises fruit at about six months and cooked grain a few months later. So the old books did not all give the same timetable.
 - **Doctors and the World Health Organization, since 2001:** Before 2001 the advice was four to six months. A review of studies found that babies fed only mother's milk for six months had fewer stomach infections, and the advice changed.
 ### First foods are soft, mashed and local: ragi, rice, dal and banana · *defined*
 **Definition:** A first food is a soft, smooth food given to a baby in small amounts alongside milk. Every region uses its own grains and fruits.
@@ -152,7 +152,7 @@ Most babies in the world are fed mashed food from a spoon or from a parent's fin
 **Definition:** A food allergy is the body's germ-fighting system attacking a harmless food by mistake. Giving peanut foods early, in a safe form, lowers the chance of peanut allergy.
 
 Some children's bodies treat a harmless food, such as peanut, as an enemy. This is called an allergy, and it can be dangerous. Around the year 2000, doctors in several countries told parents to keep peanuts away from babies. Peanut allergy went up, not down. A doctor in London, Gideon Lack, noticed that children in Israel ate a peanut snack from babyhood and had ten times less peanut allergy. He ran a trial. Babies who ate smooth peanut food early had far less allergy at age five. In 2015 the advice was reversed.
-- e.g. In India, groundnut chutney thinned with water and powdered roasted groundnut in porridge are old ways of giving this food safely to small children.
+- e.g. In India, groundnut is often eaten as chutney or roasted and powdered. For a baby it should be only a smooth paste or fine powder mixed into soft food.
 - e.g. A baby is given peanut only as a smooth paste or fine powder mixed into food, never as whole or broken nuts.
 - e.g. Before a baby first tries peanut, the family asks a doctor if the baby has a long-lasting skin rash (eczema) or a known egg allergy. These babies are at higher risk.
 - **Gideon Lack, George Du Toit and their team, in the trial of 2015:** In babies at high risk, eating peanut food regularly from before the first birthday cut peanut allergy by about four-fifths. The gut seems to teach the body that a food is a friend.
@@ -181,14 +181,14 @@ Your parents are not getting taller. So why do they eat? One reason is energy fo
 - e.g. Hair grows about one centimetre a month, and nails grow all through life.
 - e.g. A woman who is pregnant is building another whole body from her food, and needs more of it.
 ### Most adult mammals cannot digest milk, and many people cannot either · *defined*
-**Definition:** Lactose is the sugar in milk. Babies make a helper called lactase to break it down. In most mammals and in about two-thirds of adult humans, the body makes much less lactase after early childhood.
+**Definition:** Lactose is the sugar in milk. Babies make a helper called lactase to break it down. In most mammals and in a majority of adult humans worldwide, the body makes much less lactase after early childhood.
 
-Milk is baby food. A calf stops drinking milk and eats grass. A kitten grows up and the body stops making the helper that breaks down milk sugar. The same happens in most people. About two out of three grown-ups in the world get a rumbling, gassy stomach from a big glass of milk. In some groups of people who kept cattle for thousands of years, a change arose that keeps the helper working all through life. In India this is more common in the north and west than in the south and east.
+Milk is baby food. A calf stops drinking milk and eats grass. A kitten grows up and the body stops making the helper that breaks down milk sugar. The same happens in most people. Most grown-ups in the world get a rumbling, gassy stomach from a big glass of milk. In some groups of people who kept cattle for thousands of years, a change arose that keeps the helper working all through life. In India this is more common in the north and west than in the south and east.
 - e.g. Curd, buttermilk and paneer are easier on the stomach. Bacteria have already eaten much of the milk sugar in curd.
 - e.g. Much of East Asia has little milk in its traditional cooking, and most adults there do not digest it well.
 - e.g. A grown cat given a bowl of cow's milk may get an upset stomach, whatever the storybooks show.
 - **Scientists who study genes, including Irene Gallego Romero and colleagues, who mapped India in 2012:** Being able to drink milk as an adult is the newer and rarer condition. It spread in the last few thousand years among herding peoples. Not digesting milk is the usual state of an adult mammal, and is not an illness.
-- **Ayurveda, in the Charaka Samhita, Sutrasthana chapter 27:** The text describes the milks of eight animals and their different effects, and separate uses for curd, buttermilk and ghee. It treats sour milk foods as a different food from fresh milk, long before lactose was known.
+- **Ayurveda, in the Charaka Samhita, Sutrasthana:** The text describes the milks of eight animals and their different effects, and separate uses for curd, buttermilk and ghee. It treats sour milk foods as a different food from fresh milk, long before lactose was known.
 ### In old age chewing, tasting and feeling thirsty all become weaker · *defined*
 **Definition:** With age many people lose teeth, make less saliva, taste and smell less sharply, and feel less hunger and thirst than before.
 
@@ -232,7 +232,7 @@ With bad loose motions, a body loses water and salt very fast. This can kill a s
 - e.g. Rice kanji with a pinch of salt, salted buttermilk and tender coconut water are home drinks that work in a similar way.
 - e.g. ORS is thought to have saved the lives of tens of millions of children since the 1970s.
 - **Hemendra Nath Chatterjee, a doctor in Kolkata, in 1953:** He treated people ill with cholera by mouth, with a drink of sugar and salts, and reported good results in a leading medical journal. Doctors elsewhere took little notice for many years.
-- **Dilip Mahalanabis, a doctor from Kolkata, in 1971:** During the Bangladesh war, cholera broke out in the refugee camps at Bangaon and the drip bottles ran out. He had helpers give sugar and salt water by the cup. Deaths in his camp fell from about three in ten to under four in a hundred.
+- **Dilip Mahalanabis, a doctor from Kolkata, in 1971:** During the Bangladesh war, cholera broke out in the refugee camps at Bangaon and the drip bottles ran out. He had helpers give sugar and salt water by the cup. Deaths in his camp were under four in a hundred. In camps that used only drips, they were between two and three in ten.
 ### Why do bodies grow old at all? Nobody knows for certain · *idea*
 **Definition:** Ageing is the slow loss of the body's power to repair itself. Scientists have several explanations for why it happens and no agreed one.
 
@@ -241,17 +241,17 @@ A body can mend a cut and rebuild its gut lining every few days. So why can it n
 - e.g. A mouse is old at two years and an elephant at sixty, though both are built of the same kinds of cells.
 - e.g. A banyan tree in Howrah, near Kolkata, is more than 250 years old and still spreading.
 - **Peter Medawar in 1952 and George Williams in 1957:** In the wild most animals die young from hunger, cold or being eaten. So nature never weeded out faults that only show late in life. Ageing is those late faults adding up.
-- **Daniel Martínez, who kept hydras for four years and reported in 1998:** His hydras did not die more as they got older and kept having young. Ageing is therefore not a law for all life. Some bodies renew themselves completely.
+- **Daniel Martínez, who kept hydras for four years and reported in 1998:** His hydras did not die more as they got older, and showed no clear sign of having fewer young. Ageing is therefore not a law for all life. Some bodies renew themselves completely.
 - **Charaka Samhita, Chikitsasthana chapter 1:** Ayurveda has a whole branch, called rasayana, about keeping the body's tissues well nourished into old age through food, habits and herbs. It treats ageing as something that food and conduct can slow, though not stop.
 
 ## Mostly agreed
 - Children who do not get enough food in the first two years often stay shorter for life. *How we know:* Researchers followed thousands of children for decades. They lived in India, Brazil, Guatemala, the Philippines and South Africa. Poor growth by age two was mostly not made up later. India's national health surveys measure this in every district.
 - Honey must not be given to a baby under one year. *How we know:* Honey can carry the resting form of a bacterium that a baby's gut cannot yet stop. In the 1970s doctors in California found a serious illness in babies, and later traced some cases to honey. Older children and adults are not harmed.
-- A baby already knows some of the family's flavours before eating any food. *How we know:* In 2001 Julie Mennella gave carrot juice to some mothers while they were pregnant or nursing. Their babies took carrot cereal more readily. Flavours from the mother's food pass into the fluid around the unborn baby, and into her milk.
+- A baby already knows some of the family's flavours before eating any food. *How we know:* In 2001 Julie Mennella and her team asked some mothers to drink carrot juice while they were pregnant or nursing. Their babies later made fewer unhappy faces over carrot cereal, and their mothers said the babies enjoyed it more. Flavours from the mother's food pass into the fluid around the unborn baby, and into her milk.
 - Old people who eat with others eat more than those who eat alone. *How we know:* In care homes and in people's own homes, studies find that an old person eats more when someone eats with them. Old people who always eat alone are more often underfed.
 
 ## How we found out
-**Hemendra Nath Chatterjee, Richard Cash, David Nalin, Dilip Mahalanabis, 1953 to 1971.** For a long time doctors believed that a person with bad loose motions should be given nothing to drink. The gut was to be 'rested'. It seemed to fit what they saw, because whatever went in appeared to rush straight out. Water and salts were given through a needle into the blood, which needs trained staff and clean equipment. In 1953 Hemendra Nath Chatterjee, a doctor in Kolkata, gave 186 people with cholera a drink of sugar and salts. He reported good results in a leading medical journal. His report was little noticed. In the 1960s scientists found out why such a drink could work: sugar and salt are carried through the gut wall together, and water follows. In 1968 in Dhaka, Richard Cash and David Nalin worked with Bengali colleagues. They tested a measured drink and found that people needed far less fluid by needle. Many doctors still doubted that it could be used outside a hospital. In 1971 the war in Bangladesh sent millions of refugees into India. In the camp at Bangaon, cholera spread and the drip bottles ran out. Dilip Mahalanabis mixed sugar and salt in drums and had relatives give it by the cup. Deaths fell from about 30 in every 100 to under 4. After that the world's health bodies took up the method.  
+**Hemendra Nath Chatterjee, Richard Cash, David Nalin, Dilip Mahalanabis, 1953 to 1971.** For a long time doctors believed that a person with bad loose motions should be given nothing to drink. The gut was to be 'rested'. It seemed to fit what they saw, because whatever went in appeared to rush straight out. Water and salts were given through a needle into the blood, which needs trained staff and clean equipment. In 1953 Hemendra Nath Chatterjee, a doctor in Kolkata, gave 186 people with cholera a drink of sugar and salts. He reported good results in a leading medical journal. His report was little noticed. In the 1960s scientists found out why such a drink could work: sugar and salt are carried through the gut wall together, and water follows. In 1968 in Dhaka, Richard Cash and David Nalin worked with Bengali colleagues. They tested a measured drink and found that people needed far less fluid by needle. Many doctors still doubted that it could be used outside a hospital. In 1971 the war in Bangladesh sent millions of refugees into India. In the camp at Bangaon, cholera spread and the drip bottles ran out. Dilip Mahalanabis mixed sugar and salt in drums and had relatives give it by the cup. Deaths in his camp were under 4 in every 100, while in camps that used only drips they were 20 to 30 in every 100. After that the world's health bodies took up the method.  
 *What people believed before:* Doctors believed a sick gut must be rested and given nothing by mouth. It was believable because drink seemed to pass straight through a person with loose motions.
 
 ## Challenging perspectives
@@ -880,4 +880,4 @@ Water in My Food (sci.food.L1): Topic-level song for Food L1
 - Mennella J. A., Jagnow C. P. and Beauchamp G. K., 2001. Prenatal and postnatal flavor learning by human infants. Pediatrics 107:e88.
 - Willett W. C. and Ludwig D. S., 2020. Milk and health. New England Journal of Medicine 382:644.
 - Victora C. G. and others, 2008. Maternal and child undernutrition: consequences for adult health and human capital. The Lancet 371:340.
-- Texts: Taittiriya Upanishad 2.2 and 3.10. Ashvalayana Grihya Sutra 1.16. Kashyapa Samhita. Charaka Samhita, Sutrasthana chapters 2 and 27 and Chikitsasthana chapter 1. Madhava, Sarva-darshana-sangraha, chapter 1.
+- Texts: Taittiriya Upanishad 2.2 and 3.10. Shankhayana Grihya Sutra. Kashyapa Samhita. Charaka Samhita, Sutrasthana chapter 2 and the passages on milk and Chikitsasthana chapter 1. Madhava, Sarva-darshana-sangraha, chapter 1.

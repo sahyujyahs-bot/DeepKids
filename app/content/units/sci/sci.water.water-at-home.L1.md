@@ -33,7 +33,7 @@
 - **Germs**: Living beings too small to see, some of whom make us ill. *e.g.* Clear water can have germs in it that you cannot see.
 - **Ladle**: A big spoon with a long handle, for lifting water or food. *e.g.* A ladle with a long handle takes water from the pot.
 - **Mosquito**: A small flying insect. The mothers lay eggs in still water. *e.g.* A mosquito whines near your ear at night.
-- **Dengue**: A fever that is spread by some kinds of mosquito. *e.g.* A dengue mosquito lays her eggs in clean, still water.
+- **Dengue**: A fever that is spread by some kinds of mosquito. *e.g.* A dengue mosquito often lays her eggs in still water kept in a container, even clean water.
 - **Greywater**: Water that has been used once for washing, such as rice rinse water. *e.g.* A pot plant will drink the greywater from washing rice.
 - **Drain**: A pipe or a channel that carries used water away. *e.g.* Water from the sink goes down the drain.
 - **Waste**: To let something be lost without using it. *e.g.* If you let clean water run away, you waste it.
@@ -55,7 +55,7 @@
 - **Bucket**: A round open pot with a handle, for carrying water. *e.g.* A full bucket weighs a lot.
 - **Mug**: A small cup with a handle, used to pour water. *e.g.* You can wash your hands with one mug of water.
 - **Soap**: A bar or liquid that washes away dirt and germs with water. *e.g.* You rub soap on your hands and rinse.
-- **Filter**: Something that holds back dirt as water passes through it. *e.g.* A cloth filter catches the mud from pond water, but it cannot catch germs.
+- **Filter**: Something that holds back dirt as water passes through it. *e.g.* A cloth filter catches mud and larger specks from pond water, but the water still needs boiling or treating to be safe.
 
 ## Explanations
 ### The tap is the end of a long journey · *defined*
@@ -63,7 +63,7 @@
 
 Rain falls on hills and fields. Some of it runs into rivers and lakes, and some soaks down into the ground. A town takes water from one of these. The water is cleaned at a cleaning works. Pumps push it through big pipes under the roads, and smaller pipes carry it into buildings. When you open a tap, you open the last small door of that chain.
 - e.g. Much of Bengaluru's tap water comes from the Kaveri river, about 100 kilometres away, and pumps lift it uphill.
-- e.g. The water in a Mumbai tap comes from lakes in the hills outside the city.
+- e.g. Most of the water in a Mumbai tap comes from lakes in the hills outside the city.
 - e.g. Under most roads there are water pipes that you never see.
 ### Water reaches homes in many ways, and not every home has a tap · *defined*
 **Definition:** A water source for a home is the place the family gets its water from. It can be a tap, a tanker lorry, a well, a handpump, a borewell, a pond or the rain.
@@ -83,7 +83,7 @@ Water flows downhill without any help. It never flows uphill unless something pu
 ### Families store water because it does not come all day · *defined*
 **Definition:** To store water is to keep it in a vessel or a tank so that it is there when needed.
 
-In most Indian towns, piped water comes for only a few hours a day, or once in a few days. A tanker comes when it comes. So families fill up and store. For drinking, they use a matka, which is a clay pot, or a steel or copper pot. In Tamil Nadu, the round pot carried on the hip is called a kudam. For washing, they use buckets and big plastic drums. Many buildings have a sump, an underground tank, as well as a roof tank.
+In many Indian towns, piped water comes for only a few hours a day, or once in a few days. A tanker comes when it comes. So families fill up and store. For drinking, they use a matka, which is a clay pot, or a steel or copper pot. In Tamil Nadu, the round pot carried on the hip is called a kudam. For washing, they use buckets and big plastic drums. Many buildings have a sump, an underground tank, as well as a roof tank.
 - e.g. Many families keep drinking water and washing water in separate vessels.
 - e.g. A full bucket kept beside the tap means the family can still wash when the tap is dry.
 ### A clay pot cools the water inside · *defined*
@@ -102,7 +102,7 @@ Muddy water looks dirty, and it is. But clear water can also carry germs, becaus
 ### Still water left open invites mosquitoes · *defined*
 **Definition:** A mosquito is a small flying insect. A mother mosquito lays her eggs in or beside still water, and her young live in the water until they grow wings.
 
-A mother mosquito looks for quiet water for her eggs. An open drum, a bucket, a flower-pot plate or an old tyre will do. Her young grow in the water for about a week and then fly off. Some kinds of mosquito carry dengue and other fevers from one person to another. The kind that carries dengue likes clean, still water. So cover every vessel. Once a week, empty the open ones, scrub the inside walls and let them dry.
+A mother mosquito looks for quiet water for her eggs. An open drum, a bucket, a flower-pot plate or an old tyre will do. Her young grow in the water for about a week and then fly off. Some kinds of mosquito carry dengue and other fevers from one person to another. The kind that carries dengue often lays her eggs in still water kept in containers around homes, even clean water. So cover every vessel. Once a week, empty the open ones, scrub the inside walls and let them dry.
 - e.g. Look in a bucket of water that has stood for some days. You may see tiny wrigglers jerking up and down. They are young mosquitoes.
 - e.g. A coconut shell lying in the rain holds enough water for a mosquito's eggs.
 ### Water that looks used can still do another job · *defined*
@@ -119,7 +119,7 @@ Water is 'dirty' only for the next job you have in mind. The water that washed r
 A running tap pours out about six litres in one minute, and often more. While you rub soap on your hands, that water falls past them and goes down the drain, still clean. A mug holds less than one litre, and nearly all of it touches your hands. Both ways clean your hands equally well. So the way to save water is to stop the water that does no work.
 - e.g. Turn the tap off while you soap your hands or brush your teeth.
 - e.g. A bucket bath uses about one bucket, 15 to 20 litres. A shower left running for five minutes can use two or three buckets.
-- e.g. A tap that drips once a second can fill a bucket in a few days. A new washer, a small rubber ring inside the tap, stops the drip.
+- e.g. A tap that drips once a second can fill a bucket in a day or two. A new washer, a small rubber ring inside the tap, stops the drip.
 - e.g. Tell a grown-up about a leaking pipe or an overflowing tank.
 ### How much water one person uses in a day · *defined*
 **Definition:** A litre is a measure of how much liquid there is. A big bottle of drinking water holds one litre.
@@ -132,7 +132,7 @@ A person drinks only about two or three litres a day. But India's planners allow
 ### Water is heavy, and in homes without a tap someone carries it · *defined*
 **Definition:** One litre of water weighs one kilogram. A kilogram is a measure of how heavy something is.
 
-A full kudam holds about 15 litres, so it weighs about 15 kilograms. That is about as heavy as a three-year-old child. In homes with no tap, someone carries such pots every day, sometimes from far away, and sometimes many times. Around the world, in seven out of ten such homes, the carriers are women and girls. A girl who carries water for hours may miss school. Nothing about water makes it a woman's job. Anyone with two arms can carry a pot.
+A full kudam holds about 15 litres, so it weighs about 15 kilograms. That is about as heavy as a three-year-old child. In homes with no tap, someone carries such pots every day, sometimes from far away, and sometimes many times. Around the world, in seven out of ten such homes, it is mostly women and girls aged 15 and over who fetch the water. A girl who carries water for hours may miss school. Nothing about water makes it a woman's job. Anyone with two arms can carry a pot.
 - e.g. Lift a full one-litre bottle. Now imagine fifteen of them in one pot on your hip.
 - e.g. When a tap reaches a home, the carrier gets back hours of every day.
 - **Villagers who keep the old custom:** Fetching water has been counted as women's work, like cooking. Many people still take this for granted without having thought about it.
@@ -140,13 +140,13 @@ A full kudam holds about 15 litres, so it weighs about 15 kilograms. That is abo
 ### Other beings store and carry water too · *defined*
 **Definition:** To carry water is to move it from where it is found to where it is needed.
 
-A father sandgrouse, a bird of dry lands such as the Thar, flies many kilometres to a pool. He soaks his belly feathers, flies back, and his chicks drink from the feathers. Honeybees carry water into the hive on hot days and fan it with their wings to cool the hive. Elephants dig holes in dry riverbeds with their feet and trunks to reach water under the sand. A cactus stores water in a thick green stem.
+Sandgrouse are birds of dry lands, and some kinds live in the Thar. In the kinds that have been studied, the father flies many kilometres to a pool. He soaks his belly feathers, flies back, and his chicks drink from the feathers. Honeybees carry water into the hive on hot days and fan it with their wings to cool the hive. Elephants dig holes in dry riverbeds with their feet and trunks to reach water under the sand. A cactus stores water in a thick green stem.
 - e.g. After elephants leave a water hole they have dug, deer, monkeys and birds come to drink from it.
 - e.g. A banana plant's stem is full of water. Squeeze a cut piece and see.
 ### People in India have stored rain for thousands of years · *defined*
 **Definition:** A reservoir is a large store of water made by people, such as a tank, a lake behind a wall or a deep stepped well.
 
-Rain in India falls mostly in a few months. So people learnt long ago to hold it for the dry months. At Dholavira in Kutch, a city about 4,500 years old, people cut huge reservoirs into the rock. In Tamil Nadu, villages built eris, shallow lakes held by a mud wall, joined in chains so that one overflows into the next. In Gujarat and Rajasthan, people dug stepwells, with stairs going down to the water.
+Rain in India falls mostly in a few months. So people learnt long ago to hold it for the dry months. At Dholavira in Kutch, a city about 4,500 years old, people built huge stone-lined reservoirs. In Tamil Nadu, villages built eris, shallow lakes held by a mud wall, joined in chains so that one overflows into the next. In Gujarat and Rajasthan, people dug stepwells, with stairs going down to the water.
 - e.g. Rani ki Vav, a stepwell at Patan in Gujarat, was built in the 11th century CE under Queen Udayamati, and its walls are covered in carvings.
 - e.g. The Kallanai is a stone wall across the Kaveri river in Tamil Nadu. It is said to have been first built about 2,000 years ago under the Chola king Karikala. It still sends water to fields.
 - e.g. A village oorani in Tamil Nadu is a pond kept only for drinking water.
@@ -154,7 +154,7 @@ Rain in India falls mostly in a few months. So people learnt long ago to hold it
 **Definition:** A water charge is the money a family pays for the water that comes to its home.
 
 Rain is free. But cleaning water, pumping it and laying pipes costs money. Some people say every family should pay for what it uses, so that nobody wastes. Others say water is needed for life, so a basic amount should be free for all. Many towns try a mix: a first amount free or cheap, and a higher price after that. People still argue about what is fair.
-- e.g. Delhi gives each home with a meter a fixed amount of water free every month.
+- e.g. Since 2014 Delhi has given each home with a working meter a fixed amount of water free every month.
 - e.g. A family that buys water from tankers often pays far more for each bucket than a family with a tap.
 - **Governments at a meeting in Dublin, Ireland, in 1992:** They declared that water has a money value in all its uses and should be treated as something with a price. They held that a price makes people careful.
 - **The United Nations General Assembly, in 2010:** It declared that safe drinking water is a right of every human being. A right is something nobody should have to go without for lack of money.
@@ -165,7 +165,7 @@ Rain is free. But cleaning water, pumping it and laying pipes costs money. Some 
 - Bringing water to a rolling boil kills the germs that make people ill. *How we know:* The World Health Organization advises a rolling boil for at least one minute, and longer on high ground. Laboratory tests count the living germs in a water sample before and after boiling. Almost none survive.
 
 ## How we found out
-**Carlos Finlay, Ronald Ross, Mahomed Bux, Husein Khan, 1881 to 1900.** For centuries, people in many countries believed that fevers rose from the bad air of swamps. The word malaria means 'bad air' in Italian. The idea fitted what people saw, because the fevers were worst near still water. In 1881 Carlos Finlay, a doctor in Havana, Cuba, said that a mosquito carries yellow fever from person to person. For nearly twenty years most doctors did not believe him. In India, Ronald Ross, an army doctor born in Almora, spent two years cutting open mosquitoes under a microscope. He was helped by Indian assistants, among them Mahomed Bux, who caught and raised the mosquitoes. A patient named Husein Khan agreed to be bitten. On 20 August 1897, in Secunderabad, Ross found the tiny living beings who cause malaria. They were inside the stomach of a mosquito who had bitten Husein Khan. In 1900 a team in Cuba tested Finlay's idea and found that he had been right all along. Now people knew what to do: cover stored water and drain puddles, so that mosquitoes cannot breed.  
+**Carlos Finlay, Ronald Ross, Mahomed Bux, Husein Khan, 1881 to 1900.** For centuries, people in many countries believed that fevers rose from the bad air of swamps. The word malaria means 'bad air' in Italian. The idea fitted what people saw, because the fevers were worst near still water. In 1881 Carlos Finlay, a doctor in Havana, Cuba, said that a mosquito carries yellow fever from person to person. For nearly twenty years most doctors did not believe him. In India, Ronald Ross, an army doctor born in Almora, spent two years cutting open mosquitoes under a microscope. He was helped by Indian assistants, among them Mahomed Bux, who worked as his assistant. A patient named Husein Khan agreed to be bitten. On 20 August 1897, in Secunderabad, Ross found the tiny living beings who cause malaria. They were inside the stomach of a mosquito who had bitten Husein Khan. In 1900 a team in Cuba tested Finlay's idea and found that he had been right all along. Now people knew what to do: cover stored water and drain puddles, so that mosquitoes cannot breed.  
 *What people believed before:* Fevers such as malaria and yellow fever come from the bad-smelling air of swamps.
 
 ## Challenging perspectives
@@ -401,7 +401,7 @@ Kani looked at the crow, and at the wet tulsi, and at the dark patch on her uncl
   *Parent does:* Fill a one-litre bottle with water and give it to your child to hold in both hands. Ask them to lift it, and to guess how heavy it is. Tell them that one litre of water weighs about one kilogram.  
   *Parent says:* How heavy do you think one litre of water is? Is it heavier than a book?  
   *Child mode:* Hold the bottle of water. Say if it feels light or heavy.
-  - Note: One litre of water weighs about one kilogram. This is how the metric system was made, and it is no accident.
+  - Note: One litre of water weighs about one kilogram. The metric system began this way in France in the 1790s: a kilogram was meant to be the mass of one litre of water.
 - **a4s2 (6 min) · grown-up needed**  
   *Parent does:* Put two full one-litre bottles in a school bag, and let the child wear it. Ask them to walk once round the room. Then put 5 litres of water in a bucket, which is 5 bottles full. Carry it together with a grown-up, one hand each, across the room and back.  
   *Parent says:* How does it feel to carry 5 litres across a room? What if you had to carry it for a long way?  

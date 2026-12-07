@@ -1,0 +1,85 @@
+{
+ "unit": "sci.food.food-through-life.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.definition",
+   "value": "A newborn's stomach is very small. A widely quoted estimate is about one teaspoon of milk on the first day, and about as much as a hen's egg within two weeks."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "A new baby cannot chew, because no teeth have come up yet. A new baby cannot sit, and can only suck and swallow. And the stomach is tiny. On the first day it holds about one teaspoon, an often-quoted estimate (some newer measurements find a little more). In about ten days it holds about as much as a hen's egg. A stomach that small empties fast. So a new baby feeds 8 to 12 times in a day and night. The food has to be liquid, easy to use, and ready at any hour. Milk is all of these."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.one_view",
+   "value": "That a newborn's stomach is small and feeds are frequent is agreed. The exact size is an estimate, and some newer studies find it a little larger."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "A blue whale calf drinks very rich milk and gains up to about 90 kilograms in a day."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.0.who",
+   "value": "The Grihya Sutras, old Indian books of household customs, such as the Shankhayana Grihya Sutra"
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.0.explanation",
+   "value": "These books place the ceremony of the baby's first solid food in the sixth month. Families in India still hold it, as annaprashan, mukhe bhaat in Bengal and choroonu in Kerala. The old custom and the present medical advice agree on the month."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.1.explanation",
+   "value": "It advises fruit at about six months and cooked grain a few months later. So the old books did not all give the same timetable."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "In 2001 Julie Mennella and her team asked some mothers to drink carrot juice while they were pregnant or nursing. Their babies later made fewer unhappy faces over carrot cereal, and their mothers said the babies enjoyed it more. Flavours from the mother's food pass into the fluid around the unborn baby, and into her milk."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.1.explanation",
+   "value": "During the Bangladesh war, cholera broke out in the refugee camps at Bangaon and the drip bottles ran out. He had helpers give sugar and salt water by the cup. Deaths in his camp were under four in a hundred. In camps that used only drips, they were between two and three in ten."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time doctors believed that a person with bad loose motions should be given nothing to drink. The gut was to be 'rested'. It seemed to fit what they saw, because whatever went in appeared to rush straight out. Water and salts were given through a needle into the blood, which needs trained staff and clean equipment. In 1953 Hemendra Nath Chatterjee, a doctor in Kolkata, gave 186 people with cholera a drink of sugar and salts. He reported good results in a leading medical journal. His report was little noticed. In the 1960s scientists found out why such a drink could work: sugar and salt are carried through the gut wall together, and water follows. In 1968 in Dhaka, Richard Cash and David Nalin worked with Bengali colleagues. They tested a measured drink and found that people needed far less fluid by needle. Many doctors still doubted that it could be used outside a hospital. In 1971 the war in Bangladesh sent millions of refugees into India. In the camp at Bangaon, cholera spread and the drip bottles ran out. Dilip Mahalanabis mixed sugar and salt in drums and had relatives give it by the cup. Deaths in his camp were under 4 in every 100, while in camps that used only drips they were 20 to 30 in every 100. After that the world's health bodies took up the method."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.definition",
+   "value": "Lactose is the sugar in milk. Babies make a helper called lactase to break it down. In most mammals and in a majority of adult humans worldwide, the body makes much less lactase after early childhood."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Milk is baby food. A calf stops drinking milk and eats grass. A kitten grows up and the body stops making the helper that breaks down milk sugar. The same happens in most people. Most grown-ups in the world get a rumbling, gassy stomach from a big glass of milk. In some groups of people who kept cattle for thousands of years, a change arose that keeps the helper working all through life. In India this is more common in the north and west than in the south and east."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.1.who",
+   "value": "Ayurveda, in the Charaka Samhita, Sutrasthana"
+  },
+  {
+   "op": "set",
+   "path": "sources.science.20",
+   "value": "Texts: Taittiriya Upanishad 2.2 and 3.10. Shankhayana Grihya Sutra. Kashyapa Samhita. Charaka Samhita, Sutrasthana chapter 2 and the passages on milk and Chikitsasthana chapter 1. Madhava, Sarva-darshana-sangraha, chapter 1."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "In India, groundnut is often eaten as chutney or roasted and powdered. For a baby it should be only a smooth paste or fine powder mixed into soft food."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.perspectives.1.explanation",
+   "value": "His hydras did not die more as they got older, and showed no clear sign of having fewer young. Ageing is therefore not a law for all life. Some bodies renew themselves completely."
+  }
+ ]
+}
