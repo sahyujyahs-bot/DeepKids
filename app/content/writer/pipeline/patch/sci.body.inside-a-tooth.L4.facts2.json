@@ -1,0 +1,20 @@
+{
+ "unit": "sci.body.inside-a-tooth.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Bacteria are living beings, each one a single cell, far too small to see. Hundreds of kinds live in a human mouth. Scientists have listed more than 600 kinds in all, though one person carries fewer. Within minutes of brushing, a thin coat from your saliva covers the enamel. Bacteria settle on that coat. They multiply and build a slime that glues them down and shelters them. This living layer is plaque. It is the furry feeling on your teeth in the morning. A speck of plaque the size of a pinhead can hold many lakh bacteria. Most of them do no harm, and some keep harmful germs out."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "Losing a tooth is strange and a little frightening, and people everywhere have marked it. In many homes in India and Korea, a fallen tooth is thrown onto the roof. In some places the rule differs for an upper and a lower tooth. Often a bird or a mouse is asked to bring a better one. In Spain and many Spanish-speaking countries, a mouse named Ratoncito Pérez takes the tooth from under the pillow. A story written in 1894 for a young king made him the mouse who collects teeth. In the United States and Britain a tooth fairy leaves a coin. The fairy is only a little over a hundred years old. None of these customs changes the tooth. They change how a child feels about a small loss."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.2.explanation",
+   "value": "They recommend a soft brush with fluoride toothpaste as the method with the strongest evidence. The World Health Organization has also said that chewing sticks can help clean teeth where they are the custom. It has asked for more study of them."
+  }
+ ]
+}

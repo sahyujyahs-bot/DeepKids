@@ -173,7 +173,7 @@
    "definition": "A litre is a measure of how much liquid there is. A big bottle of drinking water holds one litre.",
    "description": "A person drinks only about two or three litres a day. But India's planners allow 135 litres a day for each person in a city. That is about seven buckets. Most of it goes to bathing, flushing the toilet, washing clothes and washing vessels. Very little is drunk. Many families get far less than 135 litres each and manage with care. Some use far more.",
    "examples": [
-    "One full flush of a toilet uses about six to ten litres, as much as a person drinks in three days.",
+    "One full flush uses about six litres in a newer toilet and ten litres or more in an older one.",
     "For villages, the government's aim is 55 litres a person each day from a tap."
    ],
    "perspectives": [
@@ -2024,7 +2024,7 @@
      "say": "How heavy do you think one litre of water is? Is it heavier than a book?",
      "kid": "Hold the bottle of water. Say if it feels light or heavy.",
      "adult": false,
-     "parent": "One litre of water weighs about one kilogram. The metric system began this way in France in the 1790s: a kilogram was meant to be the mass of one litre of water."
+     "parent": "One litre of water weighs about one kilogram. The metric system began this way in France in the 1790s: one litre of water was meant to weigh one kilogram."
     },
     {
      "id": "a4s2",

@@ -1,0 +1,15 @@
+{
+ "unit": "sci.water.water-at-home.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.parent",
+   "value": "One litre of water weighs about one kilogram. The metric system began this way in France in the 1790s: one litre of water was meant to weigh one kilogram."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "One full flush uses about six litres in a newer toilet and ten litres or more in an older one. A person drinks only two or three litres a day."
+  }
+ ]
+}

@@ -125,7 +125,7 @@ A running tap pours out about six litres in one minute, and often more. While yo
 **Definition:** A litre is a measure of how much liquid there is. A big bottle of drinking water holds one litre.
 
 A person drinks only about two or three litres a day. But India's planners allow 135 litres a day for each person in a city. That is about seven buckets. Most of it goes to bathing, flushing the toilet, washing clothes and washing vessels. Very little is drunk. Many families get far less than 135 litres each and manage with care. Some use far more.
-- e.g. One full flush of a toilet uses about six to ten litres, as much as a person drinks in three days.
+- e.g. One full flush uses about six litres in a newer toilet and ten litres or more in an older one.
 - e.g. For villages, the government's aim is 55 litres a person each day from a tap.
 - **City planners who set 135 litres a day:** They count what a clean, healthy life in a city needs, including flushing toilets, and plan pipes and pumps for that much.
 - **People who study water, such as the writer Anupam Mishra:** Mishra wrote about the desert towns of Rajasthan, where people lived well for centuries on what the rain gave. He argued that how much water is 'needed' depends on habits, and that habits can be wise or careless.
@@ -401,7 +401,7 @@ Kani looked at the crow, and at the wet tulsi, and at the dark patch on her uncl
   *Parent does:* Fill a one-litre bottle with water and give it to your child to hold in both hands. Ask them to lift it, and to guess how heavy it is. Tell them that one litre of water weighs about one kilogram.  
   *Parent says:* How heavy do you think one litre of water is? Is it heavier than a book?  
   *Child mode:* Hold the bottle of water. Say if it feels light or heavy.
-  - Note: One litre of water weighs about one kilogram. The metric system began this way in France in the 1790s: a kilogram was meant to be the mass of one litre of water.
+  - Note: One litre of water weighs about one kilogram. The metric system began this way in France in the 1790s: one litre of water was meant to weigh one kilogram.
 - **a4s2 (6 min) · grown-up needed**  
   *Parent does:* Put two full one-litre bottles in a school bag, and let the child wear it. Ask them to walk once round the room. Then put 5 litres of water in a bucket, which is 5 bottles full. Carry it together with a grown-up, one hand each, across the room and back.  
   *Parent says:* How does it feel to carry 5 litres across a room? What if you had to carry it for a long way?  
