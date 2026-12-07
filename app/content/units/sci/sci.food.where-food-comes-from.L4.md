@@ -77,8 +77,8 @@ Rice and wheat are grasses. Each grain they make is a seed. At one end of the se
 ### Rice and wheat were once wild grasses, and farmers changed them over thousands of years · *defined*
 **Definition:** Domestication is the slow change of a wild plant or animal into a farmed one, as people sow, choose and sow again over many generations.
 
-Wild rice and wild wheat drop their ripe grains on the ground. That suits the plant, because the seeds scatter. It does not suit a person who wants to gather grain. Now and then a plant is born whose grains stay on the stalk. Early farmers harvested these plants more easily and sowed their seed again. After many hundreds of harvests, most plants in the field held their grain. People began growing wheat in West Asia about 10,000 years ago. People were growing rice in China about 9,000 years ago. People in West Africa separately domesticated another kind of rice about 3,000 years ago.
-- e.g. At Mehrgarh, in present-day Pakistan, people were growing wheat and barley by about 7000 BCE.
+Wild rice and wild wheat drop their ripe grains on the ground. That suits the plant, because the seeds scatter. It does not suit a person who wants to gather grain. Now and then a plant is born whose grains stay on the stalk. Early farmers harvested these plants more easily and sowed their seed again. After many hundreds of harvests, most plants in the field held their grain. People began growing wheat in West Asia about 10,000 years ago. People were growing rice in China about 9,000 years ago. People in West Africa separately domesticated another kind of rice about 2,000 to 3,000 years ago.
+- e.g. At Mehrgarh, in present-day Pakistan, people grew barley and some wheat long before the Indus cities. The first diggers dated this to about 7000 BCE, and newer tests on teeth give a later date, so the age is still debated.
 - e.g. Wild rice still grows at the edges of ponds and fields in parts of eastern India, and the grains fall as soon as they ripen.
 - e.g. Maize was domesticated in Mexico from a wild grass called teosinte, by the first farmers of the Americas.
 - **Archaeobotanists such as Dorian Fuller, who study old plant remains:** They look at the tiny scar where a grain joined the stalk. A smooth scar means the grain fell by itself. A torn scar means a person had to thresh it. Counting scars in old village sites shows the change took one or two thousand years.
@@ -96,7 +96,7 @@ Rice still in the husk is called paddy. In much of India, the farmer first soaks
 ### Step 2, growing: for about four months the plant turns sunlight, air and water into grain · *defined*
 **Definition:** A rice crop takes about 3 to 5 months from sowing to harvest, depending on the variety. In that time one seed can return a few hundred grains.
 
-After transplanting, each seedling grows side shoots called tillers. Each tiller can carry one head of grain, and one head holds between 100 and 200 grains. So a single seed may give back a few hundred seeds. This takes months of daily attention. The farmer keeps the right depth of water in the field. Workers pull out other plants that crowd the rice. Someone watches for insects, fungi, rats and birds who also want the crop. If the rain fails or comes at the wrong time, the work of the whole season can be lost.
+After transplanting, each seedling grows side shoots called tillers. Each tiller can carry one head of grain, and one head often holds 100 to 200 grains. So a single seed may give back a few hundred seeds. This takes months of daily attention. The farmer keeps the right depth of water in the field. Workers pull out other plants that crowd the rice. Someone watches for insects, fungi, rats and birds who also want the crop. If the rain fails or comes at the wrong time, the work of the whole season can be lost.
 - e.g. A short variety may be ready in about 100 days. A tall traditional samba variety may take 150 days or more.
 - e.g. Rice flowers are small and green, and each flower mostly pollinates itself before a breeze can carry the pollen away.
 - e.g. When the grain is filling, flocks of munias and parakeets visit the field, and farmers take turns to keep watch.
@@ -131,7 +131,7 @@ Wheat goes through the same steps as rice, and three things differ. First, the s
 A harvest comes once or twice a year, and people eat every day. So grain must be stored. It is filled into sacks, usually of 50 kilograms, and stacked in godowns that keep out rain, rats and insects. Loaders carry each sack on their backs or heads. Lorries and goods trains then move the sacks, often for hundreds of kilometres. Rice from Punjab, Andhra Pradesh and Chhattisgarh is eaten in many other states. Grain travels well because it is dry. That is one reason grains, more than fruit or leaves, became the main food of large cities.
 - e.g. The Food Corporation of India, set up in 1965, buys grain from farmers and stores it in godowns across the country.
 - e.g. A goods train can carry more than 2,000 tonnes of grain in one trip.
-- e.g. In Tamil Nadu, homes once stored paddy in tall mud bins called kulukkai. In Kerala, a wooden grain store built into the house is called a pathayam.
+- e.g. In Tamil Nadu, homes once stored paddy in tall bins called kudhir. In Kerala, a wooden grain store built into the house is called a pathayam.
 ### Step 6, selling: the grain is sold several times, and each seller keeps a part of the price · *defined*
 **Definition:** A mandi is a market where farmers sell their crop in bulk. A ration shop is a shop where the government sells grain at a low price to families who hold a ration card.
 
@@ -157,13 +157,13 @@ Follow the grain once more and count the workers. The seed keeper. The person wh
 - e.g. A katori of cooked rice holds a few thousand grains. Each one was sown, cut, milled and carried.
 - e.g. The salt in the same meal was raked by salt workers on the coast of Gujarat or Tamil Nadu.
 - e.g. Mumbai's dabbawalas add one more link, carrying cooked lunches from homes to offices.
-- **Tiruvalluvar, in the Tirukkural, kural 1033, written in Tamil about 2,000 years ago:** He wrote that those who live by the plough truly live, and that everyone else follows behind them and eats what they grow.
+- **Tiruvalluvar, in the Tirukkural, kural 1033, written in Tamil more than 1,500 years ago:** He wrote that those who live by the plough truly live, and that everyone else follows behind them and eats what they grow.
 - **Bina Agarwal, an economist who has studied women farmers in India since the 1980s:** She showed that women do much of India's farm work but own little of the land. She argues that farms and families do better when women hold land in their own names.
 ### Count the other beings: soil life, cattle, insects and the weather do work no person can do · *defined*
 **Definition:** An ecosystem is a community of living beings together with the soil, water, air and sunlight they share.
 
 People are only some of the workers. Earthworms and soil microbes break dead plants into the minerals a rice root takes in. In a flooded paddy field, tiny blue-green bacteria take nitrogen from the air and leave the nitrogen in the water for the crop. Spiders, dragonflies and frogs eat many of the insects who feed on rice. Bullocks and buffaloes still pull ploughs on many small farms, and their dung feeds the soil. Bees carry pollen for the vegetables, mustard and fruit that sit beside the rice on a plate. Above them all, the monsoon decides how much water there is.
-- e.g. A small water fern called azolla, grown in paddy fields in South India, China and Vietnam, shelters bacteria who feed the crop with nitrogen.
+- e.g. A small water fern called azolla, grown in paddy fields in India, China and Vietnam, shelters bacteria who feed the crop with nitrogen.
 - e.g. At Mattu Pongal in Tamil Nadu, cattle are washed, decorated and thanked for their work.
 - e.g. The Apatani people of Arunachal Pradesh raise fish in their rice fields. The fish eat insects, and their droppings feed the rice.
 - **Ecologists, who study how living beings depend on each other:** A crop is the product of a whole community. Count only the human work, and you miss most of what happened in the field.
@@ -200,8 +200,8 @@ Across India, people show care for food in many ways, and the ways do not always
 - e.g. Many homes eat rice soaked overnight the next morning. Each region has its own name for this rice, and the names are in the activity on leftovers.
 - e.g. Leftover rice becomes lemon rice, curd rice or phodnicha bhat. Leftover roti becomes a crumbled sweet or a spiced snack.
 - e.g. Vegetable peels and tea leaves go into a compost pot and become food for soil life.
-- **The Taittiriya Upanishad, part 3, sections 7 to 10:** The student is given four vows. Do not speak ill of food. Do not throw food away. Grow plenty of food. Do not turn away anyone who comes hungry.
-- **Guru Nanak, who began the langar in Punjab in about 1500 CE:** Food is honoured by sharing it. Everyone sits in one row and eats the same meal, whoever they are.
+- **The Taittiriya Upanishad, part 3, sections 7 to 10:** The student is given four vows. Do not speak ill of food. Do not abandon food. Grow plenty of food. Do not turn away anyone who comes to your home.
+- **Guru Nanak, to whom the Sikh tradition credits the start of the langar in Punjab, over 500 years ago:** Food is honoured by sharing it. Everyone sits in one row and eats the same meal, whoever they are.
 - **Child-feeding specialists such as Ellyn Satter, since the 1980s:** Pressing a child to finish the plate teaches the child to ignore the feeling of being full. Serve a small amount, and let the child ask for more. Less is wasted, and the body is respected too.
 - **Jain teachers:** Every meal costs other beings something. So the deepest respect is restraint: take only what you need, and eat with attention.
 ### Farmers are seed keepers: each saved seed holds what a community learnt over centuries · *defined*
@@ -223,7 +223,7 @@ In the 1960s, India did not grow enough grain and depended on shiploads from oth
 - e.g. Wells in parts of Punjab now have to be dug much deeper than fifty years ago.
 - **M. S. Swaminathan and many agricultural scientists:** The new seeds prevented hunger for crores of people and saved forests from being cleared for fields. Swaminathan himself warned in 1968 that careless use of fertiliser, pesticide and groundwater would harm the land. Later he asked for an 'evergreen revolution' that does no such harm.
 - **Vandana Shiva and many farmers' groups:** The gains went with heavy costs: falling groundwater, tired and salty soils, debt for seed and chemicals, and the loss of local varieties and millets. They argue that mixed farming with local seeds can feed people at lower cost to the land.
-- **Historians of farming such as Glenn Davis Stone:** They ask how much of the rise came from the seeds, and how much from new canals, tube wells, prices and good monsoons. The credit is harder to divide than the usual story says.
+- **Researchers of farming such as the anthropologist Glenn Davis Stone:** They ask how much of the rise came from the seeds, and how much from new canals, tube wells, prices and good monsoons. The credit is harder to divide than the usual story says.
 ### Is a dry seed alive? Science has no final definition of life · *idea*
 **Definition:** Dormancy is the resting state of a seed, in which growth stops and the seed can wait for water.
 
@@ -239,11 +239,11 @@ A dry grain does not grow, move or feed. Careful measurements find almost no bre
 
 Mould and insects need water and air. So every good store works by taking one of these away. Sun-drying takes the water out of the grain. Farmers test dryness by biting a grain: a dry one cracks. A mud bin with thick walls keeps the grain cool and the damp out. Dried neem leaves mixed into the grain keep many insects away. A newer method is a thick airtight bag. The insects sealed inside use up the oxygen and stop breeding, with no chemical added. For fruit, milk and vegetables, cold stores and cooled lorries slow the microbes down.
 - e.g. A steel drum with a tight lid in a kitchen is a small grain store. A bay leaf or dried neem leaves are often put inside.
-- e.g. Airtight grain bags were developed with farmers in West Africa for cowpeas, and are now used for grain in India too.
+- e.g. Airtight grain bags were first made in West Africa to keep cowpeas safe from insects. Since then they have been used for grain in India and other countries.
 - e.g. Solar dryers, which are boxes with a clear cover, dry chillies and fish faster and cleaner than open ground.
 
 ## Mostly agreed
-- All the many thousands of kinds of Asian rice, from basmati to black rice, belong to one species. *How we know:* Any two kinds can be crossed to give seed that grows, and their DNA has been read and compared. In 2018 an international team published the DNA of about 3,000 kinds of rice from 89 countries. They found that all of them are branches of one species, Oryza sativa.
+- All the many thousands of kinds of Asian rice, from basmati to black rice, belong to one species. *How we know:* Kinds of Asian rice can be crossed to give seed that grows, and their DNA has been read and compared. In 2018 an international team published the DNA of about 3,000 kinds of rice gathered from many countries. They found that all of them are branches of one species, Oryza sativa.
 - Parboiled rice keeps more vitamin B1 than raw rice polished to the same whiteness. *How we know:* In the early 1900s, doctors in Asia saw that people who ate parboiled rice rarely got beriberi, an illness of the nerves. People who ate highly polished raw rice often did. Later the missing substance was found to be vitamin B1. It lies mostly in the bran, and steaming moves it inward.
 - People who go hungry are most often short of money or land, even when there is food in the market. *How we know:* The economist Amartya Sen studied several famines, including the Bengal famine of 1943, and published his findings in 1981. He found that food was being grown and sold while many people could not afford it. Most researchers now accept that hunger depends on who can reach food, and not only on how much is grown.
 
@@ -254,7 +254,7 @@ Mould and insects need water and air. So every good store works by taking one of
 ## Challenging perspectives
 - **Rice was domesticated only once, in China, and reached India as an already farmed crop.** (Bin Han's team in China, in a DNA study of 2012; *debated*)  
   For: The genes that keep grain on the stalk are the same in the main kinds of rice. That suggests the change happened once and was passed on.  
-  Against: Peter Civáň and Terence Brown argued in 2015 that the DNA fits three separate beginnings, one of them in India. Rakesh Tewari and other Indian archaeologists have found very old rice at Lahuradewa in Uttar Pradesh. Dorian Fuller thinks people in the Ganga plain were already tending local rice. Later it mixed with farmed rice from China.
+  Against: Peter Civáň and Terence Brown argued in 2015 that the DNA fits three separate beginnings, one of them in India. Rakesh Tewari and other Indian archaeologists have found very old charred rice at Lahuradewa in Uttar Pradesh, though others question whether it was farmed rice. Dorian Fuller thinks people in the Ganga plain were already tending local rice. Later it mixed with farmed rice from China.
 - **Food grown near you is always kinder to the Earth than food brought from far away.** (Many local-food groups, since the 1990s; *debated*)  
   For: Lorries, ships and planes burn fuel. Food from nearby also supports farmers you can meet, and arrives fresher.  
   Against: In 2008 Christopher Weber and Scott Matthews added up the gases released for food eaten in the United States. Transport was a small part. How the food was grown, and what kind of food it was, mattered much more. No one has done as full a count for India.
@@ -277,7 +277,7 @@ You counted eleven kinds of human work behind one plate, and then the worms, mic
 
 - **Taittiriya Upanishad, part 3, section 10:** At the end of the teaching on food, the student sings: I am food, I am the eater of food. The one who is fed and the one who feeds are spoken of as the same. (The lesson's science shows a small part of this. The starch a rice plant stored becomes a child's muscle, and a child's leftover becomes food for soil life that feeds the next plant. Eater and eaten keep changing places. The sage goes further and speaks of one self in both, which science does not test.)
 - **Tirukkural, kural 322:** Tiruvalluvar says that sharing your food and caring for many kinds of living beings is the chief of all the virtues the wise have gathered. (The food record measures how much food stops at one plate. Valluvar points the other way: food honoured by being passed on, to people and to other beings.)
-- **Thich Nhat Hanh, the first of the Five Contemplations said before meals in Plum Village:** This food is the gift of the whole universe: the earth, the sky, numerous living beings, and much hard and loving work. (This is the list you made in this lesson, said in one sentence: soil, rain, other beings and people's labour, all present in one mouthful.)
+- **Thich Nhat Hanh, the first of the Five Contemplations said before meals in Plum Village:** This food is a gift of the earth, the sky, numerous living beings, and much hard and loving work. (This is the list you made in this lesson, said in one sentence: soil, rain, other beings and people's labour, all present in one mouthful.)
 - Science (settled): The atoms in a grain of rice came from air, water and soil. After the grain is eaten, they become part of an animal's body for a time. Then they return to air, water and soil. Matter is passed on and is not used up.
 - Science (debated): Biologists still discuss a question. Do the many living beings of a field form one larger living whole, or are they separate beings who happen to live together?
 - Other view, Many economists, and the ancient Indian Charvaka school: Food is a material good. People grow and carry it to earn a living, and the price paid is their thanks. On this view a meal has no meaning beyond feeding a body. Wasting food is a matter of cost, to be reduced where that is cheap to do. The Charvakas taught that only what the senses show is real, and they would see no hidden unity in a plate of rice.

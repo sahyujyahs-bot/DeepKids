@@ -1,0 +1,52 @@
+{
+ "unit": "sci.family.my-family.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Every family eats. Every family sleeps under some roof. Families everywhere teach their children, and families everywhere have fights and make up. These are the same. But one family eats idli and another eats poha. One is two people and another is fifteen. Even the rules differ. Among the Khasi people of Meghalaya, the family name comes from the mother, and the youngest daughter traditionally looks after the family home. In the past, the Nair families of Kerala also traced their family through the mother. In many other parts of India, the name comes from the father. Different does not mean wrong."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.why",
+   "value": "False. Among the Khasi people of Meghalaya, the family name comes from the mother, and the youngest daughter traditionally looks after the family home."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.0.who",
+   "value": "Kaniyan Pungundranar, a Tamil poet, in Purananuru poem 192, in the Sangam age, roughly 2,000 years ago (the exact date is not known)"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.source",
+   "value": "Maha Upanishad, chapter 6, verse 71"
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Measurements of babies' heads and brain scans show this. A newborn chimpanzee's brain is already more than one-third of its grown-up size."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Karen McComb and her team played recorded lion roars and the calls of strange elephants to elephant families in Kenya. Families with the oldest leaders reacted more fittingly to real danger, such as lions, by bunching together. The team reported this in 2001 and 2011."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "About a hundred years ago, many scientists in America and Europe held that a baby loves the mother only because she gives milk. Some doctors even told parents not to hug their children much. The idea seemed to fit, because a hungry baby does stop crying when fed. In 1954 and 1955 Mary Ainsworth lived in villages in Uganda and watched babies and their families for many months. She saw that babies kept close to the ones who comforted and played with them, and used those carers as a safe place to explore from. Feeding alone did not explain it. In 1958 Harry Harlow tested this on baby monkeys taken from their mothers. The babies clung to a soft cloth figure and not to a wire one that gave milk. The monkeys suffered greatly, and many people now say such tests should never be done. Later, Sarah Hrdy and Kristen Hawkes reported that in many human societies children are raised by many carers, not one."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.who",
+   "value": "The teacher Mencius, in China about 2,300 years ago, answering the teaching of an earlier teacher, Mozi"
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "Mozi taught that we should care for everyone equally. Mencius disagreed. He said that caring for everyone in exactly the same way leaves no special place for one's own parents. Care must begin at home and grow outwards from there. Many people today think the same."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

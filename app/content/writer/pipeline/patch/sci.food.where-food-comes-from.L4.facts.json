@@ -44,7 +44,7 @@
   {
    "op": "set",
    "path": "explanations.19.examples.1",
-   "value": "Airtight grain bags were first made in West Africa to keep cowpeas safe from insects, and have since been used for grain in India and other countries."
+   "value": "Airtight grain bags were first made in West Africa to keep cowpeas safe from insects. Since then they have been used for grain in India and other countries."
   },
   {
    "op": "set",
@@ -60,6 +60,11 @@
    "op": "set",
    "path": "roots.teachings.2.teaching",
    "value": "This food is a gift of the earth, the sky, numerous living beings, and much hard and loving work."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.0.explanation",
+   "value": "The student is given four vows. Do not speak ill of food. Do not abandon food. Grow plenty of food. Do not turn away anyone who comes to your home."
   }
  ],
  "dropped": [],
