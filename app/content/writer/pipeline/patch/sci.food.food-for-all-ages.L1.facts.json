@@ -1,0 +1,40 @@
+{
+ "unit": "sci.food.food-for-all-ages.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.one_view",
+   "value": "The age for first foods and the rule about honey are given by children's doctors in many countries. The debate about how first foods are best offered is given in the challenging views."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "Popcorn, whole nuts, hard toffees and raw carrot rounds are kept for children who chew well, usually after about four or five years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "Kanji in Tamil Nadu is a thin rice porridge. Other regions have their own names for rice porridge."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.1.who",
+   "value": "K. T. K. T. Achaya, an Indian food scientist, in 'Indian Food: A Historical Companion' of 1994"
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "In 1956 the state now called Tamil Nadu began giving free lunches in its primary schools. Other states followed later."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "Free school lunches were extended across the state now called Tamil Nadu in 1956, and spread to other states later. They feed many children the same hot meal, so that many children eat well each day."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In the 1980s Leann Birch and her team in the United States of America offered small children new foods again and again. Nobody forced them. Many children came to accept a food after several small tastes on different days, often eight to ten or more."
+  }
+ ]
+}

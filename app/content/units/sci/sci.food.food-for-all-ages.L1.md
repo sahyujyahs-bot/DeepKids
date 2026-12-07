@@ -115,7 +115,7 @@ At the back of your mouth, two pipes begin. The food pipe goes to the stomach. T
 **Definition:** A choking food is one that is small, round, hard or slippery, and about as wide as a small child's windpipe.
 
 A small child's windpipe is about as wide as a drinking straw. A whole grape, a groundnut, a piece of roasted chana or a hard sweet can plug it like a cork. These are good foods. Only their shape and hardness are the risk. So for babies and small children, grown-ups change the shape. They cut grapes into four long pieces. They grind nuts to powder. They cook and mash carrot. They take out seeds. A baby cannot tell you that something is stuck. So a grown-up feeds a baby. You can help by fetching the bowl, by singing, or by eating where the baby can watch you. Never put food, a sweet or any small thing into a baby's mouth. If you see a baby with a small thing in the mouth, call a grown-up straight away.
-- e.g. Popcorn, whole nuts, hard toffees and raw carrot rounds are kept for children who chew well, usually after about five years.
+- e.g. Popcorn, whole nuts, hard toffees and raw carrot rounds are kept for children who chew well, usually after about four or five years.
 - e.g. Fruit seeds, such as those of lychee, ber and tamarind, are taken out before a small child eats the fruit.
 - e.g. Coins, buttons, beads and small toy parts are kept off the floor where a baby crawls.
 ### Being fed is care, at every age · *defined*
@@ -144,10 +144,10 @@ Some families eat with their hands, some with spoons and some with chopsticks. S
 
 Rice plants need a lot of water. So rice is the staple where rain is heavy or rivers are wide: Tamil Nadu, Kerala, Andhra Pradesh, Odisha, Bengal and Assam. Wheat likes a cool, dry winter, so wheat is the staple in Punjab, Haryana and Uttar Pradesh. Millets grow with little rain. Ragi is eaten in the south of Karnataka, jowar in Maharashtra, and bajra in Rajasthan and Gujarat. Along the coasts, people eat fish and coconut. In Ladakh, where it is cold and dry, the grain is barley. The soft foods for babies and older people are made from the same staple.
 - e.g. A baby's first porridge is ragi in Mysuru, rice in Kolkata and broken wheat in Ludhiana.
-- e.g. Kanji in Tamil Nadu, pej in Maharashtra and jau in Assam are all thin rice porridge by different names.
+- e.g. Kanji in Tamil Nadu is a thin rice porridge. Other regions have their own names for rice porridge.
 - e.g. A family that moves to a new state often carries its own staple food along.
 - **Farmers of each region:** People eat what their land and rain allow them to grow. The plate follows the field.
-- **K. T. Achaya, a food scientist from Karnataka, in 'Indian Food: A Historical Companion' of 1994:** Regional food keeps changing. Chilli, potato and tomato all came to India from the Americas after about 1500 CE, and are now cooked in almost every Indian kitchen.
+- **K. T. K. T. Achaya, an Indian food scientist, in 'Indian Food: A Historical Companion' of 1994:** Regional food keeps changing. Chilli, potato and tomato all came to India from the Americas after about 1500 CE, and are now cooked in almost every Indian kitchen.
 ### The tongue and nose taste food differently at different ages · *defined*
 **Definition:** How strongly a person tastes sweet, bitter and other flavours changes through life, and differs from person to person.
 
@@ -162,7 +162,7 @@ A baby is born liking sweet tastes. Milk is sweet. A baby is also born disliking
 
 The same pot of rice and dal can suit every mouth at the meal. For a baby, a grown-up mashes the food smooth. A child eats it as it is. For a person who cannot chew well, more dal is poured on to make it softer. People who eat together also learn from each other. A baby is more willing to try a food after watching others eat that food. People share meals outside the home too. For hundreds of years, caste rules kept many people in India from eating together. Shared meals have been one way of ending that.
 - e.g. In a Sikh langar, everyone sits in the same row and eats the same food, whoever they are.
-- e.g. In the 1950s Tamil Nadu began giving school lunches to children, and other states followed.
+- e.g. In 1956 the state now called Tamil Nadu began giving free lunches in its primary schools. Other states followed later.
 - e.g. At an anganwadi, a village or neighbourhood centre, workers serve cooked food to small children and to expecting and new mothers.
 - e.g. At an Onam sadya in Kerala, neighbours sit side by side to eat from banana leaves.
 - **The Sikh practice of langar, begun by Guru Nanak about 500 years ago:** Eating the same food while sitting in the same row shows that no person is higher or lower than another.
@@ -170,7 +170,7 @@ The same pot of rice and dal can suit every mouth at the meal. For a baby, a gro
 
 ## Mostly agreed
 - A body gets more energy from food that has been cooked or pounded than from the same food raw and whole. *How we know:* In 2011 Rachel Carmody and her team at Harvard University fed mice either raw or cooked sweet potato and meat, whole or pounded, in equal amounts. The mice on cooked food gained more weight than the mice on raw food. Pounding helped too, though less than cooking.
-- A child often needs to taste a new food many times before coming to like it. *How we know:* In the 1980s Leann Birch and her team in the United States of America offered small children new foods again and again. Nobody forced them. Most children came to accept a food only after about eight to ten small tastes, or more, on different days.
+- A child often needs to taste a new food many times before coming to like it. *How we know:* In the 1980s Leann Birch and her team in the United States of America offered small children new foods again and again. Nobody forced them. Many children came to accept a food after several small tastes on different days, often eight to ten or more.
 - On the first day of life, a baby's stomach holds only about a teaspoon of milk at a time. *How we know:* Measurements of how much newborn babies drink at each feed show a few millilitres on the first day, rising quickly over the first week. This is why a new baby feeds little and often, by day and by night.
 
 ## How we found out
@@ -610,7 +610,7 @@ Ammachi licked the last crumbs from her palm, looked at Meenu for a long moment,
 - Baby food in many Indian homes starts from the family's own staple. In the south of Karnataka it is ragi porridge. In Bengal and Odisha it is soft rice and dal, and in Punjab it is broken wheat.
 - A pressure cooker softens hard beans in minutes with heat and steam. It does part of your chewing for you.
 - A mixie or a grinding stone helps people who cannot chew hard food. It grinds batter for idli and dosa, and chutney for the whole family.
-- School lunch programmes in Tamil Nadu began in the 1950s and spread to other states. They feed many children the same hot meal, so that many children eat well each day.
+- Free school lunches were extended across the state now called Tamil Nadu in 1956, and spread to other states later. They feed many children the same hot meal, so that many children eat well each day.
 
 ## Spotted around us
 - Look at a grinding stone, a mixie or a pestle in a kitchen. Notice what it does to coconut, dal or chillies, and how it turns them into paste. Notice that it works like very strong teeth.
