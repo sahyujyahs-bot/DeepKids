@@ -56,14 +56,14 @@ When you wave to a friend, you send a message. It says 'hello'. You are the send
 **Definition:** A message travels by voice and body, by paper, by phone or through a screen.
 
 Some messages come in person. Someone stands near you and speaks or signs. Some come on paper: a letter, a note in your bag, a poster on a wall. Some come by phone, as a call or as a text. Some come on a screen: a video, an advertisement, a chat in a game. A message in person lets you see the sender. The other three can come from someone you cannot see.
-- e.g. A postwoman or postman brings letters to your door. India has about one and a half lakh post offices.
+- e.g. A postwoman or postman brings letters to your door. India has more than a lakh and a half post offices.
 - e.g. A note from school in your diary is a message on paper.
 - e.g. A voice message on a grown-up's phone can be played again and again.
 - e.g. A box that pops up in a game and says 'Click here!' is a message too.
 ### Other living beings send messages too · *defined*
 **Definition:** Animals and plants send messages with sounds, smells, colours and movements.
 
-People are not the only senders. A dog wags her tail or tucks her tail under. An ant lays a trail of smell, and her sisters follow it to food. A honeybee who has found flowers comes home and dances. Her dance tells the other bees which way to fly and how far. A plant whose leaves are being eaten gives off a smell that other plants nearby can sense.
+People are not the only senders. A dog wags her tail or tucks her tail under. An ant lays a trail of smell, and her sisters follow it to food. A honeybee who has found flowers comes home and dances. Her dance tells the other bees which way to fly and how far. A plant whose leaves are being eaten can give off a smell that some other plants nearby sense, and they get ready for the same danger.
 - e.g. A crow who spots a cat calls loudly, and other crows come.
 - e.g. A cat with flat ears and a swishing tail is saying 'stay back'.
 - e.g. A ripe fruit turns from green to yellow or red. The colour tells birds the fruit is ready.
@@ -133,7 +133,7 @@ Grown-ups are sometimes busy. Sometimes they do not understand the first time. T
 ### 112 is the number to call when someone is in danger · *defined*
 **Definition:** 112 is India's emergency number. A call to 112 is free from any phone and reaches people whose job is to help.
 
-Most of the time you tell a trusted grown-up. But what if someone is in danger right now, and no trusted grown-up is near? Then you call 112. It works from any phone, and the call costs nothing. Say your name. Say where you are. Say what is wrong. Stay on the phone. There is also Childline, 1098. It is a free number for any child who needs help, at any time of day or night. These numbers are for real need, not for play.
+Most of the time you tell a trusted grown-up. But what if someone is in danger right now, and no trusted grown-up is near? Then you call 112. It works from any phone, and the call costs nothing. Say your name. Say where you are. Say what is wrong. Stay on the phone. There is also Childline, 1098. It is a free number for any child who needs help, at any time of day or night. In some states, a call to 1098 about an emergency is passed on to 112, so either number brings help. These numbers are for real need, not for play.
 - e.g. Practise saying the three things: 'My name is … I am at … This is what is wrong …'
 - e.g. Learn the name of your street and one thing near your home, such as a temple, a shop or a bus stop.
 - e.g. Write 112 and 1098 on a card and keep it where everyone at home can see it.
@@ -145,7 +145,7 @@ Not every tricky message comes from a stranger. Some come from sellers. An adver
 - e.g. A video stops and a box says 'Tap here for free coins.'
 - e.g. A poster says 'Best school bag in the world.' Who decided that?
 - **Companies that make advertisements for toys and snacks:** They say advertisements tell people about useful things, and that buyers know a seller is speaking.
-- **Researchers who study children and screens:** They find that young children often cannot tell an advertisement from a programme. Some countries limit advertisements aimed at children for this reason.
+- **Researchers who study children and screens:** They find that young children often cannot tell an advertisement from a programme. Many do not understand until about eight that an advertisement is trying to sell. Some places, such as Quebec in Canada, limit advertisements aimed at children.
 ### People invented seals, signatures and passwords to show who really sent a message · *defined*
 **Definition:** A seal, a signature and a password are marks or secrets that are hard for anyone but the true sender to make.
 
@@ -157,11 +157,11 @@ The problem of the false name is very old. So people invented ways to check. Abo
 
 ## Mostly agreed
 - People, grown-ups included, are poor at spotting a false statement by watching or listening. *How we know:* In 2006 Charles Bond and Bella DePaulo put together the results of about two hundred studies in which people judged if a speaker was lying. People were right about 54 times out of 100. Guessing by tossing a coin gives 50 out of 100.
-- Children as young as three and four already keep track of who has told them true things. *How we know:* In 2004 Melissa Koenig, Fabrice Clément and Paul Harris showed young children two speakers. One named familiar things correctly and one named them wrongly. Later, most children chose to believe the speaker who had been right.
+- Children as young as three and four already keep track of who has told them true things. *How we know:* In 2004 Melissa Koenig, Fabrice Clément and Paul Harris showed three- and four-year-old children two speakers. One named familiar things correctly and one named them wrongly. Later, the children who had noticed who was right mostly chose to believe the speaker who had been right.
 - Honeybees really do read the dance. *How we know:* In 2005 a team led by Joe Riley fixed tiny radar tags to bees who had watched a dance. The radar showed the bees flying off in the direction the dance pointed.
 
 ## How we found out
-**Jeroo Billimoria, her students, and the street children of Mumbai, The early 1990s to 1996.** For a long time, many grown-ups believed that a child in trouble would not ask for help alone. Help for children was run through offices that were open in the daytime, and a grown-up had to bring the child in. In Mumbai in the 1990s, Jeroo Billimoria taught social work at the Tata Institute of Social Sciences. She spent time with children who lived at railway stations and on the streets, and she gave some of them her own phone number. The children called, often at night, when something was wrong and nobody else would listen. The old belief was wrong. Children will ask for help if there is a number they can remember and a person who answers. In June 1996 she and her students started Childline in Mumbai, with the short free number 1098. Children who had lived on the street helped to choose how it worked and to tell others about it. The service later spread to cities and districts across India.  
+**Jeroo Billimoria, her team, and the street children of Mumbai, The early 1990s to 1996.** For a long time, many grown-ups believed that a child in trouble would not ask for help alone. Help for children was often run through offices that were open in the daytime, and a grown-up had to bring the child in. In Mumbai in the 1990s, Jeroo Billimoria taught social work at the Tata Institute of Social Sciences. She worked with children who lived at railway stations and on the streets. She gave them her own phone number to call whenever they needed help. The phone kept ringing. The old belief was wrong. Children will ask for help if there is a number they can remember and a person who answers. In June 1996 she started Childline in Mumbai, with the short free number 1098, as a service that answers day and night. Young people who had once lived on the street worked in it and helped to tell others about it. The service later spread to cities and districts across India.  
 *What people believed before:* People believed that children would not or could not call for help by themselves. It seemed true because few children ever came to the help offices. The offices were closed at night and hard for a child to reach.
 
 ## Challenging perspectives
@@ -193,7 +193,7 @@ A message is marks on paper, sounds in the air or lights on a screen. Truth is n
 - **Thirukkural, verse 423, by Thiruvalluvar:** Whatever is said, and whoever says it, wisdom is to find what is true in it. (The verse does not say 'believe nobody' and does not say 'believe everybody'. It names the work the lesson teaches: stop, and find out.)
 - Science (settled): People judge true and false statements only a little better than chance when they rely on looking and listening.
 - Science (idea): Most of what any person knows was learned from what others told them, and young children already choose whom to believe by who was right before. How the mind keeps this record of trust is still being worked out.
-- Other view, The Charvaka thinkers of old India: They held that only what you perceive yourself counts as knowledge. What another person tells you may be right, but until you have seen it you do not know it. On this view, trust is a habit and not a way of knowing.
+- Other view, The Charvaka thinkers of old India: Their own books are mostly lost, and we know their views mainly from thinkers who disagreed with them. They are said to have held that what you perceive yourself counts most as knowledge. What another person tells you may be right, but until you have seen it you do not know it. On this view, trust is a habit and not a way of knowing.
 - Practice, Stop, breathe, tell (3 min): Put one hand on your tummy. Breathe in slowly and feel your hand rise. Breathe out and feel it fall. Do this three times. Now hold up your other hand. Touch each finger in turn and say the name of one grown-up you trust. Say as many names as you can, up to five. Then say: 'If a message feels odd, I stop, I breathe and I tell.'
 - Ask: If the truth of a message is not in the message, where is it?
 - Ask: How did you come to trust the grown-ups on your hand?
@@ -527,7 +527,7 @@ Thenmozhi akka rang her bell. 'That is a good question to carry around,' she sai
 
 ## Applications
 - India Post carries letters and parcels to villages and cities, and postmarks on them show where and when they were posted.
-- Childline 1098 is a free number for children, and in many states it works together with 112.
+- Childline 1098 is a free number for children. In some states, a call to 1098 about an emergency is passed on to 112.
 - Indian Sign Language is a full language made of hand signs, used by many people who cannot hear.
 - Traffic lights, zebra crossings and signs on the road are messages made so that everyone reads them the same way.
 - A school diary carries messages between school and the grown-ups who care for a child.

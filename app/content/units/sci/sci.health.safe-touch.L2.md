@@ -48,7 +48,7 @@
 ### Your skin feels touch with tiny sensors, and some parts have many more than others · *defined*
 **Definition:** A touch sensor is a tiny ending of a nerve in the skin. It sends a signal to the brain when the skin is pressed, stroked, heated, cooled or hurt.
 
-Your skin is full of sensors too small to see. Some sense a light press. Some sense heat or cold. Some sense pain. They are not spread evenly. Your fingertips and lips are crowded with them. Your back has far fewer. That is why a fingertip can tell two points apart when they are only about 2 to 3 millimetres apart. On your back, two points must be about 4 centimetres apart before you feel two.
+Your skin is full of sensors too small to see. Some sense a light press. Some sense heat or cold. Some sense pain. They are not spread evenly. Your fingertips and lips are crowded with them. Your back has far fewer. That is why a fingertip can tell two points apart when they are only about 2 to 3 millimetres apart. On your back, two points must be several centimetres apart before you feel two.
 - e.g. You can find a single grain of sugar with a fingertip, and not with your elbow.
 - e.g. A mosquito landing on your arm bends one tiny hair, and you feel it.
 - e.g. People who read Braille feel raised dots with their fingertips, where the sensors are most crowded.
@@ -60,7 +60,7 @@ Your skin is full of sensors too small to see. Some sense a light press. Some se
 Try to tickle your own ribs. It hardly works. Now think of someone else tickling you. That feels much stronger. Your brain sent the order to your own fingers. So your brain already knows where and when that touch will land, and makes it feel smaller. A touch from someone else comes as news. This means your body always marks a line between 'I am touching me' and 'someone is touching me'.
 - e.g. Scratching your own arm feels mild. The same scratch from someone else can make you jump.
 - e.g. You can wash your own face without thinking. Someone else washing your face feels very different.
-- **Sarah-Jayne Blakemore, Daniel Wolpert and Chris Frith, scientists in London, in 1998:** They built a machine that let people tickle their own hand with a soft pad. When the machine added a small delay, the touch felt more ticklish. The brain could no longer predict it.
+- **Sarah-Jayne Blakemore, Daniel Wolpert and Chris Frith, scientists in London, in studies in the late 1990s:** They built a machine that let people tickle their own hand with a soft pad. When the machine added a small delay, the touch felt more ticklish. The brain could no longer predict it.
 ### My body belongs to me, every part of it · *defined*
 **Definition:** Your body is yours. You have a say in who touches you, and how.
 
@@ -156,7 +156,7 @@ Usually you tell a trusted grown-up. If you are in danger and no trusted grown-u
 - e.g. Write 112 and 1098 on a card and keep it where everyone at home can see it.
 
 ## Mostly agreed
-- The skin has special nerve fibres for slow, gentle stroking, separate from the ones that sense pressing. *How we know:* In 2002 Håkan Olausson and his team in Sweden studied a woman who had lost the nerve fibres that sense pressing. She could still feel a soft brush stroke on her arm as a faint, pleasant touch. Slower fibres, found in hairy skin, were carrying it.
+- The skin has special nerve fibres for slow, gentle stroking, separate from the ones that sense pressing. *How we know:* In 2002 Håkan Olausson and his team in Sweden studied a patient who had lost the nerve fibres that sense pressing. The patient could still feel a soft brush stroke on the skin as a faint, pleasant touch. Slower fibres, found in hairy skin, were carrying it.
 - Caring touch helps very small babies to live and grow. *How we know:* Skin-to-skin care began in 1978, when doctors Edgar Rey Sanabria and Héctor Martínez in Bogotá, Colombia, started it. Tiny babies were held against a carer's chest, skin to skin. A large study in five countries, including India, reported in 2021 that babies held this way from birth died about a quarter less often.
 - Children who are taught body-safety rules know more about how to protect themselves, and the lessons do not make them more fearful. *How we know:* In 2015 Kerryann Walsh and her team put together 24 studies of school lessons with about 5,800 children. Taught children knew more and were more likely to say what they would do. The studies found no rise in worry or fear.
 

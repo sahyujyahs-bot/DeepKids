@@ -1,0 +1,52 @@
+{
+ "unit": "sci.health.safe-messages.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.examples.0",
+   "value": "A postwoman or postman brings letters to your door. India has more than a lakh and a half post offices."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "People are not the only senders. A dog wags her tail or tucks her tail under. An ant lays a trail of smell, and her sisters follow it to food. A honeybee who has found flowers comes home and dances. Her dance tells the other bees which way to fly and how far. A plant whose leaves are being eaten can give off a smell that some other plants nearby sense, and they get ready for the same danger."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.1.explanation",
+   "value": "They find that young children often cannot tell an advertisement from a programme, and that many do not understand until about the age of eight that an advertisement is trying to sell. Some places, such as Quebec in Canada, limit advertisements aimed at children for this reason."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In 2004 Melissa Koenig, Fabrice Clément and Paul Harris showed three- and four-year-old children two speakers. One named familiar things correctly and one named them wrongly. Later, the children who had noticed who was right mostly chose to believe the speaker who had been right."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time, many grown-ups believed that a child in trouble would not ask for help alone. Help for children was often run through offices that were open in the daytime, and a grown-up had to bring the child in. In Mumbai in the 1990s, Jeroo Billimoria taught social work at the Tata Institute of Social Sciences. She worked with children who lived at railway stations and on the streets, and she gave them her own phone number to call whenever they needed help. The phone kept ringing. The old belief was wrong. Children will ask for help if there is a number they can remember and a person who answers. In June 1996 she started Childline in Mumbai, with the short free number 1098, as a service that answers day and night. Young people who had once lived on the street worked in it and helped to tell others about it. The service later spread to cities and districts across India."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.who",
+   "value": "Jeroo Billimoria, her team, and the street children of Mumbai"
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "Childline 1098 is a free number for children, and in some states a call to 1098 is now passed on to 112 when it is an emergency."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "Most of the time you tell a trusted grown-up. But what if someone is in danger right now, and no trusted grown-up is near? Then you call 112. It works from any phone, and the call costs nothing. Say your name. Say where you are. Say what is wrong. Stay on the phone. There is also Childline, 1098. It is a free number for any child who needs help, at any time of day or night. In some states, a call to 1098 about an emergency is passed on to 112, so either number brings help. These numbers are for real need, not for play."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "Their own books are mostly lost, and we know their views mainly from thinkers who disagreed with them. They are said to have held that what you perceive yourself counts most as knowledge. What another person tells you may be right, but until you have seen it you do not know it. On this view, trust is a habit and not a way of knowing."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

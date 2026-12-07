@@ -1,0 +1,32 @@
+{
+ "unit": "sci.health.safe-messages.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.1.explanation",
+   "value": "They find that young children often cannot tell an advertisement from a programme. Many do not understand until about eight that an advertisement is trying to sell. Some places, such as Quebec in Canada, limit advertisements aimed at children."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "Childline 1098 is a free number for children. In some states, a call to 1098 about an emergency is passed on to 112."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time, many grown-ups believed that a child in trouble would not ask for help alone. Help for children was often run through offices that were open in the daytime, and a grown-up had to bring the child in. In Mumbai in the 1990s, Jeroo Billimoria taught social work at the Tata Institute of Social Sciences. She worked with children who lived at railway stations and on the streets. She gave them her own phone number to call whenever they needed help. The phone kept ringing. The old belief was wrong. Children will ask for help if there is a number they can remember and a person who answers. In June 1996 she started Childline in Mumbai, with the short free number 1098, as a service that answers day and night. Young people who had once lived on the street worked in it and helped to tell others about it. The service later spread to cities and districts across India."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "How 1098 and 112 work together differs by state and is changing. A grown-up should check the family's state."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Only the deep fields are written here. Checked for: a calm tone with nothing frightening or graphic, no blame on a child who answered or believed a message, trusted grown-ups chosen by the child and not limited to family, 'tell more than one until someone helps', no family shape assumed and no question that asks a child for family details. A grown-up should read the notes in the test in a flat voice, or let the child read them, so that the voice does not give the answer away. Before teaching, a grown-up should check that the helpline numbers below still work in their state.\n\nFact check 7 Dec 2026: 14 items were checked. 8 were fine as written (112 free emergency number, Bond and DePaulo, Riley radar, von Frisch, Flower drongos, Harappan and Lothal sealings, Nyaya Sutra 1.1.7 and Kalama Sutta AN 3.65 and Thirukkural 423, Indian Sign Language). 4 were corrected or softened (post office count is now more than 1.5 lakh; Koenig study now says only the children who noticed who was right; advertising research now says about age eight and names Quebec; plant smells now say 'some' plants). 2 were softened (Childline 1098 and 112 now said as 'in some states', and the street children's part in Childline; the Charvaka view now says their books are lost). None removed. 1 stays for a person to check: how 1098 and 112 work together in the family's state."
+  }
+ ]
+}

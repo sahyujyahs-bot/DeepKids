@@ -26,7 +26,7 @@
    "concept": "Your skin feels touch with tiny sensors, and some parts have many more than others",
    "status": "defined",
    "definition": "A touch sensor is a tiny ending of a nerve in the skin. It sends a signal to the brain when the skin is pressed, stroked, heated, cooled or hurt.",
-   "description": "Your skin is full of sensors too small to see. Some sense a light press. Some sense heat or cold. Some sense pain. They are not spread evenly. Your fingertips and lips are crowded with them. Your back has far fewer. That is why a fingertip can tell two points apart when they are only about 2 to 3 millimetres apart. On your back, two points must be about 4 centimetres apart before you feel two.",
+   "description": "Your skin is full of sensors too small to see. Some sense a light press. Some sense heat or cold. Some sense pain. They are not spread evenly. Your fingertips and lips are crowded with them. Your back has far fewer. That is why a fingertip can tell two points apart when they are only about 2 to 3 millimetres apart. On your back, two points must be several centimetres apart before you feel two.",
    "examples": [
     "You can find a single grain of sugar with a fingertip, and not with your elbow.",
     "A mosquito landing on your arm bends one tiny hair, and you feel it.",
@@ -56,7 +56,7 @@
    ],
    "perspectives": [
     {
-     "who": "Sarah-Jayne Blakemore, Daniel Wolpert and Chris Frith, scientists in London, in 1998",
+     "who": "Sarah-Jayne Blakemore, Daniel Wolpert and Chris Frith, scientists in London, in studies in the late 1990s",
      "explanation": "They built a machine that let people tickle their own hand with a soft pad. When the machine added a small delay, the touch felt more ticklish. The brain could no longer predict it."
     }
    ],
@@ -285,7 +285,7 @@
  "agreed": [
   {
    "text": "The skin has special nerve fibres for slow, gentle stroking, separate from the ones that sense pressing.",
-   "evidence": "In 2002 Håkan Olausson and his team in Sweden studied a woman who had lost the nerve fibres that sense pressing. She could still feel a soft brush stroke on her arm as a faint, pleasant touch. Slower fibres, found in hairy skin, were carrying it."
+   "evidence": "In 2002 Håkan Olausson and his team in Sweden studied a patient who had lost the nerve fibres that sense pressing. The patient could still feel a soft brush stroke on the skin as a faint, pleasant touch. Slower fibres, found in hairy skin, were carrying it."
   },
   {
    "text": "Caring touch helps very small babies to live and grow.",
@@ -499,26 +499,9 @@
   ]
  },
  "playtest": {
-  "note": "Only the deep fields are written here. Checked for: a calm tone, no graphic detail, no shaming or blaming of any child, 'never your fault' stated for freezing, laughing, promising and telling late, trusted grown-ups chosen by the child and not limited to family, 'tell more than one until someone helps', no family shape assumed. In the test the grown-up asks 'May I touch your arm?' before every touch and stops the moment the child says stop, so the test itself practises asking. Use blunt ends only, never pencil points. Before teaching, a grown-up should check that the helpline numbers below still work in their state. If a child tells about an unsafe touch during this lesson, the grown-up stays calm, says 'Thank you for telling me, I believe you, it is not your fault', and calls 112 or Childline 1098 for guidance.",
+  "note": "Only the deep fields are written here. Checked for: a calm tone, no graphic detail, no shaming or blaming of any child, 'never your fault' stated for freezing, laughing, promising and telling late, trusted grown-ups chosen by the child and not limited to family, 'tell more than one until someone helps', no family shape assumed. In the test the grown-up asks 'May I touch your arm?' before every touch and stops the moment the child says stop, so the test itself practises asking. Use blunt ends only, never pencil points. Before teaching, a grown-up should check that the helpline numbers below still work in their state. If a child tells about an unsafe touch during this lesson, the grown-up stays calm, says 'Thank you for telling me, I believe you, it is not your fault', and calls 112 or Childline 1098 for guidance. Fact check 7 Dec 2026: 16 items checked. 13 were fine (helplines 112 and 1098, Weber 1834, Patapoutian and Coste 2010 and the Nobel 2021, kangaroo care 1978 and the 2021 study, the Cochrane review, the Kural, Acharanga Sutra and Tolkappiyam and Charaka teachings, touch-me-not signals, deer, dog and cat signals, harm from known people). 3 were softened or corrected: the back distance now says 'several centimetres', the 1998 tickle study is now 'studies in the late 1990s', and the Olausson patient is no longer said to be a woman. Nothing was removed. None remain unverified.",
   "main_investigation": "The Two Points Test. The grown-up holds the blunt ends of two pencils about 1 centimetre apart (or uses a bent hairpin). The child closes their eyes. Asking first each time, the grown-up touches the fingertip, the palm, the forearm, the upper arm and the upper back, sometimes with one end and sometimes with two, three tries at each place. The child says 'one' or 'two'. The child predicts first where they will feel best. The family records how many answers were right at each place.",
-  "verify": [
-   "Helpline: 112 is India's single emergency number, free from any phone. Check it works in the family's state.",
-   "Helpline: Childline 1098 is a free, day-and-night number for children. In many states it is now run together with 112. Check the current arrangement.",
-   "Two-point thresholds: about 2 to 3 mm on the fingertip and about 4 cm on the back.",
-   "Ernst Heinrich Weber's two-point tests, published in 1834 in Leipzig.",
-   "Blakemore, Wolpert and Frith 1998: the self-tickle study with a delay.",
-   "Ardem Patapoutian and Bertrand Coste found Piezo channels in 2010. Nobel Prize 2021.",
-   "Olausson and others 2002: slow fibres for gentle stroking in hairy skin.",
-   "Skin-to-skin care begun by Edgar Rey Sanabria and Héctor Martínez in Bogotá in 1978. WHO five-country study 2021: about 25% fewer deaths.",
-   "Walsh and others 2015 Cochrane review: 24 studies, about 5,800 children, no rise in fear found.",
-   "Most harm to children comes from people known to them (police and research counts).",
-   "Charaka Samhita on touch pervading the other senses (no verse number is given in the text).",
-   "Tolkappiyam, Marabiyal: beings sorted by number of senses, with touch shared by all, plants included.",
-   "Thirukkural 316. Acharanga Sutra 1.4.1.",
-   "Dog and cat signals for 'no' (turning the head, lip licking, tucked tail, flat ears, swishing tail).",
-   "Electrical signals measured in the touch-me-not plant.",
-   "Young deer freeze when danger is near."
-  ],
+  "verify": [],
   "flashcard_words": [
    "skin",
    "sensor",

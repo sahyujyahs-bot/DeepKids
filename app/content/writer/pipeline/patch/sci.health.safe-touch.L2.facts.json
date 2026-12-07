@@ -1,0 +1,5 @@
+{"unit":"sci.health.safe-touch.L2","ops":[
+{"op":"set","path":"explanations.0.description","value":"Your skin is full of sensors too small to see. Some sense a light press. Some sense heat or cold. Some sense pain. They are not spread evenly. Your fingertips and lips are crowded with them. Your back has far fewer. That is why a fingertip can tell two points apart when they are only about 2 to 3 millimetres apart. On your back, two points must be several centimetres apart before you feel two."},
+{"op":"set","path":"explanations.1.perspectives.0.who","value":"Sarah-Jayne Blakemore, Daniel Wolpert and Chris Frith, scientists in London, in studies in the late 1990s"},
+{"op":"set","path":"agreed.0.evidence","value":"In 2002 Håkan Olausson and his team in Sweden studied a patient who had lost the nerve fibres that sense pressing. The patient could still feel a soft brush stroke on the skin as a faint, pleasant touch. Slower fibres, found in hairy skin, were carrying it."}
+]}

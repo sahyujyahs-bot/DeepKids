@@ -42,7 +42,7 @@
    "definition": "A message travels by voice and body, by paper, by phone or through a screen.",
    "description": "Some messages come in person. Someone stands near you and speaks or signs. Some come on paper: a letter, a note in your bag, a poster on a wall. Some come by phone, as a call or as a text. Some come on a screen: a video, an advertisement, a chat in a game. A message in person lets you see the sender. The other three can come from someone you cannot see.",
    "examples": [
-    "A postwoman or postman brings letters to your door. India has about one and a half lakh post offices.",
+    "A postwoman or postman brings letters to your door. India has more than a lakh and a half post offices.",
     "A note from school in your diary is a message on paper.",
     "A voice message on a grown-up's phone can be played again and again.",
     "A box that pops up in a game and says 'Click here!' is a message too."
@@ -56,7 +56,7 @@
    "concept": "Other living beings send messages too",
    "status": "defined",
    "definition": "Animals and plants send messages with sounds, smells, colours and movements.",
-   "description": "People are not the only senders. A dog wags her tail or tucks her tail under. An ant lays a trail of smell, and her sisters follow it to food. A honeybee who has found flowers comes home and dances. Her dance tells the other bees which way to fly and how far. A plant whose leaves are being eaten gives off a smell that other plants nearby can sense.",
+   "description": "People are not the only senders. A dog wags her tail or tucks her tail under. An ant lays a trail of smell, and her sisters follow it to food. A honeybee who has found flowers comes home and dances. Her dance tells the other bees which way to fly and how far. A plant whose leaves are being eaten can give off a smell that some other plants nearby sense, and they get ready for the same danger.",
    "examples": [
     "A crow who spots a cat calls loudly, and other crows come.",
     "A cat with flat ears and a swishing tail is saying 'stay back'.",
@@ -216,7 +216,7 @@
    "concept": "112 is the number to call when someone is in danger",
    "status": "defined",
    "definition": "112 is India's emergency number. A call to 112 is free from any phone and reaches people whose job is to help.",
-   "description": "Most of the time you tell a trusted grown-up. But what if someone is in danger right now, and no trusted grown-up is near? Then you call 112. It works from any phone, and the call costs nothing. Say your name. Say where you are. Say what is wrong. Stay on the phone. There is also Childline, 1098. It is a free number for any child who needs help, at any time of day or night. These numbers are for real need, not for play.",
+   "description": "Most of the time you tell a trusted grown-up. But what if someone is in danger right now, and no trusted grown-up is near? Then you call 112. It works from any phone, and the call costs nothing. Say your name. Say where you are. Say what is wrong. Stay on the phone. There is also Childline, 1098. It is a free number for any child who needs help, at any time of day or night. In some states, a call to 1098 about an emergency is passed on to 112, so either number brings help. These numbers are for real need, not for play.",
    "examples": [
     "Practise saying the three things: 'My name is … I am at … This is what is wrong …'",
     "Learn the name of your street and one thing near your home, such as a temple, a shop or a bus stop.",
@@ -244,7 +244,7 @@
     },
     {
      "who": "Researchers who study children and screens",
-     "explanation": "They find that young children often cannot tell an advertisement from a programme. Some countries limit advertisements aimed at children for this reason."
+     "explanation": "They find that young children often cannot tell an advertisement from a programme. Many do not understand until about eight that an advertisement is trying to sell. Some places, such as Quebec in Canada, limit advertisements aimed at children."
     }
    ],
    "art": "A shiny advertisement of a giant toy robot beside the real small robot in a child's hand.",
@@ -278,7 +278,7 @@
   },
   {
    "text": "Children as young as three and four already keep track of who has told them true things.",
-   "evidence": "In 2004 Melissa Koenig, Fabrice Clément and Paul Harris showed young children two speakers. One named familiar things correctly and one named them wrongly. Later, most children chose to believe the speaker who had been right."
+   "evidence": "In 2004 Melissa Koenig, Fabrice Clément and Paul Harris showed three- and four-year-old children two speakers. One named familiar things correctly and one named them wrongly. Later, the children who had noticed who was right mostly chose to believe the speaker who had been right."
   },
   {
    "text": "Honeybees really do read the dance.",
@@ -383,8 +383,8 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For a long time, many grown-ups believed that a child in trouble would not ask for help alone. Help for children was run through offices that were open in the daytime, and a grown-up had to bring the child in. In Mumbai in the 1990s, Jeroo Billimoria taught social work at the Tata Institute of Social Sciences. She spent time with children who lived at railway stations and on the streets, and she gave some of them her own phone number. The children called, often at night, when something was wrong and nobody else would listen. The old belief was wrong. Children will ask for help if there is a number they can remember and a person who answers. In June 1996 she and her students started Childline in Mumbai, with the short free number 1098. Children who had lived on the street helped to choose how it worked and to tell others about it. The service later spread to cities and districts across India.",
-  "who": "Jeroo Billimoria, her students, and the street children of Mumbai",
+  "story": "For a long time, many grown-ups believed that a child in trouble would not ask for help alone. Help for children was often run through offices that were open in the daytime, and a grown-up had to bring the child in. In Mumbai in the 1990s, Jeroo Billimoria taught social work at the Tata Institute of Social Sciences. She worked with children who lived at railway stations and on the streets. She gave them her own phone number to call whenever they needed help. The phone kept ringing. The old belief was wrong. Children will ask for help if there is a number they can remember and a person who answers. In June 1996 she started Childline in Mumbai, with the short free number 1098, as a service that answers day and night. Young people who had once lived on the street worked in it and helped to tell others about it. The service later spread to cities and districts across India.",
+  "who": "Jeroo Billimoria, her team, and the street children of Mumbai",
   "when": "The early 1990s to 1996",
   "wrong_idea": "People believed that children would not or could not call for help by themselves. It seemed true because few children ever came to the help offices. The offices were closed at night and hard for a child to reach."
  },
@@ -430,7 +430,7 @@
   ],
   "other_view": {
    "who": "The Charvaka thinkers of old India",
-   "view": "They held that only what you perceive yourself counts as knowledge. What another person tells you may be right, but until you have seen it you do not know it. On this view, trust is a habit and not a way of knowing."
+   "view": "Their own books are mostly lost, and we know their views mainly from thinkers who disagreed with them. They are said to have held that what you perceive yourself counts most as knowledge. What another person tells you may be right, but until you have seen it you do not know it. On this view, trust is a habit and not a way of knowing."
   },
   "practice": {
    "title": "Stop, breathe, tell",
@@ -480,23 +480,10 @@
   ]
  },
  "playtest": {
-  "note": "Only the deep fields are written here. Checked for: a calm tone with nothing frightening or graphic, no blame on a child who answered or believed a message, trusted grown-ups chosen by the child and not limited to family, 'tell more than one until someone helps', no family shape assumed and no question that asks a child for family details. A grown-up should read the notes in the test in a flat voice, or let the child read them, so that the voice does not give the answer away. Before teaching, a grown-up should check that the helpline numbers below still work in their state.",
+  "note": "Only the deep fields are written here. Checked for: a calm tone with nothing frightening or graphic, no blame on a child who answered or believed a message, trusted grown-ups chosen by the child and not limited to family, 'tell more than one until someone helps', no family shape assumed and no question that asks a child for family details. A grown-up should read the notes in the test in a flat voice, or let the child read them, so that the voice does not give the answer away. Before teaching, a grown-up should check that the helpline numbers below still work in their state.\n\nFact check 7 Dec 2026: 14 items were checked. 8 were fine as written (112 free emergency number, Bond and DePaulo, Riley radar, von Frisch, Flower drongos, Harappan and Lothal sealings, Nyaya Sutra 1.1.7 and Kalama Sutta AN 3.65 and Thirukkural 423, Indian Sign Language). 4 were corrected or softened (post office count is now more than 1.5 lakh; Koenig study now says only the children who noticed who was right; advertising research now says about age eight and names Quebec; plant smells now say 'some' plants). 2 were softened (Childline 1098 and 112 now said as 'in some states', and the street children's part in Childline; the Charvaka view now says their books are lost). None removed. 1 stays for a person to check: how 1098 and 112 work together in the family's state.",
   "main_investigation": "The Six Notes Test. A grown-up writes six short notes about things in the home, three true and three false (for example 'There is a spoon under your pillow'), and folds them. The child first sorts the notes into 'true' and 'false' by looking and reading only, and the family counts how many were right. Then the child walks to check each one and sorts again. In a second round the grown-up signs three notes with three different names, and the child works out that the name on a note can be written by anyone.",
   "verify": [
-   "Helpline: 112 is India's single emergency number, free from any phone. Check it works in the family's state.",
-   "Helpline: Childline 1098 is a free, day-and-night number for children. In many states it is now run together with 112. Check the current arrangement.",
-   "Childline began in Mumbai in June 1996, started by Jeroo Billimoria at the Tata Institute of Social Sciences, with street children taking part. That she gave children her own phone number first.",
-   "India has about 1.5 lakh post offices.",
-   "Bond and DePaulo 2006: about 54% accuracy in judging lies across about 200 studies.",
-   "Koenig, Clément and Harris 2004: three- and four-year-olds prefer the previously accurate speaker.",
-   "Tom Flower's findings on fork-tailed drongos in the Kalahari: false alarm calls used to take food, and switching of call types.",
-   "Karl von Frisch decoded the bee dance in the 1940s. Riley and others confirmed it by radar in 2005.",
-   "Plants give off smells when eaten that nearby plants sense.",
-   "Harappan seals about 4,500 years old. Clay sealings from bundles of goods found at Lothal. The script is unread.",
-   "Nyaya Sutra 1.1.7 on the word of a trustworthy person. Anguttara Nikaya 3.65 (Kalama Sutta). Thirukkural 423.",
-   "Charvaka view that only perception is a source of knowledge.",
-   "Research that young children often cannot tell advertisements from programmes, and that some countries limit advertising to children.",
-   "Indian Sign Language is a full language."
+   "How 1098 and 112 work together differs by state and is changing. A grown-up should check the family's state."
   ],
   "flashcard_words": [
    "message",
@@ -1962,7 +1949,7 @@
  ],
  "applications": [
   "India Post carries letters and parcels to villages and cities, and postmarks on them show where and when they were posted.",
-  "Childline 1098 is a free number for children, and in many states it works together with 112.",
+  "Childline 1098 is a free number for children. In some states, a call to 1098 about an emergency is passed on to 112.",
   "Indian Sign Language is a full language made of hand signs, used by many people who cannot hear.",
   "Traffic lights, zebra crossings and signs on the road are messages made so that everyone reads them the same way.",
   "A school diary carries messages between school and the grown-ups who care for a child.",
