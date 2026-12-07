@@ -61,7 +61,7 @@
 
 A cyclone that spins over the open sea and fades there is a natural event. It harms few people. The same cyclone reaching a crowded coast at night, with no warning given, becomes a disaster. So the size of a disaster depends on two things. One is the event. The other is what the event meets. That means how many people live there and how strong their houses are. It also means whether a warning came in time and whether there was a safe place to go. People cannot stop the event. People can change most of the second part.
 - e.g. Odisha, 1999: a super cyclone, and about 10,000 people died.
-- e.g. Odisha, 2013: Cyclone Phailin, also a very strong cyclone. About ten lakh people had moved to safety in time, and fewer than 50 died.
+- e.g. Odisha, 2013: Cyclone Phailin, also a very strong cyclone. Close to ten lakh people, in Odisha and nearby Andhra Pradesh, had moved to safety in time, and fewer than 50 died.
 - e.g. The yearly flood on Majuli island in Assam is expected. Many houses stand on stilts and boats are kept ready, so most years life goes on.
 - **Everyday speech and many news reports:** A 'natural disaster' is something nature does to us. The phrase is short and everyone understands it.
 - **Phil O'Keefe, Ken Westgate and Ben Wisner, writing in the journal Nature in 1976:** No disaster is purely natural. The event is natural. The harm depends on where people have to live, what they can afford to build and whether they are warned. Most disaster scientists and the United Nations now use this view.
@@ -70,7 +70,7 @@ A cyclone that spins over the open sea and fades there is a natural event. It ha
 
 A weather report may say that 100 millimetres of rain fell in a day. That is only as deep as your hand is wide. But the depth falls on every square metre of land. On one square metre, 100 millimetres is 100 litres. Rain that lands can do three things. It can soak into the soil. It can stand in ponds, tanks and puddles. Or it can run off downhill towards a stream. A flood begins when rain arrives faster than the ground can soak it up. It also begins when rain arrives faster than the drains and rivers can carry it away.
 - e.g. 100 millimetres of rain on a flat roof of 100 square metres is 10,000 litres. That is about ten large rooftop tanks.
-- e.g. Mawsynram in Meghalaya gets about 11,800 millimetres of rain in a year. Jaisalmer in Rajasthan gets less than 200.
+- e.g. Mawsynram in Meghalaya gets nearly 12,000 millimetres of rain in a year. Jaisalmer in Rajasthan gets less than 200.
 - e.g. The same 100 millimetres spread over three days soaks in gently. Falling in three hours, most of it runs off.
 ### A river in flood spreads onto its floodplain, which the river itself built · *defined*
 **Definition:** A river flood happens when more water enters a river than its channel can hold, so the water overflows the banks. The flat land beside a river that the water spreads over is called the floodplain.
@@ -135,12 +135,12 @@ A drought has no single day when it starts. About three-quarters of India's year
 ### The same place can have a flood and a drought, because both are about where water is kept · *defined*
 **Definition:** Water storage means the places that hold rain after it falls: soil, tanks, lakes, wetlands and the water under the ground. A place with little storage floods in heavy rain and runs dry soon after.
 
-Chennai flooded in December 2015. In June 2019 its four main reservoirs were nearly empty, and trains brought water from Jolarpettai, more than 200 kilometres away. This was one city, with too much water and then too little, in under four years. The two events have one cause in common. When rain cannot soak in or be held, it rushes away to the sea as a flood. Then nothing is left in the ground for the dry months. Flood and drought look like opposites. Both are helped by the same thing: slowing rain down and keeping it.
+Chennai flooded in December 2015. In June 2019 its four main reservoirs were nearly empty, and from July trains brought water from Jolarpettai, more than 200 kilometres away. This was one city, with too much water and then too little, in under four years. The two events have one cause in common. When rain cannot soak in or be held, it rushes away to the sea as a flood. Then nothing is left in the ground for the dry months. Flood and drought look like opposites. Both are helped by the same thing: slowing rain down and keeping it.
 - e.g. Tamil Nadu has thousands of eris, old tanks built in chains so that each one's overflow fills the next. They hold back floods and refill wells.
 - e.g. A wetland such as a marsh takes in floodwater, holds it and lets it go slowly.
 - e.g. A field with a low earth wall round it keeps the rain that falls on it long enough to soak in.
 - **Engineers who build large dams and canals:** Store the monsoon in big reservoirs and move it by canal to where it is needed. One large dam can supply cities and farms and can hold back a flood.
-- **Anupam Mishra, in his 1993 book on India's traditional ponds, and village water groups:** Store rain where it falls, in many small tanks and in the ground, looked after by the people who use them. Small stores spread widely lose less, cost less and flood nobody's village.
+- **Anupam Mishra, in his book on India's traditional ponds, and village water groups:** Store rain where it falls, in many small tanks and in the ground, looked after by the people who use them. Small stores spread widely lose less, cost less and flood nobody's village.
 ### India's monsoon is tied to the temperature of an ocean on the other side of the world · *defined*
 **Definition:** El Niño is a warming of the surface water in the middle and east of the Pacific Ocean. It happens every few years. In many El Niño years, India's monsoon brings less rain than usual.
 
@@ -186,8 +186,8 @@ Engineers study a river's records and work out how often floods of each size com
 **Definition:** An embankment is a long raised wall of earth built beside a river to keep floodwater off the land behind it.
 
 For more than a hundred years the main answer to floods has been the embankment. It works in most years, and towns and farms grow up behind it. But a river carries silt. A river held between walls drops the silt inside them, so the river bed slowly rises, in places above the land outside. If the wall then breaks, the water pours out with great force and cannot drain back. Other engineers propose setting the walls far back, keeping wetlands and letting chosen fields flood. Each side has real evidence. Which would you choose for a town, and for a village?
-- e.g. In August 2008 the Kosi river broke through its embankment at Kusaha in Nepal and took a new course across north Bihar. More than 30 lakh people were affected.
-- e.g. The Netherlands finished a programme called Room for the River in about 2015. It moved walls back and lowered land at more than 30 places so rivers could spread safely.
+- e.g. In August 2008 the Kosi river broke through its embankment at Kusaha in Nepal and took a new course across north Bihar. Millions of people were affected.
+- e.g. The Netherlands carried out a programme called Room for the River, finished in the late 2010s. It moved walls back and lowered land at more than 30 places so rivers could spread safely.
 - **River engineers and state flood-control departments:** Embankments protect crores of people and lakhs of hectares in most years. Without them the plains could not hold today's towns. The answer is to build them stronger and maintain them well.
 - **Dinesh Kumar Mishra, an engineer who has studied Bihar's rivers for decades:** On silt-heavy rivers such as the Kosi, embankments have raised the river bed and trapped water behind them. The flood-prone area of Bihar grew as embankments were built. People lived with the river's ordinary floods better before.
 - **Yu Kongjian, a Chinese landscape architect, and the 'sponge city' planners:** Give water places to soak and wait: wetlands, ponds, parks that are allowed to flood, and paving that lets water through. Work with the water's path.
@@ -203,16 +203,16 @@ Some parts of this question are settled. Warmer air holds more water vapour, abo
 ### Can other animals sense a storm before people do? · *idea*
 **Definition:** Infrasound is sound too low in pitch for human ears. Storms, sea waves and landslides produce infrasound that travels hundreds of kilometres.
 
-People in many places say that birds, ants, cattle and dogs behave differently before a storm. Such reports are hard to test, because people remember the times it seemed true and forget the rest. One careful case exists. In April 2014 Henry Streby's team in Tennessee, in the United States, had fitted tiny trackers to five golden-winged warblers. The birds left their nesting ground one to two days before a line of violent storms arrived, while the sky was still calm. The birds flew hundreds of kilometres away and came back afterwards. The team suggested the birds heard the storms' infrasound. Five birds are few. What test would you design?
+People in many places say that birds, ants, cattle and dogs behave differently before a storm. Such reports are hard to test, because people remember the times it seemed true and forget the rest. One careful case exists. In April 2014 Henry Streby's team in Tennessee, in the United States, had fitted tiny trackers to twenty golden-winged warblers. Five of the trackers gave good readings. Those five birds left their nesting ground one to two days before a line of violent storms arrived, while the sky was still calm. They flew at least 1,500 kilometres in all and came back afterwards. The team suggested the birds heard the storms' infrasound. Five birds are few. What test would you design?
 - e.g. Fishers on India's coasts read the colour of the sea, the swell and the behaviour of seabirds, and pass this knowledge on.
-- e.g. In one study, sharks fitted with trackers moved to deeper water before a tropical storm arrived.
+- e.g. In one study off Florida, blacktip sharks fitted with trackers moved to deeper water as the air pressure fell before a tropical storm.
 - **Henry Streby and colleagues, in the journal Current Biology:** The warblers left before any change in local weather that a person could notice. Infrasound from the distant storms is the likeliest signal.
 - **Cautious animal-behaviour scientists:** One event with five birds cannot rule out chance or another cue. The idea needs many more tracked animals and many more storms before it counts as known.
 - **Fishing and farming communities across India:** Generations of watching animals and skies have guided real decisions. This knowledge is evidence too, and it is worth recording and testing alongside instruments.
 ### Old Indian texts saw both faces of rain, and told rulers to prepare · *idea*
 **Definition:** Long before weather offices, poets and writers on government in India recorded how people understood storms, floods and droughts. They also recorded what they thought should be done.
 
-The oldest hymns treat the storm as a living power. Rig Veda 5.83 praises Parjanya, the rain cloud. His thunder frightens every creature. His rain makes plants spring up and gives food to all beings. The hymn ends by asking the rain to stop when enough has fallen. The Tamil poet Tiruvalluvar put the two faces of rain into one couplet of the Tirukkural. Other writers were practical. Kautilya's Arthashastra, a book on running a kingdom, has a chapter on calamities. It tells villages near rivers to move to higher ground in the rainy season and to keep boats, planks and bamboo ready. It tells the king to share out stored grain in a famine.
+The oldest hymns treat the storm as a living power. Rig Veda 5.83 praises Parjanya, the rain cloud. He comes with thunder, and his rain makes plants spring up and gives food to all beings. The hymn ends by asking the rain to stop when enough has fallen. The Tamil poet Tiruvalluvar put the two faces of rain into one couplet of the Tirukkural. Other writers were practical. Kautilya's Arthashastra, a book on running a kingdom, has a chapter on calamities. It tells villages near rivers to move to higher ground in the rainy season and to keep boats, planks and bamboo ready. It tells the king to share out stored grain in a famine.
 - e.g. Tirukkural, chapter 2, couplet 15: rain ruins people, and rain also lifts up again those it has ruined.
 - e.g. Many old towns of South India kept public grain stores and tanks that were repaired by the whole village each year before the monsoon.
 - **The Rig Veda hymn to Parjanya, 5.83:** The storm is a being to be praised and asked. People depend on a power they do not control, and they speak to it with respect.
@@ -220,12 +220,12 @@ The oldest hymns treat the storm as a living power. Rig Veda 5.83 praises Parjan
 - **Weather scientists today:** Storms follow the physics of heat, air and water, and can be forecast. Asking the rain to stop does not change it. Measuring, warning and preparing do.
 
 ## Mostly agreed
-- Storms that looked like straight winds are great whirls of air. *How we know:* In 1831 William Redfield in the United States mapped trees felled by one storm. He found they pointed in opposite directions on its two sides. In the 1840s Henry Piddington in Calcutta compared the logbooks of many ships caught in the same storms. He confirmed the whirl and gave it the name 'cyclone', from a Greek word for the coil of a snake.
+- Storms that looked like straight winds are great whirls of air. *How we know:* William Redfield in the United States studied trees felled by a storm in 1821 and wrote about it in 1831. He found they pointed in opposite directions on its two sides. In the 1840s Henry Piddington in Calcutta compared the logbooks of many ships caught in the same storms. He confirmed the whirl and gave it the name 'cyclone', from a Greek word for the coil of a snake.
 - Cyclones almost never form within about 5 degrees of the equator. *How we know:* A century of storm tracks shows the gap. The spin a storm needs comes from the Earth's turning, and that effect falls to zero at the equator. Warm sea alone is not enough.
 - After a flood, many people can fall ill from dirty water in the following weeks, unless clean water is supplied. *How we know:* Health records after floods in India and Bangladesh show rises in diarrhoea and other water-borne illness in the following weeks. Relief teams now bring water-cleaning tablets and oral rehydration salts first.
 
 ## How we found out
-**William Redfield, Henry Piddington, the many ship crews whose logbooks he used, the India Meteorological Department, 1831 to the 1960s.** For a long time, sailors and coastal people took a great storm to be a wall of wind blowing one way. It was a reasonable idea. Anyone standing in a storm feels wind from one direction for hours. In 1831 William Redfield, in the United States, walked through forests after a storm. He saw that trees a few kilometres apart had fallen in opposite directions. He proposed that the storm was a huge whirl. In Calcutta in the 1840s, Henry Piddington ran a museum and had been a ship's captain. He collected the logbooks of dozens of ships caught in Bay of Bengal storms. Plotting their wind directions on charts, he confirmed the whirl and its calm centre, and in 1848 he named it a cyclone. He also warned that a planned port on the Matla river would one day be drowned by a storm surge. The port was built, and was badly damaged by a cyclone in 1867. The Calcutta cyclone of 1864 and severe famines came first. Then the India Meteorological Department was set up in 1875 to gather weather reports in one place. Satellites, from the 1960s onward, finally let forecasters watch a whole cyclone from above.  
+**William Redfield, Henry Piddington, the many ship crews whose logbooks he used, the India Meteorological Department, 1831 to the 1960s.** For a long time, sailors and coastal people took a great storm to be a wall of wind blowing one way. It was a reasonable idea. Anyone standing in a storm feels wind from one direction for hours. In 1821 a great storm crossed the north-eastern United States. William Redfield walked through forests after it. He saw that trees a few kilometres apart had fallen in opposite directions. He proposed that the storm was a huge whirl, and published this in 1831. In Calcutta in the 1840s, Henry Piddington ran a museum and had been a ship's captain. He collected the logbooks of dozens of ships caught in Bay of Bengal storms. Plotting their wind directions on charts, he confirmed the whirl and its calm centre, and in 1848 he named it a cyclone. He also warned that a planned port on the Matla river, in the Sundarbans, lay open to storms from the sea. The port was built, and was badly damaged by a cyclone in 1867. The Calcutta cyclone of 1864 and severe famines came first. Then the India Meteorological Department was set up in 1875 to gather weather reports in one place. Satellites, from the 1960s onward, finally let forecasters watch a whole cyclone from above.  
 *What people believed before:* A great storm is a wind that blows in a straight line. It fitted what one person feels in one place. It was shown wrong when many reports from different places were put on one map and the winds were seen to circle a centre.
 
 ## Challenging perspectives
@@ -735,7 +735,7 @@ That night Hemanta sir lay awake on the bamboo floor. He listened to the river m
    **Answer:** False. *Why:* It means a 1 in a hundred chance in any year. The chance is the same each year, like drawing the one red bead from a bag of 100 again.
 
 ## Applications
-- Odisha's cyclone shelters stand on pillars and are used for schools and meetings in ordinary times. After 1999 the state trained village volunteers who warned lanes and led people to the shelters. By 2013 about ten lakh people moved to safety before Cyclone Phailin.
+- Odisha's cyclone shelters stand on pillars and are used for schools and meetings in ordinary times. After 1999 the state trained village volunteers who warned lanes and led people to the shelters. By 2013 close to ten lakh people, in Odisha and nearby Andhra Pradesh, moved to safety before Cyclone Phailin.
 - The India Meteorological Department tracks cyclones with satellites, radar and weather stations. It issues colour warnings for each district. Fishers read the cyclone signals raised at ports and stay ashore when the signal is high.
 - Tarun Bharat Sangh, a group in Rajasthan, worked with villagers to rebuild hundreds of johads, small earth dams that hold rain. Wells in the area filled again, and the Arvari river now flows all year.
 - Houses on bamboo stilts in Assam, called chang ghar, let the yearly flood flow underneath. In Meghalaya, living root bridges of rubber fig trees stay standing through the monsoon.
@@ -806,7 +806,7 @@ Ready Before the Rain (sci.weather.L4): Topic-level song
 
 ## Sources
 - DeepKids philosophy: oneness, many views, no age-gating, and saying where science runs out
-- NCERT Class 4 and Class 5 environmental studies chapters on floods, cyclones, landslides and community response
+- NCERT Class 4 environmental studies, the chapter 'Too Much Water, Too Little Water'
 - National Disaster Management Authority of India: guidelines and safety advice for floods, cyclones and landslides
 - India Meteorological Department: cyclone bulletins, colour-coded warnings and the list of cyclone names
 - P. O'Keefe, K. Westgate and B. Wisner, 'Taking the naturalness out of natural disasters', Nature, 1976
@@ -816,4 +816,4 @@ Ready Before the Rain (sci.weather.L4): Topic-level song
 - H. M. Streby and colleagues, 'Tornadic storm avoidance behavior in breeding songbirds', Current Biology, 2015
 - Intergovernmental Panel on Climate Change, Sixth Assessment Report, Working Group 1, 2021
 - Dinesh Kumar Mishra, 'Trapped! Between the Devil and Deep Waters', 2008, on the Kosi embankments
-- Anupam Mishra, 'Aaj Bhi Khare Hain Talab', 1993
+- Anupam Mishra, 'Aaj Bhi Khare Hain Talab', first published in the early 1990s

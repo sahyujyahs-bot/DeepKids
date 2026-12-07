@@ -1,0 +1,75 @@
+{
+ "unit": "sci.weather.natural-events.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.examples.1",
+   "value": "Odisha, 2013: Cyclone Phailin, also a very strong cyclone. Close to ten lakh people, in Odisha and nearby Andhra Pradesh, had moved to safety in time, and fewer than 50 died."
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "Odisha's cyclone shelters stand on pillars and are used for schools and meetings in ordinary times. After 1999 the state trained village volunteers who warned lanes and led people to the shelters. By 2013 close to ten lakh people, in Odisha and nearby Andhra Pradesh, moved to safety before Cyclone Phailin."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.1",
+   "value": "Mawsynram in Meghalaya gets nearly 12,000 millimetres of rain in a year. Jaisalmer in Rajasthan gets less than 200."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Chennai flooded in December 2015. In June 2019 its four main reservoirs were nearly empty, and from July trains brought water from Jolarpettai, more than 200 kilometres away. This was one city, with too much water and then too little, in under four years. The two events have one cause in common. When rain cannot soak in or be held, it rushes away to the sea as a flood. Then nothing is left in the ground for the dry months. Flood and drought look like opposites. Both are helped by the same thing: slowing rain down and keeping it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.1.who",
+   "value": "Anupam Mishra, in his book on India's traditional ponds, and village water groups"
+  },
+  {
+   "op": "set",
+   "path": "sources.science.10",
+   "value": "Anupam Mishra, 'Aaj Bhi Khare Hain Talab', first published in the early 1990s"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.0",
+   "value": "In August 2008 the Kosi river broke through its embankment at Kusaha in Nepal and took a new course across north Bihar. Millions of people were affected."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "The Netherlands carried out a programme called Room for the River, finished in the late 2010s. It moved walls back and lowered land at more than 30 places so rivers could spread safely."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "People in many places say that birds, ants, cattle and dogs behave differently before a storm. Such reports are hard to test, because people remember the times it seemed true and forget the rest. One careful case exists. In April 2014 Henry Streby's team in Tennessee, in the United States, had fitted tiny trackers to twenty golden-winged warblers. Five of the trackers gave good readings. Those five birds left their nesting ground one to two days before a line of violent storms arrived, while the sky was still calm. They flew at least 1,500 kilometres in all and came back afterwards. The team suggested the birds heard the storms' infrasound. Five birds are few. What test would you design?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.1",
+   "value": "In one study off Florida, blacktip sharks fitted with trackers moved to deeper water as the air pressure fell before a tropical storm."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "The oldest hymns treat the storm as a living power. Rig Veda 5.83 praises Parjanya, the rain cloud. He comes with thunder, and his rain makes plants spring up and gives food to all beings. The hymn ends by asking the rain to stop when enough has fallen. The Tamil poet Tiruvalluvar put the two faces of rain into one couplet of the Tirukkural. Other writers were practical. Kautilya's Arthashastra, a book on running a kingdom, has a chapter on calamities. It tells villages near rivers to move to higher ground in the rainy season and to keep boats, planks and bamboo ready. It tells the king to share out stored grain in a famine."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "William Redfield in the United States studied trees felled by a storm in 1821 and wrote about it in 1831. He found they pointed in opposite directions on its two sides. In the 1840s Henry Piddington in Calcutta compared the logbooks of many ships caught in the same storms. He confirmed the whirl and gave it the name 'cyclone', from a Greek word for the coil of a snake."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time, sailors and coastal people took a great storm to be a wall of wind blowing one way. It was a reasonable idea. Anyone standing in a storm feels wind from one direction for hours. In 1821 a great storm crossed the north-eastern United States. William Redfield walked through forests after it. He saw that trees a few kilometres apart had fallen in opposite directions. He proposed that the storm was a huge whirl, and published this in 1831. In Calcutta in the 1840s, Henry Piddington ran a museum and had been a ship's captain. He collected the logbooks of dozens of ships caught in Bay of Bengal storms. Plotting their wind directions on charts, he confirmed the whirl and its calm centre, and in 1848 he named it a cyclone. He also warned that a planned port on the Matla river, in the Sundarbans, lay open to storms from the sea. The port was built, and was badly damaged by a cyclone in 1867. The Calcutta cyclone of 1864 and severe famines came first. Then the India Meteorological Department was set up in 1875 to gather weather reports in one place. Satellites, from the 1960s onward, finally let forecasters watch a whole cyclone from above."
+  },
+  {
+   "op": "set",
+   "path": "sources.science.0",
+   "value": "NCERT Class 4 environmental studies, the chapter 'Too Much Water, Too Little Water'"
+  }
+ ]
+}
