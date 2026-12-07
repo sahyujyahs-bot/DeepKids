@@ -1,0 +1,17 @@
+{
+ "unit": "sci.habitats.city-nature.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.examples.0",
+   "value": "Nishant Kumar and his team counted kite nests across Delhi. They found that the kites depend a great deal on food that people throw out. Some people also toss meat to them as an act of kindness."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.do",
+   "value": "Try creative solutions. Line the inside of the shade with foil, so that the light that would go sideways bounces down. Put an orange layer of cellophane or paper in front of the torch, because warm orange light often troubles night animals less than bright white light. No light is harmless. Try a narrow slit in the shade so that only a stripe of light falls on the path. Measure each one."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

@@ -1,0 +1,20 @@
+{
+ "unit": "sci.body.gut-and-bladder-health.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "A healthy bladder holds very few bacteria, and each flow washes many away. A few may climb up the outlet tube from the skin outside. Most of these come from the person's own stool, because the anus is close by. Each time you pass urine, the flow washes them out. If you hold urine for many hours, they have time to multiply. If you drink little, you make little urine and wash less often. Then the bladder wall can become infected. Passing urine burns, the need comes again and again, and there may be fever. Girls get these infections more often than boys, because a girl's outlet tube is shorter and nearer the anus. About 8 out of every 100 girls and about 2 out of every 100 boys have one by the age of seven."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Until the mid-1800s, most doctors in Europe and many in India held that illnesses such as cholera spread through bad-smelling air. It was a reasonable belief, because sickness was worst where the stench was worst. In 1854 John Snow, a London doctor, marked each cholera death on a street map and found them clustered round one water pump. He argued that something in water fouled by sewage was the cause. In the same year Filippo Pacini in Italy saw comma-shaped bacteria in the guts of people who had died, and was ignored. In 1883 and 1884 Robert Koch grew the same bacteria from patients in Egypt and Kolkata. In 1959 Sambhu Nath De in Kolkata showed how they harm: they make a poison that causes the gut to pour out water. In 1971 Dilip Mahalanabis proved in refugee camps near the Bangladesh border that a drink of sugar, salt and water could replace that loss. Fewer than 4 out of every 100 of his patients died. In camps that used only drips, 20 to 30 out of every 100 had been dying."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "The cities of the Indus valley, such as Mohenjo-daro and Lothal, had bathing rooms in many houses and covered brick drains about 4,500 years ago, and some had toilets. Most of the world then forgot the idea for a very long time. Today more than 300 crore people still lack a toilet whose waste is safely dealt with. Diarrhoea kills more than 4 lakh children under five each year. A missing or filthy toilet also harms the healthy. Children at school avoid it by drinking nothing and holding on all day. In India, the work of cleaning dry toilets and sewers by hand was forced for centuries on families from particular castes. The law banned it in 1993 and again in 2013, and workers still die in sewers every year."
+  }
+ ]
+}

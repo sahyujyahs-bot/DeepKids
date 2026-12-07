@@ -41,7 +41,7 @@
    "concept": "Why these illnesses are rising in India: longer lives, changed food and less movement",
    "status": "defined",
    "definition": "The shift in a country from dying mostly of infections to dying mostly of slow, non-communicable diseases is called the health transition.",
-   "description": "Part of the rise is good news. In 1947 a person born in India could expect to live about 32 years. Today the figure is about 70. Clean water, vaccines and medicines have beaten back many infections. People now live long enough for slow illnesses to show. The rest of the rise comes from change in daily life. Polished rice, maida, sugar and oil have become cheap. Machines do the lifting, vehicles do the walking and many jobs are done sitting. Cities have grown, with dirtier air and fewer places to play. Doctors also test more people, so more cases are found.",
+   "description": "Part of the rise is good news. Around 1950 a person born in India could expect to live about 32 years. Today the figure is about 70. Clean water, vaccines and medicines have beaten back many infections. People now live long enough for slow illnesses to show. The rest of the rise comes from change in daily life. Polished rice, maida, sugar and oil have become cheap. Machines do the lifting, vehicles do the walking and many jobs are done sitting. Cities have grown, with dirtier air and fewer places to play. Doctors also test more people, so more cases are found.",
    "examples": [
     "A woman who once ground batter on a stone for half an hour now presses a switch. The time saved is real, and so is the movement lost.",
     "These illnesses were once called diseases of the rich. Surveys now find them in villages and among poor families too.",
@@ -88,11 +88,11 @@
    "perspectives": [
     {
      "who": "The Sushruta Samhita and the Charaka Samhita, in their chapters on prameha and madhumeha",
-     "explanation": "These Ayurveda texts, about two thousand years old, describe an illness with much sweet urine, which ants gather around. They name it madhumeha, 'honey urine'. Sushruta's text separates two kinds. One is present from birth, in thin people. The other comes with rich food and little movement, in stout people."
+     "explanation": "These Ayurveda texts, many centuries old, describe an illness with much sweet urine, which ants gather around. They name it madhumeha, 'honey urine'. Sushruta's text separates two kinds. One is present from birth, in thin people. The other comes with rich food and little movement, in stout people."
     },
     {
      "who": "Doctors of Europe in the 1600s and 1700s, such as Thomas Willis in England",
-     "explanation": "Willis noted, about 1674, that the urine of these patients tasted sweet. The word 'mellitus', meaning honeyed, was added to the old Greek name diabetes. The split into two types was made in Europe only in the 1900s."
+     "explanation": "Willis noted, about 1674, that the urine of these patients tasted sweet. The word 'mellitus', meaning honeyed, was added to the old Greek name diabetes by doctors of that age. The split into two types was made in Europe only in the 1900s."
     }
    ],
    "art": "Two panels: in the first, insulin keys fit a cell's door and glucose enters. In the second, the door barely opens though many keys crowd it, and glucose piles up in the blood vessel.",
@@ -102,7 +102,7 @@
    "concept": "India's numbers, and the finding that a person can be thin outside and carry fat inside",
    "status": "defined",
    "definition": "Body fat can lie under the skin or deep in the belly, around the liver and other organs. Deep fat is linked most strongly with type 2 diabetes, and it does not always show from outside.",
-   "description": "In 2023 a survey led by the Indian Council of Medical Research, with doctors in Chennai, studied more than one lakh people. They came from every state. It estimated that about 10 crore people in India have diabetes, and about 13 crore more have prediabetes. Indians also tend to get type 2 diabetes about ten years younger than Europeans, and at lower body weights. Chittaranjan Yajnik, a doctor in Pune, helped to show why. In 2004 he and a British colleague, John Yudkin, published a photograph of themselves. Both had the same body mass for their height. Yajnik's body was 21 percent fat. Yudkin's was 9 percent.",
+   "description": "In 2023 a survey led by the Indian Council of Medical Research, with doctors in Chennai, studied more than one lakh people. They came from every state. It estimated that about 10 crore people in India have diabetes, and more than 13 crore more have prediabetes. Indians also tend to get type 2 diabetes about ten years younger than Europeans, and at lower body weights. Chittaranjan Yajnik, a doctor in Pune, helped to show why. In 2004 he and a British colleague, John Yudkin, published a photograph of themselves. Both had the same body mass for their height. Yajnik's body was 21 percent fat. Yudkin's was 9 percent.",
    "examples": [
     "Yajnik calls this the 'thin-fat' Indian body: slim arms and legs, with more fat held deep in the belly.",
     "Because of this, Indian guidelines of 2009 call a grown-up overweight at a lower mark than the mark used in Europe.",
@@ -146,7 +146,7 @@
    "definition": "Blood pressure is the force with which blood presses on the walls of the arteries, the vessels that carry blood away from the heart. It is written as two numbers, such as 120 over 80.",
    "description": "Each heartbeat pushes blood into the arteries. The first number is the pressure at the peak of a beat. The second is the pressure between beats, when the heart rests. The unit is millimetres of mercury, the height of a column of liquid metal that the pressure could hold up. For a healthy grown-up at rest the numbers are near 120 over 80, and a child's are lower. When the numbers stay at 140 over 90 or above, doctors call it high blood pressure, or hypertension. The person feels nothing. Over years the extra force stiffens and damages the arteries, and strains the heart, brain and kidneys.",
    "examples": [
-    "In 1733 the English clergyman Stephen Hales joined a tall glass tube to an artery of a horse. The blood rose about two and a half metres up the tube.",
+    "In 1733 the English clergyman Stephen Hales joined a tall glass tube to an artery of a horse. The blood rose more than two metres up the tube.",
     "Today a cuff is wrapped round the upper arm and pumped up until it stops the flow, then slowly let down. The cuff was devised by the Italian doctor Scipione Riva-Rocci in 1896.",
     "The 2023 survey estimated that about one in three grown-ups in India has high blood pressure, and many do not know."
    ],
@@ -159,7 +159,7 @@
    "concept": "Salt holds water in the blood, and in India most salt is added in the kitchen",
    "status": "defined",
    "definition": "Sodium, one of the two elements in salt, draws water, as salt sprinkled on cut cucumber makes the slices wet. When there is more sodium in the blood, the body keeps more water there, and the pressure in the arteries tends to rise.",
-   "description": "The body needs a little sodium for nerves and muscles to work. The kidneys remove the extra. When a person eats more salt than the kidneys easily clear, more water stays in the blood to keep the salt diluted. More fluid in the same vessels means more pressure. Not everyone responds alike, and some people's pressure rises more with salt than others'. The World Health Organization advises less than 5 grams of salt a day for a grown-up, about one level teaspoon. Surveys find Indians eating about 8 to 11 grams. In richer countries most salt comes hidden in packet food. In India most is still added at home, in cooking, pickles, papad and at the table.",
+   "description": "The body needs a little sodium for nerves and muscles to work. The kidneys remove the extra. When a person eats more salt than the kidneys easily clear, more water stays in the blood to keep the salt diluted. More fluid in the same vessels means more pressure. Not everyone responds alike, and some people's pressure rises more with salt than others'. The World Health Organization advises less than 5 grams of salt a day for a grown-up, about one level teaspoon. Surveys find Indians eating about 8 to 11 grams. In richer countries most salt comes hidden in packet food. In India much of it is added at home, in cooking, pickles, papad and at the table, and packet foods are a growing share.",
    "examples": [
     "The Yanomami people of the Amazon forest eat almost no added salt. Their blood pressure is low and does not rise as they grow old.",
     "Potassium, which is plentiful in fruit, vegetables, dals and tender coconut water, helps the kidneys to pass sodium out.",
@@ -174,9 +174,9 @@
    "concept": "How low should salt go? Two groups of scientists read the evidence differently",
    "status": "debated",
    "definition": "Scientists agree that very high salt intake is harmful. They disagree about whether everyone should aim for a very low intake.",
-   "description": "The World Health Organization's advice of less than 5 grams a day rests on trials in which cutting salt lowered blood pressure. In 2014 and 2018 a team led from Canada reported on a study named PURE. It followed about one lakh people in many countries, India among them. They found more heart attacks and strokes only where people ate more than about 12 grams of salt a day. At the lowest intakes they saw slightly more illness too. Other scientists replied that the study had estimated salt from a single morning urine sample, which is a rough measure. They added that people who are already ill often eat less.",
+   "description": "The World Health Organization's advice of less than 5 grams a day rests on trials in which cutting salt lowered blood pressure. In 2014 and 2018 a team led from Canada reported on a study named PURE. It followed about one lakh people in many countries, India among them. They found more heart attacks and strokes only where people ate more than about 12 to 15 grams of salt a day. At the lowest intakes they saw slightly more illness too. Other scientists replied that the study had estimated salt from a single morning urine sample, which is a rough measure. They added that people who are already ill often eat less.",
    "examples": [
-    "A trial across 600 villages of China, reported in 2021, used a salt with a quarter of the sodium replaced by potassium. Families who used it had about 14 percent fewer strokes than families using ordinary salt.",
+    "A trial across 600 villages of China, reported in 2021, used a salt with a quarter of the sodium replaced by potassium. People who used it had about 14 percent fewer strokes than people using ordinary salt.",
     "In a trial of 1997 in the United States, a diet rich in fruit, vegetables and low-fat milk foods lowered blood pressure within eight weeks. Salt did not change.",
     "Both sides agree on one thing: at 8 to 11 grams a day, most Indians would gain from eating somewhat less."
    ],
@@ -209,7 +209,7 @@
      "explanation": "They hold that BMI is cheap, quick and good enough to show how a country is changing. For that purpose it works well."
     },
     {
-     "who": "Many doctors and researchers, including a commission of 58 experts writing in 'The Lancet' in 2025",
+     "who": "Many doctors and researchers, including a commission of experts writing in 'The Lancet Diabetes and Endocrinology' in 2025",
      "explanation": "They hold that BMI should not be used alone to say that a person is ill. They ask for measures of body fat and signs of actual harm to organs before a diagnosis is made."
     }
    ],
@@ -235,7 +235,7 @@
    "concept": "Sitting still for hours leaves sugar and fat in the blood: the London bus study",
    "status": "defined",
    "definition": "Working muscles take glucose and fat out of the blood. Muscles at rest take very little. So long sitting keeps blood sugar and blood fats higher for longer.",
-   "description": "In 1953 Jerry Morris, a doctor in London, compared two groups of men who worked on the same red double-decker buses. The drivers sat for the whole shift. The conductors walked the aisle and climbed the stairs hundreds of times a day to sell tickets. The conductors had about half as many heart attacks as the drivers. It was the first strong evidence that sitting and moving change the risk of heart disease. Later work found the reason. When the large muscles of the legs contract, they pull glucose from the blood. They can do this with little help from insulin.",
+   "description": "In 1953 Jerry Morris, a doctor in London, compared two groups of men who worked on the same red double-decker buses. The drivers sat for the whole shift. The conductors walked the aisle and climbed the stairs hundreds of times a day to sell tickets. The conductors had fewer heart attacks than the drivers. It was the first strong evidence that sitting and moving change the risk of heart disease. Later work found the reason. When the large muscles of the legs contract, they pull glucose from the blood. They can do this with little help from insulin.",
    "examples": [
     "Morris then compared postmen, who walked their rounds, with post office clerks, who sat at desks, and found the same pattern.",
     "He also found that drivers had been given wider uniform trousers from the start. So the two groups may have differed before the job began. He spent years on further studies to answer that doubt.",
@@ -296,7 +296,7 @@
    ],
    "perspectives": [
     {
-     "who": "The Indian Academy of Pediatrics, in its guideline of 2021",
+     "who": "The Indian Academy of Pediatrics, in its screen-time guidelines, published in 2022",
      "explanation": "It advises that leisure screen time for children of five to ten be kept under about two hours a day. Daily outdoor play and enough sleep should be protected first."
     },
     {
@@ -326,7 +326,7 @@
    "concept": "Getting iron in: two kinds of iron, and the foods that help or block it",
    "status": "defined",
    "definition": "Absorption means taking a nutrient from the gut into the blood. The body absorbs only a small part of the iron in food. Other foods eaten at the same meal can raise or lower that part.",
-   "description": "India's nutrition guide advises about 15 milligrams of iron a day for children of seven to nine, though the body loses only 1 or 2. The reason is absorption. Iron in meat and fish is absorbed fairly well. Iron in plants, which is most of the iron on Indian plates, is absorbed poorly, often less than a tenth of it. Your Tea and Iron Test shows two things that change this. Tea holds substances called tannins, which grip iron tightly. Tea drunk with a meal can cut the iron absorbed by more than half. Vitamin C, in lemon, amla, guava and tomato, frees iron and can double or triple the amount absorbed.",
+   "description": "India's nutrition guide advises about 15 milligrams of iron a day for children of seven to nine, though the body loses only 1 or 2. The reason is absorption. Iron in meat and fish is absorbed fairly well. Iron in plants, which is most of the iron on Indian plates, is absorbed poorly, often less than a tenth of it. Your Tea and Iron Test shows two things that change this. Tea holds substances called tannins, which grip iron tightly. Tea drunk with a meal can cut the iron absorbed by more than half. Vitamin C, in lemon, amla, guava and tomato, frees iron and can raise the amount absorbed a good deal.",
    "examples": [
     "Good plant sources of iron are ragi, bajra, horse gram, rajma, chana, sesame, drumstick leaves, amaranth greens and garden cress seeds.",
     "Soaking, sprouting and fermenting grains and dals break down phytate, another substance that grips iron. So sprouted green gram and idli batter give up more of their iron.",
@@ -355,7 +355,7 @@
     },
     {
      "who": "The World Health Organization and many Indian public health doctors",
-     "explanation": "They hold that one worldwide standard should stay, because lower levels of haemoglobin are linked with poorer health everywhere. They fear that lowering the mark would hide a real problem. In its 2024 guideline the World Health Organization kept its cut-offs largely unchanged."
+     "explanation": "They hold that one worldwide standard should stay, because lower levels of haemoglobin are linked with poorer health everywhere. They fear that lowering the mark would hide a real problem. In its 2024 guideline the World Health Organization lowered its cut-offs for children only slightly, and found no reason to use different marks for different peoples."
     }
    ],
    "art": "A doctor holding a test tube of blood from a vein in one hand and a finger-prick strip in the other, with two different numbers above them, and a chart line labelled 'cut-off' drawn at two heights.",
@@ -365,9 +365,9 @@
    "concept": "Who gets enough iron: girls need more, and the order of eating matters",
    "status": "defined",
    "definition": "The amount of iron a body needs depends on growth and on blood lost. Girls and women who have monthly periods lose iron with the blood and need more of it.",
-   "description": "Once a girl's periods begin, she loses some blood each month, and iron with it. India's guide advises about 28 milligrams of iron a day for girls of ten to twelve, against about 16 for boys. A woman carrying a baby needs still more. So girls and women need the most iron. Surveys find that in a large share of Indian households, by custom, women and girls eat after the men and boys have eaten. They get what is left. A greater need and a smaller share is one reason for a gap. Anaemia is more than twice as common in Indian women as in Indian men. Nothing in the female body makes anaemia certain. The plate can be changed.",
+   "description": "Once a girl's periods begin, she loses some blood each month, and iron with it. India's guide advises about 28 milligrams of iron a day for girls of ten to twelve, against about 16 for boys. A woman carrying a baby needs still more. So girls and women need the most iron. A national survey of 2011 to 2012 found that in about one in four Indian households, by custom, women eat after the men have eaten, and the share was higher in earlier years. They get what is left. A greater need and a smaller share is one reason for a gap. Anaemia is more than twice as common in Indian women as in Indian men. Nothing in the female body makes anaemia certain. The plate can be changed.",
    "examples": [
-    "Government schools give children a weekly tablet of iron and folate, pink for younger children and blue for older ones.",
+    "Government schools give teenagers a weekly blue tablet of iron and folate.",
     "Scientists at the National Institute of Nutrition in Hyderabad developed a salt that carries both iodine and iron.",
     "A family that sits down and eats together gives everyone the same plate at the same time."
    ],
@@ -388,7 +388,7 @@
    "concept": "These conditions can often be delayed or turned back: the Chennai trial",
    "status": "defined",
    "definition": "Prevention means stopping a condition before it starts. Remission means that the signs of a condition have gone away, though the condition may return.",
-   "description": "From 2001 Ambady Ramachandran and his team in Chennai followed 531 grown-ups whose blood sugar was a little high, the stage called prediabetes. Some were given advice only once. Others were helped, again and again, to walk briskly for 30 minutes a day and to eat less refined grain, sugar and oil. After three years, the helped group had developed diabetes about 28 percent less often. In 2017 a trial in Britain went further. People who already had type 2 diabetes lost a good deal of weight with close support. In almost half the cases their blood sugar returned to normal. Medicines also work well, and many people need them.",
+   "description": "From 2001 Ambady Ramachandran and his team in Chennai followed 531 grown-ups whose blood sugar was a little high, the stage called prediabetes. Some were given advice only once. Others were helped, again and again, to walk briskly for 30 minutes a day and to eat less refined grain, sugar and oil. After three years, the helped group had developed diabetes about 28 percent less often. In 2017 a trial in Britain went further. People who already had type 2 diabetes lost a good deal of weight with close support. In almost half the cases, after a year, their blood sugar fell below the diabetes line. Medicines also work well, and many people need them.",
    "examples": [
     "The Chennai result came with very little weight loss on average. Movement and better food helped even when weight stayed the same.",
     "Tablets for blood pressure and for blood sugar have added many healthy years to many lives. Needing a medicine is not a failure.",
@@ -403,7 +403,7 @@
    "concept": "Are they really 'modern', and are they really 'lifestyle' diseases? The names are argued over",
    "status": "debated",
    "definition": "These illnesses are often called diseases of modern living or lifestyle diseases. Both names carry a claim about the cause, and both claims are disputed.",
-   "description": "Are they modern? In 2013 a team of doctors put 137 mummies from ancient Egypt, Peru and North America through a body scanner. About a third showed hardened arteries. Sushruta's text described a diabetes of the well-fed and inactive about two thousand years ago. So the conditions are old. What is new is how common they are. Are they about lifestyle? The word suggests a free choice, like choosing a shirt. Yet a person does not choose their genes or their nourishment in the womb. Nor do they choose the air of their city, the price of vegetables or the hours their job keeps them seated. Many health workers prefer the plain term non-communicable disease.",
+   "description": "Are they modern? In 2013 a team of doctors put 137 mummies from ancient Egypt, Peru and North America through a body scanner. About a third showed hardened arteries. Sushruta's text, many centuries old, described a diabetes of the well-fed and inactive. So the conditions are old. What is new is how common they are. Are they about lifestyle? The word suggests a free choice, like choosing a shirt. Yet a person does not choose their genes or their nourishment in the womb. Nor do they choose the air of their city, the price of vegetables or the hours their job keeps them seated. Many health workers prefer the plain term non-communicable disease.",
    "examples": [
     "A vegetable seller who walks all day and a bus driver who sits all day did not choose their risk. Their work chose it for them.",
     "A study of about 12,000 grown-ups in Delhi and Chennai, reported in 2023, linked dirtier air with higher blood sugar. It also linked dirtier air with a higher chance of diabetes.",
@@ -487,7 +487,7 @@
   },
   {
    "claim": "Polished white rice is a main cause of the high rate of diabetes in South India.",
-   "who": "Viswanathan Mohan and colleagues in Chennai, and the PURE study team in 2020",
+   "who": "Viswanathan Mohan and colleagues in Chennai, and the PURE study team, in a paper of 2020",
    "for": "In their studies, people who ate the most white rice had the most diabetes, and the link was strongest in South Asia. Polished rice raises blood sugar quickly, and swapping some of it for brown rice, millets or dals lowered blood sugar in trials.",
    "against": "People in South India, China and Japan ate large amounts of rice for centuries with little diabetes, when they were lean and worked hard physically. Others argue that the amount, the loss of activity and what is eaten with the rice matter more than the rice.",
    "status": "debated",
@@ -536,7 +536,7 @@
    "hint": "List everything a body does besides moving: keeping warm, growing, repairing, fighting germs, thinking."
   },
   {
-   "q": "People are living about twice as long in India as in 1947, and so more people live to have slow illnesses. Is a rise in these illnesses partly a sign of success?",
+   "q": "People are living about twice as long in India as around 1950, and so more people live to have slow illnesses. Is a rise in these illnesses partly a sign of success?",
    "kind": "big",
    "hint": "Compare two countries in your mind: one where few people reach sixty, and one where most do."
   }
@@ -545,7 +545,7 @@
   "title": "The Driver, the Conductor and the Fish Seller",
   "mins": 9,
   "read_aloud": true,
-  "note": "A made-up story set in Nagapattinam on the coast of Tamil Nadu. The people, the bus route and the health camp are imagined. What is real: Jerry Morris found in London in 1953 that bus conductors, who walked and climbed all day, had about half the heart attacks of bus drivers, who sat. Tea drunk with meals lowers the iron a body takes in, and in many Indian households women eat last. Village health nurses do hold such camps.",
+  "note": "A made-up story set in Nagapattinam on the coast of Tamil Nadu. The people, the bus route and the health camp are imagined. What is real: Jerry Morris found in London in 1953 that bus conductors, who walked and climbed all day, had fewer heart attacks than bus drivers, who sat. Tea drunk with meals lowers the iron a body takes in, and in many Indian households women eat last. Village health nurses do hold such camps.",
   "text": [
    "For thirty-one years the Number 7 bus had run from Nagapattinam to Velankanni and back, eleven times a day. For thirty-one years Selvam had driven it and Antony had sold the tickets. They had started in the same week. They ate from the same tiffin carrier, which Antony's wife and Selvam's wife filled on alternate days. They retired on the same Friday.",
    "On the Monday after, Sister Lakshmi, the village health nurse, set up a table at the bus stand with a blood pressure cuff, a sugar meter and a box of test strips. Tamizhini, who was ten, was there because her mother Vasuki sold fish at the stand and had told her to mind the basket.",
@@ -587,7 +587,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "In the 1940s heart attacks were becoming common in rich countries. Most doctors took them for bad luck or for the wearing out of an ageing body. It fitted what they saw: the illness struck suddenly, in older people, with no germ to be found. Two studies changed this. In London, Jerry Morris wondered whether work played a part. He chose the city's bus crews, because drivers and conductors came from similar homes and worked the same hours on the same buses. One group sat. The other climbed stairs all day. In 1953 he reported that conductors had about half as many heart attacks. Many doubted him, and he noticed a weakness himself. The uniform records showed that drivers had been issued wider trousers from the start, so the two groups were not alike to begin with. He went on to study postmen, clerks and thousands of office workers, and the pattern held. Meanwhile, from 1948, doctors in the American town of Framingham examined about 5,000 healthy grown-ups every two years. By 1961 they had shown that high blood pressure and high blood cholesterol come years before a heart attack. Slow illnesses had causes that could be found, measured and changed.",
+  "story": "In the 1940s heart attacks were becoming common in rich countries. Most doctors took them for bad luck or for the wearing out of an ageing body. It fitted what they saw: the illness struck suddenly, in older people, with no germ to be found. Two studies changed this. In London, Jerry Morris wondered whether work played a part. He chose the city's bus crews, because drivers and conductors came from similar homes and worked the same hours on the same buses. One group sat. The other climbed stairs all day. In 1953 he reported that conductors had fewer heart attacks. Many doubted him, and he noticed a weakness himself. The uniform records showed that drivers had been issued wider trousers from the start, so the two groups were not alike to begin with. He went on to study postmen, clerks and thousands of office workers, and the pattern held. Meanwhile, from 1948, doctors in the American town of Framingham examined about 5,000 healthy grown-ups every two years. By 1961 they had shown that high blood pressure and high blood cholesterol come years before a heart attack. Slow illnesses had causes that could be found, measured and changed.",
   "who": "Jerry Morris, and the doctors of the Framingham Heart Study, among them Thomas Dawber and William Kannel",
   "when": "1948 to 1961",
   "wrong_idea": "Heart disease and diabetes are bad luck or the plain wearing out of an old body. So nothing a person or a society does can change who gets them."
@@ -595,9 +595,9 @@
  "roots": {
   "context": "You have watched tea grip iron and lemon free it. You have learnt how blood sugar, blood pressure, weight and iron depend on how people live together. Now we ask what this tells us about where one person ends and others begin.",
   "deep_truth": {
-   "truth": "In the Tea and Iron Test, tea simmered in an iron pan turned inky dark, because tea grips iron tightly. A squeeze of lemon turned the tea pale again, because lemon frees the iron. Inside you, the iron in a meal is gripped or freed in the same way. So the iron you get depends on the whole plate, and a plate is planned by a household, a market and a season. Low iron belongs to a way of eating that many people share, as well as to one body.",
+   "truth": "In the Tea and Iron Test, tea simmered in an iron pan should turn much darker, because tea grips iron tightly. A squeeze of lemon should make the tea paler again, because lemon loosens the grip. Inside you, the iron in a meal is gripped or freed in the same way. So the iron you get depends on the whole plate, and a plate is planned by a household, a market and a season. Low iron belongs to a way of eating that many people share, as well as to one body.",
    "habit": "We say 'her anaemia' and 'his diabetes', as if an illness were a thing one person owns and carries inside. The habit makes us look for the cause, and the blame, in that one body. It hides the kitchen, the job, the street and the custom that the body lives in.",
-   "evidence": "The same tea was brown in the steel vessel and inky in the iron pan, and the same dark tea turned pale with lemon. What happened to the iron depended on what was put with it."
+   "evidence": "The same tea should stay brown in the steel vessel and usually turns inky in the iron pan, and the dark tea usually turns paler with lemon. Try it and see what your own pan does. What happened to the iron depended on what was put with it."
   },
   "three": {
    "who_am_i": "Your blood sugar this evening depends on what was cooked, whether you walked and when you sleep. Others had a hand in each of those. So your body is yours, and it is also a record of your household, your school and your street. To know yourself, you have to look at them too.",
@@ -1173,7 +1173,7 @@
        ]
       }
      ],
-     "parent": "Lemon makes the dark tea paler, because the acid in lemon loosens the grip between tannin and iron. The steel tea lightens a little too, which is why the comparison matters. Inside a body, vitamin C and tea work on iron in a similar way."
+     "parent": "Lemon usually makes the dark tea paler, because the acid in lemon loosens the grip between tannin and iron. The steel tea lightens a little too, which is why the comparison matters. Inside a body, vitamin C and tea work on iron in a similar way."
     },
     {
      "id": "e1s5",
@@ -3073,7 +3073,7 @@
  ],
  "applications": [
   "At health camps and clinics, a cuff on the arm and a finger-prick test check blood pressure and blood sugar. Ask a health worker what the two numbers of blood pressure mean.",
-  "Weekly pink and blue tablets of iron and folate are given in government schools. Ask your school if this happens.",
+  "A weekly blue tablet of iron and folate is given to teenagers in government schools. Ask your school if this happens.",
   "Cooking sour, wet food, such as rasam or tomato curry, in an iron kadai adds a little iron to the food. Look at what your kitchen cooks in.",
   "A short walk after the evening meal is a custom in some families. Ask a neighbour what short walks they take.",
   "Doctors measure the waist as well as weight, because fat deep in the belly is linked with type 2 diabetes. Ask at a clinic how they measure it.",

@@ -1,0 +1,67 @@
+{
+ "unit": "sci.habitats.city-nature.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "An Indian city throws out thousands of tonnes of waste each day, and much of that waste is food. House crows and black kites have learnt the timetable. They gather at fish markets as the stalls close, at bins before the lorry comes, and at dumps all day. The house crow lives mostly in and near towns, ports and villages. Delhi has black kites in such numbers that scientists think it is probably the densest gathering of any bird of prey ever recorded. By eating scraps and dead animals, these birds also clean the city. That food would otherwise rot and breed germs."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.0",
+   "value": "Nishant Kumar and his team counted kite nests across Delhi. They found that the kites depend a great deal on food that people throw out, and on meat that some people toss to them as an act of kindness."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Ant nests lie under pavements, in wall cracks and in flowerpots. A worker ant who finds food lays a trail of scent on her way home. Her sisters follow the scent, and soon a line of ants runs between the food and the nest. Ants carry away dropped rice, sugar, dead insects and bits of fruit. In 2014 Elsa Youngsteadt and her team put out weighed food on the pavements and road dividers of New York. They estimated the food eaten by the ants and other small animals along one long street. For a year it came to about as much as 60,000 hot dogs. Ants also dig the soil and let air and water into it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Count the lives in one big tree. Birds nest in the branches. Squirrels and bats eat the fruit. Bees visit the flowers. Caterpillars eat the leaves, and birds eat the caterpillars. Ants run on the bark, and fungi live in the dead wood. Fig trees such as the banyan and the peepal are specially generous, because some fig tree in a neighbourhood is in fruit in almost every month. A tree also cools the street. The leaves throw shade, and they give off water that carries heat away. Scientists in Bengaluru measured roads with and without trees on the same afternoons. The air was cooler under the trees, by as much as about 5 degrees Celsius, and the road surface was far cooler."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "Pallikaranai marsh in Chennai has shrunk to a small part of its old size, and still hosts more than a hundred kinds of birds."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.1.explanation",
+   "value": "A city needs light for people's safety. Lamps that point downwards, are no brighter than needed and switch off when not needed give that safety with less harm. A warm amber colour is often easier on insects and turtle hatchlings than bright white. No light is harmless."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "In the city of Sendai in Japan, crows drop hard walnuts onto the road at a traffic signal. Cars crack the nuts. When the signal turns red, the crows walk out and eat. People have watched this for decades, and other crows seem to learn by watching. That is learning. Other changes are passed on in the seeds or the eggs. In the French city of Montpellier, a small yellow wild flower grows in the tiny squares of soil around pavement trees. Seeds that float away land on concrete and die. Pierre-Olivier Cheptou found in 2008 that the city plants make more heavy seeds that drop straight down. The plants had changed within about a dozen generations."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Studies in European cities compared birds of the same kind near street lamps and in dark woods nearby. The birds near lamps began their dawn song earlier than birds in the dark woods."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.problem",
+   "value": "Scientists estimated that the small animals of one long street clear food worth 60,000 hot dogs in a year. How many hot dogs' worth is that in one month, if the months are equal? How many in a day, if a year has 360 days?"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.do",
+   "value": "Try creative solutions. Line the inside of the shade with foil, so that the light that would go sideways bounces down. Put an orange layer of cellophane or paper in front of the torch, because warm orange light often troubles night animals less than bright white light, though no light is harmless. Try a narrow slit in the shade so that only a stripe of light falls on the path. Measure each one."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.1",
+   "value": "Use a softer orange or yellow light, which often troubles night animals less than bright white light."
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "On a visit to the coast, look at how the beach lights are placed. Lamps that point down and shine a warm amber light are easier on baby turtles than bright white ones. Chennai's student volunteers have shown for over thirty years what a small group can do."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

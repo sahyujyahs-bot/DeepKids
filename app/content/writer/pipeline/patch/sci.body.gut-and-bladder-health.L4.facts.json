@@ -1,0 +1,75 @@
+{
+ "unit": "sci.body.gut-and-bladder-health.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "A grain of wheat or rice has a brown outer coat. Most of the grain's fibre is in that coat. When wheat is milled into white maida, or rice is polished white, the coat is removed. So 100 grams of whole wheat atta has about 11 grams of fibre, and 100 grams of maida has about 3. Ragi has about 11 grams, and polished white rice only about 3 to 4. Guides in several countries suggest about 20 to 25 grams of fibre a day for a child of nine. That is easy with ragi, jowar or atta, a bowl of dal or sambar, two vegetables and two fruits. It is hard with biscuits, white bread, noodles and juice."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "The large intestine keeps taking water out of whatever is inside it. Fibre works the other way. It soaks up water and holds on to it, so some water stays in the stool. A teaspoon of isabgol can hold between a third and half a tumbler of water as a gel. Fibre also adds bulk. The wall of the gut is muscle, and muscle pushes best on something soft and large. A small, dry, hard lump is difficult to grip and move. Fibre also feeds the gut bacteria. They multiply, and their bodies add more soft bulk. So a stool with plenty of fibre is larger, softer and quicker to pass. Fibre can only hold water if there is water to hold."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "There is no single correct number. Some healthy children go after every meal, and some go every other day. What matters more is what the stool is like and how easy it is to pass. In 1997 two doctors in Bristol, in England, Ken Heaton and Stephen Lewis, drew a chart of seven types. Type 1 is separate hard lumps, like hard nuts. Type 4 is a smooth, soft sausage. Type 7 is all liquid. They showed that the type matches how long the stool spent in the gut. Types 3 and 4 are the healthy middle. Types 1 and 2 mean the stool stayed too long and lost too much water. Types 6 and 7 mean it rushed through."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "Low in your belly, the bladder sits just in front of the rectum. There is not much spare room. When the rectum is packed with held stool, it pushes into the bladder's space. The bladder cannot fill properly, so the child needs to pass urine more often and in a hurry. It also may not empty fully, and a little urine left behind gives germs a place to grow. Doctors have found that children with constipation more often have daytime wetting accidents and more bladder infections. When the constipation is treated, the bladder trouble often gets better too. So the two organs in this lesson are neighbours, and the health of one depends on the other."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "A healthy bladder holds very few bacteria. Careful tests find a small number even there, and each flow washes many away. A few may climb up the outlet tube from the skin outside. Most of these come from the person's own stool, because the anus is close by. Each time you pass urine, the flow washes them out. If you hold urine for many hours, they have time to multiply. If you drink little, you make little urine and wash less often. Then the bladder wall can become infected. Passing urine burns, the need comes again and again, and there may be fever. Girls get these infections more often than boys, because a girl's outlet tube is shorter and nearer the anus. About 8 out of every 100 girls and about 2 out of every 100 boys have one by the age of seven."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.2",
+   "value": "Where there is no soap, rubbing hands with clean wood ash and then rinsing is better than water alone, though not as good as soap."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "The home recipe taught by health workers is 6 level teaspoons of sugar and half a level teaspoon of salt in 1 litre of clean water. A packet of ORS from a health worker is the surest, because its amounts are exact."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Until the mid-1800s, most doctors in Europe and many in India held that illnesses such as cholera spread through bad-smelling air. It was a reasonable belief, because sickness was worst where the stench was worst. In 1854 John Snow, a London doctor, marked each cholera death on a street map and found them clustered round one water pump. He argued that something in water fouled by sewage was the cause. In the same year Filippo Pacini in Italy saw comma-shaped bacteria in the guts of people who had died, and was ignored. In 1883 and 1884 Robert Koch grew the same bacteria from patients in Egypt and Kolkata. In 1959 Sambhu Nath De in Kolkata showed how they harm: they make a poison that causes the gut to pour out water. In 1971 Dilip Mahalanabis proved in refugee camps near the Bangladesh border that a drink of sugar, salt and water could replace that loss. Fewer than 4 out of every 100 of his patients died, where in camps that used only drips 20 to 30 out of every 100 had been dying."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "The cities of the Indus valley, such as Mohenjo-daro and Lothal, had bathing rooms in many houses, some with toilets, and covered brick drains about 4,500 years ago. Most of the world then forgot the idea for a very long time. Today more than 300 crore people still lack a toilet whose waste is safely dealt with. Diarrhoea kills more than 4 lakh children under five each year. A missing or filthy toilet also harms the healthy. Children at school avoid it by drinking nothing and holding on all day. In India, the work of cleaning dry toilets and sewers by hand was forced for centuries on families from particular castes. The law banned it in 1993 and again in 2013, and workers still die in sewers every year."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.0",
+   "value": "From about 1970 Bindeshwar Pathak developed and spread a low-cost toilet with two pits used in turn. While one fills, the waste in the other rests and becomes safe, soil-like compost."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.description",
+   "value": "Curd is milk turned sour and thick by bacteria. Idli and dosa batter, dhokla, kanji and the fermented rice eaten in Tamil Nadu, Odisha and Bengal are made by microbes too. People in India have long given curd rice or buttermilk for an upset stomach. Science has tested the idea, with mixed results. Some particular bacteria, given in measured doses, may shorten diarrhoea in children by some hours, though the newest review is unsure. But most of the bacteria you swallow pass straight through, and do not settle among the lakhs of crores already living in the gut. And each product has different microbes. So 'curd is good for the gut' is neither proved nor disproved as a general rule."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.who",
+   "value": "David Strachan in 1989, and Graham Rook, who revised it in the early 2000s"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.source",
+   "value": "Thich Nhat Hanh, 'The Heart of Understanding', the chapter on roses and garbage"
+  },
+  {
+   "op": "set",
+   "path": "sources.science.8",
+   "value": "texts: Taittiriya Upanishad 3.10.6. Charaka Samhita, Sutrasthana, chapter 7. Thich Nhat Hanh, 'The Heart of Understanding'."
+  }
+ ]
+}

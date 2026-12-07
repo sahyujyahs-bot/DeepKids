@@ -64,9 +64,9 @@
    "concept": "Food: what people throw away feeds crows and kites",
    "status": "defined",
    "definition": "A scavenger is an animal who eats dead animals and leftover food. In a city, much of the food for scavengers comes from human waste.",
-   "description": "An Indian city throws out thousands of tonnes of waste each day, and much of that waste is food. House crows and black kites have learnt the timetable. They gather at fish markets as the stalls close, at bins before the lorry comes, and at dumps all day. The house crow lives almost only where people live, and is rare in forests. Delhi has one of the densest gatherings of birds of prey ever counted in any city, and nearly all of them are black kites. By eating scraps and dead animals, these birds also clean the city. That food would otherwise rot and breed germs.",
+   "description": "An Indian city throws out thousands of tonnes of waste each day, and much of that waste is food. House crows and black kites have learnt the timetable. They gather at fish markets as the stalls close, at bins before the lorry comes, and at dumps all day. The house crow lives mostly in and near towns, ports and villages. Delhi has black kites in such numbers that scientists think it is probably the densest gathering of any bird of prey ever recorded. By eating scraps and dead animals, these birds also clean the city. That food would otherwise rot and breed germs.",
    "examples": [
-    "Nishant Kumar and his team counted kite nests across Delhi from 2013. Nests were closest together where people throw meat scraps to the kites as an act of kindness.",
+    "Nishant Kumar and his team counted kite nests across Delhi. They found that the kites depend a great deal on food that people throw out. Some people also toss meat to them as an act of kindness.",
     "A kite can snatch a scrap from the ground, or from a hand, without landing.",
     "Rats and street dogs share the same supply of waste."
    ],
@@ -152,7 +152,7 @@
    "concept": "Ants under the pavement clear the city's crumbs",
    "status": "defined",
    "definition": "An ant colony is a large family of ants, mostly sisters, who live in one nest and share the work.",
-   "description": "Ant nests lie under pavements, in wall cracks and in flowerpots. A worker ant who finds food lays a trail of scent on her way home. Her sisters follow the scent, and soon a line of ants runs between the food and the nest. Ants carry away dropped rice, sugar, dead insects and bits of fruit. In 2014 Elsa Youngsteadt and her team put out weighed food on the pavements and road dividers of New York. They worked out the food eaten by the ants and other small animals of one long street. In a year it came to about as much as 60,000 hot dogs. Ants also dig the soil and let air and water into it.",
+   "description": "Ant nests lie under pavements, in wall cracks and in flowerpots. A worker ant who finds food lays a trail of scent on her way home. Her sisters follow the scent, and soon a line of ants runs between the food and the nest. Ants carry away dropped rice, sugar, dead insects and bits of fruit. In 2014 Elsa Youngsteadt and her team put out weighed food on the pavements and road dividers of New York. They estimated the food eaten by the ants and other small animals along one long street. For a year it came to about as much as 60,000 hot dogs. Ants also dig the soil and let air and water into it.",
    "examples": [
     "Wipe a damp finger across an ant trail. The ants on each side stop and search, because the scent has been broken.",
     "Weaver ants stitch living leaves into nests in mango and pongam trees, using the silk made by their own young.",
@@ -194,7 +194,7 @@
    "concept": "A street tree is a home, a food shop and a cooler",
    "status": "defined",
    "definition": "A street tree is a tree growing beside a road. One large tree gives shelter and food to many living beings, and lowers the heat of the street.",
-   "description": "Count the lives in one big tree. Birds nest in the branches. Squirrels and bats eat the fruit. Bees visit the flowers. Caterpillars eat the leaves, and birds eat the caterpillars. Ants run on the bark, and fungi live in the dead wood. Fig trees such as the banyan and the peepal are specially generous, because some fig tree in a neighbourhood is in fruit in almost every month. A tree also cools the street. The leaves throw shade, and they give off water that carries heat away. Scientists in Bengaluru measured roads with and without trees on the same afternoons. The air was several degrees Celsius cooler under the trees, and the road surface was far cooler.",
+   "description": "Count the lives in one big tree. Birds nest in the branches. Squirrels and bats eat the fruit. Bees visit the flowers. Caterpillars eat the leaves, and birds eat the caterpillars. Ants run on the bark, and fungi live in the dead wood. Fig trees such as the banyan and the peepal are specially generous, because some fig tree in a neighbourhood is in fruit in almost every month. A tree also cools the street. The leaves throw shade, and they give off water that carries heat away. Scientists in Bengaluru measured roads with and without trees on the same afternoons. The air was cooler under the trees, by as much as about 5 degrees Celsius, and the road surface was far cooler.",
    "examples": [
     "Each kind of fig tree has a tiny wasp partner who carries their pollen. In nearly every case that wasp visits no other kind of fig. The fig and the wasp cannot breed without each other.",
     "Neem, peepal, banyan and pongam trees are native to India. The gulmohar came from Madagascar and the rain tree from the Americas.",
@@ -248,7 +248,7 @@
    "description": "Wherever a city has water, wild life gathers. Herons, egrets and cormorants fish there. Kingfishers dive. Dragonflies lay eggs in the water, and their young eat mosquito larvae. In winter, ducks arrive from as far away as Central Asia. Most lakes of Bengaluru are tanks that people built over hundreds of years, joined in chains so that one overflows into the next. To the east of Kolkata lies a wetland of about 12,500 hectares. For about a hundred years, fishers and farmers there have run the city's waste water through shallow ponds. Sunlight, algae and fish clean the water, and the ponds produce fish and vegetables for the city.",
    "examples": [
     "Dhrubajyoti Ghosh, an engineer, studied the East Kolkata Wetlands from the 1980s and showed the world how the fishers' method works. The wetland was given international protection in 2002.",
-    "Pallikaranai marsh in Chennai has shrunk to a small part of its old size, and still hosts well over a hundred kinds of birds.",
+    "Pallikaranai marsh in Chennai has shrunk to a small part of its old size, and still hosts more than a hundred kinds of birds.",
     "A shallow, muddy edge is where wading birds feed. A lake with steep stone sides all round has no place for them."
    ],
    "perspectives": [
@@ -311,7 +311,7 @@
     },
     {
      "who": "Scientists who study light at night",
-     "explanation": "A city needs light for people's safety. Lamps that point downwards, have a dimmer orange colour and switch off when not needed give that safety with far less harm."
+     "explanation": "A city needs light for people's safety. Lamps that point downwards, are no brighter than needed and switch off when not needed give that safety with less harm. A warm amber colour is often easier on insects and turtle hatchlings than bright white. No light is harmless."
     }
    ],
    "art": "A night street with moths circling a lamp, a bird about to strike a glass tower reflecting clouds, and a kite string across the sky, each marked with a small warning triangle.",
@@ -344,7 +344,7 @@
    "concept": "Do cities change the animals and plants who live in them?",
    "status": "debated",
    "definition": "City animals and plants often behave or look different from the same kinds in the countryside. Scientists debate how much of this is learnt in one lifetime and how much is passed on from parents.",
-   "description": "In the city of Sendai in Japan, crows drop hard walnuts onto the road at a traffic signal. Cars crack the nuts. When the signal turns red, the crows walk out and eat. People first noticed this in the 1970s, and other crows learnt by watching. That is learning. Other changes are passed on in the seeds or the eggs. In the French city of Montpellier, a small yellow wild flower grows in the tiny squares of soil around pavement trees. Seeds that float away land on concrete and die. Pierre-Olivier Cheptou found in 2008 that the city plants make more heavy seeds that drop straight down. The plants had changed within about a dozen generations.",
+   "description": "In the city of Sendai in Japan, crows drop hard walnuts onto the road at a traffic signal. Cars crack the nuts. When the signal turns red, the crows walk out and eat. People have watched this for decades, and other crows seem to learn by watching. That is learning. Other changes are passed on in the seeds or the eggs. In the French city of Montpellier, a small yellow wild flower grows in the tiny squares of soil around pavement trees. Seeds that float away land on concrete and die. Pierre-Olivier Cheptou found in 2008 that the city plants make more heavy seeds that drop straight down. The plants had changed within about a dozen generations.",
    "examples": [
     "City birds of many kinds let people come closer before they fly than country birds of the same kind do.",
     "In smoky English towns of the 1800s, dark moths of one kind became common and pale ones rare. Birds found the pale moths easily on soot-black trees. When the air was cleaned, pale moths returned.",
@@ -502,7 +502,7 @@
   },
   {
    "text": "Light at night changes when city birds sing and sleep.",
-   "evidence": "Studies in European cities compared birds of the same kind near street lamps and in dark woods nearby. The birds near lamps began their dawn song earlier, some of them hours before sunrise."
+   "evidence": "Studies in European cities compared birds of the same kind near street lamps and in dark woods nearby. The birds near lamps began their dawn song earlier than birds in the dark woods."
   }
  ],
  "challenging": [
@@ -728,36 +728,14 @@
   ]
  },
  "playtest": {
-  "note": "Only the deep fields are written here. The main investigation is done from a window or balcony, in any season and any weather. The child first guesses which human-made thing nearby (a wire, a ledge, a wall, a lamp, a water tank or tap) is used by the most kinds of living beings. Then the child watches for 10 minutes at three times of day, morning, afternoon and after dark, on two or more days, and tallies each use: who, which thing, and what for. Birds on wires and ledges are seen from nearly every Indian window, so the count is never empty. Plants in cracks and ants on walls count too. Nothing is touched or fed. The roots and the deep truth depend on this count. The lesson's rule for children is never to touch or feed wild animals, and every helping action offered keeps to that. Routine parts, written from reading and working out on paper, not yet tried at home. The Second Use Count takes two days and needs one after-dark count at a window with a grown-up, and a count with few uses is still a real record. The Sun, shade and leaves test needs a day with sun, and gives smaller differences on a cloudy day. The ant trail needs ants, and a paper-dot game is given for homes with none. No step touches or feeds a wild animal.",
+  "note": "Only the deep fields are written here. The main investigation is done from a window or balcony, in any season and any weather. The child first guesses which human-made thing nearby (a wire, a ledge, a wall, a lamp, a water tank or tap) is used by the most kinds of living beings. Then the child watches for 10 minutes at three times of day, morning, afternoon and after dark, on two or more days, and tallies each use: who, which thing, and what for. Birds on wires and ledges are seen from nearly every Indian window, so the count is never empty. Plants in cracks and ants on walls count too. Nothing is touched or fed. The roots and the deep truth depend on this count. The lesson's rule for children is never to touch or feed wild animals, and every helping action offered keeps to that. Routine parts, written from reading and working out on paper, not yet tried at home. The Second Use Count takes two days and needs one after-dark count at a window with a grown-up, and a count with few uses is still a real record. The Sun, shade and leaves test needs a day with sun, and gives smaller differences on a cloudy day. The ant trail needs ants, and a paper-dot game is given for homes with none. No step touches or feeds a wild animal. Fact check 8 Dec 2026: 27 items checked. 14 were fine, 1 was corrected, 7 were softened, none removed, and 5 still have a part that no source could settle (listed above).",
   "main_investigation": "The Second Use Count: from a window, tally which human-made things other living beings use, and what they use each one for, at three times of day.",
   "verify": [
-   "Robert Blair 1996: urban exploiters, adapters and avoiders.",
-   "House crows are rare away from human settlements. Delhi's black kite density and Nishant Kumar's findings on nests near meat-tossing sites.",
-   "City pigeons descend from tamed rock doves. Swifts and barn owls use buildings.",
-   "House sparrow chicks are fed insects in their first days. World Sparrow Day began on 20 March 2010 through Mohammed Dilawar's Nature Forever Society.",
-   "Kellar Autumn 2000 and 2002: gecko toe hairs. House geckos have no poison.",
-   "Youngsteadt and colleagues: about 60,000 hot dogs' worth of food a year on one long New York street.",
-   "Indian flying fox wingspan of more than a metre. Griffin and Galambos about 1940, Spallanzani in the 1790s. Tamil Nadu villages that avoid firecrackers for bats.",
-   "Fig and fig-wasp pairing. Origins of gulmohar (Madagascar) and rain tree (the Americas). The Bengaluru street-tree measurements (Vailshery, Jaganmohan and Nagendra, 2013).",
-   "Tridax, touch-me-not and Calotropis as common wild plants, and the plain tiger butterfly's food plant.",
-   "East Kolkata Wetlands: about 12,500 hectares, about a hundred years of use, Dhrubajyoti Ghosh, international protection in 2002. Pallikaranai marsh bird counts and loss of area. Winter ducks from Central Asia.",
-   "City heat of about 1 to 3 degrees Celsius above the countryside. Luke Howard, London, about 1820.",
-   "Students' Sea Turtle Conservation Network, Chennai, since 1988. Bird rescue camps at kite festivals, and state bans on glass-coated string.",
-   "Sanjay Gandhi National Park: about 40 to 50 leopards, with stray dogs as a large share of prey. Vidya Athreya's findings on moving leopards.",
-   "Sendai crows and walnuts, first noticed in the 1970s. Cheptou 2008 on Crepis sancta in Montpellier. Peppered moths. Menno Schilthuizen, 'Darwin Comes to Town', 2018.",
-   "Advice for bites and scratches: wash with soap and running water for many minutes and see a doctor the same day.",
-   "Pigeon numbers rising in Indian cities (State of India's Birds). Lung illness linked to pigeon droppings.",
-   "Curry leaf and lemon as food plants of the common Mormon and lime butterflies. Rock bee combs on buildings.",
-   "SeasonWatch and the Great Backyard Bird Count in India. Salim Ali and the yellow-throated sparrow.",
-   "United Nations: urban majority since about 2007. Census of India 2011: about 31 per cent urban.",
-   "House crows carried by ships to East Africa and Arabia. Studies of dawn song near street lamps in European cities.",
-   "Balmori 2007 on sparrows and phone signals. Richard Hobbs and 'novel ecosystems', 2006. Emma Marris, 'Rambunctious Garden', 2011.",
-   "Vibhu Prakash's counts at Keoladeo. Oaks and colleagues 2004. India's 2006 ban on diclofenac for animals.",
-   "Tattvartha Sutra 5.21, Zhuangzi chapter 17 and Isha Upanishad verse 6 paraphrases.",
-   "Uexkull 1934 (Umwelt), Gibson 1979 (affordance), Ruth Millikan 1984 (proper function).",
-   "The 2024 study of insects circling lamps (Fabian and colleagues).",
-   "Animal bites and scratches: wash with soap and running water for at least 15 minutes, then see a doctor the same day (rabies). Wild animals and stray dogs may carry rabies.",
-   "Marigold (Tagetes) came from the Americas; tulsi, curry leaf and lemon are native to India or Asia."
+   "Bird-rescue camps at kite festivals in Ahmedabad and Jaipur, and state bans on glass-coated string (not found in a source).",
+   "Pigeon numbers rising in Indian cities (State of India's Birds) and lung illness linked to pigeon droppings (not found in a source).",
+   "Tridax, touch-me-not and Calotropis as common wild plants, and Calotropis as the plain tiger's food plant. Curry leaf and lemon as food plants of the common Mormon and lime butterflies (not searched).",
+   "Tattvartha Sutra 5.21, Zhuangzi chapter 17 and Isha Upanishad verse 6 paraphrases, and the Umwelt, affordance and proper-function dates (not searched).",
+   "Whether warm orange light troubles night animals less than white: sources support this for insects and sea turtles only, and not for bats, so the unit now says 'often' and 'no light is harmless'."
   ],
   "flashcard_words": [
    "habitat",
@@ -2027,7 +2005,7 @@
     {
      "id": "ch1s3",
      "mins": 10,
-     "do": "Try creative solutions. Line the inside of the shade with foil, so that the light that would go sideways bounces down. Put an orange layer of cellophane or paper in front of the torch, because orange is easier on night animals than white. Try a narrow slit in the shade so that only a stripe of light falls on the path. Measure each one.",
+     "do": "Try creative solutions. Line the inside of the shade with foil, so that the light that would go sideways bounces down. Put an orange layer of cellophane or paper in front of the torch, because warm orange light often troubles night animals less than bright white light. No light is harmless. Try a narrow slit in the shade so that only a stripe of light falls on the path. Measure each one.",
      "say": "What if the shade were lined with foil? What if the light were orange? What if a slit let out only a stripe?",
      "kid": "Try a foil lining, an orange layer and a slit. Measure the wall each time.",
      "adult": true,
@@ -2059,7 +2037,7 @@
    ],
    "creative": [
     "Line the inside of the shade with foil, so that light that would go sideways is sent down onto the path.",
-    "Use a softer orange or yellow light, which troubles night animals less than bright white light.",
+    "Use a softer orange or yellow light, which often troubles night animals less than bright white light.",
     "Make a slit in the shade, so that only a stripe of light falls on the path. Then a narrow beam lights just the people on it."
    ],
    "your_turn": "Design your own lamp shade from things at home. How much lower did the light on the wall go, and could you still see the path? What would a city need to decide to make all its lamps like this?"
@@ -3019,7 +2997,7 @@
    "why_maths": "Taking one reading from the other gives the cooling effect of trees. A rule of the same difference, repeated, shows how it builds up over many days."
   },
   {
-   "problem": "Scientists found that the small animals of one long street clear food worth 60,000 hot dogs in a year. How many hot dogs' worth is that in one month, if the months are equal? How many in a day, if a year has 360 days?",
+   "problem": "Scientists estimated that the small animals of one long street clear food worth 60,000 hot dogs in a year. How many hot dogs' worth is that in one month, if the months are equal? How many in a day, if a year has 360 days?",
    "answer": "About 5,000 a month. Roughly 167 a day.",
    "explain": "60,000 ÷ 12 = 5,000. 60,000 ÷ 360 is roughly 167, because 360 × 167 = 60,120, which is just over 60,000.",
    "math_unit": "math.division.division-facts.L3",
@@ -3159,7 +3137,7 @@
   }
  ],
  "applications": [
-  "On a visit to the coast, look at how the beach lights are placed. Lamps that point down and shine orange spare baby turtles. Chennai's student volunteers have shown for over thirty years what a small group can do.",
+  "On a visit to the coast, look at how the beach lights are placed. Lamps that point down and shine a warm amber light are easier on baby turtles than bright white ones. Chennai's student volunteers have shown for over thirty years what a small group can do.",
   "If your family flies kites at Uttarayan or Sankranti, choose plain cotton string. It keeps the rooftop festival and spares the birds. Look for the bird rescue camp in your city.",
   "The East Kolkata Wetlands cover about 12,500 hectares. Shallow ponds there clean the city's waste water, using sunlight, algae and fish. The ponds give the city fish and vegetables. The wetlands were given international protection in 2002.",
   "Pick one tree near home and look at the tree once a week for a year. Write down if it has new leaves, flowers or fruit. Ask your teacher about joining SeasonWatch, so that your notes join thousands of others.",

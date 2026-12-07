@@ -655,34 +655,10 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The cards were checked for one idea each and for plain words. The deep truth depends on the Bottle Chest investigation, so the later helper must write that experiment with the hole test in it. The steel plate test for the two nostrils works best with a cold plate, so in hot weather keep the plate in the fridge for ten minutes first. A grown-up must cut the bottle.",
+  "note": "Deep fields only. The cards were checked for one idea each and for plain words. The deep truth depends on the Bottle Chest investigation, so the later helper must write that experiment with the hole test in it. The steel plate test for the two nostrils works best with a cold plate, so in hot weather keep the plate in the fridge for ten minutes first. A grown-up must cut the bottle.\n\nFact check 8 Dec 2026: 25 items checked. 16 were fine, 3 corrected (air-sac wall area, Leh oxygen wording, rust-coloured rock layers), 6 softened (grown-up and newborn breathing rates, Ibn al-Nafis date, dog yawning, Balakrishnan's study places, four-breath volume), none removed. One item is left for a home trial.",
   "main_investigation": "The Bottle Chest: what really fills the balloon? Cut the bottom off a 1 litre plastic bottle (a grown-up cuts and tapes the edge). Push a small balloon through the neck and fold its mouth over the bottle's mouth. Stretch a piece of a big balloon or a rubber glove over the cut bottom and fix it with a rubber band. The child predicts and then tests three things, three times each: pulling the bottom sheet down, pushing it up, and pulling it down with a pencil-wide hole in the side of the bottle open and then covered with a finger. Backup if the balloon does not fill: the bottom sheet is leaking, so re-tape it, or use a smaller bottle. Second investigation for a later helper: the Breath Bottle, blowing through a bendy straw into an upturned water-filled 2 litre bottle in a bucket to measure a quiet breath and a biggest breath (a child of eight moves very roughly 1 to 2 litres in a biggest breath).",
   "verify": [
-   "Breathing rates: about 20 a minute for a resting child of eight, 12 to 16 for a grown-up, about 40 for a newborn.",
-   "About 16 to 20 cartilage rings in a grown-up's windpipe, and about 23 rounds of branching.",
-   "About 48 crore air sacs in a grown-up, and a total wall area of 50 to 100 square metres. Badminton doubles court is about 82 square metres.",
-   "Mucus moves up the windpipe at about a centimetre a minute.",
-   "Richard Kayser 1895 and the nasal cycle. That Indian svara yoga texts describe the alternation of nostrils (no text is named in the card on purpose).",
-   "Noam Sobel's 1999 finding on different airflow in the two nostrils and smell.",
-   "Mary Ellen Avery's 1959 finding.",
-   "Kalpana Balakrishnan's kitchen smoke studies across India.",
-   "Leh is at about 3,500 metres and the air holds about two-thirds as much oxygen per breath as at sea level.",
-   "Bar-headed geese tracked above 6,000 metres.",
-   "Water holds about 30 times less oxygen than air.",
-   "Robert Provine 1987 and Andrew Gallup 2007 on yawning. Dogs catching yawns from people.",
-   "Chank divers of Thoothukudi working on a held breath.",
-   "Pascal's mountain test in 1648 and Torricelli's tube in 1643.",
-   "Ibn al-Nafis about 1242 CE in Cairo. Lavoisier's 1783 heat measurement, and Marie-Anne Paulze Lavoisier's part.",
-   "Chandogya Upanishad 5.1 (the contest of the powers), Yoga Sutras 2.49 to 2.51, Majjhima Nikaya 118, Hatha Yoga Pradipika 2.2.",
-   "Bill Wolverton 1989 and Cummings and Waring 2019 on indoor plants.",
-   "Darwin's view on swim bladders and lungs, and the present view that lungs came first.",
-   "Rocks showing little free oxygen before about 240 crore years ago.",
-   "Mudskippers live at Pichavaram and take in air through wet skin, and mangrove air roots store air in spongy tissue.",
-   "Four quiet breaths push about 1 litre for a child (text says 'a little less or more'). Check by trying it.",
-   "Fish gill folds clump and dry in air, which is why a fish out of water struggles (quiz and worksheet).",
-   "A whistling sound in a stethoscope can show narrowed tubes (wheeze).",
-   "Lavoisier's work 'by the 1780s' and Marie-Anne's part in drawing the equipment and keeping the records.",
-   "Kitchen-smoke studies by Kalpana Balakrishnan: that her team is based in Chennai and measured village kitchens across India."
+   "Four quiet breaths push about half a litre to one litre for a child (text says 'depending on the size of the child'). Check by trying it."
   ],
   "flashcard_words": [
    "breathing",

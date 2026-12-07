@@ -1,0 +1,150 @@
+{
+ "unit": "sci.health.diseases-of-modern-living.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Part of the rise is good news. Around 1950 a person born in India could expect to live about 32 years. Today the figure is about 70. Clean water, vaccines and medicines have beaten back many infections. People now live long enough for slow illnesses to show. The rest of the rise comes from change in daily life. Polished rice, maida, sugar and oil have become cheap. Machines do the lifting, vehicles do the walking and many jobs are done sitting. Cities have grown, with dirtier air and fewer places to play. Doctors also test more people, so more cases are found."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.8.q",
+   "value": "People are living about twice as long in India as around 1950, and so more people live to have slow illnesses. Is a rise in these illnesses partly a sign of success?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.0.explanation",
+   "value": "These Ayurveda texts, many centuries old, describe an illness with much sweet urine, which ants gather around. They name it madhumeha, 'honey urine'. Sushruta's text separates two kinds. One is present from birth, in thin people. The other comes with rich food and little movement, in stout people."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.1.explanation",
+   "value": "Willis noted, about 1674, that the urine of these patients tasted sweet. The word 'mellitus', meaning honeyed, was added to the old Greek name diabetes by doctors of that age. The split into two types was made in Europe only in the 1900s."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "In 2023 a survey led by the Indian Council of Medical Research, with doctors in Chennai, studied more than one lakh people. They came from every state. It estimated that about 10 crore people in India have diabetes, and more than 13 crore more have prediabetes. Indians also tend to get type 2 diabetes about ten years younger than Europeans, and at lower body weights. Chittaranjan Yajnik, a doctor in Pune, helped to show why. In 2004 he and a British colleague, John Yudkin, published a photograph of themselves. Both had the same body mass for their height. Yajnik's body was 21 percent fat. Yudkin's was 9 percent."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "Are they modern? In 2013 a team of doctors put 137 mummies from ancient Egypt, Peru and North America through a body scanner. About a third showed hardened arteries. Sushruta's text, many centuries old, described a diabetes of the well-fed and inactive. So the conditions are old. What is new is how common they are. Are they about lifestyle? The word suggests a free choice, like choosing a shirt. Yet a person does not choose their genes or their nourishment in the womb. Nor do they choose the air of their city, the price of vegetables or the hours their job keeps them seated. Many health workers prefer the plain term non-communicable disease."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "In 1733 the English clergyman Stephen Hales joined a tall glass tube to an artery of a horse. The blood rose more than two metres up the tube."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "The body needs a little sodium for nerves and muscles to work. The kidneys remove the extra. When a person eats more salt than the kidneys easily clear, more water stays in the blood to keep the salt diluted. More fluid in the same vessels means more pressure. Not everyone responds alike, and some people's pressure rises more with salt than others'. The World Health Organization advises less than 5 grams of salt a day for a grown-up, about one level teaspoon. Surveys find Indians eating about 8 to 11 grams. In richer countries most salt comes hidden in packet food. In India much of it is added at home, in cooking, pickles, papad and at the table, and packet foods are a growing share."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "The World Health Organization's advice of less than 5 grams a day rests on trials in which cutting salt lowered blood pressure. In 2014 and 2018 a team led from Canada reported on a study named PURE. It followed about one lakh people in many countries, India among them. They found more heart attacks and strokes only where people ate more than about 12 to 15 grams of salt a day. At the lowest intakes they saw slightly more illness too. Other scientists replied that the study had estimated salt from a single morning urine sample, which is a rough measure. They added that people who are already ill often eat less."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "A trial across 600 villages of China, reported in 2021, used a salt with a quarter of the sodium replaced by potassium. People who used it had about 14 percent fewer strokes than people using ordinary salt."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.1.who",
+   "value": "Many doctors and researchers, including a commission of experts writing in 'The Lancet Diabetes and Endocrinology' in 2025"
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "In 1953 Jerry Morris, a doctor in London, compared two groups of men who worked on the same red double-decker buses. The drivers sat for the whole shift. The conductors walked the aisle and climbed the stairs hundreds of times a day to sell tickets. The conductors had fewer heart attacks than the drivers. It was the first strong evidence that sitting and moving change the risk of heart disease. Later work found the reason. When the large muscles of the legs contract, they pull glucose from the blood. They can do this with little help from insulin."
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A made-up story set in Nagapattinam on the coast of Tamil Nadu. The people, the bus route and the health camp are imagined. What is real: Jerry Morris found in London in 1953 that bus conductors, who walked and climbed all day, had fewer heart attacks than bus drivers, who sat. Tea drunk with meals lowers the iron a body takes in, and in many Indian households women eat last. Village health nurses do hold such camps."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In the 1940s heart attacks were becoming common in rich countries. Most doctors took them for bad luck or for the wearing out of an ageing body. It fitted what they saw: the illness struck suddenly, in older people, with no germ to be found. Two studies changed this. In London, Jerry Morris wondered whether work played a part. He chose the city's bus crews, because drivers and conductors came from similar homes and worked the same hours on the same buses. One group sat. The other climbed stairs all day. In 1953 he reported that conductors had fewer heart attacks. Many doubted him, and he noticed a weakness himself. The uniform records showed that drivers had been issued wider trousers from the start, so the two groups were not alike to begin with. He went on to study postmen, clerks and thousands of office workers, and the pattern held. Meanwhile, from 1948, doctors in the American town of Framingham examined about 5,000 healthy grown-ups every two years. By 1961 they had shown that high blood pressure and high blood cholesterol come years before a heart attack. Slow illnesses had causes that could be found, measured and changed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.0.who",
+   "value": "The Indian Academy of Pediatrics, in its screen-time guidelines, published in 2022"
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.who",
+   "value": "Viswanathan Mohan and colleagues in Chennai, and the PURE study team, in a paper of 2020"
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "India's nutrition guide advises many times more iron a day for children of seven to nine than the body loses, which is only 1 or 2 milligrams. The reason is absorption. Iron in meat and fish is absorbed fairly well. Iron in plants, which is most of the iron on Indian plates, is absorbed poorly, often less than a tenth of it. Your Tea and Iron Test shows two things that change this. Tea holds substances called tannins, which grip iron tightly. Tea drunk with a meal can cut the iron absorbed by more than half. Vitamin C, in lemon, amla, guava and tomato, frees iron and can double or triple the amount absorbed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "India's nutrition guide advises about 15 milligrams of iron a day for children of seven to nine, though the body loses only 1 or 2. The reason is absorption. Iron in meat and fish is absorbed fairly well. Iron in plants, which is most of the iron on Indian plates, is absorbed poorly, often a tenth or less of it. Your Tea and Iron Test shows two things that change this. Tea holds substances called tannins, which grip iron tightly. Tea drunk with a meal can cut the iron absorbed by more than half. Vitamin C, in lemon, amla, guava and tomato, frees iron and can double or triple the amount absorbed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "India's nutrition guide advises about 15 milligrams of iron a day for children of seven to nine, though the body loses only 1 or 2. The reason is absorption. Iron in meat and fish is absorbed fairly well. Iron in plants, which is most of the iron on Indian plates, is absorbed poorly, often less than a tenth of it. Your Tea and Iron Test should show two things that change this. Tea holds substances called tannins, which grip iron tightly. Tea drunk with a meal can cut the iron absorbed by more than half. Vitamin C, in lemon, amla, guava and tomato, frees iron and can double or triple the amount absorbed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "India's nutrition guide advises about 15 milligrams of iron a day for children of seven to nine, though the body loses only 1 or 2. The reason is absorption. Iron in meat and fish is absorbed fairly well. Iron in plants, which is most of the iron on Indian plates, is absorbed poorly, often less than a tenth of it. Your Tea and Iron Test shows two things that change this. Tea holds substances called tannins, which grip iron tightly. Tea drunk with a meal can cut the iron absorbed by more than half. Vitamin C, in lemon, amla, guava and tomato, frees iron and can raise the amount absorbed a good deal."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.1.explanation",
+   "value": "They hold that one worldwide standard should stay, because lower levels of haemoglobin are linked with poorer health everywhere. They fear that lowering the mark would hide a real problem. In its 2024 guideline the World Health Organization lowered its cut-offs for children only slightly, and found no reason to use different marks for different peoples."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Once a girl's periods begin, she loses some blood each month, and iron with it. India's guide advises more iron a day for girls of ten to twelve than for boys of the same age. A woman carrying a baby needs still more. So girls and women need the most iron. Surveys find that in a large share of Indian households, by custom, women and girls eat after the men and boys have eaten. They get what is left. A greater need and a smaller share is one reason for a gap. Anaemia is more than twice as common in Indian women as in Indian men. Nothing in the female body makes anaemia certain. The plate can be changed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Once a girl's periods begin, she loses some blood each month, and iron with it. India's guide advises about 28 milligrams of iron a day for girls of ten to twelve, against about 16 for boys. A woman carrying a baby needs still more. So girls and women need the most iron. A national survey of 2011 to 2012 found that in about one in four Indian households, by custom, women eat after the men have eaten, and the share was higher in earlier years. They get what is left. A greater need and a smaller share is one reason for a gap. Anaemia is more than twice as common in Indian women as in Indian men. Nothing in the female body makes anaemia certain. The plate can be changed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "Government schools give teenagers a weekly blue tablet of iron and folate."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "A weekly blue tablet of iron and folate is given to teenagers in government schools. Ask your school if this happens."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "From 2001 Ambady Ramachandran and his team in Chennai followed 531 grown-ups whose blood sugar was a little high, the stage called prediabetes. Some were given advice only once. Others were helped, again and again, to walk briskly for 30 minutes a day and to eat less refined grain, sugar and oil. After three years, the helped group had developed diabetes about 28 percent less often. In 2017 a trial in Britain went further. People who already had type 2 diabetes lost a good deal of weight with close support. In almost half the cases, after a year, their blood sugar fell below the diabetes line. Medicines also work well, and many people need them."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Tea and Iron Test, tea simmered in an iron pan should turn much darker, because tea grips iron tightly. A squeeze of lemon should make the tea paler again, because lemon loosens the grip. Inside you, the iron in a meal is gripped or freed in the same way. So the iron you get depends on the whole plate, and a plate is planned by a household, a market and a season. Low iron belongs to a way of eating that many people share, as well as to one body."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "The same tea should stay brown in the steel vessel and usually turns inky in the iron pan, and the dark tea usually turns paler with lemon. Try it and see what your own pan does. What happened to the iron depended on what was put with it."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "Lemon usually makes the dark tea paler, because the acid in lemon loosens the grip between tannin and iron. The steel tea lightens a little too, which is why the comparison matters. Inside a body, vitamin C and tea work on iron in a similar way."
+  }
+ ]
+}
