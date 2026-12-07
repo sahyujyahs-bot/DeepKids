@@ -1,0 +1,20 @@
+{
+ "unit": "sci.health.diseases-and-medicines.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.perspectives.0.explanation",
+   "value": "ORS was developed in the 1960s at research centres in Dhaka and Calcutta. The teams included the Americans David Nalin and Richard Cash, and Bangladeshi colleagues such as Rafiqul Islam."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.perspectives.1.explanation",
+   "value": "Dr Hemendra Nath Chatterjee of Calcutta treated cholera patients by mouth with a sugar and salt drink. He published it in The Lancet in 1953, and his work was largely ignored abroad. Dilip Mahalanabis proved it on a huge scale in 1971. He received India's Padma Vibhushan only after his death in 2022."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.definition",
+   "value": "A medicine label tells you what is inside, how strong it is, which batch it came from, and when it was made and expires. It also gives the storage rule and any warnings."
+  }
+ ]
+}

@@ -1,0 +1,412 @@
+{
+ "unit": "sci.health.how-diseases-spread.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "On Monday one child in a class has a cold, and by the next Monday six children have one. Nobody saw anything pass between them, so what travelled, and by which route? In this lesson you spray coloured water at paper to see how far drops fly and how much a cloth stops. You learn the four main routes that germs take and how soap, masks, clean water and open windows each cut one. You also meet the people who worked this out, and the questions they still argue about."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.0",
+   "value": "I can name the four main routes by which germs pass between bodies: air, touch, water and food, and other animals such as mosquitoes."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.3",
+   "value": "I can work out how fast an illness grows when each ill person passes the germs to two others. I can also say what happens when each passes them to fewer than one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.perspectives.0.explanation",
+   "value": "Each infectious disease has a particular microbe who causes it. Koch showed this for anthrax in 1876 and for tuberculosis in 1882. He found the same bacteria in every ill animal and caused the illness again with them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.definition",
+   "value": "For an illness to spread, germs must leave one body, cross the gap between, and enter another body that they are able to live in. Health workers call this the chain of infection."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.one_view",
+   "value": "The need for a way out, a path and a way in follows from what a germ is. Health workers of every school use this chain."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.definition",
+   "value": "In water-borne and food-borne spread, germs who live in the gut leave the body in stools. They reach water or food and are swallowed by the next person."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "The gut is the long tube that food passes through. Some germs live there, such as the bacteria who cause cholera and typhoid. They leave the body in stools. If stools reach a well, a river or a leaking pipe, the germs can spread through drinking water to a whole neighbourhood at once. Unwashed hands and flies can carry the same germs to food. So the protections for this route are toilets, closed drains, clean piped water and covered food. Boiling water kills these germs. Cooking food well and eating food while still hot does the same."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.0.explanation",
+   "value": "In 1959 De reported that cholera bacteria do their harm by making a poison, called a toxin, that makes the gut pour out water. So the danger in cholera is the loss of water and salts. His work was little noticed for some years, and many scientists now count it as a turning point."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.perspectives.0.explanation",
+   "value": "Ross found malaria parasites in the stomach wall of a mosquito who had fed on a patient. In Kolkata in 1898 he traced the full journey in birds. Indian assistants, including Mohammed Bux, helped to catch, rear and dissect the mosquitoes. By some accounts Kishori Mohan Bandyopadhyay also worked with him. Patients such as Husein Khan agreed to be bitten. Ross alone received the Nobel Prize in 1902."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.concept",
+   "value": "Germs differ in the routes they use, so the right protection depends on the germ"
+  },
+  {
+   "op": "append_text",
+   "path": "explanations.6.description",
+   "text": " Medicines match the germ too. Antibiotics work on bacteria and do nothing against viruses, so a doctor does not give them for a cold or for flu."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "During COVID-19, many infections came from people who had no signs yet. That is why masks were asked of everyone, and not only of people who felt ill."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.2",
+   "value": "Polio viruses often spread through people who feel well, which is one reason every child was given the drops."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "An old Indian tale tells of rice on a chessboard: 1 grain on the first square, 2 on the next, 4 on the next. Long before the last square, the kingdom has no rice left."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.2",
+   "value": "For seasonal flu, each person passes the viruses to between one and two others on average. So small changes in habits can tip the number below one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "In the plague outbreak of 1910 and 1911 in north-east China, the doctor Wu Lien-teh, born in Penang, designed a thick mask of cotton and gauze. He asked doctors, nurses and workers to wear one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.0",
+   "value": "A person with a cough who wears a mask on a crowded bus is where laboratory evidence is strongest. The filter sits right at the source."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.0.who",
+   "value": "Jason Abaluck, Mushfiq Mobarak and their team, in a trial across about 600 villages in Bangladesh, reported in 2021 and 2022"
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.1.explanation",
+   "value": "They pooled the trials done so far. They found that promoting mask-wearing in the community made little or no measurable difference to flu-like illness. They said the evidence was uncertain."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "At a choir practice in the USA in March 2020, one person with mild signs sang with about 60 others for two and a half hours. Most of the choir fell ill."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives",
+   "value": [
+    {
+     "who": "Public health scientists, such as those at the Indian Council of Medical Research and the WHO",
+     "explanation": "Vaccines have prevented more deaths than almost any other medical tool. Each vaccine is tested on many thousands of people before use and watched afterwards."
+    },
+    {
+     "who": "Parents and doctors who ask about side effects",
+     "explanation": "Side effects are real. Most are mild, such as a sore arm or a day of fever. Serious ones are rare, and they do happen. The oral polio drops, in rare cases, caused polio themselves, which is one reason India now also gives an injected polio vaccine. Honest numbers help families decide."
+    },
+    {
+     "who": "Historians of medicine, such as those who studied India's smallpox campaign",
+     "explanation": "In the last push against smallpox, some people were vaccinated by force. The disease ended, and the force left distrust that later campaigns had to repair. How to weigh one person's choice against a town's safety is a question of fairness that science alone cannot settle."
+    },
+    {
+     "who": "Families who choose to delay or skip some vaccines",
+     "explanation": "Their reasons differ: fear of side effects, a belief or faith, a bad time at a clinic, or a clinic that is far away. Doctors answer that the diseases are the larger risk, and that babies who cannot be vaccinated depend on the people around them. Both sides ask for open talk in which nobody is shamed."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "Tuberculosis deaths in Europe fell for many years as housing and food improved, long before medicines for tuberculosis existed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "In the early 1900s Mary Mallon, a cook in New York, carried typhoid bacteria and felt well. She was kept apart on an island for more than 20 years. Other carriers were not held for so long. People still argue about whether she was treated fairly."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.1",
+   "value": "In 2022 a team in Boston led by Benjamin Bleier reported something about the nose. Cooling it by a few degrees weakened one of its defences against viruses."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.1.explanation",
+   "value": "Guinea pig experiments had shown that in dry air flu viruses survive longer and spread more easily between animals. Shaman and Kohn linked this to the winter peak in cool countries. Explaining the monsoon peak in the tropics is harder."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Cities that separated drinking water from waste water in the late 1800s and early 1900s saw deaths from cholera and typhoid fall steeply. This was years before antibiotics existed. The same fall has been recorded wherever piped, treated water has reached."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Studies read the genes of microbes on skin and in the gut. They find that members of one household, and their dogs, carry more similar microbe communities than strangers do. So the paths that germs use are busy all the time with harmless traffic."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For centuries most doctors in Europe and Asia held that epidemics came from miasma, a poison in bad air. The idea fitted what they saw, because illness was commonest in crowded, foul-smelling places. In 1847 in Vienna, Ignaz Semmelweis saw that mothers died far more often in the ward run by doctors than in the ward run by midwives. The doctors came straight from cutting open dead bodies. He made them wash their hands, and deaths fell. He could not say what the hands carried, and he was ignored. In 1854 cholera struck Soho in London. The doctor John Snow marked each death on a street map, helped by a local clergyman, Henry Whitehead, who knew the families. The marks crowded round one water pump in Broad Street. Workers at a nearby brewery, who drank beer and not pump water, are said to have stayed well. The pump handle was removed. Snow still could not show the cause. That year Filippo Pacini in Italy saw the cholera bacteria, but few took notice. In 1883 and 1884 Robert Koch studied cholera in Egypt and then in Kolkata. He found the same bacteria in patients and in the water of a Kolkata tank."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.when",
+   "value": "1847 to 1884"
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Spray and Cloth Test, the same squeeze usually left many spots up close and few at an arm's length. One layer of cloth cut the spots again. The spray never changed. Only the path between the bottle and the paper changed. So whether an illness arrives depends partly on the path between two people, and both people share that path."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We say 'she has a cold' and 'he gave me his cold', as if an illness were a thing owned by one person and handed over. That way of speaking puts the whole illness inside one body and leads to blame. The test shows that spreading happens along the path between bodies, and that path belongs to both."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "The bottle, the coloured water and the squeeze stayed the same. The spots on the paper usually fell as the distance grew, and fell again with each layer of cloth in front."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "Your breath goes out and other people's breath comes in, so what is in your body keeps changing with the people and places around you. Most of what passes through you is harmless. What you do with your hands, your cough and your window reaches people you will never meet."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_this_world",
+   "value": "Air, water, hands and insects join every body to every other. The same joins carry illness and carry the harmless microbes that help us. The world is one shared place, and health is a condition of that whole space."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.link",
+   "value": "Kayal's cold held a wedding, a bus and a creche. The teaching is about all things and the lesson is about one virus. The shape is the same: one thing traced back leads to everything around it."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.0.why_open",
+   "value": "Outbreak records show the pattern clearly. The cause may lie in the person's body, the number of germs they carry, their voice and breathing, or the room they were in. This is not settled, and it probably differs between illnesses."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.why_open",
+   "value": "For most germs, nobody has measured this number in people, because infecting volunteers on purpose is rarely allowed. Estimates come from animals and from a few careful human studies. They vary widely from one germ to another."
+  },
+  {
+   "op": "set",
+   "path": "story.text.22",
+   "value": "'And yet the viruses could already leave him on Sunday. Many in your pattern passed them on before they knew. Nobody gave. Everybody carried.'"
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.3",
+   "value": "The team may play up to 2 Barrier cards that day. A card that names the route cuts the spread number by 1. The number cannot go below 0. To cut a spread number of 1 down to 0 the team needs two cards that name the route, because no single habit is perfect. With only one fitting card, a spread number of 1 stays at 1."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Spray only coloured water, away from faces, eyes and screens. Use a bottle that has never held a cleaning product, and do not taste the water. Wipe up wet floor at once, because it is slippery."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.1.item",
+   "value": "a few drops of food colour, or a pinch of turmeric, to colour the water"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Colour the water. Add a few drops of food colour, or a pinch of turmeric, to the water in the bottle. Spray once onto scrap paper to check that coloured spots show up. If the bottle will not spray, use an old toothbrush. Dip it in coloured water and flick the bristles with your thumb towards the paper."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.materials.0.item",
+   "value": "a pinch of turmeric (haldi), a pinch of atta and 2 drops of cooking oil, mixed into a paste"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.safety",
+   "value": "The paste is made of kitchen things. Keep it away from eyes and do not taste it. Turmeric stains cloth and skin yellow for a day, so wear old clothes."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.do",
+   "value": "Mix a pinch of turmeric, a pinch of atta and 2 drops of cooking oil into a smooth paste. Make enough for four small dabs, each about the size of a pea."
+  },
+  {
+   "op": "append_text",
+   "path": "experiments.1.flow.1.parent",
+   "text": " If only two of you are at home, the child is A, the grown-up is B, and the child's other, clean hand is C."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.do",
+   "value": "Round 1. Put a dab on each palm of the child, left and right. Wash the left hand with water alone for 20 seconds, then wash the right hand with soap for 20 seconds and rinse. Use about half a mug of clean water for each hand. Dry both. Press each palm on its own white paper and label them. Round 2. Dab both hands again and swap: soap on the left and water alone on the right. Make two more prints."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.say",
+   "value": "Which print do you think will be lighter? Why do you think so?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.say",
+   "value": "What did soap do that water alone did not? Soap lifts the oil that the paste is stuck in. What does this test not tell us about real germs?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.parent",
+   "value": "The test shows that touch carries things and that rubbing with soap usually takes more off than water alone. It cannot show what happens to real germs, which are far too small to see. Scientists in studies of households found that soap at key moments cuts illness, and there is too little good evidence yet on ash."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.record",
+   "value": "Make a table of folds and layers. Then write what each number stands for if each ill person passes the germs to two other people."
+  },
+  {
+   "op": "append_text",
+   "path": "projects.0.flow.1.parent",
+   "text": " If few touches happen in 15 minutes, choose a busier place, such as a shared stairwell or a school corridor."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.safety",
+   "value": "A grown-up makes the hole with a nail or a pin and holds the bottle steady. Wipe up spilt water at once, because a wet floor is slippery."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.p",
+   "value": "Each ill person passes the germs to 4 others, starting from one. How many are newly ill in round 3?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.opts",
+   "value": [
+    "12",
+    "16",
+    "64"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.why",
+   "value": "Round 1 is 4, round 2 is 16 and round 3 is 64, because each round is 4 times the one before."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.p",
+   "value": "A town hands out soap, and the next month fewer children have a stomach illness. Does this prove the soap did it?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.a",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.why",
+   "value": "False. Other things may have changed at the same time, such as the season or the water supply. A trial that compares households with soap and households without it gives better evidence."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts.2",
+   "value": "Open windows trap germs inside the room"
+  },
+  {
+   "op": "insert",
+   "list": "quiz",
+   "after": "end",
+   "item": {
+    "t": "mcq",
+    "p": "Before lunch, Zara washes her hands with soap. Which link of the chain does this cut?",
+    "opts": [
+     "The way out of the body",
+     "The path across, from hands to food",
+     "The way in through skin with no cut"
+    ],
+    "a": 1,
+    "why": "Hands carry germs to food and to the mouth, so soap cuts the path across. If you chose the way in, remember that skin with no cut is a good wall.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.6",
+   "value": [
+    "Rubbing with soap for about 20 seconds takes more germs off hands than a quick rinse.",
+    true,
+    "Soap lifts the oil that germs stick to, and the rubbing needs a little time."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "jokes.3",
+   "value": {
+    "j": "What did the germ say when the soap arrived?",
+    "a": "'Things are getting out of hand!'"
+   }
+  },
+  {
+   "op": "set",
+   "path": "maths.0.explain",
+   "value": "The new cases in each round are 2, 4, 8, 16, 32. The total is 1 + 2 + 4 + 8 + 16 + 32 = 63. The total is always one less than double the latest round: 2 × 32 − 1 = 63."
+  },
+  {
+   "op": "set",
+   "path": "buy.1.plan",
+   "value": "Use a pinch of turmeric in the water, or a few drops of strong tea."
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Only the deep fields are written here. Every experiment is described on paper and has not been tried, so the Spray and Cloth Test is hedged with 'usually'. Use coloured water made with a few drops of food colour or a pinch of turmeric. Use plain newspaper or old notebook paper as the target. Use a clean spray bottle that has never held a cleaning chemical. If a home has no spray bottle, flick a wet old toothbrush with a thumb. Nothing in the lesson grows germs. No illness, food, place or group is blamed. The emergency number given is 112."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Sushruta Samhita lists illnesses that pass from person to person by touch, breath, eating together and sharing beds and clothes (recalled from memory, Nidana section; no verse given).",
+    "Kwok and others 2015: about 23 face touches an hour among medical students in Australia, nearly half to mouth, nose or eyes.",
+    "Measles viruses stay in room air for up to about two hours; about 12 to 18 people infected by one case where nobody is protected; about 95 in 100 must be protected.",
+    "Incubation: cold 1 to 3 days, flu about 2 days, chickenpox about 2 weeks; flu passes from about a day before symptoms, chickenpox from 1 to 2 days before the rash.",
+    "Ronald Ross, Secunderabad, 1897; bird malaria in Kolkata 1898; Nobel Prize 1902; assistants Mohammed Bux and Kishori Mohan Bandyopadhyay; patient Husein Khan; Grassi 1898 and the quarrel.",
+    "Sambhu Nath De, Kolkata, 1959, cholera toxin. Dilip Mahalanabis, 1971 refugee camps, ORS.",
+    "Semmelweis, Vienna, 1847. Luby and team, Karachi, about half as much diarrhoea and pneumonia in young children.",
+    "Wu Lien-teh's mask in the plague of 1910 to 1911; Peter Tsai and the charged N95 filter in the 1990s; N95 means at least 95 in 100 test particles.",
+    "Bangladesh trial: about 600 villages, about one-tenth fewer symptomatic cases. Cochrane review 2023 and the editor's statement.",
+    "239 scientists' letter, July 2020 (Morawska and Milton). Randall, Ewing, Marr, Jimenez 2021. The choir practice in the USA, March 2020: about 60 singers, two and a half hours.",
+    "Wells and Riley's guinea pig studies of tuberculosis ward air in the 1950s. Florence Nightingale, Notes on Nursing, 1859.",
+    "Haffkine's plague vaccine, Mumbai, 1897, tested on himself. Pulse Polio from 1995; last wild polio case in India 2011. Smallpox: India's last case 1975, world declared free 1980; coercion in the last phase of the campaign.",
+    "Pettenkofer drank cholera bacteria in 1892. About a quarter of people carry tuberculosis bacteria. RATIONS trial, Jharkhand, 2023, about 40 in 100 fewer new cases.",
+    "Sylvia Cremer's group on garden ants; hygienic behaviour in honeybees; mandrills grooming parasitised groupmates less.",
+    "Mary Mallon held for more than 20 years. WHO naming guidance of 2015. 'Quarantine' from forty days, Venice, 1300s CE.",
+    "Flu peaks in the monsoon in much of India, with a winter rise in the north. Bleier and team 2022; Shaman and Kohn 2009; Johnson and Eccles 2005.",
+    "James Reason's cheese model, 1990; Ian Mackay's version, 2020. Emanuel Goldman on surfaces, 2020. Strachan 1989; Rook's 'old friends'. Downes and Blunt 1877.",
+    "John Snow, Broad Street, 1854; Henry Whitehead; the brewery workers (told as 'said to have stayed well'); Pacini 1854; Koch in Egypt 1883 and in Kolkata 1884 (water tank).",
+    "Rabies first aid: wash the wound with soap and running water for 15 minutes.",
+    "Tirukkural chapter on medicine; Tattvartha Sutra of Umasvati on beings supporting one another; Thich Nhat Hanh on interbeing (all paraphrased, no verse numbers).",
+    "Abaluck trial: published in a journal in 2022 (first reported 2021). Mary Mallon: whether other carriers were held for as long. Shaman and Kohn 2009 and the guinea pig work it built on."
+   ]
+  }
+ ]
+}

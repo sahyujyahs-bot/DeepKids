@@ -1,0 +1,21 @@
+{
+ "unit": "sci.ecology.how-ecosystems-change.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.perspectives.1.explanation",
+   "value": "The Tolkappiyam describes several kinds of land, each called a tinai. For each land the book lists the season, the trees, the birds, the animals, the water, the people's work and the mood of its poems. A place and those who live there are named as one thing. Scholars date the book very differently. Some place it before the common era and some a few centuries after. About two thousand years ago is a rough guide, and it was long before the word 'ecosystem'."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Not re-checked online: Tansley 1935 and Clapham; soil formation rates; Spribille 2016; Ramakrishnan on jhum fallows; Mount St Helens lupin and gophers; Clements 1916, Connell and Slatyer 1977, Gleason 1926; Surtsey gulls timing; Nilgiri peat age; wattle, eucalyptus and pine dates; fewer than about 150 great Indian bustards.",
+    "Not re-checked online: Aparajita Datta's hornbill seedlings; Estes 1970s on sea otters; Mills, Soule and Doak 1993; tiger kills per year; Andaman spotted deer; tiger count of about 3,700 and Project Tiger numbers; Sariska and Panna; elephant 150 kg a day; Sekar and Sukumar; Jones, Lawton and Shachak 1994; Terborgh 1986; vulture decline above 95 percent; Frank and Sudarshan 2024 (about 1 lakh deaths a year, text says disputed).",
+    "Not re-checked online: Soliga fire account, the 1970s fire ban and 2011 rights; Ashoka's edict about 243 BCE; Lantana arrival date and Mungi 2020 (about 40 percent); Holling 1973; Mudappa and Raman restoration results; Auroville 1968; Jadav Payeng's forest size; Poorter recovery times; Elton 1930, Pauly 1995, Botkin 1990; Kuno cheetah details; Thoreau 1860 and Cowles 1890s; hornbill nest sealing.",
+    "Still uncertain by nature: the date of the Tolkappiyam (text now says scholars differ widely); the Silappatikaram palai passage is cited from standard textbooks and is worded 'by the usual account'; Board C result (about three plays in four; a hand count gives about 74 percent, the writer's count 79).",
+    "Paraphrases to check by a person: the Buddha's dependent arising and the Tao Te Ching line."
+   ]
+  }
+ ]
+}

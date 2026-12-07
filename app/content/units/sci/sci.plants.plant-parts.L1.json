@@ -282,13 +282,17 @@
      "items": [
       {
        "f": "Mango tree: roots",
-       "b": "Roots. They hold the mango tree in the ground and drink water."
+       "b": "Roots. They hold the mango tree in the ground and drink water.",
+       "img": {
+        "src": "media/cards/plant-parts-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mango tree: stem",
        "b": "Stem. The thick trunk holds the tree up and carries water to the leaves.",
        "img": {
-        "src": "media/cards/plant-parts-g1-0-01.jpg",
+        "src": "media/cards/plant-parts-L1-g1-0-01.jpg",
         "credit": "S.MORE, CC0, via iNaturalist"
        }
       },
@@ -296,7 +300,7 @@
        "f": "Mango tree: leaves",
        "b": "Leaves. They catch sunlight and make food for the whole tree.",
        "img": {
-        "src": "media/cards/plant-parts-g1-0-02.jpg",
+        "src": "media/cards/plant-parts-L1-g1-0-02.jpg",
         "credit": "Prasanta Hembram, CC0, via iNaturalist"
        }
       },
@@ -310,21 +314,33 @@
       },
       {
        "f": "Mango tree: fruit",
-       "b": "Fruit. The mango holds the seed and keeps the seed safe."
+       "b": "Fruit. The mango holds the seed and keeps the seed safe.",
+       "img": {
+        "src": "media/cards/plant-parts-L1-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Mango tree: seed",
-       "b": "Seed. The big stone inside the mango holds the seed. Put the stone in soil, and a new mango tree can grow."
+       "b": "Seed. The big stone inside the mango holds the seed. Put the stone in soil, and a new mango tree can grow.",
+       "img": {
+        "src": "media/cards/plant-parts-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Brinjal plant: roots",
-       "b": "Roots. Thin roots spread through the soil, hold on and drink."
+       "b": "Roots. Thin roots spread through the soil, hold on and drink.",
+       "img": {
+        "src": "media/cards/plant-parts-L1-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Brinjal plant: stem",
        "b": "Stem. The stem holds up the leaves and the brinjals, and carries water.",
        "img": {
-        "src": "media/cards/plant-parts-g1-0-07.jpg",
+        "src": "media/cards/plant-parts-L1-g1-0-07.jpg",
         "credit": "Jagdish Singh Negi, CC BY, via iNaturalist"
        }
       },
@@ -332,7 +348,7 @@
        "f": "Brinjal plant: leaves",
        "b": "Leaves. Big soft leaves catch sunlight and make food.",
        "img": {
-        "src": "media/cards/plant-parts-g1-0-08.jpg",
+        "src": "media/cards/plant-parts-L1-g1-0-08.jpg",
         "credit": "white_cheeked_barbet, CC BY, via iNaturalist"
        }
       },
@@ -340,7 +356,7 @@
        "f": "Brinjal plant: flower",
        "b": "Flower. A purple flower. Part of the flower grows into a brinjal.",
        "img": {
-        "src": "media/cards/plant-parts-g1-0-09.jpg",
+        "src": "media/cards/plant-parts-L1-g1-0-09.jpg",
         "credit": "Maya Lodhiyal, CC BY, via iNaturalist"
        }
       },
@@ -354,21 +370,33 @@
       },
       {
        "f": "Brinjal plant: seeds",
-       "b": "Seeds. Tiny flat seeds inside the brinjal. Each one can grow into a new plant."
+       "b": "Seeds. Tiny flat seeds inside the brinjal. Each one can grow into a new plant.",
+       "img": {
+        "src": "media/cards/plant-parts-L1-g1-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lotus: roots",
-       "b": "Roots. Thin roots hold the lotus in the mud at the bottom of a pond."
+       "b": "Roots. Thin roots hold the lotus in the mud at the bottom of a pond.",
+       "img": {
+        "src": "media/cards/plant-parts-L1-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lotus: stem",
-       "b": "Stem. Lotus stems grow along the mud under the water. People cook them and call them lotus root, but they are stems."
+       "b": "Stem. Lotus stems grow along the mud under the water. People cook them and call them lotus root, but they are stems.",
+       "img": {
+        "src": "media/cards/plant-parts-L1-g1-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lotus: leaves",
        "b": "Leaves. Big round leaves float on the water and catch sunlight.",
        "img": {
-        "src": "media/cards/plant-parts-g1-0-14.jpg",
+        "src": "media/cards/plant-parts-L1-g1-0-14.jpg",
         "credit": "Ashwin A, CC BY, via iNaturalist"
        }
       },
@@ -376,27 +404,39 @@
        "f": "Lotus: flower",
        "b": "Flower. A big pink or white flower that opens in the day.",
        "img": {
-        "src": "media/cards/plant-parts-g1-0-15.jpg",
+        "src": "media/cards/plant-parts-L1-g1-0-15.jpg",
         "credit": "Sindhu Haridas, CC BY, via iNaturalist"
        }
       },
       {
        "f": "Lotus: fruit",
-       "b": "Fruit. The lotus fruit is a flat seed head with many holes. Each hole holds one seed."
+       "b": "Fruit. The lotus fruit is a flat seed head with many holes. Each hole holds one seed.",
+       "img": {
+        "src": "media/cards/plant-parts-L1-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Lotus: seeds",
-       "b": "Seeds. Lotus seeds have a hard coat. Some stay alive for hundreds of years."
+       "b": "Seeds. Lotus seeds have a hard coat. Some stay alive for hundreds of years.",
+       "img": {
+        "src": "media/cards/plant-parts-L1-g1-0-17.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut palm: roots",
-       "b": "Roots. Thousands of thin roots hold the tall palm up in the wind."
+       "b": "Roots. Thousands of thin roots hold the tall palm up in the wind.",
+       "img": {
+        "src": "media/cards/plant-parts-L1-g1-0-18.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Coconut palm: stem",
        "b": "Stem. The tall trunk holds the leaves up high in the sun.",
        "img": {
-        "src": "media/cards/plant-parts-g1-0-19.jpg",
+        "src": "media/cards/plant-parts-L1-g1-0-19.jpg",
         "credit": "Анна Митрошенкова, CC BY, via iNaturalist"
        }
       },
@@ -422,7 +462,11 @@
       },
       {
        "f": "Coconut palm: seed",
-       "b": "Seed. Inside the hard shell is the seed: the white coconut and the coconut water. A new palm can grow from it."
+       "b": "Seed. Inside the hard shell is the seed: the white coconut and the coconut water. A new palm can grow from it.",
+       "img": {
+        "src": "media/cards/plant-parts-L1-g1-0-23.jpg",
+        "credit": "drawn for DeepKids"
+       }
       }
      ]
     }

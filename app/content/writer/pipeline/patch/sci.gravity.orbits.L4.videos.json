@@ -1,0 +1,38 @@
+{
+ "unit": "sci.gravity.orbits.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Why Are Astronauts Weightless?",
+    "channel": "Veritasium",
+    "mins": 4,
+    "youtube": "iQOHRKKNNLQ",
+    "why": "To see why astronauts float: they are falling with their spacecraft, and gravity is still strong up there."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Gravity: Newton's cannonball",
+    "channel": "SimuBoard",
+    "mins": 2,
+    "youtube": "zQMXE6acLB0",
+    "why": "To watch Newton's cannonball idea shown as a simple simulation, with a faster shot going into orbit."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Is This How Earth's Moon Was Formed? | Science's Greatest Mysteries",
+    "channel": "BBC Earth Science",
+    "mins": 4,
+    "youtube": "MG6oUDl0GLk",
+    "why": "To see the giant impact idea for how the Moon formed, and hear that scientists still argue about parts of it."
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "unit": "sci.planet-earth.structure-of-earth.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified after two searches, hot springs at Manikaran, Bakreshwar and Puga; granite about 2.7 and iron about 7.9 times water; olivine in the mantle; a fingernail growing about 3 millimetres a month.",
+    "Checked 2026-12-03: unverified after two searches, P waves about 6 and S waves about 3.5 kilometres per second near the surface; P waves cross the Earth in about twenty minutes (text says 'about').",
+    "Checked 2026-12-03: unverified after two searches, Varahamihira's earthquake chapter and its listed earlier views; Puranas on seven lower worlds; Kelvin's tidal argument 1860s; Verne 1864 (Halley's 1692 model was seen).",
+    "Checked 2026-12-03: unverified after two searches, Lalbagh rock about 3 billion years old; ocean floor no older than about 200 million years; mantle flow of a few centimetres a year; Swedish and Finnish land rising; Holmes about 1930.",
+    "Checked 2026-12-03: unverified after two searches, outer core hotter than 4,000 degrees; about a tenth of the core lighter substances; diamond anvil experiments; Earth about 4.5 billion years old; underground detectors in Japan and Italy and the half-of-heat estimate; inner core growing about a millimetre a year.",
+    "Checked 2026-12-03: unverified after two searches, magnetic pole moving tens of kilometres a year; Shen Kuo about 1088 CE; William Gilbert 1600; Blakemore 1975; two ideas on how birds sense the field; olive ridley nesting in Odisha; bar-headed geese.",
+    "Checked 2026-12-03: unverified after two searches, stiff outer shell about 100 kilometres; about a dozen large plates; Indian and Australian plates possibly splitting; Indian cities moving; Pacific plate 7 to 10 centimetres a year; W. Jason Morgan 1971; Foulger and Anderson's doubts; ammonite fossils in Spiti.",
+    "Checked 2026-12-03: unverified after two searches, Desulforudis: name from Jules Verne, very slow division; Thomas Gold 1992; upper limit for known microbes about 120 degrees Celsius.",
+    "Checked 2026-12-03: unverified after two searches, Qian Yuan 2023 on the two deep mantle regions; Song and Richards 1996; InSight and the liquid core of Mars, Mars field older than 3 billion years; heat flow under a tenth of a watt per square metre; Robert Stern; Samuel Warren Carey; the debate on the age of the inner core.",
+    "Checked 2026-12-03: unverified after two searches, Chandogya banyan seed teaching; Atharva Veda hymn to the Earth; sayings attributed to Heraclitus; India's national seismograph network, building-code zones, ONGC seismic surveys, pilgrims cooking rice at Manikaran, Panna diamond mines."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

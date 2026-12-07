@@ -1,0 +1,8 @@
+{
+ "unit": "sci.microorganisms.viruses.L4",
+ "ops": [
+  {"op": "set", "path": "videos.0", "value": {"title": "Influenza Animation", "channel": "XVIVO Scientific Animation", "mins": 3, "youtube": "oXzwtGFyBik", "why": "To see a flu virus stick to a cell, go inside, use the cell to make new viruses, and leave."}},
+  {"op": "set", "path": "videos.1", "value": {"title": "How Viruses Were Discovered", "channel": "Rational Thinker", "mins": 8, "youtube": "rMxeUWmcxMw", "why": "To follow the first virus hunters, who used filters before anyone could see a virus."}},
+  {"op": "set", "path": "videos.2", "value": {"title": "MICROORGANISMS Size Comparison - 3D", "channel": "MetaBallStudios", "mins": 2, "youtube": "h0xTKxbIElU", "why": "To see a virus, a bacterium and a human cell drawn to the same scale."}}
+ ]
+}

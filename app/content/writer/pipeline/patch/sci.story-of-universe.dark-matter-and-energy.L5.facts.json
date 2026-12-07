@@ -1,0 +1,42 @@
+{
+ "unit": "sci.story-of-universe.dark-matter-and-energy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "In the late 1960s the American astronomer Vera Rubin began measuring speeds across the Andromeda galaxy, our nearest large neighbour. She worked with Kent Ford, who had built a very sensitive instrument for splitting faint light into colours. They expected the speeds to drop towards the edge. The speeds stayed almost the same, right out to the faintest parts they could measure. By 1980 they had measured more than twenty galaxies. None of them fell away. On a graph, the line did not slope down. It ran flat, or even rose a little."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.1",
+   "value": "In 1948 Rubin asked about studying astronomy at Princeton University. Its graduate programme did not take women, and kept that rule until 1975. She studied elsewhere and did much of her work while raising four children."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "For a galaxy like ours, the unseen matter would need to be roughly ten times the mass of all the stars and gas, or more."
+  },
+  {
+   "op": "set",
+   "path": "terms.10.example",
+   "value": "In a galaxy like ours, the unseen matter would need to be roughly ten times the mass of the stars and gas, or more. Nobody has caught a single piece of it."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Hidden Coins test, you counted coins you never saw, from what they did to the see-saw. Astronomers weigh a galaxy in the same way, from how fast its stars go round. The weighing gives at least five times more matter than everything that shines or blocks light. So 'everything there is' and 'everything that can be seen' are two different lists. The list of what can be seen is the short one."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.p",
+   "value": "A surprising result such as flat galaxy speeds was checked in many galaxies before it was accepted. Why?"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: untested home effects, not web facts: the plastic-ruler balance within one coin, the bottle lens flipping words left to right, the fridge magnet and compass results, and the hand-worked see-saw stack positions (written with 'should' or worked by hand)"
+   ]
+  }
+ ]
+}

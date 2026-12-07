@@ -1,0 +1,9 @@
+{"unit":"sci.health.medicines-and-poisons.L4","ops":[
+{"op":"set","path":"explanations.0.examples.2","value":"The old Greek word 'pharmakon' could mean both a remedy and a poison."},
+{"op":"set","path":"playtest.verify","value":[
+"Checked 2026-12-03: unverified after repeated searches, the narrow safe range of the foxglove heart medicine (digoxin); stated as a general fact only, no figures given",
+"Checked 2026-12-03: unverified after repeated searches, the Greek word 'pharmakon' meaning both remedy and poison (text now says 'could mean')",
+"Checked 2026-12-03: unverified after repeated searches, birds being sickened by plain tiger butterflies and learning to avoid them (text now says 'may')",
+"Checked 2026-12-03: unverified after repeated searches, the Buddha's lute teaching to Sona as given in the Pali scriptures (told only as a teaching, no quoted wording)",
+"Checked 2026-12-03: unverified after repeated searches, the churning of the ocean with the poison rising first, in the Mahabharata and the Puranas (told as a story, not a claim of science)"
+]}]}

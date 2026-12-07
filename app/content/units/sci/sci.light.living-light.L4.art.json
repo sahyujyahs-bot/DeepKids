@@ -150,5 +150,9 @@
  "setup.p1.2": {
   "src": "media/img/sci.light.living-light.L4/setup.p1.2.webp",
   "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.light.living-light.L4/summary.webp",
+  "drawn": true
  }
 }

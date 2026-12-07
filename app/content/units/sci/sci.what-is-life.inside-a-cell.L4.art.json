@@ -154,5 +154,9 @@
  "setup.p1.3": {
   "src": "media/img/sci.what-is-life.inside-a-cell.L4/setup.p1.3.webp",
   "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.what-is-life.inside-a-cell.L4/summary.webp",
+  "drawn": true
  }
 }

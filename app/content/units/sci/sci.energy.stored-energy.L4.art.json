@@ -146,5 +146,9 @@
  "term.3": {
   "src": "media/img/sci.energy.stored-energy.L4/term.3.webp",
   "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.energy.stored-energy.L4/summary.webp",
+  "drawn": true
  }
 }

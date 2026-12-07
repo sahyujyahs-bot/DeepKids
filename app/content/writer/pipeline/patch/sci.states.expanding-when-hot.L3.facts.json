@@ -1,0 +1,25 @@
+{
+ "unit": "sci.states.expanding-when-hot.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Take a steel ruler one metre long and make it 10 degrees Celsius hotter. It grows by about a tenth of a millimetre, which is about the thickness of a sheet of paper. Now take a railway rail 13 metres long. On a winter dawn the rail may be at 10 degrees Celsius. In the summer afternoon sun it can reach about 60 degrees. That is 50 degrees hotter, and the rail grows by about 8 millimetres. A whole kilometre of rail would grow by about 60 centimetres. So the longer the thing, the more the small change matters."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.2",
+   "value": "The Eiffel Tower in Paris is made of iron. Estimates say it stands roughly 10 to 15 centimetres taller on a hot summer day than on a cold winter day. Nobody measures it every day, so this is an estimate."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "A puri puffs up mostly for a different reason, by the usual account. Water in the dough turns into steam, and steam takes up far more room than the water did."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "The sea is nearly 4 kilometres deep on average. If its upper layers get even a little hotter, the water takes up more room, and the only way to go is up. The level of the sea has risen by about 20 centimetres since the year 1900. Scientists who measure it say that about a third of the rise comes from sea water expanding. Most of the rest comes from ice on land melting and running into the sea. So the change that loosens a jar lid in a kitchen also acts on the whole ocean."
+  }
+ ]
+}

@@ -22,7 +22,11 @@ async function family({ trial = '2026-11-02T10:00:00Z', until = null, credits = 
     if (body.action === 'order') { const item = PACKS.find(p => p.credits === body.credits); st.orders.push({ kind: 'ai', item }); j = { key_id: 'rzp_test_x', order_id: 'order_' + st.orders.length, amount: item.inr * 100, currency: 'INR', what: item.credits + ' AI credits', email: 'parent@example.in', name: 'P' } }
     if (body.action === 'verify') { const o = st.orders[st.orders.length - 1]; st.credits += o.item.credits; st.history.unshift({ paid_at: '2026-10-26T10:00:00Z', amount: o.item.inr * 100, kind: 'ai', credits: o.item.credits }); j = { valid_until: st.until, trial_ends: st.trial, credits: st.credits } }
     if (body.action === 'subscribe') { const item = PRICES.find(p => p.months === body.months); st.orders.push({ kind: 'member', item }); j = { key_id: 'rzp_test_x', subscription_id: 'sub_1', what: 'DeepKids membership', email: 'parent@example.in', name: 'P' } }
-    if (body.action === 'subscribe_verify') { const o = st.orders[st.orders.length - 1], inTrial = new Date(st.trial) > new Date(NOW); st.sub = { status: inTrial ? 'authenticated' : 'active', months: o.item.months, inr: o.item.inr, current_end: inTrial ? null : '2026-11-26T10:00:00Z', cancel_at_period_end: false }; if (!inTrial) st.until = '2026-11-28T10:00:00Z'; j = { valid_until: st.until, trial_ends: st.trial, credits: st.credits } }
+    if (body.action === 'switch') { const item = PRICES.find(p => p.months === body.months); st.orders.push({ kind: 'member', item, switched: true }); j = { key_id: 'rzp_test_x', subscription_id: 'sub_2', what: 'DeepKids membership', email: 'parent@example.in', name: 'P' } }
+    if (body.action === 'subscribe_verify') { const o = st.orders[st.orders.length - 1], inTrial = new Date(st.trial) > new Date(NOW);
+      if (o.switched) st.sub = { status: 'authenticated', months: o.item.months, inr: o.item.inr, current_end: st.sub.current_end, cancel_at_period_end: false };   // the new plan waits for the day the old one ends
+      else { st.sub = { status: inTrial ? 'authenticated' : 'active', months: o.item.months, inr: o.item.inr, current_end: inTrial ? null : '2026-11-26T10:00:00Z', cancel_at_period_end: false }; if (!inTrial) st.until = '2026-11-28T10:00:00Z' }
+      j = { valid_until: st.until, trial_ends: st.trial, credits: st.credits } }
     if (body.action === 'cancel') { if (st.sub.status === 'active') st.sub.cancel_at_period_end = true; else st.sub.status = 'cancelled'; j = { ok: true } }
     route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(j) }) });
   await ctx.route('**/functions/v1/claude', async route => { const body = JSON.parse(route.request().postData()); st.claude.push(body.input);
@@ -72,12 +76,18 @@ async function setup(p) {
     await p.evaluate(() => document.querySelector('[data-act="billing"]').click()); await p.waitForTimeout(300);
     const t = await p.evaluate(() => document.querySelector('dialog[open]').textContent);
     check('the page lists the plans with prices', /Monthly[\s\S]*₹199/.test(t) && /Yearly[\s\S]*₹1,999/.test(t) && /renews by itself|renew/i.test(t));
-    check('the page says nothing is charged in the free week', /charged only when it ends/.test(t));
+    check('the page says ₹5 now sets up auto-pay (refunded) and the full price comes when the free week ends', /₹5 now sets up auto-pay and is refunded[\s\S]*full price is charged on[\s\S]*when your free time ends/.test(t));
     await p.evaluate(() => document.querySelector('[data-act="subscribe"][data-m="1"]').click()); await p.waitForTimeout(2500);
     check('subscribing in the free week made a monthly subscription', st.orders.at(-1)?.kind === 'member' && st.orders.at(-1).item.months === 1 && st.sub?.status === 'authenticated');
     await p.evaluate(() => openSheet({ mode: 'billing' })); await p.waitForTimeout(400);
     const t2 = await p.evaluate(() => document.querySelector('dialog[open]').textContent);
     check('the page says the free week ends and then ₹199 starts', /Free week ends[\s\S]*then ₹199 starts/.test(t2) && /Cancel subscription/.test(t2));
+    check('a monthly subscriber can switch to yearly, and is told what happens', /Yearly[\s\S]*₹1,999[\s\S]*Switch to yearly/.test(t2) && /Nothing extra is charged today[\s\S]*₹5, refunded[\s\S]*new plan starts on[\s\S]*when your free week ends/.test(t2));
+    await p.evaluate(() => document.querySelector('[data-act="switchplan"][data-m="12"]').click()); await p.waitForTimeout(2500);
+    check('switching asked for the yearly plan and the family is now on it', st.orders.at(-1)?.switched === true && st.sub?.months === 12 && st.sub.status === 'authenticated');
+    await p.evaluate(() => openSheet({ mode: 'billing' })); await p.waitForTimeout(400);
+    const t3 = await p.evaluate(() => document.querySelector('dialog[open]').textContent);
+    check('the page now says the free week ends and then ₹1,999 starts, with nothing more to switch to', /Free week ends[\s\S]*then ₹1,999 starts/.test(t3) && !/Switch to/.test(t3));
     await p.evaluate(() => document.querySelector('[data-act="cancelsub"]').click()); await p.waitForTimeout(800);
     check('cancelling in the free week stops it: nothing is charged', st.sub.status === 'cancelled');
     await p.evaluate(() => openSheet({ mode: 'billing' })); await p.waitForTimeout(400);
@@ -90,9 +100,24 @@ async function setup(p) {
     const t = await p.evaluate(() => document.querySelector('dialog[open]').textContent);
     check('it renews on a date, at ₹199 a month', /Renews[\s\S]*₹199 a month/.test(t));
     check('the payment is listed', /Monthly membership[\s\S]*₹199/.test(t));
+    check('it offers the yearly plan and says it starts the day this month ends', /Switch to yearly/.test(t) && /new plan starts on[\s\S]*when your current period ends/.test(t) && !/₹5 now sets up/.test(t));
+    await p.evaluate(() => document.querySelector('[data-act="switchplan"][data-m="12"]').click()); await p.waitForTimeout(2500);
+    await p.evaluate(() => openSheet({ mode: 'billing' })); await p.waitForTimeout(400);
+    const ty = await p.evaluate(() => document.querySelector('dialog[open]').textContent);
+    check('after switching, the page shows the yearly plan starting on the renewal date, and no second switch', st.sub.months === 12 && /Yearly starts[\s\S]*₹1,999 a year/.test(ty) && !/Switch to/.test(ty));
+    st.sub = { status: 'active', months: 1, inr: 199, current_end: '2026-11-26T10:00:00Z', cancel_at_period_end: false };
+    await p.evaluate(async () => { await DK_PLATFORM.refreshPlus(); openSheet({ mode: 'billing' }) }); await p.waitForTimeout(400);
     await p.evaluate(() => document.querySelector('[data-act="cancelsub"]').click()); await p.waitForTimeout(800);
     check('cancelling an active subscription keeps access to the period end', st.sub.cancel_at_period_end === true && /Ends[\s\S]*You keep everything until then/.test(await p.evaluate(() => document.querySelector('dialog[open]').textContent)));
   });
+  console.log('A4. a yearly member, or one whose plan is ending, has nothing to switch to');
+  await family({ trial: '2026-10-25T10:00:00Z', until: '2027-10-28T10:00:00Z', initialSub: { status: 'active', months: 12, inr: 1999, current_end: '2027-10-26T10:00:00Z', cancel_at_period_end: false } }, async (p) => { await setup(p);
+    await p.evaluate(async () => { await DK_PLATFORM.refreshPlus(); openSheet({ mode: 'billing' }) }); await p.waitForTimeout(400);
+    check('a yearly member sees no switch', !/Switch to/.test(await p.evaluate(() => document.querySelector('dialog[open]').textContent))) });
+  await family({ trial: '2026-10-25T10:00:00Z', until: '2026-11-28T10:00:00Z', initialSub: { status: 'active', months: 1, inr: 199, current_end: '2026-11-26T10:00:00Z', cancel_at_period_end: true } }, async (p) => { await setup(p);
+    await p.evaluate(async () => { await DK_PLATFORM.refreshPlus(); openSheet({ mode: 'billing' }) }); await p.waitForTimeout(400);
+    const t = await p.evaluate(() => document.querySelector('dialog[open]').textContent);
+    check('a plan that is ending offers Resume, not Switch, and the ₹5 note says the full price comes on the day it ends', !/Switch to/.test(t) && /Resume/.test(t) && /₹5 now sets up auto-pay[\s\S]*full price is charged on/.test(t)) });
   console.log('B. the free week is over');
   await family({ trial: '2026-10-25T10:00:00Z' }, async (p, st) => {
     const t = await p.evaluate(() => document.body.innerText);

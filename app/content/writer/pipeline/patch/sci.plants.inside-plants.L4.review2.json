@@ -1,0 +1,40 @@
+{
+ "unit": "sci.plants.inside-plants.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.explanation",
+   "value": "Plants gather information, weigh it, remember and choose among actions. That is what deciding means. A plant senses and responds without a brain, by other means."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.views.0.says",
+   "value": "Plants gather information, weigh it, remember and choose among actions. That is what deciding means. A plant does it without a brain, by other means."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "In 2007 Amedeo Alpi and 35 other plant scientists wrote that the name misleads. Plants sense and respond in rich ways, they said, but not with nerve cells or a brain-like centre. The society later changed its name to speak of plant 'signalling and behaviour'."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "J. C. Bose built an instrument called the crescograph in the early 1900s. It magnified plant growth many thousand times. He argued that plants respond to their surroundings as animals do."
+  },
+  {
+   "op": "set",
+   "path": "applications.3",
+   "value": "Scientists count the stomata on old leaves kept in museum collections, and on fossil leaves. This helps them estimate how much carbon dioxide was in the air long ago. Many plants made fewer pores when the air held more of the gas."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.do",
+   "value": "A grown-up cuts about 1 centimetre off the bottom of each stalk with a knife. Put about 10 to 15 drops of food colour in a cup with half a cup of water. The water should look dark. Stand one stalk in the coloured water. Stand the other in plain water as a comparison. Leave both in a bright place out of direct sun."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.do",
+   "value": "Dip four squares of paper towel in water. Squeeze each one with your hand in the same way, so that they are equally damp. Leave one bare. Put the others aside. Write what each stands for."
+  }
+ ]
+}

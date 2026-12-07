@@ -1,0 +1,10 @@
+{
+ "unit": "sci.energy.work-and-power.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Hold a full water bottle straight out at arm's length for one minute. Your arm aches, and yet in science you have done no work on the bottle, so why is that? In this lesson you lift a one-kilogram bottle slowly, then quickly, and find that the gain is the same but the watts are not. You find out what scientists mean by work and how it differs from energy. Then you read the watts on the appliances at home and see what one unit on the electricity bill really is."
+  }
+ ]
+}

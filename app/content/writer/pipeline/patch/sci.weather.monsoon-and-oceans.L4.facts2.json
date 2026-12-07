@@ -1,0 +1,12 @@
+{
+ "unit": "sci.weather.monsoon-and-oceans.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "Agumbe, in the Ghats of Karnataka, gets more than 7,000 millimetres. Ballari, farther east in the same state, gets only about 550 millimetres."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

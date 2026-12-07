@@ -1,0 +1,17 @@
+{
+ "unit": "sci.chemistry.reaction-energy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.21.examples.0",
+   "value": "A clay pot turning from grey to red in the potter's fire was the favourite example in these debates."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified after repeated searches, that fermenting idli batter is warmer than the room (no measurement found; general fermentation heat is accepted but not measured for batter; text says 'may be a little warmer')."
+   ]
+  }
+ ]
+}

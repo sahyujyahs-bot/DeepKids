@@ -14,5 +14,37 @@
  "intro": {
   "src": "media/img/sci.health.safe-at-home.L2/intro.webp",
   "drawn": true
+ },
+ "term.1": {
+  "src": "media/img/sci.health.safe-at-home.L2/term.1.webp",
+  "drawn": true
+ },
+ "term.2": {
+  "src": "media/img/sci.health.safe-at-home.L2/term.2.webp",
+  "drawn": true
+ },
+ "term.21": {
+  "src": "media/img/sci.health.safe-at-home.L2/term.21.webp",
+  "drawn": true
+ },
+ "term.22": {
+  "src": "media/img/sci.health.safe-at-home.L2/term.22.webp",
+  "drawn": true
+ },
+ "term.25": {
+  "src": "media/img/sci.health.safe-at-home.L2/term.25.webp",
+  "drawn": true
+ },
+ "term.27": {
+  "src": "media/img/sci.health.safe-at-home.L2/term.27.webp",
+  "drawn": true
+ },
+ "term.5": {
+  "src": "media/img/sci.health.safe-at-home.L2/term.5.webp",
+  "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.health.safe-at-home.L2/summary.webp",
+  "drawn": true
  }
 }

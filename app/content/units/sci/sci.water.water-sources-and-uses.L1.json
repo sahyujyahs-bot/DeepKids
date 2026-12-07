@@ -254,39 +254,75 @@
      "items": [
       {
        "f": "A girl drinking from a steel tumbler",
-       "b": "Drinking"
+       "b": "Drinking",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L1-g1-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A baby having a bottle of water",
-       "b": "Drinking"
+       "b": "Drinking",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L1-g1-0-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A grandmother drinking from a clay pot",
-       "b": "Drinking"
+       "b": "Drinking",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L1-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Rice boiling in a pot",
-       "b": "Cooking"
+       "b": "Cooking",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L1-g1-0-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Urad dal soaking for idli batter",
-       "b": "Cooking"
+       "b": "Cooking",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L1-g1-0-04.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Dal cooking in a pressure cooker",
-       "b": "Cooking"
+       "b": "Cooking",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L1-g1-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hands being washed under a tap",
-       "b": "Washing"
+       "b": "Washing",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L1-g1-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Plates being washed in the sink",
-       "b": "Washing"
+       "b": "Washing",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L1-g1-0-07.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Clothes soaking in a bucket",
-       "b": "Washing"
+       "b": "Washing",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L1-g1-0-08.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A child watering a tulsi pot",
@@ -298,7 +334,11 @@
       },
       {
        "f": "Rain falling on a rice field",
-       "b": "Plants"
+       "b": "Plants",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L1-g1-0-10.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "A money plant growing in a glass of water",
@@ -338,11 +378,41 @@
      "kind": "board",
      "title": "Five baskets to draw on a big sheet",
      "items": [
-      "A basket with a tumbler drawn on it: Drinking",
-      "A basket with a cooking pot: Cooking",
-      "A basket with a soap and bubbles: Washing",
-      "A basket with a leaf: Plants",
-      "A basket with a crow: Animals"
+      {
+       "f": "A basket with a tumbler drawn on it: Drinking",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L1-g1-1-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A basket with a cooking pot: Cooking",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L1-g1-1-01.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A basket with a soap and bubbles: Washing",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L1-g1-1-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A basket with a leaf: Plants",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L1-g1-1-03.jpg",
+        "credit": "drawn for DeepKids"
+       }
+      },
+      {
+       "f": "A basket with a crow: Animals",
+       "img": {
+        "src": "media/cards/water-sources-and-uses-L1-g1-1-04.jpg",
+        "credit": "avocat, CC BY, via iNaturalist"
+       }
+      }
      ]
     }
    ],

@@ -154,5 +154,9 @@
  "term.8": {
   "src": "media/img/sci.environment.pollution.L4/term.8.webp",
   "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.environment.pollution.L4/summary.webp",
+  "drawn": true
  }
 }

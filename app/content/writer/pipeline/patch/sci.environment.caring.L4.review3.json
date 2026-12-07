@@ -1,0 +1,117 @@
+{
+ "unit": "sci.environment.caring.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A school plants sixty saplings in July and takes a photograph. Next April, how many are alive, and who kept them alive? In this lesson you test three leafy sprigs. They show why a newly planted sapling needs steady water, and why India's tree-planting festival, Van Mahotsav, is held in the rains. You meet people who kept forests, lakes and streets well for a long time, from the women of Chipko to the workers who clean your street each morning. You also ask harder questions. Which tree belongs where? When does a place need no trees at all? Why is a place that belongs to everyone so easily left to no one?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.definition",
+   "value": "A shared place, also called a commons, is a place or a thing that many people and other living beings use. No one family owns it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.2",
+   "value": "In the high pastures of Switzerland, Ostrom found village rules from hundreds of years ago. They set how many cows each family could send to the shared meadow."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "In 1730, soldiers came to the village of Khejarli in Rajasthan to cut khejri trees for a king's building. The Bishnoi people of the village hold that no green tree should be cut. By the Bishnoi account, a woman named Amrita Devi held a tree and refused to move. She was killed, and 363 villagers died the same way before the cutting was stopped. In 1973, in Chamoli in the Himalaya, villagers stopped a company from felling trees by standing against them. By the usual account, in 1974 the men of Reni village were away. Gaura Devi led about 27 women, who stood by the trees until the cutters left. The women needed that forest every day for firewood, fodder and water."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.1",
+   "value": "A sprig under an upturned bowl with a wet cloth beside the sprig should stay fresh much longer than a sprig in open air. No water touches its stem."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "In the Nilgiris, plantations of tea, wattle and eucalyptus look green from far away. They hold fewer kinds of local birds than the native shola forest beside them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "You carry a cloth bag, water a sapling and pick up litter. Does that change anything, when millions of packets are made every day? People who think hard about this disagree. Some say that every large change began with a few people acting. Others say that asking families to be careful lets governments and large companies avoid their own part. A third group says both layers are needed, and that they feed each other. A lane that cleans up together can also go to the ward office together. It can ask for a bin and a collection time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "Wangari Maathai began with seven saplings in Kenya in 1977. The women's groups of her Green Belt Movement went on to plant tens of millions of trees. They also pressed their government to protect public forests and parks."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.0.explanation",
+   "value": "Planting a tree is a small act that ordinary people can do with their own hands. Doing it together teaches them that they can also stand up for their rights."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Mangroves are trees that grow in salty mud where a river meets the sea. After the great cyclone that struck Odisha in 1999, the economists Saudamini Das and Jeffrey Vincent compared several hundred villages. Villages with wider mangroves between them and the sea had clearly fewer deaths. This held even after the height of the land and the distance from the coast were taken into account. Their study was published in 2009."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Ashoka's Pillar Edict 7, cut into stone in about 242 BCE, says that he had banyan trees planted along the roads. They gave shade to people and other animals. It also says he had mango groves planted and wells dug at regular distances. The edict can still be read on the Delhi-Topra pillar."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.text",
+   "value": "Where local people have the right to manage a forest, the forest is often kept as well as forest managed only by the state, or better."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Researchers have compared community-managed and state-managed forests in many countries, including India and Nepal. In 2011 Luciana Porter-Bolland and others compared published studies of tropical forests. On average, community forests lost tree cover more slowly than strictly protected areas."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.3.q",
+   "value": "A person planted a forest, and now elephants, deer and fungi live there as they choose. Is there any difference left between that forest and a wild one?"
+  },
+  {
+   "op": "set",
+   "path": "big_questions.4.q",
+   "value": "Is it fair to ask a family with little to buy and no waste collection to follow the same rules as a family that buys much and has a van at the door?"
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For much of the 1900s, many experts held that a shared place could not look after itself. In 1968 the scientist Garrett Hardin gave the idea a name, 'the tragedy of the commons'. It was easy to believe. Anyone could point to an overgrazed field or a dirty river. In some places, governments used the idea to take forests and pastures away from the villages that had used them. They placed the land under an office or a private owner. An American scholar, Elinor Ostrom, did not start from the theory. She and her students went to look. They studied water channels in Nepal and Spain, mountain meadows in Switzerland, and village forests in Japan and India. Many had been shared for hundreds of years and were in good health. In the healthy ones, the users had made rules, watched each other and settled quarrels nearby. Her book 'Governing the Commons' came out in 1990, and in 2009 she won the Nobel Prize in economics. In India, by the usual account, the women of Chipko had made the same point with their own bodies in the 1970s. The people nearest a forest are often its most careful keepers."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We say 'we planted a tree' as if a tree were a finished thing that can be put in a place, like a pole. That way of speaking lets us count saplings on one day and walk away. The test shows that a plant's life is a steady exchange with water, air and soil. So the planting is only the first hour of the work."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "A sapling cannot be alive alone. The fine roots need wet soil, the leaves need damp air, and for three years someone or something must bring the water. A shared place works the same way at a larger size. The tank, the grove and the street stay healthy only while care keeps arriving from many hands. So the edge we draw between 'the tree' and 'the place', and between 'my home' and 'the street', is thinner than it looks. Some people hold that consciousness is the one ground from which the tree, the rain and the carer all arise. They say caring is that ground looking after itself. Many scientists would not take this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.why_open",
+   "value": "Estimates differ many times over. They depend on how much land is truly free and how many saplings live. They also depend on how fast the trees grow in a hotter world, and whether fires and droughts release the carbon again."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.2.title",
+   "value": "Score sheet, to copy by hand: one row for each year, showing the danger cards, the saplings lost and the saplings alive for each player"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.p",
+   "value": "The wood of a tree is built mostly from the soil in the ground."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.p",
+   "value": "Two lanes are equally hot at noon. Only one has a neem tree. Why is the lane with the neem cooler?"
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

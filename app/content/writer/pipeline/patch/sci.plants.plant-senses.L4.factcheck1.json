@@ -1,0 +1,57 @@
+{
+ "unit": "sci.plants.plant-senses.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "What travels down from the tip? In 1928 Frits Went, a young Dutch scientist, cut the tips off oat seedlings and stood them on small blocks of jelly for an hour. Then he threw the tips away. He placed a jelly block on one side of a cut seedling, in the dark. The seedling bent away from the block, as if lit from that side. Something had soaked from the tips into the jelly. The substance came to be called auxin, from a Greek word for 'to grow'. When light falls from one side, more auxin gathers on the shady side. The cells there grow longer, and the shoot curves to the light."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Until the late 1800s, most botanists explained a shoot's bend to light very simply. Light acts directly on the stem. The lit side is slowed or dried by the light, the shaded side grows on, and so the stem curves. It fitted what anyone could see, since the light falls on the stem and the stem is what bends. In 1880 Charles Darwin, then 71, and his son Francis published experiments with caps and collars on grass seedlings. They concluded that the tip senses the light and sends an influence down to the part that bends. The leading plant scientist of Europe, Julius Sachs in Germany, was scornful of the idea. But others followed the clue. Between 1910 and 1919, Peter Boysen-Jensen in Denmark and Árpád Paál in Hungary showed that the influence could pass through a slice of jelly and not through a sheet of mica, a thin mineral. So it had to be a chemical. In 1928 Frits Went in the Netherlands caught the chemical in jelly blocks. It came to be called auxin. He is reported to have done much of the work at night, around his army service."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "A vibration is a kind of touch, so perhaps it is not strange that plants respond to some. The chewing recordings in an earlier card are one case. In 2019 a team led by Lilach Hadany in Israel played the hum of a flying bee to evening primrose flowers. Within three minutes the flowers' nectar was sweeter. In 2023 the same group put microphones near tomato and tobacco plants in a quiet box. Plants that were dry or had a cut stem gave off clicks, roughly 10 to 35 an hour depending on the plant, too high for human ears. Well-watered plants gave almost none."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "More than fifteen kinds of thing sensed by plants (the usual figure in books by Chamovitz and Mancuso)",
+    "Touch-me-not: folds in one or two seconds, reopens in ten to twenty minutes, signal at about 2 to 3 cm per second. Regional names",
+    "Venus flytrap: three or four hairs per half, second touch within about half a minute, closing in about a tenth of a second. Burdon-Sanderson 1873 at Darwin's request. Hedrich's team 2016 and about five touches",
+    "Yokawa and colleagues 2018 on ether and other anaesthetics",
+    "Darwins 1880: canary grass, caps of blackened glass or foil, clear caps, covered bases, tips cut off",
+    "Went 1928 (jelly blocks, oat seedlings; the Wuchsstoff name and the army-service detail). Boysen-Jensen and Paal, 1910 to 1919. Cholodny. Auxin first purified from human urine in the 1930s",
+    "Doubts about the auxin account from the 1970s",
+    "Phototropins found in the 1990s in Winslow Briggs's laboratory. About a dozen photoreceptors in thale cress, four or five light-sensing molecules in human eyes. Red and far-red control of lettuce seed sprouting",
+    "Ballaré and colleagues 1990 in Argentina",
+    "Garner and Allard 1920. Night-break finding. Chailakhyan and florigen in the 1930s, the protein identified in 2007",
+    "Old South Indian rice kinds flowering as nights lengthen. Growers lighting chrysanthemum fields. Kurinji flowering once in twelve years",
+    "Androsthenes about 325 BCE and tamarind. De Mairan 1729. Rain tree's Tamil name. Harmer's team 2016 on sunflowers",
+    "Knight 1806 and the water wheel. Roots on the International Space Station",
+    "Haberlandt and Nemec 1900. Starchless thale cress. Wayne and Staves's pressure idea",
+    "Dietrich and colleagues 2017. Darwin's 'root-brain' paragraph. Baluška and Mancuso",
+    "Darwin on passionflower tendrils: a milligram or two, within half a minute, raindrops ignored. Fukano and Yamawo 2015",
+    "Toyota and Gilroy 2018: about 1 mm per second, glutamate. Appel and Cocroft 2014. Tomato leaf defence",
+    "Bose: the reported three-year salary protest, instruments built by Kolkata craftsmen, Abala Bose, Bose Institute 1917",
+    "Crescograph: two levers, about 10,000 times, smoked glass, the magnetic version said to reach a crore times. The sum of one four-thousandth of a millimetre per second for 2 cm a day",
+    "Resonant recorder: vibrating pointer, about a tenth of a second delay in the touch-me-not, the telegraph plant, the spasm near 60 degrees Celsius, the 1913 book",
+    "1901: London demonstrations, the reported holding back of the Royal Society paper (sources describe opposition and a priority dispute with Waller). Bose's rejected theory of how water rises. Shepherd 2005",
+    "Bose's closing words at the Royal Institution in May 1901, as paraphrased",
+    "Nerve speeds up to about 100 metres per second, plant signals millimetres to centimetres per second, mostly in phloem. Brenner and others 2006. Alpi and 35 others 2007. Sponges and Paramecium",
+    "Hadany's team: 2019 evening primrose within three minutes (the 2023 click rate is now stated as about 10 to 35 an hour)",
+    "Rooting powder as man-made auxin. Space station lettuce since 2014 under red and blue lamps. Mazzolai's robot root. 2,4-D. Stanford vine robot 2017",
+    "Agreed cards: Atamian and Harmer 2016 (five times the visits), Jaffe 1973 and Braam and Davis 1990, phytochrome B as a heat sensor 2016 (Wigge, Casal)",
+    "Jensen and colleagues 2011 on touch-me-nots in dim light. Subrata Dasgupta on Bose. Aristotle on plants",
+    "Julius Sachs's scorn for the Darwins. Went doing army service by day. Darwin aged 71 in 1880",
+    "Mahabharata, Shanti Parva, Bhrigu and Bharadvaja on trees, as paraphrased. Acharanga Sutra, first book, on plants, as paraphrased",
+    "Taiz and seven others 2019",
+    "Story: betel growing near Sholavandan, the custom of not plucking after sunset, signal 'faster than an ant walks'"
+   ]
+  }
+ ]
+}

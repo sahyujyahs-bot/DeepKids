@@ -1,0 +1,38 @@
+{
+ "unit": "sci.sky.stars-and-galaxies.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Light seconds, light years, light centuries: How to measure extreme distances",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "Op3AYaJc0Xw",
+    "why": "To see how astronomers measure the distance to stars with light, and why a light-year is a distance and not a time."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Life Cycle of a Star | KS2 Science",
+    "channel": "STEM and Beyond",
+    "mins": 3,
+    "youtube": "ulGlZqwbVdw",
+    "why": "To see a star born in a cloud, shine for a long time, and end as a small white dwarf."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Ancient astronomy and modern technology combine to tell stories of the night sky",
+    "channel": "ABC Australia",
+    "mins": 3,
+    "youtube": "mcqVvqr9hk4",
+    "why": "To hear how people in Australia tell stories about the stars, and how old sky knowledge is still used today."
+   }
+  }
+ ]
+}

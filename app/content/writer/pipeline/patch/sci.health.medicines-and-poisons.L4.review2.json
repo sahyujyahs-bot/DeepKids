@@ -1,0 +1,30 @@
+{
+ "unit": "sci.health.medicines-and-poisons.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "story.text.7",
+   "value": "A man by the gate spoke up. He was a farmer from a village nearby, come to sell coconuts. 'My brother was bitten by a krait in his sleep,' he said. 'The hospital was far, and we lost him. You will not make me love them.'"
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.definition",
+   "value": "India officially recognises modern medicine. It also recognises older systems: Ayurveda, Siddha, Unani, Sowa-Rigpa, yoga and naturopathy, and homeopathy. They differ in their ideas of the body and in how far their remedies have been tested."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "Oral rehydration solution was proved in the field by Dilip Mahalanabis among refugees near Kolkata in 1971. It has saved crores of children with diarrhoea. An earlier report of a similar mixture, by Hemendra Nath Chatterjee of Kolkata in 1953, was largely overlooked."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Before the thalidomide disaster, many doctors thought the womb shielded the baby from most medicines. In 1961 two doctors, Widukind Lenz in Germany and William McBride in Australia, linked thalidomide to harmed babies. That ended the belief. Medicines are now labelled for safety in pregnancy."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.do",
+   "value": "Try a creative fix. Cover the bottle in dark paper. Add a rough patch of sandpaper or bubble wrap, so that the bottle feels different from a drink bottle. Add spikes made of card. Give it an odd shape, such as a flat-sided cardboard sleeve. Write 'model, empty' on the base."
+  }
+ ]
+}

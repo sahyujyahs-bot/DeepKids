@@ -1,0 +1,80 @@
+{
+ "unit": "sci.health.medicines-and-poisons.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.0.who",
+   "value": "The Charaka Samhita, a founding text of Ayurveda, put together about 2,000 years ago, by the usual dating"
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Not every poisoning is sudden. The body clears some substances so slowly that small daily amounts pile up. Lead is one. Lead from old paint, some factory waste and some coloured powders can enter a child bit by bit and harm the growing brain. In the early 1980s, the skin doctor K. C. Saha in Kolkata saw villagers with dark spots and hard patches on their skin. He traced them to arsenic, a poison that occurs naturally in some rocks, in water from deep hand-pumps. The chemist Dipankar Chakraborti then tested tens of thousands of water samples from wells across West Bengal. The water looked and tasted clean. The harm came from drinking it for years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "A plant cannot run from a caterpillar. Many plants defend themselves with chemicals that upset the body of an animal who eats them. In a small dose, some of these chemicals do something useful in a human body. Healers found many of them by long experience. Ayurvedic texts describe the root of sarpagandha for calming the mind. In 1949 the Mumbai heart doctor Rustom Jal Vakil reported careful tests showing that it lowered high blood pressure, and a medicine was made from it. In China in the early 1970s, Tu Youyou searched old remedy books for a cure for malaria. A handbook written about 1,700 years ago gave her the clue to prepare a wormwood plant with cold water. The medicine she found has saved lakhs of lives."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Your body learns to fight a germ by meeting that germ. A vaccine lets the body learn without the danger of the illness. Here the dose idea returns in a new form. A whole, living smallpox virus could kill. A weakened relative, or a harmless piece, gives the lesson without the disease. Long before modern vaccines, people in India, China, Africa and Turkey protected children against smallpox by scratching in a little matter from a mild case. In 1796 the English doctor Edward Jenner tested a safer method, using the milder cowpox. Smallpox was declared gone from the whole world in 1980. India has had no new polio case since January 2011."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.3.explanation",
+   "value": "Homeopaths hold that a substance diluted many times over still carries a healing effect, and many patients report feeling better. Large reviews, such as one by Australia's medical research council in 2015, found no reliable evidence that it works for any health condition. Chemists add that at the usual dilutions not one molecule of the starting substance is left."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.against",
+   "value": "Large reviews of trials have found no reliable evidence that it works better than a dummy pill. Chemistry and physics give no way for water to keep a healing effect of something no longer in it. The danger is that a serious illness may go without effective treatment."
+  },
+  {
+   "op": "set",
+   "path": "terms.32.meaning",
+   "value": "A system of medicine begun in Germany in 1796, which uses very diluted substances. Large reviews have found no reliable evidence that it works better than a dummy pill."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.2",
+   "value": "Parthenium, a weed with small white flowers that has spread across India, gives many people an itchy skin rash."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "A cobra is venomous: the venom is pushed in through hollow teeth. A toad is poisonous: glands in the skin ooze a bitter substance that sickens an animal who bites the toad. India has roughly 300 kinds of snakes by the usual count, and most are harmless to people. Four cause most serious bites: the spectacled cobra, the common krait, Russell's viper and the saw-scaled viper. A snake makes venom to catch food such as rats, and bites a person only when stepped on, grabbed or cornered. Snakes eat the rats who eat stored grain, so farmers gain from them. The rule is the same as for plants. Look from a distance. Never touch, even a snake who seems dead."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "A large study of deaths across India, the Million Death Study, estimated about 58,000 snakebite deaths a year from 2000 to 2019. Other estimates are lower. Most of them live in villages far from a hospital. With quick hospital care, most bitten people recover, which is why the steps below matter."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "People are not the only animals who know about doses. In 1987, in Tanzania, the scientist Michael Huffman and the tracker and healer Mohamedi Seifu Kalunde watched a sick chimpanzee. She chewed the bitter inside of a shrub that chimpanzees normally avoid, and by the next day she had recovered. People of the region use the same plant for stomach troubles. In India, the caterpillar of the plain tiger butterfly feeds on erukku, the milkweed whose sap is poisonous. The caterpillar stores some of the poison, and the grown butterfly can keep it. A bird who eats one may be sickened and may learn to leave the orange wings alone. The slow loris of North-east India is one of the very few venomous mammals."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.examples.0",
+   "value": "In 2024 scientists reported a wild orangutan in Indonesia, named Rakus. He chewed the leaves of a healing vine and pressed the paste on a wound on his face. The wound closed within days, and a month later only a faint scar was left."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.examples.2",
+   "value": "Several harmless Indian butterflies have wings that copy the plain tiger's pattern, and birds often avoid them too."
+  },
+  {
+   "op": "set",
+   "path": "spotted.5.text",
+   "value": "If you see a plain tiger butterfly, look at her orange wings from a distance. Notice that she flies slowly. A bird who eats one may be sickened by the poison stored from her caterpillar's plant, and may learn to avoid her."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of history, in most lands, people sorted substances into two kinds: remedies, which were good, and poisons, which were evil in themselves. It was believable, because hemlock killed and honey did not. A second belief went with it: if a little medicine helps, more will help faster. Healers who worked with strong plants knew better. About 2,000 years ago the Charaka Samhita taught that a poison rightly used becomes a medicine. About 1538 Paracelsus, attacked for giving patients mercury, answered that only the dose makes a thing a poison. In 1785 the English doctor William Withering published about ten years of patient records on foxglove, a remedy he had learnt of from a village woman healer. He showed how close the helpful dose lay to the harmful one. In 1814 Mathieu Orfila, in Paris, tested poisons step by step on animals and founded toxicology. In 1960 and 1961 Frances Kelsey's refusal to pass thalidomide showed that every new medicine must prove its safe dose before it is sold."
+  }
+ ]
+}

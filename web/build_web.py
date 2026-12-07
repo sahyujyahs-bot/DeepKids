@@ -6,7 +6,7 @@ Reads app/build/template.html (the app after all UI patches) and app/build/data.
 and writes web/public/: index.html, app.js, data.json, platform.js, sw.js, manifest, icons, _headers.
 web/public/config.js is written once with empty values; fill it in (see web/SETUP.md) and it is never overwritten.
 """
-import hashlib, json, os, re, shutil
+import hashlib, json, os, re, shutil, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WEB = os.path.join(ROOT, 'web')
@@ -37,6 +37,10 @@ for a, b in WORDS:
 head = head.replace('<meta name="claude:viewport-fit-sides" content="cover">', '')
 
 
+# the welcome screen is drawn by script, so the same words also sit in the page as plain text for crawlers that don't run script
+LANDING = open(os.path.join(WEB, 'src/landing.html')).read()
+head = head.replace('<title>DeepKids Gurukul</title>', '<title>DeepKids Gurukul: the homeschooling app for Indian families</title>')
+
 app_hash = hashlib.sha256(script.encode()).hexdigest()[:10]
 data_hash = hashlib.sha256(DATA.encode()).hexdigest()[:10]
 # the sign-in layer is cached by this number too, so a change to it must change the number
@@ -45,11 +49,26 @@ build = app_hash + data_hash[:4] + plat_hash
 
 os.makedirs(os.path.join(PUB, 'icons'), exist_ok=True)
 open(os.path.join(PUB, 'app.js'), 'w').write(script)
-open(os.path.join(PUB, 'data.json'), 'w').write(DATA)  # plain JSON: the browser reads it about three times faster than the same thing as script
+# The site host refuses any file over 25 MB and the content is now about that size, so the lesson list (`items`, the bulk)
+# goes in parts of about 6 MB (data-items-<n>.json) and data.json keeps the rest; platform.js joins them back
+for f in os.listdir(PUB):
+    if re.fullmatch(r'data-items-\d+\.json', f): os.remove(os.path.join(PUB, f))
+_d = json.loads(DATA)
+_items, _d['items'] = _d['items'], []
+_parts, _cur, _size = [], [], 0
+for it in _items:
+    _j = json.dumps(it, separators=(',', ':'), ensure_ascii=False)
+    if _cur and _size + len(_j) > 6_000_000: _parts.append(_cur); _cur, _size = [], 0
+    _cur.append(it); _size += len(_j)
+if _cur: _parts.append(_cur)
+for n, part in enumerate(_parts):
+    open(os.path.join(PUB, f'data-items-{n}.json'), 'w').write(json.dumps(part, separators=(',', ':'), ensure_ascii=False))
+open(os.path.join(PUB, 'data.json'), 'w').write(json.dumps(_d, separators=(',', ':'), ensure_ascii=False))  # plain JSON: the browser reads it about three times faster than the same thing as script
 shutil.copy(os.path.join(WEB, 'src/platform.js'), os.path.join(PUB, 'platform.js'))
 shutil.copy(os.path.join(ROOT, 'app/content/welcome.json'), os.path.join(PUB, 'welcome.json'))  # the sign-in page's slides: the same list the app uses
 shutil.copy(os.path.join(WEB, 'src/about.html'), os.path.join(PUB, 'about.html'))  # a public page that says what the app is, for search engines and people
 shutil.copy(os.path.join(WEB, 'src/faq.html'), os.path.join(PUB, 'faq.html'))  # the questions parents ask, answered in plain text
+shutil.copy(os.path.join(WEB, 'src/404.html'), os.path.join(PUB, '404.html'))  # a real 'not found' page: without one the host answers every unknown address with the app's home page
 shutil.copy(os.path.join(WEB, 'src/llms.txt'), os.path.join(PUB, 'llms.txt'))  # a plain summary of the site for AI tools
 shutil.copy(os.path.join(WEB, 'src/privacy.html'), os.path.join(PUB, 'privacy.html'))  # linked from Google sign-in's consent screen
 shutil.copy(os.path.join(WEB, 'src/terms.html'), os.path.join(PUB, 'terms.html'))  # the rules for using the app, linked beside the privacy page
@@ -122,8 +141,9 @@ index = f'''<!doctype html>
 </head>
 <body>
 <div id="dkLoading">DeepKids Gurukul is opening…</div>
+{LANDING}
 {body}
-<script>window.DK_BUILD="{build}";window.DK_APPV="{app_hash}";window.DK_DATAV="{data_hash}"</script>
+<script>window.DK_BUILD="{build}";window.DK_APPV="{app_hash}";window.DK_DATAV="{data_hash}";window.DK_ITEMPARTS={len(_parts)}</script>
 <script src="/config.js?v={build}"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
 <script src="/platform.js?v={build}"></script>
@@ -144,7 +164,11 @@ manifest = {
     ],
 }
 open(os.path.join(PUB, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nSitemap: https://app.deepkids.in/sitemap.xml\n')
-open(os.path.join(PUB, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://app.deepkids.in/</loc></url><url><loc>https://app.deepkids.in/about.html</loc></url><url><loc>https://app.deepkids.in/faq.html</loc></url><url><loc>https://app.deepkids.in/privacy.html</loc></url></urlset>\n')
+# a public preview page for every unit (web/unit_pages.py) and a hub at /learn/, then the 50 how-and-why question pages (web/howandwhy_pages.py); all of them go in the sitemap
+sys.path.insert(0, WEB)
+import unit_pages, howandwhy_pages, printables_pages, curriculum_pages
+SITEMAP = ['/', '/about', '/faq', '/privacy', '/terms'] + unit_pages.build(PUB) + curriculum_pages.build(PUB) + howandwhy_pages.build(PUB) + printables_pages.build(PUB)
+open(os.path.join(PUB, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>https://app.deepkids.in{u}</loc></url>' for u in SITEMAP) + '</urlset>\n')
 open(os.path.join(PUB, 'manifest.webmanifest'), 'w').write(json.dumps(manifest, indent=1))
 
 # Icons: every icon, the tab icon included, shows all of IAm (iam.webp, seated with the book), centred with room
@@ -179,7 +203,7 @@ open(os.path.join(PUB, '_headers'), 'w').write('''/*
   Cache-Control: no-cache
 /app.js
   Cache-Control: public, max-age=31536000, immutable
-/data.json
+/data*.json
   Cache-Control: public, max-age=31536000, immutable
 /platform.js
   Cache-Control: public, max-age=31536000, immutable

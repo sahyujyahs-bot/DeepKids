@@ -1,0 +1,644 @@
+{
+ "units": {
+  "sci.animals.animals-around-us.L2": {
+   "videos": [
+    {
+     "title": "Plants and Animals Live Together",
+     "channel": "NCERT OFFICIAL",
+     "youtube": "-A8GBNBz7eM",
+     "mins": 7,
+     "pitch": "on level",
+     "matches": "The official NCERT reading of the chapter."
+    }
+   ],
+   "links": []
+  },
+  "sci.animals.animals-around-us.L3": {
+   "videos": [
+    {
+     "title": "Plants and Animals Live Together",
+     "channel": "NCERT OFFICIAL",
+     "youtube": "-A8GBNBz7eM",
+     "mins": 7,
+     "pitch": "on level",
+     "matches": "The official NCERT reading of the chapter."
+    }
+   ],
+   "links": []
+  },
+  "sci.body.body-parts.L3": {
+   "videos": [
+    {
+     "title": "Our Amazing Body",
+     "channel": "Periwinkle",
+     "youtube": "_S83_yGbMq4",
+     "mins": 16,
+     "pitch": "on level",
+     "matches": "Body parts and how to look after them, Grade 3."
+    }
+   ],
+   "links": []
+  },
+  "sci.body.digestion.L4": {
+   "videos": [
+    {
+     "title": "How the digestive system works",
+     "channel": "Nemours KidsHealth",
+     "youtube": "VwrsL-lCZYo",
+     "mins": 5,
+     "pitch": "on level",
+     "matches": "Clear, reputable explainer of digestion."
+    },
+    {
+     "title": "Digestive system",
+     "channel": "Peekaboo Kidz",
+     "youtube": "ZBZWgrfZFbU",
+     "mins": 4,
+     "pitch": "on level",
+     "matches": "Child-friendly tour of the digestive system."
+    },
+    {
+     "title": "Digestive system",
+     "channel": "Amoeba Sisters",
+     "youtube": "1UvuBYUbFk0",
+     "mins": 9,
+     "pitch": "on level",
+     "matches": "Detailed, friendly explainer of digestion."
+    }
+   ],
+   "links": []
+  },
+  "sci.body.digestion.L5": {
+   "videos": [
+    {
+     "title": "How the digestive system works",
+     "channel": "Nemours KidsHealth",
+     "youtube": "VwrsL-lCZYo",
+     "mins": 5,
+     "pitch": "on level",
+     "matches": "Clear, reputable explainer of digestion."
+    },
+    {
+     "title": "Digestive system",
+     "channel": "Peekaboo Kidz",
+     "youtube": "ZBZWgrfZFbU",
+     "mins": 4,
+     "pitch": "on level",
+     "matches": "Child-friendly tour of the digestive system."
+    },
+    {
+     "title": "Digestive system",
+     "channel": "Amoeba Sisters",
+     "youtube": "1UvuBYUbFk0",
+     "mins": 9,
+     "pitch": "on level",
+     "matches": "Detailed, friendly explainer of digestion."
+    }
+   ],
+   "links": []
+  },
+  "sci.body.organs-inside.L4": {
+   "videos": [
+    {
+     "title": "Human Body Organs: Circulatory, Digestive, Respiratory",
+     "channel": "Smile and Learn - English",
+     "youtube": "i5aXwiC3wWc",
+     "mins": 7,
+     "pitch": "on level",
+     "matches": "The main body systems and their organs."
+    },
+    {
+     "title": "Human Body Organ Systems",
+     "channel": "Smile and Learn - English",
+     "youtube": "LReJG7PrXFY",
+     "mins": 9,
+     "pitch": "on level",
+     "matches": "A compilation of the body's main organ systems."
+    }
+   ],
+   "links": []
+  },
+  "sci.body.organs-inside.L5": {
+   "videos": [
+    {
+     "title": "Human Body Organs: Circulatory, Digestive, Respiratory",
+     "channel": "Smile and Learn - English",
+     "youtube": "i5aXwiC3wWc",
+     "mins": 7,
+     "pitch": "on level",
+     "matches": "The main body systems and their organs."
+    },
+    {
+     "title": "Human Body Organ Systems",
+     "channel": "Smile and Learn - English",
+     "youtube": "LReJG7PrXFY",
+     "mins": 9,
+     "pitch": "on level",
+     "matches": "A compilation of the body's main organ systems."
+    }
+   ],
+   "links": []
+  },
+  "sci.electricity.uses-of-electricity.L2": {
+   "videos": [
+    {
+     "title": "Electricity for kids",
+     "channel": "Learn Bright",
+     "youtube": "Dx3RpXdJw2k",
+     "mins": 14,
+     "pitch": "on level",
+     "matches": "Full explainer on where electricity comes from."
+    }
+   ],
+   "links": []
+  },
+  "sci.energy.energy-around-us.L4": {
+   "videos": [
+    {
+     "title": "Energy—How Things Work: The Journey of Time Machine",
+     "channel": "NCERT OFFICIAL",
+     "youtube": "SgxQclvpE1E",
+     "mins": 7,
+     "pitch": "on level",
+     "matches": "Official NCERT reading of the chapter."
+    },
+    {
+     "title": "Energy – How Things Work: Sources of Energy",
+     "channel": "Xylem CBSE Class 5",
+     "youtube": "qXcZ5gYBDTM",
+     "mins": 4,
+     "pitch": "on level",
+     "matches": "Explains sources of energy."
+    },
+    {
+     "title": "Energy—How Things Work",
+     "channel": "NCERT QuickPrep",
+     "youtube": "5T-XXBvUgGc",
+     "mins": 6,
+     "pitch": "on level",
+     "matches": "Quick chapter revision."
+    }
+   ],
+   "links": []
+  },
+  "sci.energy.energy-around-us.L5": {
+   "videos": [
+    {
+     "title": "Energy—How Things Work: The Journey of Time Machine",
+     "channel": "NCERT OFFICIAL",
+     "youtube": "SgxQclvpE1E",
+     "mins": 7,
+     "pitch": "on level",
+     "matches": "Official NCERT reading of the chapter."
+    },
+    {
+     "title": "Energy – How Things Work: Sources of Energy",
+     "channel": "Xylem CBSE Class 5",
+     "youtube": "qXcZ5gYBDTM",
+     "mins": 4,
+     "pitch": "on level",
+     "matches": "Explains sources of energy."
+    },
+    {
+     "title": "Energy—How Things Work",
+     "channel": "NCERT QuickPrep",
+     "youtube": "5T-XXBvUgGc",
+     "mins": 6,
+     "pitch": "on level",
+     "matches": "Quick chapter revision."
+    }
+   ],
+   "links": []
+  },
+  "sci.energy.sources-and-saving.L5": {
+   "videos": [
+    {
+     "title": "What Are Sources of Energy?",
+     "channel": "Peekaboo Kidz",
+     "youtube": "ViXtT8c4z-c",
+     "mins": 6,
+     "pitch": "on level",
+     "matches": "Sources of energy explained simply."
+    },
+    {
+     "title": "Renewable Energy Sources",
+     "channel": "Smile and Learn - English",
+     "youtube": "Giek094C_l4",
+     "mins": 3,
+     "pitch": "on level",
+     "matches": "Renewable sources of energy for kids."
+    },
+    {
+     "title": "Renewable and Non-Renewable Sources",
+     "channel": "The Digital Classroom Experience",
+     "youtube": "oFMC8yO9NK8",
+     "mins": 4,
+     "pitch": "on level",
+     "matches": "Renewable and non-renewable energy, compared."
+    },
+    {
+     "title": "Energy – How Things Work: Sources of Energy",
+     "channel": "Xylem CBSE Class 5",
+     "youtube": "qXcZ5gYBDTM",
+     "mins": 4,
+     "pitch": "on level",
+     "matches": "Explains sources of energy."
+    }
+   ],
+   "links": []
+  },
+  "sci.food.nutrients.L3": {
+   "videos": [
+    {
+     "title": "Food Groups for Kids",
+     "channel": "Learn Bright",
+     "youtube": "pmgkj01uUTw",
+     "mins": 7,
+     "pitch": "on level",
+     "matches": "Explains the five food groups."
+    }
+   ],
+   "links": []
+  },
+  "sci.food.nutrients.L4": {
+   "videos": [
+    {
+     "title": "Food Groups for Kids",
+     "channel": "Learn Bright",
+     "youtube": "pmgkj01uUTw",
+     "mins": 7,
+     "pitch": "on level",
+     "matches": "Explains the five food groups."
+    }
+   ],
+   "links": []
+  },
+  "sci.forces.changing-motion.L2": {
+   "videos": [
+    {
+     "title": "Forces and motion: understanding speed",
+     "channel": "MightyOwl",
+     "youtube": "peMaYntpWS0",
+     "mins": 5,
+     "pitch": "on level",
+     "matches": "Grade 3 explainer of speed and motion."
+    }
+   ],
+   "links": []
+  },
+  "sci.forces.changing-motion.L3": {
+   "videos": [
+    {
+     "title": "Forces and motion: understanding speed",
+     "channel": "MightyOwl",
+     "youtube": "peMaYntpWS0",
+     "mins": 5,
+     "pitch": "on level",
+     "matches": "Grade 3 explainer of speed and motion."
+    }
+   ],
+   "links": []
+  },
+  "sci.habitats.water-habitats.L5": {
+   "videos": [
+    {
+     "title": "Water: The Essence of Life (NCERT Chapter 1)",
+     "channel": "The Teachers Guild",
+     "youtube": "7tCBYVgUqu0",
+     "mins": 24,
+     "pitch": "on level",
+     "matches": "Full chapter explanation for class 5."
+    },
+    {
+     "title": "Water – The Essence of Life (Part 1)",
+     "channel": "Moyna's Learning",
+     "youtube": "3xcREkwh8bg",
+     "mins": 4,
+     "pitch": "on level",
+     "matches": "Animated explanation for children."
+    },
+    {
+     "title": "Water – The Essence of Life (Part 2)",
+     "channel": "Moyna's Learning",
+     "youtube": "_RMndMc37mM",
+     "mins": 4,
+     "pitch": "on level",
+     "matches": "Second part of the animated explanation."
+    },
+    {
+     "title": "Water: The Essence of Life",
+     "channel": "Little Lantern World",
+     "youtube": "S1yixx3OFbQ",
+     "mins": 4,
+     "pitch": "on level",
+     "matches": "Short educational video."
+    }
+   ],
+   "links": []
+  },
+  "sci.light.light-sources.L1": {
+   "videos": [
+    {
+     "title": "Sources of light",
+     "channel": "Kids Academy",
+     "youtube": "d65mdTJaJTI",
+     "mins": 3,
+     "pitch": "on level",
+     "matches": "Shows natural and made light sources."
+    }
+   ],
+   "links": []
+  },
+  "sci.light.light-sources.L2": {
+   "videos": [
+    {
+     "title": "Sources of light",
+     "channel": "Kids Academy",
+     "youtube": "d65mdTJaJTI",
+     "mins": 3,
+     "pitch": "on level",
+     "matches": "Shows natural and made light sources."
+    }
+   ],
+   "links": []
+  },
+  "sci.magnets.magnets-and-materials.L4": {
+   "videos": [
+    {
+     "title": "All about magnets",
+     "channel": "Next Generation Science",
+     "youtube": "S-XNaiwHWqQ",
+     "mins": 8,
+     "pitch": "on level",
+     "matches": "Clear look at magnets and magnetic fields."
+    }
+   ],
+   "links": []
+  },
+  "sci.magnets.magnets-and-materials.L5": {
+   "videos": [
+    {
+     "title": "All about magnets",
+     "channel": "Next Generation Science",
+     "youtube": "S-XNaiwHWqQ",
+     "mins": 8,
+     "pitch": "on level",
+     "matches": "Clear look at magnets and magnetic fields."
+    }
+   ],
+   "links": []
+  },
+  "sci.making-things.paper.L4": {
+   "videos": [
+    {
+     "title": "How Things Are Made (Recycled Paper)",
+     "channel": "NCERT Primary Pathshala",
+     "youtube": "r-Y6dI-u-WE",
+     "mins": 6,
+     "pitch": "on level",
+     "matches": "NCERT channel explanation of the chapter."
+    }
+   ],
+   "links": []
+  },
+  "sci.planet-earth.soil-and-crops.L4": {
+   "videos": [
+    {
+     "title": "Level B EVS Lesson 8: Soil and Crops",
+     "channel": "NIOS PM eVIDYA 19 OBE ISL IKT",
+     "youtube": "7rvI8mH9rrM",
+     "mins": 37,
+     "pitch": "on level",
+     "matches": "NIOS's own Level B lesson on soil and crops."
+    }
+   ],
+   "links": []
+  },
+  "sci.planet-earth.soil-and-crops.L5": {
+   "videos": [
+    {
+     "title": "Level B EVS Lesson 8: Soil and Crops",
+     "channel": "NIOS PM eVIDYA 19 OBE ISL IKT",
+     "youtube": "7rvI8mH9rrM",
+     "mins": 37,
+     "pitch": "on level",
+     "matches": "NIOS's own Level B lesson on soil and crops."
+    }
+   ],
+   "links": []
+  },
+  "sci.plants.plant-parts.L2": {
+   "videos": [
+    {
+     "title": "Parts of a plant",
+     "channel": "Periwinkle",
+     "youtube": "IanRksy6-zI",
+     "mins": 6,
+     "pitch": "on level",
+     "matches": "Grade 3 explainer of plant parts."
+    },
+    {
+     "title": "Getting to Know Plants (Easy Explanation)",
+     "channel": "Little Learners with Vaibhavi",
+     "youtube": "AI3DS8fT0sE",
+     "mins": 4,
+     "pitch": "on level",
+     "matches": "Easy explanation of plant types and parts."
+    }
+   ],
+   "links": []
+  },
+  "sci.plants.plant-parts.L3": {
+   "videos": [
+    {
+     "title": "Parts of a plant",
+     "channel": "Periwinkle",
+     "youtube": "IanRksy6-zI",
+     "mins": 6,
+     "pitch": "on level",
+     "matches": "Grade 3 explainer of plant parts."
+    },
+    {
+     "title": "Getting to Know Plants (Easy Explanation)",
+     "channel": "Little Learners with Vaibhavi",
+     "youtube": "AI3DS8fT0sE",
+     "mins": 4,
+     "pitch": "on level",
+     "matches": "Easy explanation of plant types and parts."
+    }
+   ],
+   "links": []
+  },
+  "sci.seeds-and-life-cycles.plant-life-cycle.L4": {
+   "videos": [
+    {
+     "title": "Life cycle of flowering plants",
+     "channel": "Explore Planet English",
+     "youtube": "74tODKTSHqE",
+     "mins": 5,
+     "pitch": "on level",
+     "matches": "Simple, clear life-cycle explainer."
+    },
+    {
+     "title": "Life cycle of plants",
+     "channel": "learning junction",
+     "youtube": "3xNZG8nvZ-8",
+     "mins": 4,
+     "pitch": "on level",
+     "matches": "Stages of plant life, step by step."
+    },
+    {
+     "title": "Life cycle of a plant",
+     "channel": "Twinkl Teaching Resources - United States and Twinkl Kids TV",
+     "youtube": "7viA16-J2K0",
+     "mins": 7,
+     "pitch": "on level",
+     "matches": "Labelled, child-friendly life-cycle lesson."
+    }
+   ],
+   "links": []
+  },
+  "sci.seeds-and-life-cycles.plant-life-cycle.L5": {
+   "videos": [
+    {
+     "title": "Life cycle of flowering plants",
+     "channel": "Explore Planet English",
+     "youtube": "74tODKTSHqE",
+     "mins": 5,
+     "pitch": "on level",
+     "matches": "Simple, clear life-cycle explainer."
+    },
+    {
+     "title": "Life cycle of plants",
+     "channel": "learning junction",
+     "youtube": "3xNZG8nvZ-8",
+     "mins": 4,
+     "pitch": "on level",
+     "matches": "Stages of plant life, step by step."
+    },
+    {
+     "title": "Life cycle of a plant",
+     "channel": "Twinkl Teaching Resources - United States and Twinkl Kids TV",
+     "youtube": "7viA16-J2K0",
+     "mins": 7,
+     "pitch": "on level",
+     "matches": "Labelled, child-friendly life-cycle lesson."
+    }
+   ],
+   "links": []
+  },
+  "sci.sky.solar-system.L4": {
+   "videos": [
+    {
+     "title": "Planets in the Solar System",
+     "channel": "Learn Bright",
+     "youtube": "e8YzKyot4Pc",
+     "mins": 11,
+     "pitch": "on level",
+     "matches": "The sun and the eight planets."
+    },
+    {
+     "title": "Solar System",
+     "channel": "Peekaboo Kidz",
+     "youtube": "w36yxLgwUOc",
+     "mins": 4,
+     "pitch": "on level",
+     "matches": "The solar system and its parts."
+    },
+    {
+     "title": "Exploring Our Solar System",
+     "channel": "National Science Foundation News",
+     "youtube": "oHahGWzLpl0",
+     "mins": 7,
+     "pitch": "on level",
+     "matches": "A quick tour of the solar system."
+    }
+   ],
+   "links": []
+  },
+  "sci.sky.solar-system.L5": {
+   "videos": [
+    {
+     "title": "Planets in the Solar System",
+     "channel": "Learn Bright",
+     "youtube": "e8YzKyot4Pc",
+     "mins": 11,
+     "pitch": "on level",
+     "matches": "The sun and the eight planets."
+    },
+    {
+     "title": "Solar System",
+     "channel": "Peekaboo Kidz",
+     "youtube": "w36yxLgwUOc",
+     "mins": 4,
+     "pitch": "on level",
+     "matches": "The solar system and its parts."
+    },
+    {
+     "title": "Exploring Our Solar System",
+     "channel": "National Science Foundation News",
+     "youtube": "oHahGWzLpl0",
+     "mins": 7,
+     "pitch": "on level",
+     "matches": "A quick tour of the solar system."
+    }
+   ],
+   "links": []
+  },
+  "sci.sound.vibration.L5": {
+   "videos": [
+    {
+     "title": "Sound waves and vibrations",
+     "channel": "makemegenius",
+     "youtube": "AGjxfx8sy6s",
+     "mins": 8,
+     "pitch": "on level",
+     "matches": "Explains sound waves clearly."
+    }
+   ],
+   "links": []
+  },
+  "sci.states.solids-liquids-gases.L5": {
+   "videos": [
+    {
+     "title": "3 states of matter",
+     "channel": "Free School",
+     "youtube": "wclY8F-UoTE",
+     "mins": 5,
+     "pitch": "on level",
+     "matches": "Clear explainer of solids, liquids and gases."
+    },
+    {
+     "title": "States of matter",
+     "channel": "Learn Bright",
+     "youtube": "BEJScntszfI",
+     "mins": 5,
+     "pitch": "on level",
+     "matches": "Interactive look at solids, liquids and gases."
+    }
+   ],
+   "links": []
+  },
+  "sci.water.rivers.L5": {
+   "videos": [
+    {
+     "title": "Rivers: Life of a River",
+     "channel": "Science Trek",
+     "youtube": "y8ZefORto7k",
+     "mins": 4,
+     "pitch": "on level",
+     "matches": "Explains a river's journey."
+    },
+    {
+     "title": "Journey of a River",
+     "channel": "EduRev",
+     "youtube": "Yye2_nUWmII",
+     "mins": 4,
+     "pitch": "on level",
+     "matches": "Quick chapter explanation."
+    }
+   ],
+   "links": []
+  }
+ }
+}

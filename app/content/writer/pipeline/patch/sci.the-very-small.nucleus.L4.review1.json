@@ -1,0 +1,229 @@
+{
+ "unit": "sci.the-very-small.nucleus.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "outcomes.2",
+   "value": "I can tell what Marie Curie measured, and why it showed that the rays are made inside the atom."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Most kinds of nucleus are stable. They last without any change. Roughly 250 stable kinds are known. Several thousand other kinds are unstable. An unstable nucleus changes by itself and throws out a fast particle or a ray. This is radioactivity. It was found by accident. In February 1896, in Paris, Henri Becquerel wanted to test whether sunlight makes uranium crystals give out rays. The sky stayed cloudy. He put the crystals away in a dark drawer, on top of a wrapped photographic plate. Days later he developed the plate anyway. It showed a strong dark image of the crystals. The uranium had given out rays in the dark, with no sunlight at all."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.1",
+   "value": "To get one tenth of a gram of radium salt, she worked through tonnes of ore. It took about four years, and she stirred boiling vats in a leaking shed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Shake 64 paper squares in a box, each marked on one side, and tip them out. Remove those that land marked side up. About 32 are left. Shake again, and about 16 are left. Then 8, then 4. Each shake removes about half of whatever remains. Unstable nuclei follow the same rule. For each isotope there is a fixed time in which half of the nuclei change. This time is called the half-life. After one half-life, half remain. After two, a quarter. After three, an eighth. The half-life of carbon-14 is 5,730 years. That of uranium-238 is roughly 450 crore years, close to the age of the Earth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "In 1965, a team from Mumbai, Osaka and Durham worked deep in the Kolar Gold Fields in Karnataka. They were among the first in the world to detect neutrinos made by cosmic rays in the air."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.1",
+   "value": "A large study followed tens of thousands of people in Karunagappally for years. It was published in 2009. It found no rise in cancer linked to their higher natural dose."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Alpha, beta and gamma radiation carry enough energy to knock electrons out of the atoms they hit. This is why they are called ionising radiation. In a living cell, a hit can break a molecule. If the molecule is DNA, which carries the cell's instructions, the cell must repair it. Cells are good at this. They mend many thousands of breaks every day, from all causes. Trouble comes when the damage outruns repair. A very large dose in a short time, hundreds of times the yearly background, kills many cells at once and makes a person very ill. Doses well below that, repeated over many years, raise the chance of cancer a little. The next card is about where that effect fades out. This is why hospital workers stand behind shields, and why a dose is always measured."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.1",
+   "value": "Some living beings withstand huge doses. The bacterium Deinococcus radiodurans survives thousands of times the dose that would kill a person, by rebuilding her shattered DNA."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "At high doses, more radiation plainly means more harm. What about tiny doses, such as an X-ray or living in Karunagappally? The harm, if any, is too small to pick out from all the other causes of illness. So scientists must reason from the high-dose evidence downward, and they do this in different ways. Most safety rules assume that risk falls in a straight line with dose, all the way to zero. So no dose is entirely free of risk. Others think that below some level the body's repair deals with everything. A few think that tiny doses may even strengthen repair. The evidence does not yet decide."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "A living plant takes in carbon from the air, including a tiny, steady share of carbon-14. When the plant dies, no new carbon comes in. The carbon-14 changes away with a half-life of 5,730 years. So a piece of old wood or charcoal with half the usual carbon-14 died about 5,730 years ago. Willard Libby worked this out in 1949. For rocks, uranium does the same job over far longer times. In 1956 Clair Patterson measured uranium and lead in meteorites, which formed along with the planets. He found the Earth to be roughly 455 crore years old."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "Tiny crystals called zircons from Western Australia are about 440 crore years old, the oldest known pieces of the Earth's crust."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "In 2011 a detector in Japan counted neutrinos coming up from inside the Earth. It found that radioactive change supplies roughly half of the Earth's heat flow."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.status",
+   "value": "defined"
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "In 1938, in Berlin, the chemists Otto Hahn and Fritz Strassmann fired neutrons at uranium. Among the products they found barium, an element with little more than half of uranium's protons. They could not explain it. Hahn wrote to Lise Meitner, the physicist who had been Hahn's partner for thirty years. She had just fled Germany, because she was of Jewish birth and the Nazi government had taken away her protections. With her nephew Otto Frisch, she saw the answer. The uranium nucleus had wobbled like a drop of water and split in two. She worked out the energy from the missing mass. Frisch named the process fission."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.definition",
+   "value": "At Oklo in Gabon, in Africa, a rich seam of uranium ore sustained natural chain reactions about 200 crore years ago. They went on and off for hundreds of thousands of years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "From gases trapped in the rock, scientists worked out the rhythm of the Oklo reactors. They ran for about half an hour and then rested for about two and a half hours, again and again."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "The waste from those reactions has moved only a few metres through the rock in 200 crore years. This interests people who plan how to bury reactor waste."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.explanation",
+   "value": "For the same amount of electricity, nuclear power has caused far fewer deaths than coal, whose smoke kills lakhs of people every year. It works day and night on very little land. Turning away from it means burning more coal."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "Henry Norris Russell, a leading astronomer, told Payne that her result could not be right. She wrote in her thesis that it was probably not real. Four years later Russell reached the same result and was long given the credit."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.status",
+   "value": "debated"
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.examples.1",
+   "value": "Much of the gold in a ring or a bangle was probably made in collisions of dead stars."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Scattering experiments from the 1930s onward showed that the pull between particles in a nucleus stops beyond about a million-millionth of a millimetre. So in a very large nucleus such as uranium, protons on opposite sides push each other away but barely feel each other's pull. That is why such nuclei are unstable."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Counting the yearly rings of very old trees, and measuring carbon-14 in each ring, gives a correction curve. With tree rings it reaches back about 14,000 years, and it goes further with other records."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We expect a law of nature to tell us what each thing will do. We take a rule about a group to be a rule about each member. The squares and the nuclei show a law that holds only for the many."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_this_world",
+   "value": "The elements are not fixed for ever. Hydrogen becomes helium in the Sun. Uranium becomes lead in the ground. Much of the gold was probably made when dead stars collided. The world is then less like a set of permanent building blocks. It is more like one long process, in which each kind of matter is a stage."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "Life has always lived in a gentle rain of radiation, and learnt to repair what it breaks. The heat that moves continents and feeds volcanoes comes partly from unstable nuclei. That heat has renewed the Earth's surface for hundreds of crores of years, and the Sun's fusion has lit it. Without the restless nucleus, the Earth and the Sun would be very different places."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "For a long time the atom stood for what never changes. Radioactivity showed that even an element is a passing form: uranium on its way to lead, hydrogen on its way to helium. The half-life rule adds something stranger. Each single change comes without a cause that anyone can find, and yet the whole keeps perfect time. So the steadiness of the world is made out of countless free events. Some Upanishad teachers say that consciousness is the ground from which each of these events arises. On that view the stable rock, the changing nucleus and the one who counts are that ground. Most physicists do not take this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "The Buddha's last words to his followers are given as a reminder. All things that are put together are bound to change and pass, so they should keep on with care."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.1.do",
+   "value": "Add a small spark for each natural source. These are the soil and rocks, a granite counter, bricks, a banana or coconut water, the air, and the sky above. Write how each one gets its radioactive atoms."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Cut 64 squares from stiff card, each about 2 centimetres wide. A grown-up uses the scissors. Draw a cross on one side of each square. Make one more square for the spotter. Draw a cross on one side and a coloured dot on the other, and colour its edges so that you can pick it out."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "Put all the squares back, with the spotter square in the box. Do not remove any square in this part. Before each of 10 shakes, write down whether the spotter will show a cross. After each shake, tip the squares out and look only at the spotter. Check. Count how many guesses were right."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.do",
+   "value": "Take two red balls and two blue balls out of the carbon-12 clump. That is what an alpha particle carries away. Count what is left: 4 red and 4 blue. A nucleus with 4 protons is beryllium."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.say",
+   "value": "If a nucleus lost two protons, what would happen to its name? Carbon-12 does not really do this. The balls only show the idea."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4",
+   "value": {
+    "t": "count",
+    "p": "A sample holds 80 grams of a substance with a half-life of 2 days. How many grams are left after 6 days?",
+    "a": "10",
+    "why": "6 days is 3 half-lives. 80 → 40 → 20 → 10 grams.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11",
+   "value": {
+    "t": "count",
+    "p": "A sample starts with 800 units of an isotope with a half-life of 3 days. How many units are left after 12 days?",
+    "a": "50",
+    "why": "12 days is 4 half-lives. 800 → 400 → 200 → 100 → 50.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.1",
+   "value": {
+    "t": "mcq",
+    "p": "One kind of radiation can pass through a hand and needs thick lead or concrete to weaken it. Which kind?",
+    "opts": [
+     "Gamma rays",
+     "Alpha particles",
+     "Beta particles"
+    ],
+    "a": 0,
+    "why": "Gamma rays are light of very high energy, so they pass through a hand. Alpha particles are stopped by paper or skin, and beta particles by thin aluminium.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts.0",
+   "value": "Radiation is always harmless"
+  },
+  {
+   "op": "set",
+   "path": "warmup.3",
+   "value": {
+    "q": "If you toss a coin, can you say for sure that it will land heads?",
+    "a": "No. You can only say that the chance is one half."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.3",
+   "value": {
+    "j": "Why do physicists like jokes about half-life?",
+    "a": "They never run out. After each telling, half is still left."
+   }
+  }
+ ]
+}

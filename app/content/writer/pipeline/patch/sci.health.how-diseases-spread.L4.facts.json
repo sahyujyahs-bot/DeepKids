@@ -1,0 +1,30 @@
+{
+ "unit": "sci.health.how-diseases-spread.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "At a choir practice in the USA in March 2020, one person with mild signs sang with about 60 others for two and a half hours. Most of the singers there became ill, by test or by their signs."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "In the early 1900s Mary Mallon, a cook in New York, carried typhoid bacteria and felt well. She was kept apart on an island for more than 20 years. Few other carriers are known to have been held for so long. People still argue about whether she was treated fairly."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.1",
+   "value": "The word 'quarantine' comes from the Italian for forty. In the plague years of the 1300s CE, port cities such as Dubrovnik and Venice made ships wait for thirty days and then forty."
+  },
+  {
+   "op": "set",
+   "path": "terms.38.example",
+   "value": "The word comes from the Italian for forty, the days that ships waited off port cities."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.perspectives.1.explanation",
+   "value": "The text is usually read as listing some illnesses, among them fevers, skin diseases and eye diseases, as passing from person to person. The paths named include touch, breath, eating together and sharing beds and clothes. The authors knew that illness travels long before anyone had seen a microbe."
+  }
+ ]
+}

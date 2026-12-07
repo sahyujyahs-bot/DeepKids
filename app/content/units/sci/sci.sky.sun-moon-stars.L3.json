@@ -616,7 +616,7 @@
       {
        "f": "The Sun",
        "img": {
-        "src": "media/cards/sun-moon-stars-g1-0-00.jpg",
+        "src": "media/cards/sun-moon-stars-L3-g1-0-00.jpg",
         "credit": "NASA/SDO/AIA, public domain"
        }
       },
@@ -637,7 +637,7 @@
       {
        "f": "Jupiter",
        "img": {
-        "src": "media/cards/sun-moon-stars-g1-0-03.jpg",
+        "src": "media/cards/sun-moon-stars-L3-g1-0-03.jpg",
         "credit": "NASA/JPL, public domain"
        }
       },
@@ -646,7 +646,7 @@
       {
        "f": "Mars",
        "img": {
-        "src": "media/cards/sun-moon-stars-g1-0-06.jpg",
+        "src": "media/cards/sun-moon-stars-L3-g1-0-06.jpg",
         "credit": "JPL/NASA/STScI, public domain"
        }
       },

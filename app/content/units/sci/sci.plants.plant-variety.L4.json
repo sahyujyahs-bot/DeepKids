@@ -652,7 +652,7 @@
        "f": "Plant: Neem leaves and seeds",
        "b": "Plant",
        "img": {
-        "src": "media/cards/plant-variety-g1-0-00.jpg",
+        "src": "media/cards/plant-variety-L4-g1-0-00.jpg",
         "credit": "Meghaa, CC BY, via iNaturalist"
        }
       },
@@ -662,7 +662,11 @@
       },
       {
        "f": "Plant: Clove, a dried flower bud",
-       "b": "Plant"
+       "b": "Plant",
+       "img": {
+        "src": "media/cards/plant-variety-L4-g1-0-02.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Shield of clove: Eugenol, with a strong smell, stops many moulds and germs. People use clove oil for toothache, and eugenol in some dental fillings.",
@@ -672,7 +676,7 @@
        "f": "Plant: Turmeric, an underground stem",
        "b": "Plant",
        "img": {
-        "src": "media/cards/plant-variety-g1-0-04.jpg",
+        "src": "media/cards/plant-variety-L4-g1-0-04.jpg",
         "credit": "Jacek Pietruszewski, CC BY, via iNaturalist"
        }
       },
@@ -684,7 +688,7 @@
        "f": "Plant: Chilli fruit",
        "b": "Plant",
        "img": {
-        "src": "media/cards/plant-variety-g1-0-06.jpg",
+        "src": "media/cards/plant-variety-L4-g1-0-06.jpg",
         "credit": "Afsar Nayakkan, CC BY, via iNaturalist"
        }
       },
@@ -696,7 +700,7 @@
        "f": "Plant: Tulsi leaves",
        "b": "Plant",
        "img": {
-        "src": "media/cards/plant-variety-g1-0-08.jpg",
+        "src": "media/cards/plant-variety-L4-g1-0-08.jpg",
         "credit": "Mitul and Vijul Singh, CC BY, via iNaturalist"
        }
       },
@@ -708,7 +712,7 @@
        "f": "Plant: Sarpagandha root",
        "b": "Plant",
        "img": {
-        "src": "media/cards/plant-variety-g1-0-10.jpg",
+        "src": "media/cards/plant-variety-L4-g1-0-10.jpg",
         "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
        }
       },
@@ -718,7 +722,11 @@
       },
       {
        "f": "Plant: Garlic bulb",
-       "b": "Plant"
+       "b": "Plant",
+       "img": {
+        "src": "media/cards/plant-variety-L4-g1-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Shield of garlic: When garlic is crushed, it makes a chemical called allicin in seconds. Allicin harms many germs. People eat garlic, and scientists study it as a germ-fighter.",
@@ -728,7 +736,7 @@
        "f": "Plant: Mustard seeds",
        "b": "Plant",
        "img": {
-        "src": "media/cards/plant-variety-g1-0-14.jpg",
+        "src": "media/cards/plant-variety-L4-g1-0-14.jpg",
         "credit": "Raja Sekhar Chimirala, CC BY, via iNaturalist"
        }
       },
@@ -738,7 +746,11 @@
       },
       {
        "f": "Plant: Onion",
-       "b": "Plant"
+       "b": "Plant",
+       "img": {
+        "src": "media/cards/plant-variety-L4-g1-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Shield of onion: When cut, makes a chemical that stings the eyes of animals who dig them up. People eat onions as food.",
@@ -748,7 +760,7 @@
        "f": "Plant: Rubber tree",
        "b": "Plant",
        "img": {
-        "src": "media/cards/plant-variety-g1-0-18.jpg",
+        "src": "media/cards/plant-variety-L4-g1-0-18.jpg",
         "credit": "Enrique Salazar, CC BY, via iNaturalist"
        }
       },
@@ -760,7 +772,7 @@
        "f": "Plant: Bael tree",
        "b": "Plant",
        "img": {
-        "src": "media/cards/plant-variety-g1-0-20.jpg",
+        "src": "media/cards/plant-variety-L4-g1-0-20.jpg",
         "credit": "Simon Tonge, CC0, via iNaturalist"
        }
       },
@@ -772,7 +784,7 @@
        "f": "Plant: Touch-me-not",
        "b": "Plant",
        "img": {
-        "src": "media/cards/plant-variety-g1-0-22.jpg",
+        "src": "media/cards/plant-variety-L4-g1-0-22.jpg",
         "credit": "Paulmathi Vinod, CC BY, via iNaturalist"
        }
       },

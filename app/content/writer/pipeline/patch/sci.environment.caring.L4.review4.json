@@ -1,0 +1,22 @@
+{
+ "unit": "sci.environment.caring.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "big_questions.4.q",
+   "value": "Is it fair to ask a family with little to buy and no waste collection to follow the same rules as a family with a van at the door?"
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A school plants sixty saplings in July and takes a photograph. Next April, how many are alive, and who kept them alive? In this lesson you test three leafy sprigs. They show why a newly planted sapling needs steady water, and why India's tree-planting festival, Van Mahotsav, is held in the rains. You meet people who kept forests, lakes and streets well for a long time. They range from the women of Chipko to the workers who clean your street each morning. You also ask harder questions. Which tree belongs where? When does a place need no trees at all? Why is a place that belongs to everyone so easily left to no one?"
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Researchers have compared forests run by local communities with forests run by the state, in many countries including India and Nepal. In 2011 Luciana Porter-Bolland and others compared published studies of tropical forests. On average, community forests lost tree cover more slowly than strictly protected areas."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

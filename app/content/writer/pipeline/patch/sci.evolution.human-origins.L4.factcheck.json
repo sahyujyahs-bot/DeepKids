@@ -1,0 +1,22 @@
+{
+ "unit": "sci.evolution.human-origins.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "One large study of whole genomes found that central African chimpanzees carry about twice as much DNA variety as people. Other chimpanzee groups carry less, so the figure is rough."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Not re-checked online (from standard sources only): Linnaeus 1758; Orrorin 2000 or 2001; Graecopithecus 2017; Lucy details and Dinkinesh; Laetoli 27 metres and about 70 prints; Selam; Sockol, Raichlen and Pontzer 2007 (one quarter of the energy); Elaine Morgan 1972; Zallinger 1965; Paranthropus tooth area.",
+    "Not re-checked online: Gona, Lomekwi, Nyayanga dates and finders; capuchin flakes 2016; handaxe dates; Attirampakkam 1.5 million years (Pappu 2011) and Foote 1863; Corbey 2016; Turkana Boy; Dubois 1891; Shangchen 2.1 million years; Narmada age range.",
+    "Not re-checked online: Wonderwerk, Gesher Benot Ya'aqov, hearths from 4 lakh years, the 2025 England fire report; Roebroeks and Villa 2011; Herculano-Houzel's nine-hour sum; Zink and Lieberman 2016 (about one sixth less chewing); Wrangham 1999.",
+    "Not re-checked online: Jebel Irhoud 3 lakh years, Omo Kibish, Florisbad; Blombos, Moroccan beads 1.4 lakh years, Sulawesi 51,200 years, French caves; Bhimbetka, Edakkal, Patne; Dean Snow 2013; Haas 2020; Border Cave roasted roots; Misliya; Madjedbebe; Americas, New Zealand, Madagascar dates; Neanderthal and Denisovan percentages; Tibetan gene; lice-DNA clothing dates; bone needles.",
+    "Hedged, not settled: Cheddar Man's dark skin is a probability from DNA, and the spread of pale skin in Europe 'mostly in the last 8,000 years' is the usual account; chimpanzee DNA variety 'about twice' holds for central chimpanzees against humans in one genome study, other studies differ; Sri Lankan Homo sapiens bones put at about 38,000 years (some dates are younger).",
+    "Paraphrases to check by a person: the Rig Veda creation hymn, the Purananuru poem by Kaniyan Pungundranar, the ubuntu saying."
+   ]
+  }
+ ]
+}

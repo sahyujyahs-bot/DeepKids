@@ -1,0 +1,38 @@
+{
+ "unit": "sci.order-chaos.entropy.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "What is entropy? - Jeff Phillips",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "YM-uykVfq_E",
+    "why": "To see why mixed arrangements are far more common than neat ones, and why that makes some changes one-way."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Diffusion | #aumsum #kids #science #education #children",
+    "channel": "It's AumSum Time",
+    "mins": 4,
+    "youtube": "T7rbEJrlyvk",
+    "why": "To watch colour spread slowly through water and see how the spreading happens without anyone stirring it."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Maxwell's Demon: A Thought Experiment #phybrary #physics",
+    "channel": "Phybrary",
+    "mins": 4,
+    "youtube": "RTFjoL1evsg",
+    "why": "To follow the old puzzle of a tiny sorter that seems to undo the spreading of heat, and why it does not."
+   }
+  }
+ ]
+}

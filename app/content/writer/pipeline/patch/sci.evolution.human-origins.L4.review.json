@@ -1,0 +1,384 @@
+{
+ "unit": "sci.evolution.human-origins.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Every person alive, in Chennai, Cairo or Chile, has ancestors who lived in Africa. How can anyone know that, when nobody wrote anything down? You follow the evidence: old bones, footprints in volcanic ash, stone tools found near Chennai, cave paintings and the DNA inside living people. You find that tools, fire and art are older than our own kind of human, and that several kinds of humans once lived at once. You also meet the questions scientists still argue about, and the ones nobody can answer yet."
+  },
+  {
+   "op": "set",
+   "path": "terms.0.example",
+   "value": "A grandparent of yours is your ancestor, and so is a person who lived 3 lakh years ago in the same line."
+  },
+  {
+   "op": "set",
+   "path": "terms.5.example",
+   "value": "You carry DNA from both your parents, and two people picked at random differ in only about 1 letter in every 1,000."
+  },
+  {
+   "op": "set",
+   "path": "terms.21.meaning",
+   "value": "A picture made by holding a hand on a surface and blowing or dabbing paint around it. The shape of the hand is left clear."
+  },
+  {
+   "op": "set",
+   "path": "terms.26.example",
+   "value": "People of Papua New Guinea carry about 3 to 5 of every 100 parts of their DNA from Denisovans."
+  },
+  {
+   "op": "insert",
+   "list": "explanations.1.examples",
+   "after": "end",
+   "item": "In this lesson 'time' means years counted back from today by clocks like these. Science has no final answer about what time itself is."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.3",
+   "value": "A grown chimpanzee's brain is about 400 millilitres. Lucy's was between 400 and 450 millilitres. An adult human's is about 1,350."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Walking on two legs has costs. An upright walker is slower than a galloping baboon, and a hurt ankle is more dangerous. So why did our relatives begin to walk this way? Nobody was there to watch, and behaviour does not turn to stone. Scientists can only test each idea against bones, old soils and living animals. An older idea said that the forests shrank and our relatives stood up to see over tall grass. But Ardi and other very early walkers lived among trees, by the evidence of fossil seeds and animal bones found with them. So that idea has lost support. Several ideas are still alive, and several may be true together."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "A famous drawing from 1965 shows a row of figures walking in a line, each a little taller and straighter, ending in a modern man. The drawing is wrong in its shape. The fossils do not show one line with one kind following another. They show a bush with many twigs. About 1.8 million years ago, near Lake Turkana in Kenya, at least three kinds of hominin lived in the same region. One kind had huge chewing teeth and a bony ridge on top of the skull. That kind lasted about a million years and then died out. No kind was 'on the way' to becoming us. Each fitted the life they lived."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Strike one river stone against another at the right angle, and a thin flake snaps off. A fresh flake's edge can be sharper than a steel kitchen knife. With such flakes, early hominins cut meat from bones and sliced tough plants. The oldest well-dated flakes come from Gona in Ethiopia and are about 2.6 million years old. In 2015 a team led by Sonia Harmand reported larger, rougher tools from Lomekwi in Kenya, about 3.3 million years old. The oldest fossil placed in the human group, a jaw from Ethiopia, is about 2.8 million years old. So the first toolmakers may not have been humans at all. They may have been relatives of Lucy."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.2",
+   "value": "The anthropologist Polly Wiessner listened to talk among the Ju/'hoan people of southern Africa. By day much of the talk was about work and complaints, and few stories were told. By firelight most talk was stories."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.0.explanation",
+   "value": "Homo erectus spread across Asia and Europe long ago. They argued that people in each region then changed into modern humans where they lived, while mixing with their neighbours. Their best evidence was fossil features that seem to continue for a very long time in one region. One example is the shape of the front teeth in East Asia."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples",
+   "value": [
+    "The piece of DNA Cann studied passes only from mother to child. All living people's copies trace back to one woman who lived in Africa, perhaps 1.5 to 2 lakh years ago. She was not the only woman alive. Many other women of her time are also your ancestors, through other pieces of DNA.",
+    "By one large study, the chimpanzees of central Africa alone carry about twice as much DNA variety as all humans together."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "A sharp flake cuts meat. A bead cuts nothing. A bead tells others who the wearer is, so it is a symbol. At Blombos Cave in South Africa, Christopher Henshilwood's team found sea-shell beads about 75,000 years old. They also found pieces of red ochre, a soft iron-rich rock, with criss-cross lines cut into them. They found shells that held a paint mixture about 1 lakh years old. Shell beads from Morocco may be about 1.4 lakh years old. The oldest known picture that tells a story is on the island of Sulawesi in Indonesia. A wild pig and three small human-like figures were painted there at least 51,200 years ago. The famous painted caves of France are younger, at about 36,000 years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Nobody set out to walk round the world. A group grew, and some of the young adults settled a valley or a beach farther on. If each generation moved only 25 kilometres, the edge of settlement would travel 10,000 kilometres after 400 generations. That is about 10,000 years. People reached Australia by at least 50,000 years ago, and perhaps 65,000. That journey needed boats or rafts, because deep sea always lay between Asia and Australia. People were in Europe by about 45,000 years ago. They reached the Americas by at least 15,000 years ago, and footprints in New Mexico suggest about 22,000. The last large lands to be settled were far islands. Voyagers in canoes reached New Zealand only about 750 years ago, around 1250 to 1300 CE."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Nobody set out to walk round the world. A group grew, and some of the young adults settled a valley or a beach farther on. If each generation moved only 25 kilometres, the edge of settlement would travel 10,000 kilometres after 400 generations. That is about 10,000 years. People reached Australia by at least 50,000 years ago, and perhaps 65,000. That journey needed boats or rafts, because deep sea always lay between Asia and Australia. People were in Europe by about 45,000 years ago. They reached the Americas by at least 15,000 years ago, and footprints in New Mexico suggest about 22,000. The last large lands to be settled were far islands. Voyagers in canoes reached New Zealand only about 750 years ago, between 1250 CE and 1300 CE."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.1",
+   "value": "At Madjedbebe in northern Australia, tools were dated to about 65,000 years. The study was done with the Mirarr people, who are the custodians of the site. Some scientists think the true age is nearer 50,000."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "A study of 2020 at Dhaba, in the Son valley of Madhya Pradesh, found similar tools from about 80,000 years ago to well after the Toba ash."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.0",
+   "value": "People of Papua New Guinea and Aboriginal Australians carry more Denisovan DNA than anyone else, about 3 to 5 of every 100 parts of their DNA."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.definition",
+   "value": "Differences such as skin shade took their present form in the last tens of thousands of years, and a few genes matter most. About 85 of every 100 parts of human DNA variety are found inside any one population."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.2",
+   "value": "The San people of southern Africa and the Jarawa people of the Andaman Islands live today and have changed over time, like everyone else. Some writers wrongly call them peoples left over from the past."
+  },
+  {
+   "op": "insert",
+   "list": "explanations.20.examples",
+   "after": "end",
+   "item": "The word 'life' is like the word 'human'. Scientists have no single agreed definition of life, and the edge between living and not living is partly drawn by choice."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "Hardened plaque on the teeth of early people and of Neanderthals holds starch grains from roots, seeds and dates, some of them cooked. Grinding stones carry plant traces."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Handful Test, each handful that travelled on held fewer kinds of seed than the bowl left behind. Human DNA shows the same pattern, with the most variety in Africa and less at each long step away. So the people of every continent carry parts of one old African variety. Two people from opposite sides of the Earth differ in only about 1 of every 1,000 DNA letters. The visible differences we sort people by rest on a few changes that arose late, within one closely related human family."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "Follow any person's ancestry back and it joins everyone else's within a few thousand generations. Follow it further and it joins the other apes, and then all life. That is a finding of bones and DNA. We draw edges between 'my people' and 'your people', and between 'human' and 'animal'. These edges turn out to be places on a slope with no step in it. Consciousness is the ground from which all these branches arise, so the family is wider even than life. Many scientists accept the shared ancestry and do not accept this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "The poet says that every town feels like home and every person is kin. He goes on to say that good and ill do not come to us from others. He says he does not look up to the great or look down on the small."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.0.q",
+   "value": "Imagine the woman who gave birth to you, the woman who gave birth to her, and the woman before her, in a line that goes back 3 lakh years. At which person would you say 'the humans begin here'?"
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "Words leave no trace in the ground. Scientists can study throat bones, ear bones and genes, but each of these shows only that speech was possible. Different studies give dates anywhere from about 1 lakh to over 5 lakh years ago."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "Scientists who study the DNA of people across India use an idea from this lesson. A group that sets off carries part of the variety of the group it left. It helps them see how many groups came to India over thousands of years."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.0.item",
+   "value": "8 kinds of dry seeds that look different, about 40 of each kind. Rajma, white chana, black chana, green moong, masoor, maize, lobia and dry green peas all work. Or use 8 colours of paper, cut into small squares"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Keep small seeds away from children under 5, and nobody tastes them. If anyone in the family has a nut allergy, do not use groundnuts. Put the seeds back in a jar afterwards, or plant a few."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Journey 1. With eyes shut, your child takes out 8 seeds and puts them on the plate. Count how many different kinds are on the plate and write the number. Tip the rest of the old bowl back into the jar. Then build a new bowl: for each traveller seed, put 5 seeds of that same kind from the jar into the second bowl. Tip the travellers back into the jar and stir the new bowl."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "Journeys 2 and 3. Take 8 seeds from the new bowl with eyes shut, count the kinds, and tip the rest of that bowl into the jar. Build the next bowl in the empty bowl, 5 seeds for each traveller, as before. Do this twice. Write the number of kinds after each journey."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.mins",
+   "value": 20
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.mins",
+   "value": 46
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.parent",
+   "value": "If you have no second person, the child can do all three runs alone. If the seeds are running low, use 8 colours of paper squares instead. Each run takes about 10 minutes, so the second and third runs can wait until later in the day."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.safety",
+   "value": "Flour on paper is slippery. Walk slowly with a grown-up beside you and a wall or chair to hold. Skip the hopping if the floor is tiled."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.parent",
+   "value": "Your total will be different from a friend's, because routes differ. A total of 10,000 to 20,000 kilometres is common for the whole route. If you miss this day, you can do Day 2 any time later without losing anything."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.1",
+   "value": "Wrap a strip of cloth tightly over the thread lashing and tie it off, so the cloth fills the gaps and stops the scraper from rocking."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.constraints.3",
+   "value": "Test ten scrapes across a lump of dough and one hang test of 10 seconds with a bag of roughly 300 grams of rice."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.4",
+   "value": "a small bag holding roughly 300 grams of rice"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.23.b",
+   "value": "About 750 years ago, between 1250 CE and 1300 CE"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.p",
+   "value": "Two people picked at random from anywhere in the world differ in about how many of every 1,000 DNA letters?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.opts",
+   "value": [
+    "About 500",
+    "About 1",
+    "About 900"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.why",
+   "value": "Humans are very alike. Any two people differ in only about 1 letter in 1,000, and the differences that show, such as skin shade, are small."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.p",
+   "value": "A brain is 2 percent of body weight and uses 20 percent of resting energy. It uses about ____ times the average per kilogram."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.p",
+   "value": "Name two things stone keeps and two it loses. What does that mean for the first art we find?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.6.opts",
+   "value": [
+    "The toolmakers lived there before and soon after the eruption",
+    "The eruption destroyed all the toolmakers",
+    "The tools prove the makers were Homo sapiens"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.p",
+   "value": "A man in Britain 10,000 years ago probably had dark skin. Use sunlight and vitamin D to explain why."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.p",
+   "value": "Draw India joined to Sri Lanka, with the sea 120 metres lower. Shade where old coast camps now lie under water."
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.opts",
+   "value": [
+    "People in Africa carry more DNA variety than people anywhere else",
+    "African faces look the oldest",
+    "African languages are the oldest"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.why",
+   "value": "5,000 ÷ 25 = 200. If you chose 20 or 2,000, check the division: 25 goes into 5,000 two hundred times."
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "A few genes that shifted with sunlight over thousands of years",
+    "Each people began separately",
+    "Deep differences in all the genes"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.why",
+   "value": "Skin shade is set mostly by a few genes, and it shifted over thousands of years with sunlight. Any two people differ in only about 1 letter in 1,000."
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.p",
+   "value": "A tool lies above ash dated 1.9 million years and below ash dated 1.6 million. How old can it be?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts",
+   "value": [
+    "Exactly 1.75 million years",
+    "Older than 1.9 million years",
+    "Younger than 1.6 million years",
+    "Between 1.6 and 1.9 million years"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.why",
+   "value": "The tool settled after the lower ash and before the upper ash. The layers give a window, not one exact number."
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.a",
+   "value": "She said, 'Ask my grandmother's grandmother's grandmother.' Then it went on like that for 12,000 generations."
+  },
+  {
+   "op": "set",
+   "path": "jokes.5",
+   "value": {
+    "j": "What did the handaxe say to the exam question?",
+    "a": "'Leave it to me. I always get to the point.'"
+   }
+  },
+  {
+   "op": "set",
+   "path": "buy.0.item",
+   "value": "8 kinds of dry beans, dals and grains, about 40 of each kind"
+  },
+  {
+   "op": "set",
+   "path": "buy.0.plan",
+   "value": "Instead, cut 8 colours of paper into about 40 small squares each. It works in the same way."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Human and chimpanzee lines parted about 6 to 8 million years ago, and about 3 lakh generations is a fair rough count.",
+    "Linnaeus placed humans in Primates in 1758, and his reply to critics.",
+    "Sahelanthropus: about 7 million years, found 2001 by Ahounta Djimdoumalbaye, the meaning of Toumaï, and the thigh-bone dispute of 2020 and 2022.",
+    "Orrorin: about 6 million years, Senut and Pickford, reported 2000 or 2001. Ardi: 4.4 million years, and Yohannes Haile-Selassie's part.",
+    "Graecopithecus claim: Böhme and Spassov, 2017, 7.2 million years.",
+    "Lucy: 1974, Johanson and Gray, about 40 percent complete, 3.2 million years, about 1.1 metres, the name Dinkinesh, brain size.",
+    "Laetoli: about 3.7 million years, about 27 metres, about 70 prints, uncovered 1978 by Mary Leakey's team.",
+    "Selam: found 2000 by Zeresenay Alemseged, 3.3 million years.",
+    "Sockol, Raichlen and Pontzer, 2007: human walking uses about one quarter of the energy of chimpanzee walking.",
+    "Elaine Morgan's first book on the wading idea was 1972.",
+    "The 1965 line drawing of marching figures, by Rudolph Zallinger. At least three hominin kinds near Lake Turkana about 1.8 million years ago. Paranthropus tooth area about four times ours.",
+    "Dmanisi five skulls and the 2013 argument by Lordkipanidze's team.",
+    "Gona 2.6 million years, Sileshi Semaw. Lomekwi 3.3 million years, 2015, Harmand, and the later criticism. Ledi-Geraru jaw, 2.8 million years, found 2013 by Chalachew Seyoum. Nyayanga, 2023, about 2.9 million years, with Paranthropus teeth.",
+    "Capuchin monkeys in Brazil making flakes by accident, reported 2016.",
+    "Homo habilis named 1964 by Leakey, Tobias and Napier.",
+    "Oldest handaxes about 1.76 million years in Kenya. Attirampakkam about 1.5 million years, Pappu and Akhilesh, 2011, and about 60 km from Chennai. Foote at Pallavaram in 1863. Paddayya at Isampur.",
+    "Corbey and colleagues, 2016, on handaxes being partly inborn.",
+    "Turkana Boy found 1984 by Kamoya Kimeu, about 1.5 million years. Dmanisi 1.8 million years. Dubois in Java in 1891. Shangchen tools 2.1 million years, reported 2018.",
+    "Narmada skull cap: Hathnora, 1982, Arun Sonakia, and the range of age estimates.",
+    "Wonderwerk Cave: about 1 million years, about 30 metres inside. Gesher Benot Ya'aqov about 7.8 lakh years. Regular hearths from about 4 lakh years. The 2025 report of fire-making from a site in England.",
+    "Reports of Australian birds of prey spreading fire.",
+    "Roebroeks and Villa, 2011. Sandgathe and Dibble on Neanderthal fire.",
+    "Brain is about 2 percent of weight and uses about 20 percent of resting energy. Herculano-Houzel's nine-hour sum, 2012. Zink and Lieberman, 2016, about one sixth less chewing. Wiessner's firelight study of the Ju/'hoan, 2014. Wrangham first proposed the cooking idea in 1999.",
+    "Jebel Irhoud: miners in 1961, redated 2017 to about 3 lakh years, Hublin and Ben-Ncer. Omo Kibish at least 2.3 lakh years. Florisbad about 2.6 lakh.",
+    "Cann, Stoneking and Wilson, 1987, 147 people. Date of the mother-line ancestor. Chimpanzee variety compared with human variety.",
+    "Blombos beads about 75,000 years, engraved ochre, paint kit about 1 lakh years. Moroccan beads about 1.4 lakh years. Sulawesi painting at least 51,200 years, 2024, Oktaviana. French caves about 36,000 years.",
+    "Bhimbetka: more than 700 shelters, Wakankar 1957, and the uncertain ages. Edakkal engravings' age. Patne ostrich eggshell about 25,000 years.",
+    "Dean Snow, 2013, 32 hand stencils and about three-quarters judged female. Haas, 2020, Peru grave of 9,000 years. Anderson and colleagues, 2023. Venkataraman and colleagues, 2024. Rouffignac child finger marks. Border Cave roasted roots about 1.7 lakh years, Wadley. 'Man the Hunter' meeting, Chicago, 1966.",
+    "Misliya jaw about 1.8 lakh years. Madjedbebe 65,000 years and the Mirarr people's part. Europe by about 45,000 years. Americas by at least 15,000 years and the New Mexico footprints. New Zealand about 1250 to 1300 CE. Madagascar and Borneo. Sri Lankan rainforest hunters about 45,000 years.",
+    "Jwalapuram: Kurnool district, Toba ash 74,000 years, Petraglia and Korisettar, 2007. Dhaba, 2020. Attirampakkam newer tools at 3.85 lakh years, 2018. Oldest Homo sapiens bones in South Asia from Sri Lanka at about 40,000 years.",
+    "Neanderthal DNA at 1 to 2 percent outside Africa and a little inside Africa. Denisovan DNA at 3 to 5 percent in Papua New Guinea and Australia. Tibetan high-altitude gene. Italian eruption about 40,000 years ago.",
+    "British man of about 10,000 years with dark skin. Pale skin spreading in Europe in the last 8,000 years. Lewontin's 85 percent. Edwards, 2003. Blumenbach's statement that groups shade into one another.",
+    "Boesch on chimpanzee mothers. Thornton and McAuliffe, 2006, on meerkats. Bumblebee puzzle study, 2024. Wood and Collard, 1999.",
+    "The Rig Veda creation hymn as paraphrased. The Purananuru poem by Kaniyan Pungundranar as paraphrased. The ubuntu saying.",
+    "Green Sahara evidence. Sea level 120 metres lower. Lice DNA dates for clothing. Bone needles about 40,000 years.",
+    "Homo naledi: at least fifteen individuals, 2.4 to 3.4 lakh years, the 2023 burial claim and the reviewers' response.",
+    "Toba bottleneck idea, Ambrose 1998, and the Lake Malawi evidence. Dediu and Levinson, 2013.",
+    "Piltdown 1912 and its exposure in 1953 by Oakley, Weiner and Le Gros Clark. Dart 1924. Broom from 1936. Mary Leakey 1959 and the 1.75 million year date.",
+    "Wiessner 2014: share of stories in firelight talk against daytime talk. Chimpanzee DNA variety against human variety (the 'about twice' figure). Skin shade: a few genes of large effect."
+   ]
+  }
+ ]
+}

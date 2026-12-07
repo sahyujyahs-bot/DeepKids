@@ -1,0 +1,35 @@
+{
+ "unit": "sci.sky.stars-and-galaxies.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "By the usual account, Henrietta Leavitt was deaf, was paid very little and had little say over what she studied. She died in 1921 before her rule was used to measure the universe."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified, Henrietta Leavitt's deafness and low pay (hedged to 'by the usual account'; no source returned for either).",
+    "Checked 2026-12-03: unverified, Star surface temperatures: red about 3,000, Sun about 5,500, blue-white above 10,000 degrees Celsius (not searched).",
+    "Checked 2026-12-03: unverified, Nakshatra names: Ardra and Thiruvathirai, Rohini, Krittika and Karthigai, Mriga and the hunter Sirius (not searched).",
+    "Checked 2026-12-03: unverified, Pleiades about 440 light-years away, more than a thousand stars, about ten crore years old (distance and age not returned).",
+    "Checked 2026-12-03: unverified, Anaxagoras's trial (the unit says 'is said to have been put on trial').",
+    "Checked 2026-12-03: unverified, 88 constellations agreed in the 1920s (not searched).",
+    "Checked 2026-12-03: unverified, Egyptian Sirius rising and the Nile flood; Pacific navigators; Karthigai festival and month names (not searched).",
+    "Checked 2026-12-03: unverified, Aryabhata 499 CE and Varahamihira in the 500s CE (not searched).",
+    "Checked 2026-12-03: unverified, Akash Ganga, Silver River in China, San girl-with-ashes story; Galileo 1610; William and Caroline Herschel's 1780s star counts; Shapley about 1918 (not returned).",
+    "Checked 2026-12-03: unverified, Shapley and Curtis debate in Washington in 1920 (debate not returned).",
+    "Checked 2026-12-03: unverified, Slipher from about 1912, Lemaitre 1927, Hubble 1929 (not returned).",
+    "Checked 2026-12-03: unverified, Hubble-constant disagreement and the Riess, Freedman and Planck teams (not searched).",
+    "Checked 2026-12-03: unverified, Sirius's companion first seen in 1862; about half of Sun-like stars have a companion; about three-quarters of nearby stars are red dwarfs (not returned).",
+    "Checked 2026-12-03: unverified, About 2,500 stars visible at once from a dark site; sea turtle hatchlings in Odisha and lights; Aditya-L1 launched 2023 (not returned).",
+    "Checked 2026-12-03: unverified, The emu in the sky of the Kamilaroi and the egg season link; Ray Norris's seventh-sister paper (published 2021, first posted December 2020; the emu detail was not returned).",
+    "Checked 2026-12-03: unverified, Nasadiya hymn, Purananuru poem by Kaniyan Pungundranar, Carl Sagan's 'Cosmos', Steven Weinberg's remark: paraphrases, not checked against texts.",
+    "Checked 2026-12-03: unverified, Narlikar and colleagues' 2008 astrology test: reports say astrologers did no better than chance (confirmed in outline); exact figures differ between accounts, so the unit gives none.",
+    "Checked 2026-12-03: unverified, Eclipse predictions to within a minute or two, years ahead (not searched).",
+    "Checked 2026-12-03: unverified, Mars's gravity on a newborn compared with a nearby person (not searched)."
+   ]
+  }
+ ]
+}

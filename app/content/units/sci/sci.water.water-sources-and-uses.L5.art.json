@@ -142,5 +142,9 @@
  "setup.p1.2": {
   "src": "media/img/sci.water.water-sources-and-uses.L5/setup.p1.2.webp",
   "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.water.water-sources-and-uses.L5/summary.webp",
+  "drawn": true
  }
 }

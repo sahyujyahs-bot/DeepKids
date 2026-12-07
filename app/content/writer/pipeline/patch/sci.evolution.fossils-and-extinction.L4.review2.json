@@ -1,0 +1,40 @@
+{
+ "unit": "sci.evolution.fossils-and-extinction.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.1.explanation",
+   "value": "Heat and pressure (the squeezing weight of the rock above) during burial change the shape of the packets. Other colours, such as yellows and greens, come from materials that do not survive. So even the best fossil gives only part of the picture."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.parent",
+   "value": "If you miss a day, press them when you remember and write which day it was. One missed check does not spoil the test, because the sponges keep drying. After rain or in humid weather the pieces may stay damp. Give them up to 3 more days, 8 in all, and do the day 5 comparison when all three are dry. Strong salt draws water from damp air. If the strong-salt sponge is still damp after 8 days, compare anyway and write that it stayed damp. Then try a drier room or a spot in front of a fan."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.materials.1.item",
+   "value": "four kinds of dry grain or dal in different colours, about 4 tablespoons each (rice, toor dal, masoor dal and urad dal)"
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.1.explanation",
+   "value": "For decades he has argued that birds arose from earlier tree-living reptiles. He says the feathered 'dinosaurs' are really early birds who could not fly. Very few scientists now agree, but his challenges pushed others to test their evidence harder."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.0.explanation",
+   "value": "Fossil pollen shows forests collapsing worldwide. The bird lines that survived trace back to ground-dwellers. Tree-dwelling birds appeared again later through evolution (the slow change of living beings over many generations)."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "William Sleeman, an officer of the East India Company, found some of the first dinosaur bones known from Asia. They came from near Jabalpur, in about 1828. In the years around 1960, a team from the Indian Statistical Institute in Kolkata dug up a long-necked plant-eater in what is now Telangana. They named the dinosaur Barapasaurus tagorei, 'big-legged lizard', in honour of Rabindranath Tagore. At Rahioli near Balasinor in Gujarat, geologists in the 1980s found one of the largest dinosaur nesting grounds known, with thousands of eggs. From the same rocks came Rajasaurus narmadensis, a meat-eater with a horn on the head, named in 2003. The bones had been collected by the geologist Suresh Srivastava."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.p",
+   "value": "A stone sea shell lies high on a mountain, far from any sea. What is the best explanation?"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "unit": "sci.space-time.space.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "A telescope called BOOMERanG hung under a balloon that circled Antarctica for ten days, from late December 1998 into January 1999. Its results, published in 2000, gave the first sharp answer that space is close to flat. The Planck satellite sharpened it in 2013 and 2018."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "A galaxy is a huge family of stars. Light is a wave, and the length of the wave sets its colour. From 1912 the American astronomer Vesto Slipher found that the light of most galaxies arrives with its waves stretched longer, towards the red. In 1927 the Belgian priest and physicist Georges Lemaître put this together with Einstein's theory. He concluded that the universe is expanding, and he worked out the rate. Few people read his paper, which was in French. In 1929 Edwin Hubble published better measurements, using speeds that came mostly from Vesto Slipher, with a few new ones from his colleague Milton Humason. The rule became famous under Hubble's name. In 2018 astronomers voted to call it the Hubble-Lemaître law."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Leibniz's letters to Samuel Clarke, 1715 to 1716, and Mach's reply to Newton's bucket in 1883",
+    "Umasvati's Tattvartha Sutra: six substances, space giving room, space of the world and space beyond, dated roughly 2nd to 5th century CE",
+    "Vaisheshika's nine substances including akasha and dik",
+    "Vasubandhu's Abhidharmakosha reporting the Sautrantika view that space is a mere absence of obstruction",
+    "Gaudapada's pot-space picture in his verses on the Mandukya Upanishad, and his rough date",
+    "Baudhayana Sulba Sutra dating of about 800 to 500 BCE",
+    "Not re-checked online (from memory, well documented): Zoya Aggarwal's January 2021 polar flight; St Thomas Mount base line 1802; Gauss 1827 and Breitenberger 1984; Bolyai 1832 and Lobachevsky 1829; Newton's 1693 letter; 1919 eclipse details; radio light-bending precision; Le Verrier 1859; first gravitational wave details and Dhurandhar and the Hingoli site; Humason's early jobs; Andromeda figures; circles-in-the-sky searches; Van Raamsdonk 2010; ant stilts 2006, grid cells 2005, place cells 1971; Kant 1781 and Helmholtz 1870; lens 1979, frame dragging 2004 and 2011, Hulse and Taylor 1974; the 2017 wave and light arrival; Hubble tension values and Freedman; 2024 and 2025 dark-energy hints."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2127 @@
+{
+ "1": {
+  "worksheets": [
+   {
+    "unit": "math.addition-subtraction.meaning.L1",
+    "id": "ws-core",
+    "title": "Put Together, Take Away (core)",
+    "subject": "math",
+    "score": 33,
+    "file": "class-1/worksheet-01-put-together-take-away-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "math.addition-subtraction.number-facts.L1",
+    "id": "ws-core",
+    "title": "Make Ten (core)",
+    "subject": "math",
+    "score": 33,
+    "file": "class-1/worksheet-02-make-ten-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "math.addition-subtraction.word-problems.L1",
+    "id": "ws-core",
+    "title": "Story Sums (core)",
+    "subject": "math",
+    "score": 33,
+    "file": "class-1/worksheet-03-story-sums-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "math.algebra.balance-and-missing-numbers.L1",
+    "id": "ws-core",
+    "title": "Level or Not? (core)",
+    "subject": "math",
+    "score": 33,
+    "file": "class-1/worksheet-04-level-or-not-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "math.data.sorting-and-tallies.L1",
+    "id": "ws-core",
+    "title": "Sort It, Count It (core)",
+    "subject": "math",
+    "score": 33,
+    "file": "class-1/worksheet-05-sort-it-count-it-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "math.fractions.halves-and-quarters.L1",
+    "id": "ws-core",
+    "title": "Equal or Not? (core)",
+    "subject": "math",
+    "score": 33,
+    "file": "class-1/worksheet-06-equal-or-not-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "math.length.comparing-length.L1",
+    "id": "ws-core",
+    "title": "Longer or Shorter? (core)",
+    "subject": "math",
+    "score": 33,
+    "file": "class-1/worksheet-07-longer-or-shorter-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "math.logic.puzzles.L1",
+    "id": "ws-core",
+    "title": "Look and Say Why (core)",
+    "subject": "math",
+    "score": 33,
+    "file": "class-1/worksheet-08-look-and-say-why-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "math.maths-and-world.maths-in-nature.L1",
+    "id": "ws-core",
+    "title": "Look and Count (core)",
+    "subject": "math",
+    "score": 33,
+    "file": "class-1/worksheet-09-look-and-count-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "math.money.money-in-life.L1",
+    "id": "ws-core",
+    "title": "Read the Coins (core)",
+    "subject": "math",
+    "score": 33,
+    "file": "class-1/worksheet-10-read-the-coins-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "math.number-sense.comparing-ordering.L1",
+    "id": "ws-core",
+    "title": "More, Fewer, the Same (core)",
+    "subject": "math",
+    "score": 33,
+    "file": "class-1/worksheet-11-more-fewer-the-same-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "math.number-sense.counting.L1",
+    "id": "ws-core",
+    "title": "Count It (core)",
+    "subject": "math",
+    "score": 33,
+    "file": "class-1/worksheet-12-count-it-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "math.number-sense.place-value.L1",
+    "id": "ws-core",
+    "title": "Tens and Ones (core)",
+    "subject": "math",
+    "score": 33,
+    "file": "class-1/worksheet-13-tens-and-ones-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "math.number-sense.zero.L1",
+    "id": "ws-core",
+    "title": "Zero and None (core)",
+    "subject": "math",
+    "score": 33,
+    "file": "class-1/worksheet-14-zero-and-none-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "math.patterns.number-patterns.L1",
+    "id": "ws-core",
+    "title": "What Comes Next? (core)",
+    "subject": "math",
+    "score": 33,
+    "file": "class-1/worksheet-15-what-comes-next-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "math.patterns.repeating-patterns.L1",
+    "id": "ws-core",
+    "title": "What Comes Next? (core)",
+    "subject": "math",
+    "score": 33,
+    "file": "class-1/worksheet-16-what-comes-next-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "math.position.position-words.L1",
+    "id": "ws-core",
+    "title": "Where Is It? (core)",
+    "subject": "math",
+    "score": 33,
+    "file": "class-1/worksheet-17-where-is-it-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "math.probability.likely-and-unlikely.L1",
+    "id": "ws-core",
+    "title": "Will, Might, Won't (core)",
+    "subject": "math",
+    "score": 33,
+    "file": "class-1/worksheet-18-will-might-won-t-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "math.shapes-2d.recognising-shapes.L1",
+    "id": "ws-core",
+    "title": "Name the Shape (core)",
+    "subject": "math",
+    "score": 33,
+    "file": "class-1/worksheet-19-name-the-shape-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "math.shapes-3d.solid-shapes.L1",
+    "id": "ws-core",
+    "title": "Roll or Slide? (core)",
+    "subject": "math",
+    "score": 33,
+    "file": "class-1/worksheet-20-roll-or-slide-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   }
+  ],
+  "games": [
+   {
+    "unit": "sci.food.healthy-food.L1",
+    "id": "g1",
+    "title": "Wet, Damp or Dry? A food sorting game",
+    "subject": "sci",
+    "score": 47,
+    "pictured": 21,
+    "pieces": 21,
+    "file": "class-1/game-01-wet-damp-or-dry-a-food-sorting-game.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "unit": "sci.water.water-sources-and-uses.L1",
+    "id": "g1",
+    "title": "Water Jobs",
+    "subject": "sci",
+    "score": 47,
+    "pictured": 20,
+    "pieces": 20,
+    "file": "class-1/game-02-water-jobs.pdf",
+    "pages": 4,
+    "previews": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "unit": "sci.plants.plant-parts.L1",
+    "id": "g1",
+    "title": "Six Parts, One Plant: a card-collecting game",
+    "subject": "sci",
+    "score": 46.16666666666667,
+    "pictured": 23,
+    "pieces": 24,
+    "file": "class-1/game-03-six-parts-one-plant-a-card-collecting-game.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     2,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animals.animals-around-us.L1",
+    "id": "g1",
+    "title": "Feed Us! A feeding card game",
+    "subject": "sci",
+    "score": 45.33333333333333,
+    "pictured": 22,
+    "pieces": 24,
+    "file": "class-1/game-04-feed-us-a-feeding-card-game.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     2,
+     5
+    ]
+   },
+   {
+    "unit": "sci.what-is-life.signs-of-life.L1",
+    "id": "g1",
+    "title": "Mother and Baby: a matching game",
+    "subject": "sci",
+    "score": 44,
+    "pictured": 17,
+    "pieces": 20,
+    "file": "class-1/game-05-mother-and-baby-a-matching-game.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "unit": "sci.food.where-food-comes-from.L1",
+    "id": "g2",
+    "title": "Who Made My Food? a memory game",
+    "subject": "sci",
+    "score": 43,
+    "pictured": 20,
+    "pieces": 20,
+    "file": "class-1/game-06-who-made-my-food-a-memory-game.pdf",
+    "pages": 2,
+    "previews": [
+     1,
+     2
+    ]
+   },
+   {
+    "unit": "sci.classification.sorting-living-things.L1",
+    "id": "g1",
+    "title": "Two Baskets: sort the animal cards",
+    "subject": "sci",
+    "score": 41.66666666666667,
+    "pictured": 15,
+    "pieces": 18,
+    "file": "class-1/game-07-two-baskets-sort-the-animal-cards.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     2,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animals.birds.L1",
+    "id": "g1",
+    "title": "Bird or Not a Bird? Look for the feathers",
+    "subject": "sci",
+    "score": 39,
+    "pictured": 12,
+    "pieces": 12,
+    "file": "class-1/game-08-bird-or-not-a-bird-look-for-the-feathers.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "unit": "sci.seeds-and-life-cycles.seeds-and-germination.L1",
+    "id": "g1",
+    "title": "Whose Seed? A memory game",
+    "subject": "sci",
+    "score": 39,
+    "pictured": 16,
+    "pieces": 16,
+    "file": "class-1/game-09-whose-seed-a-memory-game.pdf",
+    "pages": 2,
+    "previews": [
+     1,
+     2
+    ]
+   },
+   {
+    "unit": "sci.body.body-parts.L1",
+    "id": "g2",
+    "title": "Move Like Me: animal body cards",
+    "subject": "sci",
+    "score": 37,
+    "pictured": 10,
+    "pieces": 10,
+    "file": "class-1/game-10-move-like-me-animal-body-cards.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     2,
+     3
+    ]
+   }
+  ]
+ },
+ "2": {
+  "worksheets": [
+   {
+    "unit": "sci.animals.animals-around-us.L2",
+    "id": "ws-core",
+    "title": "Coverings, Legs and Fins (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-2/worksheet-01-coverings-legs-and-fins-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.community.caring-for-others.L2",
+    "id": "ws-core",
+    "title": "Ramps, helpers and asking first (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-2/worksheet-02-ramps-helpers-and-asking-first-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "sci.food.healthy-food.L2",
+    "id": "ws-core",
+    "title": "Three jobs, and the spit test",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-2/worksheet-03-three-jobs-and-the-spit-test.pdf",
+    "pages": 4,
+    "previews": [
+     1,
+     4
+    ]
+   },
+   {
+    "unit": "sci.habitats.adaptations.L2",
+    "id": "ws-core",
+    "title": "Fins, humps and homes",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-2/worksheet-04-fins-humps-and-homes.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "sci.health.safe-at-home.L2",
+    "id": "ws-core",
+    "title": "Sharp, hot and heavy: the first steps (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-2/worksheet-05-sharp-hot-and-heavy-the-first-steps-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "sci.how-we-know.asking-questions.L2",
+    "id": "ws-core",
+    "title": "Questions and predictions",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-2/worksheet-06-questions-and-predictions.pdf",
+    "pages": 4,
+    "previews": [
+     1,
+     4
+    ]
+   },
+   {
+    "unit": "sci.materials.testing-materials.L2",
+    "id": "ws-core",
+    "title": "Test It! (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-2/worksheet-07-test-it-core.pdf",
+    "pages": 4,
+    "previews": [
+     1,
+     4
+    ]
+   },
+   {
+    "unit": "sci.states.floating-and-sinking.L2",
+    "id": "ws-core",
+    "title": "Float or Sink? (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-2/worksheet-08-float-or-sink-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "sci.states.melting-and-solidifying.L2",
+    "id": "ws-core",
+    "title": "Melt and Set (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-2/worksheet-09-melt-and-set-core.pdf",
+    "pages": 4,
+    "previews": [
+     1,
+     4
+    ]
+   },
+   {
+    "unit": "sci.states.solids-liquids-gases.L2",
+    "id": "ws-core",
+    "title": "Keep, Flow or Spread? (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-2/worksheet-10-keep-flow-or-spread-core.pdf",
+    "pages": 4,
+    "previews": [
+     1,
+     4
+    ]
+   },
+   {
+    "unit": "sci.waste.sorting-waste.L2",
+    "id": "ws-core",
+    "title": "Wet or Dry? (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-2/worksheet-11-wet-or-dry-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "sci.animals.animal-bodies.L2",
+    "id": "ws-core",
+    "title": "Moving and Eating (core)",
+    "subject": "sci",
+    "score": 32,
+    "file": "class-2/worksheet-12-moving-and-eating-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "sci.changes.reversible-and-irreversible.L2",
+    "id": "ws-core",
+    "title": "Can It Go Back? (core)",
+    "subject": "sci",
+    "score": 32,
+    "file": "class-2/worksheet-13-can-it-go-back-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "sci.evolution.closest-cousins.L2",
+    "id": "ws-core",
+    "title": "Apes, Laughing and Grooming (core)",
+    "subject": "sci",
+    "score": 32,
+    "file": "class-2/worksheet-14-apes-laughing-and-grooming-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "sci.health.exercise-and-rest.L2",
+    "id": "ws-core",
+    "title": "Move and Rest (core)",
+    "subject": "sci",
+    "score": 32,
+    "file": "class-2/worksheet-15-move-and-rest-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "sci.light.shadows.L2",
+    "id": "ws-core",
+    "title": "Shadows (core)",
+    "subject": "sci",
+    "score": 32,
+    "file": "class-2/worksheet-16-shadows-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "sci.materials.properties.L2",
+    "id": "ws-core",
+    "title": "What Gets Through? (core)",
+    "subject": "sci",
+    "score": 32,
+    "file": "class-2/worksheet-17-what-gets-through-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "sci.order-chaos.chance.L2",
+    "id": "ws-core",
+    "title": "Guessing Well (core)",
+    "subject": "sci",
+    "score": 32,
+    "file": "class-2/worksheet-18-guessing-well-core.pdf",
+    "pages": 4,
+    "previews": [
+     1,
+     4
+    ]
+   },
+   {
+    "unit": "sci.order-chaos.order-and-chaos.L2",
+    "id": "ws-core",
+    "title": "Neat, Messy and Never Twice (core)",
+    "subject": "sci",
+    "score": 32,
+    "file": "class-2/worksheet-19-neat-messy-and-never-twice-core.pdf",
+    "pages": 4,
+    "previews": [
+     1,
+     4
+    ]
+   },
+   {
+    "unit": "sci.space-time.space.L2",
+    "id": "ws-core",
+    "title": "Near, Far and In Between (core)",
+    "subject": "sci",
+    "score": 32,
+    "file": "class-2/worksheet-20-near-far-and-in-between-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   }
+  ],
+  "games": [
+   {
+    "unit": "sci.animals.vertebrate-groups.L2",
+    "id": "g1",
+    "title": "Backbone Detective: a yes-or-no question game",
+    "subject": "sci",
+    "score": 47,
+    "pictured": 20,
+    "pieces": 20,
+    "file": "class-2/game-01-backbone-detective-a-yes-or-no-question-game.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "unit": "sci.materials.testing-materials.L2",
+    "id": "g1",
+    "title": "The Right Material for the Job",
+    "subject": "sci",
+    "score": 47,
+    "pictured": 20,
+    "pieces": 20,
+    "file": "class-2/game-02-the-right-material-for-the-job.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     2,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animals.insects.L2",
+    "id": "g1",
+    "title": "Six, Eight or None? A leg-counting race",
+    "subject": "sci",
+    "score": 43,
+    "pictured": 16,
+    "pieces": 20,
+    "file": "class-2/game-03-six-eight-or-none-a-leg-counting-race.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "unit": "sci.animals.animals-around-us.L2",
+    "id": "g1",
+    "title": "Covering Snap",
+    "subject": "sci",
+    "score": 42.86206896551724,
+    "pictured": 23,
+    "pieces": 29,
+    "file": "class-2/game-04-covering-snap.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     2,
+     5
+    ]
+   },
+   {
+    "unit": "sci.habitats.city-nature.L2",
+    "id": "g1",
+    "title": "Call Over the Traffic",
+    "subject": "sci",
+    "score": 41,
+    "pictured": 14,
+    "pieces": 20,
+    "file": "class-2/game-05-call-over-the-traffic.pdf",
+    "pages": 7,
+    "previews": [
+     1,
+     2,
+     7
+    ]
+   },
+   {
+    "unit": "sci.day-night-seasons.seasons.L2",
+    "id": "g2",
+    "title": "Three Piles: a season sorting race",
+    "subject": "sci",
+    "score": 39.38095238095238,
+    "pictured": 13,
+    "pieces": 21,
+    "file": "class-2/game-06-three-piles-a-season-sorting-race.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "unit": "sci.animals.animal-bodies.L2",
+    "id": "g1",
+    "title": "Message Relay: who can get there?",
+    "subject": "sci",
+    "score": 38.515151515151516,
+    "pictured": 19,
+    "pieces": 33,
+    "file": "class-2/game-07-message-relay-who-can-get-there.pdf",
+    "pages": 6,
+    "previews": [
+     1,
+     2,
+     5
+    ]
+   },
+   {
+    "unit": "sci.classification.sorting-living-things.L2",
+    "id": "g1",
+    "title": "Find My Group: a card game with three kinds of rule",
+    "subject": "sci",
+    "score": 37.714285714285715,
+    "pictured": 15,
+    "pieces": 28,
+    "file": "class-2/game-08-find-my-group-a-card-game-with-three-kinds-of-rule.pdf",
+    "pages": 4,
+    "previews": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "unit": "sci.plants.plant-parts.L2",
+    "id": "g2",
+    "title": "Cactus, Lotus or Banyan?",
+    "subject": "sci",
+    "score": 37,
+    "pictured": 12,
+    "pieces": 24,
+    "file": "class-2/game-09-cactus-lotus-or-banyan.pdf",
+    "pages": 4,
+    "previews": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "unit": "sci.habitats.habitats.L2",
+    "id": "g2",
+    "title": "Guess My Habitat: a yes-or-no game",
+    "subject": "sci",
+    "score": 35,
+    "pictured": 8,
+    "pieces": 8,
+    "file": "class-2/game-10-guess-my-habitat-a-yes-or-no-game.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     2,
+     3
+    ]
+   }
+  ]
+ },
+ "3": {
+  "worksheets": [
+   {
+    "unit": "math.fractions.fractions-of-a-whole.L3",
+    "id": "ws-core",
+    "title": "Equal Parts and Unit Fractions (core)",
+    "subject": "math",
+    "score": 33,
+    "file": "class-3/worksheet-01-equal-parts-and-unit-fractions-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.air.air-around-us.L3",
+    "id": "ws-core",
+    "title": "Air Is Real (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-3/worksheet-02-air-is-real-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animal-behaviour.animal-learning.L3",
+    "id": "ws-core",
+    "title": "How Animals Learn (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-3/worksheet-03-how-animals-learn-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animal-behaviour.animal-societies.L3",
+    "id": "ws-core",
+    "title": "Who Leads? (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-3/worksheet-04-who-leads-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animal-behaviour.foraging-and-survival.L3",
+    "id": "ws-core",
+    "title": "Hunt, Graze or Hide (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-3/worksheet-05-hunt-graze-or-hide-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animal-behaviour.migration.L3",
+    "id": "ws-core",
+    "title": "Who Travels, and Why (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-3/worksheet-06-who-travels-and-why-core.pdf",
+    "pages": 6,
+    "previews": [
+     1,
+     6
+    ]
+   },
+   {
+    "unit": "sci.animals.animal-bodies.L3",
+    "id": "ws-core",
+    "title": "Breathing and finding food: the basics",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-3/worksheet-07-breathing-and-finding-food-the-basics.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animals.animal-life-cycles.L3",
+    "id": "ws-core",
+    "title": "Life Cycle Detective (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-3/worksheet-08-life-cycle-detective-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animals.animal-minds.L3",
+    "id": "ws-core",
+    "title": "Animal Minds Detective (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-3/worksheet-09-animal-minds-detective-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animals.animals-around-us.L3",
+    "id": "ws-core",
+    "title": "Animal Neighbours (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-3/worksheet-10-animal-neighbours-core.pdf",
+    "pages": 6,
+    "previews": [
+     1,
+     6
+    ]
+   },
+   {
+    "unit": "sci.animals.insects.L3",
+    "id": "ws-core",
+    "title": "Insect or not, growing up and helping (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-3/worksheet-11-insect-or-not-growing-up-and-helping-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animals.invertebrates.L3",
+    "id": "ws-core",
+    "title": "Backbone Detective (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-3/worksheet-12-backbone-detective-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animals.vertebrate-groups.L3",
+    "id": "ws-core",
+    "title": "Five Groups Detective (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-3/worksheet-13-five-groups-detective-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.basic-needs.basic-needs.L3",
+    "id": "ws-core",
+    "title": "Why We Need Them (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-3/worksheet-14-why-we-need-them-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.body.body-parts.L3",
+    "id": "ws-core",
+    "title": "Outside-Me Detective (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-3/worksheet-15-outside-me-detective-core.pdf",
+    "pages": 6,
+    "previews": [
+     1,
+     6
+    ]
+   },
+   {
+    "unit": "sci.body.growing-old.L3",
+    "id": "ws-core",
+    "title": "The Stages of a Life (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-3/worksheet-16-the-stages-of-a-life-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.body.heart-blood-breath.L3",
+    "id": "ws-core",
+    "title": "Heart and Breath Detective (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-3/worksheet-17-heart-and-breath-detective-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.body.how-babies-grow.L3",
+    "id": "ws-core",
+    "title": "From One Cell to Me (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-3/worksheet-18-from-one-cell-to-me-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.body.how-we-breathe.L3",
+    "id": "ws-core",
+    "title": "The air path and what moves it (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-3/worksheet-19-the-air-path-and-what-moves-it-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.body.immune-system.L3",
+    "id": "ws-core",
+    "title": "Body Defenders (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-3/worksheet-20-body-defenders-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   }
+  ],
+  "games": [
+   {
+    "unit": "sci.animals.animals-around-us.L3",
+    "id": "g2",
+    "title": "Day Shift, Night Shift",
+    "subject": "sci",
+    "score": 47,
+    "pictured": 27,
+    "pieces": 27,
+    "file": "class-3/game-01-day-shift-night-shift.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     2,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animal-behaviour.animal-learning.L3",
+    "id": "g1",
+    "title": "How Did They Learn?",
+    "subject": "sci",
+    "score": 43.66666666666667,
+    "pictured": 20,
+    "pieces": 24,
+    "file": "class-3/game-02-how-did-they-learn.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "unit": "sci.day-night-seasons.rhythms-of-nature.L3",
+    "id": "g1",
+    "title": "Nature's Clock: who is awake now?",
+    "subject": "sci",
+    "score": 43.29629629629629,
+    "pictured": 22,
+    "pieces": 27,
+    "file": "class-3/game-03-nature-s-clock-who-is-awake-now.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "unit": "sci.genetics.dna-and-rna.L3",
+    "id": "g2",
+    "title": "Seed and Plant Pairs: a memory game",
+    "subject": "sci",
+    "score": 43,
+    "pictured": 24,
+    "pieces": 24,
+    "file": "class-3/game-04-seed-and-plant-pairs-a-memory-game.pdf",
+    "pages": 2,
+    "previews": [
+     1,
+     2
+    ]
+   },
+   {
+    "unit": "sci.animal-behaviour.foraging-and-survival.L3",
+    "id": "g1",
+    "title": "Hunt, Graze or Hide?",
+    "subject": "sci",
+    "score": 42.83333333333333,
+    "pictured": 19,
+    "pieces": 24,
+    "file": "class-3/game-05-hunt-graze-or-hide.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "unit": "sci.animals.invertebrates.L3",
+    "id": "g1",
+    "title": "Backbone or Not?",
+    "subject": "sci",
+    "score": 42.26315789473684,
+    "pictured": 29,
+    "pieces": 38,
+    "file": "class-3/game-06-backbone-or-not.pdf",
+    "pages": 6,
+    "previews": [
+     1,
+     2,
+     5
+    ]
+   },
+   {
+    "unit": "sci.ecology.interdependence.L3",
+    "id": "g1",
+    "title": "Partners: a memory game of who helps whom",
+    "subject": "sci",
+    "score": 40.5,
+    "pictured": 21,
+    "pieces": 24,
+    "file": "class-3/game-07-partners-a-memory-game-of-who-helps-whom.pdf",
+    "pages": 2,
+    "previews": [
+     1,
+     2
+    ]
+   },
+   {
+    "unit": "sci.classification.sorting-living-things.L3",
+    "id": "g2",
+    "title": "Make a Group",
+    "subject": "sci",
+    "score": 39.92307692307692,
+    "pictured": 22,
+    "pieces": 26,
+    "file": "class-3/game-08-make-a-group.pdf",
+    "pages": 2,
+    "previews": [
+     1,
+     2
+    ]
+   },
+   {
+    "unit": "sci.family.family.L3",
+    "id": "g1",
+    "title": "Who Raises the Babies? An animal family matching game",
+    "subject": "sci",
+    "score": 39,
+    "pictured": 12,
+    "pieces": 20,
+    "file": "class-3/game-09-who-raises-the-babies-an-animal-family-matching-game.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "unit": "sci.animals.animal-minds.L3",
+    "id": "g1",
+    "title": "True or Tall Tale?",
+    "subject": "sci",
+    "score": 38.2,
+    "pictured": 14,
+    "pieces": 25,
+    "file": "class-3/game-10-true-or-tall-tale.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     2,
+     5
+    ]
+   }
+  ]
+ },
+ "4": {
+  "worksheets": [
+   {
+    "unit": "sci.air.air-around-us.L4",
+    "id": "ws-core",
+    "title": "Worksheet 1: Air pushes",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-4/worksheet-01-worksheet-1-air-pushes.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animal-behaviour.animal-communication.L4",
+    "id": "ws-core",
+    "title": "Signals and channels",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-4/worksheet-02-signals-and-channels.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animal-behaviour.animal-learning.L4",
+    "id": "ws-core",
+    "title": "Getting Used To It, Linking and Teaching (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-4/worksheet-03-getting-used-to-it-linking-and-teaching-core.pdf",
+    "pages": 6,
+    "previews": [
+     1,
+     6
+    ]
+   },
+   {
+    "unit": "sci.animal-behaviour.animal-societies.L4",
+    "id": "ws-core",
+    "title": "Hives, Jobs and Dances (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-4/worksheet-04-hives-jobs-and-dances-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animal-behaviour.born-knowing.L4",
+    "id": "ws-core",
+    "title": "Reflexes, patterns and imprinting",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-4/worksheet-05-reflexes-patterns-and-imprinting.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animal-behaviour.migration.L4",
+    "id": "ws-core",
+    "title": "Migration: how a body is built for a journey (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-4/worksheet-06-migration-how-a-body-is-built-for-a-journey-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animals.animal-bodies.L4",
+    "id": "ws-core",
+    "title": "Core worksheet: problem, part and price",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-4/worksheet-07-core-worksheet-problem-part-and-price.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animals.animal-life-cycles.L4",
+    "id": "ws-core",
+    "title": "Animal life cycles compared (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-4/worksheet-08-animal-life-cycles-compared-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animals.animal-minds.L4",
+    "id": "ws-core",
+    "title": "Animal Number Detective (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-4/worksheet-09-animal-number-detective-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animals.birds.L4",
+    "id": "ws-core",
+    "title": "Beaks, feet, nests and dinosaurs",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-4/worksheet-10-beaks-feet-nests-and-dinosaurs.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animals.body-plans.L4",
+    "id": "ws-core",
+    "title": "Rings, halves, spirals and segments",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-4/worksheet-11-rings-halves-spirals-and-segments.pdf",
+    "pages": 4,
+    "previews": [
+     1,
+     4
+    ]
+   },
+   {
+    "unit": "sci.animals.courtship-and-mates.L4",
+    "id": "ws-core",
+    "title": "Courtship: who displays and who chooses",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-4/worksheet-12-courtship-who-displays-and-who-chooses.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animals.insects.L4",
+    "id": "ws-core",
+    "title": "Colonies, pollination and recycling",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-4/worksheet-13-colonies-pollination-and-recycling.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animals.invertebrates.L4",
+    "id": "ws-core",
+    "title": "Breathing Detective (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-4/worksheet-14-breathing-detective-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animals.vertebrate-groups.L4",
+    "id": "ws-core",
+    "title": "Senses of the five groups (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-4/worksheet-15-senses-of-the-five-groups-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.body.digestion.L4",
+    "id": "ws-core",
+    "title": "The journey of a bite",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-4/worksheet-16-the-journey-of-a-bite.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.body.gut-and-bladder-health.L4",
+    "id": "ws-core",
+    "title": "Fibre, water, the bladder and clean hands (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-4/worksheet-17-fibre-water-the-bladder-and-clean-hands-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.body.heart-blood-breath.L4",
+    "id": "ws-core",
+    "title": "Pulse, Breath and Blood (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-4/worksheet-18-pulse-breath-and-blood-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.body.how-babies-grow.L4",
+    "id": "ws-core",
+    "title": "One Cell, Many Jobs (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-4/worksheet-19-one-cell-many-jobs-core.pdf",
+    "pages": 6,
+    "previews": [
+     1,
+     6
+    ]
+   },
+   {
+    "unit": "sci.body.immune-system.L4",
+    "id": "ws-core",
+    "title": "Two Defences (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-4/worksheet-20-two-defences-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   }
+  ],
+  "games": [
+   {
+    "unit": "sci.animals.animal-bodies.L4",
+    "id": "g1",
+    "title": "Part, Problem, Price: a card game",
+    "subject": "sci",
+    "score": 40.84615384615385,
+    "pictured": 18,
+    "pieces": 26,
+    "file": "class-4/game-01-part-problem-price-a-card-game.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     2,
+     5
+    ]
+   },
+   {
+    "unit": "sci.plants.plant-variety.L4",
+    "id": "g1",
+    "title": "Plant Shields: a pairs game",
+    "subject": "sci",
+    "score": 35.888888888888886,
+    "pictured": 12,
+    "pieces": 27,
+    "file": "class-4/game-02-plant-shields-a-pairs-game.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     2,
+     5
+    ]
+   },
+   {
+    "unit": "sci.air.air-around-us.L4",
+    "id": "g1",
+    "title": "Who Pushes Harder? A card game about air",
+    "subject": "sci",
+    "score": 27,
+    "pictured": 0,
+    "pieces": 29,
+    "file": "class-4/game-03-who-pushes-harder-a-card-game-about-air.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "unit": "sci.animal-behaviour.animal-communication.L4",
+    "id": "g1",
+    "title": "Which Channel? The signal cards",
+    "subject": "sci",
+    "score": 27,
+    "pictured": 0,
+    "pieces": 24,
+    "file": "class-4/game-04-which-channel-the-signal-cards.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "unit": "sci.animal-behaviour.animal-societies.L4",
+    "id": "g1",
+    "title": "Which Bee Does What? The hive job cards",
+    "subject": "sci",
+    "score": 27,
+    "pictured": 0,
+    "pieces": 23,
+    "file": "class-4/game-05-which-bee-does-what-the-hive-job-cards.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "unit": "sci.animal-behaviour.born-knowing.L4",
+    "id": "g1",
+    "title": "Which One Did They Choose? Sixteen real tests",
+    "subject": "sci",
+    "score": 27,
+    "pictured": 0,
+    "pieces": 20,
+    "file": "class-4/game-06-which-one-did-they-choose-sixteen-real-tests.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "unit": "sci.animals.animal-life-cycles.L4",
+    "id": "g1",
+    "title": "Ready or Helpless? The newborn card game",
+    "subject": "sci",
+    "score": 27,
+    "pictured": 0,
+    "pieces": 32,
+    "file": "class-4/game-07-ready-or-helpless-the-newborn-card-game.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     2,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animals.animal-minds.L4",
+    "id": "g1",
+    "title": "Wait or Take? The seed game",
+    "subject": "sci",
+    "score": 27,
+    "pictured": 0,
+    "pieces": 50,
+    "file": "class-4/game-08-wait-or-take-the-seed-game.pdf",
+    "pages": 4,
+    "previews": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "unit": "sci.animals.birds.L4",
+    "id": "g1",
+    "title": "Whose Beak, Whose Feet? The clue cards",
+    "subject": "sci",
+    "score": 27,
+    "pictured": 0,
+    "pieces": 21,
+    "file": "class-4/game-09-whose-beak-whose-feet-the-clue-cards.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "unit": "sci.animals.insects.L4",
+    "id": "g1",
+    "title": "Whose Work Is This? The insect job cards",
+    "subject": "sci",
+    "score": 27,
+    "pictured": 0,
+    "pieces": 23,
+    "file": "class-4/game-10-whose-work-is-this-the-insect-job-cards.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     2,
+     3
+    ]
+   }
+  ]
+ },
+ "5": {
+  "worksheets": [
+   {
+    "unit": "math.number-sense.place-value.L5",
+    "id": "ws-core",
+    "title": "Read It, Write It, Place It (core)",
+    "subject": "math",
+    "score": 33,
+    "file": "class-5/worksheet-01-read-it-write-it-place-it-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.air.fresh-air-in-the-house.L5",
+    "id": "ws-core",
+    "title": "Fresh air, warm air and smoke (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-5/worksheet-02-fresh-air-warm-air-and-smoke-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animals.animal-life-cycles.L5",
+    "id": "ws-core",
+    "title": "Strange life cycles: cicada, salmon and jellyfish (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-5/worksheet-03-strange-life-cycles-cicada-salmon-and-jellyfish-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animals.animal-minds.L5",
+    "id": "ws-core",
+    "title": "Dances, Rumbles and Feelings (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-5/worksheet-04-dances-rumbles-and-feelings-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animals.body-plans.L5",
+    "id": "ws-core",
+    "title": "Same Part or Same Job? (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-5/worksheet-05-same-part-or-same-job-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animals.courtship-and-mates.L5",
+    "id": "ws-core",
+    "title": "Who Cares for the Young? (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-5/worksheet-06-who-cares-for-the-young-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animals.invertebrates.L5",
+    "id": "ws-core",
+    "title": "Five Groups and an Octopus (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-5/worksheet-07-five-groups-and-an-octopus-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animals.vertebrate-groups.L5",
+    "id": "ws-core",
+    "title": "In-between animals: air-breathing fish and egg-laying mammals (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-5/worksheet-08-in-between-animals-air-breathing-fish-and-egg-laying-mammals.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.body.bones-and-joints.L5",
+    "id": "ws-core",
+    "title": "Bones, joints and good posture (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-5/worksheet-09-bones-joints-and-good-posture-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.body.digestion.L5",
+    "id": "ws-core",
+    "title": "The food tube, the teeth and the juices (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-5/worksheet-10-the-food-tube-the-teeth-and-the-juices-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.body.energy-from-food.L5",
+    "id": "ws-core",
+    "title": "Metabolism: breaking down, building up and heat (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-5/worksheet-11-metabolism-breaking-down-building-up-and-heat-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.body.heart-blood-breath.L5",
+    "id": "ws-core",
+    "title": "Lungs, gills and hearts (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-5/worksheet-12-lungs-gills-and-hearts-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.body.how-babies-grow.L5",
+    "id": "ws-core",
+    "title": "Two cells, one beginning (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-5/worksheet-13-two-cells-one-beginning-core.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     3
+    ]
+   },
+   {
+    "unit": "sci.body.how-bodies-build-themselves.L5",
+    "id": "ws-core",
+    "title": "From one cell to a folded body",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-5/worksheet-14-from-one-cell-to-a-folded-body.pdf",
+    "pages": 4,
+    "previews": [
+     1,
+     4
+    ]
+   },
+   {
+    "unit": "sci.body.immune-system.L5",
+    "id": "ws-core",
+    "title": "Antibodies, the body's record and the defence gone wrong (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-5/worksheet-15-antibodies-the-body-s-record-and-the-defence-gone-wrong-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.body.keeping-balance.L5",
+    "id": "ws-core",
+    "title": "Feedback loops: sensor, control and effector (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-5/worksheet-16-feedback-loops-sensor-control-and-effector-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.body.kidneys-and-waste.L5",
+    "id": "ws-core",
+    "title": "Osmosis, wastes and who lives where (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-5/worksheet-17-osmosis-wastes-and-who-lives-where-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.body.messages-in-the-body.L5",
+    "id": "ws-core",
+    "title": "Hormones, glands and three jobs: alarm, growth and sleep (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-5/worksheet-18-hormones-glands-and-three-jobs-alarm-growth-and-sleep-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.body.organs-inside.L5",
+    "id": "ws-core",
+    "title": "The organ systems and their organs (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-5/worksheet-19-the-organ-systems-and-their-organs-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   },
+   {
+    "unit": "sci.body.skeleton.L5",
+    "id": "ws-core",
+    "title": "Pairs, joints and three kinds of skeleton (core)",
+    "subject": "sci",
+    "score": 33,
+    "file": "class-5/worksheet-20-pairs-joints-and-three-kinds-of-skeleton-core.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     5
+    ]
+   }
+  ],
+  "games": [
+   {
+    "unit": "sci.plants.plant-variety.L5",
+    "id": "g1",
+    "title": "Spore, Cone or Flower?",
+    "subject": "sci",
+    "score": 44.77777777777778,
+    "pictured": 24,
+    "pieces": 27,
+    "file": "class-5/game-01-spore-cone-or-flower.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     2,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animals.invertebrates.L5",
+    "id": "g1",
+    "title": "Group Detective: which of the five groups?",
+    "subject": "sci",
+    "score": 42,
+    "pictured": 30,
+    "pieces": 40,
+    "file": "class-5/game-02-group-detective-which-of-the-five-groups.pdf",
+    "pages": 6,
+    "previews": [
+     1,
+     2,
+     5
+    ]
+   },
+   {
+    "unit": "sci.body.digestion.L5",
+    "id": "g1",
+    "title": "Right Juice, Right Place: the food molecule cards",
+    "subject": "sci",
+    "score": 39,
+    "pictured": 15,
+    "pieces": 25,
+    "file": "class-5/game-03-right-juice-right-place-the-food-molecule-cards.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "unit": "sci.animals.animal-life-cycles.L5",
+    "id": "g1",
+    "title": "Whose Life Is This?",
+    "subject": "sci",
+    "score": 27,
+    "pictured": 0,
+    "pieces": 20,
+    "file": "class-5/game-04-whose-life-is-this.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "unit": "sci.animals.animal-minds.L5",
+    "id": "g1",
+    "title": "Stay or Leave? The hermit crab game",
+    "subject": "sci",
+    "score": 27,
+    "pictured": 0,
+    "pieces": 36,
+    "file": "class-5/game-05-stay-or-leave-the-hermit-crab-game.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     2,
+     5
+    ]
+   },
+   {
+    "unit": "sci.animals.vertebrate-groups.L5",
+    "id": "g1",
+    "title": "Sure or Surprised? Twenty true or false cards",
+    "subject": "sci",
+    "score": 27,
+    "pictured": 0,
+    "pieces": 20,
+    "file": "class-5/game-06-sure-or-surprised-twenty-true-or-false-cards.pdf",
+    "pages": 3,
+    "previews": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "unit": "sci.body.bones-and-joints.L5",
+    "id": "g1",
+    "title": "Which Joint? A card game of 24 movements",
+    "subject": "sci",
+    "score": 27,
+    "pictured": 0,
+    "pieces": 31,
+    "file": "class-5/game-07-which-joint-a-card-game-of-24-movements.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     2,
+     5
+    ]
+   },
+   {
+    "unit": "sci.body.energy-from-food.L5",
+    "id": "g1",
+    "title": "Break or Build?",
+    "subject": "sci",
+    "score": 27,
+    "pictured": 0,
+    "pieces": 26,
+    "file": "class-5/game-08-break-or-build.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     2,
+     5
+    ]
+   },
+   {
+    "unit": "sci.body.how-babies-grow.L5",
+    "id": "g2",
+    "title": "True, False or Nobody Knows?",
+    "subject": "sci",
+    "score": 27,
+    "pictured": 0,
+    "pieces": 22,
+    "file": "class-5/game-09-true-false-or-nobody-knows.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     2,
+     5
+    ]
+   },
+   {
+    "unit": "sci.body.immune-system.L5",
+    "id": "g1",
+    "title": "Right Target, Wrong Target or Too Weak?",
+    "subject": "sci",
+    "score": 27,
+    "pictured": 0,
+    "pieces": 28,
+    "file": "class-5/game-10-right-target-wrong-target-or-too-weak.pdf",
+    "pages": 5,
+    "previews": [
+     1,
+     2,
+     5
+    ]
+   }
+  ]
+ }
+}

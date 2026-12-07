@@ -1,0 +1,27 @@
+{
+ "unit": "sci.energy.sources-and-saving.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Biogas Plant | Science | Working Model and Explanation",
+    "channel": "LearnFatafat",
+    "mins": 4,
+    "youtube": "ymCQWxwatuk",
+    "why": "To see dung and water in a tank, the dome that collects the gas, and the manure that is left behind."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Renewable Energy – Wind, Hydro and Solar",
+    "channel": "Next Generation Science",
+    "mins": 7,
+    "youtube": "XpF9zc57HAE",
+    "why": "To see how wind, falling water and sunlight each make electricity without burning anything."
+   }
+  }
+ ]
+}

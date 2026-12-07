@@ -1,0 +1,38 @@
+{
+ "unit": "sci.forces.fields.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Magnets for Kids | What is a magnet, and how does it work?",
+    "channel": "Learn Bright",
+    "mins": 6,
+    "youtube": "7HHs98PBgk0",
+    "why": "To see what a magnet is and how its pull reaches things around it, explained for children."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "LIGO: The First Observation of Gravitational Waves",
+    "channel": "LIGO Lab Caltech : MIT",
+    "mins": 4,
+    "youtube": "qI22gbZmYkQ",
+    "why": "To see how the LIGO detectors caught a ripple in space and gravity for the first time."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Turtle Travel Tips: How Magnets Can Help Us Navigate | Magnetoreception",
+    "channel": "SciShow Kids",
+    "mins": 4,
+    "youtube": "pCWUPC3fdvM",
+    "why": "To see how sea turtles may use the Earth's magnetic field to find their way across the ocean."
+   }
+  }
+ ]
+}

@@ -14,5 +14,9 @@
  "intro": {
   "src": "media/img/sci.environment.swachh-bharat.L3/intro.webp",
   "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.environment.swachh-bharat.L3/summary.webp",
+  "drawn": true
  }
 }

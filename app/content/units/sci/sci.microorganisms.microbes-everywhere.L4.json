@@ -1,0 +1,3412 @@
+{
+ "id": "sci.microorganisms.microbes-everywhere.L4",
+ "title": "Microbes are everywhere: bacteria, fungi, viruses and other tiny beings, how a lens first showed them, and how to grow bread mould safely",
+ "level": 4,
+ "summary": {
+  "text": "Where does the fuzzy green and black garden on old bread come from, when nobody planted anything? In this lesson you play out how bacteria double and, if your family wishes, grow bread mould safely. You meet the living beings too small for your eyes: bacteria, archaea, fungi, single-celled swimmers and viruses, who are very different from one another. You find out how a cloth seller with a glass bead first saw them, and why scientists doubted him. You also learn that most microbes help the world or leave us alone, and that most kinds have never been grown or even named.",
+  "art": "A slice of bread in a sealed clear bag with green, black and white fuzzy patches, and beside it a tiny brass plate with a glass bead held up to a window."
+ },
+ "intro": {
+  "hook": "Hold one hair from your head up against a white wall. Now try to imagine a living being so small that about thirty-five of them, side by side, would only just span that hair's width.",
+  "text": "A hair is about the thinnest thing your eyes can see clearly. Almost everything alive on Earth is smaller than that. These beings are on your skin, in the air of this room, in the soil of every flowerpot and in the rain. They were here for about three billion years before any animal. For nearly all of human history nobody had seen even one. Today you grow some of them until they are large enough to see, and you learn who they are.",
+  "art": "A single hair crossing a white page, with a magnified circle showing rod-shaped bacteria lined up across the hair's width."
+ },
+ "outcomes": [
+  "I can say what a microbe is and compare the sizes of a hair, a yeast cell, a bacterium and a virus with numbers.",
+  "I can tell bacteria, archaea, fungi, protists and viruses apart and say one thing that is special about each.",
+  "I can grow bread mould safely in a sealed bag and explain where the mould came from.",
+  "I can tell the story of how Antonie van Leeuwenhoek first saw microbes, and how others checked his claim.",
+  "I can explain why a light microscope cannot show a virus, and what can.",
+  "I can give three ways microbes keep the world running, and explain why most microbes do not cause illness.",
+  "I can describe one argument about microbes that scientists have not settled."
+ ],
+ "explanations": [
+  {
+   "concept": "A microbe is a living being too small to see with the eye alone",
+   "status": "defined",
+   "definition": "A microbe, or microorganism, is a living being so small that a person needs a microscope to see one of them alone.",
+   "description": "Your eyes can make out a thing about one tenth of a millimetre wide, if the light is good. That is about the width of a thick hair. Anything much smaller looks like nothing at all. Yet most living beings on Earth are smaller than that. People call them microbes, from old Greek words meaning 'small life'. Notice what kind of word this is. 'Bird' names a family of relatives. 'Microbe' names a size, and the size is set by human eyes. So the word gathers up beings who are not close relatives at all. An eagle would need another word, because an eagle's eyes are sharper than ours.",
+   "examples": [
+    "A grain of fine salt is about 0.3 millimetres wide, and you can see one grain. A bacterium is roughly 150 times smaller.",
+    "A drop of pond water can hold thousands of living beings and look perfectly clear.",
+    "When millions of microbes grow together they become visible: the cloudiness in old dal water, the slime on a wet stone, the fuzz on old bread."
+   ],
+   "perspectives": [],
+   "one_view": "This is how the word is used by scientists. Later cards show where the word fits badly.",
+   "art": "A ruler marked in millimetres with a hair, a salt grain and a tiny dot labelled 'limit of the eye', and below the dot a faint cloud of much smaller shapes.",
+   "context": "This card says what the word microbe means. The word names a size and not a family."
+  },
+  {
+   "concept": "How small is small? A ladder from a hair down to a virus",
+   "status": "defined",
+   "definition": "Microbes are measured in micrometres. One micrometre is one thousandth of a millimetre. Viruses are measured in nanometres, and one nanometre is one thousandth of a micrometre.",
+   "description": "Take one millimetre on your ruler and cut it into a thousand equal parts. Each part is one micrometre. A hair is about 70 micrometres wide. A yeast cell, the kind that raises bread dough, is about 5 micrometres across. A common bacterium is about 2 micrometres long. So about 35 such bacteria, end to end, would cross one hair. Viruses are smaller again. A typical virus is about 0.1 micrometres across, so 20 of them in a row would be as long as one bacterium. Here is another way to hold these sizes. Blow every size up about 3,000 times, so that a bacterium is as long as a grain of rice. Then a hair would be as wide as a school ruler is long, and a child would be about 4 kilometres tall.",
+   "examples": [
+    "A red blood cell is about 7 micrometres across. A yeast cell is a little smaller, and a bacterium is smaller again.",
+    "The full stop at the end of this sentence could hold tens of thousands of bacteria lying side by side, perhaps as many as a lakh.",
+    "In 2022 scientists described a bacterium from the mangrove swamps of Guadeloupe, in the Caribbean, who grows about 1 centimetre long. One cell of this kind is as long as a small eyelash and is easy to see.",
+    "Some single-celled pond beings, such as a large amoeba, reach half a millimetre. Sharp eyes can just see one as a pale speck."
+   ],
+   "perspectives": [],
+   "one_view": "These sizes are measured directly with microscopes and are not in dispute.",
+   "art": "A staircase going down: a hair at the top step, then a red blood cell, a yeast cell, a bacterium and a virus, each step labelled with a size.",
+   "context": "This card gives real sizes for microbes, so that 'tiny' becomes a number."
+  },
+  {
+   "concept": "A lens makes small things look larger, and every kind of microscope has a limit",
+   "status": "defined",
+   "definition": "A microscope is an instrument that makes very small things look larger. A light microscope uses glass lenses and can show bacteria, but cannot show most viruses.",
+   "description": "A lens is a piece of glass or clear plastic with a curved surface. A curved surface bends light, so that a small thing behind the lens looks larger. A drop of water is a lens too. Put a drop on clear plastic over a newspaper, and the letters under the drop swell. A stronger curve magnifies more. A light microscope uses lenses to magnify up to about 1,000 times, which is enough to see bacteria. But light itself sets a limit. Light travels as waves, and a thing much smaller than the waves cannot be made out with them. Most viruses are too small. Seeing viruses needed a new kind of microscope, built in Germany in 1931, which uses a beam of tiny particles called electrons in place of light.",
+   "examples": [
+    "The limit of a good light microscope is about 0.2 micrometres. A bacterium is ten times larger than that, and most viruses are smaller.",
+    "Ernst Ruska and Max Knoll built the first electron microscope. The first clear pictures of a virus were made with one in about 1939.",
+    "Manu Prakash, a scientist who grew up in India, and Jim Cybulski designed the Foldscope. It is a microscope folded from stiff paper. It uses a tiny glass bead as a lens and costs very little to make.",
+    "A magnifying glass enlarges about 3 to 10 times. That shows the threads of a mould but not a bacterium."
+   ],
+   "perspectives": [],
+   "one_view": "How lenses magnify, and why light cannot show the very smallest things, was worked out in the 1800s and is settled physics.",
+   "art": "A drop of water on clear plastic magnifying one letter of a newspaper, beside a folded paper microscope and a tall electron microscope, each labelled with what it can show.",
+   "context": "This card explains how microscopes work and why bacteria can be seen with light while viruses cannot."
+  },
+  {
+   "concept": "Antonie van Leeuwenhoek, a cloth seller, was the first person known to see bacteria",
+   "status": "defined",
+   "definition": "In the 1670s Antonie van Leeuwenhoek of Delft, in the Netherlands, saw single-celled beings and bacteria through small lenses he made himself. His reports were checked and confirmed by others.",
+   "description": "Antonie van Leeuwenhoek sold cloth in the town of Delft. He had not been to a university and read no Latin, the language of scholars then. Cloth sellers used small lenses to count threads, and he learnt to make far better ones. Each of his microscopes was a tiny glass bead held between two metal plates, smaller than a matchbox. The best magnified roughly 270 times. In 1674 he looked at lake water and saw tiny swimming beings. In 1676 he wrote to the Royal Society in London about far smaller ones in water where pepper had soaked. Many members did not believe him. Nobody else had a lens that good. The Society asked Robert Hooke to check. In 1677 Hooke saw them too.",
+   "examples": [
+    "Leeuwenhoek wrote in plain Dutch and called what he saw little animals. He worked out their size by comparing them with a grain of sand.",
+    "He sent the Royal Society signed statements from townspeople, including ministers of the church, who had looked through his lenses.",
+    "In 1683 he scraped the white film from between his own teeth and found it full of moving beings. He also looked at scrapings from other people, including two old men who never cleaned their teeth.",
+    "He made roughly 500 lenses and kept his best method secret. Fewer than a dozen of his microscopes survive.",
+    "By the usual account his daughter Maria looked after his instruments. After his death in 1723 she sent a cabinet of them to the Royal Society."
+   ],
+   "perspectives": [
+    {
+     "who": "Members of the Royal Society in 1676",
+     "explanation": "They doubted the report, and their doubt was reasonable. One man, with no training, claimed to see what nobody else could see. Science asks that a finding be repeated by someone else. Once Hooke repeated it, they accepted it and later made Leeuwenhoek a member."
+    },
+    {
+     "who": "Historians of the microscope",
+     "explanation": "Leeuwenhoek did not invent the microscope. Microscopes with two lenses were made in the Netherlands around 1600. Several men have been named as the inventor, with no proof for any of them. Robert Hooke drew a mould under his microscope in a book of 1665. Leeuwenhoek's own gift was a single lens of very high quality, and great patience."
+    },
+    {
+     "who": "Athanasius Kircher, a scholar in Rome, in 1658",
+     "explanation": "Kircher wrote that he saw tiny 'worms' in the blood of people ill with plague. Some writers call him the first to see microbes. Most historians think his microscope was too weak to show bacteria, and that he saw blood cells or something else."
+    }
+   ],
+   "art": "A small brass plate with a pinhead-sized glass bead and a pointed screw holding a drop, held close to an eye against a bright window, with a letter and quill on the table.",
+   "context": "This card tells how microbes were first seen, by whom, and how the claim was tested."
+  },
+  {
+   "concept": "'Microbe' covers several very different groups of beings",
+   "status": "defined",
+   "definition": "The main groups of microbes are bacteria, archaea, fungi, protists and viruses. They differ from one another more than a mango tree differs from a tiger.",
+   "description": "All living bodies are built of cells. A cell is a tiny bag of water and molecules, wrapped in a thin skin, that can feed, grow and copy itself. Your body has about 30 lakh crore cells. Many microbes are one cell each. The groups differ in how that cell is built. Bacteria and archaea have small cells with no inner compartments. Fungi and protists have larger cells, with the DNA kept inside a compartment called the nucleus, as in your own cells. Fungi feed by soaking up food from outside. Protists are a mixed group of single-celled beings, some of whom swim and hunt. Viruses are not cells at all. The next cards take each group in turn.",
+   "examples": [
+    "Bacteria: the beings who turn milk into curd.",
+    "Archaea: the beings who make the gas methane inside a cow's stomach.",
+    "Fungi: the yeast in bread dough, and the mould on old bread.",
+    "Protists: the amoeba in pond water, and the green algae who colour a water tank.",
+    "Viruses: the cause of the common cold. Most viruses infect microbes and not people."
+   ],
+   "perspectives": [],
+   "one_view": "These groups are agreed. How they are related to each other is argued about, and that argument is in the card on archaea.",
+   "art": "Five circles in a row, each with one drawing: a rod-shaped bacterium, a round archaeon in a hot spring, a branching mould, an amoeba and a small geometric virus.",
+   "context": "This card lays out the main groups of microbes before the following cards explain each one."
+  },
+  {
+   "concept": "Bacteria are single cells who can double their numbers in twenty minutes",
+   "status": "defined",
+   "definition": "A bacterium is a single small cell with no nucleus. Bacteria multiply by growing and then dividing in two.",
+   "description": "A bacterium is one cell, usually shaped like a rod, a ball or a spiral. A bacterium feeds through their whole surface, grows longer and then pinches into two. Each half is a complete being. With warmth and plenty of food, some kinds divide every 20 minutes. Do the sum. One becomes 2, then 4, then 8. After 8 hours of doubling there would be more than 1.6 crore, from a single cell. This is why a pot of cooked rice left out on a warm night can spoil by morning. In nature the doubling soon stops. Food runs out, wastes build up and other microbes eat them. Bacteria deep in rock may divide only once in many years.",
+   "examples": [
+    "After 1 hour of doubling every 20 minutes there are 8 bacteria. After 2 hours there are 64. After 4 hours there are 4,096.",
+    "The white film on teeth in the morning is a city of bacteria living in a slime they build together. Scientists call such a city a biofilm.",
+    "The bacterium best known to science lives in the gut of people and other animals. The German children's doctor Theodor Escherich first described these bacteria in 1885. Most strains are harmless.",
+    "When life gets hard, some bacteria turn into a tough resting form called a spore, which can survive boiling and years of drying."
+   ],
+   "perspectives": [],
+   "one_view": "How bacteria divide and how fast they can grow has been measured countless times.",
+   "art": "One rod-shaped cell at the top dividing into two, four, eight and sixteen in a widening triangle, with a clock showing 20 minutes between rows.",
+   "context": "This card explains what a bacterium is and why their numbers can rise so fast."
+  },
+  {
+   "concept": "Bacteria sense their surroundings, remember for a few seconds and signal to one another",
+   "status": "defined",
+   "definition": "Bacteria detect chemicals, light and touch, change what they do in response, and release chemical signals that other bacteria detect.",
+   "description": "Many bacteria swim with long whip-like threads that turn like a boat's propeller, many times each second, about a hundred in some kinds. A bacterium who is swimming towards sugar keeps going straight. If the sugar grows weaker, they tumble and set off in a new direction. To do this the bacterium must compare the sugar now with the sugar a few seconds ago. That is a memory, held in the cell's molecules. Bacteria also signal. Each cell releases a little of a chemical. When many cells are near, the chemical builds up, and all of them sense it and change what they do together. Scientists call this quorum sensing. Bacteria sense, remember and decide. Many biologists prefer to call these automatic chemical responses.",
+   "examples": [
+    "A kind of glowing bacteria lives inside a small squid in the sea off Hawaii. Alone, a cell stays dark. When the cells sense that they are many, they all light up, and the squid uses the glow to hide their own shadow on moonlit nights.",
+    "J. Woodland Hastings and Kenneth Nealson discovered this signalling in 1970. Bonnie Bassler later showed that many kinds of bacteria signal, some of them across kinds.",
+    "Bacteria in a biofilm share food, and the cells on the outside shield those within.",
+    "Some bacteria carry a tiny chain of magnetic grains and swim along the Earth's magnetic field."
+   ],
+   "perspectives": [
+    {
+     "who": "Pamela Lyon, an Australian philosopher of biology, and the microbiologist James Shapiro",
+     "explanation": "Sensing, remembering, weighing signals and acting are what thinking is, at its base. Bacteria do all of these. So thinking began with the first cells, long before brains. Brains are one later way of doing it."
+    },
+    {
+     "who": "Many biologists and brain scientists",
+     "explanation": "Every step in a bacterium's response can be traced to molecules changing shape. Nothing more is needed to explain it. They hold that words such as 'decide' and 'remember' are useful shorthand here, and that real thinking needs a nervous system."
+    },
+    {
+     "who": "Scientists who answer the second view",
+     "explanation": "Every step in a human brain can also, in principle, be traced to molecules changing shape. If that does not stop a brain from thinking, they ask, why should it stop a cell? The disagreement is about where to draw a line, and nobody has found a test that settles it."
+    }
+   ],
+   "art": "A bacterium with spinning threads swimming up a trail of sugar dots, with a small thought-bubble showing 'more than before?', and a crowd of glowing bacteria inside a squid.",
+   "context": "This card describes what bacteria can sense and do, and the open argument about what to call it."
+  },
+  {
+   "concept": "Archaea look like bacteria and are a separate group, found only in 1977 by reading their molecules",
+   "status": "defined",
+   "definition": "Archaea are single-celled beings with no nucleus who look like bacteria under a microscope but differ from them in their chemistry and their history.",
+   "description": "Until 1977 every small cell without a nucleus was called a bacterium. Then the American scientist Carl Woese, with George Fox, compared a certain molecule that every cell has. He read the order of its parts in many microbes. Some of the 'bacteria' who make methane gas turned out to be as different from other bacteria as bacteria are from you. He had found a third kind of life, later named archaea. Under a microscope nothing gives them away. Only their molecules do. Many leading biologists rejected the idea for years. Archaea are now found in boiling springs, in very salty water, in the sea, in soil and in your own gut. No archaeon is known for certain to cause a disease in people.",
+   "examples": [
+    "The gas that bubbles up from a rice paddy or a marsh is methane, made by archaea in mud that has no air.",
+    "Salt pans, such as those near Thoothukudi in Tamil Nadu, often turn pink or red. The colour comes from salt-loving archaea and from a tiny alga.",
+    "Lonar lake in Maharashtra, a salty lake in a crater made by a meteorite, turned pink in 2020. Scientists reported that salt-loving archaea were the main cause.",
+    "Some archaea grow in water hotter than 100 degrees Celsius, at vents on the deep sea floor where the pressure stops the water boiling."
+   ],
+   "perspectives": [
+    {
+     "who": "Ernst Mayr, a leading biologist of the 1900s, and others in the 1980s and 1990s",
+     "explanation": "They held that life falls into two great kinds: cells with a nucleus and cells without. Archaea and bacteria look alike and live alike, so they belong together. A difference in one molecule, they argued, should not outweigh the plain difference in how cells are built."
+    },
+    {
+     "who": "Carl Woese, who proposed three 'domains' of life in 1990",
+     "explanation": "Looks mislead. The molecules that copy and read DNA are deeply different in bacteria and archaea, and those of archaea are closer to ours. So life has three main branches: bacteria, archaea, and beings whose cells have a nucleus."
+    },
+    {
+     "who": "Thijs Ettema's team in 2015, and Hiroyuki Imachi and Masaru Nobu's team in Japan in 2020",
+     "explanation": "They found archaea in sea-floor mud whose DNA is the closest yet to ours. The Japanese team took twelve years to grow them in the laboratory. On this evidence our own kind of cell arose from within the archaea. That would make two main branches of life, with plants, fungi and animals as a twig on the archaeal branch. This is argued about now."
+    }
+   ],
+   "art": "Two cells that look almost the same under a microscope, with a second panel showing their inner molecules as two clearly different patterns of coloured beads.",
+   "context": "This card introduces archaea, a whole group of life that looks cannot reveal, and the argument about where they sit on the tree of life."
+  },
+  {
+   "concept": "Fungi: yeasts, moulds and mushrooms digest their food outside the body, and are closer kin to animals than to plants",
+   "status": "defined",
+   "definition": "A fungus is a living being whose cells have a nucleus and who feeds by releasing digesting juices onto food and soaking up the result. Yeasts, moulds and mushrooms are fungi.",
+   "description": "A fungus is not a plant. A fungus has no green leaves and makes no food from sunlight. Fungi eat, as animals do. But an animal takes food inside and digests the food there. A fungus does the opposite. A fungus sends digesting juices out onto the food and then soaks up the dissolved food. A yeast is a fungus of one round cell. A mould is a fungus whose body is a mass of fine branching threads, each thinner than a hair. A mushroom is the fruit of a much larger body of threads hidden in the soil or wood. DNA shows that fungi and animals share ancestors who lived more recently than the ancestors both share with plants. So the mould on bread is closer kin to you than to wheat.",
+   "examples": [
+    "The threads of a fungus are called hyphae. The whole mass of threads is called a mycelium.",
+    "The hard outer coat of an insect and the walls of fungus cells are built from the same tough material, called chitin. Plants do not make chitin.",
+    "A honey fungus in a forest in Oregon, in the United States, is one being whose threads spread through about 9 square kilometres of soil. Scientists think this fungus is thousands of years old.",
+    "The white mushrooms sold in shops, the yeast in a packet and the grey fuzz on a forgotten lemon are all fungi."
+   ],
+   "perspectives": [],
+   "one_view": "How fungi feed and where they sit among living beings is shown by their cells and their DNA, and is agreed.",
+   "art": "A cut-away of a slice of bread showing fine branching threads spreading through it from a fuzzy patch on top, with arrows for juices going out and food coming in.",
+   "context": "This card explains what a fungus is and how a fungus feeds, before you grow one."
+  },
+  {
+   "concept": "How bread mould grows: from a spore in the air to a fuzzy patch, and how to grow one safely",
+   "status": "defined",
+   "definition": "A mould spreads by spores. A spore is a single tough cell, light enough to float in air, that can grow into a new mould where there is food and water.",
+   "description": "The air of every room carries mould spores, often hundreds in each cubic metre. They settle on everything, including fresh bread. On dry bread a spore waits. On damp bread the spore swells and sends out a thread. The thread branches and spreads through the bread, digesting as it goes. For two or three days you see nothing, or a faint white fuzz. Then the mould sends up tiny stalks, and on each stalk grows a ball packed with new spores. The colour you see is the colour of the spores: black, green, blue-green or yellow. Each round patch usually began from a single spore. To grow mould safely, seal the damp bread in a clear bag, never open the bag, and throw the sealed bag away at the end.",
+   "examples": [
+    "Bakery bread or a piece of chapati moulds in about 3 to 7 days in warm weather. Packaged bread often has a substance added that slows mould, and may take longer.",
+    "Black bread mould spreads fast with long runners, like a strawberry plant. Blue-green mould grows in tight velvety circles.",
+    "One spore ball of black bread mould holds many thousands of spores.",
+    "Breathing in a cloud of spores can set off coughing or wheezing, above all in people with asthma. That is the reason the bag stays shut.",
+    "Robert Hooke drew a mould seen through his microscope in 1665. It was among the first pictures of a microbe ever printed."
+   ],
+   "perspectives": [],
+   "one_view": "The life of a bread mould can be watched from start to finish and is not disputed.",
+   "art": "Four stages in a row: a spore landing on bread, a thread branching, a white fuzz of threads, and upright stalks topped with dark spore balls releasing dots into the air.",
+   "context": "This card explains how mould gets onto bread and grows, and gives the safety rules for growing mould at home."
+  },
+  {
+   "concept": "Protists and tiny algae: single cells with a nucleus who swim, hunt or make food from sunlight",
+   "status": "defined",
+   "definition": "A protist is a living being with a nucleus, usually of one cell, who is not an animal, a plant or a fungus. Some hunt, some make their own food from sunlight, and some do both.",
+   "description": "One cell can do everything a whole animal does. An amoeba is one cell with no fixed shape. They flow forward, wrap round a bacterium and digest their catch. A paramecium is one cell covered in thousands of tiny beating hairs, and swims fast enough to cross their own length several times in a second. These are protists. Other protists carry green or golden colour and make food from sunlight, as plants do. People call these algae. The sea is full of them. Tiny algae and bacteria floating in the sea give out about half of all the oxygen made on Earth each year. The other half comes from land plants. So about every second breath you take was made in water, by beings too small to see.",
+   "examples": [
+    "Diatoms are algae who build themselves a box of glass, patterned like lace. They alone make about a fifth of the world's oxygen, by the usual estimate.",
+    "On some nights the backwaters at Kumbalangi near Kochi glow blue when the water is stirred. People there call the glow kavaru. The light is made by tiny protists and other small sea beings.",
+    "The green on the inside of a water tank or an old bucket is a growth of algae.",
+    "The parasite who causes malaria is a protist."
+   ],
+   "perspectives": [
+    {
+     "who": "Biologists who classify life by DNA",
+     "explanation": "'Protist' is a leftover name. It gathers every being with a nucleus who is not a plant, animal or fungus. Some protists are closer kin to you than to other protists. So the name is handy, and it does not mark out a family."
+    },
+    {
+     "who": "School textbooks, following the American scientist Robert Whittaker's five kingdoms of 1969",
+     "explanation": "Life is sorted into five kingdoms: bacteria, protists, fungi, plants and animals. This is tidy and easy to learn. It was drawn up before DNA could be read, and it leaves out archaea."
+    }
+   ],
+   "art": "A drop of pond water enlarged: an amoeba wrapping around a bacterium, a slipper-shaped paramecium with tiny hairs, a green alga, and a glass-boxed diatom.",
+   "context": "This card introduces the single-celled beings with a nucleus, and shows that half the world's oxygen comes from microbes in water."
+  },
+  {
+   "concept": "Viruses are not cells, and whether a virus is alive depends on a definition science does not have",
+   "status": "debated",
+   "definition": "A virus is a tiny packet of DNA or RNA in a protein coat. A virus can make copies only inside a living cell. Science has no agreed definition of 'life', and viruses sit at the edge of every definition offered.",
+   "description": "A virus has no cell, takes in no food and does not grow. A virus is a set of instructions, written in DNA or the related molecule RNA, wrapped in a coat. Outside a cell a virus does nothing. Inside the right cell, the instructions are read and the cell builds new viruses. Most viruses on Earth do not infect people. They infect bacteria and other microbes. A millilitre of sea water holds about one crore viruses, by the usual estimates. So is a virus alive? Scientists use the word 'life' every day, and it works well for a cat or a mould. But there is no final definition. Viruses show exactly where the word runs out. What do you think a thing must do to count as alive?",
+   "examples": [
+    "In 1892 Dmitri Ivanovsky and in 1898 Martinus Beijerinck made a surprising find. Sap from a sick tobacco plant still made other plants sick after passing through a filter that stops every bacterium.",
+    "In 1896 Ernest Hankin, a British scientist in India, reported that water from the Ganga and the Yamuna killed cholera bacteria. The effect passed through a fine filter, and boiling destroyed it. Many think he had found viruses who attack bacteria.",
+    "Frederick Twort in 1915 and Félix d'Herelle in 1917 each reported such viruses. Historians still argue over who deserves the credit.",
+    "In 2003 scientists recognised a giant virus, larger than some bacteria. For eleven years these viruses had been filed as bacteria, because they showed up under a light microscope."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists who say viruses are not alive, such as those who use NASA's working definition of life",
+     "explanation": "A living being keeps going by their own chemistry. A virus has no chemistry of their own and cannot do anything without a cell. On this view a virus is a set of instructions that gets copied by living cells."
+    },
+    {
+     "who": "Scientists who say viruses are alive, such as Patrick Forterre and Jean-Michel Claverie",
+     "explanation": "A virus has genes, changes over generations and evolves, as all living beings do. The true form of a virus, they argue, is the infected cell at work, and the packet outside is only the seed. Giant viruses carry more genes than some bacteria."
+    },
+    {
+     "who": "Scientists who say the question is badly put",
+     "explanation": "Nature has no sharp line between living and non-living. 'Alive' is a word people made for everyday things. At the edge there are cases that fit partly, and a virus is one of them. Asking for a yes or no misses what viruses show us."
+    }
+   ],
+   "art": "A virus shown twice: as a still, crystal-like packet floating outside a cell, and as a busy factory of new packets inside a cell, with a question mark between the two.",
+   "context": "This card says what a virus is and uses viruses to show that 'life' has no final definition in science."
+  },
+  {
+   "concept": "Microbes live almost everywhere on Earth: in rock, ice, boiling springs, clouds and salt",
+   "status": "defined",
+   "definition": "Microbes have been found alive in nearly every place on Earth where there is liquid water, including many places where no plant or animal can live.",
+   "description": "Think of the harshest place you can. Microbes probably live there. In 1966 Thomas Brock found bacteria thriving at about 70 degrees Celsius in the hot springs of Yellowstone, in the United States. Until then scientists thought such heat killed all life. Others have since been found growing above 110 degrees at vents on the sea floor. Microbes live in the brine of salt pans. They live in tiny veins of liquid water inside Antarctic ice. They live in rock nearly 3 kilometres down in South African gold mines, with no sunlight at all, feeding on chemicals from the rock. They float in clouds. The dry, sunburnt soil of the Atacama desert in Chile holds very few, and that is news because it is so rare.",
+   "examples": [
+    "A substance taken from Brock's hot-spring bacteria is used today in the tests that detect viruses, because it keeps working when heated.",
+    "The hot springs at Manikaran in Himachal Pradesh, and others across India, hold heat-loving microbes that Indian scientists study.",
+    "Bacteria ride on dust blown from the Sahara desert all the way across the Atlantic Ocean.",
+    "Some bacteria carried high into clouds help ice crystals to form, and so help rain and snow to start."
+   ],
+   "perspectives": [],
+   "one_view": "Microbes have been collected and grown, or their DNA read, from all of these places. Where the outer limits of life lie is an open question, listed below.",
+   "art": "A cut-away of the Earth's surface with small magnified circles showing microbes in a cloud, a hot spring, a pink salt pan, a block of ice, the deep sea floor and deep rock.",
+   "context": "This card shows how far microbes reach, into places once thought to hold no life."
+  },
+  {
+   "concept": "How many microbes are there? More than the mind can picture, and together they outweigh all animals",
+   "status": "defined",
+   "definition": "The Earth holds about a million million million million million bacteria and archaea, by current estimates. Their total weight is many times that of all animals together.",
+   "description": "A teaspoon of good garden soil holds about a hundred crore bacteria. That is close to the number of people in India. A litre of sea water holds about as many again. Add up the soil, the sea and the deep rock, and the estimate for the whole Earth is a 1 followed by 30 zeros. In 2018 Yinon Bar-On, Rob Phillips and Ron Milo estimated the weight of every kind of life. Plants are by far the heaviest, at about four-fifths of all living weight. Bacteria come second. By their estimate, bacteria weigh about 35 times as much as all animals together, and over a thousand times as much as all humans. So if a visitor asked who lives on Earth, 'mostly plants and microbes' would be a fair answer.",
+   "examples": [
+    "A pinch of soil between your fingers holds more bacteria than there are people in your city.",
+    "All the insects, fish, birds, cattle and people together make up less than one part in a hundred of the weight of life on Earth.",
+    "These numbers are estimates made from samples. The count for deep rock is the least certain, and newer estimates have halved it."
+   ],
+   "perspectives": [],
+   "one_view": "The numbers are estimates with wide error bars, and scientists agree on their rough size.",
+   "art": "A balance scale with a small heap of animals including a person on one pan, a much larger heap of rod-shaped bacteria on the other, and a huge tree standing behind both.",
+   "context": "This card gives the count and weight of microbes, to show that they are most of the animal-sized world's neighbours."
+  },
+  {
+   "concept": "Most microbes help the living world or leave us alone, and very few cause illness",
+   "status": "defined",
+   "definition": "A pathogen is a microbe who causes disease. Of the many millions of kinds of microbes, about 1,400 kinds of infectious beings, most of them microbes, are known to cause disease in humans.",
+   "description": "The first word many children learn for microbes is 'germs', and the word means trouble. Germs are real. But count them. About 1,400 kinds of germs and parasites are known to make people ill, most of them microbes. Microbe kinds number in the millions at least, so only a tiny share cause human illness. Among bacteria named so far the share is bigger, about seven in every hundred, as we name first those that trouble us. What do the rest do? They rot dead leaves and bodies back into soil. Bacteria in the roots of dal plants and other plants of the pea family take nitrogen from the air and turn it into food for plants. Microbes in your gut break down food you could not digest alone. They make curd, idli batter, vinegar and bread.",
+   "examples": [
+    "The smell of the first rain on dry soil comes largely from a substance called geosmin, made by soil bacteria. A human nose can detect it at a few parts in a million million.",
+    "A cow cannot digest grass alone. Microbes in the cow's first stomach digest the grass, and the cow lives on what they produce.",
+    "In Kerala, coconut husks are soaked in backwaters for months. Bacteria loosen the fibres, which are then spun into coir rope.",
+    "Even among the bacteria on your skin, most are harmless, and some hold back kinds who could cause infection."
+   ],
+   "perspectives": [
+    {
+     "who": "The 'germ' view that grew after the work of Louis Pasteur and Robert Koch in the 1870s and 1880s",
+     "explanation": "Pasteur and Koch showed that particular microbes cause particular diseases. This led to clean water, hand washing and vaccines, which have saved millions of lives. It also left many people thinking of every microbe as an enemy to wipe out."
+    },
+    {
+     "who": "Scientists such as Lynn Margulis, and the many who now study the microbes of the body and the soil",
+     "explanation": "Microbes built the living world and run it still. Illness is the rare exception. Killing microbes without care, by overusing medicines and strong cleaners, can harm the helpful ones we depend on."
+    }
+   ],
+   "art": "A large crowd of small friendly microbe shapes doing jobs: rotting a leaf, sitting in root bumps of a dal plant, working in a curd pot, with only a few figures in one corner marked as causing illness.",
+   "context": "This card puts disease-causing microbes in proportion, and lists what the great majority of microbes do."
+  },
+  {
+   "concept": "Microbes made the air we breathe, and the first oxygen was a poison to most life then",
+   "status": "defined",
+   "definition": "Free oxygen in the air was first made by blue-green bacteria, also called cyanobacteria. The air gained lasting oxygen about 2.4 billion years ago.",
+   "description": "For the first half of the Earth's history, the air held almost no oxygen. Then some bacteria developed a new way to make food. They used sunlight to split water, and released oxygen as waste. These were the blue-green bacteria. Over a very long time their oxygen built up in the sea and the air. For most microbes then alive, oxygen was a poison. Many kinds must have died or retreated into airless mud, where their descendants still live. The newcomers had changed the whole planet. Later, other beings came to use oxygen to get far more energy from food, and without that there would be no animals. So was the coming of oxygen a disaster or a gift? It was both, and the answer depends on who is asked.",
+   "examples": [
+    "Much of the iron ore of Karnataka and Odisha lies in striped rocks. These rocks are about 2.5 billion years old or more. Many geologists think the stripes formed when iron dissolved in the early sea met oxygen and settled out as rust.",
+    "A blue-green bacterium of the open sea, only about half a micrometre across, may be the most numerous food-maker on Earth. Sallie Chisholm and her colleagues discovered them in the 1980s.",
+    "Stromatolites are layered rocks built up by mats of microbes. Some are about 3.5 billion years old. Stromatolites are found in old rocks in several parts of India.",
+    "The green parts inside every plant cell, which catch sunlight, are descended from blue-green bacteria."
+   ],
+   "perspectives": [],
+   "one_view": "That blue-green bacteria first filled the air with oxygen is supported by rocks and by living bacteria. The exact dates and the reasons for the long delay are still studied.",
+   "art": "A split picture of the early sea: on the left an orange hazy sky and brown water with mats of blue-green bacteria bubbling, on the right a blue sky, with rusty red stripes settling on the sea floor between.",
+   "context": "This card shows that microbes changed the whole planet's air, and that 'helpful' and 'harmful' depend on who is asked."
+  },
+  {
+   "concept": "Your own cells carry the descendants of bacteria that moved in long ago",
+   "status": "defined",
+   "definition": "Mitochondria are small parts inside almost every cell of animals, plants and fungi. They release energy from food. They are descended from bacteria that came to live inside another cell about two billion years ago.",
+   "description": "Inside almost every cell of your body are hundreds of tiny parts called mitochondria. They take in food and oxygen and release the energy your cell runs on. Mitochondria are strange. They are the size of bacteria. They have a small ring of DNA of their own, like bacteria. They divide in two by themselves, like bacteria. In 1967 the American biologist Lynn Margulis argued that they are bacteria, or were. Long ago, she said, a larger cell took in a smaller oxygen-using bacterium and did not digest them. The two came to depend on each other. By the usual account about fifteen journals turned her paper down. In the 1970s and 1980s, DNA from mitochondria was read and matched to a known group of bacteria.",
+   "examples": [
+    "A liver cell holds a thousand or more mitochondria. A red blood cell holds none.",
+    "You received nearly all your mitochondria from the egg cell that grew into you, because the sperm brings almost none.",
+    "The green food-making parts of plant cells arose the same way, from blue-green bacteria.",
+    "The Russian botanist Konstantin Mereschkowski suggested something like this in 1905, and the American Ivan Wallin in the 1920s. Both were ignored."
+   ],
+   "perspectives": [
+    {
+     "who": "Most biologists before the 1970s",
+     "explanation": "New features arise slowly, by small changes inside one line of descent. The parts of a cell were thought to have formed in that way. Two different beings merging into one seemed far-fetched, and nobody could test it."
+    },
+    {
+     "who": "Lynn Margulis, in 1967 and after",
+     "explanation": "Some of the greatest changes in life came from beings joining together, and not only from competition. The cell with a nucleus is a partnership. She went further and claimed that the cell's swimming threads also began as separate bacteria. That part has not been supported by evidence."
+    }
+   ],
+   "art": "A large cell opening to take in a small rod-shaped bacterium, then the same cell later with many bean-shaped mitochondria inside, each holding a tiny ring of DNA.",
+   "context": "This card shows that the line between 'us' and 'microbes' runs through the inside of our own cells."
+  },
+  {
+   "concept": "Every microbe comes from a parent microbe, and only the very first cells are unexplained",
+   "status": "defined",
+   "definition": "Microbes do not arise from non-living matter today. Each cell comes from the division of an earlier cell.",
+   "description": "Leave clear soup open on a table and in two days the soup is cloudy with microbes. Where did they come from? For a very long time the common answer was that they formed from the soup itself. The true answer is that microbes or their spores fell in from the air, or were already on the spoon. Each of them came from a parent cell, which came from a parent cell, back and back. In the 1850s the scientists Robert Remak and Rudolf Virchow stated this as a rule: every cell comes from a cell. The rule has one gap. There must once have been first cells, with no cells before them. How those arose, about four billion years ago, is not known.",
+   "examples": [
+    "Milk boiled and then sealed while hot keeps for days. Nothing new forms in the milk. Milk left open spoils, because microbes arrive.",
+    "A sealed tin or pouch of food stays good for years for the same reason.",
+    "Robert Remak, a Polish-German scientist, described cells dividing in the 1840s and 1850s and wrote in 1852 that this is the only way they form. Rudolf Virchow made the rule famous in 1855, and by the usual account gave Remak little credit.",
+    "Every bacterium alive today is the end of an unbroken chain of divisions about four billion years long."
+   ],
+   "perspectives": [],
+   "one_view": "That cells come only from cells has held in every test since the 1860s. The story of how people argued their way to it is told in 'How we found out'.",
+   "art": "A bowl of clear soup with dots falling into it from the air, and behind it a long chain of dividing cells stretching back to a question mark.",
+   "context": "This card answers where the microbes in spoiled food come from, and marks the one place where the rule has no answer."
+  },
+  {
+   "concept": "Most kinds of microbes have never been grown or named, and nobody knows how many kinds there are",
+   "status": "debated",
+   "definition": "Fewer than about one in a hundred kinds of microbes in soil or sea water will grow in a laboratory dish. Most are known only from pieces of their DNA.",
+   "description": "To study a microbe, scientists try to grow them alone on a plate of jelly. For a century this was the only way. Then came a puzzle. Under the microscope, a pinch of soil shows a hundred times more cells than ever grow on the plates. Most microbes refuse the food, the warmth or the company that laboratories offer. From the 1980s, scientists learnt to skip the growing. They pull DNA straight out of soil or sea water and read it. Whole new branches of life appeared this way, known only as strings of DNA letters. Nobody has seen these beings alive. So how many kinds of microbes are there? About twenty thousand kinds of bacteria have proper names. Estimates of the real number run from a few million to a million million.",
+   "examples": [
+    "James Staley and Allan Konopka named the gap between cells seen and cells grown 'the great plate count anomaly' in 1985.",
+    "In 2016 Jill Banfield's team drew a new tree of life. A large part of the tree was a group of tiny bacteria who had never been grown.",
+    "Some 'ungrowable' bacteria will grow only beside a neighbour of another kind who supplies something they need."
+   ],
+   "perspectives": [
+    {
+     "who": "Kenneth Locey and Jay Lennon, in 2016",
+     "explanation": "They used a rule that links the number of individuals to the number of kinds, and that fits plants and animals well. Applied to the Earth's huge number of microbes, the rule gives up to a million million kinds. On this view, science has barely begun to list life."
+    },
+    {
+     "who": "Stilianos Louca and colleagues, in 2019",
+     "explanation": "They gathered DNA surveys from around the world. The same kinds kept turning up again and again. They estimated a few million kinds of bacteria and archaea, and argued that the larger number stretches a rule far beyond where it was tested."
+    },
+    {
+     "who": "Microbiologists who question the word 'kinds'",
+     "explanation": "Bacteria do not breed in pairs and often pass genes to unrelated bacteria. So 'species' means something looser for them than for birds. The count depends on how alike two bacteria must be to share a name, and that cut-off is chosen by people."
+    }
+   ],
+   "art": "A microscope view crowded with many different cells, beside a jelly plate where only three small dots have grown, joined by an arrow labelled 'where are the rest?'",
+   "context": "This card shows how little of the microbial world has been studied, and why the number of kinds is still argued about."
+  },
+  {
+   "concept": "Bacteria pass genes sideways to each other, so their family tree is partly a web",
+   "status": "debated",
+   "definition": "Horizontal gene transfer is the passing of DNA from one living being to another who is not their offspring. It is common among bacteria and archaea.",
+   "description": "You got your genes from your parents, and only from them. A gene is a stretch of DNA that carries one instruction. Bacteria get genes from their parent cell too. But they also pick up genes from other bacteria, even from quite different kinds. Some take in loose DNA from dead cells nearby. Some join through a thin tube and pass DNA across. Some receive genes carried in by viruses. So a useful gene can spread across many kinds of bacteria within years. This matters for the tree of life. A tree has branches that split and never rejoin. If genes hop between branches, the picture is partly a web. Scientists disagree about how much this changes the tree.",
+   "examples": [
+    "Around 1959 Japanese scientists, including Tomoichiro Akiba and Kunitaro Ochiai, found that the ability to resist medicines had passed between two different kinds of gut bacteria.",
+    "Joshua Lederberg and Edward Tatum showed in 1946 that bacteria can pass DNA through direct contact. Esther Lederberg discovered a virus that carries genes between bacteria. She also invented a key method for studying bacteria. She received far less credit than the men she worked with.",
+    "About 8 of every 100 parts of human DNA came from viruses that infected our ancestors long ago."
+   ],
+   "perspectives": [
+    {
+     "who": "W. Ford Doolittle, a Canadian biologist, in 1999",
+     "explanation": "So many genes have moved sideways that the early history of life cannot be drawn as a tree at all. For microbes it is a net. Asking which bacterium is 'closest' to which may have no single answer."
+    },
+    {
+     "who": "Scientists who defend the tree, such as those who built trees from many core genes",
+     "explanation": "The genes that run the basic machinery of the cell are rarely passed sideways. Trees built from these core genes agree with each other well. So there is a real tree of cell lines, with sideways transfers laid over it like vines on branches."
+    }
+   ],
+   "art": "A tree whose lower branches are joined by many thin sideways threads like a web, while the upper branches for animals and plants stay clearly separate.",
+   "context": "This card explains how bacteria share genes across kinds, and why that blurs both the idea of a species and the tree of life."
+  },
+  {
+   "concept": "Before the microscope, several traditions reasoned that unseen life must exist",
+   "status": "idea",
+   "definition": "Long before anyone saw a microbe, thinkers in India and elsewhere proposed that living beings too small to see fill the world. These were ideas reached by reasoning and not by observation.",
+   "description": "Nobody saw a microbe before the 1600s. Yet the thought of unseen life is much older. Jain teachers in India, more than two thousand years ago, taught that the world is packed with living beings too small for the eye. They taught that such beings live in earth, water, air and fire, and in every root and sprout. Out of care for them, Jain monks and nuns strain their drinking water and sweep the path before they step. In Rome, about 36 BCE, the writer Marcus Varro warned against building near swamps. He wrote that tiny creatures too small to see breed there, float in the air and enter the body through the mouth and nose. These ideas were not tested, and they are not the same as modern microbiology.",
+   "examples": [
+    "Jain texts speak of nigoda, the smallest beings, countless numbers of whom share a single body.",
+    "Old Ayurvedic texts such as the Charaka Samhita list small creatures called krimi, inside the body and outside it. By the usual reading, some of them are too small to see.",
+    "In 1546 the Italian doctor Girolamo Fracastoro wrote that diseases spread by 'seeds' passed from person to person."
+   ],
+   "perspectives": [
+    {
+     "who": "Jain teachers and scholars",
+     "explanation": "The teaching of unseen beings is first a teaching about how to live. Every being, however small, wants to live and can suffer. The right response is care in every act. On this view the microscope later showed something the tradition had long asked people to respect."
+    },
+    {
+     "who": "Historians of science",
+     "explanation": "An idea and a discovery are different things. These thinkers reasoned well, and some of their advice was sound. But they had no way to check, and their unseen beings differ from bacteria in many details. It is unfair both to the past and to science to say they 'already knew'."
+    }
+   ],
+   "art": "A Jain nun gently sweeping a path with a soft broom, and a small cloth strainer over a water pot, with faint dots in the air and water around her.",
+   "context": "This card gives old ideas about unseen life from India and Rome, and says honestly how they differ from what the microscope showed."
+  },
+  {
+   "concept": "People put microbes to work: clean water, cooking gas, medicines and tests",
+   "status": "defined",
+   "definition": "Biotechnology is the use of living beings, often microbes, to make useful things or to do useful work.",
+   "description": "In a sewage works, air is bubbled through dirty water, and bacteria eat the waste. In a gobar gas plant, cow dung is sealed in a tank without air. Archaea in the dung make methane, which is piped to a kitchen stove. Since 1978 scientists have also changed the DNA of microbes to make them produce medicines. Most of the insulin that people with diabetes take is made by bacteria or yeast who carry the human instructions for insulin. In the early 1970s Ananda Mohan Chakrabarty, born in West Bengal, bred a bacterium who broke down crude oil faster than any found in nature. He asked for a patent, which is legal ownership of an invention. In 1980 the highest court of the United States agreed, by five judges to four.",
+   "examples": [
+    "India has set up about 50 lakh household gobar gas plants, by government reports, though not all are still working.",
+    "Bacteria defend themselves against viruses. They store a short piece of each attacker's DNA, like a wanted poster. The Spanish scientist Francisco Mojica worked out what these stored pieces were for. In 2012 Jennifer Doudna and Emmanuelle Charpentier turned the system into a tool for changing DNA.",
+    "Albert Schatz, a student, found the medicine streptomycin in a soil microbe in 1943. His supervisor Selman Waksman received the Nobel Prize alone, and Schatz went to court for a share of the credit.",
+    "In 1881 Fanny Hesse suggested growing microbes on agar, a kitchen jelly made from seaweed. It is still used in almost every laboratory."
+   ],
+   "perspectives": [
+    {
+     "who": "The five judges who decided for Chakrabarty in 1980, and companies that make medicines",
+     "explanation": "The bacterium was made by human skill and did not exist in nature. Without the reward of ownership, few would spend years and money on such work. The patent led to an industry that makes insulin and many vaccines."
+    },
+    {
+     "who": "The four judges who disagreed, and critics such as Vandana Shiva",
+     "explanation": "A living being who feeds, multiplies and changes cannot be an invention in the way a machine is. Chakrabarty moved existing genes from one bacterium to another. Critics fear that owning life leads to companies owning seeds, breeds and even human genes."
+    }
+   ],
+   "art": "Four small scenes: a sewage tank with bubbles, a domed gobar gas plant with a pipe to a blue stove flame, a flask of bacteria beside a medicine vial, and an oil slick being eaten by bacteria.",
+   "context": "This card shows how people use microbes, and raises the argument about whether a living being can be owned."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The air above the ground carries living microbes for thousands of kilometres.",
+   "evidence": "Scientists collect dust on filters from ships, mountain tops and aeroplanes. They grow what they catch or read its DNA. Bacteria and fungus spores from African and Asian deserts turn up regularly in air and snow on other continents."
+  },
+  {
+   "text": "Some bacteria in clouds help water to freeze, and so take part in making rain and snow.",
+   "evidence": "A common leaf bacterium carries a surface substance that makes water freeze at a warmer temperature than usual. In 2008 Brent Christner's team found such bacteria in fresh snow from several continents."
+  },
+  {
+   "text": "Many antibiotics were first found in soil.",
+   "evidence": "Since the 1940s, scientists have tested thousands of soil samples. They looked for microbes that stop other microbes growing. Streptomycin and tetracycline came from soil bacteria. The Indian scientist Yellapragada Subbarow led the laboratory where the first tetracycline was found, in 1945."
+  },
+  {
+   "text": "Some bacterial spores survive boiling and decades of drying.",
+   "evidence": "Spores dried in laboratory jars have been revived after many decades. Some survive boiling for a time, which is why tinned food is heated under pressure to above 115 degrees Celsius."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Bacteria were revived after 250 million years asleep inside a salt crystal.",
+   "who": "Russell Vreeland, William Rosenzweig and Dennis Powers, in 2000",
+   "for": "They drilled a salt crystal from deep under New Mexico, in the United States. They cleaned its surface with great care. Then they grew bacteria from a tiny pocket of brine inside. The salt bed is about 250 million years old.",
+   "against": "The DNA of the revived bacteria is almost the same as that of bacteria living today. After 250 million years it should have changed far more. Critics think modern bacteria seeped in through cracks, or that the brine pocket is much younger than the salt around it.",
+   "status": "minority",
+   "context": "This claim tests how long life can pause. Most scientists are not convinced, and shorter sleeps of thousands of years are well supported."
+  },
+  {
+   "claim": "Life on Earth began with microbes that arrived from space.",
+   "who": "Svante Arrhenius in 1903, and later Fred Hoyle and Chandra Wickramasinghe",
+   "for": "Life appears in the rock record soon after the Earth cooled. Some bacterial spores survive cold, dryness and radiation for years. Rocks from Mars have reached the Earth as meteorites. In 2001 and 2005 Indian scientists sent balloons to about 41 kilometres up and reported living bacteria in the air samples, including kinds new to science.",
+   "against": "Bacteria found high in the air may simply have been lifted from the ground by storms and volcanoes. No microbe has been found on a meteorite or on any other world. The idea also does not explain how life began. It only moves the question to another place.",
+   "status": "minority",
+   "context": "Few scientists hold this view. It is taken seriously enough that spacecraft are cleaned to avoid carrying Earth's microbes to other worlds."
+  },
+  {
+   "claim": "Children who meet too few microbes are more likely to get allergies and asthma.",
+   "who": "David Strachan in 1989, and Graham Rook, who reshaped the idea as the 'old friends' hypothesis",
+   "for": "Allergies have risen sharply in rich cities over the last century. Children who grow up on farms with animals, or with older brothers and sisters, have fewer allergies in many studies. The body's defence system seems to need contact with harmless microbes early in life to learn what to ignore.",
+   "against": "The pattern does not hold in every country. Air pollution, diet and medicines also changed over the same years. Being less clean does not protect anyone, and hand washing still prevents serious illness. Scientists now say what matters is meeting a wide range of harmless microbes from soil, animals and other people.",
+   "status": "debated",
+   "context": "This debate shows that our dealings with microbes cannot be reduced to 'fewer is better'."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A mould patch as wide as a coin, a fungus that spreads under a whole forest and a bacterium one centimetre long are all called microbes. What does the word 'microbe' really sort?",
+   "kind": "deep",
+   "hint": "Ask whose eyes set the size limit, and what an eagle or an ant would call a microbe."
+  },
+  {
+   "q": "Before 1676 nobody had seen a bacterium. Were bacteria part of the world people lived in then? What might be around you now that no instrument yet shows?",
+   "kind": "deep",
+   "hint": "Think about the difference between what exists and what is known to exist."
+  },
+  {
+   "q": "Leeuwenhoek sold cloth. Fanny Hesse cooked and drew. Neither was trained as a scientist. Who gets to count as a scientist, and who decides?",
+   "kind": "big",
+   "hint": "List what each of them did that made their finding trustworthy to others."
+  },
+  {
+   "q": "A bacterium swims towards sugar, compares now with a moment ago, and signals to neighbours. Is that deciding? What evidence would change your mind either way?",
+   "kind": "deep",
+   "hint": "Try to say what you yourself do when you decide, in steps, and see which steps the bacterium also does."
+  },
+  {
+   "q": "Almost every cell in your body carries the descendants of bacteria, and they do work you cannot live without. Are you one being, or a community?",
+   "kind": "big",
+   "hint": "Think about what would be left if everything that began as 'not you' were taken away."
+  },
+  {
+   "q": "A court ruled that a bacterium changed by a scientist can be owned as an invention. Can a living being be someone's property?",
+   "kind": "big",
+   "hint": "Compare a new bacterium with a new machine, a new breed of dog and a new song."
+  },
+  {
+   "q": "Two careful scientists boiled their flasks and got opposite results, and both had seen truly. How can an honest experiment point to a wrong conclusion?",
+   "kind": "deep",
+   "hint": "Think about what each of them did not know was in the flask."
+  },
+  {
+   "q": "Blue-green bacteria filled the air with oxygen. That killed much of the life then living, and made animals possible. Was it a disaster or a gift?",
+   "kind": "big",
+   "hint": "Notice who is doing the judging, and when."
+  },
+  {
+   "q": "Scientists know most microbes only as strings of DNA letters pulled from mud. If you know someone only from their written instructions, do you know them?",
+   "kind": "deep",
+   "hint": "Think about knowing a dish only from the recipe, or a person only from their address."
+  },
+  {
+   "q": "Most microbes help us or ignore us, yet 'germ' is the first word most people learn for them. What does fear do to the way we see?",
+   "kind": "big",
+   "hint": "Think of another group you first heard about because of the harm a few of them did."
+  }
+ ],
+ "story": {
+  "title": "The Jelly from the Kitchen",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "The frame of this story is made up: Ameena and Lakshmi teacher in Kozhikode are imagined. The history inside it is real. Fanny Angelina Hesse, born in 1850 in the United States, suggested agar to her husband Walther Hesse in 1881, when he was working with Robert Koch in Germany. By the usual account she had learnt of agar as a girl from a Dutch neighbour who had lived in Java. Koch mentioned agar in a paper of 1882 without naming the Hesses. The words spoken by Fanny and Walther are imagined. 'China grass' is a common Indian name for agar. Agar is made from red seaweeds, and women on the Ramanathapuram coast of Tamil Nadu dive to gather such seaweed.",
+  "text": [
+   "The afternoon before Eid, Ameena, who was nine, stood on a stool in the kitchen in Kozhikode and watched a pan. Her neighbour Lakshmi teacher had come to help with the pudding. Lakshmi teacher worked in the laboratory of the district hospital, and she stirred the way she did everything, exactly.",
+   "Into the hot milk went a handful of pale, crackly strips. 'China grass,' said Ameena. The strips melted away to nothing.",
+   "'Now we pour, and we wait,' said Lakshmi teacher. 'No fridge. It will set on the table, even in this heat. That is the clever part.'",
+   "'Why is that clever?'",
+   "'Because that one fact changed medicine. And science learnt it from a cook.' She covered the tray with a cloth. 'Sit. I will tell you.'",
+   "'In 1881, in Germany, a doctor named Walther Hesse had a problem. He wanted to know which microbes float in the air. But microbes in soup are all mixed together, a thousand kinds swimming about. You cannot study one kind if you cannot get one kind alone.'",
+   "'So how do you?'",
+   "'You need something solid. Think. If one single bacterium lands on a solid jelly that holds food, where can they go?'",
+   "Ameena thought. 'Nowhere. They are stuck.'",
+   "'Stuck. So they eat and divide, and the daughters eat and divide, all on that one spot. By next day there is a dot you can see with your eyes. A whole heap of millions, every one descended from the one who landed. Count the dots, and you have counted the invisible ones who fell.'",
+   "'The doctors of the time used meat jelly as the solid. But in summer the jelly melted into soup again. And some bacteria simply ate the jelly. Walther came home with ruined dishes, day after day.'",
+   "'His wife was Fanny Hesse. She cooked for the family, she washed his glassware, and she painted his microbes for his papers, with no pay and no title. By the usual account, she looked at his melted dishes and said that her fruit jellies never melted in summer. She made them with agar-agar. As a girl in America she had learnt this from a Dutch neighbour, who had learnt it in Java. Cooks in Java had used seaweed jelly for longer than anyone could say.'",
+   "'China grass!' said Ameena.",
+   "'The very same. It melts only when nearly boiling, and sets firm long before it is cool. Almost no bacterium can eat agar. Walther tried it, and it worked at once. Every hospital laboratory on Earth still uses it. This morning I spread a sick child's sample on an agar plate. Tomorrow the dots will tell the doctor which medicine to give.'",
+   "'So Fanny Hesse is famous.'",
+   "'No. Walther's chief mentioned the new jelly in one line and named nobody. The Hesses earned nothing from it. And the cooks of Java, who knew it first, have no names in any book at all.'",
+   "Ameena lifted the cloth. The pudding had set, smooth and firm. She looked at it for a while.",
+   "'Seaweed, then cooks, then a neighbour, then Fanny, then every hospital,' she said. 'Whose discovery is it?'",
+   "'You tell me,' said Lakshmi teacher. 'And here is something harder. Take a pinch of soil. Under my microscope I can count a hundred bacteria for every one that grows on my agar plate. The rest refuse. They want something else, and we do not know what.'",
+   "Ameena frowned. 'So the jelly shows you some of them, and hides the others. Like a window that is only clear in one corner.'",
+   "'For a hundred years we thought the corner was the whole view,' said Lakshmi teacher.",
+   "Ameena pressed one finger gently on the pudding and left a small dent. She wondered who else was living in the soil of the tulsi pot outside, waiting for someone to work out what they liked to eat."
+  ],
+  "epiphany": "Every tool for seeing shows part of the world and hides the rest. A lens shows what is large enough, and a jelly shows only those who will grow on jelly. The tool that opened the world of microbes came from kitchens, passed along by women whose names were mostly not written down.",
+  "ask": [
+   "The knowledge passed from seaweed gatherers to cooks, to a neighbour, to Fanny Hesse, to every hospital. Who would you say discovered it?",
+   "For a hundred years, scientists studied only the microbes who would grow on jelly. What else might people be missing today because of the tools they happen to use?",
+   "What do people in your home know how to do that a scientist might one day need?"
+  ],
+  "art": [
+   "A girl on a stool beside a woman stirring a pan, with pale strips of China grass on the counter and a tray waiting.",
+   "A round glass dish of clear jelly dotted with small coloured spots, each spot grown from one invisible cell.",
+   "A woman in the dress of the 1880s painting microbes at a table, with a row of jelly moulds on the shelf behind her."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For about two thousand years, most scholars held that small living beings arise from non-living matter: maggots from meat, and later microbes from broth. It fitted what people saw. Clean broth left open soon swarmed with life, and nobody could see anything enter. In 1668 Francesco Redi covered jars of meat with fine cloth, and no maggots appeared in them. But microbes kept the old idea alive. In the 1740s John Needham boiled broth, sealed it, and still found microbes. In the 1760s Lazzaro Spallanzani boiled for longer and found none. Critics said his long boiling had spoiled the air. In 1859 Félix Pouchet reported life arising in boiled hay water. Louis Pasteur answered with flasks whose long necks curved downwards. Air could enter, but dust settled in the bend, and the broth stayed clear for years. Yet Pouchet's result was real. In the 1870s Ferdinand Cohn and John Tyndall found that hay bacteria form spores that survive boiling. Pasteur had used yeast broth, which holds none. Both men had seen truly, and only one had explained it rightly.",
+  "who": "Francesco Redi, John Needham, Lazzaro Spallanzani, Félix Pouchet, Louis Pasteur, Ferdinand Cohn, John Tyndall",
+  "when": "1668 to about 1877",
+  "wrong_idea": "Small living beings form by themselves from broth, meat or mud. It was believable because life always appeared in food left open. The spores that carried the life there were too small and too tough for anyone to notice."
+ },
+ "roots": {
+  "context": "You have grown a garden of mould from spores you could not see, and met the beings who make up most of life. Now we ask what the unseen majority tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "A fuzzy patch of mould on bread grows from one spore too small to see, and the patch can grow wider than your thumbnail. Still, a mould is called a microbe. The word only says how well human eyes see. Under that one label sit beings as far apart as you and a bacterium. Mould is closer kin to you than to any bacterium.",
+   "habit": "We say 'microbes' or 'germs' as if they were one kind of thing, set apart from the big living world of plants and animals. The label comes from the limit of our own eyes. We then take that limit for a real division in nature.",
+   "evidence": "Mould is a fungus. Its cells have a nucleus, and DNA places fungi beside animals. Bacteria, who share the name microbe, are built quite differently."
+  },
+  "three": {
+   "who_am_i": "Your cells run on mitochondria, who were once free bacteria. Your gut, skin and mouth are home to as many microbes as you have cells. So the one you call 'I' has always been many beings living as one. Looking closely at microbes is one way of looking closely at yourself.",
+   "what_is_life": "Most life is too small to see, and was the only life for most of the Earth's history. A single cell senses, feeds, repairs, remembers and copies. Whatever life is, all of it is already there in one cell. A virus shows that the word 'life' has no sharp edge.",
+   "what_is_this_world": "The air you breathe, the soil your food grows in and the rain that falls were all shaped by microbes. The world was never a stage that large beings walked onto. The smallest beings built the world, and they are still running it."
+  },
+  "thread": "For most of history people took what they could see for the whole of the living world. A glass bead showed that most of life had been left out. Then DNA showed that even the microscope had missed most of it. Each time, the edge of 'what there is' turned out to be the edge of an instrument. And each time, what lay beyond was more closely tied to us than expected, down to the bacteria inside our own cells. Consciousness is the ground from which the seen and the unseen alike arise. A bacterium sensing sugar is that ground at work as surely as a child reading this. Many scientists accept the kinship and reject this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "The Chandogya Upanishad, in the teaching of Uddalaka to his son Shvetaketu",
+    "teaching": "The father asks his son to break open a fruit of the banyan, and then one of the tiny seeds inside. The son says he sees nothing there. The father says that the whole great tree grows from this fine essence, which the son cannot see. He adds that the same essence is the son's own self.",
+    "link": "The sage is speaking of the ground of all existence, and not of spores. The bread shows a small, plain version of the same lesson. What you could not see was real, and from it grew what you could see."
+   },
+   {
+    "source": "The Acharanga Sutra, an early Jain scripture",
+    "teaching": "Living beings fill earth, water, air and fire, as well as plants and animals. All of them wish to live, and none wishes to be hurt. So a careful person acts with awareness of even the smallest of them.",
+    "link": "The microscope and DNA have since shown that soil, water and air are indeed crowded with life. The Jain teachers did not know of bacteria, and their unseen beings are described differently. What they offer is a question science cannot answer alone: what do we owe to beings we cannot see?"
+   },
+   {
+    "source": "The Zhuangzi, a Chinese book of about the 300s BCE",
+    "teaching": "A man asks the teacher Zhuangzi where the Tao, the way of all things, is to be found. Zhuangzi answers that it is in the ant. Then lower, in the weeds. Then lower still, in the broken tiles, and in dung. There is nowhere it is not.",
+    "link": "People have usually looked for what matters in what is large and grand. This lesson's science found the makers of the air and the soil among the smallest and least regarded beings. Zhuangzi was speaking of the Tao and not of microbes, and the direction of his answer is the same."
+   }
+  ],
+  "science": [
+   {
+    "text": "The mitochondria in human cells are descended from free-living bacteria, and the human body carries about as many microbial cells as human cells.",
+    "status": "settled"
+   },
+   {
+    "text": "Scientists argue about whether the sensing and signalling of a single cell should be called thinking or awareness. No experiment has been agreed that could settle it.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalist scientists and philosophers, such as Daniel Dennett",
+   "view": "A bacterium is a marvellous chemical machine, and so is a person. Sensing and responding need no inner awareness. There is no reason to think a single cell has any. On this view, awareness appears only in complex brains. To speak of consciousness in a microbe stretches the word until the word means nothing."
+  },
+  "practice": {
+   "title": "The crowded breath",
+   "mins": 3,
+   "say": "Sit comfortably and put one hand flat on your chest. Breathe in slowly. This air carries spores, bacteria and oxygen that microbes helped to make. Breathe out slowly. Now put your other hand on your stomach. Inside are more living beings than there are people on Earth, working on your last meal. For five slow breaths, simply notice that you are not alone in your own body. Then rub your fingertips together, and remember that they are crowded too.",
+   "kid": "Put one hand on your chest and one on your stomach. Take five slow breaths. With each breath, remember the tiny beings. They are in the air, on your skin and inside you. Most of them help. Notice that you are never alone in your own body."
+  },
+  "ask": [
+   "The word 'microbe' only marks the limit of human eyes. What other words might mark a limit of ours and not a line in the world?",
+   "The beings inside your cells were once separate from your ancestors. At what point, if any, did they become 'you'?",
+   "Jain teachers asked people to care for beings they could not see. Now that we know such beings are real, what follows?"
+  ],
+  "art": "A child breathing in, drawn as an outline filled with tiny living shapes of many kinds, with the same shapes drifting in the air and the soil around."
+ },
+ "open_questions": [
+  {
+   "q": "How many kinds of microbes are there on Earth?",
+   "why_open": "Most microbes cannot be grown, and bacteria swap genes, so even the meaning of 'a kind' is unclear for them. Estimates from different methods differ by a factor of a lakh or more. Large parts of the deep sea floor and deep rock have hardly been sampled."
+  },
+  {
+   "q": "Where did viruses come from, and are they alive?",
+   "why_open": "Viruses leave no fossils. They may be escaped pieces of cells, shrunken cells, or older than cells. The evidence is their genes, which change fast and are often borrowed. The second half of the question waits on a definition of life that science does not have."
+  },
+  {
+   "q": "How did the first cell with a nucleus arise?",
+   "why_open": "The evidence points to an archaeon taking in a bacterium about two billion years ago. Nobody knows how a cell with no known way of swallowing took in another, or why it seems to have happened only once. The archaea closest to us were first grown only in 2020."
+  },
+  {
+   "q": "What are the outer limits of life: how hot, how deep, how dry, how long asleep?",
+   "why_open": "Each record keeps being broken as new places are sampled. Deep rock is hard and costly to drill without carrying surface microbes down. The answer matters for the search for life on Mars and on the icy moons of Jupiter and Saturn."
+  },
+  {
+   "q": "What do most of the microbes in a pinch of soil actually do?",
+   "why_open": "Their DNA can be read, and about half of the genes found are of unknown purpose. Without growing the microbes, scientists cannot watch what they eat, make or signal. Soil is the most crowded and least understood home of life on Earth."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "The DeepKids principles: no age-gating, many views, living beings are never 'it', and oneness reached by the child's own questioning."
+  ],
+  "science": [
+   "Dobell, 'Antony van Leeuwenhoek and His Little Animals', 1932. Lane, 2015, on Leeuwenhoek's 1676 letter.",
+   "Hooke, 'Micrographia', 1665.",
+   "Woese and Fox, 1977, and Woese, Kandler and Wheelis, 1990, on archaea. Spang and colleagues, 2015, and Imachi and colleagues, 2020, on the archaea closest to us.",
+   "Sagan (Margulis), 1967, 'On the Origin of Mitosing Cells'.",
+   "Bar-On, Phillips and Milo, 2018, on the weight of life on Earth. Whitman, Coleman and Wiebe, 1998, on the number of bacteria.",
+   "Nealson, Platt and Hastings, 1970, and Bassler's later work on signalling among bacteria. Berg and Brown, 1972, on how bacteria swim towards food.",
+   "Brock and Freeze, 1969, on hot-spring bacteria. Volland and colleagues, 2022, on the centimetre-long bacterium.",
+   "Staley and Konopka, 1985. Hug and colleagues, 2016. Locey and Lennon, 2016. Louca and colleagues, 2019.",
+   "Doolittle, 1999, on sideways gene transfer.",
+   "Hankin, 1896, on the waters of the Ganga and Yamuna. Twort, 1915. D'Herelle, 1917. La Scola and colleagues, 2003, on a giant virus.",
+   "Hesse, 1992, 'Walther and Angelina Hesse: Early Contributors to Bacteriology'.",
+   "Farley, 'The Spontaneous Generation Controversy from Descartes to Oparin', 1977.",
+   "Diamond v. Chakrabarty, United States Supreme Court, 1980.",
+   "Yong, 'I Contain Multitudes', 2016. Christner and colleagues, 2008, on bacteria in snow. Strachan, 1989."
+  ]
+ },
+ "playtest": {
+  "note": "Only the deep fields are written here. Every fact below was written from memory and must be checked before the lesson is shown to families. The main investigation is a paper-only doubling test. Growing bread mould in a sealed bag that is never opened is an optional extra for families with no asthma or allergies. Nothing is tasted, smelt or touched, and there is no flame. A child or family member with asthma or a mould allergy should watch from a distance, and an adult throws the sealed bags in the outdoor bin at the end. If a family cannot grow mould at all, a paper-only substitute is the doubling sum in the card on bacteria, drawn as a chart. Scripture is named generally and paraphrased, with no verse numbers.",
+  "main_investigation": "The Doubling Test, on paper only (the paper-only substitute named in the note). A pretend dish of 6 rows of 6 squares. One shaded square at row 3, column 3. Each round stands for 20 minutes. In reading order, each shaded square that was shaded at the start of the round shades the first empty neighbour, checking right, then below, then left, then above. Counts checked by hand square by square for rounds 1 to 4 and by a computer count for all rounds: 1, 2, 4, 8, 15, 24, 34, 36 after rounds 0 to 7. The dish is full after round 7, which stands for 140 minutes. If nothing got in the way the counts would be 1, 2, 4, 8, 16, 32, 64, 128. The child predicts first whether the number doubles each round and how many rounds fill the dish. The sum for 8 hours is 24 doublings, 2 to the power 24, which is 16,777,216 (1,024 times 1,024 is 1,048,576, times 16). The sealed bread bag test (the Spore Map Test) is kept only as an optional extra, e3: a sealed bag that is never opened, nothing sniffed or tasted, skipped by anyone with asthma or allergies, and binned sealed by a grown-up.",
+  "verify": [
+   "Not re-checked online (well-known textbook or standard-source facts, left as stated): Bar-On, Phillips and Milo 2018 ratios (plants about 80 percent, bacteria about 70 Gt C, animals about 2, humans about 0.06 confirmed in part); Chisholm and Prochlorococcus 1980s; banded iron ore ages in Karnataka and Odisha and stromatolites in India; Mereschkowski 1905 and Wallin 1920s; Louca 2019 reply; Doolittle 1999; 8 percent viral DNA; Whittaker 1969 and Mayr; Ettema 2015; the Jain, Charaka Samhita and Acharanga Sutra statements; Schatz and Waksman wording; Vreeland 2000 (text already says doubted); Strachan 1989 and Rook; the exact order of the spontaneous generation experiments; Esther Lederberg's replica plating credit and Lederberg and Tatum 1946; Hastings and Nealson 1970 (the 1970 paper by Nealson, Platt and Hastings is confirmed); electron microscope 1931; bacterial flagella turning rate.",
+   "Hedged, not settled: full stop holding 'tens of thousands, perhaps a lakh' (it depends on the dot size); about 7 in 100 named bacterial kinds are human pathogens, tiny share of all kinds; gobar gas plant count (about 47 lakh by March 2014, later figures near 50 lakh); Margulis 'about fifteen journals' is her own recollection (one source says more than twenty); Oregon honey fungus age 'thousands of years' (estimates run about 2,000 to 8,650); Subbarow led the Lederle laboratory where Duggar found the first tetracycline (1945 find, 1948 announcement); Hankin's 1896 filter result is read by many as phage but was not his own claim; the 2001 and 2005 balloon flights do not prove an origin in space.",
+   "Paraphrases to check by a person: the Chandogya Upanishad banyan seed teaching, the Acharanga Sutra teaching, the Zhuangzi passage and its date."
+  ],
+  "flashcard_words": [
+   "microbe",
+   "microscope",
+   "lens",
+   "magnify",
+   "micrometre",
+   "nanometre",
+   "cell",
+   "nucleus",
+   "DNA",
+   "bacterium",
+   "biofilm",
+   "spore",
+   "archaea",
+   "methane",
+   "fungus",
+   "yeast",
+   "mould",
+   "hyphae",
+   "mycelium",
+   "chitin",
+   "protist",
+   "amoeba",
+   "algae",
+   "diatom",
+   "virus",
+   "RNA",
+   "electron microscope",
+   "pathogen",
+   "nitrogen",
+   "oxygen",
+   "blue-green bacteria",
+   "stromatolite",
+   "mitochondria",
+   "quorum sensing",
+   "gene",
+   "horizontal gene transfer",
+   "species",
+   "agar",
+   "colony",
+   "biotechnology",
+   "patent",
+   "sewage",
+   "insulin",
+   "estimate"
+  ]
+ },
+ "terms": [
+  {
+   "term": "microbe",
+   "meaning": "A living being so small that you need a microscope to see one alone. Another word is microorganism.",
+   "example": "A single yeast cell is a microbe, but a whole patch of bread mould is big enough to see.",
+   "art": "A tiny dot beside a hair and a grain of rice, drawn in three sizes."
+  },
+  {
+   "term": "microscope",
+   "meaning": "An instrument that makes very small things look larger.",
+   "example": "A school microscope can show a drop of pond water full of tiny swimmers.",
+   "art": "A child looking into a small brass microscope on a table."
+  },
+  {
+   "term": "lens",
+   "meaning": "A curved piece of clear glass or plastic that bends light to make things look bigger or smaller.",
+   "example": "A drop of water on clear plastic works like a lens over newspaper print.",
+   "art": "A round glass lens above a line of print making the letters bigger."
+  },
+  {
+   "term": "magnify",
+   "meaning": "To make something look bigger than it is.",
+   "example": "A lens magnifies a hair so that you can see its edges.",
+   "art": "A hair seen small beside the same hair seen large through a lens."
+  },
+  {
+   "term": "micrometre",
+   "meaning": "One thousandth of a millimetre. It is used to measure microbes.",
+   "example": "A hair is about 70 micrometres wide and a bacterium is about 2.",
+   "art": "A ruler with a tiny gap between two millimetre marks cut into a thousand parts."
+  },
+  {
+   "term": "nanometre",
+   "meaning": "One thousandth of a micrometre. It is used to measure viruses.",
+   "example": "A typical virus is roughly 100 nanometres wide.",
+   "art": "A tiny dot beside a bigger dot with a ratio of 1 to 1,000 written under them."
+  },
+  {
+   "term": "cell",
+   "meaning": "The smallest living part of a body. Some living beings, such as bacteria and yeast, are a single cell.",
+   "example": "Your body is built of many cells, and a bacterium is one cell by herself.",
+   "art": "A round cell with a boundary and a few dots inside."
+  },
+  {
+   "term": "nucleus",
+   "meaning": "A small compartment inside a cell that holds the cell's DNA. Animals, plants, fungi and protists have a nucleus in their cells. Bacteria and archaea do not.",
+   "example": "A yeast cell has a nucleus. A bacterium does not.",
+   "art": "A cell with a dark round nucleus in the middle."
+  },
+  {
+   "term": "DNA",
+   "meaning": "A long molecule in every cell that carries the instructions for building and running a body. DNA is copied when a cell divides.",
+   "example": "A bacterium copies her DNA before she divides into two.",
+   "art": "A twisted ladder shape inside a cell."
+  },
+  {
+   "term": "bacterium",
+   "meaning": "A single small cell with no nucleus. The plural is bacteria. Bacteria multiply by growing and splitting in two.",
+   "example": "The bacteria that turn milk into curd are very small cooks.",
+   "art": "A tiny rod-shaped cell beside a yeast cell for size."
+  },
+  {
+   "term": "biofilm",
+   "meaning": "A thin layer of bacteria stuck together on a surface and held in a slime they make.",
+   "example": "The slippery coat on a stone in a stream is a biofilm.",
+   "art": "A stone in water with a slimy green layer."
+  },
+  {
+   "term": "spore",
+   "meaning": "A tiny, tough cell or speck that a mould, a fern or a moss lets go so that new ones can grow. A spore is light enough to float in the air.",
+   "example": "Millions of mould spores float in the air of a room, and one that lands on damp bread can grow into a patch.",
+   "art": "A cloud of tiny dots floating down towards a slice of bread."
+  },
+  {
+   "term": "archaea",
+   "meaning": "A group of single-celled beings with no nucleus who look like bacteria but are a separate group, with different chemistry and a different history.",
+   "example": "Some archaea live in very hot springs and some in very salty water.",
+   "art": "A rod-shaped cell beside a hot spring."
+  },
+  {
+   "term": "methane",
+   "meaning": "A gas that burns easily and has no smell. Some archaea make it in swamps and in the stomachs of cows.",
+   "example": "The gas in a village biogas plant is mostly methane, made by microbes from dung.",
+   "art": "A small bubble rising from a marsh."
+  },
+  {
+   "term": "fungus",
+   "meaning": "A living being whose cells have a nucleus and who digests food outside the body, by pouring juices on it and soaking up the result. Yeasts, moulds and mushrooms are fungi.",
+   "example": "The green fuzz on old bread is a fungus.",
+   "art": "A mushroom, a bread mould and a yeast cell side by side."
+  },
+  {
+   "term": "yeast",
+   "meaning": "A fungus made of single round cells. Yeast eats sugar and gives off a gas called carbon dioxide.",
+   "example": "Yeast makes bread dough rise with bubbles of gas.",
+   "art": "A round yeast cell with a small bud growing out of the side."
+  },
+  {
+   "term": "mould",
+   "meaning": "A fungus that grows as a fuzzy patch of threads on food or damp things.",
+   "example": "Bread mould spreads from a spore into a fuzzy patch.",
+   "art": "A fuzzy green and white patch on a slice of bread."
+  },
+  {
+   "term": "hyphae",
+   "meaning": "The fine threads that make up the body of a mould or a mushroom.",
+   "example": "The fuzz on bread mould is thousands of hyphae.",
+   "art": "A close-up of thin white threads branching."
+  },
+  {
+   "term": "mycelium",
+   "meaning": "A whole net of hyphae, which is the main body of a fungus. Most of a mushroom's body is a mycelium under the ground.",
+   "example": "A mushroom you see is a small part. The mycelium spreads under the soil.",
+   "art": "A mushroom above ground and a wide white net of threads below."
+  },
+  {
+   "term": "chitin",
+   "meaning": "A tough material in the cell walls of fungi and in the shells of insects.",
+   "example": "The hard coat of a beetle and the wall of a mushroom cell are both made partly of chitin.",
+   "art": "A beetle shell and a mushroom cell with the same pattern drawn on both."
+  },
+  {
+   "term": "protist",
+   "meaning": "A living being, usually of one cell with a nucleus, who is not an animal, a plant or a fungus.",
+   "example": "An amoeba and a diatom are protists.",
+   "art": "Three different single cells, one swimming, one flowing and one in a glassy shell."
+  },
+  {
+   "term": "amoeba",
+   "meaning": "A protist who has no fixed shape and moves by flowing, pushing out a part of her body.",
+   "example": "An amoeba flows along a leaf in a pond and swallows smaller beings.",
+   "art": "A blob-shaped cell with a small arm reaching out."
+  },
+  {
+   "term": "algae",
+   "meaning": "Plant-like beings, many of them single cells, who make food from sunlight and live in water. One kind is called an alga.",
+   "example": "The green layer on a pond is made of algae.",
+   "art": "A green pond with tiny cells floating in it."
+  },
+  {
+   "term": "diatom",
+   "meaning": "A single-celled alga who lives inside a hard glass-like shell with a pattern on it.",
+   "example": "A drop of seawater holds thousands of diatoms in many shapes.",
+   "art": "A tiny round shell with a pattern of fine lines."
+  },
+  {
+   "term": "virus",
+   "meaning": "A tiny packet of DNA or RNA in a protein coat. A virus is not a cell, and makes copies of themselves only inside a living cell.",
+   "example": "A cold virus enters a cell in your nose and makes copies of itself there.",
+   "art": "A small round shape with spikes, drawn beside a bacterium for size."
+  },
+  {
+   "term": "RNA",
+   "meaning": "A molecule like DNA that carries copies of instructions. Some viruses use RNA instead of DNA to carry their instructions.",
+   "example": "A flu virus carries the instructions as RNA.",
+   "art": "A single twisted strand beside a double strand of DNA."
+  },
+  {
+   "term": "electron microscope",
+   "meaning": "A microscope that uses beams of electrons and not light. It can show viruses and even single large molecules.",
+   "example": "The first clear pictures of viruses came from electron microscopes.",
+   "art": "A tall machine with a screen showing a tiny virus shape."
+  },
+  {
+   "term": "pathogen",
+   "meaning": "A microbe who causes disease.",
+   "example": "The microbe that causes malaria is a pathogen. Most microbes are not pathogens.",
+   "art": "A small figure with a red cross over it among a crowd of friendly microbes."
+  },
+  {
+   "term": "nitrogen",
+   "meaning": "A gas that makes up most of the air. Plants need nitrogen in a form they can take up from the soil.",
+   "example": "Some bacteria in the roots of bean plants make air's nitrogen usable for the plant.",
+   "art": "A bean plant root with small round swellings along the root."
+  },
+  {
+   "term": "oxygen",
+   "meaning": "The gas in the air that most animals, plants and fungi use to get energy from food.",
+   "example": "You breathe in oxygen all day. The first free oxygen in the air was made by bacteria.",
+   "art": "A child breathing in with small dots drifting into the nose."
+  },
+  {
+   "term": "blue-green bacteria",
+   "meaning": "Bacteria who make food from sunlight and give out oxygen. Another name is cyanobacteria.",
+   "example": "A blue-green layer on a still pond is often made of cyanobacteria.",
+   "art": "A pond with a blue-green film and bubbles rising."
+  },
+  {
+   "term": "stromatolite",
+   "meaning": "A rock built up in layers by mats of blue-green bacteria over thousands of years. Some are about 3.5 billion years old.",
+   "example": "A stromatolite is a stone made by tiny living beings.",
+   "art": "A layered dome of stone cut in half."
+  },
+  {
+   "term": "mitochondria",
+   "meaning": "Small parts inside almost all cells of animals, plants and fungi that release energy from food. They descend from bacteria that moved into another cell about two billion years ago.",
+   "example": "Each of your muscle cells holds many mitochondria.",
+   "art": "A cell cut open showing small bean-shaped parts."
+  },
+  {
+   "term": "quorum sensing",
+   "meaning": "The way bacteria send out chemical signals and sense how many of them are nearby, so they can act together.",
+   "example": "Glowing bacteria light up only when enough of them are close together.",
+   "art": "A crowd of bacteria with small dots passing between them."
+  },
+  {
+   "term": "gene",
+   "meaning": "A short stretch of DNA that carries one piece of the instructions for a body.",
+   "example": "A gene helps a bacterium make a protein that digests sugar.",
+   "art": "A short bright bead on a long DNA thread."
+  },
+  {
+   "term": "horizontal gene transfer",
+   "meaning": "The passing of genes from one living being to another who is not their child. It is common among bacteria and archaea.",
+   "example": "A bacterium who picks up a gene from a neighbour can suddenly resist a medicine.",
+   "art": "Two bacteria joined by a thin tube with a small dot passing along it."
+  },
+  {
+   "term": "species",
+   "meaning": "One kind of living being. Naming species of microbes is hard, because many cannot be grown in a dish.",
+   "example": "The bacteria in soil may include thousands of species in one handful.",
+   "art": "Several different cells drawn with a name tag on each."
+  },
+  {
+   "term": "agar",
+   "meaning": "A jelly made from seaweed that scientists use to grow microbes in a dish. It melts when hot and sets when cool.",
+   "example": "Agar jelly was first used in laboratories in the 1880s.",
+   "art": "A round dish with a clear jelly and a few small dots on it."
+  },
+  {
+   "term": "colony",
+   "meaning": "A visible group of microbes, all descended from one cell, growing together.",
+   "example": "One bacterium on a dish of agar becomes a round colony you can see.",
+   "art": "A dish with several round white dots on its jelly."
+  },
+  {
+   "term": "biotechnology",
+   "meaning": "The use of living beings, often microbes, to make useful things or do useful work.",
+   "example": "Making curd, bread and insulin all use microbes.",
+   "art": "A bacterium in a flask beside a bottle of medicine."
+  },
+  {
+   "term": "patent",
+   "meaning": "A legal right given to an inventor to stop others from making or selling the same invention for a set time.",
+   "example": "A scientist asked for a patent on a bacterium that eats oil.",
+   "art": "A paper with a seal and a tiny bacterium drawn beside the seal."
+  },
+  {
+   "term": "sewage",
+   "meaning": "Used water and waste from homes and factories that is carried away in pipes.",
+   "example": "Microbes in a sewage works break down much of the waste before the water goes back to the river.",
+   "art": "A pipe running into a pool with small bubbles."
+  },
+  {
+   "term": "insulin",
+   "meaning": "A medicine that people with diabetes need, made by the body in healthy people. Today much of this medicine is made by bacteria or yeast that carry the gene for making insulin.",
+   "example": "Engineered microbes in large tanks make insulin.",
+   "art": "A small bottle beside a tank with a tiny cell inside."
+  },
+  {
+   "term": "estimate",
+   "meaning": "A careful guess about a number that cannot be counted exactly.",
+   "example": "Nobody can count all the bacteria on Earth, so scientists make an estimate from samples.",
+   "art": "A scale with a question mark and a rough number written beside it."
+  },
+  {
+   "term": "fossil",
+   "meaning": "A trace of a living being from long ago kept in rock. Stromatolites are fossils of old bacterial mats.",
+   "example": "A layered stone dome made by blue-green bacteria 3.5 billion years ago is a fossil.",
+   "art": "A layered stone dome cut in half."
+  },
+  {
+   "term": "pressure",
+   "meaning": "A push on a surface, such as the weight of water above a deep-sea microbe.",
+   "example": "Microbes at the bottom of the sea live under a great pressure of water.",
+   "art": "A diver's depth gauge beside a tiny cell on the sea floor."
+  },
+  {
+   "term": "particle",
+   "meaning": "A tiny piece of something, so small that it may not be seen without a microscope.",
+   "example": "A virus is a particle of DNA or RNA in a protein coat.",
+   "art": "A speck of dust beside a much smaller dot."
+  },
+  {
+   "term": "radiation",
+   "meaning": "Energy that travels through space or through matter, such as light and the rays from the Sun.",
+   "example": "Some microbes survive strong radiation that would harm most other living beings.",
+   "art": "Sunbeams arriving at a tiny cell."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Doubling Test: from one cell to a crowd, on paper",
+   "mins": 40,
+   "days": 1,
+   "question": "A bacterium divides in two about every 20 minutes when she has food and warmth. How fast does a dish of food fill up, and does the number really double every time?",
+   "predict": "Before you start, guess. Will the number of cells in the dish double every round, and how many rounds will it take to fill the dish? Say why you think so.",
+   "fair_test": "Every round follows the same spreading rule, and every cell in the dish counts the same. The only thing that changes is the round. The test is paper only. Nothing is grown and nothing is opened. The whole dish is played once, and then the answer is checked against the doubling sum.",
+   "results_table": [
+    "Round (each is 20 minutes)",
+    "Cells in the dish",
+    "Cells if nothing got in the way",
+    "Squares still empty"
+   ],
+   "materials": [
+    {
+     "item": "squared paper, or plain paper and a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and 2 colours of pencil",
+     "qty": 1
+    },
+    {
+     "item": "a calculator, if you like",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table for rounds 0 to 7. Draw a bar chart with the rounds across and the number of cells up, with two bars for each round. Then write one sentence each for what you think, what you saw and why.",
+   "context": "In this experiment you play a paper model of bacteria dividing in a dish of food. You find out how quickly one cell becomes a crowd, and why the crowd cannot keep doubling for ever.",
+   "setup": [
+    {
+     "art": "A square of 36 squares drawn on squared paper with one square shaded near the middle.",
+     "caption": "1. Draw a dish of 6 rows of 6 squares. Shade the square in row 3, column 3."
+    },
+    {
+     "art": "A dish with one square shaded and an arrow showing a new square shaded to the right.",
+     "caption": "2. In each round, every shaded cell shades one empty neighbour, checking right, then below, then left, then above."
+    },
+    {
+     "art": "A dish with eight shaded squares numbered 1, 2, 3 in the order they were shaded.",
+     "caption": "3. Write the round number in each new square. Count the cells."
+    },
+    {
+     "art": "A bar chart with two bars for each round, one growing steadily and one levelling off.",
+     "caption": "4. Draw the cells in the dish and the cells if nothing got in the way, as two bars."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 6,
+     "do": "Draw a square dish of 36 squares, 6 rows of 6, on squared paper or with a ruler. This is a pretend dish of food. Shade in the square in the third row and the third column. This square is one bacterium. Write the rule for a round: go through the shaded squares in reading order, left to right and row by row from the top. Only squares that were shaded at the start of the round take part. Each shades the first empty neighbour that it finds, checking right, then below, then left, then above. If all four neighbours are shaded, that cell does nothing.",
+     "say": "This dish stands for a plate of food. One bacterium lands on the plate. Every 20 minutes each cell makes one more cell next to her. Let us see how fast the dish fills.",
+     "kid": "Draw the dish. Shade the middle square. Learn the rule for one round.",
+     "adult": false,
+     "parent": "Each round stands for 20 minutes. Bacteria in ideal lab conditions can divide that fast. Many kinds take hours, and in the wild most grow much more slowly."
+    },
+    {
+     "id": "e1s2",
+     "mins": 3,
+     "do": "Ask your child to write a guess and the reason before the first round.",
+     "say": "Will the number double every round? How many rounds will the dish need to fill? Why do you think so?",
+     "kid": "Write your guess and your reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Will the number of cells double every round, and when will the dish be full?",
+       "good": [
+        "It should double at first. It may slow down when the dish gets crowded. Any guess with a reason is good."
+       ]
+      }
+     ],
+     "parent": "Do not correct the guess. If the child says 'six rounds', that is a very sensible guess from 1, 2, 4, 8, 16, 32, 64."
+    },
+    {
+     "id": "e1s3",
+     "mins": 9,
+     "do": "Play rounds 1 to 4. After each round, write the round number in each new square, count the shaded squares, and write the count in the table. In the column 'if nothing got in the way', write double the earlier number.",
+     "say": "Play one round. Count. Is it double the last count?",
+     "kid": "Play rounds 1 to 4. Count the cells each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is the number doubling each time so far?",
+       "good": [
+        "Yes at first: 1, 2, 4, 8."
+       ]
+      },
+      {
+       "q": "What do you notice about round 4?",
+       "good": [
+        "It gives 15, not 16. One cell found no empty neighbour, because the cells were in each other's way."
+       ]
+      }
+     ],
+     "parent": "The counts should be 1, 2, 4, 8 and then 15 after round 4. The 15 is a result of the fixed rule. If you get a different number, check the order in which you went through the cells."
+    },
+    {
+     "id": "e1s4",
+     "mins": 8,
+     "do": "Play rounds 5 to 7. Write the counts in the table. Write the number of empty squares in the last column. Stop when the dish is full.",
+     "say": "Keep going. What is happening to the count, and why?",
+     "kid": "Play rounds 5 to 7. Count. Does it still double?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Does the number still double?",
+       "good": [
+        "No. It slows as the dish fills and cells have no empty squares beside them."
+       ]
+      }
+     ],
+     "parent": "The counts after rounds 5, 6 and 7 are 24, 34 and 36. The dish is full after round 7, which stands for 7 × 20 = 140 minutes, or 2 hours and 20 minutes. If nothing had got in the way, the count would have been 32, 64 and 128."
+    },
+    {
+     "id": "e1s5",
+     "mins": 8,
+     "do": "On squared paper draw a bar chart. Put the rounds 0 to 7 across and the number of cells up. For each round draw two bars. Use one colour for the cells in the dish and the other colour for the cells if nothing got in the way. Let 1 square of height stand for 5 cells. Stop the tall bars at the top of the page with a zigzag.",
+     "say": "Compare the two bars for each round. When do they start to differ?",
+     "kid": "Draw two bars for each round. Which round do they first differ?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the dish bar flatten out?",
+       "good": [
+        "The dish has only 36 squares. Real bacteria run out of food or room, or poison themselves with their own waste."
+       ]
+      }
+     ],
+     "parent": "The bars are the same for rounds 0 to 3. They differ a little at round 4, with 15 and 16. They differ a lot by round 7, with 36 and 128."
+    },
+    {
+     "id": "e1s6",
+     "mins": 6,
+     "do": "Work out the sum for 8 hours. 8 hours is 24 lots of 20 minutes, so 24 doublings. Use 1,024 for 10 doublings. 1,024 × 1,024 is 1,048,576 for 20 doublings. Times 16 for 4 more doublings is 16,777,216. Ask your child to say what they think, what they saw and why, and what the test cannot tell us.",
+     "say": "In 8 hours, one cell could make more than 1 crore cells. But the dish bar stopped at 36. Why do you think no real dish gets as far as the sum?",
+     "kid": "Say what you thought, what you saw and why. Say what the sum would give for 8 hours.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does this paper dish leave out?",
+       "good": [
+        "Real cells push out in every direction, and do not copy in a fixed order.",
+        "Real food runs out in an uneven way, and the cells give out waste.",
+        "Real bacteria divide at very different speeds. The test shows how doubling works, not how fast a particular microbe grows."
+       ]
+      }
+     ],
+     "parent": "Do the multiplication on a calculator if needed. 16,777,216 is about 1 crore and 68 lakh, or 1.68 crore, which is more than 1.6 crore. It is a model number. A real dish would have stopped long before.",
+     "think": "A mould patch on bread begins from one spore. How could it become big enough to see in a few days?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Yeast and sugar: do they make gas?",
+   "mins": 40,
+   "days": 1,
+   "question": "Yeast is a fungus made of single cells. If you give yeast warm water with sugar, and another lot of yeast warm water with no sugar, which lot makes a balloon swell?",
+   "predict": "Guess which balloon will swell, the one with sugar or the one without sugar, and say why you think so.",
+   "fair_test": "Both bottles hold the same amount of yeast and the same amount of warm water. They stand in the same place at the same time. The only difference is the sugar. The balloons are the same kind and are measured in the same way.",
+   "results_table": [
+    "Time",
+    "Bottle with sugar: balloon around (cm)",
+    "Bottle without sugar: balloon around (cm)",
+    "What you see"
+   ],
+   "materials": [
+    {
+     "item": "2 small clean plastic bottles, 250 to 500 millilitres",
+     "qty": 2
+    },
+    {
+     "item": "2 balloons of the same size",
+     "qty": 2
+    },
+    {
+     "item": "2 level teaspoons of dry yeast, one for each bottle",
+     "qty": 2
+    },
+    {
+     "item": "1 level teaspoon of sugar",
+     "qty": 1
+    },
+    {
+     "item": "warm water, filled by a grown-up, that feels comfortably warm on the inside of your wrist",
+     "qty": 1
+    },
+    {
+     "item": "a string and a ruler, or a tailor's tape, to measure round the balloon",
+     "qty": 1
+    },
+    {
+     "item": "a clock or phone",
+     "qty": 1
+    }
+   ],
+   "safety": "A grown-up fills the bottles with warm tap water that feels comfortably warm, never hot and never boiling. Hot water kills yeast. Do not put the balloons in your mouth, and keep balloons away from children under 5. Nothing is tasted. Wash your hands afterwards. If a piece of balloon is swallowed or anyone chokes, call 112 first.",
+   "record": "Fill in the table at the start, then after about 20, 40 and 60 minutes. Draw both bottles at the end. Then write your guess, the result and the reason in three short sentences.",
+   "context": "In this experiment you give two lots of yeast different foods and see which one gives off gas. This shows that yeast, who are fungi, take in food. The gas they give off is what makes bread dough rise.",
+   "setup": [
+    {
+     "art": "Two small plastic bottles on a table, each with a deflated balloon over the top and a label saying sugar or no sugar.",
+     "caption": "1. Put yeast and warm water in each bottle, and sugar in one only."
+    },
+    {
+     "art": "A child holding a bottle and swirling it gently, with a balloon stretched over the neck.",
+     "caption": "2. Swirl gently, then stretch a balloon over the neck of each bottle."
+    },
+    {
+     "art": "Two bottles side by side with one balloon swollen and the other nearly flat.",
+     "caption": "3. Measure round each balloon with string at 20, 40 and 60 minutes."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 3,
+     "do": "Write your guess and your reason before you start.",
+     "say": "Which balloon do you think will swell, and why?",
+     "kid": "Write your guess and your reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which balloon will swell, and why do you think so?",
+       "good": [
+        "The one with sugar, because yeast needs food to be active.",
+        "Any guess with a reason is good."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s2",
+     "mins": 10,
+     "do": "A grown-up pours about 100 millilitres of warm water into each bottle. Put 1 level teaspoon of yeast in each bottle. Add 1 level teaspoon of sugar to one bottle only. Swirl each bottle gently for 10 seconds and stretch a balloon over the neck of each. Label the bottles.",
+     "say": "Yeast is a living fungus. She is asleep in the packet and wakes up in warm water. We give sugar to one bottle only. Everything else is the same.",
+     "kid": "Pour in warm water with a grown-up. Add the yeast. Add sugar to one bottle only. Fit the balloons.",
+     "adult": true,
+     "parent": "The water should feel warm, like a comfortable bath, never hot. In a cold room, stand each bottle in a bowl of warm tap water, refilled by an adult every 20 minutes. Do not seal the bottle with a lid, only with the balloon."
+    },
+    {
+     "id": "e2s3",
+     "mins": 4,
+     "do": "After about 20 minutes, measure round each balloon with string and write the numbers. Look for bubbles or foam in the bottles.",
+     "say": "Do you see any change in either balloon or bottle?",
+     "kid": "Measure the balloons. Write what you see.",
+     "adult": false,
+     "parent": "In a warm room, expect the sugar bottle to start foaming and its balloon to puff slightly by now. The bottle without sugar usually stays flat.",
+     "wait": "Leave for 20 minutes"
+    },
+    {
+     "id": "e2s4",
+     "mins": 4,
+     "do": "After about 40 minutes, measure again and write the numbers.",
+     "say": "Is the sugar bottle's balloon getting bigger? What about the other one?",
+     "kid": "Measure again. Write the numbers.",
+     "adult": false,
+     "wait": "Leave for another 20 minutes"
+    },
+    {
+     "id": "e2s5",
+     "mins": 8,
+     "do": "After about 60 minutes, measure a third time. Draw both bottles. Compare the two balloons.",
+     "say": "Which balloon is bigger? What does this tell you about what yeast needs and what they give out?",
+     "kid": "Measure a third time. Draw both bottles.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What might be filling the balloon, and where does it come from?",
+       "good": [
+        "A gas the yeast gives off after eating the sugar. It is called carbon dioxide."
+       ]
+      }
+     ],
+     "parent": "Usually the balloon on the sugar bottle is clearly round, and the other is flat or only a little puffed. The result depends on the room's warmth and the yeast's age. If neither balloon moves by 30 minutes, the yeast may be old or the water too cold or too hot. Try again with fresh yeast and comfortably warm water."
+    },
+    {
+     "id": "e2s6",
+     "mins": 11,
+     "do": "Ask your child to say what they think, what they saw and why. Then ask what this test cannot tell us. Pour the contents of the bottles down the sink and rinse the bottles. Wash your hands.",
+     "say": "What did you think, what did you see, and why do you think it happened?",
+     "kid": "Say what you thought, what you saw and why. Rinse the bottles.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does this test not tell us?",
+       "good": [
+        "It does not tell which kind of yeast, or how many yeast cells were in a teaspoon.",
+        "The gas could also be a little air warming, so a balloon on a bottle with only water is a good check.",
+        "It does not show how yeast makes bread rise in a real dough."
+       ]
+      }
+     ],
+     "parent": "Yeast is a fungus and a single-celled living being. Nothing is tasted. Dispose of the yeast water down the sink.",
+     "think": "If the yeast in the sugar bottle ate the sugar, what would happen if you gave the yeast more sugar?"
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "title": "The Spore Map Test: does the same number of spores fall everywhere? An optional extra",
+   "mins": 53,
+   "days": 8,
+   "question": "Mould spores float in the air of every home. Do pieces of bread left open in different places grow different amounts of mould?",
+   "predict": "Before you start, guess. Which piece of bread will grow the most separate patches, and which the fewest? Say why you think so.",
+   "fair_test": "All three pieces of bread are the same kind, the same size and have the same amount of water. They differ only in where they were left open for 30 minutes, or not at all. All three are sealed, in the same kind of bag, and kept together in the same place.",
+   "results_table": [
+    "Day",
+    "Piece left on the kitchen counter: patches",
+    "Piece left near a window or balcony: patches",
+    "Piece sealed at once: patches",
+    "Widest patch (centimetres)"
+   ],
+   "materials": [
+    {
+     "item": "3 pieces of the same plain bread, such as bakery bread or a torn chapati, each about 5 centimetres square",
+     "qty": 3
+    },
+    {
+     "item": "3 clear plastic zip bags, or 3 clear plastic boxes with tight lids",
+     "qty": 3
+    },
+    {
+     "item": "strong tape to seal each bag shut all round",
+     "qty": 1
+    },
+    {
+     "item": "a marker to label each bag",
+     "qty": 1
+    },
+    {
+     "item": "a clean spoon and a little water",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    }
+   ],
+   "safety": "This extra is optional and carries a small risk, so skip it if you have any doubt. Skip this extra if anyone in the home has asthma or an allergy to mould. Once sealed, a bag is never opened. Nothing is sniffed, tasted or touched. Tape the bags shut all round and label them 'do not open'. Keep them in a closed cupboard away from food, from where anyone sleeps, and out of reach of small children. At the end a grown-up puts each bag, still sealed, into the outdoor bin and washes their hands. If a bag leaks, a grown-up puts it inside a second bag, seals it and bins it. If anyone coughs, wheezes or finds it hard to breathe near the bags, move them to fresh air and ask a grown-up. For trouble breathing, call 112 first.",
+   "record": "Fill in the table each day for 7 days by looking through the plastic. Write the colours of the patches. At the end write your guess, your evidence and your reason.",
+   "context": "In this optional extra you leave bread open to the air in different places for a short time. Then you seal it and watch what grows. It shows that mould begins from spores in the air and on the food. It also shows that every home has them.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Set up the three pieces, leave two of them open for 30 minutes, seal all three and put them in the cupboard."
+    },
+    {
+     "day": 2,
+     "mins": 3,
+     "what": "Look through the plastic and count."
+    },
+    {
+     "day": 3,
+     "mins": 3,
+     "what": "Look and count."
+    },
+    {
+     "day": 4,
+     "mins": 3,
+     "what": "Look and count."
+    },
+    {
+     "day": 5,
+     "mins": 3,
+     "what": "Look, count and measure the widest patch."
+    },
+    {
+     "day": 6,
+     "mins": 3,
+     "what": "Look and count."
+    },
+    {
+     "day": 7,
+     "mins": 3,
+     "what": "Final look. Count the patches, measure the widest again and compare with day 5."
+    },
+    {
+     "day": 8,
+     "mins": 10,
+     "what": "A grown-up bins the sealed bags. Write the claim, evidence and reasoning."
+    }
+   ],
+   "setup": [
+    {
+     "art": "Three pieces of bread on a plate with 5 drops of water on each and labels counter, window and sealed.",
+     "caption": "1. Put 5 drops of clean water on each of three pieces of bread."
+    },
+    {
+     "art": "Two pieces of bread open to the air, one on a kitchen counter and one near a window, and a third already in a sealed bag.",
+     "caption": "2. Seal one piece at once. Leave the other two open for 30 minutes in different places."
+    },
+    {
+     "art": "Three clear bags taped shut on a dim cupboard shelf, with a label saying do not open.",
+     "caption": "3. Seal and label all three, and put them in a closed cupboard."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e3s1",
+     "mins": 25,
+     "do": "Day 1. A grown-up checks that nobody at home has asthma or a mould allergy. Put 5 drops of clean water on each piece of bread. Seal one piece in a clear bag at once and label it 'sealed at once'. Leave one piece on the kitchen counter for 30 minutes and one near a window or on a balcony for 30 minutes. Then seal each in its own bag. Tape each bag shut all round and label it 'do not open'. Put all three together in a closed, warm, dim cupboard.",
+     "say": "Mould begins from spores too small to see. Where do you think the most spores will land? Write your guess and the reason.",
+     "kid": "Put 5 drops of water on each piece. Seal one at once. Leave two open for 30 minutes, then seal them. Put them in the cupboard. Never open them.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Which piece will grow the most patches, and why?",
+       "good": [
+        "Probably one of the open pieces, since more spores land on bread left open.",
+        "Any guess with a reason is good."
+       ]
+      }
+     ],
+     "parent": "Bakery bread or a torn chapati works best, because packaged bread often has a substance that slows mould. If no mould grows in 7 days, the bread probably had such a substance, so try again with chapati or idli. In warm weather expect white fuzz on days 2 to 4, and coloured patches by days 4 to 6. In cool weather allow 10 to 12 days. If you miss a day of looking, nothing is lost: look the next day. The bags are never opened."
+    },
+    {
+     "id": "e3s2",
+     "mins": 9,
+     "do": "Days 2 to 4. Look at each bag through the plastic. Do not open any bag. Count the separate patches on each piece and write the numbers. Write the colours.",
+     "say": "Look through the plastic. Count the patches on each piece, and write the number.",
+     "kid": "Look through the bag. Count the patches. Do not open it.",
+     "adult": false,
+     "parent": "Even the piece sealed at once usually grows some mould, because spores were already on the bread. If a bag has swelled or leaked, do not open it. Ask a grown-up."
+    },
+    {
+     "id": "e3s3",
+     "mins": 9,
+     "do": "Days 5 to 7. Look again. Count the patches. Hold a ruler against the outside of the bag and measure the widest patch in centimetres.",
+     "say": "Measure the widest patch from outside the bag. Which piece has the most patches?",
+     "kid": "Look and count. Measure the widest patch from the outside.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which piece grew the most patches, and what does that suggest?",
+       "good": [
+        "Usually the pieces left open grew more, because more spores landed on them. Even the sealed piece grew some, because spores were already on the bread."
+       ]
+      }
+     ],
+     "parent": "Each patch began from one spore. A patch wider than a thumbnail is made of millions of cells by the doubling you saw on paper. Mould is a fungus, a close relative of animals and not of bacteria."
+    },
+    {
+     "id": "e3s4",
+     "mins": 10,
+     "do": "Day 8. A grown-up takes each bag, still sealed and still taped, to the outdoor bin and washes their hands. Ask your child to say what they think, what they saw and why, and what the test cannot tell us.",
+     "say": "What did you think would happen, what did you see, and why? What can this test not tell us?",
+     "kid": "Say what you thought, what you saw and why. A grown-up bins the bags, still sealed.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What can this test not tell us?",
+       "good": [
+        "It cannot say how many spores landed, only how many patches grew.",
+        "One patch can start from more than one spore.",
+        "It cannot say which kind of mould grew without a microscope."
+       ]
+      }
+     ],
+     "parent": "Never open the bags. Spores can be breathed in. Wash your hands after touching the sealed bags.",
+     "think": "If every home is full of spores, why does food not go mouldy at once?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "How small is small? A ladder drawn 1,000 times bigger",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you draw a hair, a yeast cell, a bacterium and a virus, each made 1,000 times bigger. You see how small the smallest microbes are, with numbers.",
+   "materials": [
+    {
+     "item": "a ruler with millimetres",
+     "qty": 1
+    },
+    {
+     "item": "plain paper strips or a sheet of paper",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "one of your own hairs, if you like",
+     "qty": 1
+    }
+   ],
+   "record": "Draw the four lines side by side, with each one labelled with its real size and its drawn size. Write what your own height would be at this scale.",
+   "setup": [
+    {
+     "art": "A sheet of paper with four lines of different lengths, from 70 millimetres down to 0.1 millimetre.",
+     "caption": "1. Draw four lines, one for each microbe, at 1,000 times their real size."
+    },
+    {
+     "art": "A hair lying beside a ruler with millimetre marks.",
+     "caption": "2. Compare the drawn lines with a real hair and a ruler."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 10,
+     "do": "At 1,000 times bigger, every micrometre becomes one millimetre. Draw a line of 70 millimetres for the width of a hair. Draw about 5 millimetres for a yeast cell and about 2 millimetres for a bacterium. Make a dot of about 0.1 millimetre for a virus. Label each with its real size and its drawn size.",
+     "say": "A hair is about 70 micrometres wide. We make everything 1,000 times bigger, so 70 micrometres becomes 70 millimetres. Draw each one.",
+     "kid": "Draw four lines. Make the hair 70 millimetres. Make the virus the tiniest dot you can.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many bacteria side by side would reach across a hair?",
+       "good": [
+        "About 35, because 70 ÷ 2 = 35."
+       ]
+      }
+     ],
+     "parent": "These sizes are rough. A hair is about 70 micrometres, yeast about 5, a common bacterium about 2, and a typical virus about 0.1. Real hairs and microbes vary. At this scale the virus is a dot you can hardly see."
+    },
+    {
+     "id": "a1s2",
+     "mins": 6,
+     "do": "Hold a real hair beside the drawn hair line. Ask your child how wide the real hair is, in millimetres, compared with the 70 millimetre line. Divide.",
+     "say": "The real hair is about 0.07 millimetres wide. The line you drew is 70 millimetres, which is 1,000 times wider.",
+     "kid": "Look at a real hair. Compare it with your line.",
+     "adult": false,
+     "parent": "You cannot measure a real hair with a ruler marked in millimetres, because the hair is much thinner than one millimetre. That is the point."
+    },
+    {
+     "id": "a1s3",
+     "mins": 4,
+     "do": "Ask your child how tall they would be at this scale. Multiply their height in metres by 1,000 to find kilometres.",
+     "say": "If you were 1,000 times bigger too, you would be as tall as a long walk. How tall would you be?",
+     "kid": "Work out how tall you would be at 1,000 times bigger.",
+     "adult": false,
+     "parent": "A child 1.3 metres tall becomes 1.3 kilometres tall at this scale.",
+     "think": "At this scale a bacterium is 2 millimetres and you are over a kilometre tall. What does that tell you about how small bacteria are?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "A water-drop lens: see like Leeuwenhoek",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you make a lens from a drop of water on clear plastic, and you use it to magnify printed letters. You find out how a tiny curved piece of clear material magnifies, as Leeuwenhoek's glass beads did.",
+   "materials": [
+    {
+     "item": "a piece of clear plastic wrap or a clear plastic folder",
+     "qty": 1
+    },
+    {
+     "item": "a small cup of water and a spoon or a dropper",
+     "qty": 1
+    },
+    {
+     "item": "a newspaper or a page of small print",
+     "qty": 1
+    },
+    {
+     "item": "a ruler with millimetre marks",
+     "qty": 1
+    },
+    {
+     "item": "paper towels",
+     "qty": 1
+    }
+   ],
+   "record": "Draw one letter as it looks through the drop and as it looks with no drop. Write how many times bigger the drop makes it look, and which drop size worked best.",
+   "setup": [
+    {
+     "art": "A sheet of clear plastic laid flat on newspaper print with a single round drop of water on it.",
+     "caption": "1. Lay clear plastic on the print and add one drop of water."
+    },
+    {
+     "art": "A child's eye looking down at a letter made large by the drop, with a ruler beside it.",
+     "caption": "2. Look down through the drop and compare the letters with the plain print."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "Lay the clear plastic flat on a page of newspaper. With a spoon or dropper, put one small drop of water on the plastic over a letter. Look straight down through the drop and compare the letter with those beside it.",
+     "say": "What does the letter look like through the drop? Is it bigger?",
+     "kid": "Put a drop on the plastic. Look through it at a letter.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does the drop do to the letter?",
+       "good": [
+        "It makes the letter look bigger, as a lens does. The round curve of the drop bends the light."
+       ]
+      }
+     ],
+     "parent": "Hold the plastic still and flat. The drop should look like a small round dome. Wipe up spilled water with a paper towel."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "Try a smaller drop and a bigger drop. See which makes the letter look bigger, and which is easier to see through. Use a ruler under the drop to see how many times bigger a millimetre looks.",
+     "say": "Does a smaller drop magnify more? Why do you think so?",
+     "kid": "Try big and small drops. Which magnifies more?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which size of drop magnified more?",
+       "good": [
+        "A smaller, rounder drop usually magnifies more, but it is harder to hold steady and shows a smaller area."
+       ]
+      }
+     ],
+     "parent": "Expect a magnification of about 2 to 3 times with an ordinary drop. A tiny, rounder drop gives a bigger picture. Leeuwenhoek's lenses were tiny glass beads, mounted in metal plates. His best lens made things look roughly 270 times bigger, by one account."
+    },
+    {
+     "id": "a2s3",
+     "mins": 4,
+     "do": "Ask your child to say what a stronger lens would let them see, and what the lens cannot show.",
+     "say": "What could you see with a much stronger lens? What would you still not see, even with the best lens made of glass?",
+     "kid": "Say what a stronger lens might show. Say what it still could not show.",
+     "adult": false,
+     "parent": "Light has a limit. The finest detail a light microscope shows is about 0.2 micrometres, which is why most viruses need an electron microscope.",
+     "think": "A virus is much smaller than any light microscope can show. Why might a better lens not be the answer?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "A kitchen hunt: where are the microbes at work?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you look through your kitchen and market for foods made with the help of microbes. You find that microbes are cooks, not only germs, and you work out which group each one belongs to.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "the kitchen, with a grown-up to open cupboards",
+     "qty": 1
+    }
+   ],
+   "record": "Make a table with columns for the food, the microbe you think is at work, and the group the microbe belongs to. Write one food made by bacteria and one made by a fungus.",
+   "setup": [
+    {
+     "art": "A kitchen shelf with a pot of curd, a loaf of bread, a bottle of vinegar and a jar of pickle.",
+     "caption": "1. Look for foods made with microbes."
+    },
+    {
+     "art": "A table with three columns: food, microbe and group.",
+     "caption": "2. Write each food, the microbe at work and the group."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 10,
+     "do": "Look around the kitchen with a grown-up and list foods you think are made with microbes. Look for curd, bread, idli or dosa batter, a jar of pickle, vinegar and a sour dough. Look at the labels. Do not taste anything for this activity.",
+     "say": "Some foods need tiny beings to make them. Which foods in our kitchen do you think are made with microbes? What clue tells you?",
+     "kid": "Look for foods made with microbes. Write them down.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which foods did you find, and what clue told you?",
+       "good": [
+        "Curd, and the word 'cultures' or 'starter' on a label.",
+        "Bread dough that rises with yeast, and batter that bubbles.",
+        "Pickles and vinegar made with the help of microbes."
+       ]
+      }
+     ],
+     "parent": "Curd is made by lactic acid bacteria, bread by yeast, and idli or dosa batter by a mix of bacteria and yeast. Cheese and some pickles involve microbes too. If your kitchen has few of these, use pictures from a shop or a market."
+    },
+    {
+     "id": "a3s2",
+     "mins": 6,
+     "do": "For each food, ask your child which microbe does the work, a bacterium or a fungus. Ask what the microbe does to the food. Put each in the right group.",
+     "say": "Which group does each belong to? What does the microbe do to the food?",
+     "kid": "Write the group for each food. Say what the microbe does.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which food is made by bacteria and which by a fungus?",
+       "good": [
+        "Curd by bacteria. Bread by yeast, which is a fungus."
+       ]
+      }
+     ],
+     "parent": "Bacteria turn the milk sugar into acid, which makes milk set and taste sour. Yeast turns sugar into a gas that makes dough rise."
+    },
+    {
+     "id": "a3s3",
+     "mins": 4,
+     "do": "Ask your child to think of one way microbes spoil a meal, and one way they help.",
+     "say": "Where do microbes spoil food, and where do they make good food? Is it the same kind of microbe?",
+     "kid": "Think of one way microbes help a meal and one way they spoil one.",
+     "adult": false,
+     "think": "Most microbes neither help nor harm us. Which of the beings in your kitchen did you not know were at work?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "Alive or not? A tick-box debate about viruses",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you tick a table of five signs of life for a bird, a mushroom, a bacterium, a virus and a river. You see where the virus fits. You find out that science has no final definition of 'alive'.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a ruler for drawing the table",
+     "qty": 1
+    }
+   ],
+   "record": "Make the table, tick each box, and write your own reason for whether a virus counts as alive.",
+   "setup": [
+    {
+     "art": "A table on paper with five columns of signs and five rows of beings, with some boxes ticked.",
+     "caption": "1. Draw a table with five signs of life across and five beings down."
+    },
+    {
+     "art": "A virus row with ticks in some boxes and question marks in others.",
+     "caption": "2. Tick each box and discuss the virus row."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 8,
+     "do": "Draw a table. Across the top write five signs: made of cells, takes in food or energy, grows, makes copies of itself, responds to its surroundings. Down the side write a bird, a mushroom, a bacterium, a virus and a river. Ask your child to tick each box yes, no or not sure.",
+     "say": "Here are five signs that people often use for life. Tick each one for each being.",
+     "kid": "Draw the table. Tick each box for each being.",
+     "adult": false,
+     "parent": "A virus has no cells, uses no food on her own and cannot copy herself outside a cell. Inside a living cell she makes thousands of copies, and she changes over generations. A river moves and changes, but does not copy itself."
+    },
+    {
+     "id": "a4s2",
+     "mins": 10,
+     "do": "Look at the virus row together. Ask your child whether the virus should count as alive. Then ask what the answer shows about the signs.",
+     "say": "Does a virus count as alive? What if we change which signs matter most?",
+     "kid": "Look at the virus row. Decide and say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Does a virus count as alive, and why?",
+       "good": [
+        "There is no agreed answer. Some say yes because viruses copy and evolve. Some say no because they have no cells and need a host.",
+        "A good answer gives a reason and says what sign it counts most."
+       ]
+      }
+     ],
+     "parent": "Scientists have no agreed definition of life. Viruses sit at the edge of every definition offered. Giant viruses were once filed as bacteria for years."
+    },
+    {
+     "id": "a4s3",
+     "mins": 7,
+     "do": "Ask your child to invent a sixth sign that puts a virus on one side or the other. Could anyone disagree?",
+     "say": "Make a sixth sign. Does it put the virus in or out? Can someone disagree?",
+     "kid": "Invent a sixth sign of life. Where does it put the virus?",
+     "adult": false,
+     "parent": "Science still knows much about viruses: what they are made of, how they copy and what they do to cells. It lacks a final word for 'alive'.",
+     "think": "If science cannot say what 'alive' means, what does it still know about viruses?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Curd in a cup: does more starter set milk faster?",
+   "days": 3,
+   "mins": 45,
+   "context": "In this project you set two cups of milk with different amounts of curd and see which one sets first. The tiny bacteria in the curd multiply and turn the milk to curd. You see the result of microbes doubling.",
+   "materials": [
+    {
+     "item": "2 small clean cups or steel bowls with lids or plates",
+     "qty": 2
+    },
+    {
+     "item": "2 cups of milk from a sealed packet, about 250 millilitres each",
+     "qty": 2
+    },
+    {
+     "item": "fresh plain curd as the starter, with no sugar or flavour",
+     "qty": 1
+    },
+    {
+     "item": "a teaspoon",
+     "qty": 1
+    },
+    {
+     "item": "a towel and a steel box or a closed cupboard for warmth",
+     "qty": 1
+    },
+    {
+     "item": "a bowl of warm tap water, filled by a grown-up",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "In the evening, warm the milk by a bowl of warm water, add starter and cover."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "Check each cup in the morning and the evening."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Last check, and write the result."
+    }
+   ],
+   "record": "Write the time you started, the time each cup set, and how much starter each had. Draw the cups. Write what you guessed, what happened and your best reason.",
+   "safety": "A grown-up warms the milk by standing the cup in a bowl of warm tap water. The milk should feel just warm on the inside of the wrist, never hot. Do not boil anything. Nothing from this test is tasted. At the end the cups are rinsed and the curd is thrown away. Wash your hands.",
+   "setup": [
+    {
+     "art": "Two cups of milk with a bowl of warm water beside them and a spoon of curd going into one.",
+     "caption": "1. A grown-up warms the cups of milk in a bowl of warm water. Add 1 teaspoon of curd to one cup and 3 to the other."
+    },
+    {
+     "art": "Two covered cups wrapped in a towel in a steel box.",
+     "caption": "2. Cover the cups and keep them warm in a towel or cupboard."
+    },
+    {
+     "art": "A child tilting a cup gently to see if the curd has set.",
+     "caption": "3. Check by tilting gently. Set curd does not flow."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "Day 1, evening. A grown-up pours 250 millilitres of packet milk into each of two cups. They stand each cup in a bowl of warm tap water until the milk feels just warm. Stir 1 level teaspoon of fresh curd into one cup and 3 level teaspoons into the other. Cover both and label them. Wrap them together in a towel and put them in a steel box or a closed cupboard.",
+     "say": "Curd has live bacteria. In warm milk they multiply and turn milk sugar to acid, and this makes the milk set. Which cup do you think will set first? Why?",
+     "kid": "A grown-up warms the milk. Add 1 teaspoon of curd to one cup and 3 to the other. Cover them and keep them warm.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Which cup will set first, and why?",
+       "good": [
+        "The one with 3 teaspoons, because more bacteria to start with means a bigger crowd sooner.",
+        "Any guess with a reason is good."
+       ]
+      }
+     ],
+     "parent": "Use curd that is fresh and has no flavour. If the milk is hot, the bacteria die. Keep the milk just warm. Do not boil anything."
+    },
+    {
+     "id": "p1s2",
+     "mins": 15,
+     "do": "Day 2. In the morning, and again in the evening, tilt each cup gently and see if the milk has set. Write the time and whether each cup is set. Do not stir.",
+     "say": "Has either cup set? How can you tell?",
+     "kid": "Tilt each cup gently. Write down if it has set.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How can you tell the milk has set?",
+       "good": [
+        "It does not flow when you tilt the cup gently."
+       ]
+      }
+     ],
+     "parent": "In warm weather curd usually sets in 6 to 12 hours, and the cup with more starter usually sets sooner. In cold weather it can take 24 hours or more. If nothing has set by the evening, put the cups in a warmer place with the towel round them and wait another day. If you miss a check, check later."
+    },
+    {
+     "id": "p1s3",
+     "mins": 10,
+     "do": "Day 3. Check the cups a last time. Write which set first and by how many hours. Rinse the cups and throw the curd away. Wash your hands. Ask your child to say what they think, what they saw and why, and what the test cannot tell us.",
+     "say": "Which cup set first? What does that show about the bacteria?",
+     "kid": "Check the cups. Write which set first. Throw the curd away. Wash your hands.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does this test not tell us?",
+       "good": [
+        "It cannot say how many bacteria were in each spoon.",
+        "Two cups is a small test. Running it again would tell us if the result was chance."
+       ]
+      }
+     ],
+     "parent": "The result shows that more starter usually shortens the time. If both set at the same time, say so, and discuss why. Do not taste any of this curd.",
+     "think": "If the bacteria double every so often, why might a bigger starting crowd reach 'enough to set the milk' sooner?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A magnifier you build: make a millimetre look bigger",
+   "mins": 35,
+   "context": "This is a design problem. Early microscope makers built their own lenses from glass beads. You build a magnifier from home things and test how much bigger it makes a millimetre ruler mark look.",
+   "problem": "Build a magnifier from things at home that makes the millimetre marks on a ruler look at least twice as far apart. It must give a steady picture that you can read. There is more than one good answer.",
+   "constraints": [
+    "Use only home things such as clear plastic, water, cardboard and thread. No phone lens or special magnifier.",
+    "Test each design on the same millimetre ruler and the same page of newspaper print.",
+    "Write down how far apart the 1 millimetre marks look, in millimetres, for each design.",
+    "Try at least two designs and compare them."
+   ],
+   "materials": [
+    "a piece of clear plastic wrap or a clear folder",
+    "a small cup of water and a spoon or dropper",
+    "cardboard, with a grown-up to cut a hole about 1 centimetre wide",
+    "a clear plastic bottle cap, or a clear glass marble, if you have one",
+    "a ruler with millimetre marks and a page of newspaper print",
+    "tape or a rubber band"
+   ],
+   "setup": [
+    {
+     "art": "A cardboard strip with a round hole, clear plastic stretched over it and a water drop in the hole.",
+     "caption": "1. Stretch clear plastic over a hole in card and put a drop of water on top."
+    },
+    {
+     "art": "A ruler seen through the water drop with the millimetre marks looking wider apart.",
+     "caption": "2. Hold the card over the ruler and compare the marks through the drop and without it."
+    },
+    {
+     "art": "A clear bottle cap filled with water standing on a page of print.",
+     "caption": "3. Try another design, such as a cap full of water."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Cut a cardboard strip about 10 centimetres long and 3 centimetres wide with a round hole of about 1 centimetre in it. A grown-up does the cutting. Stretch a piece of clear plastic over the hole and hold it with tape. Put one drop of water in the hole. Hold the card just above the ruler and look through the drop.",
+     "say": "How far apart do the millimetre marks look through the drop? Is it more than 1 millimetre?",
+     "kid": "Make the card with the drop. Look at the ruler through it.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "How far apart do the marks look, and is it twice as far?",
+       "good": [
+        "Perhaps 2 to 3 millimetres with a good round drop."
+       ]
+      }
+     ],
+     "parent": "Scissors are needed. A grown-up cuts the hole. The drop magnifies most if it is small and round. If it spreads flat, use a smaller drop."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 12,
+     "do": "Try the usual fixes. Make the drop smaller and rounder. Fill a clear bottle cap to the brim with water and stand it on the page. Hold the lens close to the print and move your eye farther back until the picture is clear. Measure how far apart the marks look for each design.",
+     "say": "Which design makes the marks look farthest apart? How steady is the picture?",
+     "kid": "Try a smaller drop and a bottle cap with water. Measure each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which design was clearest, and why?",
+       "good": [
+        "A small round drop or a cap full of water. A curved surface bends light to make the picture bigger."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try creative fixes. If you have a clear glass marble, hold it over the print and look at it from the side. Fold the card to make a stand so that the lens is steady. Use a rubber band to hold the cap on the page. Test each one.",
+     "say": "Think of a way to keep the lens steady, or a way to see a bigger picture. What would Leeuwenhoek have done?",
+     "kid": "Try a marble, a stand or a rubber band. Test each one.",
+     "adult": false,
+     "think": "Leeuwenhoek needed a lens so small that he held it close to his eye. What are the good things and the bad things about a very small lens?"
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Ask your child to choose the best design, draw it and say how many times bigger it makes things look. Say that no home lens will show a virus.",
+     "say": "Which design was best? How many times bigger did it look?",
+     "kid": "Draw your best design. Say how many times bigger it looked.",
+     "adult": false,
+     "parent": "A water-drop lens usually shows about 2 to 5 times. A better lens does not show a virus, because light has a limit. A paper microscope called Foldscope, designed by a team including Manu Prakash, shows bacteria and costs very little."
+    }
+   ],
+   "general": [
+    "Use a small, round drop of water on clear plastic stretched over a hole.",
+    "Fill a clear bottle cap with water and stand it on the page.",
+    "Hold the lens close to the print and move your eye back until the picture is clear."
+   ],
+   "creative": [
+    "Use a clear glass marble as a ball lens, as Leeuwenhoek used a glass bead.",
+    "Make a cardboard stand so that the lens stays steady while you look.",
+    "Use two lenses, one over the other, and see if the picture gets bigger."
+   ],
+   "your_turn": "Design your own magnifier and test it. What changed that made it work better? What would you need to see a bacterium? Would a better lens be enough for a virus?",
+   "safety": "Marbles and bottle caps are choking hazards for children under 5, so keep them away. A grown-up does the cutting."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Which Family? A clue-card game about the kinds of microbes",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a card game in which a reader gives a clue about a microbe. The other players say which family the microbe belongs to. You learn the five families that the word 'microbe' covers, and find a card that has no agreed answer.",
+   "setup": [
+    {
+     "art": "Five family cards laid in a row on a table: bacteria, archaea, fungi, protists and viruses.",
+     "caption": "1. Cut out the five family cards and lay them in a row."
+    },
+    {
+     "art": "A pile of 30 clue cards face down, with the answers on the backs.",
+     "caption": "2. Shuffle the 30 clue cards and put them face down in a pile."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "5 family cards",
+     "items": [
+      "Bacteria",
+      "Archaea",
+      "Fungi",
+      "Protists",
+      "Viruses"
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "30 clue cards (the clue on the front and the answer on the back)",
+     "items": [
+      {
+       "f": "I am a single cell with no nucleus. I multiply by growing and splitting in two.",
+       "b": "Bacteria. Bacteria divide in two."
+      },
+      {
+       "f": "I help turn milk into curd. I am one of the tiny cooks in your kitchen.",
+       "b": "Bacteria. Lactic acid bacteria make milk set."
+      },
+      {
+       "f": "I made the first free oxygen in the air, long ago. I am a blue-green kind.",
+       "b": "Bacteria. Blue-green bacteria, also called cyanobacteria."
+      },
+      {
+       "f": "I live in the gut of cows and of people, and I help to break down food.",
+       "b": "Bacteria. Many gut bacteria help with digesting food."
+      },
+      {
+       "f": "I live in the roots of bean plants and make the air's nitrogen usable for the plant.",
+       "b": "Bacteria. Some root bacteria work with bean-family plants."
+      },
+      {
+       "f": "I send chemical signals to others of my kind and sense how many of us are near.",
+       "b": "Bacteria. This is called quorum sensing."
+      },
+      {
+       "f": "I look like a bacterium under a microscope, but my chemistry and my history are different.",
+       "b": "Archaea. They are a separate group."
+      },
+      {
+       "f": "Some of my kind live in boiling springs and deep-sea vents.",
+       "b": "Archaea. Some archaea live in very hot places."
+      },
+      {
+       "f": "Some of my kind live in very salty water and can turn it pink.",
+       "b": "Archaea. Salt-loving archaea can colour salt water."
+      },
+      {
+       "f": "Some of my kind make methane gas in swamps and in cows' stomachs.",
+       "b": "Archaea. Methane-making archaea."
+      },
+      {
+       "f": "I was recognised as a separate group only in the 1970s, by reading my molecules.",
+       "b": "Archaea. They were found by reading their molecules."
+      },
+      {
+       "f": "As far as scientists know, none of my kind causes a human disease.",
+       "b": "Archaea. None is known to cause human disease."
+      },
+      {
+       "f": "I digest food outside my body by pouring juices on it, then soaking up the result.",
+       "b": "Fungi. They digest outside the body."
+      },
+      {
+       "f": "I am the fuzzy green patch on old bread. I spread by tiny spores.",
+       "b": "Fungi. Bread mould is a fungus."
+      },
+      {
+       "f": "I make bread dough rise by giving off bubbles of gas as I eat sugar.",
+       "b": "Fungi. Yeast is a fungus."
+      },
+      {
+       "f": "My cell walls have chitin, the same stuff as in insect shells.",
+       "b": "Fungi. Fungi and insects both have chitin."
+      },
+      {
+       "f": "I am a mushroom. Most of my body is a net of threads under the ground.",
+       "b": "Fungi. The net of threads is the mycelium."
+      },
+      {
+       "f": "Scientists place me nearer to animals than to plants, by my DNA.",
+       "b": "Fungi. Fungi are closer kin to animals than to plants."
+      },
+      {
+       "f": "I am one cell with a nucleus, and I am not an animal, a plant or a fungus.",
+       "b": "Protists. Protists are a mixed group of mostly single cells with a nucleus."
+      },
+      {
+       "f": "I flow along by pushing out a part of my body and swallowing smaller beings.",
+       "b": "Protists. This is an amoeba."
+      },
+      {
+       "f": "I live inside a glass-like shell with a pattern, and I make food from sunlight.",
+       "b": "Protists. This is a diatom."
+      },
+      {
+       "f": "I swim with tiny hairs and hunt smaller beings in pond water.",
+       "b": "Protists. Many protists swim and hunt."
+      },
+      {
+       "f": "I am a tiny alga in the sea. Together with others like me I make a large share of the oxygen in the air.",
+       "b": "Protists. Tiny algae in the sea make a large share of oxygen."
+      },
+      {
+       "f": "Some of my kind cause malaria.",
+       "b": "Protists. The malaria microbe is a protist."
+      },
+      {
+       "f": "I am a packet of DNA or RNA inside a coat of protein. I am not a cell.",
+       "b": "Viruses. A virus is not a cell."
+      },
+      {
+       "f": "I need a host cell to make any copies of me.",
+       "b": "Viruses. They need a host cell."
+      },
+      {
+       "f": "A light microscope cannot show most of me, but an electron microscope can.",
+       "b": "Viruses. Most viruses are smaller than light can show."
+      },
+      {
+       "f": "Some of my kind infect bacteria. We are called phages.",
+       "b": "Viruses. Phages infect bacteria."
+      },
+      {
+       "f": "Some of my giant kin were once mistaken for bacteria.",
+       "b": "Viruses. Giant viruses were once filed as bacteria."
+      },
+      {
+       "f": "Scientists disagree on whether I am alive. It depends on a definition that science does not have.",
+       "b": "Viruses. This is a real debate. Give a reason, and the group votes for the best one."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a column for each player with a point for each correct answer",
+     "items": [
+      "Player names. Points for correct answers. Points for the best reason on the debate card.",
+      "Total points for each player."
+     ]
+    }
+   ],
+   "rules": [
+    "Lay the five family cards in a row. Shuffle the 30 clue cards and put them face down in a pile.",
+    "One player is the reader. The reader takes the top clue card, reads the front aloud, and keeps the back hidden.",
+    "Every other player quickly puts a hand on the family card that they think is right. With 2 players, the reader and the other player swap jobs after every card.",
+    "The reader turns the card over and reads the answer. Everyone who chose correctly scores 1 point.",
+    "The reader scores no points. After each card, the next player becomes the reader. With 3 or 4 players this goes round the table.",
+    "The card about whether a virus is alive has no right answer. Everyone chooses a side and gives a reason. The players vote for the best reason, and that player scores 1 point.",
+    "When the pile is used up, add up the points. The player with the most points wins. If there is a tie, the players share the win.",
+    "Then read aloud the clues that nobody got right. Which family did they confuse? Why do bacteria and archaea look alike, and what is different?"
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the five family cards and the 30 clue cards. Lay the family cards in a row. Shuffle the clue cards and put them face down in a pile.",
+     "say": "These five families are all called microbes. Let us see if you can tell them apart.",
+     "kid": "Cut out the cards. Lay the five family cards in a row.",
+     "adult": false,
+     "parent": "If you cannot print, write the five families on slips and the 30 clues on small cards with the answer on the back."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "The reader reads a clue from the front of a card. The other players put a hand on a family card. Then the reader reads the answer. Play until the pile is used up.",
+     "say": "Read the clue slowly. Put a hand on the family you think it is.",
+     "kid": "Listen to the clue. Put a hand on the family. Wait for the answer.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which two families look most alike under a microscope?",
+       "good": [
+        "Bacteria and archaea. They are both single cells with no nucleus, but they are different groups."
+       ]
+      }
+     ],
+     "parent": "With 2 players, take turns being the reader. Let each player give a reason for the virus card, then vote."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add up the points. Read the cards that nobody got right. Talk about which families look alike and which are very different.",
+     "say": "Which family surprised you? Which two are closest to each other?",
+     "kid": "Add up the points. Talk about the cards that were hard.",
+     "adult": false,
+     "think": "The word 'microbe' covers families as different as a mushroom and a bacterium. Why do we use one word for all of them?"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A hair is about 70 micrometres wide and a bacterium about 2. How many bacteria would span the hair?",
+   "opts": [
+    "Roughly 3",
+    "Roughly 35",
+    "Roughly 350"
+   ],
+   "a": 1,
+   "why": "70 ÷ 2 = 35. Dividing the bigger size by the smaller gives how many fit across.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which two are most closely related?",
+   "opts": [
+    "A mushroom and a tiger",
+    "A mushroom and a bacterium",
+    "A bacterium and a tiger"
+   ],
+   "a": 0,
+   "why": "Fungi are closer kin to animals than to plants. Bacteria are built quite differently, with no nucleus.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A bag of bread, sealed and never opened, grows mould. Where did the mould start?",
+   "opts": [
+    "Mould appeared from nothing at all",
+    "The plastic gave off mould",
+    "From spores already on the bread or in the bag's air"
+   ],
+   "a": 2,
+   "why": "Mould spreads from spores. Every home has them, and bread can already carry some. Nothing turns into a living being from non-living matter today.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "One person with a hand-made lens says tiny beings live in pond water. How should others test this?",
+   "opts": [
+    "Make or use similar lenses and look for themselves",
+    "Believe it, because he is clever",
+    "Reject it, because only he saw it"
+   ],
+   "a": 0,
+   "why": "A discovery earns trust when others can repeat it. Belief and rejection both skip the checking.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why can a light microscope not show most viruses?",
+   "opts": [
+    "Viruses hide inside the lens",
+    "Most viruses are smaller than the finest detail light can show",
+    "Viruses are too far away"
+   ],
+   "a": 1,
+   "why": "Light has a limit to the fine detail it can show. Electron microscopes use beams of electrons, whose tiny waves show much finer detail.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Which is true of the many kinds of microbes?",
+   "opts": [
+    "Most help the world or leave us alone",
+    "Most cause disease",
+    "All are harmful if swallowed"
+   ],
+   "a": 0,
+   "why": "Only a small share of the many kinds cause disease in humans. Most do useful work or are never noticed.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which microbes made the first free oxygen in the air?",
+   "opts": [
+    "Fungi",
+    "Viruses",
+    "Blue-green bacteria"
+   ],
+   "a": 2,
+   "why": "Blue-green bacteria, also called cyanobacteria, make food from sunlight and give out oxygen. Our air gained lasting oxygen because of them.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A virus is not a cell. What can they do only inside a living cell?",
+   "opts": [
+    "Move around",
+    "Make copies of themselves",
+    "Eat food"
+   ],
+   "a": 1,
+   "why": "A virus has no way of copying outside a living cell. This is one reason scientists argue about whether viruses are alive.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A bag of mouldy bread has swelled. What should you do?",
+   "opts": [
+    "Leave it sealed and ask a grown-up to bin it sealed",
+    "Open it outside and look closely",
+    "Open it and pick off the mould"
+   ],
+   "a": 0,
+   "why": "Spores can be breathed in. A sealed bag stays sealed, and a grown-up bins it.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Scientists argue whether a virus is alive. Why can they not settle it?",
+   "opts": [
+    "Viruses are too small to count",
+    "Nobody has ever seen a virus",
+    "Science has no agreed definition of life"
+   ],
+   "a": 2,
+   "why": "A virus fits some signs of life and not others. The disagreement is about the definition, not about the evidence.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A dish starts with 5 bacteria that double every 20 minutes. How many are there after 40 minutes, if none die?",
+   "opts": [
+    "10",
+    "20",
+    "15"
+   ],
+   "a": 1,
+   "why": "40 minutes is 2 doublings: 5, then 10, then 20. If you chose 15, you added 5 each time, but doubling is not adding.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Antibiotics kill bacteria. Why do they not cure a cold?",
+   "opts": [
+    "A cold is caused by a virus, who is not a bacterium",
+    "Colds are not real illnesses",
+    "Antibiotics only work in summer"
+   ],
+   "a": 0,
+   "why": "Antibiotics act on bacteria and not on viruses. Viruses are a different kind of microbe.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Fewer than one in a hundred kinds of soil microbes will grow in a dish. What follows?",
+   "opts": [
+    "Soil has very few microbes",
+    "The others are dead",
+    "Most are known only from pieces of DNA, or not at all"
+   ],
+   "a": 2,
+   "why": "Scientists can read DNA from soil and find many kinds that they have never grown. So nobody knows how many kinds there are.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "The fuzzy patches on old bread are which kind of microbe?",
+   "opts": [
+    "A fungus",
+    "A bacterium",
+    "A virus"
+   ],
+   "a": 0,
+   "why": "Moulds are fungi. They have cells with a nucleus and digest food outside the body.",
+   "outcome": 1
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Sizes, families and where mould comes from (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can compare the sizes of microbes, tell the families apart, and say where mould comes from.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which of these is the smallest?",
+     "opts": [
+      "A yeast cell",
+      "A typical virus",
+      "A bacterium"
+     ],
+     "a": 1,
+     "why": "A typical virus is about 0.1 micrometres. A bacterium is about 2 and a yeast cell about 5.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Bacteria and fungi are two names for the same family of microbes.",
+     "a": false,
+     "why": "False. Bacteria have no nucleus. Fungi have a nucleus and are closer kin to animals than to bacteria.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "One micrometre is one ____ of a millimetre.",
+     "a": [
+      "thousandth"
+     ],
+     "why": "A hair is about 70 micrometres, which is 0.07 of a millimetre.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each family to one thing that is special about it.",
+     "pairs": [
+      [
+       "Bacteria",
+       "A single cell with no nucleus"
+      ],
+      [
+       "Archaea",
+       "Look like bacteria but are a separate group"
+      ],
+      [
+       "Fungi",
+       "Digest food outside the body"
+      ],
+      [
+       "Protists",
+       "Mostly single cells with a nucleus, not plant, animal or fungus"
+      ],
+      [
+       "Viruses",
+       "Make copies only inside a living cell"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each family has its own way of living.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by whether it is made of cells.",
+     "cats": [
+      "Made of cells",
+      "Not made of cells"
+     ],
+     "items": [
+      [
+       "A mushroom",
+       "Made of cells"
+      ],
+      [
+       "A bacterium",
+       "Made of cells"
+      ],
+      [
+       "An amoeba",
+       "Made of cells"
+      ],
+      [
+       "A virus",
+       "Not made of cells"
+      ],
+      [
+       "A salt crystal",
+       "Not made of cells"
+      ]
+     ],
+     "a": "as given",
+     "why": "A virus is a packet of DNA or RNA in a protein coat, with no cell. A salt crystal is not alive at all.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Which is NOT a safe step in a mould test?",
+     "opts": [
+      "Opening the bag to see the mould better",
+      "Taping the bag shut",
+      "Using a clear bag so you can look through it"
+     ],
+     "a": 0,
+     "why": "Opening a bag lets spores into the air you breathe. A clear sealed bag lets you look without opening.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "A friend says the mould 'came out of the bread'. What would you say to show where mould comes from?",
+     "lines": 3,
+     "a": "Mould comes from spores, tiny cells in the air and on the bread. A spore lands on damp food and grows into threads, then a fuzzy patch.",
+     "why": "A strong answer names spores and says that mould does not appear from nothing.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a ladder of sizes: a hair at the top, then a yeast cell, a bacterium and a virus. Write the sizes.",
+     "a": "Four drawings in order: hair about 70 micrometres, yeast about 5, bacterium about 2, virus about 0.1.",
+     "why": "Each is much smaller than the one above it.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "Is a virus alive?",
+     "views": [
+      {
+       "who": "Scientists who count a virus as alive",
+       "says": "A virus copies their genes, changes over generations and acts on cells. These are things living beings do."
+      },
+      {
+       "who": "Scientists who do not count a virus as alive",
+       "says": "A virus is not a cell, takes in no food and cannot copy themselves outside a cell. Life needs a cell."
+      }
+     ],
+     "ask": "Which side do you find stronger, and what would change your mind?",
+     "a": "Answers vary. A strong answer says which sign of life matters most and notices that science has no agreed definition.",
+     "why": "Both views are held by scientists. No view is marked right.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "True or false: A yeast cell in dough eats sugar and gives off a gas that makes the dough rise.",
+     "a": true,
+     "why": "True. Yeast is a fungus. She eats the sugar and gives off carbon dioxide, and the gas bubbles stretch the dough.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A drop of water on clear plastic makes print look bigger. What does this tell you about the first microscopes?",
+     "opts": [
+      "A microscope needs electricity",
+      "Water cannot bend light",
+      "A tiny curved piece of clear material can magnify"
+     ],
+     "a": 2,
+     "why": "A curved surface bends light. Leeuwenhoek used tiny glass beads that did the same thing.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A bacterium divides every 20 minutes. How many bacteria after 2 hours, if none die?",
+     "a": "64",
+     "why": "2 hours is 6 lots of 20 minutes. The number doubles 6 times: 2, 4, 8, 16, 32, 64.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "The first free oxygen in the air was made by blue-green bacteria, also called ____.",
+     "a": [
+      "cyanobacteria"
+     ],
+     "why": "They made food from sunlight and gave out oxygen as waste.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Yeast, a mushroom, bread mould, an amoeba.",
+     "a": "The amoeba, who is a protist. The other three are fungi.",
+     "why": "Fungi digest food outside the body. An amoeba swallows food.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Which job do microbes do in nature?",
+     "opts": [
+      "Make rain fall from a clear sky",
+      "Break down dead leaves into soil",
+      "Hold up tall trees"
+     ],
+     "a": 1,
+     "why": "Many bacteria and fungi are decomposers. They rot dead matter and return its goodness to the soil.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Microscopes, Leeuwenhoek and where microbes live (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to reason about the limits of microscopes, how a discovery is checked, and where microbes live.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Why can an electron microscope show a virus when a light microscope cannot?",
+     "opts": [
+      "Electron beams have tiny waves that show finer detail than light",
+      "Electron microscopes use a stronger lamp",
+      "Electron microscopes are bigger, so they see farther"
+     ],
+     "a": 0,
+     "why": "The limit comes from the waves used. Smaller waves show smaller detail.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A virus is much larger than a bacterium.",
+     "a": false,
+     "why": "False. A typical virus is about 0.1 micrometres, and a typical bacterium about 2. The bacterium is about 20 times wider.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "One nanometre is one thousandth of a ____.",
+     "a": [
+      "micrometre"
+     ],
+     "why": "Viruses are measured in nanometres. A typical virus is roughly 100 nanometres.",
+     "outcome": 0
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of width, widest first: a bacterium, a hair, a virus, a yeast cell.",
+     "a": [
+      "A hair",
+      "A yeast cell",
+      "A bacterium",
+      "A virus"
+     ],
+     "why": "A hair is about 70 micrometres, yeast about 5, a bacterium about 2 and a typical virus about 0.1.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Why is it important that others can repeat a discovery, and what happens if they cannot?",
+     "lines": 3,
+     "a": "If others repeat it, the result is more likely to be true and not a mistake or a fluke. If others cannot, scientists doubt it until they find out why.",
+     "why": "A strong answer says repeating guards against error, and that doubt is fair when nobody can repeat the result.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Where is the best place to keep a sealed mould bag?",
+     "opts": [
+      "The kitchen counter",
+      "A closed cupboard, away from food and from where anyone sleeps",
+      "Beside a child's pillow"
+     ],
+     "a": 1,
+     "why": "The bags stay sealed, but they are kept away from food and from places where people breathe for long.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Do children who meet very few microbes get more allergies and asthma?",
+     "views": [
+      {
+       "who": "Scientists who support the 'old friends' idea",
+       "says": "In some studies, children who grow up on farms or with animals have less asthma and fewer allergies. Early contact with many microbes may train the body."
+      },
+      {
+       "who": "Scientists who are cautious",
+       "says": "The evidence is mixed. Avoiding dirt is not the same as avoiding germs that cause disease, and handwashing and clean water prevent real illness."
+      }
+     ],
+     "ask": "What would you want to know before deciding?",
+     "a": "Answers vary. A strong answer asks about how the studies were done, and separates harmless microbes from disease-causing ones.",
+     "why": "The idea is debated. Neither side has settled it.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a bacterium dividing into 2, 4, then 8 cells. Write the minutes under each step, at 20 minutes a division.",
+     "a": "Four stages with 0, 20, 40 and 60 minutes written under 1, 2, 4 and 8 cells.",
+     "why": "The number doubles at each step.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "A bacterium divides every 20 minutes. How many bacteria after 3 hours, if none die?",
+     "a": "512",
+     "why": "3 hours is 9 lots of 20 minutes. 2 doubled 9 times gives 512, since 2 × 2 × ... nine times equals 512.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "What is one reason soil bacteria matter for crops?",
+     "opts": [
+      "They make rain fall on fields",
+      "They stop the sun from drying the soil",
+      "Some in the roots make nitrogen usable for plants"
+     ],
+     "a": 2,
+     "why": "Plants need nitrogen in a form they can take up. Some bacteria in the roots of bean-family plants make nitrogen usable.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why have most kinds of microbes never been named?",
+     "opts": [
+      "They will not grow in dishes, so we know only their DNA",
+      "Scientists have no interest in them",
+      "They are too large to study"
+     ],
+     "a": 0,
+     "why": "Fewer than one in a hundred kinds of soil microbes will grow in a dish. Most are known only from pieces of DNA.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "Most kinds of microbes cause disease.",
+     "a": false,
+     "why": "False. Most kinds help the world or leave us alone.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each place to a family of microbes found there.",
+     "pairs": [
+      [
+       "A very hot spring",
+       "Archaea"
+      ],
+      [
+       "Milk turning to curd",
+       "Bacteria"
+      ],
+      [
+       "Bread dough rising",
+       "Fungi (yeast)"
+      ],
+      [
+       "The cause of malaria",
+       "Protists"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each family has its own habits and places.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "Passing genes sideways from one bacterium to another who is not their child is called horizontal gene ____.",
+     "a": [
+      "transfer"
+     ],
+     "why": "This makes the family tree of bacteria partly a web.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Pick one question about microbes that nobody can answer yet. Say how someone might try to answer it.",
+     "lines": 3,
+     "a": "Any open question, such as how many kinds of microbes there are, with a way to try: sampling soil, reading DNA, new methods of growing microbes.",
+     "why": "A strong answer says what evidence would help.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Evidence, doubts and the edges of 'alive' (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet asks you to weigh bold claims about microbes, and to say where the limits of knowledge are.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Some say bacteria were revived after 250 million years inside a salt crystal. Why do many scientists doubt it?",
+     "opts": [
+      "Bacteria cannot live in salt",
+      "Salt crystals are too small",
+      "Modern bacteria could have got in, so the age is uncertain"
+     ],
+     "a": 2,
+     "why": "A very old sample can be contaminated by newer beings. A claim needs proof that nothing got in.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "A claim is settled as soon as one team publishes it.",
+     "a": false,
+     "why": "False. Other teams must repeat the work and test it.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Giant viruses were once filed as bacteria for years. What does this show?",
+     "opts": [
+      "A label can hide differences until someone looks closely",
+      "Viruses are bacteria",
+      "Scientists never check their work"
+     ],
+     "a": 0,
+     "why": "The giant virus was missed because people expected something else. Careful looking found the difference.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Explain why viruses sit at the edge of every definition of 'alive'.",
+     "lines": 3,
+     "a": "A virus has no cells and takes in no food, so she does not match some signs of life. Inside a cell she copies herself and changes over generations, which matches others. So definitions that count one set of signs include or leave out viruses.",
+     "why": "A strong answer shows that the argument is about the definition and not about facts.",
+     "outcome": 4
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Bacterium, archaeon, virus, amoeba. Say why.",
+     "a": "The virus, who is not a cell. The others are cells.",
+     "why": "A virus is a packet of DNA or RNA in a protein coat.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Is sensing and reacting a kind of thinking?",
+     "views": [
+      {
+       "who": "Scientists who study basic cognition",
+       "says": "A bacterium senses chemicals, compares amounts over a few seconds and changes what she does. This is a basic kind of cognition, and the start of thinking."
+      },
+      {
+       "who": "Scientists who prefer the word 'sensing'",
+       "says": "The word 'thinking' can wait until we know how signals are combined and used. Sensing and responding is real and remarkable, and we do not yet know what it is like to be a bacterium."
+      }
+     ],
+     "ask": "Which would you use, and what would you want to find out?",
+     "a": "Answers vary. A strong answer notes that bacteria really do sense and respond, and asks what more evidence would settle the word.",
+     "why": "Both agree on the facts about sensing. They disagree about which word fits.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Many bacteria live in the human gut. What do many of them do?",
+     "opts": [
+      "Make bones grow",
+      "Help digest food and keep other microbes in check",
+      "Make the gut cooler"
+     ],
+     "a": 1,
+     "why": "A healthy gut is a community. Many of its bacteria are helpers.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a virus as a packet of DNA or RNA in a protein coat, and label two parts.",
+     "a": "A round or spiky shape with a core of DNA or RNA and a protein coat around it.",
+     "why": "A virus is not a cell, so there is no nucleus.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A dish holds 1,000,000 bacteria that double every 20 minutes. How many after 1 hour, if none die?",
+     "a": "8000000",
+     "why": "1 hour is 3 doublings. 1,000,000 × 8 = 8,000,000.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Mitochondria in your cells came from bacteria that moved in about two billion years ago. What does this suggest?",
+     "opts": [
+      "Your cells are full of bacteria who make you ill",
+      "Mitochondria are viruses",
+      "Parts of your cells descend from beings who moved in long ago"
+     ],
+     "a": 2,
+     "why": "This idea is well supported. Mitochondria still carry their own DNA, like bacteria do.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Archaea were discovered by looking through better microscopes.",
+     "a": false,
+     "why": "False. They were found by reading their molecules, which showed they are a separate group.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Leeuwenhoek was a cloth seller with no university training. Why might scientists have doubted him? Is that doubt silly?",
+     "lines": 3,
+     "a": "His lenses were rare and nobody else could see what he saw at first. Doubt about a surprising claim is fair until others can repeat it.",
+     "why": "A strong answer separates fair doubt from rejecting someone because of their job.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why is 'microbe' a size word and not a family name?",
+     "opts": [
+      "It names beings by small size, though they belong to different families",
+      "It names beings with the same DNA",
+      "It names only the ones that cause disease"
+     ],
+     "a": 0,
+     "why": "Bacteria, archaea, fungi, protists and viruses are as different from one another as a mango tree is from a tiger.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "Fewer than one in a hundred soil microbes will grow in a dish. Most are known only from pieces of their ____.",
+     "a": [
+      "DNA"
+     ],
+     "why": "Scientists read DNA from soil and find kinds they have never grown.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Would you rather protect all microbes, or only the helpful ones? Give a reason.",
+     "lines": 3,
+     "a": "Answers vary. A strong answer notes that most microbes help or are harmless, that disease-causing ones are few, and that communities depend on many.",
+     "why": "A strong answer gives a reason.",
+     "outcome": 6
+    }
+   ]
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A hair is about 70 micrometres wide, a bacterium about 2 and a virus about 0.1. How many bacteria side by side span a hair? How many viruses?",
+   "answer": "35 bacteria, and 700 viruses.",
+   "explain": "70 ÷ 2 = 35. 70 ÷ 0.1 = 700, because dividing by one tenth is the same as multiplying by 10.",
+   "math_unit": "math.measurement-basics.scale-models.L4",
+   "how": "a1",
+   "context": "This problem uses the sizes from the scale ladder.",
+   "why_maths": "Dividing a big size by a small one tells how many small things fit across, which shows how tiny a virus is."
+  },
+  {
+   "problem": "A bacterium divides every 20 minutes. How many doublings are in 8 hours? Use 1,024 for 10 doublings. How many bacteria are there after 8 hours if none die?",
+   "answer": "24 doublings, which gives 16,777,216 bacteria, about 1 crore 68 lakh.",
+   "explain": "8 hours is 480 minutes, and 480 ÷ 20 = 24. For 20 doublings, 1,024 × 1,024 = 1,048,576. For 4 more, multiply by 16, which gives 16,777,216.",
+   "math_unit": "math.multiplication.multi-digit.L4",
+   "how": "e1",
+   "context": "This problem is the sum from the doubling test.",
+   "why_maths": "Doubling quickly gives huge numbers. A real dish stops growing long before this, so the sum shows the power of doubling and not what happens."
+  },
+  {
+   "problem": "If everything is made 1,000 times bigger, how wide is a 2 micrometre bacterium, a 5 micrometre yeast cell and a 0.1 micrometre virus? Give each in millimetres.",
+   "answer": "2 millimetres, 5 millimetres and 0.1 millimetre.",
+   "explain": "1 micrometre × 1,000 is 1 millimetre, so each number of micrometres becomes the same number of millimetres. 0.1 micrometre becomes 0.1 millimetre.",
+   "math_unit": "math.multiplication.scaling.L4",
+   "how": "a1",
+   "context": "This problem is the scale used in the ladder activity.",
+   "why_maths": "Scaling every size by the same amount keeps the comparisons true. It lets you see tiny sizes on paper."
+  },
+  {
+   "problem": "An adult body holds about 30 trillion human cells. Write 30 trillion as lakh crore. A lakh crore is 1,00,000 crore, and a crore is 10,000,000.",
+   "answer": "30 lakh crore.",
+   "explain": "A lakh is 1,00,000 and a crore is 1,00,00,000. So 1 lakh crore is 100,000 × 10,000,000 = 1,000,000,000,000, which is 1 trillion. So 30 trillion is 30 lakh crore.",
+   "math_unit": "math.number-sense.big-numbers.L4",
+   "context": "This problem compares how Indian and international number names describe the same big number.",
+   "why_maths": "Big numbers have different names in different places, but the amount is the same. Checking the zeros stops mistakes."
+  }
+ ],
+ "jokes": [
+  {
+   "j": "Why did the bacterium bring a calculator to the party?",
+   "a": "She was invited for one hour, and she knew there would be eight of her by then."
+  },
+  {
+   "j": "Why did the yeast get a promotion?",
+   "a": "She was always on the rise."
+  },
+  {
+   "j": "Why did the mould do badly at maths?",
+   "a": "Her answers were all fuzzy."
+  },
+  {
+   "j": "What did one virus say to another outside the cell?",
+   "a": "'Do not ask me whether I am alive. I cannot even make my own lunch.'"
+  },
+  {
+   "j": "Why did the cloth seller take a glass bead to a pond?",
+   "a": "He wanted to see whether the pond was keeping any secrets, and it was keeping thousands."
+  },
+  {
+   "j": "Why is bread afraid of an open window?",
+   "a": "Because spores come in, and the mould wants a room with a view."
+  },
+  {
+   "j": "What do you call a bacterium who tells jokes in curd?",
+   "a": "A cultured comedian."
+  },
+  {
+   "j": "What did the mushroom say at the party?",
+   "a": "'Make some room. I am a real fun guy.'"
+  },
+  {
+   "j": "Why did the amoeba not get lost?",
+   "a": "She always knew where she was heading. She just was not sure what shape she would be when she got there."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Look at the surface of curd left for a day. Notice how milk has changed from a liquid to something that sets. The change comes from bacteria multiplying.",
+   "art": "A steel bowl of set white curd with a spoon standing in it."
+  },
+  {
+   "text": "Watch dosa or idli batter in a closed vessel overnight. Notice the bubbles and how far the batter has risen. Bacteria and yeast made the gas.",
+   "art": "A steel vessel of risen batter with bubbles breaking at the surface."
+  },
+  {
+   "text": "Look at the colour of old bread or a forgotten roti under a clear cover, from outside. Notice the white, green or black fuzz. Do not open it. It is a fungus, grown from spores.",
+   "art": "A closed clear box on a shelf with a bread slice covered by fuzzy patches."
+  },
+  {
+   "text": "After the first rains, notice the smell of wet soil. Some of that smell comes from bacteria in the soil, whose chemical the nose can detect at tiny amounts.",
+   "art": "A child at a window sniffing the air after rain, with wet ground below."
+  },
+  {
+   "text": "Look at a pond or a puddle that has turned green. Notice the green film. It is made of very many tiny algae and blue-green bacteria.",
+   "art": "A still pond with a bright green film near the edge."
+  },
+  {
+   "text": "Look at a mushroom after the monsoon, in a lawn or on a log. Notice that the mushroom you see is only a small part. The white threads under the ground are the main body.",
+   "art": "A mushroom on a damp lawn with a cut-away showing white threads below the soil."
+  }
+ ],
+ "applications": [
+  "Every kitchen in India runs on microbes. Curd, idli and dosa batter, bread, pickles and vinegar are all made with the help of bacteria or yeast. Learning which microbe does what lets cooks control sourness and rise.",
+  "Sewage works use microbes to clean water. Bacteria in large tanks eat the waste in the water, and the cleaned water is then returned to rivers. The same idea is used in some village biogas plants, where microbes turn dung into gas for cooking.",
+  "Doctors use what they know about microbes to choose medicines. Antibiotics are for bacteria and do not help with colds or flu, which are caused by viruses. Using the wrong medicine can make bacteria resistant.",
+  "Vaccines are made by showing the body a harmless part or a weakened form of a virus or bacterium. The body learns to recognise the microbe without the illness. India makes many of the world's vaccines.",
+  "Food makers heat tinned and packed foods to kill spores and microbes that cause spoilage. Others add salt, sugar or acid, as in pickles, so that microbes cannot grow.",
+  "Hand washing with soap lifts microbes off the skin and washes them away. Washing for as long as it takes to sing a short song helps to remove disease-causing microbes before meals."
+ ],
+ "ask_kids": [
+  "Where in your home would you expect the most microbes, and the fewest? What would you do to find out?",
+  "If you could see a bacterium, what would you most want to ask her?",
+  "A friend says all microbes are germs. What would you tell your friend?",
+  "Is a virus alive? What would make you change your mind?",
+  "What is something in your day that exists because of a microbe?",
+  "If most microbes have never been named, what does that say about how much we know?",
+  "How could you tell, without opening a jar, whether something is growing inside?",
+  "Why do you think people doubted Leeuwenhoek at first? What would you have wanted to see?"
+ ],
+ "warmup": [
+  {
+   "q": "What does the word 'microbe' mean?",
+   "a": "A living being too small to see with the eye alone."
+  },
+  {
+   "q": "Name two of the five families of microbes.",
+   "a": "Any two of bacteria, archaea, fungi, protists and viruses."
+  },
+  {
+   "q": "What do you need to see a bacterium?",
+   "a": "A microscope."
+  },
+  {
+   "q": "Where does bread mould start?",
+   "a": "From spores, tiny cells in the air and on the bread."
+  },
+  {
+   "q": "Is a virus a cell?",
+   "a": "No. A virus is a packet of DNA or RNA in a protein coat."
+  },
+  {
+   "q": "Which food shows bacteria at work in the kitchen?",
+   "a": "Curd, or idli and dosa batter, or pickles."
+  },
+  {
+   "q": "Who first saw bacteria through a lens?",
+   "a": "Antonie van Leeuwenhoek, a cloth seller of Delft, in the 1670s."
+  },
+  {
+   "q": "Do most microbes cause disease?",
+   "a": "No. Most help the world or leave us alone."
+  }
+ ],
+ "warm": {
+  "words": [
+   "SPORE",
+   "YEAST",
+   "FUNGI",
+   "VIRUS",
+   "MOULD"
+  ],
+  "quiz": [
+   [
+    "A bacterium is a single cell with no nucleus.",
+    true,
+    "Bacteria and archaea have no nucleus. Fungi and protists have one."
+   ],
+   [
+    "Mould on bread is a kind of bacterium.",
+    false,
+    "Mould is a fungus, with cells that have a nucleus."
+   ],
+   [
+    "A virus can make copies of themselves on a table, with no cell.",
+    false,
+    "A virus copies only inside a living cell."
+   ],
+   [
+    "Yeast gives off a gas when she eats sugar.",
+    true,
+    "The gas is carbon dioxide, and it makes dough rise."
+   ],
+   [
+    "Most microbes cause disease.",
+    false,
+    "Most help the world or leave us alone."
+   ],
+   [
+    "A hair is wider than a bacterium.",
+    true,
+    "A hair is about 70 micrometres wide and a bacterium about 2."
+   ],
+   [
+    "Some microbes live in boiling springs.",
+    true,
+    "Some archaea live in very hot water."
+   ],
+   [
+    "Antibiotics cure colds.",
+    false,
+    "Colds are caused by viruses, and antibiotics act on bacteria."
+   ],
+   [
+    "A light microscope can show most viruses.",
+    false,
+    "Most viruses are too small for light to show."
+   ],
+   [
+    "Scientists agree that a virus is alive.",
+    false,
+    "They do not agree, because science has no single definition of what counts as life."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Yeast",
+     "Mushroom",
+     "Mould",
+     "Amoeba"
+    ],
+    "Amoeba",
+    "The first three are fungi. An amoeba is a protist."
+   ],
+   [
+    [
+     "Bacterium",
+     "Archaeon",
+     "Virus",
+     "Yeast cell"
+    ],
+    "Virus",
+    "The others are cells. A virus is not."
+   ],
+   [
+    [
+     "Curd",
+     "Idli batter",
+     "Bread dough",
+     "Steel spoon"
+    ],
+    "Steel spoon",
+    "The first three are made with microbes. A spoon is not."
+   ],
+   [
+    [
+     "Millimetre",
+     "Micrometre",
+     "Nanometre",
+     "Kilogram"
+    ],
+    "Kilogram",
+    "The others measure length. A kilogram measures mass."
+   ],
+   [
+    [
+     "Mitochondria",
+     "Nucleus",
+     "Spore",
+     "Cell wall"
+    ],
+    "Spore",
+    "The others are parts of a cell. A spore is a whole tiny cell."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "videos": [
+  {
+   "title": "What are microorganisms? Bacteria, Viruses and Fungi",
+   "channel": "Smile and Learn - English",
+   "mins": 3,
+   "youtube": "9JW63U2mzqo",
+   "why": "To see the main kinds of microbes, bacteria, viruses and fungi, and how each one is different."
+  },
+  {
+   "title": "The Gadget That Changed How We See The World",
+   "channel": "BBC Earth Science",
+   "mins": 5,
+   "youtube": "YlETYpbQaqY",
+   "why": "To see how a cloth seller's simple lens first revealed the tiny living beings no one had seen before."
+  },
+  {
+   "title": "How does milk turn into curd? | Kitchen Chemistry",
+   "channel": "Pratham Open School English",
+   "mins": 7,
+   "youtube": "1mJjajDylxA",
+   "why": "To see how tiny microbes in warm milk turn it into curd, a kitchen job that microbes do."
+  }
+ ],
+ "links": [],
+ "buy": [
+  {
+   "id": "b-yeast",
+   "item": "Dry yeast, a small sachet",
+   "kind": "material",
+   "why": "For the yeast and sugar experiment. About ₹10 to ₹30 at a grocery or baking shop.",
+   "url": "https://www.amazon.in/s?k=instant+dry+yeast+sachet",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Instead, borrow a teaspoon of yeast from a neighbour who bakes, or use a pinch of the dry yeast sold in small packets."
+  },
+  {
+   "id": "b-balloons",
+   "item": "A packet of balloons",
+   "kind": "material",
+   "why": "For the yeast experiment. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=balloons+pack",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Instead, use a small clean plastic bag held on with a rubber band."
+  },
+  {
+   "id": "b-wrap",
+   "item": "Clear plastic wrap or a clear plastic folder",
+   "kind": "material",
+   "why": "For the water-drop lens and the magnifier challenge. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=cling+film+roll",
+   "used_in": [
+    "a2",
+    "ch1"
+   ],
+   "plan": "Instead, cut a piece from a clear plastic folder or a clean transparent packet."
+  },
+  {
+   "id": "b-zip",
+   "item": "Clear zip bags or plastic food boxes, for the optional bread mould extra",
+   "kind": "material",
+   "why": "For the optional bread mould extra. About ₹30 to ₹80 for a pack. Skip the extra if anyone at home has asthma or allergies.",
+   "url": "https://www.amazon.in/s?k=zip+lock+bags+small+clear",
+   "used_in": [
+    "e3"
+   ],
+   "plan": "Instead, use clear plastic food boxes with lids, sealed all round with strong tape."
+  },
+  {
+   "id": "b-tape",
+   "item": "Strong tape",
+   "kind": "material",
+   "why": "To seal the mould bags shut all round. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=masking+tape+roll",
+   "used_in": [
+    "e3",
+    "ch1"
+   ],
+   "plan": "Instead, use the strongest tape at home, and double the seal."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A ruler with millimetre marks and squared paper",
+   "kind": "tool",
+   "why": "For the scale ladder, the doubling test and the magnifier challenge. About ₹20 to ₹50.",
+   "url": "https://www.amazon.in/s?k=ruler+30cm+and+graph+paper",
+   "used_in": [
+    "e1",
+    "a1",
+    "ch1"
+   ],
+   "plan": "Instead, mark a strip of paper at every millimetre by holding it against another ruler."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards and worksheets",
+   "kind": "service",
+   "why": "The game has 35 cards, and the worksheets are easier to read printed. About ₹2 to ₹5 a page at any print shop.",
+   "url": "https://www.amazon.in/s?k=a4+paper+ream",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Instead, write the clue and the answer on the front and back of small slips of paper."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.microorganisms.L4",
+  "title": "Tiny Cooks",
+  "note": "Topic-level song"
+ },
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "a2"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "a1",
+   "story",
+   "g1",
+   "e2",
+   "a2",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "a3",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a4",
+   "p1",
+   "e3",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ }
+}

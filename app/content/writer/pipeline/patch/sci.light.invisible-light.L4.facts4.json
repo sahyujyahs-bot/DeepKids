@@ -1,0 +1,20 @@
+{
+ "unit": "sci.light.invisible-light.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.20.perspectives.0.who",
+   "value": "Ibn al-Haytham of Cairo in the early 1000s CE, and Isaac Newton in the 1600s"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified after two searches, Emilie du Chatelet's essay on fire (entered for the 1738 prize, 1737 writing) is real; the claim that she linked different colours to different heat, and so to unseen rays, appears only in secondary accounts (a company blog and a university blog); the unit says 'historians report'.",
+    "Checked 2026-12-03: unverified after two searches, Edison stopping X-ray work after Dally's death: sources conflict on timing (before 1902, by 1902, or just after 1904); the unit says 'is said to'."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

@@ -1,0 +1,100 @@
+{
+ "unit": "sci.sky.birth-of-solar-system.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Pick up a stone: how old is it, and where was its material before there was an Earth? You roll sticky balls through puffed rice to see why a big clump grows faster than a small one. Then you follow a cloud of gas and dust from about 4.6 billion years ago. Its own gravity pulls it into a spinning disc, a Sun, eight planets, asteroids and comets. You also meet the evidence, which is rocks that fell from the sky, and what scientists still argue about, such as the Moon."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "Follow any thing back far enough and you reach the same cloud. The stone, the sea, the crow on the wire and you share one beginning and one material. That is a finding of rock science, and it also points somewhere. If everything here was gathered from one cloud, then 'my body' and 'the world' are two names for parts of one gathering. Some traditions go one step further. They say that consciousness is the ground from which the cloud, the gathering and the one who asks about it all arise. Science has no test for that step, and many scientists do not take it. Their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.a",
+   "value": "Any open question with a way to test it. Examples are how pebbles grow into big lumps and how the Moon was made. Others are where the Earth's water came from, whether the giant planets moved, or whether planet families like ours are common."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.a",
+   "value": "Any open question with a way to test it. Examples are how pebbles grow into big lumps and how the Moon was made. Others are where the Earth's water came from, whether the giant planets moved, and whether planet families like ours are common."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.why",
+   "value": "The strongest answers point to evidence that could be found. One example is a sample from a comet. Another is a picture of a disc with a planet in a gap."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.a",
+   "value": "For: Moon rock that matches Earth rock in some measures, a small iron core and a once-melted Moon. Computer models of crashes also make a Moon of the right size. Against: a Moon that differs sharply from Earth rock. A strong answer says what each would show."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.explain",
+   "value": "Halve each number. 640 ÷ 2 = 320. Then 320 ÷ 2 = 160, and 160 ÷ 2 = 80. Next 80 ÷ 2 = 40, and 40 ÷ 2 = 20. Last, 20 ÷ 2 = 10. After 6 stretches there are exactly 10, which is not fewer than 10. After 7, there are 5."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.2.explanation",
+   "value": "In the Chinese story, the world begins as an egg. Pangu grows inside it and pushes the sky and the earth apart. In the Maori story of Aotearoa New Zealand, Sky Father and Earth Mother lie pressed together. Their children push them apart to let in light."
+  },
+  {
+   "op": "set",
+   "path": "terms.1.example",
+   "value": "The solar system is about 4.6 billion years old, which is roughly 460 crore years."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.0.item",
+   "value": "roughly 100 grams of atta (a full cup), made into a soft dough that is a little sticky"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Knead roughly 100 grams of atta with a little water into a soft dough that sticks lightly to a finger. Pinch off a marble-sized ball and a lemon-sized ball and roll both smooth. Spread a thin layer of puffed rice, one piece deep, along a 25 centimetre path on the plate."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.parent",
+   "value": "Do not press the flour down. A loose, flat bed shows craters best. If cocoa is not at home, use a pinch of turmeric or ground pepper. Use a layer about 2 centimetres deep, which is roughly 700 grams of flour in a tray 30 by 20 centimetres."
+  },
+  {
+   "op": "set",
+   "path": "buy.10.why",
+   "value": "The soft dough for the sticky-ball test needs roughly 100 grams, and the crater tray needs about 700 grams. About ₹40 to ₹60 at any grocery."
+  },
+  {
+   "op": "set",
+   "path": "buy.10.why",
+   "value": "The soft dough for the sticky-ball test needs roughly 100 grams, and the crater tray needs roughly 700 grams. About ₹40 to ₹60 at any grocery."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.0.explanation",
+   "value": "Tiny grains do stick well. In lab tests, lumps the size of a cricket ball bounce off each other or break apart. How growth gets past that size is still argued about."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "In 1969 a meteorite fell near the village of Allende in Mexico, and pieces weighing over two tonnes were collected. Much of what we know about the first solids comes from this meteorite."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.q",
+   "value": "Which sources brought the Earth's water, and how much came from each?"
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.2.parent",
+   "value": "The higher drop should give wider craters in most homes. If the craters look the same, check that the marble is dropped without a push and the flour bed is smooth."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "India's Chandrayaan-3 rover gave Indian scientists a new test of an old idea about the young Moon: that it was once covered by an ocean of melted rock. The test is the soil that the rover measured near the south pole."
+  }
+ ]
+}

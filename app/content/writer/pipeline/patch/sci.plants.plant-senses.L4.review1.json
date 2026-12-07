@@ -1,0 +1,254 @@
+{
+ "unit": "sci.plants.plant-senses.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Until the late 1800s, most botanists explained a shoot's bend to light very simply. Light acts directly on the stem. The lit side is slowed or dried by the light, the shaded side grows on, and so the stem curves. It fitted what anyone could see, since the light falls on the stem and the stem is what bends. In 1880 Charles Darwin, then 71, and his son Francis published experiments with caps and collars on grass seedlings. They concluded that the tip senses the light and sends an influence down to the part that bends. The leading plant scientist of Europe, Julius Sachs in Germany, was scornful of the idea. But others followed the clue. Between 1910 and 1919, Peter Boysen-Jensen in Denmark and Árpád Paál in Hungary showed that the influence could pass through a slice of jelly and not through a sheet of mica, a thin mineral. So it had to be a chemical. In 1928 Frits Went in the Netherlands caught the chemical in jelly blocks and named it auxin. He worked at night in his father's laboratory, while doing army service by day."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A touch-me-not folds in a second when you brush the leaves, a moong shoot leans to a window over a day, and a tamarind tree shuts their leaves every evening, even in a dark room. How does a plant, with no eyes, ears or nerves like ours, find out what is happening? In this lesson you test which colour of light a shoot follows and learn how plants sense gravity, touch and injury. You also meet Jagadish Chandra Bose, who built machines in Kolkata to record what plants do."
+  },
+  {
+   "op": "set",
+   "path": "intro.hook",
+   "value": "Stand a potted plant, such as a money plant or tulsi, beside a window for two days. Do not touch the plant. Then look at the stems from the side. Which way are they leaning? Now ask yourself: how did they find out where the window was?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.context",
+   "value": "In this experiment you grow moong shoots in the dark and then give them light through a red, a blue or a clear window. You find out which colour of light a shoot follows, which shows that a plant senses colours and not only brightness. Plan ahead: the sprouts need about 4 days in the dark before the boxes go on the sill, so the whole test takes 7 days from the evening you soak the seeds."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "Plan ahead. The sprouts need about 4 days in the dark before the test, so this test runs for 7 days from the evening you soak the seeds. Use whole moong, not split dal, because split dal will not sprout. In cool weather, soak for 12 hours."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "If the shoots are still short, add a book under the cup to bring it up to window height. If the boxes leak light, tape over the gaps. Check the films by holding each up to the window. Red film should look red and blue film should look blue. Two layers keep the other colours out. If you cannot find red and blue film, use a red and a blue plastic folder or bright sweet wrappers taped in layers."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "A green leaf soaks up red light and lets far-red light bounce off or pass through. Far-red is a deep red at the edge of what people can see. So the light near other plants has less red light in it, and a bigger share of far-red, than open sunlight. Phytochrome, one of the red sensors, measures this balance. In 1990 Carlos Ballaré and colleagues in Argentina showed that seedlings respond to far-red light bounced sideways off neighbours. At that stage the seedlings are still standing in full sun. They start to grow taller and thinner at once. The plant is reading a sign of shade that has not yet arrived."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.concept",
+   "value": "A root tip senses water, hard objects, salt and other roots"
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "In the last paragraph of his 1880 book, Charles Darwin wrote that the tip of a root takes in many signals and directs the parts behind it. He compared this to the brain of an animal, which sits at the front end of the body."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "Touch gently at the tip of one leaf and only a few leaflets close. Pinch harder, or shake the stalk, and the signal can travel to other leaves."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "In 2018 Ken Yokawa and colleagues tested ether and other drugs that put people to sleep for operations. These drugs stop the flytrap and the touch-me-not from responding. The plants respond again when the drug wears off."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.definition",
+   "value": "The crescograph is an instrument, invented by J. C. Bose, that magnifies the growth of a plant about ten thousand times and draws the growth as a line."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.1.explanation",
+   "value": "Plants have no nerve cells and no organ like a brain. Their signals travel another way, so borrowing nerve words adds confusion and no knowledge."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.items.1",
+   "value": [
+    "Plants do not make nerve cells or junctions, and the nerve words do not fit",
+    "Plants have no nerve cells and the name misleads"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "Every card in this lesson is a case of a plant sensing a change and answering it, often within seconds or minutes. Time-lapse films make the behaviour plain."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Colour Window Test, the red window and the blue window looked about equally bright to you. The moong shoots usually bent to the blue window and grew straight up, or leaned only a little, beside the red one. Yet leaves use red light to make food, and another sensor in the same shoot reads red light to judge shade. So a plant has no one sense called 'sensing light'. Each sensor answers one narrow question, and your own eyes work the same way."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In the Colour Window Test the shoots behind blue film usually leaned to the window within a day or two, and the shoots behind red film mostly grew upright. The films were over the same size of window, facing the same sky."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "He ended by saying that in the records of living and non-living things he saw one thing at work. This reminded him of what his ancestors on the banks of the Ganga had declared thirty centuries before. Those who see the One in all the changing forms of this universe hold the eternal truth."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.1.why",
+   "value": "Growing responses are made by cells growing longer on one side, so the bend stays. Quick movements are made by water moving in and out of cells and can be undone."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10",
+   "value": {
+    "t": "mcq",
+    "p": "Rice beside a bright street light flowers later than rice far from it. What do the plants sense?",
+    "opts": [
+     "The sound of passing traffic",
+     "The shape of the street light",
+     "How long the night stays dark"
+    ],
+    "a": 2,
+    "why": "Many rice kinds flower as the nights grow long, so they measure the unbroken dark. A light that shines at night can break the dark and delay flowering. Neither traffic noise nor the shape of a lamp is a signal the plant uses for this.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.0",
+   "value": {
+    "j": "Why is the touch-me-not terrible at playing tag?",
+    "a": "She is out the moment anyone touches her."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.6",
+   "value": {
+    "j": "What did the shoot do when the red window said 'follow me'?",
+    "a": "Nothing. She was waiting for blue."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.7",
+   "value": {
+    "j": "Why did the plant lean away from the room?",
+    "a": "She was keen to see the outdoors."
+   }
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.parent",
+   "value": "Growing responses: the lean to light, the stretch away from a neighbour, the root turning, the tendril and the root turning towards water. Quick movements: the touch-me-not fold and the dusk closing, which is a slower movement made by water in a joint. The wound signal is a chemical and electric message."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.do",
+   "value": "On days 2, 3 and 4, trace both plants again at the same time. Note whether the stem tip of the lying plant has started to curve upwards. Water the upright plant as usual. Water the lying plant by spooning a little water through the cloth, and let any extra run into the tray. Keep the cloth on the soil. If you miss a day, trace on the next day. You need at least 3 tracings."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.2.parent",
+   "value": "In a computer run of players with a good memory, a game takes about 30 turns in all, so about 10 minutes. The pairs were chosen from the lesson, and scientists have tested every one."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.setup",
+   "value": [
+    {
+     "art": "A ruler taped flat to a table at one end like a hinge, with a stack of paper under it near the taped end.",
+     "caption": "1. Tape one end of a ruler to the table so it can swing up like a hinge. Slide a stack of 10 sheets under the ruler, 2 centimetres from the taped end."
+    },
+    {
+     "art": "A drinking straw taped to the free end of the ruler as a pointer, with a card behind it marked in millimetres.",
+     "caption": "2. Tape a straw to the free end as a pointer. Hold a marked card beside it."
+    },
+    {
+     "art": "A table with three tries and a column for how many times bigger.",
+     "caption": "3. Measure how far the pointer end rises each time. Slide the stack closer to the hinge and try again."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.1",
+   "value": "Slide the paper stack closer to the hinge to raise the magnification."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.do",
+   "value": "Make the simple lever. Tape one end of a 30 centimetre ruler flat to the table, so that the ruler can swing up like a door on a hinge. Tape a straw to the free end, so that the straw sticks out past the end as a pointer. Stand a card with a millimetre scale upright beside the pointer. Slide a stack of 10 sheets of printer paper, about 1 millimetre thick, under the ruler 2 centimetres from the taped end. See how far the pointer end rises."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.say",
+   "value": "A tiny lift near the hinge. A big lift at the far end. How big do you think it will be?"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.kid",
+   "value": "Make the lever with the ruler and the straw. Slide the paper stack under the ruler near the taped end."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.ask",
+   "value": [
+    {
+     "q": "Why does the far end rise more than the stack lifts the ruler?",
+     "good": [
+      "The far end is much farther from the hinge, so the same turn makes a bigger move there.",
+      "It is the same turn, but the far end covers more distance."
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.parent",
+   "value": "The ruler's far end is about 15 times as far from the hinge as the stack is, so a 1 millimetre lift should raise the far end by about 15 millimetres. The straw on the end moves a little more. Slide the stack closer to the hinge for more. If the move is too big or too small, slide the stack."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.do",
+   "value": "Try the usual solutions. Slide the stack closer to the hinge and try again. Use a longer ruler. Add a long straw to make the pointer even longer. Measure the rise at the pointer's end and write how many times bigger it is than 1 millimetre. Try three times with each change."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.say",
+   "value": "If we slide the stack closer to the hinge, will the rise at the far end get bigger or smaller?"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.kid",
+   "value": "Try a longer pointer or a different place for the stack. Measure three times each."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.parent",
+   "value": "The magnification is the distance from the hinge to the far end, divided by the distance from the hinge to the stack. With the far end 28 centimetres from the hinge and the stack 2 centimetres from it, that is 14 times."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.check",
+   "value": {
+    "t": "mcq",
+    "q": "A ruler's far end is 24 centimetres from the hinge and the stack is 2 centimetres from it. How many times bigger is the rise at the far end?",
+    "options": [
+     "12 times",
+     "22 times",
+     "2 times"
+    ],
+    "a": 0,
+    "why": "The magnification is the far distance divided by the near distance. 24 ÷ 2 = 12. The sum 22 comes from taking one distance away from the other, and 2 is only the stack's distance."
+   }
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.do",
+   "value": "Try a creative solution. Chain two levers, so that the rising end of the first lever pushes up the second lever near its hinge. Or tape a small mirror to the free end of the ruler and shine a torch on the mirror. The spot of light on a far wall moves a long way for a tiny tilt. Or wrap a thread round a pencil so that the pencil turns as the thread moves. Measure how much bigger the move is."
+  }
+ ]
+}

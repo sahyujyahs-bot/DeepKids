@@ -1,0 +1,112 @@
+/* The printables pages (/printables/...): the notebook look with a night-sky band. Loaded after learn.css; every rule is under .pr */
+.pr { --turmeric: #e8a317; --forest: #3c8a3f; --card-shadow: 0 8px 22px #1f244018; }
+.pr .top, .pr main { max-width: 1560px; }
+.pr main { padding-inline: clamp(14px, 3vw, 40px); }
+@media (min-width: 1200px) { .pr .top { padding-inline: clamp(14px, 3vw, 40px); } }
+.pr main { padding-bottom: 90px; }
+.pr .c1 { --c: #e8a317; } .pr .c2 { --c: #0f6e6b; } .pr .c3 { --c: #5b4bb7; } .pr .c4 { --c: #d7372b; } .pr .c5 { --c: #3c8a3f; }
+.pr .k-game { --c: #c98a0a; } .pr .k-ws { --c: #0f6e6b; }
+.pr .tint { background: color-mix(in srgb, var(--c) 13%, #fff); }
+
+/* the night band at the top of a page */
+.pr .hero-band { position: relative; overflow: hidden; background: var(--night); color: #fff; border-radius: 22px; padding: 28px 22px 24px; margin: 6px 0 20px; }
+.pr .hero-band::before { content: ""; position: absolute; inset: 0; background:
+  radial-gradient(1.5px 1.5px at 8% 22%, #fffa 50%, transparent 52%), radial-gradient(2px 2px at 74% 16%, #ffd98a 50%, transparent 52%),
+  radial-gradient(1.5px 1.5px at 58% 74%, #fff9 50%, transparent 52%), radial-gradient(2px 2px at 92% 58%, #fff7 50%, transparent 52%),
+  radial-gradient(1.5px 1.5px at 27% 84%, #ffd98a 50%, transparent 52%), radial-gradient(1.5px 1.5px at 45% 14%, #fff8 50%, transparent 52%); pointer-events: none; }
+.pr .hero-band > * { position: relative; }
+.pr .hero-band h1 { color: #fff; max-width: 22ch; }
+@media (min-width: 900px) { .pr .hero-band { padding: 40px 40px 34px; } .pr .ctiles { max-width: 640px; } }
+.pr .hero-band .lead { color: #d9d4ea; max-width: 58ch; margin: 6px 0 0; }
+.pr .hero-band .crumbs, .pr .hero-band .crumbs a { color: #b7b1d0; }
+.pr .stats { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.pr .stats span { background: #ffffff1c; border-radius: 99px; padding: 3px 13px; font-size: 14px; font-weight: 600; }
+
+/* the five class tiles */
+.pr .ctiles { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-top: 20px; }
+.pr .ctile { display: block; text-align: center; text-decoration: none; background: #ffffff14; border: 1px solid #ffffff2e; border-radius: 16px; padding: 10px 4px 8px; color: #fff; transition: background .15s, transform .15s; }
+.pr .ctile:hover { background: #ffffff26; transform: translateY(-2px); }
+.pr .ctile small { display: block; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: #cfc9e6; }
+.pr .ctile b { display: block; font: 400 34px/1.1 "Rozha One", Georgia, serif; color: #ffd98a; }
+
+/* the bar that stays at the top: classes, then the two kinds */
+.pr .cnav { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 6px; overflow-x: auto; padding: 9px 0; margin: 0 0 6px; background: #fcfcf8ee; backdrop-filter: blur(8px); border-bottom: 1px solid var(--rule); scrollbar-width: none; }
+.pr .cnav a { flex: none; text-decoration: none; font-weight: 700; font-size: 15px; color: var(--ink); background: var(--sunk); border-radius: 99px; padding: 5px 14px; }
+.pr .cnav a[aria-current] { background: var(--ink); color: #fff; }
+.pr .cnav .sep { flex: none; width: 1px; height: 22px; background: var(--rule); margin: 0 6px; }
+.pr .cnav .jump { background: color-mix(in srgb, var(--c) 14%, #fff); color: var(--ink); }
+
+/* topic filter */
+.pr .fchips { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 0; }
+.pr .fchips button { font: 600 14px "Mukta", system-ui, sans-serif; color: var(--ink); background: #fff; border: 1px solid var(--rule); border-radius: 99px; padding: 3px 13px; cursor: pointer; }
+.pr .fchips button[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+
+/* a section of cards */
+.pr .sechd { display: flex; align-items: center; gap: 12px; margin: 34px 0 14px; scroll-margin-top: 64px; }
+.pr .sechd .ico { flex: none; width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; font-size: 26px; }
+.pr .sechd h2 { margin: 0; font: 400 clamp(24px, 5vw, 30px)/1.1 "Rozha One", Georgia, serif; }
+.pr .sechd p { margin: 2px 0 0; color: var(--muted); font-size: 15px; line-height: 1.35; }
+.pr .sechd .cnt { margin-left: auto; flex: none; font-weight: 700; font-size: 14px; color: var(--c); background: color-mix(in srgb, var(--c) 13%, #fff); border-radius: 99px; padding: 2px 12px; }
+.pr .pgrid { display: grid; gap: 14px; grid-template-columns: repeat(2, 1fr); }
+@media (min-width: 700px) { .pr .pgrid { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 980px) { .pr .pgrid { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 1280px) { .pr .pgrid { grid-template-columns: repeat(5, 1fr); } }
+@media (min-width: 1600px) { .pr .pgrid { grid-template-columns: repeat(6, 1fr); } }
+.pr .pcard { position: relative; display: flex; flex-direction: column; background: #fff; border: 1px solid var(--rule); border-radius: 16px; overflow: hidden; text-decoration: none; color: var(--ink); transition: transform .15s, box-shadow .15s; }
+.pr .pcard:hover { transform: translateY(-3px); box-shadow: var(--card-shadow); }
+.pr .pcard[hidden] { display: none; }
+.pr .pcard .paper { aspect-ratio: 4 / 4.6; background: var(--sunk); padding: 12px 12px 0; overflow: hidden; }
+.pr .pcard .paper img { display: block; width: 100%; height: auto; border-radius: 4px 4px 0 0; box-shadow: 0 2px 10px #1f244033; background: #fff; }
+.pr .pcard .kind { position: absolute; left: 10px; top: 10px; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #fff; background: var(--c); border-radius: 99px; padding: 2px 10px; }
+.pr .pcard .info { padding: 10px 12px 12px; border-top: 3px solid var(--c); display: flex; flex-direction: column; gap: 3px; flex: 1; }
+.pr .pcard b { font-size: 16px; line-height: 1.25; }
+.pr .pcard .meta { font-size: 13px; color: var(--muted); }
+.pr .pcard .topic-tag { align-self: flex-start; font-size: 12px; font-weight: 600; color: var(--c); background: color-mix(in srgb, var(--c) 12%, #fff); border-radius: 99px; padding: 1px 9px; margin-top: auto; }
+
+/* the hub: one big card per class */
+.pr .cgrid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); margin-top: 12px; }
+.pr .ccard { position: relative; display: grid; grid-template-columns: auto 1fr; gap: 4px 16px; align-items: center; text-decoration: none; color: var(--ink); background: #fff; border: 1px solid var(--rule); border-left: 6px solid var(--c); border-radius: 16px; padding: 16px 18px; transition: transform .15s, box-shadow .15s; }
+.pr .ccard:hover { transform: translateY(-3px); box-shadow: var(--card-shadow); }
+.pr .ccard .num { grid-row: 1 / 4; font: 400 64px/1 "Rozha One", Georgia, serif; color: var(--c); }
+.pr .ccard h3 { margin: 0; font-size: 20px; }
+.pr .ccard .counts { font-weight: 700; font-size: 15px; }
+.pr .ccard .tp { font-size: 14px; color: var(--muted); line-height: 1.4; }
+.pr .ccard .more-link { grid-column: 1 / 3; color: var(--c); font-weight: 700; font-size: 15px; margin-top: 6px; }
+
+/* why we are different, how to print, questions */
+.pr .why { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); margin-top: 12px; }
+.pr .why div { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; background: #fff; border: 1px solid var(--rule); border-radius: 16px; padding: 14px 16px; }
+.pr .why .ico { grid-row: 1 / 3; width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; font-size: 22px; background: var(--sunk); }
+.pr .why b { font-size: 17px; line-height: 1.25; }
+.pr .why p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--muted); grid-column: 2; }
+.pr .steps { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); margin-top: 12px; }
+.pr .steps div { border-radius: 16px; padding: 14px 18px; }
+.pr .steps b { display: block; font-size: 18px; margin-bottom: 4px; }
+.pr .steps p { margin: 0; font-size: 15px; line-height: 1.55; }
+.pr details { background: #fff; border: 1px solid var(--rule); border-radius: 14px; padding: 12px 16px; margin-top: 8px; }
+.pr summary { font-weight: 700; cursor: pointer; }
+.pr details p { margin: 8px 0 2px; }
+
+/* one printable */
+.pr .itemgrid { display: grid; gap: 22px; margin-top: 8px; }
+@media (min-width: 900px) { .pr .itemgrid { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: start; } }
+.pr .gal { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 10px; }
+.pr .gal figure { flex: none; width: min(88%, 420px); margin: 0; scroll-snap-align: start; }
+.pr .swipe { margin: 0; }
+@media (min-width: 900px) { .pr .swipe { display: none; } .pr .gal { display: grid; grid-template-columns: repeat(2, 1fr); overflow: visible; } .pr .gal figure { width: auto; } }
+.pr .gal img { display: block; width: 100%; height: auto; background: #fff; border: 1px solid var(--rule); border-radius: 10px; box-shadow: var(--card-shadow); }
+.pr .gal figcaption { font-size: 14px; color: var(--muted); margin-top: 6px; }
+.pr .panel { background: #fff; border: 1px solid var(--rule); border-top: 5px solid var(--c); border-radius: 18px; padding: 18px 20px; }
+@media (min-width: 900px) { .pr .panel { position: sticky; top: 16px; } }
+.pr .panel h1 { margin: 8px 0 6px; font-size: clamp(26px, 4vw, 34px); }
+.pr .panel .lead { font-size: 17px; margin: 0 0 12px; }
+.pr .badge { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #fff; background: var(--c); border-radius: 99px; padding: 2px 11px; }
+.pr .facts { list-style: none; margin: 10px 0 14px; padding: 0; display: grid; gap: 6px; font-size: 15px; }
+.pr .facts li { display: flex; gap: 10px; align-items: baseline; }
+.pr .facts i { font-style: normal; width: 22px; text-align: center; }
+.pr .dl { display: block; text-align: center; font-size: 18px; padding: 13px 22px; }
+.pr .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; }
+.pr .tags span { font-size: 13px; background: var(--sunk); border-radius: 99px; padding: 2px 11px; color: var(--muted); }
+.pr .dlbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: #fcfcf8f2; border-top: 1px solid var(--rule); backdrop-filter: blur(8px); }
+@media (min-width: 900px) { .pr .dlbar { display: none; } }
+.pr .near a { display: inline-block; margin: 4px 8px 0 0; }

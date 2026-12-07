@@ -1,0 +1,5 @@
+{"unit": "sci.ecology.populations.L4", "ops": [
+{"op":"set","path":"videos.0","value":{"title":"The rabbits that (nearly) destroyed a continent","channel":"BBC Ideas","mins":6,"youtube":"6raEpri_wbU","why":"To see how rabbits released in Australia multiplied, with real photographs and maps of the spread."}},
+{"op":"set","path":"videos.1","value":{"title":"MB354 Co-Evolution of Host and Pathogen: Myxoma virus and European Rabbits in Australia","channel":"ksrncsu","mins":6,"youtube":"VjeNTwlLfZc","why":"To see how the myxoma virus and the rabbits changed together over the years after the virus was released."}},
+{"op":"set","path":"videos.2","value":{"title":"Why India's Vultures Are Disappearing: The Veterinary Drugs Impact Explained","channel":"DD India","mins":6,"youtube":"Jo0LTZQ3KA4","why":"To see how a medicine given to cattle caused a crash in India's vultures, and why more dogs were left to feed."}}
+]}

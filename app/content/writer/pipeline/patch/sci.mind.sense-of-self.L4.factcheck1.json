@@ -1,0 +1,33 @@
+{
+ "unit": "sci.mind.sense-of-self.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms.1.example",
+   "value": "A bacterium is a single cell, and your body has about 30 trillion human cells."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "In 1970 Gordon Gallup put a dab of red dye on the eyebrows of chimpanzees while they were under anaesthetic. On waking and seeing a mirror, the chimpanzees touched the mark on their own faces. Since then the test has been passed by other great apes, by dolphins, and in 2006 by an Asian elephant named Happy, who touched a white cross on her head with her trunk. In 2008 magpies passed. In 2019 Masanori Kohda in Japan reported that a small fish, the cleaner wrasse, scraped a mark off their throat after seeing it in a mirror. Many scientists found that hard to accept, and the argument about what the test measures began again."
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A made-up story set at Dodda Alada Mara, the Big Banyan Tree near Bengaluru, Karnataka. The tree is real, is said to be about 400 years old and covers about three acres. By the usual account the original main trunk was lost some years ago, by some accounts to disease, so the tree now looks like many trees held up by hanging roots. The people in the story are imagined. What is real: a banyan's hanging roots become trunks, each banyan fig is pollinated by tiny fig wasps who grow up inside the figs, and birds and bats carry the seeds."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "A large share of the body's defence cells, by some counts most, sit in the wall of the gut, only a thin layer of cells away from trillions of bacteria. Studies in mice raised without bacteria show that gut bacteria themselves send chemical signals that calm these cells and help them mature."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Rig Veda's hymn of creation ends in doubt about whether anyone knows.",
+    "Chandogya Upanishad: the salt in water teaching of Uddalaka to Shvetaketu. The Buddha's not-self discourse to the first five students at Sarnath. Acharanga Sutra on all beings loving life."
+   ]
+  }
+ ]
+}

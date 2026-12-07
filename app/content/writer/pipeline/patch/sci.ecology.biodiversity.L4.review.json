@@ -1,0 +1,357 @@
+{
+ "unit": "sci.ecology.biodiversity.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "games.0.rules.2",
+   "value": "On your turn, first draw a trouble card and read it aloud. If you hold a Community guard, you may play it now to cancel the trouble. If not, do what the card says. A lost species card is turned face down and put aside."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.4",
+   "value": "Then you may play one help card from your hand, other than a Community guard. If your hand has fewer than 2 cards, draw one from the middle if any are left."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.6",
+   "value": "If a trouble card or a help card names a species already lost, nothing happens. A card that cancels the next trouble card does nothing if it is the last one. If a card makes the group choose, talk together and agree."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.2.items.4",
+   "value": "Community guard. Play it as soon as you draw a trouble card, and cancel that trouble card."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.2.items.5",
+   "value": "Community guard. Play it as soon as you draw a trouble card, and cancel that trouble card."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.say",
+   "value": "Curd is made by bacteria. Idli batter has bacteria and some yeast, and bread has yeast. Yeast is a fungus. Where do they go on the list?"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.materials.0.item",
+   "value": "about 40 dry pulses or beans in 4 kinds, such as moong, chana, rajma and toor (22 of one kind and 6 of each of the others), or small coloured paper squares"
+  },
+  {
+   "op": "set",
+   "path": "buy.2.item",
+   "value": "Four kinds of dry pulses or beans, 22 of one kind and 6 of each of the others"
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.do",
+   "value": "Cut three strips and divide each into 12 equal boxes with a ruler, 2 centimetres each. Write the months across the top of the first strip, starting with January. Line up the three strips one above another."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.materials.0.item",
+   "value": "3 paper strips, each about 24 centimetres by 3 centimetres, cut along the long side of a sheet"
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.do",
+   "value": "Ask a neighbour, a shopkeeper or another grown-up who knows the area: what do you call this? Does she have a use? Is there a story or a festival about her? Write what they say, and their name if they agree."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.kid",
+   "value": "Ask someone who knows. What is the name, and what is she used for? Write their name down."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.2.do",
+   "value": "Make one register page for each being. Draw her, write the local name, the place, the use or story, and who told you. Keep the pages together as your register."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.2.kid",
+   "value": "Make a page for each being. Draw her and write her name, place and helper."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.2.parent",
+   "value": "This is a live debate. Some scientists found that most species did better when farms were high-yield and land was left wild. Others say gentle farms let animals move between forests, and that high yields can lead people to clear more land. This lesson does not blame poor farming families, who often have the least choice about how to farm."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.title",
+   "value": "Five mornings at one spot, then two days to add up: count the kinds and how many of each"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.constraints.1",
+   "value": "The budget is 20 coins. Use paper tokens or just write the numbers. An underpass costs 8 coins, a green bridge costs 12 coins, a rope bridge costs 4 coins, and a guide wall costs 2 coins each."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.1",
+   "value": "Put reflectors and warning signs along the road edge so that drivers see where animals cross."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.opts.2",
+   "value": "A many-species forest collapsed when one link broke; a simple one held"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.why",
+   "value": "A finding against an idea must show the opposite of what the idea says. The third option does that. The first supports the idea. The second is about work by people, and says nothing about steadiness."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.p",
+   "value": "Each tree species hosts 40 beetle kinds, 10 found only on her. With 200 tree species, which sum estimates all one-tree kinds?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.opts",
+   "value": [
+    "10 × 200 = 2,000",
+    "40 × 200 = 8,000",
+    "30 × 200 = 6,000"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.why",
+   "value": "The guess uses the 10 kinds found only on one tree species, times the number of tree species. Using all 40 kinds, or the 30 shared ones, counts beetles who live on many trees again and again."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.items.3",
+   "value": [
+    "The dodo, a bird who lived only on one island, has no member left anywhere",
+    "Extinct for ever"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.p",
+   "value": "A day's food had rice, toor dal, onion, tomato, coriander, curry leaf, mustard, turmeric and salt. How many kinds of living beings?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.p",
+   "value": "One child counts birds once: 7 kinds. Another counts on five mornings: 12 kinds. Whose number is nearer the truth, and why?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.p",
+   "value": "Decades after a road cuts a forest, scientists compare a small cut-off patch with an equally good large one. What do they expect?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.p",
+   "value": "Grove uncut in a deity's name: a scientist calls the belief unscientific. Is the grove protected? What may she conclude?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.p",
+   "value": "Pick fences or neighbours, or sparing or sharing. What would each side count? Where might the other side be right?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6.p",
+   "value": "What would show that losing vultures harmed people? Name two things to measure and one thing that might fool you."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.p",
+   "value": "Graph a bird population that loses a tenth each year from 1,000, with years across and birds up. Plot four years."
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.why",
+   "value": "Different varieties have different genes, so a disease often harms some more than others. That is how variety protects a harvest. A district with only one variety would lose everything, as happened to Irish potato farmers in the 1840s."
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.a",
+   "value": "She got 17 votes out of 20, but the other plants said it was not an even contest."
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.why",
+   "value": "A hotspot needs both things together. It has many species found nowhere else, and it has lost most of its natural cover. A sanctuary is a protected area, and megadiverse is a word for whole countries."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "How many kinds of living beings did you eat today? Many children guess five or ten, and the true count is often much higher. In this lesson you count the kinds of living beings who feed your home. You learn what biodiversity means and why India holds so much of it. You meet the tiger, the great Indian bustard and other endangered animals, and the reasons they are in trouble. Then you weigh the hardest arguments: fences or neighbours, which species to save first, and whom the saving is for."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Kitchen Count you guessed how many kinds of living beings fed you today, and then you counted. Many families find more kinds than they guessed, often twenty or more in one day. Each kind grew in soil kept alive by many others, and many were pollinated by wild insects. Your body is built again every day from these many species. So the variety of life is the stuff you are made of, and you met it at lunch."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "The child's own count of species in one day's food, set beside the guess made before counting. Curd alone adds bacteria, and idli or bread adds yeast."
+  },
+  {
+   "op": "append_text",
+   "path": "explanations.0.description",
+   "text": " Science has no single agreed definition of life, so at the edges, such as viruses, people argue about what to count."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.0",
+   "value": "A pond with 3 kinds of fish, 2 kinds of frogs, dragonflies, water snails, lotus and algae has more biodiversity. A fish-farm tank with 5,000 rohu has less."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.1",
+   "value": "The word is short for 'biological diversity'. By the usual account, Walter Rosen coined it in 1985 for a meeting held in 1986. A book edited by the biologist Edward O. Wilson in 1988 made it well known."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.2",
+   "value": "A handful of forest soil can hold thousands of species of bacteria and fungi. That is far more kinds than the animals you can see in the whole forest."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.2",
+   "value": "Two forests with the same list of species can still differ. One may be a mix of old and young patches, and the other all one age."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "In the late 1990s, a group of scientists led by Russell Mittermeier listed the 17 countries that hold the largest share of the world's species. They called them megadiverse, which means very rich in variety. India is on the list. India covers about 2.4 of every 100 parts of the world's land. Yet India holds about 7 or 8 of every 100 species recorded so far. India is also home to about 1 in 6 of all the people in the world. So in India, more than almost anywhere, a great many people and a great many other species live side by side."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Part of India's richness is easy to explain. India has many different kinds of place. There are Himalayan snow, the Thar desert, wet forests in the Western Ghats and the North-east, long coasts, mangroves and coral islands. Each suits different species. But there is a wider pattern that is harder. All over the world, warm wet lands near the Equator hold many more species than cold lands. A patch of rainforest the size of two football fields can hold more kinds of trees than grow wild in a whole cold country. Scientists have noticed this for over two hundred years. They still do not agree on the cause."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.definition",
+   "value": "A biodiversity hotspot is a region with two things. It has at least 1,500 kinds of plants found nowhere else. It has also lost at least 70 of every 100 parts of its natural cover."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "Many of the frogs, fishes and plants of the Western Ghats live nowhere else on Earth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.definition",
+   "value": "Ecosystem service is a name for the useful work that living beings do for each other and for a place. Cleaning, pollinating and spreading seeds are examples."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "A study published in 2024 by Eyal Frank and Anant Sudarshan estimated that human deaths rose in the districts where vultures were lost. The authors point to dirtier water and a larger number of dogs carrying rabies. Other scientists are still checking how firm the figure is."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.2.explanation",
+   "value": "From the late 1960s he warned that farming with only a few varieties and heavy use of chemicals could harm soil and water. He called for an 'evergreen revolution' that keeps variety."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.2.explanation",
+   "value": "Nothing in mathematics makes a complex system steady simply because it is complex. If real forests are steady, the cause is the special way their links are arranged. That arrangement is what should be studied."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "It seems obvious that a forest with many species is steadier than a field of one crop. In 1958 the British scientist Charles Elton said so. Then in 1972 the physicist Robert May tested the idea with mathematics. In his sums, a community with more species, joined by more links between them, was more likely to fall apart. Scientists were startled. In the 1980s David Tilman set out hundreds of grass plots in Minnesota in the United States, with different numbers of species. A severe drought came in 1988. The plots with more species lost less growth. Yet inside those plots, single species swung up and down more. So the answer depends on what you measure."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "The tiger lives in forests from the Western Ghats to the Sundarbans. India holds more than 3,000, which is most of the wild tigers in the world. The Asiatic lion lives only in and around Gir in Gujarat, and numbers under a thousand. The great Indian bustard, a tall bird of open grassland, is down to roughly 150 birds or fewer, mostly in Rajasthan. The gharial, a fish-eating crocodile with a long thin snout, lives mainly in the Chambal river. The lion-tailed macaque and the Nilgiri tahr live only in the Western Ghats. The snow leopard and the red panda live in the Himalaya. The Ganges river dolphin, who is nearly blind and finds fish by sound, is India's national aquatic animal."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "Many threatened species are small and seldom noticed. They include the purple frog of Kerala, many freshwater fish of the Western Ghats, and trees such as red sanders in Andhra Pradesh."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "Lantana is a garden shrub brought to India from the Americas in the 1800s. It now covers the floor of many forests, and deer and elephants find less to eat."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "In the 1970s, village women in Uttarakhand, led by Gaura Devi, stood between the trees and the axes. This was the Chipko movement. Chandi Prasad Bhatt and Sunderlal Bahuguna took its message across India."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "In the 1970s and 1980s, a people's science group, teachers, scientists and poets such as Sugathakumari campaigned in Kerala. They stopped a dam that would have drowned the rainforest of Silent Valley. The valley became a national park."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "A study led by Thomas Lovejoy began in 1979 near Manaus in Brazil. Forest patches of different sizes were left standing while the land around was cleared. For decades scientists counted what remained. The small patches lost many birds, monkeys and insects, and their edges dried out. Studies of forest patches in the Anamalai hills of the Western Ghats report similar losses."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In 2007 a study led by Alexandra-Maria Klein looked at the world's main crops. About three-quarters of them gain something from animal pollinators. Grains such as rice and wheat are pollinated by wind and do not."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Water hyacinth from South America, lantana from tropical America and the African catfish have all spread widely in India. In each case, the insects, diseases and hunters that kept them in check at home are missing here."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "Marc Bekoff, Arian Wallach and others call their view 'compassionate conservation'. They say each animal's life counts. Killing one being to save another needs much stronger reasons than are usually given. Mark Davis and others, in 2011, argued that a species should be judged by what they do, not by where they came from."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "Ullas Karanth, Ravi Chellam and others say that Kuno is too small and has too few open plains. The last Asiatic cheetahs, a small number in Iran, are a different population. Kuno had been prepared for Gir's lions, which the Supreme Court in 2013 ordered to be moved there, and they still wait. Several of the cheetahs brought in died in the first two years, while some cubs were born."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.2.q",
+   "value": "You can save one kind of large, beautiful animal, or a hundred kinds of small insects. Which would you choose? What does your choice say about how you value life?"
+  },
+  {
+   "op": "set",
+   "path": "big_questions.4.hint",
+   "value": "Think of a jar of sweets that you never counted. How could you estimate the number missing, if you knew how much of the jar had been emptied?"
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of history, people in many lands held that no kind of living being could ever die out. It was believable. The world seemed too large, and old bones dug from the ground were thought to belong to animals still living somewhere far away. In 1796 the French scientist Georges Cuvier compared the bones of living elephants with huge bones found in Europe and America. They were different species, and such large animals could not be hiding unnoticed. He argued that whole species had vanished. Slowly his view won. In the 1800s Alfred Russel Wallace warned that people were destroying species faster than they could be studied. In 1982 Terry Erwin's count of tree-top beetles showed how many species might be unknown. In 1988 Norman Myers mapped the hotspots, and the word 'biodiversity' came into use. In India in the 1990s, Vibhu Prakash recorded the sudden loss of vultures. People learnt that even a very common species can be lost within a few years."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0.text",
+   "value": "Every animal, including every person, depends on other species for food. Most food crops depend on still other species for soil, pollination and protection from disease."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "People are part of nature, but they can also replace much of what wild species do, with farms, machines and medicines. On this view nature is tougher than we fear. Human well-being is the fair measure. Talk of oneness with all species does not help a poor family decide what to do with a field."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "A village or town can write a People's Biodiversity Register of its local species and knowledge. If a medicine is later made from a local plant, the register can help the community share fairly in the benefit."
+  },
+  {
+   "op": "set",
+   "path": "terms.30.art",
+   "value": "A camera strapped to a tree with a tiger in front."
+  },
+  {
+   "op": "set",
+   "path": "summary.art",
+   "value": "A banana leaf with a South Indian meal, each item joined by a thin line to a small drawing of the plant, animal or microbe who gave it."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "unit": "sci.the-very-small.molecules.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Surface Tension of Water Explained",
+    "channel": "Wayne Breslyn (Dr. B.)",
+    "mins": 4,
+    "youtube": "i2TguDlE680",
+    "why": "To see why water molecules hold on to each other, which gives the dome of water on a coin."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Same Atoms, Different Molecules: Isomers Explained in 3D",
+    "channel": "Fuse Labs",
+    "mins": 5,
+    "youtube": "4SsGT520tCw",
+    "why": "To see two molecules made of the same atoms but joined in different shapes, so they are different substances."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Rosalind Franklin: DNA's unsung hero",
+    "channel": "TED-Ed",
+    "mins": 4,
+    "youtube": "BIP0lYrdirI",
+    "why": "To hear how Rosalind Franklin's X-ray pictures helped show the shape of DNA."
+   }
+  }
+ ]
+}

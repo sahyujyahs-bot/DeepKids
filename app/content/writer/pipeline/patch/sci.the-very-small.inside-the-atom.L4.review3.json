@@ -1,0 +1,35 @@
+{
+ "unit": "sci.the-very-small.inside-the-atom.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.opts.2",
+   "value": "No two can share one state, so some go higher"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.2.item",
+   "value": "one secret object with flat sides, such as a round steel lid, a matchbox, a triangular block or an eraser. It should be at least 1.5 centimetres tall and about 5 centimetres wide"
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.one_view",
+   "value": "Positrons are made and used every day in hospitals and laboratories. Nobody knows why the universe holds so much matter and so little antimatter. It is listed with the open questions."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "Two people rolling at the same hidden shape can draw it differently. Both drawings improve with more rolls. In history, the gold foil result made scientists drop the bun drawing. The colours of glowing gases made them drop the planet drawing."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.problem",
+   "value": "Quarks carry fractions of a charge. Count plus two-thirds for each up quark and minus one-third for each down quark. A proton has two ups and a down, and a neutron has one up and two downs. Add the charges of each. What are the totals?"
+  },
+  {
+   "op": "set",
+   "path": "buy.0.plan",
+   "value": "Whole dry chana or small rubber balls also work."
+  }
+ ]
+}

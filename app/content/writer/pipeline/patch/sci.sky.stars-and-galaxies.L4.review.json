@@ -1,0 +1,12 @@
+{
+ "unit": "sci.sky.stars-and-galaxies.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "story.text.12",
+   "value": "Meenakshi took her turn at the eyepiece and was silent a long time. 'I was not wrong,' she said at last. 'I said six women who belong together. And they do belong together. Your telescope says so too. Sisters from one mother cloud.'"
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

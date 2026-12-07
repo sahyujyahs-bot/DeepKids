@@ -1,0 +1,60 @@
+{
+ "unit": "sci.evolution.fossils-and-extinction.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.examples.1",
+   "value": "In 2015 the Chinese palaeontologist Lida Xing found a piece of amber in a market in Myanmar. It held part of a small dinosaur's tail, covered in feathers. The study came out in 2016."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.definition",
+   "value": "A species is extinct when no individual of that species is left alive anywhere. By most estimates, about 99 in every 100 species that ever lived are extinct."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "The dodo was a large flightless pigeon of Mauritius. The last sure sighting was in 1662, and none were left by about 1690. That was within a hundred years of sailors arriving with dogs, pigs and rats."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.21.f",
+   "value": "The dodo of Mauritius, last seen in the 1600s. Which era?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "The trouble is timing. The extinction, the asteroid and the main eruptions all fall within a few hundred thousand years, 66 million years ago. Atomic clocks at that distance cannot separate events much closer together than some tens of thousands of years. Two teams dated the Deccan lavas in 2019 with different methods. One found that the eruptions came in pulses, the first well before the extinction. The other found that about three-quarters of the lava came after it. Sea-floor mud, which records ancient temperatures, has been read both ways. The question is a real one about how the living world breaks. It may break by one sudden blow, by long strain, or by a blow that lands on a world already strained."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.0",
+   "value": "About 252 million years ago, an even greater mass extinction is linked to giant lava flows in Siberia, with no asteroid known. So volcanoes alone can do it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.2",
+   "value": "The broiler chicken's bones are so unlike those of the wild red junglefowl of South and South-east Asia, from whom chickens descend, that a future palaeontologist would notice the change."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "In 2024 Mark Witton and Richard Hing argued against the idea. They said that griffins appear in the art of Egypt and the Middle East from about 5,000 years ago, and look like mixtures of big cats and birds. They said that the spread of griffin art does not fit a story that began with fossils in Central Asia. The fossil sites are hundreds of kilometres from the gold. They found no clear mention of the fossils in ancient writings."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "Joseph Bonsor and co-workers in 2020 found little sign of such a decline in how fast new species arose. Others argued that the apparent decline comes from having fewer rocks of the right age to search. Where the rocks are good, as in western North America, dinosaurs look varied right up to the asteroid layer."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.for",
+   "value": "They counted dinosaur species through time. For ten million years or more before the end, they found, new species appeared more slowly than old ones vanished."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "William Sleeman, an officer of the East India Company, found some of the first dinosaur bones known from Asia. They came from near Jabalpur, in about 1828. In the years around 1960, a team from the Indian Statistical Institute in Kolkata dug up a long-necked plant-eater in what is now Telangana. They named the dinosaur Barapasaurus tagorei, 'big-legged lizard', in honour of Rabindranath Tagore. At Rahioli near Balasinor in Gujarat, geologists in the 1980s found one of the largest dinosaur nesting grounds known, with thousands of eggs. From the same rocks came Rajasaurus narmadensis, a meat-eater with a horn on the head, named in 2003. Geological Survey of India geologists collected the bones, among them Suresh Srivastava."
+  }
+ ]
+}

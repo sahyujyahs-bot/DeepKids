@@ -1,0 +1,24 @@
+{
+ "unit": "sci.health.diseases-and-medicines.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "In cholera and other severe diarrhoea, the danger comes from losing water and salts faster than they can be replaced. Until the 1960s the only treatment was salt water dripped into a vein, which needs a hospital. Then scientists learned something about the gut wall. It takes in salt and sugar together, as a pair, and water follows them. This still works during cholera. In 1971, war sent millions of refugees into camps in West Bengal, and cholera broke out. The drip bottles ran out. Dr Dilip Mahalanabis had his team mix sugar and salt in drums of water and teach families to give it by the cup. In his camp, about 4 in 100 cholera patients died, while in camps that used only drips the figure was reported as about 20 to 30 in 100."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.2",
+   "value": "In 1947 a team at the Lederle laboratories in the United States, where the Indian-born scientist Yellapragada Subbarow was a research leader, produced a medicine against the worms that cause filaria, a disease of swollen limbs. That medicine is still used in India."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Charaka Samhita on epidemics from shared air, water, land and season, and its line that no substance is not a medicine. Sushruta Samhita's list of illnesses passing by touch, breath, shared meals, clothes and beds.",
+    "Thirukkural's chapter on medicine: over-eating and under-eating as causes, diagnosis before treatment, and the four parts of medicine.",
+    "The Buddha and the sick monk, in the monastic rules."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "unit": "sci.space-time.time.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.examples.1",
+   "value": "Rakesh Sharma, the first Indian in orbit, spent nearly eight days in orbit in 1984. By the same sum, his clock fell behind by about a fifth of a thousandth of a second."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "Astronaut Scott Kelly spent 340 days on the Space Station in 2015 and 2016 while his twin brother Mark stayed on Earth. By a simple sum Scott came back about 8 thousandths of a second younger than he would otherwise have been. Reports quote different figures."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.1",
+   "value": "People kept in caves or bunkers without clocks, in tests in the 1960s, went on sleeping and waking in a rhythm close to a day, about 24 to 25 hours in those early tests. Later tests with the lamps controlled found about 24 hours and 10 minutes."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Water clocks in ancient India written as 'reported'; the bowl-with-hole design is documented in general, and a link to India in particular was not found. Egyptian shapes confirmed.",
+    "Bergson 1889; Nobel 2017 (Hall, Rosbash, Young); Newton 1687; Leibniz and Clarke 1715-16; Augustine's Confessions book 11. Standard, not searched this round.",
+    "Nyaya and Vaisheshika, Buddhist and Jain readings of time; Rig Veda hymn; day of Brahma as 4.32 billion years; Jain wheel of time. Named generally.",
+    "Michelson and Morley 1887, Lorentz 1904, Poincare 1905, Langevin 1911, Minkowski 1908, Einstein's 1907 to 1915 work (Ives and Stilwell 1938 confirmed).",
+    "Pound and Rebka 1959 (22.5 m tower) 1976 rocket clock 10,000 km, Jun Ye's team 2022 and Katori's team at Tokyo Skytree 2020: standard, not searched this round.",
+    "Eddington naming 'time's arrow' in 1927 (the 1927 Gifford Lectures are confirmed, the coinage was not); Boltzmann 1870s, Prigogine Nobel 1977, Godel 1949, Thorne 1988, Penrose 2010 and Hartle-Hawking 1983 (the last two confirmed in outline only), Einstein's 1955 letter, Weyl, Price, Prior, Ellis, Novikov, Deutsch, Connes and Rovelli, DeWitt and Wheeler 1967.",
+    "Muon: 'about one a minute through a fingernail-sized patch' and 'made about 15 km up' are standard figures; Rossi and Hall in Colorado confirmed (Echo Lake and Denver), 1977 CERN ring confirmed by its factor of about 29.",
+    "Dogen's date and Nagarjuna's chapter on time confirmed; Nagarjuna's dating 'about the 2nd century CE' and Urashima Taro / King Kakudmi retellings not searched."
+   ]
+  }
+ ]
+}

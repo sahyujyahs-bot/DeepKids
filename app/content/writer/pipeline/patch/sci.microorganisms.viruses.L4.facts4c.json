@@ -1,0 +1,10 @@
+{
+ "unit": "sci.microorganisms.viruses.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": []
+  }
+ ]
+}

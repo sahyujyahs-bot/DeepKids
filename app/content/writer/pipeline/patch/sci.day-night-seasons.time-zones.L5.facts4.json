@@ -1,0 +1,40 @@
+{
+ "unit": "sci.day-night-seasons.time-zones.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.19.examples.2",
+   "value": "In 2022, the world's measurement scientists voted to stop adding leap seconds by 2035. On 15 October 2026 they chose an earlier date: no leap seconds will be added from 20 May 2027."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.against",
+   "value": "Leap seconds have caused computer failures, and the drift without them would build up to roughly a minute in a hundred years, at the rate of recent decades. In 2022 the world's measurement scientists voted to stop adding them by 2035. On 15 October 2026 their general conference chose an earlier date: time will run without leap seconds from 20 May 2027, and the clocks may then drift from the Sun by up to one hour."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.context",
+   "value": "This debate was settled by votes in 2022 and 2026, though some scientists still disagree with the result."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.4.why_open",
+   "value": "Leap seconds are due to stop on 20 May 2027, by the October 2026 decision of the world's measurement scientists. The 2022 vote had said by 2035. Clock time may then drift away from the Sun by up to one hour before anything must be done. Nobody has decided what will be done when the gap grows large. That choice has been left to people of the future."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.2",
+   "value": "In the early 1000s CE the scholar Al-Biruni, who lived for years in India, worked out the longitudes of many cities. He compared the Indian and Greek methods."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "In most winters, lakhs of olive ridley sea turtles come ashore at Gahirmatha and Rushikulya in Odisha to lay their eggs. Many are returning to the coast where they themselves hatched, after years in the open ocean. They carry no map. The Earth acts as a huge, weak magnet, and its magnetic field differs slightly from place to place. In tests with young loggerhead turtles, a related kind, scientists changed the magnetic field around the swimming hatchlings. The turtles changed direction as if they had been moved to another part of the ocean. They seem to carry a magnetic map."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": []
+  }
+ ]
+}

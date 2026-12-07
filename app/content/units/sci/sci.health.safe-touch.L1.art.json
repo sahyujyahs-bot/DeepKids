@@ -14,5 +14,9 @@
  "intro": {
   "src": "media/img/sci.health.safe-touch.L1/intro.webp",
   "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.health.safe-touch.L1/summary.webp",
+  "drawn": true
  }
 }

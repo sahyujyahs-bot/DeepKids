@@ -1,0 +1,20 @@
+{
+ "unit": "sci.the-very-small.molecules.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "open_questions.3.why_open",
+   "value": "Water has dozens of unusual properties. Computer models built from quantum physics still fail to reproduce some of them exactly. It is not known whether better computing will close the gap or whether new ideas are needed."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.4.why_open",
+   "value": "Shape matching explains most findings. It does not explain why some differently shaped molecules smell alike. Only in the last few years have scientists begun to see the detailed structure of a smell sensor holding a molecule."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Careful measurements of volume against temperature show that water shrinks as it cools to about 4 degrees. Then it expands again. So the water at the bottom of a deep, cold lake stays at about 4 degrees."
+  }
+ ]
+}

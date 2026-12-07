@@ -1,0 +1,42 @@
+{
+ "unit": "sci.environment.caring.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "In 1730, soldiers came to the village of Khejarli in Rajasthan to cut khejri trees for a king's building. The Bishnoi people of the village hold that no green tree should be cut. By the Bishnoi account, a woman named Amrita Devi held a tree and refused to move. She was killed, and 363 villagers died the same way before the cutting was stopped. In 1973, in Chamoli in the Himalaya, villagers stopped a company from felling trees by standing against them. By the usual account, in 1974 the men of Reni village were away. Gaura Devi led the women and girls of the village, about two dozen by most counts, who stood by the trees until the cutters left. The women needed that forest every day for firewood, fodder and water."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.2.who",
+   "value": "The Indian ecologists M. D. Madhusudan and Abi Tamim Vanak, who mapped India's semi-arid open natural ecosystems in 2022"
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.2.who",
+   "value": "The geochemist Paul Crutzen, who with Eugene Stoermer proposed the name Anthropocene in 2000"
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.2.explanation",
+   "value": "In some groves, women were kept out of the rituals, or out of the grove, by custom. Protecting a grove today should keep the care and drop the unfairness."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Ashoka's Pillar Edict 7, cut into stone in about 240 BCE, says that he had banyan trees planted along the roads. They gave shade to people and other animals. It also says he had mango groves planted and wells dug at regular distances. The edict can still be read on the Delhi-Topra pillar."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.source",
+   "value": "Ashoka's Pillar Edict 7, about 240 BCE"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 3 Dec 2026: unverified, the claim that some sacred groves excluded people by caste (exclusion of women is confirmed; the text now names women only)"
+   ]
+  }
+ ]
+}

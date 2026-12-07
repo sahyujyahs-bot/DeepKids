@@ -1,0 +1,46 @@
+{
+ "unit": "sci.energy.laws-of-energy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.p",
+   "value": "Hot side 500 kelvin, cold 300. Best share: 1 − 300 ÷ 500. Work per 100 joules of heat?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "A seed grows into a tree with millions of ordered cells. A child grows too. Does life break the second law? It does not. The law says total entropy rises when you count everything involved. A living being is never alone in that count. A neem tree takes in sunlight, which is gathered energy. They use part of it to build leaves and wood. They pour the rest out as heat and water vapour. You take in food and give out heat with every breath. The order built inside is always smaller than the spreading-out caused outside. The same is true of the long history of life on Earth. Sunlight has paid for all of it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.2.explanation",
+   "value": "England has proposed that matter driven by a strong energy source tends to arrange itself into forms that take in and spread that energy well. Take a layer of oil 3 millimetres deep, heated from below in a pan. It forms rolling cells by itself. England suggests that such a drive may have helped life begin. The idea is being tested and is not accepted by all."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.claim",
+   "value": "Matter that is driven by a flow of energy, such as a 3-millimetre layer of oil heated from below, tends to organise itself. So the beginning of life was to be expected and not a rare accident."
+  },
+  {
+   "op": "insert",
+   "list": "explanations",
+   "after": 14,
+   "item": {
+    "concept": "The second law does not rule out evolution, because the Earth is an open system",
+    "status": "defined",
+    "definition": "Evolution is the slow change of living beings over many generations. It does not break the second law, because the Earth takes in gathered sunlight and sends out spread-out heat.",
+    "description": "People sometimes say that the second law makes evolution impossible, because evolution builds richer forms of life from simpler ones. The law does not say that. It says that total entropy rises when everything involved is counted. Order can grow in one place when energy flows through it, as in a tree, a fridge or a child. Every day the Earth takes in gathered sunlight and sends out spread-out heat. That flow pays for all the order that living beings have built over all the generations. Evolution is explained by living beings who differ from each other and by which of them leave young. The second law neither adds to that explanation nor takes away from it.",
+    "examples": [
+     "A seed grows into a tree with millions of ordered cells, and nobody says that breaks the second law. The same sunlight pays for the slow growth of a lineage over generations.",
+     "A fridge in a hot kitchen makes ordered ice cubes while the kitchen warms. The order is paid for by the larger spreading of heat."
+    ],
+    "perspectives": [],
+    "one_view": "Physicists and biologists agree that the second law counts the whole flow of energy, including the Sun's, so only one honest view exists.",
+    "art": "The Earth as a small round shape, with a broad yellow arrow of sunlight coming in and many thin red arrows of heat going out into dark space.",
+    "context": "This card answers a common claim that the second law rules out evolution, and shows that it does not."
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

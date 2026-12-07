@@ -1,0 +1,124 @@
+{
+ "unit": "sci.seeds-and-life-cycles.pollination.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of history, people took flowers to be ornaments, made lovely for human eyes. Nectar was thought to feed the young seed, or to be waste, and insects on flowers were seen as thieves. It was believable, because nobody could see pollen arrive or a seed begin. In 1694 Rudolf Camerarius in Germany removed the anthers from some plants and showed that no seeds formed, so pollen was needed. In 1761 Joseph Kölreuter showed that in many flowers insects must carry it. Then came Christian Konrad Sprengel, the head of a school near Berlin. In 1787 he noticed fine hairs at the base of a wild geranium's petals, and reasoned that they kept rain off the nectar. But why guard nectar, unless it was meant for someone? He spent years lying beside flowers, watching. In 1793 he published a book describing about five hundred kinds. Colours, lines, scents and shapes were all there to bring insects and place pollen on them. Hardly anyone took notice, and he died in 1816 almost unknown. In 1841 the botanist Robert Brown told a young Charles Darwin to read it, and Darwin built his own work on flowers upon it."
+  },
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "A mango tree gets much of its pollen from flies. A fig needs a wasp smaller than a sesame seed. A brinjal gives its best fruit when a bee buzzes at the right pitch, and some wild bananas are visited by bats. Maize needs only the wind. None of these visitors comes in order to help the plant. Each comes for something of their own. How a flower turns a hungry visitor into a carrier of pollen is one of the cleverest stories in nature, and people argued for two hundred years about what was really going on."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.concept",
+   "value": "Flies and beetles: mango flowers are visited mostly by flies, and chocolate needs a midge"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.parent",
+   "value": "Clue 5 is a carpenter bee or a blue-banded bee, who buzz the flower. Clue 6 is mostly flies. Clue 7 is a fig wasp. Clue 8 is water, as for tape grass. The clues are a first guess. Researchers who tested the classic flower types on flowers from several continents found that the types often fail, because most flowers are visited by many kinds of animal."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.against",
+   "value": "In 1996 Nickolas Waser and colleagues showed that most flowers are visited by many kinds of animal, and most pollinators visit many kinds of flower. In 2009 Jeff Ollerton's team tested the classic flower types on flowers from several continents. Many flowers were visited most by an animal group that the type did not predict."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3",
+   "value": {
+    "t": "mcq",
+    "p": "A farmer bags one coffee branch in fine net so bees cannot reach it, and leaves another open. Which result would show that bees add fruit?",
+    "opts": [
+     "The open branch sets many more berries",
+     "The bagged branch sets more berries",
+     "Both branches set the same berries"
+    ],
+    "a": 0,
+    "why": "Only the bees differ between the two branches, so extra berries on the open branch point to the bees. If both set the same, bees added nothing in this test.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12",
+   "value": {
+    "t": "truefalse",
+    "p": "A bee that keeps to one kind of flower on a trip helps the plant more than a bee that mixes kinds.",
+    "a": true,
+    "why": "Pollen can start a seed only on a stigma of the same species. A bee who keeps to one kind of flower carries pollen to the right place. A bee who mixes kinds wastes more of it.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.why",
+   "value": "Most flowers are visited by many kinds of animal, so colour only gives a first guess. Watching the flower shows who really visits."
+  },
+  {
+   "op": "set",
+   "path": "quiz.9",
+   "value": {
+    "t": "mcq",
+    "p": "A closed greenhouse of tomatoes has no bees, and the fruit is poor. What could help most?",
+    "opts": [
+     "Shake the flowers gently so the locked pollen falls out",
+     "Spray the flowers with sugar water",
+     "Water the plants twice a day"
+    ],
+    "a": 0,
+    "why": "Tomato pollen is locked in tubes that open when shaken. Bumblebees do this by buzzing, and growers can copy them with a vibrating wand. Sugar water and extra water do not release pollen.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.3",
+   "value": {
+    "q": "True or false: all the bees of India are honeybees.",
+    "a": "False. India has more than 700 kinds of bee, and most live alone and store no honey."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.4",
+   "value": {
+    "q": "What is a pollinator?",
+    "a": "An animal who carries pollen from flower to flower."
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.mins",
+   "value": 28
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.mins",
+   "value": 7
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.check.q",
+   "value": "Suppose the steel spoon marks only the first flower. Why might that happen?"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "Make a list of foods in four groups. Group A gives more, or better, crops when an animal pollinates it. It holds mango, apple, guava, pumpkin, gourds, brinjal, mustard oil, sunflower oil, cardamom, coffee and many fruits and vegetables. Group W is pollinated by wind or by itself: rice, wheat, maize and ragi. Group P is grown from pieces of the plant, not seed: banana, potato and sugarcane. Group ? is for foods you are not sure about. Draw a table with five rows for the days."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "Cotton seed for hybrid crops has often been pollinated by hand, flower by flower, by girls and women working for low pay. Look at a cotton shirt and think of the many hands behind it."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Tidy Bee Test, the cotton bee was tapped and brushed clean, and usually still left yellow marks on flower after flower. A real bee combs herself to take the pollen home for her young. The flower's seeds begin only from the grains her legs could not reach. Each wants the same grains for a different job. Every fruit you eat began in what was left over between them."
+  }
+ ]
+}

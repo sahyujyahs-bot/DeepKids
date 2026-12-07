@@ -1,0 +1,38 @@
+{
+ "unit": "sci.forces.simple-machines.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Super Simple Machines: Levers",
+    "channel": "SciShow Kids",
+    "mins": 3,
+    "youtube": "lueqE0lxLyc",
+    "why": "To see a lever turn about its fulcrum, with the effort and the load on either side."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Biomechanics and Levers in the Body",
+    "channel": "Visible Body",
+    "mins": 2,
+    "youtube": "zW6JXKTQ_M0",
+    "why": "To see how the elbow and other joints work as levers, with muscles that pull to bend and straighten them."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "The mighty mathematics of the lever",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "YlYEi0PgG1g",
+    "why": "To see the lever rule worked out with numbers, and how it was understood long before we had a name for it."
+   }
+  }
+ ]
+}

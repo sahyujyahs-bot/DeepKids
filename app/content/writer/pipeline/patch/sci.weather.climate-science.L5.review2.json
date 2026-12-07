@@ -1,0 +1,30 @@
+{
+ "unit": "sci.weather.climate-science.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.examples.1",
+   "value": "The sea ice left on the Arctic Ocean at the end of each summer now covers much less area than in 1979. Satellites began to measure it that year."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.0.explanation",
+   "value": "They argued that gas from a poor farmer's paddy is not like gas from a rich person's second car. They called the first survival emissions and the second luxury emissions, and asked that every person have an equal share of the air."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.p",
+   "value": "A cave stone shows a weak monsoon about 4,200 years ago. Name one thing it cannot tell us."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.a",
+   "value": "A good answer names something lost. Examples are whether the dry spell came as many weak seasons or a few very bad ones, or what the weather was on one day. Every record keeps some things and loses others."
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.a",
+   "value": "Whenever it gets too warm inside, it switches its motor on."
+  }
+ ]
+}

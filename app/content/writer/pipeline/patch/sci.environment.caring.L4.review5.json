@@ -1,0 +1,17 @@
+{
+ "unit": "sci.environment.caring.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "big_questions.4.q",
+   "value": "Is it fair to expect the same rules from a family with no waste collection and a family with a van at the door?"
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A school plants sixty saplings in July and takes a photograph. Next April, how many are alive, and who kept them alive? In this lesson you test three sprigs to find out why saplings need steady water and why Van Mahotsav, India's tree-planting festival, is in the rains. You meet people who kept forests, lakes and streets well, from the women of Chipko to the workers who clean your street. You also ask when a place needs no trees, and why a shared place is so easily left to no one."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

@@ -1,0 +1,23 @@
+{
+ "unit": "sci.sound.music.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.why",
+   "value": "Usual speaking pitches are roughly 120, 200 and 300 hertz. A mosquito's wings beat several hundred times each second."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.why",
+   "value": "300 × 1.4983 is close to 449.5. The exact pa at 3 to 2 would be 450."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1",
+   "value": {
+    "text": "Different places along the inner ear answer to different pitches.",
+    "evidence": "Georg von Békésy used a microscope and fine silver specks to watch the coiled membrane inside the ear move under sound. High notes shook the part nearest the entrance, and low notes shook the far end. He won a Nobel Prize in 1961 for this work."
+   }
+  }
+ ]
+}

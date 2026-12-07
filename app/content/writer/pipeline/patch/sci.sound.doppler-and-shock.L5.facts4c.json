@@ -1,0 +1,15 @@
+{
+ "unit": "sci.sound.doppler-and-shock.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.19.examples.2",
+   "value": "Rockets launched from Sriharikota pass the speed of sound within about a minute of lift-off."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": []
+  }
+ ]
+}

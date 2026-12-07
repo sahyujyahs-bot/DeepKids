@@ -1,0 +1,6 @@
+{"unit":"sci.health.how-diseases-spread.L4","ops":[
+{"op":"set","path":"quiz.1.why","value":"The malaria parasite lives in blood and in mosquitoes and does not pass by air or touch. Germs differ in the routes that suit them."},
+{"op":"set","path":"worksheets.0.items.3.why","value":"A germ must leave one body, cross the gap between, and enter another. Each event is one of those three jobs."},
+{"op":"set","path":"explanations.5.perspectives.1.explanation","value":"Grassi showed that only Anopheles mosquitoes carry human malaria. He also followed the parasite through its whole cycle in people. He and Ross quarrelled bitterly over the credit. Historians now say both of them were needed."},
+{"op":"set","path":"open_questions.1.why_open","value":"For most germs, nobody has measured this number in people. Infecting volunteers on purpose is rarely allowed. Estimates come from animals and a few careful human studies. They vary a lot from one germ to another."}
+]}

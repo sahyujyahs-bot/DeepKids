@@ -53,7 +53,9 @@ for i, (n, t, cov) in enumerate(NIOS_B, 1):  # NIOS Level B is equivalent to Cla
     add(k=f"nios|sci|5|{i}", board="nios", subj="sci", level=5, book="Environmental Studies · Level B", n=n, title=t, dk=[], c={"covers": cov})
 # videos made for a chapter: id, title, channel, minutes and why it matches (content/curriculum/chapter_videos*.json)
 VIDS = {}
-for vf in sorted(glob.glob(os.path.join(HERE, "..", "content", "curriculum", "chapter_videos*.json"))): VIDS.update(json.load(open(vf)))
+for vf in sorted(glob.glob(os.path.join(HERE, "..", "content", "curriculum", "chapter_videos*.json"))):
+    for _k, _L in json.load(open(vf)).items():  # a chapter's videos from every file, none twice
+        VIDS[_k] = VIDS.get(_k, []) + [v for v in _L if v["id"] not in {x["id"] for x in VIDS.get(_k, [])}]
 # NIOS Open Basic Education Mathematics, Level A (= Class 3) and Level B (= Class 5): the lessons as printed in the books
 NIOS_MATH_A = ["Reading, Understanding, Forming and Writing Numbers", "Addition and Subtraction of Numbers", "Multiplication", "Division", "Fraction", "Measurement", "Geometrical Figures"]
 NIOS_MATH_B = ["Numbers", "Addition, Subtraction, Multiplication and Division", "Fractions", "Decimals", "Perimeter, Area and Volume", "Geometry", "Data Handling"]

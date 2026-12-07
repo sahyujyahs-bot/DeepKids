@@ -1,0 +1,27 @@
+{
+ "unit": "sci.weather.climate-science.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified after two searches, global thermometer record since about 1850; Dansgaard's isotope thermometer; teak tree-ring studies at IITM Pune; Kyoto cherry blossom dates since the 9th century CE; INCOIS running India's floats (seen only in an INCOIS technical paper).",
+    "Checked 2026-12-03: unverified after two searches, last ice age about 20,000 years ago: ice about 3 kilometres thick, sea about 120 metres lower, Sri Lanka joined to India, carbon dioxide about 190 against 280, end about 11,700 years ago; ice ages about every 100,000 years.",
+    "Checked 2026-12-03: unverified after two searches, James Croll as caretaker and the 1860s; Milankovic's work to 1941; Hays, Imbrie and Shackleton 1976.",
+    "Checked 2026-12-03: unverified after two searches, snow reflecting 80 to 90 parts in 100 and open sea under 10; Arctic heating three to four times as fast; Earth reflecting about 30 parts in 100; Budyko and Sellers 1969; Kirschvink 1992.",
+    "Checked 2026-12-03: unverified after two searches, about 7 parts in 100 more water vapour per degree; vapour loop roughly doubling the heating; vapour staying about ten days; Venus runaway heating; Lindzen's iris 2001; Sherwood and colleagues 2020 (25 authors); Palmer and Stevens 2019.",
+    "Checked 2026-12-03: unverified after two searches, about 40 billion tonnes of carbon dioxide a year, about half taken up; permafrost holding nearly twice the carbon of the air; the 2019 greening study naming India and China; Watson and Lovelock 1983; Peter Ward 2009; Arrhenius 1896 figure of 5 to 6 degrees; no-feedback heating a little over 1 degree; heating so far about 1.2 to 1.3 degrees.",
+    "Checked 2026-12-03: unverified after two searches, model boxes about 100 kilometres and half-hour steps; about fifty modelling teams; Richardson 1922 and the 64,000 people; Manabe 2021 Nobel Prize; the IITM Earth System Model (Swapna Panickal, R. Krishnan); Hansen's team's Pinatubo prediction of 'about half a degree' (observed cooling up to 0.5 degrees was confirmed, but the size of the prediction was not seen).",
+    "Checked 2026-12-03: unverified after two searches, the 2022 advice on 'hot models' and the views of Gavin Schmidt and Judith Curry; Lorenz about 1961 and the two-week limit for weather forecasts.",
+    "Checked 2026-12-03: unverified after two searches, IPCC 2021 scenarios from about 1.4 to about 4.4 degrees; current policies pointing to about 2.5 to 3 degrees; heating fingerprint, satellite Sun record since about 1978, Hasselmann; more than nine in ten climate scientists agree; Lenton 2008; Arctic sea ice recovery.",
+    "Checked 2026-12-03: unverified after two searches, carbon dioxide per person (India about 2 tonnes, world nearly 5, United States about 14); Paris 2015; India net zero 2070; Ahmedabad heat plan 2013; Agarwal and Narain 1991; Nordhaus; Stern 2006; the 1.5 degree aim; largest direct air capture machines catching thousands of tonnes a year; Anderson and Peters 2016; Sundarbans and Pichavaram mangroves.",
+    "Checked 2026-12-03: unverified after two searches, Budyko 1974; Crutzen 2006; Tambora 1815; Sweden balloon test cancelled in 2021 after the Saami Council objected; Govindasamy Bala; the 2022 non-use letter led by Frank Biermann; the 2023 letter signed by James Hansen; more than nine-tenths of the extra heat in the oceans; Montreal 1987 and ozone recovery; Walker, Hays and Kasting 1981.",
+    "Checked 2026-12-03: unverified after two searches, Bastin, Crowther and colleagues 2019 and the replies; Svensmark 1997 and Jasper Kirkby's CERN experiment; Ditlevsen and Ditlevsen 2023 and the Atlantic current measured directly since 2004.",
+    "Checked 2026-12-03: unverified after two searches, Eunice Foote 1856 and her paper read by a man; Tyndall 1859; Revelle and Suess 1957; Manabe and Wetherald 1967; living root bridges (rubber fig roots through betel nut trunks, fifteen years or more); the Sohra rain gauge read for well over a hundred years.",
+    "Checked 2026-12-03: unverified after two searches, Buddha's dependent arising; Bhagavad Gita wheel teaching; Tattvartha Sutra saying by Umasvati; Hyderabad ocean information centre advice to fishers; cool roofs in some Indian cities and states."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

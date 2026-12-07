@@ -1,0 +1,17 @@
+{
+ "unit": "sci.states.expanding-when-hot.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.examples.2",
+   "value": "The Eiffel Tower in Paris is made of iron and stands a little taller on a hot summer day. Reports differ on how much: the tower's own website says a few millimetres, and some news reports say 10 to 15 centimetres. Nobody measures it every day."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified after four searches, the Eiffel Tower height change between winter and summer: the tower's own site (toureiffel.paris) says a few millimetres, press reports say 12 to 15 centimetres and no measurement was found (text now states that reports differ and gives both)."
+   ]
+  }
+ ]
+}

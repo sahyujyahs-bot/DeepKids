@@ -1,0 +1,469 @@
+{
+ "unit": "sci.microorganisms.microbes-everywhere.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Where does the fuzzy green and black garden on old bread come from, when nobody planted anything? In this lesson you play out how bacteria double and, if your family wishes, grow bread mould safely. You meet the living beings too small for your eyes: bacteria, archaea, fungi, single-celled swimmers and viruses, who are very different from one another. You find out how a cloth seller with a glass bead first saw them, and why scientists doubted him. You also learn that most microbes help the world or leave us alone, and that most kinds have never been grown or even named."
+  },
+  {
+   "op": "set",
+   "path": "intro.hook",
+   "value": "Hold one hair from your head up against a white wall. Now try to imagine a living being so small that about thirty-five of them, side by side, would only just span that hair's width."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.0",
+   "value": "A grain of fine salt is about 0.3 millimetres wide, and you can see one grain. A bacterium is roughly 150 times smaller."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Take one millimetre on your ruler and cut it into a thousand equal parts. Each part is one micrometre. A hair is about 70 micrometres wide. A yeast cell, the kind that raises bread dough, is about 5 micrometres across. A common bacterium is about 2 micrometres long. So about 35 such bacteria, end to end, would cross one hair. Viruses are smaller again. A typical virus is about 0.1 micrometres across, so 20 of them in a row would be as long as one bacterium. Here is another way to hold these sizes. If a bacterium were as long as a grain of rice, a hair would be as wide as a school ruler is long, and you would be about 4 kilometres tall."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.1",
+   "value": "The full stop at the end of this sentence could hold about a lakh bacteria lying side by side."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.2",
+   "value": "Manu Prakash, a scientist who grew up in India, and Jim Cybulski designed the Foldscope. It is a microscope folded from stiff paper. It uses a tiny glass bead as a lens and costs about as much as a notebook."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "Antonie van Leeuwenhoek sold cloth in the town of Delft. He had not been to a university and read no Latin, the language of scholars then. Cloth sellers used small lenses to count threads, and he learnt to make far better ones. Each of his microscopes was a tiny glass bead held between two metal plates, smaller than a matchbox. The best magnified roughly 270 times. In 1674 he looked at lake water and saw tiny swimming beings. In 1676 he wrote to the Royal Society in London about far smaller ones in water where pepper had soaked. Many members did not believe him. Nobody else had a lens that good. The Society asked Robert Hooke to check. In 1677 Hooke saw them too."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.2",
+   "value": "In 1683 he scraped the white film from between his own teeth and found it full of moving beings. He also looked at scrapings from other people, including two old men who never cleaned their teeth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.3",
+   "value": "He made roughly 500 lenses and kept his best method secret. Fewer than a dozen of his microscopes survive."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.4",
+   "value": "By the usual account his daughter Maria looked after his instruments. After his death in 1723 she sent a cabinet of them to the Royal Society."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.1.explanation",
+   "value": "Leeuwenhoek did not invent the microscope. Microscopes with two lenses were made in the Netherlands around 1600. Several men have been named as the inventor, with no proof for any of them. Robert Hooke drew a mould under his microscope in a book of 1665. Leeuwenhoek's own gift was a single lens of very high quality, and great patience."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "A fungus is not a plant. A fungus has no green leaves and makes no food from sunlight. Fungi eat, as animals do. But an animal takes food inside and digests the food there. A fungus does the opposite. A fungus sends digesting juices out onto the food and then soaks up the dissolved food. A yeast is a fungus of one round cell. A mould is a fungus whose body is a mass of fine branching threads, each thinner than a hair. A mushroom is the fruit of a much larger body of threads hidden in the soil or wood. DNA shows that fungi and animals share ancestors who lived more recently than the ancestors both share with plants. So the mould on bread is closer kin to you than to wheat."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "A cow cannot digest grass alone. Microbes in the cow's first stomach digest the grass, and the cow lives on what they produce."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "In 1892 Dmitri Ivanovsky and in 1898 Martinus Beijerinck made a surprising find. Sap from a sick tobacco plant still made other plants sick after passing through a filter that stops every bacterium."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "In 1896 Ernest Hankin, a British scientist in India, reported that water from the Ganga and the Yamuna killed cholera bacteria. The effect passed through a fine filter, and boiling destroyed it. Many think he had found viruses who attack bacteria."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "A teaspoon of good garden soil holds about a hundred crore bacteria. That is close to the number of people in India. A litre of sea water holds about as many again. Add up the soil, the sea and the deep rock, and the estimate for the whole Earth is a 1 followed by 30 zeros. In 2018 Yinon Bar-On, Rob Phillips and Ron Milo estimated the weight of every kind of life. Plants are by far the heaviest, at about four-fifths of all living weight. Bacteria come second. By their estimate, bacteria weigh about 35 times as much as all animals together, and over a thousand times as much as all humans. So if a visitor asked who lives on Earth, 'mostly plants and microbes' would be a fair answer."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "The first word many children learn for microbes is 'germs', and the word means trouble. Germs are real. But count them. About 1,400 kinds of microbes are known to make people ill. The kinds of microbes on Earth number in the millions at least. So at the very most about one kind in a thousand causes human illness, and probably far fewer. What do the rest do? They rot dead leaves and bodies back into soil. Bacteria in the roots of dal plants and other plants of the pea family take nitrogen from the air and turn it into food for plants. Microbes in your gut break down food you could not digest alone. They make curd, idli batter, vinegar and bread. Without microbes, dead things would pile up, soil would starve and you could not digest your dinner."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.0.explanation",
+   "value": "Pasteur and Koch showed that particular microbes cause particular diseases. This led to clean water, hand washing and vaccines, which have saved millions of lives. It also left many people thinking of every microbe as an enemy to wipe out."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "Much of the iron ore of Karnataka and Odisha lies in striped rocks about 2.5 billion years old or more. Many geologists think the stripes formed when iron dissolved in the early sea met oxygen and settled out as rust."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.definition",
+   "value": "Mitochondria are small parts inside almost every cell of animals, plants and fungi. They release energy from food. They are descended from bacteria that came to live inside another cell about two billion years ago."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "You received nearly all your mitochondria from the egg cell that grew into you, because the sperm brings almost none."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.explanation",
+   "value": "They gathered DNA surveys from around the world. The same kinds kept turning up again and again. They estimated a few million kinds of bacteria and archaea, and argued that the larger number stretches a rule far beyond where it was tested."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.1",
+   "value": "Joshua Lederberg and Edward Tatum showed in 1946 that bacteria can pass DNA through direct contact. Esther Lederberg discovered a virus that carries genes between bacteria. She also invented a key method for studying bacteria. She received far less credit than the men she worked with."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.examples.1",
+   "value": "Old Ayurvedic texts such as the Charaka Samhita list small creatures called krimi, inside the body and outside it. By the usual reading, some of them are too small to see."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.description",
+   "value": "In a sewage works, air is bubbled through dirty water, and bacteria eat the waste. In a gobar gas plant, cow dung is sealed in a tank without air. Archaea in the dung make methane, which is piped to a kitchen stove. Since 1978 scientists have also changed the DNA of microbes to make them produce medicines. Most of the insulin that people with diabetes take is made by bacteria or yeast who carry the human instructions for insulin. In 1971 Ananda Mohan Chakrabarty, a scientist born in West Bengal, bred a bacterium who could break down crude oil faster than any found in nature. He asked for a patent, which is legal ownership of an invention. In 1980 the highest court of the United States agreed, by five judges to four."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.description",
+   "value": "In a sewage works, air is bubbled through dirty water, and bacteria eat the waste. In a gobar gas plant, cow dung is sealed in a tank without air. Archaea in the dung make methane, which is piped to a kitchen stove. Since 1978 scientists have also changed the DNA of microbes to make them produce medicines. Most of the insulin that people with diabetes take is made by bacteria or yeast who carry the human instructions for insulin. In 1971 Ananda Mohan Chakrabarty, a scientist born in West Bengal, bred a bacterium who broke down crude oil faster than any found in nature. He asked for a patent, which is legal ownership of an invention. In 1980 the highest court of the United States agreed, by five judges to four."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.examples.1",
+   "value": "Bacteria defend themselves against viruses by storing a short piece of each attacker's DNA, like a wanted poster. The Spanish scientist Francisco Mojica worked out what these stored pieces were for. In 2012 Jennifer Doudna and Emmanuelle Charpentier turned the system into a tool for changing DNA."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Scientists collect dust on filters from ships, mountain tops and aeroplanes. They grow what they catch or read its DNA. Bacteria and fungus spores from African and Asian deserts turn up regularly in air and snow on other continents."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.text",
+   "value": "Many antibiotics were first found in soil."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Since the 1940s, scientists have tested thousands of soil samples for microbes that stop other microbes growing. Streptomycin and tetracycline came from soil bacteria. The Indian scientist Yellapragada Subbarow led the laboratory in which the first tetracycline was found, in 1945."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.text",
+   "value": "Some bacterial spores survive boiling and decades of drying."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "Spores dried in laboratory jars have been revived after many decades. Some survive boiling for a time, which is why tinned food is heated under pressure to above 115 degrees Celsius."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "They drilled a salt crystal from deep under New Mexico, in the United States. They cleaned its surface with great care. Then they grew bacteria from a tiny pocket of brine inside. The salt bed is about 250 million years old."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.wrong_idea",
+   "value": "Small living beings form by themselves from broth, meat or mud. It was believable because life always appeared in food left open. The spores that carried the life there were too small and too tough for anyone to notice."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "For most of history people took what they could see for the whole of the living world. A glass bead showed that most of life had been left out. Then DNA showed that even the microscope had missed most of it. Each time, the edge of 'what there is' turned out to be the edge of an instrument. And each time, what lay beyond was more closely tied to us than expected, down to the bacteria inside our own cells. Consciousness is the ground from which the seen and the unseen alike arise. A bacterium sensing sugar is that ground at work as surely as a child reading this. Many scientists accept the kinship and reject this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "The father asks his son to break open a fruit of the banyan, and then one of the tiny seeds inside. The son says he sees nothing there. The father says that the whole great tree grows from this fine essence, which the son cannot see. He adds that the same essence is the son's own self."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.1.text",
+   "value": "Scientists argue about whether the sensing and signalling of a single cell should be called thinking or awareness. No experiment has been agreed that could settle it."
+  },
+  {
+   "op": "set",
+   "path": "roots.ask.0",
+   "value": "The word 'microbe' only marks the limit of human eyes. What other words might mark a limit of ours and not a line in the world?"
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Sit comfortably and put one hand flat on your chest. Breathe in slowly. This air carries spores, bacteria and oxygen that microbes helped to make. Breathe out slowly. Now put your other hand on your stomach. Inside are more living beings than there are people on Earth, working on your last meal. For five slow breaths, simply notice that you are not alone in your own body. Then rub your fingertips together, and remember that they are crowded too."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Put one hand on your chest and one on your stomach. Take five slow breaths. With each breath, remember that tiny beings are in the air, on your skin and inside you. Most of them help. Notice that you are never alone in your own body."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "Mould is a fungus. Its cells have a nucleus, and DNA places fungi beside animals. Bacteria, who share the name microbe, are built quite differently."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "Most life is too small to see, and was the only life for most of the Earth's history. A single cell senses, feeds, repairs, remembers and copies. Whatever life is, all of it is already there in one cell. A virus shows that the word 'life' has no sharp edge."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "A bacterium is a marvellous chemical machine, and so is a person. Sensing and responding do not need any inner awareness, and there is no reason to think a single cell has any. On this view, awareness appears only in complex brains, and to speak of consciousness in a microbe stretches the word until the word means nothing."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.context",
+   "value": "This card says what the word microbe means. The word names a size and not a family."
+  },
+  {
+   "op": "set",
+   "path": "story.text.7",
+   "value": "'You need something solid. Think. If one single bacterium lands on a solid jelly that holds food, where can they go?'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.13",
+   "value": "'The very same. It melts only when nearly boiling, and sets firm long before it is cool. Almost no bacterium can eat agar. Walther tried it, and it worked at once. Every hospital laboratory on Earth still uses it. This morning I spread a sick child's sample on an agar plate. Tomorrow the dots will tell the doctor which medicine to give.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.18",
+   "value": "'You tell me,' said Lakshmi teacher. 'And here is something harder. Take a pinch of soil. Under my microscope I can count a hundred bacteria for every one that grows on my agar plate. The rest refuse. They want something else, and we do not know what.'"
+  },
+  {
+   "op": "set",
+   "path": "terms.5.example",
+   "value": "A typical virus is roughly 100 nanometres wide."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.why",
+   "value": "Viruses are measured in nanometres. A typical virus is roughly 100 nanometres."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.parent",
+   "value": "Expect a magnification of about 2 to 3 times with an ordinary drop. A tiny, rounder drop gives a bigger picture. Leeuwenhoek's lenses were tiny glass beads, mounted in metal plates. His best lens made things look roughly 270 times bigger, by one account."
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.opts",
+   "value": [
+    "Roughly 3",
+    "Roughly 35",
+    "Roughly 350"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.materials.0.item",
+   "value": "2 small clean plastic bottles, 250 to 500 millilitres"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.25.f",
+   "value": "I need a host cell to make any copies of me."
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.9.2",
+   "value": "They do not agree, because science has no single definition of what counts as life."
+  },
+  {
+   "op": "set",
+   "path": "experiments.2.materials.1.item",
+   "value": "3 clear plastic zip bags, or 3 clear plastic boxes with tight lids"
+  },
+  {
+   "op": "set",
+   "path": "experiments.2.schedule.6.what",
+   "value": "Look, count, and measure the widest patch again. Compare with day 5."
+  },
+  {
+   "op": "set",
+   "path": "experiments.2.safety",
+   "value": "This extra is optional and carries a small risk, so skip it if you have any doubt. Skip this extra if anyone in the home has asthma or an allergy to mould. Once sealed, a bag is never opened. Nothing is sniffed, tasted or touched. Tape the bags shut all round and label them 'do not open'. Keep them in a closed cupboard away from food, from where anyone sleeps, and out of reach of small children. At the end a grown-up puts each bag, still sealed, into the outdoor bin and washes their hands. If a bag leaks, a grown-up puts it inside a second bag, seals it and bins it. If anyone coughs, wheezes or finds it hard to breathe near the bags, move them to fresh air and ask a grown-up. For trouble breathing, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.safety",
+   "value": "A grown-up fills the bottles with warm tap water that feels comfortably warm, never hot and never boiling. Hot water kills yeast. Do not put the balloons in your mouth, and keep balloons away from children under 5. Nothing is tasted. Wash your hands afterwards. If a piece of balloon is swallowed or anyone chokes, call 112 first."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.safety",
+   "value": "Marbles and bottle caps are choking hazards for children under 5, so keep them away. A grown-up does the cutting."
+  },
+  {
+   "op": "set",
+   "path": "spotted.1.text",
+   "value": "Watch dosa or idli batter in a closed vessel overnight. Notice the bubbles and how far the batter has risen. Bacteria and yeast made the gas."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.ask.0.good.0",
+   "value": "Curd, and the word 'cultures' or 'starter' on a label."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.22.f",
+   "value": "I am a tiny alga in the sea. Together with others like me I make a large share of the oxygen in the air."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.p",
+   "value": "True or false: A yeast cell in dough eats sugar and gives off a gas that makes the dough rise."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.a",
+   "value": true
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.outcome",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.why",
+   "value": "True. Yeast is a fungus. She eats the sugar and gives off carbon dioxide, and the gas bubbles stretch the dough."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.p",
+   "value": "Draw a bacterium dividing into 2, 4, then 8 cells. Write the minutes under each step, at 20 minutes a division."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.opts",
+   "value": [
+    "They will not grow in dishes, so we know only their DNA",
+    "Scientists have no interest in them",
+    "They are too large to study"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.opts",
+   "value": [
+    "Bacteria cannot live in salt",
+    "Salt crystals are too small",
+    "Modern bacteria could have got in, so the age is uncertain"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.opts",
+   "value": [
+    "It names beings by small size, though they belong to different families",
+    "It names beings with the same DNA",
+    "It names only the ones that cause disease"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.p",
+   "value": "Fewer than one in a hundred soil microbes will grow in a dish. Most are known only from pieces of their ____."
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.p",
+   "value": "A dish starts with 5 bacteria that double every 20 minutes. How many are there after 40 minutes, if none die?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts",
+   "value": [
+    "10",
+    "20",
+    "15"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.why",
+   "value": "40 minutes is 2 doublings: 5, then 10, then 20. If you chose 15, you added 5 each time, but doubling is not adding."
+  },
+  {
+   "op": "set",
+   "path": "jokes.1",
+   "value": {
+    "j": "Why did the yeast get a promotion?",
+    "a": "She was always on the rise."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.2",
+   "value": {
+    "j": "Why did the mould do badly at maths?",
+    "a": "Her answers were all fuzzy."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.7",
+   "value": {
+    "j": "What did the mushroom say at the party?",
+    "a": "'Make some room. I am a real fun guy.'"
+   }
+  },
+  {
+   "op": "set",
+   "path": "maths.3.explain",
+   "value": "A lakh is 1,00,000 and a crore is 1,00,00,000. So 1 lakh crore is 100,000 × 10,000,000 = 1,000,000,000,000, which is 1 trillion. So 30 trillion is 30 lakh crore."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The eye's limit of about 0.1 mm. A hair about 70 micrometres. Yeast about 5, a common bacterium about 2, a red blood cell about 7, a typical virus about 0.1 micrometres. The rice-grain scale comparison.",
+    "The centimetre-long bacterium from Guadeloupe mangroves, described in 2022.",
+    "Light microscope limit about 0.2 micrometres. First electron microscope 1931, Ruska and Knoll. First clear virus pictures about 1939.",
+    "Foldscope: Manu Prakash and Jim Cybulski, the glass bead lens, the price.",
+    "Leeuwenhoek: cloth seller of Delft, no Latin, best lens about 270 times, lake water in 1674, pepper-water letter of 1676, Hooke's confirmation in 1677, signed statements from townspeople, the 1683 tooth-scraping letter and whose mouths he sampled, about 500 lenses, fewer than a dozen surviving, death in 1723, and his daughter Maria sending instruments to the Royal Society.",
+    "Two-lens microscopes around 1600 with disputed inventor. Hooke's mould drawing, 1665. Kircher's 1658 claim.",
+    "About 30 lakh crore cells in a human body, which is 30 trillion.",
+    "Bacteria dividing every 20 minutes, and more than 1.6 crore after 8 hours. Escherich, 1885.",
+    "Swimming threads turning about a hundred times a second. A bacterium comparing sugar over a few seconds. The glowing bacteria and the Hawaiian squid. Hastings and Nealson, 1970. Bassler's findings. Magnetic bacteria.",
+    "Pamela Lyon's and James Shapiro's views as stated.",
+    "Woese and Fox, 1977. Mayr's objection. Three domains proposed in 1990. Ettema's team in 2015. Imachi and Nobu's team in 2020 and the twelve years. No archaeon known to cause human disease.",
+    "Thoothukudi salt pans turning pink, and the cause. Lonar lake turning pink in 2020 and the reported cause. Archaea above 100 degrees Celsius at sea-floor vents.",
+    "Fungi closer to animals than to plants. Chitin in fungi and insects. The Oregon honey fungus at about 9 square kilometres and thousands of years old.",
+    "Hundreds of mould spores per cubic metre of indoor air. Bread mould timings. Thousands of spores in one spore ball. Packaged bread containing a mould-slowing substance.",
+    "Paramecium speed. Half of the world's oxygen from the sea. Diatoms about a fifth. The kavaru glow at Kumbalangi and the cause.",
+    "Whittaker's five kingdoms, 1969.",
+    "About one crore viruses per millilitre of sea water. Ivanovsky 1892 and Beijerinck 1898. Hankin, 1896, including that boiling destroyed the effect. Twort 1915 and d'Herelle 1917. Giant virus recognised in 2003 after eleven years filed as bacteria. Forterre's and Claverie's views.",
+    "Brock, 1966, about 70 degrees Celsius. Growth above 110 degrees. Life nearly 3 km down in South African gold mines. Atacama soil. Manikaran hot-spring microbes. Sahara dust crossing the Atlantic.",
+    "A teaspoon of soil holding about a hundred crore bacteria. A 1 followed by 30 zeros. Bar-On, Phillips and Milo, 2018: plants about four-fifths, bacteria about 35 times all animals and more than a thousand times all humans.",
+    "About 1,400 kinds of human pathogens. Geosmin and the nose's sensitivity. Coir retting by bacteria in Kerala.",
+    "Oxygen build-up about 2.4 billion years ago. Banded iron ores of Karnataka and Odisha and their age. Chisholm's discovery of the tiny sea bacterium in the 1980s. Stromatolites of about 3.5 billion years and their presence in India.",
+    "Margulis, 1967, and the fifteen rejections. Mereschkowski 1905 and Wallin in the 1920s. A liver cell's mitochondria count. Her unsupported claim about swimming threads.",
+    "Remak in the 1840s and 1850s, Virchow in 1855, and the question of credit.",
+    "Staley and Konopka, 1985. Banfield's team, 2016. About twenty thousand named kinds of bacteria. Locey and Lennon, 2016. Louca, 2019.",
+    "Akiba and Ochiai, about 1959. Lederberg and Tatum, 1946. Esther Lederberg's discoveries and credit. About 8 percent of human DNA from viruses. Doolittle, 1999.",
+    "Jain teaching on nigoda and on beings in earth, water, air and fire. Monks and nuns straining water. Varro, about 36 BCE, on swamp creatures. The Charaka Samhita on krimi too small to see. Fracastoro, 1546.",
+    "Engineered insulin from 1978. Chakrabarty's bacterium in 1971, his birthplace, and the five to four ruling in 1980. Number of household gobar gas plants in India. Mojica, Doudna and Charpentier. Schatz and Waksman. Fanny Hesse and agar in 1881. Vandana Shiva's position.",
+    "Christner, 2008. Subbarow and the first tetracycline in 1945. Tinned food heated to above 115 degrees Celsius.",
+    "Vreeland, Rosenzweig and Powers, 2000. Arrhenius 1903, Hoyle and Wickramasinghe. The Indian balloon flights of 2001 and 2005 to about 41 km. Strachan 1989 and Rook's 'old friends'.",
+    "Redi 1668, Needham in the 1740s, Spallanzani in the 1760s, Pouchet 1859, Pasteur's curved-neck flasks, Cohn and Tyndall in the 1870s, and that Pasteur used yeast broth while Pouchet used hay.",
+    "Fanny Hesse: born 1850 in the United States, unpaid illustrator, the Dutch neighbour from Java, Koch's 1882 mention without credit. Agar melting near boiling and setting at about 35 to 40 degrees Celsius. Women seaweed divers of the Ramanathapuram coast.",
+    "The Chandogya Upanishad banyan seed teaching, the Acharanga Sutra teaching and the Zhuangzi passage as paraphrased, and the date of the Zhuangzi.",
+    "The human body carrying about as many microbial cells as human cells.",
+    "The full stop holding about a lakh bacteria. The rice-grain scale (3,000 times: a hair about 20 centimetres, a child about 4 kilometres). Lakh crore equals one trillion. The share of microbial kinds that cause illness, at the lowest and highest estimates."
+   ]
+  }
+ ]
+}

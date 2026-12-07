@@ -1,0 +1,48 @@
+{
+ "unit": "sci.mind.brain-habits.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Brain cells pass signals across tiny gaps using chemicals. Dopamine is one of these. The cells that make dopamine sit in two small clusters deep in the middle of the brain. A human brain has about 86 billion nerve cells, and well under a million of them make dopamine. Yet their branches reach across large parts of the brain. Until the 1950s scientists thought dopamine was only a step in making another chemical. In 1957 Katharine Montagu in England reported dopamine in the human brain. In the same years Arvid Carlsson in Sweden showed that dopamine carries signals of its own. Carlsson won a Nobel Prize in 2000."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For centuries most thinkers in Europe held that people act because they decide to, and that a bad habit is a weakness of character. It fitted how acting feels from inside. Indian teachers had already written about impressions that actions leave in the mind, called samskara, some 1,600 to 2,000 years ago. In 1890 the American psychologist William James argued differently. He called habit the great flywheel of society, a wheel that keeps things turning the same way, and said that living creatures are bundles of habits. In 1898 Edward Thorndike timed cats escaping from boxes with latches. The cats did not have a sudden insight. Actions that were followed by escape and food slowly became quicker. Around the same years Ivan Pavlov in Russia showed that a dog's mouth waters at a sound that has come before food. In 1954 James Olds and Peter Milner found brain sites that rats would work to stimulate. In 1957 Katharine Montagu and Arvid Carlsson showed dopamine at work in the brain. People assumed dopamine was pleasure. Wolfram Schultz's recordings in the 1990s, and Kent Berridge's rats who still liked sugar without dopamine, showed that dopamine reports surprise and drives wanting. Ann Graybiel's maze recordings showed where a habit is stored."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.who",
+   "value": "William James, Edward Thorndike, Ivan Pavlov, James Olds, Peter Milner, Katharine Montagu, Arvid Carlsson, Wolfram Schultz, Kent Berridge, Ann Graybiel"
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.2",
+   "value": "In a small study at two schools in Bangladesh, bright paths and footprints painted from the toilet to the handwashing tap were reported in 2016 to raise handwashing with soap a great deal. The paint was the cue."
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "In 2016, a small study of two schools in Bangladesh used painted paths and footprints that led to the handwashing tap, as a cue. The study found that more children washed their hands."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "In 2017 Bettina Lamm tested four-year-old children of Nso farming families in Cameroon. Far more of them waited than German children of the same age, and the Nso children mostly waited calmly and still."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.parent",
+   "value": "In a large study of 96 people, missing a single day made almost no difference to how a habit formed. Say this to your child if they miss a day. The same study found that the time to feel automatic varied hugely, from about 18 days to about 254 (the longest was an estimate from the study's model). Ten days is not long enough for most habits to become automatic, so a rating of 1 to 3 on day 10 is normal. If a day is missed, write a cross and keep going."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Yoga Sutras dated roughly 1,600 to 2,000 years ago. Samskara, abhyasa and vairagya as described. Judson Brewer's mindfulness and craving reports.",
+    "Bhagavad Gita, chapter on meditation: Arjuna compares the mind to the wind, and Krishna names practice and letting go."
+   ]
+  }
+ ]
+}

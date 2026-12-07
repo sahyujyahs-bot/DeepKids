@@ -635,123 +635,243 @@
      "items": [
       {
        "f": "Bath sponge",
-       "b": "Sponge. A body full of pores, with no mouth."
+       "b": "Sponge. A body full of pores, with no mouth.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-00.jpg",
+        "credit": "Raffaele Maiorano, CC0, via iNaturalist"
+       }
       },
       {
        "f": "Glass sponge",
-       "b": "Sponge. Pores, and a skeleton of glassy needles."
+       "b": "Sponge. Pores, and a skeleton of glassy needles.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-01.jpg",
+        "credit": "Collier Sparks, CC0, via iNaturalist"
+       }
       },
       {
        "f": "Freshwater sponge",
-       "b": "Sponge. A green or brown crust full of pores, on stones in a lake."
+       "b": "Sponge. A green or brown crust full of pores, on stones in a lake.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-02.jpg",
+        "credit": "Matt Berger, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Barrel sponge",
-       "b": "Sponge. Small pores in the wall and one large opening at the top."
+       "b": "Sponge. Small pores in the wall and one large opening at the top.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-03.jpg",
+        "credit": "Robin White, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Moon jellyfish",
-       "b": "Cnidarian. A soft bell with one opening and stinging cells."
+       "b": "Cnidarian. A soft bell with one opening and stinging cells.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-04.jpg",
+        "credit": "Fraser Higgins, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Brain coral",
-       "b": "Cnidarian. Many tiny polyps with stinging tentacles, in stony cups."
+       "b": "Cnidarian. Many tiny polyps with stinging tentacles, in stony cups.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-05.jpg",
+        "credit": "Pauline Walsh Jacobson, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Sea anemone",
-       "b": "Cnidarian. A ring of stinging tentacles round one opening."
+       "b": "Cnidarian. A ring of stinging tentacles round one opening.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-06.jpg",
+        "credit": "Tom Heijnen, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Hydra",
-       "b": "Cnidarian. A tiny freshwater polyp with stinging tentacles."
+       "b": "Cnidarian. A tiny freshwater polyp with stinging tentacles.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-07.jpg",
+        "credit": "Natalie Waddell-Rutter, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Bluebottle (Portuguese man-of-war)",
-       "b": "TRAP CARD. Cnidarian. Not a jellyfish. A floating colony of polyps with long stinging tentacles."
+       "b": "TRAP CARD. Cnidarian. Not a jellyfish. A floating colony of polyps with long stinging tentacles.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-08.jpg",
+        "credit": "Jan Ebr &amp; Ivana Ebrová, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Sea fan",
-       "b": "TRAP CARD. Cnidarian. Looks like a plant. Each small bump is a polyp with stinging tentacles."
+       "b": "TRAP CARD. Cnidarian. Looks like a plant. Each small bump is a polyp with stinging tentacles.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-09.jpg",
+        "credit": "Robin White, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Garden snail",
-       "b": "Mollusc. A soft body, a creeping foot, and a shell made by the mantle."
+       "b": "Mollusc. A soft body, a creeping foot, and a shell made by the mantle.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-10.jpg",
+        "credit": "Alin, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Sea slug",
-       "b": "Mollusc. A soft body and a creeping foot, with no shell."
+       "b": "Mollusc. A soft body and a creeping foot, with no shell.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-11.jpg",
+        "credit": "Dan Schofield, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Green mussel",
-       "b": "Mollusc. A soft body between two shells made by the mantle."
+       "b": "Mollusc. A soft body between two shells made by the mantle.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-12.jpg",
+        "credit": "renjus box, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Pearl oyster",
-       "b": "Mollusc. Two shells, and a mantle that can coat a grain to make a pearl."
+       "b": "Mollusc. Two shells, and a mantle that can coat a grain to make a pearl.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-13.jpg",
+        "credit": "Thomas Irvine, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Sacred chank (sangu)",
-       "b": "Mollusc. A large sea snail with a heavy coiled shell."
+       "b": "Mollusc. A large sea snail with a heavy coiled shell.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-14.jpg",
+        "credit": "Shaunak Modi, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Cuttlefish",
-       "b": "TRAP CARD. Mollusc. Not a fish. Eight arms, two tentacles and a shell inside the body."
+       "b": "TRAP CARD. Mollusc. Not a fish. Eight arms, two tentacles and a shell inside the body.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-15.jpg",
+        "credit": "Charlotte Kirchner, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Octopus",
-       "b": "Mollusc. A soft body with a mantle, eight arms and no shell."
+       "b": "Mollusc. A soft body with a mantle, eight arms and no shell.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-16.jpg",
+        "credit": "Radu Teodoreanu, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Weaver ant",
-       "b": "Arthropod. Six jointed legs and a hard outer skeleton."
+       "b": "Arthropod. Six jointed legs and a hard outer skeleton.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-17.jpg",
+        "credit": "Sunny Joseph, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Tiger prawn",
-       "b": "Arthropod. A body in segments with many pairs of jointed limbs."
+       "b": "Arthropod. A body in segments with many pairs of jointed limbs.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-18.jpg",
+        "credit": "renjus box, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Mud crab",
-       "b": "Arthropod. Ten jointed legs and a hard shell that is shed to grow."
+       "b": "Arthropod. Ten jointed legs and a hard shell that is shed to grow.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-19.jpg",
+        "credit": "Doreen, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Jumping spider",
-       "b": "Arthropod. Eight jointed legs and a hard outer skeleton."
+       "b": "Arthropod. Eight jointed legs and a hard outer skeleton.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-20.jpg",
+        "credit": "Sunny Joseph, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Barnacle",
-       "b": "TRAP CARD. Arthropod. Looks like a shellfish. Inside is an animal with feathery jointed legs."
+       "b": "TRAP CARD. Arthropod. Looks like a shellfish. Inside is an animal with feathery jointed legs.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-21.jpg",
+        "credit": "Joseph D Kurtz, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Horseshoe crab",
-       "b": "TRAP CARD. Arthropod. Not a true crab. Jointed legs, and closer to spiders than to crabs."
+       "b": "TRAP CARD. Arthropod. Not a true crab. Jointed legs, and closer to spiders than to crabs.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-22.jpg",
+        "credit": "Firos AK, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Woodlouse",
-       "b": "TRAP CARD. Arthropod. A relative of crabs who lives on land. Seven pairs of jointed legs."
+       "b": "TRAP CARD. Arthropod. A relative of crabs who lives on land. Seven pairs of jointed legs.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-23.jpg",
+        "credit": "Mateus Godinho, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Starfish",
-       "b": "Echinoderm. Five arms, with rows of tube feet underneath."
+       "b": "Echinoderm. Five arms, with rows of tube feet underneath.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-24.jpg",
+        "credit": "wilmotsenaratne, CC0, via iNaturalist"
+       }
       },
       {
        "f": "Brittle star",
-       "b": "Echinoderm. Five thin, snaky arms round a small disc."
+       "b": "Echinoderm. Five thin, snaky arms round a small disc.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-25.jpg",
+        "credit": "Donald Davesne, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Sea urchin",
-       "b": "Echinoderm. A ball of spines with five bands of tube feet."
+       "b": "Echinoderm. A ball of spines with five bands of tube feet.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-26.jpg",
+        "credit": "portioid, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Sand dollar",
-       "b": "Echinoderm. A flat disc with a five-part pattern on top."
+       "b": "Echinoderm. A flat disc with a five-part pattern on top.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-27.jpg",
+        "credit": "Gavin White, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Sea cucumber",
-       "b": "TRAP CARD. Echinoderm. Not a plant. A soft tube with five bands of tube feet along the body."
+       "b": "TRAP CARD. Echinoderm. Not a plant. A soft tube with five bands of tube feet along the body.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-28.jpg",
+        "credit": "Carol Pereira, CC BY, via iNaturalist"
+       }
       },
       {
        "f": "Feather star",
-       "b": "TRAP CARD. Echinoderm. Looks like a fern. Feathery arms in fives, with tube feet."
+       "b": "TRAP CARD. Echinoderm. Looks like a fern. Feathery arms in fives, with tube feet.",
+       "img": {
+        "src": "media/cards/invertebrates-L5-g1-0-29.jpg",
+        "credit": "Suhel Quader, CC BY, via iNaturalist"
+       }
       }
      ]
     },

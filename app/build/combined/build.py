@@ -148,6 +148,14 @@ for _f in sorted(glob.glob(os.path.join(APP, 'content', 'khan', '*.json'))): KHA
 for _f in sorted(glob.glob(os.path.join(APP, 'content', 'explainers', '*.json'))):
     for _id, _e in json.load(open(_f))['units'].items():
         if _e.get('videos') and not KHAN.get(_id, {}).get('videos'): KHAN[_id] = _e
+# TicTacLearn English videos, added only where the video's title names the unit's topic (app/content/tictaclearn)
+# curated worksheets, experiments, activities and videos from other sites, strictly about the unit's topic (app/content/curated/*.json)
+CURATED = {}
+for _f in sorted(glob.glob(os.path.join(APP, 'content', 'curated', '[!_]*.json'))):
+    for _id, _x in json.load(open(_f))['units'].items():
+        for _k in ('videos', 'links'): CURATED.setdefault(_id, {}).setdefault(_k, []).extend(_x.get(_k, []))
+TICTAC = {}
+for _f in sorted(glob.glob(os.path.join(APP, 'content', 'tictaclearn', '*.json'))): TICTAC.update(json.load(open(_f))['units'])
 for f in sorted(glob.glob(os.path.join(APP, 'content', 'units', '*', '*.json'))):
     if f.endswith(('.art.json', '.photos.json', '.models.json')): continue
     u = json.load(open(f)); t = TL.get(u['id']); CUR = CURS.get(u['id'].split('.')[0], {})
@@ -170,13 +178,16 @@ for f in sorted(glob.glob(os.path.join(APP, 'content', 'units', '*', '*.json')))
             if not any(x['j'].startswith(q[:30]) for x in u['jokes']):
                 u['jokes'].append({"j": q + ('?' if ans else ''), "a": ans, "src": ik})
     # free Khan Academy videos that teach the same concept (app/content/khan), shown after the unit's own three
+    u['links'] = u.get('links', []) + [l for l in CURATED.get(u['id'], {}).get('links', []) if l['url'] not in {x.get('url') for x in u.get('links', [])}]
     kv = KHAN.get(u['id'], {}).get('videos', [])
+    for x in TICTAC.get(u['id'], {}).get('videos', []) + CURATED.get(u['id'], {}).get('videos', []):   # none twice, nor one the unit already has
+        if x['youtube'] not in {y.get('youtube') for y in kv + u['videos']}: kv.append(x)
     if kv: u['khan'] = [{"title": x['title'], "channel": x['channel'], "youtube": x['youtube'], "mins": x['mins'], "why": x['matches'] + (" Pitched older: best watched together." if x['pitch'].startswith('older') else "")} for x in kv]
     # the full unit is its own file (app/units/<id>.json, loaded when opened); data.json keeps a small index entry
     os.makedirs(os.path.join(APP, 'units'), exist_ok=True)
     json.dump(u, open(os.path.join(APP, 'units', u['id'] + '.json'), 'w'), ensure_ascii=False, separators=(",", ":"))
     sub0 = SUB.get(u['id'], {})
-    data['units'][u['id']] = {"id": u['id'], "title": u['title'], "topic": t['name'], "subtopic": sub0.get('name', ''), "parts": unit_parts(u), "req": bool(sub0.get("chapters")), "jokes": [[j.get("j", ""), j.get("a", ""), j.get("src", "unit")] for j in u.get("jokes", [])], "buy": [{"item": b.get("item", ""), "kind": b.get("kind", ""), "url": b.get("url", ""), "used_in": b.get("used_in", []), "plan": b.get("plan", "")} for b in u.get("buy", [])], "order": SUBI.get(u["id"], 9999), "games": unit_games(u), "summary": {"text": u['summary']['text']}, **({"warm": u["warm"]} if u.get("warm") else {}), "song": u.get('song', {}),
+    data['units'][u['id']] = {"id": u['id'], "title": u['title'], "topic": t['name'], "subtopic": sub0.get('name', ''), "parts": unit_parts(u), "req": bool(sub0.get("chapters")), "jokes": [[j.get("j", ""), j.get("a", ""), j.get("src", "unit")] for j in u.get("jokes", [])], "order": SUBI.get(u["id"], 9999), "games": unit_games(u), "summary": {"text": u['summary']['text']}, **({"warm": u["warm"]} if u.get("warm") else {}), "song": u.get('song', {}),
                               "pic": card_pic(u.get('img') or {}), "v": hashlib.md5(json.dumps(u, sort_keys=True).encode()).hexdigest()[:10]}
     ref = {"id": u['id'], "title": u['title']}
     # 1. the unit is a lesson like any other: search, browse and related links find it through data['items']
@@ -215,6 +226,10 @@ for f in sorted(glob.glob(os.path.join(APP, 'content', 'units', '*', '*.json')))
 for i, x in data['units'].items():
     if not x.get('pic'):
         x['pic'] = next((y['pic'] for j, y in data['units'].items() if y.get('pic') and j.rsplit('.', 1)[0] == i.rsplit('.', 1)[0]), '')
+# the curriculum's own links for each unit (what it builds on, where it goes deeper, what it connects to), only to units that exist
+for i, x in data['units'].items():
+    L = {k: [j for j in SUB.get(i, {}).get(src, []) if j in data['units'] and j != i] for k, src in (('pre', 'prerequisites'), ('deep', 'go_deep'), ('wide', 'go_wide'))}
+    if any(L.values()): x['links'] = {k: v for k, v in L.items() if v}
 # a class-plan topic with no unit at its own class links to the units its board chapters link to (so it gets their picture)
 CU = {i['k']: (i.get('c') or {}).get('units', []) for i in data['items']}
 STOP = {'where', 'from', 'came', 'what', 'with', 'their', 'that', 'this', 'world', 'stories'}
@@ -258,12 +273,11 @@ for _id in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)
 print('units:', len(data['units']))
 # the welcome slides before log-in: one list (app/content/welcome.json), also copied next to the website's sign-in page
 data['welcome'] = json.load(open(os.path.join(APP, 'content', 'welcome.json')))
-# songs: lyrics, chords, sheet music (ABC) and the backing track, embedded so the artifact can play them too
-import base64
+# songs: lyrics, chords and sheet music (ABC) go in data.json; the backing track is a file (media/songs/<id>.mp3) the player fetches when it is played
 data['songs'] = {}
 for f in sorted(glob.glob(os.path.join(APP, 'content', 'songs', '*.json'))):
-    sg = json.load(open(f)); mp3 = f[:-5] + '.mp3'; abcf = f[:-5] + '.abc'
-    if os.path.exists(mp3): sg['audio'] = 'data:audio/mpeg;base64,' + base64.b64encode(open(mp3, 'rb').read()).decode()
+    sg = json.load(open(f)); abcf = f[:-5] + '.abc'
+    if os.path.exists(os.path.join(APP, 'content', 'media', 'songs', sg['id'] + '.mp3')): sg['audio'] = f"media/songs/{sg['id']}.mp3"
     if os.path.exists(abcf): sg['abc'] = open(abcf).read()
     data['songs'][sg['id']] = sg
 print('songs:', len(data['songs']))

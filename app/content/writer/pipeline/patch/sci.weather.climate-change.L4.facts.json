@@ -1,0 +1,35 @@
+{
+ "unit": "sci.weather.climate-change.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Kochi and Leh are in the same country, under the same Sun. Kochi gets many times more rain than Leh, and Leh's winter nights are far below freezing. Why are two places so different, year after year? You learn to tell weather from climate, test with a torch why the Sun heats some lands more, and meet what shapes a climate. Then you visit India's climate regions and the monsoon, and look carefully at how the Earth's climate is changing and why."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "Today in Chennai it may be raining. That is weather, and it can change by the afternoon. Chennai also has a climate. It is hot for most of the year, and a big share of its rain comes from October to December. That pattern holds year after year, though no two years are the same. Weather is what you dress for in the morning. Climate is what you build a house for. To know a climate, people measure the weather every day for decades and look for what keeps coming back."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.perspectives.0.who",
+   "value": "The world's weather offices, working together"
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "A wind off the sea is wet. A wind off a desert is dry. From June to September, winds blow onto India from the south-west, across thousands of kilometres of ocean. They reach Kerala around the first of June and spread north. These months give India about three-quarters of its whole year's rain. From October the winds turn and blow from the north-east. Over land they are dry. But they cross the Bay of Bengal on the way to Tamil Nadu and pick up water. They give Chennai a big share of its rain, mostly from October to December."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.0",
+   "value": "A flight from Delhi to London and back adds about as much carbon dioxide for one passenger as an average person in India adds in many months."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.3.f",
+   "value": "Chennai gets a big share of its rain between October and December, when the winds turn. Which cause explains it?"
+  }
+ ]
+}

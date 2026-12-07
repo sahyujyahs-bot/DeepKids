@@ -1,0 +1,25 @@
+{
+ "unit": "sci.sound.doppler-and-shock.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.examples.0",
+   "value": "A mosquito's whine is often between 400 and 600 wing beats a second, so that many waves reach you each second."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In 1938 Herbert Ives and G. R. Stilwell in the United States measured the light from fast-moving hydrogen atoms, looking both along and against their motion. The two shifts were not quite equal and opposite. The small difference matched Einstein's prediction. Ives himself did not accept relativity and explained the result in a different way."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Checked 2026-12-03: unverified after two searches, that rockets launched from Sriharikota pass the speed of sound about a minute after lift-off (text says 'roughly a minute').",
+    "Checked 2026-12-03: unverified after two searches, that the Tejas top speed is a fixed figure (sources give Mach 1.6 or 1.8; text says only that it is supersonic)."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

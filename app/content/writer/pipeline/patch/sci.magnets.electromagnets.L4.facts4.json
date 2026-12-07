@@ -1,0 +1,15 @@
+{
+ "unit": "sci.magnets.electromagnets.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For more than 2,000 years, people in India, China and Greece knew both the lodestone and the spark from rubbed amber. They saw no link between them. In 1600 the English physician William Gilbert tested them side by side and declared them different. Rubbed amber attracts any light thing, and a lodestone attracts only iron. That fitted every test of the time, and for 200 years it was taught as settled. There were hints. From the 1600s, sailors reported that lightning had reversed a ship's compass. In 1735 a doctor in Yorkshire reported that knives and forks in a struck house had become magnets. In 1820, in Copenhagen, Hans Christian Ørsted joined a circuit during a lecture and saw a compass needle beside the wire swing aside. Within months, André-Marie Ampère in Paris had shown that a coil of wire acts as a magnet. In about 1824, William Sturgeon, a self-taught former soldier, wound a wire round an iron horseshoe and made the first electromagnet. In 1831, Michael Faraday, once a bookbinder's apprentice, made a current with a moving magnet. In the 1860s, James Clerk Maxwell joined it all in one theory."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": []
+  }
+ ]
+}

@@ -178,5 +178,9 @@
  "setup.p1.3": {
   "src": "media/img/sci.habitats.lands-and-lives.L5/setup.p1.3.webp",
   "drawn": true
+ },
+ "summary": {
+  "src": "media/img/sci.habitats.lands-and-lives.L5/summary.webp",
+  "credit": "ProfessorX · Public domain · Wikimedia Commons"
  }
 }

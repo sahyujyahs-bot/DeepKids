@@ -1,0 +1,270 @@
+{
+ "unit": "sci.mind.sense-of-self.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.materials.1.item",
+   "value": "12 sheets of A4 paper, about 21 by 30 centimetres, such as the blank sides of used pages"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Seat your child at the table, so that the child's shoulder is straight behind the spot where the fingertip will rest. The hidden hand is palm up under the table. Find a comfortable resting place for the index fingertip, about 20 to 28 centimetres in from the front edge of the table. Stick a small square of paper tape on the underside there, like a sticker. Measure with the ruler how far the sticker is from the front edge of the table, and write that number as F. Measure how far it is from the table's left edge, and write that number as L. Now make a corner guide on the table top from two strips of paper tape. Tape the first strip along the front edge of the table. Tape the second strip straight away from you, with its edge L minus 10 centimetres from the table's left edge. A sheet pushed into this corner has its front edge on the table's front edge. Its left edge is exactly 10 centimetres to the left of the point above the sticker."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "The point above the sticker is 10 centimetres from the left edge of the sheet and as far from the front edge as you measured. Check this with the ruler before you start, because the whole test rests on it. If your table has drawers or a thick frame, use a large carton lying on its side, with the paper on top and the hand inside. If your child is left-handed, swap the hands. If L is less than 10 centimetres, move the sticker a little to the right. Lay each sheet with its long side running away from you. Do not tell your child where the true spot is. The fingertip touches the underside of the table, and that touch may help the brain keep the map true. So the drift may be small, or absent. That is a real result."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "Measure the straight-line distance, with the ruler laid from the dot to the cross. If you saw a sheet slip while your child was marking, repeat that try."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.ask.0.q",
+   "value": "A membrane is a gate, not a wall. What went through the gate here?"
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.3.parent",
+   "value": "Some children feel nothing from the trick, and that is a good result. It tells us that people differ. Never tease a child who did not feel it, or a child who did. Next time, try Round 2 first and Round 1 second, to see if the order matters."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.8",
+   "value": "Playing alone: play as one strain, and let a stranger place marks by rolling a die twice, once for the row and once for the column. If the stranger's square is not allowed, roll again. If the stranger has no allowed square at all, the stranger passes. Try to beat your score next time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.concept",
+   "value": "Plant roots may tell family from strangers, and plant scientists argue about this"
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.context",
+   "value": "This card shows sponge cells, who sense each other by touch and by molecules on their surface, recognising their own kind and rebuilding a body."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "A sponge is an animal who lives fixed to rocks in water. She has no head and no nerves, yet her cells sense each other by touch. In 1907 the American biologist H. V. Wilson squeezed a living red sponge through fine silk cloth into sea water. The sponge came apart into single cells and small clumps. Within hours the cells crawled together. Within days they had rebuilt small working sponges. Then Wilson mixed the cells of two species of different colours. The cells sorted themselves, each joining only their own kind. Every cell carried molecules on its surface that fitted the molecules of the cell's own species, and no other."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Shut your eyes and touch your nose. You found it without looking, because sensors in your muscles and joints report every stretch and bend to the brain. The English scientist Charles Sherrington named this sense proprioception in 1906. The brain joins these reports with sight and touch into one running map of the body. The map is not a stored picture. It is rebuilt every moment from fresh signals. When a limb stays still and unseen, fewer signals arrive, and the map of that limb can begin to drift, though not equally in everyone. One small movement brings it back. The Hidden Hand Test in this lesson measures that drift in centimetres."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.context",
+   "value": "A result that upset the neat list of 'self-aware' animals. Both sides agree on what the fish did and disagree on what the result means."
+  },
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "A few seconds ago that spit was you. In the tumbler, most people feel that it has become something else. Nothing in the spit changed. What changed was which side of a line it was on. Every living being draws a line like this between 'me' and 'not me'. A bacterium does this, a banyan does this, and your blood does this millions of times a day. Today you will test your own line and then see where the line came from."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.text",
+   "value": "Many animals with a nervous system that have been tested cancel out some of the sensations caused by their own movements."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Around 1900 the German scientist Paul Ehrlich studied how the body's defences attack germs. He was sure of one thing: a body would never attack itself. He called the idea a horror. It was believable, because a body that destroyed its own cells would make no sense, and nobody had seen it happen. The belief lasted fifty years. In the 1940s Peter Medawar in England studied why burned airmen rejected skin from donors, and showed that rejection was an act of the defence system. In 1949 Macfarlane Burnet in Australia proposed that the body learns 'self' early in life. In 1953 Medawar, Rupert Billingham and Leslie Brent showed that mice exposed to foreign cells before birth later accepted grafts from that donor. So 'self' was learned, and what is learned can be learned wrongly. In 1956 Noel Rose, a researcher in the United States, found that rabbits could be made to attack their own thyroid gland. His senior colleague Ernest Witebsky at first refused to believe it. In 1961 Jacques Miller found where the learning happens, in the thymus. In 1994 Polly Matzinger asked whether 'self' was the right question at all."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Hidden Hand Test your hand never moved. Usually the marks made after two still minutes lie farther from the fingertip than the first marks, and one wiggle of the fingers brings them close again. If your own marks did not drift, that is a result too. It may show how well the touch of the table held your map in place. Either way, the map is kept true by fresh signals. A bacterium finds their middle in a similar way, by proteins that never stop sweeping from end to end. So a living being does not hold a finished picture of where 'me' is. Each one keeps working out 'me', moment by moment, for as long as they live."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "Every self in this lesson turned out to be an activity: a membrane pumping, proteins sweeping, defence cells being tested, a brain redrawing a hand. Every one of these selves also depends on what is outside the line. That is plain biology. It also loosens the feeling that 'I' am a sealed thing facing a world of other sealed things. The Advaita view goes one step further. It says that awareness is the ground from which every cell, every being and every line between them arises, and that each self is that one ground drawing an edge in itself for a while. Many scientists and several traditions do not accept this last step, and one such view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "Your sense of where you are is rebuilt every moment from signals, and so is your body from food, air and water. So 'I' is not like a statue. It is like a tune that is being played. The tune is real, and it is there only while the playing goes on."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "The drifting hand map and the ever-replaced atoms fit this closely. Neither the teaching nor the science has found a fixed part to point to. They are answering different questions, one about freedom from suffering and one about how bodies work."
+  },
+  {
+   "op": "set",
+   "path": "story.text.3",
+   "value": "At two hundred and twelve she met a woman sweeping leaves, with a name badge that said Gowramma."
+  },
+  {
+   "op": "set",
+   "path": "buy.0.why",
+   "value": "The Hidden Hand Test needs 12 sheets of A4 size, and the activities need small slips. About ₹30 to ₹80."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.opts.2",
+   "value": "Neither has found one fixed part, though they ask different questions"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.why",
+   "value": "The teaching says that no fixed self can be found in body, feelings or thoughts. Science has not found one fixed part either. One asks about freedom from suffering, and the other asks how bodies work."
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.a",
+   "value": "'I am not lost. I just have no idea where I am.'"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7",
+   "value": {
+    "j": "Why did the lichen never feel lonely?",
+    "a": "There were always two of them, and sometimes three, if you counted the yeast."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.j",
+   "value": "What did the hidden hand say after two still minutes?"
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.1",
+   "value": [
+    "An ant colony can be counted as one being by some biologists.",
+    true,
+    "Wheeler called a colony a superorganism in 1911, and others disagree."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.4",
+   "value": [
+    "Mitochondria are descendants of bacteria that moved into larger cells long ago.",
+    true,
+    "They still carry a small loop of DNA of their own."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.8",
+   "value": [
+    "Electric fish cancel out their own electric pulses.",
+    true,
+    "The brain sends a copy of each command to the sensing areas."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.9",
+   "value": [
+    "A grove of aspen trees in Utah can be one plant joined by roots.",
+    true,
+    "It has about 47,000 trunks."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8",
+   "value": {
+    "t": "truefalse",
+    "p": "The first lasting kidney transplant was between identical twins, whose markers matched.",
+    "a": true,
+    "why": "True. Identical twins share the same markers, so the defence cells did not attack. It happened in Boston in 1954.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14",
+   "value": {
+    "t": "write",
+    "p": "Mitochondria descend from bacteria that moved into larger cells long ago. Are they 'you' or guests? Give one reason.",
+    "lines": 3,
+    "a": "Answers vary. A good answer gives a rule, such as 'they are inside every cell and made with my genes' or 'they came from other beings'. It admits that another rule gives a different answer.",
+    "why": "The question has no single answer, because it depends on the rule we choose for what counts as one being.",
+    "outcome": 6
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "Peter Medawar saw a second skin graft from the same donor rejected faster than the first. What does this show?",
+    "opts": [
+     "Skin grows back faster the second time",
+     "The body remembers what it has met",
+     "The donor's markers changed"
+    ],
+    "a": 1,
+    "why": "The second graft was rejected faster because the defence cells remembered the first. Rejection is an act of the defence system and not of the skin.",
+    "outcome": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5",
+   "value": {
+    "t": "write",
+    "p": "The helper in the Hidden Hand Test never says whether a mark is near. What could go wrong if the helper did?",
+    "lines": 3,
+    "a": "Your child might shift later marks to please the helper or to copy a hint. The marks would then show the helper's words, not the body's own map.",
+    "why": "A fair test keeps hints out, so that only the thing being tested changes the result.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9",
+   "value": {
+    "t": "mcq",
+    "p": "A bacterium survives a virus and adds a piece of the virus's DNA to its CRISPR store. What does this do for its daughter cells?",
+    "opts": [
+     "They are protected against the same virus",
+     "They cannot divide",
+     "They lose their tags"
+    ],
+    "a": 0,
+    "why": "The stored piece lets the cell recognise and cut that virus, and the daughter cells inherit the store. It is a written memory of a past attacker.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3",
+   "value": {
+    "t": "write",
+    "p": "A friend says your marks drifted because your arm was tired, not because it was still. How could you test that?",
+    "lines": 3,
+    "a": "Compare marks after two still minutes with marks after two minutes of small wiggles. If tiredness caused the drift, both would drift. If stillness caused it, only the still one would.",
+    "why": "A fair test changes one thing, here stillness, and keeps the rest, here the time and the tired arm.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": 15,
+   "item": {
+    "term": "Sea squirt",
+    "meaning": "A small sea animal that lives fixed to rocks and boats and filters water. Some kinds grow in flat colonies.",
+    "example": "Two colonies of star sea squirt fuse if they share a form of one marker gene, and keep a scar between them if they do not.",
+    "art": "A flat colony of small star shapes on a rock under water."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Hidden Hand Test: proprioceptive drift of a still, unseen hand, which may be small when the fingertip touches the table. Dodda Alada Mara: managed by whom is not stated in the story. Ehrlich 'pupil' link for Witebsky removed."
+  }
+ ]
+}

@@ -1,0 +1,379 @@
+{
+ "unit": "sci.story-of-universe.dark-matter-and-energy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "intro.hook",
+   "value": "A friend hides some coins under a paper tent on one end of a see-saw made from a ruler. You may not lift the tent. Could you still say how many coins are there?"
+  },
+  {
+   "op": "set",
+   "path": "intro.art",
+   "value": "A ruler balanced on a pencil with three coins on one end and a small paper tent on the other."
+  },
+  {
+   "op": "set",
+   "path": "terms.22.example",
+   "value": "A hidden coin under the paper tent is a hypothesis for why the ruler tips. You can test it by adding coins."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.title",
+   "value": "The Hidden Coins See-saw: how many coins are under the paper?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.question",
+   "value": "A secret stack of coins sits under a paper tent on a ruler see-saw. You may not lift the tent. Can you work out how many coins are hidden, only from what the see-saw does?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.predict",
+   "value": "Before you add any coins, guess how many are hidden and say why you think so. Then guess where a stack of only two coins would have to sit to balance them, or whether it could balance at all, and say why."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.fair_test",
+   "value": "The same ruler, pencil, paper tent and coins are used every time. The hidden stack always sits at the 5 centimetre mark and the visible stack is built at the 25 centimetre mark. Only the number of hidden coins changes between rounds. Three rounds are done with different hidden numbers, because one round can be a fluke."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.results_table.3",
+   "value": "Where 2 coins balanced (cm from the pencil, or 'too short')"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.3.item",
+   "value": "a small square of thin paper, about 8 by 8 centimetres, folded into a tent that covers a stack of 5 coins"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.3.qty",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.setup.1.art",
+   "value": "A small paper tent over a stack of coins at the 5 centimetre mark, and nothing at the 25 centimetre mark."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.setup.1.caption",
+   "value": "2. A helper hides 1 to 5 coins under a paper tent at 5 centimetres."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Rest the ruler across the pencil at its 15 centimetre mark. Slide it a little until it sits level with nothing on it. Check that the pencil is exactly under the 15 centimetre mark."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.say",
+   "value": "Today we will count coins we cannot see. First the see-saw must be level with nothing on it. Why does it matter that it starts level?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.kid",
+   "value": "Balance the ruler on the pencil. Check that it is level with nothing on it."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "The paper tent weighs far less than one coin, so it does not matter. If the ruler will not settle, use a flat-sided pencil or tape the pencil down, and accept 'nearly level'. Make sure the pencil is exactly at the 15 centimetre mark."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.do",
+   "value": "Round 1. The child looks away. A helper puts 1 to 5 coins in a stack under the paper tent at the 5 centimetre mark. The helper writes the number on a paper and hides it. The child guesses and gives a reason. Then the child builds a stack at 25 centimetres, one coin at a time, until the ruler is level. Count the coins."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.say",
+   "value": "There are some coins under the tent. How many? Why do you think so? Now add coins one at a time, and watch the ruler."
+  },
+  {
+   "op": "append_text",
+   "path": "experiments.0.flow.2.do",
+   "text": " If the stack would have to sit beyond the end of the ruler, write 'too short' and try 4 coins instead."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.say",
+   "value": "Two coins are not the same as the hidden coins. Where must they sit to balance them? Nearer the pencil, or farther away? Try it."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.kid",
+   "value": "Take the coins off. Guess where a stack of two coins will balance. Slide it until the ruler is level. If two coins are not enough, try 4."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.ask",
+   "value": [
+    {
+     "q": "If the visible stack has fewer coins than the hidden stack, where must it sit?",
+     "good": [
+      "Farther from the pencil than the hidden stack.",
+      "A coin farther from the pencil pulls down harder, so fewer coins need a longer lever."
+     ]
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "If the hidden number is 1 or 2, two coins balance on the ruler. They sit 5 centimetres from the pencil for 1 hidden coin, and 10 for 2. If it is 3, two coins would have to sit at the very end of the ruler, 15 centimetres out, which is too far for a stack to stay on. If it is 4 or 5, they would have to sit beyond the end. In those cases write 'too short' and use a stack of 4 coins instead. It balances 3 hidden coins at 7.5 centimetres, 4 at 10 and 5 at 12.5. Work out the hidden number as the distance of the balancing stack, times its coins, divided by 10. The hidden stack is 10 centimetres from the pencil."
+  },
+  {
+   "op": "append_text",
+   "path": "experiments.0.flow.3.do",
+   "text": " If two coins are too few, use 4."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "Both tests should agree to within one coin. If they do not, check where the pencil sits and whether the stacks sit exactly on the marks. The helper should choose three different numbers over the three rounds."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.do",
+   "value": "Round 3. A third hidden number, different from rounds 1 and 2. Do both tests. Then lift the tent, count the coins, and compare with your working in all three rounds."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.kid",
+   "value": "Round 3. Do both tests. Then lift the tent and check."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.parent",
+   "value": "Lift the tent only after the child writes the final answer. Real astronomers cannot lift the tent, so they must trust their reasoning. Say that."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.backup",
+   "value": "If the ruler will not settle on a round pencil, use a flat-sided pencil or tape the pencil down. Accept 'nearly level'. If you have no thin paper, use a small, light plastic bag as the cover."
+  },
+  {
+   "op": "set",
+   "path": "warmup.4",
+   "value": {
+    "q": "In the Hidden Coins test, why must the ruler be level before any coins go on?",
+    "a": "So that any tipping comes only from the coins."
+   }
+  },
+  {
+   "op": "set",
+   "path": "buy.1",
+   "value": {
+    "id": "b-cups",
+    "item": "Thin paper or newspaper, a few sheets",
+    "kind": "material",
+    "why": "To fold a light cover for the hidden coins. Almost free.",
+    "url": "https://www.amazon.in/s?k=thin+paper+sheets",
+    "used_in": [
+     "e1"
+    ],
+    "plan": "Use a page from an old notebook or a newspaper."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "buy",
+   "after": "end",
+   "item": {
+    "id": "b-home",
+    "item": "Cotton thread, sticky tape and a clear plastic water bottle",
+    "kind": "material",
+    "why": "Thread and tape for the magnet project and challenge, and to tape the pencil down for the see-saw. The bottle is the lens in the bending-light test. About ₹30 to ₹60 in all.",
+    "url": "https://www.amazon.in/s?k=cotton+thread+and+tape",
+    "used_in": [
+     "e1",
+     "e2",
+     "p1",
+     "ch1"
+    ],
+    "plan": "Use thread from a sewing box, any tape, and a clean plastic bottle from the kitchen."
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.results_table.2",
+   "value": "What the words look like (same, wider, flipped left to right)"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.ask.0.good.0",
+   "value": "They look wider, then they may flip left to right."
+  },
+  {
+   "op": "append_text",
+   "path": "challenges.0.flow.0.parent",
+   "text": " Use a fridge magnet or a bar magnet. Do not use tiny strong magnets: if a child swallows more than one, they can be dangerous."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "How could astronomers weigh Mars without touching it?",
+    "opts": [
+     "By the colour of its surface",
+     "By the age of its rocks",
+     "By how fast and how far away a moon goes round it"
+    ],
+    "a": 2,
+    "why": "A moon's speed and distance tell how strongly Mars pulls on it, and that gives the mass of Mars. Colour and age do not.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "An astronomer measures how fast a star at the edge of a galaxy goes round. What else must she know to work out how much matter lies inside its path?",
+    "opts": [
+     "The star's colour",
+     "How far the star is from the centre",
+     "The star's age"
+    ],
+    "a": 1,
+    "why": "The pull needed for a given speed depends on the distance as well as on the matter. Speed and distance together give the matter inside the path. Colour and age do not.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "Two teams measure the speeds in one galaxy and agree. A third team gets a different answer. What is the best next step?",
+    "opts": [
+     "Look for a mistake in any of the three, and measure again",
+     "Ignore the third team, since two teams agree",
+     "Average all three and stop"
+    ],
+    "a": 0,
+    "why": "A disagreement is a clue. It may be a hidden error in one measurement, or it may be something new. Ignoring it or averaging it away throws the clue out.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "spotted.0.text",
+   "value": "At a park, try a see-saw with a friend, or with a school bag on one side. When the two sides carry different weights, the side with more weight has to sit nearer the middle. That is the Hidden Coins idea."
+  },
+  {
+   "op": "set",
+   "path": "spotted.0.art",
+   "value": "A see-saw level, with a school bag close to the pivot and a child far out on the other side."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.1",
+   "value": "Computer models of the universe grow galaxies in the right places and at the right times. They only do so when unseen matter is included to pull the gas together."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "The name misleads. Dark matter is not black stuff. A black cloud blocks the light behind it, and we would see its outline. As far as any test can tell, light goes straight through it. A better name might be 'transparent matter'. Could it be ordinary matter that is hard to see, such as cold gas, dim dead stars or planets with no sun? Astronomers searched for these for years. They found some, but not nearly enough. And the old light sets a limit on the total amount of matter made of atoms. So most scientists think dark matter is not made of atoms at all."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "If dark matter particles pass through the Earth, once in a long while one might bump an atom. To notice so rare a bump, a detector must be shielded from everything else. So these experiments sit deep underground, under a mountain or in an old mine, where rock blocks other particles from space. Large detectors filled with very cold liquid xenon have run for years in Italy, the United States and China. They have grown ever more sensitive. None has seen a clear signal. The largest particle machine, the Large Hadron Collider, has not made any dark matter particles either."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "Zwicky's result looked odd to astronomers of his day, and few followed it up. Being ignored is not the same as being wrong."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.2",
+   "value": "In 1955 Amal Kumar Raychaudhuri of Calcutta published an equation. It shows that the gravity of ordinary matter always pulls nearby paths closer together. That is one reason why a speeding up was such a shock."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "Physicists can calculate the energy of empty space from the theory of particles. The answer is enormously larger than what is measured. It may be the worst mismatch between theory and measurement in physics."
+  },
+  {
+   "op": "append_text",
+   "path": "explanations.16.description",
+   "text": " A word of care: science has no final definition of 'space'. We use it for the room in which things sit and move, and physicists still argue about what space is."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "It is easy to come away thinking that scientists have discovered two mysterious substances. That is not quite what happened. They made measurements that do not fit what was expected. The outer stars were too fast. Light bent too strongly. The oldest light had patches. Exploding stars looked too dim. Those measurements are solid and repeated. Then they gave names to whatever would explain them. Nobody has held dark matter or dark energy, or seen either directly. They are not proven things. They are the best current labels for two real gaps in what we understand."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.text",
+   "value": "The faintest dwarf galaxies show the largest gap between their mass and their light."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.text",
+   "value": "The farther away a galaxy is, the faster it moves away from us."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of the 1900s astronomers assumed that the light of a galaxy shows where its matter is. It was a natural idea, since light was all they could measure, and it worked for the solar system. Fritz Zwicky's 1933 result on a galaxy cluster was treated as an oddity. In the 1970s the case built from several sides at once. Vera Rubin and Kent Ford measured flat speeds across the discs of galaxies. Radio astronomers, among them Morton Roberts and Albert Bosma, followed hydrogen gas far beyond the last stars and found the speeds still flat. In 1973 Jeremiah Ostriker and James Peebles used a computer to show that a thin disc of stars is unstable. It would fall apart, unless it sits inside a large round mass. In 1974 two groups argued separately that galaxies are about ten times heavier than their light suggests. One was led by Ostriker, and one by Jaan Einasto in Estonia. By about 1980 most astronomers accepted that the light does not show where most of the mass is."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.wrong_idea",
+   "value": "That the visible light of a galaxy shows where its matter is. It was believable because bright things are the only things a telescope shows. In the solar system, the bright Sun really does hold nearly all the matter."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.context",
+   "value": "This is the leading idea about dark energy, and it is under strain from new measurements."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.against",
+   "value": "The oldest light, found in 1965, and the way far galaxies differ from near ones do not fit a universe that has always looked the same. Later versions needed ever more special additions."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.4.q",
+   "value": "Fritz Zwicky saw the puzzle in 1933 and was ignored for forty years. Vera Rubin could not study astronomy at Princeton because she was a woman. What does it cost science when people are not listened to?"
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "You are made of atoms, and atoms are about one-twentieth of what the universe holds. You belong to the part that light can touch, which is the only part we know of that can see and be seen. Knowing this, you can ask what else about yourself is real and does not show."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "This lesson is unusual, because its main finding is a gap. People measured carefully and learned that the seen world rests in a much larger unseen one. That is a fact about galaxies, and it also points somewhere. What appears is not the whole of what is, and the part that does not appear is doing most of the holding. Some traditions go one step further and say that consciousness is the ground that everything arises from, the seen and the unseen alike. Physics does not say that dark matter or dark energy is that ground, and nobody should claim that it does. Many scientists do not take this step at all, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "Gargi, a woman philosopher, asks what the whole world is woven upon. Then she asks what that is woven upon, and she keeps asking. At last Yajnavalkya answers that space itself is woven upon the imperishable. It is not seen, and it is the seer."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "The Charvakas held that only what the senses meet directly can be trusted as knowledge. They warned that reasoning from effects to unseen causes often goes wrong. On their view, speaking of invisible matter because stars move fast is the kind of leap to be wary of. Nothing about ourselves should be built on it. Many scientists today would add that an unknown is only a job not yet done, and carries no deeper message."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0.text",
+   "value": "Measurements of galaxy speeds, bent light and the oldest light agree that ordinary matter is about 5 per cent of the universe."
+  },
+  {
+   "op": "insert",
+   "list": "playtest.verify",
+   "after": "end",
+   "item": "Added in review: a cylinder bottle lens flips words left to right and not upside down; the stack positions for the see-saw (2 coins at 5 and 10 cm for 1 and 2 hidden; 4 coins at 7.5, 10, 12.5 cm for 3, 4, 5 hidden) were worked by hand; Vera Rubin could not apply to Princeton's astronomy graduate programme (verify the wording); Gargi's questions in the Brihadaranyaka Upanishad are paraphrased"
+  }
+ ]
+}

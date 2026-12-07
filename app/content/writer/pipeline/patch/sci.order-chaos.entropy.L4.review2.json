@@ -1,0 +1,20 @@
+{
+ "unit": "sci.order-chaos.entropy.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.p",
+   "value": "100 coins have 1 followed by 30 zeros of rows. Shaken each second for the universe's age, what share do you try?"
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Hold your palm close to your cheek and feel the heat leaving you. Put your hand on your chest and feel your breath. Take five slow breaths. Breathing in, think: taking in. Breathing out, think: giving away. Then look at one made thing. Ask what was spent to make it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.1.explanation",
+   "value": "The second law has the same kind of truth as a simple fact. If you throw a tumbler of water into the sea, you cannot get the same tumbler of water out again. It is a matter of numbers, and not an absolute ban."
+  }
+ ]
+}

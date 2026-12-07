@@ -1,0 +1,5 @@
+{"unit": "sci.sound.doppler-and-shock.L5", "ops": [
+{"op": "set", "path": "videos.0", "value": {"title": "The Doppler Effect explained visually", "channel": "ScienceClic English", "mins": 3, "youtube": "Ur3F-JLdq_Q", "why": "To see waves crowd up in front of a moving source and stretch out behind it, as a drawing."}},
+{"op": "set", "path": "videos.1", "value": {"title": "What is REDSHIFT?", "channel": "Astronomic", "mins": 3, "youtube": "ikgRZt1BSyk", "why": "To see how a shift in the light of a distant galaxy tells us that the galaxy is moving away."}},
+{"op": "set", "path": "videos.2", "value": {"title": "The sonic boom problem - Katerina Kaouri", "channel": "TED-Ed", "mins": 6, "youtube": "JO4_VHM69oI", "why": "To see why a plane faster than sound makes a cone of shock waves, and how engineers try to make the boom quieter."}}
+]}

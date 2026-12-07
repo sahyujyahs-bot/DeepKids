@@ -1,0 +1,552 @@
+{
+ "unit": "sci.states.expanding-when-hot.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.examples.2",
+   "value": "The Eiffel Tower in Paris is made of iron. It stands more than 10 centimetres taller on a hot summer day than on a cold winter day."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "A child bouncing between a brick wall and a soft curtain drifts towards the curtain as the bouncing gets harder."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.definition",
+   "value": "Heat is energy passing from a hotter thing to a cooler thing, as when water at 60 degrees Celsius heats a lid at 25 degrees Celsius. Temperature is the number that says how hot a thing is, measured in degrees Celsius."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "In everyday talk people say that a jar lid 'grows when warm'. Warm is how a thing feels to your skin. What passes from the hot water into the lid is heat, so heat is the word science uses. Energy is the bigger idea behind heat. Physicists can calculate energy very exactly, and the number always adds up the same before and after a change. That is how they use the word. But science has no final answer to what energy is. You are allowed to find this strange and to ask about it. Such questions are how science grows."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "A steel tumbler and a wooden spoon in the same room are at the same temperature. Yet the steel feels colder, because steel takes heat from your hand faster."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.definition",
+   "value": "When a steel lid and a glass jar are heated, the lid grows more than the glass neck, so the lid fits more loosely."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.2",
+   "value": "An aluminium pan grows nearly twice as much as a steel pan of the same size when both are on the same heat."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.definition",
+   "value": "A gas that is free to expand grows by about 0.37 percent of its size at 0 degrees Celsius for each degree it is heated. This is true of air and of nearly every other gas."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.0.who",
+   "value": "Jacques Charles, a French scientist and balloonist, in about 1787"
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.definition",
+   "value": "Glass passes heat slowly. When very hot liquid touches one side of a thick glass, that side expands at once. The other side is still cold and has not grown."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.0.who",
+   "value": "Cooks in many Indian homes"
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.definition",
+   "value": "An expansion gap is a space left on purpose between two parts of a long structure. Each part can then grow in heat without pushing on the next."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Walk along a flyover and you may find a metal strip across the road with teeth like two combs pushed together. That is an expansion gap. On a hot afternoon the teeth slide closer, and on a cold night they slide apart. Many bridges also rest on rollers or sliding pads at one end, so that the end is free to move. On older railway lines each rail is joined to the next by a flat steel bar called a fishplate. There is a gap of a few millimetres between the rail ends. The clack-clack of a train is the sound of wheels crossing those gaps."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.1.explanation",
+   "value": "Weld the rails into lengths of a kilometre or more and clamp them very firmly to heavy sleepers. The rail is not allowed to grow. It is fixed down at a chosen middle temperature. So it pushes in summer and pulls in winter, and the track is built strong enough to hold both."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "A power line is heated by the current in it as well as by the Sun. It hangs lowest on hot afternoons, when many fans and coolers are running."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.definition",
+   "value": "In a shrink fit, a metal part is made slightly too small. It is heated until it has grown enough to slip on, then cooled so that it shrinks and grips."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.1",
+   "value": "Factories fit steel rings onto wheels and gears onto rods. They heat the outer part, or chill the inner part, and let the two come to the same temperature."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.0.explanation",
+   "value": "They held that heat is an unseen fluid, which they named caloric. When caloric soaks into a thing, it pushes the particles apart, as water swells a sponge. This explained expanding so well that most scientists accepted it for decades."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.definition",
+   "value": "Two old Indian schools of thought, Vaisheshika and Nyaya, both held that things are made of tiny parts. They disagreed about how heat changes a thing."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "A raw clay pot is dark. After firing, the pot is red. Thinkers in India asked what the heat had done. Followers of the sage Kanada, in the Vaisheshika school, said that heat reaches the smallest parts of the clay. It changes them one by one. On their view the pot comes apart into its smallest parts in the fire and is built again. Thinkers of the Nyaya school answered that the pot is porous. Heat can enter it and change the whole pot while it stays one pot. They reasoned without instruments, many centuries ago."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.perspectives.1.explanation",
+   "value": "The pot stays one pot all through the firing. So the heat must change the whole pot at once, entering through its fine pores."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.perspectives.2.explanation",
+   "value": "Firing drives water out of the clay and makes its particles join in new ways. The red comes from iron in the clay joining with part of the air. The particles of modern chemistry are not the same as the smallest parts of the old schools. Still, the question the schools asked was a real one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.description",
+   "value": "From 1889, the world's metre was the length of one special metal bar kept near Paris. The makers knew that the bar would change with heat. So the rule said that the metre was the length of that bar at 0 degrees Celsius, the temperature of melting ice. At any other temperature the bar was not exactly one metre. Careful steel measuring tapes today are marked for use at 20 degrees Celsius. Since 1983 the metre has been fixed by how far light travels in a tiny fraction of a second. That does not depend on any bar."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "In 1896 the Swiss physicist Charles Édouard Guillaume tested many mixes of iron and nickel. He found that a mix with about 36 percent nickel expands roughly a tenth as much as steel. He named it invar, and he received the Nobel Prize in Physics in 1920 for this work."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "A pendulum is a weight swinging on a rod, and a longer rod swings more slowly. Clockmakers in the early 1700s found their best clocks losing time in summer. John Harrison built a pendulum from rods of two metals. They were arranged so that one metal's growth lifted the weight as much as the other's lowered it. His clocks then kept time through the seasons."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.for",
+   "value": "If cold water holds a growing share of open, ice-like patches, that would explain why it takes up more room as it cools. Some measurements of very cold water fit this picture."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We treat 'bigger' as meaning 'more', and we treat a thing's size as a fixed fact about it, like its name. That habit makes each thing look finished and closed off. The test shows the same amount of air at several sizes. Each size is set by the heat passing between the air and the water around it."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_this_world",
+   "value": "Nothing in the world keeps one size. A bridge, a wire, the sea and the air all grow and shrink as heat passes between them. So the world is less like a set of finished objects and closer to one constant movement. In it, each thing's size depends on its neighbours."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0.text",
+   "value": "The particles of every solid, liquid and gas are always moving. Their motion gets less as the temperature falls. Physicists have cooled matter to a tiny fraction of a degree above the lowest possible temperature, and they still find some motion left."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.why_open",
+   "value": "Laboratory tests found no cracking in dry rock, and outdoor sensors on boulders did record cracking that follows the Sun. Nobody has yet measured how much of a rock's breaking over thousands of years comes from the Sun's heat alone. Water, salt and living beings also break rock."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.3.why_open",
+   "value": "Materials that hardly expand, such as invar, exist but cost far more than steel. Chemists are still looking for ways to mix shrinking and growing materials. The result must be strong, cheap and steady over a wide range of temperatures."
+  },
+  {
+   "op": "set",
+   "path": "terms.5.example",
+   "value": "Steel grows by about 12 millionths of its length for each degree Celsius. So a metre of steel grows by only a hair-thin amount for each degree."
+  },
+  {
+   "op": "set",
+   "path": "maths.1.why_maths",
+   "value": "A steady number pattern lets marks be put at equal steps along a thermometer tube. Readings between the marks can then be worked out."
+  },
+  {
+   "op": "set",
+   "path": "maths.4.problem",
+   "value": "Asha says a rail twice as long grows twice as much. She says a rail heated twice as much also grows twice as much. How many times as much does a rail grow that is twice as long and heated twice as much?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.a",
+   "value": "Answers vary. A strong answer says why the terrace changes size and weighs a trade-off. It gives a way to deal with the cost, such as soft filler in the gaps."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.a",
+   "value": "The lake would freeze from the bottom up, and could freeze solid. Fish and other water beings would have no liquid water to live in. The ice would also not form a lid that slows the cooling below it."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.a",
+   "value": "Good points: fewer joints, a smoother and quieter ride, and less wear. Costs: the rail cannot grow freely, so it pushes in summer and pulls in winter. The clamps and sleepers must be very strong to stop buckling."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.14.a",
+   "value": "Answers vary. A good question is open. One example is why water takes up the least room at about 4 degrees Celsius. Another is how much the Sun's heat cracks rocks. A good start is a test that changes one thing and is repeated."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.p",
+   "value": "Six flyover sections each grow 3 millimetres in the heat. How many millimetres of gap do they need in all?"
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Fill a steel tumbler with cool tap water and give it to your child. Say: 'Hold the tumbler in both hands and close your eyes. Feel the cool on your palms. Heat is leaving your hands and going into the steel and the water. Stay still for ten slow breaths. Now notice your breath. The air going in at your nose is cool. The air coming out is hotter, because your body has given it heat. For ten more breaths, just notice heat going out of you and coming into you.' Afterwards ask: 'Where does your body stop, for heat?'"
+  },
+  {
+   "op": "set",
+   "path": "roots.ask.0",
+   "value": "Is how big a thing is a fact about the thing alone, or about the thing and what is around it?"
+  },
+  {
+   "op": "set",
+   "path": "big_questions.5",
+   "value": {
+    "q": "Water breaks the rule near freezing, and life in cold lakes depends on that. Is this luck, or does it tell us something about how living beings and water fit together?",
+    "kind": "big",
+    "hint": "Ask what we mean by luck, and what would count as evidence either way."
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.kid",
+   "value": "Put the bottle in the fridge. Blow up a balloon once and let it down. Then draw your guess for both bowls and say why."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.do",
+   "value": "A grown-up fills one deep steel bowl with hot water, hot but never boiling. The other bowl gets cold tap water and a handful of ice. Put the bowls side by side on the floor."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.kid",
+   "value": "Ask a grown-up to fill one bowl with hot water. The other gets cold water and ice. Stay back until they say it is safe."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.parent",
+   "value": "Run the hot tap until the water is hot. Never use boiling water. If you have no hot tap, use hot water from a flask, and let it stand open for a few minutes until it stops steaming strongly. If you have neither, use the coin backup in the next step, which needs no hot water. If you have a thermometer, hot water of about 50 to 60 degrees Celsius is enough. The water should reach the bottle's shoulder."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Take the bottle out of the fridge, remove its cap and stretch the balloon over the mouth at once. A grown-up holds the bottle by the neck and stands it in the hot bowl for 2 minutes, with the water reaching its shoulder. Stand a ruler beside the balloon and read its height. Write the answer in the table."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "The balloon should lean and then stand up, perhaps as tall as a hand. If it only wobbles, the air was not cold enough or the water was not hot enough, so run hotter tap water and try again. A backup needs no hot water. Take the chilled bottle, open, and wet its rim with a drop of water. Lay a flat coin over the mouth (keep coins away from children under 5) and cup both hands round the bottle for a minute. The coin should click as the warming air expands and escapes. The click is the evidence."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Hot water can scald in a second. Only a grown-up fills, carries and moves the hot water, and uses water that is hot but never boiling, because boiling water softens a plastic bottle. Keep balloons and any burst pieces away from children under 8, who can choke on them. Keep the bowls on the floor or a low steady table. Use steel bowls and plastic, never glass. Wipe up spills at once."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.2.item",
+   "value": "wide steel bowls or vessels, deep enough to cover the bottle up to its shoulder"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.do",
+   "value": "Fill the bottle to the brim with cool tap water. Colour it with a few drops of food colouring or a spoon of turmeric. Press the clay firmly round the straw, about a third of the way down. Push the straw's lower end into the water. Press the clay down into the neck, so no air can get past. The water should rise a little way up the straw. Stick a strip of tape on the straw at the water level, to make the first mark."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.kid",
+   "value": "Fill the bottle with coloured water to the top. Push the straw through the clay. Press the clay into the neck. Stick tape on the straw where the water stands."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.kid",
+   "value": "Draw the straw as it will look in each bowl. Say why."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.do",
+   "value": "A grown-up fills a steel bowl with hot water, hot but never boiling. The grown-up stands the bottle in it, with the water reaching its shoulder, for 3 minutes. Stick a new strip of tape on the straw at the new level. Measure how far above the first mark it is."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.parent",
+   "value": "The water should climb several centimetres up the straw within a minute or two. The bottle itself grows a little too, but the water grows more, so the water level still rises. Hold the bottle upright by the neck, as a small bottle may float. If the water reaches the top of the straw, lift the bottle out at once and stay in the bowl for less time next time. With no hot tap, use hot water from a flask that has stood open for a few minutes, never boiling."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.do",
+   "value": "A grown-up holds the jar upside down and runs hot tap water over the lid only, for about 30 seconds. Turn it so the water reaches all round."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.kid",
+   "value": "Wait until a grown-up says it is safe. Then turn the lid with a dry cloth. Try again when it has cooled."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.parent",
+   "value": "Let your child try, and do not correct the guess. If the lid opens easily, a grown-up screws it on harder, or uses a jar that has been closed for a long time."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.parent",
+   "value": "If you have no hot tap, skip this activity and do Shake the dal instead. Some water will touch the glass rim, which is fine with hot tap water. Never use boiling water on a jar. Use a dry cloth to hold the lid, because it is now hot."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.context",
+   "value": "In this activity you shake a heap of dal on a tray, gently and then harder. It models what heat does to the particles of a solid."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.context",
+   "value": "In this activity you go on a short walk with a grown-up. You look for places where builders left room for things to grow, and draw what you find."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.do",
+   "value": "With a grown-up, choose three things to look for. Pick from: a toothed gap on a flyover, lines between slabs, rail joints at a station, a wire between poles, or tile lines. If you cannot go out, look from a window or at photos, or at tiles and door frames at home."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.kid",
+   "value": "Tape the string between two chairs. It should hang in a small curve. Guess what happens if it gets a little longer."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.0.do",
+   "value": "Put the two chairs about 1 metre apart. Tape the string to the top of each chair back. It should hang in a small curve, with only a few centimetres of drop at the middle."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.1.do",
+   "value": "Hold a ruler upright at the middle. Measure how far the string hangs below the line between the two chair backs. Write it in the table."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.context",
+   "value": "In this project you freeze water in a marked cup overnight and measure how far the ice rises above the mark. Then you melt it to see the level come back."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.do",
+   "value": "In the morning, take the cup out, holding it with a cloth. Look at the ice. Measure how far it rises above the line, in millimetres, and write it down. Then drop an ice cube in the bowl of cool water. See how much of it stays above the surface."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "Do not correct the guess. Make sure the freezer is cold and the cup stands flat. If you miss a day, nothing is lost: the ice stays as it is in the freezer, so measure it when you can."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.2.parent",
+   "value": "The ice melts over several hours. Wipe the plate if it drips. If you cannot look the next morning, look whenever you can: once the ice has melted the level stays the same, apart from a little that dries away."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.context",
+   "value": "This is a design problem. A model bridge deck of cardboard strips must stay flat and carry a toy car. Its ends are pushed together, as if heat made the bridge grow."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.kid",
+   "value": "Build a deck with room to grow. Push a stack 1 centimetre closer, then roll the car across."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.do",
+   "value": "Now design a deck that handles the push. Try one of the usual ideas. Leave a gap between strips, overlap two strips so they slide, or rest one end on pencils as rollers. Build it, push a stack 1 centimetre closer, and test with the car."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.3.do",
+   "value": "Try a creative idea of your own. Try a zigzag fold, a loop, or a hinge made of tape on one side. Test it in the same way."
+  },
+  {
+   "op": "set",
+   "path": "buy.5.plan",
+   "value": "A grown-up can instead run the hot tap for a minute. That water is hot but not boiling."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.2",
+   "value": "Start with the train waiting beside the track, just before square 1, and the heat bar empty."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.0.do",
+   "value": "Cut out the twelve cards, the track and the heat bar. Shuffle the cards and stack them face down. Put the paper train beside the track, just before square 1."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.0.kid",
+   "value": "Cut out the cards, the track and the heat bar. Shuffle the cards. Put the train just before square 1."
+  },
+  {
+   "op": "set",
+   "path": "games.0.setup.1.caption",
+   "value": "2. Put the paper train beside the track, just before square 1. The heat bar starts empty."
+  },
+  {
+   "op": "set",
+   "path": "games.0.setup.1.art",
+   "value": "A paper counter beside the start of the track and an empty heat bar beside it."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items",
+   "value": [
+    {
+     "f": "RAIL. A railway line crosses a place with very hot summers and very cold winters. Another line crosses a place where the weather changes little. Where must the builders leave the bigger gaps? A) The place where the weather changes little. B) The place with big swings. C) Both the same.",
+     "b": "B. The more the temperature swings, the more the rail grows and shrinks, so it needs more room."
+    },
+    {
+     "f": "ROAD. Concrete roads are laid in slabs with thin lines between them. Why? A) The lines make the road look neat. B) The lines save cement. C) Each slab has room to grow in the heat.",
+     "b": "C. In the heat each slab grows a little. Without the lines it would push on its neighbours and crack."
+    },
+    {
+     "f": "TUMBLERS. Two steel tumblers are stuck one inside the other. A grown-up warms the outer one and cools the inner one. Why might this free them? A) The outer one grows and the inner one shrinks. B) Both grow the same. C) The inner one grows more.",
+     "b": "A. The outer tumbler expands and the inner one contracts, so there is room between them."
+    },
+    {
+     "f": "BALLOON. Why does a hot-air balloon rise? A) Heating adds more air. B) The hot air has expanded, so the same space holds less air. C) Hot air is heavier.",
+     "b": "B. When air expands, the same balloon holds less air, so it is lighter than the cool air outside it."
+    },
+    {
+     "f": "WIRE. Two electricity wires hang on a hot afternoon, one between poles close together and one between poles far apart. Which grows more in length? A) The same. B) The short one. C) The long one.",
+     "b": "C. For the same heating, the longer wire grows more, so it hangs lower."
+    },
+    {
+     "f": "STEAM PIPE. A pipe that carries hot steam has a big loop in it. Why? A) The pipe grows when hot, and the loop flexes. B) Steam needs a longer way round. C) The loop is for decoration.",
+     "b": "A. As the pipe grows, the loop bends a little and takes up the growth."
+    },
+    {
+     "f": "FREEZER. A plastic bottle filled to the brim with water, with its cap on, goes into the freezer. What is likely? A) Nothing changes. B) The bottle may bulge or split. C) The water shrinks into a smaller lump.",
+     "b": "B. Water takes up more room as ice, so a full capped bottle can split."
+    },
+    {
+     "f": "ARGUE IT. A new railway can use rails with gaps, or long rails that are welded and clamped firmly. Which would you choose, and why? A) Gaps. B) Welded and clamped. C) Another way.",
+     "b": "There is no wrong answer here. Both are used. Gaps give the rail room but the joints wear out. Clamping avoids that but needs very strong fixing. Give one reason, and do not add a heat mark."
+    },
+    {
+     "f": "DENTED BALL. A table tennis ball has a small dent. A grown-up dips it in hot water for a minute. What might happen? A) The dent gets deeper. B) Nothing at all. C) The dent may pop out.",
+     "b": "C. The air inside expands and pushes the dent out. Never try this with a cracked ball."
+    },
+    {
+     "f": "FOOTBALL. A football is pumped up in a warm room and left outside on a cold night. What is it like in the morning? A) Harder. B) Softer. C) The same.",
+     "b": "B. The air inside contracted as it cooled, so it pushes less hard on the walls."
+    },
+    {
+     "f": "CLACK. On an older railway line, a train goes clack-clack. What makes that sound? A) The engine. B) The wind. C) The wheels crossing the small gaps between rails.",
+     "b": "C. The gaps let each rail expand. Long welded rails have almost no gaps, so the ride is quieter."
+    },
+    {
+     "f": "ICE IN A DRINK. Ice cubes dropped in a drink often crack with a loud sound. Why? A) The outside heats and expands before the middle does. B) Cold squeezes the ice. C) Air bubbles escape.",
+     "b": "A. The outside of the cube warms and expands while the middle is still cold, so the two layers pull and the cube cracks."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.3",
+   "value": {
+    "t": "mcq",
+    "p": "A steel tumbler and a wooden spoon lie in the same room all night. A thermometer reads both the same. Why does the steel feel colder to your hand?",
+    "opts": [
+     "The steel really is colder than the wood",
+     "The steel takes heat from your hand faster",
+     "The wood gives out heat"
+    ],
+    "a": 1,
+    "why": "Heat leaves your hand into whatever takes it faster. Steel takes heat from your skin faster than wood does, so your skin tells you 'colder'. The temperatures were the same. If you chose the first, remember that the thermometer read both the same.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "quiz.5",
+   "value": {
+    "t": "mcq",
+    "p": "A builder sets a steel rod inside concrete on a bridge. Suppose steel grew ten times more than concrete in summer. What could happen?",
+    "opts": [
+     "The steel would push hard and could crack the concrete",
+     "Nothing, because concrete holds the steel still",
+     "The concrete would shrink to fit the steel"
+    ],
+    "a": 0,
+    "why": "Different materials grow by different amounts. A rod that grew much more than the concrete would push on it with great force. Steel and concrete grow by nearly the same amount, which is why they can be used together. If you chose nothing, remember that a blocked, growing thing pushes hard.",
+    "outcome": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.2",
+   "value": {
+    "t": "truefalse",
+    "p": "A steel rail has no steel added to it at noon. It is still longer at noon than at dawn.",
+    "a": true,
+    "why": "True. The rail's particles jiggle harder in the noon heat and sit a little further apart, so the same rail takes up more room. Nothing is added when a thing expands.",
+    "outcome": 1
+   }
+  },
+  {
+   "op": "set",
+   "path": "spotted.2.text",
+   "value": "Look at an overhead wire between two poles from the pavement, never near it. Notice how it hangs in a curve, and how much lower it is on a hot afternoon than in the early morning."
+  },
+  {
+   "op": "set",
+   "path": "spotted.5.text",
+   "value": "On a hot afternoon, or as the evening cools, listen for small ticks and pings from a tin roof, a metal door or a water pipe. Some of these sounds can come from metal growing or shrinking as it heats and cools."
+  },
+  {
+   "op": "set",
+   "path": "jokes.0",
+   "value": {
+    "j": "What did the stuck lid say after its hot bath?",
+    "a": "'Ahh, I feel so much looser!'"
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.4",
+   "value": {
+    "j": "What did the fish say to the ice on top of the lake?",
+    "a": "'Thanks for floating. You are a roof over my head!'"
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.6",
+   "value": {
+    "j": "Why did the particles in the hot spoon ask for more space?",
+    "a": "They were jiggling so hard that they kept bumping into each other."
+   }
+  },
+  {
+   "op": "set",
+   "path": "story.text.2",
+   "value": "Anbu watched the string. 'Akka, the hoop is too small,' he said. 'The string does not reach. It is short by a finger.' 'A finger and a little,' said Muthulakshmi. 'I made it so.' 'But then it will not go on.' 'Today's hoop will not go on,' she said. 'The hoop I am about to make will. Same iron.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.9",
+   "value": "'What holds it?' he asked. 'Its own cold size,' said Muthulakshmi. 'Cold, this iron is a finger smaller than the wheel. The wheel will not let it get there. So the iron squeezes, day and night, for twenty years. That squeeze is my nail.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.3",
+   "value": "She and her helper Saravanan laid the hoop on a ring of coconut shells and wood, and lit it. The children were sent to stand by the tamarind tree, ten big steps away. The iron glowed only a dull red, and the air above it shook."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

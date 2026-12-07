@@ -1,0 +1,55 @@
+{
+ "unit": "sci.ecology.populations.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a very long time, people who wrote about nature held that it keeps a balance. Each kind of animal stays at about the same number, year after year. It fitted what most people saw. The sparrows and the deer of one's own village seemed to be there in about the same numbers every year. In 1923 a young English zoologist named Charles Elton was on his way back from the Arctic. In a bookshop in Norway he bought a book about Norwegian mammals that he could hardly read. With a dictionary he made out an account of 'lemming years'. Every three or four years, these small animals swarmed in huge numbers and then nearly vanished. Elton wondered if the same happened elsewhere. He turned to the records of the Hudson's Bay Company. Since the 1700s it had bought furs from trappers in Canada, many of them Cree, Dene and other First Nations people. The yearly fur counts rose and fell in waves about ten years long. In 1930 Elton wrote that the balance of nature does not exist and perhaps never has. Ecologists still argue about what drives the waves."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.0",
+   "value": "Virahanka, in about the 7th century CE, described this pattern. So did Gopala and Hemachandra, in the 12th century CE. They were counting ways to arrange long and short syllables in verse."
+  },
+  {
+   "op": "set",
+   "path": "terms.17.example",
+   "value": "When rabbits eat every seedling, no roots are left to hold the soil, and the wind carries the soil away."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.concept",
+   "value": "The myxoma virus, and the woman who pushed to try the virus"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "The lesson's science shows support and harm tangled together. The virus kills rabbits, yet a virus who kills too well soon has nobody left to travel in. Each lasts only in a form the other can survive."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "Mark Williamson's 'tens rule' of 1996 estimates that about one introduced species in ten settles. About one in ten of those becomes a problem. Tame rabbits lived in Australia for seventy years before 1859 without spreading."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "In the Biligiri Rangana hills of Karnataka, lantana spread after yearly fires were stopped. The Soliga people and craft workers now cut the stems. They make furniture and life-sized elephants from them."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.0.why_open",
+   "value": "The rabbits keep getting tougher and some forms of the virus have become deadlier in new ways. Nobody can say whether this ends, cycles, or goes on."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Practise one round. Roll the die once for each rabbit on the Red, Blue 3, Blue 2 and Blue 1 plates. On a 4, 5 or 6, a mosquito carries the virus. Take one healthy bean and give her a slip of the same colour as the rabbit who rolled. Set her to the side as a new sick rabbit. New sick rabbits do not roll in this round. When everyone has rolled, do this in order. Move every rabbit on Red to the bowl, because the fierce virus kills after one round. Move every rabbit on Blue 1 to the bowl. Move Blue 2 to Blue 1, and Blue 3 to Blue 2. Last, put the new red rabbits on Red and the new blue rabbits on Blue 3."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.do",
+   "value": "Do trial 1. For Patch A, repeat this for each of the four years. Put 6 beans on plate A, let the three rats roll one after another, and write the seeds left. Put the leftover beans in the bowl. For Patch B, put all 24 beans on plate B, let the three rats roll one after another, and write the seeds left. Then put all 24 beans back in a pile and do trials 2 and 3 in the same way."
+  }
+ ]
+}

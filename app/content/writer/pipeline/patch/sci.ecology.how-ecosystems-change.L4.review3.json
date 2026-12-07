@@ -1,0 +1,15 @@
+{
+ "unit": "sci.ecology.how-ecosystems-change.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.12.examples.2",
+   "value": "In the 1990s the scientist Vibhu Prakash counted vultures at Bharatpur in Rajasthan and saw them collapse. In 2004 a team led by Lindsay Oaks showed that diclofenac was the cause."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "In 1979 Jadav Payeng began planting bamboo, and then trees, on a bare sandbar of the Brahmaputra near Jorhat in Assam. The forest is reported to cover several hundred hectares now. Elephants and deer visit."
+  }
+ ]
+}

@@ -483,13 +483,17 @@
      "items": [
       {
        "f": "Mangoes and jackfruit piled up on the fruit cart",
-       "b": "Summer"
+       "b": "Summer",
+       "img": {
+        "src": "media/cards/seasons-L2-g2-0-00.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Frogs croaking all night by the puddles",
        "b": "Monsoon",
        "img": {
-        "src": "media/cards/seasons-g2-0-01.jpg",
+        "src": "media/cards/seasons-L2-g2-0-01.jpg",
         "credit": "Viral joshi, CC BY, via iNaturalist"
        }
       },
@@ -501,7 +505,7 @@
        "f": "Gulmohar trees covered in red flowers",
        "b": "Summer",
        "img": {
-        "src": "media/cards/seasons-g2-0-03.jpg",
+        "src": "media/cards/seasons-L2-g2-0-03.jpg",
         "credit": "Sindhu Haridas, CC BY, via iNaturalist"
        }
       },
@@ -511,11 +515,19 @@
       },
       {
        "f": "Kites fill the sky over Ahmedabad for Uttarayan",
-       "b": "Winter"
+       "b": "Winter",
+       "img": {
+        "src": "media/cards/seasons-L2-g2-0-05.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Neer mor, cool buttermilk, given out at a street stall in Madurai",
-       "b": "Summer"
+       "b": "Summer",
+       "img": {
+        "src": "media/cards/seasons-L2-g2-0-06.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Peacocks dancing with their tails spread",
@@ -531,7 +543,11 @@
       },
       {
        "f": "The fan on full speed all night",
-       "b": "Summer"
+       "b": "Summer",
+       "img": {
+        "src": "media/cards/seasons-L2-g2-0-09.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Green moss growing on the building wall",
@@ -539,19 +555,35 @@
       },
       {
        "f": "Pongal rice boiling over in a new pot in Tamil Nadu",
-       "b": "Winter"
+       "b": "Winter",
+       "img": {
+        "src": "media/cards/seasons-L2-g2-0-11.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Yellow konna flowers for Vishu in Kerala",
-       "b": "Summer"
+       "b": "Summer",
+       "img": {
+        "src": "media/cards/seasons-L2-g2-0-12.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Hot roasted corn sold under an umbrella",
-       "b": "Monsoon"
+       "b": "Monsoon",
+       "img": {
+        "src": "media/cards/seasons-L2-g2-0-13.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Sweaters and blankets out of the cupboard",
-       "b": "Winter"
+       "b": "Winter",
+       "img": {
+        "src": "media/cards/seasons-L2-g2-0-14.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "The koel calling 'koo-oo' from the trees",
@@ -563,7 +595,11 @@
       },
       {
        "f": "Snake boat races on the backwaters of Kerala",
-       "b": "Monsoon"
+       "b": "Monsoon",
+       "img": {
+        "src": "media/cards/seasons-L2-g2-0-16.jpg",
+        "credit": "drawn for DeepKids"
+       }
       },
       {
        "f": "Groundnut chikki and til laddoos for Makar Sankranti",

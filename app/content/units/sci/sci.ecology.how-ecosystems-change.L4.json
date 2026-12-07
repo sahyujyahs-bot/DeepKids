@@ -1,0 +1,3077 @@
+{
+ "id": "sci.ecology.how-ecosystems-change.L4",
+ "title": "How ecosystems change and heal: how bare ground becomes a forest, and how a few kinds of living beings hold a whole community together",
+ "level": 4,
+ "summary": {
+  "text": "In 1883 a volcano near Java burnt and buried every living being on an island. Fifty years later the island was covered in forest, and nobody had planted one tree. Who arrived first, who followed, and how did they get there? In this lesson you follow bare ground as it becomes grass, scrub and forest, and you meet the arguments about where that change ends. You also find out why removing one kind of being, such as a starfish, a fig tree or an elephant, can change many other lives.",
+  "art": "Four panels of the same hillside: bare grey ash, then mosses and ferns, then shrubs with a bird, then tall forest with a hornbill flying over."
+ },
+ "intro": {
+  "hook": "Find a crack in a wall, a pavement or a balcony floor where a small plant is growing. If you cannot find one today, remember one you have seen. Nobody planted that plant. So how did they get there, and what are they growing in?",
+  "text": "A crack holds a pinch of dust and a little rain. A seed came on the wind, or in a bird's dropping, and found enough to start. When that plant's leaves fall, the crack will hold a little more soil. Then a bigger plant can start. You are looking at the first steps of something that, given a hundred years and no sweeping, could become a wood. Today you find out how that happens, and who keeps a living community together once it has formed.",
+  "art": "A crack in a grey pavement with a tiny fern and a seedling growing in the crack, and an ant walking past."
+ },
+ "outcomes": [
+  "I can describe the stages by which bare ground becomes a forest, and name who usually arrives first.",
+  "I can explain how each stage changes the ground and so makes room for the next.",
+  "I can explain why the change is faster where soil and seeds are already present.",
+  "I can say what a keystone species is and give the evidence from the starfish experiment.",
+  "I can describe what elephants, tigers, fig trees and vultures each do for their communities, and say where the evidence is strong or thin.",
+  "I can explain why a grassland is a full ecosystem and not a forest that failed to grow.",
+  "I can give both sides of a real argument about how to help a damaged place recover."
+ ],
+ "explanations": [
+  {
+   "concept": "An ecosystem is a community of living beings together with their place, and what lives there depends on what happened before",
+   "status": "defined",
+   "definition": "An ecosystem is all the living beings of a place together with the soil, water, air and sunlight of that place, each acting on the others.",
+   "description": "A pond is water, mud and sunlight. A pond is also the algae, snails, dragonfly young, frogs and bacteria who live there. Each acts on the others, and all of them act on the water and the mud. Scientists call the whole of this an ecosystem. An ecosystem can be as small as the water held in a tree hollow, or as large as the Western Ghats. Nobody can draw an exact edge round one. An ecosystem also has a history. Which beings live there today depends on who arrived earlier, and on the fires, floods and droughts of the past. So two hillsides with the same soil and rain can hold different communities.",
+   "examples": [
+    "A banyan tree is an ecosystem for fig wasps, barbets, mynas, squirrels, bats, ants and the fungi in the bark.",
+    "The British scientist Arthur Tansley first used the word 'ecosystem' in print in 1935. By the usual account, his younger colleague Roy Clapham suggested the word.",
+    "The puddle that forms in the same dip every monsoon has algae, mosquito young and water beetles within days."
+   ],
+   "perspectives": [
+    {
+     "who": "Arthur Tansley, in 1935",
+     "explanation": "Tansley argued that living beings cannot be studied apart from the soil, water and weather they live in. The whole system is the thing to study. He chose a word that sounds like physics, because he wanted to stop people describing a forest as if it were one giant living being."
+    },
+    {
+     "who": "The Tolkappiyam, the old Tamil book of grammar and poetry",
+     "explanation": "The Tolkappiyam describes several kinds of land, each called a tinai. For each land the book lists the season, the trees, the birds, the animals, the water, the people's work and the mood of its poems. A place and those who live there are named as one thing. Scholars date the book very differently. Some place it before the common era and some a few centuries after. About two thousand years ago is a rough guide, and it was long before the word 'ecosystem'."
+    }
+   ],
+   "art": "A pond drawn as a cut-away, with arrows joining sunlight, algae, a snail, a frog, mud and bacteria in a web, and a dotted outline that fades at the edges.",
+   "context": "This card says what an ecosystem is, and that every ecosystem carries a history."
+  },
+  {
+   "concept": "Succession: bare ground fills with life in a rough order, as the island of Krakatau showed",
+   "status": "defined",
+   "definition": "Succession is the change in the community of a place over time, as some kinds of living beings arrive and others are replaced.",
+   "description": "In August 1883 the volcano Krakatau, between Java and Sumatra, exploded. The islands that remained were buried in hot ash many metres deep. By all the evidence, no plant or animal on them lived through the blast. Nine months later a visiting scientist searched one island and reported a single small spider. After three years, a botanist found a thin film of blue-green bacteria on the ash, and ferns and a few grasses. After about fourteen years there was tall grassland with a few small trees and shrubs. After about fifty years the island was under closed forest. Nobody had planted anything. This change, from bare ground to a full community, is called succession. The arrivals came in a rough order, and that order is seen in many places.",
+   "examples": [
+    "The spider probably arrived by air. Young spiders of many kinds let out a silk thread and sail on the wind.",
+    "The first plants on Krakatau came as light spores on the wind and as seeds that float in sea water, such as coconuts.",
+    "Fig trees arrived later, as seeds in the droppings of birds and fruit bats who flew about 40 kilometres across the sea.",
+    "Today the islands hold more than two hundred kinds of plants. That is still fewer than the forests of nearby Java.",
+    "In this lesson 'life' means living beings, from lichens to elephants. Scientists have no single agreed definition of life, and a few cases, such as viruses, sit on the edge."
+   ],
+   "perspectives": [],
+   "one_view": "The record of who arrived on Krakatau was kept by visiting scientists over many decades, and nobody disputes the main outline.",
+   "art": "An island shown four times in a row with dates: grey ash with one spider, ash with ferns, grassland with young trees, and dense forest.",
+   "context": "This card introduces succession through a real island where the change was recorded from the first year."
+  },
+  {
+   "concept": "On bare rock the first arrivals make the first soil, and this takes centuries",
+   "status": "defined",
+   "definition": "Primary succession is succession that starts where there is no soil at all, such as new lava, bare rock or fresh sand.",
+   "description": "Bare rock holds no water and offers nothing to a root. So who can live there? The first to settle are usually blue-green bacteria, lichens and mosses. A lichen is a partnership. A fungus builds the body and holds water, and tiny green algae inside make food from sunlight. Lichens cling to bare rock and release weak acids that slowly loosen grains of the rock. Dust catches in them. When parts of a lichen die, they mix with the dust. That mixture is the first thin soil. Mosses and small ferns root in it and add more. This work is very slow. A layer of soil as thick as your finger can take several hundred years to form.",
+   "examples": [
+    "The grey-green and orange patches on old temple walls, gravestones and tree trunks are lichens.",
+    "Look at the walls of an old fort for this order. First bare stone, then lichen crusts, then moss in the damp joints, then a fern, then a peepal seedling.",
+    "In 2016 Toby Spribille reported that many lichens hold a third partner, a yeast, which had been missed for over 140 years.",
+    "Scientists call these first settlers pioneer species."
+   ],
+   "perspectives": [],
+   "one_view": "That lichens, mosses and bacteria settle bare rock first and build soil is measured on lava flows of known age, and is not disputed.",
+   "art": "A close view of a rock face with an orange lichen crust, a cushion of moss in a crack, a thin dark layer of new soil and a tiny fern.",
+   "context": "This card explains how life starts on ground with no soil, and how slow that start is."
+  },
+  {
+   "concept": "Where soil remains, recovery is much faster, because seeds and roots are already waiting",
+   "status": "defined",
+   "definition": "Secondary succession is succession on ground where the soil has survived, such as an abandoned field, a burnt hillside or a cleared plot.",
+   "description": "A field that a farmer stops ploughing is not bare in the way lava is bare. The soil is still there, and the soil is full of life. Seeds lie buried, some for years or even decades, waiting for light. Scientists call this store the soil seed bank. Roots and cut stumps send up new shoots. Birds perch on any post and drop seeds. So the change runs fast. In the first rains come quick-growing plants that people often call weeds. Within a few years there are shrubs and bamboo. In the wet hills of Northeast India, a plot left alone after farming is young forest in ten to twenty years. The same steps that took centuries on rock take decades here.",
+   "examples": [
+    "Many hill peoples of Northeast India farm by jhum. They clear a plot, grow crops for a year or two, and then leave the plot to regrow for many years.",
+    "In 1879 William Beal buried bottles of seeds in Michigan, in the United States, to see how long seeds live. When a bottle was dug up in 2021, after 142 years, some seeds still sprouted.",
+    "An empty plot in an Indian city goes from rubble to waist-high plants in one monsoon.",
+    "After a forest fire, many trees sprout again from roots that the soil protected."
+   ],
+   "perspectives": [
+    {
+     "who": "British forest officers in India in the 1800s, and many officials since",
+     "explanation": "They saw jhum as wasteful destruction of forest and tried to stop the practice. A cleared and burnt slope looked to them like ruin."
+    },
+    {
+     "who": "P. S. Ramakrishnan, an Indian ecologist who studied jhum in Meghalaya from the 1970s",
+     "explanation": "He measured soil and regrowth on plots left for different numbers of years. Where a plot rested long enough, about ten years or more, soil and forest recovered well. The harm came when land ran short and the rest fell to four or five years. So he argued the method works with succession, and the trouble lies in the length of the rest."
+    }
+   ],
+   "art": "A cut-away of soil under an abandoned field showing buried seeds, a resprouting stump and a bird on a post dropping a seed, with young shrubs above.",
+   "context": "This card explains why an abandoned field recovers in decades while bare rock takes centuries."
+  },
+  {
+   "concept": "Each stage changes the place, and so helps or blocks whoever comes next",
+   "status": "defined",
+   "definition": "The plants of each stage change the soil, shade and moisture of the ground. Those changes can help later arrivals, hold them back, or make no difference to them.",
+   "description": "The first plants on open ground love full sun. As they grow, they cast shade, drop leaves and hold water in the soil. The ground under them becomes cool, damp and rich. That suits the seedlings of other kinds, who then grow up through them. In time the first plants stand in the shade of the newcomers, and their own seedlings cannot grow there. So the early plants change the place in a way that ends their own time. Some early plants do a special job. Plants of the pea family hold bacteria in their roots who take nitrogen from the air. Nitrogen is a food that plants need and that new ground lacks. But helping is not the only pattern. Some plants block others for years.",
+   "examples": [
+    "In 1980 the volcano Mount St Helens in the United States buried a wide plain in ash. A purple lupin, a plant of the pea family, was among the first to grow there. Other plants later settled in the patches the lupins had enriched.",
+    "On that same plain, small burrowing animals called pocket gophers had survived underground. Their digging brought old soil and fungi up through the ash.",
+    "A thick mat of grass or of the shrub lantana can stop tree seeds from reaching the soil for many years.",
+    "Sun-loving trees such as the fast-growing macaranga come early in a forest gap. Shade-tolerant trees grow up slowly beneath them."
+   ],
+   "perspectives": [
+    {
+     "who": "Frederic Clements, an American plant scientist, in 1916",
+     "explanation": "Each stage prepares the ground for the next, in a fixed order, as a child grows into an adult. On his view the early plants exist to make way for the later ones."
+    },
+    {
+     "who": "Joseph Connell and Ralph Slatyer, in 1977",
+     "explanation": "They went through the published studies and found three patterns. Sometimes early plants help later ones. Sometimes they hold later ones back until they die. Sometimes later ones simply grow more slowly and would have come anyway. No single rule fits every place."
+    }
+   ],
+   "art": "Three side-by-side sketches: a seedling sheltered under a shrub, a seedling blocked by a thick mat of grass, and a slow seedling growing beside a fast one.",
+   "context": "This card explains what drives succession forward, and shows that helping is only one of three patterns."
+  },
+  {
+   "concept": "Who arrives is partly chance, and the order of arrival can change what the place becomes",
+   "status": "defined",
+   "definition": "Seeds and animals reach new ground by wind, water and the bodies of other animals. Which ones arrive, and in which order, is partly a matter of chance.",
+   "description": "Where a seed lands depends on the wind, the water and the animals who carry seeds. Light seeds with fluff or wings ride the wind. Some seeds float on rivers and seas. Sticky or hooked seeds cling to fur. Seeds inside sweet fruit travel in the gut of a bird, a bat or an elephant and come out far away. So the plants that reach a new place first are the ones with the best means of travel, and the ones who happen to live nearby. Chance matters after that too. If one kind of plant arrives first and fills the space, a later kind may never get started. Scientists call this a priority effect. Two fields side by side, left alone in the same year, can turn into different communities.",
+   "examples": [
+    "The seeds of the silk cotton tree drift on fluff. The winged seeds of many rainforest trees spin down like tiny helicopters.",
+    "A coconut can float in the sea for weeks and still sprout on a new beach.",
+    "On the new volcanic island of Surtsey, near Iceland, plants were few for twenty years. Then gulls began to nest there. They carried in seeds and their droppings fed the soil, and the number of plant kinds rose quickly.",
+    "Most seeds fall close to the parent plant. So bare ground beside an old forest fills far faster than bare ground a few kilometres away."
+   ],
+   "perspectives": [],
+   "one_view": "The ways seeds travel have been counted in seed traps and droppings for a century. The effect of arrival order has been shown in planted test plots.",
+   "art": "Four seeds travelling to an empty island: one on fluff in the wind, one floating on the sea, one in a bird's dropping, one stuck to a goat's fur.",
+   "context": "This card shows that chance and distance decide who starts a new community, so succession is never fully predictable."
+  },
+  {
+   "concept": "Does succession have a final stage? Scientists argued for fifty years",
+   "status": "debated",
+   "definition": "A climax community is the name given to a stable community that was once thought to be the fixed end of succession in each climate.",
+   "description": "Leave a field alone in a rainy place and trees come. Does the change then stop? Frederic Clements said yes. In 1916 he wrote that each climate has one final community, the climax. He compared the whole community to a single living body that is born, grows up and matures. In 1926 Henry Gleason answered that this was wrong. Each kind of plant, he said, lives wherever the conditions suit that kind and the seeds happen to arrive. A community is a meeting of individuals with no plan. For about twenty years most ecologists followed Clements. Long records of real plots then showed that old forests keep changing, and that neighbouring plots often end up differently.",
+   "examples": [
+    "A giant tree falls in an old rainforest. Sun-loving pioneers race up in the gap. So even the oldest forest holds young patches.",
+    "Pollen grains kept in lake mud show that forests kept changing their mix of trees over the last 10,000 years. Each kind of tree spread at a different speed.",
+    "Many old textbooks still draw succession as a staircase ending in one final forest."
+   ],
+   "perspectives": [
+    {
+     "who": "Frederic Clements, in his book 'Plant Succession', 1916",
+     "explanation": "The plants of a region act together like the organs of one body. Succession is that body growing up. Given time, every site in one climate reaches the same final community. His best evidence was the wide, even grasslands and forests of North America, which looked the same over hundreds of kilometres."
+    },
+    {
+     "who": "Henry Gleason, in 1926",
+     "explanation": "No two patches of plants are quite alike. Each kind of plant spreads and survives by the needs of that kind alone. What we call a community is the overlap of many separate kinds at one spot. His best evidence was that plant kinds change gradually along a slope, each at a different point, with no sharp borders between communities."
+    },
+    {
+     "who": "Most ecologists today",
+     "explanation": "Gleason was nearer the truth about how communities are put together. Clements was right that living beings change their place in ways that affect one another strongly. A forest is not one body, and a forest is also far more than a crowd of strangers."
+    }
+   ],
+   "art": "On the left a neat staircase of stages ending in one tall forest, on the right a patchwork of young and old patches all mixed together, with a question mark between.",
+   "context": "This card presents the long argument about whether succession has a fixed end, with the best evidence for each side."
+  },
+  {
+   "concept": "Not every place becomes a forest: grasslands, scrub and deserts are full, ancient ecosystems",
+   "status": "defined",
+   "definition": "A grassland or savanna is an ecosystem of grasses with few or scattered trees. Many are thousands or millions of years old and are kept open by dry seasons, fire, frost or grazing animals.",
+   "description": "Because succession often runs towards trees, people came to think that land without trees is damaged land. That is a mistake. In the high Nilgiri and Anamalai hills, dense little forests called sholas fill the folds of the hills. The open hilltops between them are grassland. For a long time foresters thought people had cleared those hilltops. Then scientists studied peat, the wet soil that builds up over thousands of years, from Nilgiri bogs. The peat showed that grasses have covered those hilltops for more than 20,000 years. Frost and fire keep tree seedlings out. Grasslands have their own beings, who live nowhere else. Planting trees on such land destroys one ecosystem to make a poorer copy of another.",
+   "examples": [
+    "The Nilgiri tahr, a mountain goat of the Western Ghats, and the Nilgiri pipit, a small bird, need the open hill grasslands.",
+    "The great Indian bustard, blackbuck and Indian wolf live on the dry grasslands of the Deccan and Rajasthan. Fewer than 150 great Indian bustards are thought to remain.",
+    "From the 1800s, foreign wattle, eucalyptus and pine were planted over large parts of the Nilgiri grasslands.",
+    "In old land records in India, grasslands and scrub were often entered as 'wasteland'."
+   ],
+   "perspectives": [
+    {
+     "who": "Colonial foresters, and tree-planting programmes since",
+     "explanation": "Open land is land that has lost its forest, or land that is not yet used. Planting trees there improves it, gives timber and holds the soil. This view shaped a century of planting in India."
+    },
+    {
+     "who": "Ecologists such as Jayashree Ratnam, Mahesh Sankaran and Abi Vanak, who study India's grasslands and savannas",
+     "explanation": "Fossil grass, old soils and the many grassland animals found nowhere else show that these lands are ancient. They store carbon below ground in deep roots, safe from fire. Calling them wasteland has let them be planted, ploughed and built over faster than any forest."
+    }
+   ],
+   "art": "A Nilgiri hillside with dark shola forest in the valleys and golden grassland on the rounded tops, a Nilgiri tahr on a rock, and frost drawn on the grass.",
+   "context": "This card corrects the idea that every place is trying to become a forest."
+  },
+  {
+   "concept": "Animals carry the forest: most rainforest trees travel as seeds inside those who eat their fruit",
+   "status": "defined",
+   "definition": "Seed dispersal is the carrying of seeds away from the parent plant. In tropical forests, animals who eat fruit disperse the seeds of most kinds of trees.",
+   "description": "A tree cannot walk to an empty plot. In India's rainforests, the seeds of most kinds of trees are carried by animals. A fruit is the tree's payment for the journey. The animal eats the soft part and drops or passes the seed somewhere else. Hornbills swallow fruits whole and fly several kilometres before the seeds come out. Fruit bats carry figs across open land at night. Civets, bears, macaques and elephants all carry seeds. So when a cleared plot begins to turn back into forest, the tree seedlings mark where animals have been. A forest that has lost the large fruit-eaters still looks green. But the large-seeded trees stop spreading, and slowly the mix of trees changes.",
+   "examples": [
+    "Aparajita Datta studied hornbills in Arunachal Pradesh. Under their nest and roost trees she found seeds and seedlings of dozens of kinds of forest trees.",
+    "Large seeds, such as those of wild nutmeg and wild mango, fit only in the mouths of large animals.",
+    "Ants carry small seeds underground, and squirrels bury seeds and forget some of them.",
+    "A fence post in an open field often has a ring of seedlings round it, sown by perching birds."
+   ],
+   "perspectives": [],
+   "one_view": "The share of trees dispersed by animals has been counted in forest plots across the tropics. The loss of large-seeded trees where large animals are gone has been measured.",
+   "art": "A great hornbill flying over a cleared plot with a fruit in her beak, and a dotted line of seedlings on the ground beneath her flight path.",
+   "context": "This card shows how a forest moves into new ground, and leads to the idea that some beings matter far more than their numbers suggest."
+  },
+  {
+   "concept": "A keystone species holds a community together: the starfish experiment",
+   "status": "defined",
+   "definition": "A keystone species is a kind of living being whose effect on the community is very large compared with how many of them there are.",
+   "description": "In 1963 the American ecologist Robert Paine chose a stretch of rocky seashore in Washington State. Fifteen kinds of animals lived fixed or crawling on that rock: mussels, barnacles, limpets, sea snails and others. One kind of starfish hunted there, eating mostly mussels. Paine removed every starfish from one stretch, again and again, and left the next stretch alone. Within a year the number of kinds on that rock fell from fifteen to eight, as barnacles and then mussels crowded out the rest. Over five years mussels covered almost all of it. Where the starfish stayed, all fifteen kinds remained. Paine named such a being a keystone species. A keystone is the top stone of a stone arch. Take that stone out and the arch falls.",
+   "examples": [
+    "The starfish were few. The mussels were thousands. The few controlled what the thousands could do.",
+    "Paine's stretch of rock was only about 8 metres long. He pulled the starfish off by hand and threw them into deeper water.",
+    "In the Aleutian Islands of Alaska, sea otters eat sea urchins. James Estes compared islands with and without otters in the 1970s. Without otters, urchins grazed the underwater kelp forests down to bare rock.",
+    "Paine first used the word 'keystone' for this in 1969."
+   ],
+   "perspectives": [
+    {
+     "who": "Robert Paine, in papers of 1966 and 1969",
+     "explanation": "A hunter who eats the strongest competitor stops that competitor from taking all the space. So a hunter can raise the number of kinds in a community. This turned the common view upside down."
+    },
+    {
+     "who": "L. Scott Mills, Michael Soulé and Daniel Doak, in 1993",
+     "explanation": "They warned that 'keystone' was being used for almost any animal people cared about. A being's effect can be large in one place and small in another. They asked that the word be kept for cases where the effect has been measured."
+    }
+   ],
+   "art": "Two stretches of rocky shore side by side: one with a purple starfish and many kinds of small animals, the other with no starfish and a solid carpet of dark mussels.",
+   "context": "This card explains what a keystone species is, using the first experiment that showed one."
+  },
+  {
+   "concept": "Is the tiger a keystone species? The claim is common, and the direct evidence is thin",
+   "status": "debated",
+   "definition": "A top predator is a hunter whom no other animal regularly hunts. Tigers are top predators, and they are often called keystone species.",
+   "description": "A tiger eats about 50 large animals a year, mostly deer and wild pigs. So tigers hold down the numbers of plant-eaters, and plant-eaters shape the forest. That is the reasoning behind calling the tiger a keystone. But nobody can remove tigers from one forest and keep them in a matching forest, as Paine did with starfish. So the evidence is indirect. One clue comes from the Andaman Islands. Spotted deer were brought there about a hundred years ago, and no large hunter lives there. On some islands the deer now eat many of the tree seedlings. Many scientists prefer another word for the tiger: an umbrella species. A tiger needs a large area with plenty of prey. Protect that, and thousands of other beings are sheltered too.",
+   "examples": [
+    "India's 2022 count estimated about 3,700 wild tigers, roughly three-quarters of all the wild tigers in the world.",
+    "Project Tiger began in 1973 with nine reserves. India now has more than fifty.",
+    "Sariska in Rajasthan and Panna in Madhya Pradesh lost every tiger to poaching in the 2000s. Tigers were later brought back to both.",
+    "Leopards and dholes, the wild dogs of Indian forests, hunt the same deer. So when tigers go, other hunters may partly take their place."
+   ],
+   "perspectives": [
+    {
+     "who": "Conservation groups and India's tiger programme",
+     "explanation": "The tiger sits at the top of the food web. A forest that can feed tigers must have healthy numbers of deer, enough grass and water, and little disturbance. Saving tigers has in fact protected large forests and the rivers that begin in them."
+    },
+    {
+     "who": "Ecologists who ask for measured evidence, such as those who study dholes and leopards",
+     "explanation": "No study in India has yet shown forest plants changing because tigers were lost, with other causes ruled out. Where other hunters remain, the effect may be small. The tiger may matter most as a reason people agree to protect land."
+    },
+    {
+     "who": "People who live in and beside tiger forests, and scholars such as Ramachandra Guha",
+     "explanation": "Many tiger reserves were made by moving out villages of Adivasi and other forest peoples. These scholars ask why a forest's health should be judged by one animal. They also ask why people who lived beside tigers for centuries were treated as the problem."
+    }
+   ],
+   "art": "A tiger walking through sal forest with a large faint umbrella shape above her that also covers deer, a hornbill, a frog, a stream and a termite mound.",
+   "context": "This card tests the common claim that tigers are keystone species against the evidence, and gives three views."
+  },
+  {
+   "concept": "Elephants reshape the land they live on: paths, clearings, water holes and seeds",
+   "status": "defined",
+   "definition": "An ecosystem engineer is a living being who changes the physical place, and so makes or removes homes for many others.",
+   "description": "An Asian elephant eats about 150 kilograms of plants a day and walks many kilometres to find them. On the way she changes the land. She pushes over small trees and opens clearings where grass and seedlings get light. Her herd's paths become trails for deer, bears and people. In the dry season elephants dig in sandy river beds until water seeps in, and other animals drink there after them. An elephant's dung holds seeds, and feeds dung beetles, fungi and termites. In 1994 Clive Jones and two colleagues gave a name to beings who work on a place in this way: ecosystem engineers. How much elephants change a place depends on their numbers and on how freely they can move.",
+   "examples": [
+    "In West Bengal, Nitin Sekar and Raman Sukumar studied the chalta tree, also called elephant apple. Elephants ate most of the hard fruits and carried the seeds far. Smaller animals carried some seeds when the fruits softened.",
+    "In the rainforests of Central Africa, many trees with large seeds are spread almost only by forest elephants.",
+    "Rainwater collects in elephant footprints, and frogs have been found breeding in these small pools.",
+    "Where elephants are fenced into a small park, they can strip the woodland faster than the trees regrow."
+   ],
+   "perspectives": [
+    {
+     "who": "The Arthashastra, a book on running a kingdom, by the usual account about two thousand years old",
+     "explanation": "The book tells a king to set aside elephant forests at the borders of the kingdom and to guard them. Killing an elephant there was to be punished most severely. The reason given was the army's need for elephants. The effect was to protect large forests."
+    },
+    {
+     "who": "Ahimsa Campos-Arceiz and Steve Blake, in a review of 2011",
+     "explanation": "They called elephants the 'megagardeners of the forest'. Elephants move more seeds, of more kinds, over longer distances than any other land animal. Where elephants are lost, some trees may slowly disappear."
+    },
+    {
+     "who": "Farmers who live beside elephant forests in Assam, Odisha, Karnataka and Tamil Nadu",
+     "explanation": "An elephant herd can eat a family's whole crop in one night, and people and elephants both die in these meetings every year. For these families the elephant is a daily danger as well as a wonder. Any plan to protect elephants has to be fair to them."
+    }
+   ],
+   "art": "An elephant on a forest path with four labelled circles around her: a clearing with seedlings, a water hole dug in sand, a dung pile with beetles and a sprouting seed, and a trail used by deer.",
+   "context": "This card shows how elephants act as ecosystem engineers, and why their effect depends on numbers and space."
+  },
+  {
+   "concept": "Many keystone beings are small or little loved: fig trees, termites and vultures",
+   "status": "defined",
+   "definition": "Keystone species are found among plants, insects, fungi and scavengers as well as among large animals.",
+   "description": "Tigers and elephants are famous. Many beings who hold communities together are not. Fig trees are one example. Most forest trees fruit in one season. Fig trees of different kinds fruit at different times, so some fig tree is in fruit in every month. In lean months, hornbills, barbets, bats and monkeys live largely on figs. Termites are another example. They eat dead wood and dry grass, and carry the goodness underground. Vultures are a third. From the 1990s, India lost more than 95 of every 100 vultures. A medicine given to cattle, called diclofenac, poisoned the vultures who ate the dead cattle. Carcasses then lay rotting, and the numbers of stray dogs rose.",
+   "examples": [
+    "John Terborgh proposed in 1986 that figs are keystone plants, from his study of a rainforest in Peru.",
+    "Each kind of fig tree is pollinated by one or a few kinds of tiny wasp, who can breed only inside that kind of fig.",
+    "In the 1990s the scientist Vibhu Prakash counted vultures at Bharatpur in Rajasthan and saw them collapse. In 2004 a team led by Lindsay Oaks showed that diclofenac was the cause.",
+    "India banned diclofenac for animals in 2006. One study in 2024 estimated that losing the vultures caused about 1 lakh extra human deaths a year for several years. It pointed to diseases spread from carcasses and dogs. This estimate is disputed."
+   ],
+   "perspectives": [],
+   "one_view": "The roles of figs, termites and vultures have each been measured in the field. The size of the harm to people from losing vultures is argued about, and the collapse and its cause are not.",
+   "art": "Three circles: a fig tree full of birds and bats, a termite mound cut open with a monitor lizard beside the mound, and vultures at a carcass.",
+   "context": "This card shows that the beings who hold a community together are often small, plain or disliked."
+  },
+  {
+   "concept": "People have shaped ecosystems for thousands of years, and scientists argue about fire in the forest",
+   "status": "debated",
+   "definition": "Many ecosystems that look wild have been shaped for a very long time by the fires, farming, grazing and protection of the people living in them.",
+   "description": "The Soliga people have lived in the Biligiri Rangana hills of Karnataka for many centuries. By their own account, they used to set small ground fires in the dry leaves early each year. These cool fires cleared the forest floor and brought fresh grass. In the 1970s the hills became a wildlife sanctuary, and all fire was banned. The Soligas say that since then the foreign shrub lantana has taken over the forest floor. They also say a plant that lives on tree branches and weakens the trees has spread on the amla trees. Scientists have worked with them to test this. Some results support the Soligas, and other scientists fear that any fire harms seedlings and soil.",
+   "examples": [
+    "Sacred groves, called kavu in Kerala, devarakadu in Karnataka and kovil kaadu in Tamil Nadu, are patches of old forest that villages have protected for generations.",
+    "Aboriginal peoples in Australia have burnt small patches of land in a careful pattern for tens of thousands of years.",
+    "One of the emperor Ashoka's pillar edicts, from about 243 BCE, orders that forests must not be burnt without good reason or to kill living beings.",
+    "In 2011 the Soligas' rights to their forest were recognised by law, inside a tiger reserve."
+   ],
+   "perspectives": [
+    {
+     "who": "Soliga elders, and researchers such as Nitin Rai and Siddappa Setty who have worked with them",
+     "explanation": "Frequent small fires kept fuel low and held back lantana and tree parasites. Stopping all fire let dry matter and lantana build up, so the rare fires that now happen are fierce. People who have lived in a forest for centuries are part of how that forest works."
+    },
+    {
+     "who": "Forest departments, and ecologists who study fire damage",
+     "explanation": "Repeated fire kills tree seedlings, burns the leaf layer that feeds the soil and favours a few fire-hardy plants. Lantana itself burns hot and regrows well after fire. With more people and drier years, lighting fires on purpose is too risky."
+    },
+    {
+     "who": "William Cronon, an American historian, in an essay of 1995",
+     "explanation": "The idea of 'wilderness', a place untouched by people, is a recent invention. Almost every such place had people living in it who were moved out. He argued that asking nature to be untouched makes us blind to the nature we live in."
+    }
+   ],
+   "art": "A dry-season forest floor with a low line of small flames tended by a woman and a man with green branches, and in the background a dense thicket of lantana.",
+   "context": "This card shows that people have long been part of ecosystems, through one South Indian argument that is still open."
+  },
+  {
+   "concept": "A newcomer from another land can take over and hold succession in place",
+   "status": "debated",
+   "definition": "An invasive species is a kind of living being who was carried by people to a new region. There she spreads and pushes out many of the beings who lived there before.",
+   "description": "Lantana is a shrub with small orange and pink flowers, and comes from the Americas. Lantana plants were brought to India as garden plants in the early 1800s. Here no insect or disease holds them back. Birds eat the berries and carry the seeds everywhere. Lantana now forms thickets taller than a person across large areas of forest. One study in 2020 found lantana in about 40 of every 100 parts of India's tiger forests. Under the thickets, grass and tree seedlings get little light. So succession stalls. Should people try to clear every lantana plant? Some say yes. Others say it cannot be done, and that the forest is becoming a new kind of ecosystem that includes lantana.",
+   "examples": [
+    "A thorny tree from the Americas was planted across dry parts of India for firewood and to hold sand. People call these trees seemai karuvelam in Tamil Nadu and gando baval in Gujarat. They have spread over grasslands and tank beds.",
+    "Water hyacinth, a floating plant from South America, covers ponds and backwaters across India and shades the water beneath.",
+    "Most plants and animals carried to new lands do not take over. Tomatoes, chillies and potatoes all came to India from the Americas.",
+    "In the Nilgiri hills, craftspeople from Adivasi communities build life-sized elephant sculptures from cleared lantana stems."
+   ],
+   "perspectives": [
+    {
+     "who": "Daniel Simberloff, an American ecologist, and most managers of protected forests",
+     "explanation": "Invasive species are among the main causes of extinction, above all on islands. Where a newcomer is spreading, early removal is cheap and later removal is nearly impossible. Giving up means losing beings who live nowhere else."
+    },
+    {
+     "who": "Richard Hobbs, an Australian ecologist, and the writer Emma Marris",
+     "explanation": "Some changed places can never be returned to what they were. They are 'novel ecosystems', new mixtures that still shelter life and do useful work. Money is limited, so people should choose where to fight and where to accept the new mixture."
+    },
+    {
+     "who": "Ecologists who study lantana in India, such as Ninad Mungi and Ankila Hiremath",
+     "explanation": "Clearing lantana works only if native plants are helped to return at once. Otherwise lantana or another invader fills the gap within a few years. The question to ask of any clearing plan is what will grow there afterwards."
+    }
+   ],
+   "art": "A forest floor covered by a dense lantana thicket with small orange flowers, a bulbul eating the berries, and a pale tree seedling struggling in the shade below.",
+   "context": "This card explains how an introduced plant can stall succession, and gives the real argument about what to do."
+  },
+  {
+   "concept": "A damaged ecosystem can recover, but past a certain point may settle into a different state",
+   "status": "defined",
+   "definition": "Resilience is how much disturbance an ecosystem can take and still return to much the same community. A tipping point is the level of damage past which it settles into a different, lasting state.",
+   "description": "A clear lake has plants rooted on the bottom. The plants hold the mud down and shelter tiny animals who eat floating algae. Now let sewage and farm fertiliser wash in, a little more each year. For a long time the lake stays clear. Then, in one season, floating algae turn the water green. The green water shades the bottom plants, and they die. With the plants gone, mud stirs up and feeds more algae. The lake stays green even if the sewage is cut back to the old level. The lake has tipped into a second stable state. In 1973 the Canadian ecologist C. S. Holling gave the name resilience to how far a system can be pushed before this happens.",
+   "examples": [
+    "Several lakes in Bengaluru have turned green or foamed after years of sewage flowing in.",
+    "A coral reef can recover from one season of very warm water. If warm seasons come too often, seaweeds cover the dead coral and young corals find no place to settle.",
+    "When too much of a rainforest is cut, the remaining patches dry out at the edges, burn more easily and may turn to scrub.",
+    "A tipped lake can sometimes be brought back, but usually only by cutting pollution far below the level at which the lake tipped."
+   ],
+   "perspectives": [
+    {
+     "who": "C. S. Holling, in 1973, and Marten Scheffer, a Dutch lake scientist, since the 1990s",
+     "explanation": "Ecosystems do not always change smoothly. They can absorb harm for years with little sign and then switch quickly. So a place that looks fine may be close to a tipping point."
+    },
+    {
+     "who": "Ecologists who are cautious about tipping points, such as those who reviewed the evidence in 2020 and later",
+     "explanation": "Clear cases are known from lakes and some reefs. For many other ecosystems the change is gradual, with no sudden switch. They warn that speaking of tipping points everywhere can lead people to think nothing matters until the edge is reached."
+    }
+   ],
+   "art": "The same lake twice: on the left clear water with rooted plants, small animals and fish, on the right thick green water with bare mud below, and a curved arrow between that is easy one way and hard the other.",
+   "context": "This card explains that recovery has limits, and that a badly damaged place may not return the way it went."
+  },
+  {
+   "concept": "Should people plant a forest, or let one grow back? Both are tried in India",
+   "status": "debated",
+   "definition": "Restoration is work people do to help a damaged ecosystem recover. It ranges from only removing the cause of harm to planting hundreds of kinds of native plants.",
+   "description": "If a forest can grow back unaided, should people plant at all? There are real cases on each side. In the Anamalai hills near Valparai, Divya Mudappa and T. R. Shankar Raman have restored patches of damaged rainforest since about 2001. Lantana had choked those patches. The team cleared the lantana and planted seedlings of more than a hundred native kinds of tree. After some years, the planted patches held more kinds of trees than similar patches left alone. Elsewhere, where old forest stands close by and no invader blocks the ground, forest returns at almost no cost when cutting, fire and grazing stop. So the honest answer depends on the place.",
+   "examples": [
+    "At Auroville in Tamil Nadu, people began in 1968 on a bare, eroded red plateau. They first built small earth banks to hold rainwater, then planted trees. Much of the plateau is now woodland.",
+    "In 1979 Jadav Payeng began planting bamboo, and then trees, on a bare sandbar of the Brahmaputra near Jorhat in Assam. The forest is reported to cover several hundred hectares now. Elephants and deer visit.",
+    "Akira Miyawaki, a Japanese botanist, taught a method of planting native saplings very close together, three or more to each square metre. Many Indian cities now have such plots.",
+    "Planting rows of one fast-growing kind of tree makes a plantation. A plantation holds far fewer kinds of living beings than a forest."
+   ],
+   "perspectives": [
+    {
+     "who": "Robin Chazdon, an American forest ecologist",
+     "explanation": "Across the tropics, forests that regrow unaided recover many of their kinds of trees within decades, at a small fraction of the cost of planting. Planted trees often die for lack of care. Where seed sources are near, the best help is to protect the land and wait."
+    },
+    {
+     "who": "Restoration teams such as the Nature Conservation Foundation in the Anamalais",
+     "explanation": "Small patches far from old forest, or smothered by invaders, do not recover unaided in a human lifetime. Careful planting of many native kinds, matched to the place, restarts the process. The planted trees then draw in birds who bring more seeds."
+    },
+    {
+     "who": "Critics of fast city forests, including several Indian ecologists",
+     "explanation": "Dense planting gives quick green cover, and that has value in a city. But the method is costly, and long-term results are little studied. In dry regions whose natural cover is open scrub or grassland, a dense thicket is the wrong aim."
+    }
+   ],
+   "art": "Two plots side by side under a sign reading 'year 10': one with planted saplings of many kinds and a worker, the other left alone with shrubs, a few young trees and a perching bird.",
+   "context": "This card sets out the argument between planting and waiting, with Indian examples of each."
+  },
+  {
+   "concept": "How long does healing take? Tree cover returns in decades, and an old forest takes centuries",
+   "status": "defined",
+   "definition": "Different parts of an ecosystem recover at different speeds. Soil and tree cover can return in decades. The full mix of species and the largest old trees take a century or more.",
+   "description": "People ask if a forest can 'grow back'. The useful question is which part, and how soon. One large study gathered records from more than 70 regrowing tropical forests in the Americas and West Africa. Soil richness was back in about 10 years. The number of kinds of trees neared that of old forest in about 25 to 60 years. But which kinds were present still differed after 100 years, and the total weight of wood took more than 120 years. Some things take longer still. A hornbill can nest only in a hollow in a very large tree, and such a tree may be 200 years old. So a young forest and an old forest are not the same, though both look green from the road.",
+   "examples": [
+    "A forest of 30-year-old trees may have as many kinds of trees as an old forest, and none of the big hollow trunks.",
+    "The oldest trees in India's rainforests are thought to be several hundred years old.",
+    "Thick, spongy forest soil with a deep layer of rotting leaves takes many decades to rebuild after a slope is cleared.",
+    "This is the reason scientists say that protecting an old forest is worth far more than planting a new one of the same size."
+   ],
+   "perspectives": [],
+   "one_view": "The recovery times come from measured plots of known ages. Scientists argue about single numbers, and agree that different parts recover at very different speeds.",
+   "art": "A timeline from year 0 to year 200 with markers: rich soil by 25 years, many kinds of trees at 50, heavy wood at 120, and a giant hollow tree with a hornbill at 200.",
+   "context": "This card gives real recovery times, and shows why a regrown forest is not yet an old one."
+  },
+  {
+   "concept": "'Healed', 'damaged' and 'balance of nature' are human words, and science cannot say what a place should be",
+   "status": "idea",
+   "definition": "Ecology can measure what lives in a place and how the community is changing. It has no measure of what a place ought to be.",
+   "description": "A doctor knows what a healed arm is, because she knows what a healthy arm does. What is a healed ecosystem? Healed back to what? A lake could be compared with last year, with a hundred years ago or with the time before people farmed nearby. Each choice gives a different target, and science cannot settle which one to pick. People once spoke of a 'balance of nature', a steady state that nature keeps. Long records show no such steady state. Numbers rise and fall, and communities shift. People also forget. Each generation takes the nature of their own childhood as normal. In 1995 the fisheries scientist Daniel Pauly named this the shifting baseline. So choosing a target for a place is a choice about what people value.",
+   "examples": [
+    "An elder in a fishing village may remember fish as long as her arm. Her grandchild thinks hand-sized fish are normal.",
+    "The British ecologist Charles Elton wrote in 1930 that the balance of nature does not exist and perhaps never has.",
+    "The Nilgiri hilltops were grassland for 20,000 years and are now planted woods that people have known for 100 years. Should they be 'restored' to grassland?",
+    "After the nuclear accident at Chernobyl in 1986, people left a wide zone. Wolves, deer and wild boar are now common there. Is that land damaged, or healed?"
+   ],
+   "perspectives": [
+    {
+     "who": "Aldo Leopold, an American forester, in an essay published in 1949",
+     "explanation": "Leopold held that land has health as a body has. A thing is right, he wrote, when it tends to keep the wholeness, stability and beauty of the living community. He would call a pond with frogs, fish and reeds well, and the same pond choked by sewage, with only 1 or 2 kinds left, sick. So there is a real difference between a well and a sick land, even if it is hard to measure."
+    },
+    {
+     "who": "Daniel Botkin, an American ecologist, in a book of 1990",
+     "explanation": "Nature never stood still, so there is no single natural state to return to. People must decide what they want from a place and say so openly. Pretending that nature gives the answer hides a human choice."
+    }
+   ],
+   "art": "Three framed pictures of the same valley hanging in a row, labelled 'before farms', '100 years ago' and 'when I was small', with a child looking up at all three.",
+   "context": "This card shows where the science ends: it can describe change, and it cannot say which state of a place is the right one."
+  },
+  {
+   "concept": "The Sangam poets of Tamil country named a landscape that appears when two others dry out",
+   "status": "idea",
+   "definition": "Old Tamil poetry divides the land into kinds called tinai. It treats one of them, palai, as a state that other lands pass into in a harsh season.",
+   "description": "Tamil poems written about two thousand years ago sort the land into kinds. Kurinji is the hill country. Mullai is the forest and pasture. Marutham is the farmland by rivers. Neithal is the seashore. A fifth, palai, is the parched land. The old tradition says palai has no ground of its own. By the usual account, a passage in the epic Silappatikaram, written later than the early poems, says this. Hill and forest take on the form of palai when the summer sun dries them. When the rains return, palai becomes hill and forest again. So these poets did not see a landscape as fixed. They saw that one place can pass from one state to another and back. They wrote as poets, and they measured nothing.",
+   "examples": [
+    "The kurinji shrub, who gives the hill land its name, flowers once in about twelve years and turns Nilgiri slopes blue.",
+    "Each tinai in the poems has its own flower, tree, bird, animal, water source and way of earning a living.",
+    "A dry deciduous forest in Tamil Nadu looks grey and leafless in April and deep green in November."
+   ],
+   "perspectives": [
+    {
+     "who": "Scholars of Tamil literature, such as A. K. Ramanujan",
+     "explanation": "The tinai are first of all a language of feeling. Each landscape stands for a mood of love or war. The poets used close knowledge of plants and animals, but their aim was poetry and not a study of nature."
+    },
+    {
+     "who": "Ecologists and historians who read the poems for what they record, such as Madhav Gadgil",
+     "explanation": "The poems hold careful observation: which trees flower when, which birds live where, how the land changes through the year. They are a record of South Indian ecosystems of two thousand years ago, made by people who lived in them."
+    }
+   ],
+   "art": "Five small landscapes in a ring: blue-flowered hills, forest with deer, paddy fields by a river, a seashore with boats, and a dry cracked land joined by arrows to the hills and the forest.",
+   "context": "This card gives an old South Indian way of seeing landscapes as changing states, and says honestly how scholars read it."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Most seeds land close to their parent, so distance from old forest is the best single predictor of how fast a cleared plot recovers.",
+   "evidence": "Scientists set out trays to catch falling seeds at measured distances from forest edges. The number and variety of seeds drop sharply within the first hundred metres or so. Plots beside old forest regain tree kinds several times faster than plots a few kilometres away."
+  },
+  {
+   "text": "Fungi in the soil join the roots of most plants, and new ground without these fungi is much harder for plants to settle.",
+   "evidence": "Seedlings grown in sterilised soil grow poorly until soil from under healthy plants is added. On the ash of Mount St Helens, plants settled first where burrowing animals had brought up old soil carrying fungi."
+  },
+  {
+   "text": "Large old trees do work that many young trees together cannot do.",
+   "evidence": "Counts in forest plots around the world show that the largest one of every hundred trees holds about half the wood of the forest. Hollows for hornbills, owls, bats and flying squirrels form mainly in trunks that are many decades or centuries old."
+  },
+  {
+   "text": "Rivers build new land every year, and that land goes through succession in plain view.",
+   "evidence": "On Brahmaputra sandbars, tall grasses settle fresh sand within a season or two. Trees such as silk cotton follow within a few years. Satellite pictures taken year after year show bars forming, turning green and washing away."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Bringing cheetahs from Africa to India will help restore India's grasslands.",
+   "who": "The Government of India's cheetah project, begun at Kuno in Madhya Pradesh in 2022, and scientists such as Y. V. Jhala who planned it",
+   "for": "India's own cheetahs were declared extinct in 1952. A fast hunter of open country may again shape the numbers and habits of antelope. A famous animal may win protection for grasslands, which have had almost none.",
+   "against": "Ecologists including Ravi Chellam and Ullas Karanth argue that Kuno is too small for wide-ranging cheetahs. Many of the animals brought have died. The cheetahs are from Africa and not of the Asian kind. They also say the money would do more for grasslands if spent on the bustards, wolves and blackbuck already there.",
+   "status": "debated",
+   "context": "This is a live argument in India about whether returning one top hunter helps a whole ecosystem."
+  },
+  {
+   "claim": "Planting a trillion trees is the best way to slow the warming of the Earth.",
+   "who": "Jean-François Bastin, Thomas Crowther and colleagues, in a paper of 2019",
+   "for": "Growing trees take carbon dioxide from the air and store the carbon as wood. Using satellite maps, the team estimated that the Earth has room for about 900 million more hectares of tree cover. They calculated that such cover could store a large share of the carbon people have released.",
+   "against": "Joseph Veldman and about forty other scientists replied within months. They said the carbon estimate was about five times too high. It counted natural grasslands and savannas as empty land, and it ignored the carbon already in their soils. Others add that planted trees often die, and that cutting the burning of coal and oil cannot be replaced by planting.",
+   "status": "debated",
+   "context": "Trees do store carbon. The argument is about how much, and about whose land would be planted."
+  },
+  {
+   "claim": "The whole living Earth acts like one self-healing being, called Gaia.",
+   "who": "James Lovelock, a British chemist, and Lynn Margulis, an American biologist, from the 1970s",
+   "for": "The Sun has grown brighter over billions of years, yet the Earth has stayed cool enough for liquid water. The air holds a steady share of oxygen that living beings keep renewing. They argued that life, taken all together, holds the planet's conditions within a range that suits life.",
+   "against": "Richard Dawkins and Ford Doolittle answered that natural selection works on beings who compete, and there is only one Earth with no rivals. So nothing could have shaped the planet to look after itself. Peter Ward pointed out that life has also caused disasters, such as the first oxygen, which was poison to most beings then alive.",
+   "status": "minority",
+   "context": "Most scientists accept that life shapes the air and the sea. Few accept that the planet as a whole acts to keep itself healthy."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A forest is cut down, and a forest grows back in the same place with different kinds of trees. Is this the same forest?",
+   "kind": "deep",
+   "hint": "Ask what would have to stay the same for you to call two things the same: the place, the beings, or what goes on between them."
+  },
+  {
+   "q": "The starfish eats mussels, and because of her more kinds of animals live on the rock. Is she harming the community, helping it, or neither?",
+   "kind": "deep",
+   "hint": "Try answering as a mussel, then as a barnacle, then as someone counting kinds."
+  },
+  {
+   "q": "When people heal a place, should they aim for how it was 50 years ago, 500 years ago, or before any people lived there? Who should decide?",
+   "kind": "big",
+   "hint": "Think about who lives there now, human and other, and who would gain or lose under each choice."
+  },
+  {
+   "q": "A lichen makes the first soil. Then plants grow in that soil and shade the lichen out. Did the lichen lose?",
+   "kind": "deep",
+   "hint": "Think about what 'winning' could mean for a being whose work lasts longer than they do."
+  },
+  {
+   "q": "Lantana came to India about two hundred years ago, and now bulbuls nest in the thickets and eat the berries. When, if ever, does a newcomer become a local?",
+   "kind": "big",
+   "hint": "Think about tomatoes and chillies, which also came from the Americas, and ask what the difference is."
+  },
+  {
+   "q": "Tigers get reserves, money and fame. Termites and fig trees hold their communities together as much or more. Why do people protect some beings more gladly than others, and is that wise?",
+   "kind": "big",
+   "hint": "Notice which animals are on posters and stamps, and ask what those animals have in common."
+  },
+  {
+   "q": "Nobody can draw the exact edge of an ecosystem or name the day one is finished. So is an ecosystem a thing, or a name we give to many beings living near one another?",
+   "kind": "deep",
+   "hint": "Compare it with other names for many together, such as a class, a city or a traffic jam."
+  },
+  {
+   "q": "People have burnt, farmed and guarded forests for thousands of years. Is there any place that is 'untouched by people', and does it matter if there is not?",
+   "kind": "big",
+   "hint": "Think about the Soligas' small fires and the sacred groves, and then about a place you think of as wild."
+  },
+  {
+   "q": "A scraped knee heals, and a cleared hillside regrows. Is 'healing' the right word for both? What is the same, and what is different?",
+   "kind": "deep",
+   "hint": "A knee has a body that knows what a knee should be. Ask if a hillside has anything like that."
+  }
+ ],
+ "story": {
+  "title": "The Patch Nobody Planted",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set near Valparai in the Anamalai hills of Tamil Nadu. Devaki, Rahmath akka, Thangamma paatti and Mr Joseph are imagined, and so is the patch below the lone tree. What is real: great hornbills live in these hills and eat many kinds of forest fruit. A female great hornbill seals herself into a tree hollow to nest, for about three to four months, and her mate feeds her through a narrow slit. Seeds pile up and sprout under hornbill nest trees. The Kadar people of these hills are known for their knowledge of hornbill nest trees. Rainforest restoration has been done near Valparai since about 2001.",
+  "text": [
+   "Devaki was nine, and she lived in the workers' lines of a tea estate above Valparai. Between the tea slopes lay a strip of land the estate had given up twenty years before. Half of the strip was lantana, taller than her mother. The other half was the nursery plot, where Rahmath akka and her team had cleared the lantana and planted forest saplings in careful rows, each with a bamboo stake and a number.",
+   "On Saturday Devaki went with Rahmath akka to measure saplings. Number 214 had grown eleven centimetres. Number 215 had been eaten by a sambar deer. They wrote everything down.",
+   "At the far end of the strip stood one huge old tree that had never been cut. Under that tree Devaki found something odd. Seedlings crowded the ground there, hundreds of them, with no stakes and no numbers.",
+   "'Who planted these?' she asked.",
+   "'Not us,' said Rahmath akka.",
+   "Mr Joseph, the estate's field officer, had walked down to look at the plot. 'Nobody planted them,' he said. 'They are wild. If you people want a forest quickly, plant silver oak. Ten thousand of them, in rows. In five years you will have shade. I know how to grow trees.'",
+   "'You know how to grow one kind of tree,' said Rahmath akka, not unkindly. 'A forest here has two hundred kinds.'",
+   "A sound came over the valley then, like someone shaking out a heavy wet bedsheet, again and again. Whoosh. Whoosh. A bird as long as Devaki's arm span, black and white with a great yellow beak, flew to the old tree and clung beside a hollow high in the trunk.",
+   "'There is your planter,' said a voice. Thangamma paatti, a Kadar elder, had come along the path with a bundle of firewood. 'His wife is inside. She walled herself into that hollow in January, and she will not come out until the chick is grown. Three months, four months. He feeds her through a crack no wider than your two fingers.'",
+   "They watched. The hornbill coughed up one fruit after another from his throat and passed each through the slit.",
+   "'Figs today,' said Thangamma paatti. 'Last week a red fruit, from a tree that grows an hour's walk from here. She eats the soft part and throws the seed out through the crack. Look down.'",
+   "Devaki looked at the crowd of seedlings. She knelt and counted leaf shapes. Long ones, round ones, ones with red stems. She stopped at fourteen kinds.",
+   "'So he carries a whole forest here in his throat,' she said slowly, 'a few seeds each day.'",
+   "'For as long as there have been hornbills,' said Thangamma paatti. 'When I was a girl we did not say the forest belongs to the birds. We said the birds are how the forest walks.'",
+   "Mr Joseph frowned at the seedlings. 'Then why plant at all? Let the bird plant them.'",
+   "'Because he drops seeds only where he perches,' said Rahmath akka. 'And he will not perch in lantana. Our saplings will be his perches in ten years. We are planting places for him to land.'",
+   "'And if someone cuts this old tree?' asked Devaki.",
+   "Nobody answered at once. 'Then he has no hollow,' said Thangamma paatti. 'A hollow that size takes a tree two hundred years to make.'",
+   "Devaki looked along the strip. Mr Joseph wanted rows. Rahmath akka wanted two hundred kinds. Thangamma paatti wanted one old tree left standing. Each of them was right about something.",
+   "The hornbill finished and flew off towards the far ridge. Whoosh. Whoosh. Somewhere over there a tree had ripened fruit for him. Devaki had always thought that the tree was the one who gave and the bird was the one who took. Now she could not say which was which."
+  ],
+  "epiphany": "A fruit-eater who seems only to take from the forest is the one who carries the forest to new ground. The eating and the planting are one act.",
+  "ask": [
+   "Devaki could no longer tell who was giving and who was taking. Can you think of another pair like that, in your own home or street?",
+   "Mr Joseph, Rahmath akka and Thangamma paatti each wanted something different for the strip. What was each of them right about?",
+   "If the birds are how the forest walks, where does the forest end and the bird begin?"
+  ],
+  "art": [
+   "A girl kneeling among a crowd of small seedlings of many leaf shapes at the foot of one enormous old tree.",
+   "A great hornbill clinging beside a sealed tree hollow, passing a fig through a narrow slit.",
+   "A strip of land between tea slopes: neat rows of staked saplings on one side, a tall lantana thicket on the other, and a hornbill flying towards a far ridge."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "In the 1850s many farmers in New England, in the United States, believed that new trees could spring from the soil itself. The idea seemed to fit. When a pine wood was cut, oaks came up where no oak had stood. Henry David Thoreau spent years watching the woods of one district. He found squirrels and jays burying acorns under the pines, and small oak seedlings already waiting in the shade. In 1860 he told a meeting of farmers that every tree comes from a seed, and he spoke of 'the succession of forest trees'. But how can anyone watch a change that takes centuries? In the 1890s Henry Chandler Cowles walked inland from the shore of Lake Michigan. The sand dunes nearest the water were the newest, and were bare. Each ridge farther back was older, and carried grass, then shrubs, then pines, then oaks. Walking inland was like walking forward through time. Ecologists still use this method wherever land of different known ages lies side by side. Records of the same plots, kept for decades, later tested the ideas that these walks suggested.",
+  "who": "Henry David Thoreau, Henry Chandler Cowles",
+  "when": "1860 to 1899",
+  "wrong_idea": "New trees spring up from the soil without seeds. It was believable because oaks appeared where only pines had grown, and nobody had seen the seeds arrive. Thoreau showed that animals had buried the acorns years earlier."
+ },
+ "roots": {
+  "context": "You have watched bare ground fill with life, and seen one starfish hold fifteen kinds in place. Now we ask what that says about what a living being is, and where one ends.",
+  "deep_truth": {
+   "truth": "In the Rock Pool Test, the board with no starfish ended as a carpet of mussels. The board where she ate mussels every round kept all five kinds. She added nobody to the rock. She only stopped the strongest crowder from taking every space. So an eater can be the reason many other kinds have a place to live.",
+   "habit": "We label a hunter as the one who takes, and those she eats as the ones who lose. From that label people have often concluded that removing a hunter must be good for the rest. The test shows that this follows one meal and misses the whole rock.",
+   "evidence": "On the paper board, taking the starfish away cut the kinds from 5 to 1. On Robert Paine's real shore it cut them from 15 to 8. Nothing else was changed."
+  },
+  "three": {
+   "who_am_i": "You, too, are a place where others live and a being who changes the place around you. What you eat, plant, throw away and protect opens room for some beings and closes it for others. Knowing this, you can ask what kind of room you are making.",
+   "what_is_life": "Life does not hold still in a finished state. A community keeps going because beings arrive, change the ground and make way, and because eaters and eaten keep each other in check. What lasts is the going-on, and not any one arrangement.",
+   "what_is_this_world": "Leave any bare patch of the Earth alone and life moves in. Spores ride the wind, seeds float and birds bring fruit. The world behaves as though filling every empty place with living beings is what it does."
+  },
+  "thread": "On the rock, no animal's life could be understood alone. The barnacle's place depended on the starfish, who depended on the mussels, who depended on the sea. On Krakatau, each arrival made the ground ready for others and was in turn replaced. So an ecosystem is poorly described as a set of separate things, and better described as a web of acts that reach into each other. Consciousness is the ground from which every one of these beings and acts arises, and the web is that one ground at work. Many ecologists accept the web and do not accept this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "The Tolkappiyam, an old Tamil book on how a land and its beings belong together",
+    "teaching": "Each kind of land is named together with its season, its hour, its trees, birds, animals, water and people. The book does not describe the land first and those who live there afterwards. They make one whole, and a poem about one calls up all the rest.",
+    "link": "Ecologists reached a similar thought in 1935, when they began to study living beings and their place as one system. The Tamil poets were writing poetry and did not test anything. Still, they saw that a being cannot be described apart from a place."
+   },
+   {
+    "source": "The Buddha's teaching of dependent arising, in the early Buddhist discourses",
+    "teaching": "When this is, that comes to be. When this ceases, that ceases. Nothing arises alone, and nothing stands apart from the conditions that hold it up.",
+    "link": "The starfish experiment is a small, measured case of this. When the starfish was there, fifteen kinds were there. When she was gone, seven of them went. The Buddha was speaking of suffering and the mind, and the shape of the thought also fits a seashore."
+   },
+   {
+    "source": "The Tao Te Ching, the old Chinese book said to be by Laozi",
+    "teaching": "Returning is the way the Tao moves. All things rise, flourish and go back to their root.",
+    "link": "Bare ash returns to forest, and a fallen tree returns to soil that feeds seedlings. The book speaks of the whole of existence. Succession is one place where a child can watch such a return take place over the years."
+   }
+  ],
+  "science": [
+   {
+    "text": "Removing one kind of living being can change the numbers of dozens of others. Experiments on seashores, in kelp forests and in lakes have shown this.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether a whole ecosystem acts in any sense as one being, with something like health of its own, is argued about.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Ecologists who follow Henry Gleason, and physicalist thinkers generally",
+   "view": "A forest is many separate beings, each living by their own needs in the same place. They affect each other strongly, but there is no whole that acts or heals. Words like 'community' and 'web' are useful summaries. On this view, to speak of a oneness behind them adds a feeling and no new fact."
+  },
+  "practice": {
+   "title": "One small patch",
+   "mins": 3,
+   "say": "Choose one small patch you can see: a flowerpot, a crack in a wall, or the foot of a tree. Sit so you can look at it comfortably. For one minute, only look. Count each kind of living being you can find, even the smallest. Now ask quietly: who came here first? Who could not be here without someone else? Take three slow breaths. Notice that you are sitting here too, breathing out what the plants take in.",
+   "kid": "Pick one small patch, such as a flowerpot or a crack in a wall. Look at it for one minute and count each kind of living being. Ask who came first, and who needs someone else to be there. Take three slow breaths and notice that you are part of this place too."
+  },
+  "ask": [
+   "If nobody in an ecosystem can be described without the others, where would you say one being stops and the next begins?",
+   "The first plants on bare ground change the place until they can no longer live there. Is there anything in your own life that you are preparing for someone else?",
+   "People decide which state of a place counts as 'healed'. What would the hornbill, the lantana and the lichen each choose?"
+  ],
+  "art": "A rocky shore pool seen from above with a starfish at the centre and fine lines joining her to mussels, barnacles, limpets, seaweed and a child's reflection in the water."
+ },
+ "open_questions": [
+  {
+   "q": "Can anyone tell that an ecosystem is close to a tipping point before the switch happens?",
+   "why_open": "In some lakes, wider swings from year to year have been seen shortly before a switch. In most ecosystems nobody has enough years of records to test such warning signs. Scientists also disagree about how many ecosystems have sudden switches at all."
+  },
+  {
+   "q": "How can a keystone species be recognised before that species is lost?",
+   "why_open": "Paine found his keystone by removing the starfish. That cannot be done with tigers or elephants, and should not be done with rare beings. No reliable way exists yet to predict from a being's body or habits how much the community depends on them."
+  },
+  {
+   "q": "Do tigers change the plants of Indian forests through the deer they hunt?",
+   "why_open": "The reasoning is sound, and the measurements are missing. Forests with and without tigers differ in many other ways, such as rain, people and other hunters. Long studies that could separate these causes have only begun."
+  },
+  {
+   "q": "Can a cleared rainforest ever return in full?",
+   "why_open": "Tree numbers and kinds come back in decades. Nobody has watched a tropical forest for the several centuries needed to see if the rarest trees, the fungi and the insects all return. Some beings may be lost for good if no old forest is left nearby to supply them."
+  },
+  {
+   "q": "What will forests that are now full of lantana become in a hundred years?",
+   "why_open": "Lantana has been in India only about two hundred years, which is short for a forest. Native insects may learn to eat lantana, or trees may slowly overtop the thickets. No one has records long enough to say."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "The DeepKids principles: no age-gating, many views, living beings are never 'it', and oneness reached by the child's own questioning."
+  ],
+  "science": [
+   "Thornton, 'Krakatau: The Destruction and Reassembly of an Island Ecosystem', 1996.",
+   "Paine, 1966 and 1969, on the starfish experiment and the word keystone. Estes and Palmisano, 1974, on sea otters. Mills, Soulé and Doak, 1993.",
+   "Clements, 'Plant Succession', 1916. Gleason, 1926. Connell and Slatyer, 1977. Tansley, 1935.",
+   "Sukumar, Ramesh and colleagues, 1993, on the age of Nilgiri grasslands. Ratnam, Sankaran and colleagues on Indian savannas, 2011 and 2016.",
+   "Ramakrishnan, 'Shifting Agriculture and Sustainable Development', 1992.",
+   "Datta and Rawat on hornbills as seed dispersers in Arunachal Pradesh. Sekar and Sukumar, 2013, on elephants and the chalta tree. Campos-Arceiz and Blake, 2011.",
+   "Jones, Lawton and Shachak, 1994, on ecosystem engineers. Terborgh, 1986, on figs.",
+   "Oaks and colleagues, 2004, and Prakash and colleagues, 2003, on vultures. Frank and Sudarshan, 2024.",
+   "Mungi and colleagues, 2020, on lantana. Madegowda, Rai, Setty and colleagues on Soliga fire practice.",
+   "Holling, 1973, on resilience. Scheffer and colleagues, 2001, on switches in lakes.",
+   "Osuri, Mudappa, Raman and colleagues, 2019, on rainforest restoration in the Anamalais. Chazdon, 'Second Growth', 2014. Poorter and colleagues, 2021, on recovery times.",
+   "Bastin and colleagues, 2019, and Veldman and colleagues, 2019, on tree planting. Pauly, 1995, on shifting baselines."
+  ]
+ },
+ "playtest": {
+  "note": "Only the deep fields are written here. Every fact below was written from memory and must be checked before the lesson is shown to families. The main investigation is a paper board game with no flame and nothing tasted, and works in a city flat in any season. Its numbers were rebuilt so that the starfish cannot eat every mussel and the game always ends. The optional seed bank tray (e2) is kept as an extra. Anyone with asthma or allergies leaves the soil to a grown-up. A second, optional investigation suits the succession half of the lesson: put a cup of soil from any old flowerpot or roadside in a tray, sow nothing, keep it damp on a window sill for two weeks, and count what sprouts from the soil seed bank. That one depends on the soil, so it should stay an extra. The Silappatikaram passage on palai is paraphrased from memory and must be checked by someone who reads the text. No verse numbers or quotations from scripture are used.",
+  "main_investigation": "The Rock Pool Test, redesigned and checked by hand and by a computer count. Two boards of 20 squares, 4 rows of 5, with this pattern. Row 1: mussel, barnacle, limpet, snail, anemone. Row 2: limpet, snail, anemone, mussel, barnacle. Row 3: anemone, mussel, barnacle, limpet, snail. Row 4: barnacle, limpet, snail, anemone, mussel. Mussels start at 4 squares on each board. Spreading rule for both boards: go through the mussel squares in reading order. Each mussel that was there at the start of the round spreads into the first neighbour that is not mussel, checking right, then below, then left, then above. Board A has no starfish. Expected result, worked square by square: mussel squares 8, 14, 20 after rounds 1, 2, 3, and kinds 5, 4, 1. Board B has the starfish, who each round eats 2 of the 4 mussel squares, chosen with a dice by their reading-order number, with a re-roll on 5, 6 and repeats. Empty squares are refilled by the dice with barnacle, limpet, snail or anemone, with a re-roll on 5 and 6. Then the mussels spread. Each round ends with 4 mussel squares and 5 kinds, in 20,000 simulated plays of 5 rounds, so Board B can never run out of mussels, never end with fewer than 5 kinds and always ends after 5 rounds. Optional Board C: the starfish eats only 1 mussel a round, and in 5000 simulated plays about 79 percent ended as all mussels and the rest kept 2 to 5 kinds. The child predicts first which board will end with more kinds. Board B is played twice.",
+  "verify": [
+   "Not re-checked online: Clements 1916 and Gleason 1926 wording; Cowles 1899 (Botanical Gazette, confirmed) and Thoreau 1860 (confirmed); India's cheetah extinction declared 1952; Ramakrishnan's 'ten years or more' of rest (text now says 'about'); Mudappa and Raman result that planted patches held more tree kinds (text now says 'after some years'); Soliga fire ban in the 1970s (the sanctuary was made in 1974; text says 1970s) and Soliga account of lantana and the amla pest; Ashoka's edict date 'about 243 BCE' (26th year of his reign by one count; some give other years).",
+   "Hedged, not settled: the date of the Tolkappiyam (text says scholars differ widely); the Silappatikaram palai passage is cited from standard textbooks and is worded 'by the usual account'; Board C result (about three plays in four; a hand count gives about 74 percent, the writer's count 79); great Indian bustard 'fewer than about 150' is the 2018 census, some say fewer than 100 now; tiger count about 3,700 is the 2022 average of 3,682 (range 3,167 to 3,925); vulture deaths estimate is one study and disputed; Poorter recovery times are medians over 77 sites.",
+   "Paraphrases to check by a person: the Buddha's dependent arising and the Tao Te Ching line."
+  ],
+  "flashcard_words": [
+   "ecosystem",
+   "community",
+   "succession",
+   "pioneer species",
+   "lichen",
+   "moss",
+   "spore",
+   "soil",
+   "primary succession",
+   "secondary succession",
+   "seed bank",
+   "jhum",
+   "nitrogen",
+   "seed dispersal",
+   "priority effect",
+   "climax community",
+   "grassland",
+   "savanna",
+   "shola",
+   "peat",
+   "keystone species",
+   "predator",
+   "prey",
+   "top predator",
+   "umbrella species",
+   "ecosystem engineer",
+   "scavenger",
+   "invasive species",
+   "native",
+   "thicket",
+   "resilience",
+   "tipping point",
+   "restoration",
+   "plantation",
+   "sacred grove",
+   "baseline",
+   "carbon",
+   "tinai"
+  ]
+ },
+ "terms": [
+  {
+   "term": "ecosystem",
+   "meaning": "All the living beings of a place together with its soil, water, air and sunlight, each acting on the others.",
+   "example": "A banyan tree, the birds, bats, ants and fungi that live on the tree, and the soil beneath are an ecosystem.",
+   "art": "A banyan tree with a bird, a bat and ants on the branches, and soil and sunlight round the trunk."
+  },
+  {
+   "term": "community",
+   "meaning": "All the different kinds of living beings that live together in one place.",
+   "example": "The mussels, barnacles, limpets and starfish on one rock are a community.",
+   "art": "A rock pool with several animals living side by side."
+  },
+  {
+   "term": "succession",
+   "meaning": "The change in the community of a place over time, as some kinds of living beings arrive and others are replaced.",
+   "example": "A bare patch of ground becomes grass, then shrubs, then trees over many years.",
+   "art": "Four panels of one hillside going from bare ground to forest."
+  },
+  {
+   "term": "pioneer species",
+   "meaning": "A kind of living being that settles first on bare ground where little else can live.",
+   "example": "Lichens on a bare stone wall are pioneers.",
+   "art": "A bare stone with orange and grey lichen patches."
+  },
+  {
+   "term": "lichen",
+   "meaning": "A living partnership of a fungus and a tiny alga, and sometimes also a yeast. Lichens grow in flat patches on rock, walls and bark.",
+   "example": "The grey-green and orange patches on an old temple wall are lichens.",
+   "art": "An old stone wall with round patches of orange and grey-green lichen."
+  },
+  {
+   "term": "moss",
+   "meaning": "A tiny green plant with no flowers that grows in soft cushions in damp places.",
+   "example": "Green moss grows in the damp joints of a wall in the monsoon.",
+   "art": "A soft green cushion of moss in a crack in a wall."
+  },
+  {
+   "term": "spore",
+   "meaning": "A tiny speck, lighter than dust, that a moss, a fern or a fungus lets go so that new ones can grow.",
+   "example": "Millions of spores blow on the wind and a few land on bare rock.",
+   "art": "A cloud of tiny dots drifting off a fern frond."
+  },
+  {
+   "term": "soil",
+   "meaning": "The loose upper layer of the ground made of tiny bits of rock, dead plants and animals, water, air and living beings.",
+   "example": "A handful of soil from a garden holds fungi, worms and roots.",
+   "art": "A handful of dark soil with a worm and thin roots inside the soil."
+  },
+  {
+   "term": "primary succession",
+   "meaning": "Succession that starts where there is no soil at all, such as new lava, bare rock or fresh sand.",
+   "example": "A new volcanic island starts with primary succession.",
+   "art": "A black lava field with the first green dot of moss."
+  },
+  {
+   "term": "secondary succession",
+   "meaning": "Succession on ground where the soil has survived, such as an abandoned field or a burnt hillside.",
+   "example": "An empty plot in a city turns waist-high with plants in one monsoon.",
+   "art": "A fenced empty plot with tall weeds and a few seedlings."
+  },
+  {
+   "term": "seed bank",
+   "meaning": "The store of seeds waiting in the soil, sometimes for many years, until conditions suit them.",
+   "example": "A tray of old pot soil can sprout plants that nobody sowed.",
+   "art": "A cross-section of soil with small seeds buried at different depths."
+  },
+  {
+   "term": "jhum",
+   "meaning": "A way of farming in the hills of Northeast India. People clear a plot, grow crops for a year or two, then leave it to regrow for many years.",
+   "example": "A jhum plot left alone becomes young forest again.",
+   "art": "A hillside with a farm patch, a fallow patch and a young forest patch."
+  },
+  {
+   "term": "nitrogen",
+   "meaning": "A gas that makes up most of the air. Plants need nitrogen in a form they can take up from the soil to grow.",
+   "example": "Plants of the pea family, such as lupins, make nitrogen usable in the soil.",
+   "art": "Air bubbles above a root with a small arrow into the root."
+  },
+  {
+   "term": "seed dispersal",
+   "meaning": "The carrying of seeds away from the parent plant, by wind, water or animals.",
+   "example": "A hornbill swallows a fruit and later drops the seed far from the tree.",
+   "art": "A bird flying over a forest with seeds falling from it."
+  },
+  {
+   "term": "priority effect",
+   "meaning": "The idea that the kind that arrives first can change who settles later, even if it later fades.",
+   "example": "Whoever's seeds reach bare ground first can shade the soil and make it hard for others.",
+   "art": "Two seeds, one already a seedling, with a second seed trying to land in the seedling's shade."
+  },
+  {
+   "term": "climax community",
+   "meaning": "The old idea of a final, stable community that every place in a climate would reach. Scientists still argue about how real this is.",
+   "example": "Old textbooks draw succession as a staircase ending in one final forest.",
+   "art": "A staircase of stages ending in a tall forest, with a question mark."
+  },
+  {
+   "term": "grassland",
+   "meaning": "A place covered mainly by grasses with few or scattered trees. Many grasslands are very old ecosystems.",
+   "example": "The open hills of the Nilgiris have grassland where the Nilgiri tahr lives.",
+   "art": "A wide hill of golden grass with a few small trees and a mountain goat."
+  },
+  {
+   "term": "savanna",
+   "meaning": "A grassland with scattered trees, found where there is a long dry season.",
+   "example": "Blackbuck live on dry savanna in the Deccan.",
+   "art": "A plain of grass with a few spread-out trees and a herd of blackbuck."
+  },
+  {
+   "term": "shola",
+   "meaning": "A patch of evergreen forest in a hill valley, usually surrounded by grassland, in the Western Ghats.",
+   "example": "Dark green sholas fill the folds between grassy hills in the Nilgiris.",
+   "art": "Green forest in a fold of a hill, with grass on the slopes around it."
+  },
+  {
+   "term": "peat",
+   "meaning": "Dark, soft ground made of plants that rotted very slowly in wet places. Layers of peat keep a record of old plants and pollen.",
+   "example": "Mud in Nilgiri valleys holds peat that shows grassland has been there for a very long time.",
+   "art": "A column of dark layered peat lifted out of the ground."
+  },
+  {
+   "term": "keystone species",
+   "meaning": "A kind of living being whose effect on the whole community is very large compared with how many of them there are.",
+   "example": "On the starfish rock, the few starfish kept the many mussels from taking over.",
+   "art": "A stone arch with a bright keystone at the top and small animals beneath."
+  },
+  {
+   "term": "predator",
+   "meaning": "A being who hunts and eats other animals.",
+   "example": "A starfish is a predator of mussels.",
+   "art": "A starfish on a rock beside a cluster of mussels."
+  },
+  {
+   "term": "prey",
+   "meaning": "An animal who is hunted and eaten by another.",
+   "example": "The mussel is the prey of the starfish, and a deer is the prey of a tiger.",
+   "art": "A deer in a forest clearing with a tiger's eyes in the shadows."
+  },
+  {
+   "term": "top predator",
+   "meaning": "A hunter whom no other animal regularly hunts.",
+   "example": "A tiger is a top predator of Indian forests.",
+   "art": "A tiger at the top of a pyramid of smaller animals."
+  },
+  {
+   "term": "umbrella species",
+   "meaning": "A kind of being who needs a large area to live, so that protecting her also protects thousands of other beings under that umbrella.",
+   "example": "Protecting a tiger's forest also protects deer, birds and trees.",
+   "art": "A large tiger shape like an umbrella over small animals and trees."
+  },
+  {
+   "term": "ecosystem engineer",
+   "meaning": "A living being who changes the physical place so that homes are made or removed for many others.",
+   "example": "Elephants open paths and clearings and make waterholes.",
+   "art": "An elephant by a waterhole with frogs in the small pools of her footprints."
+  },
+  {
+   "term": "scavenger",
+   "meaning": "An animal who eats dead animals, which keeps a place clean.",
+   "example": "A vulture is a scavenger who eats dead cattle.",
+   "art": "Vultures on a tree beside a carcass in a field."
+  },
+  {
+   "term": "invasive species",
+   "meaning": "A kind of being carried by people to a new region, who spreads there in a way that pushes out many who lived there before.",
+   "example": "Lantana came from the Americas and now covers many forest floors in India.",
+   "art": "A thicket of lantana spreading across a forest floor with seedlings shaded out."
+  },
+  {
+   "term": "native",
+   "meaning": "Living in a place for a very long time without being carried there by people in recent times.",
+   "example": "Neem and peepal are native to India.",
+   "art": "A neem tree and a peepal tree with a map of India."
+  },
+  {
+   "term": "thicket",
+   "meaning": "A dense tangle of shrubs and small trees.",
+   "example": "A lantana thicket can stop forest seedlings from growing.",
+   "art": "A dense tangle of green stems with a few thorny branches."
+  },
+  {
+   "term": "resilience",
+   "meaning": "How much harm a place can take and still return to much the same community.",
+   "example": "A burnt grassland can be green again within a season, so it has high resilience to fire.",
+   "art": "A bent tree springing back and another bent tree staying down."
+  },
+  {
+   "term": "tipping point",
+   "meaning": "The level of harm beyond which a place switches to a different state that lasts.",
+   "example": "A clear lake becomes green with algae and stays green even when the sewage is reduced.",
+   "art": "A lake drawn clear on the left and green on the right with a line between."
+  },
+  {
+   "term": "restoration",
+   "meaning": "Work that people do to help a damaged place recover.",
+   "example": "Clearing lantana and planting native trees is restoration.",
+   "art": "A person planting a sapling in a cleared patch next to a thicket."
+  },
+  {
+   "term": "plantation",
+   "meaning": "A large area planted with trees of one kind, in rows, usually for wood or other use.",
+   "example": "Rows of eucalyptus planted over old hill grassland are a plantation.",
+   "art": "Straight rows of identical trees on a hillside."
+  },
+  {
+   "term": "sacred grove",
+   "meaning": "A patch of old forest that a village has protected for generations. It is called kavu in Kerala, devarakadu in Karnataka and kovil kaadu in Tamil Nadu.",
+   "example": "A kavu holds big old trees that were left uncut for generations.",
+   "art": "A small dark forest patch beside a village with a small shrine."
+  },
+  {
+   "term": "baseline",
+   "meaning": "The earlier state of a place that people choose to compare with, such as the place fifty years ago. Different people may choose different baselines.",
+   "example": "Is the 'normal' Nilgiri hilltop grassland, or the planted woods people have known for a hundred years?",
+   "art": "A hillside shown at three times: grass, planted wood and young forest."
+  },
+  {
+   "term": "carbon",
+   "meaning": "A kind of atom found in all living beings. Growing trees take carbon from the air and store it in wood.",
+   "example": "A large old tree holds a great deal of carbon in the wood of the trunk.",
+   "art": "A trunk cut open with dots of black inside."
+  },
+  {
+   "term": "tinai",
+   "meaning": "A word from old Tamil poetry for a kind of land, with its own plants, animals, seasons, water and people. The five are kurinji, mullai, marutham, neithal and palai.",
+   "example": "Kurinji is the hill country, and neithal is the seashore.",
+   "art": "A map of five coloured landscape bands with a flower beside each."
+  },
+  {
+   "term": "fossil",
+   "meaning": "A trace of a living being from long ago that has been kept in rock, such as a leaf print or a bone turned to stone.",
+   "example": "Fossil pollen in lake mud shows which trees grew near a lake thousands of years ago.",
+   "art": "A leaf print pressed into grey stone."
+  },
+  {
+   "term": "pressure",
+   "meaning": "A push on a surface or on a living community that pushes it in some direction.",
+   "example": "A hunter who eats mussels puts pressure on mussels, and heavy grazing puts pressure on grass.",
+   "art": "An arrow pushing on a block, and a small animal eating at a plant."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Rock Pool Test: does one hunter make a rock pool poorer?",
+   "mins": 40,
+   "days": 1,
+   "question": "On a paper rock with 5 kinds of animals, mussels spread over the other kinds. Does a starfish who eats mussels leave the rock with more kinds, fewer kinds, or the same number as a rock with no starfish?",
+   "predict": "Before you play, guess. Which board will end with more kinds of animals, the board with no starfish or the board with a starfish who eats mussels? Say why you think so.",
+   "fair_test": "Both boards start with the same 20 squares in the same pattern, and mussels spread by the same rule on both. The only difference is the starfish on Board B. The dice are used the same way each time. Board B is played twice, because dice can give a fluke.",
+   "results_table": [
+    "Round",
+    "Board A: kinds left",
+    "Board A: mussel squares",
+    "Board B: kinds left",
+    "Board B: mussel squares"
+   ],
+   "materials": [
+    {
+     "item": "2 sheets of paper, a pencil and a rubber",
+     "qty": 1
+    },
+    {
+     "item": "a ruler for drawing the boards",
+     "qty": 1
+    },
+    {
+     "item": "a dice, or 4 paper slips numbered 1 to 4 in a cup",
+     "qty": 1
+    },
+    {
+     "item": "a coin to stand for the starfish on Board B",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table for rounds 1 to 5 on both boards. Draw Board A and Board B at the end of round 5, using five different letters or colours. Write one sentence each for what you think, what you saw and why.",
+   "context": "In this experiment you play a paper model of Robert Paine's starfish rock. One board has no starfish and one has a starfish who eats mussels. You count the kinds of animals left on each board.",
+   "setup": [
+    {
+     "art": "Two boards of 20 squares drawn side by side, filled in with five kinds of animals in a diagonal pattern, and a coin on one of them.",
+     "caption": "1. Draw two identical boards, 4 rows of 5. Put a coin on Board B for the starfish."
+    },
+    {
+     "art": "A hand rubbing out one mussel square on Board B and a dice beside the board.",
+     "caption": "2. On Board B each round, the starfish eats 2 mussel squares. Rub them out."
+    },
+    {
+     "art": "A dice showing 3 with a list: 1 barnacle, 2 limpet, 3 snail, 4 anemone.",
+     "caption": "3. Roll a dice for each empty square to choose which kind settles there."
+    },
+    {
+     "art": "A board with arrows from each mussel square into a neighbouring square on the right, below, left or above.",
+     "caption": "4. Then every mussel spreads into the first square next to it that is not already mussel."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 8,
+     "do": "Draw two boards, each with 4 rows of 5 squares. Fill the squares in this pattern. Row 1: mussel, barnacle, limpet, snail, anemone. Row 2: limpet, snail, anemone, mussel, barnacle. Row 3: anemone, mussel, barnacle, limpet, snail. Row 4: barnacle, limpet, snail, anemone, mussel. Copy it exactly onto both boards. Label them Board A, no starfish, and Board B, starfish. Count the mussel squares on each. There should be 4.",
+     "say": "These boards are pretend rock pools. Each square is a patch of rock held by one kind of animal. Mussels are the best at crowding the others. Look: both boards start the same.",
+     "kid": "Draw two boards with 20 squares each. Copy the pattern. Count the mussels. There are 4.",
+     "adult": false,
+     "parent": "The pattern spreads the kinds evenly, and no two mussels touch. Check that each kind has 4 squares."
+    },
+    {
+     "id": "e1s2",
+     "mins": 3,
+     "do": "Ask your child to write the guess and the reason before any round is played. Explain the one rule for spreading: go through the mussel squares in reading order, left to right and top row first. Only the mussels that were there at the start of the round spread. Each spreads into the first neighbour that is not mussel, checking right, then below, then left, then above.",
+     "say": "Which board do you think will have more kinds at the end? Why? Then I will show you how a mussel spreads.",
+     "kid": "Write your guess and your reason. Learn the spreading rule.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which board will end with more kinds of animals, and why?",
+       "good": [
+        "Board B, because the starfish eats the mussels that would crowd the others.",
+        "Board A, because the starfish eats animals and so there are fewer. Any guess with a reason is good."
+       ]
+      }
+     ],
+     "parent": "Do not correct the guess. A new mussel made this round does not spread until the next round. If a neighbour is already mussel, skip to the next direction. If all four neighbours are mussel, that mussel does not spread."
+    },
+    {
+     "id": "e1s3",
+     "mins": 6,
+     "do": "Play Board A. Each round, spread the mussels by the rule. After each round count the kinds left and the mussel squares and write them in the table. Stop when every square is a mussel, or after round 5.",
+     "say": "No starfish here. Spread the mussels and count the kinds after each round.",
+     "kid": "Play Board A. Spread the mussels. Count the kinds each round.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is happening to the other kinds on Board A?",
+       "good": [
+        "The mussels take their squares, one after another, until none are left."
+       ]
+      }
+     ],
+     "parent": "Board A does not use the dice, so every family gets the same result. Expect these numbers. After round 1, 8 mussel squares and 5 kinds. After round 2, 14 mussel squares and 4 kinds. After round 3, 20 mussel squares and 1 kind. If your numbers differ, check the spreading order."
+    },
+    {
+     "id": "e1s4",
+     "mins": 9,
+     "do": "Play Board B for rounds 1 and 2. In each round do three things in order. First, number the mussel squares 1 to 4 in reading order. Roll the dice twice, ignoring 5 and 6 and any number you already rolled, and rub out those two mussel squares. Second, for each empty square roll the dice. 1 is a barnacle, 2 a limpet, 3 a snail and 4 an anemone. Roll again on a 5 or a 6. Third, spread the mussels by the rule. Count the kinds and the mussel squares and write them down.",
+     "say": "Now the starfish is hungry. She eats 2 mussels each round. Rub them out and let the others move in. Then the mussels spread as before.",
+     "kid": "Play Board B. Starfish first, then settlers, then spreading. Count and write.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many mussel squares does Board B have at the end of each round, and why?",
+       "good": [
+        "4. The starfish removes 2, and the 2 left each spread once, so the board is back to 4."
+       ]
+      }
+     ],
+     "parent": "Board B should show 4 mussel squares and 5 kinds at the end of every round. If you see fewer than 5 kinds, check that every empty square was filled, and that the starfish ate exactly two mussels."
+    },
+    {
+     "id": "e1s5",
+     "mins": 8,
+     "do": "Play Board B for rounds 3 to 5. Then put the two boards side by side. Count the kinds on each at the end of round 5.",
+     "say": "Keep going until round 5. Then look at both boards. Which one has more kinds?",
+     "kid": "Finish Board B to round 5. Compare the boards.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which board has more kinds, and what did the starfish do?",
+       "good": [
+        "Board B, with all 5 kinds. She ate mussels, and so stopped the mussels from crowding out the rest.",
+        "Board A has only mussels."
+       ]
+      }
+     ],
+     "parent": "Most plays give 5 kinds on Board B. The dice choose which kinds fill the empty squares, so the pictures differ, but the count of kinds is almost always 5."
+    },
+    {
+     "id": "e1s6",
+     "mins": 6,
+     "do": "Play Board B once more from a fresh copy of the starting pattern. Use new rolls, and see if you still end with 5 kinds. If you have time, try the extra. Board C is the same as B, but the starfish eats only 1 mussel each round. Ask your child to say what they think, what they saw and why, and what the test cannot tell us.",
+     "say": "Did the second play of Board B match the first? Did a weaker starfish still hold the mussels back?",
+     "kid": "Play Board B again. Try the extra, with a starfish who eats only 1 mussel.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does this paper model leave out?",
+       "good": [
+        "Real starfish choose where to hunt and also eat other animals.",
+        "Real mussels do not spread in a fixed order, and the numbers on a real rock change slowly.",
+        "It shows what could happen. It does not show that a real starfish does so."
+       ]
+      },
+      {
+       "q": "Why does the starfish count as a keystone, even though there are only a few of her?",
+       "good": [
+        "Her effect on the whole rock is large compared with how few she is."
+       ]
+      }
+     ],
+     "parent": "Board C, with the starfish eating 1 mussel, often ends with mussels over the whole board. About three plays in four end with only mussels left, and the rest keep 2 to 5 kinds. This varies with the dice, so say 'often' to your child. The real starfish ate other animals too, and real rocks differ.",
+     "think": "A starfish who ate only 1 mussel a round let the mussels win much more often. What does that say about how much work a keystone has to do?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Soil that was never sown: how many seeds are waiting in the ground?",
+   "mins": 55,
+   "days": 14,
+   "question": "Nobody sows anything in a tray of old soil. Will plants still sprout, and will a tray of clean sand and newspaper stay bare?",
+   "predict": "Guess how many plants will sprout from each tray after two weeks, and say why you think so.",
+   "fair_test": "The two trays are the same size, get the same small amount of water each day, and sit on the same window sill. Only what is in the tray differs. Nothing is sown in either tray.",
+   "results_table": [
+    "Day",
+    "Soil tray: number of sprouts",
+    "Sand and newspaper tray: number of sprouts",
+    "Notes"
+   ],
+   "materials": [
+    {
+     "item": "2 shallow trays, plates or the lids of tubs",
+     "qty": 2
+    },
+    {
+     "item": "2 cups of soil from an old flowerpot, a roadside tree pit or a garden, scraped from the top 2 centimetres",
+     "qty": 1
+    },
+    {
+     "item": "2 cups of washed sand, or torn newspaper, for the second tray",
+     "qty": 1
+    },
+    {
+     "item": "a spray bottle or a spoon for watering",
+     "qty": 1
+    },
+    {
+     "item": "a ruler, paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "Wash your hands after touching soil. Nobody tastes or sniffs the soil. If anyone has asthma or allergies, a grown-up should handle the soil. Keep the trays where the child does not sit near them.",
+   "record": "Fill in the table on each check day. Count the sprouts, measure the tallest in millimetres, and draw one sprout. On day 14 write what you thought, what you saw and why, one sentence each.",
+   "context": "In this experiment you keep old soil damp on a window sill and see if plants come up that nobody sowed. This shows that soil can hold a store of seeds, called a seed bank, which is why recovery is fast where soil survives.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Fill both trays and wet them."
+    },
+    {
+     "day": 3,
+     "mins": 5,
+     "what": "Check, mist and count the sprouts."
+    },
+    {
+     "day": 5,
+     "mins": 5,
+     "what": "Check, mist and count."
+    },
+    {
+     "day": 7,
+     "mins": 10,
+     "what": "Count and measure the tallest sprout."
+    },
+    {
+     "day": 10,
+     "mins": 5,
+     "what": "Check, mist and count."
+    },
+    {
+     "day": 14,
+     "mins": 15,
+     "what": "Final count, a drawing, and the written claim and evidence."
+    }
+   ],
+   "setup": [
+    {
+     "art": "Two shallow trays on a sunny window sill, one filled with dark soil and one with sand and torn newspaper.",
+     "caption": "1. Day 1: fill one tray with soil and one with sand and newspaper, and spread each about 1 centimetre deep."
+    },
+    {
+     "art": "A hand misting the soil with a spray bottle.",
+     "caption": "2. Keep both trays damp but not soggy with a little water each day."
+    },
+    {
+     "art": "A small green sprout in soil beside a ruler marked in millimetres.",
+     "caption": "3. Count and measure the sprouts on each check day."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 15,
+     "do": "Day 1. Spread the soil about 1 centimetre deep in one tray. Spread the washed sand or torn newspaper in the other. Wet both with a spray or a spoon until damp, not soggy. Put both on the same sunny window sill. Write your guess and reason.",
+     "say": "We will sow nothing. Will anything grow from this soil? Why do you think so?",
+     "kid": "Fill the two trays. Wet them. Put them on the window sill. Write your guess.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Will anything grow in the soil tray when nobody sowed? What about the sand tray?",
+       "good": [
+        "Perhaps, if seeds are already in the soil. The sand and newspaper should stay bare."
+       ]
+      }
+     ],
+     "parent": "Each day add a little water, about a tablespoon or 2 sprays, so the soil stays damp. If you miss a day, water the next day. If the soil dries out for more than one day, sprouts may fail."
+    },
+    {
+     "id": "e2s2",
+     "mins": 15,
+     "do": "Days 3, 5 and 10. Look at both trays. Count the sprouts and write them in the table. Spray the trays lightly. Do not pull anything out.",
+     "say": "Look carefully for small green shoots. How many are there today?",
+     "kid": "Count the sprouts. Write the number. Spray lightly.",
+     "adult": false,
+     "parent": "If you miss a check day, do the check the next day. The table can have gaps. Expect little or nothing for the first 3 days. In most soils sprouts appear between days 4 and 10, from a few to some dozens."
+    },
+    {
+     "id": "e2s3",
+     "mins": 10,
+     "do": "Day 7. Count the sprouts, measure the tallest in millimetres, and draw one. Look at the shape of the first leaves.",
+     "say": "How tall is the tallest? Are all the sprouts the same kind?",
+     "kid": "Count, measure the tallest and draw one sprout.",
+     "adult": false,
+     "parent": "Sprouts can be weeds and wildflowers. Many soils also hold fungi that show as a white fuzz. Do not sniff or touch it. Just record it."
+    },
+    {
+     "id": "e2s4",
+     "mins": 15,
+     "do": "Day 14. Make the final count and measure. Compare the two trays. Ask your child to say what they think, what they saw and why. Then say what the test cannot tell us, and put the soil outdoors afterwards or in a pot.",
+     "say": "What did the soil hold that the sand did not? Where do you think the seeds came from?",
+     "kid": "Final count. Compare. Say what you thought, what you saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What can this test not tell us?",
+       "good": [
+        "It cannot say how old the seeds were or how they got there.",
+        "It cannot say how many would sprout outdoors with real rain and sun."
+       ]
+      }
+     ],
+     "parent": "If nothing sprouted by day 14, that is a real result. That soil may hold few seeds or not enough light. Try again with soil from under a tree or beside a path where weeds grow. Wash your hands. Put the soil outside or in a pot, and wash the trays.",
+     "think": "If a field were ploughed and then left alone, what would its seed bank do for the field?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Read a crack: who arrived first?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you look closely at one crack, wall or bare patch near your home and read it like a scientist. You work out who arrived first, how they got there, and what each one changed.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a magnifying glass or a phone camera, if you have one",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    }
+   ],
+   "record": "Draw the crack with the plants in it. Label each one with how you think it arrived and what it changed. Write the order of arrival.",
+   "setup": [
+    {
+     "art": "A child kneeling beside a pavement crack with a small fern and a seedling, with a notebook.",
+     "caption": "1. Find a crack, a wall or a bare patch near your home and look at it closely."
+    },
+    {
+     "art": "A drawing of the crack with labels pointing to moss, a fern and a seedling.",
+     "caption": "2. Draw what you see and label each plant."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 8,
+     "do": "Find a crack in a pavement, a wall, a step or a balcony floor where something is growing. A bare patch of ground will do too. If you cannot go out, use a window view or a photo. Look for the smallest and the biggest plants. Draw what you see.",
+     "say": "Nobody planted these. Look closely. What is the smallest thing growing? What is the biggest? Which do you think came first?",
+     "kid": "Find a crack with plants in it. Draw what you see. Which came first?",
+     "adult": false,
+     "parent": "Any crack works in any season. In the dry season you may find only dust, moss or lichen. That is a result too. Stay safe near roads."
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "For each plant, ask how the seed or spore could have got there. It might have come by wind, water, a bird's dropping or an animal's fur. Ask what each plant changes, for example by shading the ground, holding dust or making soil when leaves fall. Write a short label for each.",
+     "say": "How did that seed get there? What will this plant leave behind when they die?",
+     "kid": "Write beside each plant how the seed got there and what the plant changes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is the first soil in the crack made from?",
+       "good": [
+        "Dust blown in, and the leaves and bodies of earlier plants that rotted."
+       ]
+      }
+     ],
+     "parent": "You cannot be sure who arrived first without watching, so say 'I think'. Scientists date succession by watching one place for years or by comparing places of different ages."
+    },
+    {
+     "id": "a1s3",
+     "mins": 4,
+     "do": "Ask your child to say what would happen to the crack in 100 years if nobody swept or pulled anything out.",
+     "say": "What would this crack look like in 100 years if nobody touched it?",
+     "kid": "Say what the crack could become in 100 years.",
+     "adult": false,
+     "think": "Is the crack finished now, or is it still changing? How could you tell?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "How do seeds travel? Wind, water and fur",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you test four things that act like seeds in three kinds of travel: wind, water and animals' fur. You find out that the shape of a seed fits the way the seed travels.",
+   "materials": [
+    {
+     "item": "cotton wool, a small ball",
+     "qty": 1
+    },
+    {
+     "item": "a paper spinner cut from a strip of paper 10 centimetres by 3 centimetres, cut halfway down the middle and folded",
+     "qty": 1
+    },
+    {
+     "item": "a rajma seed and a groundnut shell",
+     "qty": 1
+    },
+    {
+     "item": "a few sesame seeds and a damp cloth",
+     "qty": 1
+    },
+    {
+     "item": "a wool sock or soft toy",
+     "qty": 1
+    },
+    {
+     "item": "a bowl of water and a measuring tape",
+     "qty": 1
+    }
+   ],
+   "record": "Make a table of the four things with columns for wind, water and fur. Write how far each went in the wind test in centimetres, whether each floated or sank, and whether each stuck.",
+   "setup": [
+    {
+     "art": "A child blowing across a table at cotton wool and a paper spinner with a tape measure beside them.",
+     "caption": "1. Wind: blow gently from 30 centimetres away and measure how far each moves."
+    },
+    {
+     "art": "A bowl of water with a groundnut shell floating and a rajma seed on the bottom.",
+     "caption": "2. Water: see which float and which sink."
+    },
+    {
+     "art": "A damp sesame seed pressed on a woollen sock.",
+     "caption": "3. Fur: press each thing on a wool sock and lift it. Which sticks?"
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 10,
+     "do": "Wind test. Drop the cotton wool, the paper spinner, the rajma and the groundnut shell one at a time from shoulder height. Use a room with still air. Then blow gently at each from 30 centimetres. Measure how far each travels.",
+     "say": "Which one do you think will travel farthest in the wind? Why do you think so?",
+     "kid": "Drop each thing. Blow on each. Measure how far it goes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which went farthest in the wind, and what is it about its shape?",
+       "good": [
+        "The cotton wool or the paper spinner. They are light with a big surface, like seeds with fluff or wings."
+       ]
+      }
+     ],
+     "parent": "Expect the cotton wool and the spinner to go farthest. The paper spinner should spin down more slowly than a flat bit of paper. Do not blow hard near a face."
+    },
+    {
+     "id": "a2s2",
+     "mins": 7,
+     "do": "Water test. Put the four things in a bowl of water. See which float and which sink. Leave them for two minutes.",
+     "say": "Which do you think will float? Seeds that float can ride on water to a new beach.",
+     "kid": "Put each thing in the bowl. Which floats? Which sinks?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which floated, and why might that help a seed?",
+       "good": [
+        "Light things with air trapped in them, such as the groundnut shell, float. A floating seed can travel by sea or river to a new place."
+       ]
+      }
+     ],
+     "parent": "Many seeds sink. A coconut floats because its husk holds air. Dry the groundnut shell and rajma afterwards."
+    },
+    {
+     "id": "a2s3",
+     "mins": 8,
+     "do": "Fur test. Press each thing, and a few damp sesame seeds, against a wool sock or a soft toy. Lift the sock and see what stays on.",
+     "say": "Which things stick to the sock? An animal brushing past a plant could carry a sticky seed.",
+     "kid": "Press each thing on the sock. Lift it. What sticks?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What kinds of seeds can ride on fur?",
+       "good": [
+        "Small, sticky or hooked seeds."
+       ]
+      },
+      {
+       "q": "Which seeds are carried inside animals?",
+       "good": [
+        "Fruit seeds. Birds, bats and elephants swallow fruit and drop the seeds far away in their droppings."
+       ]
+      }
+     ],
+     "parent": "Large seeds such as wild nutmeg can only be swallowed by large animals, which cannot be tested at home. The model shows how seed shapes fit ways of travelling.",
+     "think": "Why do you think so many large forest trees put their seeds inside sweet fruit?"
+    }
+   ],
+   "safety": "If anyone in the family has a peanut allergy, use a dry leaf instead of the groundnut shell."
+  },
+  {
+   "id": "a3",
+   "title": "A web of who needs whom: pull one away",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you draw a small web of eight beings of a forest and the foods they share. You cover one being at a time and count the links that are cut. You find out that some beings are linked to many others, and what this model cannot tell you.",
+   "materials": [
+    {
+     "item": "a large sheet of paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "8 small coins, buttons or paper squares to cover circles",
+     "qty": 8
+    }
+   ],
+   "record": "Make a table of the eight beings and the number of links each one has. Write which one you think is a keystone and why, and one thing the web cannot tell you.",
+   "setup": [
+    {
+     "art": "A sheet of paper with eight circles in a ring, labelled fig tree, mango tree, fig wasp, barbet, fruit bat, squirrel, hornbill and monkey, joined by pencil lines.",
+     "caption": "1. Draw eight circles in a ring and write one being in each."
+    },
+    {
+     "art": "A coin covering the fig tree circle, with the lines that ran from the circle crossed out.",
+     "caption": "2. Cover one circle and count the lines that no longer join anything."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 8,
+     "do": "Draw eight circles in a ring on the paper. Write in them: fig tree, mango tree, fig wasp, barbet, fruit bat, squirrel, hornbill and monkey. Draw a line for each of these 10 links. The fig tree joins the fig wasp, barbet, fruit bat, squirrel, hornbill and monkey. The mango tree joins the barbet, fruit bat, squirrel and monkey.",
+     "say": "Each line means 'one lives on, or helps, the other'. A fig tree and a fig wasp need each other: the wasp pollinates the tree and the young wasps grow inside her figs. Barbets, bats, squirrels, hornbills and monkeys eat figs.",
+     "kid": "Draw eight circles. Join the beings with lines for who eats from whom.",
+     "adult": false,
+     "parent": "Count the lines for each being. Fig tree 6, mango tree 4, barbet 2, fruit bat 2, squirrel 2, monkey 2, fig wasp 1 and hornbill 1. That adds to 20, which is twice the 10 lines, since each line has two ends."
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "Cover each circle in turn with a coin. Count the lines that no longer join to anything. Write the count in a table.",
+     "say": "Cover the fig tree. How many lines are cut? Now cover the mango tree. Now the barbet.",
+     "kid": "Cover one circle at a time. Count the cut lines.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which being, when covered, cuts the most links?",
+       "good": [
+        "The fig tree, with 6 links. The mango tree comes next with 4."
+       ]
+      }
+     ],
+     "parent": "Real fig trees fruit at different times through the year, so some fig tree is in fruit nearly every month. A mango tree fruits for a few weeks. So the fig matters even more than the line count says."
+    },
+    {
+     "id": "a3s3",
+     "mins": 4,
+     "do": "Ask what this model cannot tell. Scientists do not know a keystone by counting lines. They remove a being or compare places with and without her, as Robert Paine did.",
+     "say": "Does a being with the most lines have to be a keystone? What would you do to find out for real?",
+     "kid": "Say what the web cannot tell you.",
+     "adult": false,
+     "parent": "The fig wasp has only one line here but the fig tree cannot make seeds without her. A count of lines cannot show that. Say so.",
+     "think": "Is a being with only one line, like the fig wasp, less important to the fig tree?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "The hillside meeting: plant, or wait?",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you hold a short meeting about a damaged hillside. Each person speaks for a role, and you vote. You find out that the best way to help a place depends on the place, and that people can disagree fairly.",
+   "materials": [
+    {
+     "item": "4 role cards written on slips of paper",
+     "qty": 4
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "record": "Write the option you voted for, and one reason from each side you did not choose. Write what you would want to find out before deciding.",
+   "setup": [
+    {
+     "art": "Four people sitting round a table, each with a slip of paper labelled with a role, and a drawing of a hillside in the middle.",
+     "caption": "1. Draw the hillside and give out four roles."
+    },
+    {
+     "art": "A hand putting a slip of paper into a bowl for a vote.",
+     "caption": "2. After the talk, vote with slips."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 5,
+     "do": "Draw a hillside. A patch of old forest stands 2 kilometres away. The hillside was cleared long ago and a thick thicket of lantana covers it. Write four roles on slips. A goat keeper grazes the hill. A forest scientist thinks forests often regrow unaided. A restoration team member plants many native trees. A villager wants fruit trees. If you are alone, write each side as a letter.",
+     "say": "Here is a damaged hillside. Four people have different ideas about what to do. Each of you will speak for one.",
+     "kid": "Draw the hillside. Give out the four roles.",
+     "adult": false,
+     "parent": "If there are only two people, each takes two roles in turn. The aim is to hear each side fairly."
+    },
+    {
+     "id": "a4s2",
+     "mins": 12,
+     "do": "Each person speaks for one minute in role. Then the group asks three questions: How near is old forest? Is the soil still there? What does it cost, and who will look after it? Then talk for five minutes.",
+     "say": "Speak for your role. Say what you want for the hillside, and why.",
+     "kid": "Speak for your role for one minute. Listen to the others.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which of the four ideas would you try first, and why?",
+       "good": [
+        "Clearing the lantana first, because planting or waiting will not work if the thicket stays.",
+        "Any option with a reason that fits the place is a good answer."
+       ]
+      }
+     ],
+     "parent": "There is no single right answer. Where old forest is near and no thicket blocks the ground, forest often returns unaided. Where a thicket covers the ground and old forest is far, planting after clearing may be needed."
+    },
+    {
+     "id": "a4s3",
+     "mins": 8,
+     "do": "Vote with slips of paper. Then each person says one good point from a side they did not vote for.",
+     "say": "Now vote. After that, say one good thing about an idea that you did not choose.",
+     "kid": "Vote. Then say one good point from another side.",
+     "adult": false,
+     "parent": "There is no right vote. Both planting and letting a forest grow back are tried in India, and ecologists disagree about which is better in different places.",
+     "think": "What would you want to measure after ten years to know if the choice worked?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Our changing patch: the same spot, once a week",
+   "days": 22,
+   "mins": 65,
+   "context": "In this project you watch one small patch of bare ground, a crack or a tray of soil for three weeks. You look once a week and record what arrives. You see succession start with your own eyes.",
+   "materials": [
+    {
+     "item": "a bare patch of ground, a crack, or a tray of old soil left outdoors on a balcony or window sill",
+     "qty": 1
+    },
+    {
+     "item": "a notebook, a pencil and a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a phone camera, if you have one",
+     "qty": 1
+    },
+    {
+     "item": "4 small stones or sticks to mark the corners",
+     "qty": 4
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Choose the patch, mark its corners, draw it and count what is in it."
+    },
+    {
+     "day": 8,
+     "mins": 15,
+     "what": "Draw it again, count kinds of plants and write who visited."
+    },
+    {
+     "day": 15,
+     "mins": 15,
+     "what": "Repeat the drawing, count and measure the tallest plant."
+    },
+    {
+     "day": 22,
+     "mins": 15,
+     "what": "Repeat once more and compare all four drawings."
+    }
+   ],
+   "record": "Keep one page per visit with a drawing, the number of kinds of plants, the height of the tallest in millimetres, and the animals you saw. At the end, put the four pages side by side and write what changed first.",
+   "setup": [
+    {
+     "art": "A patch of bare soil marked with four sticks at its corners and a notebook beside it.",
+     "caption": "1. Day 1: choose and mark one patch about the size of a plate."
+    },
+    {
+     "art": "A notebook page with a drawing of the patch and a table of plants and animals.",
+     "caption": "2. Each visit: draw, count and measure."
+    },
+    {
+     "art": "Four drawings of the same patch side by side showing more and more plants.",
+     "caption": "3. Day 22: put all four pages side by side."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "Day 1. Choose a bare patch about the size of a plate. It can be a crack, a bare corner of a garden, or a tray of old soil. Leave the tray outdoors on a balcony or window sill. Mark its corners. Draw it, count the plants in it, and write the date. Do not plant anything.",
+     "say": "We will watch this patch for three weeks and see what changes, without planting anything. What do you think will arrive first?",
+     "kid": "Pick a patch. Mark the corners. Draw it. Write your guess.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think will arrive first, and how will it get there?",
+       "good": [
+        "Seeds on the wind or in dust, or spores. Ants and other small animals will visit too."
+       ]
+      }
+     ],
+     "parent": "Any season works. In a dry season few plants may come, and that is a real result. If you have no outdoor patch, use a tray of old soil outdoors or on a window sill. Keep it where you will see it."
+    },
+    {
+     "id": "p1s2",
+     "mins": 15,
+     "do": "Day 8. Visit the patch. Draw it from the same side. Count the kinds of plants and write down any animals you see. Measure the tallest plant in millimetres.",
+     "say": "What is new since last week? What has grown?",
+     "kid": "Visit the patch. Draw it. Count the plants. Measure the tallest.",
+     "adult": false,
+     "parent": "Missed a day? Visit within 2 days either side and write the real date. Do not water it. If there has been no rain for more than 2 weeks, give it the same small amount for all the visits."
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "Day 15. Repeat the visit in the same way. Compare with the first two drawings.",
+     "say": "Look at the first drawing and today's. What is different?",
+     "kid": "Repeat the visit. Compare with the first drawings.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which changes are fast, and which are slow?",
+       "good": [
+        "Sprouting is quick. A bigger plant, soil and a variety of visitors take longer."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s4",
+     "mins": 15,
+     "do": "Day 22. Repeat the visit once more. Put all four drawings side by side and write what changed first and what is still missing. Say what you would expect in a year.",
+     "say": "What would this patch be in a year if nobody touched it? What would you need to see to know you were right?",
+     "kid": "Visit. Put the four drawings side by side. Write what changed.",
+     "adult": false,
+     "parent": "Succession is slow. Three weeks show only the first small steps. Say so, and say what a long watch would add.",
+     "think": "Is your patch 'finished' now? What would 'finished' mean?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Heal a bare slope: keep the soil on the hill",
+   "mins": 35,
+   "context": "This is a design problem. On a bare slope, heavy rain washes the soil away, so seeds have nothing to grow in. You build a small slope in a tray and design ways to keep the soil in place.",
+   "problem": "Make a slope in a tray hold its soil when you pour a cup of water down it. The water that runs off should be clearer than from a bare slope. There is more than one good answer.",
+   "constraints": [
+    "Use only the listed materials. No glue or tape.",
+    "Use the same amount of soil, the same slope and the same cup of water each time.",
+    "Pour the water over 10 seconds, in the same place, and always from the same height of about 20 centimetres.",
+    "Compare each design with a bare slope. Do each test twice."
+   ],
+   "materials": [
+    "a baking tray or a plastic tub as the slope",
+    "about 3 cups of garden or pot soil, loosely packed",
+    "2 or 3 books to lift one end of the tray about 10 centimetres",
+    "a measuring cup or a jug",
+    "clear plastic cups or tumblers, one for each test",
+    "dry leaves, small stones and torn newspaper",
+    "a ruler and a sheet of white paper"
+   ],
+   "setup": [
+    {
+     "art": "A baking tray tilted on books with a layer of soil across it and a clear plastic cup at the low end.",
+     "caption": "1. Tilt the tray and spread the soil. Put a clear plastic cup at the low end."
+    },
+    {
+     "art": "A cup of water being poured slowly down the bare soil and muddy water running into the plastic cup.",
+     "caption": "2. Pour one cup of water over 10 seconds. Look at the water in the cup."
+    },
+    {
+     "art": "A slope with small ridges of soil across it and dry leaves on top, and clearer water in a plastic cup.",
+     "caption": "3. Try your designs and compare the water."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Tilt the tray about 10 centimetres at one end with books. Spread 3 cups of soil in a layer about 1 centimetre thick across the tray. Put a clear plastic cup at the low end. Pour 1 cup of water over 10 seconds in a line near the top. Look at the water in the cup against white paper. Let it stand for 10 minutes and measure the mud at the bottom in millimetres.",
+     "say": "This is a hillside in a monsoon downpour. How muddy is the water that runs off a bare slope?",
+     "kid": "Pour water down the bare soil. Look at the water in the cup. Measure the mud.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does it matter that the water is muddy?",
+       "good": [
+        "The muddy water is soil leaving the hill. Soil is where seeds and roots grow, and it takes centuries to make."
+       ]
+      }
+     ],
+     "parent": "Muddy runoff will vary with the soil. Any soil gives a visible difference. Do this over a sink or outdoors. Pour the muddy water on a plant, not down a drain."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 12,
+     "do": "Put the soil back and try the usual fixes. First, make small ridges of soil across the slope, like little banks. Second, cover the soil with a layer of dry leaves. Third, put a few small stones in rows across the slope. Test each with a fresh cup of water and a fresh plastic cup. Compare with the bare slope.",
+     "say": "Auroville's red plateau was healed by earth banks that held the rain first, and then trees were planted. Try the banks. Which fix keeps the water clearer?",
+     "kid": "Test banks, leaf cover and stone rows. Compare the water.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which fix gave the clearest water?",
+       "good": [
+        "Usually a cover of dry leaves or small ridges. Roots do the same job later."
+       ]
+      }
+     ],
+     "parent": "Expect the leaf cover and the banks to give clearer water than the bare slope. Results depend on the soil, so say 'usually'."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try creative fixes. Lay torn newspaper over the soil and wet it. Make a zigzag path of ridges instead of straight ones. Put a few small pebbles in the line where the water enters. Test each way in the same way.",
+     "say": "Think of a surprising way. How could the slope hold the water so it soaks in instead of running off?",
+     "kid": "Try a newspaper cover, a zigzag, or pebbles. Test each.",
+     "adult": false,
+     "think": "Plants hold soil with their roots. How long would seeds take to grow here, and what would you do for them in that time?"
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Ask your child to choose the best design and draw it. Compare notes: what worked best, and what is the weakness? Say that a real hill needs plants as well, because banks and leaves wear away.",
+     "say": "Which design held best? What would a real hill need that this tray does not have?",
+     "kid": "Draw your best design. Say what is missing.",
+     "adult": false,
+     "parent": "Do not pour muddy water into the sink in large amounts. Put the soil back in a pot or outdoors."
+    }
+   ],
+   "general": [
+    "Make small ridges of soil across the slope, like little banks, to slow the water.",
+    "Cover the soil with a thick layer of dry leaves.",
+    "Set rows of small stones across the slope to hold the soil back."
+   ],
+   "creative": [
+    "Cover the soil with wet torn newspaper, which holds the surface in place.",
+    "Zigzag the ridges so that water has to take a long route down.",
+    "Dig tiny pits to catch the water so that it soaks in instead of running off."
+   ],
+   "your_turn": "Design your own way to keep the soil on the hill. What changed that made the water clearer? Which would last longer on a real hill, and why?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Bare Rock to Forest: a card game about how a place changes",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a card game in which every player grows a patch of bare rock for 8 turns. Arrivals move your patch along, but fire, dry spells and newcomers can set it back. You find out that change is partly chance, and that more than one ending is a full ecosystem.",
+   "setup": [
+    {
+     "art": "Each player's track of six squares drawn on paper, from bare rock to young forest, with a coin on the first square.",
+     "caption": "1. Each player draws a track of 6 squares and puts a coin on stage 0."
+    },
+    {
+     "art": "A pile of 30 shuffled cards in the middle with a discard pile beside it.",
+     "caption": "2. Shuffle the 30 cards and put them face down in the middle."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "track",
+     "title": "Patch track, to draw by hand: six squares in a row for each player",
+     "items": [
+      "Stage 0: bare rock",
+      "Stage 1: lichen",
+      "Stage 2: moss and ferns",
+      "Stage 3: grass and herbs",
+      "Stage 4: shrubs",
+      "Stage 5: young forest"
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "30 event cards",
+     "items": [
+      "Wind blows light spores and seeds on to your patch. Move up 1 stage.",
+      "Wind blows light spores and seeds on to your patch. Move up 1 stage.",
+      "Wind blows light spores and seeds on to your patch. Move up 1 stage.",
+      "Wind blows light spores and seeds on to your patch. Move up 1 stage.",
+      "A bird drops seeds after eating fruit. If you are on stage 2 or higher, move up 1 stage. Otherwise stay where you are.",
+      "A bird drops seeds after eating fruit. If you are on stage 2 or higher, move up 1 stage. Otherwise stay where you are.",
+      "A bird drops seeds after eating fruit. If you are on stage 2 or higher, move up 1 stage. Otherwise stay where you are.",
+      "A bird drops seeds after eating fruit. If you are on stage 2 or higher, move up 1 stage. Otherwise stay where you are.",
+      "Rain fills the cracks and the soil holds water. Move up 1 stage.",
+      "Rain fills the cracks and the soil holds water. Move up 1 stage.",
+      "Seeds buried in the soil sprout. If you are on stage 3 or higher, move up 2 stages. If not, nothing happens, because there is no soil with seeds yet.",
+      "Seeds buried in the soil sprout. If you are on stage 3 or higher, move up 2 stages. If not, nothing happens, because there is no soil with seeds yet.",
+      "Ants carry seeds underground. Move up 1 stage.",
+      "Old forest stands close by and seeds pour in. Move up 2 stages.",
+      "A wildfire sweeps through. If you are on stage 3 or higher, go back 2 stages. The soil is kept, so your next move-up card counts double. If you are on stage 2 or lower, nothing happens.",
+      "A wildfire sweeps through. If you are on stage 3 or higher, go back 2 stages. The soil is kept, so your next move-up card counts double. If you are on stage 2 or lower, nothing happens.",
+      "A thick mat of lantana smothers your patch. Miss your next turn.",
+      "A thick mat of lantana smothers your patch. Miss your next turn.",
+      "A long dry spell. You do not move this turn.",
+      "A long dry spell. You do not move this turn.",
+      "A landslide strips the soil. Go back 1 stage.",
+      "Cattle trample the patch. Go back 1 stage.",
+      "Keystone: a hornbill, an elephant, a fig tree or a vulture lives near your patch. Keep this card. You may play it at any time to cancel one setback you draw. Then put it in the discard pile.",
+      "Keystone: a hornbill, an elephant, a fig tree or a vulture lives near your patch. Keep this card. You may play it at any time to cancel one setback you draw. Then put it in the discard pile.",
+      "Keystone: a hornbill, an elephant, a fig tree or a vulture lives near your patch. Keep this card. You may play it at any time to cancel one setback you draw. Then put it in the discard pile.",
+      "Keystone: a hornbill, an elephant, a fig tree or a vulture lives near your patch. Keep this card. You may play it at any time to cancel one setback you draw. Then put it in the discard pile.",
+      "A planter offers 100 saplings of one fast-growing kind. Choose. Say yes: move up 2 stages now, but put away any Keystone cards, since one kind of tree gives few homes. Or say no and stay where you are.",
+      "A planter offers 100 saplings of one fast-growing kind. Choose. Say yes: move up 2 stages now, but put away any Keystone cards, since one kind of tree gives few homes. Or say no and stay where you are.",
+      "Dry seasons and grazing animals keep your patch open grass. If you are on stage 3, you may choose to stay there for the rest of the game. A grassland is a full ecosystem, and you score 5 points, the same as a young forest. Or ignore the card.",
+      "Dry seasons and grazing animals keep your patch open grass. If you are on stage 3, you may choose to stay there for the rest of the game. A grassland is a full ecosystem, and you score 5 points, the same as a young forest. Or ignore the card."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a row for each player with columns for the final stage and any grassland bonus",
+     "items": [
+      "Player name. Final stage. Points. If you chose Grazers on stage 3, write 5.",
+      "Total for each player."
+     ]
+    }
+   ],
+   "rules": [
+    "Each player draws a track of 6 squares and puts a coin on stage 0: bare rock. The stages are 0 bare rock, 1 lichen, 2 moss and ferns, 3 grass and herbs, 4 shrubs, 5 young forest.",
+    "Shuffle the 30 cards and put them face down in the middle. Players take turns drawing the top card.",
+    "On your turn, draw a card, read it aloud and do what it says. Then put it on the discard pile. Keystone cards are kept in front of you instead.",
+    "You can never go above stage 5 or below stage 0.",
+    "Setback cards are the wildfire, lantana, dry spell, landslide and cattle cards. If a lantana card makes you miss a turn, that turn still counts as one of your 8. A Keystone card cancels one setback you draw. Play it as soon as you draw the setback.",
+    "A 'move up' card is any card that moves you up. After a wildfire, your next move-up card counts double. A coin placed on your track can remind you.",
+    "If the draw pile runs out, shuffle the discard pile and carry on.",
+    "Each player takes exactly 8 turns. When everyone has had 8 turns, the game ends.",
+    "Your score is the number of your final stage. If you chose the grassland card, your score is 5.",
+    "The highest score wins. Tied players share the win. Then talk: did anyone go backwards? Is bare rock to forest a staircase? Is a grassland less than a forest?"
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Draw a track of 6 squares for each player and write the six stage names under them. Cut out or copy the 30 cards. Put a coin on stage 0 for each player.",
+     "say": "We will all start with bare rock. Over 8 turns, see whose patch changes most.",
+     "kid": "Draw your track. Put a coin on stage 0.",
+     "adult": false,
+     "parent": "If you cannot print, write the 30 cards on slips of paper. Duplicate cards can be written once with a tally of how many."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Take turns. Each turn, draw one card and do what it says. Move your coin and say what is happening to your patch. Play your Keystone cards when you want to.",
+     "say": "Read the card aloud. What has happened to your patch?",
+     "kid": "Draw a card. Do what it says. Move your coin.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a bird's seed card do nothing when you are on stage 0 or 1?",
+       "good": [
+        "There is no soil for the seed on bare rock yet."
+       ]
+      }
+     ],
+     "parent": "Each player has 8 turns. With 2 players that is 16 cards, with 4 players 32 cards, so the pile may run out once. Shuffle the discards."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add up the scores. Talk about the game: Who went backwards? Did anyone choose the planter's offer or the grassland? Was either choice wrong?",
+     "say": "Is a forest the 'best' ending? What did the grassland choice show you?",
+     "kid": "Add up the scores. Talk about who went backwards and why.",
+     "adult": false,
+     "think": "Both a grassland and a forest are full ecosystems. Why do you think many people see grass as 'a forest that did not grow'?"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Bare rock has no soil. Which living beings usually settle first?",
+   "opts": [
+    "Big trees, whose seeds are heavy",
+    "Lichens, whose tiny spores blow in on the wind",
+    "Grasses, which need deep soil"
+   ],
+   "a": 1,
+   "why": "Spores are light and need very little. Heavy seeds and deep-rooted plants need soil that does not exist yet.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Lichens slowly crumble rock and add their dead matter. How does that help later plants?",
+   "opts": [
+    "It makes the first thin soil where moss and grass can root",
+    "It makes the rock warmer",
+    "It keeps seeds away"
+   ],
+   "a": 0,
+   "why": "Soil is made from rock crumbs and rotted living matter. Each stage makes the ground a little more ready for the next.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "An abandoned farm plot and a new lava field are both left alone for a year. Which has more plants, and why?",
+   "opts": [
+    "The lava field, because nothing competes there",
+    "They have the same, because the time is the same",
+    "The plot, because soil, seeds and roots are already there"
+   ],
+   "a": 2,
+   "why": "Soil with a seed bank gives a head start. Lava has no soil at all, so it must make soil first.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A scientist takes the starfish away from a rock pool and mussels take over. What does this show about the starfish?",
+   "opts": [
+    "Her effect on the community is large for how few she is",
+    "Starfish are the most numerous animals on the rock",
+    "Mussels are harmful animals"
+   ],
+   "a": 0,
+   "why": "A keystone species is one whose effect is large compared with her numbers. Mussels are not bad. Without something holding them back, they crowd out the others.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "What is the strongest test of whether a hunter is a keystone species?",
+   "opts": [
+    "Count how many of her there are",
+    "Remove her from one patch and compare it with a matching one",
+    "Ask experts to vote"
+   ],
+   "a": 1,
+   "why": "A fair comparison changes one thing and keeps the rest the same. Counting or voting cannot show cause and effect.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Tigers are called keystone species, but nobody has removed tigers from one forest to compare with a matching one. What follows?",
+   "opts": [
+    "The claim rests on reasoning and clues, so it is less certain",
+    "The claim is proved because tigers are large",
+    "The claim is false"
+   ],
+   "a": 0,
+   "why": "A claim can be sensible and still lack a direct test. Many scientists prefer the word umbrella species for tigers.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Elephants swallow big fruit and drop the seeds far away. What happens to such trees if the elephants vanish?",
+   "opts": [
+    "The trees grow faster",
+    "Nothing changes, because the wind carries them",
+    "Their seeds mostly fall under the parent tree, so they spread slowly"
+   ],
+   "a": 2,
+   "why": "Large seeds are too heavy for wind and too big for small animals to swallow. Without a large carrier, they rarely travel far.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A visitor sees open grass on a hill and calls it a forest that failed to grow. What is wrong with that?",
+   "opts": [
+    "Many grasslands are old, kept open by dry seasons, fire or grazing",
+    "Grass is a kind of tree",
+    "Forests never grow on hills"
+   ],
+   "a": 0,
+   "why": "Grassland is a full community with its own animals, such as the Nilgiri tahr and blackbuck. It is not a forest waiting to happen.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "One group wants to plant native trees. Another wants to fence the hillside and wait. What is the best first step?",
+   "opts": [
+    "Always plant, since planting is faster",
+    "Find out what is already there: soil, seeds, nearby forest and invaders",
+    "Always wait, because nature knows best"
+   ],
+   "a": 1,
+   "why": "Where old forest is near and nothing blocks the ground, forest often returns unaided. Where a thicket blocks it, planting after clearing may help. The place decides.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A thick mat of lantana stops tree seeds from reaching the soil. What does this show about stages of succession?",
+   "opts": [
+    "Lantana is a pioneer on bare rock",
+    "Stages never block each other",
+    "A stage can block the next one as well as help it"
+   ],
+   "a": 2,
+   "why": "Each stage changes the place. Some changes help later arrivals, and some hold them back for years.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why does an abandoned plot beside an old forest turn to woods sooner than one far from forest?",
+   "opts": [
+    "Most seeds land near their parent trees, so more seeds arrive",
+    "Forests send roots under the ground to the plot",
+    "Far plots get less sunshine"
+   ],
+   "a": 0,
+   "why": "Most seeds fall close to the parent. Distance from old forest is a good guide to how fast a cleared plot recovers.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Is succession always a staircase that ends in one final forest?",
+   "opts": [
+    "Yes, every place in a climate ends in the same forest",
+    "No. Chance and disturbance can change the order and the result",
+    "Yes, but only on islands"
+   ],
+   "a": 1,
+   "why": "Who arrives first is partly chance, and a falling tree or a fire starts a patch again. Scientists argued about the idea of one final stage for fifty years.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A hunter who held down a crowding kind of animal is now eating less. What might you see over time?",
+   "opts": [
+    "The crowding kind spreads and pushes out other kinds",
+    "More kinds appear",
+    "Nothing, since hunters do not matter"
+   ],
+   "a": 0,
+   "why": "This is the pattern on the starfish rock. Take pressure off the strongest crowder, and it can take every space.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Someone says a cleared forest has 'healed' and is 'back as it should be'. What can ecology say?",
+   "opts": [
+    "It can say exactly what a place should be",
+    "It can say the place is certainly worse",
+    "It can measure what lives there, not what a place should be"
+   ],
+   "a": 2,
+   "why": "Ecology measures what lives in a place and how it changes. 'Healed' and 'should be' include human choices, such as which year to compare with.",
+   "outcome": 6
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Stages, soil and who arrives (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can say how bare ground changes, why soil makes recovery faster, and what a keystone is.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Lichens sit on a bare stone for years. What are they doing to the stone?",
+     "opts": [
+      "Polishing it until it shines",
+      "Breaking tiny bits off and adding dead matter, which starts soil",
+      "Making it harder for plants to live there"
+     ],
+     "a": 1,
+     "why": "Over years, rock crumbs and rotted lichen make the first thin soil.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A cleared field with soil in it takes as long to become forest as new lava does.",
+     "a": false,
+     "why": "False. Soil keeps seeds, roots and fungi, so a cleared field recovers much faster.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each place by the kind of succession that starts there.",
+     "cats": [
+      "Primary succession",
+      "Secondary succession"
+     ],
+     "items": [
+      [
+       "New lava rock",
+       "Primary succession"
+      ],
+      [
+       "An abandoned farm plot",
+       "Secondary succession"
+      ],
+      [
+       "Fresh sand on a river bar",
+       "Primary succession"
+      ],
+      [
+       "A burnt hillside with soil",
+       "Secondary succession"
+      ]
+     ],
+     "a": "as given",
+     "why": "Primary succession starts with no soil. Secondary succession starts where soil has survived.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of arrival on a bare wall: moss, a peepal seedling, lichen, a fern.",
+     "a": [
+      "Lichen",
+      "Moss",
+      "A fern",
+      "A peepal seedling"
+     ],
+     "why": "Lichens settle first on bare stone. Moss and ferns follow in the damp joints, and a tree seedling needs soil that the earlier ones have made.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Seeds that wait buried in the soil, sometimes for years, are called the seed ____.",
+     "a": [
+      "bank"
+     ],
+     "why": "The soil holds a store of seeds, which is why a plot with soil recovers quickly.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A lupin plant makes the soil richer around the plant. Who may gain from this?",
+     "opts": [
+      "Only the lupin itself",
+      "Nobody, since soil cannot change",
+      "Other plants that settle in the enriched patches later"
+     ],
+     "a": 2,
+     "why": "The plants of one stage change the soil for the next. The lupin's patches were where others later took root.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Name two things that stay in the ground after a fire and make recovery faster.",
+     "lines": 3,
+     "a": "Soil, buried seeds and living roots that sprout again. Fungi in the soil also stay.",
+     "why": "A strong answer names things under the ground that fire does not reach.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw four boxes of a wall: bare stone, lichen, moss with a fern, and a peepal seedling. Label what each adds.",
+     "a": "Four boxes in order. Lichen adds the first bit of soil, moss holds water, a fern shades the ground, and the seedling roots in the soil made by the others.",
+     "why": "Each stage changes the wall, making room for the next.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "A bare hillside was cleared long ago and a thicket covers it. What should people do?",
+     "views": [
+      {
+       "who": "A restoration team that clears the thicket and plants native trees",
+       "says": "The thicket blocks the ground and old forest is too far for seeds to come. Planting many native kinds restarts the process."
+      },
+      {
+       "who": "An ecologist who prefers to protect the land and wait",
+       "says": "Forests often regrow unaided, at much lower cost, once cutting and grazing stop. Planted trees often die for lack of care."
+      }
+     ],
+     "ask": "Which would you try, and what would you want to know first?",
+     "a": "Answers vary. A strong answer asks how near the old forest is, whether the soil survives and what is blocking the ground.",
+     "why": "Both are tried in India. The best choice depends on the place.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A hilltop of tall grass with no trees is best described as what?",
+     "opts": [
+      "A full ecosystem with its own beings",
+      "A forest that failed",
+      "Empty land waiting for trees"
+     ],
+     "a": 0,
+     "why": "Many grasslands are old and kept open by dry seasons and grazing animals. They are homes for beings who need open ground.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A plot has 4 kinds of plants. Each year 3 arrive and 1 is shaded out. How many kinds after 4 years?",
+     "a": "12",
+     "why": "Each year the plot gains 3 and loses 1, a net gain of 2. 4 years is 8 more, and 4 + 8 = 12.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "The first plants to arrive stay in the community for ever.",
+     "a": false,
+     "why": "False. Later arrivals often shade the first ones out, and the community changes.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "To show that a starfish matters to a rock pool, what must stay the same in the two patches?",
+     "opts": [
+      "The number of mussels only",
+      "Everything except the starfish",
+      "Nothing at all"
+     ],
+     "a": 1,
+     "why": "A fair test changes one thing. If anything else differed, you could not say it was the starfish.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "A being who changes the place so that others gain or lose homes is called an ecosystem ____.",
+     "a": [
+      "engineer"
+     ],
+     "why": "Elephants make paths, clearings and waterholes, so they are ecosystem engineers.",
+     "outcome": 4
+    },
+    {
+     "t": "odd",
+     "p": "Which is not a usual first settler on bare rock? Lichen, moss, fern spores, banyan tree.",
+     "a": "The banyan tree. It needs soil, which the earlier settlers make.",
+     "why": "Light spores arrive first. A big tree needs soil and shade that come later.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Keystones and how strong the evidence is (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to judge keystone claims and say which have been tested and which only reasoned.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Where sea otters are missing, urchins graze kelp down to bare rock. Which being acts like a keystone?",
+     "opts": [
+      "The kelp",
+      "The rock",
+      "The sea otter"
+     ],
+     "a": 2,
+     "why": "Otters eat urchins and so protect the kelp. Compare islands with and without otters to see it.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A keystone species must be a large animal.",
+     "a": false,
+     "why": "False. Fig trees, termites and vultures hold communities together too.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Vultures vanished from many places after a medicine for cattle poisoned them. What happened to the carcasses?",
+     "opts": [
+      "They lay rotting for longer, and stray dogs fed on them more",
+      "They disappeared faster",
+      "Nothing changed"
+     ],
+     "a": 0,
+     "why": "Vultures clear dead animals quickly. Without them, others take on the job, and the dog numbers rose.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each claim by how it was checked.",
+     "cats": [
+      "Tested by removal or comparison",
+      "Mostly reasoned from clues"
+     ],
+     "items": [
+      [
+       "A starfish was taken off a rock and mussels took over",
+       "Tested by removal or comparison"
+      ],
+      [
+       "Islands with sea otters were compared with islands without",
+       "Tested by removal or comparison"
+      ],
+      [
+       "Tigers hold down deer numbers, so they shape forests",
+       "Mostly reasoned from clues"
+      ],
+      [
+       "Deer on an island with no hunters eat all the seedlings",
+       "Mostly reasoned from clues"
+      ]
+     ],
+     "a": "as given",
+     "why": "A removal or a matched comparison shows cause. A chain of sensible reasoning can still be right, but it is less certain.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "A tiger needs a large area, so protecting her shelters thousands of others. She is called an ____ species.",
+     "a": [
+      "umbrella"
+     ],
+     "why": "An umbrella species shelters others by the size of the area she needs.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Which result would show that a starfish is a keystone?",
+     "opts": [
+      "Her own numbers go up",
+      "Many other kinds vanish when she is removed",
+      "The mussels become smaller"
+     ],
+     "a": 1,
+     "why": "A keystone's removal changes the whole community and not just her own group.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A friend says, 'The tiger is certainly a keystone species.' Say what is strong in the claim and what is thin.",
+     "lines": 3,
+     "a": "Strong: tigers eat many large animals and so may hold down plant-eaters. Thin: nobody has removed tigers from a forest and compared it with a matching forest, so the effect is reasoned, not measured.",
+     "why": "A strong answer separates reasoning from a direct test.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a stone arch with a keystone. Beside it, draw the starfish rock with four animals that the starfish protects.",
+     "a": "An arch with a marked keystone, and a rock with mussels, barnacles, limpets and snails, with the starfish keeping the mussels in check.",
+     "why": "A keystone holds the whole arch, just as a keystone species holds the whole community.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Is the tiger a keystone species or an umbrella species?",
+     "views": [
+      {
+       "who": "People who call the tiger a keystone",
+       "says": "Tigers hold down the numbers of plant-eaters, and plant-eaters shape the forest. So tigers shape the plants."
+      },
+      {
+       "who": "Scientists who prefer 'umbrella species'",
+       "says": "Nobody can remove tigers from one forest and keep them in a matching forest. But a tiger needs a large area, so protecting her protects thousands of beings."
+      }
+     ],
+     "ask": "Which word would you use, and why?",
+     "a": "Answers vary. A strong answer notes that the evidence for the keystone claim is indirect, while the umbrella claim follows from the area needed.",
+     "why": "Neither is wrong. The umbrella claim is easier to show, and the keystone claim needs more tests.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Many rainforest trees have fruits that animals swallow. What would be lost if big fruit-eaters vanished?",
+     "opts": [
+      "The need for soil",
+      "A way for large seeds to travel far from the parent",
+      "The sunlight the trees get"
+     ],
+     "a": 1,
+     "why": "Seeds carried inside animals land far from the parent, where they have more light and fewer rivals.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "A paper rock went from 5 kinds to 1. How many kinds were lost, and what percentage is that?",
+     "a": "4 kinds, which is 4 out of 5 or 80 percent",
+     "why": "5 − 1 = 4 kinds lost. 4 ÷ 5 = 0.8, which is 80 percent.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "An open grassland always turns into forest if left alone.",
+     "a": false,
+     "why": "False. Many grasslands are kept open for thousands of years by dry seasons, fire, frost or grazing animals.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "In old land records, grassland and scrub were often written down as 'wasteland'. What does that show?",
+     "opts": [
+      "People saw few trees and treated a full community as empty",
+      "Grassland has no animals",
+      "Records are always correct"
+     ],
+     "a": 0,
+     "why": "A habit of valuing only forest hid the beings who live in open places.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "Elephants and hornbills carry seeds far from the parent tree. This is called seed ____.",
+     "a": [
+      "dispersal"
+     ],
+     "why": "Dispersal means carrying seeds away from the parent plant.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Why can scientists not find a keystone just by counting the links in a web? What would you do instead?",
+     "lines": 3,
+     "a": "A web count shows only who is linked, not how big the effect of losing a being is. Remove the being or compare places with and without her, as Robert Paine did.",
+     "why": "A strong answer says that a few links can matter a great deal, as the fig wasp matters to the fig tree.",
+     "outcome": 3
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Disturbance, newcomers and what 'healed' means (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet asks you to reason about tipping points, invaders, restoration and the human words we use for places.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A clear lake turns green in one season and stays green when sewage is cut back. What does this show?",
+     "opts": [
+      "Sewage does not matter",
+      "It tipped into another stable state, so cutting back may not help",
+      "The lake will clear by itself next season"
+     ],
+     "a": 1,
+     "why": "A system can absorb harm and then tip. Going back may need much less pollution than before.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "A 30-year-old forest can have as many kinds of trees as an old forest and still lack big hollow trunks.",
+     "a": true,
+     "why": "True. Tree kinds can return in decades. Old giant trees and hollows take a century or more.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Most plants carried to new lands do not take over. What does that tell you about invasions?",
+     "opts": [
+      "Only some newcomers spread, so each case has to be checked",
+      "Every newcomer is harmless",
+      "Every newcomer is an invader"
+     ],
+     "a": 0,
+     "why": "Tomatoes and chillies came from the Americas and live peacefully. Lantana spreads over forest floors. Each case is different.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "An elder remembers fish as long as her arm. Her grandchild thinks hand-sized fish are normal. What problem does this show?",
+     "lines": 3,
+     "a": "Each generation takes the place it knew as normal, so the baseline shifts. There is no single right year to restore to, and people may choose differently.",
+     "why": "A strong answer names the shifting baseline and says that choosing one is a human decision.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Blackbuck, great Indian bustard, Nilgiri tahr, hornbill.",
+     "a": "The hornbill, who lives in forest. The others live in open grassland or on open hills.",
+     "why": "Hornbills need big forest trees for nesting, and the others need open ground.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Should cheetahs from Africa be brought to India to help restore grasslands?",
+     "views": [
+      {
+       "who": "Supporters of the cheetah programme",
+       "says": "A fast hunter of open country may again shape the numbers of antelope, and a famous animal can win protection for grasslands."
+      },
+      {
+       "who": "Ecologists such as Ravi Chellam and Ullas Karanth",
+       "says": "The park is too small for wide-ranging cheetahs, and these cheetahs are from Africa, not the Asian kind that lived in India."
+      }
+     ],
+     "ask": "What would you want to know before deciding?",
+     "a": "Answers vary. A strong answer asks about the size of the area, the number of prey, and how the programme is checked.",
+     "why": "The question is debated. Neither side has settled it.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Researchers said a plan to plant a trillion trees counted too much land as empty. What did the estimate wrongly count?",
+     "opts": [
+      "Natural grasslands and savannas as land that needed trees",
+      "Cities as forests",
+      "Oceans as land"
+     ],
+     "a": 0,
+     "why": "Grasslands are full ecosystems. Planting trees in them can harm the beings who live there.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A forest patch looks green from the road after 30 years. Name two things an old forest has that it still lacks.",
+     "lines": 3,
+     "a": "Very large old trees with hollows for nesting, thick spongy soil with a deep rotting layer, and some kinds of trees and animals that return slowly.",
+     "why": "A strong answer names things that take a century or more.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a jhum plot in four stages: cleared and burnt, cropped, left fallow, and young forest. Label what stays in the soil.",
+     "a": "Four boxes in order. Soil, buried seeds and roots stay through each stage, which is why the plot regrows.",
+     "why": "Soil survives, so this is secondary succession.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A plot has 3 kinds of plants. Each year 6 arrive and 2 are lost. How many kinds after 5 years?",
+     "a": "23",
+     "why": "The plot gains 6 − 2 = 4 each year. 5 × 4 = 20, and 3 + 20 = 23.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Tree seeds reach a field, but a thick mat of grass holds it as grass for years. What idea is this?",
+     "opts": [
+      "Seeds cannot travel",
+      "Grass is a keystone species",
+      "Whoever settles first can decide what comes later"
+     ],
+     "a": 2,
+     "why": "This is the priority effect. The order of arrival can change what a place becomes.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Many forests that look wild have been shaped by people for thousands of years.",
+     "a": true,
+     "why": "True. Fire, farming, grazing and protection by the people living in them have shaped many ecosystems.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A village has protected a patch of old forest for generations. What does this show?",
+     "opts": [
+      "Protection by local people can keep old forest standing",
+      "Forests only survive without people",
+      "Sacred groves are not real forest"
+     ],
+     "a": 0,
+     "why": "A kavu, devarakadu or kovil kaadu is a patch of old forest kept by a village.",
+     "outcome": 6
+    },
+    {
+     "t": "fill",
+     "p": "Plants that settle first and prepare the ground for others are called ____ species.",
+     "a": [
+      "pioneer"
+     ],
+     "why": "Pioneers make the first soil and shade, and later arrivals use them.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Pick one argument from the lesson: plant or wait, cheetahs, or a trillion trees. What would you want to know before choosing?",
+     "lines": 3,
+     "a": "A named argument with questions such as the size of the place, the soil, the evidence, the cost and who will care for it.",
+     "why": "A strong answer asks for evidence and names who is affected.",
+     "outcome": 6
+    }
+   ]
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A bare plot has 2 kinds of plants. Each year 5 new kinds arrive and 1 is shaded out. After how many years does it hold 30 kinds?",
+   "answer": "7 years.",
+   "explain": "The plot gains 5 − 1 = 4 kinds each year. It needs 30 − 2 = 28 more kinds. 28 ÷ 4 = 7 years.",
+   "math_unit": "math.algebra.input-output.L4",
+   "context": "This problem uses the rule that kinds arrive and are lost every year.",
+   "why_maths": "The change each year is a rule. Finding the rule lets you predict how long recovery takes."
+  },
+  {
+   "problem": "On Board A of the Rock Pool Test the mussel squares were 4, then 8, then 14, then 20 after rounds 0, 1, 2 and 3. Find how many were added each round. Why can the number not go on growing?",
+   "answer": "4, then 6, then 6. The board has only 20 squares.",
+   "explain": "8 − 4 = 4, 14 − 8 = 6, 20 − 14 = 6. When all 20 squares are mussels, no squares remain for the mussels to spread into.",
+   "math_unit": "math.data.line-graphs.L4",
+   "how": "e1",
+   "context": "This problem uses the numbers from the board with no starfish.",
+   "why_maths": "Growth stops when a limit is reached. Drawing a graph of the numbers shows the curve flatten at the limit."
+  },
+  {
+   "problem": "On a paper rock, 4 mussel squares each spread once. If the starfish eats 2 first, how many mussel squares are there after spreading? If she eats only 1 first, how many are there after spreading?",
+   "answer": "4 squares if she eats 2, and 6 squares if she eats 1.",
+   "explain": "Eat 2, so 4 − 2 = 2 are left. Each spreads once, so 2 × 2 = 4. Eat 1, so 4 − 1 = 3 are left. Each spreads once, so 3 × 2 = 6.",
+   "math_unit": "math.algebra.balance-and-missing-numbers.L4",
+   "how": "e1",
+   "context": "This problem checks how the number the starfish eats decides whether mussels grow.",
+   "why_maths": "A keystone holds a number steady only if what she removes matches what grows back. The sum shows the balance point."
+  },
+  {
+   "problem": "A tree drops 1,000 seeds. One seed in every 50 sprouts. Of those that sprout, 1 in every 20 survives the first year. How many seedlings are alive after a year?",
+   "answer": "1 seedling.",
+   "explain": "1,000 ÷ 50 = 20 sprouts. 20 ÷ 20 = 1 seedling alive.",
+   "math_unit": "math.fractions.fractions-of-a-whole.L4",
+   "context": "This problem shows how few of a tree's seeds become new trees.",
+   "why_maths": "Taking a fraction of a fraction shows why a place needs thousands of seeds, and why seed carriers matter."
+  }
+ ],
+ "jokes": [
+  {
+   "j": "What did the bare rock say to the first lichen?",
+   "a": "'Make yourself at home. There is nothing else here.'"
+  },
+  {
+   "j": "What is a mussel's least favourite game?",
+   "a": "Musical chairs, because the starfish is always walking round."
+  },
+  {
+   "j": "Why did the fig trees open a shop that never closes?",
+   "a": "Because between them, one fig tree is always in fruit."
+  },
+  {
+   "j": "Why did the hornbill win a gardener's award?",
+   "a": "She planted a forest and never held a spade."
+  },
+  {
+   "j": "Why do ecologists make terrible gardeners?",
+   "a": "They keep saying, 'Let us wait and see who turns up.'"
+  },
+  {
+   "j": "Why did succession refuse to be a staircase?",
+   "a": "There were too many surprises on the landings."
+  },
+  {
+   "j": "Why did the tiger not need an umbrella?",
+   "a": "She was the umbrella, and the whole forest stood under her."
+  },
+  {
+   "j": "Why did the elephant make a good road planner?",
+   "a": "Nobody argued with her about the route."
+  },
+  {
+   "j": "What did the seed say to the wind?",
+   "a": "'Please do not drop me in a crack in a pavement.' The wind said, 'Why? That is the best seat in the house.'"
+  }
+ ],
+ "spotted": [
+  {
+   "text": "In the monsoon, look at an old wall, a gravestone or the bark of a tree. Notice the grey-green and orange crusts of lichen and the soft green cushions of moss. Notice which is nearer the bare stone.",
+   "art": "A close view of an old stone wall with orange and grey patches of lichen and a cushion of moss in a joint."
+  },
+  {
+   "text": "Look for a peepal or banyan seedling in a wall, a drain or a roof edge. Notice how it roots in a pinch of dust. A bird probably carried the seed, so look for a fruiting tree nearby.",
+   "art": "A young peepal tree growing from a crack in a temple wall."
+  },
+  {
+   "text": "Walk past an empty plot in your area after the monsoon. Notice the height of the plants and how many kinds you can count. Notice that nobody planted them.",
+   "art": "A fenced empty plot of waist-high plants beside a city road."
+  },
+  {
+   "text": "Look at a fruiting fig or banyan tree at dawn. Notice which birds, bats and squirrels come to it, and how many visit in ten minutes.",
+   "art": "A banyan tree at sunrise with a barbet, a squirrel and a fruit bat on the branches."
+  },
+  {
+   "text": "Look at the roadside or a railway track, where a thick green tangle may cover the ground. Notice whether anything else grows under it. It may be lantana, which came from the Americas.",
+   "art": "A roadside bank covered by lantana with orange-pink flower heads and bare soil beneath."
+  },
+  {
+   "text": "Look at a river bank, a dry riverbed or a sandbar, if you pass one. Notice which parts are bare and which are covered in plants, and what the youngest ground looks like.",
+   "art": "A broad dry riverbed with bare sand in the middle and grass and shrubs near the banks."
+  }
+ ],
+ "applications": [
+  "Hill farmers in Northeast India use jhum, which depends on secondary succession. After a year or two of crops they leave a plot to regrow, and the length of the rest decides how much forest returns.",
+  "Wildlife reserves are often planned around the tiger as an umbrella species. Protecting an area large enough for a tiger also keeps homes for deer, birds, trees and many smaller beings.",
+  "In 2006 India banned the cattle medicine diclofenac. Vultures who ate treated cattle had been poisoned. Vets now use other medicines, and vulture numbers are watched.",
+  "Hill farmers and engineers build earth banks, called bunds, and terraces on slopes to slow rain and hold soil. It is the same idea as the slope challenge, and it lets plants and crops take root.",
+  "Some people plant small, dense patches of native saplings in cities, using a method taught by the botanist Akira Miyawaki. Ecologists argue about how well such patches work over many years.",
+  "People who restore old mines or quarries often begin with hardy plants that grow on poor ground. These make the first soil, as lichens do, and trees can follow."
+ ],
+ "ask_kids": [
+  "Where is the nearest place where something is growing that nobody planted? How do you think the first plant got there?",
+  "If you left a patch of bare ground for 100 years, what do you think would live there? What would you need to know to be sure?",
+  "A friend says a grassland is a forest that did not grow. What would you ask your friend?",
+  "If only one kind of animal could be protected in a forest, which would you pick? Is that a fair way to choose?",
+  "Why might a being with few numbers matter more than one with many?",
+  "What is something you could do to help a bare patch near you, and what would you need to ask first?",
+  "Who should decide what a damaged hillside is restored to, and why?",
+  "Is a lichen who makes soil and then gets shaded out a loser, a helper, or something else?"
+ ],
+ "warmup": [
+  {
+   "q": "What is the name for the change in who lives in a place, from bare ground to forest?",
+   "a": "Succession."
+  },
+  {
+   "q": "Why does soil make a place recover faster?",
+   "a": "It keeps seeds, roots and fungi that are already there."
+  },
+  {
+   "q": "Name one thing that carries seeds to bare ground.",
+   "a": "Wind, water, birds, bats or other animals. Any one is right."
+  },
+  {
+   "q": "What is a keystone species?",
+   "a": "A being whose effect on the whole community is large compared with how many of them there are."
+  },
+  {
+   "q": "Why is a grassland not a failed forest?",
+   "a": "It is a full ecosystem kept open by dry seasons, fire or grazing."
+  },
+  {
+   "q": "What does a pioneer species do?",
+   "a": "Settles first on bare ground and starts to make soil."
+  },
+  {
+   "q": "Can scientists prove that a tiger is a keystone species?",
+   "a": "Not directly. Nobody can remove tigers from one forest and compare it with a matching forest."
+  },
+  {
+   "q": "Name one animal who carries large forest seeds.",
+   "a": "A hornbill or an elephant. Either is right."
+  }
+ ],
+ "warm": {
+  "words": [
+   "SEEDS",
+   "MOSSY",
+   "GRASS",
+   "SHRUB",
+   "TREES"
+  ],
+  "quiz": [
+   [
+    "Lichens are a partnership of a fungus and a tiny alga.",
+    true,
+    "The two live together, and some lichens hold a yeast as a third partner."
+   ],
+   [
+    "Succession always ends in the same final forest in every place.",
+    false,
+    "Chance, fire and the order of arrival can change the result."
+   ],
+   [
+    "A plant can sprout from seeds that were buried in the soil for years.",
+    true,
+    "Soil holds a seed bank, which is why old soil can grow plants nobody sowed."
+   ],
+   [
+    "Bare rock has no soil at first.",
+    true,
+    "Lichens and moss start making soil from rock crumbs and their own dead matter."
+   ],
+   [
+    "A keystone species is always the most numerous.",
+    false,
+    "A keystone is few in number and big in effect."
+   ],
+   [
+    "Lantana is a plant that has always lived in India.",
+    false,
+    "Lantana was brought from the Americas about two hundred years ago."
+   ],
+   [
+    "Hornbills help spread forest seeds.",
+    true,
+    "They swallow fruit and drop the seeds far from the parent tree."
+   ],
+   [
+    "Grass on a hill proves that the forest failed to grow.",
+    false,
+    "Many grasslands are old and full of their own beings."
+   ],
+   [
+    "A sacred grove can protect a patch of old forest.",
+    true,
+    "Villages have kept such groves for generations, called kavu in Kerala."
+   ],
+   [
+    "A cleared forest is fully healed within a few years.",
+    false,
+    "Soil can come back within a few decades, but a full old forest takes a century or more."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Lichen",
+     "Moss",
+     "Lupin",
+     "Banyan tree"
+    ],
+    "Banyan tree",
+    "The others settle early on new ground. A banyan comes later."
+   ],
+   [
+    [
+     "Wind",
+     "Water",
+     "Bird droppings",
+     "Fire"
+    ],
+    "Fire",
+    "The first three carry seeds. Fire burns a place."
+   ],
+   [
+    [
+     "Kurinji",
+     "Neithal",
+     "Palai",
+     "Rock pool"
+    ],
+    "Rock pool",
+    "The first three are kinds of land named in old Tamil poetry. A rock pool is not."
+   ],
+   [
+    [
+     "Tiger",
+     "Hornbill",
+     "Vulture",
+     "Water hyacinth"
+    ],
+    "Water hyacinth",
+    "The first three are native to India. Water hyacinth came from South America."
+   ],
+   [
+    [
+     "Mussel",
+     "Barnacle",
+     "Limpet",
+     "Starfish"
+    ],
+    "Starfish",
+    "The starfish hunts. The others stay fixed on the rock or graze it."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "videos": [
+  {
+   "title": "Anak Krakatau Volcano Chronology PART 1 Birth of new island",
+   "channel": "Earthfire",
+   "mins": 11,
+   "youtube": "2zOJJSNg3dA",
+   "why": "To see how a new volcanic island rises from the sea, the bare ground where life must begin."
+  },
+  {
+   "title": "How Starfish Changed Modern Ecology",
+   "channel": "Nature on PBS",
+   "mins": 3,
+   "youtube": "rN5KzBVxNl4",
+   "why": "To hear how removing starfish from a rock pool showed that one kind of animal can hold the whole community together."
+  },
+  {
+   "title": "Seed Dispersal and Habitat Fragmentation",
+   "channel": "HHMI BioInteractive Video",
+   "mins": 8,
+   "youtube": "0m6AjWZ2p8I",
+   "why": "To see how animals that eat fruit carry seeds away, so that forests can grow in new places."
+  }
+ ],
+ "links": [],
+ "buy": [
+  {
+   "id": "b-dice",
+   "item": "A dice",
+   "kind": "tool",
+   "why": "The Rock Pool Test uses a dice for the starfish and the settlers. About ₹10 to ₹20 at any toy or stationery shop.",
+   "url": "https://www.amazon.in/s?k=dice+6+sided",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Instead, write 1 to 4 on four paper slips and pick one from a cup, putting it back each time."
+  },
+  {
+   "id": "b-spray",
+   "item": "A small spray bottle",
+   "kind": "tool",
+   "why": "For misting the soil trays and keeping them damp. About ₹30 to ₹80 from a hardware or garden shop.",
+   "url": "https://www.amazon.in/s?k=small+spray+bottle",
+   "used_in": [
+    "e2",
+    "p1"
+   ],
+   "plan": "Instead, use a spoon, or a cup of water sprinkled with your fingers."
+  },
+  {
+   "id": "b-sand",
+   "item": "A small bag of washed sand",
+   "kind": "material",
+   "why": "For the clean-sand tray in the seed bank experiment. About ₹20 to ₹40 at a hardware shop.",
+   "url": "https://www.amazon.in/s?k=washed+sand+small+pack",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Instead, use torn newspaper, which holds no seeds."
+  },
+  {
+   "id": "b-tumblers",
+   "item": "Clear plastic tumblers, a pack of 6",
+   "kind": "material",
+   "why": "For catching and comparing the runoff water in the slope challenge. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=clear+plastic+glasses+pack",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Instead, use cut-down clear plastic bottles or any clear plastic cups from the kitchen."
+  },
+  {
+   "id": "b-lens",
+   "item": "A magnifying glass",
+   "kind": "tool",
+   "why": "For looking closely at lichen, moss and sprouts. About ₹50 to ₹150.",
+   "url": "https://www.amazon.in/s?k=magnifying+glass+kids",
+   "used_in": [
+    "a1",
+    "p1"
+   ],
+   "plan": "Instead, use a phone camera zoomed in."
+  },
+  {
+   "id": "b-cotton",
+   "item": "A pack of cotton wool",
+   "kind": "material",
+   "why": "For the seed travel test. About ₹20 to ₹40 at a chemist.",
+   "url": "https://www.amazon.in/s?k=cotton+wool+roll",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Instead, use a pinch of fluff from a cushion or a pulled-apart cotton ball."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards and worksheets",
+   "kind": "service",
+   "why": "The game has 30 cards, and the worksheets are easier to read printed. About ₹2 to ₹5 a page at any print shop.",
+   "url": "https://www.amazon.in/s?k=a4+paper+ream",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Instead, write the cards by hand on slips of paper, one for each different card, and note how many copies."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.ecology.L4",
+  "title": "Everybody Eats",
+  "note": "Topic-level song"
+ },
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "a1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "a1",
+   "story",
+   "g1",
+   "e2",
+   "a2",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a3",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a4",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ }
+}

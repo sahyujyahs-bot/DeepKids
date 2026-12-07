@@ -1,0 +1,97 @@
+{
+ "unit": "sci.sound.doppler-and-shock.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "Take a siren that makes 1,000 waves a second. Standing still, its waves are 34.3 centimetres apart, because sound covers 343 metres in a second and 1,000 waves share that distance. Now the ambulance drives at 20 metres per second, which is 72 kilometres per hour. Between one wave and the next it moves forward 2 centimetres. In front, the waves are 32.3 centimetres apart. Behind, they are 36.3 centimetres apart. A listener in front receives 343 divided by 0.323, which is about 1,062 waves a second. A listener behind receives 945 waves a second, to the nearest whole number. On a harmonium, counting black and white keys, those two notes are about two keys apart. That is about the step from Pa down to Ma."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Nothing in the crowding of waves depends on the waves being sound. Ripples do it, and so does light. For light, the frequency you receive sets the colour you see. So a lamp rushing towards you should look a little bluer, and one rushing away a little redder. Christian Doppler said this in 1842. He then went too far. He thought the different colours of stars were caused by their motion. He was wrong about that, because the shift is tiny unless the speed is enormous. Light travels at roughly 300,000 kilometres per second. A star moving away at 30 kilometres per second, which is fast for a star, changes colour by only one part in 10,000. No eye can see that."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.do",
+   "value": "A shift of a fraction of 0.05 means the galaxy moves away at about 0.05 of the speed of light. Light travels roughly 300,000 kilometres each second. Work out the speed. Then draw a third strip for a galaxy moving toward us. Put its lines at 4.75, 9.5 and 14.25 centimetres."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.setup.1.caption",
+   "value": "2. Find a speed for each mover, change it to metres per second and divide by the speed of sound, 343 metres per second, to get the Mach number."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.do",
+   "value": "Change each speed to metres per second. To change kilometres per hour to metres per second, divide by 3.6. Divide each speed in metres per second by the speed of sound, 343 metres per second, to get the Mach number. Write it in your table. Mark each mover as subsonic if its Mach number is under 1, and supersonic if it is over 1."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.kid",
+   "value": "Change each speed to metres per second. Divide by the speed of sound, 343 metres per second, to get the Mach number."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "If you cannot find speeds, use these rough ones. A cyclist goes about 5 metres per second and a fast train about 40 metres per second. A passenger jet cruises at roughly 250 metres per second, and a supersonic jet may reach roughly 700 metres per second. A rocket passes the speed of sound a minute or so after lift-off. The speed of sound is about 343 metres per second in air at 20 degrees Celsius, and a little less in colder air. If you miss a day, do that day's job on the next day. Nothing spoils."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.answer",
+   "value": "The waves are 0.686 metres apart. In front they are 0.646 metres apart, and you hear roughly 531 hertz."
+  },
+  {
+   "op": "set",
+   "path": "maths.2.problem",
+   "value": "In a laboratory, hydrogen makes a line at 656 nanometres. In the light of a galaxy, the same line is at 676 nanometres. By what fraction has it shifted, and about how fast is the galaxy moving away? Light travels at roughly 300,000 kilometres each second."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.p",
+   "value": "A source makes waves 40 centimetres apart when still, and 36 in front when moving. The gap shrinks by what fraction?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.p",
+   "value": "A jet flies at Mach 2. In 3 seconds its sound goes 1,029 metres. How far does the jet go in that time?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.p",
+   "value": "You drive toward a still siren. How does the note compare with a siren coming at you at the same speed?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.p",
+   "value": "The echo of a bat's call returns after 0.02 seconds. Sound goes 343 metres a second. How far away is the insect?"
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "Arp photographed quasars, which are bright objects with very large redshifts. Some seemed to lie beside, or be joined to, nearby galaxies with much smaller redshifts. If they really sit together, both redshifts cannot mean distance."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.definition",
+   "value": "The redshift of a galaxy grows in step with its distance. Astronomers explain this by the expansion of the universe. The space between galaxies is stretching, and light crossing it is stretched too."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "The Giant Metrewave Radio Telescope near Pune listens to radio waves from hydrogen gas in distant galaxies. The shift in their frequency shows how fast the gas moves toward or away from us."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.setup.2.caption",
+   "value": "On the second sheet, mark five points 2 centimetres apart, with radii 4, 3, 2, 1 and 0. Draw two straight lines from the last point."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.context",
+   "value": "This card corrects the common belief that the pitch climbs as a vehicle approaches. For a siren of 1,000 hertz coming at 72 kilometres per hour, a listener hears one steady 1,062 hertz until it passes, and then one steady 945. It also separates pitch from loudness."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}
