@@ -1,0 +1,15 @@
+{
+ "unit": "sci.environment.pollution.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "The deep part only. The main investigation uses a phone or a ticking clock, household covers and counted steps. It has no flame, no chemicals, no water tasting and no mains electricity, and nothing is burnt. Thought through for a city flat in any season. The sound must be set low enough that it fades within the longest clear line in the home, so the first step is to find that volume. The listener walks away facing forward, with their back to the sound, and raises a hand when it can no longer be heard. Nobody walks backwards. Each cover is tried three times. Results vary with the phone and the room, so the cards give no fixed step counts. A hard cover such as a steel dabba may reduce the sound less than a soft pillow, which is the interesting result. A later helper should add a backup: in a very small or noisy home, use a ticking clock or a wrist watch held near the covers. Bhopal is told calmly with no exact death count. The care points on never tasting water, never burning waste, masks and staying indoors, and 112 are each in a card. Fact check 7 Dec 2026: 34 items checked on the web. 19 were fine as written, 5 were corrected (hair width range, endosulfan spraying end date and Leelakumari Amma's role, silence zone and night loudspeaker wording, ozone recovery dates, and the Leelakumari item), 10 were softened (Bellandur, Taj, Abdulali, Delhi CNG dates, Kali Bein, Ganga Action Plan date, smog tower, Schumacher, London 1952 deaths, and the salt project result), none were removed and none are left unverified."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": []
+  }
+ ]
+}

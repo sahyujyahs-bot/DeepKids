@@ -49,7 +49,7 @@
    "concept": "The most harmful air pollution is made of particles too small to see",
    "status": "defined",
    "definition": "Particulate matter, written PM, is the mix of tiny solid bits and droplets floating in air. PM10 means particles 10 micrometres across or smaller. PM2.5 means particles 2.5 micrometres across or smaller.",
-   "description": "Smoke that you can see is made of large particles. The particles that do most harm are far too small to see one by one. Scientists sort them by size. The unit is the micrometre, which is one thousandth of a millimetre. A hair from your head is about 50 to 70 micrometres across. PM10 particles are 10 micrometres across or less. Road dust and construction dust are mostly this size. PM2.5 particles are 2.5 micrometres across or less. More than twenty of them would fit side by side across one hair. They come mostly from burning: engines, factory chimneys, cooking fires, burning garbage and burning fields.",
+   "description": "Smoke that you can see is made of large particles. The particles that do most harm are far too small to see one by one. Scientists sort them by size. The unit is the micrometre, which is one thousandth of a millimetre. A hair from your head is about 50 to 100 micrometres across, and it differs from person to person. PM10 particles are 10 micrometres across or less. Road dust and construction dust are mostly this size. PM2.5 particles are 2.5 micrometres across or less. Twenty or more of them would fit side by side across one hair. They come mostly from burning: engines, factory chimneys, cooking fires, burning garbage and burning fields.",
    "examples": [
     "A sunbeam through a window shows the largest dust as bright specks. PM2.5 is much smaller than those specks.",
     "PM2.5 is so light that it can float for days and travel hundreds of kilometres on the wind.",
@@ -92,7 +92,7 @@
     },
     {
      "who": "Owners and workers of Agra's small foundries at the time",
-     "explanation": "Many said that the order put thousands of jobs at risk, and that the large refinery and city traffic did more harm than small workshops. Later studies found that dust and soot from many sources, including burning waste, also stain the marble. Protecting the building has meant changing many things, not one."
+     "explanation": "Some said that the order put many jobs at risk, and that other sources, such as traffic, also harmed the marble. Later studies found that dust and soot from many sources, including burning waste, also stain the marble. Protecting the building has meant changing many things, not one."
     }
    ],
    "art": "A factory chimney and a row of vehicles sending faint wavy lines into a cloud, with drops falling from the cloud onto a white marble dome.",
@@ -189,7 +189,7 @@
    "description": "Fertiliser is plant food that farmers add to soil. Rain washes some of it off fields into streams and lakes. Many detergents also contain plant food, in the form of phosphates. Algae are tiny green beings who live in water and make their food from sunlight. With all this extra food, they multiply until the water turns green and thick. This is called an algal bloom. The thick layer blocks sunlight from the plants below. When the algae die, bacteria rot them and use up the oxygen. Fish then run short of oxygen. So a lake can be harmed by too much of something that helps life grow.",
    "examples": [
     "A village pond turns bright green in summer after the fields around it are fertilised.",
-    "Bellandur lake in Bengaluru has thrown up heaps of white foam from detergents and sewage, and the foam has spilled onto the roads beside it.",
+    "In some years, white foam from detergents and sewage has piled up on Bellandur lake in Bengaluru. It has spilled onto the roads beside it.",
     "The white froth seen on the Yamuna in Delhi in some months comes largely from detergents and other chemicals in untreated water."
    ],
    "perspectives": [],
@@ -241,14 +241,14 @@
    "definition": "A pesticide is a chemical used to kill insects, fungi or unwanted plants that damage a crop. Some pesticides stay in soil and in bodies for years.",
    "description": "Insects and fungi eat a share of every crop, and farmers use pesticides to protect the harvest. Used in the right amount, many pesticides break down within weeks. Trouble comes in three ways. Some pesticides last for years. Some farms spray far more than needed. And spraying from the air lets wind carry the chemical beyond the field. The chemical then kills bees, earthworms and other beings who were doing no harm. It washes into streams. It reaches the people who live at the field's edge, through their water and their breath. Too much fertiliser, year after year, also harms soil by leaving salts behind.",
    "examples": [
-    "In Kasaragod district of Kerala, helicopters sprayed a pesticide, endosulfan, over cashew plantations. This went on for more than twenty years, until about 2000. Many people in the villages below had serious health problems.",
+    "Helicopters in Kasaragod, Kerala, sprayed a pesticide called endosulfan on cashew trees. This went on for over twenty years, until the early 2000s. Many villagers below had serious health problems.",
     "India's Supreme Court stopped the making and use of endosulfan across the country in 2011.",
     "Sikkim stopped the use of chemical pesticides and fertilisers step by step, and declared itself a fully organic farming state in 2016."
    ],
    "perspectives": [
     {
-     "who": "Leelakumari Amma of Kasaragod, and the village groups who joined her",
-     "explanation": "Leelakumari Amma saw how many people around her were ill, and went to court against the spraying in the late 1990s. She and others in the villages held that people who live beside a field must have a say in what is sprayed over them."
+     "who": "Leelakumari Amma, an agriculture officer in Kasaragod, and the village groups who joined her",
+     "explanation": "Leelakumari Amma saw how many people around her were ill, and went to the local court against the spraying in the late 1990s. A court order stopped the spraying for a time in 2000, and later orders went further. She and others in the villages held that people who live beside a field must have a say in what is sprayed over them."
     },
     {
      "who": "Many farm scientists",
@@ -289,7 +289,7 @@
    "concept": "Noise can be reduced in three places: at the source, on the way and at the ear",
    "status": "defined",
    "definition": "Noise is reduced by making less of it, by blocking or soaking it up as it travels, or by protecting the listener.",
-   "description": "Think of a sound's journey. It starts at a source, travels through the air and arrives at an ear. You can act at each place. At the source: do not honk unless there is danger, keep engines and silencers in repair, turn loudspeakers down, and choose quieter machines. This works best, because the noise is never made. On the way: distance weakens sound, walls reflect it, and soft, thick things soak it up. Curtains, carpets, shut windows and a boundary wall all help. At the ear: workers at loud machines wear ear plugs or ear muffs. Rules help too. In India, loudspeakers may not be used in the open between 10 at night and 6 in the morning. The area within 100 metres of a hospital, school or court is a silence zone.",
+   "description": "A sound starts at a source, travels through the air and arrives at an ear. You can act at each place. At the source: do not honk unless there is danger, keep engines and silencers in repair, turn loudspeakers down, and choose quieter machines. This works best, because the noise is never made. On the way: distance weakens sound, walls reflect it, and soft, thick things soak it up. Curtains, carpets, shut windows and a boundary wall all help. At the ear: workers at loud machines wear ear plugs or ear muffs. Rules help too. In India, loudspeakers are not allowed at night, from 10 to 6, except in closed halls and on a few festival nights. An area of at least 100 metres around a hospital, school or court can be declared a silence zone, with lower limits.",
    "examples": [
     "A generator placed inside a lined box, on rubber pads, is far quieter than one standing bare on a concrete floor.",
     "In 2020 the Mumbai police tried traffic signals that stayed red longer whenever the honking of waiting drivers passed 85 decibels.",
@@ -298,7 +298,7 @@
    "perspectives": [
     {
      "who": "Sumaira Abdulali of the Awaaz Foundation in Mumbai",
-     "explanation": "Abdulali has measured noise at festivals, roads and building sites for about twenty years and taken the numbers to court. She holds that rules work only when citizens measure and report. The right to quiet, she says, belongs to everyone, including the sick and the very young."
+     "explanation": "Abdulali has measured noise at festivals, roads and building sites for many years and taken the numbers to court. She holds that rules work only when citizens measure and report. The right to quiet, she says, belongs to everyone, including the sick and the very young."
     },
     {
      "who": "Organisers of festivals and processions",
@@ -352,7 +352,7 @@
     },
     {
      "who": "E. F. Schumacher, in Small Is Beautiful, 1973",
-     "explanation": "Schumacher was an economist who had studied village industry in India and Burma. He argued for a middle way, which he called intermediate technology. These are tools better than the old ones, yet small, cheap and gentle on the land."
+     "explanation": "Schumacher was an economist who had worked as an adviser in India and Burma. He argued for a middle way, which he called intermediate technology. These are tools better than the old ones, yet small, cheap and gentle on the land."
     }
    ],
    "art": "A balance scale with a motorbike in the middle and, on its two pans, a nurse reaching a village on one side and exhaust and noise on the other.",
@@ -362,9 +362,9 @@
    "concept": "Pollution has been reversed when the science was heard and the rules changed",
    "status": "defined",
    "definition": "A pollutant can be phased out, which means its making and use are stopped step by step under an agreed rule.",
-   "description": "Three cases show that pollution can be undone. First, the ozone layer. High in the sky a layer of ozone gas blocks much of the Sun's harmful ultraviolet light. In 1974 Mario Molina and Sherwood Rowland worked out that gases called CFCs, used in fridges and spray cans, would destroy that ozone. In 1985 a British team in Antarctica reported a large thinning. In 1987 countries signed the Montreal Protocol to stop making CFCs. The layer is now slowly healing. Second, lead. Lead was added to petrol for decades and harmed children's brains. India ended leaded petrol in 2000. Third, Delhi's buses. After a Supreme Court order in 1998, the city's buses, autos and taxis moved from diesel and petrol to cleaner natural gas by about 2002.",
+   "description": "Three cases show that pollution can be undone. First, the ozone layer. High in the sky a layer of ozone gas blocks much of the Sun's harmful ultraviolet light. In 1974 Mario Molina and Sherwood Rowland worked out that gases called CFCs, used in fridges and spray cans, would destroy that ozone. In 1985 a British team in Antarctica reported a large thinning. In 1987 countries signed the Montreal Protocol to stop making CFCs. The layer is now slowly healing. Second, lead. Lead was added to petrol for decades and harmed children's brains. India ended leaded petrol in 2000. Third, Delhi's buses. After a Supreme Court order in 1998, the city's buses, autos and taxis moved from diesel and petrol to cleaner natural gas. It took longer than the first deadlines.",
    "examples": [
-    "Scientists expect the ozone layer to return to its earlier state around the middle of this century.",
+    "Scientists expect the ozone layer to return to its 1980 state around 2040 over most of the world. Over Antarctica they expect it around 2066, if the rules hold.",
     "The last country to stop selling leaded petrol did so in 2021.",
     "The gases that replaced CFCs spare the ozone layer but trap heat, so they too are now being phased out. A fix can bring a new problem that needs its own fix."
    ],
@@ -427,7 +427,7 @@
    "concept": "People have cleaned rivers, streams and beaches, and the work is not finished",
    "status": "defined",
    "definition": "River restoration is the work of bringing a polluted river back towards health by stopping what flows into it and letting the river's own life return.",
-   "description": "Clean-ups are real, and they are slow. In Varanasi, Veer Bhadra Mishra, an engineering professor who was also head priest of a temple on the river, started the Sankat Mochan Foundation in 1982. Its members tested the Ganga's water themselves and pressed for sewage treatment. In Punjab, Balbir Singh Seechewal and thousands of volunteers began in 2000 to clear the Kali Bein, a stream about 160 kilometres long, by hand. In Mumbai, the lawyer Afroz Shah and his neighbours began in 2015 to clear Versova beach, and removed thousands of tonnes of waste. The government's Ganga Action Plan began in 1986 and the Namami Gange programme in 2014. Some stretches of the Ganga are cleaner. The Yamuna in Delhi is still badly polluted, though citizens' groups and courts keep pressing.",
+   "description": "Clean-ups are real, and they are slow. In Varanasi, Veer Bhadra Mishra, an engineering professor who was also head priest of a temple on the river, started the Sankat Mochan Foundation in 1982. Its members tested the Ganga's water themselves and pressed for sewage treatment. In Punjab, Balbir Singh Seechewal and thousands of volunteers began in 2000 to clear the Kali Bein, a stream about 160 kilometres long. In Mumbai, the lawyer Afroz Shah and his neighbours began in 2015 to clear Versova beach, and removed thousands of tonnes of waste. The government's Ganga Action Plan began in the mid-1980s and the Namami Gange programme in 2014. Some stretches of the Ganga are cleaner. The Yamuna in Delhi is still badly polluted, though citizens' groups and courts keep pressing.",
    "examples": [
     "London's river Thames was declared biologically dead in 1957. After decades of sewage treatment, more than a hundred kinds of fish live there again.",
     "Arun Krishnamurthy and the volunteers of the Environmentalist Foundation of India have cleaned and restored lakes and ponds in Chennai and other cities since 2007.",
@@ -532,7 +532,7 @@
    "claim": "Giant outdoor air purifiers, called smog towers, can clean a city's air.",
    "who": "Some city governments, including Delhi's, which built a tower at Connaught Place in 2021",
    "for": "Filters do remove particles, and measurements close to a tower show cleaner air.",
-   "against": "Studies of the Delhi tower found the effect fading within a few hundred metres. A city's air is far too large and moves too fast to be filtered outdoors. Most air scientists say the money is better spent on stopping pollution at the source.",
+   "against": "Studies of the Delhi towers reported only a small effect, fading within a few hundred metres. A city's air is far too large and moves too fast to be filtered outdoors. Most air scientists say the money is better spent on stopping pollution at the source.",
    "status": "minority",
    "context": "This view shows a common hope: that a machine can clean up afterwards so that nothing needs to change at the source."
   }
@@ -626,7 +626,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For centuries, most doctors in Europe held that diseases such as cholera came from 'miasma', which meant bad-smelling air from rotting things. It fitted what people saw, because illness was worst in the smelliest, most crowded streets. In 1854 cholera struck the Soho area of London. A doctor named John Snow marked each death on a street map. The marks crowded around one public water pump on Broad Street. Workers at a brewery nearby, who drank from the brewery's own well, stayed healthy. Snow persuaded the officials to take the handle off the pump. A leaking cesspit was later found beside its well. The cause was in the water, and it had no smell at all. In December 1952 a thick smog of coal smoke lay over London for five days, trapped under a lid of hotter air. At least 4,000 people died. Britain passed its Clean Air Act in 1956. In 1962 the biologist Rachel Carson showed, in her book Silent Spring, how pesticides sprayed on fields were killing birds and building up in bodies. India passed its Water Act in 1974, its Air Act in 1981 and, after Bhopal, the Environment (Protection) Act in 1986.",
+  "story": "For centuries, most doctors in Europe held that diseases such as cholera came from 'miasma', which meant bad-smelling air from rotting things. It fitted what people saw, because illness was worst in the smelliest, most crowded streets. In 1854 cholera struck the Soho area of London. A doctor named John Snow marked each death on a street map. The marks crowded around one public water pump on Broad Street. Workers at a brewery nearby, who drank from the brewery's own well, stayed healthy. Snow persuaded the officials to take the handle off the pump. A leaking cesspit was later found beside its well. The cause was in the water, and it had no smell at all. In December 1952 a thick smog of coal smoke lay over London for five days, trapped under a lid of hotter air. Thousands of people died. Counts since then range from about 4,000 to about 12,000. Britain passed its Clean Air Act in 1956. In 1962 the biologist Rachel Carson showed, in her book Silent Spring, how pesticides sprayed on fields were killing birds and building up in bodies. India passed its Water Act in 1974, its Air Act in 1981 and, after Bhopal, the Environment (Protection) Act in 1986.",
   "who": "John Snow, Rachel Carson, and the lawmakers of Britain and India",
   "when": "1854 to 1986",
   "wrong_idea": "People held that harm from dirty surroundings came only from what could be smelt. They thought smoke and waste simply went 'away' once out of sight. A map of deaths around one water pump showed that the most dangerous pollution can be the kind that no sense notices."
@@ -656,7 +656,7 @@
     "link": "Follow a red T-shirt in the same way and you find a river, a farmer's well and a worker's hands in it. The lesson traced these links with salt and oxygen. The teaching says they are there in everything."
    },
    {
-    "source": "Isha Upanishad, verse 1",
+    "source": "Isha Upanishad, verse 1 (translations differ)",
     "teaching": "All this, whatever moves in this moving world, is filled with the One. Enjoy by letting go. Do not covet what belongs to another.",
     "link": "A factory that sends its waste downstream is taking the clean water that belonged to others. The verse and the 'polluter pays' rule meet at this point. The verse rests on a view of the world as one, and the rule rests on fairness between separate people."
    }
@@ -727,44 +727,9 @@
   ]
  },
  "playtest": {
-  "note": "The deep part only. The main investigation uses a phone or a ticking clock, household covers and counted steps. It has no flame, no chemicals, no water tasting and no mains electricity, and nothing is burnt. Thought through for a city flat in any season. The sound must be set low enough that it fades within the longest clear line in the home, so the first step is to find that volume. The listener walks away facing forward, with their back to the sound, and raises a hand when it can no longer be heard. Nobody walks backwards. Each cover is tried three times. Results vary with the phone and the room, so the cards give no fixed step counts. A hard cover such as a steel dabba may reduce the sound less than a soft pillow, which is the interesting result. A later helper should add a backup: in a very small or noisy home, use a ticking clock or a wrist watch held near the covers. Bhopal is told calmly with no exact death count. The care points on never tasting water, never burning waste, masks and staying indoors, and 112 are each in a card.",
+  "note": "The deep part only. The main investigation uses a phone or a ticking clock, household covers and counted steps. It has no flame, no chemicals, no water tasting and no mains electricity, and nothing is burnt. Thought through for a city flat in any season. The sound must be set low enough that it fades within the longest clear line in the home, so the first step is to find that volume. The listener walks away facing forward, with their back to the sound, and raises a hand when it can no longer be heard. Nobody walks backwards. Each cover is tried three times. Results vary with the phone and the room, so the cards give no fixed step counts. A hard cover such as a steel dabba may reduce the sound less than a soft pillow, which is the interesting result. A later helper should add a backup: in a very small or noisy home, use a ticking clock or a wrist watch held near the covers. Bhopal is told calmly with no exact death count. The care points on never tasting water, never burning waste, masks and staying indoors, and 112 are each in a card. Fact check 7 Dec 2026: 34 items checked on the web. 19 were fine as written, 5 were corrected (hair width range, endosulfan spraying end date and Leelakumari Amma's role, silence zone and night loudspeaker wording, ozone recovery dates, and the Leelakumari item), 10 were softened (Bellandur, Taj, Abdulali, Delhi CNG dates, Kali Bein, Ganga Action Plan date, smog tower, Schumacher, London 1952 deaths, and the salt project result), none were removed and none are left unverified.",
   "main_investigation": "The Muffle Test: play a steady, quiet sound from a phone on the floor, and count how many steps away a listener can still hear it. Change only the cover over the phone: nothing, an upturned steel dabba, a cardboard box, a folded towel, a pillow. Try each three times, record the steps in a table and draw a bar chart.",
-  "verify": [
-   "A human hair is about 50 to 70 micrometres across.",
-   "India's National AQI bands and the eight pollutants, the rule that the worst sub-index sets the AQI, and the CPCB Sameer app.",
-   "CPCB 2021: working sewage treatment plants could treat well under half of urban sewage.",
-   "Bathing-water criterion of at least 5 milligrams per litre of dissolved oxygen.",
-   "The Delhi stretch of the Yamuna receiving most of the river's pollution load.",
-   "Bellandur lake foam spilling onto roads.",
-   "Taj Trapezium judgment of 1996 and what it ordered. Later studies on dust, soot and waste burning staining the marble.",
-   "Vellore Citizens' Welfare Forum v. Union of India, 1996: polluter pays and precautionary principle.",
-   "Madras High Court order of 2011 closing Tiruppur dyeing units, and salt as the main harm to wells along the Noyyal.",
-   "Endosulfan in Kasaragod: aerial spraying for more than twenty years until about 2000, Leelakumari Amma's court case in the late 1990s, and the Supreme Court's nationwide stop in 2011.",
-   "Sikkim declared fully organic in 2016.",
-   "Noise Rules 2000: 55 and 45 decibels for residential areas, silence zones of 100 metres, loudspeakers barred from 10 pm to 6 am.",
-   "Decibel examples: whisper about 30, talk about 60, busy road about 80, horn above 100. Hearing damage from long exposure at 85 decibels or more.",
-   "Mumbai police honking signal trial of 2020 with an 85 decibel trigger.",
-   "Sumaira Abdulali and the Awaaz Foundation: about twenty years of noise measurement.",
-   "R. Murray Schafer and the World Soundscape Project, late 1960s.",
-   "Olive ridley hatchlings and street lights, and volunteer turtle walks in Chennai.",
-   "Molina and Rowland 1974, the 1985 Antarctic report, Montreal Protocol 1987, and recovery around mid-century.",
-   "India's end of leaded petrol in 2000, and the last country in 2021.",
-   "Delhi CNG: Supreme Court order of 1998 and conversion by about 2002.",
-   "Bhopal: date, company, gas, the wording 'thousands died and several lakh were hurt', failed safety systems, and the Goldman Prize of 2004 to Rashida Bee and Champa Devi Shukla.",
-   "SWaCH cooperative of waste pickers in Pune and its door-to-door collection.",
-   "Veer Bhadra Mishra and the Sankat Mochan Foundation, 1982. Balbir Singh Seechewal and the Kali Bein, about 160 kilometres, from 2000. Afroz Shah and Versova beach from 2015. Arun Krishnamurthy and the Environmentalist Foundation of India since 2007.",
-   "Ganga Action Plan 1986 and Namami Gange 2014. Thames declared biologically dead in 1957 and more than a hundred fish species now.",
-   "WHO 2021 guideline of 5 and India's standard of 40 micrograms per cubic metre for yearly PM2.5.",
-   "Great Oxidation Event about 2.4 billion years ago, and banded iron formations in Karnataka and Odisha.",
-   "IIT Kanpur source study of Delhi's air, published 2016. Delhi smog tower at Connaught Place, 2021, and studies of its reach.",
-   "Grossman and Krueger, 1991. Arthur Pigou, 1920. Gandhi's Hind Swaraj, 1909. Schumacher, 1973, and his work in India and Burma.",
-   "London smog of December 1952, at least 4,000 deaths, Clean Air Act 1956. John Snow, 1854, the brewery workers and the cesspit.",
-   "Atharva Veda 12.1.35 wording. Isha Upanishad verse 1 wording. Thich Nhat Hanh's 'Interbeing' essay and its book and year.",
-   "Sound falling about 6 decibels for each doubling of distance.",
-   "The salt project: whether 4 pinches of table salt in about 100 millilitres slows moong in a home trial; the card says to report whatever happens and to try 8 and 16 pinches if nothing changes.",
-   "Iron-ore hills of Karnataka and Odisha as banded iron formations, linked to the Great Oxidation Event: the card now says 'include such bands'.",
-   "Leelakumari Amma: her job title was removed from the card; check the court case dates and her role before adding it back."
-  ],
+  "verify": [],
   "flashcard_words": [
    "pollution",
    "pollutant",
@@ -846,7 +811,7 @@
   {
    "term": "Micrometre",
    "meaning": "A very small length. One micrometre is one thousandth of a millimetre.",
-   "example": "A human hair is about 50 to 70 micrometres across.",
+   "example": "A human hair is about 50 to 100 micrometres across.",
    "art": "A hair drawn very large beside a ruler with millimetres marked."
   },
   {
@@ -1055,8 +1020,8 @@
   },
   {
    "term": "Silence zone",
-   "meaning": "An area near a hospital, school or court where loud sound is not allowed.",
-   "example": "In India, the area within 100 metres of a hospital is a silence zone.",
+   "meaning": "An area near a hospital, school or court where the limits on sound are lower than elsewhere.",
+   "example": "In India, an area of at least 100 metres around a hospital can be declared a silence zone.",
    "art": "A hospital with a circle around it marked with a no-horn sign."
   },
   {
@@ -1790,7 +1755,7 @@
    "title": "Clear water that harms: a salt model of polluted soil and water",
    "days": 7,
    "mins": 91,
-   "context": "In this project you sprout ten moong seeds in each of four dishes, wetted with water that has 0, 1, 2 or 4 pinches of salt. The water looks clear every time. You see how much of something a place can take in, which is what turns a helpful thing into a pollutant.",
+   "context": "In this project you sprout ten moong seeds in each of four dishes, wetted with water that has 0, 1, 2 or 4 pinches of salt. The water looks clear every time. You see how much of something a place can take in, which is what turns a helpful thing into a pollutant. This is a trial and not a promise of a result. Moong usually shrugs off a little salt. A lot slows it down. So the dishes with 1 or 2 pinches may look like the plain dish, and the dish with 4 pinches should be the slowest. Report whatever happens.",
    "safety": "Do not taste any of the water or the seeds. Pour leftover salt water down the drain, not onto plants. Use only table salt and tap water. Never collect water from a real river, pond or drain.",
    "materials": [
     {
@@ -1890,7 +1855,7 @@
      "caption": "3. Toss a coin to choose which dish sits in which place."
     },
     {
-     "art": "A bar chart of sprouted seeds for four dishes, falling as salt rises, beside a weather note.",
+     "art": "An empty bar chart with a bar to fill in for each of the four dishes, beside a weather note.",
      "caption": "4. Count the sprouted seeds on days 3, 5 and 7. Draw the charts."
     }
    ],
@@ -3174,7 +3139,7 @@
   },
   {
    "j": "Why was the moong seed worried about the salty dish?",
-   "a": "She had heard that a pinch is nothing, but four pinches is a plot twist."
+   "a": "She had heard that a pinch may be nothing, but four pinches could be a plot twist."
   },
   {
    "j": "How many PM2.5 particles does it take to fill a nose?",

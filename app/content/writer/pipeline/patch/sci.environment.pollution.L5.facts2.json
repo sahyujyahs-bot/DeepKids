@@ -1,0 +1,30 @@
+{
+ "unit": "sci.environment.pollution.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Think of a sound's journey. It starts at a source, travels through the air and arrives at an ear. You can act at each place. At the source: do not honk unless there is danger, keep engines and silencers in repair, turn loudspeakers down, and choose quieter machines. This works best, because the noise is never made. On the way: distance weakens sound, walls reflect it, and soft, thick things soak it up. Curtains, carpets, shut windows and a boundary wall all help. At the ear: workers at loud machines wear ear plugs or ear muffs. Rules help too. In India, loudspeakers are not allowed at night, from 10 to 6, except in closed halls and on a few festival nights. An area of at least 100 metres around a hospital, school or court can be declared a silence zone, with lower limits."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.context",
+   "value": "In this project you sprout ten moong seeds in each of four dishes, wetted with water that has 0, 1, 2 or 4 pinches of salt. The water looks clear every time. You see how much of something a place can take in, which is what turns a helpful thing into a pollutant. This is a trial and not a promise of a result. Moong usually shrugs off a little salt. A lot slows it down. So the dishes with 1 or 2 pinches may look like the plain dish, and the dish with 4 pinches should be the slowest. Report whatever happens."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Three cases show that pollution can be undone. First, the ozone layer. High in the sky a layer of ozone gas blocks much of the Sun's harmful ultraviolet light. In 1974 Mario Molina and Sherwood Rowland worked out that gases called CFCs, used in fridges and spray cans, would destroy that ozone. In 1985 a British team in Antarctica reported a large thinning. In 1987 countries signed the Montreal Protocol to stop making CFCs. The layer is now slowly healing. Second, lead. Lead was added to petrol for decades and harmed children's brains. India ended leaded petrol in 2000. Third, Delhi's buses. After a Supreme Court order in 1998, the city's buses, autos and taxis moved from diesel and petrol to cleaner natural gas. It took longer than the first deadlines."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.1",
+   "value": "In some years, white foam from detergents and sewage has piled up on Bellandur lake in Bengaluru. It has spilled onto the roads beside it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "In Kasaragod district of Kerala, helicopters sprayed a pesticide called endosulfan over cashew plantations. This went on for over twenty years, until the early 2000s. Many people in the villages below had serious health problems."
+  }
+ ]
+}

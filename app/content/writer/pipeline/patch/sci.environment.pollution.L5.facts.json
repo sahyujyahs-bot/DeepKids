@@ -1,0 +1,110 @@
+{
+ "unit": "sci.environment.pollution.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Smoke that you can see is made of large particles. The particles that do most harm are far too small to see one by one. Scientists sort them by size. The unit is the micrometre, which is one thousandth of a millimetre. A hair from your head is about 50 to 100 micrometres across, and it differs from person to person. PM10 particles are 10 micrometres across or less. Road dust and construction dust are mostly this size. PM2.5 particles are 2.5 micrometres across or less. Twenty or more of them would fit side by side across one hair. They come mostly from burning: engines, factory chimneys, cooking fires, burning garbage and burning fields."
+  },
+  {
+   "op": "set",
+   "path": "terms.4.example",
+   "value": "A human hair is about 50 to 100 micrometres across."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.1.explanation",
+   "value": "Some said that the order put many jobs at risk, and that other sources, such as traffic, also harmed the marble. Later studies found that dust and soot from many sources, including burning waste, also stain the marble. Protecting the building has meant changing many things, not one."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.1",
+   "value": "In some years Bellandur lake in Bengaluru has thrown up heaps of white foam from detergents and sewage, and the foam has spilled onto the roads beside it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "In Kasaragod district of Kerala, helicopters sprayed a pesticide, endosulfan, over cashew plantations. This went on for more than twenty years, until the early 2000s. Many people in the villages below had serious health problems."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.0.who",
+   "value": "Leelakumari Amma, an agriculture officer in Kasaragod, and the village groups who joined her"
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.0.explanation",
+   "value": "Leelakumari Amma saw how many people around her were ill, and went to the local court against the spraying in the late 1990s. A court order stopped the spraying for a time in 2000, and later orders went further. She and others in the villages held that people who live beside a field must have a say in what is sprayed over them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Think of a sound's journey. It starts at a source, travels through the air and arrives at an ear. You can act at each place. At the source: do not honk unless there is danger, keep engines and silencers in repair, turn loudspeakers down, and choose quieter machines. This works best, because the noise is never made. On the way: distance weakens sound, walls reflect it, and soft, thick things soak it up. Curtains, carpets, shut windows and a boundary wall all help. At the ear: workers at loud machines wear ear plugs or ear muffs. Rules help too. In India, loudspeakers may not be used at night, between 10 and 6 in the morning, except inside closed halls and rooms. States may allow a few late nights for festivals. An area of at least 100 metres around a hospital, school or court can be declared a silence zone, where the limits are lower still."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.0.explanation",
+   "value": "Abdulali has measured noise at festivals, roads and building sites for many years and taken the numbers to court. She holds that rules work only when citizens measure and report. The right to quiet, she says, belongs to everyone, including the sick and the very young."
+  },
+  {
+   "op": "set",
+   "path": "terms.39.meaning",
+   "value": "An area near a hospital, school or court where the limits on sound are lower than elsewhere."
+  },
+  {
+   "op": "set",
+   "path": "terms.39.example",
+   "value": "In India, an area of at least 100 metres around a hospital can be declared a silence zone."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.2.explanation",
+   "value": "Schumacher was an economist who had worked as an adviser in India and Burma. He argued for a middle way, which he called intermediate technology. These are tools better than the old ones, yet small, cheap and gentle on the land."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Three cases show that pollution can be undone. First, the ozone layer. High in the sky a layer of ozone gas blocks much of the Sun's harmful ultraviolet light. In 1974 Mario Molina and Sherwood Rowland worked out that gases called CFCs, used in fridges and spray cans, would destroy that ozone. In 1985 a British team in Antarctica reported a large thinning. In 1987 countries signed the Montreal Protocol to stop making CFCs. The layer is now slowly healing. Second, lead. Lead was added to petrol for decades and harmed children's brains. India ended leaded petrol in 2000. Third, Delhi's buses. After a Supreme Court order in 1998, the city's buses, autos and taxis moved from diesel and petrol to cleaner natural gas in the years that followed, though the first deadlines were missed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "Scientists expect the ozone layer over most of the world to return to its 1980 state around 2040, and over Antarctica around 2066, if the rules hold."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "Clean-ups are real, and they are slow. In Varanasi, Veer Bhadra Mishra, an engineering professor who was also head priest of a temple on the river, started the Sankat Mochan Foundation in 1982. Its members tested the Ganga's water themselves and pressed for sewage treatment. In Punjab, Balbir Singh Seechewal and thousands of volunteers began in 2000 to clear the Kali Bein, a stream about 160 kilometres long. In Mumbai, the lawyer Afroz Shah and his neighbours began in 2015 to clear Versova beach, and removed thousands of tonnes of waste. The government's Ganga Action Plan began in the mid-1980s and the Namami Gange programme in 2014. Some stretches of the Ganga are cleaner. The Yamuna in Delhi is still badly polluted, though citizens' groups and courts keep pressing."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For centuries, most doctors in Europe held that diseases such as cholera came from 'miasma', which meant bad-smelling air from rotting things. It fitted what people saw, because illness was worst in the smelliest, most crowded streets. In 1854 cholera struck the Soho area of London. A doctor named John Snow marked each death on a street map. The marks crowded around one public water pump on Broad Street. Workers at a brewery nearby, who drank from the brewery's own well, stayed healthy. Snow persuaded the officials to take the handle off the pump. A leaking cesspit was later found beside its well. The cause was in the water, and it had no smell at all. In December 1952 a thick smog of coal smoke lay over London for five days, trapped under a lid of hotter air. Thousands of people died. Counts since then range from about 4,000 to about 12,000. Britain passed its Clean Air Act in 1956. In 1962 the biologist Rachel Carson showed, in her book Silent Spring, how pesticides sprayed on fields were killing birds and building up in bodies. India passed its Water Act in 1974, its Air Act in 1981 and, after Bhopal, the Environment (Protection) Act in 1986."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "Studies of the Delhi towers reported only a small effect, fading within a few hundred metres. A city's air is far too large and moves too fast to be filtered outdoors. Most air scientists say the money is better spent on stopping pollution at the source."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.source",
+   "value": "Isha Upanishad, verse 1 (translations differ)"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.setup.3.art",
+   "value": "An empty bar chart with a bar to fill in for each of the four dishes, beside a weather note."
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "She had heard that a pinch may be nothing, but four pinches could be a plot twist."
+  },
+  {
+   "op": "append_text",
+   "path": "projects.0.context",
+   "text": " This is a trial and not a promise of a result. Moong usually shrugs off a little salt and slows down with a lot, so the dishes with 1 or 2 pinches may look like the plain dish, and the dish with 4 pinches is the one that should be slowest. Report whatever happens."
+  }
+ ]
+}
