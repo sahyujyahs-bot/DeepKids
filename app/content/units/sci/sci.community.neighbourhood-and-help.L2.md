@@ -65,7 +65,7 @@ Stand at your door. Everything you can walk to in about ten minutes is your neig
 - e.g. In a village, the neighbourhood may hold a well, a ration shop, a school and fields.
 - e.g. In a city, a single tall building can hold more people than a whole village.
 - e.g. A street dog knows the same lanes by smell, and a crow knows them from the rooftops.
-- **Tolkappiyam, the oldest Tamil grammar, about 2,000 years ago:** It sorts the Tamil land into five kinds of place: hills, forests, farmland, seashore and dry land. Each has its own people, work, plants, animals and music. So people saw long ago that where you live shapes how you live.
+- **Tolkappiyam, an ancient Tamil grammar, perhaps about 2,000 years old (scholars disagree on its date):** It sorts the Tamil land into five kinds of place: hills, forests, farmland, seashore and dry land. Each has its own people, work, plants, animals and music. So people saw long ago that where you live shapes how you live.
 - **Scientists who study animals in cities:** A street dog keeps to a few lanes and knows every dog and person in them. A pair of crows may hold the same trees for years. Each animal has a neighbourhood of their own, laid over ours.
 ### To say where a place is, you must name other places · *defined*
 **Definition:** An address is the set of words and numbers that tells where a home is. A landmark is something big and easy to see, such as a temple, a water tank or a large tree. People use landmarks to find their way.
@@ -115,7 +115,7 @@ Police officers guide traffic, look for lost children, stop fights and find out 
 **Definition:** A firefighter is a person trained to put out fires and to rescue people and other animals from danger. A fire station is where firefighters and their fire engines wait, ready to leave within moments.
 
 A fire needs three things: something to burn, air and heat. Take away any one, and the fire dies. Water takes away the heat. Firefighters carry long hoses, ladders and tanks of water. They also rescue people from fallen buildings and floods, and pull other animals out of wells. They wear thick suits that do not catch fire easily, and helmets. When the bell rings, they aim to be on the road within minutes.
-- e.g. Harshini Kanhekar joined India's national fire service college at Nagpur in 2002, the first woman to do so, and became a fire officer.
+- e.g. Harshini Kanhekar joined India's national fire service college at Nagpur in the early 2000s, the first woman to do so, and became a fire officer.
 - e.g. If your clothes catch fire, do not run. Stop, drop to the ground and roll.
 ### The bus stop and the station join one neighbourhood to the next · *defined*
 **Definition:** A bus stop is a marked place where buses halt to let people on and off. Public transport is travel that anyone may use for a small fare, such as buses, trains and metro rail.
@@ -135,7 +135,7 @@ In India, 112 is the one number for any emergency. Learn this one first. Older n
 Being lost can happen to anyone in a market, a station or a fair. Do four things. Stop walking. Stay where you are, because the grown-up looking for you will come back to the last place they saw you. Choose a safe helper. This can be a police officer, a person behind a shop counter, a guard, a bus conductor, or a grown-up who has children with them. Tell them your full name and your grown-up's name and phone number. Do not go away with anyone who chooses you.
 - e.g. Learn one grown-up's phone number by heart. Say it in three chunks, like a song.
 - e.g. Before entering a crowded place, agree on a meeting point, such as 'the ticket counter'.
-- **Search and rescue teams in San Diego, America, who began the Hug-a-Tree programme:** They teach that a lost person who stays in one spot is found much sooner than one who keeps walking. In 1981 a nine-year-old boy was lost in the hills near San Diego. After that, rescuers began Hug-a-Tree, a programme for children that teaches exactly this.
+- **Search and rescue teams in San Diego County, America, who began the Hug-a-Tree programme:** They teach that a lost person who stays in one spot is found much sooner than one who keeps walking. In 1981 a nine-year-old boy was lost in the mountains of San Diego County. After that, rescuers began Hug-a-Tree, a programme for children that teaches exactly this.
 ### Strangers: most will help you, so how do you choose? · *debated*
 **Definition:** A stranger is a person you do not know. A trusted grown-up is a grown-up you know well, who listens to you and keeps you safe.
 
@@ -151,7 +151,7 @@ Children were long told, 'Never talk to strangers.' But a lost child needs a str
 When you are scared, two small organs above your kidneys send a chemical called adrenaline into your blood. In seconds your heart beats faster, you breathe quickly, and your legs get extra blood. Your body is ready to run. That is useful if a dog is chasing you. It is less useful when you are lost and need to stand still and think. You can turn the alarm down. Breathe in slowly while you count to four. Breathe out even more slowly while you count to six. Do it five times.
 - e.g. A dry mouth, cold hands and a thumping chest are signs of the alarm, and they pass.
 - e.g. Telling a trusted grown-up 'I am scared' makes the fear smaller.
-- **Walter Cannon, a scientist in America, in 1915:** He studied what a frightened animal's body does and named it the 'fight or flight' response. Flight means running away.
+- **Walter Cannon, a scientist in America, in the early 1900s:** He studied what a frightened animal's body does and named it the 'fight or flight' response. Flight means running away.
 - **Shelley Taylor and her team, in 2000:** She pointed out that Cannon's studies were mostly of males. Under threat, many animals and people, most of all females, do something else. They gather their young and move closer to others. She called this 'tend and befriend'. So fear can also send us to seek help.
 ### Neighbours help one another, and that help holds a neighbourhood together · *defined*
 **Definition:** A neighbour is someone who lives near you. To cooperate is to work together so that everyone is better off.
@@ -168,16 +168,16 @@ A neighbour keeps a spare key, lends a cup of sugar and watches a child for an h
 - Brains build maps of places without being taught. *How we know:* Rats were allowed simply to wander in a maze, with no food as a reward. Later they found the shortest way to food faster than rats who had never seen the maze. Edward Tolman showed this in the 1940s and called it a 'cognitive map', a map in the mind. The place cells found later by John O'Keefe point to where in the brain such a map may be kept.
 
 ## How we found out
-**Jeroo Billimoria, and the street children of Mumbai who worked with her, Early 1990s to 1996, and after.** For a long time, grown-ups who wanted to help children living on the streets opened offices and homes and waited for children to be brought in. It seemed sensible, because that is how help for adults worked. But offices closed in the evening, and trouble does not keep office hours. In the early 1990s Jeroo Billimoria was teaching social work in Mumbai. She worked with children who lived at railway stations. She learnt that the children would ask for help themselves, if asking were easy and cost nothing. In June 1996 she began Childline in Mumbai. It was a phone line open all day and all night, with a short number, 1098, that was free from any phone. Young people who had lived on the streets helped to tell other children about it. The line spread to city after city, and the government now supports it across India, alongside the number 112.  
+**Jeroo Billimoria, and the street children of Mumbai who worked with her, Early 1990s to 1996, and after.** For a long time, grown-ups who wanted to help children living on the streets opened offices and homes and waited for children to be brought in. It seemed sensible, because that is how help for adults worked. But offices closed in the evening, and trouble does not keep office hours. In the early 1990s Jeroo Billimoria was teaching social work in Mumbai. She worked with children who lived on the streets. She came to see that the children would ask for help themselves, if asking were easy and cost nothing. In June 1996 she began Childline in Mumbai. It was a phone line open all day and all night, with a short number, 1098, and a free call. Young people who had lived on the streets helped to show that such a line was needed. The line spread to city after city, and the government now supports it across India. In some places, calls to 1098 now also connect through 112.  
 *What people believed before:* Children in trouble cannot ask for help themselves, so help should wait in an office for grown-ups to bring them in.
 
 ## Challenging perspectives
 - **People in cities help one another less than people in villages.** (Stanley Milgram in 1970, and Robert Levine, who compared many cities in the 1990s; *debated*)  
-  For: A city person meets thousands of strangers a day and cannot attend to all of them. Levine's tests, such as dropping a pen or needing help to cross a road, found less help in the most crowded cities.  
-  Against: The street-camera study found that passers-by in three cities stepped in nine times out of ten. In floods in Chennai in 2015 and in Mumbai in 2005, city neighbours and strangers fed and sheltered one another on a huge scale.
+  For: A city person meets thousands of strangers a day and cannot attend to all of them. Levine's tests, such as dropping a pen or needing help to cross a road, tended to find less help in bigger, more crowded cities.  
+  Against: The street-camera study found that passers-by in three cities stepped in nine times out of ten. In floods in Chennai in 2015 and in Mumbai in 2005, many city neighbours and strangers helped one another on a huge scale.
 - **Cameras on every street make a neighbourhood safe.** (City governments such as those of London and Delhi, which have put up thousands of cameras; *debated*)  
   For: Cameras help police find out what happened after a crime, and studies find that they cut theft in car parks.  
-  Against: Reviews of many studies, such as those by Brandon Welsh and David Farrington, find little effect on other crimes. Jane Jacobs argued in 1961 that streets are kept safe by 'eyes on the street'. These are shopkeepers, neighbours at windows and people walking, who notice and step in.
+  Against: Reviews of many studies, such as those by Brandon Welsh and David Farrington, find only a small effect overall, mostly in car parks. Jane Jacobs argued in 1961 that streets are kept safe by 'eyes on the street'. These are shopkeepers, neighbours at windows and people walking, who notice and step in.
 - **People are selfish by nature and help only when they gain from it.** (Thomas Hobbes in 1651, and some thinkers since; *minority*)  
   For: People do often help those who can help them back, and laws and punishments clearly change how people behave.  
   Against: Very young children help strangers with no reward. People risk their lives for others they will never meet again, as the fishing workers of Kerala did in 2018.

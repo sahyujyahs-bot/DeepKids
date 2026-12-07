@@ -1,0 +1,65 @@
+{
+ "unit": "sci.animals.pets-and-birds.L2",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.perspectives.0.explanation",
+   "value": "She described how farm animals were kept in tiny cages and crates. Her book led the British government to set up a committee of scientists to look at how farm animals are kept. Their report, and the work that followed it, grew into the Five Freedoms. These include freedom from hunger and thirst, freedom from pain, and freedom to behave in the animal's natural ways."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.perspectives.1.explanation",
+   "value": "She was a member of Parliament from 1952 and worked for a law against cruelty to animals. India's law was passed in 1960, and she was the first chairperson of the Animal Welfare Board of India, set up to carry it out."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "In the early 1920s Thorleif Schjelderup-Ebbe of Norway described how each hen in a flock knows whom she may peck and who may peck her. He called it the pecking order."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "A rose-ringed parakeet, the green parrot of Indian towns, flies many kilometres a day with a noisy flock. In a cage the same bird can only hop from bar to bar. Many caught birds are hurt or die on the way to market. India's Wild Life (Protection) Act of 1972 protects most wild Indian birds, so no one may catch, sell or keep them. Parakeets and munias are among them. Birds such as budgerigars, who have been bred in cages for many generations, may be kept. They too need a big cage, time to fly in a closed room, and other birds for company."
+  },
+  {
+   "op": "set",
+   "path": "terms.35.example",
+   "value": "The law in India says no one may catch, sell or keep wild parakeets and munias."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "An animal cannot say 'I feel ill', so you watch for signs. Phone a vet if an animal stops eating for a whole day, limps, or has a wound. Phone a vet too if an animal vomits again and again, breathes hard while resting, scratches all the time, or becomes very quiet and dull. Healthy pets also visit the vet for vaccines, which are injections that prevent illness. Many vets in India advise a rabies vaccine for dogs and cats every year. Never give a pet a medicine meant for people. A paracetamol tablet can kill a cat."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "A dog can follow a person's pointing finger to find hidden food. Wolves raised by people usually do less well, though some can learn it with a lot of practice."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.0",
+   "value": "Mohammed Dilawar of Nashik helped start World Sparrow Day, kept every 20 March from 2010, and his group gave out thousands of nest boxes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.2.explanation",
+   "value": "This idea is widely repeated. Studies so far have not shown that towers are the cause, and sparrows are doing well in many places that have towers."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "Two things happening together does not show that one caused the other. Studies so far have not shown that towers are the cause, and sparrows remain common in towns with many towers. Loss of nest holes and insects explains more of the facts."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "In 2015 Miho Nagasawa, Takefumi Kikusui and their team in Japan tested dogs and the people they lived with. After the pairs had spent time gazing at each other, both the dogs and the people had more of a chemical called oxytocin. The body makes oxytocin when a mother and her baby bond. In the few wolves raised by people that were tested, this did not happen."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "Dogs who are fed, vaccinated and operated on so that they cannot have puppies are often calmer and stay in their own lane. Their number then falls slowly over the years, and rabies falls too. Goa vaccinated a large share of its dogs, and reported no deaths from rabies in people in 2018 and 2019."
+  }
+ ]
+}

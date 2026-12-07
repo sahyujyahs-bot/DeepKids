@@ -50,7 +50,7 @@
 - **germ**: A living thing so small that we cannot see it, which can make a body ill. *e.g.* The rabies germ lives in the spit of a sick animal.
 - **oxytocin**: A chemical the body makes when we feel warm and close to someone. *e.g.* A dog and the person who lives with the dog both make more oxytocin after gazing at each other.
 - **vegan**: A person who eats no food that comes from animals, such as milk, eggs or meat. *e.g.* A vegan does not drink milk or eat eggs, and eats grains, fruits and vegetables.
-- **law**: A rule made by the government that everyone must follow. *e.g.* The law in India says no one may catch, sell or keep wild parakeets and mynas.
+- **law**: A rule made by the government that everyone must follow. *e.g.* The law in India says no one may catch, sell or keep wild parakeets and munias.
 
 ## Explanations
 ### A pet depends on people for five needs · *defined*
@@ -59,8 +59,8 @@
 A wild animal finds their own food, water and resting place. A pet cannot. A dog cannot open the tap, and a caged bird cannot fly off to look for seeds. So when a family takes in an animal, the animal's needs become the family's job, every day, for the animal's whole life. A dog may live 12 years or more, and a cat even longer. Count the five needs on your fingers: food, water, shelter, space and company.
 - e.g. A dog left alone in a flat all day has food and water but may be missing company and space.
 - e.g. A fish in a bowl needs clean water, the right food and room to swim, like any other pet.
-- **Ruth Harrison, in her book 'Animal Machines', England, 1964:** She described how farm animals were kept in tiny cages and crates. Her book led the British government to ask scientists what every kept animal needs. Their answers became known as the Five Freedoms. These include freedom from hunger and thirst, freedom from pain, and freedom to behave in the animal's natural ways.
-- **Rukmini Devi Arundale, a dancer and member of Parliament from Chennai:** She spoke in Parliament in the 1950s about the suffering of animals, and pressed for a law. India's law against cruelty to animals was passed in 1960, and she led the board that was set up to carry it out.
+- **Ruth Harrison, in her book 'Animal Machines', England, 1964:** She described how farm animals were kept in tiny cages and crates. Her book led the British government to set up a committee of scientists to look at how farm animals are kept. Their report, and the work that followed it, grew into the Five Freedoms. These include freedom from hunger and thirst, freedom from pain, and freedom to behave in the animal's natural ways.
+- **Rukmini Devi Arundale, a dancer and member of Parliament from Chennai:** She was a member of Parliament from 1952 and worked for a law against cruelty to animals. India's law was passed in 1960, and she was the first chairperson of the Animal Welfare Board of India, set up to carry it out.
 ### Each animal needs their own kind of food · *defined*
 **Definition:** A diet is the food an animal usually eats. Each kind of animal has a body built for a certain diet.
 
@@ -86,7 +86,7 @@ Every animal needs shade at noon, a dry spot in the rain and a safe place to sle
 **Definition:** A social animal is an animal who lives in a group and needs the company of others.
 
 Dogs come from wolves, who live in family groups. A dog treats the people of the home as their group. Left alone for long hours, a dog may howl, chew things or grow dull. Parrots live in noisy flocks, so a single parrot alone in a cage is a lonely bird. Hens live in a flock where every hen knows her place. Cows have friends, and choose to stand near them. Cats are often said to like being alone, yet cats who live near one another form groups too.
-- e.g. In 1921 Thorleif Schjelderup-Ebbe of Norway described how each hen in a flock knows whom she may peck and who may peck her. He called it the pecking order.
+- e.g. In the early 1920s Thorleif Schjelderup-Ebbe of Norway described how each hen in a flock knows whom she may peck and who may peck her. He called it the pecking order.
 - e.g. A dog greets you at the door after school because you are part of their group, and you have been away.
 - **Krista McLennan, who studied dairy cows in England in about 2011:** She measured the heartbeats of cows penned for a while with their chosen friend, and then with a cow they did not know. With the friend, their hearts beat more slowly, a sign of being calm.
 - **Scientists who are careful with words such as 'friend':** They agree the cows were calmer. They say we cannot be sure that a cow's 'friend' means what the word means for people, and prefer to say 'preferred partner'.
@@ -116,7 +116,7 @@ A hen in a backyard has a name, follows the family about and also lays eggs. Is 
 ### Wild birds do not belong in cages · *defined*
 **Definition:** A wild bird is a bird who was born free and finds their own food, mate and nesting place.
 
-A rose-ringed parakeet, the green parrot of Indian towns, flies many kilometres a day with a noisy flock. In a cage the same bird can only hop from bar to bar. Many caught birds are hurt or die on the way to market. India's Wild Life (Protection) Act of 1972 protects almost all wild Indian birds, so no one may catch, sell or keep them. That covers parakeets, mynas and munias. Birds such as budgerigars, who have been bred in cages for many generations, may be kept. They too need a big cage, time to fly in a closed room, and other birds for company.
+A rose-ringed parakeet, the green parrot of Indian towns, flies many kilometres a day with a noisy flock. In a cage the same bird can only hop from bar to bar. Many caught birds are hurt or die on the way to market. India's Wild Life (Protection) Act of 1972 protects most wild Indian birds, so no one may catch, sell or keep them. Parakeets and munias are among them. Birds such as budgerigars, who have been bred in cages for many generations, may be kept. They too need a big cage, time to fly in a closed room, and other birds for company.
 - e.g. If you see wild birds for sale, a grown-up can tell the forest department.
 - e.g. A caged parrot who pulls out their own feathers may be showing great distress.
 - **Kili josiyam fortune-tellers of Tamil Nadu:** For generations they have earned their living with a parakeet who picks a card for the customer. They say the bird is well fed and part of the family, and that the law takes away their only work.
@@ -133,7 +133,7 @@ In summer, water is the best help. Use a shallow clay dish, about two fingers de
 ### When an animal needs a vet · *defined*
 **Definition:** A vet, short for veterinarian, is a doctor for animals.
 
-An animal cannot say 'I feel ill', so you watch for signs. Phone a vet if an animal stops eating for a whole day, limps, or has a wound. Phone a vet too if an animal vomits again and again, breathes hard while resting, scratches all the time, or becomes very quiet and dull. Healthy pets also visit the vet for vaccines, which are injections that prevent illness. Vets in India advise a rabies vaccine for dogs and cats every year. Never give a pet a medicine meant for people. A paracetamol tablet can kill a cat.
+An animal cannot say 'I feel ill', so you watch for signs. Phone a vet if an animal stops eating for a whole day, limps, or has a wound. Phone a vet too if an animal vomits again and again, breathes hard while resting, scratches all the time, or becomes very quiet and dull. Healthy pets also visit the vet for vaccines, which are injections that prevent illness. Many vets in India advise a rabies vaccine for dogs and cats every year. Never give a pet a medicine meant for people. A paracetamol tablet can kill a cat.
 - e.g. If you find a hurt wild bird, do not pick them up. Tell a grown-up, who can gently put the bird in a cardboard box with air holes, in a dark, quiet place, and then wash their hands. Do not force water into the beak. The grown-up phones a vet or a rescue group.
 - e.g. The Blue Cross of India, begun in Chennai in 1959, helps hurt street animals.
 - **Emperor Ashoka, in his Rock Edict 2, about 2,250 years ago:** He had it cut into rock that he had arranged medical care of two kinds across his lands, for people and for animals. He also had healing plants brought and grown, and wells dug along the roads, for both.
@@ -141,20 +141,20 @@ An animal cannot say 'I feel ill', so you watch for signs. Phone a vet if an ani
 **Definition:** To domesticate an animal is to change a kind of wild animal, over many generations, into a kind that lives with people.
 
 Dogs came from wolves, at least 15,000 years ago, before people farmed. Nobody knows exactly how. Cats came later. About 10,000 years ago people began to store grain. Mice came for the grain, and wild cats came for the mice. On the island of Cyprus, a person was buried about 9,500 years ago with a cat beside them. So did people tame these animals, or did the animals move in by their own choice?
-- e.g. A dog can follow a person's pointing finger to find hidden food. Wolves raised by people mostly cannot.
+- e.g. A dog can follow a person's pointing finger to find hidden food. Wolves raised by people usually do less well, though some can learn it with a lot of practice.
 - e.g. A house cat's body is still very like a wild cat's. A dog's body has changed far more from a wolf's.
 - **Scientists who think people adopted wolf pups:** Hunters may have raised orphaned pups, kept the friendliest ones and bred them. On this view, people chose the dog.
 - **Raymond and Lorna Coppinger, who studied village dogs around the world:** They argued that the boldest, calmest wolves began to feed on leftovers at human camps. Those wolves had more pups, and over a long time they became dogs. On this view, the dog chose people.
 ### Why there are fewer sparrows in some big cities · *idea*
 Older people in Chennai, Bengaluru and Mumbai remember sparrows in every house. In the middle of many big cities there are far fewer now. In small towns and villages sparrows are still common. Scientists have several ideas about why. Each idea fits some of the facts, and none has been proved to be the main cause. What would you measure to find out?
-- e.g. Mohammed Dilawar of Nashik began World Sparrow Day on 20 March 2010, and gave out thousands of nest boxes.
+- e.g. Mohammed Dilawar of Nashik helped start World Sparrow Day, kept every 20 March from 2010, and his group gave out thousands of nest boxes.
 - e.g. Thousands of Indian birdwatchers counted birds, and their report of 2020 found sparrow numbers steady across India as a whole. Numbers were lower in the largest cities.
 - **Scientists who point to buildings:** Old houses had tiled roofs, ventilators and gaps where sparrows nested. Glass and smooth cement leave them no holes.
 - **Scientists who point to food:** Sparrow chicks must be fed insects. Paved ground, fewer gardens and insect sprays mean fewer insects. Grain is also sold in sealed packets now, so less is spilt.
-- **People who blame mobile phone towers:** This idea is widely repeated. Careful studies have not found good evidence for it so far, and sparrows are doing well in many places that have towers.
+- **People who blame mobile phone towers:** This idea is widely repeated. Studies so far have not shown that towers are the cause, and sparrows are doing well in many places that have towers.
 
 ## Mostly agreed
-- When a dog and their person look into each other's eyes, both feel calmer and closer, and this can be measured in the body. *How we know:* In 2015 Miho Nagasawa, Takefumi Kikusui and their team in Japan tested dogs and the people they lived with. After the pairs had spent time gazing at each other, both the dogs and the people had more of a chemical called oxytocin. The body makes oxytocin when a mother and her baby bond. Wolves raised by people did not show this.
+- When a dog and their person look into each other's eyes, both feel calmer and closer, and this can be measured in the body. *How we know:* In 2015 Miho Nagasawa, Takefumi Kikusui and their team in Japan tested dogs and the people they lived with. After the pairs had spent time gazing at each other, both the dogs and the people had more of a chemical called oxytocin. The body makes oxytocin when a mother and her baby bond. In the few wolves raised by people that were tested, this did not happen.
 - The side to which a dog's tail wags carries meaning. *How we know:* In 2007 Angelo Quaranta, Marcello Siniscalchi and Giorgio Vallortigara in Italy filmed 30 pet dogs. On seeing the person they lived with, the dogs wagged more towards their own right side. On seeing a large, unknown dog, they wagged more towards the left.
 
 ## How we found out
@@ -163,14 +163,14 @@ Older people in Chennai, Bengaluru and Mumbai remember sparrows in every house. 
 
 ## Challenging perspectives
 - **Feeding street dogs makes a neighbourhood safer.** (Animal welfare groups, and India's Animal Birth Control Rules; *debated*)  
-  For: Dogs who are fed, vaccinated and operated on so that they cannot have puppies are often calmer and stay in their own lane. Their number then falls slowly over the years, and rabies falls too. Goa vaccinated most of its dogs and has reported almost no rabies in people since 2018.  
+  For: Dogs who are fed, vaccinated and operated on so that they cannot have puppies are often calmer and stay in their own lane. Their number then falls slowly over the years, and rabies falls too. Goa vaccinated a large share of its dogs, and reported no deaths from rabies in people in 2018 and 2019.  
   Against: Many residents and some scientists say that feeding lets more dogs live in a small area. They say few cities operate on enough dogs for the plan to work, and that bites remain common. They want dogs moved to shelters.
 - **Keeping any animal as a pet is unfair to the animal.** (Some philosophers, such as Gary Francione; *minority*)  
   For: A pet's whole life, from food to company to having young, is decided by an owner. Even a loved pet is owned, and has little say in how they live.  
   Against: Most people who study animals say that dogs and cats have lived with people for thousands of years and are built for it. A well-kept pet shows every sign of a good life, and people and pets do each other good.
 - **Mobile phone towers have wiped out the sparrows.** (Many newspaper reports in India since about 2010; *minority*)  
   For: Sparrows fell in number in big cities during the same years that towers went up.  
-  Against: Two things happening together does not show that one caused the other. Careful studies have found no good evidence so far, and sparrows remain common in towns with many towers. Loss of nest holes and insects explains more of the facts.
+  Against: Two things happening together does not show that one caused the other. Studies so far have not shown that towers are the cause, and sparrows remain common in towns with many towers. Loss of nest holes and insects explains more of the facts.
 
 ## Roots
 We have been learning what pets, street animals and birds need from us. Now we ask what their needs tell us about ourselves and the world.

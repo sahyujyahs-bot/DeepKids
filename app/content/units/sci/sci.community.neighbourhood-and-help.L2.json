@@ -33,7 +33,7 @@
    ],
    "perspectives": [
     {
-     "who": "Tolkappiyam, the oldest Tamil grammar, about 2,000 years ago",
+     "who": "Tolkappiyam, an ancient Tamil grammar, perhaps about 2,000 years old (scholars disagree on its date)",
      "explanation": "It sorts the Tamil land into five kinds of place: hills, forests, farmland, seashore and dry land. Each has its own people, work, plants, animals and music. So people saw long ago that where you live shapes how you live."
     },
     {
@@ -160,7 +160,7 @@
    "definition": "A firefighter is a person trained to put out fires and to rescue people and other animals from danger. A fire station is where firefighters and their fire engines wait, ready to leave within moments.",
    "description": "A fire needs three things: something to burn, air and heat. Take away any one, and the fire dies. Water takes away the heat. Firefighters carry long hoses, ladders and tanks of water. They also rescue people from fallen buildings and floods, and pull other animals out of wells. They wear thick suits that do not catch fire easily, and helmets. When the bell rings, they aim to be on the road within minutes.",
    "examples": [
-    "Harshini Kanhekar joined India's national fire service college at Nagpur in 2002, the first woman to do so, and became a fire officer.",
+    "Harshini Kanhekar joined India's national fire service college at Nagpur in the early 2000s, the first woman to do so, and became a fire officer.",
     "If your clothes catch fire, do not run. Stop, drop to the ground and roll."
    ],
    "perspectives": [],
@@ -207,8 +207,8 @@
    ],
    "perspectives": [
     {
-     "who": "Search and rescue teams in San Diego, America, who began the Hug-a-Tree programme",
-     "explanation": "They teach that a lost person who stays in one spot is found much sooner than one who keeps walking. In 1981 a nine-year-old boy was lost in the hills near San Diego. After that, rescuers began Hug-a-Tree, a programme for children that teaches exactly this."
+     "who": "Search and rescue teams in San Diego County, America, who began the Hug-a-Tree programme",
+     "explanation": "They teach that a lost person who stays in one spot is found much sooner than one who keeps walking. In 1981 a nine-year-old boy was lost in the mountains of San Diego County. After that, rescuers began Hug-a-Tree, a programme for children that teaches exactly this."
     }
    ],
    "art": "A child standing still beside a shop counter in a crowded market, speaking to the shopkeeper, with four small numbered pictures: a stop hand, feet planted, a helper, a speech bubble.",
@@ -249,7 +249,7 @@
    ],
    "perspectives": [
     {
-     "who": "Walter Cannon, a scientist in America, in 1915",
+     "who": "Walter Cannon, a scientist in America, in the early 1900s",
      "explanation": "He studied what a frightened animal's body does and named it the 'fight or flight' response. Flight means running away."
     },
     {
@@ -298,8 +298,8 @@
   {
    "claim": "People in cities help one another less than people in villages.",
    "who": "Stanley Milgram in 1970, and Robert Levine, who compared many cities in the 1990s",
-   "for": "A city person meets thousands of strangers a day and cannot attend to all of them. Levine's tests, such as dropping a pen or needing help to cross a road, found less help in the most crowded cities.",
-   "against": "The street-camera study found that passers-by in three cities stepped in nine times out of ten. In floods in Chennai in 2015 and in Mumbai in 2005, city neighbours and strangers fed and sheltered one another on a huge scale.",
+   "for": "A city person meets thousands of strangers a day and cannot attend to all of them. Levine's tests, such as dropping a pen or needing help to cross a road, tended to find less help in bigger, more crowded cities.",
+   "against": "The street-camera study found that passers-by in three cities stepped in nine times out of ten. In floods in Chennai in 2015 and in Mumbai in 2005, many city neighbours and strangers helped one another on a huge scale.",
    "status": "debated",
    "context": "Scientists have evidence both ways. How helpful people are may depend more on the moment than on the place."
   },
@@ -307,7 +307,7 @@
    "claim": "Cameras on every street make a neighbourhood safe.",
    "who": "City governments such as those of London and Delhi, which have put up thousands of cameras",
    "for": "Cameras help police find out what happened after a crime, and studies find that they cut theft in car parks.",
-   "against": "Reviews of many studies, such as those by Brandon Welsh and David Farrington, find little effect on other crimes. Jane Jacobs argued in 1961 that streets are kept safe by 'eyes on the street'. These are shopkeepers, neighbours at windows and people walking, who notice and step in.",
+   "against": "Reviews of many studies, such as those by Brandon Welsh and David Farrington, find only a small effect overall, mostly in car parks. Jane Jacobs argued in 1961 that streets are kept safe by 'eyes on the street'. These are shopkeepers, neighbours at windows and people walking, who notice and step in.",
    "status": "debated",
    "context": "This is a live argument about what truly keeps a lane safe: machines that watch, or neighbours who know one another."
   },
@@ -393,7 +393,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For a long time, grown-ups who wanted to help children living on the streets opened offices and homes and waited for children to be brought in. It seemed sensible, because that is how help for adults worked. But offices closed in the evening, and trouble does not keep office hours. In the early 1990s Jeroo Billimoria was teaching social work in Mumbai. She worked with children who lived at railway stations. She learnt that the children would ask for help themselves, if asking were easy and cost nothing. In June 1996 she began Childline in Mumbai. It was a phone line open all day and all night, with a short number, 1098, that was free from any phone. Young people who had lived on the streets helped to tell other children about it. The line spread to city after city, and the government now supports it across India, alongside the number 112.",
+  "story": "For a long time, grown-ups who wanted to help children living on the streets opened offices and homes and waited for children to be brought in. It seemed sensible, because that is how help for adults worked. But offices closed in the evening, and trouble does not keep office hours. In the early 1990s Jeroo Billimoria was teaching social work in Mumbai. She worked with children who lived on the streets. She came to see that the children would ask for help themselves, if asking were easy and cost nothing. In June 1996 she began Childline in Mumbai. It was a phone line open all day and all night, with a short number, 1098, and a free call. Young people who had lived on the streets helped to show that such a line was needed. The line spread to city after city, and the government now supports it across India. In some places, calls to 1098 now also connect through 112.",
   "who": "Jeroo Billimoria, and the street children of Mumbai who worked with her",
   "when": "Early 1990s to 1996, and after",
   "wrong_idea": "Children in trouble cannot ask for help themselves, so help should wait in an office for grown-ups to bring them in."
@@ -490,46 +490,9 @@
   ]
  },
  "playtest": {
-  "note": "The main investigation was thought through for a city flat in any season, with two people. The child hides a spoon while the grown-up waits in another room. The grown-up then stands at the door, and the child guides them to the spoon with words only, no pointing. In round one the child may use only 'go', 'stop', 'there' and 'keep going'. In round two the child may use 'left', 'right' and a number of steps. In round three the child may name things in the room: 'under the chair next to the fridge'. A new hiding place is used for each round. The child counts how many instructions each round took, and guesses beforehand which will take fewest. Round one usually fails or takes very long. Rounds two and three both work, and round three usually needs the fewest words. Whichever wins, every clue that works names something else, which is the point the deep truth rests on. The grown-up keeps eyes open, so there is no walking blind. The safety cards were written to inform without frightening. The card on strangers avoids describing harm. No family shape is assumed: the lesson says 'your grown-up' and 'trusted grown-up' throughout.",
+  "note": "The main investigation was thought through for a city flat in any season, with two people. The child hides a spoon while the grown-up waits in another room. The grown-up then stands at the door, and the child guides them to the spoon with words only, no pointing. In round one the child may use only 'go', 'stop', 'there' and 'keep going'. In round two the child may use 'left', 'right' and a number of steps. In round three the child may name things in the room: 'under the chair next to the fridge'. A new hiding place is used for each round. The child counts how many instructions each round took, and guesses beforehand which will take fewest. Round one usually fails or takes very long. Rounds two and three both work, and round three usually needs the fewest words. Whichever wins, every clue that works names something else, which is the point the deep truth rests on. The grown-up keeps eyes open, so there is no walking blind. The safety cards were written to inform without frightening. The card on strangers avoids describing harm. No family shape is assumed: the lesson says 'your grown-up' and 'trusted grown-up' throughout. Fact check 8 Dec 2026: 36 items checked; 26 fine, 2 corrected (Hug-a-Tree place and wording), 8 softened (Tolkappiyam date, Kanhekar year, Cannon date, Levine, CCTV reviews, two Childline details, Mumbai 2005), none removed, none still unverified.",
   "main_investigation": "The Find-the-Spoon Test: guide a grown-up to a hidden spoon by words alone, using three kinds of clue in turn, to find out what a direction must contain to work.",
-  "verify": [
-   "Tolkappiyam's five landscapes (tinai) and the age 'about 2,000 years', which is approximate and debated.",
-   "O'Keefe 1971 (place cells), the Mosers 2005 (grid cells), Nobel Prize 2014.",
-   "Anganwadis began in 1975 and number more than ten lakh.",
-   "S. R. Ranganathan was born at Sirkazhi. 'Books are for use' is the first of his Five Laws (1931).",
-   "About ten lakh ASHA workers, and the WHO award of 2022.",
-   "India has more than 1.5 lakh post offices, the most of any country.",
-   "PIN code introduced 15 August 1972, devised by Shriram Bhikaji Velankar. First digit 6 for Tamil Nadu and Kerala, 5 for Karnataka, Andhra Pradesh and Telangana.",
-   "First all-women police station in India: Kozhikode, 1973.",
-   "Harshini Kanhekar joined the National Fire Service College, Nagpur, in 2002, as its first woman student.",
-   "Firefighters aim to leave the station in about a minute.",
-   "Free bus travel for women in several states, and whether children are covered in each.",
-   "112 as India's single emergency number. 100, 101, 108 and 1098 still work. A locked phone can call 112.",
-   "Hug-a-Tree began in 1981 near San Diego after a nine-year-old boy was lost.",
-   "Most harm to children comes from people known to them.",
-   "Adrenaline comes from the adrenal glands above the kidneys. Walter Cannon, 1915, 'fight or flight'.",
-   "Shelley Taylor and colleagues, 2000, 'tend and befriend'.",
-   "Kerala floods, August 2018: fishing workers rescued many thousands of people.",
-   "Kudumbashree began in 1998 and has more than 40 lakh women members.",
-   "Warneken and Tomasello, 2006: 18-month-olds help without reward.",
-   "Hobbes, 'Leviathan', 1651.",
-   "Darley and Latané, 1968. Philpot and colleagues: nine cases in ten, three countries, published 2019 or 2020.",
-   "Tolman's maze studies of the 1940s and the term 'cognitive map'.",
-   "Milgram 1970 and Levine's helping studies in the 1990s.",
-   "Welsh and Farrington's reviews of CCTV. Jane Jacobs, 1961, 'eyes on the street'.",
-   "Jeroo Billimoria, Childline, Mumbai, June 1996, the number 1098, the part played by street youth, and how the service is now run with 112.",
-   "Thirukkural kural 215 (chapter 22). Tutu's wording on ubuntu (1999). Thich Nhat Hanh's sheet of paper in 'The Heart of Understanding' (1988).",
-   "Pollachi's weekly market day.",
-   "112 is India's single emergency number in every state. The older numbers 100, 101, 108 and 1098 can differ by state (some states use 102 for an ambulance); the text says so and sends families to the number on the school or clinic wall.",
-   "Most phones can call 112 from the lock screen (text says 'most phones').",
-   "Jeroo Billimoria's story: the earlier detail that she gave out her home number was removed because it could not be checked. Check that young people from the streets helped to spread Childline, and that the government now supports it.",
-   "Philpot study: year (2019 or 2020) is not stated in the text. Filmed in cities in three countries.",
-   "City governments such as London and Delhi have put up thousands of cameras.",
-   "Emergency call-takers often ask for a nearby landmark.",
-   "Hug-a-Tree, 1981, San Diego: the boy was lost in hills near San Diego.",
-   "Mumbai floods of 2005: neighbours and strangers fed and sheltered one another.",
-   "Some Indian states give women free government bus travel."
-  ],
+  "verify": [],
   "flashcard_words": [
    "neighbourhood",
    "neighbour",
