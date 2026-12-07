@@ -108,7 +108,7 @@ About 66 million years ago, lava poured out of long cracks in the ground in what
 **Definition:** Much of South India stands on granite and a banded rock called gneiss. Some of this rock is more than 3 billion years old, among the oldest in the world.
 
 A billion is a thousand million. The hard grey rock under Bengaluru, Hyderabad, Hampi and much of Tamil Nadu formed between about 2.5 and 3.4 billion years ago. That was long before any animal or plant lived on land. This rock formed deep underground. Over an immense time, the rock above it wore away, and the deep rock came to the surface. It is very hard and takes a fine polish, so people have carved and built with it for thousands of years.
-- e.g. The rock hill in Lalbagh garden in Bengaluru is gneiss about 3 billion years old, and is a protected national geological monument.
+- e.g. The rock hill in Lalbagh garden in Bengaluru is gneiss between about 2.5 and 3.4 billion years old, and is a protected national geological monument.
 - e.g. At Mamallapuram in Tamil Nadu, sculptors of the 7th century CE carved whole temples out of granite boulders where they lay. They also carved a huge scene of humans and other animals.
 - e.g. The great temple at Thanjavur, finished in 1010 CE, is built of granite.
 - e.g. A dark rock from St Thomas Mount in Chennai was used for the tombstone of Job Charnock in Kolkata. In 1893 the geologist Thomas Holland named that kind of rock charnockite after him.
@@ -137,7 +137,7 @@ Snails, clams, corals and many tiny sea creatures build their shells from a mate
 - e.g. Cement is made from limestone, so a concrete building is partly made from ancient shells.
 - e.g. The Belum caves in Andhra Pradesh and the long caves of Meghalaya were dissolved out of limestone by water.
 - e.g. Most of India's coal, mined in Jharkhand, West Bengal, Odisha and Chhattisgarh, formed from forests that grew more than 250 million years ago.
-- e.g. Stromatolites about 3.5 billion years old, found in Australia, are among the oldest signs of life on Earth. Much younger stromatolites are found in Rajasthan.
+- e.g. Stromatolites about 3.5 billion years old, found in Australia, are among the oldest signs of life on Earth. Younger ones, about 2 billion years old, are found in Rajasthan.
 ### Fossils: the shapes of past life kept in rock · *defined*
 **Definition:** A fossil is the remains or the trace of a living being from the distant past, kept in rock.
 
@@ -252,12 +252,12 @@ A mineral is usually defined as a natural solid with its particles in a regular 
 The oldest signs of life are about 3.5 billion years old, and they are in rock. So life began early, on a young Earth of rock, water and gases. One idea is that life began at vents on the deep sea floor. There, hot water rich in minerals flows out of the rock and builds chimneys full of tiny holes. The holes could have held the first chemicals close together. Another idea is that life began in shallow pools on volcanic land, which dried out and filled again. Drying pushes small molecules to join into long ones. A molecule is a group of atoms joined together. Science has no agreed definition of life, so even what counts as the beginning is not settled.
 - e.g. In 2000, scientists found a field of tall white mineral chimneys on the floor of the Atlantic Ocean and named it the Lost City.
 - e.g. Clay minerals have surfaces on which small molecules line up and join.
-- **Michael Russell and William Martin, from the 1990s onwards:** Life began in the mineral chimneys of sea-floor vents. The rock supplied the energy, the metals and the tiny chambers that the first living chemistry needed.
+- **Michael Russell, later joined by William Martin, from the late 1980s onwards:** Life began in the mineral chimneys of sea-floor vents. The rock supplied the energy, the metals and the tiny chambers that the first living chemistry needed.
 - **David Deamer and Bruce Damer:** Life began in pools on land beside volcanoes. Sea water is too salty and too wide for the first molecules to gather. A pool that dries and refills presses them together again and again.
 - **Rig Veda 10.129, the Nasadiya hymn:** The hymn asks where this creation came from and who can truly know. It ends by saying that perhaps even the one who looks down from the highest heaven does not know.
 
 ## Mostly agreed
-- The rock of the ocean floor is basalt, and it is young compared with the rock of the continents. *How we know:* Ships have drilled into the sea floor in every ocean. Nowhere is its basalt older than about 200 million years, while rock on the continents is as old as 4 billion years. New sea floor is made at long cracks in mid-ocean, and old sea floor sinks back into the Earth at the edges of the plates.
+- The rock of the ocean floor is basalt, and it is young compared with the rock of the continents. *How we know:* Ships have drilled into the sea floor in every ocean. In the great ocean basins its basalt is nowhere older than about 200 million years. Rock on the continents is as old as 4 billion years. New sea floor is made at long cracks in mid-ocean, and old sea floor sinks back into the Earth at the edges of the plates.
 - Solid rock can bend. Squeezed slowly, deep down and hot, layers fold instead of breaking. *How we know:* Folded layers can be seen in road cuttings and on mountainsides in the Himalaya and the Aravalli hills. In laboratories, rock squeezed slowly at high temperature flows and folds. The same rock struck quickly when cold shatters.
 - The oldest rocks we can hold came from space. *How we know:* Meteorites dated by several kinds of changing atom give ages of about 4.57 billion years. That is older than any rock formed on Earth, because the Earth's own first rocks were melted and remade.
 
@@ -269,7 +269,7 @@ The oldest signs of life are about 3.5 billion years old, and they are in rock. 
 - **The Earth's plates have been moving since very soon after the Earth formed, more than 4 billion years ago.** (Michelle Hopkins, Mark Harrison and Craig Manning, in a study of very old zircon crystals from Australia, published in 2008; *debated*)  
   For: Tiny grains trapped inside the 4-billion-year-old crystals formed under conditions like those found today where one plate sinks beneath another.  
   Against: Robert Stern and others reply that the clear signs of plates sinking appear only in rock younger than about 1 billion years. Certain metamorphic rocks are one such sign. They think the early Earth had a single unbroken lid of rock.
-- **We are living in a new chapter of rock time, made by people, called the Anthropocene.** (The chemist Paul Crutzen, who proposed the name in 2000, and a working group of geologists who studied the idea for fifteen years; *debated*)  
+- **We are living in a new chapter of rock time, made by people, called the Anthropocene.** (The chemist Paul Crutzen and the biologist Eugene Stoermer, who began using the name in 2000, and a group of geologists who studied it for fifteen years; *debated*)  
   For: Layers now forming everywhere hold plastic, concrete, ash from burnt fuels and traces of nuclear bomb tests. A geologist far in the future could find our time as a clear line in the rock.  
   Against: In March 2024 the committee of geologists in charge of this part of the time scale voted against making it official. One reason was that a start in the 1950s is very recent. Another was that people have been changing the Earth for thousands of years, at different times in different places.
 

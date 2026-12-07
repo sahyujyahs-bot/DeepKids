@@ -167,7 +167,7 @@ Each time a cell divides, all 3 billion letters of DNA are copied. The copying i
 - e.g. In several parts of the world, a single changed letter keeps the lactase gene switched on in adults. Scientists think these changes arose within the last ten thousand years or so, in different groups of people.
 - e.g. A seedless fruit, such as some oranges, began as a mutation on one branch that a farmer noticed and kept by grafting.
 - e.g. Sunlight's ultraviolet rays and some chemicals raise the number of mutations, which is one reason for sun protection.
-- **Salvador Luria and Max Delbrück in 1943, and Esther and Joshua Lederberg in 1952:** Their tests on bacteria showed that helpful mutations arise before the need for them comes, and not because of the need. Mutation is blind to what would be useful. Esther Lederberg invented the velvet-stamp method that made the second test possible.
+- **Salvador Luria and Max Delbrück in 1943, and Esther and Joshua Lederberg in 1952:** Their tests on bacteria showed that helpful mutations arise before the need for them comes, and not because of the need. Mutation is blind to what would be useful. Esther Lederberg is widely credited with the velvet-stamp method that made the second test possible.
 - **Grey Monroe and colleagues, in a study of a small weed in 2022:** They reported fewer mutations in the genes this plant most needs than in the rest of the DNA. They suggest that cells guard some stretches better than others. Other scientists question the method, and the matter is being tested.
 ### One gene version can protect in one place and harm in another: sickle cell and malaria · *defined*
 **Definition:** Whether a gene version helps or harms depends on how many copies a being holds and on where that being lives.

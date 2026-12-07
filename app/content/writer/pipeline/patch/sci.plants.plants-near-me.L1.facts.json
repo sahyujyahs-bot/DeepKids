@@ -1,0 +1,70 @@
+{
+ "unit": "sci.plants.plants-near-me.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Squeeze a water hyacinth stalk, and it feels like a sponge. The air inside keeps the plant afloat, and the roots hang loose in the water. Water hyacinths came from South America and were brought to India in colonial times for their flowers. Here they found warm water and few animals who eat them. They can double their number in as little as two weeks. A thick mat shuts out light and air from the pond below, and fish and other water plants suffer."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "In Assam and other parts of the north-east, craftspeople dry the stalks and weave them into baskets, bags and mats."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Many Indian families boil tulsi leaves in water for a cough or a cold. They stir turmeric into warm milk, and put turmeric on a small cut. They rub the cool gel from inside an aloe leaf on a small burn. They chew a neem twig to clean the teeth. This knowledge was kept and passed on mostly by women at home, and by healers in every community."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "Some home cures have been tested a little. In some small tests, aloe gel helped small burns heal a little sooner. A chewing stick such as a neem twig can clean teeth by rubbing the plaque off. For others, such as turmeric for many illnesses, tests in people do not yet give clear answers. And 'from a plant' does not mean 'safe'. Some plants near you are strong poisons. So the rule is firm. Never taste, chew or rub on any plant unless a grown-up who knows that plant says yes. For a serious illness, see a doctor."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.2.explanation",
+   "value": "She did both. She read a remedy for fever in a Chinese book more than 1,600 years old. She tested it carefully and drew from the sweet wormwood plant a medicine for malaria. It has saved millions of lives."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "In 1995 two scientists in America were given a patent for using turmeric to heal wounds. But families in India had done exactly that for centuries. India's science council, led by Raghunath Mashelkar, went to the patent office with old Indian writings as proof. In 1997 the patent was cancelled. A European patent on a neem fungicide was also fought, by Vandana Shiva and others, and in the end it was cancelled too. Then who should gain when an old remedy becomes a new medicine? People still argue."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.1.explanation",
+   "value": "They say the first discovery was theirs, made over many generations. When scientists made a tonic from the Kani people's arogyapacha in the 1990s, a share of the money was promised to the Kani. It was an early example of such an agreement."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time, books written in Europe told the story as if all plant science began there. One of the greatest early plant books says otherwise. Starting in 1678, Hendrik van Rheede, the Dutch governor at Kochi, had a work of twelve big volumes printed in Amsterdam. It was called Hortus Malabaricus, 'the garden of Malabar'. It described about 740 plants of Kerala, with large drawings and each plant's uses in healing. Van Rheede did not know these plants. The knowledge came from Itty Achuthan, a healer of the Ezhava community, whose family had been healers for generations. Three Konkani physicians, Ranga Bhat, Vinayaka Pandit and Appu Bhat, also gave what they knew. The four gave signed statements, printed in the first volume, vouching for the knowledge. European scientists used the books for more than a hundred years, and few remembered the four men. K. S. Manilal, a plant scientist of Kerala, spent more than thirty years on the Latin text. His English translation came out in 2003, and a Malayalam one in 2008. At last the people of Kerala could read their own plant knowledge again."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.0.explanation",
+   "value": "It sorts living beings by how many senses they have. Grass and trees are living beings with one sense. So plants were counted among sensing beings in one of the oldest Tamil books."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Jane Shen-Miller, a plant scientist in America, and her team studied old lotus seeds from the bed of a dried-up lake in north-east China. In the 1990s they sprouted one that tests showed to be about 1,300 years old. The seed's hard, waterproof coat had kept the tiny plant inside safe."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "No plant makes oxygen without light. Plant scientists explain that tulsi, like other green plants, makes oxygen by day and takes in a little at night."
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.p",
+   "value": "Some families put aloe gel on small burns. What is true about a plant that is used for healing?"
+  },
+  {
+   "op": "set",
+   "path": "terms.27.example",
+   "value": "Many families put a little aloe gel on a small burn."
+  }
+ ]
+}

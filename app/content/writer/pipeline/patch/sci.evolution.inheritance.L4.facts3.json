@@ -1,0 +1,10 @@
+{
+ "unit": "sci.evolution.inheritance.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.0.explanation",
+   "value": "Their tests on bacteria showed that helpful mutations arise before the need for them comes, and not because of the need. Mutation is blind to what would be useful. Esther Lederberg is widely credited with the velvet-stamp method that made the second test possible."
+  }
+ ]
+}

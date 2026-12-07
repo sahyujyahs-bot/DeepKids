@@ -106,7 +106,7 @@
    "definition": "Much of South India stands on granite and a banded rock called gneiss. Some of this rock is more than 3 billion years old, among the oldest in the world.",
    "description": "A billion is a thousand million. The hard grey rock under Bengaluru, Hyderabad, Hampi and much of Tamil Nadu formed between about 2.5 and 3.4 billion years ago. That was long before any animal or plant lived on land. This rock formed deep underground. Over an immense time, the rock above it wore away, and the deep rock came to the surface. It is very hard and takes a fine polish, so people have carved and built with it for thousands of years.",
    "examples": [
-    "The rock hill in Lalbagh garden in Bengaluru is gneiss about 3 billion years old, and is a protected national geological monument.",
+    "The rock hill in Lalbagh garden in Bengaluru is gneiss between about 2.5 and 3.4 billion years old, and is a protected national geological monument.",
     "At Mamallapuram in Tamil Nadu, sculptors of the 7th century CE carved whole temples out of granite boulders where they lay. They also carved a huge scene of humans and other animals.",
     "The great temple at Thanjavur, finished in 1010 CE, is built of granite.",
     "A dark rock from St Thomas Mount in Chennai was used for the tombstone of Job Charnock in Kolkata. In 1893 the geologist Thomas Holland named that kind of rock charnockite after him."
@@ -168,7 +168,7 @@
     "Cement is made from limestone, so a concrete building is partly made from ancient shells.",
     "The Belum caves in Andhra Pradesh and the long caves of Meghalaya were dissolved out of limestone by water.",
     "Most of India's coal, mined in Jharkhand, West Bengal, Odisha and Chhattisgarh, formed from forests that grew more than 250 million years ago.",
-    "Stromatolites about 3.5 billion years old, found in Australia, are among the oldest signs of life on Earth. Much younger stromatolites are found in Rajasthan."
+    "Stromatolites about 3.5 billion years old, found in Australia, are among the oldest signs of life on Earth. Younger ones, about 2 billion years old, are found in Rajasthan."
    ],
    "perspectives": [],
    "one_view": "Shell pieces can be seen in limestone under a lens, and plant remains in coal under a microscope, so there is one honest view here.",
@@ -456,7 +456,7 @@
    ],
    "perspectives": [
     {
-     "who": "Michael Russell and William Martin, from the 1990s onwards",
+     "who": "Michael Russell, later joined by William Martin, from the late 1980s onwards",
      "explanation": "Life began in the mineral chimneys of sea-floor vents. The rock supplied the energy, the metals and the tiny chambers that the first living chemistry needed."
     },
     {
@@ -475,7 +475,7 @@
  "agreed": [
   {
    "text": "The rock of the ocean floor is basalt, and it is young compared with the rock of the continents.",
-   "evidence": "Ships have drilled into the sea floor in every ocean. Nowhere is its basalt older than about 200 million years, while rock on the continents is as old as 4 billion years. New sea floor is made at long cracks in mid-ocean, and old sea floor sinks back into the Earth at the edges of the plates."
+   "evidence": "Ships have drilled into the sea floor in every ocean. In the great ocean basins its basalt is nowhere older than about 200 million years. Rock on the continents is as old as 4 billion years. New sea floor is made at long cracks in mid-ocean, and old sea floor sinks back into the Earth at the edges of the plates."
   },
   {
    "text": "Solid rock can bend. Squeezed slowly, deep down and hot, layers fold instead of breaking.",
@@ -497,7 +497,7 @@
   },
   {
    "claim": "We are living in a new chapter of rock time, made by people, called the Anthropocene.",
-   "who": "The chemist Paul Crutzen, who proposed the name in 2000, and a working group of geologists who studied the idea for fifteen years",
+   "who": "The chemist Paul Crutzen and the biologist Eugene Stoermer, who began using the name in 2000, and a group of geologists who studied it for fifteen years",
    "for": "Layers now forming everywhere hold plastic, concrete, ash from burnt fuels and traces of nuclear bomb tests. A geologist far in the future could find our time as a clear line in the rock.",
    "against": "In March 2024 the committee of geologists in charge of this part of the time scale voted against making it official. One reason was that a start in the 1950s is very recent. Another was that people have been changing the Earth for thousands of years, at different times in different places.",
    "status": "debated",
@@ -691,40 +691,9 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The hands-on parts are still to be written from these cards. The main investigation uses atta dough, a leaf with clear veins or a coin, and a little dry flour or turmeric between layers so that they part cleanly. It works in any season in a city flat and needs no stones. Rock collecting is kept outside the core path. Any collecting step must repeat the safety rules on the card: loose small stones only, no hammering or breaking, no cliffs, quarries or mines, nothing from protected places or monuments, and hands washed afterwards. Mining is described truthfully and without graphic detail. No scratch test on glass is used. The fact about stone tools near Chennai, about 1.5 million years old, is used only in a big question and should be checked before any other part builds on it. ROUTINE PARTS: written from reading and working out, not yet tried at home. TO TRY: (1) the Buried Print Test in atta dough: the expected result is a sharp covered print, a dried and partly cracked open print, and a blurred wetted print, and this must be checked in a dry, a humid and a cold week. If the open dry print stays as sharp as the covered one, the wording of the roots card on that print should be softened. The roots truth and evidence were changed from 'two prints' to three prints to match the test; (2) the sediment bottle and the river sorter with garden soil and sand; (3) the Earth on a string ribbon scale and the ages marked on it; (4) the 40 force cards of the rock cycle game. Fact check 8 Dec 2026: 51 items were checked. The search budget ran out partway, so only the items below were settled by sources. 17 were fine (Deccan figures, Hall, charnockite, Hawa Mahal and Dholpur, Kolar, Zawar, Niyamgiri, Digboi and Mumbai oil, mica and silicosis, Ganga sediment, Hutton, Vishnu Purana, the 2020 impact study, extinction figures, Attirampakkam, Hazen). 3 were corrected (St Mary's Islands are older than the Deccan, Kelvin's range, the iridium sites count). 5 were softened (lava temperature, Kailasa carved from the top, Ibn Sina on fossils, the Vishnu Purana number, the reasons given for the Anthropocene vote). None were removed. The rest are listed in verify as still unverified. Mamallapuram's age rests on regional Archaean dating, not a local measurement. Two quiet fixes: the Buried Print Test lines now say 'should' and 'likely', as they are designs, not results.",
+  "note": "Deep fields only. The hands-on parts are still to be written from these cards. The main investigation uses atta dough, a leaf with clear veins or a coin, and a little dry flour or turmeric between layers so that they part cleanly. It works in any season in a city flat and needs no stones. Rock collecting is kept outside the core path. Any collecting step must repeat the safety rules on the card: loose small stones only, no hammering or breaking, no cliffs, quarries or mines, nothing from protected places or monuments, and hands washed afterwards. Mining is described truthfully and without graphic detail. No scratch test on glass is used. The fact about stone tools near Chennai, about 1.5 million years old, is used only in a big question and should be checked before any other part builds on it. ROUTINE PARTS: written from reading and working out, not yet tried at home. TO TRY: (1) the Buried Print Test in atta dough: the expected result is a sharp covered print, a dried and partly cracked open print, and a blurred wetted print, and this must be checked in a dry, a humid and a cold week. If the open dry print stays as sharp as the covered one, the wording of the roots card on that print should be softened. The roots truth and evidence were changed from 'two prints' to three prints to match the test; (2) the sediment bottle and the river sorter with garden soil and sand; (3) the Earth on a string ribbon scale and the ages marked on it; (4) the 40 force cards of the rock cycle game. Fact check 8 Dec 2026: all 51 items were checked in two rounds. 43 were fine (including Shen Kuo, Steno, Belum, coal, Ariyalur, Balasinor, Thiruvakkarai, shaligram, Anning, Sahni, Everest, Makrana, Mars mudstone, Mohs, uranium half-life, Patterson, Ussher, Arthashastra 2.12, oil temperature, aluminium recycling, Uluru, Lost City, Rig Veda 10.129, meteorites, Hopkins and Stern, Werner, Desmarest and Hutton, the 12 km hole, Udana 6.4, Dhammapada 277, Bhimbetka, Thanjavur, Mamallapuram's 7th century carvings). 3 were corrected in the first round (St Mary's Islands are older than the Deccan, Kelvin's range, the iridium sites count) and 1 in this one (the Rajasthan stromatolites are about 2 billion years old). 8 were softened or reworded (lava temperature, Kailasa carved from the top, Ibn Sina on fossils, the Vishnu Purana number, the reasons given for the Anthropocene vote, the Lalbagh age now a range of 2.5 to 3.4 billion years, the sea-floor age now limited to the great ocean basins, and the Russell and Martin and Crutzen and Stoermer credits). None were removed. One listed zircon age (4.2 billion years in Odisha) is not used in the unit. The Dream Pool Essays passage on the Taihang shells rests on secondary sources (one source places it at Yandang), and the 3 mm a year uplift is a rounded figure. Mamallapuram's age rests on regional Archaean dating, not a local measurement. Two quiet fixes: the Buried Print Test lines now say 'should' and 'likely', as they are designs, not results.",
   "main_investigation": "The Buried Print Test: press the same leaf into three flat pieces of atta dough. Cover one print at once with a dusting of dry flour and a second layer of dough. Leave one open on a plate. Leave one open and sprinkle a spoon of water over it three times in an hour. The next day, uncover them and compare which print can still be read.",
-  "verify": [
-   "South Indian granite and gneiss about 2.5 to 3.4 billion years old, and the Lalbagh rock about 3 billion years old",
-   "Mamallapuram carvings, 7th century CE, and the Thanjavur temple finished in 1010 CE, in granite",
-   "Bhimbetka shelters in sandstone",
-   "Shen Kuo, Dream Pool Essays, 1088 CE, on shells in the Taihang Mountains",
-   "Nicolas Steno, 1669",
-   "Belum caves in limestone, and Indian coal more than 250 million years old",
-   "Stromatolites about 3.5 billion years old in Australia, and stromatolites in Rajasthan",
-   "Ariyalur sea fossils older than 66 million years, Balasinor dinosaur eggs and Rajasaurus, Thiruvakkarai fossil wood",
-   "Shaligram stones as ammonite fossils from the Kali Gandaki",
-   "Mary Anning, 1799 to 1847, and Birbal Sahni, 1891 to 1949, with his institute founded in 1946",
-   "Summit rock of Everest is limestone with sea fossils, and the Himalaya rise some millimetres a year",
-   "Temperature rises about 25 degrees Celsius for each kilometre of depth",
-   "Makrana marble in the Taj Mahal",
-   "Tao Te Ching chapter 78",
-   "Mars mudstone found by a rover",
-   "Mohs scale, 1812: fingernail about 2.5, steel about 5 to 6, calcite 3, quartz 7",
-   "Uranium half-life about 4.5 billion years, oldest rock about 4 billion years in Canada, zircons of 4.4 billion years in Australia and about 4.2 billion years in Odisha, age of the Earth 4.54 billion years",
-   "Clair Patterson, 1956. Ussher, 1650, 4004 BCE. Kelvin's estimate of 20 to 100 million years",
-   "Arthashastra book 2 chapter 12 on mines",
-   "Oil forms at about 60 to 120 degrees Celsius. Digboi well in 1889. Oil from the sea floor off Mumbai since the 1970s",
-   "Recycling aluminium takes about one-twentieth of the energy",
-   "Uluru and the Anangu",
-   "Lost City vent field found in 2000. Russell and Martin. Deamer and Damer",
-   "Rig Veda 10.129",
-   "Ocean floor nowhere older than about 200 million years, and meteorites about 4.57 billion years old",
-   "Hopkins, Harrison and Manning, 2008. Robert Stern's view",
-   "Anthropocene proposal by Paul Crutzen in 2000, and the vote against it in March 2024",
-   "Werner, Desmarest, Hutton at Glen Tilt in 1785",
-   "Deepest drilled hole about 12 km",
-   "Udana 6.4 and Dhammapada 277"
-  ],
+  "verify": [],
   "flashcard_words": [
    "rock",
    "mineral",

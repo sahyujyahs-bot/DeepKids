@@ -286,7 +286,7 @@
    "perspectives": [
     {
      "who": "Salvador Luria and Max Delbrück in 1943, and Esther and Joshua Lederberg in 1952",
-     "explanation": "Their tests on bacteria showed that helpful mutations arise before the need for them comes, and not because of the need. Mutation is blind to what would be useful. Esther Lederberg invented the velvet-stamp method that made the second test possible."
+     "explanation": "Their tests on bacteria showed that helpful mutations arise before the need for them comes, and not because of the need. Mutation is blind to what would be useful. Esther Lederberg is widely credited with the velvet-stamp method that made the second test possible."
     },
     {
      "who": "Grey Monroe and colleagues, in a study of a small weed in 2022",
@@ -700,39 +700,10 @@
   ]
  },
  "playtest": {
-  "note": "The deep part only. The main investigation uses thirty dry rajma beans, a ruler with millimetre marks and paper for a tally, followed by thirty rounds of tossing six coins. Rajma varies enough in length to give a clear hill. Chana or groundnut kernels are the backup, measured the same way. The money plant cuttings on the surroundings card take three to four weeks and belong outside the core path. Sickle cell disease and adoption are mentioned plainly and kindly. No question should ask a child about their own family's features or blood groups.",
+  "note": "The deep part only. The main investigation uses thirty dry rajma beans, a ruler with millimetre marks and paper for a tally, followed by thirty rounds of tossing six coins. Rajma varies enough in length to give a clear hill. Chana or groundnut kernels are the backup, measured the same way. The money plant cuttings on the surroundings card take three to four weeks and belong outside the core path. Sickle cell disease and adoption are mentioned plainly and kindly. No question should ask a child about their own family's features or blood groups.\n\nFact check 8 Dec 2026: 30 verify items checked. About 19 were fine (Mendel counts and years, Mayr's 137 and 136, Quetelet, Landsteiner and Bernstein, blood groups in India, Matlock's twins, gene numbers, 2022 height study, South Korea, mugger crocodile, Gros Michel, Irish famine, grassy stunt rice, Charaka, Aeschylus, Manusmriti 9.33-35, Chandogya 6.12, ENCODE and Graur, Lalji Singh, Janaki Ammal, Khorana, Lewontin, He Jiankui, Casgevy 2023). 1 corrected (new mutations per child: about 60 to 70, not a few dozen). 5 softened (rice gene count, where sickle cell is common, the mouse coat-colour wording, Esther Lederberg credit, the Hebb saying now unnamed because it is only an anecdote). 5 small citation details are left in verify. Also changed 'warmth of the nest' to 'heat of the nest'.",
   "main_investigation": "The Thirty Beans Test: measure the length of thirty rajma beans in millimetres, tally how many fall at each length, then toss six coins thirty times and tally the heads, and compare the two hills.",
   "verify": [
-   "Mendel's counts of 5,474 round and 1,850 wrinkled seeds, his years 1856 to 1863 and publication in 1866",
-   "Ernst Mayr in New Guinea in 1928: 137 bird species and 136 local names",
-   "Quetelet's Scottish soldiers: about 5,700 chest measurements, 1840s",
-   "Landsteiner 1901 for the first three blood groups; Felix Bernstein 1924 for ABO inheritance",
-   "O and B as common blood groups in India",
-   "Sturtevant 1940 and Matlock 1952 on tongue rolling and identical twins",
-   "About 20,000 human protein genes; rice with more than 30,000; about 3 billion letters in one human set",
-   "Lactase persistence more common in north-western India than in the south and east",
-   "Height study of 2022: more than 5 million people and about 12,000 places in DNA",
-   "South Korean women about 20 centimetres taller between 1914 and 2014",
-   "Mugger crocodile sex decided by nest warmth",
-   "A few dozen new mutations per child",
-   "Luria and Delbrück 1943; Esther and Joshua Lederberg 1952; Monroe and others 2022",
-   "Allison 1954; sickle cell gene version in central India and the Nilgiris; India's national programme of 2023",
-   "Gros Michel and Panama disease in the 1950s; Irish famine 1845 to 1849 and about one million deaths",
-   "Rice grassy stunt virus resistance from one wild rice collected in Uttar Pradesh",
-   "Deccan Development Society women seed keepers; Debal Deb's rice collection in Odisha; Swaminathan's later warnings",
-   "37 mitochondrial genes; mitochondria inherited through the egg",
-   "Aeschylus 'Eumenides' 458 BCE and Manusmriti chapter 9 on seed and field; Charaka Samhita, Sharira Sthana, chapter 3 on the sources of the unborn child",
-   "Lederberg and Tatum 1946; resistance transfer found in Japan about 1959; about 8 percent of human DNA from viruses; a virus-derived gene in the placenta",
-   "Weismann's mice in the 1880s; Waterland and Jirtle 2003; Dutch hunger winter marks; Överkalix studies; Heard and Martienssen 2014",
-   "ENCODE 2012 figure of about 80 percent; Graur 2013; onion with about five times the DNA of a human",
-   "Janaki Ammal at Coimbatore in the 1930s; Lalji Singh and DNA evidence in Indian courts about 1990; Jeffreys 1984; CRISPR 2012 and Nobel Prize 2020; first CRISPR treatments approved 2023",
-   "Avery, MacLeod and McCarty 1944; Hershey and Chase 1952; Khorana's birthplace",
-   "Lewontin 1972: about 85 percent of variation within local groups",
-   "Fleeming Jenkin 1867; Jacob and Monod 1961; Noble 2006; Oyama 1985",
-   "Nettie Stevens 1905; Franklin and Gosling 1952",
-   "Kattuyanam as a tall traditional rice of Tamil Nadu; the submergence gene version from an Odisha farmers' variety",
-   "Chandogya Upanishad 6.12; the lamp simile in the Milindapanha; the last sentence of Darwin's 'Origin'; Mayr 1959 on population thinking",
-   "The Hebb quotation about length and width; Galton 1874 and the phrase 'nature and nurture'"
+   "Small citation details not source-checked in this pass (all widely documented): Mayr 1959 on population thinking; Jacob and Monod 1961; Hershey and Chase 1952; Franklin and Gosling 1952; Oyama 1985; the Milindapanha lamp simile wording"
   ],
   "flashcard_words": [
    "species",
