@@ -85,7 +85,7 @@ A geologist is a scientist who studies the Earth and its rocks. Geologists do no
 ### Igneous rock: melted rock that cooled and turned solid · *defined*
 **Definition:** Igneous rock forms when melted rock cools and becomes solid. Melted rock under the ground is called magma. When it flows out on the surface it is called lava.
 
-Deep inside the Earth it is hot enough in some places to melt rock. The melted rock, called magma, is lighter than the solid rock around it, so it rises. Some magma stops below the surface and cools there. Some reaches the surface through a volcano and flows out as lava. Lava is hotter than 700 degrees Celsius, and some is near 1,200. That is many times hotter than boiling water. As the melt loses heat, crystals of minerals begin to grow in it. When all of it has turned to crystals, it is igneous rock.
+Deep inside the Earth it is hot enough in some places to melt rock. The melted rock, called magma, is lighter than the solid rock around it, so it rises. Some magma stops below the surface and cools there. Some reaches the surface through a volcano and flows out as lava. Most lava is hotter than 700 degrees Celsius, and some is near 1,200. Even the coolest lava known, from one volcano in Tanzania, is near 500. That is many times hotter than boiling water. As the melt loses heat, crystals of minerals begin to grow in it. When all of it has turned to crystals, it is igneous rock.
 - e.g. Basalt is lava that cooled on the surface. It is dark and heavy.
 - e.g. Granite is magma that cooled several kilometres underground.
 - e.g. Pumice is lava that frothed with gas as it cooled. It is so full of bubbles that a piece can float on water.
@@ -102,8 +102,8 @@ A crystal grows by adding particles one layer at a time, and that takes time. De
 
 About 66 million years ago, lava poured out of long cracks in the ground in what is now western India. It did not come from one cone-shaped volcano. Flow after flow spread across the land, one on top of another. Today this basalt still covers about 5 lakh square kilometres. Near the Western Ghats the pile is more than 2 kilometres thick. From a distance the hills look like giant steps, because each flow makes one step. The name Traps comes from a Swedish word for stairs.
 - e.g. The black soil of Maharashtra, in which cotton grows well, is basalt broken down by rain and time.
-- e.g. The caves of Ajanta and Ellora were cut into Deccan basalt. The Kailasa temple at Ellora was carved downwards out of one mass of rock in the 8th century CE.
-- e.g. At St Mary's Islands near Udupi in Karnataka, volcanic rock cracked as it cooled into tall six-sided columns.
+- e.g. The caves of Ajanta and Ellora were cut into Deccan basalt. The Kailasa temple at Ellora was carved out of one mass of rock in the 8th century CE. Many accounts say the carvers worked downwards from the top.
+- e.g. At St Mary's Islands near Udupi in Karnataka, volcanic rock cracked as it cooled into tall many-sided columns. It is older than the Deccan lava, about 85 to 90 million years old. It dates from when India and Madagascar began to split.
 ### The old granite and gneiss of South India · *defined*
 **Definition:** Much of South India stands on granite and a banded rock called gneiss. Some of this rock is more than 3 billion years old, among the oldest in the world.
 
@@ -127,7 +127,7 @@ A layer cannot settle on a layer that is not yet there. So the bottom layer of a
 - e.g. Road cuttings through hills often show layers as clear stripes.
 - e.g. The steps of the Deccan hills are layers too, though each is a lava flow and not sediment.
 - e.g. A stack of newspapers in a corner follows the same rule. The oldest paper is at the bottom.
-- **Ibn Sina, in the Book of Healing, written in Persia about 1027 CE:** He wrote that some stone forms when soft mud dries and hardens over a very long time. He also wrote that mountains are raised and then carved by water. He took shells in rock to be the remains of water animals.
+- **Ibn Sina, in the Book of Healing, written in Persia about 1027 CE:** He wrote that some stone forms when soft mud dries and hardens over a very long time. He also wrote that mountains are raised and then carved by water. He also wrote about how the bodies of living beings might be turned to stone.
 - **Shen Kuo, in the Dream Pool Essays, written in China in 1088 CE:** He saw a band of sea shells in a cliff of the Taihang Mountains, hundreds of kilometres from the sea. He reasoned that the cliff had once been a seashore and that mud carried by rivers had built the land since.
 - **Nicolas Steno, a Danish scientist working in Italy, in 1669:** He stated the rule plainly: layers are laid down flat, one upon another, and the lower is the older. Where layers are tilted, something moved them afterwards.
 ### Limestone and coal: rock made by living beings · *defined*
@@ -153,7 +153,7 @@ Suppose a sea animal dies and sinks into soft mud. More mud covers the body. The
 **Definition:** A body usually becomes a fossil only when it is buried quickly, before other beings eat it, water scatters it or air rots it.
 
 When an animal dies in a forest, others eat the body within days. Bones are gnawed, scattered and broken down by weather. Leaves rot into soil. For a shape to be kept, mud or sand must cover the body soon after death and keep air out. That happens in few places: a sea floor, a lake bed, a river in flood. Beings with shells and bones are kept far more often than soft beings such as worms and jellyfish. So the fossils in the rocks are a small and uneven sample of everyone who has lived. A missing fossil does not show that a being was missing.
-- e.g. In your own test, a print covered at once stays sharp, and a print left open and sprinkled with water is lost.
+- e.g. In your own test, a print covered at once should stay sharp, and a print left open and sprinkled with water is likely to be lost.
 - e.g. Sea animals with shells are common as fossils. Forest birds and insects are very rare.
 - e.g. Insects are sometimes kept whole in amber, which is hardened tree resin that trapped them and sealed out the air.
 ### Sea shells on mountain tops: rock is lifted · *defined*
@@ -195,18 +195,18 @@ An atom is one of the tiny particles that everything is made of. Atoms of uraniu
 - e.g. In 1956 the American scientist Clair Patterson measured lead in meteorites, which are rocks fallen from space, and found the age of the Earth.
 - e.g. Tiny zircon crystals from Australia are about 4.4 billion years old, older than any whole rock.
 - **James Ussher, an Irish archbishop, in 1650:** He added up the ages of people named in the Bible and placed the making of the world in 4004 BCE. Many people in Europe accepted this for two centuries.
-- **The Vishnu Purana, book 1, chapter 3:** The text counts time in vast cycles. One day of Brahma, called a kalpa, is given as 4.32 billion years. The number is close in size to the measured age of the Earth. It was reached by counting cycles and not by measuring rocks.
-- **Lord Kelvin, a British physicist, in the 1860s:** He worked out how long a melted Earth would take to cool and got between 20 and 100 million years. His sums were careful. He did not know that changing atoms inside the Earth keep giving off heat, so his answer was far too small.
+- **The Vishnu Purana, book 1, chapter 3:** The text counts time in vast cycles. One day of Brahma, called a kalpa, works out to about 4.3 billion years. The number is close in size to the measured age of the Earth. It was reached by counting cycles and not by measuring rocks.
+- **Lord Kelvin, a British physicist, in the 1860s:** He worked out how long a melted Earth would take to cool and got between 20 and 400 million years. His sums were careful. He did not know that changing atoms inside the Earth keep giving off heat, so his answer was far too small.
 - **Geologists today, following Arthur Holmes and Clair Patterson:** Several different kinds of changing atom give the same ages for the same rocks. That agreement is why the age of about 4.54 billion years is trusted.
 ### What killed the dinosaurs: the Deccan lava, a rock from space, or both? · *debated*
 **Definition:** About 66 million years ago, about three-quarters of the kinds of animals and plants on Earth died out, including all dinosaurs except the birds. Scientists disagree about the main cause.
 
 Two huge events happened close together in time. The Deccan lava was pouring out in India, releasing gases that could heat, cool and poison the air and the sea. And a rock from space, about 10 kilometres across, struck the Earth where Mexico is today. Around the world there is a thin layer of clay of that age. It is rich in a metal called iridium, which is rare on Earth and common in rocks from space. The buried crater has been found. Both events are real. The argument is about which did the killing.
-- e.g. The iridium layer has been found at more than a hundred places around the world.
+- e.g. The iridium layer has been found at hundreds of places around the world.
 - e.g. The crater, called Chicxulub, is about 180 kilometres across and lies buried under the coast of Mexico.
 - **Luis Alvarez, Walter Alvarez, Frank Asaro and Helen Michel, in 1980:** They found the iridium layer and proposed that a great rock from space struck the Earth. The dust and soot would have blocked the Sun for months, so plants died, and then the animals who ate them.
 - **Gerta Keller, a geologist at Princeton University, with Indian geologists who study the Deccan:** She argues that the Deccan eruptions were the main cause. Her studies of tiny sea fossils suggest that life was already in trouble before the impact. She also finds that the largest lava flows came very close to the time of the dying.
-- **Many geologists today:** They think the impact was the final blow to a world that the eruptions had already strained. A large study in 2020 found that the impact fits the timing of the dying better than the eruptions do. The question is not closed.
+- **Many geologists today:** They think the impact was the final blow to a world that the eruptions had already strained. A study published in the journal Science in 2020 used computer models of the carbon cycle and past temperatures. It found that the impact fits the timing of the dying better than the eruptions do. The question is not closed.
 ### The Earth is the source of our materials: stone, sand, salt and metals · *defined*
 **Definition:** Almost every material that is not grown comes out of the Earth. An ore is rock that holds enough of a metal to be worth mining.
 
@@ -271,7 +271,7 @@ The oldest signs of life are about 3.5 billion years old, and they are in rock. 
   Against: Robert Stern and others reply that the clear signs of plates sinking appear only in rock younger than about 1 billion years. Certain metamorphic rocks are one such sign. They think the early Earth had a single unbroken lid of rock.
 - **We are living in a new chapter of rock time, made by people, called the Anthropocene.** (The chemist Paul Crutzen, who proposed the name in 2000, and a working group of geologists who studied the idea for fifteen years; *debated*)  
   For: Layers now forming everywhere hold plastic, concrete, ash from burnt fuels and traces of nuclear bomb tests. A geologist far in the future could find our time as a clear line in the rock.  
-  Against: In March 2024 the committee of geologists in charge of this part of the time scale voted against making it official. They said that a start in the 1950s is too recent and too sharp. People have been changing the Earth for thousands of years, at different times in different places.
+  Against: In March 2024 the committee of geologists in charge of this part of the time scale voted against making it official. One reason was that a start in the 1950s is very recent. Another was that people have been changing the Earth for thousands of years, at different times in different places.
 
 ## Roots
 We have been learning how rocks form, change and keep fossils. Now we ask what that tells us about ourselves and the world.
@@ -436,7 +436,7 @@ Kayal went home with one chip from the bull in her pocket, sharp-edged and glitt
   *Parent does:* Fill in the last column of the table. Print A stands for a being buried at once in mud. Print B stands for a being left lying in the open. Print C stands for a being lying in rain or a river. Write what you think, what you saw and why.  
   *Parent says:* Which of the three is most like a real fossil? Which is most like a leaf that left nothing behind?  
   *Child mode:* Say what each print stands for in the Earth. Write what you saw and why.
-  - Ask: Why are fossils rare, if a covered print stays and an open one is lost? (good: Because most beings are not covered quickly. Most are eaten, scattered or rotted in the open.; A shape is kept only if mud buries it soon and keeps the air and water away.)
+  - Ask: Why are fossils rare, if a covered print should stay and an open one is likely to be lost? (good: Because most beings are not covered quickly. Most are eaten, scattered or rotted in the open.; A shape is kept only if mud buries it soon and keeps the air and water away.)
 - **s9 (3 min)**  
   *Parent does:* Say what this test cannot tell us. Then wash your hands and throw the dough into the bin.  
   *Parent says:* The test used dough and one leaf. A real fossil also needs minerals to seep in and millions of years. What else would you want to test?  

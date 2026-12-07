@@ -1,0 +1,15 @@
+{
+ "unit": "sci.planet-earth.rocks.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.examples.2",
+   "value": "At St Mary's Islands near Udupi in Karnataka, volcanic rock cracked as it cooled into tall many-sided columns. It is older than the Deccan lava, about 85 to 90 million years old. It dates from when India and Madagascar began to split."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "In March 2024 the committee of geologists in charge of this part of the time scale voted against making it official. One reason was that a start in the 1950s is very recent. Another was that people have been changing the Earth for thousands of years, at different times in different places."
+  }
+ ]
+}

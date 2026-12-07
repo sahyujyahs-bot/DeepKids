@@ -1,0 +1,60 @@
+{
+ "unit": "sci.planet-earth.rocks.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "Deep inside the Earth it is hot enough in some places to melt rock. The melted rock, called magma, is lighter than the solid rock around it, so it rises. Some magma stops below the surface and cools there. Some reaches the surface through a volcano and flows out as lava. Most lava is hotter than 700 degrees Celsius, and some is near 1,200. Even the coolest lava known, from one volcano in Tanzania, is near 500. That is many times hotter than boiling water. As the melt loses heat, crystals of minerals begin to grow in it. When all of it has turned to crystals, it is igneous rock."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.1",
+   "value": "The caves of Ajanta and Ellora were cut into Deccan basalt. The Kailasa temple at Ellora was carved out of one mass of rock in the 8th century CE. Many accounts say the carvers worked downwards from the top."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.2",
+   "value": "At St Mary's Islands near Udupi in Karnataka, volcanic rock cracked as it cooled into tall many-sided columns. This rock is older than the Deccan lava, about 85 to 90 million years old, from the time when India and Madagascar began to split apart."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.0.explanation",
+   "value": "He wrote that some stone forms when soft mud dries and hardens over a very long time. He also wrote that mountains are raised and then carved by water. He also wrote about how the bodies of living beings might be turned to stone."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "In your own test, a print covered at once should stay sharp, and a print left open and sprinkled with water is likely to be lost."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.2.explanation",
+   "value": "He worked out how long a melted Earth would take to cool and got between 20 and 400 million years. His sums were careful. He did not know that changing atoms inside the Earth keep giving off heat, so his answer was far too small."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.1.explanation",
+   "value": "The text counts time in vast cycles. One day of Brahma, called a kalpa, works out to about 4.3 billion years. The number is close in size to the measured age of the Earth. It was reached by counting cycles and not by measuring rocks."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "The iridium layer has been found at hundreds of places around the world."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.2.explanation",
+   "value": "They think the impact was the final blow to a world that the eruptions had already strained. A study published in the journal Science in 2020 used computer models of the carbon cycle and past temperatures. It found that the impact fits the timing of the dying better than the eruptions do. The question is not closed."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "In March 2024 the committee of geologists in charge of this part of the time scale voted against making it official. Their reasons included that a start in the 1950s is very recent, and that people have been changing the Earth for thousands of years, at different times in different places."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.7.ask.0.q",
+   "value": "Why are fossils rare, if a covered print should stay and an open one is likely to be lost?"
+  }
+ ]
+}
