@@ -1,0 +1,90 @@
+{
+ "unit": "sci.basic-needs.clothes.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Old carvings and paintings show how some women in India dressed long ago. Clay figures from the Indus cities, more than 4,000 years old, wear belts or skirts, tall headdresses, necklaces and bangles. Stone carvings at Sanchi and Bharhut are about 2,000 years old, or a little more. They show women in a long cloth wrapped round the hips. A second cloth lies over a shoulder or the head. Paintings at Ajanta, about 1,500 years old, show draped cloth too. The word 'sari' comes from a very old word for a strip of cloth. What women wore was different in each place and for each kind of work."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Old carvings and paintings show how some women in India dressed long ago. Clay figures from the Indus cities, more than 4,000 years old, wear belts or skirts, tall headdresses, necklaces and bangles. Stone carvings at Sanchi and Bharhut are about 2,000 years old. They show women in a long cloth wrapped round the hips. A second cloth lies over a shoulder or the head. Most of the famous paintings at Ajanta are about 1,500 years old, and they show draped cloth too. The word 'sari' comes from a very old word for a strip of cloth. What women wore was different in each place and for each kind of work."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "About 200 years ago, in Travancore (now part of Kerala), women of some lower-caste communities were not allowed to cover their upper bodies in public. Nadar women were among them. Women who did cover were punished or attacked. They struggled for decades, and in 1859 the king allowed Nadar women to cover, though not in the style of higher-caste women. Here the rule forced women to uncover. It was control too, because someone else decided."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.concept",
+   "value": "In Afghanistan, in recent years, women have had to cover their faces in public, whatever the weather"
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "A silkworm eats mulberry leaves for several weeks. Then they spin a case round their own body, called a cocoon. Inside the cocoon the silkworm changes into a moth. The cocoon is one unbroken thread, hundreds of metres long. To unwind that thread whole, people put the cocoons in very hot water, and the silkworm inside dies. One silk saree takes thousands of cocoons. This is a hard fact about silk, and people feel differently about it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "A silkworm eats mulberry leaves for about a month. Then they spin a case round their own body, called a cocoon. Inside the cocoon the silkworm changes into a moth. The cocoon is one unbroken thread, hundreds of metres long. To unwind that thread whole, people put the cocoons in very hot water, and the silkworm inside dies. A silk saree can take thousands of cocoons. This is a hard fact about silk, and people feel differently about it."
+  },
+  {
+   "op": "set",
+   "path": "terms.29.example",
+   "value": "A silkworm eats mulberry leaves for several weeks."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.0.explanation",
+   "value": "The eri silk moth leaves the cocoon alive through an open end. The empty cocoons are then spun into thread, as cotton is. Eri silk is less shiny, and the weavers say no silkworm is killed for the thread."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.1.who",
+   "value": "Kusuma Rajaiah, a handloom officer in Hyderabad, in the 1990s"
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.1.explanation",
+   "value": "A cotton field needs a great deal of water, and many farmers spray it heavily with poisons to keep insects off. By one common estimate, which is much argued over, the cotton for one T-shirt takes thousands of litres of water. A polyester shirt needs far less water and land."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "Many families keep dried neem leaves among stored silk and wool. Moth caterpillars eat silk and wool, and the smell of neem is thought to keep them away."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.why",
+   "value": "Moth caterpillars eat silk and wool. Many families use neem leaves because the smell is thought to keep moths away."
+  },
+  {
+   "op": "set",
+   "path": "applications.5",
+   "value": "Many families keep dried neem leaves among stored silk and wool, hoping the smell keeps moth caterpillars away. A good store keeps cloth safe for years."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.parent",
+   "value": "Do not wash a good silk saree as a test. Many families send silk to a dry cleaner. Many families use neem leaves and a clean cotton wrap to help keep moths off stored silk and wool."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "When did people first wear clothes? For a long time this seemed impossible to find out. Cloth, fur and leather rot away, so the oldest clothes are gone. Needles made of bone do last, and some are about 40,000 to 50,000 years old, but people may have wrapped themselves in skins long before they sewed. In 2003 Mark Stoneking, Ralf Kittler and Manfred Kayser in Germany tried a different way in. People carry two kinds of lice. Head lice live in hair. Body lice live in clothing and cannot live without clothes. So body lice could only have begun after people started wearing clothes regularly. The team compared the DNA of the two kinds. DNA is the long molecule in every living cell that carries the instructions for building a body. DNA changes slowly, at a steady rate, over time. The small differences showed that body lice split from head lice roughly 70,000 years ago. In 2011 Melissa Toups and David Reed in America used more DNA and got an older answer, up to about 1,70,000 years. The exact date is still argued over. What is agreed is that a tiny insect kept a record that cloth could not."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.text",
+   "value": "One full wash load of acrylic clothes can send more than seven lakh tiny fibres down the drain."
+  },
+  {
+   "op": "set",
+   "path": "sources.science.8",
+   "value": "The Channar struggle in Travancore, about 1813 to 1859, and the 1859 royal order allowing Nadar women to cover the upper body (Nadar climber women; some limits stayed)."
+  }
+ ]
+}

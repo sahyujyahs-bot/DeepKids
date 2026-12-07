@@ -1,0 +1,85 @@
+{
+ "unit": "sci.water.rivers.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "The Godavari begins at Trimbak in the Brahmagiri hills of the Western Ghats, near Nashik in Maharashtra, about 900 metres above the sea. From there the river flows east across the Deccan plateau. It passes Nashik and Nanded in Maharashtra, crosses Telangana past Bhadrachalam, and enters Andhra Pradesh. Tributaries join along the way: the Pravara, the Purna and the Manjira, then the Pranhita, the Indravati and the Sabari. Near the end, the river squeezes through the Papikonda hills of the Eastern Ghats in a narrow gorge. Then it spreads wide at Rajamahendravaram, splits into branches and reaches the Bay of Bengal. Within India, only the Ganga is longer. Many people call the Godavari the Dakshina Ganga, the Ganga of the south."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "The Ganga and the Brahmaputra together carry somewhere between half a billion and a billion tonnes of sediment to the Bay of Bengal in a year, by different estimates."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.2",
+   "value": "The gorge at Gandikota in Andhra Pradesh was cut by the Pennar river through red quartzite, a very hard rock that began as sandstone."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.2",
+   "value": "The Narmada and the Tapi have no large delta. Strong tides in the Gulf of Khambhat carry much of their sediment away, and each river ends in a wide mouth called an estuary."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "The Kallanai, or Grand Anicut, was built across the Kaveri near Tiruchirappalli. It is traditionally said to date from the time of the Chola king Karikala, about 2,000 years ago. It is still in use."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "In the 1850s an anicut was built across the Godavari at Dowleswaram. The engineer Arthur Cotton had already worked on the Kaveri and learned from the old Kallanai before designing it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.who",
+   "value": "Jawaharlal Nehru, who spoke of great dams as temples of the new India, and many engineers and planners since"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.explanation",
+   "value": "Nehru spoke of the great dams as the temples of modern India. The case is that stored water ended famines, grew food for a country that was importing grain, and lit homes and factories. Without large stores of water, a monsoon country cannot feed itself."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.1.who",
+   "value": "People displaced by the Narmada dams and the Narmada Bachao Andolan, a movement that grew from the mid-1980s with leaders such as Medha Patkar"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.2.explanation",
+   "value": "This international group included dam builders and their critics. It found that dams have brought large benefits. It also found that in too many cases an unacceptable and often unnecessary price was paid, by displaced people, by communities downstream and by the natural world. It asked that the people affected get a real say, and that their agreement be sought before a dam is built."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "Biology lessons place water among non-living things, and place the fish, plants and microbes of a river among living beings. Many peoples have never divided a river that way. Across India rivers are known as mothers and goddesses. People bathe in them at set times, float lamps on them and bring the ashes of their dead to them. The Godavari Pushkaram draws millions of people to the river once in twelve years. In the Tamil month of Aadi, families along the Kaveri greet the rising river with food and flowers. Some pilgrims walk the whole length of the Narmada, up one bank and down the other. In several countries, courts and parliaments have now named rivers as persons with rights."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "The Buddha also used a mountain river to describe how swiftly a life passes: it flows fast, never pauses and carries everything along. He also taught that, looked at closely, there is only the flowing. No lasting self and no single ground lies beneath the changes, and looking for one causes suffering. On this view the river shows change, and nothing more needs to be added."
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A made-up story set at Rajamahendravaram on the Godavari in Andhra Pradesh. The children, the boatwoman and the science meet are imagined. What is real: the Polavaram dam is being built on the Godavari, its reservoir will cover villages of the Koya and Konda Reddi peoples upstream, and the delta of Konaseema was built by the river from sediment carried down from the hills. The pulasa fish does swim up the Godavari from the sea in the monsoon. The shiny flakes in river sand are often a mineral called mica, which comes from the rocks upstream."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "You poured one cup of water down the tray of sand. Within a minute or two, all of that water should have left the slope. The channel and the small fan of sand at the bottom should have stayed. A second cup usually follows the same channel and changes it a little. So the river in your tray was a shape that water and sand kept making together, while the water was only passing through."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "Water should usually reach the bottom sooner on the steeper slopes, and you should usually see a deeper, straighter channel and a wider fan of sand there. Your sand and bottle will differ from someone else's, so write exactly what you see. Meanders may not form in so short a tray, so do not look for them. If two tries for the same slope differ a lot, do a third and write it down. If the water has not reached the bottom after 2 minutes, write 'not reached' and measure the fan anyway. That is a real result for a gentle slope. A pour that goes wrong, such as water jumping out of the tray, is written in the last column and done again. The order 1, 2, 3, 3, 2, 1 shares out any slow change. A tired hand and a bottle cap wearing bigger are two such changes."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "In the tray, the second cup of water should meet a channel that the first cup had already changed. In that case both the water and the bed are new each time, which is what the saying claims."
+  }
+ ]
+}

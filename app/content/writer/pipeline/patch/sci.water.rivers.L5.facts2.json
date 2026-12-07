@@ -1,0 +1,25 @@
+{
+ "unit": "sci.water.rivers.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "The Ganga and the Brahmaputra together carry between half a billion and a billion tonnes of sediment to the Bay of Bengal each year. Estimates differ."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "In the 1850s an anicut was built across the Godavari at Dowleswaram. The engineer Arthur Cotton had worked on the Kaveri first and learned from the old Kallanai."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.2.explanation",
+   "value": "This international group included dam builders and their critics. It found that dams have brought large benefits. It also found that in too many cases an unacceptable price was paid, by displaced people, by communities downstream and by the natural world. It asked that affected people get a real say, and that their agreement be sought before a dam is built."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "Water should usually reach the bottom sooner on steeper slopes. You should usually see a deeper, straighter channel and a wider fan of sand there. Your sand and bottle will differ from someone else's, so write exactly what you see. Meanders may not form in so short a tray, so do not look for them. If two tries for the same slope differ a lot, do a third and write it down. If the water has not reached the bottom after 2 minutes, write 'not reached' and measure the fan anyway. That is a real result for a gentle slope. A pour that goes wrong, such as water jumping out of the tray, is written in the last column and done again. The order 1, 2, 3, 3, 2, 1 shares out any slow change. A tired hand and a bottle cap wearing bigger are two such changes."
+  }
+ ]
+}

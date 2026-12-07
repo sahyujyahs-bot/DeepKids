@@ -44,7 +44,7 @@
 - **Cotton**: A soft white fibre that grows around the seeds of the cotton plant. *e.g.* A white cotton shirt is made from the fibres of the cotton plant.
 - **Boll**: The fruit of the cotton plant. It splits open when ripe. *e.g.* A ripe boll shows a ball of white fluff.
 - **Silk**: A fine, strong fibre made by the caterpillars of silk moths. *e.g.* A silk saree shines because the fibre is smooth.
-- **Silkworm**: The caterpillar of a silk moth. *e.g.* A silkworm eats mulberry leaves for about a month.
+- **Silkworm**: The caterpillar of a silk moth. *e.g.* A silkworm eats mulberry leaves for several weeks.
 - **Cocoon**: A case of silk that a silkworm spins round her own body. *e.g.* A cocoon is one unbroken thread wound round and round.
 - **Moth**: An insect with wings, like a butterfly, who often flies at night. *e.g.* A moth flies round a lamp at night.
 - **Wool**: The thick, curly hair of sheep, and the hair of some goats and yaks. *e.g.* A woollen sweater is made of wool.
@@ -118,7 +118,7 @@ People wear new clothes for Pongal, Onam, Eid, Christmas and Bihu. A bride and a
 ### Long ago in India, women wore long wrapped cloths, and clothes differed from place to place · *defined*
 **Definition:** A drape is a long piece of cloth that is wrapped and folded round the body, with no cutting or sewing.
 
-Old carvings and paintings show how some women in India dressed long ago. Clay figures from the Indus cities, more than 4,000 years old, wear belts or skirts, tall headdresses, necklaces and bangles. Stone carvings at Sanchi and Bharhut are about 2,000 years old. They show women in a long cloth wrapped round the hips. A second cloth lies over a shoulder or the head. Paintings at Ajanta, about 1,500 years old, show draped cloth too. The word 'sari' comes from a very old word for a strip of cloth. What women wore was different in each place and for each kind of work.
+Old carvings and paintings show how some women in India dressed long ago. Clay figures from the Indus cities, more than 4,000 years old, wear belts or skirts, tall headdresses, necklaces and bangles. Stone carvings at Sanchi and Bharhut are about 2,000 years old. They show women in a long cloth wrapped round the hips. A second cloth lies over a shoulder or the head. Most of the famous paintings at Ajanta are about 1,500 years old, and they show draped cloth too. The word 'sari' comes from a very old word for a strip of cloth. What women wore was different in each place and for each kind of work.
 - e.g. In Kerala, a mundu is a cloth tucked at the waist, and a neriyathu is a second cloth worn over it. Women there have worn the pair for a very long time.
 - e.g. Women who plant rice in wet fields tuck their saris up above the knee, so that they can move easily in the water and mud.
 - **Historians who study old carvings and paintings:** They say the carvings show some women, often rich ones, and the artist chose what to show. So nobody can know what every woman wore. They also say women's dress was never one thing. It changed with the place, the time, the work and the community.
@@ -127,13 +127,13 @@ Old carvings and paintings show how some women in India dressed long ago. Clay f
 **Definition:** Modest clothes are clothes that show little of the body. Every country and every religion has its own ideas about what is modest, and the ideas change over time.
 
 Many families like girls and boys to dress modestly. Many women choose to cover their heads, shoulders or faces because of their faith, their family's custom or their own wish. That is a choice. It becomes control when other people decide, and a woman is punished if she says no. Down the centuries, many rules about what women must wear were made by men who held power. Often the rules had nothing to do with the weather or the work. They decided where a woman could go, and who could see her. So who should decide what a person wears?
-- e.g. About 200 years ago, in Travancore (now part of Kerala), women of some lower-caste communities were not allowed to cover their upper bodies in public. Nadar women were among them. Women who did cover were punished or attacked. They struggled for decades, and in about 1859 the king allowed them to cover. Here the rule forced women to uncover. It was control too, because someone else decided.
+- e.g. About 200 years ago, in Travancore (now part of Kerala), women of some lower-caste communities were not allowed to cover their upper bodies in public. Nadar women were among them. Women who did cover were punished or attacked. They struggled for decades, and in 1859 the king allowed Nadar women to cover, though not in the style of higher-caste women. Here the rule forced women to uncover. It was control too, because someone else decided.
 - e.g. In 1936 the ruler of Iran banned veils, and police pulled them off women in the street. Since the 1980s the law in Iran says women must cover their heads. In both times, women lost the right to choose.
 - e.g. In some countries, such as France, a law since 2011 bans covering the face in public places.
 - **Women who cover by choice, among them many Muslim, Hindu, Sikh and Christian women:** Many women in India and in other countries cover their heads or faces because they want to. They do it for their faith, their family's custom or their own sense of dignity. They say that being forced to uncover also takes away their choice.
 - **Begum Rokeya Sakhawat Hossain, who lived in Bengal from 1880 to 1932:** She started a school for girls and wrote against strict seclusion, which kept women away from school and work. Her story 'Sultana's Dream' (1905) pictures a world where women lead and men stay at home.
 - **Campaigners for women's rights:** They say that many rules about women's clothes were made to control where women go, what work they do and what they learn. They say the test is simple: can a woman say no without being punished?
-### In Afghanistan today, women must cover their faces in public, whatever the weather · *defined*
+### In Afghanistan, in recent years, women have had to cover their faces in public, whatever the weather · *defined*
 **Definition:** A decree is an order from a ruler that everyone must obey, like a law.
 
 Earlier in this lesson, we saw that people choose clothes to suit the weather. In Afghanistan the rule works the other way. In May 2022, the Taliban leader ordered women to cover their faces in public. A law announced in August 2024 says women must cover their whole body and face outside the home. Women who break the rule can be punished, and so can their male relatives. The rule is the same in snowy mountain towns and in hot cities, where the heat can pass 40 degrees Celsius. Since 2021, girls there have also been stopped from going to school after Class 6. The people in power decide these rules, and the weather and the girls do not.
@@ -159,12 +159,12 @@ The cotton plant makes a fruit called a boll. When the boll is ripe, it splits o
 ### Silk comes from a caterpillar · *defined*
 **Definition:** Silk is a fine, strong fibre made by the caterpillars of silk moths. The caterpillars are called silkworms.
 
-A silkworm eats mulberry leaves for about a month. Then they spin a case round their own body, called a cocoon. Inside the cocoon the silkworm changes into a moth. The cocoon is one unbroken thread, hundreds of metres long. To unwind that thread whole, people put the cocoons in very hot water, and the silkworm inside dies. One silk saree takes thousands of cocoons. This is a hard fact about silk, and people feel differently about it.
+A silkworm eats mulberry leaves for about a month. Then they spin a case round their own body, called a cocoon. Inside the cocoon the silkworm changes into a moth. The cocoon is one unbroken thread, hundreds of metres long. To unwind that thread whole, people put the cocoons in very hot water, and the silkworm inside dies. A silk saree can take thousands of cocoons. This is a hard fact about silk, and people feel differently about it.
 - e.g. Silk shines because the fibre is smooth and throws back light.
 - e.g. Assam has a golden silk called muga, made by a silk moth who lives on trees there.
 - e.g. Karnataka makes more mulberry silk than any other Indian state.
-- **Weavers of eri silk in Assam and Meghalaya:** The eri silk moth leaves the cocoon alive through an open end. The empty cocoons are then spun into thread, as cotton is. Eri silk is less shiny, and no silkworm is killed for the thread.
-- **Kusuma Rajaiah, a handloom officer in Hyderabad, from about 1990:** He worked out a way to let mulberry silk moths come out of their cocoons before the silk is taken. He called the cloth ahimsa silk. Ahimsa means not harming. The thread is broken into pieces, so the cloth costs more and is less smooth.
+- **Weavers of eri silk in Assam and Meghalaya:** The eri silk moth leaves the cocoon alive through an open end. The empty cocoons are then spun into thread, as cotton is. Eri silk is less shiny, and the weavers say no silkworm is killed for the thread.
+- **Kusuma Rajaiah, a handloom officer in Hyderabad, in the 1990s:** He worked out a way to let mulberry silk moths come out of their cocoons before the silk is taken. He called the cloth ahimsa silk. Ahimsa means not harming. The thread is broken into pieces, so the cloth costs more and is less smooth.
 - **Silk farmers and weavers of Karnataka and Tamil Nadu:** Lakhs of families earn their living from mulberry silk, and many of the workers are women. They point out that the unbroken thread gives the strongest, smoothest cloth, and that some of the silkworms are used as food for fish and hens.
 ### Wool comes from the coat of a sheep · *defined*
 **Definition:** Wool is the thick, curly hair of sheep. The hair of some goats, yaks, camels and rabbits is also spun into warm thread.
@@ -181,7 +181,7 @@ In 1935 a team led by Wallace Carothers in America made nylon, the first cloth f
 - e.g. Raincoats, school bags, umbrellas and most sports shirts are synthetic.
 - e.g. A shirt marked 'poly-cotton' mixes polyester and cotton threads to get some of the good points of both.
 - **People who favour cotton and other natural fibres:** Natural fibres rot back into the soil and shed no plastic. They are also more comfortable in India's heat.
-- **People who point to the cost of growing cotton:** A cotton field needs a great deal of water, and many farmers spray it heavily with poisons to keep insects off. By one common estimate, the cotton for one T-shirt takes thousands of litres of water. A polyester shirt needs far less water and land.
+- **People who point to the cost of growing cotton:** A cotton field needs a great deal of water, and many farmers spray it heavily with poisons to keep insects off. By one common estimate, which is much argued over, the cotton for one T-shirt takes thousands of litres of water. A polyester shirt needs far less water and land.
 - **People who say the fibre matters less than the number of clothes:** They argue that the kindest shirt is the one you already own. Wearing clothes for longer, mending them and handing them on saves more than choosing one fibre over another.
 ### Different parts of India dress differently, for weather, material and custom · *defined*
 **Definition:** A traditional dress is the kind of clothing that people of one place have worn for a long time.
@@ -203,7 +203,7 @@ At home, children wear T-shirts, shorts, frocks, skirts, pavadais, pyjamas and b
 **Definition:** Caring for clothes means washing, drying and storing them in a way that keeps the cloth strong and clean for a long time.
 
 Cotton is tough. Wash cotton clothes in water with soap, rinse them and dry them in the Sun. Dry dark cotton inside out or in the shade, because strong Sun fades the colour. Iron cotton while it is a little damp. Silk is delicate. Wash silk gently in cold water with a mild soap, or send it to a dry cleaner. Do not twist or wring silk. Dry it in the shade. Store silk wrapped in a soft cotton cloth, in a dry place, and unfold and refold it every few months.
-- e.g. Many families keep dried neem leaves among stored silk and wool. Moth caterpillars eat silk and wool, and they stay away from the smell of neem.
+- e.g. Many families keep dried neem leaves among stored silk and wool. Moth caterpillars eat silk and wool, and the smell of neem is thought to keep them away.
 - e.g. A torn seam or a lost button can be mended with a needle and thread, and the shirt lasts another year.
 - e.g. Clothes put away damp grow mould, a fungus who lives in damp, dark places. So clothes must be fully dry before they are folded.
 ### Every animal has a covering, and people borrow theirs from other living beings · *idea*
@@ -214,11 +214,11 @@ A bird has feathers, a bear has fur and a fish has scales. A person has skin wit
 - **Scientists who think thin fur helped against insects living on the skin:** Thick fur shelters lice, fleas and ticks, who carry illness. Mark Pagel and Walter Bodmer suggested in 2003 that people with less fur stayed healthier. The two ideas may both be partly right.
 
 ## Mostly agreed
-- One wash of acrylic clothes can send about seven lakh tiny fibres down the drain. *How we know:* In 2016 Imogen Napper and Richard Thompson at the University of Plymouth in England washed different cloths in a machine and counted what came out. A full load of acrylic clothes shed the most. Such fibres have since been found in sea water and in fish.
+- One full wash load of acrylic clothes can send more than seven lakh tiny fibres down the drain. *How we know:* In 2016 Imogen Napper and Richard Thompson at the University of Plymouth in England washed different cloths in a machine and counted what came out. A full load of acrylic clothes shed the most. Such fibres have since been found in sea water and in fish.
 - People have worn woven, stitched clothes for at least 5,000 years. *How we know:* A linen shirt found at Tarkhan in Egypt, with sleeves and pleats, was tested in 2015 and found to be more than 5,000 years old. Linen is cloth made from the flax plant. Older clothes surely existed, but cloth rots, so very few have lasted.
 
 ## How we found out
-**Mark Stoneking, Ralf Kittler, Manfred Kayser, Melissa Toups, David Reed, 2003 to 2011.** When did people first wear clothes? For a long time this seemed impossible to find out. Cloth, fur and leather rot away, so the oldest clothes are gone. Needles made of bone do last, and some are about 50,000 years old, but people may have wrapped themselves in skins long before they sewed. In 2003 Mark Stoneking, Ralf Kittler and Manfred Kayser in Germany tried a different way in. People carry two kinds of lice. Head lice live in hair. Body lice live in clothing and cannot live without clothes. So body lice could only have begun after people started wearing clothes regularly. The team compared the DNA of the two kinds. DNA is the long molecule in every living cell that carries the instructions for building a body. DNA changes slowly, at a steady rate, over time. The small differences showed that body lice split from head lice roughly 70,000 years ago. In 2011 Melissa Toups and David Reed in America used more DNA and got an older answer, up to about 1,70,000 years. The exact date is still argued over. What is agreed is that a tiny insect kept a record that cloth could not.  
+**Mark Stoneking, Ralf Kittler, Manfred Kayser, Melissa Toups, David Reed, 2003 to 2011.** When did people first wear clothes? For a long time this seemed impossible to find out. Cloth, fur and leather rot away, so the oldest clothes are gone. Needles made of bone do last, and some are about 40,000 to 50,000 years old. But people may have wrapped themselves in skins long before they sewed. In 2003 Mark Stoneking, Ralf Kittler and Manfred Kayser in Germany tried a different way in. People carry two kinds of lice. Head lice live in hair. Body lice live in clothing and cannot live without clothes. So body lice could only have begun after people started wearing clothes regularly. The team compared the DNA of the two kinds. DNA is the long molecule in every living cell that carries the instructions for building a body. DNA changes slowly, at a steady rate, over time. The small differences showed that body lice split from head lice roughly 70,000 years ago. In 2011 Melissa Toups and David Reed in America used more DNA and got an older answer, up to about 1,70,000 years. The exact date is still argued over. What is agreed is that a tiny insect kept a record that cloth could not.  
 *What people believed before:* Since cloth and skins rot away, nobody could ever find out when people began to wear clothes.
 
 ## Challenging perspectives
@@ -434,7 +434,7 @@ Nila laughed. Then she stopped laughing, because she was not sure she could answ
   *Parent says:* How does silk feel different from cotton? Why do you think silk needs more gentle care?  
   *Child mode:* Feel the silk. Say how it feels different from cotton.
   - Ask: Why is silk washed gently? (good: The fibre is fine and delicate.; Twisting or hot water can harm it.)
-  - Note: Do not wash a good silk saree as a test. Many families send silk to a dry cleaner. Neem leaves or a clean cotton cloth keep stored silk and wool safe from moths.
+  - Note: Do not wash a good silk saree as a test. Many families send silk to a dry cleaner. Many families use neem leaves and a clean cotton wrap to help keep moths off stored silk and wool.
 - **a2s3 (6 min)**  
   *Parent does:* Write two care labels together, one for cotton and one for silk, with four short rules each. When the cotton cloth is fully dry, fold it and put it away.  
   *Parent says:* What is the one rule that matters most for each cloth?  
@@ -610,7 +610,7 @@ Nila laughed. Then she stopped laughing, because she was not sure she could answ
 7. (sort) Sort each cloth by whether it suits a hot, sticky day.  
    **Answer:** thin, loose cotton → Good for heat; a thick woollen sweater → Poor for heat; a plastic raincoat → Poor for heat; a light cotton saree → Good for heat; a tight nylon jacket → Poor for heat. *Why:* Cotton lets air reach the skin and soaks up sweat, so sweat can dry and cool you. Wool, plastic and nylon do not.
 8. (fill) Dried neem leaves are kept near stored silk and wool to keep ____ away.  
-   **Answer:** ['moths', 'moth']. *Why:* Moth caterpillars eat silk and wool, and they stay away from the smell of neem.
+   **Answer:** ['moths', 'moth']. *Why:* Moth caterpillars eat silk and wool. Many families use neem leaves because the smell is thought to keep moths away.
 9. (draw) Draw a person dressed for a very cold, windy day. Label each layer.  
    **Answer:** A person with a vest, a shirt, a sweater, a jacket, a cap and socks, each layer labelled. A good answer adds that air between layers holds heat.. *Why:* Layers hold still air, and still air passes heat slowly.
 10. (mcq) Washing polyester clothes sends tiny plastic threads down the drain. What is this?  
@@ -672,7 +672,7 @@ Nila laughed. Then she stopped laughing, because she was not sure she could answ
 - In Meghalaya, the Khasi people wear a rain shield called a knup, made of bamboo and leaves. It keeps the rain off and leaves both hands free to work. It is a clothing that solves one problem.
 - A steel flask keeps hot tea hot, and cold buttermilk cold, because it slows heat from passing in or out.
 - Kanchipuram in Tamil Nadu and Pochampally in Telangana are famous for cloth woven on handlooms. A weaver crosses threads over and under, just as you did with strips of paper.
-- Many families keep dried neem leaves among stored silk and wool, because moth caterpillars stay away from the smell. A good store keeps cloth safe for years.
+- Many families keep dried neem leaves among stored silk and wool, hoping the smell keeps moth caterpillars away. A good store keeps cloth safe for years.
 - In a hospital ward, the staff wear gloves, a mask and a cap. This is safety clothing that keeps germs from passing between people.
 
 ## Spotted around us
@@ -756,7 +756,7 @@ Air and Water, Food and Home (sci.basic-needs.L1): Topic-level song for Our basi
 - science: Radiocarbon dating of the Tarkhan Dress, University College London, 2015.
 - text: Bhagavad Gita 2.22. Kabir, 'Jhini jhini bini chadariya'. H. D. Thoreau, 'Walden' (1854), chapter 1. Herodotus, Histories, book 3.
 - Indus terracotta figurines, and the stone carvings at Sanchi and Bharhut and the paintings at Ajanta, as evidence of dress in old India (Archaeological Survey of India and museum records).
-- The Channar struggle in Travancore, about 1813 to 1859, and the 1859 royal order allowing women of all communities to cover the upper body.
+- The Channar struggle in Travancore, about 1813 to 1859, and the 1859 royal order allowing Nadar women to cover the upper body (Nadar climber women; some limits stayed).
 - Reza Shah's 1936 order against veils in Iran, and the law since the 1980s that women must cover their heads.
 - France's 2011 law on covering the face in public places.
 - Taliban decree on women's faces, May 2022; the Law on the Promotion of Virtue and the Prevention of Vice, August 2024; UN reports on women and girls in Afghanistan.
