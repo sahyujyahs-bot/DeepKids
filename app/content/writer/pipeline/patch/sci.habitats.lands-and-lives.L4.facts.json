@@ -1,0 +1,165 @@
+{
+ "unit": "sci.habitats.lands-and-lives.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Compare four places. Kochi is at the level of the sea and gets about 300 centimetres of rain in a year. Amritsar is on a plain and gets about 70 centimetres. Jaisalmer, in the Thar, gets only about 20 centimetres. Leh is about 3,500 metres above the sea and gets about 10 centimetres. Rain decides what can grow. Height decides how cold the air is. Heat and cold decide what a body needs from clothes and walls. Know these three things about a place, and you can already guess a good deal about its fields, its roofs and its food."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.2",
+   "value": "Mawsynram in Meghalaya gets about 1,200 centimetres of rain in a year, among the highest in the world."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "Rivers that start in the Himalaya carry fine grains of rock and soil, called silt. When a river reaches flat land, the water slows down and drops its silt. Flood after flood, over a very long time, the rivers Indus, Ganga and Brahmaputra laid down a plain that runs across the whole north of India. In places the layers of silt and sand are hundreds of metres deep. Flat land holds water, is easy to plough and is easy to build roads on. So plains can feed and hold a great many people. The same rivers also flood, and a flood can take a year's crop and many homes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.2",
+   "value": "Tradition says that about two thousand years ago, builders working for the Chola king Karikalan laid a long stone dam, the Kallanai, across the Kaveri. It guides her water to the fields. It has been repaired and strengthened many times over the centuries, and it is still in use."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "In 1730, at the village of Khejarli near Jodhpur, Amrita Devi of the Bishnoi community is remembered as holding on to a khejri tree to stop the king's men from cutting it. She and many other Bishnois, 363 in all by the usual count, were killed protecting the trees. The Bishnois protect trees and wild animals to this day."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "For decades, books gave the length of India's coast as about 7,500 kilometres. Measured again with finer maps, it is now given as about 11,100 kilometres. The coast did not grow. A finer ruler follows more of its bends, and more islands were counted."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "Onam, in Kerala, comes after the rains when the harvest is in. Long snake boats, each rowed by about a hundred people, race on Kerala's rivers and backwaters in the Onam season."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "In Himachal Pradesh, builders make walls of wood beams and stones laid in turn, with no cement. The style is called kath-kuni. Engineers who have studied such walls think that the stones rubbing together and the timber ties help the wall give a little in an earthquake instead of cracking. In Kashmir people wear a long woollen cloak, the pheran, and carry a small pot of hot coals called a kangri under the cloak. In the Nilgiris, the Toda people build houses shaped like half a barrel, of bamboo, cane and grass. Each has a very small door that keeps out wind and cold. In the wet hills of Meghalaya, Khasi and Jaintia people guide the roots of living rubber fig trees across streams. Over many years the roots grow into bridges that become stronger as the trees grow."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.one_view",
+   "value": "These ways of building and living can be seen today. Engineers who study earthquakes have studied the kath-kuni wall in laboratories and in villages, and many think it stands up well to shaking."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "Builders in earthquake zones study kath-kuni walls, because wood and stone laid in turn seem to give a little under shaking instead of cracking. Look at how the walls of a Himachal house are built."
+  },
+  {
+   "op": "set",
+   "path": "terms.22.example",
+   "value": "A kath-kuni wall is thought to give a little in an earthquake."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.views.0.says",
+   "value": "Wood and stone laid in turn are thought to give a little in an earthquake, and the houses suit the cold."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "The Wangala festival of the Garo hills in Meghalaya thanks the Sun after the harvest, with drums. It is also called the Festival of a Hundred Drums."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "The Himalaya stop the rain clouds that blow in from the sea, so the rain falls on the plains. Their snow feeds the rivers of the plains in the dry months. The rivers carry silt down to build the deltas of the coast. Further south, the Western Ghats lift the wet wind from the Arabian Sea. Mangaluru, on the sea side, gets about 300 centimetres of rain in a year. Bengaluru, behind the hills, gets about 100 centimetres. People change lands too. Terraces turn a slope into fields. A long canal now carries Himalayan river water into the Thar. If you design a land of your own, every feature you add will change the others."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.4",
+   "value": "The canal in the Thar brought wheat and cotton fields to dry land. In some places it also left the soil soggy and salty, and turned some grazing land into fields."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.7.q",
+   "value": "The canal brought wheat fields to part of the Thar, and turned some grazing land into fields. When changing a land helps some lives and harms others, how should the choice be made?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "The same Punjab plain grew more millets and pulses a hundred years ago and grows mostly wheat and rice today."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "Many centuries ago, in the Sangam age, Tamil poets sorted their world into five landscapes, each named after a plant that grows there. Kurinji is the mountains. Mullai is the forest and pasture. Marutam is the farmland beside rivers. Neytal is the seashore. Palai is the dry, parched land. The Tolkappiyam, in its book on the subject matter of poetry called Porulatikaram, lists what belongs to each. It names the people, their food and work, the birds, the trees, the drum, even the time of day. Each landscape also carries a feeling. The seashore carries anxious waiting. The parched land carries the pain of being apart."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.context",
+   "value": "This card gives a view of lands and lives from South India that is many centuries old."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.examples.2",
+   "value": "A passage of the Tamil epic Silappatikaram tells that when the rains fail, mountain land and forest land lose their nature and take the form of palai. So the poets knew that a land can change."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.description",
+   "value": "Burning coal, oil and gas adds gases to the air that hold in the Sun's heat. The glaciers of the Himalaya, which are slow rivers of ice, are shrinking, and recent studies find that the loss has sped up. Villages in Ladakh water their barley with melted ice. The seed must be sown in April, but the high ice now melts too late. The sea is rising slowly, and in the Sundarbans some islands have lost much of their land. On the plains, summers bring more days of dangerous heat. This is not the fault of any child. People in each land are using what they know to answer the change."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.examples.1",
+   "value": "Around 2013 Sonam Wangchuk and his students in Ladakh began building ice stupas. Each one is a tall cone of ice, and a cone melts more slowly than a flat sheet."
+  },
+  {
+   "op": "set",
+   "path": "terms.31.example",
+   "value": "Sonam Wangchuk and his students in Ladakh began building ice stupas around 2013."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Air pressure measured at Leh is about two-thirds of the pressure at sea level. Visitors are told to rest for a day or two after arriving. Tibetans carry inherited differences in how their blood handles oxygen, after living at great heights for a very long time. Geneticists have identified some of these differences."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "Alexander Kerr and Andrew Baird and their colleagues looked again at these studies. They argued that other things were not counted, such as how far a village lay from the sea and how high its ground was. Once these are counted, they said, the trees add little against a wave as large as a tsunami."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.3.why_open",
+   "value": "Stone tools and genetic studies give different dates. Part of what helps Tibetans live in thin air is thought to have been inherited from an ancient kind of human, the Denisovans. How that happened is still being worked out."
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A made-up story. Chellam, Dolkar and their families are imagined. What is real: Korzok is a village beside the lake Tso Moriri in Ladakh, where Changpa families herd pashmina goats. Bar-headed geese raise their young beside the high lakes of Ladakh in summer, and many spend the winter at wetlands across India, from Assam south to Tamil Nadu. Geese carrying small trackers have been recorded crossing the Himalaya at heights above 6,000 metres. What it is like to be a goose is not known to anyone."
+  },
+  {
+   "op": "set",
+   "path": "story.text.7",
+   "value": "'I know her!' said Chellam. 'I mean, I know her kind. They come to a big tank near my grandmother's village, every winter. Whole flocks of them. We thought they were our birds.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.10",
+   "value": "Chellam watched the goose pull at the short lake grass. At home, she remembered, the geese walked through the cut paddy fields at dusk and ate the fallen grain. Here there was no paddy for a thousand kilometres. The same bird ate one way in one land and another way in the other. Nobody had ever told her she was doing it wrong."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.source",
+   "value": "Purananuru 192, a poem of the Sangam age by Kaniyan Pungundranar"
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.say",
+   "value": "Kochi gets about 300 centimetres of rain, Amritsar about 70, Jaisalmer about 20 and Leh about 10. Which strip do you think is Jaisalmer?"
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.parent",
+   "value": "The rainfall figures are rounded and change from year to year. Mawsynram in Meghalaya, with about 1,200 centimetres, would need a strip about 120 centimetres long, about the height of a child."
+  }
+ ]
+}

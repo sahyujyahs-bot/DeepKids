@@ -1,0 +1,45 @@
+{
+ "unit": "sci.evolution.inheritance.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.examples.2",
+   "value": "Counts differ, but a rice plant has about 30,000 to 40,000 genes for proteins, which is more than a human has. The number of genes does not tell you how a being lives or thinks."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Each time a cell divides, all 3 billion letters of DNA are copied. The copying is very exact, and now and then a letter is still changed, dropped or added. Such a change is a mutation. Studies that compare children with both birth parents find about 60 to 70 new changes in each child that neither parent had. So you carry some DNA spellings that are yours alone. Most mutations do nothing that anyone can notice. A few cause harm. A few help. Every version of every gene, in every species, began this way at some time in the past."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "You carry gene versions that were copied, hand to hand, through every one of your ancestors, and some sixty or seventy spellings that began with you. So you are very old and brand new at once. Nothing about you is a wrong copy of a 'normal' child, because no such child exists to be copied."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.2",
+   "value": "For crocodiles, including the mugger of Indian rivers, the heat of the nest decides which eggs hatch as males and which as females."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5.pairs.2.1",
+   "value": "heat of the nest"
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "In India this gene version is found most often in some tribal communities of central, western and southern India, including parts of the Nilgiri hills. Malaria was once very common in these places."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "In 1809 Jean-Baptiste Lamarck proposed that changes a being earns in life pass to the young. In the 1880s August Weismann cut the tails off mice for several generations. Every new litter had full tails. So injuries and training are not inherited. Then something subtler was found. In 2003 Robert Waterland and Randy Jirtle fed pregnant mice extra vitamins. Their pups, who carried the same genes as other pups, were more often born brown and lean, where the pups of mothers without the extra vitamins were more often yellow and fat. The food had changed the marks on one gene. So a mother's life can reach her young. Scientists still argue over how far this goes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.1.explanation",
+   "value": "They hold that the two cannot be pulled apart for one person. A well-known saying among psychologists puts it this way. Asking which matters more is like asking whether a field's area comes more from its length or from its width. The area needs both."
+  }
+ ]
+}

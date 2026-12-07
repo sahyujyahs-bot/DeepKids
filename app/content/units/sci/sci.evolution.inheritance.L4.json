@@ -201,7 +201,7 @@
    "examples": [
     "One gene tells cells in the gut how to build lactase, the protein that cuts milk sugar. In most mammals this gene is switched off after babyhood. In many people a small change in DNA keeps the gene switched on for life. More people in north-western India have it than in the south and east.",
     "Other genes guide the making of melanin, the dark colour in skin, hair and eyes.",
-    "A rice plant has more than 30,000 genes for proteins, which is more than a human has. The number of genes does not tell you how a being lives or thinks."
+    "Counts differ, but a rice plant has about 30,000 to 40,000 genes for proteins, which is more than a human has. The number of genes does not tell you how a being lives or thinks."
    ],
    "perspectives": [],
    "one_view": "That DNA letters set the order of building blocks in a protein was worked out in the 1960s and is used every day in laboratories. The agreed part is given here, and the open parts come later.",
@@ -258,7 +258,7 @@
    "examples": [
     "Women in South Korea grew about 20 centimetres taller on average between 1914 and 2014, by one large study.",
     "A flamingo's feathers are pink from the colour in the tiny water animals and algae the flamingo eats. A flamingo fed without them grows pale feathers.",
-    "For crocodiles, including the mugger of Indian rivers, the warmth of the nest decides which eggs hatch as males and which as females."
+    "For crocodiles, including the mugger of Indian rivers, the heat of the nest decides which eggs hatch as males and which as females."
    ],
    "perspectives": [
     {
@@ -267,7 +267,7 @@
     },
     {
      "who": "Most geneticists today",
-     "explanation": "They hold that the two cannot be pulled apart for one person. A saying often credited to the psychologist Donald Hebb puts it this way. Asking which matters more is like asking whether a field's area comes more from its length or from its width. The area needs both."
+     "explanation": "They hold that the two cannot be pulled apart for one person. A well-known saying among psychologists puts it this way. Asking which matters more is like asking whether a field's area comes more from its length or from its width. The area needs both."
     }
    ],
    "art": "Two money plant cuttings in identical bottles, one by a sunny window with large bright leaves and one in a dim corner with small dark leaves, joined by a label 'same genes'.",
@@ -277,7 +277,7 @@
    "concept": "New gene versions begin as copying changes, called mutations",
    "status": "defined",
    "definition": "A mutation is a change in the letters of DNA. Mutations are the source of every new gene version.",
-   "description": "Each time a cell divides, all 3 billion letters of DNA are copied. The copying is very exact, and now and then a letter is still changed, dropped or added. Such a change is a mutation. Studies that compare children with both birth parents find a few dozen new changes in each child that neither parent had. So you carry some DNA spellings that are yours alone. Most mutations do nothing that anyone can notice. A few cause harm. A few help. Every version of every gene, in every species, began this way at some time in the past.",
+   "description": "Each time a cell divides, all 3 billion letters of DNA are copied. The copying is very exact, and now and then a letter is still changed, dropped or added. Such a change is a mutation. Studies that compare children with both birth parents find about 60 to 70 new changes in each child that neither parent had. So you carry some DNA spellings that are yours alone. Most mutations do nothing that anyone can notice. A few cause harm. A few help. Every version of every gene, in every species, began this way at some time in the past.",
    "examples": [
     "In several parts of the world, a single changed letter keeps the lactase gene switched on in adults. Scientists think these changes arose within the last ten thousand years or so, in different groups of people.",
     "A seedless fruit, such as some oranges, began as a mutation on one branch that a farmer noticed and kept by grafting.",
@@ -302,7 +302,7 @@
    "definition": "Whether a gene version helps or harms depends on how many copies a being holds and on where that being lives.",
    "description": "Haemoglobin is the protein in red blood cells that carries oxygen. One version of the haemoglobin gene differs by a single letter. A person with two copies of this version has sickle cell disease. Their red blood cells can bend into a curved shape and block small blood vessels. This causes pain and tiredness, and they need care all their life. A person with one copy is usually well. In 1954 Anthony Allison, working in East Africa, showed that people with one copy fall less seriously ill with malaria. So in places with much malaria, this version was passed on more often.",
    "examples": [
-    "In India this gene version is found most often in central India and in parts of the Nilgiri hills. Malaria was once very common in these places.",
+    "In India this gene version is found most often in some tribal communities of central, western and southern India, including parts of the Nilgiri hills. Malaria was once very common in these places.",
     "India began a national programme in 2023 to test for sickle cell disease and to care for people who have the condition.",
     "A gene version that helps a plant survive drought may slow the same plant's growth in a wet year."
    ],
@@ -388,7 +388,7 @@
    "concept": "Can what happens to a parent be inherited? An old idea that has partly come back",
    "status": "debated",
    "definition": "Cells put small chemical marks on DNA that switch genes up or down without changing the letters. The study of these marks is called epigenetics.",
-   "description": "In 1809 Jean-Baptiste Lamarck proposed that changes a being earns in life pass to the young. In the 1880s August Weismann cut the tails off mice for several generations. Every new litter had full tails. So injuries and training are not inherited. Then something subtler was found. In 2003 Robert Waterland and Randy Jirtle fed pregnant mice extra vitamins. Their pups, who carried the same genes as other pups, were born brown and lean where the others were yellow and fat. The food had changed the marks on one gene. So a mother's life can reach her young. Scientists still argue over how far this goes.",
+   "description": "In 1809 Jean-Baptiste Lamarck proposed that changes a being earns in life pass to the young. In the 1880s August Weismann cut the tails off mice for several generations. Every new litter had full tails. So injuries and training are not inherited. Then something subtler was found. In 2003 Robert Waterland and Randy Jirtle fed pregnant mice extra vitamins. Their pups carried the same genes as other pups. Yet they were more often born brown and lean. Pups of mothers without the extra vitamins were more often yellow and fat. The food had changed the marks on one gene. So a mother's life can reach her young. Scientists still argue over how far this goes.",
    "examples": [
     "In the Netherlands, babies who were in the womb during the hunger winter of 1944 and 1945 had more illness in later life. Sixty years on, some marks on their DNA still differed from those of their sisters and brothers.",
     "In some plants, marks on a gene have been followed through many generations.",
@@ -608,7 +608,7 @@
    "evidence": "Your tally had a tall middle and thin ends, and each mark in it was a real bean. The average came only when you added the lengths and divided by thirty."
   },
   "three": {
-   "who_am_i": "You carry gene versions that were copied, hand to hand, through every one of your ancestors, and a few dozen spellings that began with you. So you are very old and brand new at once. Nothing about you is a wrong copy of a 'normal' child, because no such child exists to be copied.",
+   "who_am_i": "You carry gene versions that were copied, hand to hand, through every one of your ancestors, and some sixty or seventy spellings that began with you. So you are very old and brand new at once. Nothing about you is a wrong copy of a 'normal' child, because no such child exists to be copied.",
    "what_is_life": "Life copies itself and never copies exactly. The copying keeps a rajma plant a rajma plant. The small changes let life meet floods, droughts and illnesses that have not come yet. A living kind lasts by staying the same and differing, both together.",
    "what_is_this_world": "A rice plant, a tiger, a bacterium and you read DNA with the same code. That points to one beginning for all of us, long ago. The world's many kinds of beings are one family who have been varying for about four billion years."
   },
@@ -2219,7 +2219,7 @@
       ],
       [
        "a mugger crocodile's sex",
-       "warmth of the nest"
+       "heat of the nest"
       ],
       [
        "sickle cell disease",

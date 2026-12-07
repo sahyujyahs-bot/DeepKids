@@ -29,7 +29,7 @@
    "description": "The bones most people have seen are dry ones, on a plate after a meal or in a museum. Those bones are what is left when the living part has gone. Inside your body a bone is pinkish, because blood runs through it. A bone bleeds when it breaks, and hurts, because it has nerves. Tiny canals run through even the hardest part, carrying blood to cells who live walled inside. A cell is the smallest living unit of a body. So a bone is not like a steel rod inside a concrete pillar. A bone is alive in the way your skin and heart are alive. Scientists have no single agreed definition of life. Here 'alive' means what bone does: it takes in material, answers forces and mends itself.",
    "examples": [
     "In 1691 the English doctor Clopton Havers looked at bone under a microscope and described fine canals running along it. Blood vessels pass through these canals.",
-    "About a tenth of the blood your heart pumps while you rest goes to your bones.",
+    "Roughly a tenth of the blood your heart pumps while you rest goes to your bones.",
     "A tooth's outer layer, the enamel, has no living cells in it. That is why a chipped tooth cannot mend and a broken bone can."
    ],
    "perspectives": [
@@ -122,7 +122,7 @@
    "concept": "Bone grows thicker where it is loaded and thinner where it is not",
    "status": "defined",
    "definition": "A load is a force that presses, pulls or bends something. Bone adds material where loads are large and removes it where loads are small. This rule is known as Wolff's law.",
-   "description": "In 1892 the German surgeon Julius Wolff wrote that a bone's inner structure follows the forces that pass through it. Later work showed how: the osteocytes sense bending and call for building. So bone that is used is kept and strengthened, and bone that is spared is slowly taken away. The clearest proof comes from places with little load. Astronauts float in space, and their legs carry almost nothing. They lose about 1 percent of the bone in their hips each month, even though they are healthy and well fed. Back on Earth, most of it slowly returns.",
+   "description": "In 1892 the German surgeon Julius Wolff wrote that a bone's inner structure follows the forces that pass through it. Later work showed how: the osteocytes sense bending and call for building. So bone that is used is kept and strengthened, and bone that is spared is slowly taken away. The clearest proof comes from places with little load. Astronauts float in space, and their legs carry almost nothing. Without hard exercise they lose about 1 percent of the bone in weight-bearing places, such as the hips, each month. They are healthy and well fed. Back on Earth, much of it slowly returns.",
    "examples": [
     "The bones of a tennis player's racket arm are noticeably thicker than the bones of the other arm.",
     "An arm kept in a plaster cast for six weeks comes out with thinner bone and smaller muscles, and both recover with use.",
@@ -145,10 +145,10 @@
    "concept": "Bones grow longer at growth plates of cartilage near their ends",
    "status": "defined",
    "definition": "A growth plate is a thin layer of cartilage near each end of a long bone. New cells are made there and then replaced by bone.",
-   "description": "A bone cannot stretch, because mineral does not stretch. So how does a thigh bone get longer? Near each end is a growth plate. Cartilage cells there divide and pile up in columns, pushing the end of the bone away from the middle. Behind them, the older cartilage is replaced by bone. The plate stays about the same thickness while the bone lengthens. In the late teens the plates themselves turn to bone, and growth in height stops. Growth hormone, a chemical messenger made in a small gland under the brain, drives the plates. Most of it is released during deep sleep.",
+   "description": "A bone cannot stretch, because mineral does not stretch. So how does a thigh bone get longer? Near each end is a growth plate. Cartilage cells there divide and pile up in columns, pushing the end of the bone away from the middle. Behind them, the older cartilage is replaced by bone. The plate stays about the same thickness while the bone lengthens. In the late teens the plates themselves turn to bone, and growth in height stops. Growth hormone, a chemical messenger made in a small gland under the brain, drives the plates. Much of it is released in pulses during sleep, especially deep sleep.",
    "examples": [
     "On an X-ray of a child's wrist or knee, growth plates show as dark gaps near the ends of the bones. A doctor can judge from them how much growing is left.",
-    "Children of your age grow about 5 to 6 centimetres a year.",
+    "Children of your age usually grow about 5 to 6 centimetres a year.",
     "A break that passes through a growth plate needs careful treatment, so that the bone goes on growing straight."
    ],
    "perspectives": [],
@@ -199,7 +199,7 @@
      "explanation": "This text sorts breaks and joint slips into kinds. It tells the surgeon to pull the limb straight, set the ends, wrap them and hold them with splints of bark or bamboo. Pulling, setting and holding still remain the three steps today."
     },
     {
-     "who": "The traditional bone setters of Puttur in Andhra Pradesh, working since the 1880s",
+     "who": "The traditional bone setters of Puttur in Andhra Pradesh, working for generations",
      "explanation": "They set breaks by hand and bind them with a herb paste, cloth and bamboo splints. Many families trust them and go first to them. They have great skill in simple breaks of the arm and leg."
     },
     {
@@ -214,7 +214,7 @@
    "concept": "A joint is where two bones meet, and cartilage and fluid let them slide",
    "status": "defined",
    "definition": "A joint is a place where two or more bones meet. In a joint that moves freely, the bone ends are capped with smooth cartilage and held in a bag of slippery fluid.",
-   "description": "If bone rubbed on bone, the ends would grind away. So in a moving joint each bone end wears a cap of cartilage a few millimetres thick. The joint is wrapped in a bag, and the lining of the bag makes synovial fluid, which looks like raw egg white. Wet cartilage sliding on wet cartilage is more slippery than ice sliding on ice. Ligaments, strong bands of collagen, tie the two bones together so that the joint moves only in the ways it should. Not every joint moves freely. The plates of your skull meet in joints that do not move. The bones of your backbone are joined by discs that allow only a little bending each.",
+   "description": "If bone rubbed on bone, the ends would grind away. So in a moving joint each bone end wears a cap of cartilage a few millimetres thick. The joint is wrapped in a bag, and the lining of the bag makes synovial fluid, which looks like raw egg white. Wet cartilage sliding on wet cartilage is about as slippery as ice sliding on ice, or even more so. Ligaments, strong bands of collagen, tie the two bones together so that the joint moves only in the ways it should. Not every joint moves freely. The plates of your skull meet in joints that do not move. The bones of your backbone are joined by discs that allow only a little bending each.",
    "examples": [
     "Cartilage has no blood vessels of its own. Joint cartilage is fed by the fluid, and movement pumps the fluid in and out, so joints are fed by being used.",
     "A sprain is a ligament stretched or torn, which is why a twisted ankle swells though no bone is broken.",
@@ -309,8 +309,8 @@
      "explanation": "India's guide sets calcium needs lower than the guides of some other countries. It reasons that the body absorbs calcium more efficiently when the diet holds less of it."
     },
     {
-     "who": "Researchers who compared countries, such as Mark Hegsted at Harvard University in 1986",
-     "explanation": "They noticed that countries drinking the most milk also record many hip fractures in old age. They do not conclude that milk harms bones. They conclude that calcium is one factor among several, and that sunshine, movement and length of life matter as much."
+     "who": "Some researchers who compared countries, from the 1980s onwards",
+     "explanation": "They noticed that some countries drinking the most milk also record many hip fractures in old age. They do not conclude that milk harms bones. They conclude that calcium is one factor among several, and that sunshine, movement and length of life matter as much."
     }
    ],
    "art": "A steel plate with ragi mudde, a bowl of dal, a heap of drumstick-leaf poriyal, a small cup of curd and a sesame sweet, each with a small calcium or protein tag.",

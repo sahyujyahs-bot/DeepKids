@@ -1,0 +1,10 @@
+{
+ "unit": "sci.evolution.inheritance.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "In 1809 Jean-Baptiste Lamarck proposed that changes a being earns in life pass to the young. In the 1880s August Weismann cut the tails off mice for several generations. Every new litter had full tails. So injuries and training are not inherited. Then something subtler was found. In 2003 Robert Waterland and Randy Jirtle fed pregnant mice extra vitamins. Their pups carried the same genes as other pups. Yet they were more often born brown and lean. Pups of mothers without the extra vitamins were more often yellow and fat. The food had changed the marks on one gene. So a mother's life can reach her young. Scientists still argue over how far this goes."
+  }
+ ]
+}

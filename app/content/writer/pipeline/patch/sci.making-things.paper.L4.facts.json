@@ -1,0 +1,80 @@
+{
+ "unit": "sci.making-things.paper.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.one_view",
+   "value": "Chemists have agreed on what cellulose is since Anselme Payen separated it in France in 1838 and gave it its name soon after."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.2",
+   "value": "The strong brown paper of cement bags and cartons is cooked pulp that was not whitened. It is called kraft paper. Kraft is the German word for strength, and Carl Dahl worked out this way of cooking in Germany in the 1880s."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "As the wet mat dries, the last of the water pulls the soft fibres flat against each other. Where two cellulose surfaces lie very close, they attract each other weakly. For a long time chemists named the hydrogen bond as the main attraction. One such bond is far too weak to feel. A sheet has more of them than anyone could count. Water can undo them. Water slips between the surfaces, and the fibres let go. That is why a wet paper bag tears. It is also why old paper turns back into pulp when it is soaked."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.2.explanation",
+   "value": "From the structure of cellulose they worked out how much each attraction could add to a join between two fibres. They reported that the weak attraction between any two surfaces that lie very close may count for more than the hydrogen bond. Other attractions, and the way soft fibre surfaces press into each other, count too. How much each one adds is still being studied."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "In old Indian workshops the soaked rags were pounded for hours, by foot or with a heavy wooden hammer."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "Indian currency notes are made from cotton, not from wood. That is why a note lasts through many folds."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.0.b",
+   "value": "Best (3 points): Cotton rags. Good (2): Mulberry bark. Workable (1): Cooked pine wood. All others 0. Why: very long fibres survive many folds. This is why Indian notes are made of cotton."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "Banknotes use cotton fibres, which are long, and a watermark in the paper. The long fibres let the note survive many folds, and the watermark helps a person tell a real note from a copy."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.3",
+   "value": "In Sri Lanka and in Jaipur, paper is made from elephant dung. An elephant digests only part of the plants she eats, so her dung is full of plant fibre."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.1.explanation",
+   "value": "Paper scraps from these sites are dated to the Western Han, before Cai Lun by a century or two. Some scholars doubt that the Baqiao scrap is true paper. Paper was not the work of one person in one year."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "The craft of papermaking moved west from China along the trade roads. By the 8th century CE paper was made in Samarkand, and soon after in Baghdad. In India, a well-known early centre was Kashmir. Sultan Zain-ul-Abidin, who ruled Kashmir from about 1420 CE to 1470 CE, is remembered as having brought papermakers there from Samarkand. Families who made paper came to be called Kagzi. They did not cut trees. They used worn cotton cloth. The rags were sorted, cut, soaked and beaten. Each sheet was lifted on a mould, pressed, dried, coated with starch and rubbed smooth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.2",
+   "value": "In Puducherry, a handmade paper workshop has made paper from cotton rags for more than sixty years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.1.explanation",
+   "value": "A plantation is not a forest, and few other beings can live in rows of one tree. They also wrote that forest bamboo in Karnataka was supplied to paper mills at very low rates. Basket-weaving families who had always used that bamboo found it dear and scarce."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Measurements of single wet fibres show that a fibre grows roughly a fifth wider and hardly any longer. Wet one side of a strip of paper with a damp finger. Within seconds the strip curls away from the wet side, as the fibres on that side swell."
+  },
+  {
+   "op": "set",
+   "path": "activities.4.flow.1.parent",
+   "value": "A wet fibre grows roughly a fifth wider and hardly any longer. Usually the wet face ends up on the outside of the curve. If your strip bends the other way, write down what you saw and why you think so."
+  }
+ ]
+}

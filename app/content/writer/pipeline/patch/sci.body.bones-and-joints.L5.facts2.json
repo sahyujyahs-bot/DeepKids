@@ -1,0 +1,10 @@
+{
+ "unit": "sci.body.bones-and-joints.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "In 1892 the German surgeon Julius Wolff wrote that a bone's inner structure follows the forces that pass through it. Later work showed how: the osteocytes sense bending and call for building. So bone that is used is kept and strengthened, and bone that is spared is slowly taken away. The clearest proof comes from places with little load. Astronauts float in space, and their legs carry almost nothing. Without hard exercise they lose about 1 percent of the bone in weight-bearing places, such as the hips, each month. They are healthy and well fed. Back on Earth, much of it slowly returns."
+  }
+ ]
+}

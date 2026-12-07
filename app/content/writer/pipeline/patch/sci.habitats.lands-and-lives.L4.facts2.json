@@ -1,0 +1,25 @@
+{
+ "unit": "sci.habitats.lands-and-lives.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "In 1730, at the village of Khejarli near Jodhpur, Amrita Devi of the Bishnoi community is remembered as holding on to a khejri tree. She wanted to stop the king's men from cutting the tree. She and many other Bishnois were killed protecting the trees. By the usual count, 363 Bishnois died. The Bishnois protect trees and wild animals to this day."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "For decades, books gave the length of India's coast as about 7,500 kilometres. Measured again with finer maps, it is now given as about 11,100 kilometres. The coast did not grow. A finer ruler follows more of its bends. Islands were also added."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "In Himachal Pradesh, builders make walls of wood beams and stones laid in turn, with no cement. The style is called kath-kuni. Engineers who have studied such walls think they give a little in an earthquake instead of cracking. The stones rub together and the timber ties hold them. In Kashmir people wear a long woollen cloak, the pheran, and carry a small pot of hot coals called a kangri under the cloak. In the Nilgiris, the Toda people build houses shaped like half a barrel, of bamboo, cane and grass. Each has a very small door that keeps out wind and cold. In the wet hills of Meghalaya, Khasi and Jaintia people guide the roots of living rubber fig trees across streams. Over many years the roots grow into bridges that become stronger as the trees grow."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For more than two thousand years, many thinkers held that climate makes people what they are. About 400 BCE, a Greek medical book called 'On Airs, Waters and Places' said something bold. It said that the people of each land take their bodies and their natures from its weather. The book was handed down under the name of Hippocrates. The idea fitted what travellers saw: different lands, different customs. In 1377 CE Ibn Khaldun in North Africa gave it a more careful form, adding the way people earn a living. By the 1800s European writers were using it to claim that the peoples they ruled were made lesser by their climates. The test came from living with people instead of writing about them from far away. In 1883 a young German scientist, Franz Boas, went to Baffin Island in the Arctic, sure that ice and cold explained everything about Inuit life. He spent a year travelling with Inuit families, who kept him alive and taught him. He came back saying that their stories, history and choices shaped their lives as much as the cold did. Around 1900 the French geographer Paul Vidal de la Blache showed, region by region, that people in similar lands live differently. The ranking of peoples by climate was given up as false."
+  }
+ ]
+}
