@@ -34,7 +34,7 @@
    ],
    "perspectives": [
     {
-     "who": "The NCERT Class 4 textbook",
+     "who": "Many Indian school lessons on waste",
      "explanation": "Five Rs: Refuse, Reduce, Reuse, Repurpose, Recycle. Repurpose is kept apart from Reuse, because giving a thing a new job is a different skill from using it again."
     },
     {
@@ -171,10 +171,10 @@
    "concept": "Paper is a mat of plant fibres, and the fibres get shorter with each round of recycling",
    "status": "defined",
    "definition": "Paper is a thin sheet of tangled plant fibres. The fibres are made mostly of cellulose, the material of plant cell walls. Recycling paper means untangling the fibres in water and laying them down again.",
-   "description": "Tear a sheet of newspaper slowly and look at the torn edge. Fine hairs stick out. These are fibres, a few millimetres long, that once held up a tree, a bamboo or a sugarcane stalk. In a new sheet the fibres are long and grip each other well. When paper is recycled, it is soaked and stirred until the fibres float free. The stirring breaks some of them. Each round leaves the fibres shorter and weaker. After about five to seven rounds they are too short to hold together and wash out as sludge. So paper recycling always needs some new fibre added.",
+   "description": "Tear a sheet of newspaper slowly and look at the torn edge. Fine hairs stick out. These are fibres, a few millimetres long, that once held up a tree, a bamboo or a sugarcane stalk. In a new sheet the fibres are long and grip each other well. When paper is recycled, it is soaked and stirred until the fibres float free. The stirring breaks some of them. Each round leaves the fibres shorter and weaker. After several rounds, often somewhere between four and seven, they are too short to hold together and wash out as sludge. So paper recycling always needs some new fibre added.",
    "examples": [
     "White writing paper can become newsprint, then grey cardboard, then an egg tray. Each step uses weaker fibre than the one before.",
-    "Much of India's paper is made from sugarcane waste called bagasse, from wheat straw and from used paper. A large mill at Karur in Tamil Nadu makes paper mainly from bagasse.",
+    "Much of India's paper is made from sugarcane waste called bagasse, from wheat straw and from used paper. A large mill at Karur in Tamil Nadu uses bagasse as its main source of fibre.",
     "Tissue paper and paper napkins are near the end of the line. Their fibres are already short, and they are not recycled again."
    ],
    "perspectives": [],
@@ -583,13 +583,13 @@
     "link": "The verse joins enjoying with letting go. Refuse and Reduce, the first two Rs, are small daily forms of that: use what is needed and leave the rest unmade."
    },
    {
-    "source": "Thich Nhat Hanh, 'The Heart of Understanding', 1988, the passages on the sheet of paper and on roses and garbage",
+    "source": "Thich Nhat Hanh, his teaching on interbeing: the sheet of paper, and the rose and the garbage",
     "teaching": "If you look deeply into a sheet of paper, you see the cloud, the rain, the tree and the logger in the paper. A rose is on its way to becoming garbage, and garbage is on its way to becoming a rose. He calls this interbeing.",
     "link": "The lesson traced the same chain with fibres and atoms. Paper comes from plants, and rotted paper returns its carbon to soil and air, where plants take the carbon up again."
    },
    {
     "source": "The Jain vow of aparigraha, in the Tattvartha Sutra, chapter 7, by Umasvati",
-    "teaching": "Aparigraha is the vow of not grasping and not piling up possessions. Jain teachers explain that holding more than one needs harms other beings and binds the holder.",
+    "teaching": "Aparigraha is the vow of not being possessive. The sutra names the fault as the feeling of attachment to things. Jain teachers explain that holding on to more than one needs harms other beings and binds the holder.",
     "link": "The lesson's numbers show the harm plainly. Waste per person rises with what a person buys, and the earlier Rs work by taking less."
    }
   ],
@@ -643,7 +643,7 @@
    "DeepKids philosophy: oneness, many views, no age-gating, and saying where science runs out"
   ],
   "science": [
-   "NCERT Class 4 environmental studies chapter on waste and the 5Rs",
+   "United States Environmental Protection Agency, 'Papermaking': a paper fibre can usually be recycled about five to seven times",
    "R. Geyer, J. R. Jambeck and K. L. Law, 'Production, use, and fate of all plastics ever made', Science Advances, 2017",
    "J. R. Jambeck and colleagues, 'Plastic waste inputs from land into the ocean', Science, 2015",
    "R. C. Thompson and colleagues, 'Lost at sea: where is all the plastic?', Science, 2004",
@@ -657,34 +657,9 @@
   ]
  },
  "playtest": {
-  "note": "The 5Rs are given in the board's exact wording and order: Refuse, Reduce, Reuse, Repurpose, Recycle. The main investigation uses only hands, water, cloth and used paper. It needs no mixer, no heat and no mains electricity. Drying takes one to two days in dry weather and up to three or four in the monsoon, so the plan must show that lead time. The backup is to press the sheet between dry towels and newspaper and change them twice a day. Waste pickers and scrap dealers are written about as skilled workers, and no sentence blames poor families for waste. The limits of recycling are stated with numbers. A parent should know that the story's sorting by sound is real practice, but which sound belongs to which plastic is not something the lesson asks a child to learn.",
+  "note": "The 5Rs are given in the board's exact wording and order: Refuse, Reduce, Reuse, Repurpose, Recycle. The main investigation uses only hands, water, cloth and used paper. It needs no mixer, no heat and no mains electricity. Drying takes one to two days in dry weather and up to three or four in the monsoon, so the plan must show that lead time. The backup is to press the sheet between dry towels and newspaper and change them twice a day. Waste pickers and scrap dealers are written about as skilled workers, and no sentence blames poor families for waste. The limits of recycling are stated with numbers. A parent should know that the story's sorting by sound is real practice, but which sound belongs to which plastic is not something the lesson asks a child to learn.\n\nFact check 8 Dec 2026: 24 items checked: 19 fine, 1 corrected (the Thich Nhat Hanh source and the aparigraha paraphrase), 2 softened (paper fibre rounds, Karur mill bagasse), 2 removed (the NCERT Class 4 attribution of the 5Rs and of the envelope example, which could not be confirmed), 0 still unverified.",
   "main_investigation": "Paper's Second Life: make a new sheet from a used one and test its strength. Day 1: the child tears two used sheets of plain paper into pieces the size of a thumbnail, soaks them in a bowl of water for 30 minutes, and mashes them by hand into pulp. The pulp is spread thin and even on a cotton cloth laid over a flat steel plate, pressed with a second cloth to squeeze out water, and left to dry in an airy place. The child predicts: will the new sheet be stronger, weaker or the same? Result day (day 3 in dry weather, day 4 or 5 in the monsoon, when the sheet feels dry): the child cuts three strips 2 centimetres wide and 12 centimetres long from the new sheet and three from an unused part of the original paper, and folds each back and forth along the same crease until it breaks, counting folds, stopping at 50. A coin-loading test was dropped because an ordinary strip of paper holds several kilograms, so the strength test is a fold count. The middle value is used for each kind.",
-  "verify": [
-   "The exact wording and order of the 5Rs in the NCERT Class 4 textbook: Refuse, Reduce, Reuse, Repurpose, Recycle.",
-   "Whether the NCERT textbook classes 'making paper envelopes' under Repurpose or under another R. The card says Repurpose.",
-   "Environment Agency (United Kingdom) 2011 study: a cotton bag needs about 130 uses to match a thin plastic bag used once.",
-   "Geyer, Jambeck and Law 2017: about 8,300 million tonnes made, about 9 parts in every hundred recycled, about 12 burned.",
-   "Jambeck 2015: between about 5 and 13 million tonnes entering the oceans in 2010, from 192 coastal countries.",
-   "Paper fibres last about five to seven rounds of recycling.",
-   "Aluminium recycling saves about 95 parts in every hundred of the energy. About three-quarters of all aluminium ever made is still in use (industry estimate).",
-   "Waste pickers in India: estimates from about 15 lakh to 40 lakh.",
-   "SWaCH Pune: cooperative of waste pickers, most of them women, serving lakhs of homes. Kagad Kach Patra Kashtakari Panchayat founded in 1993. Poornima Chikarmane's research.",
-   "Hasiru Dala co-founded by Nalini Shekar, identity cards for waste pickers in Bengaluru, and dry waste collection centres.",
-   "Waste per person: about half a kilogram a day or less in Indian cities, about 2 kilograms in the United States. India's cities: about 1.6 lakh tonnes a day, about half of it wet waste.",
-   "India's ban on listed throw-away plastic items from 1 July 2022, and producer responsibility in the plastic waste rules since 2016 with targets from 2022.",
-   "Keep America Beautiful founded in 1953 with support from can and bottle makers.",
-   "Germany's bottle deposit return rate of about 98 in every hundred.",
-   "Catlin and Wang 2013: both tests and their results.",
-   "Rajagopalan Vasudevan, Thiagarajar College of Engineering, Madurai, plastic in roads since about 2002, many thousands of kilometres laid.",
-   "Gary Anderson designed the recycling sign in 1970. Bea Johnson's five Rs, 2013. Wangari Maathai and mottainai. Martine Postma and repair cafés, 2009. Walter Stahel.",
-   "Cai Lun, 105 CE, and the materials he used. Kagzi papermakers of Sanganer using cotton rags.",
-   "The paper mill at Karur making paper mainly from bagasse.",
-   "Chhau masks of Charida, Purulia, made from paper, cloth and clay. Kashmir papier-mâché. Kantha, godhadi and kaudi quilts.",
-   "Hermit crabs lining up by size to exchange shells. Other birds and mice using old baya weaver nests.",
-   "Isha Upanishad verse 1, the Tattvartha Sutra chapter 7 on the vows, and Thich Nhat Hanh's 'The Heart of Understanding' (1988): check the paraphrases.",
-   "Lavoisier and Marie-Anne Paulze Lavoisier, 1780s, on weighing in chemical changes.",
-   "The class example of 140 sheets falling to about 60 is an illustration, not a reported study."
-  ],
+  "verify": [],
   "flashcard_words": [
    "waste",
    "the 5Rs",
@@ -895,7 +870,7 @@
   {
    "term": "Bagasse",
    "meaning": "The dry fibre left after the juice has been pressed out of sugarcane. Some paper mills make paper from it.",
-   "example": "A paper mill in Karur makes paper mainly from bagasse.",
+   "example": "A paper mill in Karur uses bagasse as its main source of fibre.",
    "art": "A bundle of crushed sugarcane."
   },
   {
@@ -2701,7 +2676,7 @@
   "In Pune, waste pickers themselves own and run the SWaCH cooperative. A family can help by handing over dry waste that is clean and sorted.",
   "Many Indian homes already follow the 5Rs. Cloth bags, steel tiffin carriers and refilled bottles are Reuse. Kantha quilts of Bengal and godhadi of Maharashtra are made from layers of old cloth, which is Repurpose.",
   "A road near you may already hold plastic. Rajagopalan Vasudevan, a chemistry professor in Madurai, found a way to coat hot stone chips with shredded waste plastic. The chips are then mixed into road tar, and the method has spread across India since about 2002.",
-  "The Kagzi papermakers of Sanganer near Jaipur make handmade paper from cotton rags. The paper mill at Karur makes paper mainly from sugarcane fibre. Both start from waste fibre.",
+  "The Kagzi papermakers of Sanganer near Jaipur make handmade paper from cotton rags. The paper mill at Karur uses sugarcane fibre as its main source of fibre. Both start from waste fibre.",
   "Chhau masks of Charida in Purulia and the papier-mâché of Kashmir are made from paper and paste. You can make masks the same way from used newspaper.",
   "Scrap dealers collect aluminium cans and foil. The metal is melted into clean aluminium again, with a small part of the energy that making new aluminium would need. This is one reason that scrap dealers pay well for metal."
  ],

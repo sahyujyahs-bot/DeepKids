@@ -1,0 +1,45 @@
+{
+ "unit": "sci.waste.reduce-reuse-recycle.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.perspectives.0.who",
+   "value": "Many Indian school lessons on waste"
+  },
+  {
+   "op": "set",
+   "path": "sources.science.0",
+   "value": "United States Environmental Protection Agency, 'Papermaking': a paper fibre can usually be recycled about five to seven times"
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Tear a sheet of newspaper slowly and look at the torn edge. Fine hairs stick out. These are fibres, a few millimetres long, that once held up a tree, a bamboo or a sugarcane stalk. In a new sheet the fibres are long and grip each other well. When paper is recycled, it is soaked and stirred until the fibres float free. The stirring breaks some of them. Each round leaves the fibres shorter and weaker. After several rounds, often somewhere between four and seven, they are too short to hold together and wash out as sludge. So paper recycling always needs some new fibre added."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.1",
+   "value": "Much of India's paper is made from sugarcane waste called bagasse, from wheat straw and from used paper. A large mill at Karur in Tamil Nadu uses bagasse as its main source of fibre."
+  },
+  {
+   "op": "set",
+   "path": "terms.27.example",
+   "value": "A paper mill in Karur uses bagasse as its main source of fibre."
+  },
+  {
+   "op": "set",
+   "path": "applications.3",
+   "value": "The Kagzi papermakers of Sanganer near Jaipur make handmade paper from cotton rags. The paper mill at Karur uses sugarcane fibre as its main source of fibre. Both start from waste fibre."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.source",
+   "value": "Thich Nhat Hanh, his teaching on interbeing: the sheet of paper, and the rose and the garbage"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "Aparigraha is the vow of not being possessive. The sutra names the fault as the feeling of attachment to things. Jain teachers explain that holding on to more than one needs harms other beings and binds the holder."
+  }
+ ]
+}

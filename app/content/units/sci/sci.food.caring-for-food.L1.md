@@ -103,7 +103,7 @@ Food left in the pot is not waste. It can be the next meal. But tiny living bein
 - e.g. Dry rotis are torn and cooked into a soft dish with curd or dal.
 - e.g. Food from a plate that someone has already eaten from is not saved for people. A grown-up decides if the food goes to an animal or to the compost pot.
 - **Cooks in Tamil Nadu, Kerala, Odisha, Bengal and Assam:** For a very long time they have covered leftover rice with water in a pot overnight. By morning the rice is a little sour. It is eaten with curd, onion or chilli. It is called pazhaya soru, pazhankanji, pakhala, panta bhat or poita bhat.
-- **Food scientists:** They say the sourness slows many harmful microbes. They also say the pot and the water must be clean, and the rice should be eaten the next morning and not kept longer.
+- **Food scientists:** They say the sourness may slow some harmful microbes. They also say the pot and the water must be clean, and the rice should be eaten the next morning and not kept longer.
 ### Extra food can be shared with people, with care and with respect · *defined*
 **Definition:** Sharing food means giving good, clean food that nobody has eaten from, in a way that respects the person who receives it.
 
@@ -165,16 +165,16 @@ A peel is no use to you. To an earthworm, the peel is dinner. Put peels and scra
 ## Mostly agreed
 - The gut tells the brain that food has arrived by sending chemical messengers through the blood, as well as signals along nerves. *How we know:* Scientists have measured these messengers in people's blood before and after meals. The amounts rise slowly over the minutes after eating begins, which fits the slow feeling of becoming full.
 - Street cows in Indian cities carry plastic bags in their stomachs. *How we know:* Vets who operate on ill street cows have taken out many kilograms of plastic bags from a single stomach. The bags came from rubbish heaps where food was thrown away inside plastic.
-- What people say they throw away is less than what is found in their bins. *How we know:* From 1973, William Rathje and his students in Tucson, in the United States, sorted and weighed household rubbish by hand. Families threw away more food than they had reported when asked.
+- What people say they throw away is often less than what is found in their bins. *How we know:* From 1973, William Rathje and his students in Tucson, in the United States, sorted and weighed household rubbish by hand. In many cases, what families said did not match their bins, and the bins held more wasted food than they had reported.
 
 ## How we found out
-**William Rathje and his students, Jenny Gustavsson and her team, 1973 to 2011, and still going on.** For a long time, people who studied food waste simply asked families how much they threw away. Most families said 'very little', and that was believable, because nobody remembers each spoonful. In 1973 William Rathje, a scientist who studied old ruins, tried something new in the city of Tucson in the United States. He and his students collected household rubbish, with permission, and sorted it by hand. They weighed the food in it. The bins held more wasted food than the same neighbourhoods had reported. People were not lying. They did not know. After that, careful counts weighed real rubbish. In 2011 Jenny Gustavsson and her team in Sweden gathered such counts from many countries for the United Nations. They estimated that about one-third of the food grown for people is lost or wasted. Later teams have counted in other ways and found other numbers, and the counting still goes on.  
+**William Rathje and his students, Jenny Gustavsson and her team, 1973 to 2011, and still going on.** For a long time, people who studied food waste simply asked families how much they threw away. Most families said 'very little', and that was believable, because nobody remembers each spoonful. In 1973 William Rathje, a scientist who studied old ruins, tried something new in the city of Tucson in the United States. He and his students collected household rubbish, with permission, and sorted it by hand. They weighed the food in it. The bins often held more wasted food than the same neighbourhoods had reported. People were not lying. They did not know. After that, careful counts weighed real rubbish. In 2011 Jenny Gustavsson and her team in Sweden gathered such counts from many countries for the United Nations. They estimated that about one-third of the food grown for people is lost or wasted. Later teams have counted in other ways and found other numbers, and the counting still goes on.  
 *What people believed before:* People believed they could find out how much food is wasted by asking families. It seemed sensible, because families know their own kitchens. Weighing real rubbish showed that people throw away more than they notice.
 
 ## Challenging perspectives
 - **A smaller plate makes people take and waste less food.** (Brian Wansink, a food researcher in the United States, in studies from about 2005 to 2015; *debated*)  
   For: A big plate makes a helping look small, so people add more. Some later studies by other teams also found that people take more from bigger plates and bowls.  
-  Against: Several of Brian Wansink's papers were withdrawn after other scientists found errors in the numbers. Newer tests find the effect of plate size is small, and some find none.
+  Against: Several of Brian Wansink's papers were withdrawn after other scientists found errors in the numbers. Newer tests find the effect of plate size is small or mixed.
 - **Feeding street animals and wild birds helps them.** (Many families and animal welfare groups in India; *debated*)  
   For: City animals often find little clean food or water. Feeding the right food at one clean spot keeps them healthier, and it uses food that would be wasted.  
   Against: Wildlife scientists find that fed animals gather in big numbers, lose their caution near people and may eat food that harms them. They say feeding helps the feeder's feelings more than the animals.
@@ -477,7 +477,7 @@ Who else was in there, she wondered, that she had not met yet?
    Options: One team made up the number / They counted different things in different ways / Food is wasted differently on different days  
    **Answer:** They counted different things in different ways. *Why:* Nobody can weigh every bin. Teams use samples and different rules. One counted food lost on farms too, and one counted only homes, shops and eating places.
 2. (truefalse) People always know exactly how much food they throw away.  
-   **Answer:** False. *Why:* False. When scientists weighed real rubbish, they found more food than people had said. People were not lying. They did not notice every spoon.
+   **Answer:** False. *Why:* False. When scientists weighed real rubbish, they often found more food than people had said. People were not lying. They did not notice every spoon.
 3. (write) A friend says small plates always cut waste. What would you test first?  
    **Answer:** I would try the same meals with a small plate and a big plate, and count what is left, several times.. *Why:* A strong answer changes only the plate and repeats the test. Some studies of plate size were withdrawn for errors, and careful tests find small effects.
 4. (perspective) There is extra clean food. Who should get it first?  

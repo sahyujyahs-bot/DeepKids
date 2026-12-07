@@ -43,7 +43,7 @@
 - **Packaging**: The wrapping, box or bottle that holds something that is sold. *e.g.* A biscuit is wrapped in plastic, then put in a box, then in a carton.
 - **Maker's responsibility**: The idea that the company that makes and sells a packet should help pay for dealing with it after it is used. *e.g.* India's plastic waste rules have included this idea since 2016.
 - **Cooperative**: A group of people who work together and share what they earn, so that each person has a say. *e.g.* SWaCH in Pune is a cooperative of waste pickers.
-- **Bagasse**: The dry fibre left after the juice has been pressed out of sugarcane. Some paper mills make paper from it. *e.g.* A paper mill in Karur makes paper mainly from bagasse.
+- **Bagasse**: The dry fibre left after the juice has been pressed out of sugarcane. Some paper mills make paper from it. *e.g.* A paper mill in Karur uses bagasse as its main source of fibre.
 - **Strength of paper**: How much pulling, bending or folding a paper can take before it breaks. *e.g.* A strip of paper that can be folded many times before it splits is strong.
 - **Fold count**: The number of times a strip can be folded back and forth along the same line before it breaks in two. *e.g.* A strip from ordinary notebook paper may last many folds, and a hand-made sheet may break in a few.
 - **Cellulose**: Cellulose is the tough material that makes up the walls of plant cells. Paper fibres are made mostly of it. *e.g.* Cotton, wood and bamboo all contain a lot of cellulose.
@@ -67,7 +67,7 @@ Waste is whatever we have finished with and put in a bin. Every thing in the bin
 - e.g. A shop offers a thin plastic bag for one pencil. Saying 'no, thank you' is Refuse. Nothing more needs to happen.
 - e.g. If you took the bag, you could carry things in it ten more times, which is Reuse. Sending it for recycling comes last.
 - e.g. Gary Anderson, a student in the United States, drew the three chasing arrows of the recycling sign in 1970 for a design contest.
-- **The NCERT Class 4 textbook:** Five Rs: Refuse, Reduce, Reuse, Repurpose, Recycle. Repurpose is kept apart from Reuse, because giving a thing a new job is a different skill from using it again.
+- **Many Indian school lessons on waste:** Five Rs: Refuse, Reduce, Reuse, Repurpose, Recycle. Repurpose is kept apart from Reuse, because giving a thing a new job is a different skill from using it again.
 - **The '3Rs' taught worldwide since the 1970s:** Three Rs: Reduce, Reuse, Recycle. Refusing counts as reducing, and repurposing counts as reusing. The shorter list is easier to remember.
 - **Bea Johnson, in her 2013 book 'Zero Waste Home':** Five Rs with a different fifth: Refuse, Reduce, Reuse, Recycle, Rot. Rot means composting food and garden waste. Other lists add Repair and Rethink.
 - **Wangari Maathai of Kenya, who won the Nobel Peace Prize in 2004:** She added the Japanese word mottainai to the three Rs. It expresses regret when something useful is wasted, and respect for the thing and for those who made it.
@@ -126,9 +126,9 @@ Everyday actions can be sorted with two questions. First: did we avoid the thing
 ### Paper is a mat of plant fibres, and the fibres get shorter with each round of recycling · *defined*
 **Definition:** Paper is a thin sheet of tangled plant fibres. The fibres are made mostly of cellulose, the material of plant cell walls. Recycling paper means untangling the fibres in water and laying them down again.
 
-Tear a sheet of newspaper slowly and look at the torn edge. Fine hairs stick out. These are fibres, a few millimetres long, that once held up a tree, a bamboo or a sugarcane stalk. In a new sheet the fibres are long and grip each other well. When paper is recycled, it is soaked and stirred until the fibres float free. The stirring breaks some of them. Each round leaves the fibres shorter and weaker. After about five to seven rounds they are too short to hold together and wash out as sludge. So paper recycling always needs some new fibre added.
+Tear a sheet of newspaper slowly and look at the torn edge. Fine hairs stick out. These are fibres, a few millimetres long, that once held up a tree, a bamboo or a sugarcane stalk. In a new sheet the fibres are long and grip each other well. When paper is recycled, it is soaked and stirred until the fibres float free. The stirring breaks some of them. Each round leaves the fibres shorter and weaker. After several rounds, often somewhere between four and seven, they are too short to hold together and wash out as sludge. So paper recycling always needs some new fibre added.
 - e.g. White writing paper can become newsprint, then grey cardboard, then an egg tray. Each step uses weaker fibre than the one before.
-- e.g. Much of India's paper is made from sugarcane waste called bagasse, from wheat straw and from used paper. A large mill at Karur in Tamil Nadu makes paper mainly from bagasse.
+- e.g. Much of India's paper is made from sugarcane waste called bagasse, from wheat straw and from used paper. A large mill at Karur in Tamil Nadu uses bagasse as its main source of fibre.
 - e.g. Tissue paper and paper napkins are near the end of the line. Their fibres are already short, and they are not recycled again.
 ### Used paper can become toys, masks, cards and decorations · *defined*
 **Definition:** Creative reuse is making something useful or beautiful from a used thing, by folding, cutting, pasting or shaping it.
@@ -268,8 +268,8 @@ We have been learning the 5Rs and what happens to things after the bin. Now we a
 A sheet of paper cannot be understood alone. Behind it stand a plant, sunlight, water and a mill. After it come a sorter's hands, a buyer and another product, or a dump. The 5Rs are a way of acting on that knowledge, by keeping the chain in mind each time we take something. Consciousness is the ground from which everything arises: the tree, the paper and the hands that sort the paper. Many scientists do not take that last step, and their view is given below.
 
 - **Isha Upanishad, verse 1:** All this, whatever moves in this moving world, is filled by the One. Enjoy by letting go. Do not covet what belongs to anyone. (The verse joins enjoying with letting go. Refuse and Reduce, the first two Rs, are small daily forms of that: use what is needed and leave the rest unmade.)
-- **Thich Nhat Hanh, 'The Heart of Understanding', 1988, the passages on the sheet of paper and on roses and garbage:** If you look deeply into a sheet of paper, you see the cloud, the rain, the tree and the logger in the paper. A rose is on its way to becoming garbage, and garbage is on its way to becoming a rose. He calls this interbeing. (The lesson traced the same chain with fibres and atoms. Paper comes from plants, and rotted paper returns its carbon to soil and air, where plants take the carbon up again.)
-- **The Jain vow of aparigraha, in the Tattvartha Sutra, chapter 7, by Umasvati:** Aparigraha is the vow of not grasping and not piling up possessions. Jain teachers explain that holding more than one needs harms other beings and binds the holder. (The lesson's numbers show the harm plainly. Waste per person rises with what a person buys, and the earlier Rs work by taking less.)
+- **Thich Nhat Hanh, his teaching on interbeing: the sheet of paper, and the rose and the garbage:** If you look deeply into a sheet of paper, you see the cloud, the rain, the tree and the logger in the paper. A rose is on its way to becoming garbage, and garbage is on its way to becoming a rose. He calls this interbeing. (The lesson traced the same chain with fibres and atoms. Paper comes from plants, and rotted paper returns its carbon to soil and air, where plants take the carbon up again.)
+- **The Jain vow of aparigraha, in the Tattvartha Sutra, chapter 7, by Umasvati:** Aparigraha is the vow of not being possessive. The sutra names the fault as the feeling of attachment to things. Jain teachers explain that holding on to more than one needs harms other beings and binds the holder. (The lesson's numbers show the harm plainly. Waste per person rises with what a person buys, and the earlier Rs work by taking less.)
 - Science (settled): Atoms are conserved in every chemical change. The carbon in a sheet of paper came from the air through a plant, and returns to air or soil when the paper burns or rots.
 - Science (settled): Nearly all the atoms in paper, plastic and our bodies, other than hydrogen and helium, were made inside stars. Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle showed this in 1957.
 - Other view, Many economists and physicalist scientists: Paper and plastic are useful materials and nothing more. Waste is a practical problem of cost, design and collection, and it will be solved by better technology and rules. Seeing a spiritual unity in a sheet of paper adds nothing to that work. On this view there is matter and energy, and minds are what brains do.
@@ -672,7 +672,7 @@ Kabir watched the crow go. 'I thought the bin was the end,' he said. 'I thought 
    **Answer:** Refuse, of the plastic bag. *Why:* You say no to a plastic bag, which is Refuse, as well as reusing the cloth one.
 9. (odd) Three can be recycled again and again. Which one cannot?  
    Options: An aluminium can / A steel spoon / A glass jar / A plastic wrapper with food stains  
-   **Answer:** A plastic wrapper with food stains, because food stains and colours cannot be removed and plastic is harmed by heat.. *Why:* Metal and glass go round again and again. A stained wrapper is hard to recycle at all.
+   **Answer:** 3. *Why:* Metal and glass go round again and again. A stained wrapper is hard to recycle at all.
 10. (perspective) Who should pay for dealing with waste: the buyer, the maker or the government?  
    **Answer:** Answers vary. A strong answer weighs who has the power to change things and who gains.. *Why:* Each view has a good reason. People and governments still disagree on how to share the duty.
 11. (write) Write a 5R plan for food packets at school. Give one step for each R.  
@@ -742,7 +742,7 @@ Kabir watched the crow go. 'I thought the bin was the end,' he said. 'I thought 
 - In Pune, waste pickers themselves own and run the SWaCH cooperative. A family can help by handing over dry waste that is clean and sorted.
 - Many Indian homes already follow the 5Rs. Cloth bags, steel tiffin carriers and refilled bottles are Reuse. Kantha quilts of Bengal and godhadi of Maharashtra are made from layers of old cloth, which is Repurpose.
 - A road near you may already hold plastic. Rajagopalan Vasudevan, a chemistry professor in Madurai, found a way to coat hot stone chips with shredded waste plastic. The chips are then mixed into road tar, and the method has spread across India since about 2002.
-- The Kagzi papermakers of Sanganer near Jaipur make handmade paper from cotton rags. The paper mill at Karur makes paper mainly from sugarcane fibre. Both start from waste fibre.
+- The Kagzi papermakers of Sanganer near Jaipur make handmade paper from cotton rags. The paper mill at Karur uses sugarcane fibre as its main source of fibre. Both start from waste fibre.
 - Chhau masks of Charida in Purulia and the papier-mâché of Kashmir are made from paper and paste. You can make masks the same way from used newspaper.
 - Scrap dealers collect aluminium cans and foil. The metal is melted into clean aluminium again, with a small part of the energy that making new aluminium would need. This is one reason that scrap dealers pay well for metal.
 
@@ -811,7 +811,7 @@ There Is No Away (sci.waste.L4): Topic-level song
 
 ## Sources
 - DeepKids philosophy: oneness, many views, no age-gating, and saying where science runs out
-- NCERT Class 4 environmental studies chapter on waste and the 5Rs
+- United States Environmental Protection Agency, 'Papermaking': a paper fibre can usually be recycled about five to seven times
 - R. Geyer, J. R. Jambeck and K. L. Law, 'Production, use, and fate of all plastics ever made', Science Advances, 2017
 - J. R. Jambeck and colleagues, 'Plastic waste inputs from land into the ocean', Science, 2015
 - R. C. Thompson and colleagues, 'Lost at sea: where is all the plastic?', Science, 2004

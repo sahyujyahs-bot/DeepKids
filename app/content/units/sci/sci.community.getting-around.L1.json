@@ -3,7 +3,7 @@
  "title": "Getting around: ways to travel, road signs and staying safe",
  "level": 1,
  "summary": {
-  "text": "A bus driver sees a small red lamp and stops a bus as heavy as three elephants. Why does a lamp have that power? In this lesson you meet the many ways people get around, from walking to boats, buses and trains. You read road signs and signals, and test how much room a moving body needs to stop. You also meet the helpers of the road and learn when to call 112.",
+  "text": "A bus driver sees a small red lamp and stops a bus as heavy as many elephants. Why does a lamp have that power? In this lesson you meet the many ways people get around, from walking to boats, buses and trains. You read road signs and signals, and test how much room a moving body needs to stop. You also meet the helpers of the road and learn when to call 112.",
   "art": "A busy Indian junction seen from above, with a walker at a zebra crossing, a cyclist, an auto, a bus, a bullock cart and a traffic police officer with one hand raised."
  },
  "intro": {
@@ -114,10 +114,10 @@
    "concept": "A moving thing cannot stop at once",
    "status": "defined",
    "definition": "A moving body keeps moving until something slows it down. The room a mover needs to stop is called the stopping distance. More speed needs more room.",
-   "description": "Walk fast and try to stop exactly on a line. Your feet go a little past the line. First your eyes or ears must tell your brain. Then your brain must tell your legs. That takes a moment. Then your legs must slow your whole body. A bus is far heavier and faster than you, so a bus needs far more room. A car going at 50 kilometres per hour needs about 25 metres to stop. That is about as long as two buses standing nose to tail. So a driver who sees you may still be unable to stop in time. This is why nobody should step into a road suddenly.",
+   "description": "Walk fast and try to stop exactly on a line. Your feet go a little past the line. First your eyes or ears must tell your brain. Then your brain must tell your legs. That takes a moment. Then your legs must slow your whole body. A bus is far heavier and faster than you, so a bus needs far more room. A car going at 50 kilometres per hour needs about 30 metres to stop on a dry road. That is about as long as two and a half buses standing nose to tail. So a driver who sees you may still be unable to stop in time. This is why nobody should step into a road suddenly.",
    "examples": [
     "On a wet road, wheels slide, and every vehicle needs even more room to stop.",
-    "A fast train needs about a kilometre to stop. That is why nobody should ever walk on railway tracks.",
+    "A fast train can need a kilometre or more to stop. That is why nobody should ever walk on railway tracks.",
     "A cyclist who brakes hard still rolls forward a few metres.",
     "A ball rolled across the floor keeps going after your hand lets go."
    ],
@@ -172,7 +172,7 @@
     },
     {
      "who": "Scientists who study light",
-     "explanation": "Air, dust and mist scatter red light less than other colours. So a red lamp can be seen from far away. This is one reason red was chosen for the most important message."
+     "explanation": "Air scatters red light a little less than other colours, so a red lamp can be seen from far away. This may be one reason red was chosen for the most important message, but nobody is sure which reasons mattered most."
     },
     {
      "who": "Railway workers of the 1800s",
@@ -202,7 +202,7 @@
    "concept": "Road signs speak in shapes, colours and pictures",
    "status": "defined",
    "definition": "A road sign is a board that gives a message to road users through its shape, its colour and a picture.",
-   "description": "A driver has about one second to read a sign. So signs use shapes and pictures in place of long words. In India, a sign in a red circle gives an order, such as a speed limit. A sign in a red triangle warns of something ahead. A blue board gives helpful news, such as a hospital nearby. The stop sign has eight sides, and that shape is called an octagon. No other sign has this shape, so drivers know the stop sign even when dust covers the word. The school-ahead sign is a red triangle with a picture of a schoolchild. The sign tells drivers to slow down, because children are near.",
+   "description": "A driver has about one second to read a sign. So signs use shapes and pictures in place of long words. In India, a sign in a red circle gives an order, such as a speed limit. A sign in a red triangle warns of something ahead. A board, often blue, gives helpful news, such as a hospital nearby. The stop sign has eight sides, and that shape is called an octagon. No other sign has this shape, so drivers know the stop sign even when dust covers the word. The school-ahead sign is a red triangle with a picture of a schoolchild. The sign tells drivers to slow down, because children are near.",
    "examples": [
     "A picture of a horn with a line through it means no horn. You see this sign near hospitals.",
     "A picture of a bump warns of a speed breaker ahead.",
@@ -211,7 +211,7 @@
    ],
    "perspectives": [
     {
-     "who": "The countries that signed the Vienna Convention on Road Signs and Signals in 1968",
+     "who": "The countries that agreed to the Vienna Convention on Road Signs and Signals of 1968",
      "explanation": "They agreed to use mostly the same shapes and colours. A lorry driver who crosses a border can then read the signs without learning a new language."
     },
     {
@@ -235,7 +235,7 @@
    ],
    "perspectives": [
     {
-     "who": "Iain Couzin and Nigel Franks, who studied army ants in Panama and wrote about them in 2003",
+     "who": "Iain Couzin and Nigel Franks, who studied army ants and wrote about them in 2003",
      "explanation": "Army ants on a busy trail form lanes. Ants going out keep to the two sides, and ants carrying food home keep to the middle. No ant gives orders. Each ant turns a little away from those she meets, and the lanes appear."
     },
     {
@@ -273,7 +273,7 @@
    "description": "A bus driver watches the road, three mirrors and about 50 passengers, for many hours a day. A conductor gives tickets, helps people find their stop, and signals to the driver when everyone is safely on. Traffic police officers stand at junctions in heat, rain and smoke, and guide the traffic with their hands. Train drivers, boat pilots and the keepers of railway gates do the same careful work. Other helpers are seldom seen. They sweep the roads, mend the signals at night and paint the white lines. People who deliver things by cycle carry much of a town's food and post.",
    "examples": [
     "M. Vasanthakumari of Kanyakumari began driving a Tamil Nadu government bus in 1993, and is widely described as one of the first women bus drivers in Asia.",
-    "Surekha Yadav of Maharashtra became a train driver in 1988, and is widely described as India's first woman to do so.",
+    "Surekha Yadav of Maharashtra became a train driver in the late 1980s, and is widely described as India's first woman to do so.",
     "A conductor's whistle or bell tells the driver when to stop and when to go.",
     "A tired driver reacts more slowly. Rest breaks for drivers are part of road safety."
    ],
@@ -304,7 +304,7 @@
    "description": "For most of history, roads were used by walkers, carts and animals. Motor cars are only about 140 years old. In the last hundred years, many cities rebuilt their roads so that motor vehicles could go fast. Footpaths became narrow, and crossings became few. Today some cities are changing roads back. The people who plan roads hold different views, and each view has good reasons.",
    "examples": [
     "In 2019, Pondy Bazaar in Chennai was rebuilt with wide footpaths and benches for walkers.",
-    "On Raahgiri Day in Gurugram, which began in 2013, some roads are closed to motor vehicles so that people can walk, cycle and play.",
+    "Raahgiri Day began in Gurugram in 2013. On those Sunday mornings some roads were closed to motor vehicles so that people could walk, cycle and play.",
     "In many places, a speed limit of 30 kilometres per hour is set near schools."
    ],
    "perspectives": [
@@ -328,7 +328,7 @@
  "agreed": [
   {
    "text": "Slower traffic saves the lives of people who walk.",
-   "evidence": "The World Health Organization has gathered crash records from many countries. A person struck by a car at 30 kilometres per hour usually lives. At 50 kilometres per hour the chance of dying is several times higher. This is why low speed limits are set near schools and markets."
+   "evidence": "Studies of crash records from several countries agree on this. A person struck by a car at 30 kilometres per hour usually lives. At 50 kilometres per hour the chance of dying is several times higher. This is why low speed limits are set near schools and markets."
   },
   {
    "text": "A helmet that fits and is strapped on greatly lowers the chance of a serious head injury in a two-wheeler crash.",
@@ -336,13 +336,13 @@
   },
   {
    "text": "Human eyes judge the speed of a vehicle coming straight towards them poorly, and children's eyes are still learning to do it.",
-   "evidence": "In 2011, John Wann and his team at Royal Holloway, University of London, tested more than 100 primary-school children. Most could not reliably tell that a vehicle was coming closer when the vehicle moved faster than about 30 kilometres per hour. Adults made the same mistake at higher speeds. This is one reason to hold a grown-up's hand, and a reason for drivers to slow down near schools."
+   "evidence": "In 2011, John Wann and his team at Royal Holloway, University of London, tested more than 100 primary-school children. Many of the children could not reliably tell that a vehicle was coming closer. This happened when it moved faster than about 30 kilometres per hour. The adults did better. This is one reason to hold a grown-up's hand, and a reason for drivers to slow down near schools."
   }
  ],
  "challenging": [
   {
    "claim": "Taking away signals, signs and kerbs can make a junction safer.",
-   "who": "Hans Monderman, a Dutch traffic engineer, who rebuilt junctions in the town of Drachten in the Netherlands from the 1980s to the 2000s",
+   "who": "Hans Monderman, a Dutch traffic engineer, who rebuilt junctions in the town of Drachten in the Netherlands around the year 2000",
    "for": "With no lamp to tell them, drivers slowed down, looked at the people around them and agreed by eye and hand. At several of his junctions, the number of crashes fell.",
    "against": "Groups of blind and partly sighted people say that they cannot agree by eye, so these junctions shut them out. Many engineers add that the idea fails on wide roads with fast or heavy traffic.",
    "status": "debated",
@@ -470,7 +470,7 @@
     "status": "settled"
    },
    {
-    "text": "A person needs about a fifth of a second to react to a simple signal. A driver often needs about one second to begin braking.",
+    "text": "A person needs about a fifth to a quarter of a second to react to a simple signal. A driver often needs about one second to begin braking.",
     "status": "settled"
    }
   ],
@@ -519,30 +519,11 @@
   ]
  },
  "playtest": {
-  "note": "Only the deep fields are written here. The main investigation needs a floor about 4 metres long, a line (a strip of cloth or chalk) and nothing else. The child walks slowly, then fast, towards the line and keeps the same pace until the grown-up says 'stop' at the moment the child's toes reach the line. The grown-up measures how far past the line the toes end, in the child's own foot-lengths, three tries at each pace. Fast walking only, no running indoors. The result (further past the line when faster) appears every time. The roots practice and the deep truth depend on this test. Routine parts, written from reading and working out on paper, not yet tried at home. Foot-lengths past the line: about 0 to 1 for slow walks and 2 to 4 for fast walks is the expected range, so a family should try it once. The ball on the towel (e2) should stop in under half the distance. The cardboard phone in the 112 practice is a pretend phone, so nobody is called by mistake.",
+  "note": "Only the deep fields are written here. The main investigation needs a floor about 4 metres long, a line (a strip of cloth or chalk) and nothing else. The child walks slowly, then fast, towards the line and keeps the same pace until the grown-up says 'stop' at the moment the child's toes reach the line. The grown-up measures how far past the line the toes end, in the child's own foot-lengths, three tries at each pace. Fast walking only, no running indoors. The result (further past the line when faster) appears every time. The roots practice and the deep truth depend on this test. Routine parts, written from reading and working out on paper, not yet tried at home. Foot-lengths past the line: about 0 to 1 for slow walks and 2 to 4 for fast walks is the expected range, so a family should try it once. The ball on the towel (e2) should stop in under half the distance. The cardboard phone in the 112 practice is a pretend phone, so nobody is called by mistake.\n\nFact check 8 Dec 2026: 21 items checked. 10 were fine (stop octagon and school-ahead triangle, walk on the right facing traffic, Sweden 1967, Couzin and Franks, Vasanthakumari, 112, Pondy Bazaar, Knight, Potts, Morgan, McCarroll, Slough, Isha and Tao verses, Vision Zero), 6 corrected or softened in wording (stopping distance now about 30 metres, train now a kilometre or more, red-light scattering, Wann study wording, Raahgiri, Monderman dates, Surekha Yadav year, reaction time), 2 softened (bus weight, Vienna wording), 0 removed, 2 still unverified (listed above).",
   "main_investigation": "The Stop Line Test: walk slowly and then fast towards a line, stop on the word 'stop', and measure how far past the line your toes end.",
   "verify": [
-   "A loaded city bus weighs about as much as three Asian elephants (about 12 to 15 tonnes).",
-   "Stopping distance of a car at 50 kilometres per hour is about 25 metres on a dry road.",
-   "A fast train needs about a kilometre to stop.",
-   "Indian guidance: where there is no footpath, walk on the right-hand side, facing oncoming traffic.",
-   "India's school-ahead sign is a red triangle with a figure of a schoolchild. The stop sign is a red octagon.",
-   "Red light is scattered least by air and mist. Early railway signal colours changed over the 1800s.",
-   "Vienna Convention on Road Signs and Signals, 1968.",
-   "Sweden changed to driving on the right on 3 September 1967.",
-   "Couzin and Franks 2003: army ant lanes, with returning ants in the middle.",
-   "The Vaisheshika idea of 'vega' as a drive that keeps a body moving.",
-   "M. Vasanthakumari (bus driver, 1993) and Surekha Yadav (train driver, 1988).",
-   "112 calls are free and work from any phone in India.",
-   "Pondy Bazaar pedestrian plaza, Chennai, 2019. Raahgiri Day, Gurugram, 2013.",
-   "WHO figures on pedestrian survival at 30 and 50 kilometres per hour, and on helmets.",
-   "Wann and colleagues 2011: more than 100 children, about 20 miles per hour.",
-   "Hans Monderman and Drachten. Sweden's Vision Zero, 1997. Motor Vehicles (Amendment) Act, 2019.",
-   "John Peake Knight 1868, William Potts 1920, Garrett Morgan 1923, June McCarroll about 1917, Slough zebra crossing 1951.",
-   "Isha Upanishad verse 1 and Tao Te Ching chapter 64 paraphrases.",
-   "Reaction times: about 0.2 seconds for a simple signal, about 1 second for a driver to begin braking.",
-   "The pedestrian crossing sign in India (a blue square with a walker on stripes, used in game card 3 and activity a3) may differ from the sign on your own roads: check IRC:67.",
-   "June McCarroll, California, painted a centre line about 1917 (some sources call her a nurse or a doctor, so the text says only 'a woman')."
+   "The pedestrian crossing sign in India is drawn here as a red-bordered warning triangle with a walker on stripes (the Indian Roads Congress code lists it as a warning sign). Check IRC:67 and the sign on your own roads.",
+   "Blue boards for helpful news such as a hospital: the code lists a hospital sign, but its colour was not confirmed from the code itself."
   ],
   "flashcard_words": [
    "transport",
@@ -1239,8 +1220,8 @@
      "caption": "2. Draw a school-ahead sign: a red triangle with a child inside."
     },
     {
-     "art": "A blue square with a white walking figure on a striped crossing.",
-     "caption": "3. Draw a zebra crossing sign: a blue square with a walker on stripes."
+     "art": "A red-bordered triangle with a small black walking figure on a striped crossing.",
+     "caption": "3. Draw a zebra crossing sign: a red triangle with a walker on stripes."
     }
    ],
    "flow": [
@@ -1256,9 +1237,9 @@
     {
      "id": "a3s2",
      "mins": 8,
-     "do": "Draw the school-ahead sign as a red triangle with a small child in black inside it. Then draw the zebra crossing sign as a blue square with a white walking figure and white stripes. Signs differ a little from place to place, so look for the ones on your own roads. Ask what each sign tells a driver.",
-     "say": "A red triangle is a warning. What do you think the school sign tells a driver? A blue board gives helpful news. What does the crossing sign tell?",
-     "kid": "Draw a red triangle with a child inside. Draw a blue square with a walker on stripes.",
+     "do": "Draw the school-ahead sign as a red triangle with a small child in black inside it. Then draw the zebra crossing sign as a red-bordered triangle with a small black walking figure and stripes. Signs differ a little from place to place, so look for the ones on your own roads. Ask what each sign tells a driver.",
+     "say": "A red triangle is a warning. What do you think the school sign tells a driver? The crossing sign is a warning triangle too. What does it tell a driver?",
+     "kid": "Draw a red triangle with a child inside. Draw a red triangle with a walker on stripes.",
      "adult": false,
      "ask": [
       {
@@ -1790,7 +1771,7 @@
      "items": [
       "Sign card 1: a red eight-sided board with the white word STOP.",
       "Sign card 2: a red triangle with a small schoolchild inside.",
-      "Sign card 3: a blue square with a white walker on white stripes.",
+      "Sign card 3: a red-bordered triangle with a black walker on stripes.",
       "Sign card 4: a traffic signal with the top red lamp lit.",
       "Sign card 5: a traffic signal with the middle amber lamp lit.",
       "Sign card 6: a traffic signal with the bottom green lamp lit.",
@@ -2235,7 +2216,7 @@
        "walkers cross here"
       ],
       [
-       "a blue board with a hospital",
+       "a board with a hospital sign",
        "a hospital is near"
       ]
      ],
@@ -2259,7 +2240,7 @@
       "A car at 50 kilometres an hour",
       "A fast train"
      ],
-     "why": "A heavier or faster thing needs more room. A fast train needs about a kilometre to stop.",
+     "why": "A heavier or faster thing needs more room. A fast train can need a kilometre or more to stop.",
      "outcome": 2
     },
     {
@@ -2327,11 +2308,11 @@
    "items": [
     {
      "t": "mcq",
-     "p": "A car needs about 25 metres to stop on a dry road. Then rain falls. How much room does it need now?",
+     "p": "A car needs about 30 metres to stop on a dry road. Then rain falls. How much room does it need now?",
      "opts": [
-      "Less than 25 metres",
-      "The same, 25 metres",
-      "More than 25 metres"
+      "Less than 30 metres",
+      "The same, 30 metres",
+      "More than 30 metres"
      ],
      "a": 2,
      "why": "On a wet road the wheels rub less on the ground and slide more, so the car takes longer to stop. That is the same thing the ball showed on the bare floor and the towel.",
@@ -2515,7 +2496,7 @@
   },
   {
    "j": "What did the bus say to the child who stepped out suddenly?",
-   "a": "'I would love to stop at once, but I need about 25 metres first!'"
+   "a": "'I would love to stop at once, but I need about 30 metres first!'"
   },
   {
    "j": "Why did the cow sit in the middle of the road?",
@@ -2590,7 +2571,7 @@
   }
  ],
  "applications": [
-  "A railway level crossing closes its gate well before a train arrives, because a fast train needs about a kilometre to stop. The gate is a rule that is built into the road, and it keeps everyone safe even if nobody sees the train.",
+  "A railway level crossing closes its gate well before a train arrives, because a fast train can need a kilometre or more to stop. The gate is a rule that is built into the road, and it keeps everyone safe even if nobody sees the train.",
   "A school zone has a low speed limit, a red triangle sign and often a speed breaker. Next time you pass one, notice how all three make a driver slow down. Then the bus has room to stop for a child who steps out.",
   "Ferries in Kochi and in the backwaters of Kerala carry people and bicycles all day. In those places the water is the road. A life jacket on a boat is a passenger's safety gear, as a seat belt is in a car.",
   "A traffic police officer at a junction in Mysuru or Chennai guides vehicles with a hand signal when the lamps do not work. Notice that drivers obey a raised hand because they have agreed to.",

@@ -167,7 +167,7 @@
     },
     {
      "who": "Food scientists",
-     "explanation": "They say the sourness slows many harmful microbes. They also say the pot and the water must be clean, and the rice should be eaten the next morning and not kept longer."
+     "explanation": "They say the sourness may slow some harmful microbes. They also say the pot and the water must be clean, and the rice should be eaten the next morning and not kept longer."
     }
    ],
    "art": "A covered steel dabba on a shelf beside a clay pot of rice soaking in water, and a pan with steam rising from it.",
@@ -321,8 +321,8 @@
    "evidence": "Vets who operate on ill street cows have taken out many kilograms of plastic bags from a single stomach. The bags came from rubbish heaps where food was thrown away inside plastic."
   },
   {
-   "text": "What people say they throw away is less than what is found in their bins.",
-   "evidence": "From 1973, William Rathje and his students in Tucson, in the United States, sorted and weighed household rubbish by hand. Families threw away more food than they had reported when asked."
+   "text": "What people say they throw away is often less than what is found in their bins.",
+   "evidence": "From 1973, William Rathje and his students in Tucson, in the United States, sorted and weighed household rubbish by hand. In many cases, what families said did not match their bins, and the bins held more wasted food than they had reported."
   }
  ],
  "challenging": [
@@ -330,7 +330,7 @@
    "claim": "A smaller plate makes people take and waste less food.",
    "who": "Brian Wansink, a food researcher in the United States, in studies from about 2005 to 2015",
    "for": "A big plate makes a helping look small, so people add more. Some later studies by other teams also found that people take more from bigger plates and bowls.",
-   "against": "Several of Brian Wansink's papers were withdrawn after other scientists found errors in the numbers. Newer tests find the effect of plate size is small, and some find none.",
+   "against": "Several of Brian Wansink's papers were withdrawn after other scientists found errors in the numbers. Newer tests find the effect of plate size is small or mixed.",
    "status": "debated",
    "context": "Many people repeat that small plates cut waste. It is here to show that a neat idea still has to pass careful testing."
   },
@@ -423,7 +423,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For a long time, people who studied food waste simply asked families how much they threw away. Most families said 'very little', and that was believable, because nobody remembers each spoonful. In 1973 William Rathje, a scientist who studied old ruins, tried something new in the city of Tucson in the United States. He and his students collected household rubbish, with permission, and sorted it by hand. They weighed the food in it. The bins held more wasted food than the same neighbourhoods had reported. People were not lying. They did not know. After that, careful counts weighed real rubbish. In 2011 Jenny Gustavsson and her team in Sweden gathered such counts from many countries for the United Nations. They estimated that about one-third of the food grown for people is lost or wasted. Later teams have counted in other ways and found other numbers, and the counting still goes on.",
+  "story": "For a long time, people who studied food waste simply asked families how much they threw away. Most families said 'very little', and that was believable, because nobody remembers each spoonful. In 1973 William Rathje, a scientist who studied old ruins, tried something new in the city of Tucson in the United States. He and his students collected household rubbish, with permission, and sorted it by hand. They weighed the food in it. The bins often held more wasted food than the same neighbourhoods had reported. People were not lying. They did not know. After that, careful counts weighed real rubbish. In 2011 Jenny Gustavsson and her team in Sweden gathered such counts from many countries for the United Nations. They estimated that about one-third of the food grown for people is lost or wasted. Later teams have counted in other ways and found other numbers, and the counting still goes on.",
   "who": "William Rathje and his students, Jenny Gustavsson and her team",
   "when": "1973 to 2011, and still going on",
   "wrong_idea": "People believed they could find out how much food is wasted by asking families. It seemed sensible, because families know their own kitchens. Weighing real rubbish showed that people throw away more than they notice."
@@ -519,25 +519,9 @@
   ]
  },
  "playtest": {
-  "note": "Only the deep fields are written here. Checked for: no family shape assumed, no shaming of homes that have little food or cook little, no child made to finish food when full, leftovers always decided and reheated by a grown-up. Every step with heat or with feeding an animal needs a grown-up. A home without a fridge is treated as normal.",
+  "note": "Only the deep fields are written here. Checked for: no family shape assumed, no shaming of homes that have little food or cook little, no child made to finish food when full, leftovers always decided and reheated by a grown-up. Every step with heat or with feeding an animal needs a grown-up. A home without a fridge is treated as normal.\n\nFact check 8 Dec 2026: 15 items checked against web sources. 12 were fine (FAO 2011 one-third, UNEP 2024 about one-fifth, rice growing time, WHO two-hour advice, foods harmful to dogs, plastic in street cows, the scriptures, langar, hara hachi bu, Wangala and Nuakhai, fullness wording, shared fridges), 3 were softened (Rathje's bins now 'often', Wansink's plate effect 'small or mixed', fermented-rice food-safety wording). 0 corrected, 0 removed, 0 still unverified.",
   "main_investigation": "The Two Helpings Test. Over four meals of the same kind (two and two), the child first takes a helping as big as their eyes want, and on the other two meals takes a small helping first, waits, and takes more only if still hungry. After each meal the family counts the spoonfuls left on the plate and records them. The child predicts first which way will leave less. Nobody is made to finish food. If nothing is left on any day, that is also a result, and the family then counts leftovers in the serving pot instead.",
-  "verify": [
-   "FAO 2011 (Gustavsson and others): about one-third of food produced for people is lost or wasted.",
-   "UNEP Food Waste Index 2024: about 19% of food available to consumers wasted in homes, shops and food service in 2022, with homes the largest share.",
-   "William Rathje's Garbage Project began in Tucson in 1973 and found more food waste in bins than households reported.",
-   "Brian Wansink's plate-size studies: several papers retracted from 2017 onward. Later reviews find small or mixed effects.",
-   "Rice takes about four months from sowing to harvest (varies from about three to six by variety). One seed can give a plant with hundreds of grains.",
-   "Cooked food left out more than about two hours in hot weather should not be saved (WHO Five Keys).",
-   "Chocolate, grapes and onions are harmful to dogs.",
-   "Vets have removed many kilograms of plastic from single street cows in India.",
-   "Taittiriya Upanishad 3.7 to 3.9: the three vows about food. Quran 7:31: eat and drink and do not waste. Thirukkural 322: sharing food and protecting many lives.",
-   "Langar begun in the time of Guru Nanak (about 500 years ago).",
-   "'Hara hachi bu' is an Okinawan saying. 'Itadakimasu' and 'mottainai' meanings.",
-   "Wangala (Garo, Meghalaya) and Nuakhai (western Odisha) are harvest festivals as described.",
-   "Fermented leftover rice names: pazhaya soru (Tamil Nadu), pazhankanji (Kerala), pakhala (Odisha), panta bhat (Bengal), poita bhat (Assam). Food-safety advice on it.",
-   "Fullness signals take 'some minutes': no exact number is given on purpose.",
-   "Shared street fridges exist in some Indian cities (no city or name is given in the text)."
-  ],
+  "verify": [],
   "flashcard_words": [
    "wasted food",
    "helper",
@@ -1889,7 +1873,7 @@
      "t": "truefalse",
      "p": "People always know exactly how much food they throw away.",
      "a": false,
-     "why": "False. When scientists weighed real rubbish, they found more food than people had said. People were not lying. They did not notice every spoon."
+     "why": "False. When scientists weighed real rubbish, they often found more food than people had said. People were not lying. They did not notice every spoon."
     },
     {
      "t": "write",
