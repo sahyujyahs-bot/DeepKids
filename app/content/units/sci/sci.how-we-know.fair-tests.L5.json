@@ -235,7 +235,7 @@
     },
     {
      "who": "Dadaji Khobragade, a farmer of Nanded village in Chandrapur district, Maharashtra, in the 1980s",
-     "explanation": "Khobragade noticed a few paddy plants in his field whose grains looked different from the rest. He saved their seeds and grew them apart for several seasons. The fine rice he bred from them, known as HMT, spread across central India. For many years his part in breeding it was little known."
+     "explanation": "Around 1983 Khobragade noticed a paddy plant in his field whose grains looked different from the rest. He saved its seeds and grew them apart for several seasons. The fine rice he bred from them, known as HMT, spread across central India. For many years his part in breeding it was little known."
     }
    ],
    "art": "A results table with one number starred and a handwritten note beside it, and in the corner a roll of chart paper with a small wiggle circled.",
@@ -273,7 +273,7 @@
     },
     {
      "who": "Prasanta Chandra Mahalanobis, who founded the Indian Statistical Institute in Kolkata in 1931",
-     "explanation": "Mahalanobis used chance to choose which fields to measure across Bengal. A small sample of fields could then stand for a whole crop. He added a second idea. Two separate teams survey overlapping samples, and then they see if their answers agree."
+     "explanation": "Mahalanobis used chance to choose which fields to measure across Bengal. A small sample of fields could then stand for a whole crop. He added a second idea. Separate teams survey sub-samples drawn from the same area, and then he compared whether their answers agreed."
     },
     {
      "who": "Farmers and gardeners with long knowledge of their own land",
@@ -318,8 +318,8 @@
    ],
    "perspectives": [
     {
-     "who": "Anna Mani, the physicist who led work on weather instruments at the India Meteorological Department from the late 1940s",
-     "explanation": "Mani held that a measurement is only as good as the instrument. She worked to have India's weather instruments made and checked to common standards. Records from two stations can be compared only if both instruments read alike."
+     "who": "Anna Mani, the physicist who worked from 1948 on weather instruments at the India Meteorological Department",
+     "explanation": "Mani worked to have India's weather instruments made in India and checked to common standards. A measurement is only as good as the instrument. Records from two stations can be compared only if both instruments read alike."
     },
     {
      "who": "Astronomers and geologists",
@@ -490,7 +490,7 @@
   {
    "claim": "Results count only if the plan was made public before the test began.",
    "who": "Supporters of pre-registration, such as the psychologist Brian Nosek and the Center for Open Science, since about 2013",
-   "for": "When plans are fixed in advance, researchers cannot quietly drop the measurements that went the wrong way. Fields that adopted the rule saw fewer surprising results that later failed to repeat.",
+   "for": "When plans are fixed in advance, researchers cannot quietly drop the measurements that went the wrong way. In one study of large heart-disease trials, most reported a benefit before plans had to be registered. Afterwards, only a few did. Other causes may play a part.",
    "against": "Many important findings began as something unplanned that a watchful person noticed. Critics say a strict rule would treat these as second-class, and would suit some sciences far better than others.",
    "status": "debated",
    "context": "Scientists today argue about how strictly a test must be planned in advance. Both sides want honest results and differ on the rule."
@@ -507,7 +507,7 @@
    "claim": "A well-trained observer has no bias, so hiding the labels is needed only for beginners.",
    "who": "Some scientists of the 1800s and early 1900s, including Wilhelm von Osten, the owner of the horse Hans",
    "for": "Trained observers do make fewer careless errors, and von Osten was an honest man who believed in his horse.",
-   "against": "A commission of experts watched Hans in 1904 and found no trick. Only a blind test showed what was happening. Later studies found the same effect in trained researchers reading X-rays and scoring animal behaviour.",
+   "against": "A commission of experts watched Hans in 1904 and found no trick. Only a blind test showed what was happening. Later studies found similar effects in trained researchers scoring animal behaviour and reading medical tests.",
    "status": "rejected",
    "context": "This older view is given here because it is still what most of us feel about ourselves."
   },
@@ -515,7 +515,7 @@
    "claim": "Graphs should carry as little decoration as possible, because every extra mark distracts from the numbers.",
    "who": "The statistician Edward Tufte, in The Visual Display of Quantitative Information, 1983",
    "for": "Plain graphs make it harder to hide a stretched scale, and the reader's eye goes to the data.",
-   "against": "Studies of memory have found that people remember decorated charts better than plain ones. Designers such as Nigel Holmes argue that a chart nobody remembers has also failed.",
+   "against": "Some studies have found that people remember decorated charts better than plain ones. Designers such as Nigel Holmes argue that a chart nobody remembers has also failed.",
    "status": "debated",
    "context": "People who draw graphs for a living disagree about how plain a graph should be."
   }
@@ -610,9 +610,9 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For most of history, a remedy was judged by stories. A sick person took it and got better, and a respected doctor wrote that it worked. This was believable, because many sick people do get better, whatever they take. In 1025 CE the Persian physician Ibn Sina set out rules for testing a medicine in his Canon of Medicine. One rule was to try it on a simple illness. Another was to see the effect many times. In 1747 James Lind, a ship's surgeon on HMS Salisbury, took twelve sailors with scurvy. He kept their food the same and gave each pair a different addition. The two who got oranges and lemons were nearly well within about six days. The British navy took until 1795 to issue lemon juice. In the 1920s Ronald Fisher showed that chance should decide which plot gets which treatment. In Kolkata from the 1930s, Prasanta Chandra Mahalanobis built methods for measuring a whole crop from a sample chosen by chance. In 1948 a British trial of the medicine streptomycin, led by Austin Bradford Hill, used chance and hidden labels together.",
+  "story": "For most of history, a remedy was judged by stories. A sick person took it and got better, and a respected doctor wrote that it worked. This was believable, because many sick people do get better, whatever they take. About 1025 CE the Persian physician Ibn Sina set out rules for testing a medicine in his Canon of Medicine. One rule was to try it on a simple illness. Another was to see the effect many times. In 1747 James Lind, a ship's surgeon on HMS Salisbury, took twelve sailors with scurvy. He kept their food the same and gave each pair a different addition. The two who got oranges and lemons did best, and one was fit for duty again after about six days. The British navy took until 1795 to issue lemon juice. In the 1920s Ronald Fisher showed that chance should decide which plot gets which treatment. In Kolkata from the 1930s, Prasanta Chandra Mahalanobis built methods for measuring a whole crop from a sample chosen by chance. In 1948 a British trial of the medicine streptomycin, led by Austin Bradford Hill, used chance and hidden labels together.",
   "who": "Ibn Sina, James Lind, Ronald Fisher, Prasanta Chandra Mahalanobis, Austin Bradford Hill",
-  "when": "1025 CE to 1948",
+  "when": "About 1025 CE to 1948",
   "wrong_idea": "People held that a treatment could be judged from single cases and from the word of respected experts. It fitted what they saw, because patients often recovered after taking a remedy. Side-by-side comparison showed that many of them would have recovered anyway."
  },
  "roots": {
@@ -631,7 +631,7 @@
   "teachings": [
    {
     "source": "Udana 6.4, in the Buddhist Pali Canon",
-    "teaching": "A king has several people who were born blind brought to an elephant. One touches the ear, one the tusk, one the leg, one the tail. Each then describes the elephant, as a winnowing basket, a ploughshare, a pillar, a broom. They quarrel, each sure the others are wrong.",
+    "teaching": "A king has several people who were born blind brought to an elephant. One touches the ear, one the tusk, one the leg, one the tuft of the tail. Each then describes the elephant, as a winnowing basket, a ploughshare, a pillar, a broom. They quarrel, each sure the others are wrong.",
     "link": "Each person's report was a true result of the part they touched. Your table of minutes and centimetres is a true result of the part you measured. The teaching and the lesson both say that a true answer to one question is not the whole animal."
    },
    {
@@ -709,27 +709,11 @@
   ]
  },
  "playtest": {
-  "note": "The deep part only. The main investigation uses paper, water, a ruler and a timer, with no flame, no chemicals and no mains electricity. Thought through for a city flat in any season: water climbs newspaper in every climate, though the final height will be lower in very dry heat because the strip dries from the top. The example heights in the cards are one plausible family's results and must be replaced by measured ones when the experiment is written. Notebook paper may hardly wet at all, which is a real result and not a failure. A later helper should add the backup: if the wet edge is hard to see, add a drop of ink or a pinch of haldi to the water. The seed bed of ten seeds per crop is taught by a card and can be an optional project, since sprouting is slow in cold weather.",
+  "note": "The deep part only. The main investigation uses paper, water, a ruler and a timer, with no flame, no chemicals and no mains electricity. Thought through for a city flat in any season: water climbs newspaper in every climate, though the final height will be lower in very dry heat because the strip dries from the top. The example heights in the cards are one plausible family's results and must be replaced by measured ones when the experiment is written. Notebook paper may hardly wet at all, which is a real result and not a failure. A later helper should add the backup: if the wet edge is hard to see, add a drop of ink or a pinch of haldi to the water. The seed bed of ten seeds per crop is taught by a card and can be an optional project, since sprouting is slow in cold weather.\n\nFact check 8 Dec 2026: 19 items checked. 9 were fine (Clever Hans, Jocelyn Bell and the 1974 Nobel wording, streptomycin blind X-ray readers, Open Science Collaboration 2015, Merian, Center for Open Science 2013, seed-testing numbers), 3 were corrected (Lind: the citrus pair did best and one was fit for duty after about six days; Khobragade: about 1983, a single plant in a Patel 3 field; Udana 6.4: the broom is the tuft of the tail), 4 were softened (Ibn Sina now 'about 1025 CE', Anna Mani's role worded from 1948 and without a claimed belief, Mahalanobis's sub-sample checking, decorated charts 'some studies'), and the pre-registration 'for' claim was replaced by the Kaplan and Irvin 2015 heart-trial finding in plain words. 0 removed. 3 depend on a home trial and stay in verify (newspaper example heights, fibre direction, haldi front).",
   "main_investigation": "The Climbing Water Test: hang strips of newspaper, 2 centimetres wide, from a pencil into 1 centimetre of water, and measure the height of the wet edge at 1, 2, 4, 6, 8 and 10 minutes, with three strips, a table drawn first and a line graph afterwards. Then compare three kinds of paper with a bar chart, and judge and improve the test.",
   "verify": [
    "The example heights for newspaper (2.0, 3.1, 4.2, 5.0, 5.6, 6.0 cm at 1, 2, 4, 6, 8, 10 minutes) and for brown paper and notebook paper: measure with real strips and replace.",
    "That strips cut along and across a newspaper page soak at different rates because of fibre direction: test it. The card says 'may'.",
-   "Ibn Sina's Canon of Medicine, completed 1025 CE, sets out rules for testing medicines, including a simple illness and repeated observation.",
-   "James Lind, 1747, HMS Salisbury: twelve sailors in six pairs, and the oranges-and-lemons pair nearly recovered in about six days. Navy issue of lemon juice from 1795.",
-   "Clever Hans: the 1904 commission found no trick, and Pfungst's report was published in 1907.",
-   "Jocelyn Bell, 1967, pulsars, and the 1974 Nobel Prize in Physics to Antony Hewish and Martin Ryle.",
-   "Dadaji Khobragade of Nanded village, Chandrapur district, and the HMT rice variety bred in the 1980s.",
-   "Anna Mani's role in standardising weather instruments at the India Meteorological Department, and the period.",
-   "P. C. Mahalanobis: Indian Statistical Institute founded 1931, and his use of overlapping samples surveyed by separate teams.",
-   "Streptomycin trial 1948: X-ray readers were not told which patients were treated.",
-   "Open Science Collaboration 2015: fewer than half of 100 studies replicated.",
-   "Maria Sibylla Merian's Suriname book, 1705, and the belief of her time that insects arose from mud.",
-   "Pre-registration and the Center for Open Science dating from about 2013.",
-   "Udana 6.4 for the blind people and the elephant, and the objects each compares the elephant to. Anguttara Nikaya 3.65. Nyaya Sutra 1.1.3. Mulamadhyamakakarika chapter 1.",
-   "Seed-testing laboratories commonly using several hundred seeds per batch.",
-   "The claim that decorated charts are remembered better than plain ones.",
-   "Seed-testing laboratories: the International Seed Testing Association rules and the number of seeds in a germination test (about 400 is commonly used); the card says 'several hundred'.",
-   "The 1974 Nobel Prize in Physics wording: Hewish for his role in the discovery of pulsars, Ryle for radio astronomy observations; Bell was not named.",
    "The haldi front may lag behind the water front on paper: try it and see; the cards tell families to choose one rule and keep it."
   ],
   "flashcard_words": [

@@ -1,0 +1,40 @@
+{
+ "unit": "sci.light.shadows.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "The Samrat Yantra at Jantar Mantar in Jaipur, finished about 1734, is a huge stone sundial, more than 20 metres tall. Its sloping wall is tilted at about 27 degrees, which is Jaipur's latitude."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "The Jantar Mantar observatory in Jaipur, finished about 1734 CE, has a huge sundial. Its gnomon is more than 20 metres tall. The shadow edge moves steadily along a scale, so the time can be read to within a few seconds."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "The Shulba Sutras, old Indian texts on measuring and building, describe fixing the east line for an altar with a cord and a circle. The stick-and-circle method of this lesson was later called the Indian circle."
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "Builders and surveyors find true east and west from a stick and a circle. The old Indian Shulba Sutras describe a cord-and-circle method like it for laying out an altar. A magnetic compass can point slightly off true north, and this method does not."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of history, an eclipse was explained by a story. In India and across Asia, a being called Rahu was said to swallow the Sun or the Moon. The idea was believable. The light was plainly being eaten from one side, and nothing else in daily life could dim the Sun. The first cracks came from people who watched ordinary shadows with care. Builders in ancient India used a cord and a circle to find true east, as the Shulba Sutras describe. They learned that shadows obey exact rules. About 350 BCE, Aristotle pointed out that the dark edge crossing the Moon is always curved, like the shadow of a ball. About 240 BCE, Eratosthenes used two midday shadows to measure that ball. In 499 CE, Aryabhata wrote plainly that the Moon covers the Sun and the Earth's shadow covers the Moon. He gave sums for the timing. In the next century Varahamihira argued against the Rahu explanation in his Brihat Samhita. The shadow idea won because it could say in advance when an eclipse would start, how deep it would be and who would see it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.1.who",
+   "value": "The Zhoubi Suanjing, a Chinese text on astronomy put together in its present form about 2,000 years ago, from older material"
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.0.who",
+   "value": "Plant scientists who study light sensing, such as the British botanist Harry Smith"
+  }
+ ]
+}

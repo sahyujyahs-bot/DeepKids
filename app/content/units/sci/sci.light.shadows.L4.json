@@ -105,7 +105,7 @@
    "definition": "Draw a circle on the ground round a stick. Mark where the shadow tip touches the circle once in the morning and once in the afternoon. The line joining the two marks runs east-west.",
    "description": "The Sun's path in the sky is the same shape on both sides of local noon. So a morning shadow and an afternoon shadow of the same length lean by the same amount, on opposite sides of north. Draw a circle on the ground with the stick at the centre. In the morning the shadow tip is outside the circle. As the shadow shrinks, the tip crosses the circle. Mark that spot. In the afternoon the growing shadow crosses the circle again. Mark that too. Join the two marks, and you have an east-west line with no compass. A line across it through the stick is north-south.",
    "examples": [
-    "The Katyayana Shulba Sutra, an old Indian text on measuring and building, describes this circle method for laying out an altar that faces true east.",
+    "The Shulba Sutras, old Indian texts on measuring and building, describe fixing the east line for an altar with a cord and a circle. The stick-and-circle method of this lesson was later called the Indian circle.",
     "A magnetic compass in India can point a little away from true north. The shadow method does not have that error.",
     "Builders of many old temples and of the pyramids of Egypt lined their walls up with north, south, east and west. They did this long before magnetic compasses were used for building."
    ],
@@ -242,7 +242,7 @@
    "definition": "A sundial is an instrument that tells the time from the position of a shadow thrown by a fixed pointer, called a gnomon.",
    "description": "The Sun appears to cross the sky at a steady 15 degrees each hour. So a shadow can serve as a clock hand. An upright stick is a poor clock, because its shadow tip crawls slowly near noon and races near sunset. Dial makers found a fix. They tilt the gnomon to point at the spot in the sky that the whole sky seems to turn round. The Pole Star sits close to that spot. The tilt equals the latitude of the town. Then the shadow moves evenly, hour after hour. A sundial shows Sun time. Clocks and sundials both measure time, though science has no agreed definition of what time is.",
    "examples": [
-    "The Samrat Yantra at Jantar Mantar in Jaipur, finished about 1734, is a stone sundial about 27 metres tall. Its sloping wall is tilted at about 27 degrees, which is Jaipur's latitude.",
+    "The Samrat Yantra at Jantar Mantar in Jaipur, finished about 1734, is a huge stone sundial, more than 20 metres tall. Its sloping wall is tilted at about 27 degrees, which is Jaipur's latitude.",
     "Its shadow moves about the width of a hand each minute, so time can be read to within a few seconds.",
     "Sawai Jai Singh the Second had five such observatories built, at Delhi, Jaipur, Ujjain, Varanasi and Mathura."
    ],
@@ -274,7 +274,7 @@
      "explanation": "The Sun is so far away that its rays are parallel. So the shadows can differ only if the ground itself curves. The difference in angle gives the size of the globe."
     },
     {
-     "who": "The Zhoubi Suanjing, a Chinese text on astronomy put together about 2,000 years ago",
+     "who": "The Zhoubi Suanjing, a Chinese text on astronomy put together in its present form about 2,000 years ago, from older material",
      "explanation": "The Earth is flat and the Sun is near. Shadows differ from place to place because each stick sees the nearby Sun from a different side. From the same kind of shadow data, the text worked out a height for the Sun."
     },
     {
@@ -369,7 +369,7 @@
    ],
    "perspectives": [
     {
-     "who": "Plant scientists who study light sensing, since Harry Smith's work in the 1970s",
+     "who": "Plant scientists who study light sensing, such as the British botanist Harry Smith",
      "explanation": "Plants measure the balance of red and far-red light with a pigment called phytochrome, and change their growth in response. Many of these scientists describe this as a built-in response and avoid the word 'decide'."
     },
     {
@@ -542,7 +542,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For most of history, an eclipse was explained by a story. In India and across Asia, a being called Rahu was said to swallow the Sun or the Moon. The idea was believable. The light was plainly being eaten from one side, and nothing else in daily life could dim the Sun. The first cracks came from people who watched ordinary shadows with care. Builders in ancient India used a stick and a circle to find true east, as the Shulba Sutras describe. They learned that shadows obey exact rules. About 350 BCE, Aristotle pointed out that the dark edge crossing the Moon is always curved, like the shadow of a ball. About 240 BCE, Eratosthenes used two midday shadows to measure that ball. In 499 CE, Aryabhata wrote plainly that the Moon covers the Sun and the Earth's shadow covers the Moon. He gave sums for the timing. In the next century Varahamihira argued against the Rahu explanation in his Brihat Samhita. The shadow idea won because it could say in advance when an eclipse would start, how deep it would be and who would see it.",
+  "story": "For most of history, an eclipse was explained by a story. In India and across Asia, a being called Rahu was said to swallow the Sun or the Moon. The idea was believable. The light was plainly being eaten from one side, and nothing else in daily life could dim the Sun. The first cracks came from people who watched ordinary shadows with care. Builders in ancient India used a cord and a circle to find true east, as the Shulba Sutras describe. They learned that shadows obey exact rules. About 350 BCE, Aristotle pointed out that the dark edge crossing the Moon is always curved, like the shadow of a ball. About 240 BCE, Eratosthenes used two midday shadows to measure that ball. In 499 CE, Aryabhata wrote plainly that the Moon covers the Sun and the Earth's shadow covers the Moon. He gave sums for the timing. In the next century Varahamihira argued against the Rahu explanation in his Brihat Samhita. The shadow idea won because it could say in advance when an eclipse would start, how deep it would be and who would see it.",
   "who": "The authors of the Shulba Sutras, Aristotle, Eratosthenes, Aryabhata, Varahamihira",
   "when": "From before 350 BCE to the 6th century CE",
   "wrong_idea": "An eclipse happens when a being swallows the Sun or the Moon. It fitted what people saw, because the light vanished from one side as if bitten. It was given up because shadow geometry could predict eclipses to the hour and the story could not."
@@ -639,25 +639,9 @@
   ]
  },
  "playtest": {
-  "note": "Every length in the cards was worked out from the angle of the light and checked for a 10 centimetre pencil and a 1 metre stick. The main investigation is done indoors with a torch, so it works in any season and in a flat with no sunny window. Outdoor shadow marking is an extra for a sunny day and must carry the line 'never look at the Sun'. No step uses mains electricity. The eclipse card says that eclipses are watched only through proper solar filters or by pinhole projection. A parent should know that the torch should be a phone torch or a small single-bulb torch, because a wide torch gives blurred shadows that are hard to measure.",
+  "note": "Every length in the cards was worked out from the angle of the light and checked for a 10 centimetre pencil and a 1 metre stick. The main investigation is done indoors with a torch, so it works in any season and in a flat with no sunny window. Outdoor shadow marking is an extra for a sunny day and must carry the line 'never look at the Sun'. No step uses mains electricity. The eclipse card says that eclipses are watched only through proper solar filters or by pinhole projection. A parent should know that the torch should be a phone torch or a small single-bulb torch, because a wide torch gives blurred shadows that are hard to measure.\n\nFact check 8 Dec 2026: 15 items checked against web sources. 11 were fine (Aryabhatiya Gola 9 and 37, zero shadow day dates, local noon times, Eratosthenes and Cleomedes, Vaisheshika and Kumarila, Varahamihira, umbra length and width, Kepler, CSIR-NPL two time zones and garden time, Tropic of Cancer, Bhopal shadow), 1 was corrected (Samrat Yantra height: sources give about 22 to 27 metres, so the text now says more than 20 metres; the 1734, 27 degree and five-observatory details stand), 3 were softened (Katyayana named for the cord-and-circle east line now 'the Shulba Sutras', Zhoubi Suanjing date now 'in its present form, from older material', Harry Smith's 1970s date removed). 0 removed, 0 still unverified.",
   "main_investigation": "Low Torch, High Torch: the Pencil Shadow Test. A 10 centimetre pencil stands in a lump of atta dough on white paper in a dim room. A phone torch is held at arm's length at five heights, set with a paper quarter-circle marked at 15, 30, 45, 60 and 75 degrees. The child predicts, then measures the shadow each time, three tries each. A second part moves a paper cut-out between the torch and a wall and measures the shadow's size at three distances. The last part is Shadow Detective: one person traces a shadow with the torch hidden from the other, who must work out the torch's side and height from the tracing alone.",
-  "verify": [
-   "Aryabhatiya Gola verse 9 (boat comparison) and Gola verse 37 (Moon covers the Sun, Earth's shadow covers the Moon): check verse numbers against Clark's translation.",
-   "Katyayana Shulba Sutra describes the gnomon and circle method for the east-west line: check the text and wording.",
-   "Zero shadow day dates: Bengaluru and Chennai close to 24 April and 18 August, Mumbai about mid-May and late July.",
-   "Local noon by the clock: Dibrugarh about 11:10 and Dwarka about 12:55 on average, Chennai within about 20 minutes of 12:00.",
-   "Samrat Yantra, Jaipur: about 27 metres tall, finished about 1734, tilted at about 27 degrees, read to within a few seconds, and Jai Singh's five observatories.",
-   "Zhoubi Suanjing: flat Earth with a near Sun, and a height for the Sun worked out from shadow lengths. Check the date of compilation.",
-   "Eratosthenes: about 240 BCE, about 7 degrees or one-fiftieth of a circle, 250,000 stadia, reported by Cleomedes.",
-   "Vaisheshika view of darkness as absence, and the Bhatta Mimamsa view of darkness as a substance, with Kumarila's date.",
-   "Varahamihira's Brihat Samhita argues against the Rahu explanation of eclipses.",
-   "Earth's umbra about 14 lakh kilometres long and about 9,000 kilometres wide at the Moon's distance.",
-   "Kepler space telescope: more than 2,600 confirmed planets by the transit method.",
-   "CSIR National Physical Laboratory proposal for two Indian time zones, 2018, and 'garden time' in Assam tea gardens.",
-   "Tropic of Cancer passes through eight Indian states.",
-   "Bhopal midday shadow of about 18 centimetres for a 1 metre stick on Bengaluru's zero shadow day.",
-   "Harry Smith's work on red and far-red light sensing in plants in the 1970s."
-  ],
+  "verify": [],
   "flashcard_words": [
    "shadow",
    "light source",
@@ -2688,8 +2672,8 @@
  ],
  "applications": [
   "Window ledges (chajja) and stone screens with holes (jaali) in old houses in Rajasthan, Gujarat and Tamil Nadu are designed from the Sun's height. A deep ledge shades the wall in the hot months and lets the winter Sun in. Look at one near you and ask how deep it is compared with the window.",
-  "The Jantar Mantar observatory in Jaipur, finished about 1734 CE, has a huge sundial. Its gnomon is about 27 metres tall. The shadow edge moves steadily along a scale, so the time can be read to within a few seconds.",
-  "Builders and surveyors find true east and west from a stick and a circle. The old Indian Shulba Sutras describe this method for laying out an altar. A magnetic compass can point slightly off true north, and this method does not.",
+  "The Jantar Mantar observatory in Jaipur, finished about 1734 CE, has a huge sundial. Its gnomon is more than 20 metres tall. The shadow edge moves steadily along a scale, so the time can be read to within a few seconds.",
+  "Builders and surveyors find true east and west from a stick and a circle. The old Indian Shulba Sutras describe a cord-and-circle method like it for laying out an altar. A magnetic compass can point slightly off true north, and this method does not.",
   "Solar panel installers space rows of panels so that no row shades the next, even in December when shadows are longest. They use the shadow length rule with the Sun's lowest midday height at the place.",
   "A forest officer or a surveyor can find the height of a tall tree with a stick and a tape. They compare two shadows at one moment and never need to climb.",
   "A photographer or a film maker picks the early morning or late evening for long, soft shadows, and noon for short, hard shadows. They also check that all the shadows in an edited picture point the same way.",

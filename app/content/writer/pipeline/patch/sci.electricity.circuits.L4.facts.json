@@ -1,0 +1,57 @@
+{
+ "unit": "sci.electricity.circuits.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "When the loop is complete, the cell's push sets the electrons moving, all round the loop at once. Current is the measure of how much charge goes past any one point each second. In a torch bulb it is about 0.3 amps. That is a huge number of electrons each second, more than a million million million. Here is a surprise. In the copper wires of a torch, each electron drifts slowly, less than a millimetre in a second. Yet the bulb lights the moment you close the loop. The wire is already full of electrons from end to end. When the cell pushes, they all start to shuffle together, like a full pipe of water when the tap is opened."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "A filament glows because the current heats it. On one cell, a 2.5 volt torch bulb carries a small current and its filament usually glows dull orange. On two cells the current is larger, the filament gets hotter than 2,000 degrees Celsius, and the light is bright and white. On three cells, the current is larger still. The filament gets hotter than it was built for. It is made of a metal called tungsten, which melts at about 3,400 degrees. Somewhere along its length a thin spot gets there first, melts, and breaks the loop. The bulb flashes and goes dark for good. So look at the metal base of a bulb before you use it. The voltage stamped there is the push it was made for."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "Put three bulbs in a row on one cell. Usually none of them glows in a lit room. It looks as if the circuit is broken. It is not. A current is going round, less than what one bulb alone would carry. Each filament warms a little, well below the temperature at which it would glow. You can prove the loop is complete. Leave everything joined and add a second and a third cell in the row. The same three bulbs now light. So 'the bulb is dark' and 'no current flows' are different statements. A bulb is a rough detector. Scientists use meters, which respond to currents thousands of times too small to light a bulb."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.1.who",
+   "value": "Physics teachers who use the rope loop model"
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.claim",
+   "value": "Clay jars from about 1,500 to 2,000 years ago, found near Baghdad, were batteries."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "Each jar held a copper tube with an iron rod inside. Copies filled with vinegar or grape juice give between about half a volt and 2 volts."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "No wires, and no objects that had been worked by electricity, were found with them. Similar jars from the region held rolled papyrus or other soft material. Most archaeologists think these were storage jars."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Until about 1800, the only electricity people could make came from rubbing things, and it was gone in one spark. In the 1780s in Bologna, Luigi Galvani and Lucia Galeazzi Galvani saw a dead frog's leg kick when two metals touched the leg. Luigi Galvani believed the electricity was stored in the animal. It was a fair conclusion, because electric fish were already known to give shocks. Alessandro Volta doubted it. He thought the two metals did the pushing. In 1800 he stacked discs of zinc and silver or copper with brine-soaked card between each pair. The stack gave a steady current, and a taller stack gave a stronger one. That was the first battery, and the first proof that cells in a row add up. In 1827 Georg Ohm measured how current depends on the push and on the wire. In 1845 Gustav Kirchhoff showed that current is the same all round a single loop and that the pushes round it must balance. With those rules, people could design a circuit on paper before building it."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0.text",
+   "value": "Every living cell keeps a voltage across its outer skin, and nerve signals are brief changes in it. Alan Hodgkin and Andrew Huxley first measured it from inside a nerve fibre in 1939."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4.why",
+   "value": "False. A 3.8 V bulb is made for a bigger push. On one cell it usually glows very faintly or not at all."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

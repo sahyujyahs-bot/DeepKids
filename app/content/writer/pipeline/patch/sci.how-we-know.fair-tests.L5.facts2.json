@@ -1,0 +1,10 @@
+{
+ "unit": "sci.how-we-know.fair-tests.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "When plans are fixed in advance, researchers cannot quietly drop the measurements that went the wrong way. In one study of large heart-disease trials, most reported a benefit before plans had to be registered. Afterwards, only a few did. Other causes may play a part."
+  }
+ ]
+}
