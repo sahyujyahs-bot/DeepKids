@@ -1,0 +1,65 @@
+{
+ "unit": "sci.food.junk-food.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "open_questions.4.why_open",
+   "value": "Tests on mice suggest that some emulsifiers upset the microbes of the gut and may harm its protective lining, though the mice were given large amounts. Human studies are few and small, and the amounts people actually eat are hard to measure."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "The Upanishad says 'annam na nindyat': do not speak ill of food. Let that be your rule. It goes on to say that breath is food and the body is the one who eats it, and that each rests in the other."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "In the 1950s and 1960s heart disease was rising in rich countries. Ancel Keys, an American scientist, compared seven countries and blamed saturated fat, the kind in butter and fatty meat. John Yudkin, a British scientist, compared sugar intake and blamed sugar. In 1972 he set out his case in a book. Keys's view won, Yudkin was pushed aside, and for thirty years people were told to cut fat. Many low-fat products were then made tasty with extra sugar. In 2016 Cristin Kearns, a dentist turned researcher, found old letters in a library. They showed that in 1967 a sugar industry group had paid Harvard scientists for a review. The review played down sugar and pointed at fat. The payment was not mentioned in the review."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.6.q",
+   "value": "For thirty years people were told to fear fat, partly because one side of an argument was quietly paid for. How can an ordinary family know which food advice to trust?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "A sweet drink has no fibre and needs no chewing, so its sugar reaches the blood within minutes. The body answers by moving the sugar out of the blood and into cells. After a large, fast rise, the level can dip, and some people feel tired or hungry again an hour or two later. Foods with fibre, protein or fat, like sundal or a banana with groundnuts, raise blood sugar more slowly and for longer. Now for a surprise. Many grown-ups hold that sugar makes children wild. In 1995 Mark Wolraich and colleagues gathered 23 careful tests in which neither children nor parents knew who had been given sugar. Sugar made no difference to behaviour."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of the 1900s, nutrition science worked on one idea: a food is the sum of its nutrients. If two meals had the same sugar, fat, salt, fibre and energy, they were taken to be the same for the body. It was a reasonable idea. It had explained scurvy, rickets and other illnesses of shortage, each cured by one missing nutrient. In 2009 Carlos Monteiro in São Paulo looked at what Brazilian families bought over thirty years. Sugar, salt and oil bought for the kitchen had fallen, yet weight and illness had risen, along with purchases of ready-made products. He proposed that how a food is made matters in itself. Many scientists doubted him. One was Kevin Hall, a physicist turned nutrition researcher in the United States. In 2019 Hall ran a strict trial to test the idea, and doubted he would find any difference. Twenty people lived in his research centre and ate ultra-processed meals for two weeks and unprocessed meals for two weeks, matched nutrient for nutrient. On the processed meals they ate roughly 500 kilocalories more each day and gained weight. Hall reported the result against his own expectation. Why it happens is still not known."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "In 2016 Chile began restricting cartoon characters on packs of foods high in sugar, salt or fat, and adverts for them aimed at children."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "If junk food is partly a matter of design and selling, then choosing well is harder for one family acting alone. So some governments act on the food instead. In 2014 Mexico put a tax of one peso on each litre of sugary drink. Purchases fell by about 6 percent in the first year and further in the second, most of all in poorer homes. In 2016 Kerala announced a 'fat tax' of 14.5 percent on burgers, pizzas and similar foods sold in branded restaurants. India's school rules keep HFSS foods away from school gates. Others object that such rules treat grown-ups like children and cost poor families the most."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.examples.1",
+   "value": "India taxes sweet fizzy drinks at the highest rate of its goods and services tax, which is 40 percent since September 2025."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Few shoppers turn a packet over. So many countries now want a sign on the front. Which sign is the argument. In 2016 Chile began printing black eight-sided warning signs, 'high in sugar', 'high in salt', on every packet over the limit. Studies in the following years found that families bought fewer sugary drinks, by about a quarter. India has been debating its own label since about 2022. FSSAI proposed a rating of half a star to five stars. Many doctors and consumer groups in India asked for warning signs like Chile's. The matter reached the Supreme Court, which in 2026 told FSSAI to bring in warning labels on the front of packets."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.1.who",
+   "value": "Critics such as the late Michael Gibney, a nutrition scientist in Ireland"
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.1.explanation",
+   "value": "Tinbergen and his team found that a gull will leave her own egg to sit on a far larger painted dummy. A sign that once guided the bird well can be exaggerated until the sign misleads her. Many scientists see heavily designed food as the same trick played on our own old liking for sweet, salt and fat."
+  }
+ ]
+}

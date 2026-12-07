@@ -1,0 +1,75 @@
+{
+ "unit": "sci.health.how-diseases-spread.L2",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "Look at the smallest mark on your ruler, one millimetre. Several hundred bacteria, up to about a thousand, could lie side by side across that mark. Bacteria are one kind of microbe. Viruses are another kind, and they are many times smaller still. Some fungi are microbes too. Fungi are the relatives of yeast and mushrooms. Microbes live on your skin, in soil, in water and in the air. You have never seen one with your bare eyes, yet they are around you all the time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.0",
+   "value": "A pinch of garden soil can hold many millions of bacteria."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Bacteria turn milk into curd. Bacteria and yeast make idli batter rise overnight. Bacteria in your gut help to break down your food. Microbes on your skin leave less room for harmful newcomers. Microbes in the soil turn fallen leaves back into soil. Your body carries about as many bacteria as the cells that are the body's own. Out of the millions of kinds of microbes, only about 1,400 kinds of microbes and tiny worms are known to make people ill. So the word 'germ' fits only a few of them."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.0.q",
+   "value": "You carry roughly as many bacteria as cells of your own. So when you say 'me', who is included?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "A person with a cold coughs into a palm. The palm opens a door. The next person opens the same door, and later rubs an eye or touches their nose. The germs have crossed without any sneeze. In one study, students touched their own faces about 23 times an hour and hardly noticed. Some germs stay alive on a hard thing for hours. Some skin troubles travel by contact too. One kind of itchy round patch on the skin is caused by a fungus, and passes on shared towels, combs and caps. So each person keeps their own towel and comb."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "A child catches about six to eight colds in a year, and a grown-up about two to four. Germs cannot be seen. A person can sometimes pass on a cold before feeling ill at all. So nobody can know the moment a germ arrives or leaves. Germs do not choose people by their family, their religion, their language or their money. A person who is ill is not dirty and has done nothing wrong. When you are ill, resting at home helps your body, and the germ's journey ends at your door. An ill friend is still your friend. Send a drawing, wave from the gate and share your notes."
+  },
+  {
+   "op": "set",
+   "path": "story.text.12",
+   "value": "'I have looked for twenty years,' said Shyla chechi, 'and I have never found a ring to blame. Tara did not make this cold. She did not ask for the germs. On Monday she did not even know they were in her nose, because a cold can sometimes travel before the first sneeze.'"
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A made-up story set in Thiruvananthapuram, Kerala. The people are imagined. What is real: ASHA health workers visit homes in every ward, a person can sometimes pass on a cold before the first sneeze, and colds have passed from person to person for a very long time."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.6.a",
+   "value": "A cold passes along a long chain of people, and nobody can see a germ or know when a germ arrives. A person can sometimes pass on a cold before feeling ill."
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.why",
+   "value": "A microbe is hundreds of times smaller than a pencil mark. We need a microscope. Germs do not hide, and they live in many places besides people."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.0.who",
+   "value": "Ronald Ross, working in Secunderabad in 1897, with Husein Khan, the patient who agreed to be bitten, and Ross's Indian helpers"
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.0.explanation",
+   "value": "Ross found the germ of a common fever inside the stomach of a mosquito who had bitten an ill man. This showed that a mosquito can carry an illness between people. Husein Khan was the ill man who agreed to be bitten. The part played by Husein Khan and by Ross's helpers is often left out of the story."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "In 2007 Rod Escombe and his team measured the air in hospital rooms in Lima, Peru. Old rooms with high ceilings and large open windows changed their air far more often than modern rooms with machines for moving air. They worked out that the risk of catching an illness through the air was lower in the open rooms."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For more than two thousand years, most healers in Europe, and many in other lands, held that illness came from bad air rising from rotting things. The idea fitted what people saw, because smelly, crowded places really did have more illness. Some had other ideas. The Sushruta Samhita of ancient India lists illnesses that pass between people who touch, share a bed or eat together. But nobody could see what was passing. In the 1670s Antonie van Leeuwenhoek was a cloth merchant in Delft in the Netherlands. He made tiny lenses. With them he saw living 'little animals' in pond water and in scrapings from his own teeth. Nobody linked them to illness yet. In 1847, in Vienna, the doctor Ignaz Semmelweis showed that far fewer mothers died when doctors washed their hands before helping at a birth. Most doctors of his time did not accept this. From the 1860s to the 1880s, Louis Pasteur in France and Robert Koch in Germany proved that particular microbes cause particular illnesses. In Koch's laboratory, Fanny Hesse, whose husband Walther worked there, is said to have suggested growing microbes on agar jelly, which she used in her kitchen. Laboratories still use agar today."
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "unit": "sci.food.where-food-comes-from.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "Wild rice and wild wheat drop their ripe grains on the ground. That suits the plant, because the seeds scatter. It does not suit a person who wants to gather grain. Now and then a plant is born whose grains stay on the stalk. Early farmers harvested these plants more easily and sowed their seed again. After many hundreds of harvests, most plants in the field held their grain. People began growing wheat in West Asia about 10,000 years ago. People were growing rice in China about 9,000 years ago. People in West Africa separately domesticated another kind of rice about 2,000 to 3,000 years ago."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.0",
+   "value": "At Mehrgarh, in present-day Pakistan, people grew barley and some wheat long before the Indus cities. The first diggers dated this to about 7000 BCE, and newer tests on teeth give a later date, so the age is still debated."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "After transplanting, each seedling grows side shoots called tillers. Each tiller can carry one head of grain, and one head often holds 100 to 200 grains. So a single seed may give back a few hundred seeds. This takes months of daily attention. The farmer keeps the right depth of water in the field. Workers pull out other plants that crowd the rice. Someone watches for insects, fungi, rats and birds who also want the crop. If the rain fails or comes at the wrong time, the work of the whole season can be lost."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.2",
+   "value": "In Tamil Nadu, homes once stored paddy in tall bins called kudhir. In Kerala, a wooden grain store built into the house is called a pathayam."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.0.who",
+   "value": "Tiruvalluvar, in the Tirukkural, kural 1033, written in Tamil more than 1,500 years ago"
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "A small water fern called azolla, grown in paddy fields in India, China and Vietnam, shelters bacteria who feed the crop with nitrogen."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.1.who",
+   "value": "Guru Nanak, to whom the Sikh tradition credits the start of the langar in Punjab, over 500 years ago"
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.2.who",
+   "value": "Researchers of farming such as the anthropologist Glenn Davis Stone"
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.1",
+   "value": "Airtight grain bags were first made in West Africa to keep cowpeas safe from insects, and have since been used for grain in India and other countries."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Kinds of Asian rice can be crossed to give seed that grows, and their DNA has been read and compared. In 2018 an international team published the DNA of about 3,000 kinds of rice gathered from many countries. They found that all of them are branches of one species, Oryza sativa."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "Peter Civáň and Terence Brown argued in 2015 that the DNA fits three separate beginnings, one of them in India. Rakesh Tewari and other Indian archaeologists have found very old charred rice at Lahuradewa in Uttar Pradesh, though others question whether it was farmed rice. Dorian Fuller thinks people in the Ganga plain were already tending local rice. Later it mixed with farmed rice from China."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "This food is a gift of the earth, the sky, numerous living beings, and much hard and loving work."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

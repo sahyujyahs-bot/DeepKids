@@ -54,8 +54,8 @@
 ### Germs are living beings too small to see · *defined*
 **Definition:** A microbe is a living being too small to see without a microscope. 'Germ' is the everyday word for a microbe who can make us ill.
 
-Look at the smallest mark on your ruler, one millimetre. About a thousand bacteria could lie side by side across that mark. Bacteria are one kind of microbe. Viruses are another kind, and they are many times smaller still. Some fungi are microbes too. Fungi are the relatives of yeast and mushrooms. Microbes live on your skin, in soil, in water and in the air. You have never seen one with your bare eyes, yet they are around you all the time.
-- e.g. A pinch of garden soil can hold about as many bacteria as there are people in India.
+Look at the smallest mark on your ruler, one millimetre. Several hundred bacteria, up to about a thousand, could lie side by side across that mark. Bacteria are one kind of microbe. Viruses are another kind, and they are many times smaller still. Some fungi are microbes too. Fungi are the relatives of yeast and mushrooms. Microbes live on your skin, in soil, in water and in the air. You have never seen one with your bare eyes, yet they are around you all the time.
+- e.g. A pinch of garden soil can hold many millions of bacteria.
 - e.g. A microscope is a tool with lenses that makes tiny things look hundreds of times bigger.
 - e.g. The yeast that makes bread and bhatura rise is a microbe.
 - **Jain teachers, in the Acharanga Sutra, more than two thousand years ago:** Earth, water and air are full of countless lives too small for the eye to see. A careful person moves gently so as not to harm them. This was taught long before any microscope was made.
@@ -63,7 +63,7 @@ Look at the smallest mark on your ruler, one millimetre. About a thousand bacter
 ### Most microbes do us no harm, and many help us · *defined*
 **Definition:** Only a small share of all the kinds of microbes can make people ill. Most kinds live beside us without harm, and some do work that we need.
 
-Bacteria turn milk into curd. Bacteria and yeast make idli batter rise overnight. Bacteria in your gut help to break down your food. Microbes on your skin leave less room for harmful newcomers. Microbes in the soil turn fallen leaves back into soil. Your body carries about as many bacteria as the cells that are the body's own. Out of the millions of kinds of microbes, fewer than about 1,500 kinds are known to make people ill. So the word 'germ' fits only a few of them.
+Bacteria turn milk into curd. Bacteria and yeast make idli batter rise overnight. Bacteria in your gut help to break down your food. Microbes on your skin leave less room for harmful newcomers. Microbes in the soil turn fallen leaves back into soil. Your body carries about as many bacteria as the cells that are the body's own. Out of the millions of kinds of microbes, only about 1,400 kinds of microbes and tiny worms are known to make people ill. So the word 'germ' fits only a few of them.
 - e.g. A spoon of old curd stirred into milk carries the bacteria who make the next day's curd.
 - e.g. Dosa batter smells sour because bacteria in the batter have made a mild acid.
 - e.g. A compost heap turns kitchen peels into dark soil through the work of microbes.
@@ -96,7 +96,7 @@ One sneeze sprays out many thousands of droplets. The big ones fall to the groun
 ### Path two: hands and things · *defined*
 **Definition:** Germs spread by contact when skin, or a thing that carries germs, touches another person.
 
-A person with a cold coughs into a palm. The palm opens a door. The next person opens the same door, and later rubs an eye or touches their nose. The germs have crossed without any sneeze. People touch their own faces about 20 times an hour and do not notice. Some germs stay alive on a hard thing for hours. Some skin troubles travel by contact too. One kind of itchy round patch on the skin is caused by a fungus, and passes on shared towels, combs and caps. So each person keeps their own towel and comb.
+A person with a cold coughs into a palm. The palm opens a door. The next person opens the same door, and later rubs an eye or touches their nose. The germs have crossed without any sneeze. In one study, students touched their own faces about 23 times an hour and hardly noticed. Some germs stay alive on a hard thing for hours. Some skin troubles travel by contact too. One kind of itchy round patch on the skin is caused by a fungus, and passes on shared towels, combs and caps. So each person keeps their own towel and comb.
 - e.g. Door handles, taps, switches, phones and shared pencils are touched by many hands.
 - e.g. Head lice are tiny insects and not germs. They walk from head to head and ride on shared combs. Lice live in clean hair as happily as in any other.
 - e.g. A cut that is washed and covered keeps new germs out and keeps the germs already there in.
@@ -116,7 +116,7 @@ A housefly feeds on rubbish, on poo and on our food alike. Germs stick to the fl
 - e.g. A plate or a mesh cover over food keeps a fly's feet off the food.
 - e.g. The young of flies, called maggots, clean up dead plants and animals.
 - e.g. Flies and mosquitoes are food for geckos, frogs, spiders, dragonflies and many birds.
-- **Ronald Ross, working in Secunderabad in 1897, with Indian helpers such as Husein Khan and later Kishori Mohan Bandyopadhyay:** Ross found the germ of a common fever inside the stomach of a mosquito who had bitten an ill man. This showed that a mosquito can carry an illness between people. Husein Khan was the man who agreed to be bitten. The helpers' part is often left out of the story.
+- **Ronald Ross, working in Secunderabad in 1897, with Husein Khan, the patient who agreed to be bitten, and Ross's Indian helpers:** Ross found the germ of a common fever inside the stomach of a mosquito who had bitten an ill man. This showed that a mosquito can carry an illness between people. Husein Khan was the ill man who agreed to be bitten. The part played by Husein Khan and by Ross's helpers is often left out of the story.
 - **Scientists who study the web of living beings:** Flies and mosquitoes are part of how a place lives. They clean up waste, carry pollen to some flowers and feed many other animals. The aim is to keep them away from our food and skin, and not to end them.
 ### Washing hands with soap breaks the hand path · *defined*
 **Definition:** Washing with soap and running water removes most germs from the hands.
@@ -137,7 +137,7 @@ When you feel a cough or a sneeze coming, turn your head away from people and fo
 ### Nobody is to blame for being ill, and resting at home helps everyone · *defined*
 **Definition:** Nobody chooses to catch a germ. Catching one is never a fault.
 
-A child catches about six to eight colds in a year, and a grown-up about two to four. Germs cannot be seen. A person can pass on a cold a day before feeling ill at all. So nobody can know the moment a germ arrives or leaves. Germs do not choose people by their family, their religion, their language or their money. A person who is ill is not dirty and has done nothing wrong. When you are ill, resting at home helps your body, and the germ's journey ends at your door. An ill friend is still your friend. Send a drawing, wave from the gate and share your notes.
+A child catches about six to eight colds in a year, and a grown-up about two to four. Germs cannot be seen. A person can sometimes pass on a cold before feeling ill at all. So nobody can know the moment a germ arrives or leaves. Germs do not choose people by their family, their religion, their language or their money. A person who is ill is not dirty and has done nothing wrong. When you are ill, resting at home helps your body, and the germ's journey ends at your door. An ill friend is still your friend. Send a drawing, wave from the gate and share your notes.
 - e.g. Teasing or avoiding a child after they come back from an illness hurts, and has no use. A person who is well again spreads nothing.
 - e.g. Families with little clean water or space fall ill more often. The cause is the water and the crowding, and never the people.
 - e.g. Many times in history, people blamed strangers or one community for an illness. Each time the blame was wrong, and cruel.
@@ -150,7 +150,7 @@ After your body has fought a germ, some defender cells remember that germ for ye
 - e.g. One illness that once harmed people in every country has been ended across the whole world by vaccines. It was declared gone in 1980.
 - e.g. The word 'vaccine' comes from 'vacca', the Latin word for a cow, because an early vaccine came from a mild illness of cows.
 - e.g. A sore arm or a mild fever for a day after a vaccine is the body doing its learning.
-- **Healers of India, China, Africa and Turkey, long before 1700:** They protected people by scratching a tiny amount of matter from a mild case of an illness into the skin of a healthy person. In Bengal, travelling healers did this work. In 1721 an enslaved African man named Onesimus taught the method in Boston. Lady Mary Wortley Montagu learnt it from women in Turkey and carried it to England.
+- **Healers in China, Turkey, Africa and India, over many generations:** They protected people by scratching a tiny amount of matter from a mild case of an illness into the skin of a healthy person. In Bengal, healers called tikadars are reported to have done this work. In Boston, an enslaved African man named Onesimus told Cotton Mather about the method around 1706, and it was used in the smallpox outbreak of 1721. Lady Mary Wortley Montagu learnt it from women in Turkey and carried it to England.
 - **Edward Jenner, an English doctor, in 1796:** He used matter from a mild illness of cows, which was much safer than the older way. Vaccines today grew from this step.
 - **People who feel unsure about vaccines:** Some people worry about harm from a vaccine. Doctors answer that mild effects are common, that serious harm is very rare and is watched for, and that the illnesses are far more dangerous. Honest questions deserve honest answers.
 ### Who helps when we are ill · *defined*
@@ -176,10 +176,10 @@ A bacterium is a whole cell. A bacterium takes in food, grows and splits into tw
 ## Mostly agreed
 - Handwashing with soap sharply lowers tummy and chest illness in children. *How we know:* In 2002 and 2003 Stephen Luby and his team worked with nine hundred households in crowded neighbourhoods of Karachi in Pakistan. Some neighbourhoods were given soap and shown when to wash. Others carried on as before. Children in the soap neighbourhoods had about half as many bouts of loose motions and of chest infection. The results were published in 2005.
 - A sneeze is a cloud, and its smallest droplets travel much further than was once thought. *How we know:* In 2014 Lydia Bourouiba and her team at the Massachusetts Institute of Technology filmed sneezes and coughs with very fast cameras. The films showed a puff of moist air. The puff carried small droplets several metres across a room and up towards the ceiling.
-- Opening windows and doors clears germs from a room's air very well. *How we know:* In 2007 Rod Escombe and his team measured the air in hospital rooms in Lima, Peru. Old rooms with high ceilings and large open windows changed their air far more often than modern rooms with machines for moving air. They worked out that the risk of catching an illness through the air was much lower in the open rooms.
+- Opening windows and doors clears germs from a room's air very well. *How we know:* In 2007 Rod Escombe and his team measured the air in hospital rooms in Lima, Peru. Old rooms with high ceilings and large open windows changed their air far more often than modern rooms with machines for moving air. They worked out that the risk of catching an illness through the air was lower in the open rooms.
 
 ## How we found out
-**The authors of the Sushruta Samhita, Antonie van Leeuwenhoek, Ignaz Semmelweis, Louis Pasteur, Robert Koch, Fanny Hesse, Ancient India to the 1880s.** For more than two thousand years, most healers in Europe, and many in other lands, held that illness came from bad air rising from rotting things. The idea fitted what people saw, because smelly, crowded places really did have more illness. Some had other ideas. The Sushruta Samhita of ancient India lists illnesses that pass between people who touch, share a bed or eat together. But nobody could see what was passing. In the 1670s Antonie van Leeuwenhoek was a cloth merchant in Delft in the Netherlands. He made tiny lenses. With them he saw living 'little animals' in pond water and in scrapings from his own teeth. Nobody linked them to illness yet. In 1847, in Vienna, the doctor Ignaz Semmelweis showed that far fewer mothers died when doctors washed their hands before helping at a birth. Most doctors of his time did not accept this. From the 1860s to the 1880s, Louis Pasteur in France and Robert Koch in Germany proved that particular microbes cause particular illnesses. In Koch's laboratory, Fanny Hesse suggested growing microbes on agar jelly, which she used in her kitchen. Laboratories still use agar today.  
+**The authors of the Sushruta Samhita, Antonie van Leeuwenhoek, Ignaz Semmelweis, Louis Pasteur, Robert Koch, Fanny Hesse, Ancient India to the 1880s.** For more than two thousand years, most healers in Europe, and many in other lands, held that illness came from bad air rising from rotting things. The idea fitted what people saw, because smelly, crowded places really did have more illness. Some had other ideas. The Sushruta Samhita of ancient India lists illnesses that pass between people who touch, share a bed or eat together. But nobody could see what was passing. In the 1670s Antonie van Leeuwenhoek was a cloth merchant in Delft in the Netherlands. He made tiny lenses. With them he saw living 'little animals' in pond water and in scrapings from his own teeth. Nobody linked them to illness yet. In 1847, in Vienna, the doctor Ignaz Semmelweis showed that far fewer mothers died when doctors washed their hands before helping at a birth. Most doctors of his time did not accept this. From the 1860s to the 1880s, Louis Pasteur in France and Robert Koch in Germany proved that particular microbes cause particular illnesses. In Koch's laboratory, Fanny Hesse, whose husband Walther worked there, is said to have suggested growing microbes on agar jelly, which she used in her kitchen. Laboratories still use agar today.  
 *What people believed before:* Illness comes from the smell of rotting things.
 
 ## Challenging perspectives
@@ -218,7 +218,7 @@ The Powder Chain Test shows that what is on one hand soon reaches places that th
 - Ask: Which is the truer picture of you: one separate body, or a meeting place?
 
 ## Deep and big questions
-- *deep:* You carry about as many bacteria as cells of your own. So when you say 'me', who is included? (hint: Think about what would happen to you if every one of those bacteria left.)
+- *deep:* You carry roughly as many bacteria as cells of your own. So when you say 'me', who is included? (hint: Think about what would happen to you if every one of those bacteria left.)
 - *deep:* A cold virus makes you sneeze, and the sneeze carries the virus onwards. Whose sneeze is it? (hint: Ask what the sneeze does for your body. Then ask what the same sneeze does for the virus.)
 - *deep:* Nobody has ever seen a germ with bare eyes. How can we be sure of something we cannot see? (hint: Think of other things you are sure about and have never seen, such as air, or the far side of the Moon.)
 - *big:* When a cold passes through a whole class, is anyone to blame? What would a person have to know and choose in order to be blamed? (hint: Think about whether the first child knew, and who gave the cold to that child.)
@@ -226,7 +226,7 @@ The Powder Chain Test shows that what is on one hand soon reaches places that th
 - *big:* If we could get rid of every microbe in the world, should we? (hint: List what microbes do in a day in your kitchen, your gut and the soil.)
 
 ## Story: The Paper Chain
-*A made-up story set in Thiruvananthapuram, Kerala. The people are imagined. What is real: ASHA health workers visit homes in every ward, a person can pass on a cold a day before the first sneeze, and colds have passed from person to person for a very long time.*
+*A made-up story set in Thiruvananthapuram, Kerala. The people are imagined. What is real: ASHA health workers visit homes in every ward, a person can sometimes pass on a cold before the first sneeze, and colds have passed from person to person for a very long time.*
 
 Tara was seven, and she had a cold. For two days she stayed at home in Thiruvananthapuram with a red nose, a pile of hankies and a pair of scissors. She cut strips of old newspaper and glued them into rings, each ring through the last. By the second evening her paper chain reached from the window to the door.
 
@@ -252,7 +252,7 @@ Imran looked along the chain. Every ring hung from another ring. There was no fi
 
 'Then nobody is to blame?' he said.
 
-'I have looked for twenty years,' said Shyla chechi, 'and I have never found a ring to blame. Tara did not make this cold. She did not ask for the germs. On Monday she did not even know they were in her nose, because a cold can travel for a whole day before the first sneeze.'
+'I have looked for twenty years,' said Shyla chechi, 'and I have never found a ring to blame. Tara did not make this cold. She did not ask for the germs. On Monday she did not even know they were in her nose, because a cold can sometimes travel before the first sneeze.'
 
 Tara lifted the very last ring, the one after IMRAN. That ring was empty. 'Whose name goes here?'
 
@@ -567,7 +567,7 @@ That night Tara looked at the long row of question marks. Each one was a real pe
 6. (match) Match each path to an example.  
    **Answer:** air → a sneeze in a closed room; hands and things → a door handle that many hands touch; water and food → a hand dipped into the drinking pot; insects → a fly standing on open food. *Why:* Germs cross by air, by touch, by water and food and by carriers such as flies and mosquitoes.
 7. (write) Why is nobody to blame for catching a cold?  
-   **Answer:** A cold passes along a long chain of people, and nobody can see a germ or know when a germ arrives. A person can pass on a cold a day before feeling ill.. *Why:* A strong answer says that nobody chooses a germ, and that the chain has no first person to blame.
+   **Answer:** A cold passes along a long chain of people, and nobody can see a germ or know when a germ arrives. A person can sometimes pass on a cold before feeling ill.. *Why:* A strong answer says that nobody chooses a germ, and that the chain has no first person to blame.
 8. (draw) Draw the three parts of a germ's journey with arrows between two children.  
    **Answer:** Two children with three arrows between them labelled way out, way across and way in.. *Why:* A journey has three parts. Stopping any one part stops the journey.
 9. (perspective) A cold winter day, and a teacher wants the classroom windows open.  
@@ -630,7 +630,7 @@ That night Tara looked at the long row of question marks. Each one was a real pe
 ## Quiz
 1. (mcq) Why can we not see germs with our eyes alone?  
    Options: They hide when we look / They only live inside people / They are far too small to see  
-   **Answer:** They are far too small to see. *Why:* A microbe is thousands of times smaller than a pencil mark. We need a microscope. Germs do not hide, and they live in many places besides people.
+   **Answer:** They are far too small to see. *Why:* A microbe is hundreds of times smaller than a pencil mark. We need a microscope. Germs do not hide, and they live in many places besides people.
 2. (mcq) Which of these is a way across for a germ, and not a way out or a way in?  
    Options: A shared door handle / A sneeze / The eyes  
    **Answer:** A shared door handle. *Why:* A thing that many hands touch carries a germ across. A sneeze is a way out, and the eyes are a way in.

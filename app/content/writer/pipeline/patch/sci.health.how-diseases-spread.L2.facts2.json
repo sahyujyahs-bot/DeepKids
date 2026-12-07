@@ -1,0 +1,15 @@
+{
+ "unit": "sci.health.how-diseases-spread.L2",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.0.who",
+   "value": "Healers in China, Turkey, Africa and India, over many generations"
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.0.explanation",
+   "value": "They protected people by scratching a tiny amount of matter from a mild case of an illness into the skin of a healthy person. In Bengal, healers called tikadars are reported to have done this work. In Boston, an enslaved African man named Onesimus told Cotton Mather about the method around 1706, and it was used in the smallpox outbreak of 1721. Lady Mary Wortley Montagu learnt it from women in Turkey and carried it to England."
+  }
+ ]
+}
