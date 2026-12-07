@@ -41,7 +41,7 @@
 - **Healing plant**: A plant that people use to feel better when they are ill or hurt. *e.g.* Families use tulsi leaves in hot water for a cough.
 - **Herb**: A small, soft-stemmed plant, used for food or for healing. *e.g.* Mint and coriander are herbs.
 - **Turmeric**: A plant with a yellow root that is used in cooking and healing. *e.g.* Turmeric turns warm milk yellow.
-- **Aloe**: A plant with thick fleshy leaves that hold a cool gel. *e.g.* A little aloe gel on a small burn helps it heal.
+- **Aloe**: A plant with thick fleshy leaves that hold a cool gel. *e.g.* Many families put a little aloe gel on a small burn.
 - **Medicine**: Something that people take or put on the body to treat an illness. *e.g.* A doctor gives you medicine for a fever.
 - **Poisonous**: Harmful or deadly if eaten or touched. *e.g.* Oleander is poisonous, so you never taste it.
 - **Tested**: Tried on many people and compared fairly with people who did not get it. *e.g.* A medicine is tested before a doctor gives it to you.
@@ -116,16 +116,16 @@ Pour water on a lotus leaf, and the water gathers into bright round drops and ro
 ### Water hyacinth floats, spreads fast and changes a pond · *defined*
 **Definition:** Water hyacinth is a floating water plant with shiny green leaves, swollen spongy stalks full of air, and pale purple flowers.
 
-Squeeze a water hyacinth stalk, and it feels like a sponge. The air inside keeps the plant afloat, and the roots hang loose in the water. Water hyacinths came from South America and were brought to India in the late 1800s for their flowers. Here they found warm water and few animals who eat them. They can double their number in about two weeks. A thick mat shuts out light and air from the pond below, and fish and other water plants suffer.
+Squeeze a water hyacinth stalk, and it feels like a sponge. The air inside keeps the plant afloat, and the roots hang loose in the water. Water hyacinths came from South America and were brought to India in colonial times for their flowers. Here they found warm water and few animals who eat them. They can double their number in as little as two weeks. A thick mat shuts out light and air from the pond below, and fish and other water plants suffer.
 - e.g. In the backwaters of Kerala, thick mats of water hyacinth block boats and fishing nets.
-- e.g. In Assam and Manipur, craftspeople dry the stalks and weave them into baskets, bags and mats.
+- e.g. In Assam and other parts of the north-east, craftspeople dry the stalks and weave them into baskets, bags and mats.
 - **Fishing families and boat workers:** For them these plants are a daily trouble. The mats tear nets, stop boats and leave less fish. They want the plants cleared.
 - **Weavers, and people who clean water:** They see a plant with uses. The stalks make strong craft goods. The roots also take up some poisons from dirty water, so the plants are sometimes grown on purpose in ponds that clean waste water.
 - **People who study how living beings share a place:** They say the plants did nothing wrong. People carried them to a place where nothing keeps their numbers down. The trouble is the move, and people made it.
 ### Families have used healing plants for thousands of years · *defined*
 **Definition:** A healing plant, or medicinal plant, is a plant that people use to feel better when they are ill or hurt. A herb is a small, soft-stemmed plant, and many herbs are used for food and healing.
 
-Many Indian families boil tulsi leaves in water for a cough or a cold. They stir turmeric into warm milk, and put turmeric on a small cut. They rub the cool gel from inside an aloe leaf on a small burn. They chew a neem twig to clean the teeth, and bathe a child who has an itchy rash in neem-leaf water. This knowledge was kept and passed on mostly by women at home, and by healers in every community.
+Many Indian families boil tulsi leaves in water for a cough or a cold. They stir turmeric into warm milk, and put turmeric on a small cut. They rub the cool gel from inside an aloe leaf on a small burn. They chew a neem twig to clean the teeth. This knowledge was kept and passed on mostly by women at home, and by healers in every community.
 - e.g. Ginger and pepper in hot rasam are a comfort for a blocked nose.
 - e.g. Ajwain or omam water is given for a stomach ache in many homes.
 - e.g. India's old systems of healing, Ayurveda and Siddha, describe hundreds of plants. Siddha grew in the Tamil country.
@@ -133,20 +133,20 @@ Many Indian families boil tulsi leaves in water for a cough or a cold. They stir
 ### Which plant cures really work, and what is safe? · *debated*
 **Definition:** A medicine is tested when it has been tried on many people and compared, fairly, with people who did not get it.
 
-Some home cures have been tested and seem to help. Aloe gel helps small burns heal a little sooner. Neem twigs do clean teeth. For others, such as turmeric for many illnesses, tests in people give mixed answers. And 'from a plant' does not mean 'safe'. Some plants near you are strong poisons. So the rule is firm. Never taste, chew or rub on any plant unless a grown-up who knows that plant says yes. For a serious illness, see a doctor.
+Some home cures have been tested a little. In some small tests, aloe gel helped small burns heal a little sooner. A chewing stick such as a neem twig can clean teeth by rubbing the plaque off. For others, such as turmeric for many illnesses, tests in people do not yet give clear answers. And 'from a plant' does not mean 'safe'. Some plants near you are strong poisons. So the rule is firm. Never taste, chew or rub on any plant unless a grown-up who knows that plant says yes. For a serious illness, see a doctor.
 - e.g. Arali, or oleander, has pretty pink flowers, and every part of the plant is poisonous.
 - e.g. The seeds of the castor plant and of datura are poisonous.
 - e.g. The flame lily, Tamil Nadu's state flower, has a poisonous root.
 - **Practitioners of Ayurveda and Siddha:** They say these plants have been used on millions of people for more than two thousand years, and that is a test of its own kind. They add that their medicines are mixtures, and work on the whole person.
 - **Doctors and scientists of modern medicine:** They say long use is a good clue, not proof. People get better from many illnesses with or without a cure, so only a fair comparison shows what the plant did. They also want the amount to be measured, because too much of a medicine can harm.
-- **Tu Youyou, a scientist in China, who won a Nobel Prize in 2015:** She did both. She read a remedy for fever in a Chinese book about 1,600 years old. She tested it carefully and drew from the sweet wormwood plant a medicine for malaria. It has saved millions of lives.
+- **Tu Youyou, a scientist in China, who won a Nobel Prize in 2015:** She did both. She read a remedy for fever in a Chinese book more than 1,600 years old. She tested it carefully and drew from the sweet wormwood plant a medicine for malaria. It has saved millions of lives.
 ### Who owns what people know about plants? · *debated*
 **Definition:** A patent is a paper from a government that says: this person invented this, and for some years only they may sell it.
 
-In 1995 two scientists in America were given a patent for using turmeric to heal wounds. But families in India had done exactly that for centuries. India's science council, led by Raghunath Mashelkar, went to the patent office with old Indian writings as proof. In 1997 the patent was cancelled. A patent on a use of neem was also fought, by Vandana Shiva and others, and it was cancelled too. Then who should gain when an old remedy becomes a new medicine? People still argue.
+In 1995 two scientists in America were given a patent for using turmeric to heal wounds. But families in India had done exactly that for centuries. India's science council, led by Raghunath Mashelkar, went to the patent office with old Indian writings as proof. In 1997 the patent was cancelled. A European patent on a neem fungicide was also fought, by Vandana Shiva and others, and in the end it was cancelled too. Then who should gain when an old remedy becomes a new medicine? People still argue.
 - e.g. India has now written down many thousands of old remedies in a large digital library, so that patent offices can check them.
 - **Scientists at medicine companies, such as the makers of plant-based tonics:** They say turning a plant into a safe, measured medicine takes many years and a great deal of money. Without a patent, nobody would pay for that work.
-- **The Kani people of Kerala, who kept the knowledge:** They say the first discovery was theirs, made over many generations. When scientists made a tonic from the Kani people's arogyapacha in the 1990s, a share of the money was promised to the Kani. It was one of the first such agreements in the world.
+- **The Kani people of Kerala, who kept the knowledge:** They say the first discovery was theirs, made over many generations. When scientists made a tonic from the Kani people's arogyapacha in the 1990s, a share of the money was promised to the Kani. It was an early example of such an agreement.
 ### Looking after a plant means checking light, soil and water · *defined*
 **Definition:** To care for a plant is to give them what they need to live: light, water, air round the roots, and room to grow.
 
@@ -159,22 +159,22 @@ Put a pot where light reaches it. Before you water, push a finger into the soil 
 Plants sense light, touch, water, warmth and the pull of the Earth. They respond by growing, turning, folding or sending out chemicals. A touch-me-not folds their leaves at a touch. A tamarind tree folds their leaflets at dusk and opens them at dawn. Plants feel, remember and decide. Some scientists prefer to call these automatic responses, and say that we cannot know what a plant feels. Either way a plant is a living someone, and we say 'they', never 'it'.
 - e.g. Jagadish Chandra Bose of Kolkata built a machine in the early 1900s, the crescograph, that could show a plant's tiny movements of growth. He argued that plants respond much as animals do.
 - e.g. A creeper's tip circles slowly until it touches a support, and then winds round it.
-- **Tolkappiyam, an ancient Tamil grammar, in its section called Marabiyal:** It sorts living beings by how many senses they have. Grass and trees are living beings with one sense, the sense of touch. So plants were counted among sensing beings in one of the oldest Tamil books.
+- **Tolkappiyam, an ancient Tamil grammar, in its section called Marabiyal:** It sorts living beings by how many senses they have. Grass and trees are living beings with one sense. So plants were counted among sensing beings in one of the oldest Tamil books.
 - **Robin Wall Kimmerer, a plant scientist of the Potawatomi people of North America, in 'Braiding Sweetgrass', 2013:** In her people's language, a plant is spoken of as a someone, never as a thing. She asks what would change in how we treat plants if English did the same.
 - **Lincoln Taiz and other plant scientists, in 2019:** They agree that plants sense and respond in clever ways. But they argue that an inner feeling needs a brain, so in their view a plant responds without any inner feeling.
 
 ## Mostly agreed
-- A lotus seed can stay alive for more than a thousand years and still sprout. *How we know:* Jane Shen-Miller, a plant scientist in America, collected old lotus seeds from the bed of a dried-up lake in north-east China. In the 1990s she sprouted one that tests showed to be about 1,300 years old. The seed's hard, waterproof coat had kept the tiny plant inside safe.
+- A lotus seed can stay alive for more than a thousand years and still sprout. *How we know:* Jane Shen-Miller, a plant scientist in America, and her team studied old lotus seeds from the bed of a dried-up lake in north-east China. In the 1990s they sprouted one that tests showed to be about 1,300 years old. The seed's hard, waterproof coat had kept the tiny plant inside safe.
 - A wounded leaf sends a signal to the plant's other leaves within minutes. *How we know:* In 2018 Masatsugu Toyota, Simon Gilroy and their team made a small plant whose signals glow under a special light. When a caterpillar bit one leaf, a wave of light spread to far leaves in about two minutes. Those leaves began to make defence chemicals.
 
 ## How we found out
-**Itty Achuthan, Ranga Bhat, Vinayaka Pandit, Appu Bhat, Hendrik van Rheede, K. S. Manilal, 1678 CE to 2008 CE.** For a long time, books written in Europe told the story as if all plant science began there. One of the greatest early plant books says otherwise. Between 1678 and 1693, Hendrik van Rheede, the Dutch governor at Kochi, had a work of twelve big volumes printed in Amsterdam. It was called Hortus Malabaricus, 'the garden of Malabar'. It described about 740 plants of Kerala, with large drawings and each plant's uses in healing. Van Rheede did not know these plants. The knowledge came from Itty Achuthan, a healer of the Ezhava community, whose family had kept palm-leaf books on plants for generations. Three Konkani physicians, Ranga Bhat, Vinayaka Pandit and Appu Bhat, also gave what they knew. Each of the four signed a statement, printed in the first volume, saying the knowledge was theirs. European scientists used the books for more than a hundred years, and few remembered the four men. K. S. Manilal, a plant scientist in Kozhikode, spent most of his working life on the Latin text. His English translation came out in 2003, and a Malayalam one in 2008. At last the people of Kerala could read their own plant knowledge again.  
+**Itty Achuthan, Ranga Bhat, Vinayaka Pandit, Appu Bhat, Hendrik van Rheede, K. S. Manilal, 1678 CE to 2008 CE.** For a long time, books written in Europe told the story as if all plant science began there. One of the greatest early plant books says otherwise. Starting in 1678, Hendrik van Rheede, the Dutch governor at Kochi, had a work of twelve big volumes printed in Amsterdam. It was called Hortus Malabaricus, 'the garden of Malabar'. It described about 740 plants of Kerala, with large drawings and each plant's uses in healing. Van Rheede did not know these plants. The knowledge came from Itty Achuthan, a healer of the Ezhava community, whose family had been healers for generations. Three Konkani physicians, Ranga Bhat, Vinayaka Pandit and Appu Bhat, also gave what they knew. The four gave signed statements, printed in the first volume, vouching for the knowledge. European scientists used the books for more than a hundred years, and few remembered the four men. K. S. Manilal, a plant scientist of Kerala, spent more than thirty years on the Latin text. His English translation came out in 2003, and a Malayalam one in 2008. At last the people of Kerala could read their own plant knowledge again.  
 *What people believed before:* Careful knowledge of plants began with European scientists, and local healers had only superstition.
 
 ## Challenging perspectives
 - **A tulsi plant gives out oxygen day and night.** (A popular saying in many Indian homes; *rejected*)  
   For: Tulsi is a healthy plant to keep, and like every green plant tulsi makes oxygen in the light.  
-  Against: No plant makes oxygen without light. Measurements show that tulsi, like other plants, makes oxygen by day and takes in a little at night.
+  Against: No plant makes oxygen without light. Plant scientists explain that tulsi, like other green plants, makes oxygen by day and takes in a little at night.
 - **Plants feel something like pain when they are cut.** (Jagadish Chandra Bose in the early 1900s, and plant scientists such as Monica Gagliano today; *debated*)  
   For: A cut leaf sends fast signals through the whole plant, and the plant changes what they do. Some plants respond differently after repeated harmless touches, as if remembering.  
   Against: Lincoln Taiz and others say these are signals without feeling, because in their view an inner experience needs a brain. Nobody has a way to measure feeling from outside, in a plant or in anyone else.
@@ -574,7 +574,7 @@ Sulekha chechi smiled and went back to her jasmine. 'And plant another one on Ba
 8. (mcq) A plant needs water, yet a leaf can push water off. How can both be true?  
    Options: Plants do not need water / The leaf is not part of the plant / The plant takes water in through the roots  
    **Answer:** The plant takes water in through the roots. *Why:* A plant takes in water through the roots. A leaf that stays wet for long can be shaded and can grow mould, so a leaf can be built to push water off.
-9. (mcq) Aloe gel helps small burns. What is true about a plant that is used for healing?  
+9. (mcq) Some families put aloe gel on small burns. What is true about a plant that is used for healing?  
    Options: It is always safe / It is not always safe, because some plants are poisonous / It always cures everything  
    **Answer:** It is not always safe, because some plants are poisonous. *Why:* A plant being used for healing does not make every plant safe. Some are strong poisons. Always ask a grown-up who knows the plant.
 10. (mcq) A potted plant has yellow leaves, and the soil is always soaked. What is the likely problem?  

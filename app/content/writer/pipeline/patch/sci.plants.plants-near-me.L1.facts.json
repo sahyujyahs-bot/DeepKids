@@ -65,6 +65,16 @@
    "op": "set",
    "path": "terms.27.example",
    "value": "Many families put a little aloe gel on a small burn."
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.9.0",
+   "value": "Some tests suggest aloe gel may help a small burn heal a little."
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.9.2",
+   "value": "The tests were small, so we can only say it may help a little."
   }
  ]
 }

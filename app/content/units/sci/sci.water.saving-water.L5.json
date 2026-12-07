@@ -78,7 +78,7 @@
    "concept": "Where a home's water goes: bathing, flushing and washing take far more than drinking and cooking",
    "status": "defined",
    "definition": "India's planning norm for a city home with a sewer connection is 135 litres of water for each person each day.",
-   "description": "A person drinks about 2 to 3 litres of water a day. Cooking takes a few litres more. Yet the planning figure for a city home is 135 litres a person. Where does the rest go? By the government's own breakdown, bathing takes the most, about 55 litres. Flushing the toilet takes about 30 litres. Washing clothes takes about 20, and washing vessels and the house about 10 each. So the largest savings are in the bathroom, and not in the drinking glass. Many families manage on far less than 135 litres, because that is all that reaches them.",
+   "description": "A person drinks about 2 to 3 litres of water a day. Cooking takes a few litres more. Yet the planning figure for a city home is 135 litres a person. Where does the rest go? In one Indian Standards breakdown of 135 litres, bathing takes the most, about 55 litres. Flushing the toilet takes about 30 litres. Washing clothes takes about 20, washing vessels and the house about 10 each, and drinking and cooking about 5 each. Other lists split it a little differently. So the largest savings are in the bathroom, and not in the drinking glass. Many families manage on far less than 135 litres, because that is all that reaches them.",
    "examples": [
     "A bucket bath uses about 15 to 20 litres. A shower running for ten minutes can use 80 litres or more.",
     "An older flush tank uses about 10 litres or more each time. A dual-flush tank has a small button that uses about 3 litres.",
@@ -87,7 +87,7 @@
    "perspectives": [
     {
      "who": "The World Health Organization",
-     "explanation": "A person needs about 50 to 100 litres a day to meet basic needs for health. Below about 20 litres, washing and cleanliness suffer, and illness rises."
+     "explanation": "With about 50 to 100 litres a day, most needs can be met with little risk to health. At about 20 litres, drinking and cooking are covered, but washing is hard and the risk to health is high."
     },
     {
      "who": "Families who receive water for an hour a day, or from a tanker or a shared tap",
@@ -101,7 +101,7 @@
    "concept": "Most fresh water is used to grow food, so water is hidden inside what we eat and wear",
    "status": "defined",
    "definition": "Virtual water is the water used to grow or make a thing, which is not seen in the finished thing.",
-   "description": "Homes use only a small part of a country's water. In India, about four-fifths or more of all the fresh water taken from rivers and wells goes to farms. Factories and homes share the rest. A crop drinks through the whole season, and most of that water leaves through the leaves into the air. So every food carries a hidden amount of water. By common estimates, a kilogram of rice takes a few thousand litres to grow, and a cotton shirt takes about 2,500 litres. Wasting food or clothes also wastes the water inside them.",
+   "description": "Homes use only a small part of a country's water. In India, about four-fifths or more of all the fresh water taken from rivers and wells goes to farms. Factories and homes share the rest. A crop drinks through the whole season, and most of that water leaves through the leaves into the air. So every food carries a hidden amount of water. By common estimates, a kilogram of rice takes about 1,500 to 2,500 litres to grow in India. A cotton shirt takes about 2,700 litres by one widely used figure. Estimates differ. Wasting food or clothes also wastes the water inside them.",
    "examples": [
     "Sugarcane and rice need far more water than ragi, jowar and bajra for the same weight of harvest.",
     "When Punjab sends rice to other states, the water of Punjab's wells travels with it, hidden in the grain.",
@@ -173,7 +173,7 @@
    "description": "This one fact lets you work out the rain on any roof. Measure the roof's length and width in metres and multiply them to get its area. Multiply the area by the year's rainfall in millimetres. The answer is in litres. Chennai gets about 1,400 millimetres of rain in a year. A roof 10 metres long and 10 metres wide has an area of 100 square metres. So about 1,40,000 litres of rain fall on that one roof each year. Not all can be caught, but most can. Rain is far more water than it looks.",
    "examples": [
     "Bengaluru gets about 970 millimetres a year, so the same roof there receives about 97,000 litres.",
-    "Jaisalmer in the Thar desert gets under 200 millimetres. Even so, a 100 square metre roof receives nearly 20,000 litres.",
+    "Jaisalmer in the Thar desert gets about 200 millimetres. Even so, a 100 square metre roof receives about 20,000 litres.",
     "Mawsynram in Meghalaya gets about 11,800 millimetres, among the highest in the world. Yet nearby hill towns run short in the dry months, because the rain runs straight off the slopes."
    ],
    "perspectives": [],
@@ -188,7 +188,7 @@
    "description": "A harvesting system has four parts. A catchment, such as a clean roof, receives the rain. Pipes carry it down. A filter of gravel and sand removes leaves and dust. Then the water goes one of two ways. It may fill a covered tank for use in the dry months. Or it may flow into a recharge pit or an old well and soak down to the aquifer. Harvesting helps in several ways at once. It adds to the supply. It raises the water table. It reduces flooding in the street, because less rain runs off. It works with no pump at all, since rain arrives at roof height.",
    "examples": [
     "The first rain of the season washes dust and bird droppings off the roof, so a valve lets the first few minutes of flow run away. This is called the first flush.",
-    "Tamil Nadu made rainwater harvesting compulsory for buildings in 2003. Surveys in Chennai in the following years reported that the water in many wells had risen.",
+    "Tamil Nadu made rainwater harvesting compulsory for buildings in 2003. Reports from Chennai in the following years said that the water in many wells had risen. Rainfall and pumping changed too, and not every building followed the rule.",
     "In old houses of Chettinad in Tamil Nadu, the tiled roofs slope inward to an open courtyard, where rain was collected in large vessels."
    ],
    "perspectives": [
@@ -210,7 +210,7 @@
    "definition": "A tank is a wide, shallow reservoir. People make one by building a curved earth bank across a gentle slope, to hold monsoon rain. It is an eri in Tamil, a kere in Kannada and a cheruvu in Telugu.",
    "description": "Much of South India has hard rock below the soil and rain for only a few months. For well over a thousand years, people there have built tanks. An earth bank, the bund, holds the water. A sluice in the bund lets measured water out to the fields. A stone overflow wall, called a kalingu in Tamil, lets surplus water out when the tank is full. That surplus runs down a channel into the next tank lower down. So tanks form chains of ten, twenty or more. Water that seeps from each tank refills the wells around it.",
    "examples": [
-    "Stone inscriptions at Uthiramerur in Tamil Nadu, from about 920 CE, record a village committee. Its duty was to look after the tank and remove the silt each year.",
+    "Stone inscriptions at Uthiramerur in Tamil Nadu, from about 920 CE, record a village committee. Its duty was to look after the tank.",
     "Silt dug from the tank bed in summer was spread on fields as manure, so the tank and the soil were kept up by one job.",
     "In many Tamil villages, a water manager called the neerkatti, often from a Dalit family, opened the sluices and shared the water field by field."
    ],
@@ -234,7 +234,7 @@
    "description": "In the dry lands of Gujarat and Rajasthan, the water table rises after the monsoon and sinks through the hot months. An ordinary well then needs a longer and longer rope. A stepwell solves this with stairs. People walk down to wherever the water stands that month. The deep, shaded shaft keeps the water cool and slows its drying up. The landings were resting places for travellers. Many stepwells were paid for by queens and by merchant women, and built by stonecutters whose names are mostly lost.",
    "examples": [
     "Rani ki Vav at Patan in Gujarat was built in about 1063 CE by Queen Udayamati. It has seven levels of carved stairs, and its picture is on the 100 rupee note.",
-    "Chand Baori at Abhaneri in Rajasthan, about 1,200 years old, has about 3,500 narrow steps arranged in a criss-cross pattern on three sides.",
+    "Chand Baori at Abhaneri in Rajasthan is about 1,200 years old. Its narrow steps, popularly counted as about 3,500, are arranged in a criss-cross pattern on three sides.",
     "In the South, stepped temple tanks do a similar job. The stepped tank at Hampi in Karnataka was fed by a stone water channel."
    ],
    "perspectives": [
@@ -254,11 +254,11 @@
    "concept": "Johads: small earth dams that helped rivers in Rajasthan flow again",
    "status": "defined",
    "definition": "A johad is a crescent-shaped earth bank built across a slope to stop monsoon runoff, so that the water soaks into the ground.",
-   "description": "In the 1980s, the wells in many villages of Alwar district in Rajasthan were dry, and people were leaving. In 1985 a young man named Rajendra Singh came to the village of Gopalpura to start a clinic. An elder, Mangu Lal Meena, told him the village needed water more than medicine, and showed him the old silted johads. The villagers, women and men, dug them out with their own labour. After the next rains the wells rose. Village after village followed. Over the years thousands of johads were built, and several small rivers, including the Arvari, began to flow through the year again.",
+   "description": "In the 1980s, the wells in many villages of Alwar district in Rajasthan were dry, and people were leaving. In the mid-1980s a young man named Rajendra Singh came to the village of Gopalpura to start a clinic. An elder, Mangu Meena, told him the village needed water more than medicine, and showed him the old silted johads. The villagers, women and men, dug them out with their own labour. After the next rains the wells rose. Village after village followed. Over the years thousands of johads were built, and several small rivers, including the Arvari, began to flow through the year again.",
    "examples": [
     "A johad holds water for some weeks. Its real work is underground, where the soaked water raises the water table for kilometres around.",
-    "In 1999 the villages along the Arvari formed a river parliament, to agree on rules such as which crops could be grown.",
-    "Rajendra Singh and the group Tarun Bharat Sangh received the Stockholm Water Prize in 2015."
+    "In the late 1990s the villages along the Arvari formed a river parliament, to agree on rules such as which crops could be grown.",
+    "Rajendra Singh, who worked with the group Tarun Bharat Sangh, received the Stockholm Water Prize in 2015."
    ],
    "perspectives": [
     {
@@ -315,7 +315,7 @@
    "concept": "Big dams store a river's water for millions of people, and their costs are still argued over",
    "status": "debated",
    "definition": "A dam is a wall built across a river to hold back water in a large lake called a reservoir.",
-   "description": "India has more than 5,000 large dams. A dam holds monsoon river water for the dry months. Canals lead that water to fields and cities far away. Falling water turns machines that make electricity. Dams can also hold back a flood. These are large gains. The costs are large too. A reservoir drowns the valley behind it, with its villages, forests and fields. The people moved out are very often Adivasi and farming families. The river below the dam carries less water and less silt, and fish can no longer swim up to breed.",
+   "description": "India has thousands of large dams. A dam holds monsoon river water for the dry months. Canals lead that water to fields and cities far away. Falling water turns machines that make electricity. Dams can also hold back a flood. These are large gains. The costs are large too. A reservoir drowns the valley behind it, with its villages, forests and fields. The people moved out are very often Adivasi and farming families. The river below the dam carries less water and less silt, and fish can no longer swim up to breed.",
    "examples": [
     "The Mettur dam on the Kaveri, completed in 1934, waters the paddy fields of the delta in Tamil Nadu.",
     "The Bhakra dam on the Sutlej and the Nagarjuna Sagar dam on the Krishna changed farming over huge areas.",
@@ -342,7 +342,7 @@
    "concept": "How a city plans its water: several sources, storage, recharge, reuse and careful use together",
    "status": "defined",
    "definition": "Water planning is deciding in advance where a place's water will come from. It also decides how the water will be stored, cleaned and shared, and how much can be used.",
-   "description": "A large city cannot depend on one source. Chennai draws from four rain-fed lakes and from the Veeranam tank far to the south. It also draws from the Krishna river through a long canal, from groundwater, and from plants that remove salt from sea water. In June 2019, after poor rains, all four lakes ran dry. Water came by train and by tanker. Since then the city has pushed harder on every part of the plan. It is restoring lakes and temple tanks, checking that buildings harvest rain, cleaning used water for factories, and fixing leaks. A plan has to cover both the wet years and the dry ones.",
+   "description": "A large city cannot depend on one source. Chennai draws from four rain-fed lakes and from the Veeranam tank far to the south. It also draws from the Krishna river through a long canal, from groundwater, and from plants that remove salt from sea water. In June 2019, after poor rains, the four lakes were almost empty, and two were completely dry. Water came by train and by tanker. Since then the city has pushed harder on every part of the plan. It is restoring lakes and temple tanks, checking that buildings harvest rain, cleaning used water for factories, and fixing leaks. A plan has to cover both the wet years and the dry ones.",
    "examples": [
     "Bengaluru has no large river nearby. Much of its water is pumped from the Kaveri, about 100 kilometres away and several hundred metres lower.",
     "Many cities now give each building a water meter, and charge more for each litre above a basic amount.",
@@ -396,7 +396,7 @@
    "examples": [
     "In parts of West Bengal and Bihar, groundwater naturally carries arsenic from the rock. In parts of Rajasthan, Telangana and Andhra Pradesh, it carries too much fluoride. Neither can be seen, smelt or tasted.",
     "A city treatment plant uses all the steps in order: settling, sand filtering, then chlorine to kill microbes.",
-    "A reverse osmosis filter pushes water through a very fine sheet that holds back dissolved salts. It sends a share of the water, often more than half, down the drain."
+    "A reverse osmosis filter pushes water through a very fine sheet that holds back dissolved salts. It sends a share of the water, often a large share, down the drain."
    ],
    "perspectives": [],
    "one_view": "What each method removes has been tested many times in laboratories, and the results agree.",
@@ -407,7 +407,7 @@
    "concept": "Boiling kills microbes, and folded cloth removes many of them: what each home method can and cannot do",
    "status": "defined",
    "definition": "Boiling is heating water until large bubbles rise steadily through it. A rolling boil kills the bacteria, viruses and other microbes that cause illness.",
-   "description": "Boiling is the surest home method against microbes. The World Health Organization advises bringing water to a rolling boil and letting it cool in the same covered vessel. Boiling is done by a grown-up. Children never handle the stove or hot water. Boiling does not remove mud, salt, fluoride or arsenic. Pouring water through clean cloth folded several times removes mud, and it also removes many microbes that ride on tiny water animals and plant bits. Filtering through cloth lowers the risk and does not by itself make doubtful water safe to drink.",
+   "description": "Boiling is the surest home method against microbes. The World Health Organization advises bringing water to a rolling boil and letting it cool by itself, then keeping it in a clean covered vessel. Boiling is done by a grown-up. Children never handle the stove or hot water. Boiling does not remove mud, salt, fluoride or arsenic. Pouring water through clean cloth folded several times removes mud, and it also removes many microbes that ride on tiny water animals and plant bits. Filtering through cloth lowers the risk and does not by itself make doubtful water safe to drink.",
    "examples": [
     "Between 1999 and 2002, the microbiologist Rita Colwell and her colleague Anwar Huq worked in villages of Bangladesh. They asked women to filter pond water through old sari cloth folded at least four times. Cholera cases fell by about half.",
     "Old cotton cloth worked better than new cloth, because washing had made the threads fluffy and the gaps smaller.",
@@ -439,7 +439,7 @@
    "perspectives": [
     {
      "who": "City engineers in Bengaluru",
-     "explanation": "Since 2018, treated wastewater from the city has been pumped to refill hundreds of dry tanks in Kolar district. Wells there have risen, and farmers are growing crops again."
+     "explanation": "Since 2018, treated wastewater from the city has been pumped to refill more than a hundred dry tanks in Kolar district. Many tanks hold water again, and some farmers there say their wells have risen."
     },
     {
      "who": "Scientists at the Indian Institute of Science and some Kolar farmers",
@@ -455,7 +455,7 @@
    "definition": "The origin of Earth's water is the question of how and when our planet got the water of its seas, ice, air and rocks.",
    "description": "Every drop you measured today is very old. But scientists do not agree on how water first came to the Earth, more than 4 billion years ago. The young Earth formed close to the Sun, where it was too hot for ice. One idea is that icy rocks from farther out crashed into the Earth later and brought water. Another idea is that the rocks the Earth was built from already held enough hydrogen to make water. Scientists test these ideas by comparing a heavy kind of hydrogen in sea water with the same kind in comets and space rocks. What would you want to measure?",
    "examples": [
-    "In 2014 the Rosetta spacecraft measured the water of one comet and found about three times as much heavy hydrogen as in Earth's seas. So comets like that one are unlikely to be the main source.",
+    "In 2014 the Rosetta spacecraft measured the water of one comet and found more than three times as much heavy hydrogen as in Earth's seas. So comets like that one are unlikely to be the main source.",
     "Some meteorites, which are rocks fallen from space, hold water with a mix much closer to the Earth's."
    ],
    "perspectives": [
@@ -612,7 +612,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For about two thousand years, most scholars in Europe held that rain could not possibly be enough to feed rivers and springs. Aristotle, in about 350 BCE, taught that water forms inside cold caves in the mountains. As late as 1665 CE, Athanasius Kircher drew sea water rising through hidden channels to the mountain tops. It fitted what people saw: rivers keep flowing for months without rain. In India, the astronomer Varahamihira wrote in his Brihat Samhita, in the 6th century CE, that veins of water run under the ground. He listed the trees and termite hills that show a digger where to find them. The matter was settled by measuring. In 1674 CE the Frenchman Pierre Perrault measured the rain and snow falling on the land that drains to the upper Seine river for three years. He compared it with the river's flow. Six times more water fell than the river carried away. Edme Mariotte repeated the work more carefully. Rain was more than enough. The rest soaks into the ground and feeds the springs slowly.",
+  "story": "For about two thousand years, most scholars in Europe held that rain could not possibly be enough to feed rivers and springs. Aristotle, in about 350 BCE, taught that much spring water forms underground, where air turns to water in the cold hollows of the mountains. As late as 1665 CE, Athanasius Kircher drew sea water rising through hidden channels to the mountain tops. It fitted what people saw: rivers keep flowing for months without rain. In India, the astronomer Varahamihira wrote in his Brihat Samhita, in the 6th century CE, that veins of water run under the ground. He listed the trees and termite hills that show a digger where to find them. The matter was settled by measuring. In 1674 CE the Frenchman Pierre Perrault measured the rain and snow falling on the land that drains to the upper Seine river for three years. He compared it with the river's flow. Six times more water fell than the river carried away. Edme Mariotte repeated the work more carefully. Rain was more than enough. The rest soaks into the ground and feeds the springs slowly.",
   "who": "Aristotle, Varahamihira, Athanasius Kircher, Pierre Perrault, Edme Mariotte",
   "when": "About 350 BCE to the 1680s CE",
   "wrong_idea": "People thought rain was far too little to supply rivers, so rivers must rise from the sea through the earth or form in caves. It was believable because rivers flow long after rain stops. Measuring the rain on a whole watershed showed that the rain is several times the river's flow. The ground stores the rest and lets it out slowly."
@@ -700,7 +700,7 @@
   "founder": [],
   "science": [
    "NCERT Class 5 'Our Wondrous World' and Environmental Studies chapters on water. ICSE Class 3 Environmental Studies on rainwater harvesting.",
-   "Central Public Health and Environmental Engineering Organisation, Manual on Water Supply and Treatment, for the 135 litre norm and its breakdown.",
+   "Central Public Health and Environmental Engineering Organisation, Manual on Water Supply and Treatment, for the 135 litre norm. Bureau of Indian Standards, IS 1172, for the breakdown of 135 litres.",
    "Anil Agarwal and Sunita Narain, editors, Dying Wisdom: Rise, Fall and Potential of India's Traditional Water Harvesting Systems, Centre for Science and Environment, 1997.",
    "Anupam Mishra, Aaj Bhi Khare Hain Talaab, Gandhi Peace Foundation, 1993.",
    "M. Rodell, I. Velicogna and J. S. Famiglietti, 'Satellite-based estimates of groundwater depletion in India', Nature, 2009.",
@@ -717,36 +717,14 @@
   ]
  },
  "playtest": {
-  "note": "Written from reading and reasoning, not yet tried at home. The main investigation needs a tap that can be set to a slow steady drip, a watch or phone timer, a tumbler and a tablespoon. If no tap will hold a steady drip, make a pinhole near the bottom of a plastic bottle of water and time that. The collected water goes to a plant. Drop sizes differ a great deal between taps, so the range of 4 to 20 litres a day is wide on purpose and the child's own measurement is the answer. Boiling water appears only as a grown-up's job. No card tells a family that a home method makes doubtful water safe, apart from the WHO advice on a rolling boil for microbes. Families who receive little water should not be made to feel judged: the card on home use says so. Routine parts checked by the writer: the Drip Count works in a flat with a sink, and has a backup cup with a pinhole if no tap holds a steady drip or the supply is off. The rain sum test uses a straight-sided box. The cleaning test never asks anyone to drink or taste, and says clear water is not the same as safe water. Boiling appears only as a grown-up's job in cards, and no step uses a flame or mains electricity. The reuse bucket is marked not for drinking. No quiz answer rests on a fact in the list above.",
+  "note": "Written from reading and reasoning, not yet tried at home. The main investigation needs a tap that can be set to a slow steady drip, a watch or phone timer, a tumbler and a tablespoon. If no tap will hold a steady drip, make a pinhole near the bottom of a plastic bottle of water and time that. The collected water goes to a plant. Drop sizes differ a great deal between taps, so the range of 4 to 20 litres a day is wide on purpose and the child's own measurement is the answer. Boiling water appears only as a grown-up's job. No card tells a family that a home method makes doubtful water safe, apart from the WHO advice on a rolling boil for microbes. Families who receive little water should not be made to feel judged: the card on home use says so. Routine parts checked by the writer: the Drip Count works in a flat with a sink, and has a backup cup with a pinhole if no tap holds a steady drip or the supply is off. The rain sum test uses a straight-sided box. The cleaning test never asks anyone to drink or taste, and says clear water is not the same as safe water. Boiling appears only as a grown-up's job in cards, and no step uses a flame or mains electricity. The reuse bucket is marked not for drinking. No quiz answer rests on a fact in the list above. Fact check 8 Dec 2026: 27 items checked. 9 were fine, 3 were corrected, 10 were softened, none removed, and 5 still have a part that no source could settle (listed above).",
   "main_investigation": "The Drip Count: set a tap to a slow, steady drip. Guess a day's loss first. Count the drops in one minute, three times. Then catch the drips in a tumbler for exactly ten minutes, measure the water in level tablespoons of 15 millilitres, and multiply by 144 to find the loss in one day. Repeat with a faster drip and compare.",
   "verify": [
-   "Drop size range that gives about 4 to 20 litres a day for one drop each second. A tablespoon as 15 millilitres.",
-   "Share of piped water lost or unaccounted for in Indian cities, 'about a third or more'.",
-   "The 135 litre norm and the breakdown of 55, 30, 20, 10 and 10 litres. WHO figures of 50 to 100 litres and about 20 litres.",
-   "Litres for a bucket bath, a ten-minute shower, an old flush tank and a dual-flush small button.",
-   "Farms taking about four-fifths or more of India's fresh water. A cotton shirt at about 2,500 litres. Tony Allan and virtual water, 1993.",
-   "UNICEF and WHO 2023: women and girls fetch water in about 7 out of 10 homes without water on the premises. Jal Jeevan Mission begun in 2019.",
-   "India pumping about a quarter of the world's groundwater. Typical depths of open wells and borewells. The Mannu Vaddar well-diggers and recharge wells in Bengaluru. Himanshu Kulkarni's field.",
-   "Annual rainfall: Chennai about 1,400 millimetres, Bengaluru about 970, Jaisalmer under 200, Mawsynram about 11,800.",
-   "Tamil Nadu's rainwater harvesting rule of 2003 and the reported rise in Chennai wells. Chettinad courtyard houses collecting rain.",
-   "Uthiramerur inscriptions of about 920 CE and the tank committee. The words kalingu, neerkatti, eri, kere and cheruvu.",
-   "Rani ki Vav at about 1063 CE, Queen Udayamati, seven levels, and its picture on the 100 rupee note. Chand Baori's age and about 3,500 steps. The stepped tank at Hampi and its water channel.",
-   "Gopalpura 1985, Mangu Lal Meena, the Arvari river parliament in 1999, the Stockholm Water Prize in 2015.",
-   "Kund or tanka in the Thar, surangams in Kasaragod, bamboo pipes in Meghalaya, Dholavira's reservoirs at about 4,500 years ago, Chewang Norphel from 1987, Sonam Wangchuk's ice stupas from 2013.",
-   "Hiware Bazar's rules. The Ganga basin as about a quarter of India's land.",
-   "More than 5,000 large dams in India. Mettur completed in 1934. Nehru's phrase. The World Commission on Dams findings of 2000. 'Tens of thousands of families' displaced by Sardar Sarovar.",
-   "Chennai's sources and the dry lakes of June 2019. Bengaluru's Kaveri water pumped about 100 kilometres and lifted several hundred metres.",
-   "Hardin 1968, Ostrom's Nobel Prize in 2009 and her Nepal irrigation studies, the Dublin Statement of 1992, the United Nations resolution of 2010.",
-   "Arsenic and fluoride regions as listed. Reverse osmosis filters rejecting 'often more than half' of the water.",
-   "WHO advice on a rolling boil. Colwell and Huq's study years, 'at least four' folds, and cholera reduced by about half. Old cloth filtering better than new.",
-   "East Kolkata Wetlands and Dhrubajyoti Ghosh. Singapore's reuse. The Kolar tank-filling project since 2018 and the concerns raised by Indian Institute of Science researchers.",
-   "Rosetta 2014 finding of about three times the heavy hydrogen. Conel Alexander's view. Laurette Piani's 2020 study.",
-   "GRACE result of about 109 cubic kilometres between 2002 and 2008. Age of Sahara aquifer water. Energy of about 3 to 4 units of electricity for each 1,000 litres of desalinated sea water.",
-   "River-linking plan and its first link. Jagdish Krishnaswamy's Western Ghats findings.",
-   "Aristotle at about 350 BCE, Kircher 1665, Perrault 1674 and the factor of six, Mariotte. Varahamihira's Brihat Samhita chapter on underground water, 6th century CE.",
-   "Tirukkural kural 20 paraphrase. Tao Te Ching chapter 8 paraphrase and date. Rig Veda 10.9 and 10.129 paraphrases.",
-   "Body water at about 60 parts in 100, and about half replaced in a week or two.",
-   "Painted storks feeding in tanks of southern Tamil Nadu."
+   "Litres for a bucket bath, a ten-minute shower, an old flush tank and a dual-flush small button (stated as 'about', no source found).",
+   "Himanshu Kulkarni's field. Nehru's phrase on dams and the World Commission on Dams findings of 2000. Singapore's reuse.",
+   "Desalination electricity of about 3 to 4 units for each 1,000 litres. Body water: about 60 parts in 100, about half replaced in a week or two.",
+   "Tao Te Ching chapter 8 and Rig Veda 10.9 paraphrases and dates. Varahamihira's Brihat Samhita chapter on underground water.",
+   "Chettinad courtyard houses, the words kalingu and neerkatti, and painted storks feeding in tanks of southern Tamil Nadu (the story note's claims)."
   ],
   "flashcard_words": [
    "conserve",

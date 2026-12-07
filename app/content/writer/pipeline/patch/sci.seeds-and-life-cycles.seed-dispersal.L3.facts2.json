@@ -1,0 +1,10 @@
+{
+ "unit": "sci.seeds-and-life-cycles.seed-dispersal.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "Fruits carried by birds tended to be redder. Fruits carried by mammals tended to be greener. Many of the carriers in Madagascar are night-active lemurs. They cannot tell red from green well, and the fruits there stood out more in yellow and blue. So the fruits seem fitted to the eyes of their carriers."
+  }
+ ]
+}

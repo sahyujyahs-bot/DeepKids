@@ -109,12 +109,12 @@ For most of history, people could not carry heavy things very far. So they built
 ### Houses are shaped for the weather of their place · *defined*
 **Definition:** Weather is what the air outside is doing: hot or cold, wet or dry, windy or still. A house is shaped to suit the weather of the place.
 
-Kochi gets about fifteen times as much rain in a year as Jaisalmer. So houses in Kerala have steep, sloping roofs, and the rain runs off quickly. In the dry Thar desert, roofs are flat, and people sleep on them on hot nights. Thick mud walls keep the heat out by day. Where rivers flood every year, people lift the whole house off the ground.
+Kochi gets more than ten times as much rain in a year as Jaisalmer. So houses in Kerala have steep, sloping roofs, and the rain runs off quickly. In the dry Thar desert, roofs are flat, and people sleep on them on hot nights. Thick mud walls keep the heat out by day. Where rivers flood every year, people lift the whole house off the ground.
 - e.g. A stilt house stands on tall legs of bamboo or wood. Floodwater passes below, and the floor stays dry.
 - e.g. In Ladakh, where winters are very cold, houses have thick walls and small windows to keep warmth in.
 - e.g. A sloping roof and a flat roof are both right. Each is right for a different sky.
 - **The Mising people of Assam:** They live beside the Brahmaputra river, which floods in the rainy season. Their house, called a chang ghar, stands on bamboo stilts. When the water rises, the family and their stored grain stay dry above it.
-- **Builders of bhunga houses in Kutch, Gujarat:** A bhunga is a round mud house with a cone-shaped thatch roof. In the great earthquake of 2001, many bhungas were still standing while many newer buildings fell. Engineers think the round wall spreads the shaking evenly.
+- **Builders of bhunga houses in Kutch, Gujarat:** A bhunga is a round mud house with a cone-shaped thatch roof. In the great earthquake of 2001, many bhungas were still standing while many newer buildings fell. Some engineers think the round wall helps, because it has no corners where cracks start.
 ### Some houses move: tents and houseboats · *defined*
 **Definition:** A tent is a house of cloth or skin held up by poles, which can be folded and carried. A houseboat is a house that floats on water.
 
@@ -131,12 +131,12 @@ Snow sounds like the worst thing for a warm house. But snow is full of trapped a
 ### Other beings build houses too: the nest, the burrow and the hive · *defined*
 **Definition:** A nest is a home that a bird or other animal builds for eggs and young. A burrow is a home dug into the ground. A hive is the home of a colony of honeybees.
 
-A male baya weaver bird tears thin strips from grass and knots them into a hanging nest with a long tube for a door. A female looks the nest over before she agrees to move in. A tailorbird stitches leaves together with spider silk. Rats and mongooses dig burrows that stay cool by day. Honeybees build six-sided rooms of wax. They keep the middle of the hive at about 35 degrees Celsius, by fanning their wings or by crowding together.
+A male baya weaver bird tears thin strips from grass and knots them into a hanging nest with a long tube for a door. A female looks the nest over before she agrees to move in. A tailorbird stitches leaves together with spider silk or plant fibre. Rats and mongooses dig burrows that stay cool by day. Honeybees build six-sided rooms of wax. They keep the middle of the hive at about 35 degrees Celsius, by fanning their wings or by crowding together.
 - e.g. A sparrow tucks dry grass into a hole in a wall.
 - e.g. Potter wasps build tiny mud pots on walls and window frames.
 - e.g. A spider's web is a home and a food trap in one.
 - **Nicholas and Elsie Collias, who studied weaver birds in the 1960s:** They found that a young male's first nests were loose and untidy, and that his nests got better with practice. A weaver bird plans, tries and improves.
-- **Scientists who explain nest building as instinct:** A bird raised alone, who has never seen a nest, still starts to build one. So these scientists say the main plan is inborn, and they would not call it thinking. Both findings are real. How much is inborn and how much is learnt is still studied.
+- **Scientists who explain nest building as instinct:** Some birds raised without ever seeing a nest still start to build one, though not as well. So these scientists say the main plan is inborn, and they would not call it thinking. Both findings are real. How much is inborn and how much is learnt is still studied.
 ### Your house is also home to other beings · *defined*
 **Definition:** A habitat is the place where a living being finds food, shelter and safety. One house can be a habitat for many kinds of beings.
 
@@ -158,16 +158,16 @@ A thick mud wall warms up slowly, so the room stays cool by day. Mud costs littl
 A house is a building. You can measure a house and count the rooms. A home is harder to pin down. For some people, home is one house. For a herder, home is wherever the tent stands. For a family who moved to a city for work, home may also be a village far away. Nobody has a test that shows what makes a place a home. What makes your place feel like home?
 - e.g. A child may feel at home in two houses.
 - e.g. A family may live in a house for years and still call another town 'home'.
-- **Kaniyan Pungundranar, a Tamil poet, in Purananuru, poem 192, about 2,000 years ago:** He wrote that every town is our home town, and everyone is our kin. Home, for him, is not one address.
+- **Kaniyan Pungundranar, a Tamil poet, in Purananuru, poem 192, from the Sangam age, roughly 1,500 to 2,000 years ago:** He wrote that every town is our home town, and everyone is our kin. Home, for him, is not one address.
 - **Workers who move to cities for work:** Many say they have two homes: the room where they sleep now, and the village where their people and their fields are.
 - **Birds who migrate, such as the bar-headed goose:** These geese nest by high lakes in Ladakh and Central Asia in summer, and spend the winter on lakes in India. They return to both. We cannot ask them which place is home.
 
 ## Mostly agreed
 - A crowded room with the windows shut holds more carbon dioxide than the air outside, and opening the windows brings the amount down. *How we know:* Researchers put carbon dioxide meters in classrooms and homes in many countries. The numbers climb while people sit in a shut room, and fall when the windows are opened. Some school studies have also linked fresher air to better attention in class.
-- A male baya weaver finishes his nest only after a female has looked it over and accepted it. *How we know:* Sálim Ali, the Indian bird scientist, watched baya weaver colonies near Mumbai and wrote down what he saw in about 1931. Males built nests to the half-way stage. Females came to look them over, and a male finished the nest only after a female accepted it.
+- A male baya weaver finishes his nest only after a female has looked it over and accepted it. *How we know:* Sálim Ali, the Indian bird scientist, watched baya weaver colonies and wrote down what he saw in about 1931. Males built nests to the half-way stage. Females came to look them over, and a male finished the nest only after a female accepted it.
 
 ## How we found out
-**Florence Nightingale, Arthur Downes, Thomas Blunt, Lidia Morawska, 1859 to 2021.** For hundreds of years, many people in Europe believed that outdoor air, most of all at night, carried sickness. So they kept windows shut, and shut them tighter round a sick person. The idea was believable, because sickness did seem to hang about in crowded, smelly places. In 1859 the nurse Florence Nightingale wrote a book called 'Notes on Nursing'. Its first rule is to keep the air a patient breathes as fresh as the air outside, without chilling the patient. In 1877 Arthur Downes and Thomas Blunt in England showed that sunlight kills many bacteria, which are living beings too small to see. So light and air were doing real work. Builders in India had long made houses with courtyards, jaalis and ventilators. The question came back in 2020, during the Covid illness. Lidia Morawska, a scientist in Australia, and 238 other scientists wrote to the World Health Organization. They said the virus spreads through the air of closed rooms. The organization was slow to agree, and later did. Opening windows became health advice once more.  
+**Florence Nightingale, Arthur Downes, Thomas Blunt, Lidia Morawska, 1859 to 2021.** For hundreds of years, many people in Europe believed that outdoor air, most of all at night, carried sickness. So they kept windows shut, and shut them tighter round a sick person. The idea was believable, because sickness did seem to hang about in crowded, smelly places. In 1859 the nurse Florence Nightingale wrote a book called 'Notes on Nursing'. Its first rule is to keep the air a patient breathes as fresh as the air outside, without chilling the patient. In 1877 Arthur Downes and Thomas Blunt in England showed that sunlight kills many bacteria, which are living beings too small to see. So light and air were doing real work. Builders in India had long made houses with courtyards, jaalis and ventilators. The question came back in 2020, during the Covid illness. Lidia Morawska, a scientist in Australia, and more than 200 other scientists wrote to the World Health Organization. They said the virus spreads through the air of closed rooms. The organization was slow to agree, and later did. Opening windows became health advice once more.  
 *What people believed before:* Fresh outdoor air, most of all night air, makes people ill, so a sick room should be shut tight.
 
 ## Challenging perspectives
@@ -175,7 +175,7 @@ A house is a building. You can measure a house and count the rooms. A home is ha
   For: Cement and brick stand up to storms and floods, last for many years and need little repair. A pucca house is also seen as a sign of doing well.  
   Against: Cement rooms get hot, cost much more, and making cement adds to the warming of the Earth. Well-built mud and brick houses have stood for more than a hundred years in many parts of India.
 - **Birds build nests without thinking, by instinct alone.** (Many scientists of the early 1900s, and some today; *debated*)  
-  For: A bird who has never seen a nest still begins to build one of the right kind for their species.  
+  For: Some birds who have never seen a nest still begin to build one of the right kind for their species.  
   Against: Nicholas and Elsie Collias found that young weaver birds build poorly at first and improve with practice. Birds also change their building to fit the branch, the wind and the materials they find.
 - **The direction a house faces changes the luck of the people who live in it.** (Followers of Vastu, a tradition of building described in old Indian texts such as the Mayamata; *minority*)  
   For: Direction does change real things: which rooms get morning Sun, where the wind enters and how hot the kitchen gets. Old builders knew this well.  
@@ -195,7 +195,7 @@ We have been learning how a house keeps out the weather and lets in light and ai
 A wall looks like a line between inside and outside. The Two Windows Test shows that a house works only when that line has openings, and air passes both ways. Your body is built the same way, with skin, a nose and a mouth. Teachers in India used a clay pot to say something like this about ourselves, and their teaching is given below. Many scientists would say only that air mixes, and their view is given below too.
 
 - **Tao Te Ching, chapter 11:** Laozi, a teacher in old China, says that we cut doors and windows to make a room. But it is the empty space inside that makes the room useful. (In this lesson the useful parts of the house were the gaps: the window for light and the two holes for air. The walls only hold the gaps in place.)
-- **Gaudapada, Mandukya Karika, chapter 3, verses 3 and 4, about the 7th century CE:** Gaudapada compares the self to space. The space inside a clay pot seems separate from the space outside. When the pot breaks, there is one space, as there always was. (Gaudapada was speaking of the self and not of fresh air. The lesson gives a small picture of the same shape: the air inside the box and the air outside were one air, parted by cardboard. They joined the moment there was a way through.)
+- **Gaudapada, Mandukya Karika, chapter 3, verses 3 and 4, about the 5th to 7th century CE (scholars differ on the date):** Gaudapada compares the self to space. The space inside a clay pot seems separate from the space outside. When the pot breaks, there is one space, as there always was. (Gaudapada was speaking of the self and not of fresh air. The lesson gives a small picture of the same shape: the air inside the box and the air outside were one air, parted by cardboard. They joined the moment there was a way through.)
 - Science (settled): The air in an ordinary room is replaced many times a day through windows, doors and small cracks. Each breath you take holds some air that other people, animals and plants have used before.
 - Other view, Many scientists and engineers: A house is a tool for keeping a body dry and at a safe warmth. Air mixing through a window is plain physics. It tells us how to build well, and it says nothing about whether you and the world are one.
 - Practice, The window breath (3 min): Let us sit near an open window or door. Breathe in slowly and feel the cool air come in at your nose. Breathe out and feel the warm air leave. Do it five times. Now look at the window. Air is coming in there, and somewhere else air is going out. Can you guess where?
@@ -641,7 +641,7 @@ Air and Water, Food and Home (sci.basic-needs.L1): Topic-level song for Our basi
 - DeepKids stance on oneness, on living beings as someone, and on many views.
 - science: Florence Nightingale, 'Notes on Nursing' (1859), on fresh air for the sick.
 - science: A. Downes and T. P. Blunt (1877), on sunlight killing bacteria, Proceedings of the Royal Society.
-- science: L. Morawska and D. Milton (2020), 'It is time to address airborne transmission of COVID-19', an open letter backed by 239 scientists.
+- science: L. Morawska and D. Milton (2020), 'It is time to address airborne transmission of COVID-19', an open letter backed by more than 200 scientists.
 - science: N. E. Collias and E. C. Collias (1964), on the development of nest building in a weaver bird.
 - science: Sálim Ali (1931), on the nesting habits of the baya weaver, Journal of the Bombay Natural History Society.
 - science: J. Scott Turner, studies of air movement in termite mounds.

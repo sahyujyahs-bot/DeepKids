@@ -1,0 +1,65 @@
+{
+ "unit": "sci.body.how-we-breathe.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "You breathe when you play, when you eat and when you sleep. A child of eight who is sitting quietly takes about 20 breaths in a minute. That comes to more than 25,000 breaths in one day. A grown-up at rest takes fewer, usually 12 to 18 in a minute. A newborn baby takes many more, often 30 to 60. You do not have to remember to do any of them. You can also take charge of a breath whenever you choose, and then let it go back to running without you."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "If all the walls of a grown-up's air sacs were spread flat, they would cover roughly 70 to 100 square metres, and books give different figures. A badminton court is about 82 square metres."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "Kalpana Balakrishnan and her team in Chennai measured smoke in village kitchens in India. In these kitchens, food is cooked on wood and dung fires. The cooks, mostly women, and the small children beside them breathed heavy smoke every day."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "At the seashore in Kochi or Puri, the full depth of the air presses down, and the air is packed closely. In Leh, in Ladakh, you are about 3,500 metres up, and much of the air is below you. The air there is still 21 parts oxygen in every 100. But a breath of the same size brings in only about two-thirds as much oxygen as at the sea. So a visitor breathes faster and tires quickly, and may get a headache. Doctors tell visitors to rest for the first day or two. Over some days the body adjusts. People whose families have lived high up for thousands of years, in Ladakh, Tibet and the Andes, have bodies that handle thin air better."
+  },
+  {
+   "op": "set",
+   "path": "maths.4.problem",
+   "value": "On the sea coast, one breath brings in 3 spoonfuls of oxygen. In Leh, a breath of the same size brings in about two-thirds as much. How many spoonfuls of oxygen does one breath bring in at Leh?"
+  },
+  {
+   "op": "set",
+   "path": "maths.4.answer",
+   "value": "2 spoonfuls."
+  },
+  {
+   "op": "set",
+   "path": "maths.4.explain",
+   "value": "Two-thirds of 3 is 3 ÷ 3 × 2 = 2 spoonfuls. These numbers are imagined, to practise the fraction."
+  },
+  {
+   "op": "set",
+   "path": "maths.4.context",
+   "value": "This problem uses the mountain air idea from the explanations, with imagined spoonfuls."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.0",
+   "value": "Some people say their pet dog yawns after watching them yawn. Scientists have tested this and the results so far are mixed."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Rocks more than 240 crore years old, which is 2.4 billion years, show that the early air had almost no free oxygen. Rocks from around that time and later carry rust-coloured layers, where iron met oxygen. Tiny water-living beings called cyanobacteria had begun making food with sunlight and giving out oxygen. Plants and their relatives in the sea still keep the oxygen level up today."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For more than a thousand years, doctors from Rome to Baghdad followed Galen, who wrote about 170 CE. He taught that breathing cools the heart, as a fan cools a fire. It was easy to believe, because work makes us hot and makes us breathe hard. In the 1200s CE, in Cairo, Ibn al-Nafis wrote that blood from the heart must pass through the lungs and mix with air there. Few people read his book for centuries. In 1661 Marcello Malpighi saw the air sacs in a frog's lung through a microscope. In the 1770s Carl Scheele in Sweden and Joseph Priestley in England each made the gas we now call oxygen. In Paris, Antoine Lavoisier, working with Marie-Anne Paulze Lavoisier, measured what an animal breathed in and out and how much heat the animal made. By the 1780s they showed that breathing feeds a slow burning in the body. Breath does not cool the body's fire. It keeps it going."
+  },
+  {
+   "op": "set",
+   "path": "experiments.2.flow.2.parent",
+   "value": "Four quiet breaths usually fill somewhere between half a litre and one litre, depending on the size of the child. If the bottle is empty after four, use only two quiet breaths and divide by 2."
+  }
+ ]
+}

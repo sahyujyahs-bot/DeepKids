@@ -1,0 +1,17 @@
+{
+ "unit": "sci.water.saving-water.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For about two thousand years, most scholars in Europe held that rain could not possibly be enough to feed rivers and springs. Aristotle, in about 350 BCE, taught that much spring water forms underground, where air turns to water in the cold hollows of the mountains. As late as 1665 CE, Athanasius Kircher drew sea water rising through hidden channels to the mountain tops. It fitted what people saw: rivers keep flowing for months without rain. In India, the astronomer Varahamihira wrote in his Brihat Samhita, in the 6th century CE, that veins of water run under the ground. He listed the trees and termite hills that show a digger where to find them. The matter was settled by measuring. In 1674 CE the Frenchman Pierre Perrault measured the rain and snow falling on the land that drains to the upper Seine river for three years. He compared it with the river's flow. Six times more water fell than the river carried away. Edme Mariotte repeated the work more carefully. Rain was more than enough. The rest soaks into the ground and feeds the springs slowly."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "India has thousands of large dams. A dam holds monsoon river water for the dry months. Canals lead that water to fields and cities far away. Falling water turns machines that make electricity. Dams can also hold back a flood. These are large gains. The costs are large too. A reservoir drowns the valley behind it, with its villages, forests and fields. The people moved out are very often Adivasi and farming families. The river below the dam carries less water and less silt, and fish can no longer swim up to breed."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

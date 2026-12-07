@@ -1,0 +1,150 @@
+{
+ "unit": "sci.seeds-and-life-cycles.seed-dispersal.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "Sal fruits fall in May and June, as the monsoon begins. The seeds stay alive only a week or two, so they need wet ground at once."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "In the forests of Southeast Asia, a climbing plant called alsomitra has a seed with a wing about 13 centimetres wide. The seed glides through the air without spinning."
+  },
+  {
+   "op": "set",
+   "path": "terms.33.example",
+   "value": "An alsomitra seed glides through the air like a tiny glider."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "A coconut is built like a boat. The outer skin is smooth and waterproof. Under it is a thick layer of brown fibres full of air, called the husk. Inside the hard shell are the seed and sweet water. A coconut who falls on a beach can be lifted by a high tide and float away. In one careful test, many coconuts that floated in the sea for up to about 110 days, more than three months, still sprouted afterwards."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "A ber fruit is sweet flesh around one hard stone. A bird or a fruit bat eats the flesh. The stone is too hard to digest. So the stone is spat out, or goes through the animal's gut and comes out in droppings far away, with a little manure. The peepal and the banyan make small figs full of tiny seeds. Birds eat the figs and drop the seeds wherever they perch. That is how a peepal comes to grow in a crack high on a wall."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.5.b",
+   "value": "Animals. A bird or a fruit bat eats the flesh, and the stone is dropped far away."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.pairs.2.1",
+   "value": "eaten by a bird or a fruit bat"
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "Ber grows wild in dry parts of India. Birds, fruit bats and people all eat the fruits."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.1",
+   "value": "A mango has a big stone. Fruit bats eat ripe mangoes, and may drop the stone far from the tree."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "It is handy to sort seeds into five boxes: wind, water, animals, bursting and people. Real seeds do not stay in one box. A castor seed is thrown by a bursting fruit and then carried by an ant. A coconut floats on the sea and also rides in boats. A ber stone passes through a bird and is then washed downhill by rain. A cotton seed's hairs can catch the wind, float on water and tangle in fur. So ask of each seed: what could carry them, first and next?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6.pairs.2.1",
+   "value": "passes through a bird, then washed by rain"
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "They compared fruits in forests with different seed carriers. Fruits carried by birds tended to be redder. Fruits carried by mammals tended to be greener. In Madagascar, many of the carriers are night-active lemurs that cannot tell red from green well, and the fruits there stood out more in yellow and blue. So the fruits seem fitted to the eyes of their carriers."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "In forests in Uganda and Madagascar, fruits carried by birds are redder, which stands out against leaves to a bird's eye. Fruits carried by mammals are greener and duller. In Madagascar, where many carriers are lemurs that cannot tell red from green well, fruits stood out more in yellow and blue."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.0.who",
+   "value": "George de Mestral, a Swiss engineer, in the 1940s"
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.parent",
+   "value": "If you have a real burr from a walk, look at it too. The hooks of a burr are curved like fishing hooks. A Swiss engineer got the idea for this strip in the 1940s, after he found burrs on his dog."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Scientists have filmed bursting pods of balsam's relatives with cameras that take thousands of pictures each second. The pod walls curl up and release the seeds in a split second."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.0.explanation",
+   "value": "It sorts living beings by how many senses they have, and counts grass and trees among the beings with one sense. So plants were counted among beings who sense, about two thousand years ago (the exact date is debated)."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.1",
+   "value": "Cotton seeds have been sown by farmers in the Indian subcontinent for thousands of years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "A small plant with white flowers, called parthenium, now grows along roads all over India. People first noticed them near Pune in the 1950s. The seeds are thought to have come mixed in shiploads of wheat. Lantana, with pink and yellow flowers, was brought as a garden plant more than 200 years ago. Birds eat lantana berries and have carried the seeds into forests. Both plants now crowd out other plants in many places. Chilli was also brought from outside, and nobody calls chilli a weed. Lantana berries are poisonous to people, and parthenium can make skin itch, so look at both and never taste or handle them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.description",
+   "value": "A banyan can shade a whole village square. A banyan seed is tiny, about the size of a mustard seed or smaller. How does so much come from so little? An old Indian text asked this about 2,500 years ago. Science gives part of the answer. Inside the seed is an embryo, with cells that carry the tree's instructions in their DNA. The tree's wood is built later, from air, water and sunlight. Why a seed is alive at all, and what life is, science cannot yet fully say. It has no final definition of life."
+  },
+  {
+   "op": "set",
+   "path": "story.text.8",
+   "value": "'There is your carrier,' said Shanthi teacher. 'A coppersmith barbet. This morning that bird ate figs at the temple tree. Each fig holds many seeds, each as tiny as a mustard seed or smaller. The soft fig is breakfast. The seeds go through the bird and come out in droppings, wherever the bird sits. And this bird likes to sit on our tank.'"
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In the early 1800s most naturalists believed that plants could not cross a sea. Seeds soaked in salt water, they thought, would die. It was believable, because garden seeds left in water do rot. To explain why the same plants grew on lands far apart, some argued that land bridges had once joined them and later sunk. In 1855 Charles Darwin tested the belief at his home in England. He kept seeds of 87 kinds of plants in bottles of salt water. After 28 days, seeds of 64 kinds still sprouted. He also washed the mud from the feet of birds and from a pond's edge, kept it damp and counted many seedlings coming up. So seeds could cross seas, in water and on birds. In 1883 the volcano of Krakatau destroyed the plants of an island. The botanist Melchior Treub went there in 1886 and found new plants already arriving by sea and by air. In 1930 Henry Ridley gathered a very large number of cases into one big book on how plants travel. He had worked for years at the botanic garden in Singapore."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "In the 1850s Charles Darwin kept the seeds of 87 kinds of plants in salt water for 28 days. Seeds of 64 kinds still sprouted afterward."
+  },
+  {
+   "op": "set",
+   "path": "sources.science.0",
+   "value": "Darwin, C. (1859), 'On the Origin of Species', chapters on geographical distribution (the salt-water and mud experiments of the 1850s)"
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "In 2018 a team in Edinburgh, in Naomi Nakayama's laboratory, studied the air around dandelion seeds in a wind tunnel, using laser light. They saw a steady ring of spinning air held just above the tuft. A disc with the same openness as the tuft made a similar ring."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "Seeds solved travel problems long before people did, so engineers study them. The burr gave us the hook-and-loop fastener on shoes and bags. In the early 1900s, the Austrian aviation pioneer Igo Etrich shaped a glider's wing like the gliding seed of the alsomitra plant. In 2021 a team led by John Rogers in the United States made tiny winged devices, smaller than an ant, shaped like spinning seeds. Dropped from the air, they could spread out and measure air pollution."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.source",
+   "value": "The image of Indra's net, from the Avatamsaka Sutra, as taught by the Chinese Buddhist teacher Fazang (643 to 712 CE)"
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.one_view",
+   "value": "Gardeners and farmers everywhere use rules of thumb about depth, water and light that agree closely, so there is one view here."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.2",
+   "value": "Saalumarada Thimmakka of Karnataka and her husband planted and raised 385 banyan trees along a road near their village, carrying water to them for years."
+  }
+ ]
+}

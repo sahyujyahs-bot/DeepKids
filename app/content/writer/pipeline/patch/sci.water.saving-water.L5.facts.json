@@ -1,0 +1,92 @@
+{
+ "unit": "sci.water.saving-water.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "A person drinks about 2 to 3 litres of water a day. Cooking takes a few litres more. Yet the planning figure for a city home is 135 litres a person. Where does the rest go? In one Indian Standards breakdown of 135 litres, bathing takes the most, about 55 litres. Flushing the toilet takes about 30 litres. Washing clothes takes about 20, washing vessels and the house about 10 each, and drinking and cooking about 5 each. Other lists split it a little differently. So the largest savings are in the bathroom, and not in the drinking glass. Many families manage on far less than 135 litres, because that is all that reaches them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.0.explanation",
+   "value": "With about 50 to 100 litres a day, most needs can be met with little risk to health. At about 20 litres, drinking and cooking are covered, but washing is hard and the risk to health is high."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Homes use only a small part of a country's water. In India, farms take most of the fresh water drawn from rivers and wells. Of the groundwater pumped, nearly nine-tenths goes to irrigation. Factories and homes share the rest. A crop drinks through the whole season, and most of that water leaves through the leaves into the air. So every food carries a hidden amount of water. By common estimates, a kilogram of rice takes a few thousand litres to grow, and a cotton shirt takes about 2,500 litres. Wasting food or clothes also wastes the water inside them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Homes use only a small part of a country's water. In India, about four-fifths or more of all the fresh water taken from rivers and wells goes to farms. Factories and homes share the rest. A crop drinks through the whole season, and most of that water leaves through the leaves into the air. So every food carries a hidden amount of water. By common estimates, a kilogram of rice takes between about 1,500 and 2,500 litres to grow in India, and a cotton shirt takes about 2,700 litres by one widely used figure, though estimates differ. Wasting food or clothes also wastes the water inside them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "Jaisalmer in the Thar desert gets about 200 millimetres. Even so, a 100 square metre roof receives about 20,000 litres."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.1",
+   "value": "Tamil Nadu made rainwater harvesting compulsory for buildings in 2003. Reports from Chennai in the following years said that the water in many wells had risen, though rainfall and pumping changed too, and not every building followed the rule."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "Stone inscriptions at Uthiramerur in Tamil Nadu, from about 920 CE, record a village committee. Its duty was to look after the tank."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "Chand Baori at Abhaneri in Rajasthan, about 1,200 years old, has thousands of narrow steps, popularly counted as about 3,500, arranged in a criss-cross pattern on three sides."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "In the 1980s, the wells in many villages of Alwar district in Rajasthan were dry, and people were leaving. In the mid-1980s a young man named Rajendra Singh came to the village of Gopalpura to start a clinic. An elder, Mangu Meena, told him the village needed water more than medicine, and showed him the old silted johads. The villagers, women and men, dug them out with their own labour. After the next rains the wells rose. Village after village followed. Over the years thousands of johads were built, and several small rivers, including the Arvari, began to flow through the year again."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "In the late 1990s the villages along the Arvari formed a river parliament, to agree on rules such as which crops could be grown."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.2",
+   "value": "Rajendra Singh, who worked with the group Tarun Bharat Sangh, received the Stockholm Water Prize in 2015."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "A large city cannot depend on one source. Chennai draws from four rain-fed lakes and from the Veeranam tank far to the south. It also draws from the Krishna river through a long canal, from groundwater, and from plants that remove salt from sea water. In June 2019, after poor rains, the four lakes were almost empty, and two were completely dry. Water came by train and by tanker. Since then the city has pushed harder on every part of the plan. It is restoring lakes and temple tanks, checking that buildings harvest rain, cleaning used water for factories, and fixing leaks. A plan has to cover both the wet years and the dry ones."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.2",
+   "value": "A reverse osmosis filter pushes water through a very fine sheet that holds back dissolved salts. It sends a share of the water, often a large share, down the drain."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Boiling is the surest home method against microbes. The World Health Organization advises bringing water to a rolling boil and letting it cool by itself, then keeping it in a clean covered vessel. Boiling is done by a grown-up. Children never handle the stove or hot water. Boiling does not remove mud, salt, fluoride or arsenic. Pouring water through clean cloth folded several times removes mud, and it also removes many microbes that ride on tiny water animals and plant bits. Filtering through cloth lowers the risk and does not by itself make doubtful water safe to drink."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.0.explanation",
+   "value": "Since 2018, treated wastewater from the city has been pumped to refill more than a hundred dry tanks in Kolar district. Many tanks hold water again, and some farmers there say their wells have risen."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.examples.0",
+   "value": "In 2014 the Rosetta spacecraft measured the water of one comet and found more than three times as much heavy hydrogen as in Earth's seas. So comets like that one are unlikely to be the main source."
+  },
+  {
+   "op": "set",
+   "path": "sources.science.1",
+   "value": "Central Public Health and Environmental Engineering Organisation, Manual on Water Supply and Treatment, for the 135 litre norm. Bureau of Indian Standards, IS 1172, for the breakdown of 135 litres."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

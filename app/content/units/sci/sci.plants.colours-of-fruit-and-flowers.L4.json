@@ -162,7 +162,7 @@
    "concept": "One kind of plant can be white, pink or deep red, because a pigment is made in steps",
    "status": "defined",
    "definition": "A pigment is made in a chain of steps, each done by a protein built from one gene. Varieties of one plant differ in colour when a step runs fast, slowly or not at all.",
-   "description": "Hibiscus flowers come in red, pink, yellow and white, and all are hibiscus. Making anthocyanin takes a chain of several steps. Each step needs a worker protein, and each worker is built from the instruction in one gene. Other genes act as switches. They decide in which part of the plant, and when, the workers are made. If a switch is fully on in the fruit, the fruit is deep red. If it is half on, the fruit is pink. If one worker is absent, no anthocyanin is made, and the fruit is white or cream. The leaves stay green, because chlorophyll is made by a separate chain. This is why a white pomegranate or a white jamun is a healthy variety.",
+   "description": "Hibiscus flowers come in red, pink, yellow and white, and all are hibiscus. Making anthocyanin takes a chain of several steps. Each step needs a worker protein, and each worker is built from the instruction in one gene. Other genes act as switches. They decide in which part of the plant, and when, the workers are made. If a switch is fully on in the fruit, the fruit is deep red. If it is half on, the fruit is pink. If one worker is absent, no anthocyanin is made, and the fruit is white or cream. The leaves stay green, because chlorophyll is made by a separate chain. This is why a white brinjal is a healthy variety.",
    "examples": [
     "Guava comes with white flesh or pink flesh. The pink variety makes the red carotenoid lycopene in the flesh, and the white one does not.",
     "A red-skinned apple with white flesh has the switch on in the skin and off inside.",
@@ -171,7 +171,7 @@
    ],
    "perspectives": [],
    "one_view": "That pigments are made in gene-controlled steps is agreed. It was first shown in flowers by Muriel Wheldale and Rose Scott-Moncrieff, whose work is told in how we found out.",
-   "art": "A chain of eight small workers passing a ball that deepens in colour, drawn three times: all present giving a red pomegranate, the chain slowed giving a pink one, one worker missing giving a white one.",
+   "art": "A chain of several small workers passing a ball that deepens in colour, drawn three times: all present giving a red pomegranate, the chain slowed giving a pink one, one worker missing giving a white one.",
    "context": "This card explains why one kind of fruit or flower can come in white and in deep red."
   },
   {
@@ -207,14 +207,14 @@
    "definition": "Ultraviolet light is light with waves too short for human eyes to detect. A honeybee's eyes detect ultraviolet, blue and green light, and are almost blind to red.",
    "description": "Your eyes have three kinds of colour sensor, tuned to red, green and blue light. A honeybee also has three: for green, blue and ultraviolet. So a bee misses the red end that you see, and sees an end that you miss. Many flowers that look plain yellow to you carry marks that show only in ultraviolet. Often the centre soaks up ultraviolet and the petal tips send it back. To a bee, the flower has a dark target in the middle, pointing to the nectar. These marks are called nectar guides. They are made by pale pigments that are close relatives of the anthocyanins. The flower has been showing a sign that people could not read until cameras for ultraviolet light were made.",
    "examples": [
-    "Sunflowers, and many kinds of mustard, look evenly yellow to us and two-toned to a bee.",
+    "Sunflowers, and some kinds of mustard, look evenly yellow to us and two-toned to a bee.",
     "A pure red flower looks dark to a bee. Bees do visit some red flowers, which also send back ultraviolet.",
     "Bees can see a flower's colour only from close by. From farther away they find flowers by shape and scent."
    ],
    "perspectives": [
     {
      "who": "Charles Henry Turner, an African American scientist and schoolteacher, in 1910",
-     "explanation": "He trained honeybees to come to coloured discs and boxes for food, and showed that bees tell colours apart. He was refused a university post because of his race and did his research while teaching in a high school."
+     "explanation": "He trained honeybees to come to coloured discs and boxes for food, and showed that bees tell colours apart. He could not find a university research post, and did his research while teaching in a high school in St Louis."
     },
     {
      "who": "Karl von Frisch, in 1914",
@@ -304,7 +304,7 @@
    "concept": "A ripe fruit's colour is aimed at the animals who will carry the seeds",
    "status": "defined",
    "definition": "Seed dispersal is seeds travelling away from the parent plant. For example, a bulbul eats a guava and drops the seeds in another garden. Fruits eaten by different animals suit those animals' senses.",
-   "description": "A seed that falls under the parent tree must compete with the parent for light and water. A seed carried away has a better chance. So the tree pays an animal with fruit. Which animal? Birds find food mainly by sight, and see red and black well against green leaves. Fruits eaten mostly by birds are often small, red or black, and have little smell. Fruit bats feed at night and find fruit largely by smell. Fruits they eat are often dull green or yellow and strongly scented. In 2018 Kim Valenta, Omer Nevo and their colleagues measured fruits in Uganda and Madagascar. The colours stood out best to the eyes of the animals who ate each fruit.",
+   "description": "A seed that falls under the parent tree must compete with the parent for light and water. A seed carried away has a better chance. So the tree pays an animal with fruit. Which animal? Birds find food mainly by sight, and see red and black well against green leaves. Fruits eaten mostly by birds are often small, red or black, and have little smell. Fruit bats feed at night and find fruit largely by smell. Fruits they eat are often dull green or yellow and strongly scented. In 2018 Kim Valenta, Omer Nevo and their colleagues measured fruits in Uganda and Madagascar. The colours fitted, in part, what the animals who ate each fruit could see best.",
    "examples": [
     "Chilli fruits are red, and the seeds are spread by birds. In 2001 Joshua Tewksbury and Gary Nabhan showed that birds do not sense the burn, while mice do. Mice chew the seeds, and birds pass them whole.",
     "Banyan and peepal figs are eaten by barbets, mynas, bulbuls, bats and monkeys, and their seeds sprout on walls and other trees.",
@@ -313,11 +313,11 @@
    "perspectives": [
     {
      "who": "Kim Valenta, Omer Nevo and colleagues, in 2018",
-     "explanation": "Fruit colours are tuned to the eyes of the seed carriers of each forest. Where the main fruit eaters see colour differently, the fruits contrast with leaves in a different way."
+     "explanation": "Fruit colours are partly tuned to the eyes of the seed carriers of each forest. Where the main fruit eaters see colour differently, the fruits contrast with leaves in a different way."
     },
     {
      "who": "Scientists who stress other causes",
-     "explanation": "Pigments also protect a fruit from strong sunlight and from fungi. The red blush on the sunny side of a mango or an apple is one example, since the shaded side stays green or yellow. Related plants tend to keep the same fruit colour whoever eats the fruit. So colour is only partly a message, and partly family history and protection."
+     "explanation": "Pigments also protect a fruit from strong sunlight and from fungi. The red blush on the sunny side of a mango or an apple is one example, since the shaded side stays green or yellow. The sun and climate where a fruit grows also shape its colour. So colour is only partly a message, and partly protection."
     }
    ],
    "art": "A split scene: by day a bulbul taking a small red berry from a green bush, by night a fruit bat hanging at a dull green, strongly scented fruit drawn with wavy scent lines.",
@@ -369,7 +369,7 @@
    "concept": "Why do people see red and green as different? Perhaps because of fruit, perhaps because of leaves",
    "status": "debated",
    "definition": "Most other mammals have two kinds of colour sensor and cannot tell red from green. People, apes and many monkeys have three. Why our ancestors gained the third is debated.",
-   "description": "A dog, a cow and a cat cannot tell a red fruit from a green leaf by colour. They have two kinds of colour sensor. We have three, and so do apes and the monkeys of Asia and Africa, such as the bonnet macaque and the langur. Why did this group of animals gain a third sensor? Since 1879 the usual answer has been fruit: an animal who sees red against green finds ripe fruit quickly. In 2001 a different answer came from a forest in Uganda. And not all people see red and green apart. About 1 man in 12 and 1 woman in every 200 do not. So even among people, the colour of a ripe fruit is not the same for all.",
+   "description": "A dog, a cow and a cat cannot tell a red fruit from a green leaf by colour. They have two kinds of colour sensor. We have three, and so do apes and the monkeys of Asia and Africa, such as the bonnet macaque. Why did this group of animals gain a third sensor? Since 1879 the usual answer has been fruit: an animal who sees red against green finds ripe fruit quickly. In 2001 a different answer came from a forest in Uganda. And not all people see red and green apart. About 1 man in 12 and 1 woman in every 200 do not. So even among people, the colour of a ripe fruit is not the same for all.",
    "examples": [
     "A person who cannot tell red from green often sorts ripe fruit by smell, softness and shade, and does it well.",
     "Honeybees have three kinds of sensor, most birds have four, and most other mammals two."
@@ -410,7 +410,7 @@
      "explanation": "Colour is made by an eye and a mind out of light. The flower's pigments were shaped over millions of years by what bees could see. So a flower's colour is a joint product of plant and bee."
     },
     {
-     "who": "The Nyaya-Vaisheshika thinkers of ancient India, as in Prashastapada's commentary of about the 6th century CE",
+     "who": "The Nyaya-Vaisheshika thinkers of ancient India, as in Prashastapada's commentary of about the 5th to 6th century CE",
      "explanation": "They listed colour as a real quality that belongs to things made of earth, water and fire, and held that the eye detects it. They also taught that heat can destroy one colour in a thing and produce another, as when a clay pot is baked from dark to red."
     }
    ],
@@ -421,7 +421,7 @@
    "concept": "People in India have bred, cooked and dyed with plant colours for thousands of years",
    "status": "defined",
    "definition": "A dye is a pigment taken from one thing and fixed onto another, such as cloth. Farmers change crop colours over generations by saving seed from the plants whose colour they want.",
-   "description": "The word 'indigo' comes from the Greek word for India. For more than 2,000 years, dyers in India drew a deep blue from the leaves of the indigo plant. Red came from the roots of madder, yellow from turmeric, and orange from palash flowers, still soaked for Holi colour. Farmers shaped colour too. Each season they saved seed from the plants they liked. The first carrots grown, in the region of Afghanistan about 1,000 years ago, were purple and yellow. Orange carrots became common only about 400 years ago. The dark purple carrot is still grown in North India and used for kanji. Every coloured variety on a vegetable cart is the result of such choices, made by farmers, including many women, over hundreds of harvests.",
+   "description": "The word 'indigo' comes from the Greek word for India. For more than 2,000 years, dyers in India drew a deep blue from the leaves of the indigo plant. Red came from the roots of madder, yellow from turmeric, and orange from palash flowers, still soaked for Holi colour. Farmers shaped colour too. Each season they saved seed from the plants they liked. The first carrots farmed, in the region of Afghanistan, were purple and yellow, and farmers were growing them about 1,000 years ago. Orange carrots became common only in the last 300 to 400 years. The dark purple carrot is still grown in North India and used for kanji. Every coloured variety on a vegetable cart is the result of such choices, made by farmers, including many women, over hundreds of harvests.",
    "examples": [
     "Chak-hao black rice from Manipur and red rice varieties from Kerala and Tamil Nadu were kept going by farming families.",
     "Kolam and rangoli powders were traditionally coloured with turmeric, kumkum and powdered leaves.",
@@ -501,7 +501,7 @@
    "context": "The popular rule to 'eat the rainbow' is good advice for eating many plants, but the science about the pigments themselves is unsettled."
   },
   {
-   "claim": "A grower can change the colour of a plant's flowers or fruit by treating the roots and seeds.",
+   "claim": "A grower can change the colour of a plant's flowers by watering or smearing the plant's roots.",
    "who": "Surapala's Vrikshayurveda, a Sanskrit book on the care of trees written about 1000 CE, in its chapter on wonders",
    "for": "Some real effects exist. A hydrangea turns blue when the soil is made acid. A white flower stood in coloured water takes up the dye. Old growers were careful observers.",
    "against": "Very few of the recipes have been tested in fair trials. A plant's flower colour is set mainly by genes, which a soil treatment does not change.",
@@ -510,7 +510,7 @@
   },
   {
    "claim": "Plants communicate on purpose.",
-   "who": "Plant-behaviour scientists such as Monica Gagliano, against the view of botanists such as Lincoln Taiz",
+   "who": "Plant-behaviour scientists such as Monica Gagliano, against the view of botanists such as Lincoln Taiz, who argues that plants have no consciousness",
    "for": "Plants sense light, touch, sound and chemicals, remember past events and change what they do. Flowers adjust nectar, scent and colour to visitors within minutes or days.",
    "against": "Every one of these responses can be described as chemistry shaped by natural selection, with no purpose in the plant. Critics say that words like 'intend' add nothing that can be tested.",
    "status": "debated",
@@ -624,7 +624,7 @@
   "deep_truth": {
    "truth": "Your cabbage water was purple. Lemon juice turned it pink, and baking soda turned it green. Lemon juice and baking soda have no pink or green in them. So the pink and the green did not sit inside the pigment, and they did not sit inside what you added. Each colour appeared when the pigment and its surroundings met.",
    "habit": "We say 'cabbage is purple' and 'a rose is red', as if a colour were stuck onto a thing like a sticker. That makes each thing look complete alone. The test shows a colour appearing only when a pigment and its surroundings come together, and changing when the surroundings change.",
-   "evidence": "In Three Pigments, Three Cups, purple cabbage water gave pink with lemon juice, stayed purple in plain water and gave blue-green with baking soda. Turmeric stayed yellow with lemon and turned red-brown with a base. Beetroot hardly changed."
+   "evidence": "In Three Pigments, Three Cups, purple cabbage water should give pink with lemon juice, stay purple in plain water and give blue-green with baking soda. Turmeric should stay yellow with lemon and turn red-brown with a stronger base such as soap water. Beetroot should change little."
   },
   "three": {
    "who_am_i": "The red of a ripe tomato needs the tomato's pigment, the sunlight and your three kinds of colour sensor. Take one away, and that red is not there. So you are not standing outside the garden looking in. Your eyes are one of the things the colours are made with.",
@@ -732,37 +732,13 @@
   ]
  },
  "playtest": {
-  "note": "Checked that the main investigation works in any kitchen and any season with a quarter of a purple cabbage, a spoon of turmeric, a small piece of beetroot, a lemon and baking soda. If purple cabbage is not sold nearby, the same result comes from red hibiscus petals, blue shankhpushpi flowers, the skins of two red onions, or black grape skins, soaked in warm water. Hard tap water can make the plain cabbage water slightly bluer than purple, so the 'plain' tumbler is the comparison, not a fixed colour. Use plastic or steel tumblers and a white plate behind them. Pour the liquids down the sink afterwards and do not drink them. The cabbage test uses baking soda, which is a gentle base. Turmeric changes only slightly with baking soda alone, so the steps add a tiny soap shaving as a backup that always works. The banana-and-tomato test and the leaf strip test were written from the usual method and have not been tried at home. The leaf strip test is an optional extra and needs surgical spirit. Try the ripening test with greener tomatoes if the first lot is already pink. Of the doubtful facts in the verify list, no quiz answer rests on the beetroot shade, the cornflower count, the eight steps, the survey figures, the colour-blindness figures or the history dates.",
+  "note": "Checked that the main investigation works in any kitchen and any season with a quarter of a purple cabbage, a spoon of turmeric, a small piece of beetroot, a lemon and baking soda. If purple cabbage is not sold nearby, the same result comes from red hibiscus petals, blue shankhpushpi flowers, the skins of two red onions, or black grape skins, soaked in warm water. Hard tap water can make the plain cabbage water slightly bluer than purple, so the 'plain' tumbler is the comparison, not a fixed colour. Use plastic or steel tumblers and a white plate behind them. Pour the liquids down the sink afterwards and do not drink them. The cabbage test uses baking soda, which is a gentle base. Turmeric changes only slightly with baking soda alone, so the steps add a tiny soap shaving as a backup that always works. The banana-and-tomato test and the leaf strip test were written from the usual method and have not been tried at home. The leaf strip test is an optional extra and needs surgical spirit. Try the ripening test with greener tomatoes if the first lot is already pink. Of the doubtful facts in the verify list, no quiz answer rests on the beetroot shade, the cornflower count, the eight steps, the survey figures, the colour-blindness figures or the history dates.\n\nFact check 8 Dec 2026: 27 items checked. 15 fine, 1 corrected (carrot history), 8 softened (Surapala claim, Prashastapada date, eight steps, Turner wording, mustard ultraviolet, Valenta 2018 and fruit bats, Taiz wording), 1 removed (langur), 2 left for a home trial (turmeric and beetroot).",
   "main_investigation": "Three Pigments, Three Cups",
   "investigation_outline": "Make three coloured waters: chopped purple cabbage soaked 10 minutes in warm water, half a teaspoon of turmeric stirred into water, and grated beetroot soaked in water. Pour each into three tumblers. To the first of each add a teaspoon of lemon juice, leave the second plain, and add half a teaspoon of baking soda to the third. The child guesses each result first, with a reason. Expected: cabbage gives pink, purple, blue-green. Turmeric gives yellow, yellow, orange-red to red-brown. Beetroot stays red in all three, perhaps a little darker with soda. Ask: which of these is an anthocyanin, and how could you test an unknown flower? Then test one flower or fruit skin from home.",
   "verify": [
-   "Surapala's Vrikshayurveda (about 1000 CE): that its chapter on wonders (chitrikarana) includes recipes said to change the colour of flowers or fruit. Check against a published translation before this stays in.",
-   "Prashastapada's commentary (Padarthadharmasangraha): colour as a quality of earth, water and fire, and the change of colour in a baked pot. Check the dating and wording.",
-   "Brihadaranyaka Upanishad 2.5.1, Tattvartha Sutra 5.21 and Dhammapada 49: check each paraphrase against a translation.",
-   "Turmeric with baking soda: confirm by trying that the change is clearly visible. If it is weak, the step should say to add a pinch of washing soap or washing soda, handled by the adult.",
-   "Beetroot juice: confirm it changes little between lemon and baking soda.",
-   "Cornflower blue: six pigment molecules, six helper molecules and four metal atoms (2005).",
-   "Anthocyanin made in 'about eight steps'.",
-   "Ollerton 2009: nearly 500 plant kinds, about one in three predicted.",
-   "Weiss 1991: colour change found in more than 70 plant families.",
-   "Raw banana about one-fifth starch.",
-   "Carrot history: purple and yellow carrots in the Afghanistan region about 1,000 years ago, orange common about 400 years ago.",
-   "Lantana arriving in India about two hundred years ago.",
-   "Oranges staying green when ripe in warm regions, and Langra mango staying green when ripe.",
-   "Colour vision difference: about 1 man in 12 and 1 woman in every 200.",
-   "Chittka 1996, Valenta and Nevo 2018, Hadany's team 2019 (nectar sweeter within three minutes), Kräutler's team 2008.",
-   "Blue rose 2004, blue chrysanthemum 2017, purple tomato 2008 and its 2022 approval in the United States, golden rice 2000.",
-   "Carl von Hess's claim and its date (about 1912).",
-   "Charles Henry Turner's biography: refused a university post, taught at a high school in St Louis.",
-   "Monica Gagliano and Lincoln Taiz as fair representatives of the two sides on plant communication.",
-   "Aedín Cassidy's studies on anthocyanin-rich foods and heart disease.",
-   "That bonnet macaques and langurs have three kinds of colour sensor like other monkeys of Asia and Africa.",
-   "Sunflower (and many mustard kinds) show a dark ultraviolet centre to bees: confirm for the mustard varieties grown in India before mustard is used as an ultraviolet example again.",
-   "Shiono, Matsugaki and Takeda (2005) as the team that worked out the cornflower blue, and Kumi Yoshida's sap measurements.",
-   "Chittka 1996: that bees' three kinds of colour sensor are older than flowers, and the wording about insects who split from bees before flowers existed.",
-   "Fossils of the first flowers 'more than 100 million years old'.",
-   "Sweet potato: orange flesh is carotenoid and purple flesh is anthocyanin (used in a worksheet).",
-   "Fruit bats find fruit largely by smell at night (used in a worksheet and the story)."
+   "Turmeric with baking soda: confirm by trying that the change is clearly visible (published sources suggest baking soda is a weak base for curcumin; the step already offers a grain-sized soap shaving, handled by the adult, as the fallback).",
+   "Beetroot juice: confirm by trying that it changes little between lemon and baking soda (betalains are reported stable to about pH 8, so a slight shift is possible).",
+   "A white pomegranate or white-fruited jamun as a real, healthy variety was reported only by plant sellers, so the lesson now names the white brinjal; confirm before any of them is named again."
   ],
   "flashcard_words": [
    "pigment",
@@ -2466,7 +2442,7 @@
       },
       {
        "f": "Red pomegranate seeds",
-       "b": "Anthocyanin. A white pomegranate has switched it off."
+       "b": "Anthocyanin. If one step fails, the seeds stay pale."
       },
       {
        "f": "Pink dragon fruit",
@@ -3228,7 +3204,7 @@
        "says": "Plants sense light, touch, sound and chemicals, remember events and change what they do. Flowers change nectar and colour for visitors."
       },
       {
-       "who": "Botanists such as Lincoln Taiz",
+       "who": "Botanists such as Lincoln Taiz, who argues that plants have no consciousness",
        "says": "Every response can be explained as chemistry shaped by natural selection, and words like 'intend' add nothing that can be tested."
       }
      ],
@@ -3365,7 +3341,7 @@
   },
   {
    "t": "mcq",
-   "p": "A white jamun and a purple jamun are the same kind of tree. What is the best explanation?",
+   "p": "A white brinjal and a purple brinjal are the same kind of plant. What is the best explanation?",
    "opts": [
     "One step of making the pigment fails in the white one",
     "The white one is a different tree altogether",
@@ -3571,7 +3547,7 @@
    "a": "The burn was written for mice, and she never got the letter."
   },
   {
-   "j": "Why did the white jamun never stain anyone's tongue?",
+   "j": "Why was the white brinjal never purple?",
    "a": "The worker who makes the purple took the day off, and nobody covered for her."
   }
  ],

@@ -1,0 +1,95 @@
+{
+ "unit": "sci.plants.new-plants-without-seeds.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.description",
+   "value": "Break a stem of mint from a bunch bought at the market. Stand the stem in a tumbler of water on a windowsill. Usually in about a week, white roots grow from the lower end. Plant the stem in soil, and in a month you have a mint plant as bushy as the first. No seed was used. Botanists call the stem, roots and leaves the vegetative parts of a plant, which means the growing body. So this way of making new plants is called vegetative reproduction. One parent is enough, and the new plant starts as a piece of the parent's own body."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "Cut a mint stem into pieces. Make some pieces that include the place where a pair of leaves joins the stem. That place is called a node. Make other pieces from the bare stem between two nodes. Stand them all in water. After a week or two, the pieces with a node usually have roots and new shoots. The bare pieces usually have no roots, and often rot. The node holds a bud, a tiny group of cells that never stopped dividing. A potato's 'eye' is a bud. So is the tip of a ginger finger. Wherever a plant makes a new plant from a piece, look for the bud."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Stand a sweet potato half in water. Usually in two or three weeks, leafy shoots rise from the top and thin roots grow from the bottom. Farmers twist off these shoots, called slips, and plant each one. Roots do not usually carry buds, so a root that can make new buds is special. Now try a carrot top in a saucer of water. Green leaves grow, and many books call this a new plant from a root. Look closer. The leaves come from the crown at the very top, which is a short piece of stem with a bud. The orange root grows no new carrot. So a carrot top regrows a shoot, which may even flower and give seeds."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "A Bryophyllum leaf is thick, with a wavy edge. Pluck one and lay it flat on damp soil, or pin it to a board in a bright room. Usually in about two weeks a tiny plant appears in each notch of the edge, first with hair-thin roots and then with two small leaves. One leaf can give ten or more plants. The parent leaf feeds them and slowly shrivels. On some relatives, the little plants form while the leaf is still on the parent and then drop off. A begonia works differently. A grower cuts across the thick veins of a leaf and lays the leaf on damp soil. A new plant grows at each cut."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In the bud test, the mint pieces with a node should grow roots and shoots, usually within about two weeks. Nothing was added to them except water. The living cells of the old stem simply went on dividing."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.1",
+   "value": "Seedless breadfruit trees are multiplied from pieces of root that sprout shoots."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.1",
+   "value": "Water hyacinth floats on ponds and sends out short runners with a new plant at each tip. In warm weather a patch can double in one to two weeks, which is how these plants cover a whole lake."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "Seeds of the sacred lotus about 1,300 years old, dug from a dry lake bed in China, were sprouted by scientists."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.1.explanation",
+   "value": "They argue that safety lies in growing many varieties side by side, as home gardens in Kerala and Tamil Nadu have always done. Swaminathan has warned that planting huge areas with one variety invites disease."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "Potato varieties bred at the Central Potato Research Institute in Shimla have names beginning with Kufri, the name of a hill village near Shimla where the institute has a research station."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "In 1964 Sipra Guha and S. C. Maheshwari at the University of Delhi grew whole plants from pollen grains inside cultured anthers of datura flowers. A pollen grain carries only half of the parent's set of genes, so these plants were not clones of the parent."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.2",
+   "value": "A 234-year-old oak in Switzerland was tested and the study came out in 2017. Different branches of the one tree had a few small differences in their genes, fewer than scientists had expected."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.0",
+   "value": "A shrub in Tasmania called King's lomatia makes no seeds. Every known plant is one clone, and fossil leaves of the same look, found nearby, are at least 43,000 years old."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.1.explanation",
+   "value": "Knight saw old apple varieties doing badly in orchards. He argued that a variety ages along with the first tree, however many times it is grafted, and must die out. Later growers found that much of the decline came from viruses and other diseases, and that cleaned plants could grow strongly again."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.2.explanation",
+   "value": "They point out that plants may have ways of slowing the pile-up. A harmful change in one bud can stay in that branch, and a weak branch can be outgrown by healthy ones. In this way the plant may sort the cell lines inside the plant's own body."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.perspectives.0.explanation",
+   "value": "Harper's book used two words to keep the meanings apart. A genet is everything that grew from one seed, however many pieces it is now in. A ramet is each separate rooted piece. Both counts are correct, and they answer different questions."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "A mango branch does not root easily as a cutting. So growers borrow roots. They raise a seedling from any mango stone. Then they cut a shoot from the tree they want to copy, such as an Alphonso or a Malgova. They shape the two cut ends to fit, bind them tightly together and keep them shaded. In a few weeks the water pipes and food pipes of the two join. From then on the seedling's roots feed a top that is pure Alphonso. So every Alphonso tree is a piece of one first tree, joined to roots that are someone else. Many mango, apple, orange and sapota plants in India are grafted."
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.why",
+   "value": "A piece with buds already holds food and a growing point, and it copies the parent cane. A cane grown from seed is a new mix, not a copy."
+  }
+ ]
+}

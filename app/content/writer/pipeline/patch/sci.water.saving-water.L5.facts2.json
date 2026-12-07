@@ -1,0 +1,22 @@
+{
+ "unit": "sci.water.saving-water.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Homes use only a small part of a country's water. In India, about four-fifths or more of all the fresh water taken from rivers and wells goes to farms. Factories and homes share the rest. A crop drinks through the whole season, and most of that water leaves through the leaves into the air. So every food carries a hidden amount of water. By common estimates, a kilogram of rice takes about 1,500 to 2,500 litres to grow in India. A cotton shirt takes about 2,700 litres by one widely used figure. Estimates differ. Wasting food or clothes also wastes the water inside them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.1",
+   "value": "Tamil Nadu made rainwater harvesting compulsory for buildings in 2003. Reports from Chennai in the following years said that the water in many wells had risen. Rainfall and pumping changed too, and not every building followed the rule."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "Chand Baori at Abhaneri in Rajasthan is about 1,200 years old. Its narrow steps, popularly counted as about 3,500, are arranged in a criss-cross pattern on three sides."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

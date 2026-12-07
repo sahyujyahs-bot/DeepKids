@@ -138,7 +138,7 @@
    "concept": "Houses are shaped for the weather of their place",
    "status": "defined",
    "definition": "Weather is what the air outside is doing: hot or cold, wet or dry, windy or still. A house is shaped to suit the weather of the place.",
-   "description": "Kochi gets about fifteen times as much rain in a year as Jaisalmer. So houses in Kerala have steep, sloping roofs, and the rain runs off quickly. In the dry Thar desert, roofs are flat, and people sleep on them on hot nights. Thick mud walls keep the heat out by day. Where rivers flood every year, people lift the whole house off the ground.",
+   "description": "Kochi gets more than ten times as much rain in a year as Jaisalmer. So houses in Kerala have steep, sloping roofs, and the rain runs off quickly. In the dry Thar desert, roofs are flat, and people sleep on them on hot nights. Thick mud walls keep the heat out by day. Where rivers flood every year, people lift the whole house off the ground.",
    "examples": [
     "A stilt house stands on tall legs of bamboo or wood. Floodwater passes below, and the floor stays dry.",
     "In Ladakh, where winters are very cold, houses have thick walls and small windows to keep warmth in.",
@@ -151,7 +151,7 @@
     },
     {
      "who": "Builders of bhunga houses in Kutch, Gujarat",
-     "explanation": "A bhunga is a round mud house with a cone-shaped thatch roof. In the great earthquake of 2001, many bhungas were still standing while many newer buildings fell. Engineers think the round wall spreads the shaking evenly."
+     "explanation": "A bhunga is a round mud house with a cone-shaped thatch roof. In the great earthquake of 2001, many bhungas were still standing while many newer buildings fell. Some engineers think the round wall helps, because it has no corners where cracks start."
     }
    ],
    "art": "A steep tiled roof under heavy rain, a flat desert roof with a cot on top, and a bamboo stilt house above floodwater.",
@@ -194,7 +194,7 @@
    "concept": "Other beings build houses too: the nest, the burrow and the hive",
    "status": "defined",
    "definition": "A nest is a home that a bird or other animal builds for eggs and young. A burrow is a home dug into the ground. A hive is the home of a colony of honeybees.",
-   "description": "A male baya weaver bird tears thin strips from grass and knots them into a hanging nest with a long tube for a door. A female looks the nest over before she agrees to move in. A tailorbird stitches leaves together with spider silk. Rats and mongooses dig burrows that stay cool by day. Honeybees build six-sided rooms of wax. They keep the middle of the hive at about 35 degrees Celsius, by fanning their wings or by crowding together.",
+   "description": "A male baya weaver bird tears thin strips from grass and knots them into a hanging nest with a long tube for a door. A female looks the nest over before she agrees to move in. A tailorbird stitches leaves together with spider silk or plant fibre. Rats and mongooses dig burrows that stay cool by day. Honeybees build six-sided rooms of wax. They keep the middle of the hive at about 35 degrees Celsius, by fanning their wings or by crowding together.",
    "examples": [
     "A sparrow tucks dry grass into a hole in a wall.",
     "Potter wasps build tiny mud pots on walls and window frames.",
@@ -207,7 +207,7 @@
     },
     {
      "who": "Scientists who explain nest building as instinct",
-     "explanation": "A bird raised alone, who has never seen a nest, still starts to build one. So these scientists say the main plan is inborn, and they would not call it thinking. Both findings are real. How much is inborn and how much is learnt is still studied."
+     "explanation": "Some birds raised without ever seeing a nest still start to build one, though not as well. So these scientists say the main plan is inborn, and they would not call it thinking. Both findings are real. How much is inborn and how much is learnt is still studied."
     }
    ],
    "art": "A hanging baya weaver nest with a bird at the door tube, a honeycomb with bees, and a burrow in the ground with a mongoose looking out.",
@@ -271,7 +271,7 @@
    ],
    "perspectives": [
     {
-     "who": "Kaniyan Pungundranar, a Tamil poet, in Purananuru, poem 192, about 2,000 years ago",
+     "who": "Kaniyan Pungundranar, a Tamil poet, in Purananuru, poem 192, from the Sangam age, roughly 1,500 to 2,000 years ago",
      "explanation": "He wrote that every town is our home town, and everyone is our kin. Home, for him, is not one address."
     },
     {
@@ -294,7 +294,7 @@
   },
   {
    "text": "A male baya weaver finishes his nest only after a female has looked it over and accepted it.",
-   "evidence": "Sálim Ali, the Indian bird scientist, watched baya weaver colonies near Mumbai and wrote down what he saw in about 1931. Males built nests to the half-way stage. Females came to look them over, and a male finished the nest only after a female accepted it."
+   "evidence": "Sálim Ali, the Indian bird scientist, watched baya weaver colonies and wrote down what he saw in about 1931. Males built nests to the half-way stage. Females came to look them over, and a male finished the nest only after a female accepted it."
   }
  ],
  "challenging": [
@@ -309,7 +309,7 @@
   {
    "claim": "Birds build nests without thinking, by instinct alone.",
    "who": "Many scientists of the early 1900s, and some today",
-   "for": "A bird who has never seen a nest still begins to build one of the right kind for their species.",
+   "for": "Some birds who have never seen a nest still begin to build one of the right kind for their species.",
    "against": "Nicholas and Elsie Collias found that young weaver birds build poorly at first and improve with practice. Birds also change their building to fit the branch, the wind and the materials they find.",
    "status": "debated",
    "context": "Scientists agree that some of nest building is inborn and some is learnt. They disagree about how much thinking is involved."
@@ -391,7 +391,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For hundreds of years, many people in Europe believed that outdoor air, most of all at night, carried sickness. So they kept windows shut, and shut them tighter round a sick person. The idea was believable, because sickness did seem to hang about in crowded, smelly places. In 1859 the nurse Florence Nightingale wrote a book called 'Notes on Nursing'. Its first rule is to keep the air a patient breathes as fresh as the air outside, without chilling the patient. In 1877 Arthur Downes and Thomas Blunt in England showed that sunlight kills many bacteria, which are living beings too small to see. So light and air were doing real work. Builders in India had long made houses with courtyards, jaalis and ventilators. The question came back in 2020, during the Covid illness. Lidia Morawska, a scientist in Australia, and 238 other scientists wrote to the World Health Organization. They said the virus spreads through the air of closed rooms. The organization was slow to agree, and later did. Opening windows became health advice once more.",
+  "story": "For hundreds of years, many people in Europe believed that outdoor air, most of all at night, carried sickness. So they kept windows shut, and shut them tighter round a sick person. The idea was believable, because sickness did seem to hang about in crowded, smelly places. In 1859 the nurse Florence Nightingale wrote a book called 'Notes on Nursing'. Its first rule is to keep the air a patient breathes as fresh as the air outside, without chilling the patient. In 1877 Arthur Downes and Thomas Blunt in England showed that sunlight kills many bacteria, which are living beings too small to see. So light and air were doing real work. Builders in India had long made houses with courtyards, jaalis and ventilators. The question came back in 2020, during the Covid illness. Lidia Morawska, a scientist in Australia, and more than 200 other scientists wrote to the World Health Organization. They said the virus spreads through the air of closed rooms. The organization was slow to agree, and later did. Opening windows became health advice once more.",
   "who": "Florence Nightingale, Arthur Downes, Thomas Blunt, Lidia Morawska",
   "when": "1859 to 2021",
   "wrong_idea": "Fresh outdoor air, most of all night air, makes people ill, so a sick room should be shut tight."
@@ -416,7 +416,7 @@
     "link": "In this lesson the useful parts of the house were the gaps: the window for light and the two holes for air. The walls only hold the gaps in place."
    },
    {
-    "source": "Gaudapada, Mandukya Karika, chapter 3, verses 3 and 4, about the 7th century CE",
+    "source": "Gaudapada, Mandukya Karika, chapter 3, verses 3 and 4, about the 5th to 7th century CE (scholars differ on the date)",
     "teaching": "Gaudapada compares the self to space. The space inside a clay pot seems separate from the space outside. When the pot breaks, there is one space, as there always was.",
     "link": "Gaudapada was speaking of the self and not of fresh air. The lesson gives a small picture of the same shape: the air inside the box and the air outside were one air, parted by cardboard. They joined the moment there was a way through."
    }
@@ -469,7 +469,7 @@
   "science": [
    "science: Florence Nightingale, 'Notes on Nursing' (1859), on fresh air for the sick.",
    "science: A. Downes and T. P. Blunt (1877), on sunlight killing bacteria, Proceedings of the Royal Society.",
-   "science: L. Morawska and D. Milton (2020), 'It is time to address airborne transmission of COVID-19', an open letter backed by 239 scientists.",
+   "science: L. Morawska and D. Milton (2020), 'It is time to address airborne transmission of COVID-19', an open letter backed by more than 200 scientists.",
    "science: N. E. Collias and E. C. Collias (1964), on the development of nest building in a weaver bird.",
    "science: Sálim Ali (1931), on the nesting habits of the baya weaver, Journal of the Bombay Natural History Society.",
    "science: J. Scott Turner, studies of air movement in termite mounds.",
@@ -477,35 +477,11 @@
   ]
  },
  "playtest": {
-  "note": "The main investigation was thought through for a city flat. A shoe box or any small carton is closed on all sides. The top is covered with clear plastic taped down, so the child can see in. A strip of tissue paper hangs inside from the middle of the top. One hole about 5 cm wide is cut in a short side. A table fan, or a folded newspaper used as a hand fan, blows at the hole from about 30 cm. The strip trembles a little. Then a second hole of the same size is cut in the opposite side, and the strip swings clearly. It works in any season. The later helper should say honestly that the strip may tremble slightly with one hole, because a little air swirls at the opening. Scissors or a blade need a grown-up. No family shape is assumed anywhere, and the story's family is an uncle and a niece.",
+  "note": "The main investigation was thought through for a city flat. A shoe box or any small carton is closed on all sides. The top is covered with clear plastic taped down, so the child can see in. A strip of tissue paper hangs inside from the middle of the top. One hole about 5 cm wide is cut in a short side. A table fan, or a folded newspaper used as a hand fan, blows at the hole from about 30 cm. The strip trembles a little. Then a second hole of the same size is cut in the opposite side, and the strip swings clearly. It works in any season. The later helper should say honestly that the strip may tremble slightly with one hole, because a little air swirls at the opening. Scissors or a blade need a grown-up. No family shape is assumed anywhere, and the story's family is an uncle and a niece. Fact check 8 Dec 2026: 26 items checked; 18 fine, 0 corrected, 8 softened (Purananuru date, Kochi and Jaisalmer rain ratio, bhunga shape explanation, tailorbird silk, Collias and hand-raised birds, Sálim Ali place, Morawska letter count, Gaudapada date), 0 removed, 2 still unverified.",
   "main_investigation": "The Two Windows Test: a closed box with a tissue strip inside is fanned through one hole, and then through two holes on opposite sides, to find out when air really passes through.",
   "verify": [
-   "Thirukkural kural 81 is in chapter 9 (hospitality) and says the purpose of keeping a home is to welcome guests.",
-   "Purananuru 192 by Kaniyan Pungundranar: 'every town is our town, everyone is our kin'. The age 'about 2,000 years' is approximate.",
-   "Alfredo Moser, Brazil, 2002: the plastic bottle roof light.",
-   "Hawa Mahal: built 1799, 953 small windows.",
-   "Laurie Baker worked in Kerala from the 1960s and used brick jaali walls.",
-   "Chitra Vishwanath, Bengaluru, builds with mud blocks.",
-   "Kochi's yearly rain (about 3,000 mm) is about fifteen times Jaisalmer's (about 200 mm).",
-   "Mising chang ghar on bamboo stilts in Assam.",
-   "Many bhungas in Kutch stood through the 2001 earthquake, and the engineers' explanation of the round shape.",
-   "Changpa tents (rebo) are woven from yak hair.",
-   "Kettuvallam once carried rice.",
-   "Igloos were mainly temporary winter and hunting shelters, and can be far warmer inside than outside.",
-   "Honeybees keep the brood area at about 35 degrees Celsius.",
-   "Tailorbirds stitch leaves with spider silk or plant fibre.",
-   "Collias and Collias: young male weavers' nests improve with practice. A hand-raised bird still begins to build.",
-   "Sálim Ali's baya weaver study, about 1931: males build to a half-way stage and females choose.",
-   "Chabutro bird houses in Gujarat.",
-   "Bar-headed geese breed in Ladakh and Central Asia and winter in India.",
-   "Ahmedabad's cool roof work and measured cooler rooms.",
-   "Florence Nightingale's first rule on air in 'Notes on Nursing' (1859). The claim that hospitals with open windows lost fewer patients.",
-   "Downes and Blunt, 1877: sunlight kills bacteria.",
-   "Morawska and 238 other scientists wrote to the WHO in 2020, and the WHO later accepted spread through indoor air.",
-   "Gaudapada, Mandukya Karika 3.3 to 3.4 (the pot and space) and the date 'about the 7th century CE'.",
-   "Tao Te Ching chapter 11 (doors, windows and the empty space of a room).",
-   "The Mayamata as a South Indian text on building.",
-   "Scott Turner's work on termite mound air movement."
+   "Collias and Collias 1964 (Auk 81:42-52): the exact findings on young males' first nests and on hand-raised birds could not be read in full; the unit now says only 'some birds' and 'not as well'.",
+   "Sálim Ali 1931 (JBNHS 34:947): the half-way nest and female acceptance is confirmed by later papers (Crook 1960) citing it; the 1931 text itself was not read."
   ],
   "flashcard_words": [
    "shelter",

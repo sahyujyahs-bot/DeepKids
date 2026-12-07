@@ -1,0 +1,95 @@
+{
+ "unit": "sci.plants.colours-of-fruit-and-flowers.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.2.who",
+   "value": "The Nyaya-Vaisheshika thinkers of ancient India, as in Prashastapada's commentary of about the 5th to 6th century CE"
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.claim",
+   "value": "A grower can change the colour of a plant's flowers by watering or smearing the plant's roots."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "Sunflowers, and some kinds of mustard, look evenly yellow to us and two-toned to a bee."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "He trained honeybees to come to coloured discs and boxes for food, and showed that bees tell colours apart. He could not find a university research post, and did his research while teaching in a high school in St Louis."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "A seed that falls under the parent tree must compete with the parent for light and water. A seed carried away has a better chance. So the tree pays an animal with fruit. Which animal? Birds find food mainly by sight, and see red and black well against green leaves. Fruits eaten mostly by birds are often small, red or black, and have little smell. Fruit bats feed at night and find fruit largely by smell, helped by sight. Fruits they eat are often dull green or yellow and strongly scented. In 2018 Kim Valenta, Omer Nevo and their colleagues measured fruits in Uganda and Madagascar. The colours stood out best to the eyes of the animals who ate each fruit."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "A seed that falls under the parent tree must compete with the parent for light and water. A seed carried away has a better chance. So the tree pays an animal with fruit. Which animal? Birds find food mainly by sight, and see red and black well against green leaves. Fruits eaten mostly by birds are often small, red or black, and have little smell. Fruit bats feed at night and find fruit largely by smell. Fruits they eat are often dull green or yellow and strongly scented. In 2018 Kim Valenta, Omer Nevo and their colleagues measured fruits in Uganda and Madagascar. The colours fitted, in part, what the animals who ate each fruit could see best."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.0.explanation",
+   "value": "Fruit colours are partly tuned to the eyes of the seed carriers of each forest. Where the main fruit eaters see colour differently, the fruits contrast with leaves in a different way."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.1.explanation",
+   "value": "Pigments also protect a fruit from strong sunlight and from fungi. The red blush on the sunny side of a mango or an apple is one example, since the shaded side stays green or yellow. The sun and climate where a fruit grows also shape its colour. So colour is only partly a message, and partly protection."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "A dog, a cow and a cat cannot tell a red fruit from a green leaf by colour. They have two kinds of colour sensor. We have three, and so do apes and the monkeys of Asia and Africa, such as the bonnet macaque. Why did this group of animals gain a third sensor? Since 1879 the usual answer has been fruit: an animal who sees red against green finds ripe fruit quickly. In 2001 a different answer came from a forest in Uganda. And not all people see red and green apart. About 1 man in 12 and 1 woman in every 200 do not. So even among people, the colour of a ripe fruit is not the same for all."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "The word 'indigo' comes from the Greek word for India. For more than 2,000 years, dyers in India drew a deep blue from the leaves of the indigo plant. Red came from the roots of madder, yellow from turmeric, and orange from palash flowers, still soaked for Holi colour. Farmers shaped colour too. Each season they saved seed from the plants they liked. The first carrots farmed, in the region of Afghanistan, were purple and yellow, and farmers were growing them about 1,000 years ago. Orange carrots became common only in the last 300 to 400 years. The dark purple carrot is still grown in North India and used for kanji. Every coloured variety on a vegetable cart is the result of such choices, made by farmers, including many women, over hundreds of harvests."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Hibiscus flowers come in red, pink, yellow and white, and all are hibiscus. Making anthocyanin takes a chain of several steps. Each step needs a worker protein, and each worker is built from the instruction in one gene. Other genes act as switches. They decide in which part of the plant, and when, the workers are made. If a switch is fully on in the fruit, the fruit is deep red. If it is half on, the fruit is pink. If one worker is absent, no anthocyanin is made, and the fruit is white or cream. The leaves stay green, because chlorophyll is made by a separate chain. This is why a white brinjal is a healthy variety."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.art",
+   "value": "A chain of several small workers passing a ball that deepens in colour, drawn three times: all present giving a red pomegranate, the chain slowed giving a pink one, one worker missing giving a white one."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.12.b",
+   "value": "Anthocyanin. If one step fails, the seeds stay pale."
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.p",
+   "value": "A white brinjal and a purple brinjal are the same kind of plant. What is the best explanation?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.j",
+   "value": "Why was the white brinjal never purple?"
+  },
+  {
+   "op": "set",
+   "path": "challenging.4.who",
+   "value": "Plant-behaviour scientists such as Monica Gagliano, against the view of botanists such as Lincoln Taiz, who argues that plants have no consciousness"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.views.1.who",
+   "value": "Botanists such as Lincoln Taiz, who argues that plants have no consciousness"
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In Three Pigments, Three Cups, purple cabbage water should give pink with lemon juice, stay purple in plain water and give blue-green with baking soda. Turmeric should stay yellow with lemon and turn red-brown with a stronger base such as soap water. Beetroot should change little."
+  }
+ ]
+}
