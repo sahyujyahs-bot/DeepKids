@@ -6,7 +6,7 @@
   "n": 6,
   "title": "Some Unique Places",
   "source": "NCERT Our Wondrous World, Class 5, Chapter 6 (pages 94–111), Reprint 2026-27",
-  "summary": "Shanti travels with Appa and Amma from the Andaman and Nicobar Islands to the Sundarbans mangroves, the hills of Northeast India and the forests of the Western Ghats, ending at Kanyakumari. Along the way your child learns why some plants and animals live only in one place (they are 'endemic'), how buttress roots, breathing roots and living root bridges help trees and people, why corals and mangroves matter to the whole Earth, what a biodiversity hotspot and a protected area are, and how ordinary people, like the Hargila Army and the Save Silent Valley campaigners, protect these places.",
+  "summary": "The book follows Shanti on a trip through the Andaman and Nicobar Islands, the Sundarbans, Northeast India and the Western Ghats, ending at Kanyakumari. It shows how living beings fit their places: buttress roots, breathing roots, living root bridges, and animals found nowhere else. It uses a travel story, write and discuss boxes, four activities and a final check and teach-back.",
   "goals": [
     "By the end your child can find on a map of India the Andaman and Nicobar Islands, the Sundarbans, the eight states of Northeast India, the Western Ghats and Kanyakumari, and say one special thing about each.",
     "By the end your child can explain how buttress roots hold up a tall tree in thin soil, and how mangrove breathing roots let a tree live in salty, airless mud, using their own paper and soil experiments as evidence.",
@@ -16,18 +16,54 @@
     "By the end your child can weigh evidence in a real debate: how much did mangroves really protect villages in the 2004 tsunami?"
   ],
   "words": [
-    ["island", "land surrounded by water on all sides, like the Andaman and Nicobar Islands"],
-    ["endemic", "found naturally in only one place in the world, like the Andaman hornbill or the lion-tailed macaque"],
-    ["buttress roots", "wide, flat roots that spread out from the bottom of a tall tree trunk, like walls holding it up"],
-    ["coral", "tiny sea animals that build hard, stony homes; millions of them together make a coral reef"],
-    ["coral reef", "a rocky structure under the sea made by corals, which gives food and shelter to fish and many other creatures"],
-    ["mangrove", "a tree that can grow in muddy, salty water where rivers meet the sea"],
-    ["breathing roots", "pencil-like roots of mangroves that stick up out of the mud to take in air (scientists call them pneumatophores)"],
-    ["tsunami", "a series of giant sea waves caused by an earthquake under the sea"],
-    ["living root bridge", "a bridge made by guiding the roots of rubber fig trees across a stream until they grow strong enough to walk on"],
-    ["biodiversity hotspot", "a place with a great many kinds of plants and animals, many found nowhere else, which is also in danger of losing them"],
-    ["protected area", "a forest, river or hill that the government keeps safe, where trees must not be cut or animals harmed, such as a national park or wildlife sanctuary"],
-    ["erosion", "the slow washing or blowing away of soil by water, waves or wind"]
+    [
+      "island",
+      "land surrounded by water on all sides, like the Andaman and Nicobar Islands"
+    ],
+    [
+      "endemic",
+      "found naturally in only one place in the world, like the Andaman hornbill or the lion-tailed macaque"
+    ],
+    [
+      "buttress roots",
+      "wide, flat roots that spread out from the bottom of a tall tree trunk, like walls holding it up"
+    ],
+    [
+      "coral",
+      "tiny sea animals that build hard, stony homes; millions of them together make a coral reef"
+    ],
+    [
+      "coral reef",
+      "a rocky structure under the sea made by corals, which gives food and shelter to fish and many other creatures"
+    ],
+    [
+      "mangrove",
+      "a tree that can grow in muddy, salty water where rivers meet the sea"
+    ],
+    [
+      "breathing roots",
+      "pencil-like roots of mangroves that stick up out of the mud to take in air (scientists call them pneumatophores)"
+    ],
+    [
+      "tsunami",
+      "a series of giant sea waves caused by an earthquake under the sea"
+    ],
+    [
+      "living root bridge",
+      "a bridge made by guiding the roots of rubber fig trees across a stream until they grow strong enough to walk on"
+    ],
+    [
+      "biodiversity hotspot",
+      "a place with a great many kinds of plants and animals, many found nowhere else, which is also in danger of losing them"
+    ],
+    [
+      "protected area",
+      "a forest, river or hill that the government keeps safe, where trees must not be cut or animals harmed, such as a national park or wildlife sanctuary"
+    ],
+    [
+      "erosion",
+      "the slow washing or blowing away of soil by water, waves or wind"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -84,7 +120,73 @@
         "a small sticker"
       ],
       "prep": [
-        {"task": "Collect garden soil for two trays and find mustard (rai) or methi seeds in the kitchen", "when": "night before"}
+        {
+          "task": "Collect garden soil for two trays and find mustard (rai) or methi seeds in the kitchen",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 94–97",
+      "book": "Shanti plans her summer trip, finds the southern tip of India, walks an island forest and sees how big buttress roots hold up tall trees.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the farthest place you have ever travelled to, and how did you get there? If you could go anywhere in India this summer, where would you go?\"",
+          "why": "Your child links the chapter's journey to their own travel and starts thinking about places in India.",
+          "good": "Any place, by bus, train, plane or boat, with a reason.",
+          "next": "Write down the place they chose. You will use it in part 8."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Map hunt: Indira Point",
+          "mins": 7,
+          "need": "An atlas or a map on a phone.",
+          "why": "Your child finds real places on a map and learns where India's islands are.",
+          "steps": [
+            "Find the Andaman and Nicobar Islands.",
+            "Put a finger on Indira Point at the southern end of Great Nicobar.",
+            "Ask: \"Why do you think it is called the southernmost point?\"",
+            "Find two other islands of India on the map."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child finds out why a tall tree needs wide roots, by testing a paper tree."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child sows a root mat that will be used later to test whether roots can hold soil against water."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The Andaman wood pigeon and the Andaman hornbill live naturally only on these islands. What do you think 'endemic' means?\"",
+          "why": "Your child learns the word 'endemic': a living being found naturally in only one place.",
+          "good": "\"Found only in one place.\"",
+          "next": "Ask them to think of one plant or animal near you that is found only in India."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do islands often have animals found nowhere else?\"",
+          "why": "An island is cut off by water, so the beings there can change over many generations without mixing with those on the mainland. Your child sees that where a place is affects what lives there.",
+          "good": "\"Because they are cut off from other places.\"",
+          "next": "Ask what could go wrong if a new animal were brought to an island.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A tree is home to many beings. Who lives in or on a tree near us?\"",
+          "why": "Your child begins to see the forest as a community, where every kind of living being has a place.",
+          "good": "Birds, ants, squirrels, lizards, bats, moss.",
+          "next": "Go outside and count how many you can find."
+        }
       ]
     },
     {
@@ -137,7 +239,66 @@
         "a small sinking toy or steel spoon, 2 small plastic bottles with caps, a rubber band",
         "drawing paper and colours"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 97–98",
+      "book": "Visitors wear life jackets on the ferry, then meet coral reefs and learn about North Sentinel Island and the 2004 tsunami.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why should even a good swimmer wear a life jacket on a ferry?\"",
+          "why": "Your child learns that a life jacket keeps a person afloat even when they are tired, hurt or surprised.",
+          "good": "\"Because you might get tired or hurt and could not swim.\"",
+          "next": "Ask when else we use safety equipment even if we are good at something."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sees how a life jacket works by testing what lets a heavy toy float."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sea animals and coral reef",
+          "mins": 10,
+          "why": "Your child learns that corals are living beings that give shelter to many sea animals.",
+          "steps": [
+            "Your child draws a favourite fish or sea animal.",
+            "List three living things in the sea, such as fish, crabs, prawns and sea turtles.",
+            "Say: corals are tiny living beings that build a reef, and many sea animals use the reef as a home."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Where in India? (first round)",
+          "mins": 10,
+          "why": "Your child practises using clues to work out a place, which helps them remember facts about it.",
+          "steps": [
+            "Read clues one at a time. Three points if they guess after clue one, two after clue two, one after clue three.",
+            "Start with the Andaman and Nicobar Islands.",
+            "Keep the clue cards for the final round."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The people of North Sentinel Island live as hunter-gatherers, do not want visitors, and survived the 2004 tsunami, possibly by noticing changes in the wind, the sea and the birds. What can they teach us about reading nature's signs?\"",
+          "why": "Your child considers that people who live closely with nature may notice signs that others miss. They also learn to respect people who choose to live on their own.",
+          "good": "\"They watch nature very closely.\"",
+          "next": "Say that nobody knows exactly how they knew, and that we should respect their wish to be left alone."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Should people be allowed to visit a place if the people who live there do not want visitors?\"",
+          "why": "Your child thinks about the right of people to choose their own way of living and to protect themselves from outside diseases.",
+          "good": "\"No, we should respect their wish.\"",
+          "next": "Do not give an answer. Ask what we lose and what they lose.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 3,
@@ -190,7 +351,62 @@
         "the map of India",
         "small cards for the game"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 98–101",
+      "book": "Shanti travels to the Sundarbans, sees breathing roots, and learns why honey collectors wear tiger masks.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child sees how salt water pulls water out of plant cells, which shows why salty mud is hard for most plants."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Roots need air, just like our lungs. How do you think mangrove roots in water-logged mud get air?\"",
+          "why": "Your child learns that mangroves send up small breathing roots above the water, and sees how a plant can fit a hard place.",
+          "good": "\"They grow up out of the mud to get air.\"",
+          "next": "Show them the picture of the stick-like roots on page 99."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why would someone wear a mask on the back of their head in the Sundarbans?\"",
+          "why": "Your child learns that people who go into the forest for honey, wood or fish wear masks to look like they are watching a tiger from behind, because a tiger usually attacks from behind.",
+          "good": "\"To fool the tiger.\"",
+          "next": "Ask how people can share a place with tigers."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Add a Sundarbans clue card",
+          "mins": 4,
+          "why": "Your child turns what they learned into three clues, from hard to easy.",
+          "steps": [
+            "Your child writes three clues about the Sundarbans on a small card.",
+            "Example: \"My trees have roots that breathe. Honey collectors wear masks here. I am the largest mangrove forest.\"",
+            "Add it to the game."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Tigers live in the Sundarbans and so do people. How can both share the same forest?\"",
+          "why": "Your child thinks about how people and wild animals can live near each other, and who bears the risk.",
+          "good": "\"With masks, with rules, and by leaving some places for tigers.\"",
+          "next": "Do not give an answer. Ask who is at risk, and who gains.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A mangrove can live in salt water that would kill most plants. Is it stronger than other plants, or just different?\"",
+          "why": "Your child learns that each living being fits a place and that being able to live in salty mud is a different way of living and not a better one.",
+          "good": "\"Just different. It is made for that place.\"",
+          "next": "Ask what a rose would do in the same mud."
+        }
+      ]
     },
     {
       "n": 4,
@@ -238,7 +454,66 @@
         "paper for two quick pictures"
       ],
       "prep": [
-        {"task": "If the mustard or methi in the root tray did not grow, dig up a palm-sized clump of grass with its soil and roots from a park or garden", "when": "morning"}
+        {
+          "task": "If the mustard or methi in the root tray did not grow, dig up a palm-sized clump of grass with its soil and roots from a park or garden",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 100–101",
+      "book": "The book explains that mangrove roots hold the soil and help stop waves from washing land away.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In what ways do people near a mangrove forest depend on it?\"",
+          "why": "Your child links the forest to fish, honey, wood and protection from waves, which are real ways people live with it.",
+          "good": "Fish and crabs, honey, wood, protection from waves.",
+          "next": "Ask what would happen if the forest disappeared."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Special features hunt",
+          "mins": 10,
+          "why": "Your child learns to see how living beings are suited to their place.",
+          "steps": [
+            "Walk around the house, balcony or building for eight minutes.",
+            "Find three living things with a special feature that helps them live there, such as a gecko's sticky feet, a crow's strong beak, a cactus's thick stem.",
+            "Draw one and say how the feature helps."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "One-line summaries",
+          "mins": 3,
+          "why": "Your child puts the main ideas into their own words.",
+          "steps": [
+            "Ask them to finish: \"Mangroves can live in salty mud because…\" (they keep salt out or push it out, and breathing roots take in air).",
+            "Ask: \"Mangroves help people because…\" (they hold soil and slow waves)."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Did mangroves stop the tsunami?",
+          "mins": 12,
+          "why": "Your child learns that scientists studied which villages were safer after the 2004 tsunami, and that other scientists questioned what the studies really showed.",
+          "steps": [
+            "Tell the story: after the 26 December 2004 tsunami, some teams reported that villages behind mangroves and other coastal trees had less damage. A 2005 paper in the journal Science, led by Finn Danielsen, compared villages in Cuddalore, Tamil Nadu.",
+            "Say that other scientists pointed out the villages could differ in other ways, such as how far they were from the sea or how steep the shore was.",
+            "Ask: \"What else would you want to know about the two villages before you decided it was the mangroves?\" Do not give an answer."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Many mangrove forests have been cut for shrimp farms and buildings. Who gains and who loses?\"",
+          "why": "Your child sees that cutting a forest helps some people now and takes away protection from others, and from many living beings, later.",
+          "good": "\"The farm owner gains, the fishers and the forest lose.\"",
+          "next": "Do not give an answer. Ask who should decide.",
+          "open": true
+        }
       ]
     },
     {
@@ -287,7 +562,69 @@
         "Worksheet ws1"
       ],
       "prep": [
-        {"task": "Collect fallen twigs, dry grass and leaves on a walk (or ask your child to)", "when": "night before"}
+        {
+          "task": "Collect fallen twigs, dry grass and leaves on a walk (or ask your child to)",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 101–104",
+      "book": "Shanti reads about Northeast India's hills and market and meets the women who protect the Hargila bird.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Read the market picture",
+          "mins": 9,
+          "why": "Your child learns how people in the Northeast live close to nature by looking carefully at a picture.",
+          "steps": [
+            "Look at the big picture on pages 102–103.",
+            "Answer the Write questions on page 102: three things sold, what they are made from, what you would buy.",
+            "Ask: \"What do you see that tells you people here live close to nature?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Find the seven sisters",
+          "mins": 6,
+          "why": "Your child finds the states of Northeast India and Sikkim on a map.",
+          "steps": [
+            "Say and find on the map: Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Tripura. Then find Sikkim.",
+            "Ask which one they would like to visit and why."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child builds a nest and sees how hard it is, which helps them appreciate what birds do."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Purnima Devi Barman and the Hargila Army",
+          "mins": 9,
+          "why": "Your child hears how a biologist in Assam saved a bird by changing how people felt about it, with the help of village women.",
+          "steps": [
+            "Tell the story: the Greater Adjutant Stork, called Hargila (bone-swallower) in Assamese, is a huge bird that eats scraps. It was endangered partly because people cut down the trees where it nests, thinking it was dirty.",
+            "Purnima Devi Barman, a biologist, started in about 2007 to change people's minds. She brought village women together into the Hargila Army, who hold baby showers for the chicks, sing songs and weave the bird into cloth they sell.",
+            "Ask: \"Why might changing minds work better than building fences? Is there an animal near us that people dislike but that is useful?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who looks after a place better: someone who visits, or someone who lives there?\"",
+          "why": "Your child thinks about the knowledge and care of people who live in a place, like the women of the Hargila Army.",
+          "good": "\"The one who lives there.\"",
+          "next": "Do not give an answer. Ask what visitors can do to help.",
+          "open": true
+        }
       ]
     },
     {
@@ -334,7 +671,53 @@
         "2 chairs, string, ice-cream sticks or straws, thin twigs, a small toy, some coins",
         "Worksheet ws1 from Day 5"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 104–105",
+      "book": "Khasi people grow bridges from living tree roots, and Appa explains what makes a place a hotspot.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did Appa say makes a place a hotspot?\"",
+          "why": "Your child learns that a hotspot is a place with many plants and animals found nowhere else, and that it needs protection.",
+          "good": "\"Many living beings found only there, and in danger.\"",
+          "next": "Ask which hotspot they have read about so far."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child tries to build a bridge across a gap, which shows how hard it is and how clever the root bridge is."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The living root bridges get stronger over time, while a steel bridge gets weaker. Why?\"",
+          "why": "Your child sees that a living bridge keeps growing and repairing itself, which is different from a bridge made of dead material.",
+          "good": "\"The roots keep growing.\"",
+          "next": "Say that the Khasi and Jaintia people guide the roots over many years, and that no one person finishes a bridge in a lifetime."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Norman Myers and the map of hotspots",
+          "mins": 8,
+          "why": "Your child hears how one scientist argued that money to save forests is limited, so we must choose, and why that is hard.",
+          "steps": [
+            "Tell the story: in 1988 the British ecologist Norman Myers said there is not enough money to save every forest, so we should first protect hotspots, places with many plants found nowhere else that are losing forest fast.",
+            "His list included the Western Ghats. In 2000 he and others published a list of 25 hotspots.",
+            "Ask: \"If you had money to save only one place, would you choose the one with the most kinds of animals, the one in the most danger, or the one most people depend on? Why?\" Do not give an answer."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The root bridges were made by people over many generations, for people who came later. Who plants for people they will never meet?\"",
+          "why": "Your child sees that the Khasi and Jaintia bridge makers think about the future, and credits knowledge that is often not recognised as science.",
+          "good": "\"Grandparents who plant trees.\"",
+          "next": "Ask who planted the trees near your home."
+        }
+      ]
     },
     {
       "n": 7,
@@ -388,7 +771,66 @@
         "Worksheet ws2"
       ],
       "prep": [
-        {"task": "Tell a grandparent or neighbour your child may call or visit to ask about old fruit and vegetable varieties", "when": "2 days before"}
+        {
+          "task": "Tell a grandparent or neighbour your child may call or visit to ask about old fruit and vegetable varieties",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 105–107",
+      "book": "The book maps the Western Ghats, names animals found only there, and tells how students found over 200 kinds of mango.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Map the Ghats",
+          "mins": 8,
+          "why": "Your child traces a mountain range on a map and learns which states it runs through.",
+          "steps": [
+            "On a physical map, trace the Western Ghats running down the west side of India beside the Arabian Sea.",
+            "Say the six states it passes through.",
+            "Ask: \"Why do rivers start in the hills?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Animals found only here",
+          "mins": 7,
+          "why": "Your child learns to spot and name living beings that live only in the Ghats.",
+          "steps": [
+            "Look at the pictures on pages 105–107 and answer the Write questions.",
+            "Find the lion-tailed macaque, hornbills and the Indian giant squirrel.",
+            "Say: some of these animals live nowhere else in the world."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child records the different kinds of one local fruit or vegetable, which builds on Satish's mango survey."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would scientists want to record over 200 kinds of mango, when we can buy a few kinds in the market?\"",
+          "why": "Your child learns that each kind may have a different taste, resist a different disease or grow in a different place, and that many are lost when only a few kinds are sold.",
+          "good": "\"So we do not lose the old kinds.\"",
+          "next": "Ask which kinds their family remembers from childhood."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Farmers kept 200 kinds of mango alive for generations. Who should be credited for that?\"",
+          "why": "Your child sees that farmers, who rarely get credit, are the real keepers of the variety of crops.",
+          "good": "\"The farmers.\"",
+          "next": "Ask how we could thank them.",
+          "open": true
+        }
       ]
     },
     {
@@ -444,7 +886,71 @@
         "map of India, a phone to look up a train fare",
         "optional: a shoebox, clay, coloured paper for a diorama"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 107–108",
+      "book": "Appa tells the story of Silent Valley, a rainforest saved by villagers, students and scientists.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which varieties of fruit or vegetable from your survey have you never tasted? Why might they be hard to find now?\"",
+          "why": "Your child connects the survey to what is in the market, which sells only a few popular kinds.",
+          "good": "\"Shops sell only a few kinds.\"",
+          "next": "Add any new names from an elder."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why was Silent Valley special, and why did people want a dam there?\"",
+          "why": "Your child holds both sides: the forest and its lion-tailed macaques, and the need for electricity.",
+          "good": "A rare forest on one side, electricity on the other.",
+          "next": "Ask what a fair choice would be."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Our protection plan",
+          "mins": 8,
+          "why": "Your child chooses a living being near home that needs help and plans one thing to do.",
+          "steps": [
+            "Choose an animal, bird or tree near home that needs protection: sparrows, a nesting pigeon pair, frogs in a pond, a tree full of bats.",
+            "Write why it needs help and three things your family can do.",
+            "Choose one to start this week."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child plans a trip, using a map, travel time and a budget."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "The people who saved Silent Valley",
+          "mins": 9,
+          "why": "Your child hears how ordinary people, not only experts, saved a forest, and that the question they asked was a hard one.",
+          "steps": [
+            "Tell the story: in the 1970s the Kerala government planned a dam on the Kunthipuzha river in Silent Valley that would have flooded part of a rainforest.",
+            "The people's science group Kerala Sastra Sahitya Parishad, the poet Sugathakumari, students, villagers and scientists argued that the forest and the lion-tailed macaque were worth more standing.",
+            "Ask: \"People needed electricity and the forest was precious. Was there a way to get both? What questions should a government ask before building a dam in a forest?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Humans are one kind among about 2 million named kinds of living beings. Should one kind decide which others live?\"",
+          "why": "Your child questions the idea that people alone decide, and sees that we already decide every time land is cleared or protected.",
+          "good": "Any reasoned answer.",
+          "next": "Do not give an answer. Ask how we can decide well.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 9,
@@ -489,7 +995,75 @@
         "old magazines or newspapers, glue and chart paper for the collage"
       ],
       "prep": [
-        {"task": "Collect old magazines or newspaper pictures of Indian places, festivals and animals for the collage", "when": "2 days before"}
+        {
+          "task": "Collect old magazines or newspaper pictures of Indian places, festivals and animals for the collage",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 109–110",
+      "book": "The journey ends at Kanyakumari, where three seas meet, with reflection questions and a task to teach the chapter back.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which three seas meet at Kanyakumari?\"",
+          "why": "Your child ties the final place back to the map.",
+          "good": "The Arabian Sea, the Bay of Bengal and the Indian Ocean.",
+          "next": "Find it on the map."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sea animal match",
+          "mins": 8,
+          "why": "Your child matches sea animals to what makes them special, such as a starfish that can regrow an arm.",
+          "steps": [
+            "Do question 4 on page 110.",
+            "Match starfish, seahorse, sea turtle and the others to their features.",
+            "Ask which feature surprised them."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Where in India? final round",
+          "mins": 7,
+          "why": "Your child uses all the clue cards to remember the journey.",
+          "steps": [
+            "Play with all the cards made this week.",
+            "Add: \"I am the wettest inhabited place on Earth\" (Mawsynram), \"My bridges are alive\" (Meghalaya), \"A dam nearly flooded my forest\" (Silent Valley)."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back: be the tour guide",
+          "mins": 13,
+          "why": "Your child shows what they understand by teaching someone else.",
+          "steps": [
+            "Your child is a tour guide, like Rani or Chandan, and you or a grandparent are the tourist.",
+            "Use the map and real things from the week: the paper tree, the root tray, the nest, the root bridge, the variety table.",
+            "The tourist asks two questions."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A lioness kills a herder's buffalo. Who should pay for the lions of Gir: the herder, the state or the whole world?\"",
+          "why": "Your child sees that protecting a wild animal can cost one family while many people benefit. This is a real question with no easy answer.",
+          "good": "Reasoned answers that name who gains and who loses.",
+          "next": "Do not give an answer. Ask who should pay when a family loses an animal.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a species still alive if the last ones live only in a zoo?\"",
+          "why": "Your child thinks about what a wild animal does that a zoo animal cannot: hunt, migrate, choose a mate and teach young.",
+          "good": "\"They are alive, but they cannot live their own way.\"",
+          "next": "Do not give an answer. Ask what we owe them.",
+          "open": true
+        }
       ]
     }
   ],
@@ -500,22 +1074,112 @@
       "title": "Islands, mangroves and the Northeast",
       "day": 5,
       "sections": [
-        ["A. Islands and the sea", [
-          {"t": "fill", "p": "Land surrounded by water on all sides is called an ____.", "a": ["island"]},
-          {"t": "fill", "p": "Plants or animals found naturally in only one place, and nowhere else in the world, are called ____.", "a": ["endemic"]},
-          {"t": "mcq", "p": "Why do some trees in the Andaman forests have wide roots spreading out from the bottom of the trunk?", "opts": ["To catch rain", "To support the tall tree so it stays upright", "To store food", "To scare away animals"], "a": 1},
-          {"t": "mcq", "p": "A coral is:", "opts": ["A coloured stone", "A kind of seaweed", "A tiny sea animal that builds a hard home", "A fish"], "a": 2},
-          {"t": "write", "p": "Why must everyone wear a life jacket on a ferry, even good swimmers?", "lines": 2}
-        ]],
-        ["B. The Sundarbans", [
-          {"t": "fill", "p": "Trees that grow in salty mud along the sea coast, with roots that poke up out of the mud to breathe, are called ____ trees.", "a": ["mangrove"]},
-          {"t": "mcq", "p": "The stick-like roots poking out of the mud help mangroves to:", "opts": ["Breathe air", "Catch fish", "Drink sea water faster", "Climb other trees"], "a": 0},
-          {"t": "write", "p": "Give two ways people of the Sundarbans depend on the mangrove forest.", "lines": 2}
-        ]],
-        ["C. Northeast India", [
-          {"t": "sort", "p": "Sort these. Is each one a way a plant fits its home, or a way people fit their home?", "items": ["Breathing roots that poke up out of wet mud", "Wide buttress roots that hold up a tall tree", "Leaves that push out extra salt", "Houses on bamboo stilts above floodwater", "A bridge grown from living tree roots", "Masks worn on the back of the head, so a tiger thinks you are watching"], "cats": ["How a plant fits its home", "How people fit their home"]},
-          {"t": "mcq", "p": "Many houses in the Northeast are built on bamboo stilts. One good reason is:", "opts": ["To keep them above floodwater and mud", "Bamboo is very heavy", "So people can fish from the window", "Because it never rains there"], "a": 0}
-        ]]
+        [
+          "A. Islands and the sea",
+          [
+            {
+              "t": "fill",
+              "p": "Land surrounded by water on all sides is called an ____.",
+              "a": [
+                "island"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Plants or animals found naturally in only one place, and nowhere else in the world, are called ____.",
+              "a": [
+                "endemic"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why do some trees in the Andaman forests have wide roots spreading out from the bottom of the trunk?",
+              "opts": [
+                "To catch rain",
+                "To support the tall tree so it stays upright",
+                "To store food",
+                "To scare away animals"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "A coral is:",
+              "opts": [
+                "A coloured stone",
+                "A kind of seaweed",
+                "A tiny sea animal that builds a hard home",
+                "A fish"
+              ],
+              "a": 2
+            },
+            {
+              "t": "write",
+              "p": "Why must everyone wear a life jacket on a ferry, even good swimmers?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "B. The Sundarbans",
+          [
+            {
+              "t": "fill",
+              "p": "Trees that grow in salty mud along the sea coast, with roots that poke up out of the mud to breathe, are called ____ trees.",
+              "a": [
+                "mangrove"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "The stick-like roots poking out of the mud help mangroves to:",
+              "opts": [
+                "Breathe air",
+                "Catch fish",
+                "Drink sea water faster",
+                "Climb other trees"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Give two ways people of the Sundarbans depend on the mangrove forest.",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Northeast India",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these. Is each one a way a plant fits its home, or a way people fit their home?",
+              "items": [
+                "Breathing roots that poke up out of wet mud",
+                "Wide buttress roots that hold up a tall tree",
+                "Leaves that push out extra salt",
+                "Houses on bamboo stilts above floodwater",
+                "A bridge grown from living tree roots",
+                "Masks worn on the back of the head, so a tiger thinks you are watching"
+              ],
+              "cats": [
+                "How a plant fits its home",
+                "How people fit their home"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Many houses in the Northeast are built on bamboo stilts. One good reason is:",
+              "opts": [
+                "To keep them above floodwater and mud",
+                "Bamboo is very heavy",
+                "So people can fish from the window",
+                "Because it never rains there"
+              ],
+              "a": 0
+            }
+          ]
+        ]
       ]
     },
     {
@@ -524,20 +1188,106 @@
       "title": "Using what we learned in new places",
       "day": 7,
       "sections": [
-        ["A. Why only here?", [
-          {"t": "write", "p": "The Nicobar pigeon and the Andaman hornbill live on islands far from the mainland. Explain why islands often have animals found nowhere else.", "lines": 3},
-          {"t": "mcq", "p": "Which of these is endemic to the Western Ghats (found naturally nowhere else)?", "opts": ["House crow", "Lion-tailed macaque", "Rock pigeon", "Domestic cow"], "a": 1},
-          {"t": "fill", "p": "A place with many plants and animals found nowhere else, which is also in danger of losing them, is called a biodiversity ____.", "a": ["hotspot"]}
-        ]],
-        ["B. Roots at work", [
-          {"t": "match", "p": "Match each root to how it helps.", "pairs": [["Buttress roots", "Hold a tall tree upright in thin soil"], ["Breathing roots", "Take in air from above the airless mud"], ["Rubber fig roots in Meghalaya", "Grow into a living bridge"], ["Grass roots on a slope", "Hold soil so rain does not wash it away"]]},
-          {"t": "write", "p": "In our root tray test, which tray lost more soil to the waves? What does this tell you about cutting down mangroves to build fish ponds?", "lines": 3},
-          {"t": "mcq", "p": "We put cucumber slices in very salty water and they went floppy. This shows that:", "opts": ["Salt makes plants grow faster", "Salty water pulls water out of plant cells", "Cucumbers like salt", "Salt water is the same as tap water for plants"], "a": 1}
-        ]],
-        ["C. Map and rivers", [
-          {"t": "table", "p": "Fill in the table for each place. Think about what the land is like, how living things fit it, and how people can care for it.", "cols": ["Place", "What are the land and weather like?", "How could a plant or animal fit this home?", "How can people care for it?"], "rows": 4, "prefill": ["Andaman Islands", "Sundarbans", "Meghalaya", "Western Ghats"]},
-          {"t": "fill", "p": "Many big rivers of South India begin high in the hills, where the most rain falls. Forests on the hills soak up the rain and let it out slowly. If those forests were cut down, the rivers would have ____ water in the dry months.", "a": ["less"]}
-        ]]
+        [
+          "A. Why only here?",
+          [
+            {
+              "t": "write",
+              "p": "The Nicobar pigeon and the Andaman hornbill live on islands far from the mainland. Explain why islands often have animals found nowhere else.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these is endemic to the Western Ghats (found naturally nowhere else)?",
+              "opts": [
+                "House crow",
+                "Lion-tailed macaque",
+                "Rock pigeon",
+                "Domestic cow"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A place with many plants and animals found nowhere else, which is also in danger of losing them, is called a biodiversity ____.",
+              "a": [
+                "hotspot"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Roots at work",
+          [
+            {
+              "t": "match",
+              "p": "Match each root to how it helps.",
+              "pairs": [
+                [
+                  "Buttress roots",
+                  "Hold a tall tree upright in thin soil"
+                ],
+                [
+                  "Breathing roots",
+                  "Take in air from above the airless mud"
+                ],
+                [
+                  "Rubber fig roots in Meghalaya",
+                  "Grow into a living bridge"
+                ],
+                [
+                  "Grass roots on a slope",
+                  "Hold soil so rain does not wash it away"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "In our root tray test, which tray lost more soil to the waves? What does this tell you about cutting down mangroves to build fish ponds?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "We put cucumber slices in very salty water and they went floppy. This shows that:",
+              "opts": [
+                "Salt makes plants grow faster",
+                "Salty water pulls water out of plant cells",
+                "Cucumbers like salt",
+                "Salt water is the same as tap water for plants"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Map and rivers",
+          [
+            {
+              "t": "table",
+              "p": "Fill in the table for each place. Think about what the land is like, how living things fit it, and how people can care for it.",
+              "cols": [
+                "Place",
+                "What are the land and weather like?",
+                "How could a plant or animal fit this home?",
+                "How can people care for it?"
+              ],
+              "rows": 4,
+              "prefill": [
+                "Andaman Islands",
+                "Sundarbans",
+                "Meghalaya",
+                "Western Ghats"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Many big rivers of South India begin high in the hills, where the most rain falls. Forests on the hills soak up the rain and let it out slowly. If those forests were cut down, the rivers would have ____ water in the dry months.",
+              "a": [
+                "less"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -546,20 +1296,70 @@
       "title": "Think like a scientist and a planner",
       "day": 8,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "A living root bridge takes 15 years to become strong. A wooden bridge can be built in a week. Give one reason a village might still choose the root bridge.", "lines": 3},
-          {"t": "mcq", "p": "After the 2004 tsunami, villages behind mangroves seemed to have less damage. A scientist says, 'But they were also further from the sea.' What should we do to find out whether the mangroves really helped?", "opts": ["Believe the first report", "Compare villages that are the same distance from the sea and at the same height, some with mangroves and some without", "Ask only the people who planted the mangroves", "Count the tigers"], "a": 1},
-          {"t": "write", "p": "What if all the forests on the Western Ghats were cut down? Describe two things that might happen to a farmer living far away near the Kaveri river.", "lines": 3}
-        ]],
-        ["B. Weighing both sides", [
-          {"t": "table", "p": "Silent Valley: list the reasons for and against the dam that was planned.", "cols": ["For the dam", "Against the dam"], "rows": 3},
-          {"t": "write", "p": "The people of North Sentinel Island do not want visitors. Give two reasons why it is right to respect their wish.", "lines": 3},
-          {"t": "write", "p": "Norman Myers said: protect the hotspots first, because money is short. Do you agree? Name one place that is not a hotspot but you think is still worth protecting, and say why.", "lines": 4}
-        ]],
-        ["C. Design it", [
-          {"t": "draw", "p": "Design a nest for the Hargila stork in a tall tree. Label what keeps the eggs safe from wind, rain and crows."},
-          {"t": "write", "p": "Write three clues, from hardest to easiest, for a 'Where in India?' card about a unique place NOT in this chapter (for example the Rann of Kutch, Loktak Lake or Ladakh).", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "A living root bridge takes 15 years to become strong. A wooden bridge can be built in a week. Give one reason a village might still choose the root bridge.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "After the 2004 tsunami, villages behind mangroves seemed to have less damage. A scientist says, 'But they were also further from the sea.' What should we do to find out whether the mangroves really helped?",
+              "opts": [
+                "Believe the first report",
+                "Compare villages that are the same distance from the sea and at the same height, some with mangroves and some without",
+                "Ask only the people who planted the mangroves",
+                "Count the tigers"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "What if all the forests on the Western Ghats were cut down? Describe two things that might happen to a farmer living far away near the Kaveri river.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Weighing both sides",
+          [
+            {
+              "t": "table",
+              "p": "Silent Valley: list the reasons for and against the dam that was planned.",
+              "cols": [
+                "For the dam",
+                "Against the dam"
+              ],
+              "rows": 3
+            },
+            {
+              "t": "write",
+              "p": "The people of North Sentinel Island do not want visitors. Give two reasons why it is right to respect their wish.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Norman Myers said: protect the hotspots first, because money is short. Do you agree? Name one place that is not a hotspot but you think is still worth protecting, and say why.",
+              "lines": 4
+            }
+          ]
+        ],
+        [
+          "C. Design it",
+          [
+            {
+              "t": "draw",
+              "p": "Design a nest for the Hargila stork in a tall tree. Label what keeps the eggs safe from wind, rain and crows."
+            },
+            {
+              "t": "write",
+              "p": "Write three clues, from hardest to easiest, for a 'Where in India?' card about a unique place NOT in this chapter (for example the Rann of Kutch, Loktak Lake or Ladakh).",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -569,7 +1369,13 @@
       "title": "Can a paper tree stand up? Buttress roots (book Activity 1, page 96)",
       "day": 1,
       "question": "Do wide roots spreading out from the bottom of a trunk help a tall tree stay upright?",
-      "need": ["2 sheets of newspaper or used paper the same size", "glue or tape", "thick paper or card", "scissors", "a notebook to fan with"],
+      "need": [
+        "2 sheets of newspaper or used paper the same size",
+        "glue or tape",
+        "thick paper or card",
+        "scissors",
+        "a notebook to fan with"
+      ],
       "steps": [
         "Roll each sheet tightly into a thin tube about 25 cm tall and glue the edge so it does not open.",
         "Stand tube 1 on a flat table. Does it stay up? Fan it gently 5 times with a notebook from 30 cm away and count how many fans it survives.",
@@ -588,7 +1394,15 @@
       "title": "Do roots stop waves washing land away?",
       "day": 1,
       "question": "Does soil held by roots wash away less than bare soil when water and waves hit it?",
-      "need": ["2 identical trays or cut-open milk cartons", "garden soil", "2 tablespoons mustard (rai) or methi seeds", "water and a mug", "2 books", "2 plates", "a clump of grass with soil (backup)"],
+      "need": [
+        "2 identical trays or cut-open milk cartons",
+        "garden soil",
+        "2 tablespoons mustard (rai) or methi seeds",
+        "water and a mug",
+        "2 books",
+        "2 plates",
+        "a clump of grass with soil (backup)"
+      ],
       "steps": [
         "Day 1: Fill both trays with the same amount of soil and press it down. Sow the seeds thickly in one tray and cover lightly; leave the other bare. Label 'Roots' and 'No roots'.",
         "Water both the same amount every day and keep them in the same place.",
@@ -608,7 +1422,13 @@
       "title": "The life jacket test",
       "day": 2,
       "question": "How does something full of air keep a heavy thing afloat?",
-      "need": ["a bucket of water", "a small sinking toy, steel spoon or stone", "2 small plastic bottles with caps", "a rubber band", "water"],
+      "need": [
+        "a bucket of water",
+        "a small sinking toy, steel spoon or stone",
+        "2 small plastic bottles with caps",
+        "a rubber band",
+        "water"
+      ],
       "steps": [
         "Drop the toy into the bucket alone. Does it sink or float?",
         "Tie the toy to an empty, capped bottle with the rubber band and drop it in.",
@@ -627,7 +1447,14 @@
       "title": "Cucumber in salt water: why salty mud is hard for plants",
       "day": 3,
       "question": "What does very salty water do to a plant's living cells?",
-      "need": ["1 cucumber or raw potato", "a knife (adult use)", "2 bowls", "3 spoons of salt", "water", "a clock"],
+      "need": [
+        "1 cucumber or raw potato",
+        "a knife (adult use)",
+        "2 bowls",
+        "3 spoons of salt",
+        "water",
+        "a clock"
+      ],
       "steps": [
         "An adult cuts 4 thin slices of cucumber, all about the same thickness.",
         "Fill both bowls with the same amount of water. Stir 3 spoons of salt into one bowl until it dissolves.",
@@ -649,7 +1476,13 @@
       "title": "Build a bird's nest (book Activity 2, page 104)",
       "day": 5,
       "mins": 16,
-      "need": ["fallen twigs", "dry grass and leaves", "cotton or soft paper strips", "a small bowl as a mould", "3 marbles or chickpeas"],
+      "need": [
+        "fallen twigs",
+        "dry grass and leaves",
+        "cotton or soft paper strips",
+        "a small bowl as a mould",
+        "3 marbles or chickpeas"
+      ],
       "steps": [
         "Look at the nest picture in the book or a photo of a weaver bird's or tailorbird's nest, and talk about what nests are made of.",
         "Bend the longest twigs round inside the bowl to make the outer ring, weaving shorter twigs in and out.",
@@ -665,7 +1498,14 @@
       "title": "Root bridge challenge (book, page 105)",
       "day": 6,
       "mins": 15,
-      "need": ["2 chairs", "string", "ice-cream sticks or straws", "thin twigs", "a small toy", "coins for testing"],
+      "need": [
+        "2 chairs",
+        "string",
+        "ice-cream sticks or straws",
+        "thin twigs",
+        "a small toy",
+        "coins for testing"
+      ],
       "steps": [
         "Place two chairs about 50 cm apart.",
         "Your child designs and builds a bridge between them using only string, sticks or twigs.",
@@ -680,7 +1520,11 @@
       "title": "Our own variety survey (book Activity 4, page 107)",
       "day": 7,
       "mins": 13,
-      "need": ["notebook with a 4-column table", "a phone to call an elder", "two pen colours"],
+      "need": [
+        "notebook with a 4-column table",
+        "a phone to call an elder",
+        "two pen colours"
+      ],
       "steps": [
         "Pick one fruit or vegetable grown in your state.",
         "List every variety your family knows, with colour or shape, taste and where it grows.",
@@ -695,7 +1539,12 @@
       "title": "Plan a trip to one unique place",
       "day": 8,
       "mins": 8,
-      "need": ["map of India", "notebook", "a phone to look up a fare", "optional: a shoebox, clay and coloured paper"],
+      "need": [
+        "map of India",
+        "notebook",
+        "a phone to look up a fare",
+        "optional: a shoebox, clay and coloured paper"
+      ],
       "steps": [
         "Choose one place from Shanti's journey.",
         "Draw the route from your home on the map and choose how to travel.",
@@ -750,13 +1599,37 @@
     }
   ],
   "check": [
-    {"q": "What is an island? Name two groups of islands that belong to India.", "a": "Land surrounded by water on all sides. The Andaman and Nicobar Islands, and Lakshadweep."},
-    {"q": "Why do some birds, like the Andaman hornbill, live only on these islands?", "a": "The islands are far out at sea, so animals that reached them long ago stayed separate and slowly became their own kinds, found nowhere else (endemic)."},
-    {"q": "How do buttress roots help a tall rainforest tree?", "a": "They spread out wide at the bottom of the trunk like walls or triangles, making a wide base so the tall tree does not topple over, even in thin soil."},
-    {"q": "What is a coral, and how does a coral reef help fish?", "a": "A coral is a tiny sea animal that builds a hard stony home; together they form reefs, which give fish places to hide, lay eggs and find food."},
-    {"q": "Name two special things about mangroves.", "a": "They grow in salty, muddy water by keeping out or pushing out salt; they have breathing roots that stick up out of the mud for air; their roots hold soil and weaken waves."},
-    {"q": "What is a living root bridge and where is it found?", "a": "A bridge grown from the living roots of rubber fig trees guided across a stream over many years, made by Khasi and Jaintia people in Meghalaya."},
-    {"q": "What is a protected area, and how does it help plants and animals?", "a": "A place kept safe by law, where trees must not be cut and animals must not be harmed. Animals have safe homes and food there, and plants can grow, so living things that are disappearing elsewhere can survive."},
-    {"q": "A big bird is disappearing because the trees where it nests are being cut down, and people think the bird is dirty. What could a village do to help it?", "a": "Protect the nesting trees, watch over the nests so chicks are safe, and help people learn why the bird matters, so they stop harming it. When people change their minds about an animal, its numbers can grow again."}
+    {
+      "q": "What is an island? Name two groups of islands that belong to India.",
+      "a": "Land surrounded by water on all sides. The Andaman and Nicobar Islands, and Lakshadweep."
+    },
+    {
+      "q": "Why do some birds, like the Andaman hornbill, live only on these islands?",
+      "a": "The islands are far out at sea, so animals that reached them long ago stayed separate and slowly became their own kinds, found nowhere else (endemic)."
+    },
+    {
+      "q": "How do buttress roots help a tall rainforest tree?",
+      "a": "They spread out wide at the bottom of the trunk like walls or triangles, making a wide base so the tall tree does not topple over, even in thin soil."
+    },
+    {
+      "q": "What is a coral, and how does a coral reef help fish?",
+      "a": "A coral is a tiny sea animal that builds a hard stony home; together they form reefs, which give fish places to hide, lay eggs and find food."
+    },
+    {
+      "q": "Name two special things about mangroves.",
+      "a": "They grow in salty, muddy water by keeping out or pushing out salt; they have breathing roots that stick up out of the mud for air; their roots hold soil and weaken waves."
+    },
+    {
+      "q": "What is a living root bridge and where is it found?",
+      "a": "A bridge grown from the living roots of rubber fig trees guided across a stream over many years, made by Khasi and Jaintia people in Meghalaya."
+    },
+    {
+      "q": "What is a protected area, and how does it help plants and animals?",
+      "a": "A place kept safe by law, where trees must not be cut and animals must not be harmed. Animals have safe homes and food there, and plants can grow, so living things that are disappearing elsewhere can survive."
+    },
+    {
+      "q": "A big bird is disappearing because the trees where it nests are being cut down, and people think the bird is dirty. What could a village do to help it?",
+      "a": "Protect the nesting trees, watch over the nests so chicks are safe, and help people learn why the bird matters, so they stop harming it. When people change their minds about an animal, its numbers can grow again."
+    }
   ]
 }

@@ -6,7 +6,7 @@
   "n": 1,
   "title": "Water — The Essence of Life",
   "source": "NCERT Our Wondrous World, Class 5, Unit 1 'Life Around Us', Chapter 1 (pages 3–20), Reprint 2026-27",
-  "summary": "Afreen and Jyoti watch the rain and wonder where it comes from and where it goes. Your child finds out how little of Earth's water is fresh, sees water change between ice, liquid and vapour, builds a water cycle in a bag, follows rainwater into the ground and down rivers to the Bay of Bengal or the Arabian Sea, and meets the plants and animals of a pond. The chapter ends with how people, from Rajasthan's johads to Hiware Bazar, catch and save water.",
+  "summary": "The book follows Afreen and Jyoti as they ask where rain comes from and where it goes. It shows that only a little of Earth's water is fresh, that water changes between ice, liquid and vapour, how the water cycle works, how rain soaks into the ground, how rivers follow the land, and how pond animals and plants suit life in water. It ends with how people save and share water. The activities use small experiments, drawings, a pond visit and a food chain game.",
   "goals": [
     "By the end your child can explain why most of Earth's water cannot be drunk or used for farming, using the glass-and-teaspoon picture (about 2–3 parts in 100 is fresh, and most of that is frozen or underground).",
     "By the end your child can name the three forms of water (solid ice, liquid water, water vapour), say what makes water change from one to another, and explain where the droplets on a cold glass come from.",
@@ -16,18 +16,54 @@
     "By the end your child can describe how pond animals and plants are suited to water (fins, webbed feet, long legs, waxy floating leaves) and build a simple pond food chain."
   ],
   "words": [
-    ["freshwater", "water with very little salt in it, found in rivers, lakes, ponds, glaciers and under the ground; the only kind we can drink"],
-    ["water vapour", "water in the form of an invisible gas mixed in the air"],
-    ["evaporation", "when liquid water turns into water vapour, usually because it is warmed, as wet clothes dry in the sun"],
-    ["condensation", "when water vapour cools and turns back into tiny drops of liquid water, as on a cold steel glass"],
-    ["water cycle", "the never-ending journey of water from oceans, rivers and land into the air as vapour, into clouds, and back down as rain, snow or hail"],
-    ["groundwater", "rainwater that has soaked down through soil and rock and is stored deep underground; wells and borewells pull it up"],
-    ["recharge", "to fill up again; rain soaking into the ground recharges groundwater"],
-    ["johad", "a traditional small earthen dam in Rajasthan that holds rainwater so it can soak slowly into the ground"],
-    ["glacier", "a huge, slow-moving river of ice high in the mountains; many big rivers begin from melting glaciers"],
-    ["habitat", "the natural home of a plant or animal, which gives it food, water and shelter"],
-    ["aquatic", "living in or near water, like fish, lotus and the pond heron"],
-    ["food chain", "a list showing who eats whom, for example water plants, then small fish, then big fish, then a heron"]
+    [
+      "freshwater",
+      "water with very little salt in it, found in rivers, lakes, ponds, glaciers and under the ground; the only kind we can drink"
+    ],
+    [
+      "water vapour",
+      "water in the form of an invisible gas mixed in the air"
+    ],
+    [
+      "evaporation",
+      "when liquid water turns into water vapour, usually because it is warmed, as wet clothes dry in the sun"
+    ],
+    [
+      "condensation",
+      "when water vapour cools and turns back into tiny drops of liquid water, as on a cold steel glass"
+    ],
+    [
+      "water cycle",
+      "the never-ending journey of water from oceans, rivers and land into the air as vapour, into clouds, and back down as rain, snow or hail"
+    ],
+    [
+      "groundwater",
+      "rainwater that has soaked down through soil and rock and is stored deep underground; wells and borewells pull it up"
+    ],
+    [
+      "recharge",
+      "to fill up again; rain soaking into the ground recharges groundwater"
+    ],
+    [
+      "johad",
+      "a traditional small earthen dam in Rajasthan that holds rainwater so it can soak slowly into the ground"
+    ],
+    [
+      "glacier",
+      "a huge, slow-moving river of ice high in the mountains; many big rivers begin from melting glaciers"
+    ],
+    [
+      "habitat",
+      "the natural home of a plant or animal, which gives it food, water and shelter"
+    ],
+    [
+      "aquatic",
+      "living in or near water, like fish, lotus and the pond heron"
+    ],
+    [
+      "food chain",
+      "a list showing who eats whom, for example water plants, then small fish, then big fish, then a heron"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -74,8 +110,89 @@
           "do": "Set up Experiment e2. Cut a cucumber into thin slices (adult with the knife). Weigh 100 g of slices on a kitchen scale (or count out 10 slices and draw around them on paper if you have no scale). Lay them on a plate covered with a thin cloth and put them in the sun beside the salt plate. Ask your child to guess: 'After two days, how many grams will be left?' Write the guess down. Then ask: 'Is there water in us too?' Tell them that about 60 out of every 100 parts of an adult's body is water, and even more in a child's."
         }
       ],
-      "need": ["Textbook pages 3–4", "a 200 ml tumbler, a teaspoon and a small katori", "salt, warm water, a wide steel plate", "1 cucumber and a knife (adult use)", "kitchen scale if you have one", "a thin cloth", "notebook and pencil"],
-      "prep": [{"task": "Find the sunniest spot in the house or terrace where two plates can sit undisturbed for 3 days", "when": "morning"}]
+      "need": [
+        "Textbook pages 3–4",
+        "a 200 ml tumbler, a teaspoon and a small katori",
+        "salt, warm water, a wide steel plate",
+        "1 cucumber and a knife (adult use)",
+        "kitchen scale if you have one",
+        "a thin cloth",
+        "notebook and pencil"
+      ],
+      "prep": [
+        {
+          "task": "Find the sunniest spot in the house or terrace where two plates can sit undisturbed for 3 days",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 3–4",
+      "book": "Afreen and Jyoti watch the rain and ask where the water comes from and where it goes. The book shows how little of Earth's water is fresh.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many times have you used or seen water since you woke up? Where did that water come from before it reached our tap or matka?\"",
+          "why": "Your child notices how much of their day depends on water and that every drop has a journey.",
+          "good": "Brushing, flushing, bathing, drinking, tea or milk, cooking dal or rice, washing the floor, watering plants.",
+          "next": "Accept any honest guess, such as a tank, a tanker, a pipe or the municipality. Tell them they will be able to trace it all the way back to the sky by the end of the chapter."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The glass and the teaspoon",
+          "mins": 8,
+          "need": "A tumbler of water, a teaspoon, a small katori",
+          "why": "Your child sees how little of Earth's water is fresh and why we must be careful with it.",
+          "steps": [
+            "Fill a tumbler with about 200 ml of water. Say: \"This is ALL the water on Earth.\"",
+            "Take out one teaspoon and say: \"This is all the fresh water.\" Pour it into a katori.",
+            "Tip most of it back, leaving a few drops: \"Most of this teaspoon is frozen at the poles and in glaciers or deep underground. The water in all our rivers and lakes is just these few drops.\"",
+            "Ask: \"Why should we be careful with water, then?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Most of the Earth is covered with water. So why do some places run short of water?\"",
+          "why": "Your child learns that most of Earth's water is salty sea water, which we cannot drink or use for crops.",
+          "good": "\"Most of it is salty sea water, which we cannot drink or use for crops.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can we drink sea water? What can ocean water be used for?\"",
+          "why": "Your child learns that sea water is too salty to drink, because the body uses up its own water to get rid of the extra salt, and learns what it is used for.",
+          "good": "\"No. It makes us more thirsty.\" Ocean water makes salt in the Gujarat salt pans, supports fishing and ships, and is cleaned in desalination plants in cities like Chennai, which use a lot of electricity.",
+          "next": "If stuck, ask where the salt in our kitchen comes from."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child makes salt in the sun, the way the salt pans of Gujarat do, and sees that salt does not evaporate with the water."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child finds out how much of a cucumber is water, and sees that living things are full of water."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there water in us too?\"",
+          "why": "About 60 out of every 100 parts of an adult's body is water, and more in a child's. Your child learns that every living being depends on fresh water.",
+          "good": "\"Yes, a lot.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Earth has so much water that people can never run short. Is that true?\"",
+          "why": "Water covers about 71 out of every 100 parts of the Earth's surface and the water cycle never stops, so this seems true. But only 25 of every 1,000 parts of Earth's water is fresh, and most of that is frozen or deep underground. Your child learns that a big number can hide a small usable share.",
+          "open": true,
+          "next": "Do not give an answer. Go back to the teaspoon."
+        }
+      ]
     },
     {
       "n": 2,
@@ -122,8 +239,82 @@
           "do": "Walk around the house for five minutes and find one example of each form: solid (ice in the freezer, frost), liquid (tap, matka, plant tray), vapour or its signs (steam from the kettle, wet clothes drying, a fogged mirror after a bath). Your child names the form and, for each, says what could change it: 'If I take the ice out, the warm air will melt it.'"
         }
       ],
-      "need": ["Textbook pages 5–6", "a steel glass and a tray of ice cubes", "a few drops of food colour or a pinch of haldi", "a kitchen cloth", "notebook"],
-      "prep": [{"task": "Freeze a full tray of ice cubes", "when": "night before"}]
+      "need": [
+        "Textbook pages 5–6",
+        "a steel glass and a tray of ice cubes",
+        "a few drops of food colour or a pinch of haldi",
+        "a kitchen cloth",
+        "notebook"
+      ],
+      "prep": [
+        {
+          "task": "Freeze a full tray of ice cubes",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 5–6",
+      "book": "The book lists the sources of fresh water and shows water in three forms. Your child sees water droplets form on a cold glass.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Name the sources of fresh water",
+          "mins": 8,
+          "why": "Your child learns where fresh water comes from and which source their own home uses.",
+          "steps": [
+            "Look at the pictures on page 5 and name each: river, lake, pond, well, handpump, glacier or snow, rain, waterfall.",
+            "Ask: \"Which of these have you seen? Which one does our home's water come from?\"",
+            "If you do not know, say so and promise to find out."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is there water in the air? Is snow water?\"",
+          "why": "Your child learns that snow and ice are solid water, and that water in the air is invisible vapour, which is why wet clothes dry and a bathroom mirror fogs up.",
+          "good": "\"Yes, snow is water in solid form. Yes, there is invisible vapour in the air.\"",
+          "next": "The white cloud above a boiling pressure cooker is not vapour itself. Vapour is invisible. The white cloud is tiny drops that have cooled back into liquid."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child finds out where the drops on the outside of a cold glass come from."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where do the drops on the outside of the glass come from?\"",
+          "when": "Add a few drops of food colour or haldi water inside the glass and see if the outside drops stay clear.",
+          "why": "Your child learns that the water did not leak through. It comes from vapour in the air that touched the cold glass and turned back into liquid.",
+          "good": "\"From the water vapour in the air, which cooled and turned into liquid.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Forms of water hunt at home",
+          "mins": 5,
+          "why": "Your child finds ice, liquid and vapour at home and says what could change each one.",
+          "steps": [
+            "Find one example of each form: solid (ice, frost), liquid (tap, matka), vapour or its signs (steam from the kettle, drying clothes, a fogged mirror).",
+            "For each, ask what could change it: \"If I take the ice out, the warm air will melt it.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Water only evaporates when it boils.\" Is that true?\"",
+          "why": "A puddle dries on a cool day and wet clothes dry in the shade. Your child learns that water evaporates at any temperature, only faster when it is hot.",
+          "good": "\"No. A puddle dries without boiling.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Clouds are made of steam.\" Is that true?\"",
+          "why": "Water vapour is invisible. Clouds can be seen because they are made of tiny drops of liquid water or ice. Your child learns to check what we really see.",
+          "good": "\"Clouds are tiny drops, not vapour.\""
+        }
+      ]
     },
     {
       "n": 3,
@@ -171,8 +362,76 @@
           "do": "Your child draws a big circle diagram in the notebook from memory: the sea, the Sun, arrows up labelled 'evaporation', a cloud labelled 'condensation', rain and snow on a mountain labelled 'precipitation', a river running back to the sea. Ask them to add one more path the book mentions: some rain soaking into the soil. Say: 'Tomorrow we will follow that water underground.'"
         }
       ],
-      "need": ["Textbook pages 7–8", "a clear zip-lock bag, a permanent marker, blue food colour, tape", "the salt plate and cucumber slices from Day 1", "a spoon, kitchen scale, magnifying glass if available", "4 small cards", "notebook"],
-      "prep": []
+      "need": [
+        "Textbook pages 7–8",
+        "a clear zip-lock bag, a permanent marker, blue food colour, tape",
+        "the salt plate and cucumber slices from Day 1",
+        "a spoon, kitchen scale, magnifying glass if available",
+        "4 small cards",
+        "notebook"
+      ],
+      "prep": [],
+      "pages": "Pages 7–8",
+      "book": "The book shows the water cycle in a bag and names evaporation, condensation and precipitation.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child builds the water cycle in a bag and sees evaporation, condensation and rain happen in a small closed world."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do you think will appear on the inside of the bag in a few hours? Where?\"",
+          "when": "Before you leave the bag in the sun.",
+          "why": "Your child makes a prediction and later checks it.",
+          "next": "Write the guess down."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where did the water go from the salt plate? Why did the salt stay behind?\"",
+          "when": "When the salt plate is dry.",
+          "why": "Your child links evaporation to the salt plate and to the salt pans of Gujarat. The water evaporated, but salt cannot evaporate, so it was left.",
+          "good": "\"The water went into the air as vapour. The salt stayed because it cannot evaporate.\"",
+          "next": "Weigh the cucumber slices. Usually only 5 to 10 grams are left from 100 g, so a cucumber is about 90 to 95 parts water."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where did we see evaporation this week? Where did we see condensation? Are the drops in the bag blue?\"",
+          "why": "Your child uses three new words, evaporation (liquid to vapour), condensation (vapour to drops) and precipitation (water falling as rain, snow or hail), with real examples.",
+          "good": "\"Evaporation: the salt plate and the cucumber. Condensation: the steel glass. The drops are not blue, because only water evaporates.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw the water cycle from memory",
+          "mins": 5,
+          "why": "Your child shows they understand the whole cycle by drawing it in their own way.",
+          "steps": [
+            "Draw the sea, the Sun, arrows up labelled evaporation, a cloud labelled condensation, rain and snow on a mountain labelled precipitation, and a river returning to the sea.",
+            "Add one more path: some rain soaking into the soil."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"For hundreds of years many learned people believed rivers were fed by sea water flowing through secret tunnels under the land. A potter said rain was enough. If someone told you the stream in your town is fed by the sea, what would you measure to check? What result would prove them wrong?\"",
+          "why": "Bernard Palissy, a self-taught potter, wrote in 1580 that rain and snow soaking into the ground feed springs and rivers. In 1674 Pierre Perrault measured the rain falling over the land that drains into the river Seine and the water that flowed down it, and found the rain was several times more. Your child learns that an idea is tested by measuring.",
+          "good": "\"Measure all the rain on the land and all the water in the river, and see if the rain is bigger.\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The water cycle is a neat circle of sea, clouds, rain and rivers, untouched by people. Is that the whole story?\"",
+          "why": "Most pictures show it this way, but people change the cycle by building dams, pumping groundwater and paving the ground. Your child learns that a simple picture is a start and not the whole truth.",
+          "open": true,
+          "next": "Ask what in your town changes where the water goes."
+        }
+      ]
     },
     {
       "n": 4,
@@ -220,8 +479,72 @@
           "do": "Ask Let us reflect question 5 on page 20 now, while the soil glasses are still on the table: 'What do you think happens to rainwater in a forest compared to a city?' Good answer: 'In a forest, leaves slow the rain and the soil and roots soak it up, so much of it becomes groundwater. In a city, roads and roofs send it quickly into drains, so streets flood and little goes underground.'"
         }
       ],
-      "need": ["Textbook pages 8–9 and 20", "3 clear glasses or cut plastic bottles", "garden soil, sand, a small steel plate or tile", "a spoon and a jug of water", "notebook and coloured pens"],
-      "prep": [{"task": "Collect a cup of garden soil and a cup of sand (from a building site or a plant shop)", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 8–9 and 20",
+        "3 clear glasses or cut plastic bottles",
+        "garden soil, sand, a small steel plate or tile",
+        "a spoon and a jug of water",
+        "notebook and coloured pens"
+      ],
+      "prep": [
+        {
+          "task": "Collect a cup of garden soil and a cup of sand (from a building site or a plant shop)",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 8–9",
+      "book": "The book shows how rain soaks into the ground to become groundwater and why cement stops it.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e5",
+          "why": "Your child pours water on soil, sand and a tile and sees which ground soaks up rain."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where will the same rain go in each of the three glasses?\"",
+          "when": "Before you pour.",
+          "why": "Your child makes a prediction and sees the result.",
+          "good": "\"It soaks into soil and sand. It runs off the tile.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which ground recharges groundwater: a concrete road, a green lawn or a paved area? Where does the rain from our roof go?\"",
+          "why": "Your child links the soil glasses to real places and learns that soak pits, ponds, human-made lakes and trees help rainwater go back underground.",
+          "good": "\"The lawn, because open soil lets rain sink in. Concrete is like our tile.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do you think happens to rainwater in a forest compared with a city?\"",
+          "why": "Your child applies the soil glass to a forest and a city.",
+          "good": "In a forest, leaves slow the rain and roots and soil soak it up, so much becomes groundwater. In a city, roads and roofs send it to drains, so streets flood and little goes underground."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child follows their home's water from the rain to the tap and to the drain, and sees where water can be wasted."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Wells filled after the johads were built in Alwar. What else could have made them fill? How could you check that it really was the johads?\"",
+          "why": "From 1985 Rajendra Singh and the villagers of Alwar district in Rajasthan dug and repaired thousands of johads, small earthen walls that hold rain so it soaks into the ground. Dry wells filled and the Arvari river began to flow all year. Your child learns to think of other causes, such as a year of heavy rain, and how to test.",
+          "open": true,
+          "next": "Ask how a johad helps water go underground, thinking of the soil glass."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A well gets its water from rain falling into it, or from an underground river. Is that true?\"",
+          "why": "Wells rise after rain, and some caves really have underground streams. But very little rain falls straight into a well. Most of the water seeps through soil and rock from the land around, which is why open soil matters. Your child learns to check a picture in their mind against what happens.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -261,8 +584,81 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Textbook pages 10–13", "2 sheets of old newspaper and a tray", "1 cup of rai (mustard seeds) or any small seeds", "a map of India (the book's map is enough)", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Textbook pages 10–13",
+        "2 sheets of old newspaper and a tray",
+        "1 cup of rai (mustard seeds) or any small seeds",
+        "a map of India (the book's map is enough)",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 10–13",
+      "book": "The book shows that water flows downhill, makes your child sort rivers by the sea they reach, and shows a map.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do you think rivers start in the mountains and not in the plains?\"",
+          "why": "Your child thinks about why water begins high.",
+          "good": "\"Snow and glaciers melt there. Lots of rain falls on mountains. Water runs downhill, so it starts high.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e6",
+          "why": "Your child pours mustard seeds on crumpled paper hills and sees how water flows downhill, changes direction and collects in low hollows."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which way do the seeds roll when I lift one edge of the tray? Why do the Godavari, Krishna and Kaveri flow east while the Narmada and Tapi flow west?\"",
+          "why": "Your child links the tilt of land to the direction of rivers. The Western Ghats run close to the west coast and the Deccan plateau tilts down to the east.",
+          "good": "\"The seeds roll towards the low side. The land tilts east, so those rivers cross the country to the Bay of Bengal.\"",
+          "next": "The Luni river starts in the Aravallis and does not reach any sea. It ends in the marshes of the Rann of Kutch."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Follow the rivers on the map",
+          "mins": 10,
+          "need": "A map of India",
+          "why": "Your child learns which sea each river reaches.",
+          "steps": [
+            "Trace each river with a finger from its start to its mouth.",
+            "Make a table: River name, Bay of Bengal, Arabian Sea. Fill at least 8 rows. Ganga, Yamuna (joins the Ganga), Brahmaputra, Mahanadi, Godavari, Krishna and Kaveri go to the Bay of Bengal. Narmada, Tapi and Sabarmati go to the Arabian Sea. The Indus flows through Pakistan into the Arabian Sea.",
+            "Ask: \"Which river is nearest our home? Which sea does it reach?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"All the water in a river is replaced within weeks. The banks shift over years. So what is it that stays the same and keeps the name?\"",
+          "why": "Your child thinks about what makes a river one river, the way a tray with seeds is the same tray after the seeds have gone.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"River water that reaches the sea is wasted. Is that true?\"",
+          "why": "For: much of India is short of water part of the year, and water that flows out to sea in the monsoon could be stored. Against: river water carries soil and food to the sea and feeds the beings who live in the river and the delta. Your child learns that planners and river communities see this differently.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Should India's rivers be joined by canals, so water from rivers with plenty can be sent to rivers with too little?\"",
+          "why": "Supporters, including the engineer and minister K. L. Rao who proposed a Ganga to Kaveri link in 1972 and India's National Water Development Agency, say it would end shortages and floods. Others say it would cost a huge amount and harm rivers and the people and living beings who depend on them. Your child sees that a big plan has gains and costs.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 6,
@@ -307,8 +703,89 @@
           "do": "Do question 7 of Let us reflect on page 20: follow the six folding steps to make a paper fish from a square of paper. Your child draws gills behind its eye and fins on its sides and labels them. Keep it to use as a game piece on Day 7."
         }
       ],
-      "need": ["Textbook pages 14–20", "plain paper and wax crayons", "a lotus, arbi (colocasia), cabbage or banana leaf", "a dropper or straw", "a square of coloured paper", "notebook"],
-      "prep": [{"task": "Pick a pond, temple tank, park lake or aquarium shop for tomorrow and check timings", "when": "night before"}]
+      "need": [
+        "Textbook pages 14–20",
+        "plain paper and wax crayons",
+        "a lotus, arbi (colocasia), cabbage or banana leaf",
+        "a dropper or straw",
+        "a square of coloured paper",
+        "notebook"
+      ],
+      "prep": [
+        {
+          "task": "Pick a pond, temple tank, park lake or aquarium shop for tomorrow and check timings",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 14–19",
+      "book": "The book compares animals of land and water, gives an information card about pond life, and tests why lotus leaves stay dry.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How are animals in water different from animals on land?\"",
+          "why": "Your child makes first ideas that they check against the information card.",
+          "next": "Write the first ideas down."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Land and water animals table",
+          "mins": 10,
+          "why": "Your child compares how land and water animals breathe, move, look and keep warm.",
+          "steps": [
+            "Make two columns: Animals on Land, Animals in Water.",
+            "Add at least 4 rows: how they breathe (lungs and nose, or gills that take oxygen from the water), how they move (legs, or fins and a tail), body shape (any shape, or smooth and pointed like a boat), skin (fur or feathers, or slippery scales or slime).",
+            "Ask: \"Where would you put a frog?\" (Both. She has lungs and breathes through her wet skin, she has webbed feet, and her tadpoles live only in water with gills.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does each pond animal and plant have that helps them live in or near water?\"",
+          "when": "Reading the information card: dragonfly, water scorpion, pond heron, soft-shelled turtle, water snake, reeds, lotus and water lily, water hyacinth.",
+          "why": "Your child links each being's body to where they live, such as a heron's long legs and a water scorpion's tail tube like a snorkel.",
+          "good": "\"Long legs to stand in water. A snorkel tail to breathe. Leaves that float.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e7",
+          "why": "Your child tests why a lotus leaf stays dry when rain falls on it."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why would a lotus, who lies flat on a pond, need a waterproof leaf?\"",
+          "why": "Your child links the waxy leaf to the lotus's need to keep air holes on the top of the leaf clear of water.",
+          "good": "\"So rain and pond water roll off and do not rot her or block the air holes.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fold a paper fish",
+          "mins": 4,
+          "why": "Your child makes a paper fish and labels its gills and fins, to use in a game later.",
+          "steps": [
+            "Follow the six folding steps on page 20.",
+            "Draw gills behind the eye and fins on the sides and label them."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Fish breathe water. Is that true?\"",
+          "why": "Fish breathe the oxygen dissolved in the water. A fish put in water with the air boiled out cannot live. Your child learns that fish take oxygen from water through gills, and that water holds air too.",
+          "good": "\"They take the air that is mixed in the water.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Water hyacinth came from South America and now covers many Indian lakes. Is she a bad plant?\"",
+          "why": "Water hyacinth spreads so fast that she blocks light and chokes the life below. But in her home in the Americas she is held in check by other living beings, so the problem is partly where and how she was moved. Your child learns that a being is not good or bad, and that moving living beings has costs.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 7,
@@ -334,8 +811,88 @@
           "do": "Ask Let us reflect question 3 on page 20: 'A large number of living beings live near water bodies. Why?' Good answer: 'They need water to drink; there is food there (fish, insects, plants); water plants and reeds give shelter and places to lay eggs; it is cooler.' Read the summary on page 19 aloud ('Through this activity, we discovered...')."
         }
       ],
-      "need": ["Textbook pages 17–19", "the copied tables in the notebook, pencil", "binoculars if you have them", "a water bottle and cap for the trip", "12 paper slips and a long string or wool"],
-      "prep": [{"task": "Write the 11 food chain names on paper slips", "when": "morning"}]
+      "need": [
+        "Textbook pages 17–19",
+        "the copied tables in the notebook, pencil",
+        "binoculars if you have them",
+        "a water bottle and cap for the trip",
+        "12 paper slips and a long string or wool"
+      ],
+      "prep": [
+        {
+          "task": "Write the 11 food chain names on paper slips",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 17–20",
+      "book": "The book plans a pond visit, fills tables of pond animals and plants, and plays a food chain game.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Pond watch",
+          "mins": 25,
+          "need": "Notebook, pencil, an adult to go with you",
+          "why": "Your child watches real life in and around water and fills the book's tables of pond animals and plants.",
+          "steps": [
+            "Choose a safe place: a temple tank, a park lake, a pond at the edge of town, or an aquarium shop. An adult goes along and you stay back from the edge. Do not touch or disturb any plant or animal.",
+            "Stand still for 3 minutes first, because animals come back when we are quiet.",
+            "Fill the animal table (mouth or beak, how it moves, rough diagram). Look for frogs or tadpoles, water striders, dragonflies, snails, a kingfisher, a pond heron, ducks.",
+            "Fill the plants table: floating (lily, duckweed, water hyacinth), under water (hydrilla), rooted with leaves above (lotus, reeds). Ask a local person for the local names."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is each bird's beak shaped for?\"",
+          "when": "At the pond.",
+          "why": "Your child links the shape of a beak to the food a bird eats.",
+          "good": "\"A long sharp beak spears fish. A flat duck bill sieves water.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Who eats whom?",
+          "mins": 14,
+          "need": "Paper slips, string or wool",
+          "why": "Your child builds a pond food chain and sees what happens to everyone when one being is gone.",
+          "steps": [
+            "Write one living being on each slip: water plants and algae, mosquito larvae, tadpole, small fish, frog, big fish, water snake, pond heron, otter, crocodile, human.",
+            "Lay them on the floor and join them with string from eaten to eater.",
+            "Pull the fish slips out and ask what happens to each being joined to them.",
+            "Ask: \"Which slip does everything depend on at the bottom?\" (The plants, who make food from sunlight.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do so many living beings live near water?\"",
+          "why": "Your child understands that water gives drink, food, shelter and a place to lay eggs.",
+          "good": "\"They need water to drink, there is food there, reeds give shelter, and it is cooler.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A frog can live anywhere on land as long as she can find insects. Is that true?\"",
+          "why": "A frog breathes partly through her skin, which must stay wet. In dry air she dries out. Your child learns that where a being can live depends on how their body works.",
+          "good": "\"No. Her skin must stay wet.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is the tiger the king of the forest? Is the top of a food chain the best place to be?\"",
+          "why": "For: nothing hunts a grown tiger. Against: a top hunter depends on all the beings below, and if the beings at the bottom go, the hunter has nothing to eat. Your child learns that a food chain is a web where everyone depends on everyone.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Predators are bad, and killing them helps the deer and the forest. Is that true?\"",
+          "why": "In the early 1900s many governments and hunters thought so. On the Kaibab Plateau in America, after hunters killed the hunters of the deer, the deer grew in number, ate the plants and then starved. Your child learns that taking one being out of a web changes the whole web.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 8,
@@ -377,8 +934,82 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook pages 11 and 13", "30 small tokens (rajma, buttons, bottle caps) and a bowl", "a die", "small bowls of rice, wheat, sugar and a millet", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "Textbook pages 11 and 13",
+        "30 small tokens (rajma, buttons, bottle caps) and a bowl",
+        "a die",
+        "small bowls of rice, wheat, sugar and a millet",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 11 and 13",
+      "book": "The book names Hiware Bazar and the Jal Shakti Museum and talks about saving and sharing water.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child plays two villages sharing one lake and feels why shared water needs rules."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What happened when we both chose 5? What rule could the two villages agree to?\"",
+          "when": "At the end of the game.",
+          "why": "Your child makes a rule for sharing water, as real villages do.",
+          "good": "\"Take only as much as the rain puts back.\" \"Take less in a dry year.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does water-positive mean?\"",
+          "when": "After reading about Hiware Bazar in Maharashtra.",
+          "why": "Your child learns that Hiware Bazar became water-positive by digging trenches and check dams on the hills, planting trees and agreeing on rules such as limiting new borewells and choosing crops that need less water.",
+          "good": "\"A place that puts back into the ground at least as much water as it takes out.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child learns that some crops need far more water than others and thinks about which are wise to grow in a dry place."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If a village is short of water, which crops would be wise to grow? Is it that simple?\"",
+          "why": "Your child sees that millets save water, but farmers also need crops that sell well and that people want to eat.",
+          "good": "\"Millets save water. But farmers need to sell the crop too.\"",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"An old pond in your town is to be filled in to build a parking lot. What facts would you collect to decide?\"",
+          "why": "Anupam Mishra travelled across India and wrote down how ordinary villagers built and cared for ponds, tanks, kunds and stepwells for hundreds of years, often without engineers or government. His Hindi book title means \"The ponds are still standing\". He did not copyright his books, so anyone could reprint them. Your child learns to collect facts before deciding.",
+          "open": true,
+          "next": "Ask if they have seen a stepwell (baoli or vav), a temple tank or a kund."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Saving a bucket of water at home makes no difference, because farms use most of the water. Is that true?\"",
+          "why": "In India most fresh water does go to farming, but city water is cleaned and pumped using energy, and many small savings add up. Your child learns to look at both sides before giving up.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who owns a lake that two villages share? Who should decide how much each may take?\"",
+          "why": "Your child thinks about fairness, rules and the beings who live in the lake and cannot speak for themselves.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 9,
@@ -412,8 +1043,71 @@
           "do": "Ask Let us reflect question 4 on page 20: 'What would happen if it did not rain in your region for two years?' Push for a chain of effects: ponds and wells dry up, groundwater falls further because people pump more, crops fail, food prices go up, cattle have no fodder, tankers come, some families may have to move. Then ask: 'Which of our model's features would help such a town get through a dry year?' (Stored and recharged water from earlier rains.)"
         }
       ],
-      "need": ["a shoebox or cardboard, foil or a plastic bag, tape, scissors", "2 plastic bottles, straws, a small cloth", "pebbles, coarse sand, small stones, a tray of soil", "a cup of water", "worksheet ws3"],
-      "prep": [{"task": "Collect a shoebox, 2 empty plastic bottles, straws, pebbles and sand for the model", "when": "2 days before"}]
+      "need": [
+        "a shoebox or cardboard, foil or a plastic bag, tape, scissors",
+        "2 plastic bottles, straws, a small cloth",
+        "pebbles, coarse sand, small stones, a tray of soil",
+        "a cup of water",
+        "worksheet ws3"
+      ],
+      "prep": [
+        {
+          "task": "Collect a shoebox, 2 empty plastic bottles, straws, pebbles and sand for the model",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Page 20",
+      "book": "The book asks your child to design a house or school that saves water and to think about two years without rain.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child builds a model of rainwater harvesting and a soak pit, and learns how roofs, gutters, filters, tanks and soak pits work."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where does the water in the soak pit go?\"",
+          "why": "Your child links the model to the groundwater they learned about.",
+          "good": "\"Down into the soil, to recharge groundwater.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you design a house or school that saves water? What would it include?\"",
+          "why": "Your child lists at least 6 features, such as a harvesting roof, a soak pit, open soil and trees instead of all cement, taps that close by themselves, reusing vegetable-washing water for plants, a bucket bath and quick repair of leaking taps.",
+          "good": "Write the list on the model's base."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would happen if it did not rain in your region for two years?\"",
+          "why": "Your child builds a chain of effects from the chapter.",
+          "good": "Ponds and wells dry up, groundwater falls further, crops fail, food prices rise, cattle have no fodder, tankers come, some families may have to move.",
+          "next": "Ask which features of the model would help a town through a dry year."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Planting trees always increases a region's water supply. Is that true?\"",
+          "why": "For: forest soil is spongy and lets rain soak in, and springs often dry after a hill is cleared. Against: trees also use water, so in some dry places many new trees can lower the water. Your child learns that the answer depends on the place and the tree.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Coastal cities like Chennai can solve their water problem by taking the salt out of sea water. Is that the answer?\"",
+          "why": "For: the sea does not depend on the monsoon. Against: a plant uses a lot of electricity, costs a lot, and leaves very salty water to be put back in the sea. Your child sees that every answer has a cost.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 10,
@@ -445,8 +1139,66 @@
           "do": "Ask your child to choose three water-saving habits for the family from their Day 9 list, write them on a sheet and stick it near the kitchen tap or bathroom. One of them should be something they do themselves (for example 'I turn off the tap while brushing' or 'I water the plants with the dal-washing water'). Ask: 'How will we know if we are keeping the promise?' (Tick a chart every day for a week.) Tell them that the next chapter follows one river, the Godavari, from its source to the sea."
         }
       ],
-      "need": ["Textbook page 20", "the tumbler and teaspoon, the rain model, the notebook drawings", "a sheet of paper and sketch pens for the water promise"],
-      "prep": []
+      "need": [
+        "Textbook page 20",
+        "the tumbler and teaspoon, the rain model, the notebook drawings",
+        "a sheet of paper and sketch pens for the water promise"
+      ],
+      "prep": [],
+      "pages": "Whole chapter and page 20",
+      "book": "The book ends with Let us reflect questions. This part checks the whole chapter.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do you think most of the water on Earth cannot be used for drinking or farming?\"",
+          "when": "With the tumbler and teaspoon.",
+          "why": "Your child explains the glass and teaspoon picture in their own words.",
+          "good": "About 97 parts in 100 is salty sea water. Most of the fresh part is frozen or deep underground, so only a tiny amount is in rivers and lakes."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 15,
+          "need": "The tumbler and teaspoon, steel glass, water cycle drawing, soil glasses, rain model",
+          "why": "Teaching someone else shows what your child really understands.",
+          "steps": [
+            "Your child is the teacher and you or a grandparent or sibling are the student.",
+            "In 7 minutes they teach why fresh water is precious, the three forms of water and the steel glass mystery, the water cycle, how rain becomes groundwater, and one pond animal and how she is suited to water.",
+            "As the student ask: \"If the outside of my cold glass is wet, is the glass leaking?\" and \"Why does Chennai sometimes run short of water even though it is next to the sea?\"",
+            "Clap at the end."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "A water promise",
+          "mins": 8,
+          "why": "Your child chooses real habits the family can keep and checks them for a week.",
+          "steps": [
+            "Choose three water-saving habits for the family, one that your child does themselves, for example turning off the tap while brushing or watering plants with dal-washing water.",
+            "Write them on a sheet and stick it near the kitchen tap.",
+            "Tick a chart every day for a week."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The water in your glass has been in clouds, rivers and the bodies of other living beings many times. In what sense can any water be called yours?\"",
+          "why": "Your child thinks about how water passes through everyone and belongs to no one for long.",
+          "open": true,
+          "next": "Think about how long the water stays with you and where it was before."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Nobody ever sees a drop of water as 'new'. Is the rain that falls on your roof today older than the Earth's oceans or younger?\"",
+          "why": "Your child explores that the water cycle moves the same water around again and again, so rain today is very old water.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -456,21 +1208,124 @@
       "title": "Forms of water, the water cycle and rivers",
       "day": 5,
       "sections": [
-        ["A. Forms of water", [
-          {"t": "match", "p": "Match each to its form of water.", "pairs": [["Ice cube", "Solid"], ["Rain", "Liquid"], ["Invisible water in the air", "Vapour (gas)"], ["Snow on a mountain", "Solid"]]},
-          {"t": "fill", "p": "Droplets on the outside of a cold steel glass come from water ____ in the air.", "a": ["vapour", "vapor"]},
-          {"t": "mcq", "p": "Wet clothes dry on the line because the water:", "opts": ["Soaks into the rope", "Evaporates into the air", "Turns into ice", "Falls on the floor"], "a": 1}
-        ]],
-        ["B. The water cycle", [
-          {"t": "draw", "p": "Draw the water cycle: sea, Sun, cloud, rain on a mountain, river. Label evaporation, condensation and precipitation."},
-          {"t": "fill", "p": "When water vapour cools and turns into tiny drops, it is called ____.", "a": ["condensation"]},
-          {"t": "mcq", "p": "What gives the energy that lifts water from the sea into the air?", "opts": ["The wind", "The Moon", "The Sun's heat", "The fish"], "a": 2}
-        ]],
-        ["C. Water under and on the land", [
-          {"t": "fill", "p": "Rainwater stored deep under the ground is called ____.", "a": ["groundwater", "ground water"]},
-          {"t": "sort", "p": "Which surfaces let rain soak into the ground?", "items": ["Green lawn", "Concrete road", "Forest floor", "Tiled courtyard", "Farm field", "Tar road"], "cats": ["Lets rain soak in", "Rain runs off"]},
-          {"t": "sort", "p": "Which sea does each river reach?", "items": ["Ganga", "Godavari", "Narmada", "Kaveri", "Tapi", "Mahanadi"], "cats": ["Bay of Bengal", "Arabian Sea"]}
-        ]]
+        [
+          "A. Forms of water",
+          [
+            {
+              "t": "match",
+              "p": "Match each to its form of water.",
+              "pairs": [
+                [
+                  "Ice cube",
+                  "Solid"
+                ],
+                [
+                  "Rain",
+                  "Liquid"
+                ],
+                [
+                  "Invisible water in the air",
+                  "Vapour (gas)"
+                ],
+                [
+                  "Snow on a mountain",
+                  "Solid"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Droplets on the outside of a cold steel glass come from water ____ in the air.",
+              "a": [
+                "vapour",
+                "vapor"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Wet clothes dry on the line because the water:",
+              "opts": [
+                "Soaks into the rope",
+                "Evaporates into the air",
+                "Turns into ice",
+                "Falls on the floor"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. The water cycle",
+          [
+            {
+              "t": "draw",
+              "p": "Draw the water cycle: sea, Sun, cloud, rain on a mountain, river. Label evaporation, condensation and precipitation."
+            },
+            {
+              "t": "fill",
+              "p": "When water vapour cools and turns into tiny drops, it is called ____.",
+              "a": [
+                "condensation"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "What gives the energy that lifts water from the sea into the air?",
+              "opts": [
+                "The wind",
+                "The Moon",
+                "The Sun's heat",
+                "The fish"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "C. Water under and on the land",
+          [
+            {
+              "t": "fill",
+              "p": "Rainwater stored deep under the ground is called ____.",
+              "a": [
+                "groundwater",
+                "ground water"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Which surfaces let rain soak into the ground?",
+              "items": [
+                "Green lawn",
+                "Concrete road",
+                "Forest floor",
+                "Tiled courtyard",
+                "Farm field",
+                "Tar road"
+              ],
+              "cats": [
+                "Lets rain soak in",
+                "Rain runs off"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Which sea does each river reach?",
+              "items": [
+                "Ganga",
+                "Godavari",
+                "Narmada",
+                "Kaveri",
+                "Tapi",
+                "Mahanadi"
+              ],
+              "cats": [
+                "Bay of Bengal",
+                "Arabian Sea"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -479,19 +1334,100 @@
       "title": "Water in new places",
       "day": 8,
       "sections": [
-        ["A. Use the ideas", [
-          {"t": "write", "p": "In winter, your spectacles fog up when you walk from a cold balcony into a warm kitchen where dal is boiling. Explain why, using the word condensation.", "lines": 3},
-          {"t": "mcq", "p": "A matka (clay pot) keeps water cool. Water seeps through tiny holes and dries on the outside. What cools the pot?", "opts": ["The clay is cold", "Evaporation of water from its surface takes away heat", "The water is salty", "The lid"], "a": 1},
-          {"t": "write", "p": "A city has many new roads and buildings. Its borewells are going dry. Give two reasons and two fixes.", "lines": 4}
-        ]],
-        ["B. Life in water", [
-          {"t": "match", "p": "Match the living thing to what helps it live in or near water.", "pairs": [["Fish", "Gills and fins"], ["Pond heron", "Long thin legs and a pointed beak"], ["Lotus", "Waxy floating leaves, roots in the mud"], ["Water scorpion", "A tail tube for breathing air"], ["Fishing cat", "Partly webbed paws"]]},
-          {"t": "write", "p": "Write a food chain of four living things from a pond. Then say what would happen if the second one disappeared.", "lines": 3}
-        ]],
-        ["C. Plan it", [
-          {"t": "table", "p": "Plan a water-saving week for your home.", "cols": ["Where water is used", "How much is wasted now", "What we will change"], "rows": 4, "prefill": ["Brushing teeth", "Bathing", "Washing vegetables", "Mopping the floor"]},
-          {"t": "mcq", "p": "Which is the best crop for a village with little rain?", "opts": ["Rice", "Sugarcane", "Bajra (pearl millet)", "Banana"], "a": 2}
-        ]]
+        [
+          "A. Use the ideas",
+          [
+            {
+              "t": "write",
+              "p": "In winter, your spectacles fog up when you walk from a cold balcony into a warm kitchen where dal is boiling. Explain why, using the word condensation.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "A matka (clay pot) keeps water cool. Water seeps through tiny holes and dries on the outside. What cools the pot?",
+              "opts": [
+                "The clay is cold",
+                "Evaporation of water from its surface takes away heat",
+                "The water is salty",
+                "The lid"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "A city has many new roads and buildings. Its borewells are going dry. Give two reasons and two fixes.",
+              "lines": 4
+            }
+          ]
+        ],
+        [
+          "B. Life in water",
+          [
+            {
+              "t": "match",
+              "p": "Match the living thing to what helps it live in or near water.",
+              "pairs": [
+                [
+                  "Fish",
+                  "Gills and fins"
+                ],
+                [
+                  "Pond heron",
+                  "Long thin legs and a pointed beak"
+                ],
+                [
+                  "Lotus",
+                  "Waxy floating leaves, roots in the mud"
+                ],
+                [
+                  "Water scorpion",
+                  "A tail tube for breathing air"
+                ],
+                [
+                  "Fishing cat",
+                  "Partly webbed paws"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Write a food chain of four living things from a pond. Then say what would happen if the second one disappeared.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Plan it",
+          [
+            {
+              "t": "table",
+              "p": "Plan a water-saving week for your home.",
+              "cols": [
+                "Where water is used",
+                "How much is wasted now",
+                "What we will change"
+              ],
+              "rows": 4,
+              "prefill": [
+                "Brushing teeth",
+                "Bathing",
+                "Washing vegetables",
+                "Mopping the floor"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is the best crop for a village with little rain?",
+              "opts": [
+                "Rice",
+                "Sugarcane",
+                "Bajra (pearl millet)",
+                "Banana"
+              ],
+              "a": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -500,20 +1436,77 @@
       "title": "Water puzzles and people who disagreed",
       "day": 9,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "If water keeps going round in the water cycle and is never used up, why do people say we are running out of water?", "lines": 3},
-          {"t": "mcq", "p": "In our salt plate, the water disappeared but the salt stayed. Rain clouds form over the salty sea. Is rain salty?", "opts": ["Yes, very salty", "No, because only the water evaporates and the salt is left behind", "Only near the sea", "Only in summer"], "a": 1},
-          {"t": "fill", "p": "Some rivers never reach the sea. In a hot, ____ land, their water soaks into the ground or dries up first.", "a": ["dry", "desert", "sandy"]}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if water vapour never cooled into droplets? Think through the water cycle and say what would happen to rivers.", "lines": 3},
-          {"t": "write", "p": "What if the land of India sloped down to the west instead of the east? Which way would the Godavari flow?", "lines": 2}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Long ago, many people believed rivers were fed by sea water through secret tunnels. Perrault measured rain and river water to test it. Describe how you could test the same idea for a small stream near you.", "lines": 4},
-          {"t": "write", "p": "An engineer says: 'Big pipelines and borewells are the answer.' Anupam Mishra would say: 'Look after the old ponds.' Write one good point on each side.", "lines": 4},
-          {"t": "mcq", "p": "Wells near the johads of Alwar filled up again. Which extra fact would make you MORE sure the johads caused it?", "opts": ["The johads were painted", "Wells in nearby villages without johads, with the same rain, did not fill up", "The village is famous", "More tourists came"], "a": 1}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "If water keeps going round in the water cycle and is never used up, why do people say we are running out of water?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "In our salt plate, the water disappeared but the salt stayed. Rain clouds form over the salty sea. Is rain salty?",
+              "opts": [
+                "Yes, very salty",
+                "No, because only the water evaporates and the salt is left behind",
+                "Only near the sea",
+                "Only in summer"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Some rivers never reach the sea. In a hot, ____ land, their water soaks into the ground or dries up first.",
+              "a": [
+                "dry",
+                "desert",
+                "sandy"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if water vapour never cooled into droplets? Think through the water cycle and say what would happen to rivers.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if the land of India sloped down to the west instead of the east? Which way would the Godavari flow?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Long ago, many people believed rivers were fed by sea water through secret tunnels. Perrault measured rain and river water to test it. Describe how you could test the same idea for a small stream near you.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "An engineer says: 'Big pipelines and borewells are the answer.' Anupam Mishra would say: 'Look after the old ponds.' Write one good point on each side.",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "Wells near the johads of Alwar filled up again. Which extra fact would make you MORE sure the johads caused it?",
+              "opts": [
+                "The johads were painted",
+                "Wells in nearby villages without johads, with the same rain, did not fill up",
+                "The village is famous",
+                "More tourists came"
+              ],
+              "a": 1
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -523,7 +1516,14 @@
       "title": "Make salt like the salt pans",
       "day": 1,
       "question": "When salty water dries in the sun, what happens to the water and what happens to the salt?",
-      "need": ["2 teaspoons of salt", "half a cup of warm water", "a spoon", "a wide steel plate", "a sunny spot", "a magnifying glass if available"],
+      "need": [
+        "2 teaspoons of salt",
+        "half a cup of warm water",
+        "a spoon",
+        "a wide steel plate",
+        "a sunny spot",
+        "a magnifying glass if available"
+      ],
       "steps": [
         "Stir the salt into the warm water until you cannot see it any more.",
         "Taste one drop from a fingertip to check the salt is still there.",
@@ -542,7 +1542,13 @@
       "title": "The hidden water in a cucumber",
       "day": 1,
       "question": "How much of a cucumber is water?",
-      "need": ["1 cucumber", "a knife (adult use)", "a kitchen scale", "a plate and a thin cloth", "a sunny spot"],
+      "need": [
+        "1 cucumber",
+        "a knife (adult use)",
+        "a kitchen scale",
+        "a plate and a thin cloth",
+        "a sunny spot"
+      ],
       "steps": [
         "An adult slices the cucumber thinly.",
         "Weigh out 100 g of slices and write down the weight.",
@@ -561,7 +1567,13 @@
       "title": "The sweating steel glass (Book Activity 2, page 6)",
       "day": 2,
       "question": "Where does the water on the outside of a glass of ice come from?",
-      "need": ["a steel glass", "ice cubes", "a little water", "food colour or haldi", "a dry cloth"],
+      "need": [
+        "a steel glass",
+        "ice cubes",
+        "a little water",
+        "food colour or haldi",
+        "a dry cloth"
+      ],
       "steps": [
         "Wipe the glass completely dry inside and out.",
         "Fill it with ice and a little water, and add a few drops of food colour or a pinch of haldi to the water inside.",
@@ -580,7 +1592,14 @@
       "title": "Water cycle in a bag (Book Activity 3, page 7)",
       "day": 3,
       "question": "Can we see evaporation, condensation and 'rain' happen in a closed bag?",
-      "need": ["a clear zip-lock bag", "a permanent marker", "water", "a drop of blue food colour or paint", "tape", "a sunny window"],
+      "need": [
+        "a clear zip-lock bag",
+        "a permanent marker",
+        "water",
+        "a drop of blue food colour or paint",
+        "tape",
+        "a sunny window"
+      ],
       "steps": [
         "Draw the Sun, clouds, a tree, the sea and arrows on the bag.",
         "Fill one-third of the bag with coloured water.",
@@ -599,7 +1618,14 @@
       "title": "Which ground drinks the rain? (from Book Activity 4, pages 8–9)",
       "day": 4,
       "question": "Does rain soak into soil, sand and a hard surface in the same way?",
-      "need": ["3 clear glasses or cut plastic bottles", "garden soil", "sand", "a small steel plate or tile", "a spoon and water", "a tray to catch spills"],
+      "need": [
+        "3 clear glasses or cut plastic bottles",
+        "garden soil",
+        "sand",
+        "a small steel plate or tile",
+        "a spoon and water",
+        "a tray to catch spills"
+      ],
       "steps": [
         "Half-fill one glass with soil and one with sand. Put a tile or plate over the top of the third, as a 'cement road'.",
         "Stand all three on a tray.",
@@ -618,7 +1644,11 @@
       "title": "Mustard seed rivers (Book Activity 6, pages 10–11)",
       "day": 5,
       "question": "How does the shape of the land decide where water flows and collects?",
-      "need": ["2 sheets of old newspaper", "a tray", "1 cup of rai (mustard seeds) or other small seeds"],
+      "need": [
+        "2 sheets of old newspaper",
+        "a tray",
+        "1 cup of rai (mustard seeds) or other small seeds"
+      ],
       "steps": [
         "Crumple one sheet into a loose ball, then flatten it a little on the tray so it has bumps and dips.",
         "Lay the second sheet on top and press it down gently so the slopes are smooth.",
@@ -637,7 +1667,13 @@
       "title": "Waxy paper and the lotus leaf (Book Activity 9, pages 18–19)",
       "day": 6,
       "question": "Why does water roll off some leaves but soak into paper?",
-      "need": ["plain paper", "wax crayons", "a dropper or straw", "water", "a lotus, arbi (colocasia), cabbage or banana leaf"],
+      "need": [
+        "plain paper",
+        "wax crayons",
+        "a dropper or straw",
+        "water",
+        "a lotus, arbi (colocasia), cabbage or banana leaf"
+      ],
       "steps": [
         "Put a drop of water on plain paper and watch it for one minute.",
         "Colour a patch of the paper thickly with wax crayon.",
@@ -658,7 +1694,11 @@
       "title": "Trace our home's water",
       "day": 4,
       "mins": 10,
-      "need": ["notebook and coloured pens", "a walk around your home or building", "a neighbour, watchman or elder to ask"],
+      "need": [
+        "notebook and coloured pens",
+        "a walk around your home or building",
+        "a neighbour, watchman or elder to ask"
+      ],
       "steps": [
         "Find every place water passes through before the tap: overhead tank, sump, motor, meter, borewell, handpump, tanker or municipal pipe.",
         "Ask an adult where that supply comes from (a lake, a reservoir on a river, a borewell into groundwater).",
@@ -673,7 +1713,11 @@
       "title": "Lake of Two Villages (sharing game)",
       "day": 8,
       "mins": 15,
-      "need": ["30 tokens (rajma beans, buttons or bottle caps)", "a bowl", "a die"],
+      "need": [
+        "30 tokens (rajma beans, buttons or bottle caps)",
+        "a bowl",
+        "a die"
+      ],
       "steps": [
         "Put 30 tokens in the bowl: this is the shared lake.",
         "Each round, both players secretly choose to take 2 (careful) or 5 (greedy) tokens and show at the same time.",
@@ -689,7 +1733,10 @@
       "title": "Thirsty crops",
       "day": 8,
       "mins": 8,
-      "need": ["small bowls of rice, wheat, sugar and a millet (bajra, ragi or jowar)", "paper and pencil"],
+      "need": [
+        "small bowls of rice, wheat, sugar and a millet (bajra, ragi or jowar)",
+        "paper and pencil"
+      ],
       "steps": [
         "Name each bowl and the plant it comes from (sugar from sugarcane).",
         "Line them up from the crop that needs the most water to the one that needs the least.",
@@ -703,7 +1750,17 @@
       "title": "Water Heroes: rain-harvesting model",
       "day": 9,
       "mins": 20,
-      "need": ["a shoebox or cardboard", "foil or a plastic bag", "tape and scissors", "2 plastic bottles", "straws", "a small cloth", "pebbles, coarse sand, small stones", "a tray of soil", "a cup of water"],
+      "need": [
+        "a shoebox or cardboard",
+        "foil or a plastic bag",
+        "tape and scissors",
+        "2 plastic bottles",
+        "straws",
+        "a small cloth",
+        "pebbles, coarse sand, small stones",
+        "a tray of soil",
+        "a cup of water"
+      ],
       "steps": [
         "Make a house with a sloping roof covered in foil or plastic.",
         "Fix a gutter along the low edge of the roof and a straw pipe down to a cut-bottle tank with a cloth filter.",
@@ -748,13 +1805,37 @@
     }
   ],
   "check": [
-    {"q": "Why can we not drink most of the water on Earth?", "a": "Most of it (about 97 parts in 100) is salty sea water. Of the small amount of fresh water, most is frozen in ice or deep underground, so very little is in rivers and lakes."},
-    {"q": "What are the three forms of water? Give one example of each.", "a": "Solid (ice, snow, hail), liquid (rain, river water), and vapour, a gas (the invisible water in the air, steam)."},
-    {"q": "Why does the outside of a glass of ice get wet?", "a": "Water vapour in the air touches the cold glass, cools, and condenses into droplets. It does not leak from inside."},
-    {"q": "Explain the water cycle in four steps.", "a": "The Sun heats water in seas, rivers and lakes and it evaporates; the vapour rises, cools and condenses into clouds; water falls as rain, snow or hail (precipitation); it flows back through rivers and the ground to the sea, and the cycle repeats."},
-    {"q": "What is groundwater, and why do cities with lots of cement get less of it?", "a": "Rainwater that soaks down through soil and rock and is stored deep underground. Cement and tar do not let rain soak in, so it runs into drains instead of recharging the ground."},
-    {"q": "Why do the Godavari and Kaveri flow to the Bay of Bengal and not to the Arabian Sea?", "a": "They start in the Western Ghats near the west coast, and the land slopes down to the east, so water flows downhill towards the east coast."},
-    {"q": "Name two animals and one plant of a pond and how each is suited to water.", "a": "For example: fish have gills and fins; the pond heron has long legs and a pointed beak; the lotus has waxy floating leaves and roots in the mud; the water scorpion breathes through a tail tube."},
-    {"q": "Long ago people argued about whether rain alone is enough to feed a river. How could you test it?", "a": "Measure the rain that falls on the land around the river, and measure the water flowing in the river. If the rain is more than the river carries, rain is enough. Perrault did this for the river Seine and found the rain was several times more than enough."}
+    {
+      "q": "Why can we not drink most of the water on Earth?",
+      "a": "Most of it (about 97 parts in 100) is salty sea water. Of the small amount of fresh water, most is frozen in ice or deep underground, so very little is in rivers and lakes."
+    },
+    {
+      "q": "What are the three forms of water? Give one example of each.",
+      "a": "Solid (ice, snow, hail), liquid (rain, river water), and vapour, a gas (the invisible water in the air, steam)."
+    },
+    {
+      "q": "Why does the outside of a glass of ice get wet?",
+      "a": "Water vapour in the air touches the cold glass, cools, and condenses into droplets. It does not leak from inside."
+    },
+    {
+      "q": "Explain the water cycle in four steps.",
+      "a": "The Sun heats water in seas, rivers and lakes and it evaporates; the vapour rises, cools and condenses into clouds; water falls as rain, snow or hail (precipitation); it flows back through rivers and the ground to the sea, and the cycle repeats."
+    },
+    {
+      "q": "What is groundwater, and why do cities with lots of cement get less of it?",
+      "a": "Rainwater that soaks down through soil and rock and is stored deep underground. Cement and tar do not let rain soak in, so it runs into drains instead of recharging the ground."
+    },
+    {
+      "q": "Why do the Godavari and Kaveri flow to the Bay of Bengal and not to the Arabian Sea?",
+      "a": "They start in the Western Ghats near the west coast, and the land slopes down to the east, so water flows downhill towards the east coast."
+    },
+    {
+      "q": "Name two animals and one plant of a pond and how each is suited to water.",
+      "a": "For example: fish have gills and fins; the pond heron has long legs and a pointed beak; the lotus has waxy floating leaves and roots in the mud; the water scorpion breathes through a tail tube."
+    },
+    {
+      "q": "Long ago people argued about whether rain alone is enough to feed a river. How could you test it?",
+      "a": "Measure the rain that falls on the land around the river, and measure the water flowing in the river. If the rain is more than the river carries, rain is enough. Perrault did this for the river Seine and found the rain was several times more than enough."
+    }
   ]
 }

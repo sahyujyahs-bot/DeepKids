@@ -6,7 +6,7 @@
   "n": 3,
   "title": "Materials",
   "source": "Cambridge Primary Science Learner's Book 4 (2nd edition, 2021), Unit 3 'Materials' (pages 49–69)",
-  "summary": "Your child learns the difference between materials, substances and particles, and uses the particle model to explain why solids keep their shape while liquids flow and take the shape of their container, and why powders like atta and salt can be poured. They watch melting and solidifying as changes of state, a physical process that does not make a new substance, and compare them with chemical reactions such as burning, setting concrete and rusting, which make new substances that usually cannot be turned back.",
+  "summary": "The book teaches the difference between a material and a substance, and uses the particle model to explain why solids keep their shape, liquids flow, and powders like atta and salt can be poured. It then covers melting and solidifying as physical changes, and chemical reactions such as rusting that make new substances. The activities are a kitchen hunt, a food-colour test, a particle game, a funnel test of powders, an ice-cube test, a melting race and rust jars.",
   "goals": [
     "By the end your child can explain the difference between a material (glass, wood), a substance (pure water, salt, oxygen) and a particle, with home examples.",
     "By the end your child can describe the particle model for solids (tightly packed in a regular pattern, vibrating in place) and liquids (close but not in a pattern, sliding past each other), and use it to explain shape and flow.",
@@ -16,20 +16,62 @@
     "By the end your child can plan a fair test, naming what to change, keep the same and measure, and write a conclusion from observations made over time."
   ],
   "words": [
-    ["matter", "everything around us that takes up space: solids, liquids and gases"],
-    ["material", "a type of matter that things are made from, like wood, plastic, steel or glass; most materials are mixtures"],
-    ["substance", "a pure type of solid, liquid or gas that is not a mixture, like salt, pure water or oxygen"],
-    ["particle", "a very small bit of something; most particles of matter are far too small to see"],
-    ["particle model", "scientists' picture of matter as tiny moving particles with spaces between them, used to explain solids, liquids and gases"],
-    ["property", "what a material or substance is like or how it behaves, such as hard, runny, rough or see-through"],
-    ["powder", "a solid made of many tiny grains with air between them, so it can be poured, like atta, salt or sand"],
-    ["reliable", "results are reliable when you get the same or very similar answer each time you repeat a test"],
-    ["change of state", "when a substance changes between solid, liquid and gas because it is heated or cooled"],
-    ["melting", "a solid changing into a liquid when it is heated, like ghee melting in a warm kadhai"],
-    ["solidifying", "a liquid changing into a solid when it loses heat; for water we call it freezing"],
-    ["physical process", "a change in form only, such as melting; no new substance is made and it can usually be reversed"],
-    ["chemical reaction", "a change in which substances react to make a new substance, like burning or rusting; usually it cannot be reversed"],
-    ["rust", "the reddish-brown, flaky new substance that forms when iron reacts with water and oxygen from the air"]
+    [
+      "matter",
+      "everything around us that takes up space: solids, liquids and gases"
+    ],
+    [
+      "material",
+      "a type of matter that things are made from, like wood, plastic, steel or glass; most materials are mixtures"
+    ],
+    [
+      "substance",
+      "a pure type of solid, liquid or gas that is not a mixture, like salt, pure water or oxygen"
+    ],
+    [
+      "particle",
+      "a very small bit of something; most particles of matter are far too small to see"
+    ],
+    [
+      "particle model",
+      "scientists' picture of matter as tiny moving particles with spaces between them, used to explain solids, liquids and gases"
+    ],
+    [
+      "property",
+      "what a material or substance is like or how it behaves, such as hard, runny, rough or see-through"
+    ],
+    [
+      "powder",
+      "a solid made of many tiny grains with air between them, so it can be poured, like atta, salt or sand"
+    ],
+    [
+      "reliable",
+      "results are reliable when you get the same or very similar answer each time you repeat a test"
+    ],
+    [
+      "change of state",
+      "when a substance changes between solid, liquid and gas because it is heated or cooled"
+    ],
+    [
+      "melting",
+      "a solid changing into a liquid when it is heated, like ghee melting in a warm kadhai"
+    ],
+    [
+      "solidifying",
+      "a liquid changing into a solid when it loses heat; for water we call it freezing"
+    ],
+    [
+      "physical process",
+      "a change in form only, such as melting; no new substance is made and it can usually be reversed"
+    ],
+    [
+      "chemical reaction",
+      "a change in which substances react to make a new substance, like burning or rusting; usually it cannot be reversed"
+    ],
+    [
+      "rust",
+      "the reddish-brown, flaky new substance that forms when iron reacts with water and oxygen from the air"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -69,8 +111,75 @@
           "do": "Your child writes the unit's key words in the notebook: matter, material, substance, particle, and adds a one-line meaning and a home example for each, in their own words. Check the examples make sense, for example 'material: wood, my desk is made of it'."
         }
       ],
-      "need": ["Learner's Book pages 49–51", "kitchen items to look at", "science notebook and pencil"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 49–51",
+        "kitchen items to look at",
+        "science notebook and pencil"
+      ],
+      "prep": [],
+      "pages": "Pages 49–51",
+      "book": "The book asks children to sort solids, liquids and gases, then explains materials, substances and particles.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Kitchen hunt: solid, liquid or gas",
+          "mins": 10,
+          "need": "Notebook, the kitchen",
+          "why": "Your child sorts everyday things by how they behave, which is the first step to understanding states of matter.",
+          "steps": [
+            "Your child draws three columns: Solid, Liquid, Gas.",
+            "They find at least 15 things in the kitchen, such as a steel plate, belan, rice, salt, water, oil, milk, vinegar, the LPG in the cylinder, air in an empty bottle and steam from the kettle.",
+            "Ask: \"How did you decide which column?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Rice pours. Is rice a liquid?\"",
+          "why": "Your child learns that pouring alone does not make something a liquid, which sets up the powders they test later.",
+          "good": "\"It pours, but each grain keeps its shape.\"",
+          "next": "If they are unsure, say you will find out later why some solids can pour."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is glass a material or a substance? Why?\"",
+          "why": "Your child practises the difference: a material is usually a mixture, and glass is made by heating sand, soda ash and limestone together.",
+          "good": "\"A material, because it is a mix of things.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Material or substance?",
+          "mins": 10,
+          "why": "Your child decides whether something is one pure kind of matter or a mixture, and explains the choice.",
+          "steps": [
+            "Call out: salt, steel, distilled water, tap water, sugar, wood, air, oxygen, gold in a coin.",
+            "Your child says \"material\" (a mixture) or \"substance\" (pure), and says why.",
+            "Check: salt, sugar and oxygen are substances. Steel is iron with a little carbon. Tap water has minerals in it. Air is mostly nitrogen and oxygen. 22 carat jewellery gold has a little copper or silver in it."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where in our house is there glass? Where do you think it came from?\"",
+          "why": "Glass starts as sand that people learned to melt and shape. Your child links a home object to a long chain of human work. Firozabad in Uttar Pradesh is famous for making glass bangles this way.",
+          "good": "Windows, bottles, bangles, the TV screen, and \"from sand\".",
+          "next": "If you can, look at a glass bangle together and talk about the people who make it."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "My word list",
+          "mins": 5,
+          "why": "Your child puts four key words into their own sentences, which shows what they have understood.",
+          "steps": [
+            "In the notebook, write: matter, material, substance, particle.",
+            "For each word, write one line of meaning in their own words and a home example, like \"material: wood, my desk is made of it\"."
+          ]
+        }
+      ]
     },
     {
       "n": 2,
@@ -110,8 +219,68 @@
           "do": "Light an agarbatti or open a jar of hing in one corner of the room while your child stands in the far corner. Ask them to raise a hand when they smell it. Ask: 'How did the smell reach you without anyone carrying it?' (Particles of the smell moved through the air, bumping and spreading, just like the colour in water.) Ask: 'Would it be faster or slower on a cold day?' (Slower, because particles move more slowly when cold.)"
         }
       ],
-      "need": ["Learner's Book pages 51–52", "2 identical clear glasses", "a measuring cup", "cold and hot water (adult pours hot)", "food colouring or strong haldi water", "an agarbatti or a jar of hing"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 51–52",
+        "2 identical clear glasses",
+        "a measuring cup",
+        "cold and hot water (adult pours hot)",
+        "food colouring or strong haldi water",
+        "an agarbatti or a jar of hing"
+      ],
+      "prep": [],
+      "pages": "Pages 51–52",
+      "book": "The book introduces the particle model and a food-colour test that shows liquid particles move.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is a model? Remember the skeleton model from earlier.\"",
+          "why": "Your child understands that a model is a tool for thinking about things we cannot easily see, like particles.",
+          "good": "\"Something that helps us understand what we can't see.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees evidence that liquid particles are always moving, and that heat makes them move faster. Use one glass of cold water and one of hot (an adult pours), and add the colour at the same moment to both."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw what happened",
+          "mins": 8,
+          "need": "Notebook, coloured pencils",
+          "why": "Your child records changes over time and explains them with the idea that water particles move and push the colour around.",
+          "steps": [
+            "Draw each glass at 0, 1 and 5 minutes. Label \"glass\", \"water\" and \"food dye\".",
+            "Write: \"The colour spread by itself, faster in hot water, so the water particles must be moving.\"",
+            "Look again after an hour. The colour will be even all through.",
+            "Ask: \"What kind of enquiry did we do?\" (Watching over time and comparing hot and cold.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Smell travels",
+          "mins": 5,
+          "need": "An agarbatti or a jar of hing",
+          "why": "Your child sees that particles of a smell travel through air, just as colour travels through water.",
+          "steps": [
+            "Open the hing, or light the agarbatti, in one corner while your child stands in the far corner.",
+            "They raise a hand when they smell it.",
+            "Ask: \"How did the smell reach you? Would it be faster or slower on a cold day?\" (Slower, because cold particles move more slowly.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Kanada in India and Democritus in Greece never saw a particle. How did they decide matter is made of tiny pieces? Why do scientists still do experiments, and not only think?\"",
+          "why": "More than 2,000 years ago, thinkers in India (the Vaisheshika school, traditionally started by Kanada, who spoke of paramanu) and in Greece (Democritus, who spoke of atomos) separately reasoned that matter is made of tiny pieces that cannot be cut further. Your child learns that reasoning can lead to a big idea, and that experiments give evidence that reasoning alone cannot.",
+          "good": "\"They worked it out by thinking. Experiments check if the thinking is right.\"",
+          "next": "Link to today: the colour test is a piece of evidence they never had. Do not give an answer first."
+        }
+      ]
     },
     {
       "n": 3,
@@ -151,8 +320,68 @@
           "do": "Ask the three 'How am I doing?' questions on page 53, and your child answers Very well, Quite well or I need help for each. Then ask them to draw the particle pictures for a steel spoon (solid) and for milk (liquid) from memory. Read and tick the 'Look what I can do!' list on page 53."
         }
       ],
-      "need": ["Learner's Book pages 52–53", "20 marbles, chana or rajma and a small tray", "4–5 family members for the game", "a magnifier (optional)"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 52–53",
+        "20 marbles, chana or rajma and a small tray",
+        "4–5 family members for the game",
+        "a magnifier (optional)"
+      ],
+      "prep": [],
+      "pages": "Pages 52–53",
+      "book": "The book shows how particles are arranged in solids and liquids and has the family play the particle game.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Chana tray: solid and liquid",
+          "mins": 8,
+          "need": "20 chana or rajma, a small square tray",
+          "why": "Your child sees the particle model with their own hands: tight rows for a solid, a jumble that rolls for a liquid.",
+          "steps": [
+            "Pack the chana in neat rows in the tray. This is a solid: tightly packed, a regular pattern, only jiggling in place.",
+            "Tilt the tray so they roll over each other. This is a liquid: close together, no pattern, sliding past each other."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child feels in their body why solids keep their shape and liquids can slide and change shape."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In our game, who was the particles? What did the linked arms show?\"",
+          "why": "Your child links the game to the model: people were the particles and linked arms showed the strong pull between particles in a solid.",
+          "good": "\"Linked arms were the pull between particles. Loose hands let liquid particles slide.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How is our game different from real particles?\"",
+          "why": "Every model is imperfect. Your child learns to say where a model stops matching the real thing.",
+          "good": "\"People are huge, and can think and stop. Real particles never stop moving.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Nobody could see atoms in Boltzmann's time. Is it reasonable to believe in something you cannot see? What would convince you?\"",
+          "why": "Ludwig Boltzmann (1844–1906, Austria) used mathematics to show that heat and gases made sense if matter is made of huge numbers of tiny moving particles. Many people doubted him. Later, Albert Einstein (1905) and Jean Perrin (1908) gave evidence that particles are real. Your child thinks about what counts as good evidence.",
+          "next": "Do not give an answer. If you have a magnifier, look at milk diluted in water: tiny fat droplets jiggle even when the water is still."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw from memory",
+          "mins": 5,
+          "why": "Drawing both pictures without help shows whether your child really knows how the particles sit in a solid and in a liquid.",
+          "steps": [
+            "Your child draws the particles of a steel spoon (solid) and of milk (liquid) from memory.",
+            "Check: solid = tight rows; liquid = close but jumbled, with bigger gaps."
+          ]
+        }
+      ]
     },
     {
       "n": 4,
@@ -191,8 +420,73 @@
           "do": "Your child lists five properties of honey (sticky, golden, runny, sweet, flows slowly) and five of a steel spoon (hard, shiny, smooth, keeps its shape, cold to touch). Ask: 'Which properties tell you that honey is a liquid?' (It flows and takes the shape of its container, even though slowly.)"
         }
       ],
-      "need": ["Learner's Book pages 54–55", "a measuring cup", "a tall glass, katori, thali, plastic bottle and zip-lock bag", "a ball of atta dough and a sponge", "a little honey"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 54–55",
+        "a measuring cup",
+        "a tall glass, katori, thali, plastic bottle and zip-lock bag",
+        "a ball of atta dough and a sponge",
+        "a little honey"
+      ],
+      "prep": [],
+      "pages": "Pages 54–55",
+      "book": "The book teaches properties of solids and liquids, and has Sofia and Zara test whether water can change shape.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "True or false, with a reason",
+          "mins": 6,
+          "why": "Your child uses the particle model to judge statements, and learns that particles in a solid still move.",
+          "steps": [
+            "Say each one and ask \"true or false, and why?\"",
+            "All substances are made from particles (true).",
+            "Materials are not made from particles (false, everything is).",
+            "Particles in solids cannot move (false: they vibrate in place).",
+            "Particles in liquids can slide past each other (true).",
+            "There are always spaces between particles (true)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Squeeze a steel tumbler, a pencil and a wooden spoon. Now squash atta dough and a sponge. What do you notice?\"",
+          "why": "Your child learns that solids keep their own shape, though some change if pushed hard enough.",
+          "good": "\"The hard ones keep their shape. Dough and sponge change only when I push.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child plans and carries out a fair test to settle a disagreement between two children, using different kitchen containers."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why can't you pour a steel spoon, but you can pour water?\"",
+          "why": "Your child explains with the particle model: steel particles are held tightly in place, while water particles can slide past each other and take the shape of the container.",
+          "good": "\"Steel particles are locked in place. Water particles slide.\"",
+          "next": "Ask them to write the explanation in two sentences under their drawings."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Property words",
+          "mins": 4,
+          "why": "Your child learns that a property says how something looks or behaves, and uses properties to decide if it is a liquid.",
+          "steps": [
+            "List five properties of honey and five of a steel spoon.",
+            "Ask: \"Which properties tell you honey is a liquid?\" (It flows and takes the shape of its container, even slowly.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Honey flows very slowly. Is it a liquid? What about thick curd, or cornflour slime?\"",
+          "why": "Honey flows slowly but is clearly a liquid, which shows that \"how fast it flows\" is a scale and not a yes or no. Your child learns that sorting nature into neat boxes is hard.",
+          "next": "Do not rush to an answer. Let them argue for a while."
+        }
+      ]
     },
     {
       "n": 5,
@@ -219,8 +513,64 @@
           "do": "Do the last bullet on page 56: your child draws a bar graph with the four solids along the bottom and time in seconds up the side, using the average of the two times for each. Show how to choose a scale (for example each square = 2 seconds) and label both axes. Keep the graph for tomorrow's questions."
         }
       ],
-      "need": ["Learner's Book pages 56–57", "100 ml each of salt, sugar, atta and dry sand", "a funnel (or a cut plastic bottle top)", "a measuring cup and a jar", "a magnifying glass", "a timer", "graph paper or squared notebook"],
-      "prep": [{"task": "Collect a cup of clean dry sand (from a building site or playground, sieved and dried in the sun) and a funnel", "when": "2 days before"}]
+      "need": [
+        "Learner's Book pages 56–57",
+        "100 ml each of salt, sugar, atta and dry sand",
+        "a funnel (or a cut plastic bottle top)",
+        "a measuring cup and a jar",
+        "a magnifying glass",
+        "a timer",
+        "graph paper or squared notebook"
+      ],
+      "prep": [
+        {
+          "task": "Collect a cup of clean dry sand (from a building site or playground, sieved and dried in the sun) and a funnel",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 56–57",
+      "book": "The book explains that powders can be poured because they are many tiny solid grains, and has children time how fast they flow.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Pour rice, look at the grain",
+          "mins": 7,
+          "need": "Rice, a katori, a glass",
+          "why": "Your child sees that a pile of grains takes the shape of its container, but each grain stays a solid.",
+          "steps": [
+            "Pour rice into a katori, then into a glass.",
+            "Ask: \"Did the rice take the shape of the glass?\" (Roughly, yes.)",
+            "Ask: \"Did each grain of rice change shape?\" (No. That is the difference from a real liquid.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child measures and compares how fast different powders flow, and learns to repeat a test so the results can be trusted."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw the bar graph",
+          "mins": 13,
+          "need": "Squared paper, ruler",
+          "why": "Your child learns to turn a table of numbers into a graph that is easy to read.",
+          "steps": [
+            "Put the four powders along the bottom and time in seconds up the side.",
+            "Use the average of the two times for each. Choose a scale together, for example each square is 2 seconds.",
+            "Label both sides. Keep the graph for tomorrow."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Each grain of salt is a solid, but a heap of salt can pour. Is a heap of salt a solid, a liquid, or something else?\"",
+          "why": "A heap of grains acts like a liquid in some ways while every grain is a solid. Your child learns that our words for solid and liquid are tools, and some things sit between them.",
+          "next": "Accept any answer that has a reason."
+        }
+      ]
     },
     {
       "n": 6,
@@ -255,8 +605,62 @@
           "ref": "a2"
         }
       ],
-      "need": ["Learner's Book page 57", "the Day 5 table and graph", "100 ml rava and the funnel", "Worksheet ws1", "half a cup of cornflour, water and a bowl"],
-      "prep": [{"task": "Print or copy Worksheet ws1; buy cornflour", "when": "night before"}]
+      "need": [
+        "Learner's Book page 57",
+        "the Day 5 table and graph",
+        "100 ml rava and the funnel",
+        "Worksheet ws1",
+        "half a cup of cornflour, water and a bowl"
+      ],
+      "prep": [
+        {
+          "task": "Print or copy Worksheet ws1; buy cornflour",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 57–58",
+      "book": "The book asks questions about patterns and reliable results from the powder test.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which powder flowed fastest, and which slowest? What do the fast ones have in common?\"",
+          "why": "Your child finds a pattern in their own results: bigger, smoother, drier grains flow faster, and very fine grains such as atta clump.",
+          "good": "\"Bigger, smoother grains flowed faster.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Predict with the pattern: rava",
+          "mins": 6,
+          "need": "100 ml rava, funnel, timer",
+          "why": "Your child uses a pattern to predict a new result and then checks it, which is how scientists use patterns.",
+          "steps": [
+            "Look at rava's grain size and write down a predicted time.",
+            "Time 100 ml of rava through the funnel the same way.",
+            "Ask: \"How close was your prediction?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do we know our results are reliable? Why did we measure in seconds?\"",
+          "why": "Your child learns that close repeated results can be trusted more, and that standard units let anyone compare with ours.",
+          "good": "\"Our two times were close. Seconds are the same everywhere.\"",
+          "next": "To check, repeat the test again or ask someone else to do it."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child meets a mixture that acts like a solid when pushed fast and a liquid when moved slowly, which shows that the solid and liquid idea is a model and not every material fits it."
+        }
+      ]
     },
     {
       "n": 7,
@@ -296,8 +700,60 @@
           "ref": "a3"
         }
       ],
-      "need": ["Learner's Book pages 58–59", "ice cubes and a saucer", "a timer", "2 cups milk, sugar, elaichi powder", "4 small cups or kulfi moulds and ice-cream sticks", "freezer space"],
-      "prep": [{"task": "Make a tray of ice cubes", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 58–59",
+        "ice cubes and a saucer",
+        "a timer",
+        "2 cups milk, sugar, elaichi powder",
+        "4 small cups or kulfi moulds and ice-cream sticks",
+        "freezer space"
+      ],
+      "prep": [
+        {
+          "task": "Make a tray of ice cubes",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 58–59",
+      "book": "The book introduces change of state, melting and solidifying, and an ice cube test.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can a solid become a liquid? Can a liquid become a solid? Give an example of each.\"",
+          "why": "Your child uses things from home to show that heating and cooling can change the state of a substance.",
+          "good": "Ice melts, ghee melts in a pan, wax melts. Water freezes, ghee sets in winter.",
+          "next": "Ask them to write: solid, heated, melts, liquid; and liquid, cooled, solidifies, solid."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child watches heat from their own hand melt ice, and finds that the water is still water."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When ghee melts in the kadhai and goes solid again in the jar, is it still ghee?\"",
+          "why": "Your child learns that melting and solidifying are physical processes: the substance only changes its form and does not become a new substance.",
+          "good": "\"Yes, it is still ghee.\"",
+          "next": "Try the same with a candle and wax."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child makes a real change of state at home, from liquid milk to solid kulfi, and sees that cooling takes heat away."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where does the heat go when the freezer makes kulfi?\"",
+          "why": "Cooling does not add cold. It takes heat energy away. Your child learns that heat moves from warmer things to cooler things.",
+          "good": "\"The heat goes out of the milk into the freezer.\"",
+          "next": "Connect it to the ice cube: heat moved from the hand into the ice."
+        }
+      ]
     },
     {
       "n": 8,
@@ -330,8 +786,65 @@
           "do": "Read page 62: metals like gold and silver melt if heated to very high temperatures, and solidify again when cooled. Tell them that a goldsmith (sunar) melts old gold jewellery in a small clay pot with a very hot flame and pours it into a mould to make new jewellery; it is still gold, a physical process. Iron melts at about 1,500 °C, far hotter than any kitchen flame. Ask the reflection questions on page 62: what did you learn, what was difficult, what was easy? Tick the 'Look what I can do!' list on page 62."
         }
       ],
-      "need": ["Learner's Book pages 60–62", "an ice cube, a square of chocolate and a cube of butter of similar size", "3 identical saucers", "a sunny windowsill and a timer", "the kulfi from Day 7"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 60–62",
+        "an ice cube, a square of chocolate and a cube of butter of similar size",
+        "3 identical saucers",
+        "a sunny windowsill and a timer",
+        "the kulfi from Day 7"
+      ],
+      "prep": [],
+      "pages": "Pages 60–62",
+      "book": "The book explains melting and solidifying with particles, runs a melting race, and talks about melting metals.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Act out melting",
+          "mins": 8,
+          "why": "Your child uses their body to show that heat makes particles move faster until they break out of their places.",
+          "steps": [
+            "The family links arms as a solid.",
+            "\"Heat\": clap faster and faster. Everyone jiggles harder until they unlink and slide around as a liquid.",
+            "\"Cool\": clap slowly. They slow down and link up again."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e5",
+          "why": "Your child runs a melting race and learns what makes a test fair."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Use the particles to explain why the butter melted.\"",
+          "why": "Your child links what they saw to the model: the particles gained heat energy, moved faster, and broke out of their fixed places.",
+          "good": "\"They got heat, moved faster, and slid past each other.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Was our melting race a fair test? What would make it fairer?\"",
+          "why": "Your child learns to spot what was not kept the same, such as size, shape and colour.",
+          "good": "\"The pieces were not exactly the same size, and darker ones take in more sunlight.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What happens if you keep heating melted ice?\"",
+          "why": "Your child learns that the next change of state is boiling, when liquid water turns to steam, which is a gas.",
+          "good": "\"It gets hotter, then boils into steam.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A sunar melts old gold jewellery into new. Is it the same gold?\"",
+          "why": "Metals melt too, at very high temperatures, and goldsmiths in India have reused gold for a very long time. Melted gold is still gold, so it is a physical process. Iron melts at about 1,500 °C, far hotter than a kitchen flame.",
+          "good": "\"Yes, it is only melted and shaped again.\"",
+          "next": "Ask: \"Why can't we melt iron at home?\""
+        }
+      ]
     },
     {
       "n": 9,
@@ -372,8 +885,68 @@
           "ref": "e7"
         }
       ],
-      "need": ["Learner's Book pages 63–65", "a square of chocolate, a spoon and a cup of hot water", "1 teaspoon baking soda, half a lemon, a glass, matches (adult)", "3 pieces of steel wool without soap, or 3 iron nails", "3 glass jars, one with a lid", "boiled and cooled water", "a marker"],
-      "prep": [{"task": "Boil a cup of water and let it cool in a covered vessel for the rust jar", "when": "morning"}]
+      "need": [
+        "Learner's Book pages 63–65",
+        "a square of chocolate, a spoon and a cup of hot water",
+        "1 teaspoon baking soda, half a lemon, a glass, matches (adult)",
+        "3 pieces of steel wool without soap, or 3 iron nails",
+        "3 glass jars, one with a lid",
+        "boiled and cooled water",
+        "a marker"
+      ],
+      "prep": [
+        {
+          "task": "Boil a cup of water and let it cool in a covered vessel for the rust jar",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 63–65",
+      "book": "The book introduces chemical reactions, which make new substances, and sets up the rust experiment.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When you melt chocolate, is it a new substance? Can you change it back? What if you mix in nuts?\"",
+          "why": "Your child learns that melting is a physical change and that a mixture can be pulled apart, unlike a new substance.",
+          "good": "\"Still chocolate. Cool it and it is solid again. Nuts and chocolate stay as they were.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name a chemical reaction in our kitchen.\"",
+          "why": "Your child finds chemical reactions in everyday cooking, where something new is made and cannot be turned back.",
+          "good": "A roti browning, a burnt chapati, the gas flame, milk turning to curd, an apple slice turning brown."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e6",
+          "why": "Your child sees a chemical reaction make bubbles of a new gas that puts out a flame. An adult handles the match."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e7",
+          "why": "Your child sets up three jars to find out what iron needs in order to rust, and writes a prediction first. Look again in two days."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"When wood burns, the ash weighs much less than the wood. Was something lost, or did something go into the air?\"",
+          "why": "Your child learns that gases from burning go into the air, and that oxygen from the air joins in. If you could catch all the gases, the total would weigh more than the wood.",
+          "good": "\"Gases went into the air.\"",
+          "next": "Then tell the story below."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"For about a hundred years, chemists believed burning released an invisible thing called phlogiston. What one measurement could show they were wrong? Why weigh things in a reaction?\"",
+          "why": "In the early 1700s many chemists, following Georg Stahl, said burning and rusting made things lose phlogiston. The French chemist Antoine Lavoisier (1743–1794) weighed things carefully before and after burning, and this showed the idea was wrong. Your child learns that a careful measurement can overturn a popular idea.",
+          "next": "Let them guess before you give any answer."
+        }
+      ]
     },
     {
       "n": 10,
@@ -409,8 +982,62 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Learner's Book pages 65–66", "the rust jars from Day 9", "a phone to show a photo of the Delhi Iron Pillar", "Worksheet ws2"],
-      "prep": [{"task": "Print or copy Worksheet ws2", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 65–66",
+        "the rust jars from Day 9",
+        "a phone to show a photo of the Delhi Iron Pillar",
+        "Worksheet ws2"
+      ],
+      "prep": [
+        {
+          "task": "Print or copy Worksheet ws2",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 65–66",
+      "book": "The book looks at the rust jars and asks how rusting can be prevented.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Look at the rust jars",
+          "mins": 10,
+          "why": "Your child records results, compares them with their prediction, and writes a conclusion from evidence.",
+          "steps": [
+            "Your child draws each jar.",
+            "Ask: \"Which jar rusted most? Was your prediction right?\" (Usually jar 1, especially near the water line.)",
+            "Ask: \"Why wait two days?\" (Rusting is a slow reaction.)",
+            "Conclusion: \"Iron needs both water and air (oxygen) to rust.\"",
+            "Leave the jars for one more check later."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child finds how things at home are protected from rust, and sees that all the methods keep water and air away from the iron."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How can stopping rust help the environment?\"",
+          "why": "Things last longer, so less new iron needs to be mined and made. That saves energy and causes less pollution, and rusty bridges and pipes are less likely to break or leak.",
+          "good": "\"Less new iron is needed, so less pollution.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"The Iron Pillar in Delhi is about 1,600 years old and has hardly rusted. Some people said it was magic or from space. What evidence would you need to explain it? Why is \\\"we don't know yet\\\" better than making something up?\"",
+          "why": "The pillar stands in the Qutub Minar complex in Delhi, over 7 metres tall, made in the Gupta period. Metal workers in India made it, and researchers such as R. Balasubramaniam of IIT Kanpur studied it. Your child learns that an honest \"we don't know yet\" leads to real answers, and that Indian metalwork was very skilled.",
+          "next": "Show a photo on the phone. Ask how they could test whether Delhi's dry air is the only reason: put modern iron beside it, or test a copy in damp air."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
     },
     {
       "n": 11,
@@ -444,8 +1071,60 @@
           "do": "Help your child set up a graph page for tonight: liquids along the bottom and 'time to freeze (minutes)' up the side. Explain that they will fill it in when the last liquid freezes. Ask them to predict now which will be slowest. (Salt water usually freezes slowest or not at all in a home freezer, because salt lowers the freezing point; this is why salt is sprinkled on icy roads in cold countries.)"
         }
       ],
-      "need": ["Learner's Book page 67", "a frozen food packet", "5 identical small cups", "50 ml each of water, salt water, sugar water or juice, milk, thin dal or buttermilk", "toothpicks", "freezer space and a clock", "the rust jars"],
-      "prep": [{"task": "Clear one freezer shelf for 5 cups and keep all the liquids at room temperature", "when": "morning"}]
+      "need": [
+        "Learner's Book page 67",
+        "a frozen food packet",
+        "5 identical small cups",
+        "50 ml each of water, salt water, sugar water or juice, milk, thin dal or buttermilk",
+        "toothpicks",
+        "freezer space and a clock",
+        "the rust jars"
+      ],
+      "prep": [
+        {
+          "task": "Clear one freezer shelf for 5 cups and keep all the liquids at room temperature",
+          "when": "morning"
+        }
+      ],
+      "pages": "Page 67",
+      "book": "The book has a project on why and how people freeze foods, with a fair test of which liquid freezes quickest.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do people freeze food? Which foods do we freeze at home?\"",
+          "why": "Your child learns that germs grow very slowly when food is frozen, so it stays good for longer. Ask a family member or a kirana shop owner too.",
+          "good": "Peas, ice cream, kulfi, paneer, meat, fish, ready parathas.",
+          "next": "Read the storage instructions on a packet of frozen peas together."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child plans a fair test to see which liquids freeze quickest."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Last look at the rust jars",
+          "mins": 5,
+          "why": "Your child sees that rust is a new substance, different from iron.",
+          "steps": [
+            "Look at the jars one last time. Ask: \"Has the rust in jar 1 grown? Has any appeared in jars 2 or 3?\"",
+            "Rub a little rust on white paper. It is a powdery reddish-brown new substance.",
+            "If you have a magnet, hold it near the wool and then near the rust: iron is pulled strongly, rust much less.",
+            "Wrap the wool in paper, throw it away and wash hands."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Which of our five liquids will freeze last? Why do people sprinkle salt on icy roads in cold countries?\"",
+          "why": "Salt lowers the freezing point of water, so salt water freezes slowly, or not at all in a home freezer. Your child learns that a mixture can behave differently from its parts.",
+          "next": "Ask them to write a prediction before the test ends."
+        }
+      ]
     },
     {
       "n": 12,
@@ -484,8 +1163,73 @@
           "do": "Your child is the teacher. Using the chana tray, a glass of water, a spoon of salt, an ice cube and a rusty nail or the steel wool drawings, they teach you in 5 minutes: material vs substance; particles in solids and liquids; why salt can be poured; melting and solidifying as physical processes; and a chemical reaction with its new substance. Ask two 'student' questions: 'If I melt an ice cube, have I made a new substance?' and 'Why does a cycle chain need oil?'"
         }
       ],
-      "need": ["Learner's Book pages 67–69", "the frozen foods results", "Worksheet ws3", "the chana tray, salt, an ice cube and the rust drawings"],
-      "prep": [{"task": "Print or copy Worksheet ws3", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 67–69",
+        "the frozen foods results",
+        "Worksheet ws3",
+        "the chana tray, salt, an ice cube and the rust drawings"
+      ],
+      "prep": [
+        {
+          "task": "Print or copy Worksheet ws3",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 67–69",
+      "book": "The book finishes the project and ends with a Check your progress review.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Finish and present the project",
+          "mins": 7,
+          "why": "Your child turns results into a graph, writes a conclusion that answers their question, and explains it to others.",
+          "steps": [
+            "Finish the bar graph of the freezing times.",
+            "Write a conclusion, such as \"Plain water froze first; salt water took longest.\"",
+            "Present the project to the family in 3 minutes, using the table and the graph."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at this drawing of particles. Is it a solid or a liquid? Give two reasons.\"",
+          "why": "Your child uses the particle model to decide, from the pattern and the spaces.",
+          "good": "\"Tight rows with tiny gaps means solid. No pattern with bigger gaps means liquid.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Flour is a solid. Why can it pour like a liquid?\"",
+          "why": "Your child explains that flour is many tiny grains with air between them, so the grains can slide past each other, while each grain stays a solid.",
+          "good": "\"Tiny grains with air between them can flow past each other.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 8,
+          "need": "Chana tray, glass of water, salt, ice cube, rusty nail or steel wool",
+          "why": "Teaching shows whether your child can use the ideas of the whole chapter in their own words.",
+          "steps": [
+            "Your child teaches you in 5 minutes: material and substance; particles in solids and liquids; why salt can pour; melting and solidifying; and a chemical reaction with its new substance.",
+            "Ask two questions as a student: \"If I melt an ice cube, have I made a new substance?\" and \"Why does a cycle chain need oil?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Which ideas in this chapter came from thinking, and which came from experiments?\"",
+          "why": "Your child looks back at Kanada, Democritus, Boltzmann, Lavoisier and the Iron Pillar and sees that science uses both reasoning and evidence, and that people across India, Greece and Europe added to it.",
+          "next": "Do not give an answer. Let them pick examples."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -495,21 +1239,114 @@
       "title": "Materials, particles, solids and liquids",
       "day": 6,
       "sections": [
-        ["A. Materials and substances", [
-          {"t": "sort", "p": "Sort these.", "items": ["Salt", "Glass", "Wood", "Pure water", "Oxygen", "Steel", "Sugar", "Air"], "cats": ["Substance (pure)", "Material or mixture"]},
-          {"t": "fill", "p": "A very small bit of something is called a ____.", "a": ["particle"]},
-          {"t": "mcq", "p": "Glass is made by heating sand with soda ash and limestone. So glass is:", "opts": ["A substance", "A material", "A gas", "A particle"], "a": 1}
-        ]],
-        ["B. The particle model", [
-          {"t": "draw", "p": "Draw boxes showing the particles in a solid and in a liquid. Label 'regular pattern', 'small spaces' and 'can slide past each other' in the right places."},
-          {"t": "mcq", "p": "Why did the food colouring spread through the water without stirring?", "opts": ["The glass was shaking", "The water particles are always moving", "Colour is lighter than water", "Someone blew on it"], "a": 1},
-          {"t": "fill", "p": "Particles in a solid cannot move around because they are packed ____ together.", "a": ["tightly", "closely"]}
-        ]],
-        ["C. How solids and liquids behave", [
-          {"t": "match", "p": "Match each to its property.", "pairs": [["Steel spoon", "Keeps its shape"], ["Water", "Takes the shape of its container"], ["Atta", "A solid that can be poured"]]},
-          {"t": "write", "p": "Explain why we can pour sugar even though it is a solid. Use the words grains, air and flow.", "lines": 3},
-          {"t": "mcq", "p": "Results are reliable when:", "opts": ["We do a test only once", "We get the same or similar answers when we repeat the test", "We use our hands to measure", "The answer matches our guess"], "a": 1}
-        ]]
+        [
+          "A. Materials and substances",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these.",
+              "items": [
+                "Salt",
+                "Glass",
+                "Wood",
+                "Pure water",
+                "Oxygen",
+                "Steel",
+                "Sugar",
+                "Air"
+              ],
+              "cats": [
+                "Substance (pure)",
+                "Material or mixture"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A very small bit of something is called a ____.",
+              "a": [
+                "particle"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Glass is made by heating sand with soda ash and limestone. So glass is:",
+              "opts": [
+                "A substance",
+                "A material",
+                "A gas",
+                "A particle"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. The particle model",
+          [
+            {
+              "t": "draw",
+              "p": "Draw boxes showing the particles in a solid and in a liquid. Label 'regular pattern', 'small spaces' and 'can slide past each other' in the right places."
+            },
+            {
+              "t": "mcq",
+              "p": "Why did the food colouring spread through the water without stirring?",
+              "opts": [
+                "The glass was shaking",
+                "The water particles are always moving",
+                "Colour is lighter than water",
+                "Someone blew on it"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Particles in a solid cannot move around because they are packed ____ together.",
+              "a": [
+                "tightly",
+                "closely"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. How solids and liquids behave",
+          [
+            {
+              "t": "match",
+              "p": "Match each to its property.",
+              "pairs": [
+                [
+                  "Steel spoon",
+                  "Keeps its shape"
+                ],
+                [
+                  "Water",
+                  "Takes the shape of its container"
+                ],
+                [
+                  "Atta",
+                  "A solid that can be poured"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Explain why we can pour sugar even though it is a solid. Use the words grains, air and flow.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Results are reliable when:",
+              "opts": [
+                "We do a test only once",
+                "We get the same or similar answers when we repeat the test",
+                "We use our hands to measure",
+                "The answer matches our guess"
+              ],
+              "a": 1
+            }
+          ]
+        ]
       ]
     },
     {
@@ -518,19 +1355,80 @@
       "title": "Physical or chemical? New cases",
       "day": 10,
       "sections": [
-        ["A. Sort the changes", [
-          {"t": "sort", "p": "Is each change a physical process or a chemical reaction?", "items": ["Ghee melting in a kadhai", "A matchstick burning", "Water freezing into ice", "An iron gate going rusty", "Chocolate going hard in the fridge", "Milk turning into curd", "Wax melting from a candle", "A roti burning black on the tawa"], "cats": ["Physical process", "Chemical reaction"]},
-          {"t": "write", "p": "Choose one chemical reaction above. What is the new substance, and how do you know it is new?", "lines": 2}
-        ]],
-        ["B. Explain with particles", [
-          {"t": "write", "p": "Use the particle model to explain what happens when a block of jaggery (gur) is heated in a pan until it becomes runny.", "lines": 3},
-          {"t": "mcq", "p": "When melted ghee cools in a jar in winter, its particles:", "opts": ["Speed up and spread apart", "Slow down and move closer together", "Disappear", "Change into new particles"], "a": 1}
-        ]],
-        ["C. Plan a fair test", [
-          {"t": "write", "p": "Meera wants to find out whether ice melts faster on a steel plate or a plastic plate. Write her question.", "lines": 1},
-          {"t": "table", "p": "Plan her fair test.", "cols": ["What she changes", "What she keeps the same", "What she measures"], "rows": 1},
-          {"t": "write", "p": "A girl times how long sugar takes to dissolve in warm water. She does it only once. How can she make her results reliable?", "lines": 2}
-        ]]
+        [
+          "A. Sort the changes",
+          [
+            {
+              "t": "sort",
+              "p": "Is each change a physical process or a chemical reaction?",
+              "items": [
+                "Ghee melting in a kadhai",
+                "A matchstick burning",
+                "Water freezing into ice",
+                "An iron gate going rusty",
+                "Chocolate going hard in the fridge",
+                "Milk turning into curd",
+                "Wax melting from a candle",
+                "A roti burning black on the tawa"
+              ],
+              "cats": [
+                "Physical process",
+                "Chemical reaction"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Choose one chemical reaction above. What is the new substance, and how do you know it is new?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "B. Explain with particles",
+          [
+            {
+              "t": "write",
+              "p": "Use the particle model to explain what happens when a block of jaggery (gur) is heated in a pan until it becomes runny.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "When melted ghee cools in a jar in winter, its particles:",
+              "opts": [
+                "Speed up and spread apart",
+                "Slow down and move closer together",
+                "Disappear",
+                "Change into new particles"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Plan a fair test",
+          [
+            {
+              "t": "write",
+              "p": "Meera wants to find out whether ice melts faster on a steel plate or a plastic plate. Write her question.",
+              "lines": 1
+            },
+            {
+              "t": "table",
+              "p": "Plan her fair test.",
+              "cols": [
+                "What she changes",
+                "What she keeps the same",
+                "What she measures"
+              ],
+              "rows": 1
+            },
+            {
+              "t": "write",
+              "p": "A girl times how long sugar takes to dissolve in warm water. She does it only once. How can she make her results reliable?",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -539,19 +1437,62 @@
       "title": "Particle puzzles and comparing ideas",
       "day": 12,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "Honey and water are both liquids, but honey flows much more slowly. Suggest a reason using the particle model.", "lines": 3},
-          {"t": "write", "p": "Cornflour slime felt hard when punched and runny when touched slowly. Is it a solid or a liquid? Explain why it does not fit the simple model.", "lines": 3},
-          {"t": "mcq", "p": "A steel nail is kept in a sealed jar of cooking oil. Will it rust quickly?", "opts": ["Yes, oil makes iron rust", "No, the oil keeps water and air away from the iron", "Yes, because it is in a jar", "Only if the jar is in the sun"], "a": 1}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if the particles in solids stopped moving altogether? Could the solid ever melt? Explain.", "lines": 3},
-          {"t": "write", "p": "What if rusting could be turned back as easily as melting? How would that change how we look after bridges and cars?", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Kanada and Democritus said matter is made of tiny particles but had no experiment. Boltzmann used maths. Einstein and Perrin used pollen and measurement. Which kind of evidence convinces you most, and why?", "lines": 4},
-          {"t": "write", "p": "The phlogiston idea said burning things lose something. Lavoisier showed burning metals gain weight. Why was weighing so important for settling the argument?", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Honey and water are both liquids, but honey flows much more slowly. Suggest a reason using the particle model.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Cornflour slime felt hard when punched and runny when touched slowly. Is it a solid or a liquid? Explain why it does not fit the simple model.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "A steel nail is kept in a sealed jar of cooking oil. Will it rust quickly?",
+              "opts": [
+                "Yes, oil makes iron rust",
+                "No, the oil keeps water and air away from the iron",
+                "Yes, because it is in a jar",
+                "Only if the jar is in the sun"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if the particles in solids stopped moving altogether? Could the solid ever melt? Explain.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if rusting could be turned back as easily as melting? How would that change how we look after bridges and cars?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Kanada and Democritus said matter is made of tiny particles but had no experiment. Boltzmann used maths. Einstein and Perrin used pollen and measurement. Which kind of evidence convinces you most, and why?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "The phlogiston idea said burning things lose something. Lavoisier showed burning metals gain weight. Why was weighing so important for settling the argument?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -561,7 +1502,12 @@
       "title": "Colour on the move (Book activity, pages 51–52, with hot and cold water)",
       "day": 2,
       "question": "Do the particles in a liquid move all the time, and do they move faster when hot?",
-      "need": ["2 identical clear glasses", "a measuring cup", "100 ml cold water and 100 ml hot water (adult pours)", "food colouring or strong haldi water"],
+      "need": [
+        "2 identical clear glasses",
+        "a measuring cup",
+        "100 ml cold water and 100 ml hot water (adult pours)",
+        "food colouring or strong haldi water"
+      ],
       "steps": [
         "Measure 100 ml of cold water into one glass and 100 ml of hot water into the other.",
         "Let both stand still for a minute so the water stops swirling.",
@@ -580,7 +1526,12 @@
       "title": "Can water change its shape? (Book 'Think like a scientist 1', page 55)",
       "day": 4,
       "question": "Does water change shape when it is poured into different containers, and does the amount change?",
-      "need": ["a measuring cup", "100 ml water", "a tall glass, katori, flat thali, plastic bottle and zip-lock bag", "a towel"],
+      "need": [
+        "a measuring cup",
+        "100 ml water",
+        "a tall glass, katori, flat thali, plastic bottle and zip-lock bag",
+        "a towel"
+      ],
       "steps": [
         "Write the question you will investigate.",
         "Measure exactly 100 ml of water.",
@@ -600,7 +1551,15 @@
       "title": "Solids that flow (Book 'Think like a scientist 2', page 56)",
       "day": 5,
       "question": "Which powder flows fastest through a funnel, and is there a pattern with grain size?",
-      "need": ["100 ml each of salt, sugar, atta and dry sand (and rava to test a prediction)", "a funnel", "a measuring cup", "a jar", "a magnifying glass", "a timer", "paper"],
+      "need": [
+        "100 ml each of salt, sugar, atta and dry sand (and rava to test a prediction)",
+        "a funnel",
+        "a measuring cup",
+        "a jar",
+        "a magnifying glass",
+        "a timer",
+        "paper"
+      ],
       "steps": [
         "Put a little of each solid on paper. Feel it and look at it through the magnifying glass. Record rough or smooth and big or small grains.",
         "Measure 100 ml of the first solid.",
@@ -620,7 +1579,11 @@
       "title": "Ice in the hand (Book 'Think like a scientist 1', page 59)",
       "day": 7,
       "question": "What happens to ice when it is heated by our hand?",
-      "need": ["an ice cube", "a saucer", "a timer"],
+      "need": [
+        "an ice cube",
+        "a saucer",
+        "a timer"
+      ],
       "steps": [
         "Put an ice cube on the saucer and decide whether it is a solid or liquid.",
         "Touch it and say whether it feels hot or cold.",
@@ -639,7 +1602,12 @@
       "title": "The melting race (Book 'Think like a scientist 2', page 61)",
       "day": 8,
       "question": "Which melts first in the same warm place: ice, chocolate or butter?",
-      "need": ["an ice cube, a square of chocolate and a cube of butter of similar size", "3 identical saucers", "a sunny windowsill", "a timer"],
+      "need": [
+        "an ice cube, a square of chocolate and a cube of butter of similar size",
+        "3 identical saucers",
+        "a sunny windowsill",
+        "a timer"
+      ],
       "steps": [
         "Put each solid on its own saucer.",
         "Place all three saucers side by side in the same sunny spot at the same time.",
@@ -658,7 +1626,12 @@
       "title": "Lemon and baking soda fizz",
       "day": 9,
       "question": "When lemon juice and baking soda are mixed, is a new substance made?",
-      "need": ["1 teaspoon baking soda", "half a lemon", "a glass", "matches (adult only)"],
+      "need": [
+        "1 teaspoon baking soda",
+        "half a lemon",
+        "a glass",
+        "matches (adult only)"
+      ],
       "steps": [
         "Put the baking soda in the glass.",
         "Predict what will happen when lemon juice is added.",
@@ -677,7 +1650,13 @@
       "title": "Which substances react to form rust? (Book 'Think like a scientist', page 65)",
       "day": 9,
       "question": "Does iron need water, air or both to rust?",
-      "need": ["3 pieces of steel wool without soap (or 3 plain iron nails)", "3 glass jars, one with a lid", "water, including some boiled and cooled", "a marker", "a spoon of uncooked rice or salt (optional)"],
+      "need": [
+        "3 pieces of steel wool without soap (or 3 plain iron nails)",
+        "3 glass jars, one with a lid",
+        "water, including some boiled and cooled",
+        "a marker",
+        "a spoon of uncooked rice or salt (optional)"
+      ],
       "steps": [
         "Number the jars 1, 2 and 3 and put a piece of steel wool in each.",
         "Jar 1: add water to cover only part of the wool. Leave the jar open.",
@@ -699,7 +1678,10 @@
       "title": "The particle game (Book activity, pages 52–53)",
       "day": 3,
       "mins": 15,
-      "need": ["4–5 family members (or soft toys moved by hand)", "some open floor space"],
+      "need": [
+        "4–5 family members (or soft toys moved by hand)",
+        "some open floor space"
+      ],
       "steps": [
         "As a solid: stand shoulder to shoulder in neat rows with arms linked.",
         "Try to shake side to side, move closer or further apart, and change the group's shape. Notice what happens.",
@@ -715,7 +1697,12 @@
       "title": "Cornflour slime: a solid that flows",
       "day": 6,
       "mins": 12,
-      "need": ["half a cup of cornflour", "about a quarter cup of water", "a bowl and spoon", "newspaper"],
+      "need": [
+        "half a cup of cornflour",
+        "about a quarter cup of water",
+        "a bowl and spoon",
+        "newspaper"
+      ],
       "steps": [
         "Put the cornflour in the bowl and add water a little at a time, stirring, until it is thick like honey when stirred slowly.",
         "Tap or punch the surface quickly and feel what happens.",
@@ -730,7 +1717,14 @@
       "title": "Freeze your own kulfi",
       "day": 7,
       "mins": 15,
-      "need": ["2 cups milk", "3 tablespoons sugar", "a pinch of elaichi powder", "4 small cups or kulfi moulds", "ice-cream sticks", "freezer"],
+      "need": [
+        "2 cups milk",
+        "3 tablespoons sugar",
+        "a pinch of elaichi powder",
+        "4 small cups or kulfi moulds",
+        "ice-cream sticks",
+        "freezer"
+      ],
       "steps": [
         "An adult warms the milk with sugar and elaichi until the sugar dissolves.",
         "Let it cool, then pour into the cups and put a stick in each.",
@@ -746,7 +1740,10 @@
       "title": "How can we prevent rusting? (Book activity, page 66)",
       "day": 10,
       "mins": 13,
-      "need": ["notebook", "a walk around the house and building"],
+      "need": [
+        "notebook",
+        "a walk around the house and building"
+      ],
       "steps": [
         "Find at least eight metal objects at home and in your building.",
         "For each, note whether it is rusty, and how it is protected (paint, oil, grease, zinc coating, plastic coating, stainless steel).",
@@ -761,7 +1758,14 @@
       "title": "Frozen foods project (Book project, page 67)",
       "day": 11,
       "mins": 22,
-      "need": ["5 identical small cups", "50 ml each of 5 liquids (water, salt water, sugar water or juice, milk, thin dal or buttermilk)", "toothpicks", "a freezer", "a clock", "notebook and graph paper"],
+      "need": [
+        "5 identical small cups",
+        "50 ml each of 5 liquids (water, salt water, sugar water or juice, milk, thin dal or buttermilk)",
+        "toothpicks",
+        "a freezer",
+        "a clock",
+        "notebook and graph paper"
+      ],
       "steps": [
         "Part 1: interview family and a shopkeeper about why and how foods are frozen.",
         "Part 2: choose a question, such as 'Which liquids freeze quickest?'",
@@ -816,12 +1820,33 @@
     }
   ],
   "check": [
-    {"q": "What is the difference between a material and a substance? Give an example of each.", "a": "A material is a type of matter things are made from and is usually a mixture, like glass, wood or steel. A substance is a pure solid, liquid or gas that is not a mixture, like salt, pure water or oxygen."},
-    {"q": "Describe the particles in a solid and in a liquid.", "a": "In a solid the particles are packed tightly in a regular pattern with very small spaces, so they stay in fixed positions and only vibrate. In a liquid they are close but not in a pattern, with bigger spaces, so they can slide past each other."},
-    {"q": "Why does water take the shape of its container but a steel spoon does not?", "a": "Water particles can slide past one another, so water flows and fills the shape of the container. Particles in the steel spoon are held tightly in fixed places, so it keeps its shape."},
-    {"q": "Atta is a solid. Why can we pour it?", "a": "Atta is a powder of tiny grains with air between them. The air gives the grains space to move, so they can flow past each other like a liquid, although each grain is still a solid."},
-    {"q": "What is melting and what is solidifying? Explain one using particles.", "a": "Melting is a solid changing to a liquid when heated; solidifying is a liquid changing to a solid when it loses heat. When heated, particles gain energy, move faster and break free of their fixed places, so the solid melts; when cooled they slow down and move closer until they are fixed again."},
-    {"q": "Why is melting a physical process but burning a chemical reaction?", "a": "Melting only changes the form of the substance (melted ice is still water and can be frozen again). Burning makes new substances, like ash and gases, which cannot be turned back."},
-    {"q": "What three things are needed for rust to form, and how can we stop it?", "a": "Iron, water and oxygen from the air. We can stop it by keeping water and air away: painting, oiling or greasing, coating with zinc or plastic, or using stainless steel."}
+    {
+      "q": "What is the difference between a material and a substance? Give an example of each.",
+      "a": "A material is a type of matter things are made from and is usually a mixture, like glass, wood or steel. A substance is a pure solid, liquid or gas that is not a mixture, like salt, pure water or oxygen."
+    },
+    {
+      "q": "Describe the particles in a solid and in a liquid.",
+      "a": "In a solid the particles are packed tightly in a regular pattern with very small spaces, so they stay in fixed positions and only vibrate. In a liquid they are close but not in a pattern, with bigger spaces, so they can slide past each other."
+    },
+    {
+      "q": "Why does water take the shape of its container but a steel spoon does not?",
+      "a": "Water particles can slide past one another, so water flows and fills the shape of the container. Particles in the steel spoon are held tightly in fixed places, so it keeps its shape."
+    },
+    {
+      "q": "Atta is a solid. Why can we pour it?",
+      "a": "Atta is a powder of tiny grains with air between them. The air gives the grains space to move, so they can flow past each other like a liquid, although each grain is still a solid."
+    },
+    {
+      "q": "What is melting and what is solidifying? Explain one using particles.",
+      "a": "Melting is a solid changing to a liquid when heated; solidifying is a liquid changing to a solid when it loses heat. When heated, particles gain energy, move faster and break free of their fixed places, so the solid melts; when cooled they slow down and move closer until they are fixed again."
+    },
+    {
+      "q": "Why is melting a physical process but burning a chemical reaction?",
+      "a": "Melting only changes the form of the substance (melted ice is still water and can be frozen again). Burning makes new substances, like ash and gases, which cannot be turned back."
+    },
+    {
+      "q": "What three things are needed for rust to form, and how can we stop it?",
+      "a": "Iron, water and oxygen from the air. We can stop it by keeping water and air away: painting, oiling or greasing, coating with zinc or plastic, or using stainless steel."
+    }
   ]
 }

@@ -6,7 +6,7 @@
   "n": 4,
   "title": "Materials in my world",
   "source": "Cambridge Primary Science Learner's Book 1 (Cambridge University Press, 2014), Unit 4 'Materials in my world' (pages 34–41)",
-  "summary": "Your child learns that everything around us is made of materials such as wood, metal, plastic, glass, rock, rubber, fabric, paper and concrete, and that each material has properties: strong or weak, flexible or stiff, soft or hard, rough or smooth, see-through or not. They find out why each material is chosen for its job, look closely at the fibres in fabrics, sort materials into groups, invent simple tests, and learn which materials can be recycled.",
+  "summary": "The book teaches your child that everything is made of materials such as wood, metal, plastic, glass and fabric, and that each has properties like strong, flexible, soft or see-through. It shows why a material is chosen for a job, how to sort materials into groups and invent simple tests, and which materials can be recycled. It uses a materials hunt, a fabric feel test, sorting games and recycling.",
   "goals": [
     "By the end your child can name the material of common objects at home (steel tumbler, wooden chair, glass window, plastic bucket, cotton kurta, rubber chappal, concrete floor).",
     "By the end your child can describe a material using property words: strong, flexible, soft, hard, rough, smooth, shiny, see-through, waterproof.",
@@ -102,7 +102,42 @@
         "a tiffin box, steel tumbler, wooden spoon, cotton hanky",
         "a clipboard or a notebook on a plate, pencil"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 34-35",
+      "book": "Page 34 shows a playground and asks your child to find metal, plastic, wood, rock, fabric and rubber. Activity 4.1 on page 35 is a hunt for materials.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is each of these made of? Why don't we make a tumbler out of paper?\"",
+          "when": "Putting a tiffin box, a steel tumbler, a wooden spoon and a cotton hanky on the table.",
+          "why": "Your child names materials and starts to link a material to the job it does.",
+          "good": "\"Steel, wood, plastic, cotton.\" \"Paper would go soggy and leak.\"",
+          "next": "Say \"What something is made of is called its material.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you find metal, plastic, wood, rock, fabric and rubber in the playground picture? What other materials can you see?\"",
+          "when": "Looking at page 34.",
+          "why": "Your child finds materials in a real picture and notices others such as glass, concrete and brick.",
+          "good": "\"The swing frame is metal. The bench is wood. The tyre is rubber. The windows are glass.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child finds and names the materials of things at home and describes how they look and feel."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Our auto-rickshaw or scooter: what materials does it use?\"",
+          "when": "After looking at the car factory photo on page 35.",
+          "why": "Your child sees that one object can be made of many materials, each chosen for a reason.",
+          "good": "\"A metal body, rubber tyres, a plastic or fabric seat, a glass mirror.\""
+        }
+      ]
     },
     {
       "n": 2,
@@ -135,7 +170,41 @@
         "a scrap of cotton cloth, newspaper, a piece of wood, a piece of brick, a glass, a plastic bag",
         "a rusty nail or hinge if you have one"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 35",
+      "book": "The end of Activity 4.1 asks your child to look closely at materials and find their small parts.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Look closely with a magnifying glass",
+          "mins": 12,
+          "need": "Magnifying glass or phone camera zoomed in; cotton cloth, torn newspaper, wood, brick or concrete, a glass tumbler, a plastic bag",
+          "why": "Your child learns that many materials are made of small parts stuck or woven together, and some are smooth all through.",
+          "steps": [
+            "Look at each material closely: cotton cloth (threads crossing over and under), newspaper torn across (tiny hairy fibres), wood (lines called grain), brick or concrete (sand grains and little stones), glass and plastic (smooth, no parts to see).",
+            "Your child draws each one close up inside a circle, like a magnifying glass view.",
+            "Ask: \"Which ones are made of lots of small pieces stuck or woven together?\" Cloth, paper, concrete and wood."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of today's materials came from plants or animals? Which from rocks under the ground? Which were made in a factory?\"",
+          "why": "Your child learns where materials come from: wood, cotton, paper and jute from plants; wool and silk from animals; metals, stone and sand from the ground; glass from melted sand; plastic from oil.",
+          "good": "\"Wool is from sheep, silk is from silkworms, and a newspaper was once a tree.\"",
+          "next": "Say that concrete is made from cement, sand, stones and water."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"A rusty nail and the Iron Pillar in Delhi are both iron. Why might one rust and the other not? What could you test at home to find out what makes iron rust faster?\"",
+          "why": "The Iron Pillar in the Qutb Minar complex is about 7 metres tall and has stood in the open air for about 1,600 years with hardly any rust. Your child learns that ancient Indian ironworkers could make very large, high-quality iron, and that a puzzle like this can be tested.",
+          "good": "Any guess with a reason, such as \"maybe it was made differently\" or \"keep a nail wet and a nail dry\".",
+          "next": "Show a photo of the pillar and something rusty at home. Do not give an answer."
+        }
+      ]
     },
     {
       "n": 3,
@@ -175,6 +244,39 @@
           "task": "Cut the five 10 cm material squares",
           "when": "night before"
         }
+      ],
+      "pages": "Page 36",
+      "book": "Page 36 shows a house and asks what materials your child can see, and which are strong, flexible, soft or see-through. It says these are properties.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is it made of? Why was that material chosen?\"",
+          "when": "Pointing to things in the picture of the house on page 36.",
+          "why": "Your child links a property to a job, which is the main idea of the chapter.",
+          "good": "\"Glass for windows because you can see through it. A soft fabric sofa because it is comfortable. A metal tap because it is strong and waterproof.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child tests which materials keep water out and decides which would make the best umbrella."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would happen if a window was made of wood? A cooking pot of plastic? A raincoat of paper? A chappal of glass?\"",
+          "why": "Your child uses properties to explain why a wrong material fails.",
+          "good": "\"You could not see out. It would melt on the gas. It would get soggy and tear. It would break and cut your feet.\"",
+          "next": "Your child invents a silly material of their own and says what goes wrong."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which property does an umbrella need?\"",
+          "why": "Your child names the property that matches the job.",
+          "good": "\"Waterproof.\""
+        }
       ]
     },
     {
@@ -208,7 +310,33 @@
         "5 fabrics: jute, wool, cotton, silk or satin, polyester or denim",
         "a magnifying glass"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 37",
+      "book": "Activity 4.2 on page 37 asks your child to feel fabrics and put them in order from smooth to rough. The page says fabrics are made of small threads called fibres.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child compares fabrics by touch and with a magnifying glass, and checks if other people agree."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which fibres are thicker? Which fabric felt rougher?\"",
+          "when": "After pulling a thread from the jute and a thread from the cotton and untwisting each.",
+          "why": "Your child sees that the feel of a fabric comes from its fibres and how they are woven.",
+          "good": "\"The jute fibres are thick and stiff, and the cloth feels rough.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Stephanie Kwolek made a cloudy liquid that her colleagues thought was useless. Why was it important that she tested it?\"",
+          "why": "In 1964 or 1965 Kwolek, a chemist in the USA, was looking for a strong, light fibre. She persuaded a colleague to spin her cloudy liquid anyway, and the fibres turned out to be about five times stronger than steel for the same weight. This material became Kevlar. Your child learns that testing an idea you do not expect to work can lead to a discovery.",
+          "good": "\"If she had thrown it away she would not have found out.\"",
+          "next": "Ask: \"When is it worth testing something even when you think it won't work?\""
+        }
+      ]
     },
     {
       "n": 5,
@@ -248,6 +376,45 @@
           "task": "Cut the five strips the same size",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 36-37",
+      "book": "The book says some materials are strong, flexible and soft. This part tests how strong and stretchy materials are.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child tests which material is strongest by counting coins on a bridge, and keeps everything else the same."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why must every strip be the same size and the gap the same?\"",
+          "why": "Your child learns that a fair test changes only one thing, here the material.",
+          "good": "\"So the only difference is the material.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Stretch and bounce back",
+          "mins": 5,
+          "need": "A rubber band, a strip of plastic bag, a cotton thread, a strip of paper",
+          "why": "Your child learns that rubber is elastic: it stretches and springs back.",
+          "steps": [
+            "Pull each one gently and say what happens.",
+            "The rubber band stretches and goes back. The plastic bag stretches but stays long. The paper tears. The thread hardly stretches.",
+            "Say that this is why rubber is used for hair bands, balloons and tyres."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Charles Goodyear tried many mixtures that failed before one worked. Is a failed test wasted? What did each failure teach him?\"",
+          "why": "Early rubber turned sticky in summer and cracked in winter. In 1839 Goodyear found that heating rubber with sulfur made it strong and springy in heat and cold. Natural rubber comes from the milky sap of the rubber tree, which also grows in Kerala. Your child learns that failed tests teach us what does not work.",
+          "good": "Any answer with a reason, such as \"each failure showed what not to try\".",
+          "next": "Show the rubber sole of a chappal."
+        }
       ]
     },
     {
@@ -286,6 +453,37 @@
         {
           "task": "Collect and wash the 12 objects for sorting",
           "when": "night before"
+        }
+      ],
+      "pages": "Pages 38-39",
+      "book": "Page 38 says materials can be recycled and put into groups. Activity 4.3a on page 39 asks your child to sort materials using a question.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of these materials could be used again? What groups would you make?\"",
+          "when": "Looking at things on the table or the picture on page 38.",
+          "why": "Your child links recycling to materials and sorts things into groups.",
+          "good": "Paper and card, glass, metal cans, plastic, fabric."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child sorts things using a yes or no question and makes up a question of their own."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is it warm? Is it shiny? Is it soft? Does it come from a plant?\"",
+          "when": "During the sorting activity.",
+          "why": "Your child learns that different questions make different groups.",
+          "good": "\"The spoon and the can feel cold and shiny. The sock feels warm and is not shiny.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
         }
       ]
     },
@@ -329,7 +527,52 @@
         "steel spoon, iron nail or safety pin, coin, aluminium can, copper or brass item, plastic toy",
         "a rubber ball, paper ball, dough ball, bottle cap"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 39",
+      "book": "Activity 4.3b on page 39 asks your child to think of simple tests for properties such as flexible, strong, bouncy or see-through.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What other properties do your materials have? How could we test whether something is see-through?\"",
+          "when": "Before you show them a test.",
+          "why": "Your child thinks up a test themselves before being shown one.",
+          "good": "\"Hold it up to the light and see if we can see through.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child sorts materials by how much light passes through them."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child tests whether a magnet sticks to different metals and learns that the test finds iron, not all metals."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The bounce test",
+          "mins": 9,
+          "need": "A rubber ball, crumpled paper, a ball of atta dough, a bottle cap, a wooden block",
+          "why": "Your child makes a test fair by dropping everything from the same height.",
+          "steps": [
+            "Your child guesses which will bounce highest.",
+            "Drop each one from the same height (your child's shoulder) onto the same floor. Kneel and watch against the wall to see how high each bounces.",
+            "Rubber bounces highest because it squashes and springs back. Make two groups: bouncy and not bouncy.",
+            "Ask: \"Can you think of other tests?\" For example: does it float, soak up water, or tear?"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Does a magnet stick to every metal? What does the magnet test really tell us?\"",
+          "why": "A magnet sticks to iron and most steel but not to aluminium, copper or brass. Your child learns that a good scientist checks whether a test really answers the question they asked.",
+          "good": "\"No. It only tells us if something has iron in it.\""
+        }
+      ]
     },
     {
       "n": 8,
@@ -369,6 +612,37 @@
           "task": "Keep clean, dry waste (paper, rinsed packets, bottles, cans, cardboard) aside all week",
           "when": "1 week before"
         }
+      ],
+      "pages": "Page 38",
+      "book": "Page 38 says recycling is good for the environment. This part sorts waste and asks whether recycling is enough.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child sorts household waste for recycling and makes something new from it."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What could we do instead of recycling?\"",
+          "why": "Your child learns that using less and reusing are choices as well as recycling.",
+          "good": "\"Carry a cloth bag, use a steel bottle, reuse jars.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Studies found that only about 9 in every 100 pieces of plastic waste have been recycled. If so little plastic is recycled, is recycling still worth doing? What else could our family do, and how would we check that it really helps?\"",
+          "why": "A 2017 study by Roland Geyer, Jenna Jambeck and Kara Lavender Law found only about 9% of plastic waste had been recycled, and a 2022 report by the OECD found the same. Most is buried, burnt or left in the environment. Your child learns that people disagree about what to do, and that a good answer needs a way to check.",
+          "good": "Any answer with a reason, such as \"recycling still helps but using less helps more\".",
+          "next": "Do not give an answer. Ask: \"How would we know if it really helps?\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -400,7 +674,41 @@
         "Learner's Book pages 40–41",
         "Worksheet ws3"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 40-41",
+      "book": "The Check your progress pages ask your child to name materials, say why they are used, and agree or disagree with children about why rubber is used for tyres.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why are a car, a plastic cup, a window and a door made from these materials? Can you give a second reason?\"",
+          "when": "Question 2 on page 40.",
+          "why": "Your child links a property to a job and learns that there can be more than one reason.",
+          "good": "\"Metal is very strong. Plastic is light. Glass is see-through. Wood is strong.\" A plastic cup is also waterproof and does not break when dropped."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why are tricycle tyres made of rubber? Is it because it grips? Is it because it is slippery? Is it because it is black?\"",
+          "when": "Question 3 on page 41. Ask yes or no, and why, for each.",
+          "why": "Your child decides if each reason is true and explains why, using properties.",
+          "good": "\"Grips well: yes, rubber grips the road. Slippery: no. Black: no, the colour does not make it work.\"",
+          "next": "Tyres are black because a carbon powder is mixed in to make them stronger."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is there more than one way to sort these objects?\"",
+          "when": "Question 4 on page 41.",
+          "why": "Your child learns that the same things can be sorted in different ways.",
+          "good": "By material: glass, metal, paper, plastic. Then another way, such as used for drinks or not, or shiny or not."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        }
+      ]
     },
     {
       "n": 10,
@@ -430,7 +738,50 @@
         "the umbrella tumblers, fabrics, coin bridge strips and recycling boxes",
         "a few objects for the mystery game"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The unit ends with a check. These items bring the main ideas together.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Mystery material",
+          "mins": 7,
+          "why": "Your child describes a material using property words and not its name.",
+          "steps": [
+            "Hide an object behind your back and give three clues: \"It is hard, shiny and cold. A magnet sticks to it. We eat with it.\"",
+            "Your child guesses, then gives you clues for an object they choose.",
+            "Insist on property words, not names."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "Ask these one at a time, without the book: \"What is a material? Name a property. Why is glass used for a window? Why must a test be fair? Why does recycling help?\"",
+          "why": "Your child recalls the main ideas from memory.",
+          "next": "For any miss, look at the page or repeat the test for a minute, then ask again in different words."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 15,
+          "need": "The umbrella tumblers, the fabric line, the coin bridge, the recycling boxes",
+          "why": "Teaching someone else shows what your child really understands.",
+          "steps": [
+            "Your child is the teacher. In 5 minutes they teach what materials are, property words, why a material is chosen for a job, how to make a test fair, and why recycling helps.",
+            "Ask: \"Why don't we make a kadhai out of plastic?\" and \"Does a magnet stick to every metal?\"",
+            "Finish by deciding together one change your family will make this month, such as carrying a cloth bag to the market."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Tell me about an old thing in your home or town that has lasted a very long time. What do you think it is made of?\"",
+          "why": "Your child links the idea that materials last differently to the real world, like the iron pillar or an old brass lamp.",
+          "good": "Any answer with a reason."
+        }
+      ]
     }
   ],
   "worksheets": [

@@ -6,7 +6,7 @@
   "n": 6,
   "title": "Electricity",
   "source": "Cambridge Primary Science Learner's Book 2 (2nd edition), Unit 6 'Electricity' (pages 146–169)",
-  "summary": "Your child finds out how much we use electricity at home to make light, sound, heat, cold and movement, and the difference between mains electricity from a power station and cells (batteries) we carry around. They learn firm safety rules for mains electricity, then build real circuits with a cell, wires and a lamp, find out why some circuits don't work, test which materials conduct electricity, and see what happens when they add more lamps or more cells.",
+  "summary": "The book teaches how we use electricity at home for light, sound, heat, cold and movement, the difference between mains electricity and cells, and strict safety rules. Children then build circuits with a cell, wires and a lamp, find out why some circuits fail, test which materials let electricity through, and see what happens with more lamps and more cells. They also make a safety poster, run a survey and invent an appliance.",
   "goals": [
     "By the end your child can name appliances that use electricity to make light, sound, heat, cold and movement, and say which use mains electricity and which use cells.",
     "By the end your child can sort switches into press, rocker and slide switches.",
@@ -16,19 +16,58 @@
     "By the end your child can predict and test what happens to lamp brightness when more lamps or more cells are added, and look for a pattern."
   ],
   "words": [
-    ["electricity", "a kind of energy that flows along wires and makes appliances work"],
-    ["electrical appliance", "a machine or device that uses electricity, like a fan, a fridge or a torch"],
-    ["mains electricity", "the very powerful electricity made in a power station that comes to wall sockets; it can kill"],
-    ["power station", "a big building where mains electricity is made"],
-    ["cell", "a small, safe store of electricity, often called a battery, used in torches, watches and remotes"],
-    ["plug and wall socket", "a plug on an appliance's wire fits into a wall socket to get mains electricity"],
-    ["switch", "a part that turns an appliance on and off; it can be pressed, slid or rocked"],
-    ["circuit", "a complete path, or loop, that electricity flows around to make things work"],
-    ["complete", "with no gaps; a lamp only lights in a complete circuit"],
-    ["connection", "a place where two parts of a circuit touch and join"],
-    ["lamp", "a small bulb used in a circuit"],
-    ["conductor", "a material that lets electricity flow through it, like copper and other metals"],
-    ["electric shock", "the harm caused when mains electricity flows through a person's body"]
+    [
+      "electricity",
+      "a kind of energy that flows along wires and makes appliances work"
+    ],
+    [
+      "electrical appliance",
+      "a machine or device that uses electricity, like a fan, a fridge or a torch"
+    ],
+    [
+      "mains electricity",
+      "the very powerful electricity made in a power station that comes to wall sockets; it can kill"
+    ],
+    [
+      "power station",
+      "a big building where mains electricity is made"
+    ],
+    [
+      "cell",
+      "a small, safe store of electricity, often called a battery, used in torches, watches and remotes"
+    ],
+    [
+      "plug and wall socket",
+      "a plug on an appliance's wire fits into a wall socket to get mains electricity"
+    ],
+    [
+      "switch",
+      "a part that turns an appliance on and off; it can be pressed, slid or rocked"
+    ],
+    [
+      "circuit",
+      "a complete path, or loop, that electricity flows around to make things work"
+    ],
+    [
+      "complete",
+      "with no gaps; a lamp only lights in a complete circuit"
+    ],
+    [
+      "connection",
+      "a place where two parts of a circuit touch and join"
+    ],
+    [
+      "lamp",
+      "a small bulb used in a circuit"
+    ],
+    [
+      "conductor",
+      "a material that lets electricity flow through it, like copper and other metals"
+    ],
+    [
+      "electric shock",
+      "the harm caused when mains electricity flows through a person's body"
+    ]
   ],
   "day_mins": 35,
   "days": [
@@ -63,8 +102,44 @@
           "do": "Read the bottom of page 147: look for things that use mains electricity; we call these things appliances; they have a wire and plug. Read the red line slowly and ask your child to repeat it: 'Only adults should move, plug in and unplug mains electrical appliances. Mains electricity is very powerful. It can be dangerous. It can kill you.' Point to a plug and a wall socket in your home without touching them. Ask: 'Who is allowed to plug in the iron?' (only an adult.)"
         }
       ],
-      "need": ["Learner's Book pages 146–147", "a big sheet of paper for a chart", "pencils"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 146–147",
+        "a big sheet of paper for a chart",
+        "pencils"
+      ],
+      "prep": [],
+      "pages": "Pages 146–147",
+      "book": "Shows how electricity makes light, sound, heat, cold and movement, and gives the first safety rule.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Imagine a long power cut on a hot evening. What stops working? What still works?\"",
+          "why": "Your child sees how much of daily life depends on electricity, and which things work without mains power, like torches, diyas and the gas stove.",
+          "good": "Fans, lights, fridge, TV, Wi-Fi stop; torches and gas stove still work."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you think of electrical things that move?\"",
+          "why": "Your child learns that electricity makes things move, such as a fan, a mixer-grinder, a washing machine drum or a lift. The Mars rover uses electricity to move too.",
+          "good": "Fan, mixer, toy car, lift."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child practises sorting the appliances at home by what electricity does for them: light, sound, heat, cold or movement."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who is allowed to plug in the iron? Why?\"",
+          "why": "Your child learns the first safety rule: only adults move, plug in or unplug mains appliances, because mains electricity is very powerful and can kill.",
+          "good": "\"Only a grown-up, because it can be very dangerous.\"",
+          "next": "Point to a plug and a wall socket without touching them."
+        }
+      ]
     },
     {
       "n": 2,
@@ -97,8 +172,68 @@
           "do": "Do the book's Activity 1 'Electricity in school' on page 149 at home. Your child picks eight things around the house and, for each, answers the book's questions aloud and fills a table: Thing | Powered by electricity? | Cells or mains? | What does it do? | Safe for children to use? Ask: 'How do you know if something is powered by electricity?' (It has a plug and wire, a cell cover, a switch, a screen or lights.) Good answers: the TV remote is cell-powered, safe to use; the iron is mains-powered, not safe for children; the gas stove is not electric."
         }
       ],
-      "need": ["Learner's Book pages 148–149", "cell-powered things: TV remote, clock, torch, toy", "paper for a table"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 148–149",
+        "cell-powered things: TV remote, clock, torch, toy",
+        "paper for a table"
+      ],
+      "prep": [],
+      "pages": "Pages 148–149",
+      "book": "Explains that mains electricity comes from power stations and cells carry a little electricity for portable things.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where do you think the electricity in our house comes from?\"",
+          "why": "Your child learns that mains electricity is made in a power station and travels along wires, often high in the air, to our homes.",
+          "next": "On your next walk, point out the electricity towers and the poles and wires."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Which cell fits?",
+          "mins": 7,
+          "need": "Things at home that use cells: remote, wall clock, torch, toy, weighing scale",
+          "why": "Your child learns that different things need different cells, and that cells power the things we carry around.",
+          "steps": [
+            "Look at question 2 on page 149: which cell fits a flashlight, a watch and a mobile phone?",
+            "Collect the cell-powered things at home.",
+            "An adult opens the cell covers. Look at the size and shape of each cell.",
+            "Sort the things into 'cells' and 'mains'."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Electricity at home survey",
+          "mins": 10,
+          "need": "Paper and pencil",
+          "why": "Your child practises telling mains-powered things from cell-powered ones, and thinks about what is safe for children to use.",
+          "steps": [
+            "Pick eight things around the house.",
+            "Fill a table: Thing | Powered by electricity? | Cells or mains? | What does it do? | Safe for children to use?",
+            "Ask: \"How do you know if something is powered by electricity?\" (A plug and wire, a cell cover, a switch, a screen or lights.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Bose could not see the waves he made. How could he prove they were really there? What did ringing a bell in another room show?\"",
+          "when": "Tell the story first: in Kolkata around 1895, Jagadish Chandra Bose built his own equipment and sent invisible waves across a hall and through walls to ring a bell. He chose not to patent most of his work, saying it should be free for all.",
+          "why": "Your child learns that we can prove something we cannot see by what it does. These are the same kind of waves that carry radio and mobile phone signals today.",
+          "good": "\"The bell rang, so something must have travelled there.\"",
+          "open": true,
+          "next": "Ask: \"How does a phone talk to someone in another city without a wire?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Bose chose not to patent his work so everyone could use it. What do you think about that?\"",
+          "why": "Your child thinks about sharing knowledge freely versus owning an idea. Different people hold different views.",
+          "open": true,
+          "next": "Do not give an answer. Let them argue both sides."
+        }
+      ]
     },
     {
       "n": 3,
@@ -125,8 +260,52 @@
           "do": "Take the cells out of a torch (an adult unscrews it) and show the metal strip under the switch. Slide or press the switch and show how a piece of metal moves to touch another piece. Say: 'When the switch is ON, the metal pieces touch and electricity can flow. When it is OFF, there is a gap and the electricity stops.' Put the torch back together and test it. Ask: 'Why would an appliance with no switch be a problem?' (You could never turn it off; it would waste the cells.) Tell them they will see this 'gap' idea again when they build circuits."
         }
       ],
-      "need": ["Learner's Book pages 149–150", "6–8 cell-powered appliances with switches", "a torch that can be opened", "paper for a table"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 149–150",
+        "6–8 cell-powered appliances with switches",
+        "a torch that can be opened",
+        "paper for a table"
+      ],
+      "prep": [],
+      "pages": "Pages 149–150",
+      "book": "Sorts switches into press, slide and rocker types.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child practises sorting the switches on cell-powered things into press, rocker and slide types."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do the light switches on our wall do? How do they move?\"",
+          "why": "Your child links the three kinds of switch to real ones at home. Most Indian wall switches are rocker switches that tip up and down.",
+          "good": "\"They tip up and down. That's a rocker.\"",
+          "next": "Remind them that wall switches are mains, so only adults touch them."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "What does a switch really do?",
+          "mins": 9,
+          "need": "A torch, an adult to open it",
+          "why": "Your child sees that a switch moves a piece of metal to close or open a gap, so electricity can flow or stop.",
+          "steps": [
+            "An adult takes the cells out of a torch and shows the metal strip under the switch.",
+            "Slide or press the switch and watch the metal piece move to touch another piece.",
+            "Say: \"When the switch is ON, the metal pieces touch and electricity can flow. When it is OFF, there is a gap.\"",
+            "Put the torch back together and test it."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What would be a problem with an appliance that had no switch?\"",
+          "why": "Your child works out why we need a way to turn things off: it would waste electricity and cells, and could be unsafe.",
+          "good": "\"You could never turn it off.\""
+        }
+      ]
     },
     {
       "n": 4,
@@ -160,8 +339,56 @@
           "do": "Do 'How am I doing?' on page 151: you pretend to be Michael Faraday visiting your home 200 years in the future. Your child tells you all the things we now use his discoveries for: 'Mr Faraday, your motor is inside our fan, our mixie and our washing machine, and your way of making electricity is used in the power station that lights our house!' Read the green box: 'Thomas Edison was a great inventor. When you learn about inventions, does it make you want to learn more science?' Tick the 'Look what I can do!' list on page 151."
         }
       ],
-      "need": ["Learner's Book pages 150–151", "a children's book about electricity or internet access", "a big sheet of paper and colours"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 150–151",
+        "a children's book about electricity or internet access",
+        "a big sheet of paper and colours"
+      ],
+      "prep": [],
+      "pages": "Pages 150–151",
+      "book": "Looks at Faraday and Edison and asks the child to find out about electricity.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which things in our home move because of electricity?\"",
+          "why": "Your child links Faraday's discovery, that electricity can move things, to the fan, mixer, washing machine and cooler at home.",
+          "good": "Fan, mixer, washing machine."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child practises finding information from books or the internet and shares what Edison and Faraday discovered."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Talk to Faraday",
+          "mins": 7,
+          "why": "Your child practises explaining how we use a discovery today, in their own words.",
+          "steps": [
+            "You pretend to be Michael Faraday visiting your home 200 years in the future.",
+            "Your child tells you what we use his discoveries for: fans, mixers, washing machines, power stations.",
+            "Ask: \"Does learning about inventors make you want to invent something?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Faraday did not go to university, but he became a great scientist by reading, asking questions and doing experiments. What would you do to become a scientist, if school were not enough?\"",
+          "when": "Tell the story first: Faraday was a blacksmith's son who left school at about 13 and worked for a bookbinder, where he read the science books he was binding.",
+          "why": "Your child sees that you can become a scientist through curiosity, not only through school. Faraday later built the first simple electric motor, and found how to make electricity by moving a magnet near a wire, which is how power stations still work.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who else helps invent things who we may never hear about?\"",
+          "why": "Your child thinks about how the usual story of an invention often leaves out helpers, assistants and people with less schooling.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -193,8 +420,69 @@
           "do": "Ask question 1 on page 155: 'What might happen to you if you touch an electric wall socket with wet hands?' (Water lets electricity flow into you; you could get a very bad electric shock, be burnt or killed.) Question 2: 'What might happen if you touch a broken cell?' (The chemicals inside can burn your skin and hurt your eyes.) Ask: 'Why are the wires of our fan covered in plastic?' (Electricity flows through the metal; the plastic does not let it through, so it protects us.)"
         }
       ],
-      "need": ["Learner's Book pages 152–155", "a notebook"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 152–155",
+        "a notebook"
+      ],
+      "prep": [],
+      "pages": "Pages 152–155",
+      "book": "Teaches the electricity safety rules and the reasons behind them.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What could happen to a toddler who pokes a wall socket? How can we keep her safe?\"",
+          "why": "Your child thinks about real danger and ways to prevent it, such as moving a child away, socket covers and keeping wires out of reach.",
+          "good": "\"She could get a shock. Cover the socket.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Say the six safety rules",
+          "mins": 14,
+          "why": "Your child learns each rule and the reason behind it, which makes them easier to remember and follow.",
+          "steps": [
+            "Read the six rules in the green box on page 153 and ask your child to say each back.",
+            "The rules: do not touch mains appliances, wires or plugs; do not touch mains sockets; keep water away; keep dirt away; keep away from damaged wires; never open or burn cells.",
+            "For each rule ask: \"What could happen if we did not follow it?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Safety check walk",
+          "mins": 10,
+          "need": "Paper and pencil",
+          "why": "Your child practises spotting danger at home, looking but not touching.",
+          "steps": [
+            "Walk round as 'safety inspectors'.",
+            "Check: any cracked or taped wires? Loose or burnt sockets? A phone charging near the sink? Too many plugs in one extension board?",
+            "Look outside for kites stuck on overhead wires. Never pull them down.",
+            "Your child writes what looks unsafe, and you, the adult, fix it."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What might happen if you touch a socket with wet hands?\"",
+          "why": "Your child learns that water lets electricity flow into the body, which can cause a bad shock, burns or death.",
+          "good": "\"I could get a very bad shock.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What might happen if you touch a broken cell?\"",
+          "why": "Your child learns that the chemicals inside can burn skin and hurt eyes.",
+          "good": "\"They could burn me.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why are the wires of our fan covered in plastic?\"",
+          "why": "Electricity flows through the metal but not through plastic, so the plastic protects us. This prepares your child for the conductor test.",
+          "good": "\"The plastic stops the electricity getting out.\""
+        }
+      ]
     },
     {
       "n": 6,
@@ -222,8 +510,61 @@
           "do": "Do the book's next step: your child shares the survey results and poster with the parent of any child who answered wrongly, so they can talk to them about safety. Do 'How am I doing?' on page 157: your child tells you how mains electricity can hurt you. Read the green box on page 158: 'You don't need to be scared of electricity, but electricity can hurt you. Does it help you to learn when you know about danger?' Tick the 'Look what I can do!' list on page 158."
         }
       ],
-      "need": ["Learner's Book pages 156–158", "an unplugged mains appliance", "a big sheet of paper and colours (red and green)", "paper for the survey table"],
-      "prep": [{"task": "Buy a simple circuit kit for the next days: 2 AA cells (1.5 V), 2 cell holders, 3 small torch bulbs (2.5 V or 3 V) with holders, and 6 wires with crocodile clips (electrical or hobby shop, or online)", "when": "1 week before"}]
+      "need": [
+        "Learner's Book pages 156–158",
+        "an unplugged mains appliance",
+        "a big sheet of paper and colours (red and green)",
+        "paper for the survey table"
+      ],
+      "prep": [
+        {
+          "task": "Buy a simple circuit kit for the next days: 2 AA cells (1.5 V), 2 cell holders, 3 small torch bulbs (2.5 V or 3 V) with holders, and 6 wires with crocodile clips (electrical or hobby shop, or online)",
+          "when": "1 week before"
+        }
+      ],
+      "pages": "Pages 156–158",
+      "book": "Writes safety rules, makes a poster and runs a safety survey.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child puts the safety rules into their own words and makes a poster for younger children."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child learns how to ask questions of other people and record answers in a table."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Do you think most children will know these safety rules? Why?\"",
+          "why": "Your child makes a prediction before the survey and later checks it against the real answers.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tell someone",
+          "mins": 5,
+          "why": "Your child practises sharing safety knowledge kindly with others.",
+          "steps": [
+            "Share the survey results and poster with the parent of any child who answered wrongly.",
+            "Ask your child to tell you how mains electricity can hurt you.",
+            "Read the green box on page 158: \"You don't need to be scared of electricity, but it can hurt you.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Does knowing about the danger make you feel more careful, or more scared?\"",
+          "why": "Your child thinks about how understanding a risk helps us manage it. Different people feel differently.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 7,
@@ -256,8 +597,63 @@
           "do": "Look at the two circuits under 'Some circuits don't work' on page 161 and ask question 1: 'Try to say why these two circuits won't work.' Look closely: in each one, only one wire goes from the cell to the lamp, so the path is not a complete loop; electricity has no way back to the cell. Then your child copies each broken circuit with the real kit to prove it: connect just one wire and see that the lamp stays off. Next, try a 'tricky' one: put both wires on the same end of the cell. Ask: 'Why doesn't this work?' (Both ends of the cell must be used, as page 160 says.)"
         }
       ],
-      "need": ["Learner's Book pages 159–161", "circuit kit: 1 AA cell, cell holder, lamp and lamp holder, 2 wires with crocodile clips"],
-      "prep": [{"task": "Test every lamp and cell in the kit so you know they work", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 159–161",
+        "circuit kit: 1 AA cell, cell holder, lamp and lamp holder, 2 wires with crocodile clips"
+      ],
+      "prep": [
+        {
+          "task": "Test every lamp and cell in the kit so you know they work",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 159–161",
+      "book": "Names the parts of a circuit, builds one, and finds why some circuits fail.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why are there wires inside a computer?\"",
+          "why": "Your child learns that wires carry electricity to every part, such as fans and lights.",
+          "good": "\"To carry electricity to each part.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Match the parts of a circuit",
+          "mins": 7,
+          "need": "A cell, cell holder, lamp holder, lamp and wires",
+          "why": "Your child learns the names of the real parts so they can build and talk about circuits.",
+          "steps": [
+            "Lay out the kit on the table.",
+            "Match each real part to the picture on page 160: cell, connection, cell holder, lamp holder, lamp, wire.",
+            "Say: \"A circuit is a path for electricity. Each cell has two connections and both are used.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child builds a complete circuit, traces the flow of electricity with a finger and sees what a gap does."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why won't these two circuits work?\"",
+          "when": "Look at the two broken circuits on page 161.",
+          "why": "Your child finds out that electricity needs a complete loop. With only one wire from the cell to the lamp, there is no way back.",
+          "good": "\"The path is not a full loop.\"",
+          "next": "Copy each broken circuit with the real kit and prove it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We cannot see electricity. How do we know it is there?\"",
+          "why": "Your child learns that we find out about things we cannot see by what they do: lamps light and fans move.",
+          "good": "\"Because the lamp lights up.\"",
+          "open": true
+        }
+      ]
     },
     {
       "n": 8,
@@ -284,8 +680,50 @@
           "do": "Ask: 'Did you guess that more lamps would make it brighter?' Many children do, and that's a good reason to test. Explain from e2's 'why' in simple words: 'The cell has only so much push. When the lamps are in one line, they share that push, so each gets less and glows less.' Ask: 'How could we make three lamps bright again?' (Add more cells; you will test that on Day 10.)"
         }
       ],
-      "need": ["Learner's Book pages 162–163", "circuit kit: 2 AA cells and 2 cell holders, 3 lamps and lamp holders, 6 wires with clips"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 162–163",
+        "circuit kit: 2 AA cells and 2 cell holders, 3 lamps and lamp holders, 6 wires with clips"
+      ],
+      "prep": [],
+      "pages": "Pages 162–163",
+      "book": "Tests a lamp with a cell and two wires, then adds more lamps and compares brightness.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Test that a lamp works",
+          "mins": 8,
+          "need": "A cell in a holder, two wires, lamps",
+          "why": "Your child learns to check a part by itself, and sees which parts of the lamp must be touched to complete the circuit.",
+          "steps": [
+            "Touch one wire clip to the metal tip at the bottom of the lamp.",
+            "Touch the other clip to the metal side of the lamp.",
+            "The other ends of the wires go to the cell holder.",
+            "Test every lamp in the kit."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child predicts and tests what happens to brightness when lamps are added one after another."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Did you guess that more lamps would be brighter? Why were you right or wrong?\"",
+          "why": "Your child learns that many first guesses are wrong, and that testing is how we find out. The cell has only so much push, and lamps in a line share it.",
+          "good": "\"The lamps share the push, so each gets less.\"",
+          "next": "Ask how to make three lamps bright again. The answer is more cells, which you test in Part 10."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is it a mistake when your guess is wrong?\"",
+          "why": "Your child sees that a wrong guess that you test teaches you something new. Scientists are often surprised.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 9,
@@ -312,8 +750,52 @@
           "do": "Ask the page 165 questions: 'Did you find materials that conducted electricity? Did you see a pattern in the results?' (All the metals lit the lamp: spoon, clip, foil, coin, key. Plastic, wood, rubber, paper, cloth and glass did not.) Read: copper is a good conductor of electricity, so we use it in electrical wires. If you have an old cut-off wire, an adult strips the end to show your child the shiny orange-brown copper strands inside the plastic. Ask: 'Why is the handle of a screwdriver for electricians made of plastic or rubber?' (They do not conduct, so they protect the electrician's hand.) If the pencil lead lit the lamp a little, tell them graphite is a surprise: it is not a metal, but it can conduct."
         }
       ],
-      "need": ["Learner's Book pages 163–165", "circuit kit: cell, cell holder, lamp and holder, 3 wires with clips", "materials to test: steel spoon, paper clip, foil, coin, key, plastic ruler, wooden pencil sharpened at both ends, rubber, paper, cloth, glass marble", "an old wire with plastic covering (optional, adult strips it)"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 163–165",
+        "circuit kit: cell, cell holder, lamp and holder, 3 wires with clips",
+        "materials to test: steel spoon, paper clip, foil, coin, key, plastic ruler, wooden pencil sharpened at both ends, rubber, paper, cloth, glass marble",
+        "an old wire with plastic covering (optional, adult strips it)"
+      ],
+      "prep": [],
+      "pages": "Pages 163–165",
+      "book": "Shows that metal conducts electricity and plastic does not.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would happen if mains wires had no plastic covering?\"",
+          "why": "Your child learns why the plastic matters: anyone touching the wire would get a shock, and wires touching could cause sparks and fires.",
+          "good": "\"We would get a shock.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child tests which materials let electricity through and finds the pattern: metals do, and plastic, wood, paper, rubber, cloth and glass do not."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Did you see a pattern in the results?\"",
+          "why": "Your child finds the pattern: all the metals lit the lamp and none of the non-metals did.",
+          "good": "\"All the metals worked.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is a wire made of copper with plastic around it?\"",
+          "why": "Your child links the result to real life: copper is a good conductor, and plastic keeps us safe.",
+          "good": "\"Copper lets electricity through, and the plastic keeps us safe.\"",
+          "next": "If you have an old cut wire, an adult strips the end to show the copper strands."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which would you use to make a handle for a pot, metal or plastic? Why?\"",
+          "why": "Your child applies what they know about materials to a real choice, and sees that no material is best for everything.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 10,
@@ -341,8 +823,42 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Learner's Book pages 165–166", "circuit kit: 2 cells and holders, lamps and holders, wires with clips", "printed or on-screen ws1"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 165–166",
+        "circuit kit: 2 cells and holders, lamps and holders, wires with clips",
+        "printed or on-screen ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 165–166",
+      "book": "Adds a second cell and explains why connections matter.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child predicts and tests what happens when a second cell is added, and what happens when it faces the wrong way."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why were the connections important?\"",
+          "why": "Your child learns that every connection must be metal touching metal. One loose clip, or a clip on plastic, makes a gap and stops the lamp.",
+          "good": "\"A gap means the circuit is not complete.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"You can't see electricity. Is it harder to learn about things you cannot see? Why?\"",
+          "why": "Your child thinks about how we learn about hidden things by looking at what they do.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "n": 11,
@@ -371,8 +887,44 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Learner's Book page 167", "drawing paper and colours", "circuit kit", "printed or on-screen ws2"],
-      "prep": []
+      "need": [
+        "Learner's Book page 167",
+        "drawing paper and colours",
+        "circuit kit",
+        "printed or on-screen ws2"
+      ],
+      "prep": [],
+      "pages": "Page 167 and whole chapter",
+      "book": "Invents a new electrical appliance.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a6",
+          "why": "Your child uses what they know about electricity to design something new, and explains how it works."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If two people invent something at the same time in different countries, who should get the credit? What evidence would you look for to decide who was first?\"",
+          "when": "Tell them the book says Edison invented the light bulb. Joseph Swan in England showed working bulbs in 1878–1879, and many earlier bulbs burned out quickly. Edison's team in 1879 made a carbon bulb that lasted longer, and built the power stations and wires to light whole streets.",
+          "why": "Your child sees that big inventions usually have many inventors, and that deciding who 'invented' something depends on what we count. People disagree about this.",
+          "open": true,
+          "next": "Do not give an answer. Let them argue for each side."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who made the wires, the bulbs and the poles that bring light to our homes?\"",
+          "why": "Your child thinks about all the workers and helpers behind an invention, who are not usually named in the story.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
     },
     {
       "n": 12,
@@ -399,8 +951,45 @@
           "do": "Your child becomes the teacher. Using the kit, the safety poster and the invention drawing, they explain to a family member: five ways we use electricity at home; the difference between mains electricity and cells; at least four safety rules and why; how to build a complete circuit and why a gap stops it working; which materials conduct electricity and why wires are copper with a plastic cover; and what happened when they added more lamps and more cells. The listener asks two 'why' questions. End by asking: 'What is the most important electricity rule for a little child?'"
         }
       ],
-      "need": ["Learner's Book pages 168–169", "circuit kit", "printed or on-screen ws3", "the safety poster and invention drawing"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 168–169",
+        "circuit kit",
+        "printed or on-screen ws3",
+        "the safety poster and invention drawing"
+      ],
+      "prep": [],
+      "pages": "Pages 168–169 and whole chapter",
+      "book": "Asks the book's progress questions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is it safe or dangerous to have a glass of water next to a laptop, or a damaged wire? Why?\"",
+          "why": "Your child checks they can spot unsafe electrical situations and say why.",
+          "good": "\"Dangerous. Water could spill on it. A damaged wire could shock us.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 13,
+          "need": "The circuit kit, safety poster and invention drawing",
+          "why": "Teaching someone else shows what your child really understands.",
+          "steps": [
+            "Your child explains five ways we use electricity at home.",
+            "They explain the difference between mains and cells.",
+            "They explain at least four safety rules and why.",
+            "They build a complete circuit and say why a gap stops it.",
+            "They explain which materials conduct and why wires are copper with plastic.",
+            "The listener asks two 'why' questions."
+          ]
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -410,20 +999,117 @@
       "title": "Using electricity safely and making circuits",
       "day": 10,
       "sections": [
-        ["A. Where we use electricity", [
-          {"t": "match", "p": "Match each appliance to what electricity does in it.", "pairs": [["tube light", "makes light"], ["electric iron", "heats things up"], ["fridge", "cools things down"], ["ceiling fan", "makes things move"], ["doorbell", "makes sound"]]},
-          {"t": "sort", "p": "Mains electricity or cells?", "items": ["TV remote", "washing machine", "torch", "fridge", "wrist watch", "mixer-grinder"], "cats": ["Mains (wire and plug)", "Cells"]}
-        ]],
-        ["B. Safety", [
-          {"t": "mcq", "p": "Who should plug in and unplug mains appliances?", "opts": ["only adults", "any child", "children with wet hands", "nobody ever"], "a": 0},
-          {"t": "mcq", "p": "Why must you never touch a switch with wet hands?", "opts": ["Mains electricity can move through water and give you a shock", "Water makes the switch rusty", "The light will be too bright", "It is only a rule for adults"], "a": 0},
-          {"t": "write", "p": "Write two more electricity safety rules.", "lines": 3}
-        ]],
-        ["C. Circuits", [
-          {"t": "fill", "p": "A lamp will only shine in a ____ circuit.", "a": ["complete"]},
-          {"t": "draw", "p": "Draw a circuit with a cell, two wires and a lamp in a lamp holder. Add arrows to show the electricity flowing around it."},
-          {"t": "sort", "p": "Does it conduct electricity?", "items": ["steel spoon", "plastic ruler", "foil", "rubber", "coin", "paper"], "cats": ["Conductor", "Does not conduct"]}
-        ]]
+        [
+          "A. Where we use electricity",
+          [
+            {
+              "t": "match",
+              "p": "Match each appliance to what electricity does in it.",
+              "pairs": [
+                [
+                  "tube light",
+                  "makes light"
+                ],
+                [
+                  "electric iron",
+                  "heats things up"
+                ],
+                [
+                  "fridge",
+                  "cools things down"
+                ],
+                [
+                  "ceiling fan",
+                  "makes things move"
+                ],
+                [
+                  "doorbell",
+                  "makes sound"
+                ]
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Mains electricity or cells?",
+              "items": [
+                "TV remote",
+                "washing machine",
+                "torch",
+                "fridge",
+                "wrist watch",
+                "mixer-grinder"
+              ],
+              "cats": [
+                "Mains (wire and plug)",
+                "Cells"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Safety",
+          [
+            {
+              "t": "mcq",
+              "p": "Who should plug in and unplug mains appliances?",
+              "opts": [
+                "only adults",
+                "any child",
+                "children with wet hands",
+                "nobody ever"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Why must you never touch a switch with wet hands?",
+              "opts": [
+                "Mains electricity can move through water and give you a shock",
+                "Water makes the switch rusty",
+                "The light will be too bright",
+                "It is only a rule for adults"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Write two more electricity safety rules.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Circuits",
+          [
+            {
+              "t": "fill",
+              "p": "A lamp will only shine in a ____ circuit.",
+              "a": [
+                "complete"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw a circuit with a cell, two wires and a lamp in a lamp holder. Add arrows to show the electricity flowing around it."
+            },
+            {
+              "t": "sort",
+              "p": "Does it conduct electricity?",
+              "items": [
+                "steel spoon",
+                "plastic ruler",
+                "foil",
+                "rubber",
+                "coin",
+                "paper"
+              ],
+              "cats": [
+                "Conductor",
+                "Does not conduct"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -432,20 +1118,104 @@
       "title": "Electricity in new places",
       "day": 11,
       "sections": [
-        ["A. New appliances", [
-          {"t": "mcq", "p": "A solar garden lamp has a small panel on top and lights up at night. Where does its electricity come from?", "opts": ["Sunlight charges its cell in the day", "A wire to the wall socket", "The Moon", "It does not use electricity"], "a": 0},
-          {"t": "write", "p": "An electric kettle has a wire and plug. Name one thing it does with electricity, and one safety rule for using it.", "lines": 3},
-          {"t": "match", "p": "Match each switch to how it moves.", "pairs": [["most wall light switches in India", "rocker"], ["a doorbell", "press"], ["many torches", "slide"]]}
-        ]],
-        ["B. Circuit puzzles", [
-          {"t": "mcq", "p": "Ananya joins both wires from the lamp to the + end of the cell. Will it light?", "opts": ["No, both ends of the cell must be used", "Yes, very brightly", "Yes, but dimly", "Only if she adds a switch"], "a": 0},
-          {"t": "table", "p": "Fill in what you noticed in the more-lamps test.", "cols": ["Number of lamps", "I predicted", "I noticed"], "rows": 3, "prefill": ["1", "2", "3"]},
-          {"t": "mcq", "p": "What happened when you added a second cell the same way round?", "opts": ["The lamp got brighter", "The lamp got dimmer", "Nothing changed", "The lamp went off"], "a": 0}
-        ]],
-        ["C. Conductors", [
-          {"t": "write", "p": "Electricians' pliers have metal jaws and plastic or rubber handles. Explain why each part is made of that material.", "lines": 3},
-          {"t": "fill", "p": "The metal inside most electrical wires is ____.", "a": ["copper"]}
-        ]]
+        [
+          "A. New appliances",
+          [
+            {
+              "t": "mcq",
+              "p": "A solar garden lamp has a small panel on top and lights up at night. Where does its electricity come from?",
+              "opts": [
+                "Sunlight charges its cell in the day",
+                "A wire to the wall socket",
+                "The Moon",
+                "It does not use electricity"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "An electric kettle has a wire and plug. Name one thing it does with electricity, and one safety rule for using it.",
+              "lines": 3
+            },
+            {
+              "t": "match",
+              "p": "Match each switch to how it moves.",
+              "pairs": [
+                [
+                  "most wall light switches in India",
+                  "rocker"
+                ],
+                [
+                  "a doorbell",
+                  "press"
+                ],
+                [
+                  "many torches",
+                  "slide"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Circuit puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "Ananya joins both wires from the lamp to the + end of the cell. Will it light?",
+              "opts": [
+                "No, both ends of the cell must be used",
+                "Yes, very brightly",
+                "Yes, but dimly",
+                "Only if she adds a switch"
+              ],
+              "a": 0
+            },
+            {
+              "t": "table",
+              "p": "Fill in what you noticed in the more-lamps test.",
+              "cols": [
+                "Number of lamps",
+                "I predicted",
+                "I noticed"
+              ],
+              "rows": 3,
+              "prefill": [
+                "1",
+                "2",
+                "3"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "What happened when you added a second cell the same way round?",
+              "opts": [
+                "The lamp got brighter",
+                "The lamp got dimmer",
+                "Nothing changed",
+                "The lamp went off"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "C. Conductors",
+          [
+            {
+              "t": "write",
+              "p": "Electricians' pliers have metal jaws and plastic or rubber handles. Explain why each part is made of that material.",
+              "lines": 3
+            },
+            {
+              "t": "fill",
+              "p": "The metal inside most electrical wires is ____.",
+              "a": [
+                "copper"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -454,18 +1224,57 @@
       "title": "Thinking harder about electricity",
       "day": 12,
       "sections": [
-        ["A. What if?", [
-          {"t": "write", "p": "What if wires were made of plastic all the way through? Would our fan work? Why?", "lines": 3},
-          {"t": "write", "p": "What if you added ten lamps in one line to a circuit with one cell? Predict what you would see and explain why.", "lines": 3}
-        ]],
-        ["B. Puzzles", [
-          {"t": "write", "p": "Your torch won't switch on. List four things you could check, one at a time, to find the problem. What is the fair way to test the cells?", "lines": 4},
-          {"t": "mcq", "p": "A switch works by:", "opts": ["making or breaking a gap in the circuit", "storing extra electricity", "making the wire longer", "changing the lamp's colour"], "a": 0}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Your book says Edison invented the light bulb. Joseph Swan made a working bulb at about the same time. Who do you think deserves the credit? Can more than one person deserve it? Give a reason.", "lines": 4},
-          {"t": "write", "p": "J.C. Bose did not try to patent (own) his inventions, because he wanted everyone to be able to use them. Other inventors patented theirs and became rich. What are the good and bad sides of each choice?", "lines": 4}
-        ]]
+        [
+          "A. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if wires were made of plastic all the way through? Would our fan work? Why?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if you added ten lamps in one line to a circuit with one cell? Predict what you would see and explain why.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Your torch won't switch on. List four things you could check, one at a time, to find the problem. What is the fair way to test the cells?",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "A switch works by:",
+              "opts": [
+                "making or breaking a gap in the circuit",
+                "storing extra electricity",
+                "making the wire longer",
+                "changing the lamp's colour"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Your book says Edison invented the light bulb. Joseph Swan made a working bulb at about the same time. Who do you think deserves the credit? Can more than one person deserve it? Give a reason.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "J.C. Bose did not try to patent (own) his inventions, because he wanted everyone to be able to use them. Other inventors patented theirs and became rich. What are the good and bad sides of each choice?",
+              "lines": 4
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -475,7 +1284,12 @@
       "title": "Make a complete circuit",
       "day": 7,
       "question": "What do we need to make a lamp light up, and what happens if there is a gap?",
-      "need": ["1 AA cell (1.5 V)", "a cell holder", "a small torch lamp (2.5 V) and lamp holder", "2 wires with crocodile clips"],
+      "need": [
+        "1 AA cell (1.5 V)",
+        "a cell holder",
+        "a small torch lamp (2.5 V) and lamp holder",
+        "2 wires with crocodile clips"
+      ],
       "steps": [
         "Put the cell into the cell holder the right way round.",
         "Screw the lamp gently into the lamp holder.",
@@ -496,7 +1310,12 @@
       "title": "Do more lamps mean brighter lamps?",
       "day": 8,
       "question": "What happens to the brightness of the lamps when we add more lamps in one loop?",
-      "need": ["2 AA cells in holders joined end to end", "3 lamps and lamp holders", "5 wires with crocodile clips", "a results table"],
+      "need": [
+        "2 AA cells in holders joined end to end",
+        "3 lamps and lamp holders",
+        "5 wires with crocodile clips",
+        "a results table"
+      ],
       "steps": [
         "Make a circuit with the two cells, wires and one lamp; note how bright it is.",
         "Predict what will happen when you add a second lamp in the loop.",
@@ -516,7 +1335,13 @@
       "title": "Which materials conduct electricity?",
       "day": 9,
       "question": "Which materials let electricity flow through them and light the lamp?",
-      "need": ["a cell and cell holder", "a lamp and lamp holder", "3 wires with crocodile clips", "test materials: steel spoon, paper clip, foil, coin, key, plastic ruler, wooden pencil sharpened at both ends, rubber, paper, cotton cloth, glass marble", "a results table"],
+      "need": [
+        "a cell and cell holder",
+        "a lamp and lamp holder",
+        "3 wires with crocodile clips",
+        "test materials: steel spoon, paper clip, foil, coin, key, plastic ruler, wooden pencil sharpened at both ends, rubber, paper, cotton cloth, glass marble",
+        "a results table"
+      ],
       "steps": [
         "Make a circuit with a cell, a lamp and three wires, leaving a gap between two clips.",
         "Touch the two clips together to check the lamp lights.",
@@ -536,7 +1361,11 @@
       "title": "Do more cells make lamps brighter?",
       "day": 10,
       "question": "What happens to a lamp when we add a second cell?",
-      "need": ["2 AA cells and 2 cell holders", "a lamp and lamp holder", "3 wires with crocodile clips"],
+      "need": [
+        "2 AA cells and 2 cell holders",
+        "a lamp and lamp holder",
+        "3 wires with crocodile clips"
+      ],
       "steps": [
         "Make a circuit with one cell, wires and one lamp; check it works and note its brightness.",
         "Predict what will happen if you add another cell.",
@@ -553,12 +1382,113 @@
     }
   ],
   "activities": [
-    {"id": "a1", "title": "Electricity in our house chart", "day": 1, "mins": 15, "need": ["a big sheet of paper", "pencils"], "steps": ["Make five columns: Light, Sound, Heat, Cool, Move.", "Walk round the house and find electrical appliances.", "Write or draw each appliance in the right column.", "Put appliances that do two things in two columns."], "outcome": "A chart of household appliances grouped by what electricity does in them."},
-    {"id": "a2", "title": "Which switch? table", "day": 3, "mins": 20, "need": ["6–8 cell-powered appliances", "paper for a table"], "steps": ["Copy the table: press switches, rocker switches, slide switches.", "Try the switch on each appliance.", "Write the appliance's name and draw its switch in the right column.", "Note appliances that have more than one kind of switch."], "outcome": "A table sorting the switches on cell-powered appliances into three groups."},
-    {"id": "a3", "title": "Finding out about electricity poster", "day": 4, "mins": 15, "need": ["books or internet", "a big sheet of paper", "colours"], "steps": ["Find answers to: What do we use electricity for? What were Edison's inventions? What were Faraday's discoveries?", "Make one box on the poster for each question.", "Write two or three facts in each box with a drawing.", "Add a note that other inventors also worked on light bulbs."], "outcome": "A poster about the uses of electricity and the work of Edison and Faraday."},
-    {"id": "a4", "title": "Mains means danger rules and safety poster", "day": 6, "mins": 17, "need": ["an unplugged mains appliance", "a big sheet of paper", "red and green colours"], "steps": ["Look at the appliance's wire and plug.", "Write four rules for younger children about mains appliances.", "Make a poster with a big title and a drawing for each rule.", "Use green ticks for safe actions and red crosses for dangerous ones."], "outcome": "A home-made list of rules and an electrical safety poster."},
-    {"id": "a5", "title": "Electrical safety survey", "day": 6, "mins": 13, "need": ["a survey table", "pencil", "at least five children to ask"], "steps": ["Copy the four questions from page 157 into a table with yes, no, don't know.", "Predict whether most children will know the answers.", "Ask at least five children and tally their answers.", "Look at the results: are all the children safe?", "Share the results with their parents."], "outcome": "A tally table showing how much other children know about electrical safety."},
-    {"id": "a6", "title": "Invent a new electrical appliance", "day": 11, "mins": 18, "need": ["drawing paper", "colours"], "steps": ["Choose an idea from page 167 or your own.", "Draw the appliance and label its parts.", "Write whether it uses cells or mains electricity.", "Show and name its switch.", "Write what it does and whether it is safe for children."], "outcome": "A labelled design for a new electrical appliance."}
+    {
+      "id": "a1",
+      "title": "Electricity in our house chart",
+      "day": 1,
+      "mins": 15,
+      "need": [
+        "a big sheet of paper",
+        "pencils"
+      ],
+      "steps": [
+        "Make five columns: Light, Sound, Heat, Cool, Move.",
+        "Walk round the house and find electrical appliances.",
+        "Write or draw each appliance in the right column.",
+        "Put appliances that do two things in two columns."
+      ],
+      "outcome": "A chart of household appliances grouped by what electricity does in them."
+    },
+    {
+      "id": "a2",
+      "title": "Which switch? table",
+      "day": 3,
+      "mins": 20,
+      "need": [
+        "6–8 cell-powered appliances",
+        "paper for a table"
+      ],
+      "steps": [
+        "Copy the table: press switches, rocker switches, slide switches.",
+        "Try the switch on each appliance.",
+        "Write the appliance's name and draw its switch in the right column.",
+        "Note appliances that have more than one kind of switch."
+      ],
+      "outcome": "A table sorting the switches on cell-powered appliances into three groups."
+    },
+    {
+      "id": "a3",
+      "title": "Finding out about electricity poster",
+      "day": 4,
+      "mins": 15,
+      "need": [
+        "books or internet",
+        "a big sheet of paper",
+        "colours"
+      ],
+      "steps": [
+        "Find answers to: What do we use electricity for? What were Edison's inventions? What were Faraday's discoveries?",
+        "Make one box on the poster for each question.",
+        "Write two or three facts in each box with a drawing.",
+        "Add a note that other inventors also worked on light bulbs."
+      ],
+      "outcome": "A poster about the uses of electricity and the work of Edison and Faraday."
+    },
+    {
+      "id": "a4",
+      "title": "Mains means danger rules and safety poster",
+      "day": 6,
+      "mins": 17,
+      "need": [
+        "an unplugged mains appliance",
+        "a big sheet of paper",
+        "red and green colours"
+      ],
+      "steps": [
+        "Look at the appliance's wire and plug.",
+        "Write four rules for younger children about mains appliances.",
+        "Make a poster with a big title and a drawing for each rule.",
+        "Use green ticks for safe actions and red crosses for dangerous ones."
+      ],
+      "outcome": "A home-made list of rules and an electrical safety poster."
+    },
+    {
+      "id": "a5",
+      "title": "Electrical safety survey",
+      "day": 6,
+      "mins": 13,
+      "need": [
+        "a survey table",
+        "pencil",
+        "at least five children to ask"
+      ],
+      "steps": [
+        "Copy the four questions from page 157 into a table with yes, no, don't know.",
+        "Predict whether most children will know the answers.",
+        "Ask at least five children and tally their answers.",
+        "Look at the results: are all the children safe?",
+        "Share the results with their parents."
+      ],
+      "outcome": "A tally table showing how much other children know about electrical safety."
+    },
+    {
+      "id": "a6",
+      "title": "Invent a new electrical appliance",
+      "day": 11,
+      "mins": 18,
+      "need": [
+        "drawing paper",
+        "colours"
+      ],
+      "steps": [
+        "Choose an idea from page 167 or your own.",
+        "Draw the appliance and label its parts.",
+        "Write whether it uses cells or mains electricity.",
+        "Show and name its switch.",
+        "Write what it does and whether it is safe for children."
+      ],
+      "outcome": "A labelled design for a new electrical appliance."
+    }
   ],
   "voices": [
     {
@@ -593,13 +1523,37 @@
     }
   ],
   "check": [
-    {"q": "Name an appliance that uses electricity to make light, one to make heat, and one to make things move.", "a": "For example: a tube light (light), an iron or geyser (heat), a fan or mixer (move)."},
-    {"q": "What is the difference between mains electricity and a cell?", "a": "Mains electricity is very powerful, made in a power station and comes through wires to sockets; a cell is a small, safe source of electricity used in things we carry, like torches and watches."},
-    {"q": "Give four electricity safety rules.", "a": "For example: only adults plug in mains appliances; never touch sockets; never touch electrical things with wet hands; keep away from damaged wires; keep water and dirt away; never open or burn cells."},
-    {"q": "What does a switch do in a circuit? Name two kinds of switch you could find at home.", "a": "A switch closes or opens the gap in a circuit. Closed, electricity flows and the bulb lights. Open, it stops. Kinds include press switches, rocker switches and slide switches."},
-    {"q": "What is a circuit, and why does a lamp go out if one wire is unclipped?", "a": "A complete path for electricity to flow around from the cell and back; unclipping a wire makes a gap, so the electricity cannot flow."},
-    {"q": "Which materials conducted electricity in our test?", "a": "The metals: steel spoon, paper clip, foil, coin, key. Plastic, wood, rubber, paper, cloth and glass did not."},
-    {"q": "Why are wires made of copper covered with plastic?", "a": "Copper is a good conductor so electricity flows through it; plastic does not conduct, so it keeps us safe."},
-    {"q": "What happened when you added more lamps, and when you added more cells?", "a": "More lamps in one line made each lamp dimmer; a second cell the same way round made the lamp brighter."}
+    {
+      "q": "Name an appliance that uses electricity to make light, one to make heat, and one to make things move.",
+      "a": "For example: a tube light (light), an iron or geyser (heat), a fan or mixer (move)."
+    },
+    {
+      "q": "What is the difference between mains electricity and a cell?",
+      "a": "Mains electricity is very powerful, made in a power station and comes through wires to sockets; a cell is a small, safe source of electricity used in things we carry, like torches and watches."
+    },
+    {
+      "q": "Give four electricity safety rules.",
+      "a": "For example: only adults plug in mains appliances; never touch sockets; never touch electrical things with wet hands; keep away from damaged wires; keep water and dirt away; never open or burn cells."
+    },
+    {
+      "q": "What does a switch do in a circuit? Name two kinds of switch you could find at home.",
+      "a": "A switch closes or opens the gap in a circuit. Closed, electricity flows and the bulb lights. Open, it stops. Kinds include press switches, rocker switches and slide switches."
+    },
+    {
+      "q": "What is a circuit, and why does a lamp go out if one wire is unclipped?",
+      "a": "A complete path for electricity to flow around from the cell and back; unclipping a wire makes a gap, so the electricity cannot flow."
+    },
+    {
+      "q": "Which materials conducted electricity in our test?",
+      "a": "The metals: steel spoon, paper clip, foil, coin, key. Plastic, wood, rubber, paper, cloth and glass did not."
+    },
+    {
+      "q": "Why are wires made of copper covered with plastic?",
+      "a": "Copper is a good conductor so electricity flows through it; plastic does not conduct, so it keeps us safe."
+    },
+    {
+      "q": "What happened when you added more lamps, and when you added more cells?",
+      "a": "More lamps in one line made each lamp dimmer; a second cell the same way round made the lamp brighter."
+    }
   ]
 }
