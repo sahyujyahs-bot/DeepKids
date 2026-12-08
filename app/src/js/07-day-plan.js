@@ -172,12 +172,12 @@ function dayJokes(n = 3) {
   D[today] = pick;
   return pick;
 }
-// a row of joke cards; the answer shows when tapped
-const jokeCards = (J) =>
-  `<div class="hs">${J.map(([q, a], i) => {
-    const k = today + "j" + i;
-    return `<button class="joke" data-act="joke" data-j="${k}"><span class="eyebrow">Joke ${i + 1}</span><span class="q">${esc(q)}</span>${ui.jokes[k] ? `<span class="a">${esc(a)}</span>` : `<span class="tap">Tap for the answer</span>`}</button>`;
-  }).join("")}</div>`;
+// a joke card; the answer shows when tapped
+const jokeCard = ([q, a], i) => {
+  const k = today + "j" + i;
+  return `<button class="joke" data-act="joke" data-j="${k}"><span class="eyebrow">Joke ${i + 1}</span><span class="q">${esc(q)}</span>${ui.jokes[k] ? `<span class="a">${esc(a)}</span>` : `<span class="tap">Tap for the answer</span>`}</button>`;
+};
+const jokeCards = (J) => `<div class="hs">${J.map(jokeCard).join("")}</div>`;
 const taskDone = (k, id) => !!(S.tasks[k] && S.tasks[k][id]);
 function chapterTasks(u) {
   const c = u.c;

@@ -24,6 +24,7 @@ function rsScore(p) {
     base = (id) => id.split(".").slice(0, 2).join(".");
   const ints = intSt().map((x) => x.t.toLowerCase());
   return (
+    ixPaperScore(p) +
     2 * ints.filter((w) => (p.title + " " + p.tags.join(" ")).toLowerCase().includes(w)).length +
     3 * p.tags.filter((t) => tags.has(t)).length +
     3 * p.topics.filter((t) => tops.has(t)).length +

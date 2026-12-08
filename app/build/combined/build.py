@@ -307,6 +307,8 @@ if os.path.exists(os.path.join(LIFE, 'tags.json')):
     for a in acts: a['links'] = [l for l in a['links'] if l['k'] in ok]
     data['life'] = {'tags': tags, 'acts': [a for a in acts if a['links']]}
     print('life:', len(data['life']['acts']), 'activities,', len(tags), 'tags')
+# Unschooling interests (app/content/interests.json): each interest's topics and words, to find units and papers for it
+data['interests'] = json.load(open(os.path.join(APP, 'content', 'interests.json')))
 data['combined'] = plan
 # the topic ladder for the Library's "By topic and level" view: strand > topic > level > its subtopic lessons
 # [id, name, on a board's syllabus], whether or not the unit is written yet

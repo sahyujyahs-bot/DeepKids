@@ -8305,6 +8305,91 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
     background-position: -30% 0;
   }
 }
+
+/* Today for Unschooling: a board of widgets in two columns, each a different height */
+.uwhi {
+  font-size: var(--fs-6);
+}
+.uwall {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  align-items: start;
+  margin-top: 12px;
+}
+.uwcol {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+.uw {
+  display: grid;
+  gap: 6px;
+  align-content: start;
+  width: 100%;
+  min-width: 0;
+  padding: 14px;
+  border-radius: var(--r-card);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  text-align: left;
+  overflow: hidden;
+  border: 0;
+}
+.uw b {
+  font: 700 var(--fs-5) / 1.2 var(--body);
+}
+.uw-unit {
+  padding: 0;
+  gap: 0;
+}
+.uw-unit img {
+  width: 100%;
+  object-fit: cover;
+}
+.uw-unit.shape0 img {
+  aspect-ratio: 4 / 3;
+}
+.uw-unit.shape1 img {
+  aspect-ratio: 1;
+}
+.uw-unit.shape2 img {
+  aspect-ratio: 4 / 5;
+}
+.uwb {
+  display: grid;
+  gap: 4px;
+  padding: 12px 14px 14px;
+}
+.uw-go {
+  background: color-mix(in srgb, var(--sun) 18%, var(--surface));
+}
+.uw-game {
+  background: color-mix(in srgb, var(--aqua) 14%, var(--surface));
+}
+.uw-joke {
+  padding: 0;
+  background: none;
+  box-shadow: none;
+}
+.uw-joke .joke {
+  width: 100%;
+}
+.uw-new {
+  background: color-mix(in srgb, var(--sky) 14%, var(--surface));
+}
+.uw-plan,
+.uw-more,
+.uw-int {
+  background: var(--sunk);
+  box-shadow: none;
+}
+.uw-paper {
+  padding: 0;
+}
+.uwchip {
+  gap: 4px;
+}
 </style>
 
 <header class="top"><div class="wrap">
@@ -10005,12 +10090,12 @@ function dayJokes(n = 3) {
   D[today] = pick;
   return pick;
 }
-// a row of joke cards; the answer shows when tapped
-const jokeCards = (J) =>
-  `<div class="hs">${J.map(([q, a], i) => {
-    const k = today + "j" + i;
-    return `<button class="joke" data-act="joke" data-j="${k}"><span class="eyebrow">Joke ${i + 1}</span><span class="q">${esc(q)}</span>${ui.jokes[k] ? `<span class="a">${esc(a)}</span>` : `<span class="tap">Tap for the answer</span>`}</button>`;
-  }).join("")}</div>`;
+// a joke card; the answer shows when tapped
+const jokeCard = ([q, a], i) => {
+  const k = today + "j" + i;
+  return `<button class="joke" data-act="joke" data-j="${k}"><span class="eyebrow">Joke ${i + 1}</span><span class="q">${esc(q)}</span>${ui.jokes[k] ? `<span class="a">${esc(a)}</span>` : `<span class="tap">Tap for the answer</span>`}</button>`;
+};
+const jokeCards = (J) => `<div class="hs">${J.map(jokeCard).join("")}</div>`;
 const taskDone = (k, id) => !!(S.tasks[k] && S.tasks[k][id]);
 function chapterTasks(u) {
   const c = u.c;
@@ -20203,6 +20288,7 @@ function rsScore(p) {
     base = (id) => id.split(".").slice(0, 2).join(".");
   const ints = intSt().map((x) => x.t.toLowerCase());
   return (
+    ixPaperScore(p) +
     2 * ints.filter((w) => (p.title + " " + p.tags.join(" ")).toLowerCase().includes(w)).length +
     3 * p.tags.filter((t) => tags.has(t)).length +
     3 * p.topics.filter((t) => tops.has(t)).length +
@@ -20565,6 +20651,198 @@ function wbOpen(x) {
   if (!d.open) d.showModal();
   wbPlay(0);
 }
+
+/* Today for Unschooling families: no calendar, a board of widgets. Jokes and games first, then the units that best
+   match what the child is curious about, what was started, a paper, one new idea outside their interests, and what the
+   plan would have held (refresher, projects, check-ins). interests.json says which topics and words each interest means. */
+const uxSt = () => (S.ux = S.ux || { skip: [] });
+const ixHas = (text, words) =>
+  words.some((w) => new RegExp("\\b" + w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).test(text.toLowerCase()));
+// the unit-id topic (the middle part of sci.<topic>.<subtopic>.L3) of a ladder topic by its name
+const ixSlugOf = (t) => t.levels[0]?.[1]?.[0]?.[0].split(".")[1];
+// what an interest means: from interests.json; a topic added later by its name; or just the words typed
+function ixMap(name) {
+  const m = DATA.interests?.[name];
+  if (m) return m;
+  const t = (DATA.ladder?.sci || []).find((x) => x.name.toLowerCase() === name.toLowerCase());
+  return t ? { t: [ixSlugOf(t)], w: [] } : { t: [], w: [name.toLowerCase()] };
+}
+const _ixUnits = {};
+// the units for an interest, the child's own level first, its own topics before looser matches
+function ixUnits(name) {
+  const lvl = S.levels?.sci || 3,
+    key = name + "|" + lvl;
+  if (_ixUnits[key]) return _ixUnits[key];
+  const m = ixMap(name),
+    L = (id) => +id.split(".L")[1],
+    life = new Set(
+      lifeGuess(name)
+        .links.map((l) => l.k.replace(/^unit\|/, ""))
+        .filter((id) => DATA.units?.[id]),
+    ),
+    rows = Object.entries(DATA.units || {})
+      .map(([id, u]) => {
+        const p = id.split("."),
+          own = (p[0] === "sci" && m.t.includes(p[1])) || m.s?.includes(p[0]),
+          tier = own ? 0 : life.has(id) || ixHas(u.title + " " + (u.subtopic || ""), m.w) ? 1 : 2;
+        return { id, tier, gap: Math.abs(L(id) - lvl), order: u.order };
+      })
+      .filter((r) => r.tier < 2)
+      .sort((a, b) => a.gap - b.gap || a.tier - b.tier || a.order - b.order);
+  return (_ixUnits[key] = rows.map((r) => r.id));
+}
+// a paper is nearer to an interest when its topics are the interest's topics, or its words match
+const ixPaperScore = (p) =>
+  intSt().reduce((n, x) => {
+    const m = ixMap(x.t);
+    return (
+      n +
+      3 * p.topics.filter((t) => m.t.includes(t.split(".")[1])).length +
+      (ixHas(p.title + " " + p.tags.join(" "), m.w) ? 2 : 0)
+    );
+  }, 0);
+const uwState = (id) => fxUnitSt("unit|" + id);
+// units to offer: one from each interest in turn, not yet begun; the first visit shows the closest, later days move along
+function uwPicks(n) {
+  const lists = intSt().map((x) => ({ name: x.t, ids: ixUnits(x.t).filter((id) => uwState(id) === "none") })),
+    out = [];
+  lists.forEach((l) => {
+    const k = ui.uxFirst ? 0 : (dayNo * 3) % Math.max(1, l.ids.length);
+    l.ids = [...l.ids.slice(k), ...l.ids.slice(0, k)];
+  });
+  for (let i = 0; out.length < n && lists.some((l) => l.ids[i]); i++)
+    lists.forEach((l) => {
+      const id = l.ids[i];
+      if (id && out.length < n && !out.some((o) => o.id === id)) out.push({ id, why: l.name });
+    });
+  return out;
+}
+const uwLvl = (id) => `Level ${id.split(".L")[1]}`;
+function uwUnit({ id, why }, i) {
+  const u = DATA.units[id],
+    gist = u.summary?.text || "";
+  return `<button class="uw uw-unit ${["shape0", "shape1", "shape2"][i % 3]}" data-act="fxopen" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt="" loading="lazy"><span class="uwb"><span class="eyebrow">${why ? "Because of " + esc(why) : esc(u.topic)}</span><b>${esc(u.title)}</b>${i % 2 ? `<span class="sm muted">${esc(gist.slice(0, 110))}${gist.length > 110 ? "…" : ""}</span>` : ""}<span class="xs muted">${uwLvl(id)} · ${esc(u.topic)}</span></span></button>`;
+}
+// started and not finished
+function uwGoing() {
+  return Object.keys(DATA.units || {})
+    .filter((id) => uwState(id) === "learning")
+    .sort((a, b) => uwTime(b) - uwTime(a))
+    .slice(0, 2)
+    .map((id) => {
+      const X = fxStates(id),
+        pct = Math.round((100 * X.filter((z) => z === "done").length) / Math.max(1, X.length));
+      return `<button class="uw uw-go" data-act="fxopen" data-u="${esc(id)}"><span class="eyebrow">Finish what you started</span><b>${esc(DATA.units[id].title)}</b><span class="fxbar"><i style="width:${pct}%"></i></span><span class="xs muted">${pct}% done · Continue</span></button>`;
+    });
+}
+const uwTime = (id) => Object.values(fxSt().time[id] || {}).reduce((a, b) => a + b, 0);
+// a game from one of the units that match: opens the unit
+function uwGame(picks) {
+  const u = picks.map((p) => DATA.units[p.id]).find((x) => x.games?.length),
+    g = u?.games[dayNo % u.games.length];
+  return g
+    ? `<button class="uw uw-game" data-act="fxopen" data-u="${esc(u.id)}"><span class="eyebrow">Game${g.mins ? " · " + g.mins + " min" : ""}</span><b>${esc(g.t)}</b><span class="xs muted">${g.pl ? esc(g.pl) + " · " : ""}from ${esc(u.title)}</span></button>`
+    : "";
+}
+// one idea outside what they chose; if they take to it, it becomes an interest
+function uwNew() {
+  const own = new Set(intSt().flatMap((x) => ixMap(x.t).t)),
+    skip = uxSt().skip,
+    lvl = S.levels?.sci || 3,
+    T = (DATA.ladder?.sci || []).filter((t) => {
+      const s = ixSlugOf(t);
+      return (
+        s && !own.has(s) && !skip.includes(s) && Object.keys(DATA.units).some((id) => id.startsWith("sci." + s + "."))
+      );
+    });
+  if (!T.length) return "";
+  const t = T[(dayNo * 7) % T.length],
+    slug = ixSlugOf(t),
+    id = Object.keys(DATA.units)
+      .filter((x) => x.startsWith("sci." + slug + ".") && uwState(x) === "none")
+      .sort((a, b) => Math.abs(+a.split(".L")[1] - lvl) - Math.abs(+b.split(".L")[1] - lvl))[0];
+  if (!id) return "";
+  const u = DATA.units[id];
+  return `<div class="uw uw-new"><span class="eyebrow">✨ Something new</span><b>${esc(u.title)}</b><span class="sm">${esc((u.summary?.text || "").slice(0, 120))}…</span><span class="xs muted">Outside what ${esc(S.child || "your child")} picked. If it clicks, ${esc(t.name)} joins their interests.</span><span class="row nowrap"><button class="btn sm" data-act="uwtry" data-u="${esc(id)}" data-t="${esc(t.name)}">Try it</button><button class="btn soft sm" data-act="uwskip" data-t="${esc(slug)}">Not now</button></span></div>`;
+}
+// a new idea they spent time on, or finished, becomes an interest
+function uwBite() {
+  const tr = uxSt().trial;
+  if (!tr || (uwTime(tr.id) < 180 && rank[uwState(tr.id)] < 2)) return;
+  uxSt().trial = null;
+  addInterest(tr.name);
+  save();
+  toast(`${tr.name} is now one of ${S.child || "their"} interests. More like it are on the way.`, 5000);
+}
+// what the plan would have held that is not a lesson: refresher, a paper, projects, check-ins, notes
+function uwPlan() {
+  return dayPlan(today)
+    .filter((i) => ["refresh", "paper", "finish", "project", "exps", "mynote"].includes(i.kind) && !i.done)
+    .map((it) => {
+      const [act, label] = itemAction(it, `data-id="${it.id}" data-date="${today}"`);
+      return it.kind === "paper" && it.p
+        ? `<div class="uw uw-paper">${rsCard(it.p)}</div>`
+        : `<button class="uw uw-plan" ${act}><span class="eyebrow">${esc(DAYLABEL[it.kind] || "Today")}</span><b>${esc(it.title)}</b><span class="xs muted">${esc(label)}</span></button>`;
+    });
+}
+const DAYLABEL = {
+  refresh: "Refresher",
+  finish: "Finish",
+  project: "Project",
+  exps: "Check-ins",
+  mynote: "Your notes",
+};
+function uwInterests() {
+  return `<div class="uw uw-int"><span class="eyebrow">What ${esc(S.child || "they")} is curious about</span><span class="row chips">${intSt()
+    .map(
+      (x) =>
+        `<span class="chip uwchip">${esc(x.t)}<button class="plain" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">×</button></span>`,
+    )
+    .join(
+      "",
+    )}</span><span class="row nowrap"><input class="inp" id="uwAdd" maxlength="40" placeholder="Add one, like volcanoes"><button class="btn soft sm" data-act="uwadd">Add</button></span></div>`;
+}
+function unschoolToday() {
+  ui.uxFirst = ui.uxFirst ?? !uxSt().seen;
+  uwBite();
+  const picks = uwPicks(ui.uxFirst ? 6 : 4),
+    W = [
+      ...dayJokes(2).map((j, i) => `<div class="uw uw-joke">${jokeCard(j, i)}</div>`),
+      uwGame(picks),
+      ...uwGoing(),
+      ...picks.map((p, i) => uwUnit(p, i)),
+      ...uwPlan(),
+      uwNew(),
+      uwInterests(),
+      `<button class="uw uw-more" data-act="moresheet">${icon("grid")}<b>More for today</b><span class="xs muted">quiz, photos, your reading</span></button>`,
+    ].filter(Boolean);
+  uxSt().seen = 1;
+  save();
+  return `${lessonLinkCard()}${findBar()}${
+    ui.uxFirst
+      ? `<section class="sec"><h2 class="uwhi">The best matches for ${esc(S.child || "your child")}'s interests</h2><p class="sm muted">Start anywhere. Tomorrow brings something different.</p></section>`
+      : ""
+  }<div class="uwall">${[0, 1].map((c) => `<div class="uwcol">${W.filter((_, i) => i % 2 === c).join("")}</div>`).join("")}</div>`;
+}
+Object.assign(ACT, {
+  uwtry(b) {
+    uxSt().trial = { id: b.dataset.u, name: b.dataset.t };
+    save();
+    fxOpen(b.dataset.u);
+  },
+  uwskip(b) {
+    uxSt().skip.push(b.dataset.t);
+    sfx("flip");
+    commit();
+  },
+  uwadd() {
+    const v = (document.getElementById("uwAdd")?.value || "").trim().slice(0, 40);
+    if (!v) return;
+    addInterest(v);
+    sfx("ok");
+    commit();
+  },
+});
 
 /* Today */
 const OURS = (i) => !["event", "todo", "prep", "plan"].includes(i.kind);
@@ -21272,16 +21550,21 @@ function viewToday() {
     ...(S.child ? [esc(S.child) + "'s day"] : []),
     ...(S.setup ? [esc(trackName())] : []),
     shortDate(other),
-    shown.length
-      ? other > today
-        ? `${shown.length} planned`
-        : `${shownDone} of ${shown.length} done`
-      : "nothing planned",
+    ...(S.unschool
+      ? []
+      : [
+          shown.length
+            ? other > today
+              ? `${shown.length} planned`
+              : `${shownDone} of ${shown.length} done`
+            : "nothing planned",
+        ]),
   ]);
   if (S.setup && !S.parent?.saved && !S.parent?.name)
     h += `<button class="nudge" data-act="parent">${youBlob("", "happy", 'width="36" height="36"')}<span>${pname() ? "Set your wake-up and prep times" : "Tell us your name and wake-up time"}</span>${icon("next")}</button>`;
   if (paceNudgeDue())
     h += `<button class="nudge" data-act="pacenudge">${youBlob("", "happy", 'width="36" height="36"')}<span>Your plan uses the standard settings. Choose your days, hours and classes</span>${icon("next")}</button>`;
+  if (S.unschool) return h + unschoolToday();
   if (ui.tday && ui.tday !== today) return h + otherDay(ui.tday);
   h += lessonLinkCard() + findBar() + readyCard();
   // the first-week guide on top, then what to do next, then the day as a list; the week's numbers sit below it
@@ -26465,7 +26748,7 @@ function loginView() {
   try {
     known = JSON.parse(lsGet("dk-known") || "[]");
   } catch (e) {}
-  const intro = `<div class="fxintro" id="fxintro">${DATA.welcome.map(([img, t, p, pts, tag], i) => `<div class="fxslide2"><img src="media/ui/${img}.jpg" alt=""${i ? ' loading="lazy"' : ""}><h2>${t}</h2><p>${p}</p><div class="fxpts">${pts.map(([b, x]) => `<div><b>${b}</b><span>${x}</span></div>`).join("")}</div>${tag ? `<span class="fxtag">${tag}</span>` : ""}</div>`).join("")}</div><div class="fxdots">${DATA.welcome.map((_, i) => `<i class="${i ? "" : "on"}"></i>`).join("")}</div>`;
+  const intro = `<div class="fxintro" id="fxintro">${DATA.welcome.map(([img, t, p, pts, tag]) => `<div class="fxslide2"><img src="media/ui/${img}.jpg" alt=""><h2>${t}</h2><p>${p}</p><div class="fxpts">${pts.map(([b, x]) => `<div><b>${b}</b><span>${x}</span></div>`).join("")}</div>${tag ? `<span class="fxtag">${tag}</span>` : ""}</div>`).join("")}</div><div class="fxdots">${DATA.welcome.map((_, i) => `<i class="${i ? "" : "on"}"></i>`).join("")}</div>`;
   return `<div class="ob">${intro}<div><span class="eyebrow">DeepKids Gurukul</span><h1 class="mt6">Log in</h1><p class="muted mt6">Testing mode, so no OTP yet. The same number always brings back the same family. You stay logged in until you log out.</p></div>
    ${known.length ? `<div class="col" style="gap:8px"><span class="eyebrow">Used on this phone</span>${known.map((k) => `<button class="menurow" data-act="loginas" data-a="${esc(k.acct)}">${youBlob("", "happy", 'width="40" height="40"')}<span><b>${esc(k.name || "Parent")}</b><br><span class="xs muted">+91 ${esc(String(k.acct).slice(2))}${k.child ? " · " + esc(k.child) + "'s family" : ""}</span></span>${icon("next")}</button>`).join("")}</div><span class="eyebrow">Or a different number</span>` : ""}
    <div class="field"><label for="lgPhone">Phone number</label><div class="row nowrap"><span class="chip cc">+91</span><input class="inp" id="lgPhone" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="16" placeholder="98765 43210"></div></div>

@@ -1,0 +1,761 @@
+{
+ "Animals": {
+  "t": [
+   "animals",
+   "animal-behaviour",
+   "habitats"
+  ],
+  "w": [
+   "animal"
+  ]
+ },
+ "Plants": {
+  "t": [
+   "plants",
+   "seeds-and-life-cycles"
+  ],
+  "w": [
+   "plant",
+   "flower",
+   "seed"
+  ]
+ },
+ "Evolution": {
+  "t": [
+   "evolution"
+  ],
+  "w": [
+   "evolution"
+  ]
+ },
+ "Prehistoric Life": {
+  "t": [],
+  "w": [
+   "dinosaur",
+   "fossil",
+   "prehistoric",
+   "extinct"
+  ]
+ },
+ "Genetics": {
+  "t": [
+   "genetics"
+  ],
+  "w": [
+   "gene",
+   "dna",
+   "inherit"
+  ]
+ },
+ "Microorganisms": {
+  "t": [
+   "microorganisms"
+  ],
+  "w": [
+   "germ",
+   "microb",
+   "bacteria"
+  ]
+ },
+ "Life": {
+  "t": [
+   "what-is-life",
+   "life-chemistry",
+   "classification"
+  ],
+  "w": [
+   "life"
+  ]
+ },
+ "Body": {
+  "t": [
+   "body",
+   "senses"
+  ],
+  "w": [
+   "body",
+   "heart",
+   "bone"
+  ]
+ },
+ "Health": {
+  "t": [
+   "health"
+  ],
+  "w": [
+   "health"
+  ]
+ },
+ "Living Well": {
+  "t": [
+   "health",
+   "me-and-others",
+   "basic-needs"
+  ],
+  "w": [
+   "sleep",
+   "wellbeing"
+  ]
+ },
+ "Food & Nutrition": {
+  "t": [
+   "food"
+  ],
+  "w": [
+   "food",
+   "nutrition"
+  ]
+ },
+ "Brain": {
+  "t": [
+   "mind"
+  ],
+  "w": [
+   "brain"
+  ]
+ },
+ "Mind": {
+  "t": [
+   "mind",
+   "me-and-others"
+  ],
+  "w": [
+   "mind",
+   "thinking",
+   "memory"
+  ]
+ },
+ "Consciousness": {
+  "t": [],
+  "w": [
+   "conscious",
+   "aware"
+  ]
+ },
+ "Atoms & Particles": {
+  "t": [
+   "the-very-small",
+   "states"
+  ],
+  "w": [
+   "atom",
+   "particle"
+  ]
+ },
+ "Quantum Physics": {
+  "t": [],
+  "w": [
+   "quantum"
+  ]
+ },
+ "Chemistry": {
+  "t": [
+   "chemistry",
+   "chemistry-detectives",
+   "changes",
+   "life-chemistry"
+  ],
+  "w": [
+   "chemi",
+   "reaction"
+  ]
+ },
+ "Material Science": {
+  "t": [
+   "materials",
+   "making-things"
+  ],
+  "w": [
+   "material"
+  ]
+ },
+ "Forces, Motion & Speed": {
+  "t": [
+   "forces",
+   "motion",
+   "gravity"
+  ],
+  "w": [
+   "force",
+   "speed",
+   "friction"
+  ]
+ },
+ "Light & Shadows": {
+  "t": [
+   "light"
+  ],
+  "w": [
+   "light",
+   "shadow",
+   "colour"
+  ]
+ },
+ "How Things Work": {
+  "t": [
+   "making-things",
+   "electricity",
+   "magnets",
+   "energy"
+  ],
+  "w": [
+   "machine",
+   "how things"
+  ]
+ },
+ "Inventions & Inventors": {
+  "t": [],
+  "w": [
+   "invent",
+   "inventor"
+  ]
+ },
+ "Space": {
+  "t": [
+   "sky",
+   "space-time",
+   "story-of-universe"
+  ],
+  "w": [
+   "space",
+   "planet",
+   "star"
+  ]
+ },
+ "Celestial Bodies": {
+  "t": [
+   "sky"
+  ],
+  "w": [
+   "moon",
+   "sun",
+   "planet",
+   "star",
+   "asteroid"
+  ]
+ },
+ "Earth Science": {
+  "t": [
+   "planet-earth",
+   "weather",
+   "water",
+   "air"
+  ],
+  "w": [
+   "rock",
+   "volcano",
+   "earthquake",
+   "ocean"
+  ]
+ },
+ "Geography": {
+  "t": [
+   "planet-earth",
+   "india"
+  ],
+  "w": [
+   "map",
+   "mountain",
+   "river",
+   "desert"
+  ]
+ },
+ "Sustainability": {
+  "t": [
+   "environment",
+   "waste",
+   "ecology"
+  ],
+  "w": [
+   "waste",
+   "recycl",
+   "climate"
+  ]
+ },
+ "Math": {
+  "s": [
+   "math"
+  ],
+  "t": [],
+  "w": [
+   "number",
+   "maths"
+  ]
+ },
+ "Geometry": {
+  "t": [
+   "patterns-symmetry"
+  ],
+  "w": [
+   "shape",
+   "geometry",
+   "symmetry"
+  ]
+ },
+ "Algebra": {
+  "t": [],
+  "w": [
+   "algebra",
+   "pattern"
+  ]
+ },
+ "Scientific Methods": {
+  "t": [
+   "how-we-know"
+  ],
+  "w": [
+   "experiment",
+   "scientific"
+  ]
+ },
+ "History of Civilizations": {
+  "t": [],
+  "w": [
+   "civili",
+   "ancient",
+   "empire",
+   "harappa"
+  ]
+ },
+ "Society & Rules": {
+  "t": [
+   "community",
+   "family"
+  ],
+  "w": [
+   "rule",
+   "law",
+   "society"
+  ]
+ },
+ "World Cultures": {
+  "t": [
+   "india",
+   "community"
+  ],
+  "w": [
+   "culture",
+   "festival"
+  ]
+ },
+ "Languages": {
+  "t": [],
+  "w": [
+   "language",
+   "alphabet",
+   "script"
+  ]
+ },
+ "Politics": {
+  "t": [],
+  "w": [
+   "government",
+   "vote",
+   "election"
+  ]
+ },
+ "Art": {
+  "t": [
+   "light"
+  ],
+  "w": [
+   "art",
+   "paint",
+   "colour",
+   "draw"
+  ],
+  "a": [
+   "art",
+   "draw",
+   "paint"
+  ],
+  "via": "science"
+ },
+ "Craft": {
+  "t": [
+   "materials",
+   "making-things"
+  ],
+  "w": [
+   "craft",
+   "paper"
+  ],
+  "a": [
+   "craft",
+   "clay",
+   "paper"
+  ],
+  "via": "science"
+ },
+ "Origami": {
+  "t": [
+   "patterns-symmetry"
+  ],
+  "w": [
+   "origami",
+   "fold"
+  ],
+  "a": [
+   "origami",
+   "fold"
+  ],
+  "via": "science"
+ },
+ "Stitching": {
+  "t": [
+   "materials"
+  ],
+  "w": [
+   "stitch",
+   "thread",
+   "fabric"
+  ],
+  "a": [
+   "stitch",
+   "sewing",
+   "knit",
+   "weav"
+  ],
+  "via": "science"
+ },
+ "Building Things": {
+  "t": [
+   "making-things",
+   "forces"
+  ],
+  "w": [
+   "build",
+   "bridge",
+   "structure"
+  ],
+  "a": [
+   "build",
+   "model"
+  ],
+  "via": "science"
+ },
+ "Building Hardware": {
+  "t": [
+   "electricity",
+   "making-things",
+   "magnets"
+  ],
+  "w": [
+   "circuit",
+   "motor"
+  ],
+  "a": [
+   "circuit",
+   "hardware"
+  ],
+  "via": "science"
+ },
+ "Animation": {
+  "t": [
+   "light"
+  ],
+  "w": [
+   "animation",
+   "motion"
+  ],
+  "a": [
+   "animat",
+   "cartoon"
+  ],
+  "via": "science"
+ },
+ "Coding": {
+  "t": [],
+  "w": [
+   "code",
+   "coding",
+   "computer",
+   "algorithm"
+  ],
+  "a": [
+   "cod"
+  ],
+  "via": "science"
+ },
+ "Photography": {
+  "t": [
+   "light"
+  ],
+  "w": [
+   "camera",
+   "photo"
+  ],
+  "a": [
+   "photograph"
+  ],
+  "via": "science"
+ },
+ "Music": {
+  "t": [
+   "sound"
+  ],
+  "w": [
+   "music",
+   "sound",
+   "instrument"
+  ],
+  "a": [
+   "music",
+   "sing",
+   "song",
+   "bhajan"
+  ],
+  "via": "science"
+ },
+ "Dance": {
+  "t": [
+   "body",
+   "motion"
+  ],
+  "w": [
+   "dance",
+   "rhythm"
+  ],
+  "a": [
+   "dance"
+  ],
+  "via": "science"
+ },
+ "Drama & Theatre": {
+  "t": [],
+  "w": [
+   "drama",
+   "theatre",
+   "puppet"
+  ],
+  "a": [
+   "drama",
+   "puppet",
+   "theatre"
+  ],
+  "via": "science"
+ },
+ "Magic Tricks": {
+  "t": [
+   "senses",
+   "light"
+  ],
+  "w": [
+   "illusion",
+   "magic",
+   "trick"
+  ],
+  "a": [
+   "magic",
+   "illusion"
+  ],
+  "via": "science"
+ },
+ "Chess": {
+  "t": [
+   "order-chaos"
+  ],
+  "w": [
+   "chess",
+   "strategy"
+  ],
+  "a": [
+   "chess",
+   "board game"
+  ],
+  "via": "science"
+ },
+ "Puzzles": {
+  "t": [
+   "patterns-symmetry",
+   "order-chaos"
+  ],
+  "w": [
+   "puzzle",
+   "pattern"
+  ],
+  "a": [
+   "puzzle",
+   "tangram"
+  ],
+  "via": "science"
+ },
+ "Trivia": {
+  "t": [],
+  "w": [
+   "quiz",
+   "trivia"
+  ],
+  "a": [
+   "quiz"
+  ],
+  "via": "science"
+ },
+ "Debates": {
+  "t": [
+   "what-is-real",
+   "how-we-know"
+  ],
+  "w": [
+   "debate",
+   "argue"
+  ],
+  "a": [
+   "debate"
+  ],
+  "via": "science"
+ },
+ "Sports & Movement": {
+  "t": [
+   "body",
+   "forces",
+   "motion"
+  ],
+  "w": [
+   "sport",
+   "run",
+   "jump",
+   "ball"
+  ],
+  "a": [
+   "sport",
+   "cricket",
+   "football",
+   "game"
+  ],
+  "via": "science"
+ },
+ "Yoga & Martial Arts": {
+  "t": [
+   "body",
+   "health",
+   "mind"
+  ],
+  "w": [
+   "yoga",
+   "breath"
+  ],
+  "a": [
+   "yoga",
+   "martial"
+  ],
+  "via": "science"
+ },
+ "Cooking": {
+  "t": [
+   "food",
+   "changes",
+   "states"
+  ],
+  "w": [
+   "cook",
+   "bake",
+   "kitchen"
+  ],
+  "a": [
+   "cook",
+   "bake",
+   "kitchen"
+  ],
+  "via": "science"
+ },
+ "Farming": {
+  "t": [
+   "plants",
+   "seeds-and-life-cycles",
+   "food"
+  ],
+  "w": [
+   "farm",
+   "crop",
+   "soil"
+  ],
+  "a": [
+   "farm"
+  ],
+  "via": "science"
+ },
+ "Gardening": {
+  "t": [
+   "plants",
+   "seeds-and-life-cycles",
+   "habitats"
+  ],
+  "w": [
+   "garden",
+   "seed",
+   "soil"
+  ],
+  "a": [
+   "garden"
+  ],
+  "via": "science"
+ },
+ "Pets": {
+  "t": [
+   "animals",
+   "animal-behaviour"
+  ],
+  "w": [
+   "pet",
+   "dog",
+   "cat"
+  ],
+  "a": [
+   "pet"
+  ],
+  "via": "science"
+ },
+ "Why Questions": {
+  "t": [
+   "how-we-know",
+   "basic-needs",
+   "day-night-seasons"
+  ],
+  "w": [
+   "why"
+  ]
+ },
+ "Mysteries in Science": {
+  "t": [
+   "what-is-real",
+   "nothing-and-forever",
+   "the-very-small",
+   "story-of-universe",
+   "order-chaos",
+   "space-time",
+   "frontiers"
+  ],
+  "w": [
+   "mystery",
+   "unknown"
+  ]
+ },
+ "Comics": {
+  "t": [],
+  "w": [
+   "comic",
+   "cartoon"
+  ]
+ },
+ "Fiction": {
+  "t": [],
+  "w": [
+   "story",
+   "fiction"
+  ]
+ },
+ "Sci Fi": {
+  "t": [
+   "space-time",
+   "story-of-universe"
+  ],
+  "w": [
+   "sci-fi",
+   "robot",
+   "alien",
+   "time travel"
+  ],
+  "via": "science"
+ }
+}
