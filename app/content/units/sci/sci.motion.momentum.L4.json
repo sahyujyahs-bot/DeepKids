@@ -1274,7 +1274,8 @@
    "materials": [
     {
      "item": "6 round balloons of the same kind",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-balloons"
     },
     {
      "item": "a drinking straw, cut to about 8 centimetres",
@@ -1298,7 +1299,8 @@
     },
     {
      "item": "a tape measure or a ruler, and a marker for the start",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     }
    ],
    "safety": "Pieces of burst balloon are a choking hazard for young children. Keep balloons away from children under eight, and pick up every piece at once.",
@@ -1575,7 +1577,8 @@
     },
     {
      "item": "a ruler or tape measure",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     }
    ],
    "safety": "Marbles are small parts. Keep them away from children under five.",
@@ -1655,7 +1658,8 @@
    "materials": [
     {
      "item": "a small rubber ball or bouncy ball",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ball"
     },
     {
      "item": "a ball of atta dough or modelling clay of about the same size and mass",
@@ -1756,7 +1760,8 @@
     },
     {
      "item": "a ruler or a tape measure",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     }
    ],
    "schedule": [
@@ -1849,7 +1854,8 @@
     },
     {
      "item": "sheets of paper, thin cardboard and drinking straws",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-straws"
     },
     {
      "item": "sticky tape and scissors",
@@ -1857,7 +1863,8 @@
     },
     {
      "item": "a ruler or a tape measure",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     }
    ],
    "safety": "A grown-up cuts any thick cardboard and helps with scissors.",
@@ -1957,7 +1964,10 @@
     "Write down every try, and measure each distance."
    ],
    "materials": [
-    "a toy car or a small cardboard box with round pencils or bottle caps as wheels",
+    {
+     "item": "a toy car or a small cardboard box with round pencils or bottle caps as wheels",
+     "buy": "b-car"
+    },
     "balloons, straws and sticky tape",
     "coins, small bags of rice or small stones, in a small cloth bag",
     "rubber bands and a ruler",

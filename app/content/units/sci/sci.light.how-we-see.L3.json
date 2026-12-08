@@ -1692,7 +1692,8 @@
    "materials": [
     {
      "item": "any mirror you can stand close to, such as a hand mirror or the bathroom mirror",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-hand-mirror"
     },
     {
      "item": "a pupil card you draw: a row of black circles 2, 3, 4, 5, 6, 7 and 8 mm across, on a strip of paper",
@@ -2053,7 +2054,8 @@
    "materials": [
     {
      "item": "a white card or paper, about the size of a postcard",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-postcards-or-plain-cards"
     },
     {
      "item": "a black pen",
@@ -2061,7 +2063,8 @@
     },
     {
      "item": "a 30 cm ruler, or a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     }
    ],
    "schedule": [
@@ -2259,7 +2262,8 @@
     },
     {
      "item": "tracing paper or baking paper, or a sheet of thin white paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-butter-paper-or-tracing-pape"
     },
     {
      "item": "a pin or a sharp pencil, used by a grown-up",
@@ -2516,7 +2520,8 @@
     },
     {
      "item": "tracing paper or baking paper, or a sheet of thin white paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-butter-paper-or-tracing-pape"
     },
     {
      "item": "a strip of stiff card, about 4 cm by 20 cm, for the iris slider, and two thin strips of card for its track",
@@ -2632,7 +2637,10 @@
    ],
    "materials": [
     "a reading card: a sheet with 6 lines of writing, each line smaller than the one above",
-    "white chart paper or a white bedsheet",
+    {
+     "item": "white chart paper or a white bedsheet",
+     "buy": "b-chart-paper-or-card--a-few-s"
+    },
     "aluminium foil",
     "a steel plate",
     "cardboard, tape and books to prop things up"

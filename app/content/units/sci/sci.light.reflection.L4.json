@@ -1018,7 +1018,8 @@
     },
     {
      "item": "modelling clay or a stack of books to hold each square upright, and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-modelling-clay-or-plasticine"
     },
     {
      "item": "a room that can be made very dark, such as one with curtains closed in the evening",
@@ -1195,7 +1196,8 @@
    "materials": [
     {
      "item": "4 strips of black chart paper, each 10 centimetres long and 4 centimetres wide, cut from the same sheet",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-chartpaper"
     },
     {
      "item": "a white candle stub or wax crayon, unlit, about 5 centimetres long",
@@ -1344,11 +1346,13 @@
     },
     {
      "item": "reflective tape or a reflective strip, such as from a school bag, a bicycle reflector (about Rs 20 at a cycle shop) or a safety jacket",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-reflective"
     },
     {
      "item": "modelling clay to hold the mirrors upright, and a room that can be made very dark",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-modelling-clay-or-plasticine"
     }
    ],
    "safety": "A grown-up cuts the slit and tapes the edges of the mirrors. Never shine a torch into anyone's eyes.",
@@ -1552,7 +1556,8 @@
     },
     {
      "item": "2 sheets of bright coloured chart paper: red and green, or red and blue",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-chartpaper"
     },
     {
      "item": "a bright torch or phone torch, or a sunny window",
@@ -1859,7 +1864,8 @@
     },
     {
      "item": "2 flat mirrors, each about 7 centimetres wide and 7 centimetres tall: pocket mirrors, or pieces cut by a local glass shop with the edges smoothed (about Rs 20 to 40 each), with the edges taped",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-mirror"
     },
     {
      "item": "2 strips of thin card, each 7 centimetres wide and 24 centimetres long, to fold into triangle wedges",

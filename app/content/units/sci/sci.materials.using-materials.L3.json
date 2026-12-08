@@ -2730,7 +2730,8 @@
     },
     {
      "item": "clean sand, enough to fill the gap (sold at a plant nursery). Without sand, pack the gap tightly with an old wet towel.",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clean-sand"
     },
     {
      "item": "a wet cotton cloth to cover the top",
@@ -2873,8 +2874,14 @@
    "materials": [
     "two identical steel tumblers",
     "hot water, poured by a grown-up",
-    "a thermometer",
-    "home materials such as an old sock, a woollen scarf, newspaper, foil, bubble wrap, cotton wool, a cloth, rubber bands"
+    {
+     "item": "a thermometer",
+     "buy": "b-thermometer"
+    },
+    {
+     "item": "home materials such as an old sock, a woollen scarf, newspaper, foil, bubble wrap, cotton wool, a cloth, rubber bands",
+     "buy": "b-cotton-wool-materials"
+    }
    ],
    "general": [
     "Wrap the tumbler in a thick layer of wool or cloth, which traps air.",
@@ -2993,7 +3000,10 @@
    "materials": [
     "raw eggs (or hard-boiled eggs for practice)",
     "small cardboard boxes",
-    "home materials such as newspaper, cotton wool, sponge, rice, cloth, bubble wrap, rubber bands, an old sock"
+    {
+     "item": "home materials such as newspaper, cotton wool, sponge, rice, cloth, bubble wrap, rubber bands, an old sock",
+     "buy": "b-cotton-wool-materials"
+    }
    ],
    "general": [
     "Wrap the egg in soft, squashy material, like sponge or cotton wool. It squashes slowly and softens the bump.",

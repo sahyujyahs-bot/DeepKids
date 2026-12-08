@@ -1474,7 +1474,8 @@
     },
     {
      "item": "clear sticky tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a hand lens, or a phone camera with zoom",
@@ -1625,7 +1626,8 @@
    "materials": [
     {
      "item": "2 spoons of fine flour or cornflour mixed with half a spoon of turmeric",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-flour"
     },
     {
      "item": "a flat plate",
@@ -1645,7 +1647,8 @@
     },
     {
      "item": "clear sticky tape for nine small strips",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a sheet of white paper to stick the strips on",
@@ -1847,7 +1850,8 @@
     },
     {
      "item": "a notebook and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tally"
     },
     {
      "item": "a watch or phone timer",
@@ -1921,7 +1925,8 @@
    "materials": [
     {
      "item": "at least 6 metres of thread or string",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-thread"
     },
     {
      "item": "a chickpea or a bead about 1 centimetre across",
@@ -2005,15 +2010,18 @@
    "materials": [
     {
      "item": "a notebook",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tally"
     },
     {
      "item": "clear sticky tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a hand lens",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lens"
     },
     {
      "item": "a grown-up for cutting",
@@ -2140,8 +2148,14 @@
    ],
    "materials": [
     "a plate of model pollen made of flour and turmeric",
-    "clear sticky tape for model stigmas",
-    "a soft paintbrush, a cotton bud, a feather, a pipe cleaner or a scrap of cloth",
+    {
+     "item": "clear sticky tape for model stigmas",
+     "buy": "b-tape"
+    },
+    {
+     "item": "a soft paintbrush, a cotton bud, a feather, a pipe cleaner or a scrap of cloth",
+     "buy": "b-brush"
+    },
     "a pencil and a paper to score the results",
     "a hand lens"
    ],
@@ -2236,7 +2250,10 @@
     "a tea strainer and a spoon",
     "model pollen made of flour and turmeric",
     "pieces of dark card or dark paper",
-    "sticky tape, cotton wool, wool threads, a flat piece of card",
+    {
+     "item": "sticky tape, cotton wool, wool threads, a flat piece of card",
+     "buy": "b-tape"
+    },
     "newspaper to catch the mess"
    ],
    "setup": [

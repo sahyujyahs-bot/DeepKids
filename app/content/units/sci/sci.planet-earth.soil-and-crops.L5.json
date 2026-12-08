@@ -1495,11 +1495,13 @@
     },
     {
      "item": "2 clear plastic cups or the cut bottoms of bottles",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-cups"
     },
     {
      "item": "a handful of dry leaves or coconut fibre",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cover"
     },
     {
      "item": "3 or 4 thin books for the slope",
@@ -1515,7 +1517,8 @@
     },
     {
      "item": "a ruler with millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-craft"
     },
     {
      "item": "a large tray or a bathroom floor to work on",
@@ -1862,7 +1865,8 @@
     },
     {
      "item": "a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "4 sheets of paper to use as group labels",
@@ -1941,11 +1945,13 @@
    "materials": [
     {
      "item": "a large sheet of paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "coloured pencils",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "a plate to draw a circle around",
@@ -2036,11 +2042,13 @@
    "materials": [
     {
      "item": "a sheet of paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "coloured pencils",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     }
    ],
    "schedule": [
@@ -2133,15 +2141,18 @@
     },
     {
      "item": "a tablespoon of methi seeds (fenugreek) or mustard seeds from the kitchen",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-seeds"
     },
     {
      "item": "a spray bottle or a small cup for watering",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-spray"
     },
     {
      "item": "a ruler with millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-craft"
     },
     {
      "item": "a small bottle for the rain, with five holes in its cap",

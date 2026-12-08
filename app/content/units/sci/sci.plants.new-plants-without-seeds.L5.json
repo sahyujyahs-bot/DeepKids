@@ -1403,11 +1403,13 @@
    "materials": [
     {
      "item": "a fresh green bunch of mint from a vegetable seller, with at least 12 stems",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-mint"
     },
     {
      "item": "2 clear plastic cups",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-cups"
     },
     {
      "item": "water",
@@ -1621,7 +1623,8 @@
    "materials": [
     {
      "item": "a potato",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-sprouters"
     },
     {
      "item": "a finger of ginger with a small bud at the tip",
@@ -1629,7 +1632,8 @@
     },
     {
      "item": "an onion",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-sprouters"
     },
     {
      "item": "a garlic clove",
@@ -1641,11 +1645,13 @@
     },
     {
      "item": "a sweet potato, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-sprouters"
     },
     {
      "item": "saucers or small plastic cups",
-     "qty": 6
+     "qty": 6,
+     "buy": "b-cups"
     },
     {
      "item": "water and a clean cloth or kitchen towel",
@@ -1780,15 +1786,18 @@
    "materials": [
     {
      "item": "2 thick Bryophyllum leaves, from a neighbour, a roadside plant or a nursery, or 2 jade plant leaves",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-leaf"
     },
     {
      "item": "cocopeat or damp fine soil in a flat plastic box",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cocopeat"
     },
     {
      "item": "a clear lid or clear polythene bag",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-bag"
     },
     {
      "item": "a spray bottle or a spoon for water",
@@ -1881,7 +1890,8 @@
    "materials": [
     {
      "item": "a potato",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-sprouters"
     },
     {
      "item": "a finger of ginger",
@@ -1889,7 +1899,8 @@
     },
     {
      "item": "an onion",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-sprouters"
     },
     {
      "item": "a garlic bulb",
@@ -2051,11 +2062,13 @@
    "materials": [
     {
      "item": "4 pieces of money plant vine, each with 2 nodes and 1 or 2 leaves, from the same plant",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-moneyplant"
     },
     {
      "item": "4 clear plastic cups",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-cups"
     },
     {
      "item": "water",
@@ -2063,7 +2076,8 @@
     },
     {
      "item": "a ruler and string",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-rule"
     },
     {
      "item": "a notebook and a pencil",
@@ -2179,10 +2193,22 @@
     "Look at them on day 4, day 7 and day 10 and write down how many pieces have roots."
    ],
    "materials": [
-    "12 money plant pieces, each with one node and one leaf",
-    "clear plastic cups, a food box or a plastic bottle",
-    "cocopeat, fine soil or sand",
-    "water, paper and a clear polythene bag",
+    {
+     "item": "12 money plant pieces, each with one node and one leaf",
+     "buy": "b-moneyplant"
+    },
+    {
+     "item": "clear plastic cups, a food box or a plastic bottle",
+     "buy": "b-cups"
+    },
+    {
+     "item": "cocopeat, fine soil or sand",
+     "buy": "b-cocopeat"
+    },
+    {
+     "item": "water, paper and a clear polythene bag",
+     "buy": "b-bag"
+    },
     "a ruler and a notebook"
    ],
    "setup": [
@@ -2266,7 +2292,10 @@
    ],
    "materials": [
     "squared paper or a grid drawn by hand, with 25 squares",
-    "three coloured pencils",
+    {
+     "item": "three coloured pencils",
+     "buy": "b-paper"
+    },
     "25 small paper slips numbered 1 to 25 in a bowl",
     "a notebook and a pencil"
    ],

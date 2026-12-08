@@ -645,7 +645,8 @@
     },
     {
      "item": "a small hand mirror, or the mirror from a make-up compact",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-hand-mirror"
     },
     {
      "item": "a well-lit room",
@@ -1283,7 +1284,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a stapler or a thread to tie the pages",
@@ -1375,7 +1377,10 @@
     "Another person must be able to understand what number you wrote."
    ],
    "materials": [
-    "a postcard-sized piece of card or paper",
+    {
+     "item": "a postcard-sized piece of card or paper",
+     "buy": "b-postcards-or-plain-cards"
+    },
     "a pencil",
     "a timer on a phone"
    ],

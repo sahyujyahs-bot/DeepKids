@@ -1403,7 +1403,10 @@
     "sticky tape",
     "a steel tumbler, upside down, as the trunk",
     "a clothes peg",
-    "a ruler or a measuring tape"
+    {
+     "item": "a ruler or a measuring tape",
+     "buy": "b-a-measuring-tape-of-3-metres"
+    }
    ],
    "general": [
     "Roll the newspaper very tight, so the branch is stiffer.",

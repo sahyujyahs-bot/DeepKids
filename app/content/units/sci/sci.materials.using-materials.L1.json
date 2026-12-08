@@ -1110,7 +1110,10 @@
    ],
    "materials": [
     "a clean plastic bottle cap",
-    "ice-cream sticks or a pencil",
+    {
+     "item": "ice-cream sticks or a pencil",
+     "buy": "b-wooden-ice-cream-sticks--a-p"
+    },
     "kitchen foil",
     "card from an empty box",
     "sticky tape",

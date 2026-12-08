@@ -695,7 +695,8 @@
    "materials": [
     {
      "item": "a mirror",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-hand-mirror"
     },
     {
      "item": "a phone camera",

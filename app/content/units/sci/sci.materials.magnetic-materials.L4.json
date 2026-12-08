@@ -1802,7 +1802,8 @@
    "materials": [
     {
      "item": "an old rusty nail, bolt or iron tool, and a new clean nail",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-iron-nails-or-iron-filings"
     },
     {
      "item": "a magnet wrapped in a thin plastic bag",
@@ -1925,7 +1926,8 @@
     },
     {
      "item": "a few small sticky notes or pieces of tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-sticky-notes"
     },
     {
      "item": "a grown-up who agrees which things may be tested",
@@ -2043,7 +2045,10 @@
     "No piece may take more than three questions."
    ],
    "materials": [
-    "six metal pieces chosen by a helper: for example an iron nail, a steel spoon, an aluminium foil piece, a copper wire, a brass key and a stainless steel katori",
+    {
+     "item": "six metal pieces chosen by a helper: for example an iron nail, a steel spoon, an aluminium foil piece, a copper wire, a brass key and a stainless steel katori",
+     "buy": "b-iron-nails-or-iron-filings"
+    },
     "a magnet",
     "a hard floor or tile, to drop the pieces on",
     "a big sheet of paper and a pencil for the flowchart",

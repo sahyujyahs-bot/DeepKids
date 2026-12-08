@@ -492,7 +492,8 @@
     },
     {
      "item": "a medicine dropper, or a drinking straw",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-dropper"
     },
     {
      "item": "two sheets of white paper",
@@ -504,7 +505,8 @@
     },
     {
      "item": "a 30 cm ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a pencil",

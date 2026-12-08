@@ -938,7 +938,8 @@
     },
     {
      "item": "new clear zip bags (or four clean steel katoris, each covered with a plate)",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-bags"
     },
     {
      "item": "cotton buds from a new or closed pack",
@@ -954,7 +955,8 @@
     },
     {
      "item": "a magnifying glass, or the zoom on a phone camera, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lens"
     }
    ],
    "safety": "A grown-up boils and cuts the potato. Once the bags are sealed, never open them again, and never sniff them. A spot holds millions of microbes, and growing them makes far more than your skin ever carries. Anyone with asthma should not handle bags with fuzzy mould. At the end a grown-up puts the sealed bags in the dustbin and everyone washes hands with soap. Do not swab a cut, a rash, the inside of the nose or the mouth.",

@@ -1313,7 +1313,8 @@
    "materials": [
     {
      "item": "2 small LED torches or phone torches (LED, not a hot bulb)",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-small-torch-bulbs-or-leds-wi"
     },
     {
      "item": "red cellophane and green cellophane, each big enough to fold into two layers over a torch (gift wrap, or see-through sweet wrappers)",
@@ -1529,7 +1530,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "coloured pencils to record the colours",
@@ -1929,7 +1931,8 @@
     },
     {
      "item": "a cool white light: a tubelight or cool-white LED bulb, or the plain phone torch in a dark room",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-small-torch-bulbs-or-leds-wi"
     },
     {
      "item": "a notebook and a pencil",
@@ -2158,7 +2161,8 @@
     },
     {
      "item": "3 ice-cream sticks or straws to hold the puppets",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     },
     {
      "item": "2 torches, or 2 phone torches",

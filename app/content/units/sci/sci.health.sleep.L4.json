@@ -946,7 +946,8 @@
     },
     {
      "item": "a pencil and a rubber",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pencils"
     },
     {
      "item": "a ruler, to rule the table",
@@ -1249,7 +1250,8 @@
     },
     {
      "item": "a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pencils"
     },
     {
      "item": "three sheets of paper marked Sleep, Not sleep and Cannot tell yet",
@@ -1497,7 +1499,8 @@
     },
     {
      "item": "a torch",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-torch"
     },
     {
      "item": "paper and a pencil",
@@ -1563,7 +1566,8 @@
    "materials": [
     {
      "item": "paper, a pencil and coloured pencils",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pencils"
     },
     {
      "item": "a plate to trace a circle",
@@ -1681,9 +1685,15 @@
    ],
    "materials": [
     "a toy car that rolls freely",
-    "a strip of corrugated cardboard or thick paper about 60 centimetres long for the road",
+    {
+     "item": "a strip of corrugated cardboard or thick paper about 60 centimetres long for the road",
+     "buy": "b-box"
+    },
     "a hardback book and two more books for a ramp",
-    "paper tape or masking tape",
+    {
+     "item": "paper tape or masking tape",
+     "buy": "b-tape"
+    },
     "paper, a pencil and a ruler",
     "a grown-up with scissors"
    ],

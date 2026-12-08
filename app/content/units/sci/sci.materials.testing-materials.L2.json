@@ -750,7 +750,8 @@
    "materials": [
     {
      "item": "things from home: a hair band, a sock, a pyjama waistband, a balloon if you have one, a small ball of atta dough or clay, a strip of milk packet, a dry leaf, a sheet of paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-balloons--a-packet"
     },
     {
      "item": "three sheets of paper labelled 'Springs back', 'Stays stretched' and 'Does not stretch'",

@@ -1039,19 +1039,23 @@
    "materials": [
     {
      "item": "an iron nail about 8 to 10 centimetres long",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-nails"
     },
     {
      "item": "thin insulated wire, about 2 metres of plastic-coated or enamelled copper wire",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-wire"
     },
     {
      "item": "a fresh 1.5-volt AA or D cell",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cells"
     },
     {
      "item": "steel pins, stapler pins or small paper clips, about 30",
-     "qty": 30
+     "qty": 30,
+     "buy": "b-pins"
     },
     {
      "item": "sticky tape",
@@ -1063,7 +1067,8 @@
     },
     {
      "item": "a small piece of sandpaper, for a grown-up to bare the wire ends",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-sandpaper"
     },
     {
      "item": "a plate or lid to hold the pins",
@@ -1250,11 +1255,13 @@
     },
     {
      "item": "a fresh 1.5-volt AA or D cell",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cells"
     },
     {
      "item": "a small compass",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-compass"
     },
     {
      "item": "sticky tape",
@@ -1262,7 +1269,8 @@
     },
     {
      "item": "steel pins, about 10",
-     "qty": 10
+     "qty": 10,
+     "buy": "b-pins"
     }
    ],
    "safety": "If anyone is hurt, call 112 first. Use only a 1.5-volt AA or D cell. Touch the wire to the cell for about 5 seconds, then rest for 30 seconds. Let go if anything feels hot. Keep pins and cells away from children under five.",
@@ -1605,11 +1613,13 @@
    "materials": [
     {
      "item": "a steel sewing needle",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-needles"
     },
     {
      "item": "a bar magnet or another strong magnet (a fridge magnet is usually too weak)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-magnet"
     },
     {
      "item": "a bowl of water",
@@ -1621,11 +1631,13 @@
     },
     {
      "item": "stapler pins or small steel pins",
-     "qty": 10
+     "qty": 10,
+     "buy": "b-pins"
     },
     {
      "item": "a small compass",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-compass"
     }
    ],
    "safety": "A grown-up handles the needle, which has a sharp point. Count the needles before and after, and keep them away from children under five. Strong magnets can harm phones, watches and bank cards, so keep them apart.",
@@ -1718,7 +1730,8 @@
    "materials": [
     {
      "item": "a steel paper clip or a stapler pin",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pins"
     },
     {
      "item": "paper and a pencil",
@@ -1806,15 +1819,18 @@
    "materials": [
     {
      "item": "a small compass",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-compass"
     },
     {
      "item": "thin insulated wire about 1.5 metres long",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-wire"
     },
     {
      "item": "a fresh 1.5-volt AA or D cell",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cells"
     },
     {
      "item": "sticky tape",
@@ -1923,11 +1939,13 @@
    "materials": [
     {
      "item": "a bar magnet or a strong magnet",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-magnet"
     },
     {
      "item": "iron filings, or tiny bits of steel wool cut by a grown-up",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-filings"
     },
     {
      "item": "a sheet of thin paper",
@@ -2012,11 +2030,13 @@
    "materials": [
     {
      "item": "two steel sewing needles, one to stroke and one to leave plain",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-needles"
     },
     {
      "item": "a bar magnet or a strong magnet",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-magnet"
     },
     {
      "item": "an iron nail with a coil of 40 turns of wire, as in the Nail Magnet Test",
@@ -2024,15 +2044,18 @@
     },
     {
      "item": "a fresh 1.5-volt AA or D cell",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cells"
     },
     {
      "item": "stapler pins or small steel pins",
-     "qty": 10
+     "qty": 10,
+     "buy": "b-pins"
     },
     {
      "item": "a small compass",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-compass"
     },
     {
      "item": "a small lidded plastic box, such as a spice box",
@@ -2150,9 +2173,18 @@
     "The heap holds 10 steel pins or clips, 10 bits of foil, 10 plastic bits and 10 short bits of copper wire."
    ],
    "materials": [
-    "an iron nail or bolt",
-    "thin insulated wire about 2 metres long",
-    "one or two fresh 1.5-volt cells",
+    {
+     "item": "an iron nail or bolt",
+     "buy": "b-nails"
+    },
+    {
+     "item": "thin insulated wire about 2 metres long",
+     "buy": "b-wire"
+    },
+    {
+     "item": "one or two fresh 1.5-volt cells",
+     "buy": "b-cells"
+    },
     "a ruler or stick to carry the nail",
     "sticky tape",
     "heap items: pins or clips, foil, plastic bits and copper wire",

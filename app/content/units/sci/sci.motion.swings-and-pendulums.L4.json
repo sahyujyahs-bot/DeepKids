@@ -768,7 +768,8 @@
     },
     {
      "item": "a 30 centimetre ruler, wooden or plastic",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "3 heavy books to hold the ruler down on the edge of a table",
@@ -784,11 +785,13 @@
     },
     {
      "item": "a smooth, round pencil or pen to use as the peg, and sticky or masking tape that peels off clean",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a second ruler or a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a pencil and the results table on paper",
@@ -964,7 +967,8 @@
    "materials": [
     {
      "item": "strong thread, about 90 centimetres, and a 30 centimetre ruler held down on a table edge by 3 heavy books",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a small plastic bag with 5 coins of one kind in it, twisted tight",
@@ -980,7 +984,8 @@
     },
     {
      "item": "a second ruler to measure heights, and a measuring tape for the slide",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "sticky tape and a marker to mark the starting spot",
@@ -1151,7 +1156,8 @@
     },
     {
      "item": "a 30 centimetre ruler held down on a table edge by 3 heavy books",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a small plastic bag with 5 coins of one kind in it, twisted tight",
@@ -1334,7 +1340,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a small piece of tape or a sticky note",
@@ -1505,7 +1512,8 @@
    "materials": [
     {
      "item": "a 30 centimetre ruler (plastic or wooden) with a loop of thread or tape through the hole near one end, to be the swinger",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a pencil",
@@ -1717,7 +1725,8 @@
     },
     {
      "item": "a metre ruler or a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "sticky tape",
@@ -1859,7 +1868,10 @@
     "the coin pendulum on a ruler",
     "a pencil and sticky tape",
     "a wall or cupboard side behind the swing, with paper taped on it",
-    "a ruler or measuring tape",
+    {
+     "item": "a ruler or measuring tape",
+     "buy": "b-tape"
+    },
     "a phone stopwatch",
     "a calculator"
    ],

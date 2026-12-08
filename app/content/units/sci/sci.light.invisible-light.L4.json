@@ -1404,7 +1404,8 @@
    "materials": [
     {
      "item": "coloured paper in red, blue and green, cut into 2 squares of 5 centimetres in each colour",
-     "qty": 6
+     "qty": 6,
+     "buy": "b-paper"
     },
     {
      "item": "newspaper cut into 2 pieces",
@@ -1567,9 +1568,15 @@
    ],
    "materials": [
     "a remote that works and a phone with a front camera",
-    "a hand mirror, a steel plate, a steel spoon or kitchen foil stuck on card",
+    {
+     "item": "a hand mirror, a steel plate, a steel spoon or kitchen foil stuck on card",
+     "buy": "b-mirror"
+    },
     "two or three books to stand as a wall and to prop the phone",
-    "tape and a ruler",
+    {
+     "item": "tape and a ruler",
+     "buy": "b-tape"
+    },
     "a torch for a backup"
    ],
    "setup": [
@@ -2843,7 +2850,8 @@
    "materials": [
     {
      "item": "a TV, set-top box or air conditioner remote that works",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-remote"
     },
     {
      "item": "a phone with a front camera, ringer on, and a second phone with a person to call from it",
@@ -2879,7 +2887,8 @@
     },
     {
      "item": "kitchen foil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-foil"
     },
     {
      "item": "a torch that runs on cells",
@@ -2887,7 +2896,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "paper and a pencil for the results table",
@@ -3050,7 +3060,8 @@
    "materials": [
     {
      "item": "a skipping rope or a thick cotton rope, about 3 metres long and without knots",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-rope"
     },
     {
      "item": "a door handle or a table leg to tie one end to",
@@ -3058,7 +3069,8 @@
     },
     {
      "item": "a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a phone with a timer",

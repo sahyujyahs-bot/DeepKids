@@ -1063,11 +1063,13 @@
     },
     {
      "item": "a few tissue paper shreds or cotton wool fibres, about one tablespoon",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "scissors used by a grown-up, a ruler, a pencil and masking tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a tray or board to dry the bars on",
@@ -2274,7 +2276,10 @@
    ],
    "materials": [
     "a big basket or bucket and a few trays or bowls for sorting",
-    "washing-up gloves and a spoon",
+    {
+     "item": "washing-up gloves and a spoon",
+     "buy": "b-gloves"
+    },
     "paper and a pencil to count and write",
     "a grown-up to help sort"
    ],

@@ -1031,27 +1031,33 @@
    "materials": [
     {
      "item": "a quarter of a purple cabbage, or a handful of red hibiscus petals, or the skins of 2 red onions, or black grape skins",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cabbage"
     },
     {
      "item": "1 teaspoon of turmeric powder",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-turmeric"
     },
     {
      "item": "a piece of beetroot about as big as a small fist",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-beet"
     },
     {
      "item": "1 lemon",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lemon"
     },
     {
      "item": "2 teaspoons of baking soda",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-soda"
     },
     {
      "item": "9 clear plastic cups or small steel katoris",
-     "qty": 9
+     "qty": 9,
+     "buy": "b-cups"
     },
     {
      "item": "a sheet of white paper or a white plate to stand the cups on",
@@ -1071,7 +1077,8 @@
     },
     {
      "item": "a thin shaving from a bar of soap, only if needed (backup)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-soap"
     },
     {
      "item": "pen and paper strips for labels",
@@ -1218,7 +1225,8 @@
    "materials": [
     {
      "item": "6 firm tomatoes that are still mostly green or pale, all from one lot",
-     "qty": 6
+     "qty": 6,
+     "buy": "b-tomato"
     },
     {
      "item": "1 very ripe banana, with brown spots",
@@ -1226,7 +1234,8 @@
     },
     {
      "item": "2 paper bags, or newspaper folded into two bags",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-bags"
     },
     {
      "item": "1 plate",
@@ -1238,7 +1247,8 @@
     },
     {
      "item": "coloured pencils, to match the colours",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pencils"
     }
    ],
    "record": "Use a scale from 1 to 5, where 1 is fully green and 5 is fully red. Colour a small box each day for each group. At the end write what you think, what you saw and why.",
@@ -1361,15 +1371,18 @@
     },
     {
      "item": "2 strips of coffee filter paper or thick white blotting paper, 2 centimetres wide and 12 centimetres long",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-filter"
     },
     {
      "item": "2 tablespoons of surgical spirit or isopropyl alcohol from a chemist",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-spirit"
     },
     {
      "item": "a tall clear plastic cup or small bottle with a wide mouth",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cups"
     },
     {
      "item": "2 pencils and tape",
@@ -1449,7 +1462,8 @@
    "materials": [
     {
      "item": "8 to 10 coloured things from the kitchen. Choose from palak, carrot, tomato, brinjal skin, jamun, beetroot, red amaranth, marigold petals, red chilli, purple cabbage, kokum or hibiscus",
-     "qty": 8
+     "qty": 8,
+     "buy": "b-beet"
     },
     {
      "item": "white tissue paper or kitchen towel",
@@ -1530,7 +1544,8 @@
    "materials": [
     {
      "item": "a quarter of a purple cabbage steeped in warm water, or hibiscus petals steeped the same way",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cabbage"
     },
     {
      "item": "a plate or tray with a rim",
@@ -1542,11 +1557,13 @@
     },
     {
      "item": "a lemon and a little baking soda in water",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lemon"
     },
     {
      "item": "2 cotton buds or thin paintbrushes",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-cotton"
     },
     {
      "item": "a pen for labels",
@@ -1770,7 +1787,8 @@
     },
     {
      "item": "coloured pencils or crayons",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pencils"
     },
     {
      "item": "scissors and glue (optional, for a cut-out flower)",
@@ -1914,7 +1932,8 @@
     },
     {
      "item": "1 hard, pale tomato",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tomato"
     },
     {
      "item": "1 green guava or a green mango",
@@ -1926,7 +1945,8 @@
     },
     {
      "item": "coloured pencils",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pencils"
     },
     {
      "item": "a notebook",
@@ -1934,7 +1954,8 @@
     },
     {
      "item": "tincture of iodine from a chemist, a toothpick and a slice of banana, for an optional starch test",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-iodine"
     }
    ],
    "schedule": [
@@ -2070,7 +2091,8 @@
    "materials": [
     {
      "item": "5 plant colours: turmeric water, beetroot juice, purple cabbage water, spinach or palak juice and hibiscus tea",
-     "qty": 5
+     "qty": 5,
+     "buy": "b-beet"
     },
     {
      "item": "5 strips of thick white paper or watercolour paper, each 15 by 4 centimetres",
@@ -2078,7 +2100,8 @@
     },
     {
      "item": "a thin paintbrush or cotton buds",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton"
     },
     {
      "item": "a piece of dark card or foil to cover half of each strip",
@@ -2217,9 +2240,18 @@
     "The chart must let someone else place a new liquid on the acid to base order."
    ],
    "materials": [
-    "cabbage water from a quarter of a cabbage",
-    "6 liquids such as lemon juice, vinegar, tamarind water, plain water, baking soda water and soapy water",
-    "clear plastic cups, a teaspoon and paper",
+    {
+     "item": "cabbage water from a quarter of a cabbage",
+     "buy": "b-cabbage"
+    },
+    {
+     "item": "6 liquids such as lemon juice, vinegar, tamarind water, plain water, baking soda water and soapy water",
+     "buy": "b-lemon"
+    },
+    {
+     "item": "clear plastic cups, a teaspoon and paper",
+     "buy": "b-cups"
+    },
     "coloured pencils"
    ],
    "setup": [

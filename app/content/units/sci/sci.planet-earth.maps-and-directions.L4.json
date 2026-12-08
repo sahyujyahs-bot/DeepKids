@@ -932,7 +932,8 @@
     },
     {
      "item": "modelling clay or plasticine, or crumpled newspaper and masking tape, to make the hidden hills. Stick each hill to the floor of the box so the stick cannot push it over",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a pair of scissors with a pointed tip, or a sharp pencil, for a grown-up to make the holes",
@@ -1153,7 +1154,8 @@
     },
     {
      "item": "a drawing compass from a school geometry box, or a piece of string with a pencil tied to one end (the string works for a radius longer than 10 centimetres)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-geometry"
     },
     {
      "item": "any coin, such as a one-rupee coin",
@@ -1359,7 +1361,8 @@
     },
     {
      "item": "a measuring tape, or a long string and a ruler, or a row of floor tiles whose size you know",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a stopwatch on a phone",
@@ -1739,7 +1742,8 @@
    "materials": [
     {
      "item": "oil-based modelling clay or plasticine (not mud or earth clay, which clouds the water)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clay"
     },
     {
      "item": "a clear plastic box with a clear flat lid, about 15 centimetres long and 8 centimetres deep, such as a transparent food container",
@@ -1751,11 +1755,13 @@
     },
     {
      "item": "a whiteboard marker, which wipes off plastic (about Rs 30 at a stationery shop)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-marker"
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a sheet of paper and a pencil",
@@ -1938,7 +1944,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a grown-up or a friend to swap with",
@@ -2218,11 +2225,13 @@
    "materials": [
     {
      "item": "5 sheets of paper of the same size, and a measuring tape, or a long string, or floor tiles you can count",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "tracing paper or baking paper, enough for 2 pages",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-butter-paper-or-tracing-pape"
     },
     {
      "item": "a ruler and a pencil",
@@ -2398,7 +2407,10 @@
     "a compass or a phone with a compass",
     "a notebook and a pencil",
     "a grown-up to test the directions",
-    "a ruler"
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    }
    ],
    "general": [
     "Walk north for 60 steps to the water tank. Then turn east and walk 100 steps along the wall.",
@@ -2503,7 +2515,10 @@
     "a piece of sandpaper, a piece of cloth and a piece of foil for different textures",
     "bottle caps or small clay shapes for furniture",
     "a scarf for a blindfold",
-    "a ruler"
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    }
    ],
    "general": [
     "Use rope for walls, a gap in the rope for the door, and bottle caps for furniture.",

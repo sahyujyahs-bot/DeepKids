@@ -470,7 +470,8 @@
     },
     {
      "item": "yellow and blue food colour, or a brush-tip of yellow and blue poster paint",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-food-colour"
     },
     {
      "item": "a spoon to stir",

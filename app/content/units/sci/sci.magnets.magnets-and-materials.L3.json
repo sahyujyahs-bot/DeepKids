@@ -2247,7 +2247,10 @@
    ],
    "materials": [
     "a compass, or the needle on a thread",
-    "a measuring tape, or a string marked every 10 cm",
+    {
+     "item": "a measuring tape, or a string marked every 10 cm",
+     "buy": "b-a-measuring-tape-of-3-metres"
+    },
     "a pencil and paper"
    ],
    "general": [

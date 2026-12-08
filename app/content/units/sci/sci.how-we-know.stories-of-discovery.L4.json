@@ -884,7 +884,8 @@
     },
     {
      "item": "a ruler marked in millimetres, to check the hole sizes (optional)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a notebook and a pencil, and a second person who has not seen the steps",
@@ -1083,7 +1084,8 @@
     },
     {
      "item": "a piece of thin cotton cloth such as muslin, folded in two, and a rubber band",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-muslin"
     },
     {
      "item": "a small plate or a lid that fits one jar tightly",
@@ -1340,7 +1342,8 @@
     },
     {
      "item": "tracing paper or thin tissue paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-butter-paper-or-tracing-pape"
     },
     {
      "item": "blunt-ended scissors",
@@ -1447,7 +1450,8 @@
     },
     {
      "item": "a measuring tape or a long ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "scissors",
@@ -1538,7 +1542,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a second person to draw",
@@ -1635,7 +1640,8 @@
     },
     {
      "item": "a ruler marked in millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a notebook, a pencil and coloured pencils",
@@ -1760,7 +1766,10 @@
     "A second person must draw from your card without seeing the real thing."
    ],
    "materials": [
-    "your water-drop lens, or a magnifying glass",
+    {
+     "item": "your water-drop lens, or a magnifying glass",
+     "buy": "b-lens"
+    },
     "a grain of salt, a sesame seed, a grain of rice and a single hair",
     "plain paper and a pencil",
     "a second person to test your card"

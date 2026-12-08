@@ -865,7 +865,8 @@
     },
     {
      "item": "a tailor's measuring tape, or a strip of newspaper marked in centimetres with a ruler, about 150 centimetres long",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "paper and a pencil for the results table",
@@ -1592,7 +1593,10 @@
     "1 metre of sticky tape",
     "a lemon, or a small potato or ball of the same size",
     "a tray, a large steel plate or a chopping board",
-    "a ruler",
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    },
     "a small book and 6 round pencils, for the last step"
    ],
    "general": [

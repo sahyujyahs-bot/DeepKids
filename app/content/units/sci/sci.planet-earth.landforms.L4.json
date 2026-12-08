@@ -1133,7 +1133,8 @@
     },
     {
      "item": "a ruler marked in centimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "paper for strips, such as a sheet of plain paper or a notebook page",
@@ -1575,7 +1576,8 @@
    "materials": [
     {
      "item": "a ruler or a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "paper and a pencil",
@@ -1797,7 +1799,8 @@
     },
     {
      "item": "3 spoons of soil or fine sand",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-sand"
     },
     {
      "item": "water",
@@ -2005,7 +2008,8 @@
     },
     {
      "item": "poster colours or water colours and a brush",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-colours"
     },
     {
      "item": "a pencil, paper and a few toothpicks for flags",

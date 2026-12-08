@@ -1596,7 +1596,10 @@
    "materials": [
     "an A4 sheet",
     "colour pencils",
-    "a ruler"
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    }
    ],
    "general": [
     "List everyone in alphabetical order, so no name seems more important.",

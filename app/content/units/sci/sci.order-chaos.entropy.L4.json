@@ -1114,7 +1114,8 @@
    "materials": [
     {
      "item": "2 clear plastic tumblers of the same size",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-tumblers"
     },
     {
      "item": "tap water that has stood in the room for an hour",
@@ -1126,11 +1127,13 @@
     },
     {
      "item": "food colouring or a little blue ink",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-colour"
     },
     {
      "item": "a dropper or a drinking straw to make single drops",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-dropper"
     },
     {
      "item": "a steady table away from a fan and from the sun",
@@ -1272,7 +1275,8 @@
    "materials": [
     {
      "item": "a wide, thick rubber band, as wide as a finger",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-bands"
     },
     {
      "item": "a clock",
@@ -2840,7 +2844,8 @@
    "materials": [
     {
      "item": "coarse sea salt or ordinary table salt, about 3 tablespoons",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-salt"
     },
     {
      "item": "warm tap water, about half a cup, checked by a grown-up",
@@ -2856,7 +2861,8 @@
     },
     {
      "item": "a magnifier, or a clear plastic bottle full of water to use as a lens",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-magnifier"
     },
     {
      "item": "paper and a pencil for drawings",

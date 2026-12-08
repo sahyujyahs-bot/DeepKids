@@ -808,7 +808,8 @@
    "materials": [
     {
      "item": "a sheet of thin card, such as from a cereal box, about the size of an A4 page",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-card"
     },
     {
      "item": "scissors, used by a grown-up or with a grown-up beside the child",
@@ -828,7 +829,8 @@
     },
     {
      "item": "a protractor from a geometry box, or 8 centimetres of thread and a pin",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-geometry"
     },
     {
      "item": "a fine pen for writing the corner letters",
@@ -1313,7 +1315,8 @@
    "materials": [
     {
      "item": "2 small flat mirrors of the same size, about 8 centimetres wide, such as compact mirrors or mirror tiles",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-mirrors"
     },
     {
      "item": "tape, to hinge the mirrors together and to cover the edges",
@@ -1477,7 +1480,8 @@
    "materials": [
     {
      "item": "2 sheets of plain thin paper that you can see through, such as tracing paper or thin notebook paper, and a thick dark pen",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-butter-paper-or-tracing-pape"
     },
     {
      "item": "scissors and a pencil",
@@ -1775,7 +1779,8 @@
     },
     {
      "item": "tracing paper or thin paper for testing flips",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-butter-paper-or-tracing-pape"
     }
    ],
    "schedule": [
@@ -1880,7 +1885,10 @@
     "Test each badge by tracing it on tracing paper, then turning and flipping the paper."
    ],
    "materials": [
-    "plain paper and tracing paper",
+    {
+     "item": "plain paper and tracing paper",
+     "buy": "b-butter-paper-or-tracing-pape"
+    },
     "a katori lid or compass for drawing circles 8 centimetres across",
     "a pencil and an eraser",
     "coloured pencils",

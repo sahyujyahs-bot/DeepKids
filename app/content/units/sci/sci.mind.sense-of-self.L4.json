@@ -971,15 +971,18 @@
     },
     {
      "item": "a pencil and a ruler with centimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "paper tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a small square of paper tape to use as a sticker",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a phone or clock to time two minutes",
@@ -1117,7 +1120,8 @@
    "materials": [
     {
      "item": "a fresh cucumber",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cucumber"
     },
     {
      "item": "a little table salt",
@@ -1133,7 +1137,8 @@
     },
     {
      "item": "a ruler with centimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "a pencil",
@@ -1238,7 +1243,8 @@
    "materials": [
     {
      "item": "12 small slips of paper",
-     "qty": 12
+     "qty": 12,
+     "buy": "b-paper"
     },
     {
      "item": "a pencil",
@@ -1323,7 +1329,8 @@
    "materials": [
     {
      "item": "a coffee filter paper or a clean paper napkin",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-filter"
     },
     {
      "item": "a steel funnel, or a plastic bottle with the top cut off by a grown-up",
@@ -1421,7 +1428,8 @@
    "materials": [
     {
      "item": "a cloth or rubber glove stuffed with cotton or paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-glove"
     },
     {
      "item": "two soft paintbrushes or two cotton buds",
@@ -1521,11 +1529,13 @@
    "materials": [
     {
      "item": "six small slips of paper",
-     "qty": 6
+     "qty": 6,
+     "buy": "b-paper"
     },
     {
      "item": "a sheet of paper and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "coloured pencils",
@@ -1610,7 +1620,8 @@
    "materials": [
     {
      "item": "a notebook or sheets of paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "a pencil and coloured pencils",
@@ -1736,8 +1747,14 @@
     "Count how many beans the blind sorter sorted wrongly."
    ],
    "materials": [
-    "30 dried beans or chickpeas",
-    "paper tape",
+    {
+     "item": "30 dried beans or chickpeas",
+     "buy": "b-beans"
+    },
+    {
+     "item": "paper tape",
+     "buy": "b-tape"
+    },
     "a small bowl for each of the two piles",
     "paper and a pencil",
     "a helper with eyes shut to be the sorter"

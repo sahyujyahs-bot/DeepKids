@@ -1129,7 +1129,8 @@
    "materials": [
     {
      "item": "old newspaper, 6 big pages (3 for each bowl)",
-     "qty": 6
+     "qty": 6,
+     "buy": "b-paper"
     },
     {
      "item": "2 steel bowls of the same size",
@@ -1137,7 +1138,8 @@
     },
     {
      "item": "1 tablespoon of fenugreek (methi) seeds",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-methi"
     },
     {
      "item": "a small steel katori",
@@ -1145,11 +1147,13 @@
     },
     {
      "item": "a thin old cotton cloth about 40 by 60 centimetres, such as an old dupatta, handkerchief or vest",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cloth"
     },
     {
      "item": "a second thin cotton cloth or clean dishcloth for pressing",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cloth"
     },
     {
      "item": "a steel plate or tray to lay the cloth on",
@@ -1411,7 +1415,8 @@
     },
     {
      "item": "a magnifying glass, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lens"
     }
    ],
    "schedule": [
@@ -1504,7 +1509,8 @@
     },
     {
      "item": "a washable felt pen",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pens"
     },
     {
      "item": "a teaspoon of water",
@@ -1580,7 +1586,8 @@
    "materials": [
     {
      "item": "a sheet of chart paper or thick card",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart"
     },
     {
      "item": "a folded towel or a thick cloth",
@@ -1956,11 +1963,13 @@
    "materials": [
     {
      "item": "a plastic tub with a lid, or a steel bowl with a plate to cover it",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tub"
     },
     {
      "item": "about 1 kilogram of garden soil, potting soil or cocopeat",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-soil"
     },
     {
      "item": "9 strips, each 6 by 3 centimetres: 2 each of newspaper, notebook, glossy magazine and paper cup, plus 1 newspaper strip kept dry",

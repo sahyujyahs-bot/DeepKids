@@ -1510,7 +1510,8 @@
     },
     {
      "item": "a 30 centimetre ruler marked in centimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a pencil to draw arrows and write numbers",
@@ -1679,7 +1680,8 @@
     },
     {
      "item": "a 30 centimetre ruler and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "2 clothes pegs or strong clips",
@@ -1828,7 +1830,8 @@
    "materials": [
     {
      "item": "8 plain steel paper clips of the same kind, from one box, not plastic coated",
-     "qty": 8
+     "qty": 8,
+     "buy": "b-clips"
     },
     {
      "item": "a corner cut from a notebook cover or a book, to show a right angle",
@@ -1840,7 +1843,8 @@
     },
     {
      "item": "a magnifying glass, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lens"
     },
     {
      "item": "a small bowl to catch the snapped pieces",
@@ -1973,11 +1977,13 @@
    "materials": [
     {
      "item": "2 thin bamboo skewers, or 2 bare bamboo sticks from an unused incense pack",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-skewers"
     },
     {
      "item": "2 wooden ice-cream sticks, from a craft or stationery shop",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-sticks"
     },
     {
      "item": "1 celery stalk from a vegetable seller, or a fresh drumstick pod, or a piece of sugarcane",
@@ -1989,7 +1995,8 @@
     },
     {
      "item": "a magnifying glass, or the zoom of a phone camera",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lens"
     },
     {
      "item": "a sheet of paper, a pencil and a tray",
@@ -2231,7 +2238,8 @@
     },
     {
      "item": "60 identical coins, such as one-rupee coins, or 60 identical small things such as steel washers or marbles. If you do not have 60, add dry rice to the cup by level spoonfuls and count the spoons",
-     "qty": 60
+     "qty": 60,
+     "buy": "b-marbles--a-few"
     },
     {
      "item": "a small plastic cup to hold the coins",
@@ -2342,7 +2350,8 @@
     },
     {
      "item": "a magnifying glass, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lens"
     },
     {
      "item": "a plank or a solid wooden stick, to compare",
@@ -2438,7 +2447,8 @@
     },
     {
      "item": "white glue, such as Fevicol from a stationery shop, about 4 tablespoons, mixed with an equal amount of water",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-glue"
     },
     {
      "item": "an old brush or a folded rag to spread the glue",

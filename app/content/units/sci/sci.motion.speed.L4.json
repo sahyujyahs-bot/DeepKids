@@ -1040,11 +1040,13 @@
     },
     {
      "item": "a measuring tape or a 30 centimetre ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "paper tape or chalk for three lines on the floor",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-masking-tape"
     },
     {
      "item": "a phone with a stopwatch that has a Lap button",
@@ -1187,11 +1189,13 @@
     },
     {
      "item": "a measuring tape or a 30 centimetre ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "paper tape or chalk for two lines",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-masking-tape"
     },
     {
      "item": "a phone stopwatch",
@@ -2717,11 +2721,13 @@
     },
     {
      "item": "2 tablespoons of whole moong or chana",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-moong"
     },
     {
      "item": "a clean cloth or kitchen tissue",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-kitchen-tissue"
     },
     {
      "item": "a tall glass or steel tumbler",
@@ -2729,11 +2735,13 @@
     },
     {
      "item": "a strip of kitchen tissue or newspaper about 2 centimetres wide and 20 centimetres long",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-kitchen-tissue"
     },
     {
      "item": "a pencil, a ruler with millimetres and a clock",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "a few drops of ink or a pinch of turmeric",
@@ -2882,7 +2890,10 @@
    ],
    "materials": [
     "a toy car, a ramp made of a book and some books to raise it",
-    "a measuring tape or a ruler and paper tape",
+    {
+     "item": "a measuring tape or a ruler and paper tape",
+     "buy": "b-tape"
+    },
     "a phone with a stopwatch and a camera",
     "a key and 25 centimetres of thread, or a steel spoon and a bottle for a dripping clock",
     "paper and a pencil"
