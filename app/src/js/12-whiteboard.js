@@ -154,7 +154,7 @@ function wbShow(i, animate) {
       .slice(0, i + 1)
       .map((s) => !!s.clear)
       .lastIndexOf(true),
-    quiet = matchMedia("(prefers-reduced-motion: reduce)").matches,
+    quiet = motionOff(),
     r = wbSvg(Math.max(0, base), i, animate && !quiet);
   WB.i = i;
   d.querySelector(".wbboard svg").innerHTML = r.html;

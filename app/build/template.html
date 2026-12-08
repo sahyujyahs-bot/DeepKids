@@ -339,7 +339,19 @@ main {
   transition: width 0.5s var(--ease-out);
 }
 #main.enter .track span {
-  animation: fillin 1.1s var(--ease-out) 0.3s both;
+  animation: fillin 1.4s var(--ease-out) 0.3s both;
+}
+#main.enter .track span::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, 0.7) 50%, transparent 70%) 130% 0 / 250% 100%;
+  animation: barshine 1s 1.3s ease-out both;
+}
+@keyframes barshine {
+  to {
+    background-position: -30% 0;
+  }
 }
 @keyframes fillin {
   0% {
@@ -3396,15 +3408,21 @@ a.btn {
 .exopt,
 .offer,
 .chip,
-.tcard {
+.tcard,
+.uw,
+button.card,
+.tile {
   transition: transform var(--t-fast) var(--ease-spring);
 }
 .iopt:active,
 .exopt:active,
 .menurow:active,
 .chip:active,
-.tcard:active {
-  transform: scale(0.97);
+.tcard:active,
+.uw:active,
+button.card:active,
+.tile:active {
+  transform: scale(0.95);
 }
 .tr.done .ck {
   animation: pop 0.35s ease;
@@ -5327,6 +5345,7 @@ strong {
 /* ---- Shared components: each one is defined once, here (app/content/DESIGN.md, "Components") ---- */
 /* buttons: red = the one main action, .line = a second action, .green = done, .sm and .xs = sizes */
 .btn {
+  white-space: nowrap;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -5373,9 +5392,10 @@ strong {
   border: 1.5px solid var(--ink) !important;
 }
 .btn:active {
-  transform: scale(0.96);
+  transform: scale(0.9);
 }
 .link {
+  white-space: nowrap;
   background: 0 0;
   border: 0;
   padding: 0;
@@ -8235,11 +8255,17 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 }
 @keyframes navhop {
   0% {
-    transform: scale(0.6);
+    transform: scale(0.4);
   }
-  45% {
-    transform: translateY(-8px) scale(1.3) rotate(-8deg);
+  40% {
+    transform: translateY(-14px) scale(1.5) rotate(-12deg);
   }
+  70% {
+    transform: translateY(2px) scale(0.95) rotate(4deg);
+  }
+}
+.nav button:active svg {
+  transform: scale(0.7);
 }
 .chero::before {
   content: "";
@@ -8426,6 +8452,207 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .uwno {
   justify-self: end;
   padding: 0 14px 10px;
+}
+.uwacts {
+  gap: 8px;
+}
+.uwacts .uwno {
+  align-self: center;
+  padding: 4px 0 0;
+}
+
+/* Build my plan: shown the moment the button is pressed, while the plan is made */
+.building {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 14px;
+  padding: 24px;
+  text-align: center;
+  background: var(--bg);
+}
+.buildmsgs {
+  display: grid;
+  height: 1.6em;
+  color: var(--muted);
+}
+.buildmsgs span {
+  grid-area: 1 / 1;
+  opacity: 0;
+  animation: buildmsg 6s infinite;
+}
+.buildmsgs span:first-child {
+  opacity: 1;
+}
+.buildmsgs span:nth-child(2) {
+  animation-delay: 2s;
+}
+.buildmsgs span:nth-child(3) {
+  animation-delay: 4s;
+}
+@keyframes buildmsg {
+  0%,
+  33% {
+    opacity: 1;
+  }
+  38%,
+  100% {
+    opacity: 0;
+  }
+}
+.buildbar {
+  width: min(260px, 70vw);
+  height: 8px;
+  border-radius: 8px;
+  background: var(--sunk);
+  overflow: hidden;
+}
+.buildbar::after {
+  content: "";
+  display: block;
+  width: 40%;
+  height: 100%;
+  border-radius: 8px;
+  background: var(--sun);
+  animation: buildslide 1.2s ease-in-out infinite;
+}
+@keyframes buildslide {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(260%);
+  }
+}
+
+/* the Unschooling board and day list: widgets pop in one after another, and answer a touch */
+#main.enter :is(.uwcol, .uwlist) > * {
+  animation: dkpop 0.75s var(--ease-spring) both;
+}
+#main.enter :is(.uwcol, .uwlist) > :nth-child(2) {
+  animation-delay: 0.14s;
+}
+#main.enter :is(.uwcol, .uwlist) > :nth-child(3) {
+  animation-delay: 0.28s;
+}
+#main.enter :is(.uwcol, .uwlist) > :nth-child(4) {
+  animation-delay: 0.42s;
+}
+#main.enter :is(.uwcol, .uwlist) > :nth-child(n + 5) {
+  animation-delay: 0.56s;
+}
+@keyframes dkpop {
+  0% {
+    opacity: 0;
+    transform: translateY(60px) scale(0.82) rotate(-2.5deg);
+  }
+  60% {
+    transform: translateY(-6px) scale(1.04) rotate(0.5deg);
+  }
+}
+.uwacts .btn:not(.soft) {
+  animation: dkbeat 2.2s ease-in-out infinite;
+}
+@keyframes dkbeat {
+  0%,
+  55%,
+  100% {
+    transform: scale(1);
+  }
+  25% {
+    transform: scale(1.07);
+  }
+}
+.uwbarbtn svg {
+  animation: dknudge 1.3s ease-in-out infinite;
+}
+@keyframes dknudge {
+  50% {
+    transform: translateX(5px);
+  }
+}
+[data-act="uwshuffle"] svg {
+  transition: transform 0.5s var(--ease-spring);
+}
+[data-act="uwshuffle"]:active svg {
+  transform: rotate(360deg);
+}
+/* the Build my plan screen: three cards stack up while sparkles twinkle */
+.buildgfx {
+  position: relative;
+  width: 150px;
+  height: 120px;
+}
+.buildgfx i {
+  position: absolute;
+  left: 25px;
+  width: 100px;
+  height: 62px;
+  border-radius: 14px;
+  background: var(--c);
+  box-shadow: var(--shadow);
+  opacity: 0;
+  animation: buildcard 3s ease-in-out infinite;
+}
+.buildgfx i:nth-child(1) {
+  --c: var(--sun);
+  top: 48px;
+}
+.buildgfx i:nth-child(2) {
+  --c: var(--aqua);
+  top: 26px;
+  animation-delay: 0.4s;
+}
+.buildgfx i:nth-child(3) {
+  --c: var(--peri);
+  top: 4px;
+  animation-delay: 0.8s;
+}
+@keyframes buildcard {
+  0% {
+    opacity: 0;
+    transform: translateY(46px) scale(0.7) rotate(-8deg);
+  }
+  20%,
+  70% {
+    opacity: 1;
+    transform: none;
+  }
+  90%,
+  100% {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+}
+.buildgfx span {
+  position: absolute;
+  color: var(--sun);
+  font-size: var(--fs-6);
+  animation: twinkle 1.4s ease-in-out infinite;
+}
+.buildgfx span:nth-child(4) {
+  left: 4px;
+  top: 8px;
+}
+.buildgfx span:nth-child(5) {
+  right: 2px;
+  top: 30px;
+  animation-delay: 0.5s;
+}
+.buildgfx span:nth-child(6) {
+  left: 12px;
+  bottom: 4px;
+  animation-delay: 0.9s;
+}
+/* turned off in App settings */
+.still *,
+.still *::before,
+.still *::after {
+  animation: none !important;
+  transition: none !important;
 }
 </style>
 
@@ -8760,8 +8987,10 @@ function celebrate() {
 }
 // confetti and ribbons over the whole screen for about three seconds: a burst from the middle and a rain from the
 // top. Drawn inside an open pop-up when there is one (a pop-up sits above everything else on the page)
+// animation is off when the phone asks for less motion, or the family turned it off in App settings
+const motionOff = () => matchMedia("(prefers-reduced-motion: reduce)").matches || !!S?.still;
 function confetti() {
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  if (motionOff()) return;
   const c = document.createElement("canvas"),
     W = innerWidth,
     H = innerHeight;
@@ -8946,7 +9175,7 @@ function dayCheer() {
 }
 const CHEER = ["Nice!", "Shabash!", "Well done!", "Lovely!", "One more done!", "Super!"];
 function burst(x, y, txt) {
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  if (motionOff()) return;
   const e = document.createElement("div");
   e.className = "burst";
   e.textContent = txt;
@@ -16282,7 +16511,7 @@ function fxShow(html) {
 }
 // scroll to a card or a part, gently unless the family has asked their device for less motion
 function fxScrollTo(el, block = "start") {
-  el?.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block });
+  el?.scrollIntoView({ behavior: motionOff() ? "auto" : "smooth", block });
 }
 // a song or a refresher: a slim bar with its name and a close button, then its cards in one column
 function fxSolo(name, cards) {
@@ -20621,7 +20850,7 @@ function wbShow(i, animate) {
       .slice(0, i + 1)
       .map((s) => !!s.clear)
       .lastIndexOf(true),
-    quiet = matchMedia("(prefers-reduced-motion: reduce)").matches,
+    quiet = motionOff(),
     r = wbSvg(Math.max(0, base), i, animate && !quiet);
   WB.i = i;
   d.querySelector(".wbboard svg").innerHTML = r.html;
@@ -20872,7 +21101,7 @@ function uwNew(day = dayNo) {
     u = DATA.units[id],
     t = (DATA.ladder?.sci || []).find((x) => ixSlugOf(x) === uwTopicOf(id)),
     name = t?.name || u.topic;
-  return `<div class="uw uw-new k-event"><span class="eyebrow">✨ Something new</span><b>${esc(u.title)}</b><span class="sm">${esc((u.summary?.text || "").slice(0, 120))}…</span><span class="xs muted">Outside what ${esc(S.child || "your child")} picked. If it clicks, ${esc(name)} joins their interests.</span><span class="row nowrap"><button class="btn sm" data-act="uwtry" data-u="${esc(id)}" data-t="${esc(name)}">Try it</button><button class="btn soft sm" data-act="uwskip" data-t="${esc(uwTopicOf(id))}">Not now</button></span></div>`;
+  return `<div class="uw uw-new k-event"><span class="eyebrow">✨ Something new</span><b>${esc(u.title)}</b><span class="sm">${esc((u.summary?.text || "").slice(0, 120))}…</span><span class="xs muted">Outside what ${esc(S.child || "your child")} picked. If it clicks, ${esc(name)} joins their interests.</span><span class="col uwacts"><button class="btn sm" data-act="uwtry" data-u="${esc(id)}" data-t="${esc(name)}">Try it</button><button class="btn soft sm" data-act="uwskip" data-t="${esc(uwTopicOf(id))}">Later</button><button class="link xs uwno" data-act="uwno" data-u="${esc(id)}">Not for me</button></span></div>`;
 }
 // a new idea they spent time on, or finished, becomes an interest
 function uwBite() {
@@ -21023,11 +21252,13 @@ Object.assign(ACT, {
     ui.uwday = Math.max(0, Math.min(13, (ui.uwday || 0) + +b.dataset.d));
     sfx("flip");
     render();
+    playEnter();
   },
   uwshuffle() {
     ui.shuf = (ui.shuf || 0) + 1;
     sfx("flip");
     render();
+    playEnter();
   },
   uwno(b) {
     uxNo().push(b.dataset.u);
@@ -27293,6 +27524,30 @@ function obNext() {
   d.subjects = d.subjects.filter((x) => subjOpen(d.board, d.boards, x));
   d.mode = "booksplus";
   if (!d.subjects.length) return no("Pick at least one subject");
+  if (ob.building) return; // a second tap while the plan is being made does nothing
+  ob.building = 1;
+  // the plan takes a few seconds to make: show that at once, then build once the screen has drawn it
+  document.body.insertAdjacentHTML(
+    "beforeend",
+    `<div class="building" role="status"><div class="buildgfx"><i></i><i></i><i></i><span>✦</span><span>✦</span><span>✦</span></div><h2>Building ${esc(d.child)}'s plan</h2><div class="buildmsgs"><span>Choosing the topics…</span><span>Laying out the days…</span><span>Packing games, activities and videos…</span></div><div class="buildbar"></div></div>`,
+  );
+  sfx("flip");
+  requestAnimationFrame(() =>
+    setTimeout(() => {
+      try {
+        obBuild();
+      } catch (e) {
+        document.querySelector(".building")?.remove();
+        ob.building = 0;
+        toast("Something went wrong. Please try again.");
+        throw e;
+      }
+    }, 60),
+  );
+}
+// makes the plan from what was chosen, and goes into the app
+function obBuild() {
+  const d = ob.d;
   // a subject whose level was not chosen starts at the class that suits the age
   d.subjects.forEach((x) => {
     if (!d.picked[x]) d.levels[x] = obCls(d);
@@ -27319,6 +27574,7 @@ function obNext() {
   ob = null;
   tab = "today";
   commit();
+  document.querySelector(".building")?.remove();
   sfx("win");
   confetti();
   const f = dayFit();
@@ -29194,6 +29450,12 @@ function settingsView() {
     S.guide?.on === false ? "Off" : "On: each screen shows its tips the first time",
     `<label class="zrow"><input type="checkbox" data-act="guidetoggle" ${S.guide?.on === false ? "" : "checked"}><span>Show tips on each screen</span></label><p class="xs muted">Turning it on again shows every screen's tips once more. The ? at the top shows the tips for the screen you're on at any time.</p>`,
   )}
+  ${grp(
+    "motion",
+    "Animations",
+    S.still ? "Off" : "On",
+    `<label class="zrow"><input type="checkbox" data-act="stilltoggle" ${S.still ? "" : "checked"}><span>Moving cards, buttons and bars</span></label><p class="xs muted">Turn off for a calm, still app. Phones set to reduce motion are always still.</p>`,
+  )}
   ${grp("day", "Plan settings", `Lessons from ${clock(toMins(dayDefaults().start))} · lunch ${clock(toMins(dayDefaults().lunch))}`, `<p class="sm">Lesson times, your week, subjects, level and pace are all in one place: Plan → Plan settings.</p><button class="btn soft sm self-start" data-act="gotab" data-tab="week" data-seg="family">Open Plan settings</button>`)}
   ${grp("ai", "AI features", fxAIOn() ? "Unlocked" : "Locked", fxAIRow())}
   ${grp("iam", "What you asked IAm", "Kept privately for you; delete any time", iamLogCard())}
@@ -29326,6 +29588,7 @@ function render() {
   }
 }
 function drawAll() {
+  document.documentElement.classList.toggle("still", !!S.still);
   sciMerge();
   subjTrim();
   intSync();
@@ -29471,6 +29734,11 @@ Object.assign(ACT, {
     sfx("tap");
     render();
     scrollTo(0, 0);
+  },
+  stilltoggle(b) {
+    S.still = !b.checked;
+    commit();
+    renderSheet();
   },
   guidetoggle(b, e, a, k) {
     guideToggle(b.checked);

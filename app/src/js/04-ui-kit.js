@@ -78,8 +78,10 @@ function celebrate() {
 }
 // confetti and ribbons over the whole screen for about three seconds: a burst from the middle and a rain from the
 // top. Drawn inside an open pop-up when there is one (a pop-up sits above everything else on the page)
+// animation is off when the phone asks for less motion, or the family turned it off in App settings
+const motionOff = () => matchMedia("(prefers-reduced-motion: reduce)").matches || !!S?.still;
 function confetti() {
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  if (motionOff()) return;
   const c = document.createElement("canvas"),
     W = innerWidth,
     H = innerHeight;
@@ -264,7 +266,7 @@ function dayCheer() {
 }
 const CHEER = ["Nice!", "Shabash!", "Well done!", "Lovely!", "One more done!", "Super!"];
 function burst(x, y, txt) {
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  if (motionOff()) return;
   const e = document.createElement("div");
   e.className = "burst";
   e.textContent = txt;

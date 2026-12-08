@@ -319,8 +319,10 @@ function celebrate() {
 }
 // confetti and ribbons over the whole screen for about three seconds: a burst from the middle and a rain from the
 // top. Drawn inside an open pop-up when there is one (a pop-up sits above everything else on the page)
+// animation is off when the phone asks for less motion, or the family turned it off in App settings
+const motionOff = () => matchMedia("(prefers-reduced-motion: reduce)").matches || !!S?.still;
 function confetti() {
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  if (motionOff()) return;
   const c = document.createElement("canvas"),
     W = innerWidth,
     H = innerHeight;
@@ -505,7 +507,7 @@ function dayCheer() {
 }
 const CHEER = ["Nice!", "Shabash!", "Well done!", "Lovely!", "One more done!", "Super!"];
 function burst(x, y, txt) {
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  if (motionOff()) return;
   const e = document.createElement("div");
   e.className = "burst";
   e.textContent = txt;
@@ -7841,7 +7843,7 @@ function fxShow(html) {
 }
 // scroll to a card or a part, gently unless the family has asked their device for less motion
 function fxScrollTo(el, block = "start") {
-  el?.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block });
+  el?.scrollIntoView({ behavior: motionOff() ? "auto" : "smooth", block });
 }
 // a song or a refresher: a slim bar with its name and a close button, then its cards in one column
 function fxSolo(name, cards) {
@@ -12180,7 +12182,7 @@ function wbShow(i, animate) {
       .slice(0, i + 1)
       .map((s) => !!s.clear)
       .lastIndexOf(true),
-    quiet = matchMedia("(prefers-reduced-motion: reduce)").matches,
+    quiet = motionOff(),
     r = wbSvg(Math.max(0, base), i, animate && !quiet);
   WB.i = i;
   d.querySelector(".wbboard svg").innerHTML = r.html;
@@ -12431,7 +12433,7 @@ function uwNew(day = dayNo) {
     u = DATA.units[id],
     t = (DATA.ladder?.sci || []).find((x) => ixSlugOf(x) === uwTopicOf(id)),
     name = t?.name || u.topic;
-  return `<div class="uw uw-new k-event"><span class="eyebrow">✨ Something new</span><b>${esc(u.title)}</b><span class="sm">${esc((u.summary?.text || "").slice(0, 120))}…</span><span class="xs muted">Outside what ${esc(S.child || "your child")} picked. If it clicks, ${esc(name)} joins their interests.</span><span class="row nowrap"><button class="btn sm" data-act="uwtry" data-u="${esc(id)}" data-t="${esc(name)}">Try it</button><button class="btn soft sm" data-act="uwskip" data-t="${esc(uwTopicOf(id))}">Not now</button></span></div>`;
+  return `<div class="uw uw-new k-event"><span class="eyebrow">✨ Something new</span><b>${esc(u.title)}</b><span class="sm">${esc((u.summary?.text || "").slice(0, 120))}…</span><span class="xs muted">Outside what ${esc(S.child || "your child")} picked. If it clicks, ${esc(name)} joins their interests.</span><span class="col uwacts"><button class="btn sm" data-act="uwtry" data-u="${esc(id)}" data-t="${esc(name)}">Try it</button><button class="btn soft sm" data-act="uwskip" data-t="${esc(uwTopicOf(id))}">Later</button><button class="link xs uwno" data-act="uwno" data-u="${esc(id)}">Not for me</button></span></div>`;
 }
 // a new idea they spent time on, or finished, becomes an interest
 function uwBite() {
@@ -12582,11 +12584,13 @@ Object.assign(ACT, {
     ui.uwday = Math.max(0, Math.min(13, (ui.uwday || 0) + +b.dataset.d));
     sfx("flip");
     render();
+    playEnter();
   },
   uwshuffle() {
     ui.shuf = (ui.shuf || 0) + 1;
     sfx("flip");
     render();
+    playEnter();
   },
   uwno(b) {
     uxNo().push(b.dataset.u);
@@ -18852,6 +18856,30 @@ function obNext() {
   d.subjects = d.subjects.filter((x) => subjOpen(d.board, d.boards, x));
   d.mode = "booksplus";
   if (!d.subjects.length) return no("Pick at least one subject");
+  if (ob.building) return; // a second tap while the plan is being made does nothing
+  ob.building = 1;
+  // the plan takes a few seconds to make: show that at once, then build once the screen has drawn it
+  document.body.insertAdjacentHTML(
+    "beforeend",
+    `<div class="building" role="status"><div class="buildgfx"><i></i><i></i><i></i><span>✦</span><span>✦</span><span>✦</span></div><h2>Building ${esc(d.child)}'s plan</h2><div class="buildmsgs"><span>Choosing the topics…</span><span>Laying out the days…</span><span>Packing games, activities and videos…</span></div><div class="buildbar"></div></div>`,
+  );
+  sfx("flip");
+  requestAnimationFrame(() =>
+    setTimeout(() => {
+      try {
+        obBuild();
+      } catch (e) {
+        document.querySelector(".building")?.remove();
+        ob.building = 0;
+        toast("Something went wrong. Please try again.");
+        throw e;
+      }
+    }, 60),
+  );
+}
+// makes the plan from what was chosen, and goes into the app
+function obBuild() {
+  const d = ob.d;
   // a subject whose level was not chosen starts at the class that suits the age
   d.subjects.forEach((x) => {
     if (!d.picked[x]) d.levels[x] = obCls(d);
@@ -18878,6 +18906,7 @@ function obNext() {
   ob = null;
   tab = "today";
   commit();
+  document.querySelector(".building")?.remove();
   sfx("win");
   confetti();
   const f = dayFit();
@@ -20753,6 +20782,12 @@ function settingsView() {
     S.guide?.on === false ? "Off" : "On: each screen shows its tips the first time",
     `<label class="zrow"><input type="checkbox" data-act="guidetoggle" ${S.guide?.on === false ? "" : "checked"}><span>Show tips on each screen</span></label><p class="xs muted">Turning it on again shows every screen's tips once more. The ? at the top shows the tips for the screen you're on at any time.</p>`,
   )}
+  ${grp(
+    "motion",
+    "Animations",
+    S.still ? "Off" : "On",
+    `<label class="zrow"><input type="checkbox" data-act="stilltoggle" ${S.still ? "" : "checked"}><span>Moving cards, buttons and bars</span></label><p class="xs muted">Turn off for a calm, still app. Phones set to reduce motion are always still.</p>`,
+  )}
   ${grp("day", "Plan settings", `Lessons from ${clock(toMins(dayDefaults().start))} · lunch ${clock(toMins(dayDefaults().lunch))}`, `<p class="sm">Lesson times, your week, subjects, level and pace are all in one place: Plan → Plan settings.</p><button class="btn soft sm self-start" data-act="gotab" data-tab="week" data-seg="family">Open Plan settings</button>`)}
   ${grp("ai", "AI features", fxAIOn() ? "Unlocked" : "Locked", fxAIRow())}
   ${grp("iam", "What you asked IAm", "Kept privately for you; delete any time", iamLogCard())}
@@ -20885,6 +20920,7 @@ function render() {
   }
 }
 function drawAll() {
+  document.documentElement.classList.toggle("still", !!S.still);
   sciMerge();
   subjTrim();
   intSync();
@@ -21030,6 +21066,11 @@ Object.assign(ACT, {
     sfx("tap");
     render();
     scrollTo(0, 0);
+  },
+  stilltoggle(b) {
+    S.still = !b.checked;
+    commit();
+    renderSheet();
   },
   guidetoggle(b, e, a, k) {
     guideToggle(b.checked);

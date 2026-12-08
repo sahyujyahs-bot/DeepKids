@@ -311,6 +311,30 @@ function obNext() {
   d.subjects = d.subjects.filter((x) => subjOpen(d.board, d.boards, x));
   d.mode = "booksplus";
   if (!d.subjects.length) return no("Pick at least one subject");
+  if (ob.building) return; // a second tap while the plan is being made does nothing
+  ob.building = 1;
+  // the plan takes a few seconds to make: show that at once, then build once the screen has drawn it
+  document.body.insertAdjacentHTML(
+    "beforeend",
+    `<div class="building" role="status"><div class="buildgfx"><i></i><i></i><i></i><span>✦</span><span>✦</span><span>✦</span></div><h2>Building ${esc(d.child)}'s plan</h2><div class="buildmsgs"><span>Choosing the topics…</span><span>Laying out the days…</span><span>Packing games, activities and videos…</span></div><div class="buildbar"></div></div>`,
+  );
+  sfx("flip");
+  requestAnimationFrame(() =>
+    setTimeout(() => {
+      try {
+        obBuild();
+      } catch (e) {
+        document.querySelector(".building")?.remove();
+        ob.building = 0;
+        toast("Something went wrong. Please try again.");
+        throw e;
+      }
+    }, 60),
+  );
+}
+// makes the plan from what was chosen, and goes into the app
+function obBuild() {
+  const d = ob.d;
   // a subject whose level was not chosen starts at the class that suits the age
   d.subjects.forEach((x) => {
     if (!d.picked[x]) d.levels[x] = obCls(d);
@@ -337,6 +361,7 @@ function obNext() {
   ob = null;
   tab = "today";
   commit();
+  document.querySelector(".building")?.remove();
   sfx("win");
   confetti();
   const f = dayFit();

@@ -180,6 +180,12 @@ function settingsView() {
     S.guide?.on === false ? "Off" : "On: each screen shows its tips the first time",
     `<label class="zrow"><input type="checkbox" data-act="guidetoggle" ${S.guide?.on === false ? "" : "checked"}><span>Show tips on each screen</span></label><p class="xs muted">Turning it on again shows every screen's tips once more. The ? at the top shows the tips for the screen you're on at any time.</p>`,
   )}
+  ${grp(
+    "motion",
+    "Animations",
+    S.still ? "Off" : "On",
+    `<label class="zrow"><input type="checkbox" data-act="stilltoggle" ${S.still ? "" : "checked"}><span>Moving cards, buttons and bars</span></label><p class="xs muted">Turn off for a calm, still app. Phones set to reduce motion are always still.</p>`,
+  )}
   ${grp("day", "Plan settings", `Lessons from ${clock(toMins(dayDefaults().start))} · lunch ${clock(toMins(dayDefaults().lunch))}`, `<p class="sm">Lesson times, your week, subjects, level and pace are all in one place: Plan → Plan settings.</p><button class="btn soft sm self-start" data-act="gotab" data-tab="week" data-seg="family">Open Plan settings</button>`)}
   ${grp("ai", "AI features", fxAIOn() ? "Unlocked" : "Locked", fxAIRow())}
   ${grp("iam", "What you asked IAm", "Kept privately for you; delete any time", iamLogCard())}
@@ -312,6 +318,7 @@ function render() {
   }
 }
 function drawAll() {
+  document.documentElement.classList.toggle("still", !!S.still);
   sciMerge();
   subjTrim();
   intSync();
@@ -457,6 +464,11 @@ Object.assign(ACT, {
     sfx("tap");
     render();
     scrollTo(0, 0);
+  },
+  stilltoggle(b) {
+    S.still = !b.checked;
+    commit();
+    renderSheet();
   },
   guidetoggle(b, e, a, k) {
     guideToggle(b.checked);
