@@ -316,7 +316,7 @@ function obNext() {
   // the plan takes a few seconds to make: show that at once, then build once the screen has drawn it
   document.body.insertAdjacentHTML(
     "beforeend",
-    `<div class="building" role="status">${blob("var(--sun)", 4, "happy", "mascot bob")}<h2>Building ${esc(d.child)}'s plan</h2><div class="buildmsgs"><span>Choosing the topics…</span><span>Laying out the days…</span><span>Packing games, activities and videos…</span></div><div class="buildbar"></div></div>`,
+    `<div class="building" role="status"><div class="buildgfx"><i></i><i></i><i></i><span>✦</span><span>✦</span><span>✦</span></div><h2>Building ${esc(d.child)}'s plan</h2><div class="buildmsgs"><span>Choosing the topics…</span><span>Laying out the days…</span><span>Packing games, activities and videos…</span></div><div class="buildbar"></div></div>`,
   );
   sfx("flip");
   requestAnimationFrame(() =>

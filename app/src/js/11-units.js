@@ -359,7 +359,7 @@ function fxShow(html) {
 }
 // scroll to a card or a part, gently unless the family has asked their device for less motion
 function fxScrollTo(el, block = "start") {
-  el?.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block });
+  el?.scrollIntoView({ behavior: motionOff() ? "auto" : "smooth", block });
 }
 // a song or a refresher: a slim bar with its name and a close button, then its cards in one column
 function fxSolo(name, cards) {

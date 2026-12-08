@@ -121,6 +121,11 @@ const { chromium } = require("playwright");
   await p.evaluate("document.querySelector('.uwbar').click()");
   if (!(await p.evaluate("!!document.querySelector('#sheetBody .intbox')")))
     bad.push("interests bar did not open the list");
+  // the Animations switch in App settings stills the whole app
+  await p.evaluate("ACT.stilltoggle({ checked: false })");
+  if (!(await p.evaluate("document.documentElement.classList.contains('still') && !document.getAnimations().length")))
+    bad.push("the Animations switch did not stop the motion");
+  await p.evaluate("ACT.stilltoggle({ checked: true })");
   if (await p.evaluate("!!document.querySelector('.nudge[data-act=pacenudge]')"))
     bad.push("standard-settings nudge shows on Unschooling");
   await p.evaluate("goBack?.()");

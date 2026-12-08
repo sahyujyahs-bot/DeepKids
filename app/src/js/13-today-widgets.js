@@ -317,11 +317,13 @@ Object.assign(ACT, {
     ui.uwday = Math.max(0, Math.min(13, (ui.uwday || 0) + +b.dataset.d));
     sfx("flip");
     render();
+    playEnter();
   },
   uwshuffle() {
     ui.shuf = (ui.shuf || 0) + 1;
     sfx("flip");
     render();
+    playEnter();
   },
   uwno(b) {
     uxNo().push(b.dataset.u);
