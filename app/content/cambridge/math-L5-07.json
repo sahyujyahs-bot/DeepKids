@@ -1,852 +1,1261 @@
 {
- "key": "cambridge|math|5|7",
- "board": "cambridge",
- "subj": "math",
- "level": 5,
- "n": 7,
- "title": "Fractions, decimals and percentages",
- "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 7 'Fractions, decimals and percentages' (pages 74-86)",
- "summary": "Your child finds fractions, decimals and percentages in everyday life, learns that a fraction is a division and can act on a number (3/4 of 20), finds the whole from a part, and meets percentages as 'out of 100'. They then link equivalent fractions, decimals and percentages, change improper fractions to mixed numbers, and put them in order. The big ideas: the same amount has many names, and people chose to count in tens.",
- "goals": [
-  "By the end your child can find a fraction of a number, such as 7/8 of 48.",
-  "By the end your child can say that a fraction is the numerator divided by the denominator.",
-  "By the end your child can find the whole when given a fraction of it, such as a quarter is 8.",
-  "By the end your child can write tenths, hundredths, quarters and halves as percentages and as decimals.",
-  "By the end your child can change an improper fraction to a mixed number and back.",
-  "By the end your child can order fractions, decimals and percentages by writing them in the same form."
- ],
- "words": [
-  [
-   "numerator",
-   "the top number of a fraction; how many parts we take"
+  "key": "cambridge|math|5|7",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 5,
+  "n": 7,
+  "title": "Fractions, decimals and percentages",
+  "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 7 'Fractions, decimals and percentages' (pages 74-86)",
+  "summary": "The book teaches that a fraction is a division and can act on a number, such as 3/4 of 20, then finds the whole from a part. It introduces percentages as out of 100, links fractions, decimals and percentages that are equal, changes improper fractions to mixed numbers, and puts them in order.",
+  "goals": [
+    "By the end your child can find a fraction of a number, such as 7/8 of 48.",
+    "By the end your child can say that a fraction is the numerator divided by the denominator.",
+    "By the end your child can find the whole when given a fraction of it, such as a quarter is 8.",
+    "By the end your child can write tenths, hundredths, quarters and halves as percentages and as decimals.",
+    "By the end your child can change an improper fraction to a mixed number and back.",
+    "By the end your child can order fractions, decimals and percentages by writing them in the same form."
   ],
-  [
-   "denominator",
-   "the bottom number of a fraction; how many equal parts make the whole"
-  ],
-  [
-   "operator",
-   "a fraction used to find a part of an amount, as in 3/4 of 20"
-  ],
-  [
-   "percentage",
-   "a number out of 100; 25% is 25 out of 100"
-  ],
-  [
-   "per cent",
-   "'out of every hundred'"
-  ],
-  [
-   "equivalent",
-   "different writings of the same amount"
-  ],
-  [
-   "improper fraction",
-   "a fraction whose top is bigger than or equal to its bottom"
-  ],
-  [
-   "mixed number",
-   "a whole number and a fraction together, like 3 1/4"
-  ],
-  [
-   "decimal",
-   "a number written with tenths, hundredths after a point"
-  ],
-  [
-   "proper fraction",
-   "a fraction smaller than one whole"
-  ]
- ],
- "day_mins": 45,
- "days": [
-  {
-   "n": 1,
-   "title": "Fractions in your own kitchen",
-   "goal": "Begin Unit 7 by finding fractions, decimals and percentages in your own home, and test what you remember with the Getting started questions on page 74.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Share a snack",
-     "mins": 8,
-     "do": "Bring one chikki or one roti and a plate. Ask your child to share it fairly between you, your child and one more person. Ask 'What fraction does each person get? How do you know the pieces are equal?' Listen for 'one third', and for 'three pieces the same size'. Say 'A fraction only works when the parts are equal. That is a rule people agreed on, and it is the rule we will use all week.'"
-    },
-    {
-     "kind": "do",
-     "title": "Getting started (page 74)",
-     "mins": 15,
-     "do": "Open page 74. Question 1: three fraction cards with a missing number; ask your child to say how the top and bottom changed (both multiplied by the same number). Question 2: a quarter of a sum of money; swap the book's dollars for rupees and say it aloud as a quarter of ₹36. Question 3: true or false comparisons of fractions. Question 4: a table that joins fractions to percentages; do only what your child can, and make a note of what is hard. If stuck on q2, ask 'If you cut ₹36 into 4 equal piles, how much is in one pile?' (₹9). Do not teach yet; this is to find out what they know."
-    },
-    {
-     "kind": "talk",
-     "title": "Where do we see them? (page 75)",
-     "mins": 12,
-     "do": "Read page 75 together. It shows fractions, decimals (prices like 4.50) and percentages (sale signs). Ask 'Which of these have you seen in a shop, on a phone or in a newspaper?' Then go to the kitchen or the front door and collect five: a milk packet (500 ml, a half litre), a price (₹49.50), a phone battery (percent), a 'buy one get half off' sign, a recipe line (1/2 cup). Write them in a list headed Fractions, Decimals, Percentages."
-    },
-    {
-     "kind": "think",
-     "title": "What does 'equal' mean?",
-     "mins": 10,
-     "do": "Ask: 'Is a half of a big roti the same amount as a half of a small roti?' Let your child argue both ways. Good answer: the half is the same fraction but not the same amount, because the whole is different. Say 'People chose to call both a half. Fractions are about the same share of a whole, not the same size.' Ask 'What if people had chosen to call a quarter a half?' and let them laugh at what would go wrong with the maths."
-    }
-   ],
-   "need": [
-    "a chikki or a roti",
-    "a plate",
-    "the book, page 74 and 75",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "A fraction is a division",
-   "goal": "Show that 3/4 means 3 divided by 4, and that a fraction can act on a number, as in 3/4 of 20 (pages 76 to 77).",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Idlis on plates",
-     "mins": 8,
-     "do": "Put 3 pieces of paper on the table as 3 idlis and place 4 plates. Ask 'If 3 idlis are shared equally among 4 children, how much does each child get?' Let your child try; good answers are 'each gets 3 quarters of an idli' or 'cut each idli in 4 and give each child 3 pieces'. Write 3 ÷ 4 = 3/4 and say 'The line in a fraction means divided by.'"
-    },
-    {
-     "kind": "read",
-     "title": "Fractions of amounts (page 76)",
-     "mins": 12,
-     "do": "Read page 76. It introduces the words numerator (top), denominator (bottom) and operator (a fraction used to act on a number), then worked example 1: 7/8 of 48. Show the two steps on paper: divide 48 by 8 to get 6 (one eighth), then multiply by 7 to get 42. Ask 'Why divide by the bottom first?' Good answer: the bottom tells how many equal parts, the top tells how many parts we take. Then try 'a half-price sale on a ₹200 jumper' (page 76 asks about a jumper) with your child saying the sum aloud."
-    },
-    {
-     "kind": "do",
-     "title": "Exercise 7.1 questions 1 to 4 (page 77)",
-     "mins": 15,
-     "do": "Do questions 1 to 4 on page 77. Question 1: one cake in five equal pieces, so each is 1/5. Questions 2 and 3: sharing pizzas and cakes. Let your child draw circles and cut them with a pencil line; the answers come from 'how many pieces does each child get'. Question 4: parts a to d find fractions of 15, 24, 60 and 84; answers 10, 18, 36 and 72. If your child is stuck, say 'Divide first by the bottom number, write what you get, then multiply by the top.'"
-    },
-    {
-     "kind": "talk",
-     "title": "Sharing is a fraction",
-     "mins": 10,
-     "do": "Ask 'If 2 pizzas are shared by 6 children, is it 2 ÷ 6 or 6 ÷ 2?' Let your child test it with pictures. Answer: 2 ÷ 6 = 2/6 = 1/3 of a pizza each. Ask 'How can 3 children each get the same share if we cut the pizza differently?' Show that both ways of cutting give the same amount, which is why 2/6 and 1/3 are called equivalent."
-    }
-   ],
-   "need": [
-    "4 small plates",
-    "6 paper circles for pizzas",
-    "pencil and paper",
-    "the book, pages 76 and 77"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Working backwards and the cakes puzzle",
-   "goal": "Use a fraction to find the whole, then solve the cakes puzzle from page 78 by cutting paper cakes.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Find the whole",
-     "mins": 8,
-     "do": "Hold up ₹5 and say 'This is a quarter of my money. How much do I have?' Let your child reason: if 5 is one of four equal parts, the whole is 4 × 5 = ₹20. Repeat with 'a tenth is ₹3, so the whole is?' (₹30). Say 'We are working backwards: the opposite of finding a fraction of a number.'"
-    },
-    {
-     "kind": "do",
-     "title": "Exercise 7.1 questions 5 to 9 (pages 77 and 78)",
-     "mins": 15,
-     "do": "Do questions 5 to 9. Question 5: Arun divides 3/10 of 20 by 3 and multiplies by 10; ask your child to find his mistake (to find 3/10 of 20, divide by 10 and multiply by 3, so the answer is 6). Question 6: one fifth of a bottle is 100 ml, so the full bottle is 500 ml. Question 7: draw three different shapes made of four squares that are a quarter of a bigger shape. Questions 8 and 9: a quarter of a number is 8 (32); three tenths of a number is 30 (100). Page 78 asks 'How is q9 different from find 3/10 of 30?' Good answer: here 30 is the part, not the whole; 3/10 of 30 is 9."
-    },
-    {
-     "kind": "exp",
-     "title": "Twelve cakes for twenty people (page 78)",
-     "mins": 20,
-     "do": "This is the page-78 'Think like a mathematician' problem. Give your child 12 paper rectangles as cakes and 20 slips of paper as people. Ask them to predict if each person will get more or less than one cake (less, since 12 is fewer than 20). Then let them cut and share. One way: cut each cake into 5 equal slices (60 slices), each person gets 3 slices, which is 3/5 of a cake. Another way: cut 10 cakes into halves (20 halves, one per person) and cut the last 2 cakes into 10 pieces each so each person gets one tenth; each gets 1/2 + 1/10 = 6/10 = 3/5. Ask 'Why do both ways give the same share?' (12 ÷ 20 = 3/5).",
-     "ref": "e1"
-    },
-    {
-     "kind": "review",
-     "title": "What did we learn?",
-     "mins": 2,
-     "do": "Ask your child to say in one sentence how a fraction can be a division. Listen for 'the top divided by the bottom'."
-    }
-   ],
-   "need": [
-    "12 paper rectangles",
-    "20 slips of paper",
-    "scissors",
-    "a ₹5 coin or note",
-    "the book, pages 77 and 78"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Percent means out of 100",
-   "goal": "Meet the percentage sign and write tenths, hundredths, quarters and halves as percentages (pages 79 to 80).",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Why a hundred?",
-     "mins": 8,
-     "do": "Draw a 10 by 10 grid on paper (100 small squares). Ask 'If I colour 25 of these squares, how much of the grid is coloured?' Listen for 'a quarter'. Say 'Percent means out of 100: 25 per cent is 25 out of 100, and it is a quarter.' Ask 'Why do you think people chose 100? What if they had chosen 10?' It is a choice; a hundred is easy because our number system counts in tens."
-    },
-    {
-     "kind": "read",
-     "title": "Per cent and equivalents (pages 79 and 80)",
-     "mins": 12,
-     "do": "Read page 79 and worked example 2 on page 80 (jelly beans: 30% orange, 30% green, 20% black, the rest white). Together work out the white ones (100 - 80 = 20%) and the fraction that is black (20/100 = 1/5). Show with the grid: 20 squares coloured is 20%, 1/5, and 0.2. Page 79 shows 7/10 = 70/100 = 0.7 = 70%; point at it and say each of those four are names for one amount."
-    },
-    {
-     "kind": "do",
-     "title": "Exercise 7.2 questions 1 to 3 (pages 80 and 81)",
-     "mins": 12,
-     "do": "Do question 1 (write 40/100, 1/100, 1/10, 7/10, 1/4 and 3/5 as percentages: 40%, 1%, 10%, 70%, 25%, 60%; the book's tip says write 3/5 in tenths first, 6/10 = 60%). Question 2: percentage of diagrams shaded; remind your child to count the equal parts first. Question 3: the odd one out of 10%, 11%, 13%, 17%, 19%; the strong answer is 10%, because it is the only multiple of 10 and the only one that equals a simple fraction (1/10). Accept any true reason."
-    },
-    {
-     "kind": "act",
-     "title": "Percent of a living garden",
-     "mins": 13,
-     "do": "Do Activity a1. Go to a plant, a tree or a few pots. Choose 10 leaves close together. Count how many have an insect bite or hole. Colour that many squares on your 10 by 10 grid (each leaf stands for 10 squares) and write the percentage. Say 'We are counting a share of living leaves. We are not saying the leaves are doing maths.' Ask 'What would change if we looked at 20 leaves?'",
-     "ref": "a1"
-    }
-   ],
-   "need": [
-    "a 10 by 10 squared sheet",
-    "coloured pencils",
-    "a plant or a tree to look at",
-    "the book, pages 79 to 81"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "More percentages and the counters puzzle",
-   "goal": "Finish Exercise 7.2 and solve the 60 counters puzzle on page 82.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Four names for the same amount",
-     "mins": 7,
-     "do": "Write 1/2, 0.5, 50% and 5/10 on four paper slips. Ask 'Which of these means the same?' Listen for 'all of them'. Then say 'Mathematicians say these are equivalent. People chose to give one amount four writings, and which one we use depends on the job: a price, a score, a recipe or a battery.'"
-    },
-    {
-     "kind": "do",
-     "title": "Exercise 7.2 questions 4 to 9 (pages 81 and 82)",
-     "mins": 18,
-     "do": "Do questions 4 to 9. Question 4: shaded percentages. Question 5: Rajiv colours six triangles of a pattern; ask 'What fraction? Then what percentage?'. Question 6: find the missing number in n/5 = 50% style fractions. Question 7: Pablo's cards 2/5, 20%, 0.4, 0.2, 4/10 and 40%: two sets, 2/5 with 0.4 with 4/10 with 40%, and 20% with 0.2. Question 8: fill the table with equivalent forms (for example 0.5 = 1/2 = 50%). Question 9: Sofia's fraction equals 50% and one card is 6; the fractions could be 6/12 (and 3/6 if card 3 is available). Keep the answers your child gives, even if different, and check them."
-    },
-    {
-     "kind": "think",
-     "title": "60 counters puzzle (page 82)",
-     "mins": 10,
-     "do": "Read the 'Think like a mathematician' box on page 82. Give your child 60 beans or counters in a bowl. Steps: half are yellow (30); one third of the other 30 are red (10); that leaves 20; a quarter (0.25) of those 20 are blue (5); the rest are green (15). Let your child count out each group. Ask 'How can you check that 30 + 10 + 5 + 15 = 60?' If stuck, ask 'After taking the yellow ones, how many are left?'"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet ws1: core practice",
-     "mins": 10,
-     "do": "Give your child worksheet ws1. Sit beside them but let them work alone, then check together. Ask them to say 40% and 2/5 are the same using the 10 by 10 grid; listen for both are 40 out of 100. Re-teach any section where two or more are wrong.",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "60 beans or counters",
-    "paper slips",
-    "a 10 by 10 grid",
-    "the book, pages 81 and 82"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Improper fractions and mixed numbers",
-   "goal": "Say a number of quarters or fifths as wholes and a part, and back again (pages 83 to 84).",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Quarters of a roti",
-     "mins": 6,
-     "do": "Cut 3 paper circles as rotis. Ask your child to cut them into quarters and count: how many quarters in all (12), how many make a whole roti (4). Show 13 quarters (3 wholes and 1 quarter). Say '13/4 is called an improper fraction; 3 1/4 is a mixed number; they are the same amount.' Improper just means the top is bigger than the bottom, not that something is wrong."
-    },
-    {
-     "kind": "read",
-     "title": "Worked example 3 (pages 83 and 84)",
-     "mins": 10,
-     "do": "Read page 83, which says we write fractions, decimals and percentages in the same form to compare them. Then read worked example 3 on page 84: a mixed number greater than 12/4 and less than 14/4 is 13/4 = 3 1/4. Ask 'How many wholes can you make from 13 quarters?' (3, because 4 quarters make a whole, and 1 quarter is left). Show it on a number line from 0 to 4 drawn with quarter marks."
-    },
-    {
-     "kind": "do",
-     "title": "Exercise 7.3 questions 1 to 3 (page 84)",
-     "mins": 12,
-     "do": "Do questions 1 to 3. Question 1: diagrams of shaded wholes; write each as a mixed number and an improper fraction. Question 2: change 9/4, 12/7, 16/3 and 37/10 to mixed numbers (2 1/4, 1 5/7, 5 1/3, 3 7/10). Question 3: odd one out of 11/4, 9/4, 5/4, 31/4, 21/4 and explain; many true reasons work, for example 5/4 is the only one less than 2 wholes. Ask 'How can you check?' (change back: 2 × 4 + 1 = 9)."
-    },
-    {
-     "kind": "act",
-     "title": "Fraction strips",
-     "mins": 7,
-     "do": "Cut a long strip of paper into 8 equal parts and write 1/8 on each. Ask 'How many eighths make a quarter? A half? A whole? How many eighths is one and a half?' Listen for 2, 4, 8 and 12. Write 12/8 = 1 4/8 = 1 1/2 and say 'many names, one amount'."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet ws2: stretch",
-     "mins": 10,
-     "do": "Give your child worksheet ws2 to do on their own. Afterwards go through every answer together and ask your child to say how they got the table in section B. If they get stuck on working back, ask 'Is the number we know the part or the whole?'",
-     "ref": "ws2"
-    }
-   ],
-   "need": [
-    "3 paper circles",
-    "scissors",
-    "strips of paper",
-    "the book, pages 83 and 84"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Equivalent and in order",
-   "goal": "Find equal fractions, decimals and percentages, and put them in order (pages 84 to 85).",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Same or different?",
-     "mins": 5,
-     "do": "Write on paper: 30%, 0.3, 3/10, 1/3. Ask 'Which three are the same?' (30%, 0.3, 3/10; 1/3 is a little more, about 33%). Say 'Look-alike numbers are not always equal; check by writing them the same way.'"
-    },
-    {
-     "kind": "do",
-     "title": "Exercise 7.3 questions 4 to 8 (pages 84 and 85)",
-     "mins": 15,
-     "do": "Question 4: which are equivalent to 40% (40/100, 4/10 and 2/5 work; 1/4 does not). Question 5: odd one out of 1/2, 20%, 1/5, 0.2; the answer is 1/2 since the other three are all 20%. Question 6: fill in the missing number so fractions equal 75%, 25% and 50%. Question 7: put <, > or = between pairs such as 30% and 3/5; the trick is writing both as percentages. Question 8: order 70%, 2/5 and 0.1 and then 0.7, 75% and 3/5 from smallest to largest; use a number line from 0 to 100% to place each. The book says if explaining feels hard, try explaining to a partner first; be your child's partner."
-    },
-    {
-     "kind": "game",
-     "title": "Percentage cards (Activity a2)",
-     "mins": 8,
-     "do": "Play Activity a2. Make 12 cards, 4 sets of three equal forms (for example 1/2, 0.5, 50%). Shuffle, lay them face down, take turns turning 3 cards. Keep a set if the three match. Your child says why they match each time.",
-     "ref": "a2"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet ws3: challenge",
-     "mins": 10,
-     "do": "Give worksheet ws3. Section B repeats the counters puzzle from page 82 in steps; let your child try it first on their own with beans. Then check and discuss the spot-the-mistake questions in section C.",
-     "ref": "ws3"
-    },
-    {
-     "kind": "watch",
-     "title": "Who wrote decimals down? (Voice v1)",
-     "mins": 7,
-     "do": "Read Voice v1 aloud, about Simon Stevin and decimals. Ask the question at the end. Say 'People in many places found these ideas; Stevin helped make them common in Europe.'",
-     "ref": "v1"
-    }
-   ],
-   "need": [
-    "12 blank cards",
-    "a ruler",
-    "the book, pages 84 and 85"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Sale board, review and teach it back",
-   "goal": "Use the whole unit on a real shopping sale, check your progress on page 86, and teach it back.",
-   "steps": [
-    {
-     "kind": "act",
-     "title": "Maths in life: the sale board (Activity a3)",
-     "mins": 18,
-     "do": "Do Activity a3. Make a sale board with four items and the prices in rupees. Your child works out each sale price. See the activity for the steps.",
-     "ref": "a3"
-    },
-    {
-     "kind": "do",
-     "title": "Check your progress (page 86)",
-     "mins": 17,
-     "do": "Do Check your progress on page 86. Question 1: Marcus says a quarter of a number is 6 so multiply by 4 (he is correct: 24). Question 2: 27/4 as mixed number (6 3/4). Question 3: percentage shaded in diagrams. Question 4: table of equivalent forms (3/10, 0.3, 30%; 1/10, 0.1, 10%; 1/5, 0.2, 20%; 23/100, 0.23, 23%; 1/4, 0.25, 25%; 7/10, 0.7, 70%). Question 5: order 1/4, 0.2, 3/4, 70%, 0.3 (0.2, 1/4, 0.3, 70%, 3/4). If a question goes wrong, go back to the day that taught it."
-    },
-    {
-     "kind": "check",
-     "title": "Teach it back",
-     "mins": 10,
-     "do": "Ask your child to be the teacher. They teach you, using paper and pens, how to write 3/5 as a decimal and a percentage and how to change 17/4 to a mixed number. Then ask the check questions in the pack aloud, one by one, and note which need another look."
-    }
-   ],
-   "need": [
-    "a sheet of paper for a sale board",
-    "the book, page 86"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Fractions, percentages and mixed numbers",
-   "day": 4,
-   "sections": [
+  "words": [
     [
-     "A. Fractions of amounts",
-     [
-      {
-       "t": "mcq",
-       "p": "What is 3/4 of 20?",
-       "opts": [
-        "5",
-        "10",
-        "15",
-        "20"
-       ],
-       "a": 2
-      },
-      {
-       "t": "fill",
-       "p": "2/5 of 30 = ____",
-       "a": [
-        "12"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "One fifth of a bottle of milk is 100 ml. The full bottle holds ____ ml.",
-       "a": [
-        "500"
-       ]
-      }
-     ]
+      "numerator",
+      "the top number of a fraction; how many parts we take"
     ],
     [
-     "B. Percentages",
-     [
-      {
-       "t": "fill",
-       "p": "7/10 = ____%",
-       "a": [
-        "70"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which fraction is the same as 40%?",
-       "opts": [
-        "4/10",
-        "1/4",
-        "40/10",
-        "4/100"
-       ],
-       "a": 0
-      },
-      {
-       "t": "match",
-       "p": "Match each fraction to its percentage.",
-       "pairs": [
+      "denominator",
+      "the bottom number of a fraction; how many equal parts make the whole"
+    ],
+    [
+      "operator",
+      "a fraction used to find a part of an amount, as in 3/4 of 20"
+    ],
+    [
+      "percentage",
+      "a number out of 100; 25% is 25 out of 100"
+    ],
+    [
+      "per cent",
+      "'out of every hundred'"
+    ],
+    [
+      "equivalent",
+      "different writings of the same amount"
+    ],
+    [
+      "improper fraction",
+      "a fraction whose top is bigger than or equal to its bottom"
+    ],
+    [
+      "mixed number",
+      "a whole number and a fraction together, like 3 1/4"
+    ],
+    [
+      "decimal",
+      "a number written with tenths, hundredths after a point"
+    ],
+    [
+      "proper fraction",
+      "a fraction smaller than one whole"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Fractions in your own kitchen",
+      "goal": "Begin Unit 7 by finding fractions, decimals and percentages in your own home, and test what you remember with the Getting started questions on page 74.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Share a snack",
+          "mins": 8,
+          "do": "Bring one chikki or one roti and a plate. Ask your child to share it fairly between you, your child and one more person. Ask 'What fraction does each person get? How do you know the pieces are equal?' Listen for 'one third', and for 'three pieces the same size'. Say 'A fraction only works when the parts are equal. That is a rule people agreed on, and it is the rule we will use all week.'"
+        },
+        {
+          "kind": "do",
+          "title": "Getting started (page 74)",
+          "mins": 15,
+          "do": "Open page 74. Question 1: three fraction cards with a missing number; ask your child to say how the top and bottom changed (both multiplied by the same number). Question 2: a quarter of a sum of money; swap the book's dollars for rupees and say it aloud as a quarter of ₹36. Question 3: true or false comparisons of fractions. Question 4: a table that joins fractions to percentages; do only what your child can, and make a note of what is hard. If stuck on q2, ask 'If you cut ₹36 into 4 equal piles, how much is in one pile?' (₹9). Do not teach yet; this is to find out what they know."
+        },
+        {
+          "kind": "talk",
+          "title": "Where do we see them? (page 75)",
+          "mins": 12,
+          "do": "Read page 75 together. It shows fractions, decimals (prices like 4.50) and percentages (sale signs). Ask 'Which of these have you seen in a shop, on a phone or in a newspaper?' Then go to the kitchen or the front door and collect five: a milk packet (500 ml, a half litre), a price (₹49.50), a phone battery (percent), a 'buy one get half off' sign, a recipe line (1/2 cup). Write them in a list headed Fractions, Decimals, Percentages."
+        },
+        {
+          "kind": "think",
+          "title": "What does 'equal' mean?",
+          "mins": 10,
+          "do": "Ask: 'Is a half of a big roti the same amount as a half of a small roti?' Let your child argue both ways. Good answer: the half is the same fraction but not the same amount, because the whole is different. Say 'People chose to call both a half. Fractions are about the same share of a whole, not the same size.' Ask 'What if people had chosen to call a quarter a half?' and let them laugh at what would go wrong with the maths."
+        }
+      ],
+      "need": [
+        "a chikki or a roti",
+        "a plate",
+        "the book, page 74 and 75",
+        "paper and pencil"
+      ],
+      "pages": "Pages 74–75",
+      "book": "The book starts with what your child remembers about fractions and where fractions, decimals and percentages appear in real life.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Share this one chikki fairly between you, me and one more person. What fraction does each person get? How do you know the pieces are equal?\"",
+          "why": "Your child sees that a fraction only works when the parts are equal.",
+          "when": "With one chikki or roti and a plate.",
+          "good": "\"One third. Three pieces the same size.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fractions I already know",
+          "mins": 15,
+          "why": "Your child shows what they remember about fractions, so you see what needs work.",
+          "steps": [
+            "Fill in a missing number in a fraction and say how the top and bottom changed (both multiplied by the same number).",
+            "Say a quarter of ₹36 aloud (₹9). If stuck, ask: \"If you cut ₹36 into 4 equal piles, how much is in one pile?\"",
+            "Say whether comparisons of fractions are true or false.",
+            "Do not teach yet. Note what is hard."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Find five in your home",
+          "mins": 12,
+          "why": "Your child sees fractions, decimals and percentages in real life.",
+          "steps": [
+            "Go to the kitchen or front door and find five: a milk packet (500 ml, half a litre), a price (₹49.50), a phone battery (percent), a half-off sign, a recipe line (1/2 cup).",
+            "Write them in a list headed Fractions, Decimals, Percentages."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is a half of a big roti the same amount as a half of a small roti?\"",
+          "why": "Your child learns that a half is the same fraction but not always the same amount, because the whole is different.",
+          "good": "\"Same fraction, different amount, because the wholes are different.\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What if people had chosen to call a quarter a half? What would go wrong?\"",
+          "why": "Your child sees that the names of fractions are agreed by people, and that the agreement makes the maths work.",
+          "open": true,
+          "next": "Let them laugh at what would go wrong."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "A fraction is a division",
+      "goal": "Show that 3/4 means 3 divided by 4, and that a fraction can act on a number, as in 3/4 of 20 (pages 76 to 77).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Idlis on plates",
+          "mins": 8,
+          "do": "Put 3 pieces of paper on the table as 3 idlis and place 4 plates. Ask 'If 3 idlis are shared equally among 4 children, how much does each child get?' Let your child try; good answers are 'each gets 3 quarters of an idli' or 'cut each idli in 4 and give each child 3 pieces'. Write 3 ÷ 4 = 3/4 and say 'The line in a fraction means divided by.'"
+        },
+        {
+          "kind": "read",
+          "title": "Fractions of amounts (page 76)",
+          "mins": 12,
+          "do": "Read page 76. It introduces the words numerator (top), denominator (bottom) and operator (a fraction used to act on a number), then worked example 1: 7/8 of 48. Show the two steps on paper: divide 48 by 8 to get 6 (one eighth), then multiply by 7 to get 42. Ask 'Why divide by the bottom first?' Good answer: the bottom tells how many equal parts, the top tells how many parts we take. Then try 'a half-price sale on a ₹200 jumper' (page 76 asks about a jumper) with your child saying the sum aloud."
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 7.1 questions 1 to 4 (page 77)",
+          "mins": 15,
+          "do": "Do questions 1 to 4 on page 77. Question 1: one cake in five equal pieces, so each is 1/5. Questions 2 and 3: sharing pizzas and cakes. Let your child draw circles and cut them with a pencil line; the answers come from 'how many pieces does each child get'. Question 4: parts a to d find fractions of 15, 24, 60 and 84; answers 10, 18, 36 and 72. If your child is stuck, say 'Divide first by the bottom number, write what you get, then multiply by the top.'"
+        },
+        {
+          "kind": "talk",
+          "title": "Sharing is a fraction",
+          "mins": 10,
+          "do": "Ask 'If 2 pizzas are shared by 6 children, is it 2 ÷ 6 or 6 ÷ 2?' Let your child test it with pictures. Answer: 2 ÷ 6 = 2/6 = 1/3 of a pizza each. Ask 'How can 3 children each get the same share if we cut the pizza differently?' Show that both ways of cutting give the same amount, which is why 2/6 and 1/3 are called equivalent."
+        }
+      ],
+      "need": [
+        "4 small plates",
+        "6 paper circles for pizzas",
+        "pencil and paper",
+        "the book, pages 76 and 77"
+      ],
+      "pages": "Pages 76–77",
+      "book": "The book shows that a fraction is a division and a fraction can act on a number.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"3 idlis are shared equally among 4 children. How much does each child get?\"",
+          "why": "Your child sees that sharing is a fraction: 3 divided by 4 is 3/4.",
+          "when": "With 3 pieces of paper as idlis and 4 plates.",
+          "good": "\"Each gets three quarters of an idli\", or \"cut each idli in 4 and give each child 3 pieces\".",
+          "next": "Write 3 ÷ 4 = 3/4 and say the line in a fraction means divided by."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Find 7/8 of 48",
+          "mins": 12,
+          "why": "Your child learns to find a fraction of a number by dividing by the bottom and multiplying by the top.",
+          "steps": [
+            "Divide 48 by 8 to get 6, which is one eighth.",
+            "Multiply 6 by 7 to get 42.",
+            "The top of a fraction is the numerator and the bottom is the denominator.",
+            "Try half price on a ₹200 jumper and say the sum aloud."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do you divide by the bottom number first?\"",
+          "why": "Your child understands that the bottom tells how many equal parts and the top tells how many to take.",
+          "good": "\"The bottom tells how many equal parts, the top tells how many we take.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fractions of amounts and sharing",
+          "mins": 15,
+          "need": "Paper, pencil",
+          "why": "Your child practises fractions as sharing and as acting on a number.",
+          "steps": [
+            "One cake in five equal pieces: each is 1/5.",
+            "Draw circles for pizzas and cakes and share them.",
+            "Find fractions of 15, 24, 60 and 84 (10, 18, 36 and 72).",
+            "If stuck: \"Divide by the bottom number first, then multiply by the top.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If 2 pizzas are shared by 6 children, is it 2 ÷ 6 or 6 ÷ 2? How much does each child get?\"",
+          "why": "Your child tests with pictures and finds that 2 ÷ 6 is 2/6, which is the same as 1/3 of a pizza each.",
+          "good": "\"2 ÷ 6, a third of a pizza each.\"",
+          "next": "Show that cutting each pizza in thirds or in sixths gives the same share, which is why 2/6 and 1/3 are called equivalent."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Working backwards and the cakes puzzle",
+      "goal": "Use a fraction to find the whole, then solve the cakes puzzle from page 78 by cutting paper cakes.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Find the whole",
+          "mins": 8,
+          "do": "Hold up ₹5 and say 'This is a quarter of my money. How much do I have?' Let your child reason: if 5 is one of four equal parts, the whole is 4 × 5 = ₹20. Repeat with 'a tenth is ₹3, so the whole is?' (₹30). Say 'We are working backwards: the opposite of finding a fraction of a number.'"
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 7.1 questions 5 to 9 (pages 77 and 78)",
+          "mins": 15,
+          "do": "Do questions 5 to 9. Question 5: Arun divides 3/10 of 20 by 3 and multiplies by 10; ask your child to find his mistake (to find 3/10 of 20, divide by 10 and multiply by 3, so the answer is 6). Question 6: one fifth of a bottle is 100 ml, so the full bottle is 500 ml. Question 7: draw three different shapes made of four squares that are a quarter of a bigger shape. Questions 8 and 9: a quarter of a number is 8 (32); three tenths of a number is 30 (100). Page 78 asks 'How is q9 different from find 3/10 of 30?' Good answer: here 30 is the part, not the whole; 3/10 of 30 is 9."
+        },
+        {
+          "kind": "exp",
+          "title": "Twelve cakes for twenty people (page 78)",
+          "mins": 20,
+          "do": "This is the page-78 'Think like a mathematician' problem. Give your child 12 paper rectangles as cakes and 20 slips of paper as people. Ask them to predict if each person will get more or less than one cake (less, since 12 is fewer than 20). Then let them cut and share. One way: cut each cake into 5 equal slices (60 slices), each person gets 3 slices, which is 3/5 of a cake. Another way: cut 10 cakes into halves (20 halves, one per person) and cut the last 2 cakes into 10 pieces each so each person gets one tenth; each gets 1/2 + 1/10 = 6/10 = 3/5. Ask 'Why do both ways give the same share?' (12 ÷ 20 = 3/5).",
+          "ref": "e1"
+        },
+        {
+          "kind": "review",
+          "title": "What did we learn?",
+          "mins": 2,
+          "do": "Ask your child to say in one sentence how a fraction can be a division. Listen for 'the top divided by the bottom'."
+        }
+      ],
+      "need": [
+        "12 paper rectangles",
+        "20 slips of paper",
+        "scissors",
+        "a ₹5 coin or note",
+        "the book, pages 77 and 78"
+      ],
+      "pages": "Pages 77–78",
+      "book": "The book works backwards to find the whole and poses a puzzle about sharing cakes.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"This ₹5 is a quarter of my money. How much do I have? What if a tenth is ₹3?\"",
+          "why": "Your child works backwards from a part to the whole, the opposite of finding a fraction of a number.",
+          "good": "\"₹20. If 5 is one of four equal parts, the whole is 4 × 5. And ₹30.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Find the whole",
+          "mins": 15,
+          "why": "Your child practises finding the whole from a part, and finds a mistake in someone else's method.",
+          "steps": [
+            "Arun finds 3/10 of 20 by dividing by 3 and multiplying by 10. Find his mistake. (Divide by 10 and multiply by 3 to get 6.)",
+            "One fifth of a bottle is 100 ml, so the full bottle is 500 ml.",
+            "A quarter of a number is 8 (32). Three tenths of a number is 30 (100).",
+            "Draw three different shapes of four squares that are a quarter of a bigger shape."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How is 'three tenths of a number is 30' different from 'find 3/10 of 30'?\"",
+          "why": "Your child sees that in the first the 30 is the part, and in the second 30 is the whole, so the answers are 100 and 9.",
+          "good": "\"In the first, 30 is the part, not the whole.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e1",
+          "why": "Your child solves a sharing puzzle in more than one way and sees that a fraction is a division."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can a fraction be a division?\"",
+          "why": "Your child says the main idea in a sentence.",
+          "good": "\"The top divided by the bottom.\""
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Percent means out of 100",
+      "goal": "Meet the percentage sign and write tenths, hundredths, quarters and halves as percentages (pages 79 to 80).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Why a hundred?",
+          "mins": 8,
+          "do": "Draw a 10 by 10 grid on paper (100 small squares). Ask 'If I colour 25 of these squares, how much of the grid is coloured?' Listen for 'a quarter'. Say 'Percent means out of 100: 25 per cent is 25 out of 100, and it is a quarter.' Ask 'Why do you think people chose 100? What if they had chosen 10?' It is a choice; a hundred is easy because our number system counts in tens."
+        },
+        {
+          "kind": "read",
+          "title": "Per cent and equivalents (pages 79 and 80)",
+          "mins": 12,
+          "do": "Read page 79 and worked example 2 on page 80 (jelly beans: 30% orange, 30% green, 20% black, the rest white). Together work out the white ones (100 - 80 = 20%) and the fraction that is black (20/100 = 1/5). Show with the grid: 20 squares coloured is 20%, 1/5, and 0.2. Page 79 shows 7/10 = 70/100 = 0.7 = 70%; point at it and say each of those four are names for one amount."
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 7.2 questions 1 to 3 (pages 80 and 81)",
+          "mins": 12,
+          "do": "Do question 1 (write 40/100, 1/100, 1/10, 7/10, 1/4 and 3/5 as percentages: 40%, 1%, 10%, 70%, 25%, 60%; the book's tip says write 3/5 in tenths first, 6/10 = 60%). Question 2: percentage of diagrams shaded; remind your child to count the equal parts first. Question 3: the odd one out of 10%, 11%, 13%, 17%, 19%; the strong answer is 10%, because it is the only multiple of 10 and the only one that equals a simple fraction (1/10). Accept any true reason."
+        },
+        {
+          "kind": "act",
+          "title": "Percent of a living garden",
+          "mins": 13,
+          "do": "Do Activity a1. Go to a plant, a tree or a few pots. Choose 10 leaves close together. Count how many have an insect bite or hole. Colour that many squares on your 10 by 10 grid (each leaf stands for 10 squares) and write the percentage. Say 'We are counting a share of living leaves. We are not saying the leaves are doing maths.' Ask 'What would change if we looked at 20 leaves?'",
+          "ref": "a1"
+        }
+      ],
+      "need": [
+        "a 10 by 10 squared sheet",
+        "coloured pencils",
+        "a plant or a tree to look at",
+        "the book, pages 79 to 81"
+      ],
+      "pages": "Pages 79–81",
+      "book": "The book introduces percent as out of 100 and writes tenths, hundredths, quarters and halves as percentages.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If I colour 25 squares of this 10 by 10 grid, how much is coloured?\"",
+          "why": "Your child sees that 25 out of 100 is a quarter, and percent means out of 100.",
+          "when": "With a drawn grid of 100 squares.",
+          "good": "\"A quarter, 25 per cent.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think people chose 100 for percent? What if they had chosen 10?\"",
+          "why": "Your child learns that using 100 is a choice, made easy because our number system counts in tens.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Four names for one amount",
+          "mins": 12,
+          "why": "Your child sees that a fraction, a decimal and a percentage can name the same amount.",
+          "steps": [
+            "A bag of jelly beans is 30% orange, 30% green, 20% black, and the rest white. Find the white (100 − 80 = 20%) and the fraction that is black (20/100 = 1/5).",
+            "Show on the grid: 20 squares is 20%, 1/5 and 0.2.",
+            "7/10 = 70/100 = 0.7 = 70%."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Write as percentages",
+          "mins": 12,
+          "why": "Your child practises changing fractions to percentages.",
+          "steps": [
+            "Write 40/100, 1/100, 1/10, 7/10, 1/4 and 3/5 as percentages (40%, 1%, 10%, 70%, 25%, 60%). Write 3/5 in tenths first: 6/10.",
+            "Say what percentage of a diagram is shaded: count the equal parts first."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is the odd one out: 10%, 11%, 13%, 17%, 19%?\"",
+          "why": "Your child finds a reason for an odd one out, and sees that many reasons can be right.",
+          "good": "\"10%, because it is the only multiple of 10 and equals a simple fraction, 1/10.\"",
+          "next": "Accept any true reason.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a1",
+          "why": "Your child counts the share of living leaves with insect bites and writes it as a percentage."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What would change if we looked at 20 leaves, not 10?\"",
+          "why": "Your child sees that a bigger sample gives a more reliable share.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "More percentages and the counters puzzle",
+      "goal": "Finish Exercise 7.2 and solve the 60 counters puzzle on page 82.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Four names for the same amount",
+          "mins": 7,
+          "do": "Write 1/2, 0.5, 50% and 5/10 on four paper slips. Ask 'Which of these means the same?' Listen for 'all of them'. Then say 'Mathematicians say these are equivalent. People chose to give one amount four writings, and which one we use depends on the job: a price, a score, a recipe or a battery.'"
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 7.2 questions 4 to 9 (pages 81 and 82)",
+          "mins": 18,
+          "do": "Do questions 4 to 9. Question 4: shaded percentages. Question 5: Rajiv colours six triangles of a pattern; ask 'What fraction? Then what percentage?'. Question 6: find the missing number in n/5 = 50% style fractions. Question 7: Pablo's cards 2/5, 20%, 0.4, 0.2, 4/10 and 40%: two sets, 2/5 with 0.4 with 4/10 with 40%, and 20% with 0.2. Question 8: fill the table with equivalent forms (for example 0.5 = 1/2 = 50%). Question 9: Sofia's fraction equals 50% and one card is 6; the fractions could be 6/12 (and 3/6 if card 3 is available). Keep the answers your child gives, even if different, and check them."
+        },
+        {
+          "kind": "think",
+          "title": "60 counters puzzle (page 82)",
+          "mins": 10,
+          "do": "Read the 'Think like a mathematician' box on page 82. Give your child 60 beans or counters in a bowl. Steps: half are yellow (30); one third of the other 30 are red (10); that leaves 20; a quarter (0.25) of those 20 are blue (5); the rest are green (15). Let your child count out each group. Ask 'How can you check that 30 + 10 + 5 + 15 = 60?' If stuck, ask 'After taking the yellow ones, how many are left?'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet ws1: core practice",
+          "mins": 10,
+          "do": "Give your child worksheet ws1. Sit beside them but let them work alone, then check together. Ask them to say 40% and 2/5 are the same using the 10 by 10 grid; listen for both are 40 out of 100. Re-teach any section where two or more are wrong.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "60 beans or counters",
+        "paper slips",
+        "a 10 by 10 grid",
+        "the book, pages 81 and 82"
+      ],
+      "pages": "Pages 81–82",
+      "book": "The book finishes percentages and poses the 60 counters puzzle.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"1/2, 0.5, 50% and 5/10: which of these mean the same?\"",
+          "why": "Your child sees that one amount can be written four ways, called equivalent.",
+          "when": "With four paper slips.",
+          "good": "\"All of them.\"",
+          "next": "Say people chose which writing to use for a price, a score, a recipe or a battery."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Shaded parts and matching cards",
+          "mins": 18,
+          "why": "Your child practises writing fractions, decimals and percentages as the same amount.",
+          "steps": [
+            "Say the shaded percentages in diagrams.",
+            "Rajiv colours six triangles of a pattern. Ask: \"What fraction? Then what percentage?\"",
+            "Sort 2/5, 20%, 0.4, 0.2, 4/10 and 40% into two sets: 2/5, 0.4, 4/10, 40% and 20%, 0.2.",
+            "Fill a table of equivalent forms, for example 0.5 = 1/2 = 50%.",
+            "Sofia's fraction equals 50% and one card is 6: 6/12 (and 3/6 if 3 is available). Keep the answers your child gives if they check out."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The 60 counters puzzle",
+          "mins": 10,
+          "need": "60 beans or counters, a bowl",
+          "why": "Your child uses fractions of a number step by step and checks the answer by adding.",
+          "steps": [
+            "Half are yellow (30).",
+            "A third of the other 30 are red (10), leaving 20.",
+            "A quarter of those 20 are blue (5).",
+            "The rest are green (15).",
+            "Ask: \"How can you check that 30 + 10 + 5 + 15 = 60?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"After taking the yellow ones, how many are left? What does that tell you about what a third is a third of?\"",
+          "why": "Your child learns that a fraction is always a fraction of something, and the whole can change at each step.",
+          "next": "If stuck, take the yellow ones out first."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Improper fractions and mixed numbers",
+      "goal": "Say a number of quarters or fifths as wholes and a part, and back again (pages 83 to 84).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Quarters of a roti",
+          "mins": 6,
+          "do": "Cut 3 paper circles as rotis. Ask your child to cut them into quarters and count: how many quarters in all (12), how many make a whole roti (4). Show 13 quarters (3 wholes and 1 quarter). Say '13/4 is called an improper fraction; 3 1/4 is a mixed number; they are the same amount.' Improper just means the top is bigger than the bottom, not that something is wrong."
+        },
+        {
+          "kind": "read",
+          "title": "Worked example 3 (pages 83 and 84)",
+          "mins": 10,
+          "do": "Read page 83, which says we write fractions, decimals and percentages in the same form to compare them. Then read worked example 3 on page 84: a mixed number greater than 12/4 and less than 14/4 is 13/4 = 3 1/4. Ask 'How many wholes can you make from 13 quarters?' (3, because 4 quarters make a whole, and 1 quarter is left). Show it on a number line from 0 to 4 drawn with quarter marks."
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 7.3 questions 1 to 3 (page 84)",
+          "mins": 12,
+          "do": "Do questions 1 to 3. Question 1: diagrams of shaded wholes; write each as a mixed number and an improper fraction. Question 2: change 9/4, 12/7, 16/3 and 37/10 to mixed numbers (2 1/4, 1 5/7, 5 1/3, 3 7/10). Question 3: odd one out of 11/4, 9/4, 5/4, 31/4, 21/4 and explain; many true reasons work, for example 5/4 is the only one less than 2 wholes. Ask 'How can you check?' (change back: 2 × 4 + 1 = 9)."
+        },
+        {
+          "kind": "act",
+          "title": "Fraction strips",
+          "mins": 7,
+          "do": "Cut a long strip of paper into 8 equal parts and write 1/8 on each. Ask 'How many eighths make a quarter? A half? A whole? How many eighths is one and a half?' Listen for 2, 4, 8 and 12. Write 12/8 = 1 4/8 = 1 1/2 and say 'many names, one amount'."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet ws2: stretch",
+          "mins": 10,
+          "do": "Give your child worksheet ws2 to do on their own. Afterwards go through every answer together and ask your child to say how they got the table in section B. If they get stuck on working back, ask 'Is the number we know the part or the whole?'",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "3 paper circles",
+        "scissors",
+        "strips of paper",
+        "the book, pages 83 and 84"
+      ],
+      "pages": "Pages 83–84",
+      "book": "The book changes improper fractions to mixed numbers and back.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Quarters of a roti",
+          "mins": 6,
+          "need": "3 paper circles, scissors",
+          "why": "Your child sees that 13 quarters and 3 and a quarter are the same amount.",
+          "steps": [
+            "Cut 3 paper circles into quarters and count: 12 quarters, 4 to a whole roti.",
+            "Show 13 quarters: 3 wholes and 1 quarter.",
+            "13/4 is an improper fraction and 3 1/4 is a mixed number. Improper only means the top is bigger than the bottom."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many wholes can you make from 13 quarters?\"",
+          "why": "Your child changes an improper fraction to a mixed number.",
+          "good": "\"3, because 4 quarters make a whole, and 1 quarter is left.\"",
+          "next": "Show it on a number line from 0 to 4 with quarter marks."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Improper fractions to mixed numbers",
+          "mins": 12,
+          "why": "Your child practises changing between improper fractions and mixed numbers.",
+          "steps": [
+            "Change 9/4, 12/7, 16/3 and 37/10 to mixed numbers (2 1/4, 1 5/7, 5 1/3, 3 7/10).",
+            "Which is the odd one out of 11/4, 9/4, 5/4, 31/4, 21/4? Many reasons work, for example 5/4 is the only one less than 2.",
+            "Ask: \"How can you check?\" (Change back: 2 × 4 + 1 = 9.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fraction strips",
+          "mins": 7,
+          "need": "A strip of paper, pencil",
+          "why": "Your child sees many names for one amount on a strip.",
+          "steps": [
+            "Cut a long strip into 8 equal parts and write 1/8 on each.",
+            "Ask how many eighths make a quarter, a half, a whole, and one and a half (2, 4, 8, 12).",
+            "Write 12/8 = 1 4/8 = 1 1/2: many names, one amount."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Equivalent and in order",
+      "goal": "Find equal fractions, decimals and percentages, and put them in order (pages 84 to 85).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Same or different?",
+          "mins": 5,
+          "do": "Write on paper: 30%, 0.3, 3/10, 1/3. Ask 'Which three are the same?' (30%, 0.3, 3/10; 1/3 is a little more, about 33%). Say 'Look-alike numbers are not always equal; check by writing them the same way.'"
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 7.3 questions 4 to 8 (pages 84 and 85)",
+          "mins": 15,
+          "do": "Question 4: which are equivalent to 40% (40/100, 4/10 and 2/5 work; 1/4 does not). Question 5: odd one out of 1/2, 20%, 1/5, 0.2; the answer is 1/2 since the other three are all 20%. Question 6: fill in the missing number so fractions equal 75%, 25% and 50%. Question 7: put <, > or = between pairs such as 30% and 3/5; the trick is writing both as percentages. Question 8: order 70%, 2/5 and 0.1 and then 0.7, 75% and 3/5 from smallest to largest; use a number line from 0 to 100% to place each. The book says if explaining feels hard, try explaining to a partner first; be your child's partner."
+        },
+        {
+          "kind": "game",
+          "title": "Percentage cards (Activity a2)",
+          "mins": 8,
+          "do": "Play Activity a2. Make 12 cards, 4 sets of three equal forms (for example 1/2, 0.5, 50%). Shuffle, lay them face down, take turns turning 3 cards. Keep a set if the three match. Your child says why they match each time.",
+          "ref": "a2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet ws3: challenge",
+          "mins": 10,
+          "do": "Give worksheet ws3. Section B repeats the counters puzzle from page 82 in steps; let your child try it first on their own with beans. Then check and discuss the spot-the-mistake questions in section C.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "watch",
+          "title": "Who wrote decimals down? (Voice v1)",
+          "mins": 7,
+          "do": "Read Voice v1 aloud, about Simon Stevin and decimals. Ask the question at the end. Say 'People in many places found these ideas; Stevin helped make them common in Europe.'",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "12 blank cards",
+        "a ruler",
+        "the book, pages 84 and 85"
+      ],
+      "pages": "Pages 84–85",
+      "book": "The book finds fractions, decimals and percentages that are equal and puts them in order.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"30%, 0.3, 3/10 and 1/3: which three are the same?\"",
+          "why": "Your child learns that numbers that look alike are not always equal, and checks by writing them the same way.",
+          "good": "\"30%, 0.3 and 3/10. 1/3 is a little more, about 33%.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Equal and in order",
+          "mins": 15,
+          "why": "Your child writes numbers in the same form to compare them.",
+          "steps": [
+            "Which are equal to 40%: 40/100, 4/10, 2/5, 1/4? (Not 1/4.)",
+            "Odd one out of 1/2, 20%, 1/5, 0.2 (1/2).",
+            "Fill in fractions equal to 75%, 25% and 50%.",
+            "Put <, > or = between pairs such as 30% and 3/5, by writing both as percentages.",
+            "Order 70%, 2/5 and 0.1, then 0.7, 75% and 3/5, using a number line from 0 to 100%."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child matches fractions, decimals and percentages and says why they are equal."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Our counting by tens is a choice built on ten fingers. What would a price list look like if people counted in twelves, as in a dozen?\"",
+          "why": "Simon Stevin (Flanders, 1548 to 1620) published a pamphlet in 1585 showing how to write and calculate with decimal fractions. Your child thinks about how counting in tens is a choice. People in many places found these ideas, and Stevin helped make them common in Europe.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Sale board, review and teach it back",
+      "goal": "Use the whole unit on a real shopping sale, check your progress on page 86, and teach it back.",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Maths in life: the sale board (Activity a3)",
+          "mins": 18,
+          "do": "Do Activity a3. Make a sale board with four items and the prices in rupees. Your child works out each sale price. See the activity for the steps.",
+          "ref": "a3"
+        },
+        {
+          "kind": "do",
+          "title": "Check your progress (page 86)",
+          "mins": 17,
+          "do": "Do Check your progress on page 86. Question 1: Marcus says a quarter of a number is 6 so multiply by 4 (he is correct: 24). Question 2: 27/4 as mixed number (6 3/4). Question 3: percentage shaded in diagrams. Question 4: table of equivalent forms (3/10, 0.3, 30%; 1/10, 0.1, 10%; 1/5, 0.2, 20%; 23/100, 0.23, 23%; 1/4, 0.25, 25%; 7/10, 0.7, 70%). Question 5: order 1/4, 0.2, 3/4, 70%, 0.3 (0.2, 1/4, 0.3, 70%, 3/4). If a question goes wrong, go back to the day that taught it."
+        },
+        {
+          "kind": "check",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to be the teacher. They teach you, using paper and pens, how to write 3/5 as a decimal and a percentage and how to change 17/4 to a mixed number. Then ask the check questions in the pack aloud, one by one, and note which need another look."
+        }
+      ],
+      "need": [
+        "a sheet of paper for a sale board",
+        "the book, page 86"
+      ],
+      "pages": "Page 86",
+      "book": "The book ends with a check of everything and a review.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child uses percentages and fractions to work out sale prices in rupees."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Check your progress",
+          "mins": 17,
+          "why": "Your child shows what they can do alone, and you see what needs more work.",
+          "steps": [
+            "Marcus says a quarter of a number is 6, so multiply by 4. Is he right? (Yes: 24.)",
+            "27/4 as a mixed number (6 3/4).",
+            "Say the percentage shaded in diagrams.",
+            "Table of equal forms: 3/10, 0.3, 30%; 1/10, 0.1, 10%; 1/5, 0.2, 20%; 23/100, 0.23, 23%; 1/4, 0.25, 25%; 7/10, 0.7, 70%.",
+            "Order 1/4, 0.2, 3/4, 70%, 0.3 (0.2, 1/4, 0.3, 70%, 3/4)."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 10,
+          "need": "Paper, pen",
+          "why": "Your child explains decimals, percentages and mixed numbers in their own words, which shows what they understand.",
+          "steps": [
+            "Your child teaches you how to write 3/5 as a decimal and a percentage.",
+            "Then how to change 17/4 to a mixed number (4 1/4).",
+            "Note what needs another look."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A shop shows a price as 49.50, a half-price sign and a 30% sale. Which is easiest to understand? Why do shops use different ones?\"",
+          "why": "Your child sees that the same amount has many names, and that the writing is chosen for the job.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Fractions, percentages and mixed numbers",
+      "day": 4,
+      "sections": [
         [
-         "1/2",
-         "50%"
+          "A. Fractions of amounts",
+          [
+            {
+              "t": "mcq",
+              "p": "What is 3/4 of 20?",
+              "opts": [
+                "5",
+                "10",
+                "15",
+                "20"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "2/5 of 30 = ____",
+              "a": [
+                "12"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "One fifth of a bottle of milk is 100 ml. The full bottle holds ____ ml.",
+              "a": [
+                "500"
+              ]
+            }
+          ]
         ],
         [
-         "1/4",
-         "25%"
+          "B. Percentages",
+          [
+            {
+              "t": "fill",
+              "p": "7/10 = ____%",
+              "a": [
+                "70"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which fraction is the same as 40%?",
+              "opts": [
+                "4/10",
+                "1/4",
+                "40/10",
+                "4/100"
+              ],
+              "a": 0
+            },
+            {
+              "t": "match",
+              "p": "Match each fraction to its percentage.",
+              "pairs": [
+                [
+                  "1/2",
+                  "50%"
+                ],
+                [
+                  "1/4",
+                  "25%"
+                ],
+                [
+                  "3/4",
+                  "75%"
+                ],
+                [
+                  "1/10",
+                  "10%"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "30 of 100 squares are coloured. The percentage coloured is ____%.",
+              "a": [
+                "30"
+              ]
+            }
+          ]
         ],
         [
-         "3/4",
-         "75%"
-        ],
-        [
-         "1/10",
-         "10%"
+          "C. Improper and mixed",
+          [
+            {
+              "t": "mcq",
+              "p": "13/4 written as a mixed number is:",
+              "opts": [
+                "3 1/4",
+                "4 1/3",
+                "3 3/4",
+                "13 4"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "9/4 = 2 and ____ quarter",
+              "a": [
+                "1"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "One quarter of a number is 6. Marcus says the number is 24. Explain how you know he is right.",
+              "lines": 3
+            }
+          ]
         ]
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "30 of 100 squares are coloured. The percentage coloured is ____%.",
-       "a": [
-        "30"
-       ]
-      }
-     ]
-    ],
-    [
-     "C. Improper and mixed",
-     [
-      {
-       "t": "mcq",
-       "p": "13/4 written as a mixed number is:",
-       "opts": [
-        "3 1/4",
-        "4 1/3",
-        "3 3/4",
-        "13 4"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "9/4 = 2 and ____ quarter",
-       "a": [
-        "1"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "One quarter of a number is 6. Marcus says the number is 24. Explain how you know he is right.",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Fractions, decimals and percentages together",
-   "day": 6,
-   "sections": [
-    [
-     "A. Operators and working back",
-     [
-      {
-       "t": "fill",
-       "p": "3/8 of 48 = ____",
-       "a": [
-        "18"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Three tenths of a number is 30. What is the number?",
-       "opts": [
-        "9",
-        "33",
-        "90",
-        "100"
-       ],
-       "a": 3
-      },
-      {
-       "t": "fill",
-       "p": "A quarter of a number is 8. The number is ____.",
-       "a": [
-        "32"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Equivalent forms",
-     [
-      {
-       "t": "table",
-       "p": "Complete the table of equivalent forms.",
-       "cols": [
-        "Fraction",
-        "Decimal",
-        "Percentage"
-       ],
-       "rows": 4,
-       "prefill": [
-        "3/4",
-        "1/5",
-        "9/10",
-        "23/100"
-       ]
-      },
-      {
-       "t": "sort",
-       "p": "Sort each into 'same as one quarter' or 'same as one half'.",
-       "items": [
-        "25%",
-        "0.5",
-        "1/4",
-        "50%",
-        "0.25",
-        "2/4"
-       ],
-       "cats": [
-        "Same as one quarter",
-        "Same as one half"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which is equal to 0.4?",
-       "opts": [
-        "4%",
-        "40%",
-        "14%",
-        "0.04%"
-       ],
-       "a": 1
-      }
-     ]
-    ],
-    [
-     "C. Mixed numbers and order",
-     [
-      {
-       "t": "fill",
-       "p": "16/3 = 5 and ____/3",
-       "a": [
-        "1"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "2 3/5 = ____/5",
-       "a": [
-        "13"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which is the smallest: 0.3, 1/4, 40%, 3/5?",
-       "opts": [
-        "0.3",
-        "1/4",
-        "40%",
-        "3/5"
-       ],
-       "a": 1
-      },
-      {
-       "t": "write",
-       "p": "Why must we write numbers in the same form before we can put them in order?",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Puzzles and reasons",
-   "day": 7,
-   "sections": [
-    [
-     "A. Compare",
-     [
-      {
-       "t": "mcq",
-       "p": "Which is largest: 3/4, 0.7, 72%, 7/10?",
-       "opts": [
-        "3/4",
-        "0.7",
-        "72%",
-        "7/10"
-       ],
-       "a": 0
-      },
-      {
-       "t": "sort",
-       "p": "Sort the numbers by whether they are more or less than one half.",
-       "items": [
-        "0.6",
-        "45%",
-        "4/5",
-        "2/5",
-        "0.55",
-        "1/3"
-       ],
-       "cats": [
-        "More than one half",
-        "Less than one half"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "3/5 and 0.6 are:",
-       "opts": [
-        "equal",
-        "3/5 is bigger",
-        "0.6 is bigger",
-        "cannot say"
-       ],
-       "a": 0
-      }
-     ]
-    ],
-    [
-     "B. Counters puzzle (page 82 style)",
-     [
-      {
-       "t": "fill",
-       "p": "Arun has 60 counters; 50% are yellow. Yellow counters: ____",
-       "a": [
-        "30"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A third of the 30 that are not yellow are red. Red: ____",
-       "a": [
-        "10"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A quarter (0.25) of the remaining 20 are blue. Blue: ____",
-       "a": [
-        "5"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "The rest are green. Green: ____",
-       "a": [
-        "15"
-       ]
-      }
-     ]
-    ],
-    [
-     "C. Spot the mistake (Project 3, page 87)",
-     [
-      {
-       "t": "mcq",
-       "p": "Zara says 5 out of 50 children chose yellow, which is 5%. What percentage is correct?",
-       "opts": [
-        "5%",
-        "10%",
-        "50%",
-        "1%"
-       ],
-       "a": 1
-      },
-      {
-       "t": "write",
-       "p": "Sofia says 10% is a tenth, so 20% is a twentieth. Is she right? Explain.",
-       "lines": 3
-      },
-      {
-       "t": "write",
-       "p": "Make up your own puzzle with 40 counters and three colours, and write the answers.",
-       "lines": 4
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Twelve cakes for twenty people",
-   "day": 3,
-   "question": "How can 12 cakes be cut so that 20 people get equal shares?",
-   "need": [
-    "12 paper rectangles",
-    "20 slips of paper",
-    "scissors",
-    "pencil"
-   ],
-   "steps": [
-    "Say how much of a cake each person will get: more or less than a whole?",
-    "Cut every cake into 5 equal slices and give each person 3 slices.",
-    "Check: 12 cakes × 5 = 60 slices, and 20 × 3 = 60.",
-    "Try a second way: cut 10 cakes in halves (20 halves, one each) and cut the last 2 cakes into 10 pieces (one each).",
-    "Compare the two ways and write the fraction each person got."
-   ],
-   "predict": "Ask your child: 'Will each person get more than one cake, or less?' and ask them to write a guess before cutting.",
-   "observe": "Each person gets 3/5 of a cake in both ways. The second way gives 1/2 + 1/10 = 6/10, which is the same as 3/5.",
-   "why": "Sharing 12 things among 20 is the division 12 ÷ 20, which is the fraction 12/20, the same as 3/5. Different cuts give equal shares because 3/5 and 1/2 + 1/10 are equivalent. This is the idea of a fraction as a division.",
-   "safety": "Supervise scissors.",
-   "time": "20 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Everyone does maths: a share of living leaves",
-   "day": 4,
-   "mins": 13,
-   "need": [
-    "a plant or tree",
-    "10 by 10 grid",
-    "coloured pencils"
-   ],
-   "steps": [
-    "Choose 10 leaves close together on a plant.",
-    "Count how many have a hole or an insect bite.",
-    "Colour that many tens of squares on the grid (each leaf stands for 10 squares).",
-    "Write the share as a fraction and as a percentage.",
-    "Look at 20 leaves instead and see whether the percentage stays close."
-   ],
-   "outcome": "A coloured grid showing the share of leaves that are bitten, written as a fraction, a decimal and a percentage, and a first feeling for how counting living things gives a percentage. The plant is not doing the maths; we are."
-  },
-  {
-   "id": "a2",
-   "title": "Percentage cards",
-   "day": 7,
-   "mins": 10,
-   "need": [
-    "12 blank cards",
-    "pencil"
-   ],
-   "steps": [
-    "Write 1/2, 0.5, 50% on three cards.",
-    "Make three more sets: 1/4, 0.25, 25%; 3/4, 0.75, 75%; 1/10, 0.1, 10%.",
-    "Shuffle and place face down.",
-    "Take turns turning 3 cards. If all three are equal, keep them and say why.",
-    "The player with most sets wins."
-   ],
-   "outcome": "Twelve cards and a game that practises equivalent fractions, decimals and percentages."
-  },
-  {
-   "id": "a3",
-   "title": "Maths in life: the sale board",
-   "day": 8,
-   "mins": 18,
-   "need": [
-    "paper",
-    "pencil",
-    "real prices from a shop leaflet or your own list"
-   ],
-   "steps": [
-    "Choose four items, such as a notebook (₹80), a pair of slippers (₹250), a water bottle (₹120) and a bag (₹400).",
-    "Give each a sale: half off, 25% off, 10% off and 20% off.",
-    "Work out the amount saved (a fraction of the price) and the sale price.",
-    "Check one by writing the discount as a fraction, a decimal and a percentage.",
-    "Ask: which sale saves the most rupees? Which is the biggest percentage? Are those the same?"
-   ],
-   "outcome": "A sale board with four correct sale prices and a talk about the difference between the biggest saving in rupees and the biggest percentage."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "Simon Stevin (1548 to 1620), Flanders (now in Belgium)",
-   "idea": "In 1585 Stevin published a short pamphlet, De Thiende ('The Tenth'), that explained how to write and calculate with decimal fractions, and he argued that coins, weights and measures should also be divided into tens. He used small circled numbers to show tenths, hundredths and thousandths.",
-   "then": "Many people saw it as a handy trick for accountants. Decimal fractions had been used earlier by mathematicians in China and in the Islamic world; for example al-Kashi in Samarkand used them in 1427. Stevin's pamphlet helped make them common in Europe.",
-   "now": "Decimals are used everywhere. India itself changed from 16 annas to a rupee to 100 paise to a rupee in 1957, so money became a decimal system.",
-   "status": "accepted",
-   "ask": "Our counting by tens is a choice built on ten fingers. What would a price list look like if people counted in twelves, as in a dozen?",
-   "day": 7
-  }
- ],
- "check": [
-  {
-   "q": "What does the fraction 3/4 mean as a division?",
-   "a": "3 divided by 4. Three things shared equally among four give 3/4 each."
-  },
-  {
-   "q": "How do you find 5/6 of 42?",
-   "a": "Divide by 6 to get 7 (one sixth), then multiply by 5 to get 35."
-  },
-  {
-   "q": "A fifth of a bottle is 100 ml. How much is the full bottle?",
-   "a": "500 ml, because five fifths make the whole."
-  },
-  {
-   "q": "Write 3/5 as a decimal and a percentage.",
-   "a": "0.6 and 60%."
-  },
-  {
-   "q": "Write 17/4 as a mixed number.",
-   "a": "4 1/4 (four wholes and a quarter)."
-  },
-  {
-   "q": "Put 0.3, 1/4, 40% and 3/5 in order, smallest first.",
-   "a": "1/4, 0.3, 40%, 3/5 (that is 25%, 30%, 40%, 60%)."
-  },
-  {
-   "q": "Is 20% the same as one twentieth?",
-   "a": "No. 20% is 20 out of 100, which is one fifth. One twentieth is 5%."
-  },
-  {
-   "q": "Why do we say fractions need equal parts?",
-   "a": "A fraction names a share of a whole made of equal parts; unequal parts would give no single fraction."
-  }
- ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Fractions, decimals and percentages together",
+      "day": 6,
+      "sections": [
+        [
+          "A. Operators and working back",
+          [
+            {
+              "t": "fill",
+              "p": "3/8 of 48 = ____",
+              "a": [
+                "18"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Three tenths of a number is 30. What is the number?",
+              "opts": [
+                "9",
+                "33",
+                "90",
+                "100"
+              ],
+              "a": 3
+            },
+            {
+              "t": "fill",
+              "p": "A quarter of a number is 8. The number is ____.",
+              "a": [
+                "32"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Equivalent forms",
+          [
+            {
+              "t": "table",
+              "p": "Complete the table of equivalent forms.",
+              "cols": [
+                "Fraction",
+                "Decimal",
+                "Percentage"
+              ],
+              "rows": 4,
+              "prefill": [
+                "3/4",
+                "1/5",
+                "9/10",
+                "23/100"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort each into 'same as one quarter' or 'same as one half'.",
+              "items": [
+                "25%",
+                "0.5",
+                "1/4",
+                "50%",
+                "0.25",
+                "2/4"
+              ],
+              "cats": [
+                "Same as one quarter",
+                "Same as one half"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is equal to 0.4?",
+              "opts": [
+                "4%",
+                "40%",
+                "14%",
+                "0.04%"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Mixed numbers and order",
+          [
+            {
+              "t": "fill",
+              "p": "16/3 = 5 and ____/3",
+              "a": [
+                "1"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "2 3/5 = ____/5",
+              "a": [
+                "13"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is the smallest: 0.3, 1/4, 40%, 3/5?",
+              "opts": [
+                "0.3",
+                "1/4",
+                "40%",
+                "3/5"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Why must we write numbers in the same form before we can put them in order?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Puzzles and reasons",
+      "day": 7,
+      "sections": [
+        [
+          "A. Compare",
+          [
+            {
+              "t": "mcq",
+              "p": "Which is largest: 3/4, 0.7, 72%, 7/10?",
+              "opts": [
+                "3/4",
+                "0.7",
+                "72%",
+                "7/10"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Sort the numbers by whether they are more or less than one half.",
+              "items": [
+                "0.6",
+                "45%",
+                "4/5",
+                "2/5",
+                "0.55",
+                "1/3"
+              ],
+              "cats": [
+                "More than one half",
+                "Less than one half"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "3/5 and 0.6 are:",
+              "opts": [
+                "equal",
+                "3/5 is bigger",
+                "0.6 is bigger",
+                "cannot say"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Counters puzzle (page 82 style)",
+          [
+            {
+              "t": "fill",
+              "p": "Arun has 60 counters; 50% are yellow. Yellow counters: ____",
+              "a": [
+                "30"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A third of the 30 that are not yellow are red. Red: ____",
+              "a": [
+                "10"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A quarter (0.25) of the remaining 20 are blue. Blue: ____",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The rest are green. Green: ____",
+              "a": [
+                "15"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Spot the mistake (Project 3, page 87)",
+          [
+            {
+              "t": "mcq",
+              "p": "Zara says 5 out of 50 children chose yellow, which is 5%. What percentage is correct?",
+              "opts": [
+                "5%",
+                "10%",
+                "50%",
+                "1%"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Sofia says 10% is a tenth, so 20% is a twentieth. Is she right? Explain.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Make up your own puzzle with 40 counters and three colours, and write the answers.",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Twelve cakes for twenty people",
+      "day": 3,
+      "question": "How can 12 cakes be cut so that 20 people get equal shares?",
+      "need": [
+        "12 paper rectangles",
+        "20 slips of paper",
+        "scissors",
+        "pencil"
+      ],
+      "steps": [
+        "Say how much of a cake each person will get: more or less than a whole?",
+        "Cut every cake into 5 equal slices and give each person 3 slices.",
+        "Check: 12 cakes × 5 = 60 slices, and 20 × 3 = 60.",
+        "Try a second way: cut 10 cakes in halves (20 halves, one each) and cut the last 2 cakes into 10 pieces (one each).",
+        "Compare the two ways and write the fraction each person got."
+      ],
+      "predict": "Ask your child: 'Will each person get more than one cake, or less?' and ask them to write a guess before cutting.",
+      "observe": "Each person gets 3/5 of a cake in both ways. The second way gives 1/2 + 1/10 = 6/10, which is the same as 3/5.",
+      "why": "Sharing 12 things among 20 is the division 12 ÷ 20, which is the fraction 12/20, the same as 3/5. Different cuts give equal shares because 3/5 and 1/2 + 1/10 are equivalent. This is the idea of a fraction as a division.",
+      "safety": "Supervise scissors.",
+      "time": "20 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Everyone does maths: a share of living leaves",
+      "day": 4,
+      "mins": 13,
+      "need": [
+        "a plant or tree",
+        "10 by 10 grid",
+        "coloured pencils"
+      ],
+      "steps": [
+        "Choose 10 leaves close together on a plant.",
+        "Count how many have a hole or an insect bite.",
+        "Colour that many tens of squares on the grid (each leaf stands for 10 squares).",
+        "Write the share as a fraction and as a percentage.",
+        "Look at 20 leaves instead and see whether the percentage stays close."
+      ],
+      "outcome": "A coloured grid showing the share of leaves that are bitten, written as a fraction, a decimal and a percentage, and a first feeling for how counting living things gives a percentage. The plant is not doing the maths; we are."
+    },
+    {
+      "id": "a2",
+      "title": "Percentage cards",
+      "day": 7,
+      "mins": 10,
+      "need": [
+        "12 blank cards",
+        "pencil"
+      ],
+      "steps": [
+        "Write 1/2, 0.5, 50% on three cards.",
+        "Make three more sets: 1/4, 0.25, 25%; 3/4, 0.75, 75%; 1/10, 0.1, 10%.",
+        "Shuffle and place face down.",
+        "Take turns turning 3 cards. If all three are equal, keep them and say why.",
+        "The player with most sets wins."
+      ],
+      "outcome": "Twelve cards and a game that practises equivalent fractions, decimals and percentages."
+    },
+    {
+      "id": "a3",
+      "title": "Maths in life: the sale board",
+      "day": 8,
+      "mins": 18,
+      "need": [
+        "paper",
+        "pencil",
+        "real prices from a shop leaflet or your own list"
+      ],
+      "steps": [
+        "Choose four items, such as a notebook (₹80), a pair of slippers (₹250), a water bottle (₹120) and a bag (₹400).",
+        "Give each a sale: half off, 25% off, 10% off and 20% off.",
+        "Work out the amount saved (a fraction of the price) and the sale price.",
+        "Check one by writing the discount as a fraction, a decimal and a percentage.",
+        "Ask: which sale saves the most rupees? Which is the biggest percentage? Are those the same?"
+      ],
+      "outcome": "A sale board with four correct sale prices and a talk about the difference between the biggest saving in rupees and the biggest percentage."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Simon Stevin (1548 to 1620), Flanders (now in Belgium)",
+      "idea": "In 1585 Stevin published a short pamphlet, De Thiende ('The Tenth'), that explained how to write and calculate with decimal fractions, and he argued that coins, weights and measures should also be divided into tens. He used small circled numbers to show tenths, hundredths and thousandths.",
+      "then": "Many people saw it as a handy trick for accountants. Decimal fractions had been used earlier by mathematicians in China and in the Islamic world; for example al-Kashi in Samarkand used them in 1427. Stevin's pamphlet helped make them common in Europe.",
+      "now": "Decimals are used everywhere. India itself changed from 16 annas to a rupee to 100 paise to a rupee in 1957, so money became a decimal system.",
+      "status": "accepted",
+      "ask": "Our counting by tens is a choice built on ten fingers. What would a price list look like if people counted in twelves, as in a dozen?",
+      "day": 7
+    }
+  ],
+  "check": [
+    {
+      "q": "What does the fraction 3/4 mean as a division?",
+      "a": "3 divided by 4. Three things shared equally among four give 3/4 each."
+    },
+    {
+      "q": "How do you find 5/6 of 42?",
+      "a": "Divide by 6 to get 7 (one sixth), then multiply by 5 to get 35."
+    },
+    {
+      "q": "A fifth of a bottle is 100 ml. How much is the full bottle?",
+      "a": "500 ml, because five fifths make the whole."
+    },
+    {
+      "q": "Write 3/5 as a decimal and a percentage.",
+      "a": "0.6 and 60%."
+    },
+    {
+      "q": "Write 17/4 as a mixed number.",
+      "a": "4 1/4 (four wholes and a quarter)."
+    },
+    {
+      "q": "Put 0.3, 1/4, 40% and 3/5 in order, smallest first.",
+      "a": "1/4, 0.3, 40%, 3/5 (that is 25%, 30%, 40%, 60%)."
+    },
+    {
+      "q": "Is 20% the same as one twentieth?",
+      "a": "No. 20% is 20 out of 100, which is one fifth. One twentieth is 5%."
+    },
+    {
+      "q": "Why do we say fractions need equal parts?",
+      "a": "A fraction names a share of a whole made of equal parts; unequal parts would give no single fraction."
+    }
+  ]
 }

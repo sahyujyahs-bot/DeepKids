@@ -6,7 +6,7 @@
   "n": 6,
   "title": "Unit 2C: Measuring length, Telling the time (2), Using calendars",
   "source": "Cambridge Primary Mathematics Learner's Book 4 (first edition, 2014), Unit 2C core activities 15.1 to 17.2 (pages 72-81). The book is a scan: the plan follows its core activity titles.",
-  "summary": "Your child measures lengths with estimates and standard units, reads 12-hour and 24-hour time, uses calendars (including the Indian Moon-and-Sun calendar), and finds area and perimeter of rectangles. The big discovery is that a fixed length of string can enclose very different areas.",
+  "summary": "The book teaches measuring length in standard units, reading time on 12-hour and 24-hour clocks, and using calendars. It then teaches area by counting and multiplying, and perimeter. It uses measuring, drawing on squared paper and written exercises.",
   "goals": [
     "By the end your child can estimate and measure lengths in mm, cm, m and km and convert between them.",
     "By the end your child can read and write times in 12-hour and 24-hour form and find how long something lasted.",
@@ -76,6 +76,43 @@
         "ruler and tape measure",
         "paper and pencil",
         "a coin, a leaf, a spoon"
+      ],
+      "pages": "Pages 72–81",
+      "book": "The book teaches measuring length and choosing a unit.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Whose hand is bigger?",
+          "mins": 8,
+          "why": "Your child sees why people agreed on standard units.",
+          "steps": [
+            "Ask your child to measure the width of the table with their hand span, then do it yourself.",
+            "Ask \"Why did we get different numbers for the same table?\" (Our spans are different sizes.)",
+            "Say \"This is why people agreed on a standard unit.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child learns to guess a length in the best unit and see how close they were."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which unit would you use to measure the thickness of a coin? The distance from here to the market? The height of a coconut tree?\"",
+          "why": "Your child learns to choose a sensible unit.",
+          "good": "\"Mm, km, m.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why not use kilometres for a pencil?\"",
+          "why": "Your child learns that a unit that is too big gives a number that is tiny and hard to say.",
+          "good": "\"The number would be tiny.\"",
+          "next": "Say 10 mm make 1 cm, 100 cm make 1 m, 1000 m make 1 km. Practise 3 m 40 cm = 340 cm, 2500 m = 2 km 500 m, 45 mm = 4 cm 5 mm."
+        }
       ]
     },
     {
@@ -107,6 +144,46 @@
         "Learner's Book pages 72 to 81",
         "ruler, tape measure",
         "paper and pencil"
+      ],
+      "pages": "Pages 72–81",
+      "book": "The book converts between units of length.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child measures with steps and learns that desert ants in the Sahara count their steps to measure how far they have walked."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do your steps and the ant's steps both work for measuring, but only if the stride stays the same?\"",
+          "why": "Your child learns that scientists glued stilts to the legs of some ants and they overshot their nest, and shortened legs made them stop short. A measure only works if the unit stays the same.",
+          "good": "\"If the step changes, so does the measure.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Converting and adding lengths",
+          "mins": 15,
+          "need": "Paper",
+          "why": "Your child practises converting between units and adding lengths.",
+          "steps": [
+            "Do 1 m 25 cm + 85 cm = 2 m 10 cm.",
+            "Do 4 km 300 m - 1 km 800 m = 2 km 500 m.",
+            "Do 7 cm 5 mm in mm = 75 mm.",
+            "Ask \"How do you know?\" Good answers use 100 cm = 1 m.",
+            "If stuck, draw a metre strip."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In Tamil Nadu, flower sellers sell jasmine strings by the muzham, from the elbow to the fingertip. Is it fair if a tall person and a short person both measure with their own muzham?\"",
+          "why": "Your child learns why people made standard rulers. A standard length is a choice we all agreed on.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
       ]
     },
     {
@@ -139,6 +216,36 @@
         "a clock with hands",
         "paper and pencil",
         "the timetable from Activity a3"
+      ],
+      "pages": "Pages 72–81",
+      "book": "The book teaches 12-hour and 24-hour time.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What time is it on an analogue clock and on a digital one? Which is easier to read?\"",
+          "why": "Your child notices that there are two ways of writing time: 12-hour with am and pm, and 24-hour with no am or pm, as in railways.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "From 12-hour to 24-hour",
+          "mins": 22,
+          "why": "Your child learns to change between 12-hour and 24-hour time.",
+          "steps": [
+            "Morning times stay the same: 7:15 am is 07:15.",
+            "Afternoon times add 12: 3:40 pm is 15:40.",
+            "Ask your child to convert 9:05 pm (21:05), 12:30 am (00:30) and 18:20 (6:20 pm).",
+            "Practise \"minutes to\" and \"minutes past.\" If stuck, count round the clock face in fives."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child works out how long each journey takes from a timetable and checks by counting on."
+        }
       ]
     },
     {
@@ -170,6 +277,49 @@
         "Learner's Book pages 72 to 81",
         "a clock or phone timer",
         "Worksheet 1"
+      ],
+      "pages": "Pages 72–81",
+      "book": "The book works with how long things last.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How long did it last?",
+          "mins": 15,
+          "why": "Your child solves real problems about when things end and how long they last.",
+          "steps": [
+            "Ask \"A film starts at 6:50 pm and lasts 2 h 25 min. When does it end?\" (9:15 pm.)",
+            "Ask \"School starts at 08:45 and ends at 15:30. How long?\" (6 h 45 min.)",
+            "Ask \"How many minutes in 2 and a half hours?\" (150.)",
+            "Use a number line with jumps: add the hours, then the minutes."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why are there 60 minutes in an hour?\"",
+          "why": "Your child learns that people long ago, the Babylonians, counted in 60s. It is a choice, not a law of nature.",
+          "open": true,
+          "next": "Do not give an answer first. Then share what the Babylonians did."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Seconds, minutes and hours",
+          "mins": 10,
+          "need": "A timer",
+          "why": "Your child gets a feel for how long a second, a minute and an hour are.",
+          "steps": [
+            "Ask \"How many seconds in a minute? In an hour?\" (60; 3600.)",
+            "Ask your child to find something that takes about 10 seconds, about a minute, about 10 minutes.",
+            "Time each one with the timer."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
       ]
     },
     {
@@ -203,6 +353,44 @@
         "a paper calendar page or paper to draw one",
         "pencil, colours",
         "any family calendar"
+      ],
+      "pages": "Pages 72–81",
+      "book": "The book uses calendars to find days and dates.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Knuckles and leap years",
+          "mins": 12,
+          "why": "Your child learns the months and the leap year rule.",
+          "steps": [
+            "Make fists and say the months across the knuckles: knuckles have 31 days, dips have 30, except February.",
+            "Ask \"Why does February have 28 days?\"",
+            "Say a year is about 365.24 days, so every fourth year gets an extra day, except that years divisible by 100 are not leap years unless also divisible by 400.",
+            "So 2028 is a leap year, 2100 is not, and 2000 was."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child makes a calendar and works out days and dates, using the fact that adding 7 days keeps the same weekday."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Many Indian calendars follow the Moon for months and the Sun for the year. Twelve Moon months make about 354 days, so about every three years an extra month (adhika masa) is added to keep the festivals in their season. If you could design a calendar, would you follow the Moon, the Sun or both? What would you gain and lose?\"",
+          "why": "Your child meets the panchang, an Indian calendar that follows both the Moon and the Sun, and sees that a calendar is a design choice.",
+          "open": true,
+          "next": "Tell it in your own words. Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does a calendar that follows only the Moon drift away from the seasons?\"",
+          "why": "Your child links the length of the Moon year to the seasons.",
+          "good": "\"Twelve Moon months are about 354 days, shorter than a Sun year.\""
+        }
       ]
     },
     {
@@ -234,6 +422,45 @@
         "Learner's Book pages 72 to 81 (Core activity 17.1)",
         "squared paper (1 cm squares)",
         "ruler and pencil"
+      ],
+      "pages": "Pages 72–81",
+      "book": "The book finds area by counting squares and by multiplying.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child estimates an area by counting squares, whole and more than half."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we count half squares as one only if more than half?\"",
+          "why": "Your child learns that the squares we add and the ones we leave out roughly balance, so the answer is an estimate.",
+          "good": "\"They balance out roughly.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Length times width",
+          "mins": 17,
+          "need": "Squared paper",
+          "why": "Your child learns that area is rows times squares in a row.",
+          "steps": [
+            "Draw a rectangle 6 cm by 4 cm and count the squares (24).",
+            "Ask \"Is there a faster way?\" (6 rows of 4 squares, so 6 × 4.)",
+            "Say area is in square units (cm squared).",
+            "Do 9 by 4 (36), 7 by 5 (35) and a square of side 8 (64).",
+            "Ask \"What if one side is in metres and the other in cm?\" (Change both to the same unit first.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can you draw two different rectangles that both have an area of 12 square cm? Do they look the same?\"",
+          "why": "Your child learns that area counts squares and does not care about the shape.",
+          "good": "\"1 by 12, 2 by 6, 3 by 4. They look different.\""
+        }
       ]
     },
     {
@@ -267,6 +494,41 @@
         "24 cm string, squared paper",
         "ruler, pencil",
         "Worksheet 2"
+      ],
+      "pages": "Pages 72–81",
+      "book": "The book teaches perimeter.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fences and borders",
+          "mins": 12,
+          "why": "Your child learns that perimeter is the distance around the edge.",
+          "steps": [
+            "Ask \"What is the perimeter of a 9 cm by 4 cm rectangle?\" (26 cm, as 9 + 4 + 9 + 4, or 2 × (9 + 4).)",
+            "Ask \"A square with perimeter 20 cm: what is a side?\" (5 cm.)",
+            "Draw an L-shape and add each side."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e1",
+          "why": "Your child finds that a string of the same length can enclose very different areas, and that the square is the best rectangle."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A circle encloses even more area for the same string. Why do you think soap bubbles and many cells are round?\"",
+          "why": "Your child links the string puzzle to living things and bubbles, which tend to be round.",
+          "open": true,
+          "next": "Accept any reasoned answer."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -297,6 +559,29 @@
       "need": [
         "Worksheet 3",
         "squared paper, pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with a review and a check.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach me how to find the area and perimeter of a rectangle, or how to find the length of a train journey.\"",
+          "why": "Teaching it back shows what your child really understands. The 24-hour clock and perimeter versus area are the most likely to need another look.",
+          "good": "They give reasons, not only steps."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What did people choose here, and what is true whatever we choose?\"",
+          "why": "Your child separates what people chose from what is true anyway. We chose the metre, 60 minutes and the calendar's months, but a 6 by 4 rectangle has 24 squares whichever unit we pick.",
+          "good": "\"We chose the metre and 60 minutes. 24 squares is true whatever unit we pick.\""
+        }
       ]
     }
   ],

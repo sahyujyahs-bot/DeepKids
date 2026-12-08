@@ -6,7 +6,7 @@
   "n": 5,
   "title": "Unit 2B: Angles and turning, Position and direction, Shapes and symmetry",
   "source": "Cambridge Primary Mathematics Learner's Book 4 (first edition, 2014), Unit 2B core activities 12.1 to 14.2 (pages 58-71). The book is a scan: the plan follows its core activity titles.",
-  "summary": "Your child turns, measures angles with a clock and a rope, and learns to say where things are on a grid and with compass points. Then they look for lines of symmetry in kolam and butterflies, sort flat shapes, and count faces, edges and vertices to find a number that never changes. Throughout they ask what people chose (360 degrees, across then up) and what is true whatever we choose.",
+  "summary": "The book teaches turning and angles, then position on a grid and with compass points. It then teaches lines of symmetry, flat shapes, and solid shapes with faces, edges and vertices. It uses hands-on making, drawing on grids, and written exercises.",
   "goals": [
     "By the end your child can say that a quarter, half and full turn are 90, 180 and 360 degrees.",
     "By the end your child can tell acute, right and obtuse angles apart.",
@@ -86,6 +86,51 @@
           "task": "Cut four paper strips about 15 cm long",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 58–71",
+      "book": "The book introduces angles as turning and measures them in degrees.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Turn like a top",
+          "mins": 8,
+          "why": "Your child feels that an angle is how much something turns.",
+          "steps": [
+            "Ask your child to stand and face the window.",
+            "Say \"Turn a quarter of the way round to the right.\" Then a half turn, then a full turn.",
+            "Ask \"Where did you face after each one?\" Let them notice that a full turn brings them back to the start.",
+            "Say \"An angle is how much something turns.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child makes a hinge to show right, acute and obtuse angles, and finds them around the house."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When is the angle mover a right angle?\"",
+          "why": "Your child learns that a right angle is a quarter turn, the corner of a book.",
+          "good": "\"When it matches the corner of a book: a quarter turn.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A full turn is 360 degrees, a half turn 180 and a quarter turn 90. Why 360?\"",
+          "why": "Your child learns that 360 was chosen by people. One likely reason is the Babylonians, who counted in 60s.",
+          "good": "\"People chose it.\"",
+          "next": "Say that some people chose 400 parts in a full turn instead, called gradians."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If people chose 400 parts in a full turn instead of 360, does it change the turning itself?\"",
+          "why": "Your child learns to separate the numbers people choose from the turning itself, which stays the same.",
+          "good": "\"No, only the numbers we use.\""
+        }
       ]
     },
     {
@@ -125,6 +170,45 @@
           "task": "Mark a string with 12 equal gaps using a marker",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 58–71",
+      "book": "The book compares angles with a right angle.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Clock-hand angles",
+          "mins": 12,
+          "need": "A real clock or a drawing of one",
+          "why": "Your child links angles to the clock and to twelfths of a turn.",
+          "steps": [
+            "Ask \"How many degrees does the minute hand turn in 15 minutes? In 30 minutes?\" (90, then 180.)",
+            "Ask \"What is the angle between the hands at 3 o'clock? At 1 o'clock? At 4 o'clock?\" (90, then 30 which is 360 ÷ 12, then 120 which is obtuse.)",
+            "If you have a protractor, use it to check 1 o'clock. If not, use the angle mover.",
+            "Good answers say how many twelfths of a turn."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child predicts and tests whether a rope with 3, 4 and 5 gaps makes a right angle."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you had only a rope and some pegs, how would you make a right angle in a field?\"",
+          "why": "Your child meets the Sulba Sutras, a real written source from India, composed between about 800 and 500 BCE. Priests used ropes to make right angles for fire altars. They list the numbers 3, 4, 5 and 5, 12, 13.",
+          "open": true,
+          "next": "Tell it in your own words. Say it is a real written source, not a story."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would priests building an altar need an exact right angle?\"",
+          "why": "Your child sees why exact shapes mattered to builders long ago.",
+          "good": "\"So the sides are straight and the shape matches the plan.\""
+        }
       ]
     },
     {
@@ -157,6 +241,52 @@
         "squared paper or a drawn grid",
         "a compass or phone compass",
         "a small toy"
+      ],
+      "pages": "Pages 58–71",
+      "book": "The book teaches how to say where something is, on a grid and with compass points.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Compass at home",
+          "mins": 8,
+          "need": "A compass or a phone",
+          "why": "Your child learns the compass points in their own home.",
+          "steps": [
+            "Find north in your home.",
+            "Ask your child to point north, east, south and west.",
+            "Say \"North-east is between north and east.\"",
+            "Ask \"What is opposite north? Opposite east?\" (South; west.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Grid map",
+          "mins": 22,
+          "need": "Squared paper",
+          "why": "Your child learns to give a position as two numbers, across first, then up.",
+          "steps": [
+            "Draw a 6 by 6 grid with numbers across the bottom and up the side.",
+            "Mark a house at (2, 3) and say \"Across 2, up 3.\"",
+            "Ask your child to place a school at (5, 1) and a temple at (1, 5).",
+            "Ask \"How would you walk from the house to the school?\" (3 across and 2 down, so east and south.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We always say across first, then up. Who decided that? Could it be the other way?\"",
+          "why": "Your child learns that the order across then up is something people agreed on. A map works either way as long as everyone uses the same rule.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child writes and follows clues on a grid and checks positions."
+        }
       ]
     },
     {
@@ -189,6 +319,43 @@
         "paper and pencil",
         "your angle mover",
         "Worksheet 1"
+      ],
+      "pages": "Pages 58–71",
+      "book": "The book gives directions with turns and distances.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Human robot",
+          "mins": 20,
+          "why": "Your child learns to give exact directions with steps and turns.",
+          "steps": [
+            "Your child is the robot. They can only move forward some steps and turn a quarter or half turn left or right.",
+            "Give a route such as \"forward 3, turn right, forward 2, turn left, forward 4.\"",
+            "Your child writes a route to the fridge and you follow it exactly.",
+            "Introduce clockwise (like clock hands) and anticlockwise (the other way)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What happens if I say turn left but I am facing the other way? Is north the same for everyone?\"",
+          "why": "Your child learns that left and right depend on which way you face, but north does not.",
+          "good": "\"Left changes if you face another way. North stays the same.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"You face east and turn a quarter turn clockwise. Where do you face? A half turn from north? A three-quarter turn clockwise from north?\"",
+          "why": "Your child practises turns on a compass.",
+          "good": "\"South. South. West.\"",
+          "next": "Draw each on a small compass drawing. If stuck, stand up and do it."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
       ]
     },
     {
@@ -221,6 +388,44 @@
         "paper, scissors",
         "dot paper or a dot grid drawn with a ruler",
         "pencil, a small mirror if you have one"
+      ],
+      "pages": "Pages 58–71",
+      "book": "The book teaches lines of symmetry in shapes.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fold the paper",
+          "mins": 8,
+          "need": "Paper and scissors",
+          "why": "Your child sees a line of symmetry as a fold where one half matches the other.",
+          "steps": [
+            "Fold a sheet of paper in half and cut a shape from the folded edge.",
+            "Open it and ask \"What do you notice?\" (The two halves match exactly.)",
+            "Say \"The fold is a line of symmetry: one half is the mirror picture of the other.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a3",
+          "why": "Your child makes a kolam, a design drawn by women in southern homes every morning, and finds its lines of symmetry."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many lines of symmetry does a square have? A rectangle that is not a square? An equilateral triangle? The letter F?\"",
+          "why": "Your child practises finding lines of symmetry in shapes.",
+          "good": "\"4, 2, 3, none.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is anything in nature perfectly symmetrical? A butterfly has a mirror pattern of two wings. Is it exactly the same on both sides?\"",
+          "why": "Your child learns that real wings are not exactly equal, so nature is close to symmetrical but not perfectly.",
+          "open": true,
+          "next": "Do not give an answer. Look at a picture of a butterfly together."
+        }
       ]
     },
     {
@@ -252,6 +457,46 @@
         "Learner's Book pages 58 to 71 (Core activity 14.1)",
         "paper, scissors, ruler",
         "a pencil"
+      ],
+      "pages": "Pages 58–71",
+      "book": "The book sorts and names flat shapes.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Triangles and four-sided shapes",
+          "mins": 20,
+          "need": "Paper and scissors",
+          "why": "Your child names shapes by their sides, angles and symmetry.",
+          "steps": [
+            "Cut out or draw an equilateral triangle (3 equal sides), an isosceles (2 equal sides), a scalene (no equal sides) and a right-angled triangle.",
+            "Then draw a square, rectangle, rhombus (4 equal sides), parallelogram, trapezium and kite.",
+            "For each, ask \"How many sides? Any right angles? Any equal sides? Any lines of symmetry?\"",
+            "For the rhombus, a good answer is 4 equal sides, opposite angles equal and 2 lines of symmetry."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a square a rectangle? Is it a rhombus? Who decides what a shape is called?\"",
+          "why": "Your child learns that a square is a special rectangle and a special rhombus, and that names are rules people chose.",
+          "open": true,
+          "next": "Say \"A square is a special rectangle and a special rhombus.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a4",
+          "why": "Your child tiles with shapes and learns that honeybees make cells nearly hexagonal. In 1999 Thomas Hales proved that hexagons divide a flat area into equal cells with the shortest wall. How the bees make the shape is still discussed by scientists."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does regular mean? Is a rectangle regular? Is a square?\"",
+          "why": "Your child learns that regular means all sides equal and all angles equal.",
+          "good": "\"All sides and all angles equal. A rectangle is not, a square is.\"",
+          "next": "Ask your child to find one regular and one irregular shape in the room."
+        }
       ]
     },
     {
@@ -286,6 +531,41 @@
         "a tin, a matchbox, a die, an orange, a paper cone",
         "an empty box",
         "Worksheet 2"
+      ],
+      "pages": "Pages 58–71",
+      "book": "The book names solid shapes and counts their faces, edges and vertices.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Kitchen solids",
+          "mins": 8,
+          "need": "A tin, a matchbox, a dice, an orange, a cone cup",
+          "why": "Your child sorts real solids by their faces, edges and vertices.",
+          "steps": [
+            "Collect five things: a tin (cylinder), a matchbox (cuboid), a dice (cube), an orange (sphere), a cone cup.",
+            "Ask \"Which have flat faces? Which roll?\"",
+            "Say \"We sort solids by their faces, edges and vertices.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e2",
+          "why": "Your child counts faces, edges and vertices and finds a number that never changes."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Add faces and vertices, then take away edges. What do you see? Would it work for a ring-shaped solid?\"",
+          "why": "Your child learns that the rule always gives 2 for solids with flat faces and no holes. Euler noticed it in the 1750s. A ring-shaped solid does not follow it, so the rule belongs to a certain kind of shape.",
+          "good": "\"Always 2.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -316,6 +596,29 @@
       "need": [
         "Worksheet 3",
         "paper, pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with a review and a check.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach me how to find a line of symmetry, or how to give directions on a grid.\"",
+          "why": "Teaching it back shows what your child really understands. Clockwise turns and counting on solid shapes are the most likely to need another look.",
+          "good": "They give reasons, not only steps."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What did people choose in this unit, and what is true whatever we choose?\"",
+          "why": "Your child separates what people chose from what is true anyway. We chose 360 degrees and across then up, but the corner of a square is a quarter turn whichever number we give it.",
+          "good": "\"We chose 360 and across then up. The corner of a square is a quarter turn whatever we call it.\""
+        }
       ]
     }
   ],

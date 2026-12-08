@@ -1,905 +1,1363 @@
 {
- "key": "cambridge|math|5|2",
- "board": "cambridge",
- "subj": "math",
- "level": 5,
- "n": 2,
- "title": "2D shape and pattern",
- "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 2 '2D shape and pattern' (pages 21-34)",
- "summary": "Your child meets the three kinds of triangle, finds by building which sticks can and cannot make a triangle, and sees that every triangle tiles a floor without gaps. They then study lines of symmetry in triangles and in coloured tile patterns, using a mirror, and finish by creating and counting patterns of their own. The big ideas: symmetry is a way of saying 'the same after a change', and living things, kolam makers and mathematicians have all used it.",
- "goals": [
-  "By the end your child can name equilateral, isosceles and scalene triangles by their sides and sketch each one.",
-  "By the end your child can say which triangles can have a right angle, an obtuse angle or two equal angles, and why a triangle cannot have two right angles.",
-  "By the end your child can show that three sticks make a triangle only when the two shorter sticks together are longer than the longest.",
-  "By the end your child can find lines of symmetry in triangles and patterns using a mirror, and say how many each has.",
-  "By the end your child can make a pattern with a chosen number of lines of symmetry and explain how they know it is right.",
-  "By the end your child can say that every triangle tessellates."
- ],
- "words": [
-  [
-   "polygon",
-   "a flat shape with straight sides that is closed"
+  "key": "cambridge|math|5|2",
+  "board": "cambridge",
+  "subj": "math",
+  "level": 5,
+  "n": 2,
+  "title": "2D shape and pattern",
+  "source": "Cambridge Primary Mathematics Learner's Book 5 (second edition, 2021), Unit 2 '2D shape and pattern' (pages 21-34)",
+  "summary": "The book teaches the three kinds of triangle (equilateral, isosceles, scalene), which sticks can make a triangle, and that every triangle tiles a floor with no gaps. It then teaches lines of symmetry in triangles and tile patterns, using a mirror, and ends with making and counting patterns. It uses building with strips, folding, mirrors and squared paper.",
+  "goals": [
+    "By the end your child can name equilateral, isosceles and scalene triangles by their sides and sketch each one.",
+    "By the end your child can say which triangles can have a right angle, an obtuse angle or two equal angles, and why a triangle cannot have two right angles.",
+    "By the end your child can show that three sticks make a triangle only when the two shorter sticks together are longer than the longest.",
+    "By the end your child can find lines of symmetry in triangles and patterns using a mirror, and say how many each has.",
+    "By the end your child can make a pattern with a chosen number of lines of symmetry and explain how they know it is right.",
+    "By the end your child can say that every triangle tessellates."
   ],
-  [
-   "equilateral triangle",
-   "a triangle with 3 equal sides and 3 equal angles"
+  "words": [
+    [
+      "polygon",
+      "a flat shape with straight sides that is closed"
+    ],
+    [
+      "equilateral triangle",
+      "a triangle with 3 equal sides and 3 equal angles"
+    ],
+    [
+      "isosceles triangle",
+      "a triangle with 2 equal sides and 2 equal angles"
+    ],
+    [
+      "scalene triangle",
+      "a triangle with no equal sides and no equal angles"
+    ],
+    [
+      "right angle",
+      "a quarter turn, like the corner of a book"
+    ],
+    [
+      "obtuse angle",
+      "an angle bigger than a right angle"
+    ],
+    [
+      "line of symmetry",
+      "a line where a shape can be folded or mirrored so the two halves match exactly"
+    ],
+    [
+      "symmetrical",
+      "the same on both sides of a line of symmetry"
+    ],
+    [
+      "tessellate",
+      "to cover a flat surface with copies of a shape, with no gaps and no overlaps"
+    ],
+    [
+      "reflect",
+      "to make a mirror image of a shape or pattern across a line"
+    ]
   ],
-  [
-   "isosceles triangle",
-   "a triangle with 2 equal sides and 2 equal angles"
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Strong shapes: triangles and rectangles",
+      "goal": "Open the unit with something to push, bend and test, and check what your child already knows (pages 21-22).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Push the frame (Activity a1)",
+          "mins": 15,
+          "do": "Do Activity a1: make a rectangle frame and a triangle frame from strips of card joined with paper fasteners (or straws and clay). Ask 'What happens when you push the corner of each?' Good answer: 'the rectangle goes lopsided, the triangle stays'. Ask 'Where have you seen a triangle holding something up?' Listen for roof, bridge, cycle frame, ladder, the A-frame of a clothes stand.",
+          "ref": "a1"
+        },
+        {
+          "kind": "do",
+          "title": "Getting started (page 21)",
+          "mins": 15,
+          "do": "Let your child try questions 1 to 4 on page 21 aloud. q1 asks which shapes are polygons (closed, straight sides); q2 counts right angles; q3 asks them to draw a tessellating pattern using rectangles; q4 asks how many lines of symmetry a square has (answer 4: two through the middle of opposite sides and two through opposite corners). Do not teach; note the gaps. If your child is unsure what a line of symmetry is, fold a paper square and show."
+        },
+        {
+          "kind": "talk",
+          "title": "The bridge (page 22)",
+          "mins": 10,
+          "do": "Read page 22 together. Ask 'What triangles, patterns and symmetry can you see in the picture of the bridge?' Good answers: 'many triangles joined together, the two sides of the bridge match'. Ask 'Why do you think builders use many triangles?' (Triangles cannot change shape when pushed, so they carry weight.) Say 'We will see why a triangle is strong, and what we can say about all triangles.'"
+        },
+        {
+          "kind": "do",
+          "title": "Spot the triangles",
+          "mins": 5,
+          "do": "Walk around the house for five minutes and find five triangles (a slice of cake, a samosa, a clothes stand, a roof, a set square). Sketch one and say which kind it looks like."
+        }
+      ],
+      "need": [
+        "Textbook pages 21-22",
+        "card strips and paper fasteners, or straws and clay",
+        "scissors, pencil, paper"
+      ],
+      "prep": [
+        {
+          "task": "Cut 4 card strips 10 cm long and 3 card strips 10 cm long, with a hole at each end",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 21–22",
+      "book": "The book opens with a bridge picture and a few starter questions on polygons, right angles and symmetry.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child feels that a triangle frame holds its shape and a rectangle frame goes lopsided, which is why triangles are strong."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where have you seen a triangle holding something up?\"",
+          "why": "Your child links the strength of triangles to real things at home and around town.",
+          "good": "A roof, a bridge, a cycle frame, a ladder, the A-frame of a clothes stand.",
+          "next": "Walk around the house and find five triangles. Sketch one."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many lines of symmetry does a square have?\"",
+          "why": "Your child shows what they already know about symmetry. A square has 4: two through the middle of opposite sides and two through opposite corners.",
+          "good": "\"Four.\"",
+          "next": "If unsure what a line of symmetry is, fold a paper square and show."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do builders use many triangles in a bridge?\"",
+          "why": "Your child learns that a triangle cannot change shape when pushed, so it carries weight.",
+          "good": "\"Triangles do not change shape when pushed, so they carry weight.\"",
+          "next": "Say: \"We will see why a triangle is strong, and what is true for all triangles.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A kolam, a bridge and a roof all use shapes. Why do you think people in so many places use triangles to build?\"",
+          "why": "Many cultures found the same fact about triangles on their own. Your child sees that useful maths turns up in many places.",
+          "next": "There is no single answer. Let them wonder.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Three kinds of triangle",
+      "goal": "Learn equilateral, isosceles and scalene triangles and how to tell them (pages 23-25).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "Names and why they matter (page 23)",
+          "mins": 10,
+          "do": "Read page 23. The book says all polygons can be broken into triangles and builders use their strong shape. Look at the pictures of the three triangles. Ask 'How are they different?' Listen for sides: 'one has all sides the same, one has two the same, one has none'. Ask 'What buildings or structures have you seen that use triangles?' (Roof frames, bridges, cranes, the Eiffel Tower.)"
+        },
+        {
+          "kind": "do",
+          "title": "Worked example 1 (page 24)",
+          "mins": 15,
+          "do": "Work through Worked example 1 with your child: measure the three sides of the triangle with a ruler and ask the three questions. Then, using your own ruler, draw a triangle with sides 5 cm, 5 cm and 5 cm (they will have to use a compass or two circles; a string helps); another with 5, 5 and 7; another with 4, 5 and 6. Ask 'Which is equilateral, which isosceles, which scalene?' Ask 'Do the angles tell you too?' Say 'Equal sides mean equal angles opposite them. Fold the isosceles triangle to see.'"
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 2.1 questions 1 and 2 (pages 24-25)",
+          "mins": 15,
+          "do": "Let your child do questions 1 and 2 on pages 24 and 25. For q1 (which triangles are scalene) tell them to measure each side, not just look. For q2, name each triangle. Ask 'How can you be sure it is isosceles and not equilateral?' Good answer: 'I measured all three sides; two are the same and the third is different'. If stuck, trace the triangle and fold the tracing."
+        },
+        {
+          "kind": "think",
+          "title": "Why are some triangles hard to draw? (page 25)",
+          "mins": 5,
+          "do": "Read the box after question 3 on page 25: most people find an equilateral triangle hardest to draw. Ask 'Why?' Good answers: 'all three sides must be exactly the same and the angles all match'. Say 'Tomorrow you will draw some yourself.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 23-25",
+        "ruler, pencil, paper",
+        "string or a compass"
+      ],
+      "pages": "Pages 23–25",
+      "book": "The book names equilateral, isosceles and scalene triangles by their sides and asks which is which.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How are these three triangles different?\"",
+          "when": "Look at the three triangles on page 23.",
+          "why": "Your child learns to tell triangles apart by the lengths of their sides.",
+          "good": "\"One has all sides the same, one has two the same, one has none.\"",
+          "next": "Say the names: equilateral, isosceles, scalene."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw and name three triangles",
+          "mins": 15,
+          "need": "Ruler, compass or string, paper",
+          "why": "Your child measures and draws triangles to learn their names.",
+          "steps": [
+            "Draw a triangle with sides 5 cm, 5 cm and 5 cm. Use a compass, or two circles, or a string.",
+            "Draw a triangle with sides 5, 5 and 7 cm.",
+            "Draw a triangle with sides 4, 5 and 6 cm.",
+            "Ask: \"Which is equilateral, which isosceles, which scalene?\"",
+            "Fold the isosceles triangle: equal sides mean equal angles opposite them."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can you be sure a triangle is isosceles and not equilateral?\"",
+          "why": "Your child learns to measure all three sides and not just look.",
+          "good": "\"I measured all three sides; two are the same and the third is different.\"",
+          "next": "If stuck, trace the triangle and fold the tracing."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Most people find an equilateral triangle the hardest to draw. Why?\"",
+          "why": "All three sides must be exactly the same, and the angles all match. Your child sees how exact a shape must be.",
+          "good": "\"All three sides must be exactly the same.\"",
+          "next": "Say: \"Tomorrow you will draw some yourself.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What buildings or structures have you seen that use triangles?\"",
+          "why": "Roof frames, bridges, cranes and the Eiffel Tower all use triangles. Your child links the maths to the world around them.",
+          "next": "Ask them to sketch one."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Which sticks make a triangle?",
+      "goal": "Sketch triangles and find out by building which three sticks can and cannot form a triangle (pages 25-26).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Question 3: sketch triangles (page 25)",
+          "mins": 12,
+          "do": "Let your child do question 3: sketch an isosceles and a scalene triangle with pencil and ruler, then swap with you. Trace and compare angles as the book says. Then ask your child to try an equilateral triangle: first with a ruler only, then with a string loop and three pins. Ask 'What did you have to do to make all three sides the same?'"
+        },
+        {
+          "kind": "exp",
+          "title": "Experiment e1: three sticks",
+          "mins": 25,
+          "do": "Do Experiment e1 now. Let your child predict first, then build each triangle from straws or card strips of the given lengths. Do not state the rule; ask 'What do you notice about the sticks that fail?'",
+          "ref": "e1"
+        },
+        {
+          "kind": "do",
+          "title": "Question 4: obtuse angles (page 25)",
+          "mins": 8,
+          "do": "Do question 4: which triangles have an obtuse angle? Use the corner of a book to test: an obtuse angle is bigger than the book's corner. Ask 'Can a triangle have two obtuse angles?' Let them try to draw one. Answer: no, the two angles would be too big to close up."
+        }
+      ],
+      "need": [
+        "Textbook page 25",
+        "12 straws or card strips cut to 2, 3, 3, 4, 4, 5, 5, 6, 6, 6, 8 cm",
+        "clay, tape, scissors",
+        "paper, pencil, ruler"
+      ],
+      "prep": [
+        {
+          "task": "Cut 12 straws or strips: 2 cm, 3 cm, 3 cm, 4 cm, 5 cm, 6 cm and some extras",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 25–26",
+      "book": "The book sketches triangles and asks which have an obtuse angle.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sketch triangles",
+          "mins": 12,
+          "need": "Pencil, ruler, string, three pins",
+          "why": "Your child draws triangles with different sides and sees how hard exact sides are.",
+          "steps": [
+            "Sketch an isosceles and a scalene triangle, then swap with you.",
+            "Try an equilateral triangle first with a ruler only, then with a string loop and three pins.",
+            "Ask: \"What did you have to do to make all three sides the same?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e1",
+          "why": "Your child finds out by building that three sticks only make a triangle when the two shorter sticks together are longer than the longest. This is true for any three lengths, and no one chose it."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do you notice about the sticks that fail?\"",
+          "why": "Your child finds the rule from their own building.",
+          "good": "\"The two short ones are not long enough to reach.\"",
+          "next": "Do not state the rule. Let them find it."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can a triangle have two obtuse angles? Try to draw one.\"",
+          "when": "Use the corner of a book to test: an obtuse angle is bigger than the book's corner.",
+          "why": "Your child finds that two obtuse angles are too big for the triangle to close up.",
+          "good": "\"No, the two angles are too big to close up.\"",
+          "next": "Let them try before telling them."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Angles in triangles and tiling the floor",
+      "goal": "Think like a mathematician about right angles in triangles, and see that every triangle tessellates (page 26).",
+      "steps": [
+        {
+          "kind": "think",
+          "title": "Think like a mathematician: right angles (page 26)",
+          "mins": 20,
+          "do": "Read the page 26 problem. Ask your child to draw triangles to answer: a) what type can have a right angle? (isosceles or scalene, but not equilateral) b) can a triangle have two right angles? (no; two right angles would be parallel lines that never meet) c) three? (no). Ask them to also investigate how many acute and obtuse angles each type can have: at most one right or one obtuse angle; the other angles are always acute. Ask them to write one sentence to convince you. If stuck, say 'Draw the two right angles side by side, what happens to the third corner?'"
+        },
+        {
+          "kind": "do",
+          "title": "Questions 5 and 6: tessellating triangles (page 26)",
+          "mins": 12,
+          "do": "Let your child try questions 5 and 6. Ask them to cut out 8 copies of any triangle (not equilateral) and try to cover a page without gaps. Ask 'Is it possible to draw a triangle that cannot tessellate?' Answer: no, every triangle tessellates; two copies, one turned upside down, make a parallelogram. Say 'This works for any triangle at all, tall, flat or sideways.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 8,
+          "do": "Do Worksheet 1 together. Ask your child to say how they know each answer, not just give it.",
+          "ref": "ws1"
+        },
+        {
+          "kind": "talk",
+          "title": "A tile nobody could find",
+          "mins": 5,
+          "do": "Say 'In 2023 David Smith, a hobbyist in England who liked shapes, found a 13-sided tile that covers the plane but never repeats the same pattern. For years mathematicians were not sure such a single tile existed. So maths still has open questions.' Ask 'What would you try if you wanted to find one?'"
+        }
+      ],
+      "need": [
+        "Textbook page 26",
+        "8 paper triangles (cut ahead)",
+        "scissors, pencil",
+        "Worksheet 1"
+      ],
+      "pages": "Page 26",
+      "book": "The book asks about right angles in triangles and tiling with triangles.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which kinds of triangle can have a right angle? Can a triangle have two right angles?\"",
+          "why": "Your child finds that isosceles and scalene triangles can have a right angle but equilateral cannot, and that a triangle cannot have two. At most one angle is right or obtuse, and the others are acute.",
+          "good": "\"Isosceles or scalene, not equilateral. Two right angles make parallel lines that never meet.\"",
+          "next": "If stuck, say: \"Draw the two right angles side by side. What happens to the third corner?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Cover a page with triangles",
+          "mins": 12,
+          "need": "Paper, scissors",
+          "why": "Your child sees that any triangle tiles a page without gaps.",
+          "steps": [
+            "Cut out 8 copies of any triangle that is not equilateral.",
+            "Try to cover a page without gaps.",
+            "Ask: \"Is it possible to draw a triangle that cannot tessellate?\"",
+            "Say: no, every triangle tessellates. Two copies, one turned upside down, make a parallelogram."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In 2023, David Smith, a hobbyist in England, found a 13-sided tile that covers the plane but never repeats the same pattern. What would you try if you wanted to find a tile like that?\"",
+          "why": "For years mathematicians were not sure such a single tile existed. Your child learns that maths still has open questions, and that anyone can find an answer.",
+          "next": "There is no single answer. Let them wonder.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Symmetry: line up with the mirror",
+      "goal": "Learn what a line of symmetry is and find the lines in triangles (pages 27-29).",
+      "steps": [
+        {
+          "kind": "read",
+          "title": "What is symmetry? (page 27)",
+          "mins": 8,
+          "do": "Read page 27. Ask 'Where have you seen the same on both sides?' Good answers: 'a butterfly, my face, a leaf, a rangoli'. Say 'A line of symmetry is a line where a mirror shows the other half exactly. Fold the page and the two halves cover each other.'"
+        },
+        {
+          "kind": "do",
+          "title": "Worked example 2: mirror test (pages 27-28)",
+          "mins": 15,
+          "do": "Follow Worked example 2 with a small mirror (or shiny steel plate): the pattern is tested for a vertical, a horizontal and diagonal line of symmetry. Each time the mirror is placed along the line and your child asks 'Does one side exactly mirror the other?' In this pattern the colours differ, so there are no lines of symmetry. Then do your own: take a square card with a diagonal split in two colours. Ask 'How many lines does it have now?' (One, along the diagonal that does not cut the colours.)"
+        },
+        {
+          "kind": "do",
+          "title": "Exercise 2.2 question 1: triangles (page 29)",
+          "mins": 15,
+          "do": "Let your child do question 1: how many lines of symmetry does each triangle have? Use a mirror and paper copies you can fold. Answers to look for: an equilateral triangle has 3, an isosceles triangle has 1, a scalene triangle has 0. Ask 'Why has the isosceles triangle only one?' Good answer: 'only one line cuts it into two matching halves'. Ask 'What would you write for how good you are at finding them?' (the book asks for a sentence on page 29)."
+        },
+        {
+          "kind": "review",
+          "title": "Quick quiz",
+          "mins": 7,
+          "do": "Hold up paper triangles that you have cut out (one equilateral, one isosceles, one scalene). Ask your child to guess the number of lines of symmetry first, then check by folding. Record the guess and the result in a small table."
+        }
+      ],
+      "need": [
+        "Textbook pages 27-29",
+        "small mirror",
+        "paper cut-out triangles (equilateral, isosceles, scalene)",
+        "pencil, scissors"
+      ],
+      "pages": "Pages 27–29",
+      "book": "The book explains lines of symmetry and finds them in triangles using a mirror.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where have you seen the same on both sides?\"",
+          "why": "Your child links symmetry to things they know.",
+          "good": "A butterfly, my face, a leaf, a rangoli.",
+          "next": "Say: \"A line of symmetry is a line where a mirror shows the other half exactly. Fold the page and the two halves cover each other.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Mirror test",
+          "mins": 15,
+          "need": "A small mirror or shiny steel plate, a square card with a diagonal split into two colours",
+          "why": "Your child tests for lines of symmetry with a mirror instead of guessing.",
+          "steps": [
+            "Place the mirror along a line and ask: \"Does one side exactly mirror the other?\"",
+            "Test a vertical, a horizontal and a diagonal line.",
+            "Take a square card split along its diagonal into two colours. Ask: \"How many lines does it have now?\" (One, along the diagonal that does not cut the colours.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many lines of symmetry does an equilateral triangle have? An isosceles one? A scalene one?\"",
+          "when": "Use a mirror and paper triangles you can fold.",
+          "why": "Your child learns that an equilateral triangle has 3, an isosceles has 1 and a scalene has 0.",
+          "good": "\"3, 1 and 0.\"",
+          "next": "Ask them to guess first, then fold to check."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does an isosceles triangle have only one line of symmetry?\"",
+          "why": "Your child explains in words why the other two kinds of line do not give matching halves.",
+          "good": "\"Only one line cuts it into two matching halves.\"",
+          "next": "Fold to check."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Symmetry means the same after a change. What other changes could we do to a shape and still have it look the same?\"",
+          "why": "Turning and flipping are both changes. Your child begins to see symmetry as a big idea, not only a mirror.",
+          "next": "There is no single answer. Let them try turning a square.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Mirror patterns and kolam",
+      "goal": "See symmetry in tile patterns and in kolam, and find lines of symmetry (page 30).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Exercise 2.2 questions 2 and 3 (page 30)",
+          "mins": 15,
+          "do": "Do question 2: how many lines of symmetry does each tile pattern have? Use a mirror. Then question 3: colour the square at * so the pattern has exactly one, two or more than two lines of symmetry. Say 'You are the designer; the colour you choose changes the number of lines'. Ask 'Which colour gave the most lines? Why?' Good answer: 'the colour that matches the others so the pattern looks the same from more directions'."
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: kolam symmetry (Activity a2)",
+          "mins": 20,
+          "do": "Do Activity a2: ask a family member or neighbour who draws kolam to show a simple one, or draw a pulli kolam on a dot grid yourselves. Find its lines of symmetry with a mirror. Ask 'How many lines of symmetry? Does turning it change how it looks?' The kolam is drawn from the dots, so it is made by a rule. Ask 'What is the rule?'",
+          "ref": "a2"
+        },
+        {
+          "kind": "talk",
+          "title": "Voice: the mathematicians of the kolam",
+          "mins": 10,
+          "do": "Read Voice v1 aloud: the Siromoneys and the kolam. Ask the voice's question. Ask your child to choose between the views and say why.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook page 30",
+        "small mirror",
+        "dot paper or a grid of dots drawn on paper",
+        "rice flour or chalk (optional)",
+        "pencil"
+      ],
+      "prep": [
+        {
+          "task": "Ask a family member who draws kolam to join in on Day 6",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Page 30",
+      "book": "The book finds lines of symmetry in tile patterns and lets children colour a square to change the number.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many lines of symmetry does each tile pattern have?\"",
+          "when": "Use a mirror.",
+          "why": "Your child counts lines of symmetry in patterns, and can say how they know.",
+          "next": "Check each with the mirror."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Colour the square at the star so the pattern has exactly one line, two lines, or more than two. Which colour gave the most lines? Why?\"",
+          "why": "Your child learns that the colour they choose changes the number of lines of symmetry.",
+          "good": "\"The colour that matches the others, so the pattern looks the same from more directions.\"",
+          "next": "Say: \"You are the designer.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child finds lines of symmetry in a kolam, and sees that it is made by a rule from a grid of dots."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What is the rule that makes this kolam?\"",
+          "why": "A kolam is drawn from the dots by a rule that the maker knows by heart. Your child sees that rules can be known without being written.",
+          "next": "Let them describe the rule in their own words.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "In the 1970s, mathematicians at Madras Christian College, including Gift Siromoney (1932–1988) and Rani Siromoney, studied kolam, which women in Tamil Nadu draw each morning in rice flour. They wrote rules like a language that could make whole families of kolams, and this work later helped computers describe pictures."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The women who drew kolam knew the rules by heart. The mathematicians wrote them down. Who made the maths? Should both be named?\"",
+          "why": "One view says the women made the maths because they used the rules for generations. Another says the mathematicians made it because they wrote it down so others could use it. Your child weighs who gets credit.",
+          "next": "Do not give an answer. Ask them to choose and say why.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Reflect, repeat, investigate",
+      "goal": "Reflect shapes in two mirror lines and start the 3 by 3 shading investigation (pages 30-31).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Questions 4 and 5: reflect in two mirror lines (pages 30-31)",
+          "mins": 15,
+          "do": "Do question 4: copy the tile pattern onto squared paper and colour the rest as it would look after reflecting in the two red mirror lines. Ask 'What colour will square A be after reflecting?' Use a mirror along each red line. Then question 5: copy and reflect the shapes over both mirror lines until there are three shapes in each quadrant. Ask 'How many shapes are there in all?' (4 quadrants × 3 = 12.) If stuck, trace and flip the tracing paper."
+        },
+        {
+          "kind": "think",
+          "title": "Think like a mathematician: shading four squares (page 31)",
+          "mins": 25,
+          "do": "Read the problem: a 3 by 3 grid, shade 4 squares, find how many patterns have at least one line of symmetry. Say 'Patterns that look the same when turned are counted once.' Give your child squared paper and a pencil. Ask 'How will you be sure you did not repeat one?' Good ideas: draw them in groups by their lines of symmetry, sort by shape. (Our count is 12 different patterns when a turned pattern counts as the same; check the list with your child, there is no need to reach 12 first time.)"
+        },
+        {
+          "kind": "review",
+          "title": "What strategy worked?",
+          "mins": 5,
+          "do": "Ask 'How did you make sure you did not repeat a pattern? What would you do differently next time?'"
+        }
+      ],
+      "need": [
+        "Textbook pages 30-31",
+        "squared paper",
+        "mirror, coloured pencils",
+        "tracing paper"
+      ],
+      "pages": "Pages 30–31",
+      "book": "The book reflects shapes in two mirror lines and starts a 3 by 3 shading investigation.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Reflect in two mirror lines",
+          "mins": 15,
+          "need": "Squared paper, mirror, tracing paper",
+          "why": "Your child copies a pattern and reflects it in two mirror lines.",
+          "steps": [
+            "Copy the tile pattern onto squared paper and colour the rest as it would look after reflecting in the two red mirror lines.",
+            "Ask: \"What colour will square A be after reflecting?\" Use a mirror along each red line.",
+            "Copy the shapes and reflect them over both lines until there are three shapes in each quadrant.",
+            "Ask: \"How many shapes are there in all?\" (4 quadrants × 3 = 12.)",
+            "If stuck, trace and flip the tracing paper."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Shade four squares",
+          "mins": 25,
+          "need": "Squared paper, pencil",
+          "why": "Your child counts patterns with a line of symmetry and learns to be sure they have not repeated one.",
+          "steps": [
+            "On a 3 by 3 grid, shade 4 squares. Find how many patterns have at least one line of symmetry.",
+            "Say: patterns that look the same when turned are counted once.",
+            "Ask: \"How will you be sure you did not repeat one?\"",
+            "Good ideas: draw them in groups by their lines of symmetry. The count is 12 different patterns when a turned pattern counts as the same. There is no need to reach 12 the first time."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How did you make sure you did not repeat a pattern? What would you do differently next time?\"",
+          "why": "Your child thinks about how they solved the problem.",
+          "next": "Accept any honest answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If we turn a pattern around, is it the same pattern or a different one? Who decides?\"",
+          "why": "Mathematicians chose the rule that turning counts as the same, because it helps to count things. Another rule gives another answer.",
+          "next": "There is no single answer. Let them choose a rule and see what count it gives.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Symmetry everywhere, and your own question",
+      "goal": "Look for symmetry in living beings, meet Emmy Noether, and write a question of your own (pages 31-32).",
+      "steps": [
+        {
+          "kind": "outdoor",
+          "title": "Everyone does maths: symmetry hunt (Activity a3)",
+          "mins": 15,
+          "do": "Do Activity a3: go outside or look at pictures and find living things with symmetry (leaves, flowers, butterflies, a starfish or sea star picture). Sort them: one line (like a butterfly), more than one line, no line. Ask 'Why do you think living things use symmetry?' Say honestly 'Scientists have several ideas: symmetry helps animals move straight and sense the world on both sides. We do not have the whole answer.'",
+          "ref": "a3"
+        },
+        {
+          "kind": "think",
+          "title": "Page 32: write your own question",
+          "mins": 15,
+          "do": "Read the 'Continued' box on page 32: change one thing about the 3 by 3 problem (the grid size, the number of shaded squares, the number of lines) and write a question. Examples: 'How many patterns with exactly 2 lines can be made on a 4 by 4 grid shading 4 squares?' Let your child try. Then ask the reflecting questions: 'How did you make sure you did not repeat patterns? What improvements could you make?'"
+        },
+        {
+          "kind": "talk",
+          "title": "Voice: Emmy Noether",
+          "mins": 8,
+          "do": "Read Voice v2 aloud, the story of Emmy Noether. Then ask the question at the end and let your child answer in their own words. Say that she was a woman shut out of paid work, and still her idea matters in physics today.",
+          "ref": "v2"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 7,
+          "do": "Start Worksheet 2 (stretch). Do the first section on sticks and angles today, and leave the symmetry section for tomorrow if time runs out.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 31-32",
+        "squared paper",
+        "mirror",
+        "a small notebook for the nature hunt"
+      ],
+      "pages": "Pages 31–32",
+      "book": "The book finishes the investigation and asks children to change it into a question of their own.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child finds symmetry in living things and sorts them by number of lines."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think living things use symmetry?\"",
+          "why": "Scientists have several ideas: symmetry helps animals move straight and sense the world on both sides. We do not have the whole answer, so your child can wonder honestly.",
+          "next": "Do not give one answer. Say that scientists are still working on it.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Change one thing about the 3 by 3 problem, such as the grid size, the number of shaded squares or the number of lines. Write a new question.\"",
+          "why": "Your child makes up their own maths question, which shows real understanding.",
+          "good": "\"How many patterns with exactly 2 lines can be made on a 4 by 4 grid shading 4 squares?\"",
+          "next": "Let them try to answer it."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v2",
+          "why": "Emmy Noether (1882–1935) worked out that if the laws of nature look the same after a change, such as a shift in time, then something stays constant; for a shift in time it is energy. This is Noether's theorem, published in 1918."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think a woman who found something this important was not given a paid job for so long? Whose rules about who may do maths were these?\"",
+          "why": "Your child sees that talent was shut out by rules that people made.",
+          "next": "Let them answer in their own words.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Check your progress",
+      "goal": "Show what you know with Check your progress and the challenge worksheet (pages 33-34).",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Check your progress questions 1 to 4 (page 33)",
+          "mins": 15,
+          "do": "Let your child do questions 1 to 4 on page 33 alone. q1: draw an isosceles triangle with one side longer than the other two (for example 4 cm, 4 cm, 6 cm). q2: which triangles are equilateral (measure the sides). q3: all types of triangle tessellate. q4: an equilateral triangle has 3 lines of symmetry. Ask them to explain each answer."
+        },
+        {
+          "kind": "do",
+          "title": "Questions 5 and 6: rangoli and grid patterns (pages 33-34)",
+          "mins": 15,
+          "do": "For question 5, count the lines of symmetry in the two rangoli patterns with a mirror. For question 6, copy the grid onto squared paper four times and colour it to have 0, exactly 1, exactly 2 and exactly 4 lines of symmetry. Ask 'Which was hardest? Why?' (Usually zero, because you must break every line.)"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 15,
+          "do": "Do Worksheet 3. For the 'write' items, let your child say the answer aloud before writing and give a reason.",
+          "ref": "ws3"
+        }
+      ],
+      "need": [
+        "Textbook pages 33-34",
+        "squared paper",
+        "mirror",
+        "Worksheet 3"
+      ],
+      "pages": "Pages 33–34",
+      "book": "The book ends with Check your progress on triangles, tessellation and symmetry.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Draw an isosceles triangle with one side longer than the other two. How do you know it is isosceles?\"",
+          "why": "Your child draws one, for example 4 cm, 4 cm and 6 cm, and explains it.",
+          "good": "\"Two sides are the same, 4 and 4.\"",
+          "next": "Ask them to explain each answer."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many lines of symmetry does an equilateral triangle have? Does every triangle tessellate?\"",
+          "why": "Your child recalls that an equilateral triangle has 3 and every triangle tessellates.",
+          "good": "\"3, and yes.\"",
+          "next": "Ask for a drawing or a fold."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Symmetry in rangoli and grids",
+          "mins": 15,
+          "need": "Mirror, squared paper",
+          "why": "Your child counts lines of symmetry and makes patterns with a chosen number.",
+          "steps": [
+            "Count the lines of symmetry in two rangoli patterns with a mirror.",
+            "Copy a grid onto squared paper four times and colour it to have 0, exactly 1, exactly 2 and exactly 4 lines of symmetry.",
+            "Ask: \"Which was hardest? Why?\" (Usually zero, because you must break every line.)"
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is it harder to make a pattern with no symmetry than with lots?\"",
+          "why": "To have none, you must break every possible line. Your child sees how symmetry is easy to fall into and hard to avoid.",
+          "next": "Let them try it with a grid.",
+          "open": true
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Review and teach it back",
+      "goal": "Say it all again and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 8,
+          "do": "Ask rapid questions, with paper shapes to hand: 'Name three kinds of triangle. How many lines of symmetry does a square have? Can a triangle have two right angles? Will sticks of 3, 4, and 9 cm make a triangle? Does every triangle tessellate?' Let your child check by building, folding or drawing."
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 12,
+          "do": "Ask the check questions aloud. Let your child answer with sticks or a mirror in hand. If an answer is wrong, ask 'Show me with the sticks.'"
+        },
+        {
+          "kind": "do",
+          "title": "Make a pattern to teach with",
+          "mins": 10,
+          "do": "Ask your child to make a small tiling or a pattern with two lines of symmetry on squared paper using only triangles, and to say how they know it has exactly two lines."
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 15,
+          "do": "Ask your child to teach someone else: 'How do you know if a triangle is equilateral, isosceles or scalene? What is a line of symmetry? Why does a triangle hold its shape?' Then ask the big question: 'If a pattern has symmetry, is it the same pattern or a different one when we turn it around? Who decides what counts as the same?' Listen. Say 'Mathematicians chose the rule 'turning counts as the same' because it helps to count things. Another rule gives another answer.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 21-34",
+        "paper shapes, mirror, sticks",
+        "squared paper"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with review and teach-back.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Will sticks of 3, 4 and 9 cm make a triangle? Can a triangle have two right angles?\"",
+          "when": "Keep paper shapes and sticks to hand.",
+          "why": "Your child checks key ideas by building, folding or drawing. The answers are no, and no.",
+          "good": "\"No, 3 and 4 together are less than 9. No, two right angles do not close.\"",
+          "next": "If an answer is wrong, say: \"Show me with the sticks.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name three kinds of triangle. How many lines of symmetry does a square have? Does every triangle tessellate?\"",
+          "why": "Your child brings the chapter together out loud.",
+          "good": "\"Equilateral, isosceles, scalene. Four. Yes.\"",
+          "next": "Let them check by building, folding or drawing."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make a pattern to teach with",
+          "mins": 10,
+          "need": "Squared paper",
+          "why": "Your child uses symmetry to make a design and explains it.",
+          "steps": [
+            "Make a small tiling or pattern with two lines of symmetry using only triangles.",
+            "Ask them to say how they know it has exactly two lines."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do you know if a triangle is equilateral, isosceles or scalene? What is a line of symmetry? Why does a triangle hold its shape?\"",
+          "when": "Ask your child to teach someone else.",
+          "why": "Teaching it back shows what your child understands.",
+          "next": "Note anything shaky and revisit it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a pattern has symmetry, is it the same pattern or a different one when we turn it around? Who decides what counts as the same?\"",
+          "why": "Mathematicians chose the rule that turning counts as the same because it helps them count things. Another rule gives another answer. Your child sees that some maths is choice and some is not.",
+          "next": "Let them answer first and do not give one answer.",
+          "open": true
+        }
+      ]
+    }
   ],
-  [
-   "scalene triangle",
-   "a triangle with no equal sides and no equal angles"
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Triangles and mirrors",
+      "day": 4,
+      "sections": [
+        [
+          "A. Types of triangle",
+          [
+            {
+              "t": "match",
+              "p": "Match each triangle to what it has.",
+              "pairs": [
+                [
+                  "Equilateral",
+                  "3 equal sides"
+                ],
+                [
+                  "Isosceles",
+                  "2 equal sides"
+                ],
+                [
+                  "Scalene",
+                  "no equal sides"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A triangle has sides 5 cm, 5 cm and 8 cm. It is:",
+              "opts": [
+                "equilateral",
+                "isosceles",
+                "scalene",
+                "a square"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "A triangle has sides 6 cm, 6 cm and 6 cm. It is:",
+              "opts": [
+                "equilateral",
+                "isosceles",
+                "scalene",
+                "a rectangle"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Sort each triangle by its sides.",
+              "items": [
+                "3 cm, 3 cm, 3 cm",
+                "4 cm, 4 cm, 6 cm",
+                "3 cm, 4 cm, 5 cm",
+                "7 cm, 7 cm, 2 cm",
+                "5 cm, 6 cm, 7 cm",
+                "8 cm, 8 cm, 8 cm"
+              ],
+              "cats": [
+                "Equilateral",
+                "Isosceles",
+                "Scalene"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which statement is true?",
+              "opts": [
+                "Only equilateral triangles tessellate",
+                "Every triangle tessellates",
+                "No triangle tessellates",
+                "Only right-angled triangles tessellate"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Lines of symmetry",
+          [
+            {
+              "t": "fill",
+              "p": "An equilateral triangle has ____ lines of symmetry.",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A scalene triangle has ____ lines of symmetry.",
+              "a": [
+                "0"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "How many lines of symmetry does an isosceles triangle that is not equilateral have?",
+              "opts": [
+                "0",
+                "1",
+                "2",
+                "3"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A square has ____ lines of symmetry.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Explain how you use a mirror to check whether a line is a line of symmetry.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Sticks, angles and symmetry",
+      "day": 8,
+      "sections": [
+        [
+          "A. Sticks and angles",
+          [
+            {
+              "t": "mcq",
+              "p": "Can a triangle have two right angles?",
+              "opts": [
+                "Yes",
+                "No, two right angles leave no room to close the triangle",
+                "Only if it is scalene",
+                "Only if it is big"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these triangles can NOT have a right angle?",
+              "opts": [
+                "Isosceles",
+                "Scalene",
+                "Equilateral",
+                "None, all can"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Sticks of 2 cm, 3 cm and 6 cm. Can they make a triangle?",
+              "opts": [
+                "Yes",
+                "No, the two short sticks together are shorter than the long one",
+                "Yes if I bend one",
+                "Only on squared paper"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Sticks of 3 cm, 4 cm and 5 cm. Can they make a triangle?",
+              "opts": [
+                "Yes",
+                "No",
+                "Only if the paper is thick",
+                "Only 2 can"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "Two sticks are 3 cm and 5 cm long. The third stick must be a whole number of cm. The longest it can be to make a triangle is ____ cm.",
+              "a": [
+                "7"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Symmetry",
+          [
+            {
+              "t": "match",
+              "p": "Match each shape to its number of lines of symmetry.",
+              "pairs": [
+                [
+                  "Square",
+                  "4"
+                ],
+                [
+                  "Rectangle (not a square)",
+                  "2"
+                ],
+                [
+                  "Equilateral triangle",
+                  "3"
+                ],
+                [
+                  "Scalene triangle",
+                  "0"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A regular hexagon has ____ lines of symmetry.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which capital letter has exactly 2 lines of symmetry?",
+              "opts": [
+                "A",
+                "H",
+                "F",
+                "P"
+              ],
+              "a": 1
+            },
+            {
+              "t": "draw",
+              "p": "On squared paper, shade 4 squares of a 3 by 3 grid so the pattern has exactly 1 line of symmetry. Draw the line."
+            },
+            {
+              "t": "write",
+              "p": "When you reflect a shape in a mirror line, what stays the same and what changes?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Joining triangles and thinking it through",
+      "day": 9,
+      "sections": [
+        [
+          "A. Shapes made of triangles",
+          [
+            {
+              "t": "mcq",
+              "p": "A triangle has two equal sides and one right angle. What is it?",
+              "opts": [
+                "Equilateral",
+                "Right-angled isosceles",
+                "Scalene with a right angle",
+                "Impossible"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Two copies of the same right-angled isosceles triangle are put together along the longest side. They make a ____.",
+              "a": [
+                "square"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Two equilateral triangles joined along a side make a:",
+              "opts": [
+                "square",
+                "rhombus",
+                "hexagon",
+                "triangle"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Six equilateral triangles that meet at one point make a regular ____.",
+              "a": [
+                "hexagon"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A 3 by 3 grid has its 4 corner squares shaded. The pattern has ____ lines of symmetry.",
+              "a": [
+                "4"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Convince me",
+          [
+            {
+              "t": "table",
+              "p": "Complete the table for each type of triangle.",
+              "cols": [
+                "Type",
+                "Most lines of symmetry",
+                "Can it have a right angle? (yes/no)"
+              ],
+              "rows": 3,
+              "prefill": [
+                "Equilateral",
+                "Isosceles",
+                "Scalene"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Is it possible to draw a triangle that cannot tessellate? Convince me.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "A friend says every triangle with a line of symmetry is equilateral. Is she right? Give an example.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "A pattern has 3 lines of symmetry. Name one shape or pattern that could be it and say how you know.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    }
   ],
-  [
-   "right angle",
-   "a quarter turn, like the corner of a book"
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Which three sticks make a triangle?",
+      "day": 3,
+      "question": "What must be true about three sticks so they can make a triangle?",
+      "need": [
+        "straws or card strips of 2, 3, 3, 4, 4, 5, 6, 6, 6, 8 cm",
+        "clay or paper fasteners to join them",
+        "paper and pencil"
+      ],
+      "steps": [
+        "Take sticks of 3 cm, 4 cm and 5 cm. Join them end to end. Does a triangle form? Record yes or no.",
+        "Try 2 cm, 3 cm and 6 cm. Record.",
+        "Try 4 cm, 4 cm and 4 cm. Record. Try 3 cm, 3 cm and 6 cm. Record.",
+        "Try 6 cm, 6 cm and 3 cm. Try 2 cm, 4 cm and 8 cm. Record all results in a table of: sticks, triangle (yes or no), type of triangle.",
+        "Look at the combinations that fail. Add the two shortest sticks. Compare with the longest. What do you notice?"
+      ],
+      "predict": "Ask: 'Do you think any three sticks will make a triangle? Which ones might not? Why?' Write the guess and the reason.",
+      "observe": "3, 4, 5 works (scalene). 4, 4, 4 works (equilateral). 6, 6, 3 works (isosceles). 2, 3, 6 does not close: 2 + 3 = 5, which is shorter than 6. 3, 3, 6 lies flat as a line (3 + 3 = 6). 2, 4, 8 does not work. For every combination that works, the two shorter sticks together are longer than the longest.",
+      "why": "If the two shorter sticks together are shorter than the longest, they cannot reach across, so no triangle can close. If they are exactly as long as the longest, they lie along it in a straight line, a flat 'triangle' with no inside. This is called the triangle inequality, and it is true for any three lengths. This is not a rule people chose: it follows from how straight lines work.",
+      "safety": "Cut straws with blunt-ended scissors; do not point them near eyes.",
+      "time": "25 minutes"
+    }
   ],
-  [
-   "obtuse angle",
-   "an angle bigger than a right angle"
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Push the frame: triangle against rectangle",
+      "day": 1,
+      "mins": 15,
+      "need": [
+        "7 card strips with holes",
+        "paper fasteners or clay",
+        "a book or small weight"
+      ],
+      "steps": [
+        "Make a rectangle from four strips, joined at the corners.",
+        "Make a triangle from three strips.",
+        "Hold each flat on the table and gently push one corner sideways. Watch what happens.",
+        "Add a fifth strip across the rectangle to make a diagonal. Push again. What did the diagonal make?",
+        "Say: where have you seen a diagonal brace in a shelf, a gate or a cycle frame?"
+      ],
+      "outcome": "A feel, with your own hands, for why triangles are used to hold things up."
+    },
+    {
+      "id": "a2",
+      "title": "Maths in life: kolam and symmetry",
+      "day": 6,
+      "mins": 20,
+      "need": [
+        "dot paper or dots drawn on paper",
+        "a small mirror",
+        "pencil, coloured pencils",
+        "a family member who draws kolam (if possible)"
+      ],
+      "steps": [
+        "Draw a grid of 5 by 5 dots, each dot a pulli. Ask a family member to show a simple kolam that loops round the dots, or make one yourself.",
+        "Place a mirror along a possible line of symmetry. Does the kolam look the same in the mirror?",
+        "Count all its lines of symmetry (a kolam might have 1, 2 or 4).",
+        "Change one loop on one side. How many lines of symmetry now?",
+        "Say: the kolam is drawn by a rule. What is the rule? Can someone who has never seen it follow the rule?"
+      ],
+      "outcome": "A kolam drawn on dots, its lines of symmetry found and counted, and a first look at the idea that a pattern is a rule."
+    },
+    {
+      "id": "a3",
+      "title": "Everyone does maths: symmetry in living things",
+      "day": 8,
+      "mins": 15,
+      "need": [
+        "a notebook and pencil",
+        "pictures or real leaves, flowers, an insect picture",
+        "a mirror"
+      ],
+      "steps": [
+        "Look at pictures or real examples: a butterfly, a hibiscus flower, a banyan leaf, a starfish (sea star), a mango leaf.",
+        "For each, use the mirror to find lines of symmetry. A butterfly has one. A sea star with five arms has five lines of symmetry (if its five arms are all the same). Most flowers have more than one.",
+        "Sort them into: one line, several lines, no line.",
+        "Talk: why would a butterfly have one line while a sea star has five?",
+        "Honest note: scientists have ideas (most animals move forward, so their two sides match; a sea star can go any way) but they do not agree on every case."
+      ],
+      "outcome": "A sorted list showing that living beings use symmetry too, and an open question."
+    }
   ],
-  [
-   "line of symmetry",
-   "a line where a shape can be folded or mirrored so the two halves match exactly"
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Gift Siromoney (1932 to 1988) and Rani Siromoney, Madras Christian College, Chennai, India",
+      "idea": "In the 1970s, mathematicians at Madras Christian College, including Gift Siromoney, Rani Siromoney and their colleagues, studied kolam, the patterns women in Tamil Nadu draw each morning in rice flour. They wrote rules, like a language, that could make whole families of kolams. Their work on 'array grammars' later became part of the way computers describe pictures.",
+      "then": "Studying a folk art as mathematics was unusual at the time. The women who drew kolam, mostly without being named in any paper, had been carrying the rules in their hands for generations.",
+      "now": "Kolam is now studied by mathematicians and computer scientists. The maths in the kolam is real and accepted. How the rules came to be invented, by whom and when, is not known.",
+      "status": "accepted",
+      "ask": "The women who drew kolam knew the rules by heart. The mathematicians wrote them down. Who 'made' the maths? Should both be named?",
+      "day": 6
+    },
+    {
+      "id": "v2",
+      "who": "Emmy Noether (1882 to 1935), Germany, later the USA",
+      "idea": "Emmy Noether worked out one of the deepest ideas linking symmetry to the physical world. In simplified words: if the laws of nature look the same after some change, such as a shift in time, then something stays constant; for a shift in time it is energy. This is now called Noether's theorem and was published in 1918.",
+      "then": "As a woman, she was refused a paid university post at Göttingen for years. Her lectures were at first advertised under the name of the famous mathematician David Hilbert. In 1933, as a Jewish scholar, she was dismissed from her university by the German government, and moved to the USA, where she taught at Bryn Mawr College until her death in 1935.",
+      "now": "Noether's theorem is a cornerstone of modern physics. Albert Einstein wrote a tribute to her after her death, calling her the most significant creative mathematical genius since higher education of women began.",
+      "status": "accepted",
+      "ask": "Why do you think a woman who found something this important was not given a paid job for so long? Whose rules about 'who may do maths' were these?",
+      "day": 8
+    }
   ],
-  [
-   "symmetrical",
-   "the same on both sides of a line of symmetry"
-  ],
-  [
-   "tessellate",
-   "to cover a flat surface with copies of a shape, with no gaps and no overlaps"
-  ],
-  [
-   "reflect",
-   "to make a mirror image of a shape or pattern across a line"
+  "check": [
+    {
+      "q": "Name the three kinds of triangle and say how they differ.",
+      "a": "Equilateral: 3 equal sides. Isosceles: 2 equal sides. Scalene: no equal sides."
+    },
+    {
+      "q": "Can a triangle have two right angles? Why or why not?",
+      "a": "No. Two right angles would be two lines that stay the same distance apart and never meet to close the triangle."
+    },
+    {
+      "q": "Will sticks of 2 cm, 3 cm and 6 cm make a triangle?",
+      "a": "No. 2 + 3 = 5, which is shorter than 6, so they cannot reach."
+    },
+    {
+      "q": "How many lines of symmetry does an equilateral triangle have? An isosceles one? A scalene one?",
+      "a": "3, 1 and 0."
+    },
+    {
+      "q": "Does every triangle tessellate?",
+      "a": "Yes. Two copies, one turned round, make a parallelogram, and parallelograms tile a floor."
+    },
+    {
+      "q": "How many lines of symmetry does a square have?",
+      "a": "4: two through the middle of opposite sides and two through opposite corners."
+    },
+    {
+      "q": "Why are triangles used in bridges and roof frames?",
+      "a": "A triangle cannot change its shape when pushed, so it holds a load. A rectangle can fold sideways."
+    }
   ]
- ],
- "day_mins": 45,
- "days": [
-  {
-   "n": 1,
-   "title": "Strong shapes: triangles and rectangles",
-   "goal": "Open the unit with something to push, bend and test, and check what your child already knows (pages 21-22).",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Push the frame (Activity a1)",
-     "mins": 15,
-     "do": "Do Activity a1: make a rectangle frame and a triangle frame from strips of card joined with paper fasteners (or straws and clay). Ask 'What happens when you push the corner of each?' Good answer: 'the rectangle goes lopsided, the triangle stays'. Ask 'Where have you seen a triangle holding something up?' Listen for roof, bridge, cycle frame, ladder, the A-frame of a clothes stand.",
-     "ref": "a1"
-    },
-    {
-     "kind": "do",
-     "title": "Getting started (page 21)",
-     "mins": 15,
-     "do": "Let your child try questions 1 to 4 on page 21 aloud. q1 asks which shapes are polygons (closed, straight sides); q2 counts right angles; q3 asks them to draw a tessellating pattern using rectangles; q4 asks how many lines of symmetry a square has (answer 4: two through the middle of opposite sides and two through opposite corners). Do not teach; note the gaps. If your child is unsure what a line of symmetry is, fold a paper square and show."
-    },
-    {
-     "kind": "talk",
-     "title": "The bridge (page 22)",
-     "mins": 10,
-     "do": "Read page 22 together. Ask 'What triangles, patterns and symmetry can you see in the picture of the bridge?' Good answers: 'many triangles joined together, the two sides of the bridge match'. Ask 'Why do you think builders use many triangles?' (Triangles cannot change shape when pushed, so they carry weight.) Say 'We will see why a triangle is strong, and what we can say about all triangles.'"
-    },
-    {
-     "kind": "do",
-     "title": "Spot the triangles",
-     "mins": 5,
-     "do": "Walk around the house for five minutes and find five triangles (a slice of cake, a samosa, a clothes stand, a roof, a set square). Sketch one and say which kind it looks like."
-    }
-   ],
-   "need": [
-    "Textbook pages 21-22",
-    "card strips and paper fasteners, or straws and clay",
-    "scissors, pencil, paper"
-   ],
-   "prep": [
-    {
-     "task": "Cut 4 card strips 10 cm long and 3 card strips 10 cm long, with a hole at each end",
-     "when": "night before"
-    }
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Three kinds of triangle",
-   "goal": "Learn equilateral, isosceles and scalene triangles and how to tell them (pages 23-25).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "Names and why they matter (page 23)",
-     "mins": 10,
-     "do": "Read page 23. The book says all polygons can be broken into triangles and builders use their strong shape. Look at the pictures of the three triangles. Ask 'How are they different?' Listen for sides: 'one has all sides the same, one has two the same, one has none'. Ask 'What buildings or structures have you seen that use triangles?' (Roof frames, bridges, cranes, the Eiffel Tower.)"
-    },
-    {
-     "kind": "do",
-     "title": "Worked example 1 (page 24)",
-     "mins": 15,
-     "do": "Work through Worked example 1 with your child: measure the three sides of the triangle with a ruler and ask the three questions. Then, using your own ruler, draw a triangle with sides 5 cm, 5 cm and 5 cm (they will have to use a compass or two circles; a string helps); another with 5, 5 and 7; another with 4, 5 and 6. Ask 'Which is equilateral, which isosceles, which scalene?' Ask 'Do the angles tell you too?' Say 'Equal sides mean equal angles opposite them. Fold the isosceles triangle to see.'"
-    },
-    {
-     "kind": "do",
-     "title": "Exercise 2.1 questions 1 and 2 (pages 24-25)",
-     "mins": 15,
-     "do": "Let your child do questions 1 and 2 on pages 24 and 25. For q1 (which triangles are scalene) tell them to measure each side, not just look. For q2, name each triangle. Ask 'How can you be sure it is isosceles and not equilateral?' Good answer: 'I measured all three sides; two are the same and the third is different'. If stuck, trace the triangle and fold the tracing."
-    },
-    {
-     "kind": "think",
-     "title": "Why are some triangles hard to draw? (page 25)",
-     "mins": 5,
-     "do": "Read the box after question 3 on page 25: most people find an equilateral triangle hardest to draw. Ask 'Why?' Good answers: 'all three sides must be exactly the same and the angles all match'. Say 'Tomorrow you will draw some yourself.'"
-    }
-   ],
-   "need": [
-    "Textbook pages 23-25",
-    "ruler, pencil, paper",
-    "string or a compass"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Which sticks make a triangle?",
-   "goal": "Sketch triangles and find out by building which three sticks can and cannot form a triangle (pages 25-26).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Question 3: sketch triangles (page 25)",
-     "mins": 12,
-     "do": "Let your child do question 3: sketch an isosceles and a scalene triangle with pencil and ruler, then swap with you. Trace and compare angles as the book says. Then ask your child to try an equilateral triangle: first with a ruler only, then with a string loop and three pins. Ask 'What did you have to do to make all three sides the same?'"
-    },
-    {
-     "kind": "exp",
-     "title": "Experiment e1: three sticks",
-     "mins": 25,
-     "do": "Do Experiment e1 now. Let your child predict first, then build each triangle from straws or card strips of the given lengths. Do not state the rule; ask 'What do you notice about the sticks that fail?'",
-     "ref": "e1"
-    },
-    {
-     "kind": "do",
-     "title": "Question 4: obtuse angles (page 25)",
-     "mins": 8,
-     "do": "Do question 4: which triangles have an obtuse angle? Use the corner of a book to test: an obtuse angle is bigger than the book's corner. Ask 'Can a triangle have two obtuse angles?' Let them try to draw one. Answer: no, the two angles would be too big to close up."
-    }
-   ],
-   "need": [
-    "Textbook page 25",
-    "12 straws or card strips cut to 2, 3, 3, 4, 4, 5, 5, 6, 6, 6, 8 cm",
-    "clay, tape, scissors",
-    "paper, pencil, ruler"
-   ],
-   "prep": [
-    {
-     "task": "Cut 12 straws or strips: 2 cm, 3 cm, 3 cm, 4 cm, 5 cm, 6 cm and some extras",
-     "when": "night before"
-    }
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Angles in triangles and tiling the floor",
-   "goal": "Think like a mathematician about right angles in triangles, and see that every triangle tessellates (page 26).",
-   "steps": [
-    {
-     "kind": "think",
-     "title": "Think like a mathematician: right angles (page 26)",
-     "mins": 20,
-     "do": "Read the page 26 problem. Ask your child to draw triangles to answer: a) what type can have a right angle? (isosceles or scalene, but not equilateral) b) can a triangle have two right angles? (no; two right angles would be parallel lines that never meet) c) three? (no). Ask them to also investigate how many acute and obtuse angles each type can have: at most one right or one obtuse angle; the other angles are always acute. Ask them to write one sentence to convince you. If stuck, say 'Draw the two right angles side by side, what happens to the third corner?'"
-    },
-    {
-     "kind": "do",
-     "title": "Questions 5 and 6: tessellating triangles (page 26)",
-     "mins": 12,
-     "do": "Let your child try questions 5 and 6. Ask them to cut out 8 copies of any triangle (not equilateral) and try to cover a page without gaps. Ask 'Is it possible to draw a triangle that cannot tessellate?' Answer: no, every triangle tessellates; two copies, one turned upside down, make a parallelogram. Say 'This works for any triangle at all, tall, flat or sideways.'"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1 (core)",
-     "mins": 8,
-     "do": "Do Worksheet 1 together. Ask your child to say how they know each answer, not just give it.",
-     "ref": "ws1"
-    },
-    {
-     "kind": "talk",
-     "title": "A tile nobody could find",
-     "mins": 5,
-     "do": "Say 'In 2023 David Smith, a hobbyist in England who liked shapes, found a 13-sided tile that covers the plane but never repeats the same pattern. For years mathematicians were not sure such a single tile existed. So maths still has open questions.' Ask 'What would you try if you wanted to find one?'"
-    }
-   ],
-   "need": [
-    "Textbook page 26",
-    "8 paper triangles (cut ahead)",
-    "scissors, pencil",
-    "Worksheet 1"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Symmetry: line up with the mirror",
-   "goal": "Learn what a line of symmetry is and find the lines in triangles (pages 27-29).",
-   "steps": [
-    {
-     "kind": "read",
-     "title": "What is symmetry? (page 27)",
-     "mins": 8,
-     "do": "Read page 27. Ask 'Where have you seen the same on both sides?' Good answers: 'a butterfly, my face, a leaf, a rangoli'. Say 'A line of symmetry is a line where a mirror shows the other half exactly. Fold the page and the two halves cover each other.'"
-    },
-    {
-     "kind": "do",
-     "title": "Worked example 2: mirror test (pages 27-28)",
-     "mins": 15,
-     "do": "Follow Worked example 2 with a small mirror (or shiny steel plate): the pattern is tested for a vertical, a horizontal and diagonal line of symmetry. Each time the mirror is placed along the line and your child asks 'Does one side exactly mirror the other?' In this pattern the colours differ, so there are no lines of symmetry. Then do your own: take a square card with a diagonal split in two colours. Ask 'How many lines does it have now?' (One, along the diagonal that does not cut the colours.)"
-    },
-    {
-     "kind": "do",
-     "title": "Exercise 2.2 question 1: triangles (page 29)",
-     "mins": 15,
-     "do": "Let your child do question 1: how many lines of symmetry does each triangle have? Use a mirror and paper copies you can fold. Answers to look for: an equilateral triangle has 3, an isosceles triangle has 1, a scalene triangle has 0. Ask 'Why has the isosceles triangle only one?' Good answer: 'only one line cuts it into two matching halves'. Ask 'What would you write for how good you are at finding them?' (the book asks for a sentence on page 29)."
-    },
-    {
-     "kind": "review",
-     "title": "Quick quiz",
-     "mins": 7,
-     "do": "Hold up paper triangles that you have cut out (one equilateral, one isosceles, one scalene). Ask your child to guess the number of lines of symmetry first, then check by folding. Record the guess and the result in a small table."
-    }
-   ],
-   "need": [
-    "Textbook pages 27-29",
-    "small mirror",
-    "paper cut-out triangles (equilateral, isosceles, scalene)",
-    "pencil, scissors"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Mirror patterns and kolam",
-   "goal": "See symmetry in tile patterns and in kolam, and find lines of symmetry (page 30).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Exercise 2.2 questions 2 and 3 (page 30)",
-     "mins": 15,
-     "do": "Do question 2: how many lines of symmetry does each tile pattern have? Use a mirror. Then question 3: colour the square at * so the pattern has exactly one, two or more than two lines of symmetry. Say 'You are the designer; the colour you choose changes the number of lines'. Ask 'Which colour gave the most lines? Why?' Good answer: 'the colour that matches the others so the pattern looks the same from more directions'."
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: kolam symmetry (Activity a2)",
-     "mins": 20,
-     "do": "Do Activity a2: ask a family member or neighbour who draws kolam to show a simple one, or draw a pulli kolam on a dot grid yourselves. Find its lines of symmetry with a mirror. Ask 'How many lines of symmetry? Does turning it change how it looks?' The kolam is drawn from the dots, so it is made by a rule. Ask 'What is the rule?'",
-     "ref": "a2"
-    },
-    {
-     "kind": "talk",
-     "title": "Voice: the mathematicians of the kolam",
-     "mins": 10,
-     "do": "Read Voice v1 aloud: the Siromoneys and the kolam. Ask the voice's question. Ask your child to choose between the views and say why.",
-     "ref": "v1"
-    }
-   ],
-   "need": [
-    "Textbook page 30",
-    "small mirror",
-    "dot paper or a grid of dots drawn on paper",
-    "rice flour or chalk (optional)",
-    "pencil"
-   ],
-   "prep": [
-    {
-     "task": "Ask a family member who draws kolam to join in on Day 6",
-     "when": "2 days before"
-    }
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Reflect, repeat, investigate",
-   "goal": "Reflect shapes in two mirror lines and start the 3 by 3 shading investigation (pages 30-31).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Questions 4 and 5: reflect in two mirror lines (pages 30-31)",
-     "mins": 15,
-     "do": "Do question 4: copy the tile pattern onto squared paper and colour the rest as it would look after reflecting in the two red mirror lines. Ask 'What colour will square A be after reflecting?' Use a mirror along each red line. Then question 5: copy and reflect the shapes over both mirror lines until there are three shapes in each quadrant. Ask 'How many shapes are there in all?' (4 quadrants × 3 = 12.) If stuck, trace and flip the tracing paper."
-    },
-    {
-     "kind": "think",
-     "title": "Think like a mathematician: shading four squares (page 31)",
-     "mins": 25,
-     "do": "Read the problem: a 3 by 3 grid, shade 4 squares, find how many patterns have at least one line of symmetry. Say 'Patterns that look the same when turned are counted once.' Give your child squared paper and a pencil. Ask 'How will you be sure you did not repeat one?' Good ideas: draw them in groups by their lines of symmetry, sort by shape. (Our count is 12 different patterns when a turned pattern counts as the same; check the list with your child, there is no need to reach 12 first time.)"
-    },
-    {
-     "kind": "review",
-     "title": "What strategy worked?",
-     "mins": 5,
-     "do": "Ask 'How did you make sure you did not repeat a pattern? What would you do differently next time?'"
-    }
-   ],
-   "need": [
-    "Textbook pages 30-31",
-    "squared paper",
-    "mirror, coloured pencils",
-    "tracing paper"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Symmetry everywhere, and your own question",
-   "goal": "Look for symmetry in living beings, meet Emmy Noether, and write a question of your own (pages 31-32).",
-   "steps": [
-    {
-     "kind": "outdoor",
-     "title": "Everyone does maths: symmetry hunt (Activity a3)",
-     "mins": 15,
-     "do": "Do Activity a3: go outside or look at pictures and find living things with symmetry (leaves, flowers, butterflies, a starfish or sea star picture). Sort them: one line (like a butterfly), more than one line, no line. Ask 'Why do you think living things use symmetry?' Say honestly 'Scientists have several ideas: symmetry helps animals move straight and sense the world on both sides. We do not have the whole answer.'",
-     "ref": "a3"
-    },
-    {
-     "kind": "think",
-     "title": "Page 32: write your own question",
-     "mins": 15,
-     "do": "Read the 'Continued' box on page 32: change one thing about the 3 by 3 problem (the grid size, the number of shaded squares, the number of lines) and write a question. Examples: 'How many patterns with exactly 2 lines can be made on a 4 by 4 grid shading 4 squares?' Let your child try. Then ask the reflecting questions: 'How did you make sure you did not repeat patterns? What improvements could you make?'"
-    },
-    {
-     "kind": "talk",
-     "title": "Voice: Emmy Noether",
-     "mins": 8,
-     "do": "Read Voice v2 aloud, the story of Emmy Noether. Then ask the question at the end and let your child answer in their own words. Say that she was a woman shut out of paid work, and still her idea matters in physics today.",
-     "ref": "v2"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2 (stretch)",
-     "mins": 7,
-     "do": "Start Worksheet 2 (stretch). Do the first section on sticks and angles today, and leave the symmetry section for tomorrow if time runs out.",
-     "ref": "ws2"
-    }
-   ],
-   "need": [
-    "Textbook pages 31-32",
-    "squared paper",
-    "mirror",
-    "a small notebook for the nature hunt"
-   ]
-  },
-  {
-   "n": 9,
-   "title": "Check your progress",
-   "goal": "Show what you know with Check your progress and the challenge worksheet (pages 33-34).",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Check your progress questions 1 to 4 (page 33)",
-     "mins": 15,
-     "do": "Let your child do questions 1 to 4 on page 33 alone. q1: draw an isosceles triangle with one side longer than the other two (for example 4 cm, 4 cm, 6 cm). q2: which triangles are equilateral (measure the sides). q3: all types of triangle tessellate. q4: an equilateral triangle has 3 lines of symmetry. Ask them to explain each answer."
-    },
-    {
-     "kind": "do",
-     "title": "Questions 5 and 6: rangoli and grid patterns (pages 33-34)",
-     "mins": 15,
-     "do": "For question 5, count the lines of symmetry in the two rangoli patterns with a mirror. For question 6, copy the grid onto squared paper four times and colour it to have 0, exactly 1, exactly 2 and exactly 4 lines of symmetry. Ask 'Which was hardest? Why?' (Usually zero, because you must break every line.)"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3 (challenge)",
-     "mins": 15,
-     "do": "Do Worksheet 3. For the 'write' items, let your child say the answer aloud before writing and give a reason.",
-     "ref": "ws3"
-    }
-   ],
-   "need": [
-    "Textbook pages 33-34",
-    "squared paper",
-    "mirror",
-    "Worksheet 3"
-   ]
-  },
-  {
-   "n": 10,
-   "title": "Review and teach it back",
-   "goal": "Say it all again and teach it back.",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Quick-fire",
-     "mins": 8,
-     "do": "Ask rapid questions, with paper shapes to hand: 'Name three kinds of triangle. How many lines of symmetry does a square have? Can a triangle have two right angles? Will sticks of 3, 4, and 9 cm make a triangle? Does every triangle tessellate?' Let your child check by building, folding or drawing."
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 12,
-     "do": "Ask the check questions aloud. Let your child answer with sticks or a mirror in hand. If an answer is wrong, ask 'Show me with the sticks.'"
-    },
-    {
-     "kind": "do",
-     "title": "Make a pattern to teach with",
-     "mins": 10,
-     "do": "Ask your child to make a small tiling or a pattern with two lines of symmetry on squared paper using only triangles, and to say how they know it has exactly two lines."
-    },
-    {
-     "kind": "think",
-     "title": "Teach it back",
-     "mins": 15,
-     "do": "Ask your child to teach someone else: 'How do you know if a triangle is equilateral, isosceles or scalene? What is a line of symmetry? Why does a triangle hold its shape?' Then ask the big question: 'If a pattern has symmetry, is it the same pattern or a different one when we turn it around? Who decides what counts as the same?' Listen. Say 'Mathematicians chose the rule 'turning counts as the same' because it helps to count things. Another rule gives another answer.'"
-    }
-   ],
-   "need": [
-    "Textbook pages 21-34",
-    "paper shapes, mirror, sticks",
-    "squared paper"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Triangles and mirrors",
-   "day": 4,
-   "sections": [
-    [
-     "A. Types of triangle",
-     [
-      {
-       "t": "match",
-       "p": "Match each triangle to what it has.",
-       "pairs": [
-        [
-         "Equilateral",
-         "3 equal sides"
-        ],
-        [
-         "Isosceles",
-         "2 equal sides"
-        ],
-        [
-         "Scalene",
-         "no equal sides"
-        ]
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "A triangle has sides 5 cm, 5 cm and 8 cm. It is:",
-       "opts": [
-        "equilateral",
-        "isosceles",
-        "scalene",
-        "a square"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "A triangle has sides 6 cm, 6 cm and 6 cm. It is:",
-       "opts": [
-        "equilateral",
-        "isosceles",
-        "scalene",
-        "a rectangle"
-       ],
-       "a": 0
-      },
-      {
-       "t": "sort",
-       "p": "Sort each triangle by its sides.",
-       "items": [
-        "3 cm, 3 cm, 3 cm",
-        "4 cm, 4 cm, 6 cm",
-        "3 cm, 4 cm, 5 cm",
-        "7 cm, 7 cm, 2 cm",
-        "5 cm, 6 cm, 7 cm",
-        "8 cm, 8 cm, 8 cm"
-       ],
-       "cats": [
-        "Equilateral",
-        "Isosceles",
-        "Scalene"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which statement is true?",
-       "opts": [
-        "Only equilateral triangles tessellate",
-        "Every triangle tessellates",
-        "No triangle tessellates",
-        "Only right-angled triangles tessellate"
-       ],
-       "a": 1
-      }
-     ]
-    ],
-    [
-     "B. Lines of symmetry",
-     [
-      {
-       "t": "fill",
-       "p": "An equilateral triangle has ____ lines of symmetry.",
-       "a": [
-        "3"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A scalene triangle has ____ lines of symmetry.",
-       "a": [
-        "0"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "How many lines of symmetry does an isosceles triangle that is not equilateral have?",
-       "opts": [
-        "0",
-        "1",
-        "2",
-        "3"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "A square has ____ lines of symmetry.",
-       "a": [
-        "4"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Explain how you use a mirror to check whether a line is a line of symmetry.",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Sticks, angles and symmetry",
-   "day": 8,
-   "sections": [
-    [
-     "A. Sticks and angles",
-     [
-      {
-       "t": "mcq",
-       "p": "Can a triangle have two right angles?",
-       "opts": [
-        "Yes",
-        "No, two right angles leave no room to close the triangle",
-        "Only if it is scalene",
-        "Only if it is big"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "Which of these triangles can NOT have a right angle?",
-       "opts": [
-        "Isosceles",
-        "Scalene",
-        "Equilateral",
-        "None, all can"
-       ],
-       "a": 2
-      },
-      {
-       "t": "mcq",
-       "p": "Sticks of 2 cm, 3 cm and 6 cm. Can they make a triangle?",
-       "opts": [
-        "Yes",
-        "No, the two short sticks together are shorter than the long one",
-        "Yes if I bend one",
-        "Only on squared paper"
-       ],
-       "a": 1
-      },
-      {
-       "t": "mcq",
-       "p": "Sticks of 3 cm, 4 cm and 5 cm. Can they make a triangle?",
-       "opts": [
-        "Yes",
-        "No",
-        "Only if the paper is thick",
-        "Only 2 can"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "Two sticks are 3 cm and 5 cm long. The third stick must be a whole number of cm. The longest it can be to make a triangle is ____ cm.",
-       "a": [
-        "7"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Symmetry",
-     [
-      {
-       "t": "match",
-       "p": "Match each shape to its number of lines of symmetry.",
-       "pairs": [
-        [
-         "Square",
-         "4"
-        ],
-        [
-         "Rectangle (not a square)",
-         "2"
-        ],
-        [
-         "Equilateral triangle",
-         "3"
-        ],
-        [
-         "Scalene triangle",
-         "0"
-        ]
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A regular hexagon has ____ lines of symmetry.",
-       "a": [
-        "6"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which capital letter has exactly 2 lines of symmetry?",
-       "opts": [
-        "A",
-        "H",
-        "F",
-        "P"
-       ],
-       "a": 1
-      },
-      {
-       "t": "draw",
-       "p": "On squared paper, shade 4 squares of a 3 by 3 grid so the pattern has exactly 1 line of symmetry. Draw the line."
-      },
-      {
-       "t": "write",
-       "p": "When you reflect a shape in a mirror line, what stays the same and what changes?",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Joining triangles and thinking it through",
-   "day": 9,
-   "sections": [
-    [
-     "A. Shapes made of triangles",
-     [
-      {
-       "t": "mcq",
-       "p": "A triangle has two equal sides and one right angle. What is it?",
-       "opts": [
-        "Equilateral",
-        "Right-angled isosceles",
-        "Scalene with a right angle",
-        "Impossible"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "Two copies of the same right-angled isosceles triangle are put together along the longest side. They make a ____.",
-       "a": [
-        "square"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Two equilateral triangles joined along a side make a:",
-       "opts": [
-        "square",
-        "rhombus",
-        "hexagon",
-        "triangle"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "Six equilateral triangles that meet at one point make a regular ____.",
-       "a": [
-        "hexagon"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A 3 by 3 grid has its 4 corner squares shaded. The pattern has ____ lines of symmetry.",
-       "a": [
-        "4"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Convince me",
-     [
-      {
-       "t": "table",
-       "p": "Complete the table for each type of triangle.",
-       "cols": [
-        "Type",
-        "Most lines of symmetry",
-        "Can it have a right angle? (yes/no)"
-       ],
-       "rows": 3,
-       "prefill": [
-        "Equilateral",
-        "Isosceles",
-        "Scalene"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Is it possible to draw a triangle that cannot tessellate? Convince me.",
-       "lines": 4
-      },
-      {
-       "t": "write",
-       "p": "A friend says every triangle with a line of symmetry is equilateral. Is she right? Give an example.",
-       "lines": 3
-      },
-      {
-       "t": "write",
-       "p": "A pattern has 3 lines of symmetry. Name one shape or pattern that could be it and say how you know.",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Which three sticks make a triangle?",
-   "day": 3,
-   "question": "What must be true about three sticks so they can make a triangle?",
-   "need": [
-    "straws or card strips of 2, 3, 3, 4, 4, 5, 6, 6, 6, 8 cm",
-    "clay or paper fasteners to join them",
-    "paper and pencil"
-   ],
-   "steps": [
-    "Take sticks of 3 cm, 4 cm and 5 cm. Join them end to end. Does a triangle form? Record yes or no.",
-    "Try 2 cm, 3 cm and 6 cm. Record.",
-    "Try 4 cm, 4 cm and 4 cm. Record. Try 3 cm, 3 cm and 6 cm. Record.",
-    "Try 6 cm, 6 cm and 3 cm. Try 2 cm, 4 cm and 8 cm. Record all results in a table of: sticks, triangle (yes or no), type of triangle.",
-    "Look at the combinations that fail. Add the two shortest sticks. Compare with the longest. What do you notice?"
-   ],
-   "predict": "Ask: 'Do you think any three sticks will make a triangle? Which ones might not? Why?' Write the guess and the reason.",
-   "observe": "3, 4, 5 works (scalene). 4, 4, 4 works (equilateral). 6, 6, 3 works (isosceles). 2, 3, 6 does not close: 2 + 3 = 5, which is shorter than 6. 3, 3, 6 lies flat as a line (3 + 3 = 6). 2, 4, 8 does not work. For every combination that works, the two shorter sticks together are longer than the longest.",
-   "why": "If the two shorter sticks together are shorter than the longest, they cannot reach across, so no triangle can close. If they are exactly as long as the longest, they lie along it in a straight line, a flat 'triangle' with no inside. This is called the triangle inequality, and it is true for any three lengths. This is not a rule people chose: it follows from how straight lines work.",
-   "safety": "Cut straws with blunt-ended scissors; do not point them near eyes.",
-   "time": "25 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Push the frame: triangle against rectangle",
-   "day": 1,
-   "mins": 15,
-   "need": [
-    "7 card strips with holes",
-    "paper fasteners or clay",
-    "a book or small weight"
-   ],
-   "steps": [
-    "Make a rectangle from four strips, joined at the corners.",
-    "Make a triangle from three strips.",
-    "Hold each flat on the table and gently push one corner sideways. Watch what happens.",
-    "Add a fifth strip across the rectangle to make a diagonal. Push again. What did the diagonal make?",
-    "Say: where have you seen a diagonal brace in a shelf, a gate or a cycle frame?"
-   ],
-   "outcome": "A feel, with your own hands, for why triangles are used to hold things up."
-  },
-  {
-   "id": "a2",
-   "title": "Maths in life: kolam and symmetry",
-   "day": 6,
-   "mins": 20,
-   "need": [
-    "dot paper or dots drawn on paper",
-    "a small mirror",
-    "pencil, coloured pencils",
-    "a family member who draws kolam (if possible)"
-   ],
-   "steps": [
-    "Draw a grid of 5 by 5 dots, each dot a pulli. Ask a family member to show a simple kolam that loops round the dots, or make one yourself.",
-    "Place a mirror along a possible line of symmetry. Does the kolam look the same in the mirror?",
-    "Count all its lines of symmetry (a kolam might have 1, 2 or 4).",
-    "Change one loop on one side. How many lines of symmetry now?",
-    "Say: the kolam is drawn by a rule. What is the rule? Can someone who has never seen it follow the rule?"
-   ],
-   "outcome": "A kolam drawn on dots, its lines of symmetry found and counted, and a first look at the idea that a pattern is a rule."
-  },
-  {
-   "id": "a3",
-   "title": "Everyone does maths: symmetry in living things",
-   "day": 8,
-   "mins": 15,
-   "need": [
-    "a notebook and pencil",
-    "pictures or real leaves, flowers, an insect picture",
-    "a mirror"
-   ],
-   "steps": [
-    "Look at pictures or real examples: a butterfly, a hibiscus flower, a banyan leaf, a starfish (sea star), a mango leaf.",
-    "For each, use the mirror to find lines of symmetry. A butterfly has one. A sea star with five arms has five lines of symmetry (if its five arms are all the same). Most flowers have more than one.",
-    "Sort them into: one line, several lines, no line.",
-    "Talk: why would a butterfly have one line while a sea star has five?",
-    "Honest note: scientists have ideas (most animals move forward, so their two sides match; a sea star can go any way) but they do not agree on every case."
-   ],
-   "outcome": "A sorted list showing that living beings use symmetry too, and an open question."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "Gift Siromoney (1932 to 1988) and Rani Siromoney, Madras Christian College, Chennai, India",
-   "idea": "In the 1970s, mathematicians at Madras Christian College, including Gift Siromoney, Rani Siromoney and their colleagues, studied kolam, the patterns women in Tamil Nadu draw each morning in rice flour. They wrote rules, like a language, that could make whole families of kolams. Their work on 'array grammars' later became part of the way computers describe pictures.",
-   "then": "Studying a folk art as mathematics was unusual at the time. The women who drew kolam, mostly without being named in any paper, had been carrying the rules in their hands for generations.",
-   "now": "Kolam is now studied by mathematicians and computer scientists. The maths in the kolam is real and accepted. How the rules came to be invented, by whom and when, is not known.",
-   "status": "accepted",
-   "ask": "The women who drew kolam knew the rules by heart. The mathematicians wrote them down. Who 'made' the maths? Should both be named?",
-   "day": 6
-  },
-  {
-   "id": "v2",
-   "who": "Emmy Noether (1882 to 1935), Germany, later the USA",
-   "idea": "Emmy Noether worked out one of the deepest ideas linking symmetry to the physical world. In simplified words: if the laws of nature look the same after some change, such as a shift in time, then something stays constant; for a shift in time it is energy. This is now called Noether's theorem and was published in 1918.",
-   "then": "As a woman, she was refused a paid university post at Göttingen for years. Her lectures were at first advertised under the name of the famous mathematician David Hilbert. In 1933, as a Jewish scholar, she was dismissed from her university by the German government, and moved to the USA, where she taught at Bryn Mawr College until her death in 1935.",
-   "now": "Noether's theorem is a cornerstone of modern physics. Albert Einstein wrote a tribute to her after her death, calling her the most significant creative mathematical genius since higher education of women began.",
-   "status": "accepted",
-   "ask": "Why do you think a woman who found something this important was not given a paid job for so long? Whose rules about 'who may do maths' were these?",
-   "day": 8
-  }
- ],
- "check": [
-  {
-   "q": "Name the three kinds of triangle and say how they differ.",
-   "a": "Equilateral: 3 equal sides. Isosceles: 2 equal sides. Scalene: no equal sides."
-  },
-  {
-   "q": "Can a triangle have two right angles? Why or why not?",
-   "a": "No. Two right angles would be two lines that stay the same distance apart and never meet to close the triangle."
-  },
-  {
-   "q": "Will sticks of 2 cm, 3 cm and 6 cm make a triangle?",
-   "a": "No. 2 + 3 = 5, which is shorter than 6, so they cannot reach."
-  },
-  {
-   "q": "How many lines of symmetry does an equilateral triangle have? An isosceles one? A scalene one?",
-   "a": "3, 1 and 0."
-  },
-  {
-   "q": "Does every triangle tessellate?",
-   "a": "Yes. Two copies, one turned round, make a parallelogram, and parallelograms tile a floor."
-  },
-  {
-   "q": "How many lines of symmetry does a square have?",
-   "a": "4: two through the middle of opposite sides and two through opposite corners."
-  },
-  {
-   "q": "Why are triangles used in bridges and roof frames?",
-   "a": "A triangle cannot change its shape when pushed, so it holds a load. A rectangle can fold sideways."
-  }
- ]
 }

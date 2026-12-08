@@ -6,7 +6,7 @@
   "n": 3,
   "title": "Celebrating Festivals",
   "source": "NCERT Our Wondrous World, Class 3, Unit 1, Chapter 3 (pages 34–44), Reprint 2026-27",
-  "summary": "Rishi travels by bus from Jammu up winding mountain roads to visit his Mama, Mami and cousins Chiya and Nonikaa, sees tulips, eats haakh with rice and swaps stories of spring festivals: buransh and mustard flowers on doorsteps, Vishu in Kerala and the tulip festival in Kashmir. Your child learns road signs and travel safety, why spring brings flowers, which festivals and foods belong to each season across India, a little about the Himalayas and Mount Everest, and how the Sarhul festival of Jharkhand thanks the Earth and the Sun. Along the way they sprout grains, test why mountain roads zigzag, and meet scientists who explained how mountains rise and how the Moon keeps festival time.",
+  "summary": "Rishi travels by bus from Jammu up winding mountain roads to visit his Mama and cousins, sees tulips and spring flowers, and hears about spring festivals across India. The book teaches road signs and travel safety, festivals and foods in each season, the Himalayas, and the Sarhul festival. Children match signs, ask elders about festivals, sprout grains and keep a Moon diary.",
   "goals": [
     "By the end your child can read common road signs, tell a warning sign from a 'must not' sign by its shape, and give safety rules for bus travel, cycling and walking.",
     "By the end your child can explain why mountain roads have hairpin turns, using their own ramp test.",
@@ -16,17 +16,50 @@
     "By the end your child can explain why many festival dates follow the Moon, and why a flame under a jar goes out."
   ],
   "words": [
-    ["festival", "a special day or days that people celebrate together, often with prayers, food, music, new clothes and decorations"],
-    ["season", "a part of the year with its own kind of weather: spring, summer, monsoon, autumn and winter"],
-    ["spring", "the season after winter when days grow warmer, flowers bloom and trees get new leaves"],
-    ["hairpin turn", "a very sharp U-shaped bend in a mountain road, shaped like a hairpin"],
-    ["signboard", "a board beside a road with a picture or words that tells drivers and walkers what to do or what is ahead"],
-    ["Himalayas", "the highest mountains in the world, in the north of India; the name means 'home of snow'"],
-    ["germinate", "when a seed wakes up and starts to grow a root and a shoot; also called sprouting"],
-    ["procession", "a line of people walking together for a festival or ceremony"],
-    ["buransh", "rhododendron, a tree of the Himalayas with bright red flowers in spring"],
-    ["lunar calendar", "a calendar whose months follow the Moon, from one new moon to the next, about 29½ days"],
-    ["oxygen", "the gas in air that we breathe and that a flame needs to keep burning"]
+    [
+      "festival",
+      "a special day or days that people celebrate together, often with prayers, food, music, new clothes and decorations"
+    ],
+    [
+      "season",
+      "a part of the year with its own kind of weather: spring, summer, monsoon, autumn and winter"
+    ],
+    [
+      "spring",
+      "the season after winter when days grow warmer, flowers bloom and trees get new leaves"
+    ],
+    [
+      "hairpin turn",
+      "a very sharp U-shaped bend in a mountain road, shaped like a hairpin"
+    ],
+    [
+      "signboard",
+      "a board beside a road with a picture or words that tells drivers and walkers what to do or what is ahead"
+    ],
+    [
+      "Himalayas",
+      "the highest mountains in the world, in the north of India; the name means 'home of snow'"
+    ],
+    [
+      "germinate",
+      "when a seed wakes up and starts to grow a root and a shoot; also called sprouting"
+    ],
+    [
+      "procession",
+      "a line of people walking together for a festival or ceremony"
+    ],
+    [
+      "buransh",
+      "rhododendron, a tree of the Himalayas with bright red flowers in spring"
+    ],
+    [
+      "lunar calendar",
+      "a calendar whose months follow the Moon, from one new moon to the next, about 29½ days"
+    ],
+    [
+      "oxygen",
+      "the gas in air that we breathe and that a flame needs to keep burning"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -67,8 +100,68 @@
           "do": "Ask: 'Rishi visits his Mama far away. Which relative would you most like to visit, and how would you travel there?' Look at a map of India together and find Jammu, then the mountains to its north and east. Ask: 'Is that place hotter or colder than ours, do you think? Why?' Note their answer; we will check it on Day 4."
         }
       ],
-      "need": ["Textbook pages 34–35, 44", "40 whole wheat grains or whole moong", "2 cups and 2 plates", "cotton wool", "labels and a pencil", "a map of India (atlas or phone)"],
-      "prep": [{"task": "Find 40 whole wheat grains or moong and some cotton wool", "when": "morning"}]
+      "need": [
+        "Textbook pages 34–35, 44",
+        "40 whole wheat grains or whole moong",
+        "2 cups and 2 plates",
+        "cotton wool",
+        "labels and a pencil",
+        "a map of India (atlas or phone)"
+      ],
+      "prep": [
+        {
+          "task": "Find 40 whole wheat grains or moong and some cotton wool",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 34–35",
+      "book": "Rishi rides a bus up hairpin roads to visit his Mama and cousins, and the book asks about travel safety.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which festival do you love most? What do you see, smell, hear, taste and wear? When in the year does it come, and is it hot or cold then?\"",
+          "why": "Your child links a festival to the season it falls in, which is the idea of the whole chapter.",
+          "good": "\"Diwali: diyas, the smell of ghee, crackers, laddoos, a new kurta.\"",
+          "next": "Write the festival and its month in the notebook."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What safety rules should we follow on a bus, on a bicycle and while walking on the road?\"",
+          "why": "Your child names rules for each kind of travel in their own words.",
+          "good": "Bus: sit down, hold the rail, keep hands and head inside. Cycle: helmet, ride on the left, hand signals. Walking: footpath, zebra crossing, look right-left-right.",
+          "next": "Ask them to show the hand signal for turning right on a cycle: right arm straight out."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do you think the road twists like that up the mountain?\"",
+          "why": "Your child makes a guess that they will test with a ramp.",
+          "next": "Do not explain. They will test it in the ramp experiment."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child runs a fair test and learns that a seed that has soaked up water wakes up sooner."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which relative would you most like to visit, and how would you travel there? Is that place hotter or colder than ours, do you think?\"",
+          "why": "Your child links travel to place and climate, and makes a guess to check later.",
+          "next": "Find the place on a map of India."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we use the same number of grains of the same kind in both plates?\"",
+          "why": "Your child learns that a fair test changes only one thing, here the soaking, so that the result means something.",
+          "good": "\"So only one thing is different.\"",
+          "open": true
+        }
+      ]
     },
     {
       "n": 2,
@@ -102,8 +195,65 @@
           "do": "Walk to the nearest main road, market or school gate. Your child spots as many signs as they can and draws three that were not on page 36, as page 36 asks (for example Hospital, Pedestrian Crossing, Bus Stop, No Entry, One Way, Narrow Bridge, Petrol Pump). Next to each, they write its shape and colour and its meaning. Ask: 'Which sign is most important near a school? Why?' If you cannot go out, draw signs from memory of your route."
         }
       ],
-      "need": ["Textbook page 36", "the sprouting plates and cotton", "a tray or board and a pile of books", "a pencil box with coins", "a rubber band and a ruler", "notebook and colour pencils"],
-      "prep": [{"task": "Soak 20 of the grains in a cup of water for Experiment e1", "when": "night before"}]
+      "need": [
+        "Textbook page 36",
+        "the sprouting plates and cotton",
+        "a tray or board and a pile of books",
+        "a pencil box with coins",
+        "a rubber band and a ruler",
+        "notebook and colour pencils"
+      ],
+      "prep": [
+        {
+          "task": "Soak 20 of the grains in a cup of water for Experiment e1",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 36",
+      "book": "The child matches road signs with their meanings.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Match the signboards",
+          "mins": 9,
+          "why": "Your child learns what each road sign asks a driver to do.",
+          "steps": [
+            "Draw a line from each sign to its meaning: No Parking, No Horn Please, Speed Breaker, No U-Turn, Men at Work, School Ahead.",
+            "Ask for each: \"What should a driver do when they see this?\"",
+            "Teach the shapes: a red circle means must or must not; a red triangle warns of something ahead; a blue rectangle gives information.",
+            "Ask your child to sort the six signs by shape."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child pulls a load up a steep and a gentle ramp and sees why mountain roads wind."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Signboard spotting",
+          "mins": 10,
+          "need": "Paper, pencil",
+          "why": "Your child finds real signs near home and reads their shape and colour.",
+          "steps": [
+            "Walk to the nearest main road, market or school gate.",
+            "Draw three signs that were not on page 36, such as Hospital, One Way, Bus Stop.",
+            "Next to each, write its shape, colour and meaning.",
+            "Ask: \"Which sign is most important near a school? Why?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does the same shape mean the same thing on every road in India? What would happen if every town made its own signs?\"",
+          "why": "Your child sees that signs work because many people agree on them, and that a picture can speak across languages.",
+          "next": "Ask: \"Would a child who cannot read yet understand it?\"",
+          "open": true
+        }
+      ]
     },
     {
       "n": 3,
@@ -142,8 +292,61 @@
           "do": "Ask: 'Rishi ate haakh. Which leafy vegetables do we eat at home?' (Palak, methi, sarson ka saag, bathua, amaranth or chaulai, drumstick leaves, curry leaves, gongura.) Make a list together with where each is popular: sarson ka saag in Punjab, gongura in Andhra Pradesh, haakh in Kashmir. Ask: 'Why do people in cold places often eat more greens in winter?' (Many leafy greens like mustard and haakh grow well in the cool season.) If you can, cook or taste one leafy dish today."
         }
       ],
-      "need": ["Textbook pages 37–38", "2–3 flowers including a hibiscus", "white paper", "an onion and a knife (adult use)", "a leafy vegetable if you can"],
-      "prep": [{"task": "Collect fallen flowers or buy 2–3 loose flowers including a hibiscus", "when": "morning"}]
+      "need": [
+        "Textbook pages 37–38",
+        "2–3 flowers including a hibiscus",
+        "white paper",
+        "an onion and a knife (adult use)",
+        "a leafy vegetable if you can"
+      ],
+      "prep": [
+        {
+          "task": "Collect fallen flowers or buy 2–3 loose flowers including a hibiscus",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 37–38",
+      "book": "Rishi reaches Mama's village, sees tulips and eats haakh with rice.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Flower close-up",
+          "mins": 14,
+          "need": "Two or three flowers (marigold, rose, hibiscus), white paper",
+          "why": "Your child looks closely at a real flower and learns the names and jobs of its parts.",
+          "steps": [
+            "Count the petals and smell each flower.",
+            "Gently pull a hibiscus apart: green sepals, coloured petals, the long tube with yellow pollen, and the base where seeds form.",
+            "Rub a little pollen on a fingertip.",
+            "Ask: \"Why are flowers so bright and sweet-smelling?\" To attract bees, butterflies and birds that carry pollen.",
+            "Draw and label one flower."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why might a plant wait for winter to end before it flowers?\"",
+          "why": "Your child learns that a tulip bulb must spend weeks in winter cold before it flowers, so its flowers are not killed by frost and bees are out.",
+          "next": "Cut an onion in half from top to bottom to show the layers and the tiny shoot at the centre. A tulip bulb is like that inside."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Rishi ate haakh. Which leafy vegetables do we eat at home? Where is each one popular?\"",
+          "why": "Your child links foods to places and seasons.",
+          "good": "Palak, methi, sarson ka saag in Punjab, gongura in Andhra Pradesh, haakh in Kashmir.",
+          "next": "Cook or taste one leafy dish today if you can."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do many places in India have a different favourite green in each season? Who first learnt which leaves are safe to eat?\"",
+          "why": "Your child thinks that people over many generations learnt which plants to eat, and that this knowledge is held by ordinary families, not only by scientists.",
+          "next": "Ask your grandparents which greens they ate as children.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -190,8 +393,74 @@
           "do": "Ask the questions at the top of page 42: 'Are there any mountains, rivers or streams close to where you live? Have you ever visited relatives in a faraway place? How does it feel there?' Good answers compare: 'At Nani's village it is cooler, the water comes from a well and there are more stars at night.' Tell them that the Ganga, Yamuna and Brahmaputra all begin as melting snow and ice in the Himalayas."
         }
       ],
-      "need": ["Textbook pages 42–43", "two towels", "a ruler", "a map of India"],
-      "prep": []
+      "need": [
+        "Textbook pages 42–43",
+        "two towels",
+        "a ruler",
+        "a map of India"
+      ],
+      "prep": [],
+      "pages": "Pages 42–43",
+      "book": "The Himalayas and Mount Everest, and the book's questions about mountains and rivers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Our home is about 10 metres tall. How many of them stacked up would reach the top of Everest?\"",
+          "why": "Your child makes a huge height feel real. Everest is about 8,848 metres, so about 885 homes.",
+          "next": "In 2020 Nepal and China measured it again: 8,848.86 metres."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Colder as you climb",
+          "mins": 6,
+          "why": "Your child practises using a rule: every 1,000 metres up, the air gets about 6 °C colder.",
+          "steps": [
+            "Ask: \"If it is 30 °C at the bottom, how cold is it 2,000 metres up?\" About 18 °C.",
+            "Ask: \"At 5,000 metres?\" About 0 °C, so snow stays.",
+            "Check the guess they made earlier about whether the mountain place is colder."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Are there mountains, rivers or streams near where you live? Have you visited relatives far away? How does it feel there?\"",
+          "why": "Your child describes places by comparing them with home.",
+          "next": "Tell them that the Ganga, Yamuna and Brahmaputra all begin as melting snow and ice in the Himalayas."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Crumple two towels",
+          "mins": 6,
+          "need": "Two folded towels",
+          "why": "Your child sees how two pieces of land pushing together can lift up mountains.",
+          "steps": [
+            "Lay two folded towels end to end on a table.",
+            "Slowly push one into the other and watch them crumple upwards.",
+            "Ask: \"Which towel is India?\" India was once a separate piece of land that moved north and crashed into Asia."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "ref": "v1",
+          "q": "\"Wegener had good clues but no explanation of how continents move. Should scientists have believed him anyway? What clue would have convinced you?\"",
+          "why": "In 1912 Alfred Wegener said the continents were once joined and have drifted apart. His clues were coasts that fit like puzzle pieces, the same fossils in India, Africa, South America, Australia and Antarctica, and rocks that line up across oceans. Many laughed at him. Your child learns that an idea can be right before it can be explained.",
+          "next": "Do not give an answer. Both sides have good reasons.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "ref": "v4",
+          "q": "\"Radhanath Sikdar never climbed the mountain, yet he found its height. How could you find the height of a tall tree without climbing it? Do you trust a measurement made from far away?\"",
+          "why": "Radhanath Sikdar, a mathematician from Bengal who worked for the Great Trigonometrical Survey, is widely credited with working out around 1852 that Peak XV was the highest in the world, from angles measured far away on the plains. It was later named after George Everest.",
+          "next": "Let your child try ideas, such as comparing the tree's shadow with the shadow of a stick of known height.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -239,8 +508,57 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Textbook pages 38–40", "fallen flowers and leaves", "a plate, a yellow flower, a fruit, a vegetable, a coin and an unlit diya", "worksheet ws1"],
-      "prep": [{"task": "Collect fallen flowers and leaves on a walk", "when": "morning"}]
+      "need": [
+        "Textbook pages 38–40",
+        "fallen flowers and leaves",
+        "a plate, a yellow flower, a fruit, a vegetable, a coin and an unlit diya",
+        "worksheet ws1"
+      ],
+      "prep": [
+        {
+          "task": "Collect fallen flowers and leaves on a walk",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 38–40",
+      "book": "Rishi and his cousins swap stories of spring festivals, and the book teaches a spring song.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What changes in spring? What festivals in the book celebrate it?\"",
+          "why": "Your child learns that the Kashmir tulip festival, Phool Dei in Uttarakhand with buransh and mustard flowers, and Vishu in Kerala with yellow amaltas flowers all celebrate spring.",
+          "good": "The sun is brighter, flowers bloom, grass grows, trees get new leaves."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How does a tree know it is spring? It has no calendar!\"",
+          "why": "Your child learns that plants sense the days getting longer and the air and soil getting warmer, and open their buds when both say spring.",
+          "next": "Let them guess first.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child makes a spring welcome at the door and sings the spring song with actions."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "ref": "v3",
+          "q": "\"Your Nani says the mango trees flower earlier now than when she was young. How could you check if she is right? What would you write down, and for how many years?\"",
+          "why": "People in the hills say buransh flowers earlier than they remember. In an Indian project called SeasonWatch, schoolchildren and volunteers watch the same trees every week and record when they flower. Scientists use such records to see if timing is changing, but memories can differ and one year is not enough.",
+          "next": "Choose one tree near home and note the day you first see its new leaves or flowers.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -281,8 +599,78 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Textbook pages 40–42", "a phone to call an elder", "a calendar or panchang showing moon phases", "the Moon diary page", "worksheet ws1"],
-      "prep": [{"task": "Fix a time to talk to a grandparent or elder about festivals and foods of each season", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 40–42",
+        "a phone to call an elder",
+        "a calendar or panchang showing moon phases",
+        "the Moon diary page",
+        "worksheet ws1"
+      ],
+      "prep": [
+        {
+          "task": "Fix a time to talk to a grandparent or elder about festivals and foods of each season",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 40–42",
+      "book": "The child asks elders about festivals, foods and clothes in each season, and matches foods to festivals.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Ask the elders",
+          "mins": 10,
+          "need": "An elder, the table in the book",
+          "why": "Your child collects information from a person instead of a book.",
+          "steps": [
+            "For Spring, Summer, Monsoon and Winter, ask which festivals are celebrated in your area and what special food is made.",
+            "Fill in the book's table.",
+            "Ask: \"What special dresses do you wear during festivals?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Festival food match",
+          "mins": 8,
+          "why": "Your child learns which food belongs to which festival across India.",
+          "steps": [
+            "Write the festival next to each food: thekua (Chhath Puja), pitha (Bihu, Assam), plum cake (Christmas), gujiya (Holi), sadya (Onam, Kerala, on a banana leaf), holige (Ugadi, Karnataka), seviyan (Eid-ul-Fitr).",
+            "Ask: \"Which have you tasted? Which are made with rice, wheat or jaggery?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child watches the Moon change shape night after night."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do you think everyone celebrates festivals with special food and new clothes?\"",
+          "why": "Your child learns that some families cannot afford it, and that festivals are about being together. Sharing food with those who have less is part of many festivals.",
+          "next": "Ask: \"How could we share our festival with someone who has less?\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "ref": "v2",
+          "q": "\"Why does Christmas always fall on 25 December, but Holi and Eid move every year?\"",
+          "why": "Christmas follows the Sun's calendar. Holi falls on a full moon, Diwali on a new moon, and Eid-ul-Fitr starts when the thin new Moon is seen. The Moon goes from new to full and back in about 29 and a half days, which does not fit our months. Aryabhata, in 499 CE, explained that the Moon shines with the Sun's light and that eclipses happen because of shadows, not because a demon swallows them.",
+          "next": "Ask: \"When you stand still the Sun seems to move. How could you tell whether the sky turns or the Earth spins?\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Are Holi colours from plants always safe and colours from factories always harmful?\"",
+          "why": "Your child learns not to judge by where a thing comes from. Turmeric and beetroot are foods, but lime is natural and burns the eyes, some plants make the skin itch, and many factory colours are tested and safe. What matters is what the colour is.",
+          "next": "Say what matters is what the colour is, not where it came from.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 7,
@@ -323,8 +711,59 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook page 44", "the sprouting plates and a ruler", "2 small diyas with oil and wicks or tea-light candles, matches (adult use)", "a steel plate, a small steel tumbler and a big glass jar", "a timer", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "Textbook page 44",
+        "the sprouting plates and a ruler",
+        "2 small diyas with oil and wicks or tea-light candles, matches (adult use)",
+        "a steel plate, a small steel tumbler and a big glass jar",
+        "a timer",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Page 44",
+      "book": "Sarhul in Jharkhand: people carry sprouted grains and sakhua flowers to the sal tree to thank the Earth and the Sun.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why might people thank the Earth and the Sun in spring?\"",
+          "why": "Your child links the festival to how food grows: the Sun gives warmth and light, the Earth gives soil and water.",
+          "good": "\"Together they grow our food.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why did the soaked grains sprout sooner? Which shoots are greener, and why?\"",
+          "why": "Your child explains the sprouting results: soaking wakes a seed up, and shoots in sunlight make green colour.",
+          "good": "\"They had already taken in water.\" \"The ones in sunlight.\"",
+          "next": "Carry a plate of sprouts in a pretend Sarhul procession to a tree near home."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why might the people of Jharkhand honour the sal tree?\"",
+          "why": "Your child learns that the sal tree (sakhua) gives leaves for plates and bowls, wood for houses, seeds, shade and homes for animals, so the forest is part of their life.",
+          "next": "Tell them sal grows in Jharkhand, Odisha and Chhattisgarh."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sees that a flame needs air, and that a bigger jar lasts longer."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which beings does your festival thank? The Sun, the Earth, a tree, a river, an animal?\"",
+          "why": "Your child sees that many people in India thank the land and other living beings, not only people, and that the Sarhul festival of Jharkhand is one such tradition.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 8,
@@ -357,8 +796,72 @@
           "do": "Play the Festival Calendar Race. Make a circle of 12 month-cards on the floor and 12 festival cards: Pongal, Bihu, Lohri, Holi, Ugadi, Vishu, Baisakhi, Sarhul, Eid-ul-Fitr, Onam, Diwali, Christmas. Players take turns drawing a festival card, placing it in its month (use a calendar to check) and saying why it falls then: harvest, season, new year or the Moon. Correct month 1 point, correct reason 2 points. Since Eid moves about 11 days earlier each year, place it by this year's calendar. Ask at the end: 'Which season has the most festivals? Why might that be?' (Many fall after harvests or at the start of spring.)"
         }
       ],
-      "need": ["Textbook pages 42–43", "chart paper and colours", "12 month cards and 12 festival cards", "a calendar for this year"],
-      "prep": [{"task": "Make 12 month cards and 12 festival cards from scrap paper", "when": "night before"}]
+      "need": [
+        "Textbook pages 42–43",
+        "chart paper and colours",
+        "12 month cards and 12 festival cards",
+        "a calendar for this year"
+      ],
+      "prep": [
+        {
+          "task": "Make 12 month cards and 12 festival cards from scrap paper",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 42–43",
+      "book": "Reflection questions, fill-in-the-blanks and designing school signboards.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do festivals bring us together? Do you feel happy spending time in nature?\"",
+          "why": "Your child names ways festivals connect people and nature.",
+          "good": "We meet relatives, share food, sing and dance, help each other prepare."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw school signboards",
+          "mins": 12,
+          "need": "Chart paper, colours",
+          "why": "Your child designs signs that anyone can understand without reading.",
+          "steps": [
+            "Design signboards for School library, Toilet, Assembly, Drinking water point, Playground, My classroom and Stairs.",
+            "Use a rectangle, because these are information signs, and a simple picture such as a book, a tap, a ball or steps.",
+            "Ask: \"Would a child who cannot read yet, or who speaks another language, understand it?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Festival Calendar Race",
+          "mins": 14,
+          "need": "12 month cards, 12 festival cards, a calendar",
+          "why": "Your child places festivals in their months and gives the reason each falls then.",
+          "steps": [
+            "Make a circle of 12 month cards. Make festival cards: Pongal, Bihu, Lohri, Holi, Ugadi, Vishu, Baisakhi, Sarhul, Eid-ul-Fitr, Onam, Diwali, Christmas.",
+            "Take turns to draw a card, place it in its month and say why it falls then: harvest, season, new year or the Moon. Correct month 1 point, correct reason 2 points.",
+            "Eid moves about 11 days earlier each year, so place it by this year's calendar.",
+            "Ask: \"Which season has the most festivals? Why?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a festival changes a little every year, is it still the same festival?\"",
+          "why": "Your child thinks about what stays the same in a festival and what changes with time, using what elders told them.",
+          "next": "Ask them to name one thing in a festival now that was not there in their grandparent's time.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Makara Sankranti is said to be the day the Sun starts moving north. Is that true today?\"",
+          "why": "About 1,700 years ago this was nearly true. Today the Sun starts moving north on about 21 or 22 December, because Earth's tilted axis slowly wobbles, so the two dates have drifted about 24 days apart. Your child learns that a saying can be true once and drift over time.",
+          "next": "Do not rush to correct the saying. Ask what else in a festival is old.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 9,
@@ -392,8 +895,49 @@
           "ref": "a3"
         }
       ],
-      "need": ["worksheet ws3", "the sprout plates, ramp, signboard chart, Moon diary and festival calendar", "paper for the festival plan"],
-      "prep": []
+      "need": [
+        "worksheet ws3",
+        "the sprout plates, ramp, signboard chart, Moon diary and festival calendar",
+        "paper for the festival plan"
+      ],
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "A challenge worksheet, a chapter check, and a festival of the child's own.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "deep",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach me why mountain roads zigzag, what three road-sign shapes mean, three spring festivals, and why Holi or Eid moves but Christmas does not.\"",
+          "why": "Teaching it back shows your child has understood and can explain it in order.",
+          "next": "Ask: \"Why did the diya under the small glass go out first?\" and \"Why do people carry sprouted grains at Sarhul?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child plans a festival of their own and applies the idea that festivals belong to seasons and sharing."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A mela or festival is built in a week and gone in a week. What stays behind after it ends?\"",
+          "why": "Your child thinks about what remains after a celebration, such as memories, friends, income for the people who made things, and rubbish on the ground.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do people all over the world have festivals, even people who have never met?\"",
+          "why": "Scientists who study people have many ideas, such as harvest, faith and belonging, and nobody knows which came first. Your child gives their own reasons.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -403,21 +947,132 @@
       "title": "Rishi's journey and festival foods",
       "day": 5,
       "sections": [
-        ["A. Rishi's journey", [
-          {"t": "fill", "p": "Rishi is from ____ and travelled by bus to the mountains.", "a": ["Jammu"]},
-          {"t": "fill", "p": "Rishi's Mama is his mother's ____.", "a": ["brother"]},
-          {"t": "mcq", "p": "Which of these flowers grows best in a cold place with a snowy winter?", "opts": ["Rose", "Marigold", "Tulip", "Hibiscus"], "a": 2},
-          {"t": "fill", "p": "In cold hill places, many flowers bloom in spring, when the snow melts and the days grow ____.", "a": ["warm", "warmer", "longer"]}
-        ]],
-        ["B. Road signs and safety", [
-          {"t": "match", "p": "Match each sign to what a driver should do.", "pairs": [["School Ahead", "Slow down and watch for children"], ["No Horn Please", "Do not honk"], ["Speed Breaker", "Slow down for a bump"], ["No Parking", "Do not leave your vehicle here"]]},
-          {"t": "mcq", "p": "On Indian roads, a red triangle sign means:", "opts": ["Information, like a petrol pump", "A warning that something is ahead", "You may go fast", "A toll booth"], "a": 1},
-          {"t": "write", "p": "Write two safety rules for riding a bicycle.", "lines": 2}
-        ]],
-        ["C. Festival foods", [
-          {"t": "match", "p": "Match the food to its festival.", "pairs": [["Thekua", "Chhath Puja"], ["Pitha", "Bihu"], ["Gujiya", "Holi"], ["Sadya", "Onam"], ["Holige", "Ugadi"], ["Seviyan", "Eid-ul-Fitr"], ["Plum cake", "Christmas"]]},
-          {"t": "write", "p": "Write one festival in your area and the special food made for it.", "lines": 2}
-        ]]
+        [
+          "A. Rishi's journey",
+          [
+            {
+              "t": "fill",
+              "p": "Rishi is from ____ and travelled by bus to the mountains.",
+              "a": [
+                "Jammu"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Rishi's Mama is his mother's ____.",
+              "a": [
+                "brother"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these flowers grows best in a cold place with a snowy winter?",
+              "opts": [
+                "Rose",
+                "Marigold",
+                "Tulip",
+                "Hibiscus"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "In cold hill places, many flowers bloom in spring, when the snow melts and the days grow ____.",
+              "a": [
+                "warm",
+                "warmer",
+                "longer"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Road signs and safety",
+          [
+            {
+              "t": "match",
+              "p": "Match each sign to what a driver should do.",
+              "pairs": [
+                [
+                  "School Ahead",
+                  "Slow down and watch for children"
+                ],
+                [
+                  "No Horn Please",
+                  "Do not honk"
+                ],
+                [
+                  "Speed Breaker",
+                  "Slow down for a bump"
+                ],
+                [
+                  "No Parking",
+                  "Do not leave your vehicle here"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "On Indian roads, a red triangle sign means:",
+              "opts": [
+                "Information, like a petrol pump",
+                "A warning that something is ahead",
+                "You may go fast",
+                "A toll booth"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Write two safety rules for riding a bicycle.",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Festival foods",
+          [
+            {
+              "t": "match",
+              "p": "Match the food to its festival.",
+              "pairs": [
+                [
+                  "Thekua",
+                  "Chhath Puja"
+                ],
+                [
+                  "Pitha",
+                  "Bihu"
+                ],
+                [
+                  "Gujiya",
+                  "Holi"
+                ],
+                [
+                  "Sadya",
+                  "Onam"
+                ],
+                [
+                  "Holige",
+                  "Ugadi"
+                ],
+                [
+                  "Seviyan",
+                  "Eid-ul-Fitr"
+                ],
+                [
+                  "Plum cake",
+                  "Christmas"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Write one festival in your area and the special food made for it.",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -426,19 +1081,93 @@
       "title": "Seasons, mountains and the Moon",
       "day": 7,
       "sections": [
-        ["A. Seasons and festivals", [
-          {"t": "table", "p": "Fill in festivals and foods in your area for each season.", "cols": ["Season", "Festival", "Special food", "What nature is doing"], "rows": 4, "prefill": ["Spring", "Summer", "Monsoon", "Winter"]},
-          {"t": "sort", "p": "Sort these festivals by what decides their date.", "items": ["Holi", "Christmas", "Diwali", "Eid-ul-Fitr", "Guru Purnima", "Republic Day"], "cats": ["The Moon", "A fixed date in the Sun calendar"]}
-        ]],
-        ["B. Mountains", [
-          {"t": "fill", "p": "The highest mountains stay white all year, because high up the air is too ____ for the snow to melt.", "a": ["cold"]},
-          {"t": "mcq", "p": "It is 30 °C at the foot of a mountain. About how cold is it 2,000 metres up?", "opts": ["About 40 °C", "About 30 °C", "About 18 °C", "About 0 °C"], "a": 2},
-          {"t": "write", "p": "Our steep ramp needed a harder pull than the gentle ramp. Use this to explain why mountain roads have hairpin turns.", "lines": 3}
-        ]],
-        ["C. Seeds and flames", [
-          {"t": "write", "p": "In our test, the soaked grains sprouted first. Why?", "lines": 2},
-          {"t": "mcq", "p": "A diya under a small tumbler goes out before one under a big jar because:", "opts": ["The small tumbler is made of steel", "The big jar holds more air with oxygen for the flame", "The big jar is colder", "The small diya had less oil"], "a": 1}
-        ]]
+        [
+          "A. Seasons and festivals",
+          [
+            {
+              "t": "table",
+              "p": "Fill in festivals and foods in your area for each season.",
+              "cols": [
+                "Season",
+                "Festival",
+                "Special food",
+                "What nature is doing"
+              ],
+              "rows": 4,
+              "prefill": [
+                "Spring",
+                "Summer",
+                "Monsoon",
+                "Winter"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort these festivals by what decides their date.",
+              "items": [
+                "Holi",
+                "Christmas",
+                "Diwali",
+                "Eid-ul-Fitr",
+                "Guru Purnima",
+                "Republic Day"
+              ],
+              "cats": [
+                "The Moon",
+                "A fixed date in the Sun calendar"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Mountains",
+          [
+            {
+              "t": "fill",
+              "p": "The highest mountains stay white all year, because high up the air is too ____ for the snow to melt.",
+              "a": [
+                "cold"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "It is 30 °C at the foot of a mountain. About how cold is it 2,000 metres up?",
+              "opts": [
+                "About 40 °C",
+                "About 30 °C",
+                "About 18 °C",
+                "About 0 °C"
+              ],
+              "a": 2
+            },
+            {
+              "t": "write",
+              "p": "Our steep ramp needed a harder pull than the gentle ramp. Use this to explain why mountain roads have hairpin turns.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Seeds and flames",
+          [
+            {
+              "t": "write",
+              "p": "In our test, the soaked grains sprouted first. Why?",
+              "lines": 2
+            },
+            {
+              "t": "mcq",
+              "p": "A diya under a small tumbler goes out before one under a big jar because:",
+              "opts": [
+                "The small tumbler is made of steel",
+                "The big jar holds more air with oxygen for the flame",
+                "The big jar is colder",
+                "The small diya had less oil"
+              ],
+              "a": 1
+            }
+          ]
+        ]
       ]
     },
     {
@@ -447,20 +1176,70 @@
       "title": "Festival puzzles and scientists who were doubted",
       "day": 9,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "Twelve Moon months are about 354 days. A Sun year is about 365 days. If Eid is on 10 April one year, roughly when will it be the next year?", "lines": 2},
-          {"t": "fill", "p": "Everest is about 8,848 metres high. A 10-metre house would need to be stacked about ____ times to reach the top (round to the nearest hundred).", "a": ["900", "885"]},
-          {"t": "write", "p": "Tulips flower well in Kashmir but not in Chennai. Give a reason.", "lines": 2}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if there were no winter at all in Kashmir one year? What might happen to the tulip festival?", "lines": 3},
-          {"t": "write", "p": "What if every road sign in India used only words in one language? Who would find it hard, and why are pictures better?", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Wegener said whole continents move. Scientists laughed because he could not explain what pushed them. Is it fair to reject an idea because nobody knows how it works yet? Give a reason.", "lines": 4},
-          {"t": "mcq", "p": "People say buransh flowers earlier than before. What would be the best evidence?", "opts": ["One person's memory", "A careful record of the flowering date of the same trees, every year, for many years", "A photo of one flower", "A news story"], "a": 1},
-          {"t": "write", "p": "Aryabhata said the Earth spins, which makes day and night. Most people then thought the sky turned round the Earth. What could you see from the ground that fits both ideas?", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Twelve Moon months are about 354 days. A Sun year is about 365 days. If Eid is on 10 April one year, roughly when will it be the next year?",
+              "lines": 2
+            },
+            {
+              "t": "fill",
+              "p": "Everest is about 8,848 metres high. A 10-metre house would need to be stacked about ____ times to reach the top (round to the nearest hundred).",
+              "a": [
+                "900",
+                "885"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Tulips flower well in Kashmir but not in Chennai. Give a reason.",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if there were no winter at all in Kashmir one year? What might happen to the tulip festival?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if every road sign in India used only words in one language? Who would find it hard, and why are pictures better?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Wegener said whole continents move. Scientists laughed because he could not explain what pushed them. Is it fair to reject an idea because nobody knows how it works yet? Give a reason.",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "People say buransh flowers earlier than before. What would be the best evidence?",
+              "opts": [
+                "One person's memory",
+                "A careful record of the flowering date of the same trees, every year, for many years",
+                "A photo of one flower",
+                "A news story"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Aryabhata said the Earth spins, which makes day and night. Most people then thought the sky turned round the Earth. What could you see from the ground that fits both ideas?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -470,7 +1249,15 @@
       "title": "Sprouting grains for Sarhul",
       "day": 1,
       "question": "Do grains soaked in water first sprout faster than dry grains, and what helps the shoots turn green?",
-      "need": ["40 whole wheat grains or whole moong", "a cup of water", "2 plates", "cotton wool", "labels", "a ruler", "a sunny window for later"],
+      "need": [
+        "40 whole wheat grains or whole moong",
+        "a cup of water",
+        "2 plates",
+        "cotton wool",
+        "labels",
+        "a ruler",
+        "a sunny window for later"
+      ],
       "steps": [
         "Soak 20 grains in water overnight. Keep 20 dry.",
         "Next morning, put damp cotton on both plates. Put the soaked grains on one ('Soaked first') and the dry grains on the other ('Not soaked').",
@@ -490,7 +1277,14 @@
       "title": "Why mountain roads zigzag: the ramp test",
       "day": 2,
       "question": "Is it easier to pull a load up a steep slope or a gentle, longer slope?",
-      "need": ["a tray, board or thick book cover about 40 cm long", "a pile of books", "a small box (a pencil box) with coins inside", "a rubber band", "a ruler", "notebook"],
+      "need": [
+        "a tray, board or thick book cover about 40 cm long",
+        "a pile of books",
+        "a small box (a pencil box) with coins inside",
+        "a rubber band",
+        "a ruler",
+        "notebook"
+      ],
       "steps": [
         "Loop the rubber band through or around the box so you can pull it by the band.",
         "Make a steep ramp: rest one end of the tray on a tall pile of books.",
@@ -510,7 +1304,14 @@
       "title": "Diya under a jar",
       "day": 7,
       "question": "Why does a festival flame go out when it is covered, and does a bigger jar keep it alive longer?",
-      "need": ["2 small diyas with oil and cotton wicks, or 2 tea-light candles", "matches (adult only)", "a steel plate", "a small steel tumbler", "a big glass jar", "a timer"],
+      "need": [
+        "2 small diyas with oil and cotton wicks, or 2 tea-light candles",
+        "matches (adult only)",
+        "a steel plate",
+        "a small steel tumbler",
+        "a big glass jar",
+        "a timer"
+      ],
       "steps": [
         "An adult places both diyas on the steel plate and lights them. Let the flames settle for a minute.",
         "At the same moment, cover one diya with the small tumbler and the other with the big jar. Start the timer.",
@@ -531,7 +1332,11 @@
       "title": "Doorstep flower welcome (Phool Dei and Vishu Kani style)",
       "day": 5,
       "mins": 8,
-      "need": ["fallen flowers (especially yellow and red) and leaves", "a plate", "a fruit, a vegetable, a coin and an unlit diya"],
+      "need": [
+        "fallen flowers (especially yellow and red) and leaves",
+        "a plate",
+        "a fruit, a vegetable, a coin and an unlit diya"
+      ],
       "steps": [
         "Sort the fallen flowers by colour.",
         "At the doorstep, place a small heap or line of flowers and leaves, as children do in Phool Dei, to welcome spring.",
@@ -546,7 +1351,10 @@
       "title": "Two-week Moon diary",
       "day": 6,
       "mins": 7,
-      "need": ["a table in the notebook: Date, Time, Draw the Moon, Any festival near?", "a calendar or panchang"],
+      "need": [
+        "a table in the notebook: Date, Time, Draw the Moon, Any festival near?",
+        "a calendar or panchang"
+      ],
       "steps": [
         "Each clear night, at about the same time, find the Moon (it may be up only late at night or in the early morning on some days).",
         "Draw its exact shape and note the date and time.",
@@ -562,7 +1370,11 @@
       "title": "A festival of our own",
       "day": 9,
       "mins": 7,
-      "need": ["paper and colours", "ingredients for one simple dish", "flowers or leaves for decoration"],
+      "need": [
+        "paper and colours",
+        "ingredients for one simple dish",
+        "flowers or leaves for decoration"
+      ],
       "steps": [
         "Choose what your festival celebrates in this season (the first rain, a tree's new leaves, the harvest of your methi pot, the full moon).",
         "Give it a name and draw its symbol.",
@@ -617,12 +1429,33 @@
     }
   ],
   "check": [
-    {"q": "What do a red circle, a red triangle and a blue rectangle mean on Indian road signs? Give one example of each.", "a": "Red circle: a rule you must follow, like No Parking or No Horn. Red triangle: a warning of something ahead, like Speed Breaker or School Ahead. Blue rectangle: information, like a hospital or petrol pump."},
-    {"q": "Why do mountain roads have hairpin turns?", "a": "Going straight up would be too steep. Winding back and forth makes the road longer but gentler, so a bus needs less pull to climb and can brake safely, like the gentle ramp in our test."},
-    {"q": "Name two spring festivals from different parts of India and how they celebrate nature.", "a": "For example: Phool Dei in Uttarakhand, with buransh and mustard flowers at doorsteps; Vishu in Kerala, with amaltas flowers, fruits and vegetables in the Vishu Kani; Sarhul in Jharkhand, with sprouted grains and sal flowers offered to the Earth and the Sun; the tulip festival in Kashmir."},
-    {"q": "Which festivals go with thekua, pitha, gujiya and seviyan?", "a": "Thekua – Chhath Puja; pitha – Bihu; gujiya – Holi; seviyan – Eid-ul-Fitr."},
-    {"q": "Why do the tops of the highest mountains stay white with snow, even in summer?", "a": "The higher you go, the colder the air gets. At the top of the highest mountains it is cold enough all year that the snow does not melt."},
-    {"q": "Why do Holi and Eid fall on different dates each year but Christmas does not?", "a": "Holi and Eid follow the Moon: Holi is on a full moon, Eid starts when the new crescent is seen. Moon months are about 29½ days, so they do not fit our Sun calendar. Christmas follows the Sun calendar, always 25 December."},
-    {"q": "Why did our diya under the small tumbler go out before the one under the big jar?", "a": "A flame needs oxygen from the air. Covered, it uses up the oxygen inside; the small tumbler held less air, so it ran out sooner."}
+    {
+      "q": "What do a red circle, a red triangle and a blue rectangle mean on Indian road signs? Give one example of each.",
+      "a": "Red circle: a rule you must follow, like No Parking or No Horn. Red triangle: a warning of something ahead, like Speed Breaker or School Ahead. Blue rectangle: information, like a hospital or petrol pump."
+    },
+    {
+      "q": "Why do mountain roads have hairpin turns?",
+      "a": "Going straight up would be too steep. Winding back and forth makes the road longer but gentler, so a bus needs less pull to climb and can brake safely, like the gentle ramp in our test."
+    },
+    {
+      "q": "Name two spring festivals from different parts of India and how they celebrate nature.",
+      "a": "For example: Phool Dei in Uttarakhand, with buransh and mustard flowers at doorsteps; Vishu in Kerala, with amaltas flowers, fruits and vegetables in the Vishu Kani; Sarhul in Jharkhand, with sprouted grains and sal flowers offered to the Earth and the Sun; the tulip festival in Kashmir."
+    },
+    {
+      "q": "Which festivals go with thekua, pitha, gujiya and seviyan?",
+      "a": "Thekua – Chhath Puja; pitha – Bihu; gujiya – Holi; seviyan – Eid-ul-Fitr."
+    },
+    {
+      "q": "Why do the tops of the highest mountains stay white with snow, even in summer?",
+      "a": "The higher you go, the colder the air gets. At the top of the highest mountains it is cold enough all year that the snow does not melt."
+    },
+    {
+      "q": "Why do Holi and Eid fall on different dates each year but Christmas does not?",
+      "a": "Holi and Eid follow the Moon: Holi is on a full moon, Eid starts when the new crescent is seen. Moon months are about 29½ days, so they do not fit our Sun calendar. Christmas follows the Sun calendar, always 25 December."
+    },
+    {
+      "q": "Why did our diya under the small tumbler go out before the one under the big jar?",
+      "a": "A flame needs oxygen from the air. Covered, it uses up the oxygen inside; the small tumbler held less air, so it ran out sooner."
+    }
   ]
 }

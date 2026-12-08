@@ -6,7 +6,7 @@
   "n": 7,
   "title": "Water — A Precious Gift",
   "source": "NCERT Our Wondrous World, Class 3, Chapter 7 (pages 86–99), Unit 3 'Gifts of Nature', Reprint 2026-27",
-  "summary": "Your child watches the sky and the rain like a scientist, follows rainwater as it soaks into soil, runs off hard ground, fills ponds and wells and dries in the sun, and then follows the water in their own home back through the taps, pipes and tank to its source. They count how much water the family uses, find out how people stored water in the past, learn that used water can be reused, and take action by sharing water with people and building a birdbath.",
+  "summary": "The book follows water from the sky to our homes: rain, what rainwater does on soil and cement, groundwater, the pipes and tank at home, storing and reusing water, safe water, and sharing it. It uses sky-watching, questions about rain, a pipe trail, a vessel hunt and a birdbath. Your child keeps a sky diary, measures how much water the family uses, and tests how water dries, soaks in, cools and gets filtered.",
   "goals": [
     "By the end your child can give at least two sky clues for guessing whether it will rain, and describe rain by its size, speed, direction and heaviness.",
     "By the end your child can explain what happens to rainwater on soil, on a cement road and on grass: it soaks in, collects in puddles, flows away or dries up in the sun.",
@@ -16,18 +16,54 @@
     "By the end your child can tell how Indian communities have stored rain in ponds, johads and stepwells, and how one doctor's map proved that dirty water spreads disease."
   ],
   "words": [
-    ["rainwater", "water that falls from clouds; it is the starting point of almost all the fresh water we use"],
-    ["puddle", "a small pool of rainwater that collects in a dip on hard or muddy ground"],
-    ["absorb", "to soak in, the way soil or a cloth takes in water"],
-    ["groundwater", "water stored under the ground in the gaps between soil, sand and rocks; wells and borewells pull it up"],
-    ["source", "the place where something comes from; a river, lake or well is a source of water"],
-    ["tank", "a big container, often on the roof or terrace, that stores water and sends it down pipes to the taps"],
-    ["borewell", "a deep, narrow hole drilled into the ground with a pipe and a pump to bring up groundwater"],
-    ["store", "to keep something safely so it can be used later, like water in a matka, bucket or tank"],
-    ["waste water", "water that has already been used and has become dirty, like water after washing clothes or dishes"],
-    ["reuse", "to use something again for another job, like pouring vegetable-washing water on plants"],
-    ["evaporate", "when water slowly turns into an invisible gas (water vapour) and goes into the air; this is how wet clothes dry"],
-    ["johad", "a crescent-shaped mud wall built across a slope in Rajasthan and Haryana to hold rainwater so it soaks into the ground"]
+    [
+      "rainwater",
+      "water that falls from clouds; it is the starting point of almost all the fresh water we use"
+    ],
+    [
+      "puddle",
+      "a small pool of rainwater that collects in a dip on hard or muddy ground"
+    ],
+    [
+      "absorb",
+      "to soak in, the way soil or a cloth takes in water"
+    ],
+    [
+      "groundwater",
+      "water stored under the ground in the gaps between soil, sand and rocks; wells and borewells pull it up"
+    ],
+    [
+      "source",
+      "the place where something comes from; a river, lake or well is a source of water"
+    ],
+    [
+      "tank",
+      "a big container, often on the roof or terrace, that stores water and sends it down pipes to the taps"
+    ],
+    [
+      "borewell",
+      "a deep, narrow hole drilled into the ground with a pipe and a pump to bring up groundwater"
+    ],
+    [
+      "store",
+      "to keep something safely so it can be used later, like water in a matka, bucket or tank"
+    ],
+    [
+      "waste water",
+      "water that has already been used and has become dirty, like water after washing clothes or dishes"
+    ],
+    [
+      "reuse",
+      "to use something again for another job, like pouring vegetable-washing water on plants"
+    ],
+    [
+      "evaporate",
+      "when water slowly turns into an invisible gas (water vapour) and goes into the air; this is how wet clothes dry"
+    ],
+    [
+      "johad",
+      "a crescent-shaped mud wall built across a slope in Rajasthan and Haryana to hold rainwater so it soaks into the ground"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -69,8 +105,59 @@
           "do": "Ask the last question on page 89 early, to wonder about all week: 'Does rain make everyone happy?' Let your child think of different people. Good answers: farmers are happy because crops need water; children are happy to play; but a street vendor, a person whose roof leaks, or someone living near a river that floods may worry. Say: 'Rain is a gift, but it can be hard for some people too.'"
         }
       ],
-      "need": ["Textbook pages 86–87", "a notebook for the Sky Diary", "a clean straight-sided plastic bottle, scissors (adult), tape, ruler, paper strip, a few stones", "2 identical steel plates and a tablespoon", "2 hankies", "a clock or timer"],
-      "prep": [{"task": "Rinse a 1- or 2-litre straight-sided plastic bottle for the rain gauge", "when": "night before"}]
+      "need": [
+        "Textbook pages 86–87",
+        "a notebook for the Sky Diary",
+        "a clean straight-sided plastic bottle, scissors (adult), tape, ruler, paper strip, a few stones",
+        "2 identical steel plates and a tablespoon",
+        "2 hankies",
+        "a clock or timer"
+      ],
+      "prep": [
+        {
+          "task": "Rinse a 1- or 2-litre straight-sided plastic bottle for the rain gauge",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 86–89",
+      "book": "The book opens with a riddle and a picture, and asks your child to watch the sky each day and guess whether it will rain.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What comes down but never goes up?\"",
+          "why": "Your child warms up with the book's riddle, which has the answer rain, and then thinks about their own memory of rain.",
+          "next": "Then ask: \"Tell me about the last time it rained. What did you hear, smell and see?\" Thunder, the smell of wet mud, puddles and frogs are good answers."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Are there any clues that help you guess if it will rain?\"",
+          "why": "Your child learns to read the sky and the world around them to make a guess with a reason.",
+          "good": "Dark clouds, tall piled-up clouds, a sudden cool wind, a heavy sticky feeling, birds flying low, distant thunder.",
+          "next": "Ask a grandparent how they guess rain, and add their clues."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child makes a guess each day, checks it, and learns that careful watching beats wishing."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees that puddles disappear into the air, not into nothing, and that heat makes this faster."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Does rain make everyone happy?\"",
+          "open": true,
+          "why": "Farmers and children may be glad, but a street vendor, a family with a leaking roof or people near a flooding river may worry. Your child learns that the same rain can be a gift for some and a hardship for others.",
+          "next": "Do not give an answer. Ask them to name two different people and how each feels."
+        }
+      ]
     },
     {
       "n": 2,
@@ -104,8 +191,63 @@
           "do": "Do the questions at the top of page 89. Ask: 'Do you think it will rain again today, or tomorrow? Why?' (They should use a clue, not just a wish.) 'Did it rain only in our area or in nearby places too? How could we find out?' (Phone a relative in another part of town or another city and ask; check a weather app together.) Then sing a rain song in your home language or English: for example 'Rain, rain, go away', 'Ye re ye re pausa' (Marathi), 'Mazha mazha' rhymes in Malayalam, or 'Allah megh de pani de' (Bengali/Hindi folk song asking the clouds for rain). Ask: 'Why would a song ask the clouds to come, instead of go away?' (Because farmers need the rain.)"
         }
       ],
-      "need": ["Textbook pages 88–89", "Sky Diary and rain gauge", "a clean steel bowl", "4 equal mugs of water", "a patch of soil, a cement floor, grass and some sand (or a tray of sand)", "a watering can or bottle with holes in the cap if it is not raining", "crayons"],
-      "prep": []
+      "need": [
+        "Textbook pages 88–89",
+        "Sky Diary and rain gauge",
+        "a clean steel bowl",
+        "4 equal mugs of water",
+        "a patch of soil, a cement floor, grass and some sand (or a tray of sand)",
+        "a watering can or bottle with holes in the cap if it is not raining",
+        "crayons"
+      ],
+      "prep": [],
+      "pages": "Pages 88–89",
+      "book": "The book asks questions about the rain, and about what happens to rain on different ground.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Look closely at the rain",
+          "mins": 14,
+          "need": "A clean steel bowl; if it is dry, a watering can or a bottle with holes in the cap",
+          "why": "Your child describes rain like a scientist: its size, speed, direction and heaviness.",
+          "steps": [
+            "If it is raining, stand at a door, window or covered balcony. Ask: \"Is it heavy or light? Are the drops big or small? Fast or slow? Is it straight or slanting?\"",
+            "Slanting rain means wind is pushing it. Ask: \"Which way is the wind blowing?\"",
+            "Put out the bowl. After 10 minutes ask: \"Is the water clean?\" It may look clear but has dust and soot, so do not drink it.",
+            "If it is dry, pour from a watering can or bottle on the yard floor to make light and heavy rain."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which plate dried first, and where did the water go?\"",
+          "why": "Your child links the sunny plate to the word evaporate: the sun's heat turns water into an invisible gas in the air.",
+          "good": "The sunny plate. The water went into the air.",
+          "next": "Write the word evaporate in the notebook."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child sees why rain soaks into soil and sand, but runs off cement, and what that means for floods and wells."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Will it rain again today or tomorrow? Why do you think so?\"",
+          "why": "Your child gives a reason from the sky, not just a wish.",
+          "next": "Ask: \"Did it rain only here, or nearby too? How could we find out?\" Phone a relative in another place."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would a song ask the clouds to come instead of go away?\"",
+          "why": "Many Indian songs, such as Allah megh de pani de or Ye re ye re pausa, ask for rain. Your child learns that songs carry what people need, and that rain can mean food or hunger.",
+          "good": "Because farmers need the rain.",
+          "next": "Sing a rain song in your home language together."
+        }
+      ]
     },
     {
       "n": 3,
@@ -146,8 +288,75 @@
           "do": "Do the task at the top of page 90. Ask: 'Is there a stream, river, pond or lake near our home? What is it called?' Together, find it on a phone map and read a little about it (for example the Yamuna in Delhi, the Hussain Sagar lake in Hyderabad, the Mula-Mutha in Pune, a temple tank near your home, or the village pond). Plan a short visit with an adult this week to draw it with the trees, birds and animals around it, as the book asks. Write the name and three facts in the notebook. Safety rule to say aloud: 'We never go near deep water without an adult.'"
         }
       ],
-      "need": ["Textbook pages 89–90", "Sky Diary and rain gauge", "a clear glass jar or cut transparent bottle", "small pebbles, coarse sand and garden soil", "a spoon and water", "a drinking straw", "paper and crayons", "a phone with maps"],
-      "prep": [{"task": "Collect a cup each of small pebbles, sand and soil for the jar model", "when": "night before"}]
+      "need": [
+        "Textbook pages 89–90",
+        "Sky Diary and rain gauge",
+        "a clear glass jar or cut transparent bottle",
+        "small pebbles, coarse sand and garden soil",
+        "a spoon and water",
+        "a drinking straw",
+        "paper and crayons",
+        "a phone with maps"
+      ],
+      "prep": [
+        {
+          "task": "Collect a cup each of small pebbles, sand and soil for the jar model",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 89–90",
+      "book": "The book explains that rainwater soaks into soil, joins streams and rivers, collects in ponds and fills wells, and asks your child to find their nearest water body.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"After the rain stops and the sun comes out, what happens to the puddles?\"",
+          "why": "Your child connects puddles to the sunny plate: they dry up because the water evaporates.",
+          "good": "They dry up and go into the air."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where does the water in our wells come from?\"",
+          "why": "Your child learns that well water is rainwater that soaked into the soil and is stored underground between rocks and soil.",
+          "good": "From rain that soaked into the ground."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sees groundwater in a model and understands why a well can run dry when we take out more than the rain puts back."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Our nearest water body",
+          "mins": 7,
+          "why": "Your child learns the name of a real stream, river, pond or lake near home.",
+          "steps": [
+            "Ask: \"Is there a stream, river, pond or lake near our home? What is it called?\"",
+            "Find it on a phone map and read a little about it.",
+            "Plan a visit with an adult this week to draw it with its trees, birds and animals. Write the name and three facts in the notebook.",
+            "Say aloud: \"We never go near deep water without an adult.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How could a mud wall across a slope bring back a river?\"",
+          "why": "In 1985 Rajendra Singh began working with villagers in Alwar, Rajasthan, to rebuild johads, which are curved mud walls that hold rain in small ponds so it soaks into the ground. Wells filled again and small rivers such as the Arvari began to flow all year.",
+          "next": "Ask: \"The wells filled up after the johads were built. What else could have made them fill? What would you compare to be sure the johads did it?\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who owns the groundwater under our house?\"",
+          "open": true,
+          "why": "Groundwater lies under everyone's land and flows between them. In many districts of India the water level has been falling for years. Your child thinks about who has a right to it.",
+          "next": "Do not give an answer. Ask what happens if every neighbour digs deeper."
+        }
+      ]
     },
     {
       "n": 4,
@@ -186,8 +395,72 @@
           "do": "Write at the bottom of the pipe map: 'Our water comes from ____, and it reaches us by ____.' Then ask the 'think' question from DeepKids: 'Who else uses this same source?' Good answers: other buildings, farms, factories, fish and birds in the lake, people in the next town. Ask: 'If everyone takes as much as they want, what could happen?' (The lake or the groundwater could run low for everyone.)"
         }
       ],
-      "need": ["Textbook pages 90–91", "Sky Diary and rain gauge", "paper and pencil for the pipe map", "card paper and crayons for a thank-you card"],
-      "prep": [{"task": "Ask the building watchman, society secretary or a neighbour where the water supply comes from, and if your child may see the sump or motor with an adult", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 90–91",
+        "Sky Diary and rain gauge",
+        "paper and pencil for the pipe map",
+        "card paper and crayons for a thank-you card"
+      ],
+      "prep": [
+        {
+          "task": "Ask the building watchman, society secretary or a neighbour where the water supply comes from, and if your child may see the sump or motor with an adult",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 90–91",
+      "book": "The book follows two children as they trace the water from their tap, along the pipe and up to a roof tank.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where do you get water from? Which of these ways have you seen: tap, well with a pulley, hand pump, someone carrying water?\"",
+          "why": "Your child names the water sources around them and sees that people get water in many ways.",
+          "next": "Ask: \"Where does the water in a well come from?\" Groundwater, refilled by rain."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The great pipe trail",
+          "mins": 15,
+          "need": "Paper and pens",
+          "why": "Your child learns to follow a system from the tap back to its source.",
+          "steps": [
+            "Start at the kitchen tap. Follow the pipe along the wall as far as you can see, and draw a map: tap, pipe, tank, and where water comes into the tank.",
+            "With an adult, go to the terrace or the sump or motor room and look. Do not open or climb the tank.",
+            "Ask the watchman, a neighbour or an elder: \"Where does the water come into our tank from? A bigger pipe from the city? A borewell? A tanker?\" Add the answer with an arrow.",
+            "A good map has at least 4 boxes, for example river or lake, water works, underground pipe, sump, roof tank, our tap."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Does someone bring water to our home? Who? How do they bring it?\"",
+          "why": "Your child learns to see the people behind a tap: the tanker driver, plumber, motor switcher, water works staff, and in many villages the women and girls who carry pots from a well.",
+          "next": "Make a thank-you card together for one of these people and give it to them."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How would our day change if this person stopped bringing water for one week?\"",
+          "why": "Your child imagines life without a daily helper and learns to be grateful."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who else uses the same water source as us?\"",
+          "why": "Your child learns that one lake or aquifer is shared by other buildings, farms, factories, fish, birds and people in the next town.",
+          "good": "Other homes, farms, factories, fish and birds.",
+          "next": "Ask: \"If everyone takes as much as they want, what could happen?\" The water could run low for everyone."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do you know anyone who has trouble getting water every day?\"",
+          "open": true,
+          "why": "Your child thinks about how fairly water reaches different families, and why a tap in the house is a gift that not everyone has.",
+          "next": "Do not give an answer. Listen and ask what they think could help."
+        }
+      ]
     },
     {
       "n": 5,
@@ -221,8 +494,65 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Textbook page 92", "a bath mug and a bucket", "toothbrush and paste", "paper for the audit table", "50 tokens per player (rajma, buttons or paper squares) and card paper for game cards", "worksheet ws1"],
-      "prep": [{"task": "Make the Drop Detective cards (about 20 small cards)", "when": "night before"}]
+      "need": [
+        "Textbook page 92",
+        "a bath mug and a bucket",
+        "toothbrush and paste",
+        "paper for the audit table",
+        "50 tokens per player (rajma, buttons or paper squares) and card paper for game cards",
+        "worksheet ws1"
+      ],
+      "prep": [
+        {
+          "task": "Make the Drop Detective cards (about 20 small cards)",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 92",
+      "book": "The book asks your child to list everything they use water for, and how many mugs it takes to brush their teeth.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"List everything you can think of that needs water.\"",
+          "when": "Set a 2-minute timer.",
+          "why": "Your child sees how many parts of daily life use water.",
+          "good": "Drinking, cooking, washing, bathing, flushing, mopping, plants, pets and birds.",
+          "next": "Ask: \"Was water used to grow the rice we ate? To make your notebook paper?\" Yes, farms and factories use huge amounts."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child counts real water use and sees how much a running tap wastes."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Drop Detective game",
+          "mins": 10,
+          "need": "50 tokens each (rajma, buttons or paper squares); cards",
+          "why": "Your child learns by playing which everyday choices waste water and which save it.",
+          "steps": [
+            "Each player gets 50 water-drop tokens.",
+            "Make cards: brush with the tap running minus 6, brush with a mug minus 1, bucket bath minus 15, shower minus 40, wash scooter with a pipe minus 60, wash scooter with a bucket minus 10, leaking tap all night everyone minus 5, reuse vegetable water for plants plus 3, fix the leak plus 5.",
+            "Take turns drawing. If a card has a wiser choice, the player may choose it.",
+            "The player with the most drops when the cards run out wins. Ask: \"Which single choice saved the most drops?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where did the water to grow our rice come from?\"",
+          "why": "Your child learns that most water we use is hidden inside the food and things we buy, so saving water is not only about taps.",
+          "next": "Ask them to name one other thing in the house that needed water to make."
+        }
+      ]
     },
     {
       "n": 6,
@@ -256,8 +586,68 @@
           "do": "Do the 'Ask your grandparents' task at the top of page 93. Call a grandparent or ask an older neighbour these questions, and your child writes the answers: 'How did you get water when you were my age? Who fetched it? Did you use water the same way as we do? How did you store it? Did your vessels have special names?' Many will remember drawing water from a well with a rope and bucket, a village pond or temple tank, a pital (brass) handa, or bathing in a river. Afterwards your child writes a 5-line story beginning 'When Nani was little…'. Ask: 'Who used less water, them or us? Why?'"
         }
       ],
-      "need": ["Textbook pages 92–94", "a clay matka or surahi and a steel vessel of similar size", "a kitchen thermometer if you have one", "drawing sheets and crayons", "a phone to call a grandparent"],
-      "prep": [{"task": "Fix a time to call a grandparent or elder for the interview", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 92–94",
+        "a clay matka or surahi and a steel vessel of similar size",
+        "a kitchen thermometer if you have one",
+        "drawing sheets and crayons",
+        "a phone to call a grandparent"
+      ],
+      "prep": [
+        {
+          "task": "Fix a time to call a grandparent or elder for the interview",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 92–94",
+      "book": "The book shows why and how people store water, and asks your child to find the water vessels at home and ask their grandparents.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Have you ever had a day with no water? What did we do?\"",
+          "why": "Your child remembers a real moment and understands why people store water.",
+          "next": "Ask: \"Why do people store water?\" Water does not come all the time. Pipes burst, supply comes only for a few hours, or it must be carried from far."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child learns why a clay pot keeps water cool without a fridge, and sees that evaporation takes heat away."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child learns about the many vessels used for water and the names they have in different homes and languages."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Interview an elder",
+          "mins": 10,
+          "why": "Your child hears how people got water long ago and sees how much our habits have changed.",
+          "steps": [
+            "Call a grandparent or an older neighbour. Ask: \"How did you get water when you were my age? Who fetched it? How did you store it? Did your vessels have special names?\"",
+            "Your child writes the answers and then a 5-line story beginning, \"When Nani was little...\"",
+            "Ask: \"Who used less water, them or us? Why?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Long ago there were no pipes or taps anywhere. How did people store water?\"",
+          "why": "Your child learns that people in India built vessels, ponds, johads and stepwells to hold water through the dry months, using what they knew about the land.",
+          "next": "Show a photo of a stepwell, such as the Chand Baori in Abhaneri, Rajasthan."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does the matka cool less in humid weather?\"",
+          "why": "In humid air there is already a lot of water vapour, so evaporation is slower. Your child learns that old knowledge has limits that science can explain.",
+          "good": "There is already water in the air, so less can evaporate."
+        }
+      ]
     },
     {
       "n": 7,
@@ -298,8 +688,74 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook page 95", "3 bowls of used water from the kitchen", "a plastic bottle, scissors (adult), cotton wool, crushed charcoal, fine sand, coarse sand, small gravel", "a spoon of soil and 2 glasses", "paper and pencil for the street map", "worksheet ws2"],
-      "prep": [{"task": "Wash sand and gravel and collect a little charcoal for the filter", "when": "night before"}, {"task": "Keep aside vegetable-washing water, soapy dish water and kadhai-rinse water in three bowls", "when": "morning"}]
+      "need": [
+        "Textbook page 95",
+        "3 bowls of used water from the kitchen",
+        "a plastic bottle, scissors (adult), cotton wool, crushed charcoal, fine sand, coarse sand, small gravel",
+        "a spoon of soil and 2 glasses",
+        "paper and pencil for the street map",
+        "worksheet ws2"
+      ],
+      "prep": [
+        {
+          "task": "Wash sand and gravel and collect a little charcoal for the filter",
+          "when": "night before"
+        },
+        {
+          "task": "Keep aside vegetable-washing water, soapy dish water and kadhai-rinse water in three bowls",
+          "when": "morning"
+        }
+      ],
+      "pages": "Page 95",
+      "book": "The book asks what happens to water after we use it and says not to put too much soap and chemicals in the water.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why can't we drink water used for washing? What can we reuse it for?\"",
+          "why": "Your child learns that used water has dirt, soap and germs, but can still be reused for plants or flushing.",
+          "good": "It has dirt and soap. We can use it for plants and flushing."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does the book say not to put too much soap and chemicals in the water?\"",
+          "why": "Your child learns that water carrying soap and chemicals goes into rivers and lakes and harms the fish and plants who live there.",
+          "good": "It goes into rivers and lakes and harms the fish and plants."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Reuse sort at the kitchen sink",
+          "mins": 6,
+          "need": "Three bowls",
+          "why": "Your child decides which used water can be reused and why.",
+          "steps": [
+            "Show three bowls: vegetable or rice rinse water, soapy plate water, and oily kadhai water.",
+            "For each ask: \"Plants, flushing or mopping, or only the drain?\"",
+            "Good answers: vegetable and rice water for plants; light soapy water for flushing or mopping; oily water goes to the drain, because oil harms plants and soil.",
+            "Choose one reuse habit for the family, such as a plant bucket by the sink, and write it on the fridge."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e5",
+          "why": "Your child sees that a filter can make water clear but that clear water is not always safe water."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People kept drinking from the Broad Street pump because the water looked fine. What evidence would you need to believe that clear water could make people sick?\"",
+          "why": "In 1854 a doctor named John Snow marked on a map where cholera patients lived in London and found most lived around one pump. He had the pump's handle removed. Your child learns that a map of evidence can show what the eye cannot.",
+          "next": "Draw a street map with a pump in the middle and add a dot for each sick house, mostly near the pump."
+        }
+      ]
     },
     {
       "n": 8,
@@ -340,8 +796,70 @@
           "ref": "ws3"
         }
       ],
-      "need": ["Textbook pages 96–97", "a shallow wide container less than 10 cm deep, flat stones, small pebbles, a ruler", "a separate garden scrubber", "a steel jug and 2 glasses", "worksheets ws2 and ws3", "a phone for photos of stepwells"],
-      "prep": [{"task": "Find a shallow container and collect flat stones and pebbles for the birdbath", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 96–97",
+        "a shallow wide container less than 10 cm deep, flat stones, small pebbles, a ruler",
+        "a separate garden scrubber",
+        "a steel jug and 2 glasses",
+        "worksheets ws2 and ws3",
+        "a phone for photos of stepwells"
+      ],
+      "prep": [
+        {
+          "task": "Find a shallow container and collect flat stones and pebbles for the birdbath",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 96–97",
+      "book": "The book says not everyone can get clean water easily, and shows ways to share water, such as water for animals, free drinking water for people and a birdbath.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do some people walk long distances for water? Don't you think everyone must get clean drinking water anywhere, anytime?\"",
+          "why": "Your child learns that where it rains little and there are no rivers or lakes, getting water is hard, and thinks about fairness.",
+          "good": "It rains little where they live and there is no river or lake nearby."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child makes a safe place for birds and insects to drink and learns to care for it every day."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Offer water to whoever comes",
+          "mins": 6,
+          "need": "A clean jug and two glasses",
+          "why": "Your child practises a kind habit that people in many parts of India keep, especially in hot summer months.",
+          "steps": [
+            "Fill a clean jug and two glasses and keep them by the door.",
+            "Offer water to the next person who comes: the postman, the garbage collector, the delivery person or the vegetable seller.",
+            "Practise the words: \"Would you like some water?\" Ask why this is most important in the hot summer."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A city filled up its old lake to build houses, and now it floods every monsoon. What went wrong?\"",
+          "why": "Anupam Mishra travelled across India and wrote about how communities built and cleaned ponds, tanks and stepwells for hundreds of years without outside engineers. Your child learns that old water systems were clever and that losing them can cause new problems.",
+          "good": "The lake used to hold the rain, and now the water has nowhere to go."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who should look after a village pond?\"",
+          "open": true,
+          "why": "In the past whole villages cleaned their ponds together. Today people often say the government should do it. Your child thinks about shared things and who cares for them.",
+          "next": "Do not give an answer. Ask if there is something near you that everyone shares."
+        }
+      ]
     },
     {
       "n": 9,
@@ -380,8 +898,70 @@
           "do": "Your child is now the teacher, and you (or a grandparent or sibling) are the student. Using the pipe map, the groundwater jar, the filter and the matka, they teach in 5 minutes: where water comes from (rain), where rainwater goes (soil, groundwater, streams, rivers, ponds, the air), how it reaches our tap, how we store it, and how we can reduce, reuse and share it. Ask two 'student' questions: 'If the filtered water looks clean, can I drink it?' and 'Why is matka water cold without a fridge?' End by putting the rain gauge somewhere safe for the next rainy season."
         }
       ],
-      "need": ["Textbook pages 98–99", "Sky Diary, water audit, pipe map", "the groundwater jar, the bottle filter and the matka", "notebook and crayons"],
-      "prep": []
+      "need": [
+        "Textbook pages 98–99",
+        "Sky Diary, water audit, pipe map",
+        "the groundwater jar, the bottle filter and the matka",
+        "notebook and crayons"
+      ],
+      "prep": [],
+      "pages": "Pages 98–99, whole chapter",
+      "book": "The book has reflection questions: writing about the rain, the water body, and three ways to stop wasting water.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Close the Sky Diary and add up the audit",
+          "mins": 6,
+          "why": "Your child counts their own data and says what they learned from it.",
+          "steps": [
+            "Count how many rain guesses were right and which clue worked best. Read the rain gauge a last time.",
+            "Add up the water audit. A mug is about 1 litre, so 100 mugs is about 100 litres.",
+            "Ask: \"Which job used the most water? Where could we save?\"",
+            "Change the water in the birdbath and add new visitors to the list."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Write about the rain and the water body",
+          "mins": 8,
+          "why": "Your child tells in their own words what they saw and learned.",
+          "steps": [
+            "Your child writes 3 or 4 lines: what the rain looked like, whether collected rainwater was clean, and what happened to it on soil and on cement.",
+            "Then a few lines about the water body found earlier. Ask: \"Is it used for drinking? If not, why not? Was it used in the past?\"",
+            "Draw the birdbath and write the names of birds and insects that came."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What wastes or pollutes water in and around our house? What are three ways to stop it?\"",
+          "why": "Your child names real problems and picks three solutions they can do.",
+          "good": "A dripping tap, an overflowing tank, brushing with the tap running, too much detergent, oil or garbage in drains, puja flowers and plastic in lakes. Turn off the tap, put a bucket under the AC drip, tell the watchman when the tank overflows."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 10,
+          "need": "The pipe map, jar, filter and matka",
+          "why": "Teaching someone else shows what your child really understands.",
+          "steps": [
+            "In 5 minutes, your child teaches where water comes from, where rainwater goes, how it reaches the tap, how we store it, and how we can reduce, reuse and share it.",
+            "Ask two student questions: \"If the filtered water looks clean, can I drink it?\" and \"Why is matka water cold without a fridge?\"",
+            "Keep the rain gauge safe for next rainy season."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If everyone in our city saved a mugful of water a day, would it make a difference?\"",
+          "open": true,
+          "why": "Small habits add up when many people share them, but some people say big users such as factories and farms matter far more. Your child learns to weigh both views.",
+          "next": "Do not give an answer. Ask them what they would do first."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -391,21 +971,119 @@
       "title": "Where water comes from and where it goes",
       "day": 5,
       "sections": [
-        ["A. Rain and where it goes", [
-          {"t": "mcq", "p": "Rain falls on a cement road. What mostly happens to it?", "opts": ["It soaks deep into the road", "It collects in puddles and flows away to the drain", "It turns into soil", "It stays there for ever"], "a": 1},
-          {"t": "fill", "p": "When the sun comes out, water in puddles dries up because it ____ into the air.", "a": ["evaporates", "evaporate", "goes", "rises"]},
-          {"t": "fill", "p": "The water in our wells comes from water stored ____ the ground.", "a": ["under", "below", "beneath"]},
-          {"t": "sort", "p": "Sort these sources of water.", "items": ["River", "Pond", "Lake", "Stream", "Well water", "Borewell water", "Sea", "Puddle"], "cats": ["Above the ground", "Under the ground"]}
-        ]],
-        ["B. Water reaches our home", [
-          {"t": "match", "p": "Match each thing to its job.", "pairs": [["Roof tank", "Stores water high up and sends it down to the taps"], ["Pipe", "Carries water from one place to another"], ["Hand pump", "Pulls up groundwater by hand"], ["Tanker", "Brings water by truck from a well, river or lake"]]},
-          {"t": "write", "p": "Write where the water in your home comes from and how it reaches your tap.", "lines": 3}
-        ]],
-        ["C. Using water well", [
-          {"t": "mcq", "p": "Which used water is best for watering plants?", "opts": ["Oily water from washing a kadhai", "Water used to wash vegetables", "Water with lots of detergent", "Mopping water"], "a": 1},
-          {"t": "fill", "p": "We can reuse waste water for watering plants or for flushing ____.", "a": ["toilets", "toilet"]},
-          {"t": "draw", "p": "Draw rain falling on soil and on a road. Use arrows to show where the water goes in each place."}
-        ]]
+        [
+          "A. Rain and where it goes",
+          [
+            {
+              "t": "mcq",
+              "p": "Rain falls on a cement road. What mostly happens to it?",
+              "opts": [
+                "It soaks deep into the road",
+                "It collects in puddles and flows away to the drain",
+                "It turns into soil",
+                "It stays there for ever"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "When the sun comes out, water in puddles dries up because it ____ into the air.",
+              "a": [
+                "evaporates",
+                "evaporate",
+                "goes",
+                "rises"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The water in our wells comes from water stored ____ the ground.",
+              "a": [
+                "under",
+                "below",
+                "beneath"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort these sources of water.",
+              "items": [
+                "River",
+                "Pond",
+                "Lake",
+                "Stream",
+                "Well water",
+                "Borewell water",
+                "Sea",
+                "Puddle"
+              ],
+              "cats": [
+                "Above the ground",
+                "Under the ground"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Water reaches our home",
+          [
+            {
+              "t": "match",
+              "p": "Match each thing to its job.",
+              "pairs": [
+                [
+                  "Roof tank",
+                  "Stores water high up and sends it down to the taps"
+                ],
+                [
+                  "Pipe",
+                  "Carries water from one place to another"
+                ],
+                [
+                  "Hand pump",
+                  "Pulls up groundwater by hand"
+                ],
+                [
+                  "Tanker",
+                  "Brings water by truck from a well, river or lake"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Write where the water in your home comes from and how it reaches your tap.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Using water well",
+          [
+            {
+              "t": "mcq",
+              "p": "Which used water is best for watering plants?",
+              "opts": [
+                "Oily water from washing a kadhai",
+                "Water used to wash vegetables",
+                "Water with lots of detergent",
+                "Mopping water"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "We can reuse waste water for watering plants or for flushing ____.",
+              "a": [
+                "toilets",
+                "toilet"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw rain falling on soil and on a road. Use arrows to show where the water goes in each place."
+            }
+          ]
+        ]
       ]
     },
     {
@@ -414,19 +1092,108 @@
       "title": "Store it, reuse it, keep it safe",
       "day": 7,
       "sections": [
-        ["A. Reuse or not?", [
-          {"t": "sort", "p": "Where should each kind of used water go?", "items": ["Water from rinsing rice", "Water from washing vegetables", "Water left in your school bottle", "Light soapy water from washing clothes", "Waste water from the RO purifier", "Oily water from washing a kadhai", "Dirty mopping water"], "cats": ["Good for plants", "Use for flushing or mopping", "Only for the drain"]},
-          {"t": "mcq", "p": "Muddy water came out clear from your bottle filter. Is it safe to drink?", "opts": ["Yes, it is clear now", "No, germs are too small to see and can pass through; it must be boiled or properly purified", "Yes, if it is cold", "Only if you add sugar"], "a": 1}
-        ]],
-        ["B. Vessels and storing", [
-          {"t": "match", "p": "Match each vessel to what it is made of.", "pairs": [["Matka", "Clay"], ["Lota in the puja room", "Copper or brass"], ["Bucket", "Plastic"], ["Tiffin water bottle", "Steel or plastic"]]},
-          {"t": "write", "p": "Water in a clay matka stays cooler than water in a steel pot kept beside it. Explain why, using the word 'evaporate'.", "lines": 3},
-          {"t": "mcq", "p": "Your society gets tap water only from 6 to 8 in the morning. What is the best thing to do?", "opts": ["Leave the taps open all day", "Fill and cover buckets and vessels in the morning to use later", "Use only bottled water", "Wait until evening"], "a": 1}
-        ]],
-        ["C. New places, same ideas", [
-          {"t": "write", "p": "In a village, the pond was filled with soil to build a shop. A few years later the village well dried up. Why might these two things be connected?", "lines": 3},
-          {"t": "table", "p": "Look at three surfaces after rain (or after you pour a mug of water). Fill the table.", "cols": ["Surface", "Soaked in / Puddle / Flowed away", "Dry after how long?"], "rows": 3, "prefill": ["Soil", "Cement", "Grass"]}
-        ]]
+        [
+          "A. Reuse or not?",
+          [
+            {
+              "t": "sort",
+              "p": "Where should each kind of used water go?",
+              "items": [
+                "Water from rinsing rice",
+                "Water from washing vegetables",
+                "Water left in your school bottle",
+                "Light soapy water from washing clothes",
+                "Waste water from the RO purifier",
+                "Oily water from washing a kadhai",
+                "Dirty mopping water"
+              ],
+              "cats": [
+                "Good for plants",
+                "Use for flushing or mopping",
+                "Only for the drain"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Muddy water came out clear from your bottle filter. Is it safe to drink?",
+              "opts": [
+                "Yes, it is clear now",
+                "No, germs are too small to see and can pass through; it must be boiled or properly purified",
+                "Yes, if it is cold",
+                "Only if you add sugar"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Vessels and storing",
+          [
+            {
+              "t": "match",
+              "p": "Match each vessel to what it is made of.",
+              "pairs": [
+                [
+                  "Matka",
+                  "Clay"
+                ],
+                [
+                  "Lota in the puja room",
+                  "Copper or brass"
+                ],
+                [
+                  "Bucket",
+                  "Plastic"
+                ],
+                [
+                  "Tiffin water bottle",
+                  "Steel or plastic"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Water in a clay matka stays cooler than water in a steel pot kept beside it. Explain why, using the word 'evaporate'.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Your society gets tap water only from 6 to 8 in the morning. What is the best thing to do?",
+              "opts": [
+                "Leave the taps open all day",
+                "Fill and cover buckets and vessels in the morning to use later",
+                "Use only bottled water",
+                "Wait until evening"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. New places, same ideas",
+          [
+            {
+              "t": "write",
+              "p": "In a village, the pond was filled with soil to build a shop. A few years later the village well dried up. Why might these two things be connected?",
+              "lines": 3
+            },
+            {
+              "t": "table",
+              "p": "Look at three surfaces after rain (or after you pour a mug of water). Fill the table.",
+              "cols": [
+                "Surface",
+                "Soaked in / Puddle / Flowed away",
+                "Dry after how long?"
+              ],
+              "rows": 3,
+              "prefill": [
+                "Soil",
+                "Cement",
+                "Grass"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -435,20 +1202,67 @@
       "title": "Water puzzles and people who disagreed",
       "day": 8,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "mcq", "p": "Earth looks blue from space because it is covered in water. Yet many cities run short of water. Why?", "opts": ["The water is hidden", "About 97 of every 100 drops are salty sea water, and most fresh water is frozen as ice, so very little is easy to use", "Fish drink most of it", "Rain only falls on the sea"], "a": 1},
-          {"t": "write", "p": "Your rain gauge showed 2 cm one day and 0 cm the next. Your friend's gauge, 10 km away, showed 5 cm on both days. What does this tell you about rain?", "lines": 2},
-          {"t": "write", "p": "A city paves every open ground with cement. What will happen to its groundwater and to its roads when it rains heavily? Give two effects.", "lines": 3}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if no rain fell for a whole year where you live? List four things that would change, from the well to your plate.", "lines": 3},
-          {"t": "write", "p": "What if everyone in your building turned off the tap while brushing? If each person saves 8 mugs a day and 40 people live there, how many mugs are saved in a day?", "lines": 2}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Long ago, most doctors said cholera came from bad-smelling air. Others thought it came from dirty water. What evidence would you collect to find out which is right, and why would it be convincing?", "lines": 3},
-          {"t": "write", "p": "Some scientists say that when villages hold back lots of rain in ponds and johads, less water flows on to villages further down the river. How could you check if this is true?", "lines": 3},
-          {"t": "write", "p": "Who owns the rain that falls on your roof? Who owns a river? Write what you think and why.", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "Earth looks blue from space because it is covered in water. Yet many cities run short of water. Why?",
+              "opts": [
+                "The water is hidden",
+                "About 97 of every 100 drops are salty sea water, and most fresh water is frozen as ice, so very little is easy to use",
+                "Fish drink most of it",
+                "Rain only falls on the sea"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Your rain gauge showed 2 cm one day and 0 cm the next. Your friend's gauge, 10 km away, showed 5 cm on both days. What does this tell you about rain?",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "A city paves every open ground with cement. What will happen to its groundwater and to its roads when it rains heavily? Give two effects.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if no rain fell for a whole year where you live? List four things that would change, from the well to your plate.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if everyone in your building turned off the tap while brushing? If each person saves 8 mugs a day and 40 people live there, how many mugs are saved in a day?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Long ago, most doctors said cholera came from bad-smelling air. Others thought it came from dirty water. What evidence would you collect to find out which is right, and why would it be convincing?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Some scientists say that when villages hold back lots of rain in ponds and johads, less water flows on to villages further down the river. How could you check if this is true?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Who owns the rain that falls on your roof? Who owns a river? Write what you think and why.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -458,7 +1272,14 @@
       "title": "Sun or shade: where does the water go?",
       "day": 1,
       "question": "Where does water go when a wet thing dries, and does it dry faster in the sun or in the shade?",
-      "need": ["2 identical steel plates", "a tablespoon", "water", "2 hankies", "a sunny spot and a shady spot", "a clock"],
+      "need": [
+        "2 identical steel plates",
+        "a tablespoon",
+        "water",
+        "2 hankies",
+        "a sunny spot and a shady spot",
+        "a clock"
+      ],
       "steps": [
         "Pour exactly 4 tablespoons of water into each plate.",
         "Put one plate in direct sunlight and one in the shade indoors.",
@@ -477,7 +1298,13 @@
       "title": "Rain on different surfaces",
       "day": 2,
       "question": "What happens to rainwater when it falls on soil, cement, grass and sand? (Based on page 89)",
-      "need": ["4 equal mugs of water", "a patch of bare soil", "a cement or tiled floor that slopes to a drain", "a patch of grass", "a heap or tray of sand"],
+      "need": [
+        "4 equal mugs of water",
+        "a patch of bare soil",
+        "a cement or tiled floor that slopes to a drain",
+        "a patch of grass",
+        "a heap or tray of sand"
+      ],
       "steps": [
         "Fill four mugs with the same amount of water.",
         "Pour one mug slowly onto each surface from the same height.",
@@ -496,7 +1323,15 @@
       "title": "Groundwater in a jar",
       "day": 3,
       "question": "How is rainwater stored under the ground, and how does a well or borewell get it?",
-      "need": ["a clear glass jar or cut transparent plastic bottle", "a cup of small pebbles", "a cup of coarse sand", "a cup of garden soil", "a spoon or a bottle with holes in the cap", "water", "a drinking straw"],
+      "need": [
+        "a clear glass jar or cut transparent plastic bottle",
+        "a cup of small pebbles",
+        "a cup of coarse sand",
+        "a cup of garden soil",
+        "a spoon or a bottle with holes in the cap",
+        "water",
+        "a drinking straw"
+      ],
       "steps": [
         "Put a 3 cm layer of pebbles at the bottom of the jar (these are the rocks).",
         "Add a 3 cm layer of coarse sand, then a 4 cm layer of soil on top.",
@@ -516,7 +1351,12 @@
       "title": "Why is matka water cool?",
       "day": 6,
       "question": "Does water stay cooler in a clay pot than in a steel pot, and why?",
-      "need": ["an unglazed clay matka or surahi", "a steel vessel of a similar size", "water from the same jug", "a kitchen thermometer if available"],
+      "need": [
+        "an unglazed clay matka or surahi",
+        "a steel vessel of a similar size",
+        "water from the same jug",
+        "a kitchen thermometer if available"
+      ],
       "steps": [
         "Fill both vessels with the same amount of water from the same jug, so they start at the same temperature.",
         "Put both in the same shady, airy place, side by side, with lids on.",
@@ -535,7 +1375,18 @@
       "title": "The bottle filter",
       "day": 7,
       "question": "Can sand, gravel and charcoal clean muddy water, and does clear water mean safe water?",
-      "need": ["a large plastic bottle", "scissors (adult use)", "cotton wool", "crushed charcoal", "fine sand", "coarse sand", "small gravel", "a spoon of soil", "2 clear glasses", "water"],
+      "need": [
+        "a large plastic bottle",
+        "scissors (adult use)",
+        "cotton wool",
+        "crushed charcoal",
+        "fine sand",
+        "coarse sand",
+        "small gravel",
+        "a spoon of soil",
+        "2 clear glasses",
+        "water"
+      ],
       "steps": [
         "An adult cuts the bottle in half. Turn the top half upside down into the bottom half, with the cap removed.",
         "Push a plug of cotton wool into the neck.",
@@ -557,7 +1408,14 @@
       "title": "Sky Diary and rain gauge (page 87)",
       "day": 1,
       "mins": 13,
-      "need": ["a notebook", "a straight-sided plastic bottle", "scissors (adult)", "tape", "a ruler and a paper strip", "a few stones"],
+      "need": [
+        "a notebook",
+        "a straight-sided plastic bottle",
+        "scissors (adult)",
+        "tape",
+        "a ruler and a paper strip",
+        "a few stones"
+      ],
       "steps": [
         "Make a 'My Sky Diary' page with columns: Date, My guess (rain / no rain), My 2 clues, Did it rain?, Rain gauge (cm).",
         "Each morning, look at the sky and write your guess and two clues, as page 87 asks.",
@@ -574,7 +1432,11 @@
       "title": "Home water audit (page 92)",
       "day": 5,
       "mins": 12,
-      "need": ["a bath mug", "a bucket", "paper and pencil"],
+      "need": [
+        "a bath mug",
+        "a bucket",
+        "paper and pencil"
+      ],
       "steps": [
         "Brush your teeth with water in a mug and count the mugs used.",
         "Let the tap run for 2 minutes into a bucket and count how many mugs it fills.",
@@ -591,7 +1453,12 @@
       "title": "Water vessel exhibition (Book Activity 3, page 94)",
       "day": 6,
       "mins": 12,
-      "need": ["drawing sheets", "crayons or colour pencils", "the water vessels in your home", "string and clips to hang pictures"],
+      "need": [
+        "drawing sheets",
+        "crayons or colour pencils",
+        "the water vessels in your home",
+        "string and clips to hang pictures"
+      ],
       "steps": [
         "Find every vessel used to keep water at home: matka, bucket, lota, bottles, drum, tank.",
         "For each, note what it is made of and its name in your home language.",
@@ -608,7 +1475,14 @@
       "title": "Birdbath (Book Activity 4, page 97)",
       "day": 8,
       "mins": 14,
-      "need": ["a shallow, wide container less than 10 cm deep", "a few flat stones", "small pebbles", "a ruler", "fresh water", "a scrubber kept only for the garden"],
+      "need": [
+        "a shallow, wide container less than 10 cm deep",
+        "a few flat stones",
+        "small pebbles",
+        "a ruler",
+        "fresh water",
+        "a scrubber kept only for the garden"
+      ],
       "steps": [
         "Measure the container with a ruler to check it is less than 10 cm deep.",
         "Place some flat stones inside so birds have a place to perch.",
@@ -654,13 +1528,37 @@
     }
   ],
   "check": [
-    {"q": "Give two clues that tell you it might rain soon.", "a": "Any two of: dark grey clouds, tall piled-up clouds, the sky turning dark in the day, a sudden cool wind, the air feeling heavy and sticky, thunder, ants or birds behaving differently."},
-    {"q": "What happens to rain that falls on soil, and to rain that falls on a cement road?", "a": "On soil it soaks in, and some goes down to become groundwater or flows under the soil into streams. On cement it cannot soak in, so it collects in puddles or flows away into drains, and the puddles dry up in the sun."},
-    {"q": "Where does the water in a well or borewell come from?", "a": "From groundwater: rainwater that soaked into the ground and is stored in the gaps between soil, sand and rocks."},
-    {"q": "How does water reach the tap in our home?", "a": "From a source such as a river, lake, well or borewell, through big pipes or a tanker, into a tank (often on the roof), and then down smaller pipes to the tap. The child should describe their own home's route."},
-    {"q": "Why do people store water? Name three vessels used to store it.", "a": "Because water does not come all the time (supply hours, burst pipes, carrying it from far). Vessels: clay matka or surahi, copper, brass or steel pot, plastic bucket, bottle, drum, tank."},
-    {"q": "Why does water stay cool in a clay matka?", "a": "Water seeps through tiny holes in the clay and evaporates from the outside; evaporation takes heat away from the pot and the water, so the water cools."},
-    {"q": "Muddy water came out clear from our filter. Can we drink it? Why?", "a": "No. Germs are too small to see and can pass through sand. Water must be boiled or properly purified to be safe. John Snow showed that water which looks fine can carry disease."},
-    {"q": "Name three ways your family can reduce, reuse or share water.", "a": "For example: turn off the tap while brushing, bathe with a bucket and mug, fix leaks, reuse vegetable-washing water for plants, collect AC water for mopping, offer drinking water to people who come to the door, keep a birdbath."}
+    {
+      "q": "Give two clues that tell you it might rain soon.",
+      "a": "Any two of: dark grey clouds, tall piled-up clouds, the sky turning dark in the day, a sudden cool wind, the air feeling heavy and sticky, thunder, ants or birds behaving differently."
+    },
+    {
+      "q": "What happens to rain that falls on soil, and to rain that falls on a cement road?",
+      "a": "On soil it soaks in, and some goes down to become groundwater or flows under the soil into streams. On cement it cannot soak in, so it collects in puddles or flows away into drains, and the puddles dry up in the sun."
+    },
+    {
+      "q": "Where does the water in a well or borewell come from?",
+      "a": "From groundwater: rainwater that soaked into the ground and is stored in the gaps between soil, sand and rocks."
+    },
+    {
+      "q": "How does water reach the tap in our home?",
+      "a": "From a source such as a river, lake, well or borewell, through big pipes or a tanker, into a tank (often on the roof), and then down smaller pipes to the tap. The child should describe their own home's route."
+    },
+    {
+      "q": "Why do people store water? Name three vessels used to store it.",
+      "a": "Because water does not come all the time (supply hours, burst pipes, carrying it from far). Vessels: clay matka or surahi, copper, brass or steel pot, plastic bucket, bottle, drum, tank."
+    },
+    {
+      "q": "Why does water stay cool in a clay matka?",
+      "a": "Water seeps through tiny holes in the clay and evaporates from the outside; evaporation takes heat away from the pot and the water, so the water cools."
+    },
+    {
+      "q": "Muddy water came out clear from our filter. Can we drink it? Why?",
+      "a": "No. Germs are too small to see and can pass through sand. Water must be boiled or properly purified to be safe. John Snow showed that water which looks fine can carry disease."
+    },
+    {
+      "q": "Name three ways your family can reduce, reuse or share water.",
+      "a": "For example: turn off the tap while brushing, bathe with a bucket and mug, fix leaks, reuse vegetable-washing water for plants, collect AC water for mopping, offer drinking water to people who come to the door, keep a birdbath."
+    }
   ]
 }
