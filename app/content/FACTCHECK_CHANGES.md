@@ -111,7 +111,7 @@ One line per change: file | day | was | now | why
 - sci-L5-10.json | day 5 | was: Ask which things began in India: rice, mango, banana, pepper | now: Ask which things began in India: mango, black pepper, turmer | rice, banana, sugarcane origins not India alone
 - sci-L5-10.json | day 6 | was: Your child sees that the air under a glass jar traps heat, a | now: Your child sees that the air under a glass jar traps heat, w | jar and atmosphere work differently
 - sci-L5-10.json | day 6 | was: Say that carbon dioxide in the air traps heat in a similar w | now: Say that carbon dioxide in the air also traps heat, though i | jar blocks air flow, CO2 absorbs heat
-- sci-L5-08 | day 3 | NOTE: item title 'The 8,000-year-old cotton thread' not edited (titles out of scope); Mehrgarh thread is dated about 7,000 years, 6th millennium BCE.
+- sci-L5-08 | day 3 | Title 'The 8,000-year-old cotton thread' kept: web search shows Mehrgarh cotton is dated 6000–5500 BCE (about 8,000 years), so the helper's note was wrong
 - math-L1-05.json | day 7 | was: first woman made a member of the Royal Statistical Society, in 1858 | now: ...the Statistical Society of London (now the Royal Statistical Society), in 1858 | the society was not yet "Royal" in 1858
 - math-L1-06.json | day 4 | was: good answer listed "A cloud, a feather, a pillow" as big and light | now: feather, pillow | a cloud is very heavy in total; not true as "light"
 - math-L2-01.json | day 2 | was: good "Because we have ten fingers" (settled) | now: "...or any other reason" | the origin of base ten is not settled
