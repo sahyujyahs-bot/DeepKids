@@ -6,7 +6,7 @@
   "n": 7,
   "title": "How Things Work",
   "source": "NCERT Our Wondrous World, Class 4, Unit 4 'Things Around Us', Chapter 7 (pages 104–116), Reprint 2026-27",
-  "summary": "Meera and Dhruv spend their weekends finding out how things work. Your child spins coins, bangles, tops and home-made card spinners to discover what makes something spin smoothly (balance around the centre), mixes colours on a spinning disc, and then tests which things float or sink, finding that it depends not just on how heavy something is but on its material and shape. The chapter ends with designing, testing and improving a boat.",
+  "summary": "Meera and Dhruv spend their weekends finding out how things work. Children spin coins, bangles, tops and home-made card spinners to see what makes something spin well, mix colours on a spinning disc, then test what floats or sinks and find that it depends on material and shape, not only weight. The chapter ends with designing, testing and improving a boat.",
   "goals": [
     "By the end your child can predict, test and record (guess, observe, reason) whether an object spins, floats or sinks, and change one thing at a time to find out why.",
     "By the end your child can explain that a spinner spins smoothly when its weight is spread evenly around the stick through its centre, and wobbles when the stick is off-centre.",
@@ -119,6 +119,64 @@
           "task": "Collect a coin, a bangle, a pencil, a stone, an eraser and a top if you have one",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 104–106",
+      "book": "Meera spins a coin, and children spin objects and fill a table of what they observe, wonder and think.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How does it work?",
+          "mins": 6,
+          "need": "A click pen, a tiffin box with a clip lid, a pair of scissors",
+          "why": "Your child learns to look at a thing and find the part that does the work.",
+          "steps": [
+            "Give them each object one at a time.",
+            "Ask: \"What does it do? How does it work? Show me the part that does the work.\"",
+            "Good answers point to parts: the spring in the pen, the clip on the lid, the two crossing blades."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Spin hunt",
+          "mins": 8,
+          "why": "Your child finds many spinning things at home and learns that each one turns round a middle, called the axis.",
+          "steps": [
+            "Set a 4-minute timer. Your child races around the house for things that spin or turn: ceiling fan, mixer blade, bicycle wheel, tap handle, rolling pin, clock hands, washing-machine drum.",
+            "A point for each one when they show which part turns and where its middle is."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Spin a coin on its edge. What happens just before it stops?\"",
+          "why": "Your child notices that a spinning coin wobbles, makes a whirring sound that gets faster and then falls flat, and begins to ask why.",
+          "good": "\"It wobbles and rattles and then falls.\"",
+          "next": "Ask them to try with a rupee coin and a bangle."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child guesses and tests which objects spin and which do not, and fills the book's table of what they observe, wonder and think."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at your table. What do the good spinners have in common? What about the bad ones?\"",
+          "why": "Your child finds a pattern from their own results: good spinners are round and the same on every side.",
+          "good": "\"They are round and smooth\" and \"the eraser and stone are uneven\".",
+          "next": "Write the answer as 'Our spinning rule, version 1'."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think people everywhere in the world love things that roll and spin?\"",
+          "why": "Children in every country play with balls and tops, and tops have been found in very old places. Nobody knows who made the first one. Your child thinks about what is satisfying in a spin.",
+          "open": true,
+          "next": "Do not give an answer. Ask what they feel when they watch a top spin."
+        }
       ]
     },
     {
@@ -169,6 +227,46 @@
           "task": "Save a thin cardboard box and buy toothpicks",
           "when": "2 days before"
         }
+      ],
+      "pages": "Pages 106–108",
+      "book": "Children make four spinners with a toothpick in different places and test which spins best.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of these four spinners do you think will spin best? Which worst? Why?\"",
+          "why": "Your child makes a guess with a reason before testing, which is how a fair test begins.",
+          "good": "\"The one with the stick in the middle, because it is the same all round.\"",
+          "next": "Write the guesses down next to the table on page 107."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child builds spinners with the stick at the centre and away from the centre, and finds the exact centre by folding paper."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child spins each one three times, fills the table, and changes one thing at a time to see what makes a spinner spin better."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which spinner did not spin properly? Why? Did the position of the hole make a difference?\"",
+          "why": "Your child explains that the spinner with the stick off the centre wobbled because one side was heavier and swung outwards.",
+          "good": "\"Yes, a big one. One side was heavier.\"",
+          "next": "Say that spinning well means the weight is balanced all round the middle."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A top stays up when it spins. What do you think is holding it up? Is it the air?\"",
+          "why": "Many people guess the air, but spinning wheels called gyroscopes keep spacecraft steady far out in space, where there is no air. Your child learns that a common guess can be wrong and that scientists still argue over the clearest way to explain a spinning top.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
       ]
     },
     {
@@ -216,7 +314,64 @@
         "a CD or a glass of water and sunlight",
         "a lattu with string, if available"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 108–109",
+      "book": "The square spinner looks round when it spins, children colour spinners, and the book tells about the charkha and the lattu.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Other shapes",
+          "mins": 7,
+          "why": "Your child learns that many shapes with a centre can spin and look round when they spin fast.",
+          "steps": [
+            "Spin the square and look from the side and from above. It looks round.",
+            "Cut a triangle, a hexagon and a star from card, find each centre and push a toothpick through.",
+            "Ask: \"Do they all look round when they spin?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sees colours blend on a fast spinner, because our eyes and brain hold on to each picture for a moment."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Charkha and lattu",
+          "mins": 7,
+          "why": "Your child connects spinning to things in Indian life: the charkha twists cotton into thread, and tops have been used in India for thousands of years.",
+          "steps": [
+            "Read the Do you know boxes on pages 108 and 109. Mahatma Gandhi used the charkha to make cloth for khadi clothes.",
+            "If you have a lattu, wind the string and spin it. Watch how the top stands up while it spins."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What other things around us spin? Why does it need to spin? What would happen if its weight were uneven?\"",
+          "why": "Your child applies the spinning rule to real things: a bent ceiling-fan blade wobbles and a washing machine bangs when the clothes are bunched on one side.",
+          "good": "A real example with a reason.",
+          "next": "Add to the list from the spin hunt."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The seven-colour spinner looked greyish, not white. Does that mean Newton was wrong? What else could explain it, and how could you check?\"",
+          "why": "Isaac Newton showed that white sunlight is a mixture of all the rainbow colours, and Robert Hooke argued against him. Your child learns that real paints are not perfect and that a test does not always give the textbook answer.",
+          "open": true,
+          "next": "Do not give an answer. Show a small rainbow with a CD or a glass of water in sunlight."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Earth spins like a top. Why don't we feel it spinning?\"",
+          "why": "Your child thinks about movement that cannot be felt, like sitting in a smooth train with eyes shut.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 4,
@@ -260,7 +415,47 @@
         "2 one-rupee coins",
         "an old towel"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 109–111",
+      "book": "After the rain, Meera and Dhruv make paper boats, and children test which things float or sink.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why might one paper boat flip over and another stay upright?\"",
+          "why": "Your child makes a guess before the test, and will link it later to balance, like the spinner.",
+          "good": "\"One side is heavier.\"",
+          "next": "Look at Picture 1 and Picture 2 on page 110. Write the guess down."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child learns that a coin placed at the edge of a boat makes it flip, like the wobbly spinner."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child guesses and tests which things float or sink and finds that weight alone does not decide it."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Did all the light objects float and all the heavy ones sink? Which heavy things floated and which light things sank?\"",
+          "why": "Your child sees that the book's idea 'heavy sinks, light floats' is not always true. A steel katori is heavier than a nail but floats.",
+          "good": "\"The katori floated and the nail sank.\"",
+          "next": "Hold the katori in one hand and the nail in the other and ask which is heavier."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think so many boats were made long before anyone knew why they float?\"",
+          "why": "Your child thinks about people who build things that work before anyone can explain them. Boatmen and potters knew how to do things long before scientists said why.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 5,
@@ -316,6 +511,58 @@
           "task": "Make ice cubes",
           "when": "night before"
         }
+      ],
+      "pages": "Page 112",
+      "book": "Children press foil into different shapes and see which float.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e5",
+          "why": "Your child finds that the same foil sinks as a ball and floats as a cup, so shape matters."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Feel the water push",
+          "mins": 10,
+          "need": "A closed plastic bottle, a bucket, a tall steel glass, a lemon",
+          "why": "Your child feels that water pushes up on anything put into it, and the push grows as more water is pushed aside.",
+          "steps": [
+            "Push a closed empty bottle down into a bucket. Ask: \"What do you feel?\" (The water pushing back, harder as it goes deeper.) Let go and it shoots up.",
+            "Fill a tall steel glass to the brim on a plate. Lower a lemon in slowly and watch the water spill out."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Clay ball, clay boat",
+          "mins": 8,
+          "need": "Plasticine or atta dough the size of a lemon, ₹1 coins",
+          "why": "Your child sees that the same lump sinks as a ball and floats as a wide bowl, because the bowl pushes aside more water.",
+          "steps": [
+            "Roll it into a ball and drop it in. It sinks.",
+            "Flatten the same lump into a wide bowl with walls about 2 cm high and float it.",
+            "Ask: \"Same clay, same weight. Why does the bowl float?\"",
+            "Count how many coins the bowl can carry before it sinks."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"About 2,200 years ago Archimedes worked out that water pushes up with a force equal to the weight of water it pushes aside. The 'Eureka' bath story was written down about 200 years after his death. How do we decide whether to believe a story about a scientist? Does it matter for whether his idea is true?\"",
+          "why": "Your child learns that a famous story and the idea behind it are two different things, and that the idea can be tested today with a bucket and a lemon.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In 1611 Galileo and Lodovico delle Colombe argued about why ice floats. Colombe said it is the flat shape; Galileo said ice is lighter than the same amount of water. Your foil test and ice-cube test seem to give different answers. Can both be partly right? What experiment would settle it?\"",
+          "why": "Your child sees two people with different ideas and tests them by dropping an ice cube in tall, thin and flat.",
+          "open": true,
+          "next": "Do not give an answer. Turn the ice cube different ways in the water and see if it floats whichever way up."
+        }
       ]
     },
     {
@@ -364,6 +611,50 @@
           "task": "Save ice-cream sticks, a coconut shell half, a juice carton, bottle caps and a small cardboard box for boat-making",
           "when": "2 days before"
         }
+      ],
+      "pages": "Pages 113 and 115",
+      "book": "The book asks how to make a floating thing sink and a sinking thing float.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e6",
+          "why": "Your child makes a sinking potato float by adding salt to the water, and learns that salty water pushes up harder."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How would you make a floating object sink and a sinking object float?\"",
+          "why": "Your child answers with things they really did: to make a sinker float, change its shape to a bowl, add air, or make the water salty. To make a floater sink, squeeze out the air.",
+          "good": "Answers that use the clay, foil and potato tests.",
+          "next": "Ask which one they used."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Plan tomorrow's boat",
+          "mins": 5,
+          "why": "Your child plans before building, like an engineer.",
+          "steps": [
+            "Read the Activity 5 list on page 113: paper, cardboard, ice-cream sticks, clay, adhesive tape.",
+            "Look at the three boats in the book: ice-cream sticks, a coconut shell, and walnut shells.",
+            "Draw a plan of their own boat, label the materials and write: \"My boat will float because...\"",
+            "Collect the materials tonight."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If the potato floats in salty water, why does the sea help you float more than a pond?\"",
+          "why": "Your child connects the salt test to the real sea, where salty water pushes up harder. It also shows that something can float in one place and sink in another.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
       ]
     },
     {
@@ -406,7 +697,45 @@
         "a bucket or tub of water",
         "20 one-rupee coins"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 113–114",
+      "book": "Children design, build and test a boat from home materials and think about its strengths and challenges.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Build a boat",
+          "mins": 20,
+          "why": "Your child designs and builds a boat different from the paper one, such as an ice-cream-stick raft or a coconut-shell boat.",
+          "steps": [
+            "Use yesterday's plan. Ice-cream-stick raft, coconut-shell boat with a clay base, or juice-carton boat.",
+            "If a cousin is there, each builds a different boat.",
+            "You only hand over materials and ask questions."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child floats the boat and loads it with coins one at a time to see how much it carries before it tips."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are the strengths and challenges of your boat? What is one change that would make it better?\"",
+          "why": "Your child learns to judge their own work and choose one change, such as a wider base so it does not tip, taped gaps, or a heavier bottom.",
+          "good": "A change with a reason.",
+          "next": "Fill in the table on page 114. Let them make the change now if time allows."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"At Lothal in Gujarat, archaeologists found a huge brick basin in a Harappan city more than 4,000 years old. Some say it was a dockyard; others say a water tank. What would you look for in the mud to decide?\"",
+          "why": "Your child thinks like an archaeologist. Clues that boats came in would be sea shells or traces of salty water; clues for a fresh-water tank would be different.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 8,
@@ -455,6 +784,56 @@
           "task": "Gather the page 116 objects you have at home and make ice cubes",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 115–116",
+      "book": "The end-of-chapter questions are on balance, asking questions and sorting floaters and sinkers.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e7",
+          "why": "Your child balances a ruler on a pencil in as many ways as they can, which shows that balance depends on weight and distance from the middle."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Ravi notices his spinner slows down and stops. What questions could he ask?\"",
+          "why": "Your child learns to turn something they notice into a question that can be tested.",
+          "good": "\"What makes it slow down?\" or \"Would it spin longer on glass?\"",
+          "next": "Pick one question and test it right now."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Float or sink sort",
+          "mins": 12,
+          "why": "Your child first guesses, then tests as many things as they have at home, and corrects their list.",
+          "steps": [
+            "Sort the 14 objects on page 116 into floats and sinks on paper: wax, cork, potato, marble, leaf, tomato, thermocol, eraser, pumpkin, steel spoon, lemon, coin, ice cube.",
+            "Test each in a bucket and correct the list."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A steel ship is much heavier than a pebble but floats. How is that possible?\"",
+          "why": "Your child uses what they learnt about shape and the push of water: a wide hollow shape pushes aside a lot of water.",
+          "open": true,
+          "next": "Do not give an answer. Ask them to compare it to the clay bowl."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is it true that the heavier a ball is, the higher it bounces?\"",
+          "why": "Many people guess yes, but a light rubber ball bounces high and a heavy ball may bounce little. Your child learns that a guess about heavy and light can be wrong and should be tested.",
+          "open": true,
+          "next": "Do not give an answer. Try with a rubber ball and a heavy stone."
+        }
       ]
     },
     {
@@ -490,7 +869,55 @@
         "a table and a tub of water",
         "a phone for photos"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The unit note suggests an exhibition of what children have made.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Improve the boat, version 2",
+          "mins": 12,
+          "why": "Your child improves the design by changing one thing and measuring the result, which is how engineers improve.",
+          "steps": [
+            "Make one change from page 114, such as a wider base, sealed gaps, lower weight or a sail.",
+            "Retest with coins and write: \"Version 1 carried __ coins. Version 2 carried __ coins. The change was __.\"",
+            "Ask: \"Why do engineers change only one thing at a time?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Home exhibition",
+          "mins": 15,
+          "why": "Your child explains what they learnt and lets others guess before each demonstration.",
+          "steps": [
+            "Set out the spinners (labelled 'spins well' or 'wobbles' with the reason), colour spinners, the float and sink chart, foil shapes and boats with their coin scores.",
+            "Invite the family. Your child explains each in one or two sentences and lets visitors guess first: \"Will this katori float?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Friction slows a spinner down. Where does the spinner's movement go?\"",
+          "why": "Your child learns that a spinner stops because of friction at its tip and the air around it. Movement turns into a tiny bit of heat and sound.",
+          "open": true,
+          "next": "Do not give an answer. Rub hands together and feel the warmth."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A ball never bounces as high as it fell from. Where does the rest of its movement go?\"",
+          "why": "Your child listens to a bounce and feels a ball after many bounces, and sees that some movement turns into sound and warmth.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 10,
@@ -521,7 +948,52 @@
         "a bucket of water, a spinner, foil, a katori and a nail",
         "the best boat"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The chapter ends with check questions.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Our rules, final version",
+          "mins": 10,
+          "why": "Your child writes down what they learnt in their own words and sees how their idea has improved.",
+          "steps": [
+            "Look at 'Our spinning rule' version 1 and 2 in the notebook.",
+            "Write a final version and one floating rule. For example: \"A spinner spins well when the stick goes through the centre and the weight is spread evenly. Friction slows it down.\" And: \"Whether something floats depends on how heavy it is compared with the water it pushes aside, and shape, material and air inside matter.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Chapter check and teach it back",
+          "mins": 35,
+          "need": "A bucket of water, a spinner, some foil",
+          "why": "Your child shows they understand by explaining and demonstrating to the family.",
+          "steps": [
+            "Ask the 8 check questions aloud, without the book. Let them show as well as tell.",
+            "For a missed one, open the matching pages (104 to 109 for spinning, 109 to 114 for floating) and redo the demonstration.",
+            "Your child teaches in 5 to 7 minutes: why a spinner with the stick at the centre spins better, what happens to colours on a spinning disc, why a heavy katori floats but a small nail sinks, and how to make a sinker float.",
+            "As the student, ask two questions."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where does touching end and being joined begin? Is a sticker touching a wall or part of it?\"",
+          "why": "Your child thinks about what it means to touch. Two surfaces that look perfectly smooth touch only at a few tiny spots when seen very closely.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How does a scientist decide whether to believe a story about a famous discovery?\"",
+          "why": "Your child has met three stories this week: Archimedes' bath, Newton's colours and Galileo's ice. They think about what evidence makes a story believable.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     }
   ],
   "worksheets": [
