@@ -71,10 +71,16 @@ const { chromium } = require("playwright");
   const lv = await words(p, '[data-oblvl^="sci:"]');
   if (lv.join() !== "Level 1age 6,Level 2age 7,Level 3age 8,Level 4age 9,Level 5age 10")
     bad.push("levels are " + lv.join());
-  await p.click('[data-ob="next"]');
+  // the button answers at once: a building screen shows, and pressing it again does nothing
+  await p.evaluate(
+    "document.querySelector('[data-ob=next]').click(); document.querySelector('[data-ob=next]')?.click()",
+  );
+  if (!(await p.evaluate("!!document.querySelector('.building')"))) bad.push("no building screen after Build my plan");
+  await p.screenshot({ path: "/tmp/claude-0/s/811794123301/scratchpad/building.png" });
   await p
     .waitForFunction("S.setup && !ob", null, { timeout: 8000 })
     .catch(() => bad.push("Build my plan did not reach the plan"));
+  if (await p.evaluate("!!document.querySelector('.building')")) bad.push("the building screen stayed on");
   const s = await p.evaluate(
     "({ board: S.board, unschool: S.unschool, interests: S.interests, subjects: S.subjects, setup: S.setup })",
   );

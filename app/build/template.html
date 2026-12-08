@@ -5327,6 +5327,7 @@ strong {
 /* ---- Shared components: each one is defined once, here (app/content/DESIGN.md, "Components") ---- */
 /* buttons: red = the one main action, .line = a second action, .green = done, .sm and .xs = sizes */
 .btn {
+  white-space: nowrap;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -5376,6 +5377,7 @@ strong {
   transform: scale(0.96);
 }
 .link {
+  white-space: nowrap;
   background: 0 0;
   border: 0;
   padding: 0;
@@ -8359,6 +8361,84 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .uwno {
   justify-self: end;
   padding: 0 14px 10px;
+}
+.uwacts {
+  gap: 8px;
+}
+.uwacts .uwno {
+  align-self: center;
+  padding: 4px 0 0;
+}
+
+/* Build my plan: shown the moment the button is pressed, while the plan is made */
+.building {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 14px;
+  padding: 24px;
+  text-align: center;
+  background: var(--bg);
+}
+.building .mascot {
+  width: 120px;
+  height: 120px;
+}
+.buildmsgs {
+  display: grid;
+  height: 1.6em;
+  color: var(--muted);
+}
+.buildmsgs span {
+  grid-area: 1 / 1;
+  opacity: 0;
+  animation: buildmsg 6s infinite;
+}
+.buildmsgs span:first-child {
+  opacity: 1;
+}
+.buildmsgs span:nth-child(2) {
+  animation-delay: 2s;
+}
+.buildmsgs span:nth-child(3) {
+  animation-delay: 4s;
+}
+@keyframes buildmsg {
+  0%,
+  33% {
+    opacity: 1;
+  }
+  38%,
+  100% {
+    opacity: 0;
+  }
+}
+.buildbar {
+  width: min(260px, 70vw);
+  height: 8px;
+  border-radius: 8px;
+  background: var(--sunk);
+  overflow: hidden;
+}
+.buildbar::after {
+  content: "";
+  display: block;
+  width: 40%;
+  height: 100%;
+  border-radius: 8px;
+  background: var(--sun);
+  animation: buildslide 1.2s ease-in-out infinite;
+}
+@keyframes buildslide {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(260%);
+  }
 }
 </style>
 
@@ -20727,7 +20807,7 @@ function uwNew(day = dayNo) {
     u = DATA.units[id],
     t = (DATA.ladder?.sci || []).find((x) => ixSlugOf(x) === uwTopicOf(id)),
     name = t?.name || u.topic;
-  return `<div class="uw uw-new k-event"><span class="eyebrow">✨ Something new</span><b>${esc(u.title)}</b><span class="sm">${esc((u.summary?.text || "").slice(0, 120))}…</span><span class="xs muted">Outside what ${esc(S.child || "your child")} picked. If it clicks, ${esc(name)} joins their interests.</span><span class="row nowrap"><button class="btn sm" data-act="uwtry" data-u="${esc(id)}" data-t="${esc(name)}">Try it</button><button class="btn soft sm" data-act="uwskip" data-t="${esc(uwTopicOf(id))}">Not now</button></span></div>`;
+  return `<div class="uw uw-new k-event"><span class="eyebrow">✨ Something new</span><b>${esc(u.title)}</b><span class="sm">${esc((u.summary?.text || "").slice(0, 120))}…</span><span class="xs muted">Outside what ${esc(S.child || "your child")} picked. If it clicks, ${esc(name)} joins their interests.</span><span class="col uwacts"><button class="btn sm" data-act="uwtry" data-u="${esc(id)}" data-t="${esc(name)}">Try it</button><button class="btn soft sm" data-act="uwskip" data-t="${esc(uwTopicOf(id))}">Later</button><button class="link xs uwno" data-act="uwno" data-u="${esc(id)}">Not for me</button></span></div>`;
 }
 // a new idea they spent time on, or finished, becomes an interest
 function uwBite() {
@@ -27148,6 +27228,30 @@ function obNext() {
   d.subjects = d.subjects.filter((x) => subjOpen(d.board, d.boards, x));
   d.mode = "booksplus";
   if (!d.subjects.length) return no("Pick at least one subject");
+  if (ob.building) return; // a second tap while the plan is being made does nothing
+  ob.building = 1;
+  // the plan takes a few seconds to make: show that at once, then build once the screen has drawn it
+  document.body.insertAdjacentHTML(
+    "beforeend",
+    `<div class="building" role="status">${blob("var(--sun)", 4, "happy", "mascot bob")}<h2>Building ${esc(d.child)}'s plan</h2><div class="buildmsgs"><span>Choosing the topics…</span><span>Laying out the days…</span><span>Packing games, activities and videos…</span></div><div class="buildbar"></div></div>`,
+  );
+  sfx("flip");
+  requestAnimationFrame(() =>
+    setTimeout(() => {
+      try {
+        obBuild();
+      } catch (e) {
+        document.querySelector(".building")?.remove();
+        ob.building = 0;
+        toast("Something went wrong. Please try again.");
+        throw e;
+      }
+    }, 60),
+  );
+}
+// makes the plan from what was chosen, and goes into the app
+function obBuild() {
+  const d = ob.d;
   // a subject whose level was not chosen starts at the class that suits the age
   d.subjects.forEach((x) => {
     if (!d.picked[x]) d.levels[x] = obCls(d);
@@ -27174,6 +27278,7 @@ function obNext() {
   ob = null;
   tab = "today";
   commit();
+  document.querySelector(".building")?.remove();
   sfx("win");
   confetti();
   const f = dayFit();

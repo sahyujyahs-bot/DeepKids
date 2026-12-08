@@ -24,6 +24,7 @@ sh app/tests/run.sh                   # every family type, every button, and a u
 
 ## How to write the code
 - **One source.** Change `app/src`, never the built files (`app/index.html`, `app/build/template.html`, `web/public`). Don't patch code by string replacement in a build script, and don't wrap or reassign a function to change it: edit the function itself.
+- **Button labels never wrap.** `.btn` and `.link` are `white-space: nowrap`: write short labels, and stack buttons in a column when the space is narrow.
 - **CSS in one place.** All styles go in `app/src/styles.css`, using the tokens in `:root`. Don't add `<style>` blocks or CSS strings in JS (printable documents that open in their own window are the one exception). Prefer a class over a long inline `style=""`.
 - **Say it once.** Before writing a helper, search for one that exists (`esc`, `icon`, `blob`, `toast`, `sfx`, `unitBy`, `fxSt`, `dayPlan`…). If the same logic appears twice, make it one function and call it from both places.
 - **Simple and surgical.** Change only what the task needs. No speculative options or abstractions. Remove anything your change leaves unused: functions, variables, CSS rules.

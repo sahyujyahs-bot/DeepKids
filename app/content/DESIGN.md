@@ -49,6 +49,7 @@ Rozha One (`--poster`) for page and unit titles only; Mukta (`--body`) for every
 - Corners: cards `--r-card` 20px; buttons and toasts `--r-btn` 14px; fields `--r` 8px; chips, pills and round buttons fully round.
 - Shadow: one, `--shadow`, on cards only. No borders around cards, no hard offset shadows. A ring (2px, red or ink, outside the card) marks "today" or "chosen".
 - Anything you tap is at least 44px tall on a phone (small buttons and chips 40px). The focus ring is turmeric, everywhere. Motion stops under `prefers-reduced-motion`.
+- A button or link label never breaks across lines (`white-space: nowrap` on `.btn` and `.link`). Keep labels short; put buttons one after another (a column when the space is narrow), never side by side if they would wrap.
 - Pages, sheets and units end with 200px of room, so the last row clears the bottom bar and IAm's button.
 
 ### Components (one definition each)

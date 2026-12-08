@@ -5321,6 +5321,7 @@ strong {
 /* ---- Shared components: each one is defined once, here (app/content/DESIGN.md, "Components") ---- */
 /* buttons: red = the one main action, .line = a second action, .green = done, .sm and .xs = sizes */
 .btn {
+  white-space: nowrap;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -5370,6 +5371,7 @@ strong {
   transform: scale(0.96);
 }
 .link {
+  white-space: nowrap;
   background: 0 0;
   border: 0;
   padding: 0;
@@ -8353,4 +8355,82 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .uwno {
   justify-self: end;
   padding: 0 14px 10px;
+}
+.uwacts {
+  gap: 8px;
+}
+.uwacts .uwno {
+  align-self: center;
+  padding: 4px 0 0;
+}
+
+/* Build my plan: shown the moment the button is pressed, while the plan is made */
+.building {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 14px;
+  padding: 24px;
+  text-align: center;
+  background: var(--bg);
+}
+.building .mascot {
+  width: 120px;
+  height: 120px;
+}
+.buildmsgs {
+  display: grid;
+  height: 1.6em;
+  color: var(--muted);
+}
+.buildmsgs span {
+  grid-area: 1 / 1;
+  opacity: 0;
+  animation: buildmsg 6s infinite;
+}
+.buildmsgs span:first-child {
+  opacity: 1;
+}
+.buildmsgs span:nth-child(2) {
+  animation-delay: 2s;
+}
+.buildmsgs span:nth-child(3) {
+  animation-delay: 4s;
+}
+@keyframes buildmsg {
+  0%,
+  33% {
+    opacity: 1;
+  }
+  38%,
+  100% {
+    opacity: 0;
+  }
+}
+.buildbar {
+  width: min(260px, 70vw);
+  height: 8px;
+  border-radius: 8px;
+  background: var(--sunk);
+  overflow: hidden;
+}
+.buildbar::after {
+  content: "";
+  display: block;
+  width: 40%;
+  height: 100%;
+  border-radius: 8px;
+  background: var(--sun);
+  animation: buildslide 1.2s ease-in-out infinite;
+}
+@keyframes buildslide {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(260%);
+  }
 }
