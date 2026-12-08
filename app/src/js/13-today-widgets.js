@@ -281,6 +281,7 @@ function uwWidgets(picks, day = dayNo) {
     now && uwFinish(),
     ...picks.map((p, i) => uwUnit(p, i)),
     now && uwPaper(),
+    now && wbCard(),
     ...(now ? uwPlan() : []),
     uwNew(day),
     now &&

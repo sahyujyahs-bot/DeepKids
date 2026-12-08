@@ -8581,3 +8581,8 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   animation: none !important;
   transition: none !important;
 }
+.wbopen {
+  display: grid;
+  gap: 6px;
+  text-align: left;
+}

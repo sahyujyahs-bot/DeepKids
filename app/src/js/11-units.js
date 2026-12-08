@@ -1266,7 +1266,7 @@ function fxDraw(open, cards) {
           n = L.filter((s) => fxSecState(u, s) === "done").length;
         return `<section class="fxgroup" data-g="${g}" style="--kc:${FXKC[g][2]}"><h2>${icon(FXKC[g][3])}${FXKC[g][4]}<span>${n ? `${n} of ${L.length} done` : `${L.length} part${L.length === 1 ? "" : "s"}`}</span></h2><ol class="fxparts">${L.map(part).join("")}</ol></section>`;
       })
-      .join("")}${fxUnitLinks(u)}</div>
+      .join("")}${fxUnitLinks(u)}${fxAlso(u)}</div>
     <aside class="fxplan" aria-label="Lesson plan"><h2>Lesson plan</h2><p class="fxsm">Every part, in the order we teach it.</p><ol>${SL.map((s, i) => `<li><button data-fx="sec" data-s="${i}" class="${fxSecState(u, s)}${i === open ? " now" : ""}" style="--kc:${fxKC(s.kind)[2]}"><i>${i + 1}</i><span>${esc(s.title)}</span><em>${s.mins} min</em></button></li>`).join("")}</ol></aside></div></div>`);
   d.querySelector(".fxpage").scrollTop = y;
   return d;

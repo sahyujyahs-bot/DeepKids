@@ -1,0 +1,50 @@
+{
+  "note": "Good pages on other websites, picked by hand and matched to our units (topics = lesson lines such as sci.sky.moon-phases, without the class). Blurbs are in our own words. Never copy a site's text. Each page was checked to load when it was added.",
+  "picks": [
+    {
+      "id": "nasa-moon-phases",
+      "url": "https://spaceplace.nasa.gov/moon-phases/en/",
+      "site": "NASA Space Place",
+      "title": "Why does the Moon change shape?",
+      "blurb": "A short explainer with pictures on how the Moon's phases come about, for children.",
+      "topics": ["sci.sky.moon-phases", "sci.sky.sun-moon-stars"],
+      "tags": ["Moon", "phases", "space"]
+    },
+    {
+      "id": "nasa-moon-distance",
+      "url": "https://spaceplace.nasa.gov/moon-distance/en/",
+      "site": "NASA Space Place",
+      "title": "How far away is the Moon?",
+      "blurb": "A hands-on way to see how much space lies between the Earth and the Moon.",
+      "topics": ["sci.sky.moon-phases", "sci.sky.sun-moon-stars", "sci.gravity.orbits"],
+      "tags": ["Moon", "distance", "space"]
+    },
+    {
+      "id": "nasa-all-about-moon",
+      "url": "https://spaceplace.nasa.gov/all-about-the-moon/en/",
+      "site": "NASA Space Place",
+      "title": "All about the Moon",
+      "blurb": "Quick facts and pictures about our nearest neighbour in the sky.",
+      "topics": ["sci.sky.moon-phases", "sci.sky.sun-moon-stars", "sci.sky.moons-asteroids-comets"],
+      "tags": ["Moon", "space"]
+    },
+    {
+      "id": "nasa-launching-into-space",
+      "url": "https://spaceplace.nasa.gov/launching-into-space/en/",
+      "site": "NASA Space Place",
+      "title": "How do rockets get into space?",
+      "blurb": "A simple look at the push a rocket needs to leave the Earth and stay up there.",
+      "topics": ["sci.gravity.orbits", "sci.gravity.falling"],
+      "tags": ["rockets", "gravity", "space"]
+    },
+    {
+      "id": "nasa-dsn-game",
+      "url": "https://spaceplace.nasa.gov/dsn-game/en/",
+      "site": "NASA Space Place",
+      "title": "Play: talk to the spacecraft",
+      "blurb": "A game where you help send and receive messages from far-away spacecraft.",
+      "topics": ["sci.gravity.orbits", "sci.sky.sun-moon-stars"],
+      "tags": ["game", "spacecraft", "space"]
+    }
+  ]
+}
