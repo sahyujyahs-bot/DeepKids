@@ -6,7 +6,7 @@
   "n": 7,
   "title": "Lina's Family",
   "source": "NCERT Joyful Mathematics, Class 1, Chapter 7 (pages 72–83)",
-  "summary": "Your child compares heights in Lina's family and in their own, says what is nearer and farther on a map picture, compares long and short, thick and thin, measures with a handspan, fingers and footspan, compares weights and finds how many glasses or jugs fill a bucket. They hear about the Statue of Unity, the old Indian measures angula and hasta, and the weights of the Indus cities, and they learn why people agreed on shared units. The big ideas: to compare, line things up fairly; and a measure depends on the unit chosen.",
+  "summary": "The book compares heights in Lina's family, near and far, long and short, thick and thin, and heavier and lighter. Your child measures with a handspan, fingers and footspan, and finds how many jugs or glasses fill a bucket. The activities use real people, things and water at home.",
   "goals": [
     "By the end your child can say who is taller, shorter, tallest and shortest in a group and solve a simple puzzle about it.",
     "By the end your child can say which of two places is nearer and which is farther.",
@@ -105,6 +105,49 @@
           "task": "Cut 6 strips of old newspaper or string, each about 2 metres long",
           "when": "morning"
         }
+      ],
+      "pages": "Pages 72–73",
+      "book": "The book shows Lina's family and asks who is tallest and shortest.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Stand back to back with me. Who is taller? How can you tell?\"",
+          "when": "With a parent, a sibling or a doll.",
+          "why": "Your child practises the words taller and shorter on real people.",
+          "good": "\"My head is higher than yours.\"",
+          "next": "Try a younger or an older child, and use higher and lower too."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is Lina really the tallest? What is she standing on?\"",
+          "when": "Looking at the picture of Lina's family.",
+          "why": "Your child learns that to compare heights fairly, everyone must stand on the same floor.",
+          "good": "\"She is on a stool. She is not really taller.\"",
+          "next": "Say: \"To compare fairly, everyone stands on the same floor.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child keeps each person's height as a strip and puts the strips in order, so comparing heights becomes easy and fair."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Does it matter who is tallest? Is a tall person better than a short person?\"",
+          "why": "Your child learns that tall and short are only facts about height, and say nothing about how good a person is.",
+          "good": "\"No. Tall people reach some things and short people reach others.\"",
+          "next": "Ask them to name one thing a short person does better, like going under a low table."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who is taller than you but shorter than Amma or Appa?\"",
+          "when": "Looking at the strips on the wall.",
+          "why": "Your child uses the words taller and shorter together to find one person who sits between two others."
+        }
       ]
     },
     {
@@ -142,6 +185,45 @@
       "need": [
         "Textbook pages 73–74",
         "paper and pencil"
+      ],
+      "pages": "Pages 73–74",
+      "book": "The book asks who is taller than whom, and which house is nearest or farthest.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who is taller than Lina's mother but shorter than Lina's father?\"",
+          "when": "Looking at the family picture.",
+          "why": "Your child solves a small puzzle by finding the one person who stands between two others.",
+          "next": "Then ask the same about your own family or cousins, and count how many people are taller than your child."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do you know that house is nearest? How do you know that one is farthest?\"",
+          "when": "Looking at Lina's hill village.",
+          "why": "Your child explains near and far in their own words, such as counting the houses between or a long way along the path.",
+          "good": "\"There are many houses between, so it is far.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child decides which of three real places is nearest and farthest from home, and draws them on a small map."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a shop is a few minutes away and a school is many minutes away, how do we know which is farther without walking?\"",
+          "why": "Your child sees that people can guess distance from time, and that a guess is not the same as a measure.",
+          "open": true,
+          "next": "Do not give an answer. Let them say what they would use."
+        }
       ]
     },
     {
@@ -178,6 +260,47 @@
         "Textbook pages 74–75",
         "5 things of different lengths (pencil, spoon, ladle, comb, brush)",
         "a thick rope and a thin rope or two sticks"
+      ],
+      "pages": "Pages 74–75",
+      "book": "The book shows the Statue of Unity and asks which things are longest, shortest, thickest and thinnest.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is longer? Which is thicker? How can you tell when the things lie in different directions?\"",
+          "when": "Looking at page 75.",
+          "why": "Your child practises comparing length and thickness.",
+          "next": "If stuck, put a pencil and a broom stick, or a thin rope and a thick rope, side by side with one end lined up."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Line them up, longest to shortest",
+          "mins": 8,
+          "need": "5 things from home: a pencil, a spoon, a ladle, a comb, a brush.",
+          "why": "Your child learns that to compare lengths fairly, the starting ends must be on the same line.",
+          "steps": [
+            "Ask your child to guess the order from longest to shortest.",
+            "Put the things side by side with one end on the same line.",
+            "Ask: \"What do we have to do to compare fairly?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Statue of Unity in Gujarat is about 182 metres tall. A coconut tree is about 20 to 30 metres. How can we measure something so tall?\"",
+          "why": "Your child sees that a strip held against a thing cannot measure something very tall, and that a very long measure is needed.",
+          "good": "\"We need a very long measure.\"",
+          "next": "Tell them it was designed by the Indian sculptor Ram Sutar."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a mango big? Is it big for an ant? Is it big for an elephant?\"",
+          "why": "Your child learns that big and small always depend on what we compare with.",
+          "open": true,
+          "next": "Do not give an answer. Let them argue each case."
+        }
       ]
     },
     {
@@ -215,6 +338,53 @@
         "Textbook pages 76–77",
         "a table, a bag, a book, a door",
         "paper and pencil"
+      ],
+      "pages": "Pages 76–77",
+      "book": "The book shows Dadi measuring Chitra's sweater with a handspan.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Show a handspan",
+          "mins": 8,
+          "why": "Your child learns how to measure with a handspan and count the hops.",
+          "steps": [
+            "Spread the fingers wide and put the thumb tip and little-finger tip on a table.",
+            "Mark the end of the hand.",
+            "Move the hand forward so the thumb is at the mark.",
+            "Count the hops together."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child sees that the same table gives a different number with a different hand."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which things are shorter than a handspan? What would you use to measure them?\"",
+          "when": "Looking at page 77.",
+          "why": "Your child learns to choose a smaller measure, like fingers, for small things.",
+          "good": "\"A pencil stub or a key. I use my fingers.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who is right: the number with your hand or the number with mine?\"",
+          "why": "Your child understands that both are right, because each hand is a different size.",
+          "good": "\"Both. Our hands are different.\"",
+          "next": "Ask: \"If Appa says my table is 8 handspans and the carpenter uses his own handspan, will it fit?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What could we do so that everyone gets the same number?\"",
+          "why": "Your child begins to see why people agreed on one common measure, like the metre. That agreement is a choice people made.",
+          "open": true,
+          "next": "Do not give an answer. Let them suggest a shared unit first."
+        }
       ]
     },
     {
@@ -253,6 +423,47 @@
         "Textbook pages 78–79",
         "paper and pencil",
         "a bottle, spoon, pencil, key"
+      ],
+      "pages": "Pages 78–79",
+      "book": "The book asks which measure to use, fingers or handspan, and how many footspans.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fingers or handspan?",
+          "mins": 10,
+          "need": "A bottle, a spoon, a pencil, a key.",
+          "why": "Your child practises choosing a sensible measure and guessing a number before measuring.",
+          "steps": [
+            "For each thing, ask: \"Fingers or handspan?\"",
+            "Write a guess for the number.",
+            "Measure and write the real number.",
+            "Ask: \"Which did you guess well? Which was a surprise?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child guesses a length first, then checks it by walking heel to toe."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Measure the room in your small footspan and in my big footspan. Which gives more steps?\"",
+          "why": "Your child sees that a smaller unit gives a bigger number for the same length.",
+          "good": "\"The small foot gives more steps.\"",
+          "next": "Say: \"A smaller unit gives a bigger number.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In old Indian books builders used the angula, about the width of a finger, and the hasta, from elbow to fingertip, which is 24 angulas. If everyone uses their own finger, what goes wrong when a builder from one place makes a door for a house in another place? What would you do to fix it?\"",
+          "when": "Show your child the width of their finger and the span from elbow to fingertip.",
+          "why": "Your child meets measures that Indian builders used long ago, and sees why a shared measure is needed.",
+          "open": true,
+          "next": "Do not give an answer. Let them find the problem and suggest a fix."
+        }
       ]
     },
     {
@@ -292,6 +503,47 @@
         "Textbook pages 79–80",
         "a ruler or stick, string, 2 cups or bags",
         "stones, dough, spoons, fruit to weigh"
+      ],
+      "pages": "Pages 79–80",
+      "book": "The book asks which thing is heavier and which is lighter.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is the bigger thing always heavier?\"",
+          "when": "Holding real things, such as a balloon and a small stone.",
+          "why": "Your child learns that size and weight are different things.",
+          "good": "\"No. A big balloon is lighter than a small stone.\"",
+          "next": "Let them guess from a picture, then check by holding real things."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child compares the weight of two things without needing numbers: the heavier one goes down."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"About 4,500 years ago in the Indus cities, Harappa and Mohenjo-daro, people made small stone weights that doubled: 1, 2, 4, 8, 16, 32. Why would a trader want the weights to be exactly the same in every town? Who decides what a kilo is in your market?\"",
+          "why": "Your child sees why traders needed one shared weight, and that people agreed on it.",
+          "open": true,
+          "next": "Do not give an answer. Ask where they have seen a shop weigh something."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child learns that crabs also compare sizes to find a shell that fits, so comparing is not only something humans do."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How does a crab know which shell fits?\"",
+          "why": "Your child thinks about how a living being checks size, and learns that crabs feel the shell with their claws and legs.",
+          "open": true,
+          "next": "Do not give an answer first. Let them guess, then tell them what the crab does."
+        }
       ]
     },
     {
@@ -344,6 +596,49 @@
           "task": "Keep a bucket and a tray ready so spilled water is not wasted; water plants with it after",
           "when": "morning"
         }
+      ],
+      "pages": "Pages 81–83",
+      "book": "The book asks how many jugs or glasses fill a bucket, and about saving water.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e5",
+          "why": "Your child sees that a bigger container needs fewer turns to fill the same bucket."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many cups fill your water bottle? Which bottle holds more?\"",
+          "why": "Your child counts how many of a small unit fill a container and compares two containers.",
+          "next": "Then ask: \"Why is a mug enough for brushing teeth, but a bucket is used for bathing?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child uses a cup as a unit while cooking, and sees that a bigger cup needs fewer scoops."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How many glasses of water do you drink in a day? What do we do with the water left in a glass?\"",
+          "why": "Your child links measuring water to saving water in their own day.",
+          "good": "\"We give it to a plant.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who has to walk far to bring water? What would we do if we had to carry it?\"",
+          "why": "Your child thinks about people who carry water, and why a bucket for bathing saves it.",
+          "open": true,
+          "next": "Do not give an answer. Listen to their ideas."
+        }
       ]
     },
     {
@@ -381,6 +676,46 @@
         "Textbook pages 72–83",
         "a soft toy",
         "a ruler"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book has no single review. This is the part to check what your child has learned.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Quick-fire comparing",
+          "mins": 5,
+          "why": "Your child practises the words longer, heavier and holds more on real things, without the book.",
+          "steps": [
+            "Hold up two things at a time.",
+            "Ask: \"Which is longer? Which is heavier? Which holds more?\"",
+            "Let your child test any they are not sure about."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach a soft toy",
+          "mins": 10,
+          "why": "Your child explains how to find out who is taller, which is longer, which is heavier and which holds more, which shows what they truly understand.",
+          "steps": [
+            "Ask your child to teach a soft toy each of the four.",
+            "Listen without correcting at once."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you measure a table with your handspan and I measure it with mine, we get different numbers. What could we do so that we all get the same?\"",
+          "why": "Your child understands that using the same unit, like a ruler, gives the same number for everyone.",
+          "good": "\"Use the same measure, like a ruler.\"",
+          "next": "Say: \"People had to agree on one measure, and that agreement is a choice.\""
+        }
       ]
     }
   ],

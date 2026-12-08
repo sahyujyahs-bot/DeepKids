@@ -1,5 +1,5 @@
 """Checks DeepKids chapter packs against app/content/SPEC.md. Usage: python3 validate_pack.py FILE [FILE ...]"""
-import json, sys
+import json, re, sys
 
 MINS = {1: 30, 2: 35, 3: 40, 4: 45, 5: 45}
 KINDS = {"warmup", "read", "talk", "do", "exp", "act", "ws", "game", "think", "watch", "outdoor", "review", "check"}
@@ -42,6 +42,8 @@ def check(path):
                 used.add(x["ref"])
         for q in d.get("prep", []):
             if not q.get("task") or not q.get("when"): e.append(f"day {i}: prep needs task and when")
+    if any(d.get("items") for d in p["days"]):
+        e += items_check(p, ids, used)
     tiers = [w.get("tier") for w in p["worksheets"]]
     for t in ("core", "stretch", "challenge"):
         if t not in tiers: e.append(f"no {t} worksheet")
@@ -63,6 +65,39 @@ def check(path):
             if x.get("id") and x["id"] not in used: e.append(f'{g[:-1]} {x["id"]} is never used in a day step (ref)')
     if p["subj"] == "sci" and not 2 <= len(p["voices"]) <= 4: e.append("science packs need 2–4 voices")
     if len(p["check"]) < 5: e.append("check needs at least 5 questions")
+    return e
+
+TIMING = re.compile(r"\b(before|after|while)\s+(you\s+)?(open|opening|read|reading|finish|finishing)\b.{0,20}\b(book|chapter|page|lesson)|\bDay \d", re.I)
+
+def items_check(p, ids, used):
+    """The one-page chapter format (content/writer/CHAPTER_BRIEF.md): every part has pages, book and items."""
+    e, tags = [], {"stick": 0, "deep": 0}
+    for i, d in enumerate(p["days"], 1):
+        for k in ("pages", "book", "items"):
+            if not d.get(k): e.append(f"day {i}: missing {k}")
+        if not 1 <= len(d.get("items") or []) <= 9: e.append(f"day {i}: 1-9 items expected")
+        for j, it in enumerate(d.get("items") or [], 1):
+            w, k = f"day {i} item {j}", it.get("k")
+            if it.get("tag") not in tags: e.append(f"{w}: tag must be stick or deep"); continue
+            tags[it["tag"]] += 1
+            txt = " ".join(str(v) for v in it.values() if isinstance(v, str)) + " ".join(it.get("steps") or [])
+            if TIMING.search(txt): e.append(f"{w}: says when to do it in relation to the book or a day; the family may do it any time")
+            if k == "ask":
+                if not it.get("q"): e.append(f"{w}: ask needs q")
+                if len(it.get("why", "")) < 40: e.append(f"{w}: ask needs a why, a full sentence")
+            elif k == "do":
+                if it.get("ref"):
+                    used.add(it["ref"])
+                    if it["ref"] not in ids: e.append(f"{w}: ref {it['ref']} not found")
+                    if len(it.get("why", "")) < 40: e.append(f"{w}: do with ref needs a why")
+                else:
+                    if not it.get("title") or len(it.get("steps") or []) < 2: e.append(f"{w}: do needs title and at least 2 steps")
+                    if len(it.get("why", "")) < 40: e.append(f"{w}: do needs a why, a full sentence")
+            elif k == "ws":
+                used.add(it.get("ref"))
+                if it.get("ref") not in ids: e.append(f"{w}: ref {it.get('ref')} not found")
+            else: e.append(f"{w}: k must be ask, do or ws")
+    if tags["stick"] < 3 or tags["deep"] < 3: e.append(f"needs at least 3 make-it-stick and 3 go-deeper items (has {tags['stick']} and {tags['deep']})")
     return e
 
 def combined(p):

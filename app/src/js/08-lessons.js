@@ -891,9 +891,9 @@ function chapterPage() {
     h += `<section class="card" style="gap:0">${[`${u.book}${chNo(u) ? ", " + chNo(u) : ""}`, ...(c.links || []), ...(c.read || [])].map((r) => `<div class="res"><b>${esc(r)}</b></div>`).join("")}</section>`;
   return h;
 }
-/* A board-track chapter with a daily plan (NCERT, NIOS, Cambridge) is one path, not a row of tabs: a short summary, the
-   parts in order with the next one open, then the extras. ui.ctab holds where the family is: "" the path, "p3" part 3, or
-   one of the extras (CHAPTER_MORE) */
+/* A board-track chapter (NCERT, NIOS, Cambridge) is one page, not a row of tabs: a short summary, then every part of the
+   chapter with all its questions, activities and deeper questions, then the extras. ui.ctab is "" for the page, or one
+   of the extras (CHAPTER_MORE) */
 const boardPath = (u) => !!u?.c?.p && ["ncert", "cambridge", "nios"].includes(u.board);
 const CHAPTER_MORE = {
   ws: "Worksheets",
@@ -902,41 +902,40 @@ const CHAPTER_MORE = {
   vid: "Videos to watch together",
   res: "More from other sites",
 };
-const partMins = (d) => d.steps.reduce((a, s) => a + s.mins, 0);
-// the first sentence of a text, and the rest of it
-const sentenceSplit = (t) => {
-  const m = /^(.{30,240}?[.!?])\s+([\s\S]*)$/.exec(String(t || ""));
-  return m ? [m[1], m[2]] : [String(t || ""), ""];
-};
 const chapterBack = (u, label) =>
   `<button class="link cpback" data-act="ctab" data-k="${u.k}" data-t="">‹ ${esc(label)}</button>`;
 function chapterPathView(u) {
   setSheetTitle(u.title);
   const t = ui.ctab[u.k] || "";
-  if (/^p\d+$/.test(t)) return pathPart(u, +t.slice(1));
   if (CHAPTER_MORE[t]) return pathMore(u, t);
   return pathHome(u);
 }
-// how many parts are done, and which one is next
-function pathProgress(u) {
-  const n = u.c.p.days.length,
-    finished = rank[statusOf(u.k)] >= 2,
-    cur = finished ? n + 1 : Math.min(done(u.k) + 1, n);
-  return { n, finished, cur };
+const CPTAG = { stick: "Make it stick", deep: "Go deeper" };
+const cpRow = (label, text) => (text ? `<p class="cprow"><b>${label}:</b> ${esc(text)}</p>` : "");
+// one item of a part: a question to ask, an activity or experiment to do, or a worksheet
+function pathItem(u, it) {
+  const tag = `<span class="cptag ${it.tag}">${CPTAG[it.tag]}</span>`,
+    [g, x] = it.ref ? pkFind(u, it.ref) : [];
+  if (it.k === "ws")
+    return `<div class="cpi"><div class="cpih"><span class="cpk">Worksheet</span>${tag}</div>${pkWs(u, x)}</div>`;
+  if (it.k === "ask")
+    return `<div class="cpi ${it.tag}"><div class="cpih"><span class="cpk">Ask${it.when ? " · " + esc(it.when) : ""}${it.open ? " · no right answer" : ""}</span>${tag}</div><p class="cpq">${esc(it.q)}</p>${cpRow("Why", it.why)}${cpRow("A good answer", it.good)}${cpRow("Next", it.next)}</div>`;
+  const e = g === "experiments",
+    title = x?.title || it.title,
+    steps = x?.steps || it.steps,
+    need = x ? x.need : it.need && [it.need],
+    mins = x?.mins || it.mins || (e ? x.time : "");
+  return `<div class="cpi ${it.tag}"><div class="cpih"><span class="cpk">${e ? "Experiment" : "Do"}${mins ? " · " + esc(typeof mins === "number" ? mins + " min" : mins) : ""}</span>${tag}</div><h3>${esc(title)}</h3>${cpRow("Why", it.why)}<details class="cpread"><summary>Steps</summary>${need?.length ? `<p class="sm"><b>You need:</b> ${need.map(esc).join(", ")}</p>` : ""}${e ? cpRow("First ask", x.predict) : ""}${pkList(steps, "ol")}${e ? cpRow("Look for", x.observe) : ""}${x ? `<div class="tasks-inline">${taskLine(u, x.id, e ? "Experiment done" : "Activity done")}</div>` : ""}</details></div>`;
 }
+const pathPart = (u, d) =>
+  `<section class="cpart"><h2><span class="cppg">${esc(d.pages)}</span>${esc(d.title)}</h2><p class="cpbook">${esc(d.book)}</p>${(d.items || []).map((it) => pathItem(u, it)).join("")}</section>`;
 function pathHome(u) {
   const P = u.c.p,
-    { n, finished, cur } = pathProgress(u),
-    [lead, rest] = sentenceSplit(P.summary),
     goals = (P.goals || []).map((g) => g.replace(/^By the end your child can\s*/i, "")),
     more =
-      (rest ? `<p class="sm">${esc(rest)}</p>` : "") +
       (goals.length ? `<span class="eyebrow">Your child will learn to</span>${pkList(goals)}` : "") +
       (P.words?.length
         ? `<span class="eyebrow">Key words</span><div class="kv">${P.words.map(([w, m]) => `<span>${esc(w)}</span><b>${esc(m)}</b>`).join("")}</div>`
-        : "") +
-      (P.check?.length
-        ? `<span class="eyebrow">End-of-chapter check</span><ol class="sm">${P.check.map((c) => `<li>${esc(c.q)}</li>`).join("")}</ol>`
         : ""),
     V = u.c.vids || [],
     T = u.c.tvids || [],
@@ -967,42 +966,21 @@ function pathHome(u) {
         "res",
         resourcesFor(u).length + M.length,
       ],
-    ].filter((x) => x[4]),
-    node = (d) => {
-      const st = finished || d.n < cur ? "done" : d.n === cur ? "now" : "later";
-      return st === "now"
-        ? `<div class="cpn now" data-n="${d.n}"><b>Part ${d.n} · ${esc(d.title)}</b><small>${partMins(d)} min · next</small><p>${esc(d.goal)}</p><button class="btn big" data-act="ctab" data-k="${u.k}" data-t="p${d.n}">Start Part ${d.n}</button></div>`
-        : `<button class="cpn ${st}" data-n="${st === "done" ? "✓" : d.n}" data-act="ctab" data-k="${u.k}" data-t="p${d.n}"><b>${esc(d.title)}</b><small>Part ${d.n} · ${partMins(d)} min${st === "done" ? " · done" : ""}</small></button>`;
-    };
-  return `<div class="cp ${subjClass(u.subj)}"><header><span class="cpsub"><span class="cpchip">${SUBJ[u.subj]}</span>${esc(u.book)}</span><h1>${esc(u.title)}</h1>
-   <p class="cpabout">${esc(lead)}</p>${more ? `<details class="cpread"><summary>Read more</summary>${more}</details>` : ""}</header>
-   <section><h2>Your path · about ${P.day_mins} minutes a day</h2><div class="cpbar" role="img" aria-label="${finished ? n : cur - 1} of ${n} parts done">${P.days.map((d) => `<i class="${finished || d.n < cur ? "on" : ""}"></i>`).join("")}</div>
-   <div class="cppath">${P.days.map(node).join("")}<div class="cpn end" data-n="★"><b>Chapter done</b><small>${finished ? "Well done!" : `After all ${n} parts`}</small></div></div></section>
+    ].filter((x) => x[4]);
+  return `<div class="cp ${subjClass(u.subj)}"><header><span class="cpsub"><span class="cpchip">${SUBJ[u.subj]}</span>${esc(u.book)} · ${esc(P.source.replace(/^.*?(Chapter \d+.*)$/i, "$1"))}</span><h1>${esc(u.title)}</h1>
+   <p class="cpabout"><b>About this chapter.</b> ${esc(P.summary)}</p>${more ? `<details class="cpread"><summary>Words and goals</summary>${more}</details>` : ""}</header>
+   <p class="cpintro">Everything below is extra. It is made by DeepKids, it is not in the book, and it is based on what the book teaches. Do it before, during or after the chapter, in any order. Each item is marked:<br><span class="cptag stick">Make it stick</span> helps your child remember and use what the chapter teaches.<br><span class="cptag deep">Go deeper</span> takes your child further than the book goes.</p>
+   ${P.days.map((d) => pathPart(u, d)).join("")}
+   ${
+     P.check?.length
+       ? `<section class="cpart"><h2>Check what stuck</h2><p class="cpbook">Ask these any time. The answer is under each question.</p><ol class="cpcheck">${P.check.map((c) => `<li>${esc(c.q)}<details class="cpread"><summary>Answer</summary><p class="sm">${esc(c.a)}</p></details></li>`).join("")}</ol></section>`
+       : ""
+   }
    ${extras.length ? `<section><h2>Go further</h2><div class="cpextras">${extras.map(([e, t, sub, tab]) => `<button class="cpcard" data-act="ctab" data-k="${u.k}" data-t="${tab}"><span>${e}</span><b>${t}</b><small>${sub}</small></button>`).join("")}</div></section>` : ""}
    ${shelf.length ? `<section class="card"><span class="eyebrow">From your shelf</span>${shelf.map((i) => `<div class="sm"><b>${esc(i.name)}</b>${i.note ? ` · <span class="muted">${esc(i.note)}</span>` : ""}</div>`).join("")}</section>` : ""}
    ${U.length ? `<section class="card"><span class="eyebrow">Units: go deeper</span>${fxUnitBtns(U)}</section>` : ""}
    ${topicOverview(u, true)}
    <section class="cpend">${chapterPlanRow(u)}${chapterLogRow(u)}</section></div>`;
-}
-// one part: what we need, then its steps in order with the first sentence of each and the rest one tap away
-function pathPart(u, n) {
-  const d = pkDay(u, n),
-    { n: total, finished, cur } = pathProgress(u),
-    step = (s) => {
-      const [, lab] = PKIND[s.kind] || ["", "Step"],
-        [lead, rest] = sentenceSplit(s.do),
-        ref = s.ref ? pkRef(u, s.ref) : "";
-      return `<div class="cps"><span class="cpk">${lab} <em>${s.mins} min</em></span><h3>${esc(s.title)}</h3><p>${esc(lead.replace(/\bDay (\d+)\b/g, "Part $1"))}</p>${rest || ref ? `<details class="cpread"><summary>Show the full steps</summary>${fmtPts(rest)}${ref}</details>` : ""}</div>`;
-    };
-  return `<div class="cp ${subjClass(u.subj)}">${chapterBack(u, `All ${total} parts`)}<header><span class="cpsub"><span class="cpchip">Part ${d.n} of ${total}</span>${partMins(d)} minutes</span><h1>${esc(d.title)}</h1><p class="cpabout">${esc(d.goal)}</p></header>
-   ${d.need?.length ? `<div class="cpneed">${d.need.map((x) => `<span>${esc(x)}</span>`).join("")}</div>` : ""}
-   ${(d.prep || []).map((q) => `<p class="sm muted">Get ready (${esc(q.when)}): ${esc(q.task)}</p>`).join("")}
-   <div class="cpsteps">${d.steps.map(step).join("")}</div>
-   ${
-     d.n === cur
-       ? `<div class="cpfoot"><button class="btn big" data-act="partdone" data-k="${u.k}" data-n="${d.n}">✓ Done with Part ${d.n}</button></div>`
-       : `<p class="sm muted">${finished || d.n < cur ? "✓ Done" : `Comes after Part ${cur}`}</p>`
-   }</div>`;
 }
 // an extra: worksheets, activities, other views, videos or links from other sites
 function pathMore(u, t) {
@@ -1202,16 +1180,6 @@ Object.assign(ACT, {
     sfx(b.dataset.s === "mastered" ? "win" : "tick");
     toast(`Marked: ${b.textContent.trim()}`);
     commit();
-  },
-  partdone(b, e, a, k) {
-    const u = unitBy(k);
-    if (!u) return;
-    logSession(u, "free");
-    sfx("win");
-    toast(`Part ${b.dataset.n} done`);
-    ui.ctab[k] = "";
-    commit();
-    renderSheet(true);
   },
   logk(b, e, a, k) {
     const u = unitBy(k);

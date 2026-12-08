@@ -6,7 +6,7 @@
   "n": 3,
   "title": "Mango Treat",
   "source": "NCERT Joyful Mathematics, Class 1, Chapter 3 (pages 18–32)",
-  "summary": "Your child counts 1 to 9 through a story in which one more bird or animal joins a mango feast each time. They match numbers to fingers and dots, compare groups as more, less or equal, write the numerals 1 to 9, put numbers in order, fill in missing numbers and make their own number cards. The big idea: a number tells how many, whatever the things are, and we decide what we count as one.",
+  "summary": "The book counts from 1 to 9 through a story where one more bird or animal joins a mango feast each time. Your child matches numbers to fingers and dots, compares groups as more, less or equal, writes the numerals 1 to 9, puts them in order and fills in missing ones.",
   "goals": [
     "By the end your child can count objects up to 9 and say the total.",
     "By the end your child can say what one more than any number up to 8 is.",
@@ -89,6 +89,44 @@
         "Textbook pages 18–19",
         "soft toys or family members",
         "a mango or a picture of one"
+      ],
+      "pages": "Pages 18–19",
+      "book": "The book tells the mango story, where one more bird joins the feast each time, and counts up to 9.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How many fingers?",
+          "mins": 4,
+          "why": "Your child says each number as one more finger is added, which builds counting up by one.",
+          "steps": [
+            "Show one finger and ask: \"How many?\"",
+            "Add one finger at a time up to five, then use both hands up to nine.",
+            "Your child copies and says the number each time. If they skip a number, go back and go slower."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child says the new total every time one more joins, which shows that each new number is one more than the last."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is one more than 4? One more than 7?\"",
+          "why": "Your child learns that the next number is always one more than the one before.",
+          "good": "\"Five\" and \"eight\".",
+          "next": "Go through 1 to 8. Then ask: \"What is one more than 9?\" It is 10, which comes next."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When you take a bite of a mango, does the number of mangoes change? When does one mango become two?\"",
+          "why": "Your child sees that before we count, we decide what counts as one: one whole mango, or one slice.",
+          "next": "Listen without giving the answer. Both views are fair.",
+          "open": true
+        }
       ]
     },
     {
@@ -125,6 +163,45 @@
       "need": [
         "Textbook pages 20–21",
         "paper and pencil to draw hands"
+      ],
+      "pages": "Pages 20–21",
+      "book": "The book matches groups of birds to fingers, and fingers to dots.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count, then show fingers",
+          "mins": 8,
+          "need": "Small things like beans or flowers",
+          "why": "Your child counts by touching each thing once, then shows that many fingers. This keeps them from counting a thing twice.",
+          "steps": [
+            "Lay out a group of 3 to 9 things.",
+            "Your child counts them aloud, touching each one once.",
+            "They show that many fingers.",
+            "If they judge by the size of the group and not by counting, ask them to count to be sure."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do you know it is that many?\"",
+          "when": "After every match",
+          "why": "Your child gets used to giving a reason for a count.",
+          "good": "\"I counted each one.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "e1",
+          "why": "Your child finds that four is still four when a different finger is folded, so a number tells how many and nothing else."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is it still four when we fold a different finger? Why?\"",
+          "why": "Your child sees that four depends only on how many, not on which fingers are used. That is why numbers are useful.",
+          "good": "\"Yes, it is still four fingers.\""
+        }
       ]
     },
     {
@@ -162,6 +239,59 @@
         "Textbook pages 23–24",
         "10 beans and 2 bowls",
         "crayons or pencils"
+      ],
+      "pages": "Pages 23–24",
+      "book": "The book compares groups using more than, less than and the same, and shows that matching one to one tells you without counting.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Who has more?",
+          "mins": 5,
+          "need": "Two bowls, 6 beans and 4 beans",
+          "why": "Your child compares two groups and explains how they know, by counting or by matching one bean to one bean.",
+          "steps": [
+            "Put 6 beans in one bowl and 4 in another.",
+            "Ask: \"Which has more? Which has less?\"",
+            "Ask how they know. Praise matching: it is a very clever way."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If every child has one crayon and one crayon is left over, are there more crayons or more children?\"",
+          "why": "Your child learns to compare by matching one to one and seeing what is left over.",
+          "good": "\"More crayons.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What would you do if there were more children than crayons?\"",
+          "why": "Your child thinks about sharing fairly when there is not enough, which links numbers to their own life.",
+          "open": true,
+          "next": "Accept any fair idea and ask why it is fair."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is 10 a big number or a small number?\"",
+          "why": "Your child learns that a number is big or small only next to another number or thing. Ten laddus is a lot, ten grains of rice is very little.",
+          "next": "Try ten laddus, ten grains of rice and ten people in a city.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Are there more people or more chairs at the table? How can you tell without counting?\"",
+          "when": "At a meal",
+          "why": "Your child uses one-to-one matching in real life.",
+          "good": "\"Each person takes one chair and we see who is left.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
       ]
     },
     {
@@ -198,6 +328,54 @@
         "Textbook pages 25–26, 28",
         "a tray and a handful of salt, rice or sand",
         "pencil, crayons"
+      ],
+      "pages": "Pages 25–28",
+      "book": "The book counts groups of 1 to 5 in a picture and teaches writing each numeral.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Write a number in the sand",
+          "mins": 8,
+          "need": "A tray with salt, rice or sand",
+          "why": "Your child learns the shape of each numeral by writing it with their finger.",
+          "steps": [
+            "Spread salt, rice or sand on a tray.",
+            "Say a number, from 1 to 5. Your child writes it with a finger.",
+            "Then write a number on their back with your finger and let them guess it. Swap.",
+            "If a number is hard, trace it in the air with their hand over yours."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count and colour",
+          "mins": 6,
+          "need": "Paper, crayons",
+          "why": "Your child counts out an exact number and then checks it by counting again.",
+          "steps": [
+            "Draw 9 flowers.",
+            "Ask them to colour exactly 4.",
+            "Count the coloured ones again to check."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think people made signs for numbers?\"",
+          "why": "Your child learns that written numbers let us keep a count without the things in front of us and tell someone far away.",
+          "good": "\"So we can remember how many.\"",
+          "next": "Ask: \"What would you use to remember seven if you had no paper?\" Stones, knots in a string or scratches all work.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If nobody had ever counted the stars, would there still be a number of stars?\"",
+          "why": "Some people say a number is there anyway. Others say a number needs someone to count. Your child thinks about both sides.",
+          "next": "Do not give an answer. Ask what they think and why.",
+          "open": true
+        }
       ]
     },
     {
@@ -236,6 +414,45 @@
         "Textbook pages 26–27",
         "a clear sky in the evening (optional)",
         "paper"
+      ],
+      "pages": "Pages 26–27",
+      "book": "The book finishes writing numbers up to 9 and tells of the seven stars of the Saptarshi.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count twice",
+          "mins": 6,
+          "need": "9 small things",
+          "why": "Your child sees that the count is the same whether the things are in a line or in a circle.",
+          "steps": [
+            "Lay out 6, 7, 8 or 9 things in a line and count them.",
+            "Put them in a circle and count again.",
+            "Ask: \"Is the number the same?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How many stars do you see in the shape?\"",
+          "when": "On a clear evening, look north for the Saptarshi, the seven stars also called the Big Dipper",
+          "why": "Your child counts real stars. In the Indian tradition they are named after seven sages. The star at the bend of the handle is really two close stars, Vasistha and Arundhati, and sharp eyes can see both. So even counting depends on how carefully we look.",
+          "good": "\"Seven.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a3",
+          "why": "Your child learns that honeybees can tell small groups apart without number words, which shows that telling how many does not need words."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you had no numbers and no paper, how would you remember how many days or how many goats? What would you cut or tie to keep a count? Could someone else read your record?\"",
+          "why": "About 20,000 years ago someone in the Ishango area of today's Democratic Republic of the Congo cut rows of notches in a bone. Scientists argue about what the notches meant, and your child thinks about how to keep a count.",
+          "next": "Do not give an answer. Nobody knows for sure whether the notches are a count.",
+          "open": true
+        }
       ]
     },
     {
@@ -275,6 +492,54 @@
         "9 small cards or paper slips",
         "a basket of mangoes, lemons or any fruit",
         "a cloth bag"
+      ],
+      "pages": "Pages 29–30",
+      "book": "The book joins numbers 1 to 9 in order and fills in missing numbers.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Shuffle and line up",
+          "mins": 8,
+          "need": "9 paper cards",
+          "why": "Your child puts numbers in order and says which is smallest and which is biggest.",
+          "steps": [
+            "Write the numbers 1 to 9 on cards and shuffle them.",
+            "Your child lines them up from smallest to biggest.",
+            "Ask: \"Which is smallest? Which is biggest? How do you know?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Missing numbers",
+          "mins": 6,
+          "why": "Your child hears the counting line and finds what fits in the gap.",
+          "steps": [
+            "Say the line with a gap: \"three, four, ___, six\".",
+            "Your child says what fits.",
+            "Ask them to point to the biggest number in a list and say how they know."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child counts out an exact number of fruits and adds one more, as a shopkeeper does many times a day."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there a number bigger than every other number? Is there one smaller than every other?\"",
+          "why": "Your child learns that you can always say one more, so numbers have no biggest.",
+          "next": "Ask them to name the biggest number they know, and then say one more.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -313,6 +578,59 @@
         "paper or card, scissors",
         "stickers, seeds or crayons",
         "pencil"
+      ],
+      "pages": "Pages 31–32",
+      "book": "The book counts and writes numbers, joins groups, and makes number cards.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tick as you count",
+          "mins": 6,
+          "need": "A group of things on paper",
+          "why": "Your child learns a trick to count each thing once and not twice.",
+          "steps": [
+            "Draw or find a group of things.",
+            "Put a small tick on each thing when you count it.",
+            "Write the total."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Two groups together",
+          "mins": 8,
+          "need": "Fruit or beans in two small piles",
+          "why": "Your child finds that two groups joined make a bigger group, which is the idea of adding.",
+          "steps": [
+            "Make groups of different sizes.",
+            "Ask which two groups together make 8.",
+            "Let them try pairs until the total is right."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child ties each numeral to a matching group, and can use the cards for games in the next chapter."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How many slippers in a pair? Is a pair one or two? How many bangles in a dozen?\"",
+          "why": "Your child learns that we decide what counts as one: one pair, one dozen, one bunch. The same things can be counted as one or as many.",
+          "good": "\"A pair is one pair and also two slippers.\"",
+          "next": "Count the chappals by the door one by one, then in pairs. Both answers are right.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a heap of rice one thing or many things? Who decides?\"",
+          "why": "Your child sees that the answer depends on what you were asked to count.",
+          "open": true,
+          "next": "Do not give an answer. Both views are fair."
+        }
       ]
     },
     {
@@ -350,6 +668,42 @@
         "Textbook pages 18–32",
         "number cards from Day 7",
         "soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with a review of counting numbers 1 to 9.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count up and down",
+          "mins": 6,
+          "need": "Number cards if you have them",
+          "why": "Your child says the numbers forward and backward and knows each numeral by sight.",
+          "steps": [
+            "Ask: \"Count up to 9. Now count back from 9 to 1.\"",
+            "Show number cards in any order and let them say each one."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What happened in the mango story? How many were eating at the end? What is one more than 5?\"",
+          "why": "Telling the story back shows your child understands how the count grows by one each time.",
+          "good": "\"One more joined each time, until nine.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Was the mango still one mango when the birds were eating it? What counts as one?\"",
+          "why": "Your child learns that we decide what to call one, and then we can count it.",
+          "next": "There is no single answer. Say: \"You can decide what you count as one, and then you can count it.\"",
+          "open": true
+        }
       ]
     }
   ],

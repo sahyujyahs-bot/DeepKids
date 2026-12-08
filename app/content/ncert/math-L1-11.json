@@ -6,7 +6,7 @@
   "n": 11,
   "title": "How Many Times?",
   "source": "NCERT Joyful Mathematics, Class 1, Chapter 11 (pages 111-114)",
-  "summary": "On a visit to an amusement park your child meets equal groups: 2 children on each horse, 3 in each train bogie, 4 in each compartment of a big wheel, 3 jalebis on each plate. They add the same number again and again, say it as 'times', and find the total. They use this on a bus, in a shop, with wheels at home and with the legs of animals.",
+  "summary": "The book takes your child to an amusement park, where they meet equal groups: 2 children on each horse, 3 in each train bogie, 4 in each compartment of a big wheel. They add the same number again and again, say it as times, and find the total. They use it for a bus, a shop, wheels and animal legs.",
   "goals": [
     "By the end your child can say what equal groups are and find them in a picture.",
     "By the end your child can add equal groups by repeated addition to find a total up to about 20.",
@@ -87,7 +87,55 @@
         "4 plates and 20 beans",
         "pencil and paper"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 111",
+      "book": "The book shows children on a horse swing and a toy train, and asks for repeated addition.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count the shoes",
+          "mins": 5,
+          "need": "4 pairs of chappals, shoes or socks.",
+          "why": "Your child sees that counting equal groups, such as pairs, is quicker than counting one by one.",
+          "steps": [
+            "Ask: \"How many shoes in all?\" Let them count one by one: 8.",
+            "Ask: \"Is there a faster way?\" Point at each pair and say: \"two, four, six, eight.\"",
+            "Ask: \"How many in each pair? How many pairs?\"",
+            "Say: \"Equal groups: every group has the same number.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many groups? How many in each group? How many in all?\"",
+          "when": "Looking at the horses and the toy train on page 111.",
+          "why": "Your child learns to find equal groups in a picture and add them again and again.",
+          "good": "Horses: 4 groups of 2 make 8. Train: 3 groups of 3 make 9."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Act it out with plates",
+          "mins": 8,
+          "need": "4 plates and beans.",
+          "why": "Your child makes equal groups with real things and counts the total.",
+          "steps": [
+            "Put 2 beans on each of 4 plates and say \"four groups of two\".",
+            "Push the groups together and count the total.",
+            "Do it again with 3 plates and 3 beans each.",
+            "Ask: \"Which total is bigger, 4 groups of 2 or 3 groups of 3?\" (9 is more than 8.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A pair of chappals: how many things is that, one or two?\"",
+          "why": "Your child learns that what counts as one thing is something we choose. If we count pairs, a pair is one. If we count chappals, a pair is two. Both are right.",
+          "open": true,
+          "next": "Do not give an answer. Then ask: \"A dozen bananas is one dozen or twelve bananas? Which did you choose?\""
+        }
+      ]
     },
     {
       "n": 2,
@@ -125,7 +173,41 @@
         "paper, pencil",
         "20 beans or dry pasta"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 112",
+      "book": "The book shows a big wheel and plates of jalebis, and asks for the total.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The big wheel has 5 compartments with 4 children in each. How many children in all?\"",
+          "why": "Your child adds the same number five times and says it as 5 times 4.",
+          "good": "\"4, 8, 12, 16, 20.\"",
+          "next": "Say: \"5 groups of 4 is 5 times 4, which is 20.\" Then do 6 plates of 3 jalebis, which is 6 times 3, or 18."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child counts by threes with beans on plates, and sees what happens when a plate is added or taken away."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does '4 times 2' mean? What does '3 times 5' mean?\"",
+          "why": "Your child learns that the first number tells how many groups and the second tells how many in each group.",
+          "good": "\"4 groups of 2: 2 + 2 + 2 + 2 = 8. 3 groups of 5: 15.\"",
+          "next": "If they say it the other way, show with plates."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If each of 6 children eats one plate of 3 jalebis, how many are eaten? What if the jalebis are shared a different way?\"",
+          "why": "Your child sees that the total stays the same however we share it, and that counting by threes finds it fast.",
+          "good": "\"18.\"",
+          "next": "Say: \"We counted it by threes. That is what times means.\""
+        }
+      ]
     },
     {
       "n": 3,
@@ -163,7 +245,46 @@
         "9 chairs or 9 paper squares",
         "dolls or small toys"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 113",
+      "book": "The book shows a bus with rows of two people, and crates of water bottles.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many people are on the bus if there are 9 rows of 2? How many bottles in 4 crates of 5?\"",
+          "when": "Looking at page 113.",
+          "why": "Your child counts by twos and fives to find a total.",
+          "good": "18 people and 20 bottles.",
+          "next": "Count by twos up to 18, and by fives: 5, 10, 15, 20."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child builds a bus from chairs in rows of two, and finds how many seats there are when a row is added."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fives on the hand",
+          "mins": 6,
+          "why": "Your child counts equal groups of fingers and finds the total for the whole family.",
+          "steps": [
+            "Show one hand: 5. Two hands: 10.",
+            "Go round the family and count: 5, 10, 15, 20.",
+            "Ask: \"How many fingers does the whole family have?\"",
+            "Write the sum and the total."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who in your life counts groups: the vegetable seller with bundles, the bangle seller with a dozen, the egg seller with trays?\"",
+          "why": "Your child sees that people who sell things count equal groups every day, so counting in groups is useful work.",
+          "next": "Ask your child to share one example and say how they count."
+        }
+      ]
     },
     {
       "n": 4,
@@ -197,7 +318,38 @@
         "worksheet ws1",
         "paper"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 114",
+      "book": "The book shows Cheenu with packs of erasers, pencils and apples, and asks for the total.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can you check the answer?\"",
+          "when": "For each pack on page 114: 4 times 2 erasers, 5 times 3 pencils, 3 times 3 apples.",
+          "why": "Your child checks a total in a second way, by counting by twos or threes or with beans.",
+          "good": "\"Count by twos. Count with beans.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees that 3 rows of 4 and 4 rows of 3 are the same beans, so the total does not change."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is 3 times 4 the same as 4 times 3? Why?\"",
+          "why": "The same beans are arranged in a different way when we turn the paper, so the total cannot change. This is true for all whole numbers, and people found it by looking and then checked it by reasoning.",
+          "open": true,
+          "next": "Do not give an answer first. Try 2 rows of 5 and 5 rows of 2."
+        }
+      ]
     },
     {
       "n": 5,
@@ -238,7 +390,41 @@
         "beans for counting",
         "worksheet ws2"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 114",
+      "book": "The book has a project to count cycle wheels.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child finds equal groups of wheels in the real world and adds them."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If 3 spiders walk on the wall, how many legs altogether? And 2 hens and 2 cows?\"",
+          "why": "Your child adds equal groups of legs: spiders have 8 legs, hens 2 and cows 4.",
+          "good": "8 + 8 + 8 = 24. And 2 + 2 + 4 + 4 = 12.",
+          "next": "Use beads in three piles of eight."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think a mathematician wrote his problems about bees, lotuses and shops, and not only numbers? Can you make up a problem like this about our home?\"",
+          "why": "Bhaskaracharya, who led the observatory at Ujjain, wrote a book called Lilavati in 1150 with problems about bees, lotuses, money and measuring. Your child sees that Indian mathematicians wrote problems about everyday things, and makes one of their own.",
+          "open": true,
+          "next": "Do not give an answer. Help them write their own."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Ants, bees and beetles all have 6 legs. Does an ant know they have 6?\"",
+          "why": "Each kind of being grows a number of legs that stays the same. Counting legs is counting equal groups. The animals do not do the sums, but their bodies are built in groups.",
+          "open": true,
+          "next": "Do not give an answer. Let them say what knowing would need."
+        }
+      ]
     },
     {
       "n": 6,
@@ -277,6 +463,40 @@
           "task": "Plan a kitchen job with equal groups (idlis on plates, laddoos, rotis)",
           "when": "morning"
         }
+      ],
+      "pages": "Whole chapter",
+      "book": "The book has no single review. This part carries on with equal groups at home.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child finds equal groups in cooking and says them as repeated addition and as times."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do you notice about the numbers 2, 4, 6, 8, the wheels of 1, 2, 3 and 4 cycles?\"",
+          "why": "Your child sees a pattern in the totals: each goes up by two.",
+          "good": "\"Each goes up by two.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why would a cook want to know the total before she starts?\"",
+          "why": "Your child sees that counting groups first tells you if there is enough for everyone.",
+          "good": "\"So there is enough for everyone.\""
+        }
       ]
     },
     {
@@ -308,7 +528,45 @@
         "beans and plates",
         "pencil"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book has no single review. This is the part to check what your child has learned.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Equal groups round the house",
+          "mins": 8,
+          "why": "Your child finds equal groups in everyday things and says each as a times sentence.",
+          "steps": [
+            "Walk round the house and ask your child to find five things that come in equal groups: wheels on a cycle, legs on a chair, fingers on hands, eggs in a tray, windows in a row.",
+            "For each, ask: \"How many groups? How many in each? How many in all?\"",
+            "Write one times sentence for each."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 12,
+          "need": "Beans and plates.",
+          "why": "Your child shows what they understand by teaching: what equal groups are, how to write 4 times 3 as an addition and find the total, and one example from real life.",
+          "steps": [
+            "Ask your child to teach you using beans and plates.",
+            "Ask: \"Is it fair to say 3 groups of 4 is the same as 4 groups of 3?\"",
+            "Ask: \"What would happen if the groups were not equal?\" (We could not use times. We would just add.)",
+            "End by letting them make up a problem about their family."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What is something at home that we count as one, but which is really many?\"",
+          "why": "Your child learns again that what counts as one is a choice, such as a pair, a dozen or a bunch of bananas.",
+          "open": true,
+          "next": "Do not give an answer. Let them choose any example."
+        }
+      ]
     }
   ],
   "worksheets": [

@@ -6,7 +6,7 @@
   "n": 2,
   "title": "What is Long?",
   "source": "NCERT Joyful Mathematics, Class 1, Chapter 2 (pages 10–17)",
-  "summary": "Your child sorts the world into long things and round things, finds things with the same shape, and discovers which shapes roll and which slide. They build with boxes, tins and glasses, hear why the dholak rolled in a story, and test which shapes make the tallest tower. The big idea is that shape decides what a thing can do, and that people choose words for shapes by comparing.",
+  "summary": "The book sorts things into long and round, matches things with the same shape, and finds which shapes roll and which slide. It uses a hunt around the home, drawing, building with boxes and tins, a story of a dholak rolling downhill, and tower tests.",
   "goals": [
     "By the end your child can sort things into long and round, and say that some things fit both.",
     "By the end your child can match things that have the same shape, such as a ball and a coconut.",
@@ -84,6 +84,62 @@
         "Textbook page 10",
         "a pencil, spoon, plate, bangle, coin, steel glass",
         "family or soft toys to sit in a circle"
+      ],
+      "pages": "Pages 10–11",
+      "book": "The book sits children in a circle to name long and round things, and says people may disagree about a word like long.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Long or round hunt",
+          "mins": 8,
+          "need": "Things around the home",
+          "why": "Your child learns to sort real things into long and round, and to give a reason for each choice.",
+          "steps": [
+            "Say: \"Find me something long!\" Give one minute to bring one thing, like a spoon, a pencil or a dupatta.",
+            "Say: \"Find me something round!\" A plate, a bangle or a coin will do.",
+            "Each time ask: \"Why is it long?\" or \"Why is it round?\"",
+            "If they bring something that is both, like a steel glass, keep it for later."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Circle game",
+          "mins": 8,
+          "why": "Your child practises naming long and round things and listens to what others say.",
+          "steps": [
+            "Sit in a circle with family or soft toys.",
+            "Go round. Each person names one long thing and one round thing.",
+            "Nobody can repeat a thing already said. Count how many you collected."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a steel tumbler long or round?\"",
+          "why": "Your child sees that one thing can be called long by one person and round by another, and both can be right if they give a reason.",
+          "good": "\"Long, because it is tall\", or \"round, because the top is a circle\".",
+          "next": "Accept both answers if there is a reason. Do not pick a winner.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What part of your body is long? What part is round?\"",
+          "why": "Your child links the words long and round to their own body.",
+          "good": "Arms, legs and fingers are long. Head and belly are round.",
+          "next": "Ask: \"Is the Sun round? Is the Moon round?\" The Sun, Moon and Earth are all roughly round."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A worm crawls on the ground and a butterfly flies. What would a worm call long? What would an elephant call long?\"",
+          "why": "Your child learns that long depends on who is looking, because people choose words by comparing one thing with another.",
+          "good": "\"Long is different for a worm and an elephant.\"",
+          "next": "Say plainly: a thing is long compared to something else.",
+          "open": true
+        }
       ]
     },
     {
@@ -121,6 +177,58 @@
         "Textbook pages 11–12",
         "crayons or pencil",
         "a ball, a pencil, a roti or plate"
+      ],
+      "pages": "Pages 11–12",
+      "book": "The book asks children to draw round and long things and to match things that have the same shape.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Round or long? Show me",
+          "mins": 4,
+          "why": "Your child shows round and long with their body, and has to think about things that are both or neither.",
+          "steps": [
+            "Hold up objects one at a time.",
+            "Your child shows round with a circle of both hands, or long with arms stretched apart.",
+            "Include a few things that are both or neither."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw round and long things",
+          "mins": 10,
+          "need": "Paper, pencil",
+          "why": "Your child looks at real things and decides which group they belong to.",
+          "steps": [
+            "Fold a paper in two. Write round on one side and long on the other.",
+            "Look around the room and draw real things, not only balls. A clock, a roti, a pencil, a broom.",
+            "Ask: \"Which one was hardest to decide?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which one was hardest to decide? Is it all right to be unsure?\"",
+          "why": "Your child learns that being unsure is a normal part of maths, because people choose where to draw the lines.",
+          "good": "\"The glass\" or \"the bottle\".",
+          "next": "Say: \"That is a good thing to be unsure about. Mathematicians also argue about where to draw lines.\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why are these two things alike? Which one is shaped like a ball?\"",
+          "when": "With two pictures or two things in your hands",
+          "why": "Your child practises saying why two things have the same shape.",
+          "good": "\"Both are round\" or \"both have flat tops\".",
+          "next": "Let them touch and trace around each thing with a finger."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
       ]
     },
     {
@@ -165,6 +273,56 @@
           "task": "Collect empty boxes, tins and bottles for building (clean and dry)",
           "when": "night before"
         }
+      ],
+      "pages": "Page 13",
+      "book": "The book introduces shapes that look like a cap, a glass and a matchbox, and asks children to build something.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Feel and guess",
+          "mins": 5,
+          "need": "Cloth bag, ball, matchbox, glass, paper cone",
+          "why": "Your child describes a shape by touch and learns to say what makes it different.",
+          "steps": [
+            "Put the ball, matchbox, glass and cone in the bag.",
+            "Your child reaches in, feels one without looking and describes it. \"It is flat on top and bottom. It rolls on its side.\"",
+            "They guess, then pull it out. Ask: \"How did you know?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which things look alike? Which one is like a cap, which like a glass, which like a matchbox?\"",
+          "why": "Your child sorts things by their shape, which is the start of knowing solid shapes.",
+          "next": "You may tell them the names cone, cylinder and cuboid once. They do not need to remember them yet."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child chooses which shape to use for each part of a model and says why, which builds reasoning about shapes."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Which shape stacks best?",
+          "mins": 5,
+          "need": "A ball, a tin, a box and a book",
+          "why": "Your child tries it by hand and sees which shape stays on top of another.",
+          "steps": [
+            "Ask: \"Which stays on top best: ball, tin or box?\"",
+            "Let them try each one on top of a book.",
+            "Say: \"We will test this properly in the tower test.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we say a box for the body of the bus and a tin for the wheel?\"",
+          "why": "Your child links a shape to what it can do: flat sides let things sit on it, and a round tin turns.",
+          "good": "\"A box has flat sides\" and \"a tin is round, so it rolls\"."
+        }
       ]
     },
     {
@@ -197,6 +355,48 @@
         "a stack of books and a flat tray or thick book",
         "6 things to test: ball, tin, steel glass, matchbox, eraser, bangle",
         "paper to record"
+      ],
+      "pages": "Pages 14–15",
+      "book": "The book tells the story of a wise grandmother who gets home inside a rolling dholak.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do you think will happen when she pushes the dholak?\"",
+          "when": "Stop the story at the point where the grandmother puts the lamb into the dholak.",
+          "why": "Your child predicts using what they know about round things.",
+          "good": "\"It will roll.\"",
+          "next": "Read on and ask: \"Why did the dholak roll?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Would the lamb have got home if she were inside a box?\"",
+          "why": "Your child uses what they know about shapes to say why a round thing rolls and a box does not.",
+          "good": "\"No, a box does not roll easily.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child guesses, tests and records which things roll, which is the same idea as the dholak on a slope."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If the jungle path were flat, would the dholak roll fast? Why did it speed up on the slope?\"",
+          "why": "Your child begins to see that gravity pulls things downhill, so a rolling thing speeds up on a slope and slows down on a flat floor.",
+          "good": "\"On a slope it keeps going down, so it goes faster.\"",
+          "next": "Let them push a ball and a box on the floor and tell you which goes farther."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is it so much easier to roll a heavy thing than to drag it?\"",
+          "why": "Your child thinks about why people use wheels and rolling for heavy things, and that this is one of the oldest ideas people had.",
+          "open": true,
+          "next": "Do not give the answer. Let them try pushing a book and then rolling it on pencils."
+        }
       ]
     },
     {
@@ -242,6 +442,62 @@
           "task": "Ask a family member to make chapati or poori that you can watch",
           "when": "morning"
         }
+      ],
+      "pages": "Pages 16–17",
+      "book": "The book uses the carrom striker story and a table to sort things that roll, slide or do both.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Roll, slide or both?",
+          "mins": 8,
+          "need": "A coin, a steel glass, a matchbox, a pencil, a ball",
+          "why": "Your child learns that some things roll one way up and slide another way up.",
+          "steps": [
+            "Say each object aloud.",
+            "Push it flat on the floor, then push it on its edge.",
+            "Tick whether it rolls, slides or does both.",
+            "Notice: a steel glass slides on its base and rolls on its side. A matchbox slides and does not roll."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why can a coin both slide and roll?\"",
+          "why": "Your child sees that one thing can do both, because the part that touches the floor changes. A coin slides on its flat side and rolls on its edge.",
+          "good": "\"It slides on its flat side and rolls on its edge.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Carrom striker",
+          "mins": 5,
+          "need": "A carrom board, if you have one",
+          "why": "Your child watches a real striker slide and sometimes roll.",
+          "steps": [
+            "Play a few strikes.",
+            "Watch: does the striker slide or roll?"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child sees at home that a long, round rolling pin rolls and flattens dough into a round disc."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a thing a roller or a slider? Or is it about which part touches the ground?\"",
+          "why": "Many people sort things into two heaps, rollers and sliders. Your child learns the sorting is really about the part that meets the ground, because a tin rolls lying down and stays standing up.",
+          "next": "Show them a tin standing and lying. Do not give them the answer first.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -275,6 +531,51 @@
         "12 objects: 4 small boxes, 4 tins or cups, 4 balls",
         "clay or atta dough",
         "paper and pencil"
+      ],
+      "pages": "Page 17",
+      "book": "The book gives projects on building towers and on making clay shapes.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child predicts and tests which shapes stack, and learns that flat faces help a tower stay up."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why can a box tower stand but a ball tower cannot?\"",
+          "why": "Your child explains that flat faces touch over a large area and balls touch at one small place.",
+          "good": "\"Boxes have flat sides.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a3",
+          "why": "Your child meets a beetle in India that makes a ball because a ball rolls, and learns that animals use shape too."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A dung beetle makes a ball without knowing the word ball. What does the beetle know?\"",
+          "why": "Your child thinks about knowing something without having a word for it.",
+          "next": "Do not give an answer. Scientists can film the beetle and measure the ball but cannot ask the beetle what they aim for.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Clay ball to snake",
+          "mins": 8,
+          "need": "Clay or atta dough",
+          "why": "Your child sees that changing the shape does not change how much dough there is.",
+          "steps": [
+            "Make a round ball.",
+            "Make a long snake.",
+            "Roll the ball into a long snake.",
+            "Ask: \"Is it the same dough? Is it more now, or the same?\" The amount is the same. Say it clearly."
+          ]
+        }
       ]
     },
     {
@@ -312,6 +613,55 @@
         "Textbook pages 10–17",
         "a soft toy",
         "ball, box, glass, pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with a review of long, round, rolling and sliding.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Quick fire: long, round or both?",
+          "mins": 5,
+          "why": "Your child uses the words long, round, roll and slide without the book.",
+          "steps": [
+            "Point at things in the room and ask: \"Long, round, or both?\"",
+            "Ask: \"Does it roll or slide?\"",
+            "Let them test the ones they are not sure of."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach a soft toy",
+          "mins": 8,
+          "need": "A soft toy",
+          "why": "Teaching someone else shows what your child really understands about rolling and sliding.",
+          "steps": [
+            "Say: \"Teach the toy what rolls, what slides and why.\"",
+            "Ask them to show a thing that rolls, a thing that slides and a thing that does both."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Could a square wheel work? What would happen to a cart?\"",
+          "why": "Your child thinks about why people chose the round wheel, which keeps a cart level and is one of the oldest ideas for moving heavy things.",
+          "good": "\"It would bump.\"",
+          "next": "Let them think first, then say people chose the round wheel because it works."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a ball a circle? Can you ever hold a circle in your hand?\"",
+          "why": "A circle is flat and can be drawn, but a ball is solid and can be held. Your child learns that the two have different names.",
+          "next": "Look at a coin from the side. Do not give the answer first.",
+          "open": true
+        }
       ]
     }
   ],

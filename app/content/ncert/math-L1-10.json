@@ -6,7 +6,7 @@
   "n": 10,
   "title": "How do I Spend my Day?",
   "source": "NCERT Joyful Mathematics, Class 1, Chapter 10 (pages 105-110)",
-  "summary": "Pihu tells her day from sunrise to night, and your child tells theirs in the same order. They learn the parts of the day, compare which things take longer, watch a shadow change length through the day, and name the seasons of the year. Along the way they learn that the words for time are choices people made, and that plants and animals keep their own time.",
+  "summary": "Pihu tells her day from sunrise to night, and your child tells theirs in the same order. The book teaches the parts of the day, which things take longer, how a shadow changes through the day, and the four seasons. The activities use a shadow stick, a day wheel and timing real tasks.",
   "goals": [
     "By the end your child can name the parts of the day in order and say what the sun or moon is doing in each.",
     "By the end your child can tell their own daily routine in order, using first, then, before and after.",
@@ -94,7 +94,56 @@
         "notebook, pencil",
         "three small cards (wake up, eat, sleep)"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 105–107",
+      "book": "The book follows Pihu's day with the sun and moon, then asks your child about their own routine.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Yesterday, in order",
+          "mins": 5,
+          "why": "Your child practises telling events in order with the words first, then, before and after.",
+          "steps": [
+            "Ask: \"What was the very first thing you did yesterday? And then? And then?\"",
+            "Count each thing on your fingers and stop at five.",
+            "Ask: \"What came before lunch? What came after dinner?\"",
+            "If they jump around, lay out three cards (wake up, eat, sleep) and have them put the cards in order."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is your daily routine? When do you brush your teeth? When do you take a bath?\"",
+          "why": "Your child describes their own day in order, with the time of day.",
+          "good": "\"In the morning\" or \"before bed\".",
+          "next": "Write their day as a list: 1, 2, 3, 4, 5. Say: \"Pihu's day and yours are not the same. Both are fine.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where is the sun now? What is Pihu doing?\"",
+          "when": "After each picture of Pihu's day.",
+          "why": "Your child links the sun or moon in the sky to the part of the day and what a person does then.",
+          "next": "Let your child point to the sun or the moon in each picture."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who decided to call this part of the day morning?\"",
+          "why": "Your child learns that people chose the names of the parts of the day so we can all say the same thing.",
+          "open": true,
+          "next": "Let them guess, then say that people decided together."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When does a day really begin: when you wake up, or when the sun comes up?\"",
+          "why": "In many Indian traditions the day began at sunrise. In the clock calendar a new day starts at midnight, when we are asleep. Your child sees that both are choices, and neither is wrong.",
+          "open": true,
+          "next": "Do not give an answer. Take any answer with a reason."
+        }
+      ]
     },
     {
       "n": 2,
@@ -140,6 +189,55 @@
           "task": "Find a sunny, open spot where the sun reaches all day",
           "when": "morning"
         }
+      ],
+      "pages": "Pages 105–106",
+      "book": "The book shows the sun rising, high, setting, and the moon and stars.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sun or moon?",
+          "mins": 4,
+          "why": "Your child links what they do to the part of the day.",
+          "steps": [
+            "Say a time of day and let your child hold up a sun or a moon with their hands: waking up, dinner, going to school, a story in bed, lunch.",
+            "Ask: \"Which activities are in the middle?\" (Evening, playing as the sun goes down.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees that a shadow changes length as the sun moves, by marking and measuring it at three times of the day."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Check the shadow again",
+          "mins": 6,
+          "need": "The shadow stick and strips from before.",
+          "why": "Your child compares the strips and sees when the shadow is shortest.",
+          "steps": [
+            "At midday, when the sun is high, measure the shadow again and cut a second strip.",
+            "Place the strips side by side and ask: \"Which is longer?\"",
+            "Do it once more in the late afternoon and label the third strip.",
+            "If it is cloudy, try tomorrow."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child shows the four parts of the day and what they do in each."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where does evening stop and night begin? Can you point to the exact moment?\"",
+          "why": "Your child learns that the sky gets dark slowly, so the names of the parts of the day are a choice and there is no exact line.",
+          "open": true,
+          "next": "Do not give an answer. Watch the sky get dark one evening and ask again."
+        }
       ]
     },
     {
@@ -178,7 +276,54 @@
         "crayons and paper",
         "worksheet ws1"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 107–108",
+      "book": "The book asks your child to tick what happens in the morning, the day and the night, and to guess the time of day from pictures.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is this a morning thing?\"",
+          "when": "For each picture on page 107.",
+          "why": "Your child gives a reason for the part of the day.",
+          "next": "If they tick brushing teeth for night too, say: \"Many of us brush teeth twice. Both are right.\" Talk about what is different in your family from the book."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where is the sun or the moon? What are the people doing? Is it light or dark? What do you do at this time?\"",
+          "when": "Looking at each picture on page 108.",
+          "why": "Your child guesses the time of day from clues in a picture, and links it to their own day.",
+          "next": "Let them tell you and act it out."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "My day in pictures",
+          "mins": 5,
+          "need": "Paper and a pencil.",
+          "why": "Your child draws their day in four steps and says what comes first, then, next and last.",
+          "steps": [
+            "Draw four boxes in a row and number them 1, 2, 3, 4.",
+            "Draw one thing from their day in each part of the day.",
+            "Say it aloud: \"First, then, next, last.\"",
+            "Put the strip on the wall."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Breakfast is after brushing and before lunch. Can one thing be before and after at once?\"",
+          "why": "Your child sees that before and after depend on what we compare with, as big and small do.",
+          "open": true,
+          "next": "Do not give an answer. Try it with the day cards."
+        }
+      ]
     },
     {
       "n": 4,
@@ -216,7 +361,50 @@
         "a phone timer or steady counting",
         "paper"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 108",
+      "book": "The book asks your child to colour the activity that takes longer.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which takes longer? How do you know?\"",
+          "when": "For each pair on page 108.",
+          "why": "Your child compares how long two things take.",
+          "next": "If unsure, act it out: eating a whole meal and drinking a sip of water. Say: \"Longer means more time, and shorter means less time.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child measures time by counting steadily, and sees that the same task can take a different time each go."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What takes the longest in your day: school, sleep or play? What takes the shortest?\"",
+          "why": "Your child compares times in their own day.",
+          "good": "\"Sleep is longest.\"",
+          "next": "Draw a long line for sleep and a short line for brushing teeth, and compare the lines."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why might a flower open at night?\"",
+          "when": "Tell them that the four o'clock plant, gul-e-abbas, opens late in the afternoon, and that parijat, the night jasmine, opens at night.",
+          "why": "Your child learns that plants keep their own time. Scientists think that some night flowers open for moths, who fly at night and carry the pollen.",
+          "open": true,
+          "next": "Say \"scientists think\". Tell them that in 1729 the French astronomer Jean-Jacques d'Ortous de Mairan saw a mimosa plant in a dark cupboard still open and close its leaves with the day."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A rooster crows before sunrise. Does he know it is morning? Does he know it is Sunday?\"",
+          "why": "Your child separates what the sun makes, morning and night, from what people made, the names of the days.",
+          "open": true,
+          "next": "Do not give an answer. One of these comes from the Sun and one from people."
+        }
+      ]
     },
     {
       "n": 5,
@@ -253,7 +441,57 @@
         "a ball and a lamp or torch",
         "notebook"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 109",
+      "book": "The book shows the four seasons and asks your child to match objects to them.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What can you see? What is the weather? What are people wearing?\"",
+          "when": "For each of the four pictures: summer, spring, monsoon and winter.",
+          "why": "Your child describes each season in their own words.",
+          "good": "Sun, hat and ice cream; flowers and new leaves; rain and umbrellas; sweaters and fog."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does this object go with this season?\"",
+          "when": "For each match on page 109.",
+          "why": "Your child gives a reason for each match.",
+          "good": "\"You need an umbrella when it rains.\"",
+          "next": "If they match a shawl to the monsoon in a cold hill town, ask them to explain and praise the reasoning."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Festivals in seasons",
+          "mins": 7,
+          "need": "A notebook.",
+          "why": "Your child links festivals to the time of year.",
+          "steps": [
+            "Ask: \"What festival do you remember from each season?\"",
+            "Write the name of each festival under its season.",
+            "If you are not sure, say: \"I am not sure. Let us ask someone.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where do seasons come from?\"",
+          "when": "Move a ball, the earth, round a lamp or torch, the sun, with the ball a little tilted.",
+          "why": "The earth goes round the sun once a year and is tilted, so the sun's light falls more straight on one part, then on another. Your child sees that a year is a cycle that goes round and round.",
+          "next": "Do not worry about the details. Point out the repeat: summer, monsoon, winter, spring, and summer again."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The book counts four seasons. Some places in India count six. Who decides how many seasons there are?\"",
+          "why": "Your child learns that India has many local seasons, and the book picks four to start with.",
+          "open": true,
+          "next": "Do not give an answer. Let them say what the weather is like where they live."
+        }
+      ]
     },
     {
       "n": 6,
@@ -292,7 +530,44 @@
         "old magazines, scissors, glue",
         "the shadow strips from Day 2"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 110",
+      "book": "The book asks about food and clothes in each season and has a project on seasons.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do you like to eat in summer? What do you like to wear in winter? What do you like to do in the rain?\"",
+          "why": "Your child links each season to their own life.",
+          "good": "Mango, watermelon or curd rice; a sweater or a shawl."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child links food and a festival to each season and sees which foods come all year round."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Write the names of the seasons",
+          "mins": 6,
+          "why": "Your child writes the names of the seasons and matches them with pictures.",
+          "steps": [
+            "Your child writes the names of the seasons and matches them with the pictures.",
+            "If writing is slow, they say each name aloud and you write while they copy."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Our shadow stick and the giant sundial at Jaipur work the same way. Why might someone build a huge one instead of a small one?\"",
+          "when": "Look at your shadow strips.",
+          "why": "In the 1700s Maharaja Sawai Jai Singh II built five stone observatories called Jantar Mantar. The Samrat Yantra at Jaipur is about 27 metres tall, and its shadow moves across a marked curve to show the time. Your child sees that a bigger one can show time more exactly.",
+          "open": true,
+          "next": "Do not give an answer. Tell them that scholars at his court, such as Pandit Jagannatha Samrat, also translated Euclid's book on geometry into Sanskrit."
+        }
+      ]
     },
     {
       "n": 7,
@@ -331,7 +606,50 @@
         "the day wheel, shadow strips, season collage",
         "worksheets ws2 and ws3"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book has no single review. This is the part to check what your child has learned.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 8,
+          "need": "The day wheel and the shadow strips.",
+          "why": "Your child shows what they understand by teaching the parts of the day and the seasons.",
+          "steps": [
+            "Ask your child to teach the four parts of the day in order, what the sun and moon are doing, and how the four seasons are different.",
+            "Ask: \"Is dinner morning or night?\"",
+            "Ask: \"Why is the shadow longest in the morning?\" (The sun is low.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If everyone forgot the names of the days, would the days still come?\"",
+          "why": "Your child separates what happens by itself every morning from the names people gave to the days.",
+          "open": true,
+          "next": "Do not give an answer. Ask what would still happen every morning and what would be lost."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"It is morning for you and night for a child in Mexico. Whose time is the real one?\"",
+          "why": "Your child sees that each of you is looking out of your own window, and that both can be right.",
+          "open": true,
+          "next": "Do not give an answer. Let them think about each window."
+        }
+      ]
     }
   ],
   "worksheets": [

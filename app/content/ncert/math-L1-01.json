@@ -6,7 +6,7 @@
   "n": 1,
   "title": "Finding the Furry Cat!",
   "source": "NCERT Joyful Mathematics, Class 1, Chapter 1 (pages 1–9)",
-  "summary": "Your child learns the words that tell where things are: above, below, on, under, inside, outside, near, far, before and after. They sing, hide and find things, throw a ball in and out of a basket, look at the tiranga, form a living train, and sort the same pile of things in different ways. These ideas come before numbers because counting begins with knowing which things we are talking about.",
+  "summary": "Your child learns the words for where things are (above, below, on, under, inside, outside, near, far) and for order (before, after, first, last). They also learn to sort the same things into groups in different ways. They do this through a rhyme, a ball game, the national flag, a train of children and sorting buttons.",
   "goals": [
     "By the end your child can say where something is using on, under, above, below, inside and outside.",
     "By the end your child can say which of two places is near and which is far.",
@@ -96,6 +96,54 @@
         "Textbook pages 1–2",
         "a slipper or soft toy",
         "a toy or pillow to be the cat"
+      ],
+      "pages": "Pages 1–2",
+      "book": "A rhyme about a cat that is under the bed, on the shed and inside the backpack.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Hide the slipper",
+          "why": "Your child already uses words like \"under\" and \"near\" at home. This game helps them use those words properly.",
+          "steps": [
+            "Your child closes their eyes. Hide a slipper in the room.",
+            "Give clues about where it is: \"It is under something. It is near the door.\"",
+            "Your child searches. Then swap: they hide it and give you the clues.",
+            "If they say only \"there\", ask \"There where? Under what?\" and give them the word."
+          ],
+          "need": "a slipper or soft toy",
+          "mins": 6
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Act it out with a toy",
+          "why": "When your child moves the toy, each word gets a meaning. They also enjoy catching your mistake.",
+          "steps": [
+            "Use a toy as \"the cat\".",
+            "Say: \"Put the cat on the chair. Now under the chair. Inside the basket. Outside the basket.\" Your child places it.",
+            "Swap roles.",
+            "Make one mistake on purpose (\"the cat is above the floor\" when it is on the floor). Let your child fix it."
+          ],
+          "mins": 8
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where do crows sit? Where does the cow stand? Where do ants walk?\"",
+          "why": "These words are not only for school. They describe what your child sees every day on the street.",
+          "when": "On a walk",
+          "good": "\"On the wire\", \"under the tree\", \"near the shop\".",
+          "next": "Say that every animal knows where things are. A crow knows where its nest is."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can you say where the lemon is without naming any other thing?\"",
+          "why": "Every place word joins one thing to another thing, or to you. The lemon has no \"where\" of its own. It is \"under the stool\". Your child finds out that a place always depends on something else.",
+          "good": "They will find they need a second thing, like \"under the stool\".",
+          "next": "Let them try the same with their nose, or the Moon. Don't explain it. Let them discover it."
+        }
       ]
     },
     {
@@ -133,6 +181,60 @@
         "Textbook page 3",
         "a spoon, a book, a water bottle, a bag",
         "pencil"
+      ],
+      "pages": "Page 3",
+      "book": "Pictures where the child picks the place word that fits: above, below, inside, outside.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Where does it go?",
+          "why": "Your child tries \"inside\" and \"outside\" with real things, so the words become clear.",
+          "steps": [
+            "Hold up a spoon, a book and a bottle, one at a time.",
+            "Ask \"Inside or outside the bag?\" and put it where they say.",
+            "Second round: your child places the things and asks you."
+          ],
+          "need": "a bag",
+          "mins": 5
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who cleans the street near our home? What happens when rubbish lies outside the dustbin?\"",
+          "why": "Your child may know that rubbish goes in the dustbin. This question makes them think about the people who keep the street clean.",
+          "good": "\"Sweepers clean it\", or \"the street gets dirty\".",
+          "next": "Say that sweepers and safai workers do hard work and deserve thanks. Don't lecture; let your child say what they think."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "The Turn-Around Test",
+          "why": "Some place words stay true wherever you stand. Others change when you move. Your child finds out which are which by testing them, not by being told.",
+          "steps": [
+            "Put a stool in the middle of the room, a tumbler on it, a spoon in the tumbler, and a lemon under the stool. Put a book on the floor on your child's left and a plate on their right. Tie a thread on their right wrist, so they can check which hand is right.",
+            "Your child stands one step from the stool, facing it. Ask where each thing is.",
+            "Say they will walk to the other side. Ask: \"Which of these will stop being true? Why?\" They put a bean on each one they think will change. Don't say if they are right.",
+            "They walk round, face the stool and check each sentence: true or not true? Ask: \"The book did not move. Why is it not on your left now?\"",
+            "Now they walk ten big steps away and check again. Only \"near\" changes.",
+            "Ask which words stayed true every time, and which changed. They should find that \"on\", \"under\" and \"inside\" stayed true, and \"left\", \"right\" and \"near\" changed when they moved."
+          ],
+          "need": "a stool, a tumbler, a spoon, a lemon, a book, a plate, a thread, beans, paper",
+          "mins": 25
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If nobody were in the room, would the book still be on the left?\"",
+          "why": "Thinkers still argue about this. Isaac Newton said space is real by itself, so the book has its own true place. Others say left and right exist only when someone stands there and looks.",
+          "next": "Let your child argue it out. Don't give an answer.",
+          "open": true
+        }
       ]
     },
     {
@@ -178,6 +280,24 @@
           "task": "Find a bucket or large pot and roll up a pair of socks into a ball",
           "when": "morning"
         }
+      ],
+      "pages": "Pages 4–5",
+      "book": "A ball game where each throw goes IN or OUT of the basket, and pictures to tick for inside and outside.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Calling IN or OUT gives lots of practice with the two words. Counting the pebbles shows which pile has more."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What if a friend can't see the basket well? How could we change the game so they can play too?\"",
+          "why": "A game can be changed a little so that everyone can join in.",
+          "good": "\"Put a bell on the ball so they can hear it go in.\"",
+          "next": "Ask \"How else could we change a game for a friend?\" Let them think of their own ideas."
+        }
       ]
     },
     {
@@ -215,6 +335,41 @@
         "Textbook page 6",
         "a small paper flag or a picture of the tiranga",
         "pencil"
+      ],
+      "pages": "Page 6",
+      "book": "The national flag, and which colour is above or below which.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Body words",
+          "why": "Your child understands \"above\" and \"below\" better when they show them with their body.",
+          "steps": [
+            "Your child stands up. Say: \"Hand above your head. Hand below your knee. Book on your head. Book under your foot.\"",
+            "Swap: your child is the leader."
+          ],
+          "mins": 5
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When have you seen our flag go up? If we turned it upside down, which colour would be at the top? Would it still be our flag?\"",
+          "why": "The colours of the flag are in a fixed order because people agreed on it, so that everyone makes the same flag.",
+          "next": "Let them think. You can tell them the wheel in the middle is the Ashoka chakra, with 24 spokes."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there a top of the world? Who decided?\"",
+          "why": "Maps and globes usually put north at the top, but the Earth floats in space and has no top. People chose it. Your child learns that \"top\" is something we decide, not something the Earth has.",
+          "good": "\"People decided\", or \"there is no top\".",
+          "next": "Show them a globe or a map, and let them turn it upside down."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -253,6 +408,44 @@
         "3 or more family members or soft toys",
         "paper and crayons",
         "a cushion for the 'flower'"
+      ],
+      "pages": "Pages 7–8",
+      "book": "A train poem with coloured bogies, then a line of children: before, after, first and last.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The living train",
+          "why": "When your child stands in the line, they understand \"before\", \"after\", \"first\" and \"last\" much better.",
+          "steps": [
+            "Family members stand in a line, each holding the shoulders in front.",
+            "Ask each person: \"Who is before you? Who is after you? Who is first? Who is last?\"",
+            "Change the order and ask again."
+          ],
+          "need": "3 or more people",
+          "mins": 8
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is near you? What is far? If I stand at the other end of the room, am I near you or far?\"",
+          "why": "\"Near\" and \"far\" change with where you stand. Something can be near you and far from your friend.",
+          "when": "Standing in a doorway"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The bed is near the window and far from the door. So is the bed near or far?\"",
+          "why": "\"Near\" and \"far\" are not fixed. They depend on what you compare with. Your child sees that both words can be true of one thing.",
+          "good": "\"Both. Near the window, far from the door.\"",
+          "next": "You can tell them that an old Indian text, the Isha Upanishad, says something can be both far and near."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a3",
+          "why": "A honeybee tells the other bees where food is, using direction and distance. Your child sees that animals also know about \"where\"."
+        }
       ]
     },
     {
@@ -298,6 +491,45 @@
           "task": "Gather 15 to 20 mixed small household things in one bowl",
           "when": "morning"
         }
+      ],
+      "pages": "Pages 8–9",
+      "book": "Two children sort buttons into groups, and the child tries a new way. A shelf project on page 9.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "The same things can go into different groups, depending on the rule. The things do not change. Only the rule does."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child uses place words to arrange a real shelf, the way people arrange the kitchen at home."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which rule for grouping was the best?\"",
+          "why": "There is no one best rule. Each rule is useful for a different job.",
+          "good": "\"Colour is good for a rangoli. Size is good for a school bag.\"",
+          "next": "Don't tell them a rule is wrong unless it leaves things out."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a tomato a fruit or a vegetable? Who decided?\"",
+          "why": "People make the groups, and one thing can belong to more than one group. A cook calls the tomato a vegetable. A person who studies plants calls it a fruit, because it has seeds.",
+          "next": "Ask a cook at home. Then cut a tomato open and look for the seeds together."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If nobody sorted the heap, would it still have groups in it?\"",
+          "why": "Thinkers have argued about this for more than 2,000 years. Some say groups are there already: a crow's chicks are always crows. Others say people make the groups.",
+          "next": "Let your child think. Don't give an answer.",
+          "open": true
+        }
       ]
     },
     {
@@ -335,6 +567,50 @@
         "Textbook pages 1–9",
         "a doll or soft toy",
         "pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "Everything together: place words, order and sorting.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach the toy where things are, using five place words.\"",
+          "why": "A child who can teach it has understood it.",
+          "next": "If they are stuck, ask \"Where is the toy now? Where is the book?\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Where am I?",
+          "why": "Your child finds that the door does not move when they turn. Left and right belong to the person.",
+          "steps": [
+            "Sit still. Name one thing above you, one below, one in front, one behind, one on your left and one on your right.",
+            "Close your eyes and point to the door. Open them and check.",
+            "Turn to face the other way. Close your eyes and point to the door again.",
+            "Ask: \"Did the door move, or did you?\""
+          ],
+          "mins": 3
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Could we say where things are without ever saying left or right?\"",
+          "why": "Some people do. Speakers of Guugu Yimithirr, in Australia, mostly use north, south, east and west, even for a cup on the table. Your child learns that people can live well with different ways of saying where.",
+          "next": "Let them think about how they would manage."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"An ant walks upside down under the table top. For the ant, which way is up?\"",
+          "why": "\"Up\" is decided by which way things fall, and by where you stand.",
+          "next": "Give a hint: the ant's feet hold on to the table, and the Earth still pulls the ant down. Let your child decide.",
+          "open": true
+        }
       ]
     }
   ],
