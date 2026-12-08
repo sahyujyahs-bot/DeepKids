@@ -63,6 +63,7 @@ const { chromium } = require("playwright");
           if (!n) break;
           await n.click();
           await p.waitForTimeout(250);
+          await p.waitForFunction(() => !document.querySelector(".building"), null, { timeout: 20000 }); // the plan is made after the building screen shows
         }
         await p.evaluate(() => {
           S.guide = { on: false };
