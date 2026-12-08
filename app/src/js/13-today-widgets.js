@@ -61,8 +61,11 @@ function ixSources() {
       })),
     classes = [...new Set((S.events || []).map((e) => e.title))]
       .slice(0, 6)
-      .map((t) => ({ name: t, why: t + " class", ids: [] }));
-  return [...own, ...moments, ...classes].filter((x) => x.name);
+      .map((t) => ({ name: t, why: t + " class", ids: [] })),
+    liked = likedUnits()
+      .slice(0, 8)
+      .map((id) => ({ name: DATA.units[id].title, why: DATA.units[id].title, ids: [id] }));
+  return [...own, ...moments, ...classes, ...liked].filter((x) => x.name);
 }
 const uwState = (id) => fxUnitSt("unit|" + id);
 const uwTime = (id) => Object.values(fxSt().time[id] || {}).reduce((a, b) => a + b, 0);
@@ -134,7 +137,7 @@ const uwLvl = (id) => `Level ${id.split(".L")[1]}`;
 function uwUnit({ id, why }, i) {
   const u = DATA.units[id],
     gist = u.summary?.text || "";
-  return `<div class="uw uw-unit ${subjClass(id.split(".")[0])} ${["shape0", "shape1", "shape2"][i % 3]}"><button class="plain uwopen" data-act="fxopen" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt="" loading="lazy"><span class="uwb"><span class="eyebrow">${esc(why || u.topic)}</span><b>${esc(u.title)}</b>${i % 2 ? `<span class="sm muted">${esc(gist.slice(0, 110))}${gist.length > 110 ? "…" : ""}</span>` : ""}<span class="xs muted">${uwLvl(id)} · ${esc(u.topic)}</span></span></button><button class="link xs uwno" data-act="uwno" data-u="${esc(id)}">Not for me</button></div>`;
+  return `<div class="uw uw-unit ${subjClass(id.split(".")[0])} ${["shape0", "shape1", "shape2"][i % 3]}"><button class="plain uwopen" data-act="fxopen" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt="" loading="lazy"><span class="uwb"><span class="eyebrow">${esc(why || u.topic)}</span><b>${esc(u.title)}</b>${i % 2 ? `<span class="sm muted">${esc(gist.slice(0, 110))}${gist.length > 110 ? "…" : ""}</span>` : ""}<span class="xs muted">${uwLvl(id)} · ${esc(u.topic)}</span></span></button><button class="link xs uwno" data-act="uwno" data-u="${esc(id)}">Not for me</button>${likeBtn("unit|" + id, u.title)}</div>`;
 }
 // what was started and is not finished: one widget, to the list
 const uwGoingIds = () =>
@@ -281,6 +284,7 @@ function uwWidgets(picks, day = dayNo) {
     now && uwFinish(),
     ...picks.map((p, i) => uwUnit(p, i)),
     now && uwPaper(),
+    now && wbCard(),
     ...(now ? uwPlan() : []),
     uwNew(day),
     now &&

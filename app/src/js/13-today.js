@@ -720,7 +720,7 @@ function viewToday() {
     h += `<button class="nudge" data-act="pacenudge">${youBlob("", "happy", 'width="36" height="36"')}<span>Your plan uses the standard settings. Choose your days, hours and classes</span>${icon("next")}</button>`;
   if (S.unschool) return h + unschoolToday();
   if (ui.tday && ui.tday !== today) return h + otherDay(ui.tday);
-  h += lessonLinkCard() + findBar() + readyCard();
+  h += lessonLinkCard() + findBar() + readyCard() + (wbToday() ? `<section class="sec">${wbCard()}</section>` : "");
   // the first-week guide on top, then what to do next, then the day as a list; the week's numbers sit below it
   h += `<div class="todaygrid">${firstWeekCard()}<section class="sec cal">${pastEvCard(real)}${nudgeCard()}${calHead(today)}`;
   if (lessonsDone || !real.length)

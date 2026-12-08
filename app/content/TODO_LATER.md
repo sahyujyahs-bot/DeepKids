@@ -13,3 +13,18 @@ The Unschooling Today board is per subject today (Science only): 2 interests a d
 
 ## Lists to keep for every track
 Interest units (everything searched, added as an interest, class, outing or activity), outside-interest units, ongoing, finished, and "Not for me" (`S.ux.no`). Today shows them only for Unschooling so far.
+
+## Founder's decisions on content gaps (interests report)
+- History is the next subject: History of Civilizations and Languages wait for it.
+- Quantum Physics: write it deep. The curriculum already plans ten Level 5 units in `the-very-small` (quantum, light-as-particles, waves-of-matter, antimatter, particle-zoo, unfinished-theories, and atoms, inside-the-atom, molecules, nucleus at L5). Ask the founder the model, helper count and cost before any writing.
+- Maths: not yet. When it opens, include the subjectivity of maths: not a plain objective language, abstraction with choices hidden underneath (axioms, geometries, logics), Gödel's incompleteness ("truth beyond proof"), all views given fairly (Platonist, formalist, intuitionist, structuralist, Indian logic), with where science and maths run out said plainly.
+- Activity content (Drama, Chess, Trivia, Coding, Origami and similar): on hold. Do not write it yet.
+
+## Art activity idea: from inspiration to motif (founder, saved for later)
+Look closely at a real thing (a tomato cut across, an onion cut down the middle), see its pattern (symmetry, rings, petals, layers), then draw a motif from it, the way the illustrator in her saved posts does: the photo beside the motif. Fits Art and Craft activities and links to science (cross-sections, symmetry, plant parts). Write it as our own activity (never copy another person's artwork); on hold with the other activity content.
+
+## Two websites she asked about (NASA Space Place, Exploratorium Science Snacks)
+Idea: do not copy them. Link out as "Also try" next to our own units, give our own versions of the activities, check each site's licence first (Exploratorium Snacks are likely non-commercial share-alike: reference only; NASA material is mostly free to use with credit: confirm per page). See the founder's chat reply for the plan.
+
+## Also try links and "From around the web" card: parked (founder, Dec 2026)
+Built and tested but switched off: `"on": false` in `app/content/web_picks.json` (set it to true and run `python3 app/build/combined/build.py` to show them). Only 5 NASA Space Place pages so far. Next: finders for about 150 good pages (Indian sources first), then turn on.

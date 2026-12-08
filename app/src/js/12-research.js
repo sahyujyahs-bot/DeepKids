@@ -13,11 +13,10 @@ const RS_KIND = {
 };
 const rsAll = () => DATA.research || [];
 const rsBy = (id) => rsAll().find((p) => p.id === id);
-const rsSt = () => (S.rs = S.rs || { read: {}, like: {} });
+const rsSt = () => (S.rs = S.rs || { read: {} });
 // a paper scores for each tag or topic it shares with papers they liked, and for topics the child has worked on
 function rsScore(p) {
-  const st = rsSt(),
-    liked = rsAll().filter((x) => st.like[x.id]),
+  const liked = rsAll().filter((x) => likeOn("paper|" + x.id)),
     tags = new Set(liked.flatMap((x) => x.tags)),
     tops = new Set(liked.flatMap((x) => x.topics)),
     learnt = Object.keys(fxSt().time),
@@ -49,7 +48,7 @@ function rsToday(date) {
 }
 function rsCard(p) {
   const st = rsSt();
-  return `<article class="rscard"><button class="plain rsopen" data-act="paper" data-p="${esc(p.id)}"><img src="${esc(p.cover.src)}" alt="${esc(p.cover.alt || "")}" loading="lazy"><span class="rsbody"><span class="eyebrow">${esc(p.source.name)} · ${p.year || p.source.year}${st.read[p.id] ? " · Read ✓" : ""}</span><b>${esc(p.title)}</b><span class="sm muted">${esc(p.blurb)}</span><span class="xs muted">≈ ${p.mins || 6} min together · ${p.tags.slice(0, 3).map(esc).join(" · ")}</span></span></button><button class="rslike" data-act="rslike" data-p="${esc(p.id)}" aria-pressed="${!!st.like[p.id]}" aria-label="${st.like[p.id] ? "Liked" : "Like"}: ${esc(p.title)}">${st.like[p.id] ? "❤️" : "🤍"}</button></article>`;
+  return `<article class="rscard"><button class="plain rsopen" data-act="paper" data-p="${esc(p.id)}"><img src="${esc(p.cover.src)}" alt="${esc(p.cover.alt || "")}" loading="lazy"><span class="rsbody"><span class="eyebrow">${esc(p.source.name)} · ${p.year || p.source.year}${st.read[p.id] ? " · Read ✓" : ""}</span><b>${esc(p.title)}</b><span class="sm muted">${esc(p.blurb)}</span><span class="xs muted">≈ ${p.mins || 6} min together · ${p.tags.slice(0, 3).map(esc).join(" · ")}</span></span></button>${likeBtn("paper|" + p.id, p.title)}</article>`;
 }
 function researchTab() {
   const f = ui.rsf || "you",
@@ -98,7 +97,7 @@ function paperView() {
             "",
           )}${st.queued?.[p.id] ? `<p class="xs muted">✓ Added to the queue</p>` : `<button class="btn soft sm" data-act="rsq" data-p="${esc(p.id)}">Add them to the queue</button>`}</section>`
       : ""
-  }${last ? `<div class="row rsend"><button class="btn" data-act="rsdone" data-p="${esc(p.id)}" ${st.read[p.id] ? "disabled" : ""}>${st.read[p.id] ? "✓ Marked as read" : "Mark this paper as read"}</button><button class="btn soft" data-act="rslike" data-p="${esc(p.id)}" aria-pressed="${!!st.like[p.id]}">${st.like[p.id] ? "❤️ Liked" : "🤍 Like it"}</button></div>` : ""}</section>`;
+  }${last ? `<div class="row rsend"><button class="btn" data-act="rsdone" data-p="${esc(p.id)}" ${st.read[p.id] ? "disabled" : ""}>${st.read[p.id] ? "✓ Marked as read" : "Mark this paper as read"}</button></div>` : ""}</section>`;
 }
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
@@ -132,18 +131,8 @@ Object.assign(ACT, {
     renderSheet();
   },
   rsdone(b, e, a, k) {
-    const st = rsSt(),
-      id = b.dataset.p;
-    if (b.dataset.act === "rslike") st.like[id] = st.like[id] ? 0 : 1;
-    else rsMarkRead(id);
-    if (b.dataset.act === "rslike") sfx(st.like[id] ? "ok" : "tap");
-    toast(
-      b.dataset.act === "rslike"
-        ? st.like[id]
-          ? "Saved as a favourite"
-          : "Taken off your favourites"
-        : "Marked as read",
-    );
+    rsMarkRead(b.dataset.p);
+    toast("Marked as read");
     commit();
     if (ui.sheet) renderSheet();
   },

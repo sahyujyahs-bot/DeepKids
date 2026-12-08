@@ -289,6 +289,7 @@ function renderSheetBody(top) {
   updBack();
   const kept = top ? null : keepInputs(b);
   b.replaceChildren(htmlToEl(h));
+  sheetLike();
   if (kept) restoreInputs(b, kept);
   sheet.scrollTop = top ? 0 : y;
   requestAnimationFrame(initPads);
@@ -319,6 +320,7 @@ function render() {
 }
 function drawAll() {
   document.documentElement.classList.toggle("still", !!S.still);
+  likeMigrate();
   sciMerge();
   subjTrim();
   intSync();

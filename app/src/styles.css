@@ -6030,18 +6030,6 @@ header.top #backTop {
 .rsbody b {
   font: 600 var(--fs-5) / 1.25 var(--display);
 }
-.rslike {
-  position: absolute;
-  top: 8px;
-  right: 8px;
-  width: 40px;
-  height: var(--tap);
-  border: 0;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.92);
-  font-size: var(--fs-6);
-  cursor: pointer;
-}
 .rstop {
   display: grid;
   gap: 6px;
@@ -8356,6 +8344,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   font: 700 var(--fs-5) / 1.2 var(--body);
 }
 .uw-unit {
+  position: relative;
   padding: 0;
   gap: 0;
 }
@@ -8647,4 +8636,65 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .still *::after {
   animation: none !important;
   transition: none !important;
+}
+.wbopen {
+  display: grid;
+  gap: 6px;
+  text-align: left;
+}
+
+/* the heart: plain, no circle. White with a soft shadow over a picture; red and filled when liked */
+.likebtn {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  z-index: 2;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  background: none;
+  color: #fff;
+  cursor: pointer;
+}
+.likebtn svg {
+  width: 30px;
+  height: 30px;
+  fill: rgba(0, 0, 0, 0.2);
+  stroke-width: 2.2;
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.55));
+  transition: transform var(--t-med) var(--ease-spring);
+}
+.likebtn[aria-pressed="true"] svg {
+  fill: var(--tang);
+  animation: heartpop 0.5s var(--ease-spring);
+}
+.likebtn:active svg {
+  transform: scale(0.7);
+}
+@keyframes heartpop {
+  0% {
+    transform: scale(0.5);
+  }
+  60% {
+    transform: scale(1.35);
+  }
+}
+.fxhd .fxlike {
+  top: calc(env(safe-area-inset-top, 0) + 24px);
+  right: 82px;
+}
+/* beside the read-aloud button in a sheet's header: on plain paper, so ink, not white */
+.likebtn.inkheart {
+  position: static;
+  color: var(--ink);
+}
+.likebtn.inkheart svg {
+  fill: none;
+  filter: none;
+}
+.likebtn.inkheart[aria-pressed="true"] svg {
+  fill: var(--tang);
+  stroke: var(--tang);
 }
