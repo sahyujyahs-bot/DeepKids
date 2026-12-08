@@ -6,7 +6,7 @@
   "n": 4,
   "title": "We the Travellers – II",
   "source": "NCERT Maths Mela, Class 5, Chapter 4 (pages 42–56)",
-  "summary": "Your child makes sums equal by swapping numbers, adds and subtracts large numbers with regrouping, and uses the link between adding and subtracting to check answers. They explore patterns in sums of consecutive numbers, find quick ways to make 100, 1,000, subtract 9 and 99, and look at palindromes and even and odd numbers. The big ideas: addition and subtraction are partners, estimating first catches mistakes, and patterns in numbers can be explained.",
+  "summary": "The book teaches adding and subtracting numbers up to five digits with regrouping, and using addition to check subtraction. Children swap numbers to make sums equal, find patterns in sums of consecutive numbers, use quick ways such as adding to 100 or subtracting 99, and explore palindromes and even and odd numbers with real stories of roads, ships and money.",
   "goals": [
     "By the end your child can add and subtract numbers up to 5 digits with regrouping.",
     "By the end your child can check a subtraction by adding and write the linked addition and subtraction sentences.",
@@ -89,6 +89,49 @@
         "Textbook page 42",
         "paper cut into small slips",
         "pencil"
+      ],
+      "pages": "Page 42",
+      "book": "The child swaps numbers between two groups to make their sums equal.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Group A is 4, 8, 9 and Group B is 3, 5, 6. Which group has the bigger sum and by how much?\"",
+          "why": "Your child adds each group and finds the difference between the sums, which is the first step to making them equal.",
+          "good": "\"A is 21 and B is 14. A is 7 more.\"",
+          "next": "Say: today we make them equal by swapping, not by adding anything new."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child predicts and tests swaps with slips of paper to make two sums equal."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When you swap a number from A with a bigger number from B, which sum goes up, and by how much?\"",
+          "why": "Your child sees that one sum goes up by the gap between the two numbers and the other goes down by the same amount.",
+          "good": "\"A goes up by the difference and B goes down by the same.\"",
+          "next": "If the sums are 19 and 21, we need A to go up by 1: swap two numbers that differ by 1."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Group A is 3 and 4. Group B is 5 and 6. Why must each side move by 2? Which swaps work?\"",
+          "why": "Your child learns that one swap moves the same amount from one group to the other, so the difference changes by double the swap gap. Swapping 3 and 5, or 4 and 6, makes both sums 9.",
+          "good": "\"The difference is 4, so each side moves 2. Swap a pair with a gap of 2.\"",
+          "next": "Ask them to check both sums after the swap."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When two children share a bag of sweets, how do they make it fair? Is equal always fair?\"",
+          "open": true,
+          "why": "Making two things equal is a way of being fair, but in maths equal is a very careful word. Your child thinks about the difference between equal and fair.",
+          "good": "\"Counting one by one, giving one by one, or trading.\"",
+          "next": "Do not give an answer. Ask when equal might not feel fair."
+        }
       ]
     },
     {
@@ -124,6 +167,49 @@
       "need": [
         "Textbook pages 43–44",
         "paper and pencil"
+      ],
+      "pages": "Pages 43–44",
+      "book": "The child adds with regrouping using fuel stories, finds easier ways to add, and sees that addition and subtraction are partners.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we want to use less fuel? Who in our family uses the least fuel to get around?\"",
+          "why": "Your child links big numbers of litres to real life: fuel is limited and burning it makes smoke and gas that harms the air.",
+          "good": "\"It is limited and harms the air.\" and \"Walking, cycling, a bus that carries many people.\"",
+          "next": "A train takes about 5,000 litres and a motorbike 5 to 15. Ask which uses the most and least."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Add with regrouping",
+          "mins": 12,
+          "need": "Paper, pencil",
+          "why": "Your child learns that ten ones become one ten, called regrouping.",
+          "steps": [
+            "Write 28 over 75 in columns.",
+            "Add the ones: 8 + 5 = 13. Write 3 and carry 1 ten.",
+            "Add the tens with the carried one: 2 + 7 + 1 = 10, which is 1 hundred and 0 tens.",
+            "The answer is 103. Then do 49 + 89 = 138.",
+            "Ask: which place did we regroup in?"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is an easier way to add 46 + 99? 5 + 89? 38 + 35?\"",
+          "why": "Your child learns to look for an easier way before they start: 46 + 100 = 146 then take 1 away, 89 + 5 by making 90 first, or 35 + 35 = 70 plus 3.",
+          "good": "\"145. 94. 73.\"",
+          "next": "Ask: is it cheating to use an easy way? (No, maths is about finding good ways.) Check by adding in columns."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If 46 + 21 = 67, which two subtractions do we know? What about 78 + 164 = 242?\"",
+          "why": "Your child learns that addition and subtraction are partners and writes a family of four sentences.",
+          "good": "\"67 − 21 = 46 and 67 − 46 = 21.\"",
+          "next": "Ask: how does 198 − 98 = 100 give an addition? (100 + 98 = 198.) Say: subtraction takes back what addition put in."
+        }
       ]
     },
     {
@@ -163,6 +249,37 @@
         "30 ice-cream sticks or matchsticks",
         "rubber bands",
         "paper and pencil"
+      ],
+      "pages": "Pages 44–45",
+      "book": "The child subtracts with regrouping and checks by adding back.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child sees regrouping with real bundles of ten, so the carrying makes sense."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A minibus had 18 litres, and after filling, the meter showed 65. How much fuel was put in? Can we take 8 ones from 5 ones?\"",
+          "why": "Your child practises regrouping one ten into ten ones to subtract.",
+          "good": "\"47. We regroup one ten into 10 ones.\"",
+          "next": "Check: 18 + 47 = 65? Say: always check a subtraction by adding."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which place needs regrouping? Can you count up instead of taking away, for 70 − 43?\"",
+          "why": "Your child learns two ways to subtract: taking away and counting up: 43 + 7 = 50, + 20 = 70, so 27.",
+          "good": "\"27. Counting up and taking away both work.\"",
+          "next": "Let them choose two sums to solve by counting up."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
       ]
     },
     {
@@ -200,6 +317,40 @@
       "need": [
         "Textbook pages 45–46",
         "paper and pencil"
+      ],
+      "pages": "Pages 45–46",
+      "book": "The child finds patterns in sums of consecutive numbers and uses shortcuts.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child writes sums of consecutive numbers and looks for patterns in even, odd and differences."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Are sums of 2 consecutive numbers even or odd? What about 4? What is the difference between successive sums?\"",
+          "why": "Your child finds that sums of 2 are always odd, sums of 4 are always even, and the difference between successive sums is the number of numbers added.",
+          "good": "\"2 numbers: odd, difference 2. 4 numbers: even, difference 4.\"",
+          "next": "Ask them to predict for 5 and for 6 numbers, then check one."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How would you add 67 + 68 + 69 without adding? What about 24 + 25 + 26 + 27?\"",
+          "why": "Your child learns that the sum of 3 consecutive numbers is 3 times the middle number, and that pairing first and last, second and second-last works.",
+          "good": "\"3 × 68 = 204. 24 + 27 = 51 and 25 + 26 = 51, so 102.\"",
+          "next": "Ask: can you pair the numbers?"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does pairing the first and last, second and second-last always give the same sum?\"",
+          "why": "Aryabhata, born in 476 CE in India, gave rules for adding a list of numbers that go up by the same step each time, more than 1,500 years ago. Your child sees that the pairing trick works because one number goes up as the other goes down by the same amount.",
+          "good": "\"One goes up by 1 as the other goes down by 1.\"",
+          "next": "Let them test it on 5, 8, 11, 14."
+        }
       ]
     },
     {
@@ -236,6 +387,57 @@
         "Textbook pages 46–48",
         "a map of India",
         "paper and pencil"
+      ],
+      "pages": "Pages 46–48",
+      "book": "The child adds big numbers using the North-South Corridor, Mahesh's trip and a road trip.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is 3,000 km more or less than the corridor from Srinagar to Kanniyakumari? Find them on the map.\"",
+          "why": "Your child learns to estimate first and compare with a real distance before adding exactly.",
+          "good": "A guess with a reason from the map.",
+          "next": "Then add 1,855 + 1,862 in columns. The answer is 3,717 km."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Mahesh's costs are ₹21,880 and ₹38,900. About how much is that? Then work it out exactly.\"",
+          "why": "Your child learns that estimating first (about 22,000 + 39,000 = 61,000) catches mistakes, and the exact answer is ₹60,780.",
+          "good": "\"About 61,000. The exact answer is 60,780.\"",
+          "next": "Ask: which digits needed regrouping? Does your answer seem sensible?"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The great road trip",
+          "mins": 10,
+          "need": "A map of India, paper",
+          "why": "Your child adds many distances for a real trip and compares it with a known distance.",
+          "steps": [
+            "Find Delhi, Mumbai, Goa, Hyderabad and Puri on a map of India.",
+            "Estimate first: do the legs add up to more than the Srinagar to Kanniyakumari corridor?",
+            "Add the distances on page 48 exactly.",
+            "Ask: why do we add legs, not just one distance?"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which two numbers on the list have a sum closest to the target? How can you check?\"",
+          "why": "Your child rounds each number to the nearest thousand to estimate, then checks two pairs.",
+          "good": "They estimate first and try two pairs.",
+          "next": "Let them choose a target and make a puzzle for you."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The longest road in the world runs between Talon in Russia and Sagres in Portugal, 15,150 km. Why might a long road matter to the people who live along it?\"",
+          "open": true,
+          "why": "Your child thinks beyond the numbers to who uses long roads and what they bring: food, work, families meeting.",
+          "good": "Any idea with a reason.",
+          "next": "Do not give an answer."
+        }
       ]
     },
     {
@@ -273,6 +475,49 @@
         "Textbook pages 49–51",
         "a map of India",
         "paper and pencil"
+      ],
+      "pages": "Pages 49–51",
+      "book": "The child subtracts big numbers in stories about ships, roads and money, and plans a trip budget.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The ship route from Mumbai to Chennai is 2,700 km and the ship has gone 1,083 km. How far is left? Why was this one harder? Is there a way to count up?\"",
+          "why": "Your child subtracts with zeros by regrouping, and sees that counting up also works: 1,083 + 17 = 1,100, then + 1,600 = 2,700.",
+          "good": "\"1,617. I can check with 1,083 + 1,617 = 2,700.\"",
+          "next": "Find Mumbai, Cochin and Chennai ports on a map."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why are 5,423 − 423 and 123 − 12 quick to do?\"",
+          "why": "Your child learns to look at the numbers first and see when no regrouping is needed.",
+          "good": "\"No place needs regrouping.\"",
+          "next": "Ask them to check each answer by adding. Also try 15,150 − 10,228 (4,922)."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Mary begins with ₹12,540, spends ₹3,275, gets ₹4,900 as a gift, then spends ₹2,645 and ₹1,275. Which amounts do we take away and which do we add? How much is left?\"",
+          "why": "Your child decides what to add and what to subtract in a money story.",
+          "good": "They list the steps and name each as add or take away.",
+          "next": "Ask: could you add all the spending first and take it from the total? Let them check by the other way."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child plans a pretend trip within a budget, using adding and subtracting with real prices."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If the total is too big for ₹20,000, what can we change? Who decides what is worth spending on?\"",
+          "open": true,
+          "why": "Your child thinks about choices when money is limited, and that families decide what matters most to them.",
+          "good": "Any answer with a reason.",
+          "next": "Do not give an answer."
+        }
       ]
     },
     {
@@ -309,6 +554,48 @@
       "need": [
         "Textbook pages 51–52",
         "paper and pencil"
+      ],
+      "pages": "Pages 51–52",
+      "book": "The child estimates and checks, then finds quick ways with 100, 1,000, 9 and 99.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The school council needs about ₹70,500. If we round to ₹40,000 + ₹10,000 + ₹20,000, is that enough? Why is an estimate not enough to be sure?\"",
+          "why": "Your child learns that an estimate shows if an answer is sensible but only the exact amount tells us the truth.",
+          "good": "\"About ₹70,000, close but I need the exact sum.\"",
+          "next": "Add the exact amounts and compare. For the truck, add the loads and subtract from 8,250 kg."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What number added to 32 makes 100? To 877 makes 1,000? To 4,103 makes 10,000?\"",
+          "why": "Your child uses a trick: find what makes 9 for each digit, and the last digit makes 10. So 32 + 68, 877 + 123, 4,103 + 5,897.",
+          "good": "\"68, 123 and 5,897.\"",
+          "next": "Ask: what changes when the number ends in 0? Let them find a way for 180 + 820."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do you subtract 9 quickly? And 99? Why does subtracting 10 then adding 1 work?\"",
+          "why": "Your child learns that 83 − 9 = 83 − 10 + 1 = 74, and 247 − 99 = 148, because taking 10 away took 1 too many.",
+          "good": "\"You took away 1 too many, so add it back.\"",
+          "next": "Do (a) to (f) on page 52."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is it cheating to use a quick trick instead of columns? Who made up these tricks?\"",
+          "open": true,
+          "why": "Your child thinks about how people find clever ways in maths, and that a good trick is one you can explain.",
+          "good": "\"A trick is not cheating if I can say why it works.\"",
+          "next": "Do not give an answer."
+        }
       ]
     },
     {
@@ -347,6 +634,55 @@
         "9 slips of paper",
         "20 counters or beans",
         "paper and pencil"
+      ],
+      "pages": "Pages 53–54",
+      "book": "The child explores palindromes, increasing and decreasing grids, and even and odd numbers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"List all the palindromes between 100 and 200. How can we be sure we have found all?\"",
+          "why": "Your child learns that a 3-digit palindrome has the same first and last digit, so between 100 and 200 they all look like 1_1: 101, 111 up to 191, ten in all.",
+          "good": "\"The form is 1 _ 1, and the middle can be any digit.\"",
+          "next": "Try 900 to 1,200: 909 up to 999, then 1,001 and 1,111. Ask: is 1,000 a palindrome?"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Increasing and decreasing grid",
+          "mins": 10,
+          "need": "Nine slips of paper with 1 to 9",
+          "why": "Your child plans a pattern puzzle and reasons about where the smallest and biggest numbers must go.",
+          "steps": [
+            "Arrange the slips in a 3 by 3 grid so every row and every column goes up.",
+            "A good start: 1 in the top-left corner, 9 in the bottom-right.",
+            "Then make every row and column go down.",
+            "Ask: where must the 1 go? Where must the 9 go?",
+            "If stuck, start with the extremes."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child uses counters to pair numbers and discover when sums are even or odd."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"After the 23rd press of a torch button, is it ON or OFF? And after the 40th?\"",
+          "why": "Your child links odd presses and even presses to ON and OFF, the same idea as odd and even numbers.",
+          "good": "\"Odd presses leave it ON. Even presses leave it OFF.\"",
+          "next": "Do the coin puzzle too: ₹38 from ₹1, ₹2 and ₹5 coins, and find a second way."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We checked even and odd for a few numbers. How can we be sure it is true for every number?\"",
+          "why": "When two odd numbers meet, the two lonely counters make a pair, so none is left alone. Because we can check this for any size of number, it is true for all numbers. Your child sees how maths explains a pattern, not only finds it.",
+          "good": "\"Each odd number has one counter alone, and two lonely ones make a pair.\"",
+          "next": "Let them try it with 100 and 101 counters or on paper."
+        }
       ]
     },
     {
@@ -391,6 +727,58 @@
         "Textbook pages 55–56",
         "a map of the Himalaya or the world",
         "paper and pencil"
+      ],
+      "pages": "Pages 55–56",
+      "book": "The child reads about a mountaineer, solves the Mela certificate problem and does mixed practice.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the difference between the highest and lowest peak in the table? If she was 20 in 2013, which year was she born?\"",
+          "why": "Your child uses subtraction on real mountain heights and years.",
+          "good": "\"1993 for the year.\"",
+          "next": "Do questions (a) to (d) on page 55, including Elbrus compared to Kanchenjunga."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"For each district, were there enough certificates? Which subtraction is easiest by counting up?\"",
+          "why": "Your child compares printed certificates with students who came, finding extras and shortfalls: Chittoor 121 extra, Jaunpur 222 short, Raigad 889 extra.",
+          "good": "They say which are extra and which are short, and by how many.",
+          "next": "Ask: what would an organiser do about the short ones?"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Ambrish has ₹92,375. If he buys three things, how much is left? Does your answer sound sensible?\"",
+          "why": "Your child practises adding the costs and then subtracting from the total, and checks if the answer makes sense.",
+          "good": "They add, subtract, then estimate to check.",
+          "next": "Do any six of the add and subtract items, then tasks 3 to 5 about money and runs."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Priyanka Mohite is the first Indian woman to climb five Himalayan peaks above 8,000 metres. What does it take to climb so high?\"",
+          "open": true,
+          "why": "Women who climbed, ran and built things were often left out of the story, and this book tells hers. Your child thinks about courage, training and what it means to be first.",
+          "good": "Any answer with a reason.",
+          "next": "Do not give an answer. Listen."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a4",
+          "why": "Your child learns about newborn chicks that seem to add and subtract, and that scientists disagree about what the chicks are doing."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a story is told many years later, which parts would you trust and which would you check?\"",
+          "open": true,
+          "why": "A famous story says that when Carl Friedrich Gauss was about 10 he added the numbers from 1 to 100 by pairing 1 and 100, 2 and 99, and so on, to get 50 pairs of 101, which is 5,050. Historians debate how much of the story is true, so your child practises thinking about sources.",
+          "good": "\"I would check the dates and who wrote it.\"",
+          "next": "Do not give an answer. Ask: how did we pair numbers to make a quick sum?"
+        }
       ]
     },
     {
@@ -428,6 +816,45 @@
         "Textbook pages 42–56",
         "counters",
         "paper and pencil"
+      ],
+      "pages": "Whole chapter",
+      "book": "A challenge worksheet, a review of the chapter and a final check.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which way of adding or subtracting do you like best: columns, easy tricks, or counting up?\"",
+          "why": "Your child thinks about which method suits them and why, and chooses one page of their work to explain.",
+          "good": "An answer with a reason.",
+          "next": "Look back at their work and ask them to explain one page."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 10,
+          "need": "Paper, pencil",
+          "why": "Your child shows they understand regrouping and checking by teaching them to someone else.",
+          "steps": [
+            "Ask your child to be the teacher.",
+            "They show you how to subtract 4,168 from 9,005 with regrouping, and how to check it by adding.",
+            "They teach one quick trick, for example subtract 99.",
+            "Ask one question as a student: why did you regroup there?"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do addition and subtraction always go together?\"",
+          "why": "Your child thinks about subtraction as taking back what addition put in, which is why we check one with the other.",
+          "good": "\"Subtraction undoes addition.\"",
+          "next": "Ask for one example from the chapter."
+        }
       ]
     }
   ],

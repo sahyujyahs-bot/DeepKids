@@ -492,10 +492,10 @@
         {
           "k": "ask",
           "tag": "stick",
-          "q": "\"Sher Khan hunts every 3rd day and Bagheera every 5th, starting the same day. When do they hunt together? How did you find it?\"",
-          "why": "Your child uses common multiples of 3 and 5 on a calendar strip.",
+          "q": "\"Sher Khan hunts once in every 3 nights and Bagheera once in every 5, and they begin together. On which nights do they hunt together? How did you find it?\"",
+          "why": "Your child uses common multiples of 3 and 5 on a strip of numbers.",
           "when": "Question 9",
-          "good": "\"Day 15, 30 and 45. They are common multiples of 3 and 5.\""
+          "good": "\"Nights 15, 30 and 45. They are common multiples of 3 and 5.\""
         },
         {
           "k": "ws",

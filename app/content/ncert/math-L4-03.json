@@ -6,7 +6,7 @@
   "n": 3,
   "title": "Patterns Around Us",
   "source": "NCERT Maths Mela, Class 4, Chapter 3 (pages 34–38)",
-  "summary": "Your child counts coconuts, laddoos, idlis and money by looking at equal groups and layers rather than one by one, and shares different ways of counting. They then pair things up to find which numbers pair perfectly (even) and which leave one over (odd), and find the rules for telling them apart. The big ideas: patterns make counting fast, and sorting numbers into even and odd is a choice that turns out to be very useful.",
+  "summary": "The book has your child count coconuts, plates, trays and money by looking at equal groups instead of one by one, and share different ways of counting. Your child then pairs things up to find which numbers are even and which are odd, and finds rules to tell them apart.",
   "goals": [
     "By the end your child can count objects in rows and layers by counting groups.",
     "By the end your child can find and say different ways of counting the same set of things.",
@@ -85,6 +85,51 @@
         "Textbook page 34",
         "12 katoris or cups, 20 beans, 3 plates",
         "paper and pencil"
+      ],
+      "pages": "Page 34",
+      "book": "The book shows Gundappa's coconut trees and Muniamma's plates and cups, and asks your child to count them in groups.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How many idlis?",
+          "mins": 8,
+          "need": "12 katoris, cups or beans",
+          "why": "Your child sees that things in equal groups are quicker to count by groups than one by one.",
+          "steps": [
+            "Put 12 objects on the table in a mess and ask: \"How many?\"",
+            "Put them in 3 rows of 4 and ask again.",
+            "Ask: \"Was it quicker the second time? Why?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Count the coconut trees seen from above. How did you count: one by one, by rows, or by columns?\"",
+          "why": "Your child describes how they count, and learns that there are many correct ways.",
+          "next": "Then ask: \"He plucked 5 coconuts from each tree. How many altogether? Can you do it two ways?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Cups and plates",
+          "mins": 13,
+          "need": "Katoris and plates",
+          "why": "Your child sees that 3 groups of 4 and 4 groups of 3 give the same total.",
+          "steps": [
+            "Arrange 3 plates with 4 cups each and ask: \"How many cups in all?\"",
+            "Rearrange as 4 plates with 3 cups each. Ask: \"Did the total change?\" (No, 12 either way.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Here are 20 beans in 4 rows of 5. How many different ways can you find to count them? Which is easiest to check?\"",
+          "when": "Place the beans in a rectangle on a plate.",
+          "why": "Your child finds that the same set can be counted in many ways, such as 5, 10, 15, 20, or two halves of 10, and that nobody has to use the same way as anyone else.",
+          "next": "Write each way on paper. Do not pick one best way."
+        }
       ]
     },
     {
@@ -123,6 +168,44 @@
         "an idli stand",
         "beans or small objects",
         "paper and pencil"
+      ],
+      "pages": "Page 34",
+      "book": "The book has your child count laddoos and pedas stacked in equal trays.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many laddoos on one tray? How many trays are stacked? How many laddoos in all? Did you add or multiply? Tell me how.\"",
+          "why": "Your child counts one tray and then the trays, which is the idea of equal groups.",
+          "good": "\"Same number on each tray, so I counted one tray and then counted the trays.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child counts the holes, plates and idlis of a real idli stand and plans how many rounds the family needs."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make a tray problem",
+          "mins": 9,
+          "need": "Paper, pencil",
+          "why": "Your child invents and solves a problem with equal groups.",
+          "steps": [
+            "Ask your child to invent a tray problem: \"A laddoo tray has 2 rows of 5. I stack 3 trays.\"",
+            "Draw it and count it.",
+            "Swap: you make one, they solve it.",
+            "Ask: \"How can I check I have not missed a tray?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do sweet sellers and idli makers arrange things in equal trays?\"",
+          "why": "Equal groups make a pattern, and a pattern makes counting fast. This idea is called multiplication: counting equal groups.",
+          "good": "\"Easy to count, fits without gaps, easy to carry.\""
+        }
       ]
     },
     {
@@ -166,6 +249,45 @@
           "task": "Cut out play money: ten each of ₹1, ₹2, ₹5 and ₹10 from paper",
           "when": "night before"
         }
+      ],
+      "pages": "Page 35",
+      "book": "The book shows Shirley and Shiv's play money arranged in patterns and has your child make amounts.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How much money does each arrangement show? Did you count each note, or groups?\"",
+          "why": "Your child counts money by groups of the same value.",
+          "next": "If stuck, name the value of each note or coin first, then count the same ones together."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child arranges play money to make amounts such as 36, 125 and 183 in patterns that are quick to count."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you make ₹36 a different way? With the fewest notes and coins? With the most?\"",
+          "why": "Your child finds that one amount can be made in many ways.",
+          "good": "Fewest: 3 tens, 1 five and 1 one, which is 5 pieces."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Which way of making ₹36 would a shopkeeper like? Who chose the values of our money?\"",
+          "why": "People chose the values ₹1, ₹2, ₹5 and ₹10 so that any amount can be made with few pieces. Your child learns that the values were chosen.",
+          "next": "Do not give one answer. Let them give reasons."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If you put your coins in a messy heap, or in rows of ten, which is faster to count? Why?\"",
+          "why": "Your child learns that arranging in patterns is a tool to count fast, as shopkeepers do with stacks of ten.",
+          "good": "\"Rows, because I can skip count.\""
+        }
       ]
     },
     {
@@ -204,6 +326,55 @@
         "20 beans",
         "paper and pencil",
         "play money"
+      ],
+      "pages": "Pages 35–36",
+      "book": "The book shows two ways of arranging coins and names the numbers even and odd.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Pairs and one left over",
+          "mins": 10,
+          "need": "Beans",
+          "why": "Your child sees that some numbers pair perfectly and some always leave one over.",
+          "steps": [
+            "Arrange 6 beans in pairs. Every bean has a partner.",
+            "Arrange 7 beans in pairs. One is always left over.",
+            "Ask: \"What is the difference between Shiv's way and Shirley's way?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Name even and odd",
+          "mins": 10,
+          "need": "Beans",
+          "why": "Your child learns that even means pairs with none left over, and odd means one is left over.",
+          "steps": [
+            "Shiv's numbers are even and Shirley's are odd.",
+            "Practise with beans for 1 to 12, drawing the pairs for each."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can you make pairs from 0 beans? Is there one left over? Are all numbers in the times-2 table even?\"",
+          "why": "Your child decides where zero fits using the pairing rule.",
+          "good": "Nothing is left over, so zero is even. Yes, each number in the times-2 table is made of pairs."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"What if we grouped numbers in threes instead of pairs? What kinds of numbers would we get?\"",
+          "why": "People chose to sort by pairs. Grouping in threes gives three kinds: none left over, one left over, two left over. Your child learns that the rule is a choice.",
+          "next": "Do not give an answer. Let them guess first."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
       ]
     },
     {
@@ -242,6 +413,53 @@
         "a Maths book (this book)",
         "paper and pencil",
         "coloured pencils"
+      ],
+      "pages": "Page 37",
+      "book": "The book sorts the numbers 1 to 26 into pairs of crayons and finds a pattern in page numbers.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Even and odd in a grid",
+          "mins": 12,
+          "why": "Your child sees that even and odd numbers alternate.",
+          "steps": [
+            "Put a square round each even number and a circle round each odd number in the grid on page 37.",
+            "Ask: \"Do they go even, odd, even, odd?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Look at your maths book. Which page numbers are on the left and which on the right? What did Shirley notice?\"",
+          "why": "Your child uses the even and odd pattern to find pages quickly.",
+          "good": "The left page is even and the right page is odd. Page 77 is on the right."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a4",
+          "why": "Your child counts legs and petals and finds that nature has both even and odd numbers."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there a living being with an odd number of something, such as arms or petals?\"",
+          "why": "Many starfish have five arms and many flowers such as the hibiscus have five petals. Your child learns that animals do not know even and odd; people notice the pattern in them.",
+          "next": "Nature has both kinds."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Odd one out game",
+          "mins": 10,
+          "why": "Your child decides even or odd quickly and finds the rule of the ones digit.",
+          "steps": [
+            "Say numbers fast such as 14, 31, 50, 77, 100.",
+            "Your child claps for even and taps knees for odd.",
+            "Ask: \"What do you look at to decide?\" (The last digit.)"
+          ]
+        }
       ]
     },
     {
@@ -280,6 +498,53 @@
         "Textbook page 38",
         "40 beans",
         "paper and pencil"
+      ],
+      "pages": "Page 38",
+      "book": "The book has your child tell even from odd by the ones digit and explore adding even and odd numbers.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Which are even, which odd?",
+          "mins": 10,
+          "why": "Your child learns that the ones digit decides: 0, 2, 4, 6 or 8 is even, and 1, 3, 5, 7 or 9 is odd.",
+          "steps": [
+            "Read each number on page 38 and decide even or odd, with a reason.",
+            "Make two 2-digit numbers from the digits 1 and 6: 16 and 61. Which is even? (16.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does only the ones digit matter?\"",
+          "why": "Tens, hundreds and so on are made of groups of ten, and ten is even, so they pair up perfectly. Your child sees why the rule works.",
+          "good": "\"The tens and hundreds always pair up, so only the ones can be left over.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child predicts and checks what happens when even and odd numbers are added, and sees why."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does 7 + 9 not leave one over?\"",
+          "why": "Two single leftovers make a pair. Your child understands why odd plus odd is even for any size of number.",
+          "good": "\"Two single ones pair up.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Are there more even or odd numbers between 1 and 100? What are the numbers before and after an odd number? Before and after an even number?\"",
+          "why": "Your child finds that even and odd numbers alternate.",
+          "good": "Equal, 50 each. The neighbours of an odd number are even, and the neighbours of an even number are odd, as 3 and 5 are of 4."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
       ]
     },
     {
@@ -319,6 +584,58 @@
         "dot grid paper or kolam powder and tray",
         "pencil",
         "coloured pencils"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book's ideas about pairs, rows and equal groups come together in patterns of daily life.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child counts the dots of a kolam by rows and decides whether the total is odd or even."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If one row has an odd count and there are an even number of rows, is the total even or odd?\"",
+          "why": "Your child makes a guess about odd and even totals and checks it with a pulli.",
+          "good": "Even. For example, 3 dots in each of 2 rows makes 6.",
+          "next": "Let them guess and check before telling."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "v1",
+          "why": "Your child hears that two mathematicians in Chennai showed the rules of kolam can be described with maths."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"The women who draw kolam every day follow rules without writing them. Is that also maths? Who should get the credit: the mathematicians who wrote the rules or the people who made the pattern for generations?\"",
+          "why": "Your child thinks about whose knowledge is credited. One view says the people who made the pattern for generations are the first mathematicians. Another says writing the rules down is also an important contribution.",
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Patterns around the house",
+          "mins": 10,
+          "why": "Your child finds repeating groups in daily life and learns that a pattern lets you say what comes next.",
+          "steps": [
+            "Hunt for patterns: tile floors, a sari border, a bangle set, a chessboard, a row of pots.",
+            "For each ask: \"Is there a group that repeats? How many in each group? Is the total odd or even?\"",
+            "Write 5 findings."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Is a teak tree doing maths when it adds one ring each year? Does a pattern need words?\"",
+          "why": "A tree has no number words, but it follows a pattern. Your child thinks about whether maths is in the world or in our counting.",
+          "next": "Do not give an answer. Say honestly that thinkers do not agree on this."
+        }
       ]
     },
     {
@@ -356,6 +673,41 @@
         "Textbook pages 34–38",
         "beans",
         "a soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book ends with check questions on groups, money and even and odd.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"4 rows of 6 coconuts? Even or odd: 38, 91, 100? Make ₹36 with notes and coins. Which number comes before 61, and is it even or odd?\"",
+          "why": "Your child recalls counting in groups, money and even and odd.",
+          "good": "24; even, odd, even; 60, even."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 15,
+          "why": "Your child explains how to count trays quickly and what even and odd numbers are, which shows what they understand.",
+          "steps": [
+            "Ask your child to teach a soft toy: how do we count trays quickly? What is an even number? What is an odd number?",
+            "If an answer is wrong, ask \"Show me with beans.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Is zero even or odd? Who decides?\"",
+          "why": "Zero fits the rule for even numbers because nothing is left over. Your child learns that people chose the rule first and then asked where zero fits.",
+          "next": "Listen to their reasons before saying that zero is called even."
+        }
       ]
     }
   ],

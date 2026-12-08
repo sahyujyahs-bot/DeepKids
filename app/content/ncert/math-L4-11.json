@@ -1,850 +1,1347 @@
 {
- "key": "ncert|math|4|11",
- "board": "ncert",
- "subj": "math",
- "level": 4,
- "n": 11,
- "title": "Fun with Symmetry",
- "source": "NCERT Maths Mela, Class 4, Chapter 11 (pages 164–174)",
- "summary": "Your child folds paper to make ink designs and aeroplanes, finds lines of symmetry, predicts what folded and cut paper will look like when opened, plays with mirrors on numbers and words, and makes tiles that fit with no gaps. They take a walk to find symmetry in leaves and flowers. The big ideas: 'the same' in maths can mean 'matches when flipped', and the same pattern appears in nature, art and the laws of physics.",
- "goals": [
-  "By the end your child can find lines of symmetry by folding and with a mirror.",
-  "By the end your child can say how many lines of symmetry a square, rectangle and equilateral triangle have.",
-  "By the end your child can predict the shape of a hole cut in folded paper and check by opening it.",
-  "By the end your child can say which digits, letters and words look the same in a mirror.",
-  "By the end your child can make a repeating pattern of tiles with no gaps or overlaps and say which shapes tile."
- ],
- "words": [
-  [
-   "symmetry",
-   "when a shape matches itself after a flip or fold"
+  "key": "ncert|math|4|11",
+  "board": "ncert",
+  "subj": "math",
+  "level": 4,
+  "n": 11,
+  "title": "Fun with Symmetry",
+  "source": "NCERT Maths Mela, Class 4, Chapter 11 (pages 164–174)",
+  "summary": "The book has your child fold paper to make ink designs and aeroplanes, find lines of symmetry, predict what folded and cut paper looks like when opened, and use a mirror on shapes, numbers and words. It then makes tiles that fit with no gaps and ends with a nature walk to look for symmetry in leaves and flowers.",
+  "goals": [
+    "By the end your child can find lines of symmetry by folding and with a mirror.",
+    "By the end your child can say how many lines of symmetry a square, rectangle and equilateral triangle have.",
+    "By the end your child can predict the shape of a hole cut in folded paper and check by opening it.",
+    "By the end your child can say which digits, letters and words look the same in a mirror.",
+    "By the end your child can make a repeating pattern of tiles with no gaps or overlaps and say which shapes tile."
   ],
-  [
-   "line of symmetry",
-   "a line that divides a shape into two halves that are mirror images"
+  "words": [
+    [
+      "symmetry",
+      "when a shape matches itself after a flip or fold"
+    ],
+    [
+      "line of symmetry",
+      "a line that divides a shape into two halves that are mirror images"
+    ],
+    [
+      "mirror image",
+      "the flipped picture you see in a mirror"
+    ],
+    [
+      "reflection",
+      "the picture made by a mirror; also called a mirror image"
+    ],
+    [
+      "asymmetrical",
+      "not symmetrical"
+    ],
+    [
+      "tile",
+      "a shape that repeats to cover a surface"
+    ],
+    [
+      "tessellation",
+      "a pattern of tiles that fit with no gaps or overlaps"
+    ],
+    [
+      "repeating unit",
+      "the smallest piece of a pattern that repeats"
+    ]
   ],
-  [
-   "mirror image",
-   "the flipped picture you see in a mirror"
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Ink blot butterflies",
+      "goal": "Fold paper to make a design that has a line of symmetry, and see what a line of symmetry does (page 164).",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Look at your face",
+          "mins": 6,
+          "do": "Hold a small mirror straight up against the middle of a photo of a face, or of your child's own face drawn on paper, and ask 'Does the half in the mirror look like the other half?' Say 'Many things in nature look the same on both sides of a line. We call that line a line of symmetry.' Ask your child to name three things from home or the street that look the same on both sides (a butterfly, a leaf, a kolam, a door)."
+        },
+        {
+          "kind": "do",
+          "title": "Make an ink design (page 164)",
+          "mins": 15,
+          "do": "Follow page 164, activity 1. Fold a sheet of paper in half and open it. On one side of the fold put a few drops of watercolour or thin paint. Fold the paper again and press it flat with your hand, then open it. Ask 'What do you see? Where is the line of symmetry?' (The fold.) Make two or three more with different colours. If you have no paint, use ink from a washable pen mixed with water, or put a few drops of tea on one side."
+        },
+        {
+          "kind": "think",
+          "title": "Is it really the same on both sides?",
+          "mins": 12,
+          "do": "Look closely at one of the designs. Ask 'Is the left side exactly the same as the right?' Let your child touch and compare. Say 'They are the mirror of each other: one is the other flipped over the fold.' Ask 'If I put a mirror on the fold, what will I see?' Hold a small mirror along the fold and look into it. Ask 'Where would you place the line of symmetry if the picture were an elephant seen from the front? A temple gopuram? A banana leaf?'"
+        },
+        {
+          "kind": "talk",
+          "title": "What do we mean by 'the same'?",
+          "mins": 12,
+          "do": "Ask 'Is your right hand the same as your left hand?' Let your child hold both up and press palm to palm: they match like mirror images. Ask 'Can you put your left glove on your right hand?' (No, it is flipped.) Say that 'the same' in maths means we are allowed to flip a shape over and see it match. That is a choice mathematicians made about what to call the same; in daily life we might say a left glove and a right glove are different."
+        }
+      ],
+      "need": [
+        "Textbook page 164",
+        "paper",
+        "water colours or a washable pen and water",
+        "a small mirror",
+        "pencil"
+      ],
+      "pages": "Page 164",
+      "book": "Your child folds paper with a few drops of paint to make a design with a line of symmetry.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Does the half in the mirror look like the other half?\"",
+          "when": "With a small mirror held straight up on the middle of a photo or drawing of a face",
+          "why": "Your child sees that many things look the same on both sides of a line, and learns the name: a line of symmetry.",
+          "good": "\"Yes, both halves match.\"",
+          "next": "Ask for three things from home or the street that look the same on both sides, such as a butterfly, a leaf, a kolam or a door."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Make an ink design",
+          "mins": 15,
+          "need": "Paper, watercolour or thin paint (or washable pen ink in water, or tea)",
+          "why": "Your child makes a design with a line of symmetry and sees the fold is that line.",
+          "steps": [
+            "Fold a sheet of paper in half and open it.",
+            "Put a few drops of paint on one side of the fold.",
+            "Fold again and press flat with your hand, then open it.",
+            "Ask: \"What do you see? Where is the line of symmetry?\" (The fold.)",
+            "Make two or three more with different colours."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is the left side exactly the same as the right?\"",
+          "why": "Your child learns that the two sides are mirror images: one is the other flipped over the fold.",
+          "good": "\"They match, but flipped.\"",
+          "next": "Hold a small mirror along the fold and look into it."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where would the line of symmetry go on an elephant seen from the front? On a temple gopuram? On a banana leaf?\"",
+          "why": "Your child finds the line of symmetry in things from daily life in India.",
+          "good": "A line down the middle for each."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is your right hand the same as your left hand? Can you put your left glove on your right hand?\"",
+          "open": true,
+          "why": "Your child learns that in maths, \"the same\" can mean it matches when flipped over. This is a choice mathematicians made. In daily life a left glove and a right glove are different. Both ways of seeing it are useful.",
+          "good": "\"They match when flipped, but the glove does not fit.\"",
+          "next": "Do not give an answer. Ask them to press their palms together to see the match."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Paper aeroplanes and symmetry",
+      "goal": "Fold a paper aeroplane, mark its lines of symmetry and test whether symmetry helps it fly (page 165).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Fold the aeroplane (page 165)",
+          "mins": 14,
+          "do": "Follow the steps in the pictures on page 165: fold a sheet of paper in half lengthwise and open it, fold the two top corners to the middle line, fold again, then fold the whole plane in half and make the wings. Take your time. Ask after each fold 'Is the paper still the same on both sides of the middle line?' Mark the line of symmetry in figures 3, 4 and 5 with a pencil."
+        },
+        {
+          "kind": "think",
+          "title": "Lines of symmetry and the mirror (page 165, a to c)",
+          "mins": 8,
+          "do": "Look at figure 8, the finished plane. Ask 'How many lines of symmetry can you see?' (One: the line down the middle.) Ask 'If I put a mirror on that line, what do I see in it?' Let your child hold a mirror along the line and look from the right side. Ask 'Will the right half in the mirror look the same as the left half?' (Yes, if the plane is symmetrical.)"
+        },
+        {
+          "kind": "exp",
+          "title": "Does symmetry help a plane to fly?",
+          "mins": 20,
+          "do": "Do Experiment e1. Make a second plane that is not symmetrical (fold one wing differently, or cut a bit off one wing). Fly both planes five times each from the same spot, in the same way, and measure how far each goes. Write the results in the table.",
+          "ref": "e1"
+        },
+        {
+          "kind": "talk",
+          "title": "Share what you saw (page 165, h)",
+          "mins": 3,
+          "do": "Ask the book's question 'Share your observations with your friends.' Your child tells you which plane flew straighter and which flew farther. Say that experiments can give different results each time, so we fly each plane many times."
+        }
+      ],
+      "need": [
+        "Textbook page 165",
+        "6 sheets of A4 paper",
+        "scissors",
+        "a measuring tape or a ruler",
+        "a small mirror",
+        "pencil"
+      ],
+      "pages": "Page 165",
+      "book": "Your child folds a paper aeroplane and marks its lines of symmetry.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fold the aeroplane",
+          "mins": 14,
+          "need": "A sheet of paper, pencil",
+          "why": "Your child folds carefully and finds the line of symmetry in each step.",
+          "steps": [
+            "Fold a sheet in half lengthwise and open it. Fold the two top corners to the middle line.",
+            "Fold again, then fold the whole plane in half and make the wings.",
+            "After each fold ask: \"Is the paper still the same on both sides of the middle line?\"",
+            "Mark the line of symmetry in figures 3, 4 and 5 with a pencil."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many lines of symmetry does the finished plane have?\"",
+          "why": "Your child finds the one line down the middle.",
+          "good": "One, down the middle."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If I put a mirror on that line, will the right half in the mirror look the same as the left half?\"",
+          "why": "Your child links a line of symmetry to a mirror.",
+          "good": "\"Yes, if the plane is symmetrical.\"",
+          "next": "Let them hold a mirror along the line and look from the right side."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child tests an idea: does a symmetrical plane fly straighter? They fly each plane many times because one try can give a different result."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we fly each plane many times, not once?\"",
+          "why": "Your child sees that one result can be luck, so many tries are fairer. Real scientists do the same.",
+          "good": "\"Because each flight can be different.\"",
+          "next": "Ask which plane flew straighter and which farther."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Real aeroplanes and birds are symmetrical in shape. Why do you think that is? Are there living beings that are not?\"",
+          "open": true,
+          "why": "A wing that is bigger or bent differently pushes more on its side, so the plane turns. Your child connects shape to what it does. Some living beings are not symmetrical: a fiddler crab has one big claw.",
+          "good": "\"Both wings have to pull the same, so it goes straight.\"",
+          "next": "Do not give an answer. Let them look for lopsided animals in books or on a walk."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Holes and cuts",
+      "goal": "Predict what a paper looks like when it is unfolded after cutting (page 166).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Make Mini's design (page 166)",
+          "mins": 12,
+          "do": "Open page 166. Look at the design Mini made by folding and cutting paper. Take a square sheet and fold it in half. Cut a small triangle from the folded edge, then open it. Ask 'What shape is the hole? Where is the line of symmetry?' (A four-sided shape; the fold.) Try a half circle cut and a small square cut on the fold. Ask your child 'Why does the hole have the same shape on both sides?' (Because the paper was folded: the cut went through both layers.)"
+        },
+        {
+          "kind": "think",
+          "title": "Rani's cuts (page 166, challenge 1)",
+          "mins": 12,
+          "do": "Look at Rani's paper, folded twice, with a straight cut at the corner and two small squares cut on two sides. Before opening any real paper, ask your child to predict where the holes will be on the unfolded paper and draw their guess. Then try with real paper, copying the folds and cuts shown. Compare the guess with the real result. Ask 'Where did you go wrong, and why?' The key idea: every cut goes through all the layers and is repeated in the mirror positions."
+        },
+        {
+          "kind": "do",
+          "title": "Challenges 2 and 3 (page 166)",
+          "mins": 15,
+          "do": "Challenge 2: fold a paper once and make two cuts in the middle, as in the picture. Ask 'How many sides do you think the opened shape will have?' Guess first, then try. Challenge 3: fold a paper twice (so you have 4 layers) and cut to make a square hole in the middle of the paper when it is opened. Hint: the centre of the paper is the corner of the folded square where all the folds meet. A single straight cut across that corner, the same distance from the corner along both folded edges, makes a square hole that sits like a diamond. Try it. Then ask 'How would you make a square hole with sides that run along the paper edges?' (Two cuts, an L-shaped notch at the corner.)"
+        },
+        {
+          "kind": "talk",
+          "title": "Why does it work?",
+          "mins": 6,
+          "do": "Ask 'When you fold paper in half, what do you make? Two layers that match exactly.' Say 'Fold-and-cut is a way of making symmetric things. A kolam artist or paper-cutting artist uses the same idea: draw one quarter and let the folds do the rest.'"
+        }
+      ],
+      "need": [
+        "Textbook page 166",
+        "square sheets of paper",
+        "scissors",
+        "pencil"
+      ],
+      "pages": "Page 166",
+      "book": "Your child folds paper, cuts it and predicts the shape of the holes when it is opened.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fold and cut: Mini's design",
+          "mins": 12,
+          "need": "Square paper, scissors",
+          "why": "Your child sees that a cut through folded paper makes the same hole on both sides.",
+          "steps": [
+            "Fold a square sheet in half. Cut a small triangle from the folded edge, then open it.",
+            "Ask: \"What shape is the hole? Where is the line of symmetry?\" (A four-sided shape. The fold.)",
+            "Try a half circle cut and a small square cut on the fold."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does the hole have the same shape on both sides?\"",
+          "why": "Your child understands that the cut went through both layers of paper.",
+          "good": "\"Because the paper was folded, so the cut went through both layers.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Rani's cuts: guess first",
+          "mins": 12,
+          "need": "Paper, scissors, pencil",
+          "why": "Your child predicts where the holes will be, then checks with real paper, which builds the habit of guessing and testing.",
+          "steps": [
+            "Look at Rani's paper on page 166, folded twice with a straight cut at the corner and two small squares cut on two sides.",
+            "Before opening any real paper, ask them to draw where the holes will be on the unfolded paper.",
+            "Copy the folds and cuts with real paper. Compare the guess with the real result.",
+            "Ask: \"Where did you go wrong, and why?\" Every cut goes through all the layers and repeats in the mirror positions."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Fold a paper once and make two cuts in the middle. How many sides do you think the opened shape will have?\"",
+          "why": "Your child guesses before trying, which helps them see the pattern of folded cuts.",
+          "good": "Any guess. Then try it."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "A square hole in the middle",
+          "mins": 15,
+          "need": "Paper, scissors",
+          "why": "Your child solves a puzzle by working out where the folds meet, and finds more than one answer.",
+          "steps": [
+            "Fold a paper twice, so that you have 4 layers. The centre of the opened paper is the corner of the folded square where all the folds meet.",
+            "One straight cut across that corner, the same distance from the corner along both folded edges, makes a square hole that sits like a diamond.",
+            "Ask: \"How would you make a square hole with sides that run along the paper edges?\" Two cuts, an L-shaped notch at the corner.",
+            "Try it."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A kolam artist or a paper-cutting artist draws one quarter and lets the folds do the rest. Why does that work?\"",
+          "why": "Your child sees that when you fold paper in half you make two layers that match exactly, so fold-and-cut is a way of making symmetrical things.",
+          "good": "\"Because the fold copies the cut onto the other side.\""
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Complete the designs and kolam symmetry",
+      "goal": "Complete symmetrical pictures and draw a kolam, then find lines of symmetry in shapes (page 167).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Complete the designs (page 167)",
+          "mins": 10,
+          "do": "On page 167, item 4, 'Complete the designs below', each picture shows half of a design with a line. Ask your child to complete the other half as a mirror picture. Hold a small mirror on the line to check. Ask 'How do you know each point is the right distance from the line?' Good answer: 'Each point is as far on this side as it is on that side.'"
+        },
+        {
+          "kind": "do",
+          "title": "Symmetry in shapes: dot grid (page 167)",
+          "mins": 10,
+          "do": "Page 167, 'Let Us Do' question 1. Look at the shapes along the border. Your child draws each on the dot grid. Which are symmetrical? Draw the lines of symmetry. For each, fold a paper cut-out to check. If a shape has no line of symmetry, ask 'Why does folding not work?'"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: a pulli kolam",
+          "mins": 20,
+          "do": "Do Activity a1. Draw a kolam of dots (pulli) and loops around them, or make a rangoli with rice flour or coloured chalk. Find all the lines of symmetry in it.",
+          "ref": "a1"
+        },
+        {
+          "kind": "talk",
+          "title": "Where else is symmetry used?",
+          "mins": 5,
+          "do": "Ask 'Why do we like symmetrical things? Does a symmetric rangoli look better than a lopsided one? Is a lopsided design wrong?' Listen. Say that some artists choose asymmetry on purpose and that people in different places like different things; there is no wrong answer."
+        }
+      ],
+      "need": [
+        "Textbook page 167",
+        "square-dot paper or dot grid",
+        "a small mirror",
+        "rice flour or coloured chalk",
+        "pencil"
+      ],
+      "pages": "Page 167",
+      "book": "Your child completes symmetrical designs and finds lines of symmetry in shapes on a dot grid.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Complete the designs",
+          "mins": 10,
+          "need": "A small mirror, pencil",
+          "why": "Your child completes the other half of a design as a mirror picture.",
+          "steps": [
+            "On page 167, item 4, each picture shows half of a design with a line.",
+            "Ask your child to complete the other half.",
+            "Hold a small mirror on the line to check."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do you know each point is the right distance from the line?\"",
+          "why": "Your child learns that each point is as far from the line on one side as its partner is on the other.",
+          "good": "\"Each point is as far on this side as it is on that side.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Lines of symmetry on a dot grid",
+          "mins": 10,
+          "need": "Paper, scissors",
+          "why": "Your child draws shapes on a dot grid and finds which have lines of symmetry, checking by folding.",
+          "steps": [
+            "Look at the shapes along the border on page 167 and draw each one on the dot grid.",
+            "Draw the lines of symmetry for the ones that have them.",
+            "Cut out each shape and fold it to check."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If a shape has no line of symmetry, why does folding not work?\"",
+          "why": "Your child sees that the two halves do not match, however it is folded.",
+          "good": "\"The two halves are different.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child finds lines of symmetry in a pulli kolam, a pattern that comes from many Indian homes."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we like symmetrical things? Does a symmetrical rangoli look better than a lopsided one? Is a lopsided design wrong?\"",
+          "open": true,
+          "why": "Your child thinks about taste. Some artists choose to make things lopsided on purpose, and people in different places like different things. There is no wrong answer.",
+          "good": "Any answer with a reason.",
+          "next": "Do not give an answer. Listen."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Mirror games",
+      "goal": "Use a mirror to explore digits, letters and words (pages 168 and 169).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Where should the mirror go? (page 168, question 2a)",
+          "mins": 8,
+          "do": "Open page 168. Shape A is drawn with six other shapes. For each, ask 'Where would I put the mirror to make this shape from A?' Let your child place a small mirror on paper next to shape A, move it, and look in it. Say 'A mirror line is also called a line of reflection.'"
+        },
+        {
+          "kind": "do",
+          "title": "Numbers in the mirror (page 168, question 2b)",
+          "mins": 12,
+          "do": "Write 181 and 686 on paper. Hold a small mirror at the end of each number and look at the reflection. Ask 'Which of these reads the same in the mirror?' (181: 1 and 8 look the same flipped, and 686 does not, because a flipped 6 does not look like a 6.) Then find which digits from 0 to 9 look the same in a mirror held beside them: 0, 1 and 8. Ask 'How many 4-digit numbers can you make from these digits that look the same in the mirror?' Hint: the number has to read the same forwards and backwards too. There are six that start with 1 or 8: 1001, 1111, 1881, 8008, 8118, 8888. Do the 'Guess my number' game: it is a 3-digit number near 120, and the mirror image is the same number (111)."
+        },
+        {
+          "kind": "do",
+          "title": "Words in the mirror: the ambulance (page 169)",
+          "mins": 9,
+          "do": "Ask 'Why do ambulances have their name written backwards on the front?' (So that a driver ahead who looks in the rear-view mirror reads it correctly.) Then try the words on page 169 with a mirror: write each word flipped and read it in the mirror. Ask your child to write their own name flipped. Find words that look the same in a mirror held beside them (WOW, MOM, TOT). Say that the letters A, H, I, M, O, T, U, V, W, X, Y are the same on both sides in capitals."
+        },
+        {
+          "kind": "talk",
+          "title": "Voice: a mathematician who found symmetry in the laws of nature",
+          "mins": 6,
+          "do": "Read Voice v1 in your own words, about Emmy Noether. Ask the 'ask' question. Say that symmetry is not only in pictures: it is a big idea in physics too.",
+          "ref": "v1"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1: lines and mirrors (core)",
+          "mins": 10,
+          "do": "Do Worksheet 1. For the drawing item, give your child a small mirror to check.",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 168–169",
+        "a small mirror",
+        "paper and pencil"
+      ],
+      "pages": "Pages 168–169",
+      "book": "Your child uses a mirror to make shapes, find numbers and words that look the same, and learns why an ambulance is written backwards.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Where should the mirror go?",
+          "mins": 8,
+          "need": "A small mirror, paper",
+          "why": "Your child learns to find the line of reflection, the place where a mirror would make one shape from another.",
+          "steps": [
+            "Look at shape A on page 168, drawn with six other shapes.",
+            "For each shape ask: \"Where would I put the mirror to make this shape from A?\"",
+            "Let them move the mirror and look in it. Say: \"A mirror line is also called a line of reflection.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Write 181 and 686. Hold a mirror at the end of each. Which one reads the same in the mirror?\"",
+          "why": "Your child sees which digits look the same when flipped.",
+          "good": "181. A flipped 6 does not look like a 6.",
+          "next": "Find which digits from 0 to 9 look the same in a mirror held beside them: 0, 1 and 8."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many 4-digit numbers can you make from the digits 0, 1 and 8 that look the same in the mirror?\"",
+          "why": "Your child combines the mirror rule with the rule that the number must read the same forwards and backwards.",
+          "good": "Six that start with 1 or 8: 1001, 1111, 1881, 8008, 8118, 8888.",
+          "next": "Play \"Guess my number\": a 3-digit number near 120 whose mirror image is the same number. (111.)"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do ambulances have their name written backwards on the front?\"",
+          "why": "Your child sees a real use of a mirror: a driver ahead who looks in the rear-view mirror reads the word the right way round.",
+          "good": "\"So that the driver in front can read it in the mirror.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Words in the mirror",
+          "mins": 9,
+          "need": "A mirror, paper",
+          "why": "Your child finds letters and words that look the same in a mirror.",
+          "steps": [
+            "Write each word on page 169 flipped and read it in the mirror.",
+            "Write your own name flipped.",
+            "Find words that look the same in a mirror held beside them: WOW, MOM, TOT.",
+            "The capital letters that look the same on both sides are A, H, I, M, O, T, U, V, W, X, Y."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Emmy Noether was a mathematician in Germany who showed that if the laws of physics are the same today as tomorrow, then the total energy does not change. If you did the same experiment today and next week, you expect the same result. Is that a kind of symmetry? Why might that matter?\"",
+          "open": true,
+          "why": "Your child learns that symmetry is not only in pictures: it is a big idea in physics. Here it means looking the same after a change. Noether worked in a time when women found it hard to hold university posts.",
+          "good": "Any answer with a reason, such as \"the rules do not change over time\".",
+          "next": "Do not give an answer. Say this idea is called Noether's theorem and is used across physics."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Sides, lines and tiles",
+      "goal": "Count sides and lines of symmetry in shapes and start to tile (pages 170 and 171).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Sides and lines of symmetry (page 170, question 5)",
+          "mins": 15,
+          "do": "Trace each shape on page 170 on paper, cut it out and fold it to find lines of symmetry. Make a table with 'shape', 'number of sides' and 'lines of symmetry'. Some facts to listen for: a square has 4 sides and 4 lines; a rectangle that is not a square has 2 lines; an equilateral triangle has 3; a regular hexagon has 6; a circle has as many as you like. Ask 'Is the number of lines related to the number of sides?' (For regular shapes, yes, the same number.)"
+        },
+        {
+          "kind": "read",
+          "title": "Tiling the tiles (page 170)",
+          "mins": 10,
+          "do": "Read the patterns on page 170. Ask your child to find the repeating unit, the smallest piece that repeats, and to continue the pattern. The note in the book says there is more than one way to choose the repeating unit. Ask 'Can you see the unit differently?' Say 'Slide, flip and turn are three moves that change the position of a tile.'"
+        },
+        {
+          "kind": "do",
+          "title": "Tiles at the tile shop (page 171)",
+          "mins": 14,
+          "do": "Bablu Chacha makes tiles of different shapes. Ask: 'Which shapes were used?' 'Which tiles are symmetrical? Draw the lines.' Make your own tile by joining two or more shapes (use a rangometry kit or cut paper shapes) and trace them on your notebook to make a path with no gaps and no overlaps. Ask 'What shapes fit together without leaving gaps?'"
+        },
+        {
+          "kind": "talk",
+          "title": "Which shapes tile?",
+          "mins": 6,
+          "do": "Ask 'Why do squares and rectangles make good floor tiles? Why not circles?' (Circles leave gaps.) Say 'Triangles, squares and hexagons tile on their own; pentagons of equal sides do not.' Ask 'Where have you seen hexagonal tiles?' (Honeycomb, bathroom floors.)"
+        }
+      ],
+      "need": [
+        "Textbook pages 170–171",
+        "paper, scissors and glue",
+        "a small mirror",
+        "shape cut-outs or a rangometry kit",
+        "pencil"
+      ],
+      "pages": "Pages 170–171",
+      "book": "Your child counts sides and lines of symmetry in shapes, finds the repeating unit, and meets tiles of different shapes.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sides and lines of symmetry",
+          "mins": 15,
+          "need": "Paper, scissors, ruler",
+          "why": "Your child finds lines of symmetry by folding and makes a table of what they find.",
+          "steps": [
+            "Trace each shape on page 170, cut it out and fold it.",
+            "Make a table with \"shape\", \"number of sides\" and \"lines of symmetry\".",
+            "Some facts to listen for: a square has 4 lines, a rectangle that is not a square has 2, an equilateral triangle has 3, a regular hexagon has 6, a circle has as many as you like."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is the number of lines related to the number of sides?\"",
+          "why": "Your child sees that for shapes with equal sides and angles, the number of lines is the same as the number of sides.",
+          "good": "\"For these shapes, yes, the same number.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Find the repeating unit",
+          "mins": 10,
+          "need": "Page 170, paper",
+          "why": "Your child finds the smallest piece that repeats in a pattern and continues it.",
+          "steps": [
+            "Read the patterns on page 170.",
+            "Ask your child to find the repeating unit and continue the pattern.",
+            "Ask: \"Can you see the unit differently?\" There is more than one way to choose it.",
+            "Say: \"Slide, flip and turn are three moves that change the position of a tile.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tiles at the tile shop",
+          "mins": 14,
+          "need": "Cut paper shapes, or a rangometry kit, and a notebook",
+          "why": "Your child makes their own tile and traces it to make a path with no gaps and no overlaps.",
+          "steps": [
+            "Bablu Chacha makes tiles of different shapes. Ask: \"Which shapes were used? Which tiles are symmetrical? Draw the lines.\"",
+            "Join two or more shapes to make your own tile.",
+            "Trace it in your notebook to make a path with no gaps and no overlaps."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do squares and rectangles make good floor tiles? Why not circles?\"",
+          "why": "Your child sees that circles leave gaps, while shapes with straight sides can fit together.",
+          "good": "\"Circles leave gaps.\"",
+          "next": "Say that triangles, squares and hexagons tile on their own, but pentagons with equal sides do not."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Where have you seen hexagonal tiles or shapes in nature?\"",
+          "why": "Your child sees that hexagons fit together with no gaps, and that honeybees build hexagonal rooms in their comb.",
+          "good": "Honeycomb or bathroom floors.",
+          "next": "Ask them to look for more on the way home."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Floor patterns and the cat wall",
+      "goal": "Make floor patterns with no gaps and a tile you can slide (pages 172 and 173).",
+      "steps": [
+        {
+          "kind": "do",
+          "title": "Floor patterns (page 172)",
+          "mins": 15,
+          "do": "Open page 172, 'Let Us Do' question 1. Mini made a floor pattern. Make your own with your tile from yesterday, copying it 10 times on paper with tracing. Remember there should be no overlaps and no gaps. Ask the questions in the book's teacher note: how many shapes did you use? Would the design look the same in one colour? Colour it in two ways and compare."
+        },
+        {
+          "kind": "act",
+          "title": "Make a cat wall (page 173)",
+          "mins": 15,
+          "do": "Do Activity a3 and the steps on page 173. Take a square of paper, cut the shape of a cat's head and ears from one side, and slide the cut piece to the opposite side to make a new tile. Trace the tile many times to make a wall.",
+          "ref": "a3"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2: tiles, folds and mirror numbers (stretch)",
+          "mins": 15,
+          "do": "Do Worksheet 2. In the fold-and-cut items, let your child check with real paper if they want.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 172–173",
+        "square paper, scissors, tape",
+        "a large sheet of paper",
+        "coloured pencils"
+      ],
+      "pages": "Pages 172–173",
+      "book": "Your child makes floor patterns with no gaps, and a cat wall by sliding a cut piece to the other side.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Floor patterns",
+          "mins": 15,
+          "need": "Paper, pencil, colours",
+          "why": "Your child makes a pattern from one tile with no overlaps and no gaps, and sees how colour changes the look.",
+          "steps": [
+            "Use the tile you made in the last part, copy it 10 times on paper by tracing. There should be no overlaps and no gaps.",
+            "Ask: \"How many shapes did you use? Would the design look the same in one colour?\"",
+            "Colour it in two ways and compare."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child makes a new tile by cutting and sliding, and sees that it still fits with no gaps."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When we cut a piece from one side and slide it to the other, does the tile still fit with no gaps? Why?\"",
+          "why": "Your child sees that what is taken from one side is added to the other, so the tile keeps its size and still fits.",
+          "good": "\"Because we took off some and put it on the other side.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Many old buildings in India, such as temple floors and jali windows, use repeating patterns. Who do you think made them, and how?\"",
+          "open": true,
+          "why": "Your child connects tiling to the craft of people who made patterns long before machines. Their names are often not remembered, so the work of builders and craftspeople gets less credit than it deserves.",
+          "good": "Any answer with a reason.",
+          "next": "Do not give an answer. If you can, look at a jali or a floor together."
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Symmetry in nature",
+      "goal": "Go on a nature walk and look for lines of symmetry in living things (page 174).",
+      "steps": [
+        {
+          "kind": "act",
+          "title": "Nature walk (page 174)",
+          "mins": 30,
+          "do": "Do Activity a2. Go to a park, a garden or a street with trees. Collect fallen leaves, petals and flowers (do not pick living ones). Sort them into symmetrical and not symmetrical ones, and look at butterflies, insects and flowers.",
+          "ref": "a2"
+        },
+        {
+          "kind": "do",
+          "title": "Project file: patterns and cards (page 174)",
+          "mins": 15,
+          "do": "At home, choose some of the leaves and petals and make a pattern or a greeting card with leaf prints. Sort them in your project file: symmetrical leaves, not symmetrical leaves. Ask 'Which was harder to find: a perfectly symmetrical leaf or one that is lopsided?' (Real leaves are often nearly, not exactly, symmetrical.) Press the leaves between old newspaper under a heavy book if you want to keep them."
+        }
+      ],
+      "need": [
+        "Textbook page 174",
+        "a bag to collect leaves",
+        "a magnifying glass (optional)",
+        "paper, glue, old newspaper",
+        "pencil"
+      ],
+      "pages": "Page 174",
+      "book": "Your child goes on a nature walk to look for lines of symmetry in leaves, flowers and insects.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child looks at living things and sorts what is symmetrical from what is not."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Project file: patterns and cards",
+          "mins": 15,
+          "need": "Collected leaves and petals, old newspaper, a heavy book, paper",
+          "why": "Your child uses what they collected to make a pattern or a card with leaf prints.",
+          "steps": [
+            "Choose some of the leaves and petals and make a pattern or a greeting card with leaf prints.",
+            "Sort them in your project file: symmetrical leaves, not symmetrical leaves.",
+            "Press the leaves between old newspaper under a heavy book to keep them."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which was harder to find: a perfectly symmetrical leaf or one that is lopsided?\"",
+          "why": "Your child sees that real leaves are often nearly, not exactly, symmetrical.",
+          "good": "\"A perfect one was hard to find.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A butterfly is symmetrical on the outside. Is it symmetrical on the inside? What about you?\"",
+          "open": true,
+          "why": "Your child thinks about whether living beings are symmetrical all the way through. Outside, most people look the same on both sides, but inside, the heart sits a little to one side. Nature is often nearly, not exactly, symmetrical.",
+          "good": "Any answer with a reason.",
+          "next": "Do not give an answer. Ask where we feel our heartbeat."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Review, think harder, teach it back",
+      "goal": "Put the chapter together, solve the challenge worksheet and teach it back.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick review",
+          "mins": 8,
+          "do": "Ask aloud: 'What is a line of symmetry? How many lines does a square have? A rectangle? Which letters look the same in a mirror? Which shapes tile a floor?' Let your child answer without looking."
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3: lines and ideas (challenge)",
+          "mins": 15,
+          "do": "Do Worksheet 3. For the pentagon question, draw a regular pentagon and try to fit three of them around a point to see the gap. Use paper shapes if you have them.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 12,
+          "do": "Ask the check questions aloud one at a time. If your child gets one wrong, ask them to show you with a folded paper or a mirror."
+        },
+        {
+          "kind": "talk",
+          "title": "Teach it back",
+          "mins": 10,
+          "do": "Ask your child to teach you something from the chapter: how to find a line of symmetry by folding, why an ambulance is written backwards, or how to make a tile pattern. Listen for the words 'line of symmetry', 'fold', 'mirror' and 'repeat'. End by asking 'Where will you look for symmetry on the way home?'"
+        }
+      ],
+      "need": [
+        "Worksheet 3",
+        "paper, scissors",
+        "a small mirror"
+      ],
+      "pages": "Whole chapter",
+      "book": "A chance to review the whole chapter and teach it back.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is a line of symmetry? How many lines does a square have? A rectangle?\"",
+          "why": "Your child says the main ideas of the chapter without looking.",
+          "good": "4 lines for a square, 2 for a rectangle that is not a square."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which letters look the same in a mirror? Which shapes tile a floor?\"",
+          "why": "Your child recalls mirror letters and tiling shapes.",
+          "good": "A, H, I, M, O, T, U, V, W, X, Y. Squares, rectangles, triangles, hexagons."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can three regular pentagons fit around a point with no gap? Try it.\"",
+          "why": "Your child draws or cuts out pentagons with equal sides and sees there is a gap. This is why they do not tile.",
+          "good": "\"There is a gap.\"",
+          "next": "Use paper shapes if you have them."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If you get one wrong, show me with a folded paper or a mirror.\"",
+          "why": "Your child uses folding or a mirror to check their own answer, instead of guessing.",
+          "good": "A fold or a mirror that shows the answer."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Teach me something: how to find a line of symmetry by folding, why an ambulance is written backwards, or how to make a tile pattern.\"",
+          "why": "Teaching shows what your child really understands. Listen for \"line of symmetry\", \"fold\", \"mirror\" and \"repeat\".",
+          "good": "A clear explanation using their own words.",
+          "next": "End by asking: \"Where will you look for symmetry on the way home?\""
+        }
+      ]
+    }
   ],
-  [
-   "reflection",
-   "the picture made by a mirror; also called a mirror image"
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Lines of symmetry and mirrors",
+      "day": 5,
+      "sections": [
+        [
+          "A. Lines of symmetry",
+          [
+            {
+              "t": "mcq",
+              "p": "A line of symmetry divides a shape into",
+              "opts": [
+                "two halves that match when folded",
+                "two unequal parts",
+                "three parts",
+                "one big part"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "How many lines of symmetry does a square have?",
+              "opts": [
+                "1",
+                "2",
+                "4",
+                "8"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "A rectangle that is not a square has ____ lines of symmetry.",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "An equilateral triangle has ____ lines of symmetry.",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Is each capital letter the same on both sides of an up-and-down line?",
+              "items": [
+                "A",
+                "B",
+                "F",
+                "H",
+                "M",
+                "P",
+                "T",
+                "X"
+              ],
+              "cats": [
+                "Same on both sides of an up-and-down line",
+                "Not the same on both sides"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Mirrors",
+          [
+            {
+              "t": "mcq",
+              "p": "Which digit looks the same in a mirror held beside it?",
+              "opts": [
+                "2",
+                "3",
+                "8",
+                "7"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Which number reads the same in a mirror held beside it?",
+              "opts": [
+                "181",
+                "686",
+                "123",
+                "246"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Which word looks the same in a mirror held beside it?",
+              "opts": [
+                "MOM",
+                "DAD",
+                "CAT",
+                "RAT"
+              ],
+              "a": 0
+            },
+            {
+              "t": "draw",
+              "p": "Draw half of a butterfly on one side of a middle line. Complete the other half so that the middle line is a line of symmetry."
+            },
+            {
+              "t": "write",
+              "p": "Why is the word AMBULANCE written backwards on the front of an ambulance?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Tiles, folds and mirror numbers",
+      "day": 7,
+      "sections": [
+        [
+          "A. Tiles and patterns",
+          [
+            {
+              "t": "mcq",
+              "p": "Which shape can tile a floor on its own with no gaps?",
+              "opts": [
+                "regular pentagon",
+                "square",
+                "circle",
+                "regular octagon"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A square tile has ____ lines of symmetry.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Match each shape to its number of lines of symmetry.",
+              "items": [
+                "rectangle (not a square)",
+                "equilateral triangle",
+                "square",
+                "regular hexagon"
+              ],
+              "cats": [
+                "2 lines",
+                "3 lines",
+                "4 lines",
+                "6 lines"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A pattern goes red, blue, blue, red, blue, blue and keeps repeating. What colour is the 10th tile?",
+              "opts": [
+                "red",
+                "blue"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Fold and cut",
+          [
+            {
+              "t": "mcq",
+              "p": "You fold a paper in half and cut a small triangle with its edge on the fold. When you open it, the hole is",
+              "opts": [
+                "a four-sided shape",
+                "a triangle",
+                "a circle",
+                "no hole"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "You fold a square paper twice and make one straight cut across the folded corner (the corner where the folds meet), at the same distance from the corner along both edges. The hole in the middle is",
+              "opts": [
+                "a square",
+                "a circle",
+                "a triangle",
+                "a line"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "A paper folded twice has ____ layers.",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "A paper aeroplane seen from the top has ____ line of symmetry.",
+              "a": [
+                "1"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Mirror numbers",
+          [
+            {
+              "t": "fill",
+              "p": "How many 4-digit numbers, made only of the digits 0, 1 and 8 and not starting with 0, read the same in a mirror held beside them? ____",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Look at the letters in your own name. Which ones are the same on both sides of an up-and-down line? Which are not?",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Lines and ideas",
+      "day": 9,
+      "sections": [
+        [
+          "A. Counting lines",
+          [
+            {
+              "t": "mcq",
+              "p": "A regular pentagon has",
+              "opts": [
+                "1 line",
+                "3 lines",
+                "5 lines",
+                "10 lines"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "A regular hexagon has ____ lines of symmetry.",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A circle has",
+              "opts": [
+                "no lines",
+                "one line",
+                "4 lines",
+                "as many lines through its centre as you like"
+              ],
+              "a": 3
+            },
+            {
+              "t": "sort",
+              "p": "How many lines of symmetry does each shape have?",
+              "items": [
+                "isosceles triangle (two equal sides)",
+                "scalene triangle (no equal sides)",
+                "equilateral triangle",
+                "kite",
+                "parallelogram (not a rectangle)",
+                "rhombus (not a square)"
+              ],
+              "cats": [
+                "No line",
+                "1 line",
+                "2 lines",
+                "3 lines"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Reasoning",
+          [
+            {
+              "t": "mcq",
+              "p": "You try to tile a floor with only regular pentagons. What happens?",
+              "opts": [
+                "They fit with no gaps",
+                "There are gaps (or they overlap)"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Honeycomb cells are six-sided. Give one reason bees might use hexagons. Scientists still argue about how the bees get the shape. What would you want to find out?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "If you do an experiment on Monday and again on Friday and get the same result, the laws seem to be the same on both days. The mathematician Emmy Noether linked this kind of 'sameness' to symmetry. Why might 'the same on any day' be a kind of symmetry?",
+              "lines": 4
+            },
+            {
+              "t": "draw",
+              "p": "Design a tile that has exactly 2 lines of symmetry. Draw the lines."
+            },
+            {
+              "t": "table",
+              "p": "Fill in the lines of symmetry.",
+              "cols": [
+                "Shape",
+                "Lines of symmetry"
+              ],
+              "rows": 4,
+              "prefill": [
+                "square",
+                "rectangle (not a square)",
+                "equilateral triangle",
+                "regular hexagon"
+              ]
+            }
+          ]
+        ]
+      ]
+    }
   ],
-  [
-   "asymmetrical",
-   "not symmetrical"
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Does symmetry help a plane to fly?",
+      "day": 2,
+      "question": "Does a symmetrical paper plane fly straighter or farther than one that is not symmetrical?",
+      "need": [
+        "6 sheets of the same paper",
+        "scissors",
+        "a measuring tape",
+        "pencil and a table to write results"
+      ],
+      "steps": [
+        "Make two identical planes by folding. Mark the middle line of one with pencil: this is plane S (symmetrical).",
+        "For plane A (asymmetrical), fold one wing a little differently or cut a small piece off one wing tip. Mark it A.",
+        "Stand at a fixed line. Throw plane S gently and straight, five times. Measure how far it goes each time and write down whether it went straight, curved or crashed.",
+        "Do the same five throws with plane A, throwing it in the same way.",
+        "Add up the distances for each plane. Which flew farther on average? Which went straighter?"
+      ],
+      "predict": "Ask: 'Which plane do you think will fly better, and why?' Write the guess.",
+      "observe": "Planes that are symmetrical usually fly straighter, because the two wings lift and drag equally. The lopsided plane often curves or tips to one side. Results will not be exactly the same each time, so we repeat the throw five times. Some children's asymmetrical planes fly well by luck; this is also worth discussing.",
+      "why": "A wing that is bigger or bent differently makes a different force on its side of the plane, so the plane turns. A symmetrical plane has equal forces on both sides, so it keeps straight. Real aeroplanes are symmetrical in shape for the same reason. Simplified: the real science of flight has more parts, such as how the pilot adjusts the flaps.",
+      "safety": "Throw only where no one is walking; do not throw at people's faces.",
+      "time": "20 minutes"
+    }
   ],
-  [
-   "tile",
-   "a shape that repeats to cover a surface"
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: a pulli kolam",
+      "day": 4,
+      "mins": 20,
+      "need": [
+        "paper and pencil",
+        "rice flour or coloured chalk",
+        "square dot paper",
+        "a small mirror"
+      ],
+      "steps": [
+        "Draw a grid of dots on paper: 5 rows of 5 dots. Count them (25). Say 'a pulli kolam begins with dots; the pulli is the dot.'",
+        "Draw a loop that goes around the dots without a break, so the line goes round and round and returns to the start. Try a design that has a line of symmetry down the middle.",
+        "Place a small mirror on the middle line and check that the half you see matches the half on the paper.",
+        "Find another line of symmetry: across, or along a diagonal. How many lines does your kolam have?",
+        "Make a bigger kolam with rice flour or chalk on the floor outside, with your family. Ask 'Who taught you or your family this? Who draws it every morning at home?' Many families draw kolams daily; people have made them for generations."
+      ],
+      "outcome": "A kolam drawn on paper, the number of lines of symmetry found, and a bigger kolam made with rice flour or chalk."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: symmetry on a nature walk",
+      "day": 8,
+      "mins": 30,
+      "need": [
+        "a bag to collect fallen leaves and petals",
+        "a small mirror",
+        "paper and pencil",
+        "a magnifying glass (optional)"
+      ],
+      "steps": [
+        "Walk through a park or garden. Look for symmetry: butterflies, dragonflies, flowers like hibiscus, leaves of the peepal, mango and neem. Hold the small mirror on a leaf's middle vein and see if the mirror shows a whole leaf.",
+        "Collect fallen leaves and petals. Make two piles: symmetrical and not symmetrical. Ask 'Are any perfectly symmetrical?' Real leaves are usually close but not perfect.",
+        "Count the petals of a hibiscus (5) and other flowers. Ask 'How many ways could you fold it to match?' A flower with 5 petals can match itself when turned in 5 steps, a different kind of symmetry (turning symmetry); say it is real but we only look at fold lines in this chapter.",
+        "If you see a honeybee or a honeycomb picture: each cell has 6 sides. Bees build rows of cells that fit together without gaps. Mathematicians proved in 1999 (Thomas Hales) that a pattern of equal six-sided cells uses the least wall for the space it fills. Scientists still discuss whether bees build the hexagons directly or the wax settles into this shape on its own.",
+        "Draw one thing you saw and mark its line of symmetry. Say it aloud: 'This is the same on both sides because...'"
+      ],
+      "outcome": "Two piles of leaves and petals, a drawing with the line of symmetry marked, and a list of living things that show symmetry."
+    },
+    {
+      "id": "a3",
+      "title": "Make a cat wall",
+      "day": 7,
+      "mins": 15,
+      "need": [
+        "square paper",
+        "scissors",
+        "tape",
+        "a large sheet of paper and pencil"
+      ],
+      "steps": [
+        "Take a square of paper. Draw a small shape of a cat's head with ears, starting at one edge, as in the picture on page 173.",
+        "Cut along the outline and slide the cut piece to the opposite edge. Tape it there.",
+        "Trace the new tile on the large paper, then slide the tile along and trace it again, so that the tiles fit with no gaps.",
+        "Add faces to your cats and colour them.",
+        "Ask 'Why do the cats fit with no gaps? What did we take from one side and add to the other?' (The same piece: so the area did not change and the edges match.)"
+      ],
+      "outcome": "A wall of repeating cats, and the idea that cut-and-slide tiles keep the same area and leave no gaps."
+    }
   ],
-  [
-   "tessellation",
-   "a pattern of tiles that fit with no gaps or overlaps"
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Emmy Noether (1882–1935), Germany",
+      "idea": "Emmy Noether was a mathematician who showed that when the laws of physics have a certain kind of symmetry, something stays the same. For example, if the laws are the same today as tomorrow (a symmetry in time), then the total energy does not change. Her result, now called Noether's theorem, is used across physics. She worked it out in 1915 and it was published in 1918.",
+      "then": "Noether was not allowed to be a paid lecturer at the University of Göttingen at first because she was a woman; for some years her lectures were advertised under the name of a male colleague, David Hilbert. In 1933 she lost her job because she was Jewish and she moved to the United States, where she taught at Bryn Mawr College until she died in 1935.",
+      "now": "Her theorem is regarded as one of the most important results in modern physics, and it is taught to physics students everywhere.",
+      "status": "accepted",
+      "ask": "Symmetry here means 'looks the same after a change'. If you did the same experiment today and next week, you expect the same result. Is that a kind of symmetry too? Why might that matter?",
+      "day": 5
+    }
   ],
-  [
-   "repeating unit",
-   "the smallest piece of a pattern that repeats"
+  "check": [
+    {
+      "q": "What is a line of symmetry? How can you test for one?",
+      "a": "A line that divides a shape into two halves that match, like mirror images. Fold along it, or place a mirror on it."
+    },
+    {
+      "q": "How many lines of symmetry does a square have? A rectangle (not a square)? An equilateral triangle?",
+      "a": "4, 2 and 3."
+    },
+    {
+      "q": "Name three digits that look the same in a mirror held beside them.",
+      "a": "0, 1 and 8."
+    },
+    {
+      "q": "Why is AMBULANCE written backwards on the front of an ambulance?",
+      "a": "So that a driver in front sees it correctly in the rear-view mirror."
+    },
+    {
+      "q": "You fold a paper in half and cut a small shape on the fold. What do you see when you open it?",
+      "a": "The shape and its mirror image, joined along the fold: a hole that is the same on both sides."
+    },
+    {
+      "q": "Name one shape that tiles a floor with no gaps and one that does not.",
+      "a": "Squares, rectangles, triangles and hexagons tile. Circles and regular pentagons leave gaps."
+    },
+    {
+      "q": "Name a living thing with a line of symmetry.",
+      "a": "A butterfly, a peepal leaf, a person's face (nearly), a hibiscus flower (turning symmetry), and so on."
+    }
   ]
- ],
- "day_mins": 45,
- "days": [
-  {
-   "n": 1,
-   "title": "Ink blot butterflies",
-   "goal": "Fold paper to make a design that has a line of symmetry, and see what a line of symmetry does (page 164).",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Look at your face",
-     "mins": 6,
-     "do": "Hold a small mirror straight up against the middle of a photo of a face, or of your child's own face drawn on paper, and ask 'Does the half in the mirror look like the other half?' Say 'Many things in nature look the same on both sides of a line. We call that line a line of symmetry.' Ask your child to name three things from home or the street that look the same on both sides (a butterfly, a leaf, a kolam, a door)."
-    },
-    {
-     "kind": "do",
-     "title": "Make an ink design (page 164)",
-     "mins": 15,
-     "do": "Follow page 164, activity 1. Fold a sheet of paper in half and open it. On one side of the fold put a few drops of watercolour or thin paint. Fold the paper again and press it flat with your hand, then open it. Ask 'What do you see? Where is the line of symmetry?' (The fold.) Make two or three more with different colours. If you have no paint, use ink from a washable pen mixed with water, or put a few drops of tea on one side."
-    },
-    {
-     "kind": "think",
-     "title": "Is it really the same on both sides?",
-     "mins": 12,
-     "do": "Look closely at one of the designs. Ask 'Is the left side exactly the same as the right?' Let your child touch and compare. Say 'They are the mirror of each other: one is the other flipped over the fold.' Ask 'If I put a mirror on the fold, what will I see?' Hold a small mirror along the fold and look into it. Ask 'Where would you place the line of symmetry if the picture were an elephant seen from the front? A temple gopuram? A banana leaf?'"
-    },
-    {
-     "kind": "talk",
-     "title": "What do we mean by 'the same'?",
-     "mins": 12,
-     "do": "Ask 'Is your right hand the same as your left hand?' Let your child hold both up and press palm to palm: they match like mirror images. Ask 'Can you put your left glove on your right hand?' (No, it is flipped.) Say that 'the same' in maths means we are allowed to flip a shape over and see it match. That is a choice mathematicians made about what to call the same; in daily life we might say a left glove and a right glove are different."
-    }
-   ],
-   "need": [
-    "Textbook page 164",
-    "paper",
-    "water colours or a washable pen and water",
-    "a small mirror",
-    "pencil"
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Paper aeroplanes and symmetry",
-   "goal": "Fold a paper aeroplane, mark its lines of symmetry and test whether symmetry helps it fly (page 165).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Fold the aeroplane (page 165)",
-     "mins": 14,
-     "do": "Follow the steps in the pictures on page 165: fold a sheet of paper in half lengthwise and open it, fold the two top corners to the middle line, fold again, then fold the whole plane in half and make the wings. Take your time. Ask after each fold 'Is the paper still the same on both sides of the middle line?' Mark the line of symmetry in figures 3, 4 and 5 with a pencil."
-    },
-    {
-     "kind": "think",
-     "title": "Lines of symmetry and the mirror (page 165, a to c)",
-     "mins": 8,
-     "do": "Look at figure 8, the finished plane. Ask 'How many lines of symmetry can you see?' (One: the line down the middle.) Ask 'If I put a mirror on that line, what do I see in it?' Let your child hold a mirror along the line and look from the right side. Ask 'Will the right half in the mirror look the same as the left half?' (Yes, if the plane is symmetrical.)"
-    },
-    {
-     "kind": "exp",
-     "title": "Does symmetry help a plane to fly?",
-     "mins": 20,
-     "do": "Do Experiment e1. Make a second plane that is not symmetrical (fold one wing differently, or cut a bit off one wing). Fly both planes five times each from the same spot, in the same way, and measure how far each goes. Write the results in the table.",
-     "ref": "e1"
-    },
-    {
-     "kind": "talk",
-     "title": "Share what you saw (page 165, h)",
-     "mins": 3,
-     "do": "Ask the book's question 'Share your observations with your friends.' Your child tells you which plane flew straighter and which flew farther. Say that experiments can give different results each time, so we fly each plane many times."
-    }
-   ],
-   "need": [
-    "Textbook page 165",
-    "6 sheets of A4 paper",
-    "scissors",
-    "a measuring tape or a ruler",
-    "a small mirror",
-    "pencil"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Holes and cuts",
-   "goal": "Predict what a paper looks like when it is unfolded after cutting (page 166).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Make Mini's design (page 166)",
-     "mins": 12,
-     "do": "Open page 166. Look at the design Mini made by folding and cutting paper. Take a square sheet and fold it in half. Cut a small triangle from the folded edge, then open it. Ask 'What shape is the hole? Where is the line of symmetry?' (A four-sided shape; the fold.) Try a half circle cut and a small square cut on the fold. Ask your child 'Why does the hole have the same shape on both sides?' (Because the paper was folded: the cut went through both layers.)"
-    },
-    {
-     "kind": "think",
-     "title": "Rani's cuts (page 166, challenge 1)",
-     "mins": 12,
-     "do": "Look at Rani's paper, folded twice, with a straight cut at the corner and two small squares cut on two sides. Before opening any real paper, ask your child to predict where the holes will be on the unfolded paper and draw their guess. Then try with real paper, copying the folds and cuts shown. Compare the guess with the real result. Ask 'Where did you go wrong, and why?' The key idea: every cut goes through all the layers and is repeated in the mirror positions."
-    },
-    {
-     "kind": "do",
-     "title": "Challenges 2 and 3 (page 166)",
-     "mins": 15,
-     "do": "Challenge 2: fold a paper once and make two cuts in the middle, as in the picture. Ask 'How many sides do you think the opened shape will have?' Guess first, then try. Challenge 3: fold a paper twice (so you have 4 layers) and cut to make a square hole in the middle of the paper when it is opened. Hint: the centre of the paper is the corner of the folded square where all the folds meet. A single straight cut across that corner, the same distance from the corner along both folded edges, makes a square hole that sits like a diamond. Try it. Then ask 'How would you make a square hole with sides that run along the paper edges?' (Two cuts, an L-shaped notch at the corner.)"
-    },
-    {
-     "kind": "talk",
-     "title": "Why does it work?",
-     "mins": 6,
-     "do": "Ask 'When you fold paper in half, what do you make? Two layers that match exactly.' Say 'Fold-and-cut is a way of making symmetric things. A kolam artist or paper-cutting artist uses the same idea: draw one quarter and let the folds do the rest.'"
-    }
-   ],
-   "need": [
-    "Textbook page 166",
-    "square sheets of paper",
-    "scissors",
-    "pencil"
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Complete the designs and kolam symmetry",
-   "goal": "Complete symmetrical pictures and draw a kolam, then find lines of symmetry in shapes (page 167).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Complete the designs (page 167)",
-     "mins": 10,
-     "do": "On page 167, item 4, 'Complete the designs below', each picture shows half of a design with a line. Ask your child to complete the other half as a mirror picture. Hold a small mirror on the line to check. Ask 'How do you know each point is the right distance from the line?' Good answer: 'Each point is as far on this side as it is on that side.'"
-    },
-    {
-     "kind": "do",
-     "title": "Symmetry in shapes: dot grid (page 167)",
-     "mins": 10,
-     "do": "Page 167, 'Let Us Do' question 1. Look at the shapes along the border. Your child draws each on the dot grid. Which are symmetrical? Draw the lines of symmetry. For each, fold a paper cut-out to check. If a shape has no line of symmetry, ask 'Why does folding not work?'"
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: a pulli kolam",
-     "mins": 20,
-     "do": "Do Activity a1. Draw a kolam of dots (pulli) and loops around them, or make a rangoli with rice flour or coloured chalk. Find all the lines of symmetry in it.",
-     "ref": "a1"
-    },
-    {
-     "kind": "talk",
-     "title": "Where else is symmetry used?",
-     "mins": 5,
-     "do": "Ask 'Why do we like symmetrical things? Does a symmetric rangoli look better than a lopsided one? Is a lopsided design wrong?' Listen. Say that some artists choose asymmetry on purpose and that people in different places like different things; there is no wrong answer."
-    }
-   ],
-   "need": [
-    "Textbook page 167",
-    "square-dot paper or dot grid",
-    "a small mirror",
-    "rice flour or coloured chalk",
-    "pencil"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Mirror games",
-   "goal": "Use a mirror to explore digits, letters and words (pages 168 and 169).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Where should the mirror go? (page 168, question 2a)",
-     "mins": 8,
-     "do": "Open page 168. Shape A is drawn with six other shapes. For each, ask 'Where would I put the mirror to make this shape from A?' Let your child place a small mirror on paper next to shape A, move it, and look in it. Say 'A mirror line is also called a line of reflection.'"
-    },
-    {
-     "kind": "do",
-     "title": "Numbers in the mirror (page 168, question 2b)",
-     "mins": 12,
-     "do": "Write 181 and 686 on paper. Hold a small mirror at the end of each number and look at the reflection. Ask 'Which of these reads the same in the mirror?' (181: 1 and 8 look the same flipped, and 686 does not, because a flipped 6 does not look like a 6.) Then find which digits from 0 to 9 look the same in a mirror held beside them: 0, 1 and 8. Ask 'How many 4-digit numbers can you make from these digits that look the same in the mirror?' Hint: the number has to read the same forwards and backwards too. There are six that start with 1 or 8: 1001, 1111, 1881, 8008, 8118, 8888. Do the 'Guess my number' game: it is a 3-digit number near 120, and the mirror image is the same number (111)."
-    },
-    {
-     "kind": "do",
-     "title": "Words in the mirror: the ambulance (page 169)",
-     "mins": 9,
-     "do": "Ask 'Why do ambulances have their name written backwards on the front?' (So that a driver ahead who looks in the rear-view mirror reads it correctly.) Then try the words on page 169 with a mirror: write each word flipped and read it in the mirror. Ask your child to write their own name flipped. Find words that look the same in a mirror held beside them (WOW, MOM, TOT). Say that the letters A, H, I, M, O, T, U, V, W, X, Y are the same on both sides in capitals."
-    },
-    {
-     "kind": "talk",
-     "title": "Voice: a mathematician who found symmetry in the laws of nature",
-     "mins": 6,
-     "do": "Read Voice v1 in your own words, about Emmy Noether. Ask the 'ask' question. Say that symmetry is not only in pictures: it is a big idea in physics too.",
-     "ref": "v1"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1: lines and mirrors (core)",
-     "mins": 10,
-     "do": "Do Worksheet 1. For the drawing item, give your child a small mirror to check.",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "Textbook pages 168–169",
-    "a small mirror",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Sides, lines and tiles",
-   "goal": "Count sides and lines of symmetry in shapes and start to tile (pages 170 and 171).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Sides and lines of symmetry (page 170, question 5)",
-     "mins": 15,
-     "do": "Trace each shape on page 170 on paper, cut it out and fold it to find lines of symmetry. Make a table with 'shape', 'number of sides' and 'lines of symmetry'. Some facts to listen for: a square has 4 sides and 4 lines; a rectangle that is not a square has 2 lines; an equilateral triangle has 3; a regular hexagon has 6; a circle has as many as you like. Ask 'Is the number of lines related to the number of sides?' (For regular shapes, yes, the same number.)"
-    },
-    {
-     "kind": "read",
-     "title": "Tiling the tiles (page 170)",
-     "mins": 10,
-     "do": "Read the patterns on page 170. Ask your child to find the repeating unit, the smallest piece that repeats, and to continue the pattern. The note in the book says there is more than one way to choose the repeating unit. Ask 'Can you see the unit differently?' Say 'Slide, flip and turn are three moves that change the position of a tile.'"
-    },
-    {
-     "kind": "do",
-     "title": "Tiles at the tile shop (page 171)",
-     "mins": 14,
-     "do": "Bablu Chacha makes tiles of different shapes. Ask: 'Which shapes were used?' 'Which tiles are symmetrical? Draw the lines.' Make your own tile by joining two or more shapes (use a rangometry kit or cut paper shapes) and trace them on your notebook to make a path with no gaps and no overlaps. Ask 'What shapes fit together without leaving gaps?'"
-    },
-    {
-     "kind": "talk",
-     "title": "Which shapes tile?",
-     "mins": 6,
-     "do": "Ask 'Why do squares and rectangles make good floor tiles? Why not circles?' (Circles leave gaps.) Say 'Triangles, squares and hexagons tile on their own; pentagons of equal sides do not.' Ask 'Where have you seen hexagonal tiles?' (Honeycomb, bathroom floors.)"
-    }
-   ],
-   "need": [
-    "Textbook pages 170–171",
-    "paper, scissors and glue",
-    "a small mirror",
-    "shape cut-outs or a rangometry kit",
-    "pencil"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Floor patterns and the cat wall",
-   "goal": "Make floor patterns with no gaps and a tile you can slide (pages 172 and 173).",
-   "steps": [
-    {
-     "kind": "do",
-     "title": "Floor patterns (page 172)",
-     "mins": 15,
-     "do": "Open page 172, 'Let Us Do' question 1. Mini made a floor pattern. Make your own with your tile from yesterday, copying it 10 times on paper with tracing. Remember there should be no overlaps and no gaps. Ask the questions in the book's teacher note: how many shapes did you use? Would the design look the same in one colour? Colour it in two ways and compare."
-    },
-    {
-     "kind": "act",
-     "title": "Make a cat wall (page 173)",
-     "mins": 15,
-     "do": "Do Activity a3 and the steps on page 173. Take a square of paper, cut the shape of a cat's head and ears from one side, and slide the cut piece to the opposite side to make a new tile. Trace the tile many times to make a wall.",
-     "ref": "a3"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2: tiles, folds and mirror numbers (stretch)",
-     "mins": 15,
-     "do": "Do Worksheet 2. In the fold-and-cut items, let your child check with real paper if they want.",
-     "ref": "ws2"
-    }
-   ],
-   "need": [
-    "Textbook pages 172–173",
-    "square paper, scissors, tape",
-    "a large sheet of paper",
-    "coloured pencils"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Symmetry in nature",
-   "goal": "Go on a nature walk and look for lines of symmetry in living things (page 174).",
-   "steps": [
-    {
-     "kind": "act",
-     "title": "Nature walk (page 174)",
-     "mins": 30,
-     "do": "Do Activity a2. Go to a park, a garden or a street with trees. Collect fallen leaves, petals and flowers (do not pick living ones). Sort them into symmetrical and not symmetrical ones, and look at butterflies, insects and flowers.",
-     "ref": "a2"
-    },
-    {
-     "kind": "do",
-     "title": "Project file: patterns and cards (page 174)",
-     "mins": 15,
-     "do": "At home, choose some of the leaves and petals and make a pattern or a greeting card with leaf prints. Sort them in your project file: symmetrical leaves, not symmetrical leaves. Ask 'Which was harder to find: a perfectly symmetrical leaf or one that is lopsided?' (Real leaves are often nearly, not exactly, symmetrical.) Press the leaves between old newspaper under a heavy book if you want to keep them."
-    }
-   ],
-   "need": [
-    "Textbook page 174",
-    "a bag to collect leaves",
-    "a magnifying glass (optional)",
-    "paper, glue, old newspaper",
-    "pencil"
-   ]
-  },
-  {
-   "n": 9,
-   "title": "Review, think harder, teach it back",
-   "goal": "Put the chapter together, solve the challenge worksheet and teach it back.",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Quick review",
-     "mins": 8,
-     "do": "Ask aloud: 'What is a line of symmetry? How many lines does a square have? A rectangle? Which letters look the same in a mirror? Which shapes tile a floor?' Let your child answer without looking."
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3: lines and ideas (challenge)",
-     "mins": 15,
-     "do": "Do Worksheet 3. For the pentagon question, draw a regular pentagon and try to fit three of them around a point to see the gap. Use paper shapes if you have them.",
-     "ref": "ws3"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 12,
-     "do": "Ask the check questions aloud one at a time. If your child gets one wrong, ask them to show you with a folded paper or a mirror."
-    },
-    {
-     "kind": "talk",
-     "title": "Teach it back",
-     "mins": 10,
-     "do": "Ask your child to teach you something from the chapter: how to find a line of symmetry by folding, why an ambulance is written backwards, or how to make a tile pattern. Listen for the words 'line of symmetry', 'fold', 'mirror' and 'repeat'. End by asking 'Where will you look for symmetry on the way home?'"
-    }
-   ],
-   "need": [
-    "Worksheet 3",
-    "paper, scissors",
-    "a small mirror"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Lines of symmetry and mirrors",
-   "day": 5,
-   "sections": [
-    [
-     "A. Lines of symmetry",
-     [
-      {
-       "t": "mcq",
-       "p": "A line of symmetry divides a shape into",
-       "opts": [
-        "two halves that match when folded",
-        "two unequal parts",
-        "three parts",
-        "one big part"
-       ],
-       "a": 0
-      },
-      {
-       "t": "mcq",
-       "p": "How many lines of symmetry does a square have?",
-       "opts": [
-        "1",
-        "2",
-        "4",
-        "8"
-       ],
-       "a": 2
-      },
-      {
-       "t": "fill",
-       "p": "A rectangle that is not a square has ____ lines of symmetry.",
-       "a": [
-        "2"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "An equilateral triangle has ____ lines of symmetry.",
-       "a": [
-        "3"
-       ]
-      },
-      {
-       "t": "sort",
-       "p": "Is each capital letter the same on both sides of an up-and-down line?",
-       "items": [
-        "A",
-        "B",
-        "F",
-        "H",
-        "M",
-        "P",
-        "T",
-        "X"
-       ],
-       "cats": [
-        "Same on both sides of an up-and-down line",
-        "Not the same on both sides"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Mirrors",
-     [
-      {
-       "t": "mcq",
-       "p": "Which digit looks the same in a mirror held beside it?",
-       "opts": [
-        "2",
-        "3",
-        "8",
-        "7"
-       ],
-       "a": 2
-      },
-      {
-       "t": "mcq",
-       "p": "Which number reads the same in a mirror held beside it?",
-       "opts": [
-        "181",
-        "686",
-        "123",
-        "246"
-       ],
-       "a": 0
-      },
-      {
-       "t": "mcq",
-       "p": "Which word looks the same in a mirror held beside it?",
-       "opts": [
-        "MOM",
-        "DAD",
-        "CAT",
-        "RAT"
-       ],
-       "a": 0
-      },
-      {
-       "t": "draw",
-       "p": "Draw half of a butterfly on one side of a middle line. Complete the other half so that the middle line is a line of symmetry."
-      },
-      {
-       "t": "write",
-       "p": "Why is the word AMBULANCE written backwards on the front of an ambulance?",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Tiles, folds and mirror numbers",
-   "day": 7,
-   "sections": [
-    [
-     "A. Tiles and patterns",
-     [
-      {
-       "t": "mcq",
-       "p": "Which shape can tile a floor on its own with no gaps?",
-       "opts": [
-        "regular pentagon",
-        "square",
-        "circle",
-        "regular octagon"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "A square tile has ____ lines of symmetry.",
-       "a": [
-        "4"
-       ]
-      },
-      {
-       "t": "sort",
-       "p": "Match each shape to its number of lines of symmetry.",
-       "items": [
-        "rectangle (not a square)",
-        "equilateral triangle",
-        "square",
-        "regular hexagon"
-       ],
-       "cats": [
-        "2 lines",
-        "3 lines",
-        "4 lines",
-        "6 lines"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "A pattern goes red, blue, blue, red, blue, blue and keeps repeating. What colour is the 10th tile?",
-       "opts": [
-        "red",
-        "blue"
-       ],
-       "a": 0
-      }
-     ]
-    ],
-    [
-     "B. Fold and cut",
-     [
-      {
-       "t": "mcq",
-       "p": "You fold a paper in half and cut a small triangle with its edge on the fold. When you open it, the hole is",
-       "opts": [
-        "a four-sided shape",
-        "a triangle",
-        "a circle",
-        "no hole"
-       ],
-       "a": 0
-      },
-      {
-       "t": "mcq",
-       "p": "You fold a square paper twice and make one straight cut across the folded corner (the corner where the folds meet), at the same distance from the corner along both edges. The hole in the middle is",
-       "opts": [
-        "a square",
-        "a circle",
-        "a triangle",
-        "a line"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "A paper folded twice has ____ layers.",
-       "a": [
-        "4"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "A paper aeroplane seen from the top has ____ line of symmetry.",
-       "a": [
-        "1"
-       ]
-      }
-     ]
-    ],
-    [
-     "C. Mirror numbers",
-     [
-      {
-       "t": "fill",
-       "p": "How many 4-digit numbers, made only of the digits 0, 1 and 8 and not starting with 0, read the same in a mirror held beside them? ____",
-       "a": [
-        "6"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Look at the letters in your own name. Which ones are the same on both sides of an up-and-down line? Which are not?",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Lines and ideas",
-   "day": 9,
-   "sections": [
-    [
-     "A. Counting lines",
-     [
-      {
-       "t": "mcq",
-       "p": "A regular pentagon has",
-       "opts": [
-        "1 line",
-        "3 lines",
-        "5 lines",
-        "10 lines"
-       ],
-       "a": 2
-      },
-      {
-       "t": "fill",
-       "p": "A regular hexagon has ____ lines of symmetry.",
-       "a": [
-        "6"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "A circle has",
-       "opts": [
-        "no lines",
-        "one line",
-        "4 lines",
-        "as many lines through its centre as you like"
-       ],
-       "a": 3
-      },
-      {
-       "t": "sort",
-       "p": "How many lines of symmetry does each shape have?",
-       "items": [
-        "isosceles triangle (two equal sides)",
-        "scalene triangle (no equal sides)",
-        "equilateral triangle",
-        "kite",
-        "parallelogram (not a rectangle)",
-        "rhombus (not a square)"
-       ],
-       "cats": [
-        "No line",
-        "1 line",
-        "2 lines",
-        "3 lines"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Reasoning",
-     [
-      {
-       "t": "mcq",
-       "p": "You try to tile a floor with only regular pentagons. What happens?",
-       "opts": [
-        "They fit with no gaps",
-        "There are gaps (or they overlap)"
-       ],
-       "a": 1
-      },
-      {
-       "t": "write",
-       "p": "Honeycomb cells are six-sided. Give one reason bees might use hexagons. Scientists still argue about how the bees get the shape. What would you want to find out?",
-       "lines": 4
-      },
-      {
-       "t": "write",
-       "p": "If you do an experiment on Monday and again on Friday and get the same result, the laws seem to be the same on both days. The mathematician Emmy Noether linked this kind of 'sameness' to symmetry. Why might 'the same on any day' be a kind of symmetry?",
-       "lines": 4
-      },
-      {
-       "t": "draw",
-       "p": "Design a tile that has exactly 2 lines of symmetry. Draw the lines."
-      },
-      {
-       "t": "table",
-       "p": "Fill in the lines of symmetry.",
-       "cols": [
-        "Shape",
-        "Lines of symmetry"
-       ],
-       "rows": 4,
-       "prefill": [
-        "square",
-        "rectangle (not a square)",
-        "equilateral triangle",
-        "regular hexagon"
-       ]
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Does symmetry help a plane to fly?",
-   "day": 2,
-   "question": "Does a symmetrical paper plane fly straighter or farther than one that is not symmetrical?",
-   "need": [
-    "6 sheets of the same paper",
-    "scissors",
-    "a measuring tape",
-    "pencil and a table to write results"
-   ],
-   "steps": [
-    "Make two identical planes by folding. Mark the middle line of one with pencil: this is plane S (symmetrical).",
-    "For plane A (asymmetrical), fold one wing a little differently or cut a small piece off one wing tip. Mark it A.",
-    "Stand at a fixed line. Throw plane S gently and straight, five times. Measure how far it goes each time and write down whether it went straight, curved or crashed.",
-    "Do the same five throws with plane A, throwing it in the same way.",
-    "Add up the distances for each plane. Which flew farther on average? Which went straighter?"
-   ],
-   "predict": "Ask: 'Which plane do you think will fly better, and why?' Write the guess.",
-   "observe": "Planes that are symmetrical usually fly straighter, because the two wings lift and drag equally. The lopsided plane often curves or tips to one side. Results will not be exactly the same each time, so we repeat the throw five times. Some children's asymmetrical planes fly well by luck; this is also worth discussing.",
-   "why": "A wing that is bigger or bent differently makes a different force on its side of the plane, so the plane turns. A symmetrical plane has equal forces on both sides, so it keeps straight. Real aeroplanes are symmetrical in shape for the same reason. Simplified: the real science of flight has more parts, such as how the pilot adjusts the flaps.",
-   "safety": "Throw only where no one is walking; do not throw at people's faces.",
-   "time": "20 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: a pulli kolam",
-   "day": 4,
-   "mins": 20,
-   "need": [
-    "paper and pencil",
-    "rice flour or coloured chalk",
-    "square dot paper",
-    "a small mirror"
-   ],
-   "steps": [
-    "Draw a grid of dots on paper: 5 rows of 5 dots. Count them (25). Say 'a pulli kolam begins with dots; the pulli is the dot.'",
-    "Draw a loop that goes around the dots without a break, so the line goes round and round and returns to the start. Try a design that has a line of symmetry down the middle.",
-    "Place a small mirror on the middle line and check that the half you see matches the half on the paper.",
-    "Find another line of symmetry: across, or along a diagonal. How many lines does your kolam have?",
-    "Make a bigger kolam with rice flour or chalk on the floor outside, with your family. Ask 'Who taught you or your family this? Who draws it every morning at home?' Many families draw kolams daily; people have made them for generations."
-   ],
-   "outcome": "A kolam drawn on paper, the number of lines of symmetry found, and a bigger kolam made with rice flour or chalk."
-  },
-  {
-   "id": "a2",
-   "title": "Everyone does maths: symmetry on a nature walk",
-   "day": 8,
-   "mins": 30,
-   "need": [
-    "a bag to collect fallen leaves and petals",
-    "a small mirror",
-    "paper and pencil",
-    "a magnifying glass (optional)"
-   ],
-   "steps": [
-    "Walk through a park or garden. Look for symmetry: butterflies, dragonflies, flowers like hibiscus, leaves of the peepal, mango and neem. Hold the small mirror on a leaf's middle vein and see if the mirror shows a whole leaf.",
-    "Collect fallen leaves and petals. Make two piles: symmetrical and not symmetrical. Ask 'Are any perfectly symmetrical?' Real leaves are usually close but not perfect.",
-    "Count the petals of a hibiscus (5) and other flowers. Ask 'How many ways could you fold it to match?' A flower with 5 petals can match itself when turned in 5 steps, a different kind of symmetry (turning symmetry); say it is real but we only look at fold lines in this chapter.",
-    "If you see a honeybee or a honeycomb picture: each cell has 6 sides. Bees build rows of cells that fit together without gaps. Mathematicians proved in 1999 (Thomas Hales) that a pattern of equal six-sided cells uses the least wall for the space it fills. Scientists still discuss whether bees build the hexagons directly or the wax settles into this shape on its own.",
-    "Draw one thing you saw and mark its line of symmetry. Say it aloud: 'This is the same on both sides because...'"
-   ],
-   "outcome": "Two piles of leaves and petals, a drawing with the line of symmetry marked, and a list of living things that show symmetry."
-  },
-  {
-   "id": "a3",
-   "title": "Make a cat wall",
-   "day": 7,
-   "mins": 15,
-   "need": [
-    "square paper",
-    "scissors",
-    "tape",
-    "a large sheet of paper and pencil"
-   ],
-   "steps": [
-    "Take a square of paper. Draw a small shape of a cat's head with ears, starting at one edge, as in the picture on page 173.",
-    "Cut along the outline and slide the cut piece to the opposite edge. Tape it there.",
-    "Trace the new tile on the large paper, then slide the tile along and trace it again, so that the tiles fit with no gaps.",
-    "Add faces to your cats and colour them.",
-    "Ask 'Why do the cats fit with no gaps? What did we take from one side and add to the other?' (The same piece: so the area did not change and the edges match.)"
-   ],
-   "outcome": "A wall of repeating cats, and the idea that cut-and-slide tiles keep the same area and leave no gaps."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "Emmy Noether (1882–1935), Germany",
-   "idea": "Emmy Noether was a mathematician who showed that when the laws of physics have a certain kind of symmetry, something stays the same. For example, if the laws are the same today as tomorrow (a symmetry in time), then the total energy does not change. Her result, now called Noether's theorem, is used across physics. She worked it out in 1915 and it was published in 1918.",
-   "then": "Noether was not allowed to be a paid lecturer at the University of Göttingen at first because she was a woman; for some years her lectures were advertised under the name of a male colleague, David Hilbert. In 1933 she lost her job because she was Jewish and she moved to the United States, where she taught at Bryn Mawr College until she died in 1935.",
-   "now": "Her theorem is regarded as one of the most important results in modern physics, and it is taught to physics students everywhere.",
-   "status": "accepted",
-   "ask": "Symmetry here means 'looks the same after a change'. If you did the same experiment today and next week, you expect the same result. Is that a kind of symmetry too? Why might that matter?",
-   "day": 5
-  }
- ],
- "check": [
-  {
-   "q": "What is a line of symmetry? How can you test for one?",
-   "a": "A line that divides a shape into two halves that match, like mirror images. Fold along it, or place a mirror on it."
-  },
-  {
-   "q": "How many lines of symmetry does a square have? A rectangle (not a square)? An equilateral triangle?",
-   "a": "4, 2 and 3."
-  },
-  {
-   "q": "Name three digits that look the same in a mirror held beside them.",
-   "a": "0, 1 and 8."
-  },
-  {
-   "q": "Why is AMBULANCE written backwards on the front of an ambulance?",
-   "a": "So that a driver in front sees it correctly in the rear-view mirror."
-  },
-  {
-   "q": "You fold a paper in half and cut a small shape on the fold. What do you see when you open it?",
-   "a": "The shape and its mirror image, joined along the fold: a hole that is the same on both sides."
-  },
-  {
-   "q": "Name one shape that tiles a floor with no gaps and one that does not.",
-   "a": "Squares, rectangles, triangles and hexagons tile. Circles and regular pentagons leave gaps."
-  },
-  {
-   "q": "Name a living thing with a line of symmetry.",
-   "a": "A butterfly, a peepal leaf, a person's face (nearly), a hibiscus flower (turning symmetry), and so on."
-  }
- ]
 }
