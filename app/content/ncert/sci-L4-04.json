@@ -6,7 +6,7 @@
   "n": 4,
   "title": "Growing up with Nature",
   "source": "NCERT Our Wondrous World, Class 4, Chapter 4 (pages 57–68), Reprint 2026-27",
-  "summary": "Reena and Amit visit their village near a forest for a harvest festival on the day it becomes fully solar-powered. They see palash trees in bloom, houses built of clay, hay and cow dung, wall paintings in rice-flour paste, cloth painted with natural dyes, grain kept safe with neem leaves, a neem-oil mosquito repellent, and sacred groves protected by the community. Your child makes a natural dye, tests why clay pots and mud walls keep things cool, records the medicinal plants their family uses, learns how scientists test traditional remedies, and plans ways to protect nature.",
+  "summary": "Reena and Amit visit their village near a forest on the day it becomes fully solar-powered. They see palash trees in bloom, houses of clay, hay and cow dung, cloth painted with natural dyes, grain kept safe with neem leaves, plants used for health, and sacred groves kept by the community. The activities are a flower table, a model house, a natural dye, a plants-for-health table, a festival table and a herbal garden plan.",
   "goals": [
     "By the end your child can name colourful flowers of their area with local names and explain why palash is called the 'flame of the forest'.",
     "By the end your child can explain how houses of clay, hay and cow dung and earthen pots keep cool, and how sunlight can be turned into heat and electricity.",
@@ -16,18 +16,54 @@
     "By the end your child can explain how a traditional remedy is tested by scientists, using the stories of Tu Youyou, the turmeric patent and the curcumin debate."
   ],
   "words": [
-    ["palash", "a tree (Butea monosperma) whose bright orange-red flowers make a forest look on fire, so it is called the 'flame of the forest'; Kesuda in Gujarat, tesu in Hindi"],
-    ["solar power", "electricity or heat made from sunlight; solar panels turn sunlight straight into electricity"],
-    ["natural material", "something taken from nature with little change, like clay, hay, bamboo, wood, cow dung and leaves"],
-    ["dye", "a coloured liquid that soaks into cloth or paper and colours it; natural dyes come from flowers, leaves, bark, roots and coloured stones"],
-    ["Gond art", "a painting style of the Gond tribal community of central India, showing trees, animals, birds and people, traditionally in natural colours"],
-    ["preserve", "to keep food from going bad or being eaten by insects for a long time"],
-    ["pest", "an insect or animal that damages crops or stored food, like the weevils that bore into rice and dal"],
-    ["repellent", "something that keeps insects such as mosquitoes away"],
-    ["first aid", "the first help given to an injured or sick person before a doctor comes"],
-    ["medicinal plant", "a plant whose parts are used to treat illness, like tulsi leaves or ajwain seeds"],
-    ["sacred grove", "a patch of forest protected by a local community for worship, where trees are not cut and animals are not hunted"],
-    ["overuse", "using a natural resource faster than nature can replace it, so it runs out"]
+    [
+      "palash",
+      "a tree (Butea monosperma) whose bright orange-red flowers make a forest look on fire, so it is called the 'flame of the forest'; Kesuda in Gujarat, tesu in Hindi"
+    ],
+    [
+      "solar power",
+      "electricity or heat made from sunlight; solar panels turn sunlight straight into electricity"
+    ],
+    [
+      "natural material",
+      "something taken from nature with little change, like clay, hay, bamboo, wood, cow dung and leaves"
+    ],
+    [
+      "dye",
+      "a coloured liquid that soaks into cloth or paper and colours it; natural dyes come from flowers, leaves, bark, roots and coloured stones"
+    ],
+    [
+      "Gond art",
+      "a painting style of the Gond tribal community of central India, showing trees, animals, birds and people, traditionally in natural colours"
+    ],
+    [
+      "preserve",
+      "to keep food from going bad or being eaten by insects for a long time"
+    ],
+    [
+      "pest",
+      "an insect or animal that damages crops or stored food, like the weevils that bore into rice and dal"
+    ],
+    [
+      "repellent",
+      "something that keeps insects such as mosquitoes away"
+    ],
+    [
+      "first aid",
+      "the first help given to an injured or sick person before a doctor comes"
+    ],
+    [
+      "medicinal plant",
+      "a plant whose parts are used to treat illness, like tulsi leaves or ajwain seeds"
+    ],
+    [
+      "sacred grove",
+      "a patch of forest protected by a local community for worship, where trees are not cut and animals are not hunted"
+    ],
+    [
+      "overuse",
+      "using a natural resource faster than nature can replace it, so it runs out"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -68,8 +104,68 @@
           "do": "Ask: 'Why would a village near a forest want to run on solar power?' Build the answer together: sunlight is free and does not run out; a village far from the city may get poor power from the main grid; solar panels make no smoke, unlike diesel generators or burning wood; and fewer trees need to be cut for fuel. Then ask a fair question: 'What is one problem with solar power?' (It makes no electricity at night or much less on cloudy monsoon days, so batteries are needed.) Tell your child that India is among the top countries in the world for solar power, and that Modhera in Gujarat, a village near the old Sun Temple, was declared India's first village to run on solar power round the clock in 2022."
         }
       ],
-      "need": ["Textbook pages 57–58", "2 identical steel glasses or plastic bottles", "black paper or cloth and white paper, rubber bands", "a sunny spot", "a thermometer if you have one", "crayons or colour pencils"],
-      "prep": []
+      "need": [
+        "Textbook pages 57–58",
+        "2 identical steel glasses or plastic bottles",
+        "black paper or cloth and white paper, rubber bands",
+        "a sunny spot",
+        "a thermometer if you have one",
+        "crayons or colour pencils"
+      ],
+      "prep": [],
+      "pages": "Pages 57–58",
+      "book": "Reena and Amit travel to a village near a forest and see palash trees in bloom.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Point to ten things in this room. Did each come from a plant, an animal, the ground, or a factory?\"",
+          "why": "Your child sees that most things at home begin with living beings or the ground, even when a factory makes them.",
+          "good": "Cotton kurta from the cotton plant, wooden chair from a tree, clay diya from soil, honey from bees.",
+          "next": "Dig deeper: ask what a steel plate and a plastic bucket began as."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Colourful flowers and their local names",
+          "mins": 10,
+          "why": "Your child learns that one flower has different names in different languages, and finds out the names from their own family.",
+          "steps": [
+            "Copy the table on page 58: flower and local name. The book's example is palash, called Kesuda in Gujarat.",
+            "Write five colourful flowers of your area. Ask family for names in your home language, such as marigold (genda, zendu, chendumalli) and hibiscus (gudhal, jaswand)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is palash called the flame of the forest?\"",
+          "why": "Your child links a name to something seen: when palash blooms, the whole forest looks reddish-orange, as if on fire.",
+          "good": "\"Because the flowers look like fire.\"",
+          "next": "If there is a palash tree near you, look at it together."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sees that sunlight carries energy and that dark colours take more of it in, which is why solar panels are dark."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why would a village near a forest want to run on solar power? What is one problem with it?\"",
+          "why": "Your child weighs both sides: sunlight is free and makes no smoke, but panels give no power at night and little on cloudy days.",
+          "good": "\"No smoke, no wood cut\" and \"no power at night\".",
+          "next": "Ask how the village could have light at night. (Batteries store the day's power.)"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some people say natural things are always safe and made things are always harmful. Is that true?\"",
+          "why": "Plastic waste does harm living beings, but many natural things, such as some plants and mushrooms, are poisonous too. Your child learns that safe or harmful depends on what a thing is and how it is used, not on whether it is natural.",
+          "open": true,
+          "next": "Do not give an answer. Ask them to name one natural thing that is harmful and one made thing that is helpful."
+        }
+      ]
     },
     {
       "n": 2,
@@ -109,8 +205,80 @@
           "ref": "e2"
         }
       ],
-      "need": ["Textbook pages 59–60", "a matka, small clay pot or kulhad and a steel vessel of similar size", "a thermometer if you have one", "garden soil or clay, water, dry grass or hay", "twigs or ice-cream sticks", "a cardboard base", "pictures of Gond art (phone or book)"],
-      "prep": [{"task": "Collect a bucket of garden soil or potter's clay, a handful of dry grass or hay and some twigs; borrow a small clay pot", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 59–60",
+        "a matka, small clay pot or kulhad and a steel vessel of similar size",
+        "a thermometer if you have one",
+        "garden soil or clay, water, dry grass or hay",
+        "twigs or ice-cream sticks",
+        "a cardboard base",
+        "pictures of Gond art (phone or book)"
+      ],
+      "prep": [
+        {
+          "task": "Collect a bucket of garden soil or potter's clay, a handful of dry grass or hay and some twigs; borrow a small clay pot",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 59–60",
+      "book": "Amit sees village houses made of clay, hay and cow dung and Grandmother's rice-flour wall painting.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why would people build with clay and hay?\"",
+          "why": "Your child learns why village builders use what is nearby: it costs little, is easy to mend and keeps the house cool in summer.",
+          "good": "\"It is found nearby\" or \"it keeps the house cool\".",
+          "next": "Ask: \"What would you use to build a house where you live?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child finds out that water in a clay pot gets cooler than in steel, which is why people have used matkas for thousands of years."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child learns how mud walls are built by making a small model house of clay mixed with grass."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which feels cooler already, the matka or the steel vessel?\"",
+          "why": "Your child compares by touching, writes the time and checks again later, which is how a fair test is done.",
+          "next": "Check again before dinner and write the result."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Gond art",
+          "mins": 6,
+          "why": "Your child sees how an Indian community turns trees, deer, peacocks and fish into art with patterns of dots and lines. Jangarh Singh Shyam made Gond painting famous around the world.",
+          "steps": [
+            "Read the Do you know box on page 60.",
+            "Show a few Gond paintings online or in a book.",
+            "Ask: \"What do you notice about the patterns? Why might Gond artists fill an animal with patterns?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People used clay pots to cool water for thousands of years, long before anyone knew about evaporation. Can you know how to do something without knowing why it works?\"",
+          "why": "Your child thinks about how knowledge can come from doing, and how a scientist's explanation can come much later.",
+          "open": true,
+          "next": "Do not give an answer. Ask for something they can do well, like riding a cycle, without being able to explain it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Are natural materials always better than made materials?\"",
+          "why": "Cotton, bamboo, clay and banana leaves break down easily when thrown away, which is good. But the answer depends on how a thing is made, how long it is used and what happens to it after.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 3,
@@ -145,8 +313,60 @@
           "ref": "a2"
         }
       ],
-      "need": ["Textbook page 60", "1 beetroot, 2 spoons haldi, dry skins of 6–8 onions or a handful of marigold petals", "3 pans with lids, a strainer, 3 bowls, salt", "an old white cotton handkerchief or vest", "a permanent marker", "thick paper, cotton buds or a brush, a spoon of rice flour"],
-      "prep": [{"task": "Save dry onion skins for a few days and buy a beetroot; find an old white cotton cloth", "when": "1 week before"}]
+      "need": [
+        "Textbook page 60",
+        "1 beetroot, 2 spoons haldi, dry skins of 6–8 onions or a handful of marigold petals",
+        "3 pans with lids, a strainer, 3 bowls, salt",
+        "an old white cotton handkerchief or vest",
+        "a permanent marker",
+        "thick paper, cotton buds or a brush, a spoon of rice flour"
+      ],
+      "prep": [
+        {
+          "task": "Save dry onion skins for a few days and buy a beetroot; find an old white cotton cloth",
+          "when": "1 week before"
+        }
+      ],
+      "pages": "Page 60",
+      "book": "Grandmother paints on cloth with natural colours from flowers, leaves and powdered stones.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which plant parts do you think will give which colours: beetroot, hibiscus, marigold?\"",
+          "why": "Your child makes a prediction before the test and can then compare it with what happens.",
+          "good": "Any guess with a reason.",
+          "next": "Write the guesses down and look at them again when the dye is ready."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child makes dyes from beetroot, haldi and onion skin, and tests which colour stays in cloth after washing."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child paints Gond-style patterns with natural colours and white rice-flour paste, as Grandmother did."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which was cooler, the matka or the steel? Was the outside of the matka wet?\"",
+          "why": "Your child links the test to mud houses: baked clay has tiny holes, water comes through and evaporates, and this takes heat away. Thick clay walls also heat up slowly in the afternoon sun.",
+          "good": "\"The matka, because water came out and dried.\"",
+          "next": "Read the why of the experiment together."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The person who invents a material often gets the credit. What about the potters, dyers and weavers who first noticed the idea?\"",
+          "why": "Your child thinks about whose work is remembered. Potters made clay water pots long before scientists could explain them.",
+          "open": true,
+          "next": "Do not give an answer. Ask who taught them a skill at home."
+        }
+      ]
     },
     {
       "n": 4,
@@ -187,8 +407,64 @@
           "ref": "ws1"
         }
       ],
-      "need": ["the dyed cloth strips", "a bowl of soapy water", "glue and the notebook", "Textbook pages 61–62", "the model house, card, dry grass or hay, glue, rice-flour paste", "a phone to call a grandparent", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "the dyed cloth strips",
+        "a bowl of soapy water",
+        "glue and the notebook",
+        "Textbook pages 61–62",
+        "the model house, card, dry grass or hay, glue, rice-flour paste",
+        "a phone to call a grandparent",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 61–62",
+      "book": "The children see how grain is stored safely with neem leaves and cow-dung coated baskets, and meet the Jenu Kurubas.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child compares dyed cloth before and after washing and sees which colours hold and which wash out."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do people put neem leaves in grain pots?\"",
+          "why": "Your child learns that neem leaves taste bitter and many insects avoid them, so the grain stays safe without a chemical from a shop.",
+          "good": "\"Insects do not like neem.\"",
+          "next": "Ask what else at home keeps insects away, such as dry red chillies kept in dal tins."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Traditional ways to store food",
+          "mins": 10,
+          "why": "Your child collects knowledge held by elders: how containers keep food safe in different states.",
+          "steps": [
+            "Copy the table on page 62: name, state, details of the container. The book's example is the tumri of Uttarakhand, made from a dried bottle gourd.",
+            "Ask a grandparent or elder and add at least three, such as mud grain bins, dry neem leaves, or red chillies in rice or dal tins."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child finishes the model house with a sloping thatched roof and learns why a roof slopes: so the rain runs off."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some people say old food rules are just superstition and only modern science knows about food. Do you agree?\"",
+          "why": "Some old rules have no evidence behind them, but many came from people watching carefully for hundreds of years, like storing grain with neem. Your child learns to ask what the evidence is for both old and new ideas.",
+          "open": true,
+          "next": "Do not give an answer. Ask them to name one old way at home they think works, and how they could test it."
+        }
+      ]
     },
     {
       "n": 5,
@@ -229,8 +505,63 @@
           "ref": "v2"
         }
       ],
-      "need": ["Textbook page 63", "notebook", "a shoebox or tin, cotton, gauze, bandages, antiseptic, scissors, tweezers, ORS, a thermometer, a card for emergency numbers", "a red pen and a clean bowl of water"],
-      "prep": [{"task": "Check what first-aid things you already have and buy any missing bandages or antiseptic", "when": "2 days before"}]
+      "need": [
+        "Textbook page 63",
+        "notebook",
+        "a shoebox or tin, cotton, gauze, bandages, antiseptic, scissors, tweezers, ORS, a thermometer, a card for emergency numbers",
+        "a red pen and a clean bowl of water"
+      ],
+      "prep": [
+        {
+          "task": "Check what first-aid things you already have and buy any missing bandages or antiseptic",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Page 63",
+      "book": "Dada ji rubs neem oil on his hands and feet, and Reena has a first-aid box.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Dada ji's neem oil and Reena's cream both keep mosquitoes away. What is the same, and what is different?\"",
+          "why": "Your child compares a home remedy with a bought one: both do the same job, but one is made at home from a plant and the other in a factory.",
+          "good": "\"Both keep mosquitoes away; one is made at home.\"",
+          "next": "Do not say one is better. Ask how we could find out which works better."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Plants for health",
+          "mins": 10,
+          "why": "Your child records what their own family knows about plants and which part of each plant is used.",
+          "steps": [
+            "Copy the table on page 63: plant, part, use. The book starts with tulsi (leaves) and ajwain (seeds).",
+            "Ask the elders and add at least four more, such as haldi (underground stem, for small cuts), ginger or aloe vera."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child learns what belongs in a first-aid box and where to find help."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Tu Youyou read a 1,600-year-old book of herbal recipes and found a medicine that cures malaria. Why is it important to test many remedies carefully, instead of trusting the oldest or the most famous one?\"",
+          "why": "Your child hears how Tu Youyou, a Chinese scientist, noticed a clue in an old book about soaking sweet wormwood in cold water and found artemisinin. Her team tested hundreds of remedies and most did not work.",
+          "good": "\"Because many do not work, so we have to check.\"",
+          "next": "Ask: \"Malaria is spread by mosquitoes. Which is better, a repellent like neem oil or a medicine like artemisinin?\" (They do different jobs: one stops bites, the other cures the illness.)"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why was it unfair for an American patent office to give a patent for using haldi on a wound?\"",
+          "why": "In 1995 two researchers were given a patent for using turmeric to heal wounds, and Indian scientists led by R.A. Mashelkar got it cancelled by showing old Indian texts. Your child learns that Indian families had used haldi for centuries and that a patent is meant for a new invention.",
+          "good": "\"Because Indians had used it for a long time.\"",
+          "next": "Ask: \"What is the difference between proving that people have used haldi for centuries and proving that it heals wounds faster?\""
+        }
+      ]
     },
     {
       "n": 6,
@@ -270,8 +601,61 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook pages 64–65", "a phone to watch a short dance video", "notebook", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "Textbook pages 64–65",
+        "a phone to watch a short dance video",
+        "notebook",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 64–65",
+      "book": "The solar-powered village is lit with lights and everyone dances in a big field.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where did the electricity for these lights come from?\"",
+          "why": "Your child follows energy from the Sun to the panel to the battery to the light.",
+          "good": "\"From sunlight, stored in batteries.\"",
+          "next": "Ask what the dhol and nagada are, and what instrument is played at your festivals."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Dances and songs of our region",
+          "mins": 9,
+          "why": "Your child learns that many dances belong to a season or harvest, and keeps something their elders know.",
+          "steps": [
+            "Ask a grandparent about a dance or song of your region and its festival, such as garba, bihu, lavani, bhangra or ghoomar.",
+            "Watch a short video together and learn four steps."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Two days with no electricity",
+          "mins": 8,
+          "why": "Your child sees how many things depend on electricity and how people lived without it.",
+          "steps": [
+            "Ask: \"If there was no electricity for two days, what would change?\"",
+            "List at least eight changes room by room: fan, fridge, water pump, phone, light after dark, mixer, lift.",
+            "Ask which ones the village in the book could manage without."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In our family we use haldi doodh when someone has a cold. Does that mean haldi is a medicine?\"",
+          "why": "Thousands of studies have been done on curcumin, the yellow substance in haldi. In 2017 a team of chemists led by Kathryn Nelson argued that the body absorbs very little of it and that it gives misleading results in laboratory tests. Other scientists still study it. Your child sees that scientists can disagree about an old remedy.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"Is it the number of papers that matters, or how good the tests are? How would you design a fair test?\""
+        }
+      ]
     },
     {
       "n": 7,
@@ -311,8 +695,71 @@
           "do": "Ask your child to choose three actions from pages 66–67 that the family will really do this month, and write them as a promise on a card for the fridge, with one person in charge of each: for example, 'Papa: carry a cloth bag to the market', 'Me: refill the bird bath every morning', 'Didi: use both sides of paper'. Ask: 'How will we check whether we kept the promise?' (Tick it every day on the card.)"
         }
       ],
-      "need": ["Textbook pages 65–67", "a wide shallow clay saucer or the base of a plastic bottle, a flat stone", "a pinch of broken rice or bajra and a small plate", "a card for the fridge", "notebook"],
-      "prep": []
+      "need": [
+        "Textbook pages 65–67",
+        "a wide shallow clay saucer or the base of a plastic bottle, a flat stone",
+        "a pinch of broken rice or bajra and a small plate",
+        "a card for the fridge",
+        "notebook"
+      ],
+      "prep": [],
+      "pages": "Pages 65–67",
+      "book": "The children learn about sacred groves and ways to care for plants and animals.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How could we thank nature?\"",
+          "why": "Your child begins to think of actions that care for plants and animals, such as keeping water for birds, planting trees and saying no to plastic.",
+          "good": "Any real action, such as refilling the bird bath every day.",
+          "next": "Read the list on pages 66 and 67 and let them pick three."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Festivals of plants and animals",
+          "mins": 12,
+          "why": "Your child finds out that many festivals celebrate a plant or an animal.",
+          "steps": [
+            "Copy the table on page 66: festival, plant or animal, activity. The book's examples are Vat Purnima (banyan), Hari Jiroti (fruit trees) and the Kaziranga Elephant Festival.",
+            "Ask elders and add at least three, such as Nag Panchami (snakes)."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child makes a bird bath with a flat stone so small birds can stand, and keeps a chart of who comes."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Our family nature promise",
+          "mins": 6,
+          "why": "Your child chooses actions the family will really do and learns to check whether a promise was kept.",
+          "steps": [
+            "Choose three actions from pages 66 and 67 for this month.",
+            "Write them on a card for the fridge, one person in charge of each.",
+            "Tick it every day."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A forest is protected because people believe it is sacred, not because of a science rule. Does the reason matter, if the trees are saved? What happens if the belief fades?\"",
+          "why": "Your child learns what sacred groves are: small patches of forest kept by a community. The ecologist Madhav Gadgil and the botanist V.D. Vartak found in the 1970s that groves in the Western Ghats held rare plants that had gone from the land around them.",
+          "open": true,
+          "next": "Do not give an answer. Ask what a scientist could learn from a forest not cut for hundreds of years."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Do sacred groves protect all the nature around them?\"",
+          "why": "Many groves hold old trees and rare plants, but many are small and shrinking. Scientists have studied only a few of the thousands of groves, so nobody can give one answer yet.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 8,
@@ -352,8 +799,74 @@
           "ref": "a4"
         }
       ],
-      "need": ["Textbook pages 67–68", "the model house, dyed cloths, Gond painting, first-aid box and bird chart", "a pudina cutting or tulsi seedling and a pot (optional)", "worksheet ws3"],
-      "prep": []
+      "need": [
+        "Textbook pages 67–68",
+        "the model house, dyed cloths, Gond painting, first-aid box and bird chart",
+        "a pudina cutting or tulsi seedling and a pot (optional)",
+        "worksheet ws3"
+      ],
+      "prep": [],
+      "pages": "Pages 67–68 and whole chapter",
+      "book": "The chapter ends with a table of what we take from nature, a herbal garden plan and questions on protecting the environment.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "What we take from nature",
+          "mins": 8,
+          "why": "Your child sees how much of daily life comes from nature.",
+          "steps": [
+            "Copy the table on page 67: eating, clothing, healthcare and other, with what we take from nature for each. The book's examples are fruits, cotton and neem.",
+            "Add at least three to each row, such as rice and honey, silk and jute, tulsi and aloe vera, bamboo and clay.",
+            "Ask: \"What happens if we take too much?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Design a herbal garden",
+          "mins": 9,
+          "why": "Your child plans a small garden of herbs they use at home, one bed for each.",
+          "steps": [
+            "Draw a plan with tulsi, pudina, ajwain, lemongrass, aloe vera, curry leaf, haldi and ginger, each in its own bed.",
+            "Draw one herb they like less and say why.",
+            "Answer: \"How can we protect the natural environment?\" with one action each."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Chapter check and teach it back",
+          "mins": 20,
+          "why": "Your child shows what they understand by teaching the family, using real things from the week.",
+          "steps": [
+            "Ask the 8 check questions aloud, without the book. Tick the ones answered well.",
+            "Your child teaches in 5 minutes using the model house, dyed cloth, Gond painting, first-aid box and bird bath.",
+            "Cover why clay houses stay cool, how a dye is made, how neem keeps grain safe, and which plants we use for health."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A forest family has lived among tigers for many generations. A tigress needs quiet forest to raise her cubs. Who should decide whether the family stays?\"",
+          "why": "Your child learns to list everyone who has something to lose: the family, the tigress, the deer and the city children who may never see a tiger.",
+          "open": true,
+          "next": "Do not give an answer. Ask them to say who might be forgotten."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a forest one living thing with many parts, or many separate lives that share a place?\"",
+          "why": "Ecologists have not agreed on this for over a hundred years. Your child learns that a forest does things, such as holding water, that no one part does alone.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -363,20 +876,107 @@
       "title": "Nature in Reena and Amit's village",
       "day": 4,
       "sections": [
-        ["A. Flowers, houses and colours", [
-          {"t": "fill", "p": "Palash is called the 'flame of the ____' because its orange-red flowers make the forest look on fire.", "a": ["forest"]},
-          {"t": "sort", "p": "Sort these building materials.", "items": ["Clay", "Hay", "Cow dung", "Bamboo", "Cement", "Plastic sheet", "Steel rods", "Wooden sticks"], "cats": ["Natural material", "Made in a factory"]},
-          {"t": "mcq", "p": "A family wants to paint patterns on a mud wall, using only things from the kitchen. Which would work, and is safe for the earth?", "opts": ["Oil paint from the market", "A dye of rice flour and water", "Coloured chalk", "Plastic paint"], "a": 1}
-        ]],
-        ["B. Making a dye", [
-          {"t": "write", "p": "How could you make a natural dye at home, from turmeric, a flower or leaves? Write three steps, and say why each one is needed.", "lines": 4},
-          {"t": "mcq", "p": "Which of these could give a natural yellow dye?", "opts": ["Haldi", "Salt", "Sugar", "Rice"], "a": 0}
-        ]],
-        ["C. Keeping food and people safe", [
-          {"t": "match", "p": "Match each traditional method to what it does.", "pairs": [["Neem leaves in an earthen grain pot", "Keep insects and pests away from the grain"], ["Cow dung coating on a bamboo basket", "Protects stored grain from insects"], ["Tumri", "A container made from a dried bottle gourd (Uttarakhand)"], ["Neem-oil mixture on hands and feet", "Keeps mosquitoes away"]]},
-          {"t": "fill", "p": "Some forest people take only part of the honey from a hive and leave the rest. This way the bees stay, and make more ____ next year.", "a": ["honey"]},
-          {"t": "write", "p": "Name four things you would keep in a first-aid box.", "lines": 2}
-        ]]
+        [
+          "A. Flowers, houses and colours",
+          [
+            {
+              "t": "fill",
+              "p": "Palash is called the 'flame of the ____' because its orange-red flowers make the forest look on fire.",
+              "a": [
+                "forest"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort these building materials.",
+              "items": [
+                "Clay",
+                "Hay",
+                "Cow dung",
+                "Bamboo",
+                "Cement",
+                "Plastic sheet",
+                "Steel rods",
+                "Wooden sticks"
+              ],
+              "cats": [
+                "Natural material",
+                "Made in a factory"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A family wants to paint patterns on a mud wall, using only things from the kitchen. Which would work, and is safe for the earth?",
+              "opts": [
+                "Oil paint from the market",
+                "A dye of rice flour and water",
+                "Coloured chalk",
+                "Plastic paint"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Making a dye",
+          [
+            {
+              "t": "write",
+              "p": "How could you make a natural dye at home, from turmeric, a flower or leaves? Write three steps, and say why each one is needed.",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these could give a natural yellow dye?",
+              "opts": [
+                "Haldi",
+                "Salt",
+                "Sugar",
+                "Rice"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "C. Keeping food and people safe",
+          [
+            {
+              "t": "match",
+              "p": "Match each traditional method to what it does.",
+              "pairs": [
+                [
+                  "Neem leaves in an earthen grain pot",
+                  "Keep insects and pests away from the grain"
+                ],
+                [
+                  "Cow dung coating on a bamboo basket",
+                  "Protects stored grain from insects"
+                ],
+                [
+                  "Tumri",
+                  "A container made from a dried bottle gourd (Uttarakhand)"
+                ],
+                [
+                  "Neem-oil mixture on hands and feet",
+                  "Keeps mosquitoes away"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Some forest people take only part of the honey from a hive and leave the rest. This way the bees stay, and make more ____ next year.",
+              "a": [
+                "honey"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Name four things you would keep in a first-aid box.",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -385,19 +985,92 @@
       "title": "Nature at home: new cases",
       "day": 6,
       "sections": [
-        ["A. Cool and warm", [
-          {"t": "mcq", "p": "On a hot afternoon, which house will stay coolest inside?", "opts": ["A tin-roofed hut", "A house with thick clay walls and a thatched roof", "A glass cabin", "A tent of plastic sheet"], "a": 1},
-          {"t": "write", "p": "Why does water in a matka stay cooler than water in a steel pot? Use the word 'evaporate'.", "lines": 3},
-          {"t": "mcq", "p": "A solar water heater on a roof has black pipes. Why black?", "opts": ["Black looks nice", "Black takes in more sunlight and gets hotter", "Black stops rain", "Black is cheaper"], "a": 1}
-        ]],
-        ["B. Plants and their uses", [
-          {"t": "table", "p": "Fill in the plant part and one use.", "cols": ["Plant", "Part used", "One use"], "rows": 4, "prefill": ["Tulsi", "Ajwain", "Haldi", "Neem"]},
-          {"t": "sort", "p": "Which part of the plant do we use?", "items": ["Tulsi for kadha", "Ajwain", "Ginger", "Neem datun", "Haldi", "Aloe vera gel"], "cats": ["Leaf", "Seed", "Underground stem", "Twig"]}
-        ]],
-        ["C. Fair tests", [
-          {"t": "write", "p": "Riya says onion skin dye stays in cloth better than beetroot dye. Describe a fair test to check. What must you keep the same?", "lines": 3},
-          {"t": "write", "p": "Your cousin says neem oil keeps mosquitoes away all night. How could you test this at home safely?", "lines": 3}
-        ]]
+        [
+          "A. Cool and warm",
+          [
+            {
+              "t": "mcq",
+              "p": "On a hot afternoon, which house will stay coolest inside?",
+              "opts": [
+                "A tin-roofed hut",
+                "A house with thick clay walls and a thatched roof",
+                "A glass cabin",
+                "A tent of plastic sheet"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Why does water in a matka stay cooler than water in a steel pot? Use the word 'evaporate'.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "A solar water heater on a roof has black pipes. Why black?",
+              "opts": [
+                "Black looks nice",
+                "Black takes in more sunlight and gets hotter",
+                "Black stops rain",
+                "Black is cheaper"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Plants and their uses",
+          [
+            {
+              "t": "table",
+              "p": "Fill in the plant part and one use.",
+              "cols": [
+                "Plant",
+                "Part used",
+                "One use"
+              ],
+              "rows": 4,
+              "prefill": [
+                "Tulsi",
+                "Ajwain",
+                "Haldi",
+                "Neem"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Which part of the plant do we use?",
+              "items": [
+                "Tulsi for kadha",
+                "Ajwain",
+                "Ginger",
+                "Neem datun",
+                "Haldi",
+                "Aloe vera gel"
+              ],
+              "cats": [
+                "Leaf",
+                "Seed",
+                "Underground stem",
+                "Twig"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Fair tests",
+          [
+            {
+              "t": "write",
+              "p": "Riya says onion skin dye stays in cloth better than beetroot dye. Describe a fair test to check. What must you keep the same?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Your cousin says neem oil keeps mosquitoes away all night. How could you test this at home safely?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -406,20 +1079,73 @@
       "title": "Puzzles, what ifs and scientists who test traditions",
       "day": 8,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "Neem leaves protect stored grain, but we can still eat the rice after taking the leaves out. Why don't the neem leaves harm us the way they bother insects?", "lines": 3},
-          {"t": "mcq", "p": "A sacred grove has rare plants that are not found in the fields around it. What is the best explanation?", "opts": ["Rare plants like temples", "The grove has not been cut or grazed for a very long time, so plants that need old, undisturbed forest survived there", "Someone planted them last year", "It rains only on the grove"], "a": 1},
-          {"t": "write", "p": "The solar village has lights at night even though there is no sun. How?", "lines": 2}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if everyone in a village cut one tree from the sacred grove every year for firewood? What would the grove look like after 20 years? What would be lost?", "lines": 3},
-          {"t": "write", "p": "What if fishermen used nets with very small holes that catch even baby fish? What would happen to the catch after a few years?", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Tu Youyou used a clue from a very old herbal book, then tested it carefully in the lab. Why do you think she needed both the old book and the tests?", "lines": 3},
-          {"t": "mcq", "p": "Many people say curcumin from haldi cures many illnesses. Some chemists say the evidence is weak. Which evidence would convince you most?", "opts": ["An advertisement", "Your aunt's story", "A large fair test in which people did not know if they got curcumin or a dummy pill, and those with curcumin got better faster", "A video with many likes"], "a": 2},
-          {"t": "write", "p": "A company in another country got a patent saying it had invented using turmeric to heal wounds. How could Indian scientists show this was not a new idea, and why would that work?", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Neem leaves protect stored grain, but we can still eat the rice after taking the leaves out. Why don't the neem leaves harm us the way they bother insects?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "A sacred grove has rare plants that are not found in the fields around it. What is the best explanation?",
+              "opts": [
+                "Rare plants like temples",
+                "The grove has not been cut or grazed for a very long time, so plants that need old, undisturbed forest survived there",
+                "Someone planted them last year",
+                "It rains only on the grove"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "The solar village has lights at night even though there is no sun. How?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if everyone in a village cut one tree from the sacred grove every year for firewood? What would the grove look like after 20 years? What would be lost?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if fishermen used nets with very small holes that catch even baby fish? What would happen to the catch after a few years?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Tu Youyou used a clue from a very old herbal book, then tested it carefully in the lab. Why do you think she needed both the old book and the tests?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Many people say curcumin from haldi cures many illnesses. Some chemists say the evidence is weak. Which evidence would convince you most?",
+              "opts": [
+                "An advertisement",
+                "Your aunt's story",
+                "A large fair test in which people did not know if they got curcumin or a dummy pill, and those with curcumin got better faster",
+                "A video with many likes"
+              ],
+              "a": 2
+            },
+            {
+              "t": "write",
+              "p": "A company in another country got a patent saying it had invented using turmeric to heal wounds. How could Indian scientists show this was not a new idea, and why would that work?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -429,7 +1155,17 @@
       "title": "Make natural dyes and test which colour stays (Book Activity 3, page 60)",
       "day": 3,
       "question": "Which plant parts make the strongest natural dyes, and which colours stay in cloth after washing?",
-      "need": ["1 beetroot", "2 spoons haldi (turmeric powder)", "dry outer skins of 6–8 onions, or a large handful of marigold petals", "3 pans with lids, water, a stove (adult only)", "a strainer and 3 bowls", "3 spoons of salt", "an old white cotton handkerchief or vest cut into 3 strips", "a permanent marker", "a bowl of soapy water"],
+      "need": [
+        "1 beetroot",
+        "2 spoons haldi (turmeric powder)",
+        "dry outer skins of 6–8 onions, or a large handful of marigold petals",
+        "3 pans with lids, water, a stove (adult only)",
+        "a strainer and 3 bowls",
+        "3 spoons of salt",
+        "an old white cotton handkerchief or vest cut into 3 strips",
+        "a permanent marker",
+        "a bowl of soapy water"
+      ],
       "steps": [
         "An adult chops the beetroot. Put each plant material into its own pan with about 2 cups of water.",
         "Cover with a plate or lid and simmer for 30 minutes (the book says 30 minutes to an hour). Note the colour of each liquid.",
@@ -449,7 +1185,13 @@
       "title": "Matka or steel: which keeps water cooler?",
       "day": 2,
       "question": "Why do earthen pots, like the ones in Reena and Amit's village, keep water cool without a fridge?",
-      "need": ["an earthen pot (matka, small clay pot or kulhad)", "a steel vessel of similar size", "tap water", "a thermometer if you have one", "a shady place where air moves"],
+      "need": [
+        "an earthen pot (matka, small clay pot or kulhad)",
+        "a steel vessel of similar size",
+        "tap water",
+        "a thermometer if you have one",
+        "a shady place where air moves"
+      ],
       "steps": [
         "Fill both vessels with the same amount of the same tap water at the same time.",
         "Feel both, or measure the temperature, and write it down.",
@@ -469,7 +1211,14 @@
       "title": "Sun-power test: black or white?",
       "day": 1,
       "question": "Does sunlight carry energy, and which colour collects more of it? (Links to the solar-powered village, pages 57–58.)",
-      "need": ["2 identical steel glasses or plastic bottles", "tap water", "black paper or black cloth and white paper", "rubber bands or tape", "a sunny spot", "a thermometer if you have one"],
+      "need": [
+        "2 identical steel glasses or plastic bottles",
+        "tap water",
+        "black paper or black cloth and white paper",
+        "rubber bands or tape",
+        "a sunny spot",
+        "a thermometer if you have one"
+      ],
       "steps": [
         "Fill both glasses with the same amount of the same tap water.",
         "Wrap one glass in black paper or cloth and the other in white paper, and fix them with rubber bands.",
@@ -491,7 +1240,15 @@
       "title": "Model house from natural materials (Book Activity 2, page 60)",
       "day": 2,
       "mins": 18,
-      "need": ["garden soil or potter's clay", "water", "a handful of dry grass or hay cut short", "twigs or ice-cream sticks", "a cardboard base", "card for the roof, glue", "rice flour mixed with water as white paint"],
+      "need": [
+        "garden soil or potter's clay",
+        "water",
+        "a handful of dry grass or hay cut short",
+        "twigs or ice-cream sticks",
+        "a cardboard base",
+        "card for the roof, glue",
+        "rice flour mixed with water as white paint"
+      ],
       "steps": [
         "Mix the soil or clay with water and the chopped grass until it is like thick dough.",
         "Stand twigs or ice-cream sticks upright on the cardboard base in a square to make a frame, about 8 cm high.",
@@ -507,7 +1264,12 @@
       "title": "Gond-style painting in natural colours",
       "day": 3,
       "mins": 12,
-      "need": ["a few spoons each of the beetroot, haldi and onion-skin dyes", "a paste of rice flour and water", "thick paper", "a pencil, cotton buds or a thin brush"],
+      "need": [
+        "a few spoons each of the beetroot, haldi and onion-skin dyes",
+        "a paste of rice flour and water",
+        "thick paper",
+        "a pencil, cotton buds or a thin brush"
+      ],
       "steps": [
         "Draw the outline of an animal or tree in pencil, large enough to fill the paper.",
         "Divide the inside of the outline into sections.",
@@ -523,7 +1285,16 @@
       "title": "Family first-aid box (page 63)",
       "day": 5,
       "mins": 12,
-      "need": ["a clean shoebox or tin with a lid", "cotton wool, gauze, adhesive bandages, a roll bandage", "antiseptic liquid or cream", "small scissors and tweezers", "ORS packets", "a thermometer", "a mosquito repellent", "a card and a pen"],
+      "need": [
+        "a clean shoebox or tin with a lid",
+        "cotton wool, gauze, adhesive bandages, a roll bandage",
+        "antiseptic liquid or cream",
+        "small scissors and tweezers",
+        "ORS packets",
+        "a thermometer",
+        "a mosquito repellent",
+        "a card and a pen"
+      ],
       "steps": [
         "Write FIRST AID in big letters on the lid and draw a red cross.",
         "Collect each item and say aloud what it is for as you put it in.",
@@ -539,7 +1310,13 @@
       "title": "Bird bath and bird chart (pages 66–67)",
       "day": 7,
       "mins": 12,
-      "need": ["a wide, shallow clay saucer or the cut base of a plastic bottle (not deeper than 5 cm)", "a flat stone", "clean water", "a pinch of broken rice or bajra on a small plate", "a chart for 7 days"],
+      "need": [
+        "a wide, shallow clay saucer or the cut base of a plastic bottle (not deeper than 5 cm)",
+        "a flat stone",
+        "clean water",
+        "a pinch of broken rice or bajra on a small plate",
+        "a chart for 7 days"
+      ],
       "steps": [
         "Put the flat stone in the saucer so small birds can stand on it.",
         "Fill it with clean water and place it on a balcony, terrace or wall in the shade, out of reach of cats.",
@@ -594,13 +1371,37 @@
     }
   ],
   "check": [
-    {"q": "Why is palash called the 'flame of the forest'?", "a": "When its bright orange-red flowers bloom, the whole forest looks reddish-orange from a distance, as if it were on fire."},
-    {"q": "What were the village houses made of, and why are such houses good to live in?", "a": "Clay, hay, cow dung and other natural materials. They are cheap and found nearby, easy to repair, keep cool in summer and warm in winter, and go back into the soil."},
-    {"q": "How do you make a natural dye?", "a": "Collect plant parts with colour (beetroot, hibiscus, marigold, haldi, onion skins), boil them in water for 30 minutes to an hour with a cover, then strain out the plant material. Soak cloth in the dye overnight, squeeze and dry it."},
-    {"q": "Insects and damp spoil stored grain. Without bought chemicals, how could a family keep grain safe, and why would it work?", "a": "Keep it dry in closed pots, bins or baskets, and add dried neem leaves, which insects dislike. Dry grain does not go mouldy, and a closed, coated container keeps insects out."},
-    {"q": "Name two plants used for health, the part used and the use.", "a": "For example: tulsi leaves for coughs and colds; ajwain seeds for stomach ache; neem leaves and oil to keep insects away; haldi on small cuts; ginger for colds."},
-    {"q": "Why does water in a matka stay cool?", "a": "Water seeps through tiny holes in the clay and evaporates from the outside of the pot. Evaporation takes heat from the pot and the water, so the water cools."},
-    {"q": "What is a sacred grove, and why is it important?", "a": "A patch of forest protected by a local community for worship, where trees are not cut and animals are not hunted. It keeps old trees, rare plants and animals and water sources safe, and is a place for the community to gather."},
-    {"q": "An old book of herbal remedies says a plant cures a fever. Why would scientists still need to test it?", "a": "Old books can be wrong, and many remedies do not work. A careful test shows whether the plant really works and how well, and how to get the medicine out of it without spoiling it."}
+    {
+      "q": "Why is palash called the 'flame of the forest'?",
+      "a": "When its bright orange-red flowers bloom, the whole forest looks reddish-orange from a distance, as if it were on fire."
+    },
+    {
+      "q": "What were the village houses made of, and why are such houses good to live in?",
+      "a": "Clay, hay, cow dung and other natural materials. They are cheap and found nearby, easy to repair, keep cool in summer and warm in winter, and go back into the soil."
+    },
+    {
+      "q": "How do you make a natural dye?",
+      "a": "Collect plant parts with colour (beetroot, hibiscus, marigold, haldi, onion skins), boil them in water for 30 minutes to an hour with a cover, then strain out the plant material. Soak cloth in the dye overnight, squeeze and dry it."
+    },
+    {
+      "q": "Insects and damp spoil stored grain. Without bought chemicals, how could a family keep grain safe, and why would it work?",
+      "a": "Keep it dry in closed pots, bins or baskets, and add dried neem leaves, which insects dislike. Dry grain does not go mouldy, and a closed, coated container keeps insects out."
+    },
+    {
+      "q": "Name two plants used for health, the part used and the use.",
+      "a": "For example: tulsi leaves for coughs and colds; ajwain seeds for stomach ache; neem leaves and oil to keep insects away; haldi on small cuts; ginger for colds."
+    },
+    {
+      "q": "Why does water in a matka stay cool?",
+      "a": "Water seeps through tiny holes in the clay and evaporates from the outside of the pot. Evaporation takes heat from the pot and the water, so the water cools."
+    },
+    {
+      "q": "What is a sacred grove, and why is it important?",
+      "a": "A patch of forest protected by a local community for worship, where trees are not cut and animals are not hunted. It keeps old trees, rare plants and animals and water sources safe, and is a place for the community to gather."
+    },
+    {
+      "q": "An old book of herbal remedies says a plant cures a fever. Why would scientists still need to test it?",
+      "a": "Old books can be wrong, and many remedies do not work. A careful test shows whether the plant really works and how well, and how to get the medicine out of it without spoiling it."
+    }
   ]
 }

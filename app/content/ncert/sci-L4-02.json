@@ -6,7 +6,7 @@
   "n": 2,
   "title": "Exploring Our Neighbourhood",
   "source": "NCERT Our Wondrous World, Class 4, Chapter 2 (pages 17–32), Reprint 2026-27",
-  "summary": "Navya rides the bus home from school with her Dada ji, past a postbox, a metro line and flyovers, a hospital holding an eye check-up camp and a bank with an ATM, and then draws a map of her neighbourhood using the rising sun to find east. Your child learns how communication and transport have changed from letters and drumbeats to the internet and metros, what hospitals, post offices and banks do, why we save money, and how to read and draw maps with directions and landmarks.",
+  "summary": "Navya rides the bus home with her Dada ji, passing a postbox, a metro, a flyover, an eye camp at a hospital and a bank with an ATM, and then draws a map of her neighbourhood using the rising sun. The book covers how letters travel, how communication and transport have changed, what hospitals and banks do, saving money, and how to find directions and draw maps.",
   "goals": [
     "By the end your child can describe how people communicated long ago (drumbeats, rock carvings, messengers, pigeons, letters) and today (phones, internet), and compare speed, cost and challenges using an interview with an elder.",
     "By the end your child can explain how a letter travels from a postbox to its destination, and write and post a real letter.",
@@ -16,18 +16,54 @@
     "By the end your child can explain how sound travels along a string and how a magnetised needle points north, and weigh a live debate on how homing pigeons find their way."
   ],
   "words": [
-    ["communication", "sharing news, ideas or feelings with someone else, by talking, writing, signals or machines"],
-    ["postbox", "a red box where you drop letters; a postman collects them and takes them to the post office to be sorted by region (using the PIN code) and sent on"],
-    ["telegram", "a short message sent along wires as electric signals and printed out at the other end; India's telegram service closed in 2013"],
-    ["internet", "a worldwide network that joins computers and phones, so messages, pictures and calls reach anywhere in seconds"],
-    ["flyover", "a high road built above busy roads and crossings so that vehicles do not have to stop"],
-    ["metro", "a fast electric train that runs on its own track, often raised on pillars or underground, inside a city"],
-    ["ATM", "Automated Teller Machine: a machine that lets you take money out of your bank account at any time with a card and a secret number (PIN)"],
-    ["savings", "money you keep aside instead of spending now, so you can use it later"],
-    ["passbook", "a small book from the bank that records your account details and the money you put in and take out"],
-    ["barter", "exchanging goods or services directly without money, like wheat for milk"],
-    ["direction", "the way something lies from where you stand: north, south, east or west"],
-    ["landmark", "an easy-to-spot place that helps you find your way, like a temple, a big tree, a water tank or a petrol pump"]
+    [
+      "communication",
+      "sharing news, ideas or feelings with someone else, by talking, writing, signals or machines"
+    ],
+    [
+      "postbox",
+      "a red box where you drop letters; a postman collects them and takes them to the post office to be sorted by region (using the PIN code) and sent on"
+    ],
+    [
+      "telegram",
+      "a short message sent along wires as electric signals and printed out at the other end; India's telegram service closed in 2013"
+    ],
+    [
+      "internet",
+      "a worldwide network that joins computers and phones, so messages, pictures and calls reach anywhere in seconds"
+    ],
+    [
+      "flyover",
+      "a high road built above busy roads and crossings so that vehicles do not have to stop"
+    ],
+    [
+      "metro",
+      "a fast electric train that runs on its own track, often raised on pillars or underground, inside a city"
+    ],
+    [
+      "ATM",
+      "Automated Teller Machine: a machine that lets you take money out of your bank account at any time with a card and a secret number (PIN)"
+    ],
+    [
+      "savings",
+      "money you keep aside instead of spending now, so you can use it later"
+    ],
+    [
+      "passbook",
+      "a small book from the bank that records your account details and the money you put in and take out"
+    ],
+    [
+      "barter",
+      "exchanging goods or services directly without money, like wheat for milk"
+    ],
+    [
+      "direction",
+      "the way something lies from where you stand: north, south, east or west"
+    ],
+    [
+      "landmark",
+      "an easy-to-spot place that helps you find your way, like a temple, a big tree, a water tank or a petrol pump"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -67,8 +103,65 @@
           "do": "Book Activity 1 part 2 on page 18 is a trip to a post office. Plan it for this week or the next: find the nearest post office on the phone map. Your child writes three questions to ask the postal staff, such as 'How many letters come here every day?', 'How do you sort them?', and 'What else can people do here?' On the visit, buy one postcard or stamp and post the letter from today in the post office box."
         }
       ],
-      "need": ["Textbook pages 17–19", "an inland letter card, or an envelope and a stamp", "a pen and writing paper", "an old envelope or bill showing your PIN code", "a phone map"],
-      "prep": [{"task": "Buy an inland letter card or envelope and stamp, and choose a relative who will write back", "when": "2 days before"}]
+      "need": [
+        "Textbook pages 17–19",
+        "an inland letter card, or an envelope and a stamp",
+        "a pen and writing paper",
+        "an old envelope or bill showing your PIN code",
+        "a phone map"
+      ],
+      "prep": [
+        {
+          "task": "Buy an inland letter card or envelope and stamp, and choose a relative who will write back",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 17–19",
+      "book": "Navya and Dada ji take the bus and see a postbox. Dada ji tells how a letter travels.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In the last week, how did our family send news to someone not in the room? Which was fastest? Which could you keep and touch afterwards?\"",
+          "why": "Your child compares calls, messages, cards and parcels by speed and by what lasts.",
+          "good": "\"A call is instant, but a card can be kept for years.\"",
+          "next": "List every way together before comparing."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What steps does a letter go through from the postbox to the person who gets it?\"",
+          "why": "Your child learns the journey: collected by the postman, sorted at the post office by region, sent on, and delivered by another postman.",
+          "good": "\"Postbox, postman, post office, sorting, city, postman, house.\"",
+          "next": "Find your own PIN code on an old envelope. It tells the post office the region and delivery office."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why must the PIN code on a letter be correct?\"",
+          "why": "Your child understands that sorting is done by PIN code, so a wrong one sends the letter to the wrong post office.",
+          "good": "\"Sorting uses it.\"",
+          "next": "Say India Post has more than 1.5 lakh post offices, most in villages."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child writes and posts a real letter, so they feel how slow and special a letter is, and can count how many days the reply takes."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Plan a post office visit",
+          "mins": 5,
+          "why": "Your child prepares real questions for the people who do the work.",
+          "steps": [
+            "Find the nearest post office on the phone map.",
+            "Your child writes three questions: how many letters come here each day, how do you sort them, what else can people do here.",
+            "Buy a postcard or stamp and post today's letter."
+          ]
+        }
+      ]
     },
     {
       "n": 2,
@@ -108,8 +201,77 @@
           "do": "Copy the table from page 20 into the notebook with three columns: Category, Communication in earlier times, Communication in present time. The rows are: type of communication, speed, frequency (how often), language, challenges faced. Your child fills in the 'present time' column now (for example: WhatsApp and video calls; seconds; many times a day; English, Hindi and emoji; phone battery and network problems, fake messages). Tomorrow they interview a grandparent or elderly neighbour for the 'earlier times' column."
         }
       ],
-      "need": ["Textbook pages 19–21", "2 paper cups", "about 5 metres of thin string or fishing line", "a pencil", "notebook"],
-      "prep": [{"task": "Ask a grandparent or elderly neighbour to be interviewed on Day 3, in person or on a call", "when": "night before"}]
+      "need": [
+        "Textbook pages 19–21",
+        "2 paper cups",
+        "about 5 metres of thin string or fishing line",
+        "a pencil",
+        "notebook"
+      ],
+      "prep": [
+        {
+          "task": "Ask a grandparent or elderly neighbour to be interviewed on Day 3, in person or on a call",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 19–21",
+      "book": "The book traces communication from drumbeats to the internet and asks how to check if news is true.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child makes a string telephone and discovers that sound travels as shaking along a tight string."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Communication timeline",
+          "mins": 7,
+          "need": "Notebook",
+          "why": "Your child puts old and new ways of sending messages in order and sees how they changed.",
+          "steps": [
+            "Put in order: drumbeats and rock carvings, messengers and pigeons, post, telephone, radio and television, mobile phones and internet.",
+            "Ask: \"What does Dada ji miss about letters?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"I read that eating bananas at night makes your hair turn green. Would you forward this? What would you check first?\"",
+          "why": "Your child learns a three-part check before sharing news: who said it and do they know, do other trusted sources say the same, and does it sound made to scare or excite.",
+          "good": "\"Who said it? Do others say it?\"",
+          "next": "Write the three checks in the notebook."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fill the 'present time' column",
+          "mins": 5,
+          "need": "Notebook",
+          "why": "Your child prepares for an interview with an elder by writing down how they send news today.",
+          "steps": [
+            "Make a table with three columns: Category, Earlier times, Present time. Rows: type, speed, how often, language, problems.",
+            "Fill in the present column now. Interview an elder tomorrow."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A string telephone needs a string. A mobile phone needs none. How can a message cross the air with no wire?\"",
+          "why": "In 1895 in Kolkata, J.C. Bose sent invisible waves through walls to ring a bell. Your child learns that mobile phones also send invisible waves to a tower.",
+          "good": "Any idea.",
+          "next": "Ask: \"How could you convince someone that something invisible is really travelling from one place to another?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who really sent the first radio signals, and who deserves the most credit?\"",
+          "open": true,
+          "why": "Marconi is often named, but Bose in Kolkata, Tesla, Popov and others did early work at about the same time. Historians still argue about how to share the credit.",
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 3,
@@ -148,8 +310,72 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Textbook pages 20–23", "the interview table from Day 2", "a grandparent or elder, in person or by phone", "notebook and pencil for the tally", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Textbook pages 20–23",
+        "the interview table from Day 2",
+        "a grandparent or elder, in person or by phone",
+        "notebook and pencil for the tally",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 20–23",
+      "book": "Your child interviews an elder, then the book shows metros and flyovers and asks what they cost nature.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Interview an elder",
+          "mins": 10,
+          "why": "Your child learns how messages and travel worked before phones, from someone who lived it.",
+          "steps": [
+            "Ask a grandparent: \"When you were my age, how did you send news to someone far away? How long did it take? How often? In which language? What was hard?\"",
+            "Likely answers: letters, telegrams, a neighbour's landline, STD booths.",
+            "Fill in the Earlier times column."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Traffic and trees survey",
+          "mins": 12,
+          "need": "Notebook",
+          "why": "Your child counts real vehicles and trees on their street and sees the cost of travel to nature.",
+          "steps": [
+            "Stand safely at a gate or balcony for 10 minutes.",
+            "Tally walking, cycles, two-wheelers, autos, cars, buses, trucks, and trees you can see.",
+            "Ask: \"How many people does a bus carry compared with a car?\" and \"What would make our street better?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How did you, your parents and your grandparents each go to school? What changed, and what did we lose?\"",
+          "why": "Your child sees how travel has changed over three generations, and thinks about what was gained and lost.",
+          "good": "\"Faster, but less walking and more smoke.\"",
+          "next": "Phone a grandparent if needed."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can we have flyovers and metros and still keep trees and animals safe? What did Dada ji suggest?\"",
+          "open": true,
+          "why": "Your child weighs the good of faster travel against the harm to trees, birds and animals. Ideas include planting trees, leaving green strips, wildlife crossings, and using the metro instead of cars.",
+          "next": "Do not give an answer. Ask for one more idea."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Roads and phones join faraway people. Do they make people feel closer, or further apart?\"",
+          "open": true,
+          "why": "Your child thinks about a video call with a grandparent, and a family looking at different phones at dinner.",
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 4,
@@ -189,8 +415,66 @@
           "ref": "v2"
         }
       ],
-      "need": ["Textbook page 23", "a mirror", "a phone torch", "a sheet of paper, ruler and thick marker for the eye chart", "notebook"],
-      "prep": []
+      "need": [
+        "Textbook page 23",
+        "a mirror",
+        "a phone torch",
+        "a sheet of paper, ruler and thick marker for the eye chart",
+        "notebook"
+      ],
+      "prep": [],
+      "pages": "Page 23",
+      "book": "The bus stops at an eye check-up camp. The book lists the people who work at a hospital.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child watches their own pupils open and close and sees how the eye controls light."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Hospital roles table",
+          "mins": 10,
+          "need": "Notebook",
+          "why": "Your child learns who works in a hospital and what each person does.",
+          "steps": [
+            "Copy the table: People, Role.",
+            "Add at least six: nurse, pharmacist, lab technician, receptionist, ambulance driver, ward attendant and cleaner, optometrist.",
+            "Ask: \"Which of these do you never see, but the hospital could not run without?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Home eye chart",
+          "mins": 7,
+          "need": "Paper, marker",
+          "why": "Your child learns why each eye is tested alone, as a game and not a real test.",
+          "steps": [
+            "Write rows of capital letters getting smaller: one letter 5 cm tall, then two, four, six and eight letters each smaller.",
+            "Stick it at eye level. Your child stands 3 metres away, covers one eye and reads as far as they can, then the other eye.",
+            "Ask: \"Why test one eye at a time?\" Say a real eye test is done by an eye doctor."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does the hospital hold a free camp instead of waiting for people to come?\"",
+          "why": "Your child learns that many people do not know their eyes are weakening, or cannot pay, so a camp finds problems early.",
+          "good": "\"So people who can't come still get checked.\"",
+          "next": "Say a cataract is when the clear lens in the eye turns cloudy, and a short operation can replace it."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does one eye operation change a whole family's life, not just one person's?\"",
+          "why": "In 1976 Dr G. Venkataswamy started the Aravind Eye Hospital in Madurai with 11 beds, held eye camps in villages and treated poor patients free. Your child sees how one person's sight affects everyone around them.",
+          "good": "\"She can cook and walk safely, and nobody must stay home to look after her.\"",
+          "next": "Ask: \"People said cheap surgery could not be good surgery. What evidence would you want to see?\""
+        }
+      ]
     },
     {
       "n": 5,
@@ -229,8 +513,76 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Textbook pages 24–27", "a family bank passbook (optional)", "one currency note and a magnifying glass if available", "rice, a toy, pencils and a banana for the barter game", "20 paper 'coins' per player", "worksheet ws1"],
-      "prep": [{"task": "Ask a family member if your child may look at the first page of their passbook, and keep one currency note aside", "when": "night before"}]
+      "need": [
+        "Textbook pages 24–27",
+        "a family bank passbook (optional)",
+        "one currency note and a magnifying glass if available",
+        "rice, a toy, pencils and a banana for the barter game",
+        "20 paper 'coins' per player",
+        "worksheet ws1"
+      ],
+      "prep": [
+        {
+          "task": "Ask a family member if your child may look at the first page of their passbook, and keep one currency note aside",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 24–27",
+      "book": "Banks, ATMs and savings. Your child looks at a passbook and a currency note.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If you had to send money to Nani, would you use the phone, a Money Order, or something else? Why?\"",
+          "why": "Your child weighs speed against what the receiver can actually use.",
+          "good": "\"Phone is instant, but Nani has no smartphone, so a Money Order would reach her.\"",
+          "next": "Say ATM stands for Automated Teller Machine."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is it important to save? What could you do to save more?\"",
+          "why": "Your child learns that saving is for bigger things later and for emergencies.",
+          "good": "\"Skip a packet of chips a week.\"",
+          "next": "Show a real passbook. The account number is like the house address of your money. Do not write or share real numbers outside the family."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Look closely at a currency note",
+          "mins": 10,
+          "need": "A note, magnifying glass",
+          "why": "Your child learns to read value, languages and symbols on a note.",
+          "steps": [
+            "Find the value in figures and in words.",
+            "Count the languages: Hindi and English on the front, and a panel on the back with the value in 15 more Indian languages.",
+            "Find Gandhi's portrait, the Ashoka lion, the Governor's signature and the heritage picture on the back.",
+            "Ask a family member what banks and an ATM are used for."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The barter market",
+          "mins": 12,
+          "need": "Rice, spoons, pencils, banana, 20 paper coins each",
+          "why": "Your child feels why people invented money by trying to trade without it.",
+          "steps": [
+            "Give different people different goods. Each secretly writes what they want.",
+            "Try to trade without money. Count how many swaps it takes.",
+            "Play again with paper coins and a price list.",
+            "Ask: \"Why is money easier?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If someone has milk and wants wheat, but the wheat farmer wants cloth, what can they do? How did people solve this before money?\"",
+          "why": "Your child sees the real problem of barter: finding the right partner and agreeing how much wheat equals how much milk.",
+          "good": "\"Trade with someone else first.\"",
+          "next": "Do not give an answer. Enjoy their solutions."
+        }
+      ]
     },
     {
       "n": 6,
@@ -277,8 +629,72 @@
           "do": "On a fresh notebook page, your child draws N at the top, S at the bottom, E on the right and W on the left, puts their house in the middle and draws one real place in each direction (for example the park to the north, the main road to the east). Keep it for tomorrow's route map."
         }
       ],
-      "need": ["Textbook pages 27–29", "a straight stick or pencil, soil or a lump of dough, 2 small stones, chalk", "a steel sewing needle and a magnet", "a small leaf, cork slice or plastic bottle cap", "a steel or plastic bowl of water"],
-      "prep": [{"task": "Find a sunny spot and plan to start the shadow stick between 8 and 10 a.m.", "when": "night before"}]
+      "need": [
+        "Textbook pages 27–29",
+        "a straight stick or pencil, soil or a lump of dough, 2 small stones, chalk",
+        "a steel sewing needle and a magnet",
+        "a small leaf, cork slice or plastic bottle cap",
+        "a steel or plastic bowl of water"
+      ],
+      "prep": [
+        {
+          "task": "Find a sunny spot and plan to start the shadow stick between 8 and 10 a.m.",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 27–29",
+      "book": "Navya finds east from the rising sun and draws her neighbourhood. Your child finds directions and draws a map.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child uses a shadow to find east and west, and sees how the sun's path shows direction."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child makes a compass from a needle and sees that the Earth acts like a giant magnet."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Directions around our home",
+          "mins": 7,
+          "need": "Notebook",
+          "why": "Your child uses north, south, east and west and landmarks to describe the way somewhere.",
+          "steps": [
+            "Draw N at the top, S at the bottom, E at the right and W at the left. Put your home in the middle and draw one real place in each direction.",
+            "Write directions from your gate to their favourite place nearby using landmarks and turns.",
+            "Test them on the next walk."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Stand facing east. Which hand points north?\"",
+          "why": "Your child learns that facing the sunrise, the left hand points north and the right hand points south.",
+          "good": "\"Left hand is north.\"",
+          "next": "Check with the east-west line from the shadow stick."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A pigeon taken 100 km away in a closed basket still flies home. How could it know which way to go?\"",
+          "open": true,
+          "why": "Italian scientist Floriano Papi found pigeons that could not smell found home worse, and suggested they use a smell map. Others think they use the sun, magnetism or landmarks. Scientists are still working it out.",
+          "next": "Ask: \"What experiment could you and a friend both agree on? Could you both be right?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there a top of the world? Why do maps put north at the top?\"",
+          "why": "North at the top is a choice people made. The Earth floats in space with no top. Your child learns that map rules are agreements.",
+          "good": "\"People decided.\"",
+          "next": "Turn a map upside down and see if it still works."
+        }
+      ]
     },
     {
       "n": 7,
@@ -312,8 +728,62 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Textbook pages 30–31", "a large sheet of paper, pencil, colours", "a small treasure (a sweet or coin) and a hand-drawn treasure map", "the compass bowl from Day 6", "a piggy bank or jar", "worksheet ws2"],
-      "prep": [{"task": "Hide the treasure and draw its map with a north arrow, key and steps", "when": "morning"}]
+      "need": [
+        "Textbook pages 30–31",
+        "a large sheet of paper, pencil, colours",
+        "a small treasure (a sweet or coin) and a hand-drawn treasure map",
+        "the compass bowl from Day 6",
+        "a piggy bank or jar",
+        "worksheet ws2"
+      ],
+      "prep": [
+        {
+          "task": "Hide the treasure and draw its map with a north arrow, key and steps",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 30–31",
+      "book": "Your child draws a route map with landmarks and plans a ₹100 budget.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child draws a route map with a north arrow, landmarks and a key, so a visitor could find their way."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Treasure Map Hunt",
+          "mins": 12,
+          "need": "A sweet or coin, paper",
+          "why": "Your child practises reading and drawing maps with directions.",
+          "steps": [
+            "Hide a treasure in the house and draw a map with a north arrow and a key. Write steps like \"5 steps north from the main door, turn east at the tulsi pot\".",
+            "Your child follows it, then hides something and draws a map for you.",
+            "Level 2: use only compass directions, no left or right."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child plans how to save and spend ₹100 and sees how saving adds up over a year."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do people use north, south, east and west instead of left and right on maps?\"",
+          "why": "Left and right change when you turn around, but north stays the same. Your child sees why a fixed direction helps strangers share directions.",
+          "good": "\"Left changes when you turn.\"",
+          "next": "Try it: turn around and say which hand is left now."
+        }
+      ]
     },
     {
       "n": 8,
@@ -354,8 +824,63 @@
           "ref": "a1"
         }
       ],
-      "need": ["Textbook pages 31–32", "the route map, survey tally and interview table", "paper for a thank-you note", "worksheet ws3", "the string telephone and compass bowl"],
-      "prep": []
+      "need": [
+        "Textbook pages 31–32",
+        "the route map, survey tally and interview table",
+        "paper for a thank-you note",
+        "worksheet ws3",
+        "the string telephone and compass bowl"
+      ],
+      "prep": [],
+      "pages": "Pages 31–32",
+      "book": "The book looks at services and people who helped in COVID-19 and asks your child to plan a better neighbourhood.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Services, people and vehicles",
+          "mins": 8,
+          "why": "Your child names who works in each service and what they use.",
+          "steps": [
+            "Fill in the boxes for hospital (doctors, nurses, ambulance), fire station (firefighters, fire engine, ladder), post office (postmaster, postman, mail van) and library (librarian).",
+            "Ask an elder who helped in your area during COVID-19.",
+            "Your child writes one thank-you note to give to one of them."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Our better neighbourhood",
+          "mins": 8,
+          "need": "The route map",
+          "why": "Your child plans real improvements and thinks about who they would help and who they might hurt.",
+          "steps": [
+            "Pick two new or improved things: zebra crossing, more trees, a library corner, a cycle lane, a bus shelter.",
+            "Present them in two minutes: what, where on the map, who it helps.",
+            "Ask: \"Could this hurt any animal or tree? How would you keep a balance?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When you see a friend across the room, does anything go from you to your friend, or only from your friend to you?\"",
+          "why": "You see something only because light bounces off it and reaches your eyes. A driver sees you at night only when light bounces off you, which is why reflective strips on clothes keep you safer than neon colours.",
+          "next": "Ask: \"If I can see the car, can the driver see me?\" Try it with a torch and a black cloth in a dark room."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Bees dance, ants leave smells and plants release smells. What counts as a language?\"",
+          "open": true,
+          "why": "Your child thinks about whether a language needs words or a mouth, and how living beings send messages to each other.",
+          "next": "Do not give an answer."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -365,20 +890,112 @@
       "title": "Messages, journeys and services",
       "day": 3,
       "sections": [
-        ["A. Communication then and now", [
-          {"t": "sort", "p": "Sort these ways of communicating.", "items": ["Drumbeats", "Carvings on rocks", "Pigeon carrying a message", "Video call", "Email", "Telegram", "Text message", "Letter by messenger"], "cats": ["Long ago", "Today"]},
-          {"t": "fill", "p": "After the postman collects letters from the postbox, the post office ____ them by region and sends them on.", "a": ["sorts", "sort"]},
-          {"t": "mcq", "p": "Phones are much faster than letters. Why might someone still miss handwritten letters?", "opts": ["Letters were faster than phones", "The joy of writing and receiving something made by hand", "Phones are too costly", "Letters had pictures"], "a": 1}
-        ]],
-        ["B. Transport", [
-          {"t": "mcq", "p": "How does a flyover save time?", "opts": ["It makes cars go faster", "Vehicles pass above busy roads and crossings without stopping", "It has no traffic lights inside cars", "It is shorter than the road"], "a": 1},
-          {"t": "write", "p": "Dada ji said many animals, birds and trees are gone because of new roads and metros. Write one way to build new things and still keep a balance with nature.", "lines": 2}
-        ]],
-        ["C. Hospitals, banks and money", [
-          {"t": "match", "p": "Match each person or thing to what it does.", "pairs": [["Doctor", "Treats patients and prescribes medicines"], ["Nurse", "Cares for patients and gives medicines"], ["ATM", "Lets you take out money from your account at any time"], ["Bank", "Keeps money safe and helps you save"], ["Money Order", "Sends money through the post office"]]},
-          {"t": "fill", "p": "Exchanging wheat for milk without using money is called the ____ system.", "a": ["barter"]},
-          {"t": "write", "p": "Give two reasons why it is important to save money.", "lines": 2}
-        ]]
+        [
+          "A. Communication then and now",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these ways of communicating.",
+              "items": [
+                "Drumbeats",
+                "Carvings on rocks",
+                "Pigeon carrying a message",
+                "Video call",
+                "Email",
+                "Telegram",
+                "Text message",
+                "Letter by messenger"
+              ],
+              "cats": [
+                "Long ago",
+                "Today"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "After the postman collects letters from the postbox, the post office ____ them by region and sends them on.",
+              "a": [
+                "sorts",
+                "sort"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Phones are much faster than letters. Why might someone still miss handwritten letters?",
+              "opts": [
+                "Letters were faster than phones",
+                "The joy of writing and receiving something made by hand",
+                "Phones are too costly",
+                "Letters had pictures"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Transport",
+          [
+            {
+              "t": "mcq",
+              "p": "How does a flyover save time?",
+              "opts": [
+                "It makes cars go faster",
+                "Vehicles pass above busy roads and crossings without stopping",
+                "It has no traffic lights inside cars",
+                "It is shorter than the road"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Dada ji said many animals, birds and trees are gone because of new roads and metros. Write one way to build new things and still keep a balance with nature.",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Hospitals, banks and money",
+          [
+            {
+              "t": "match",
+              "p": "Match each person or thing to what it does.",
+              "pairs": [
+                [
+                  "Doctor",
+                  "Treats patients and prescribes medicines"
+                ],
+                [
+                  "Nurse",
+                  "Cares for patients and gives medicines"
+                ],
+                [
+                  "ATM",
+                  "Lets you take out money from your account at any time"
+                ],
+                [
+                  "Bank",
+                  "Keeps money safe and helps you save"
+                ],
+                [
+                  "Money Order",
+                  "Sends money through the post office"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Exchanging wheat for milk without using money is called the ____ system.",
+              "a": [
+                "barter"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Give two reasons why it is important to save money.",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -387,20 +1004,91 @@
       "title": "Maps, money and messages: new cases",
       "day": 7,
       "sections": [
-        ["A. Reading a map", [
-          {"t": "mcq", "p": "On a map, the market is drawn on the right side of the school. In which direction is the market from the school?", "opts": ["North", "South", "East", "West"], "a": 2},
-          {"t": "mcq", "p": "You stand facing the rising sun. Which direction is on your left?", "opts": ["North", "South", "West", "East"], "a": 0},
-          {"t": "fill", "p": "An easy-to-spot place that helps you find your way, like a water tank or a big tree, is called a ____.", "a": ["landmark"]},
-          {"t": "draw", "p": "Draw a small map with a north arrow showing your home, a park to the north, a shop to the east and a bus stop to the south. Add a key."}
-        ]],
-        ["B. Choosing the best way", [
-          {"t": "write", "p": "Your aunt in a village has no smartphone and there is no bank near her. You want to send her ₹500 for Diwali. Which way would you choose, and why?", "lines": 2},
-          {"t": "write", "p": "You get a message: 'Schools closed tomorrow because of a storm! Forward to everyone!' What three things would you check before forwarding it?", "lines": 3}
-        ]],
-        ["C. Sound and signals", [
-          {"t": "mcq", "p": "The string telephone works best when the string is:", "opts": ["Loose and touching the floor", "Pulled tight and not touching anything", "Wet", "Cut in the middle"], "a": 1},
-          {"t": "table", "p": "Plan a ₹100 monthly budget.", "cols": ["Item", "Amount (₹)", "Why"], "rows": 4, "prefill": ["Savings", "Stationery", "Snacks", "Other"]}
-        ]]
+        [
+          "A. Reading a map",
+          [
+            {
+              "t": "mcq",
+              "p": "On a map, the market is drawn on the right side of the school. In which direction is the market from the school?",
+              "opts": [
+                "North",
+                "South",
+                "East",
+                "West"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "You stand facing the rising sun. Which direction is on your left?",
+              "opts": [
+                "North",
+                "South",
+                "West",
+                "East"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "An easy-to-spot place that helps you find your way, like a water tank or a big tree, is called a ____.",
+              "a": [
+                "landmark"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw a small map with a north arrow showing your home, a park to the north, a shop to the east and a bus stop to the south. Add a key."
+            }
+          ]
+        ],
+        [
+          "B. Choosing the best way",
+          [
+            {
+              "t": "write",
+              "p": "Your aunt in a village has no smartphone and there is no bank near her. You want to send her ₹500 for Diwali. Which way would you choose, and why?",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "You get a message: 'Schools closed tomorrow because of a storm! Forward to everyone!' What three things would you check before forwarding it?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Sound and signals",
+          [
+            {
+              "t": "mcq",
+              "p": "The string telephone works best when the string is:",
+              "opts": [
+                "Loose and touching the floor",
+                "Pulled tight and not touching anything",
+                "Wet",
+                "Cut in the middle"
+              ],
+              "a": 1
+            },
+            {
+              "t": "table",
+              "p": "Plan a ₹100 monthly budget.",
+              "cols": [
+                "Item",
+                "Amount (₹)",
+                "Why"
+              ],
+              "rows": 4,
+              "prefill": [
+                "Savings",
+                "Stationery",
+                "Snacks",
+                "Other"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -409,20 +1097,73 @@
       "title": "Puzzles, what ifs and a pigeon debate",
       "day": 8,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "In the shadow-stick test, the shadow tip moved from the first stone to the second. Why does the shadow move at all, if the stick does not?", "lines": 3},
-          {"t": "mcq", "p": "Your floating needle points along a line. You put a steel spoon next to the bowl and the needle swings. Why?", "opts": ["The spoon is heavy", "The needle is a magnet and is pulled by the iron in the steel", "The water moved", "Spoons point south"], "a": 1},
-          {"t": "write", "p": "If you save ₹15 every month, how much will you have after one year? After 3 years? Show your working.", "lines": 2}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if the internet stopped working in all of India for one week? Name three things that would become hard, and three older ways people could use instead.", "lines": 4},
-          {"t": "write", "p": "What if there were no money and everyone had to barter? How would a teacher get rice and vegetables?", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Floriano Papi found that pigeons that could not smell got lost more often. Other scientists say pigeons use the sun and the earth's magnetism. Could both be right? Explain.", "lines": 4},
-          {"t": "mcq", "p": "Which experiment would best test whether pigeons need smell to find home from a new place?", "opts": ["Feed them more grain", "Release pigeons that can smell and pigeons that cannot from the same new place, and compare how many get home", "Paint the pigeons", "Release one pigeon near home"], "a": 1},
-          {"t": "write", "p": "Jagadish Chandra Bose sent invisible waves through walls in 1895. Name two things in your home today that work with invisible waves.", "lines": 2}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "In the shadow-stick test, the shadow tip moved from the first stone to the second. Why does the shadow move at all, if the stick does not?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Your floating needle points along a line. You put a steel spoon next to the bowl and the needle swings. Why?",
+              "opts": [
+                "The spoon is heavy",
+                "The needle is a magnet and is pulled by the iron in the steel",
+                "The water moved",
+                "Spoons point south"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "If you save ₹15 every month, how much will you have after one year? After 3 years? Show your working.",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if the internet stopped working in all of India for one week? Name three things that would become hard, and three older ways people could use instead.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "What if there were no money and everyone had to barter? How would a teacher get rice and vegetables?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Floriano Papi found that pigeons that could not smell got lost more often. Other scientists say pigeons use the sun and the earth's magnetism. Could both be right? Explain.",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "Which experiment would best test whether pigeons need smell to find home from a new place?",
+              "opts": [
+                "Feed them more grain",
+                "Release pigeons that can smell and pigeons that cannot from the same new place, and compare how many get home",
+                "Paint the pigeons",
+                "Release one pigeon near home"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Jagadish Chandra Bose sent invisible waves through walls in 1895. Name two things in your home today that work with invisible waves.",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -432,7 +1173,12 @@
       "title": "The string telephone",
       "day": 2,
       "question": "How can a voice travel along a string, and what stops it? (Links to drumbeats and early communication, page 19.)",
-      "need": ["2 paper cups", "about 5 metres of thin string or fishing line", "a pencil to make holes", "2 matchsticks or paper clips (optional, to stop the knots slipping)"],
+      "need": [
+        "2 paper cups",
+        "about 5 metres of thin string or fishing line",
+        "a pencil to make holes",
+        "2 matchsticks or paper clips (optional, to stop the knots slipping)"
+      ],
       "steps": [
         "Make a small hole in the centre of the bottom of each cup with a pencil tip.",
         "Push one end of the string through each hole and tie a big knot (or tie it round a matchstick) inside the cup.",
@@ -452,7 +1198,11 @@
       "title": "Watch your pupils change",
       "day": 4,
       "question": "How does the eye control how much light goes in? (Links to the eye check-up camp, page 23.)",
-      "need": ["a mirror", "a fairly bright room", "a phone torch"],
+      "need": [
+        "a mirror",
+        "a fairly bright room",
+        "a phone torch"
+      ],
       "steps": [
         "Sit facing the mirror in a bright room. Look closely at the black circle in the middle of your eye (the pupil) and the coloured ring around it (the iris).",
         "Draw the eye: how big is the black circle compared to the coloured ring?",
@@ -472,7 +1222,13 @@
       "title": "Shadow stick: find east and west from the sun",
       "day": 6,
       "question": "Navya found east from the rising sun (page 27). Can we find east and west from a shadow?",
-      "need": ["a straight stick about 30 cm long, or a pencil", "soil, a flower pot, or a lump of atta dough to stand it in", "2 small stones", "chalk", "a sunny spot"],
+      "need": [
+        "a straight stick about 30 cm long, or a pencil",
+        "soil, a flower pot, or a lump of atta dough to stand it in",
+        "2 small stones",
+        "chalk",
+        "a sunny spot"
+      ],
       "steps": [
         "Between 8 and 10 a.m., stand the stick upright in a sunny place on flat ground.",
         "Put a stone exactly at the tip of the stick's shadow.",
@@ -492,7 +1248,13 @@
       "title": "Make a floating compass",
       "day": 6,
       "question": "Can a magnetised needle show us which way is north?",
-      "need": ["a steel sewing needle", "a magnet (a strong fridge magnet or a bar magnet)", "a small piece of leaf, a thin slice of cork or a plastic bottle cap", "a bowl of water", "the east-west chalk line from the shadow stick"],
+      "need": [
+        "a steel sewing needle",
+        "a magnet (a strong fridge magnet or a bar magnet)",
+        "a small piece of leaf, a thin slice of cork or a plastic bottle cap",
+        "a bowl of water",
+        "the east-west chalk line from the shadow stick"
+      ],
       "steps": [
         "Stroke the needle with one end of the magnet 30 times, always from the eye to the point, lifting the magnet away each time.",
         "Fill the bowl with water and put it on a table away from steel things and phones.",
@@ -514,7 +1276,11 @@
       "title": "Write and post a real letter (Book Activity 1, page 18)",
       "day": 1,
       "mins": 20,
-      "need": ["an inland letter card, or an envelope and stamp", "a pen", "the receiver's full address with PIN code"],
+      "need": [
+        "an inland letter card, or an envelope and stamp",
+        "a pen",
+        "the receiver's full address with PIN code"
+      ],
       "steps": [
         "Write the date at the top right and 'Dear ___,' below it.",
         "Write three short paragraphs: news about you, a question for the reader, and something you are looking forward to.",
@@ -530,7 +1296,11 @@
       "title": "Route map and neighbourhood atlas (Book Activity 4, page 30)",
       "day": 7,
       "mins": 14,
-      "need": ["a large sheet of paper", "pencil, eraser, colours", "a ruler"],
+      "need": [
+        "a large sheet of paper",
+        "pencil, eraser, colours",
+        "a ruler"
+      ],
       "steps": [
         "Draw a north arrow in the top corner.",
         "Draw your home and the place you are going (library, post office, park or market).",
@@ -546,7 +1316,11 @@
       "title": "My ₹100 budget and savings jar (page 31)",
       "day": 7,
       "mins": 10,
-      "need": ["the budget table from page 31 copied in the notebook", "a piggy bank or a labelled jar", "a few coins"],
+      "need": [
+        "the budget table from page 31 copied in the notebook",
+        "a piggy bank or a labelled jar",
+        "a few coins"
+      ],
       "steps": [
         "Decide how much of ₹100 to save and how much to spend on stationery, snacks, toys or gifts.",
         "Write each amount and why you chose it. Check that the total is exactly ₹100.",
@@ -591,13 +1365,37 @@
     }
   ],
   "check": [
-    {"q": "Put these in order from oldest to newest: telephone, drumbeats, internet, postal service, messengers and pigeons.", "a": "Drumbeats (and rock carvings), messengers and pigeons, postal service, telephone (then radio and television), internet."},
-    {"q": "What happens to a letter after you drop it in a postbox?", "a": "A postman collects it and takes it to the post office, where letters are sorted by region (using the PIN code) and sent to the right city; another postman delivers it to the house."},
-    {"q": "How do flyovers and metros make travel faster, and what can a city lose when it builds them?", "a": "Flyovers let vehicles pass above busy roads and crossings without stopping, and metros run fast on their own tracks. But trees are cut and birds and animals lose their homes, so we need a balance, such as planting new trees."},
-    {"q": "Name three people who work in a hospital and what each does.", "a": "For example: doctor (treats patients and prescribes medicines), nurse (cares for patients and gives medicines), pharmacist (gives out medicines), lab technician (tests blood), ambulance driver (brings patients quickly)."},
-    {"q": "Why do people keep money in a bank, and what is an ATM?", "a": "A bank keeps money safe and helps people save for the future (and gives loans, pays bills). An ATM, Automated Teller Machine, lets you take out money from your account at any time."},
-    {"q": "What was the problem with the barter system?", "a": "It was hard to find someone who had what you wanted and wanted what you had, and to agree how much of one thing equals another. Money made exchange simple."},
-    {"q": "On a map, where are north, south, east and west? How can you find east outdoors?", "a": "North is at the top, south at the bottom, east on the right and west on the left. The sun rises in the east; or use a shadow stick: the shadow tip moves from west to east."},
-    {"q": "Why does the string telephone need a tight string?", "a": "Sound is made of vibrations. A tight string carries the vibrations from one cup to the other; a loose or pinched string cannot pass them on."}
+    {
+      "q": "Put these in order from oldest to newest: telephone, drumbeats, internet, postal service, messengers and pigeons.",
+      "a": "Drumbeats (and rock carvings), messengers and pigeons, postal service, telephone (then radio and television), internet."
+    },
+    {
+      "q": "What happens to a letter after you drop it in a postbox?",
+      "a": "A postman collects it and takes it to the post office, where letters are sorted by region (using the PIN code) and sent to the right city; another postman delivers it to the house."
+    },
+    {
+      "q": "How do flyovers and metros make travel faster, and what can a city lose when it builds them?",
+      "a": "Flyovers let vehicles pass above busy roads and crossings without stopping, and metros run fast on their own tracks. But trees are cut and birds and animals lose their homes, so we need a balance, such as planting new trees."
+    },
+    {
+      "q": "Name three people who work in a hospital and what each does.",
+      "a": "For example: doctor (treats patients and prescribes medicines), nurse (cares for patients and gives medicines), pharmacist (gives out medicines), lab technician (tests blood), ambulance driver (brings patients quickly)."
+    },
+    {
+      "q": "Why do people keep money in a bank, and what is an ATM?",
+      "a": "A bank keeps money safe and helps people save for the future (and gives loans, pays bills). An ATM, Automated Teller Machine, lets you take out money from your account at any time."
+    },
+    {
+      "q": "What was the problem with the barter system?",
+      "a": "It was hard to find someone who had what you wanted and wanted what you had, and to agree how much of one thing equals another. Money made exchange simple."
+    },
+    {
+      "q": "On a map, where are north, south, east and west? How can you find east outdoors?",
+      "a": "North is at the top, south at the bottom, east on the right and west on the left. The sun rises in the east; or use a shadow stick: the shadow tip moves from west to east."
+    },
+    {
+      "q": "Why does the string telephone need a tight string?",
+      "a": "Sound is made of vibrations. A tight string carries the vibrations from one cup to the other; a loose or pinched string cannot pass them on."
+    }
   ]
 }
