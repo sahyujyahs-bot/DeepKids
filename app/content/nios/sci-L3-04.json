@@ -6,7 +6,7 @@
   "n": 4,
   "title": "The Environment",
   "source": "NIOS Open Basic Education, Environmental Studies Level A (A 102), Lesson 4 (pages 45–57), 2016",
-  "summary": "Everything around us, people, plants, animals, air, water, soil, buildings and roads, makes up our environment, and it differs from village to city, desert to mountain. Your child learns to split it into physical and biological parts, tests what makes something living with seeds, yeast and a growing crystal, sorts non-living things into natural and human-made, and learns to identify common plants and animals by their features.",
+  "summary": "The book teaches that everything around us is our environment, tells the physical environment from the biological one, and compares places like desert, mountain, forest, sea-shore, village and city. It lists the signs of life with a cat and a bicycle, sorts natural from human-made things, and shows how to name common plants and animals. It uses pictures, lists and exercises.",
   "goals": [
     "By the end your child can explain what 'environment' means and describe how the environment of a desert, mountain, forest, sea-shore, village and city differ, with plants and animals for each.",
     "By the end your child can sort things into physical environment and biological environment, and give reasons.",
@@ -16,18 +16,54 @@
     "By the end your child can identify at least ten common plants and animals around home by their leaves, flowers, body coverings, legs or wings and the way they move."
   ],
   "words": [
-    ["environment", "everything around us, living and non-living, that we can see or feel and that affects us"],
-    ["physical environment", "the non-living part of our surroundings: air, water, soil, temperature, sun, buildings, roads"],
-    ["biological environment", "the living part of our surroundings: plants, animals, insects, fungi and people"],
-    ["living thing", "something that has life: it uses food, breathes, grows, makes young like itself, responds and one day dies"],
-    ["non-living thing", "something that has no life, such as a stone, a chair or water"],
-    ["natural", "made by nature, not by people, like a river, a rock or a cloud"],
-    ["human-made", "made by people using their skill and work, like a road, a chair or a mobile phone (the book says 'man-made')"],
-    ["humidity", "how much water vapour, invisible water, there is in the air; Mumbai in the monsoon is very humid"],
-    ["reproduce", "to make babies or young ones of the same kind, as a seed grows into a plant like its parent"],
-    ["respond", "to react to something, like a touch-me-not folding when touched or a cat running from a dog"],
-    ["yeast", "a tiny living thing, a fungus too small to see one by one, used to make dough and idli batter rise"],
-    ["crystal", "a solid with a neat repeating shape, like a grain of salt or sugar; it can grow but is not alive"]
+    [
+      "environment",
+      "everything around us, living and non-living, that we can see or feel and that affects us"
+    ],
+    [
+      "physical environment",
+      "the non-living part of our surroundings: air, water, soil, temperature, sun, buildings, roads"
+    ],
+    [
+      "biological environment",
+      "the living part of our surroundings: plants, animals, insects, fungi and people"
+    ],
+    [
+      "living thing",
+      "something that has life: it uses food, breathes, grows, makes young like itself, responds and one day dies"
+    ],
+    [
+      "non-living thing",
+      "something that has no life, such as a stone, a chair or water"
+    ],
+    [
+      "natural",
+      "made by nature, not by people, like a river, a rock or a cloud"
+    ],
+    [
+      "human-made",
+      "made by people using their skill and work, like a road, a chair or a mobile phone (the book says 'man-made')"
+    ],
+    [
+      "humidity",
+      "how much water vapour, invisible water, there is in the air; Mumbai in the monsoon is very humid"
+    ],
+    [
+      "reproduce",
+      "to make babies or young ones of the same kind, as a seed grows into a plant like its parent"
+    ],
+    [
+      "respond",
+      "to react to something, like a touch-me-not folding when touched or a cat running from a dog"
+    ],
+    [
+      "yeast",
+      "a tiny living thing, a fungus too small to see one by one, used to make dough and idli batter rise"
+    ],
+    [
+      "crystal",
+      "a solid with a neat repeating shape, like a grain of salt or sugar; it can grow but is not alive"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -68,8 +104,86 @@
           "do": "Ask the three questions on page 47 aloud and let your child write the answers. 1: What do you mean by environment? (Everything around us that we can see or feel.) 2: Five things you see in your environment: use the window list. 3: Three desert plants: kikar, babool, palm, thorny bushes (khejri and cactus are also right)."
         }
       ],
-      "need": ["NIOS EVS Level A book, pages 45–47", "a timer", "chart paper, crayons, glue and old magazines or newspapers", "notebook and pencil"],
-      "prep": []
+      "need": [
+        "NIOS EVS Level A book, pages 45–47",
+        "a timer",
+        "chart paper, crayons, glue and old magazines or newspapers",
+        "notebook and pencil"
+      ],
+      "prep": [],
+      "pages": "Pages 45–47",
+      "book": "The book says the environment is everything around us, and compares six places with pictures.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "One-minute window list",
+          "mins": 5,
+          "need": "a timer, paper and pencil",
+          "why": "Your child begins with what they can see, hear and feel, and sees that the environment starts at their own window.",
+          "steps": [
+            "Stand at a window or door. Set a one-minute timer.",
+            "Your child calls out everything they see, hear or feel while you write: neem tree, auto-rickshaw, crow, electric pole, clouds, wind on the face, a pressure-cooker whistle.",
+            "Ask: \"Which of these are alive?\" Let them guess for now."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is the air part of your environment, even though you cannot see it? Is your family part of it?\"",
+          "why": "Your child learns that the environment includes things we feel but cannot see, and also people.",
+          "good": "\"Yes. We feel air as wind and breathe it. People are part of it too.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does a camel live in the desert and a yak in the mountains?\"",
+          "why": "Your child links an animal's body to the place it lives.",
+          "good": "\"A camel can go days without water and walks easily on sand. A yak has long thick hair for the cold.\"",
+          "next": "Look at the six pictures: village, city, mountains, desert, forest and sea-shore. Ask what plants and animals live in each, and whether it is hot or cold, wet or dry."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child compares six environments by drawing one plant, one animal, one natural thing and one human-made thing for each."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Page 47 questions",
+          "mins": 6,
+          "why": "Your child practises saying what environment means and giving examples.",
+          "steps": [
+            "Ask: What do you mean by environment? (Everything around us that we can see or feel.)",
+            "Ask for five things in your environment, from the window list.",
+            "Ask for three desert plants: kikar, babool, palm, thorny bushes (khejri and cactus are also right)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which environment would be hardest for you to live in? Why?\"",
+          "why": "Your child thinks about how a place shapes what can live there.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When we say 'our lane', whose lane is it: ours, the crow's, the cow's or the ant's? Was anyone there before the houses?\"",
+          "why": "Your child begins to see that a place is shared with many other living beings, not only people.",
+          "open": true,
+          "next": "Do not give an answer. Ask who else lives in your building apart from people."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some say the environment means wild places far away, like forests and the sea, not the city. Do you agree?\"",
+          "why": "A city flat has an environment too: air, water, light, ants, geckos, pigeons, potted plants and people. City life also depends on rivers, lakes and farms far away.",
+          "open": true,
+          "next": "Do not give an answer. Ask where the water in your tap comes from."
+        }
+      ]
     },
     {
       "n": 2,
@@ -108,8 +222,79 @@
           "do": "Bring out five things: a dry leaf, a stone, a wooden spoon, an apple and a feather. Ask your child to sort them into three groups: living now, never living, once living. Good answers: stone, never living; dry leaf, wooden spoon and feather, once living (they came from a tree or a bird but are not alive now); apple, a tricky one: it is part of a plant and its seeds inside are still alive and could grow. Explain that the book's two groups are a start, but scientists also use 'dead' or 'once living' for things like wood and leather."
         }
       ],
-      "need": ["NIOS EVS book pages 47–49", "two dupattas or towels and paper labels", "20 whole moong seeds, a small pan (adult use), 2 katoris, cotton", "a dry leaf, a stone, a wooden spoon, an apple, a feather", "a card for the signs of life"],
-      "prep": []
+      "need": [
+        "NIOS EVS book pages 47–49",
+        "two dupattas or towels and paper labels",
+        "20 whole moong seeds, a small pan (adult use), 2 katoris, cotton",
+        "a dry leaf, a stone, a wooden spoon, an apple, a feather",
+        "a card for the signs of life"
+      ],
+      "prep": [],
+      "pages": "Pages 47–49",
+      "book": "The book splits the environment into physical and biological parts, and compares a cat with a bicycle.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which side does temperature go on, physical or biological? Mushrooms? Roads and vehicles?\"",
+          "why": "Your child learns that the physical environment holds non-living things and the biological environment holds living things.",
+          "good": "Temperature is physical. Mushrooms are biological because they are alive. Roads and vehicles are physical, though people made them.",
+          "next": "Explain humidity: the invisible water in the air, which is why clothes dry slowly in the monsoon."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Two-basket sort",
+          "mins": 7,
+          "need": "two dupattas or towels",
+          "why": "Your child practises sorting things into physical and biological, and says why.",
+          "steps": [
+            "Label two towels on the floor: Physical and Biological.",
+            "Call out: house, lake, neem tree, train, cat, school, school children, pigeon, boat, butterfly. Your child jumps to the right towel and gives a reason.",
+            "Add your own: a tulsi plant, a steel glass, an ant, a cloud, the fan, a cockroach.",
+            "Answers: physical, house, lake, train, school, boat. Biological, neem tree, cat, school children, pigeon, butterfly."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The cat and the bicycle",
+          "mins": 8,
+          "why": "Your child learns the six signs of life by comparing a cat with a bicycle.",
+          "steps": [
+            "Ask one at a time: Who gets hungry? Who breathes? Who can move at their own will? Who can feel hot and cold? Who can have babies like themselves? Who is sure to die one day? The answer is the cat each time.",
+            "Ask: \"A bicycle moves. Does that make it living?\" No. It moves only when someone pedals it, and it does not eat, breathe, grow or have babies.",
+            "Write the six signs of life on a card and keep it out for the week."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child tests whether a dry seed is alive by sprouting raw and boiled seeds side by side."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Living now, never living, or once living?",
+          "mins": 7,
+          "need": "a dry leaf, a stone, a wooden spoon, an apple, a feather",
+          "why": "Your child learns that the two groups, living and non-living, are a start, and some things are once living.",
+          "steps": [
+            "Ask your child to sort the five things into three groups: living now, never living, once living.",
+            "Stone: never living. Dry leaf, wooden spoon, feather: once living, because they came from a tree or a bird. Apple: tricky, it is part of a plant, and the seeds inside are still alive and could grow.",
+            "Say: \"Scientists also use 'dead' or 'once living' for things like wood and leather.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A dry seed does not eat, breathe or move. Is it living or non-living?\"",
+          "why": "Your child makes a guess before the test and then compares it with what happens. A seed holds a baby plant and a store of food, alive but resting.",
+          "open": true,
+          "next": "Write the guess down. Do not give an answer until the seeds have been tested."
+        }
+      ]
     },
     {
       "n": 3,
@@ -151,8 +336,87 @@
           "ref": "v2"
         }
       ],
-      "need": ["NIOS EVS book pages 49–50", "2 teaspoons dry yeast, 1 teaspoon sugar, warm water", "2 empty plastic bottles and 2 balloons", "salt, a cup of hot water (adult use), a glass jar, thread and a pencil", "the signs of life card"],
-      "prep": [{"task": "Buy dry yeast (instant or active) and two balloons", "when": "2 days before"}]
+      "need": [
+        "NIOS EVS book pages 49–50",
+        "2 teaspoons dry yeast, 1 teaspoon sugar, warm water",
+        "2 empty plastic bottles and 2 balloons",
+        "salt, a cup of hot water (adult use), a glass jar, thread and a pencil",
+        "the signs of life card"
+      ],
+      "prep": [
+        {
+          "task": "Buy dry yeast (instant or active) and two balloons",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 49–50",
+      "book": "The book says plants and animals are living things, and asks about signs of life.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The book says plants eat. How, if they have no mouth? Where do they store the food they make?\"",
+          "why": "Your child learns that plants make their own food in green leaves, from air, water and sunlight, and store it in grains, fruits, vegetables, roots and stems, which is our food.",
+          "good": "\"They make their own food in their green leaves.\"",
+          "next": "Add: without light they cannot do it."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Do plants move?\"",
+          "why": "Your child learns that plants do move a little: flowers open and close, leaves turn to the light, roots grow towards water.",
+          "good": "\"Yes, a little.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Living or non-living, page 50",
+          "mins": 3,
+          "why": "Your child practises sorting living and non-living things.",
+          "steps": [
+            "Say each aloud: elephant, telephone, spider, mango tree, snake, grass, pot, car, frog, water.",
+            "Living: elephant, spider, mango tree, snake, grass, frog. Non-living: telephone, pot, car, water."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Seed check",
+          "mins": 2,
+          "why": "Your child watches the seeds change from day to day.",
+          "steps": [
+            "Look at the two katoris. Ask: \"Have the raw seeds swollen or split? What about the boiled ones?\"",
+            "Your child draws both katoris with today's date. Add a few drops of water if the cotton is dry."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child finds out that yeast, a tiny living being, eats sugar and gives out a gas that fills a balloon."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child grows a salt crystal to test whether growing alone means being alive."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Are viruses alive? Go through the signs of life card for a virus: does it eat? Breathe? Grow by itself? Make copies of itself?\"",
+          "why": "Germs that cause colds, flu and COVID-19 are viruses, far smaller than yeast. In 1935 Wendell Stanley made a virus into crystals, like a chemical, yet when the crystals were rubbed on a healthy plant, the virus multiplied and the plant fell sick. A virus makes copies of itself, but only inside a living cell. Scientists still disagree on whether viruses are alive.",
+          "open": true,
+          "next": "Do not give an answer. Praise any reason. Ask how many signs something should have before we call it alive."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The salt crystal grew. Is it alive? What is the difference between how a crystal grows and how a plant grows?\"",
+          "why": "A crystal grows only by adding salt from outside. A living being grows from inside by using food. So we need all the signs of life together, not just one.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -200,8 +464,90 @@
           "ref": "e4"
         }
       ],
-      "need": ["NIOS EVS book pages 51–53", "2 clear plastic bags, thread, a stick", "a leafy plant in sunlight", "the seed katoris and a pot of soil", "a touch-me-not plant if one grows nearby", "10 small household objects"],
-      "prep": [{"task": "Find a sunny leafy plant where a bag can be tied for 3–4 hours", "when": "morning"}]
+      "need": [
+        "NIOS EVS book pages 51–53",
+        "2 clear plastic bags, thread, a stick",
+        "a leafy plant in sunlight",
+        "the seed katoris and a pot of soil",
+        "a touch-me-not plant if one grows nearby",
+        "10 small household objects"
+      ],
+      "prep": [
+        {
+          "task": "Find a sunny leafy plant where a bag can be tied for 3–4 hours",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 51–53",
+      "book": "The book sorts non-living things into natural and human-made, with a table and an exercise.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child bags a leafy branch and finds out that a plant gives out water."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Seed test results",
+          "mins": 6,
+          "why": "Your child learns that a dry seed is alive but resting, and that boiling destroyed the baby plant inside.",
+          "steps": [
+            "Lay out both katoris. The raw moong should have white roots, perhaps small shoots. The boiled moong has not sprouted and may smell sour.",
+            "Ask: \"So was the dry raw seed alive?\" Yes: alive but resting, waiting for water.",
+            "Ask: \"What did boiling do?\" It killed the baby plant inside, so it cannot grow.",
+            "Your child writes: \"A seed is a living thing that is resting.\" Plant the sprouted seeds in a pot of soil."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who made the river? Who made the dam on the river? Is a clay pot natural or human-made?\"",
+          "why": "Your child learns to tell natural things from human-made things, and that a thing made of natural material can still be human-made.",
+          "good": "Nature made the river. People made the dam. A clay pot is human-made, though the clay is natural.",
+          "next": "Talk about wheat: it grows naturally, but farmers sow and grow it."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Page 52 and 53 sort",
+          "mins": 5,
+          "why": "Your child practises sorting things into natural and human-made.",
+          "steps": [
+            "Say each aloud: electric pole, roads, chair, mobile phone, forest, river, rocks, clouds, wheat.",
+            "Human-made: electric pole, roads, chair, mobile phone. Natural: forest, river, rocks, clouds, wheat."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Natural or human-made house hunt",
+          "mins": 9,
+          "why": "Your child practises sorting real things around the house.",
+          "steps": [
+            "Give your child 5 minutes to collect 10 small things, such as a stone, a leaf, a spoon, a cotton handkerchief, a pencil, a seashell, a coin, a feather, a plastic bottle cap, a lemon.",
+            "Sort them into Natural and Human-made. For tricky ones ask: \"What was it made from? Did a person change it?\"",
+            "A cotton handkerchief is human-made from natural cotton. A pencil is human-made from wood and graphite.",
+            "Count each group and write the lists."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The book says plants show movement when flowers open and close. Is a plant that folds its leaves when touched responding? Does that mean it feels?\"",
+          "why": "Jagadish Chandra Bose, a physicist in Kolkata, built very sensitive instruments to show that plants respond to touch, light, heat, poisons and injury. His crescograph magnified a plant's growth thousands of times. He showed that plants make electrical signals when stimulated, a bit like signals in our nerves, and argued that plants and animals are more alike than people thought. Your child decides what evidence would show feeling.",
+          "open": true,
+          "next": "If a touch-me-not (chhui-mui) grows near you, touch a leaf and watch the leaflets fold and open again. Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The book says living things 'feel love, anger, hot and cold'. What would you need to see to decide that a plant feels?\"",
+          "why": "Your child learns to ask for evidence about what another living being feels. Scientists can measure signals that travel from dry roots to the leaves, but what that is like from inside the plant, nobody knows.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -243,8 +589,78 @@
           "ref": "ws2"
         }
       ],
-      "need": ["NIOS EVS book pages 53–54", "the crystal jar and a magnifying glass if you have one", "notebook with the identification table", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "NIOS EVS book pages 53–54",
+        "the crystal jar and a magnifying glass if you have one",
+        "notebook with the identification table",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 53–54",
+      "book": "The book lists common plants and animals and tells how to tell them apart.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Crystal check",
+          "mins": 4,
+          "need": "a magnifying glass, if you have one",
+          "why": "Your child decides with the signs of life card whether the salt crystal is alive.",
+          "steps": [
+            "Look at the jar. Small cubes of salt should be growing on the thread and on the sides.",
+            "Ask: \"It grew. Is it alive?\" Go through the card: does it eat, breathe, make babies of its own, feel, die? No to all.",
+            "Say: \"It grew only because salt came out of the water as the water dried. So growing alone does not mean living.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Which plants and animals have you seen?",
+          "mins": 8,
+          "why": "Your child learns how to tell common plants and animals apart by their features.",
+          "steps": [
+            "Read the plant list on page 53: amla, mango, sahjan (drumstick), kathal (jackfruit), khejri, babool, harsingar, amaltas, jamun, mehendi, hibiscus, jasmine, champa, marigold, lily, nagphani (cactus), dhatura. Ask which they have seen.",
+            "Ask: \"How can we tell plants apart?\" By size, shape, leaves, flowers and fruits.",
+            "Ask: \"Name an animal that lives in water, one that flies, one that lives on trees and one that lives in a burrow.\"",
+            "Ask: \"How can we tell animals apart?\" Wings, scales, number of legs, how they move.",
+            "Say: \"Dhatura is poisonous. Never eat its seeds or fruit.\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child walks around your area, finds five plants and five animals, and writes how they knew each one."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Salim Ali could tell two sparrows apart by one yellow patch. On your walk, what feature would you need to see to be sure two birds are different kinds, not just a male and a female of the same kind?\"",
+          "why": "As a boy in Bombay, Salim Ali shot a sparrow with a yellow patch on its throat and took it to the Bombay Natural History Society. Its secretary, W. S. Millard, showed him it was a different kind, the yellow-throated sparrow, and let him study the society's bird collection. He went on to survey birds across India, and wrote The Book of Indian Birds (1941). Your child learns that careful looking is science.",
+          "open": true,
+          "next": "Listen fully before you share your own view."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In your walk, which bird or insect did you look at most carefully? What feature told you its name?\"",
+          "why": "Your child practises noticing one feature closely, as a field scientist does.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A banana peel rots, so is it fine to throw anywhere? Is feeding bread to crows and pigeons always kind?\"",
+          "why": "A peel takes weeks to rot, and on a road someone can slip on it, or it brings flies and rats. Bread fills birds up without giving them what their bodies need, and piles of food bring rats. Clean water in a shallow plate on a hot day helps birds without those problems. Your child thinks about how to care for other living beings well.",
+          "open": true,
+          "next": "Do not give an answer. Ask what a plate of water would do for the birds near your home."
+        }
+      ]
     },
     {
       "n": 6,
@@ -284,8 +700,78 @@
           "do": "Your child is now the teacher. Using the six environments poster, the sprouted moong, the yeast bottle (make it again if needed), the salt crystal and the identification table, they teach you (or a grandparent) in 5 minutes: what the environment is, physical and biological parts, the signs of life, and natural and human-made things. Ask two 'student' questions: 'The salt crystal grew. Why isn't it alive?' and 'Is a dry seed living?' End by sticking the poster on the wall and choosing one plant from the walk to visit again next week."
         }
       ],
-      "need": ["NIOS EVS book pages 55–56", "worksheets ws1, ws2 section C and ws3", "the poster, sprouts, crystal jar and identification table from this week"],
-      "prep": []
+      "need": [
+        "NIOS EVS book pages 55–56",
+        "worksheets ws1, ws2 section C and ws3",
+        "the poster, sprouts, crystal jar and identification table from this week"
+      ],
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book ends with revision points and exercises on pages 55 and 56.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Revise with things from this week",
+          "mins": 7,
+          "why": "Your child ties each main idea to something they handled this week.",
+          "steps": [
+            "Read the Let's Revise points on page 55 aloud. Your child shows one thing from this week for each, for example \"All plants are living things\": the sprouted moong.",
+            "Do the Exercises on pages 55 and 56.",
+            "Exercise 2: 1 true; 2 false (a car moves only when driven and does not eat, grow or reproduce); 3 false (a peepal tree lives very long but does die one day); 4 true; 5 true."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Lesson check",
+          "mins": 7,
+          "why": "Your child shows what they remember without the book.",
+          "steps": [
+            "Ask the 7 check questions aloud, one at a time. Tick the ones answered well.",
+            "For a missed answer, open the right page for a minute, then ask again in different words. If fewer than 4 are right, repeat the sort game and the yeast test next week."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 9,
+          "need": "the six environments poster, sprouted moong, yeast bottle, salt crystal, walk table",
+          "why": "Your child understands an idea best when they can teach it.",
+          "steps": [
+            "Your child teaches in 5 minutes: what the environment is, physical and biological parts, the signs of life, and natural and human-made things.",
+            "Ask two student questions: \"The salt crystal grew. Why isn't it alive?\" and \"Is a dry seed living?\"",
+            "Stick the poster on the wall and choose one plant from the walk to visit again next week."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If nobody ever saw where their litter went, would they still care?\"",
+          "why": "In a bathroom rain test, one mug of water carried a toffee wrapper to the drain, where it stuck on the grill, while a pebble stayed put. Light litter dropped on a road travels with the rain to a drain or a river far away. Your child thinks about how what we throw away stays somewhere in the world we all share.",
+          "open": true,
+          "next": "Do not give an answer. Ask where the water from your roof goes when it rains."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is caring for the environment only the government's job?\"",
+          "why": "Cities have sweepers, laws and trucks, but ordinary people have also saved forests, birds and beaches. The women of Reni village saved their forest, and the women of the Hargila Army saved a rare stork. Your child learns that one person's care can matter.",
+          "open": true,
+          "next": "Do not give an answer. Ask what one thing they did today that helped the environment."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -295,20 +781,122 @@
       "title": "Our environment",
       "day": 6,
       "sections": [
-        ["A. Environment and places", [
-          {"t": "fill", "p": "Everything around us that we can see or feel is our ____.", "a": ["environment"]},
-          {"t": "match", "p": "Match each place to something found there.", "pairs": [["Desert", "Camel and babool"], ["Mountains", "Yak and deodar"], ["Sea-shore", "Crabs and coconut palms"], ["City", "Tall buildings and buses"]]}
-        ]],
-        ["B. Physical or biological, living or non-living", [
-          {"t": "sort", "p": "Sort into physical and biological environment.", "items": ["Air", "Neem tree", "Soil", "Pigeon", "Mushroom", "Road", "Butterfly", "Sun"], "cats": ["Physical", "Biological"]},
-          {"t": "mcq", "p": "Which of these is a sign of life?", "opts": ["Moving when pushed", "Being shiny", "Growing and making young like itself", "Making a noise"], "a": 2},
-          {"t": "fill", "p": "Plants make their own food from air, water and ____.", "a": ["sunlight", "light", "sun"]},
-          {"t": "mcq", "p": "A car moves. Is it a living thing?", "opts": ["Yes, because it moves", "No, because it does not eat, breathe, grow or have babies", "Yes, because it needs petrol", "No, because it is red"], "a": 1}
-        ]],
-        ["C. Natural or human-made", [
-          {"t": "sort", "p": "Sort these non-living things.", "items": ["River", "Chair", "Rocks", "Mobile phone", "Clouds", "Electric pole", "Waterfall", "Bus"], "cats": ["Natural", "Human-made"]},
-          {"t": "write", "p": "Name two things you found on your walk and the feature that told you what they were.", "lines": 2}
-        ]]
+        [
+          "A. Environment and places",
+          [
+            {
+              "t": "fill",
+              "p": "Everything around us that we can see or feel is our ____.",
+              "a": [
+                "environment"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each place to something found there.",
+              "pairs": [
+                [
+                  "Desert",
+                  "Camel and babool"
+                ],
+                [
+                  "Mountains",
+                  "Yak and deodar"
+                ],
+                [
+                  "Sea-shore",
+                  "Crabs and coconut palms"
+                ],
+                [
+                  "City",
+                  "Tall buildings and buses"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Physical or biological, living or non-living",
+          [
+            {
+              "t": "sort",
+              "p": "Sort into physical and biological environment.",
+              "items": [
+                "Air",
+                "Neem tree",
+                "Soil",
+                "Pigeon",
+                "Mushroom",
+                "Road",
+                "Butterfly",
+                "Sun"
+              ],
+              "cats": [
+                "Physical",
+                "Biological"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these is a sign of life?",
+              "opts": [
+                "Moving when pushed",
+                "Being shiny",
+                "Growing and making young like itself",
+                "Making a noise"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "Plants make their own food from air, water and ____.",
+              "a": [
+                "sunlight",
+                "light",
+                "sun"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A car moves. Is it a living thing?",
+              "opts": [
+                "Yes, because it moves",
+                "No, because it does not eat, breathe, grow or have babies",
+                "Yes, because it needs petrol",
+                "No, because it is red"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Natural or human-made",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these non-living things.",
+              "items": [
+                "River",
+                "Chair",
+                "Rocks",
+                "Mobile phone",
+                "Clouds",
+                "Electric pole",
+                "Waterfall",
+                "Bus"
+              ],
+              "cats": [
+                "Natural",
+                "Human-made"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Name two things you found on your walk and the feature that told you what they were.",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -317,19 +905,105 @@
       "title": "New things, same rules",
       "day": 5,
       "sections": [
-        ["A. Tricky cases", [
-          {"t": "sort", "p": "Sort these into living now, once living, and never living.", "items": ["Dry wooden table", "Earthworm", "Stone", "Cotton shirt", "Moong seed", "Glass", "Leather belt", "Grass"], "cats": ["Living now", "Once living", "Never living"]},
-          {"t": "mcq", "p": "Fire grows, moves and needs air. Why is it not a living thing?", "opts": ["It is too hot", "It does not make young like itself from its own body, and has no cells", "It is orange", "It can be put out with water"], "a": 1},
-          {"t": "write", "p": "In our yeast test, the balloon on the bottle with sugar filled up. What does this tell you about yeast?", "lines": 2}
-        ]],
-        ["B. Plants are alive", [
-          {"t": "write", "p": "The bag on the plant became misty. Where did the water come from, and which sign of life does it show?", "lines": 3},
-          {"t": "mcq", "p": "Raw moong sprouted but boiled moong did not. This shows that:", "opts": ["Boiled seeds need more water", "A raw seed is alive and resting, but boiling killed it", "Seeds are non-living", "Cotton is alive"], "a": 1}
-        ]],
-        ["C. Identify it", [
-          {"t": "table", "p": "Fill in from your walk.", "cols": ["Name", "Plant or animal", "Feature that told me", "Where it lives"], "rows": 5},
-          {"t": "match", "p": "Match the animal to where it lives.", "pairs": [["Fish", "Water"], ["Squirrel", "Trees"], ["Rabbit", "Burrow"], ["Eagle", "Flies in the air"]]}
-        ]]
+        [
+          "A. Tricky cases",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these into living now, once living, and never living.",
+              "items": [
+                "Dry wooden table",
+                "Earthworm",
+                "Stone",
+                "Cotton shirt",
+                "Moong seed",
+                "Glass",
+                "Leather belt",
+                "Grass"
+              ],
+              "cats": [
+                "Living now",
+                "Once living",
+                "Never living"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Fire grows, moves and needs air. Why is it not a living thing?",
+              "opts": [
+                "It is too hot",
+                "It does not make young like itself from its own body, and has no cells",
+                "It is orange",
+                "It can be put out with water"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "In our yeast test, the balloon on the bottle with sugar filled up. What does this tell you about yeast?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "B. Plants are alive",
+          [
+            {
+              "t": "write",
+              "p": "The bag on the plant became misty. Where did the water come from, and which sign of life does it show?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Raw moong sprouted but boiled moong did not. This shows that:",
+              "opts": [
+                "Boiled seeds need more water",
+                "A raw seed is alive and resting, but boiling killed it",
+                "Seeds are non-living",
+                "Cotton is alive"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Identify it",
+          [
+            {
+              "t": "table",
+              "p": "Fill in from your walk.",
+              "cols": [
+                "Name",
+                "Plant or animal",
+                "Feature that told me",
+                "Where it lives"
+              ],
+              "rows": 5
+            },
+            {
+              "t": "match",
+              "p": "Match the animal to where it lives.",
+              "pairs": [
+                [
+                  "Fish",
+                  "Water"
+                ],
+                [
+                  "Squirrel",
+                  "Trees"
+                ],
+                [
+                  "Rabbit",
+                  "Burrow"
+                ],
+                [
+                  "Eagle",
+                  "Flies in the air"
+                ]
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -338,19 +1012,64 @@
       "title": "Thinking like a scientist",
       "day": 6,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "fill", "p": "An animal with six legs and three body parts is an ____.", "a": ["insect"]},
-          {"t": "write", "p": "A salt crystal grows, but is not alive. A seed does not seem to do anything, but is alive. Write how you could test whether a new thing you found is alive.", "lines": 4},
-          {"t": "mcq", "p": "Which test best shows that yeast eats sugar?", "opts": ["Smell the yeast", "Compare a bottle with sugar and one without, keeping everything else the same", "Put yeast in the fridge", "Add more water"], "a": 1}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if a city had no trees, birds or insects at all, only buildings and roads? What would be different for the people?", "lines": 3},
-          {"t": "write", "p": "What if a camel and a yak swapped homes? What problems would each have?", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Some scientists say viruses are alive because they make copies of themselves; others say they are not, because they cannot eat, breathe or grow outside a living cell. Which side do you agree with, and why?", "lines": 4},
-          {"t": "write", "p": "J.C. Bose said plants respond to touch, light and injury. Write two things you saw this week that support him.", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "An animal with six legs and three body parts is an ____.",
+              "a": [
+                "insect"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A salt crystal grows, but is not alive. A seed does not seem to do anything, but is alive. Write how you could test whether a new thing you found is alive.",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "Which test best shows that yeast eats sugar?",
+              "opts": [
+                "Smell the yeast",
+                "Compare a bottle with sugar and one without, keeping everything else the same",
+                "Put yeast in the fridge",
+                "Add more water"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if a city had no trees, birds or insects at all, only buildings and roads? What would be different for the people?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if a camel and a yak swapped homes? What problems would each have?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Some scientists say viruses are alive because they make copies of themselves; others say they are not, because they cannot eat, breathe or grow outside a living cell. Which side do you agree with, and why?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "J.C. Bose said plants respond to touch, light and injury. Write two things you saw this week that support him.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -360,7 +1079,13 @@
       "title": "Is a seed alive? Raw versus boiled moong",
       "day": 2,
       "question": "A dry seed does not eat, move or breathe that we can see. Is it living, and what happens if we boil it?",
-      "need": ["20 whole moong seeds", "a small pan of water (adult use)", "2 katoris", "cotton wool", "labels and a pencil"],
+      "need": [
+        "20 whole moong seeds",
+        "a small pan of water (adult use)",
+        "2 katoris",
+        "cotton wool",
+        "labels and a pencil"
+      ],
       "steps": [
         "An adult boils 10 moong seeds for 5 minutes and lets them cool.",
         "Line two katoris with wet cotton and label them 'Raw' and 'Boiled'.",
@@ -380,7 +1105,14 @@
       "title": "The yeast balloon test",
       "day": 3,
       "question": "Is dry yeast powder alive? Does it need food?",
-      "need": ["2 teaspoons dry yeast", "1 teaspoon sugar", "warm water (bath-warm, not hot)", "2 empty plastic bottles", "2 balloons", "a measuring cup and spoon"],
+      "need": [
+        "2 teaspoons dry yeast",
+        "1 teaspoon sugar",
+        "warm water (bath-warm, not hot)",
+        "2 empty plastic bottles",
+        "2 balloons",
+        "a measuring cup and spoon"
+      ],
       "steps": [
         "Label bottle A 'yeast + sugar' and bottle B 'yeast only'.",
         "Put 1 teaspoon yeast in each, and 1 teaspoon sugar in bottle A only.",
@@ -400,7 +1132,14 @@
       "title": "Grow a salt crystal: does growing mean living?",
       "day": 3,
       "question": "Can something non-living grow? Is growing alone enough to call something alive?",
-      "need": ["salt", "a cup of hot water (adult use)", "a glass jar", "cotton thread", "a pencil", "a magnifying glass (optional)"],
+      "need": [
+        "salt",
+        "a cup of hot water (adult use)",
+        "a glass jar",
+        "cotton thread",
+        "a pencil",
+        "a magnifying glass (optional)"
+      ],
       "steps": [
         "An adult pours hot water into the jar.",
         "Stir in salt one spoon at a time until no more dissolves and a little stays at the bottom.",
@@ -420,7 +1159,12 @@
       "title": "Do plants give out water? The bag test",
       "day": 4,
       "question": "Do the leaves of a living plant give out water into the air?",
-      "need": ["2 clear plastic bags", "thread", "a stick", "a leafy plant in sunlight"],
+      "need": [
+        "2 clear plastic bags",
+        "thread",
+        "a stick",
+        "a leafy plant in sunlight"
+      ],
       "steps": [
         "In the morning, put a clear plastic bag over a few leaves of a plant in sunlight.",
         "Tie the bag gently around the stem with thread; do not crush the stem.",
@@ -442,7 +1186,12 @@
       "title": "Six environments poster",
       "day": 1,
       "mins": 15,
-      "need": ["chart paper", "crayons or sketch pens", "old magazines or newspapers", "glue and scissors"],
+      "need": [
+        "chart paper",
+        "crayons or sketch pens",
+        "old magazines or newspapers",
+        "glue and scissors"
+      ],
       "steps": [
         "Fold the chart into six boxes: Desert, Mountain, Forest, Sea-shore, Village, City.",
         "In each box draw or stick one plant, one animal, one natural non-living thing and one human-made thing.",
@@ -458,7 +1207,11 @@
       "title": "Identification walk",
       "day": 5,
       "mins": 15,
-      "need": ["a notebook with a four-column table", "a pencil", "a magnifying glass (optional)"],
+      "need": [
+        "a notebook with a four-column table",
+        "a pencil",
+        "a magnifying glass (optional)"
+      ],
       "steps": [
         "Draw a table: Name, Plant or animal, How I knew it, Where it lives.",
         "Walk slowly round your colony, park or fields for 15 minutes.",
@@ -503,12 +1256,33 @@
     }
   ],
   "check": [
-    {"q": "What is the environment? Give two physical and two biological examples.", "a": "Everything around us that we can see or feel. Physical: air, water, soil, sun, roads, buildings. Biological: plants, animals, birds, insects, mushrooms, people."},
-    {"q": "How are the desert and mountain environments different?", "a": "Deserts have sand dunes, heat and little water, with kikar, babool, palms, thorny bushes and camels. Mountains are tall and rocky and cold, with pine, deodar and chinar, and sheep and yaks."},
-    {"q": "Name five signs that tell us something is living.", "a": "It uses food (eats or makes its own), breathes, grows, makes young like itself, responds or moves by itself, and dies one day."},
-    {"q": "Why is a plant a living thing even though it does not walk?", "a": "It makes and stores food, breathes, gives out water, grows, makes seeds that grow into plants like itself, responds (flowers open and close, it bends to light), and dies."},
-    {"q": "Yeast is mixed with sugar and warm water in a bottle with a balloon on top. The balloon fills with gas. With no sugar, it hardly fills. What does this show about yeast?", "a": "Yeast is made of tiny living cells. With sugar as food, they give out gas that fills the balloon. Without food, little gas is made."},
-    {"q": "The salt crystal grew. Why is it not alive?", "a": "It grew only because salt came out of the water and stuck on; it does not use food, breathe, respond or make young ones. Growing alone is not enough to be living."},
-    {"q": "Sort these into natural and human-made: river, chair, clouds, mobile phone, rocks, road.", "a": "Natural: river, clouds, rocks. Human-made: chair, mobile phone, road."}
+    {
+      "q": "What is the environment? Give two physical and two biological examples.",
+      "a": "Everything around us that we can see or feel. Physical: air, water, soil, sun, roads, buildings. Biological: plants, animals, birds, insects, mushrooms, people."
+    },
+    {
+      "q": "How are the desert and mountain environments different?",
+      "a": "Deserts have sand dunes, heat and little water, with kikar, babool, palms, thorny bushes and camels. Mountains are tall and rocky and cold, with pine, deodar and chinar, and sheep and yaks."
+    },
+    {
+      "q": "Name five signs that tell us something is living.",
+      "a": "It uses food (eats or makes its own), breathes, grows, makes young like itself, responds or moves by itself, and dies one day."
+    },
+    {
+      "q": "Why is a plant a living thing even though it does not walk?",
+      "a": "It makes and stores food, breathes, gives out water, grows, makes seeds that grow into plants like itself, responds (flowers open and close, it bends to light), and dies."
+    },
+    {
+      "q": "Yeast is mixed with sugar and warm water in a bottle with a balloon on top. The balloon fills with gas. With no sugar, it hardly fills. What does this show about yeast?",
+      "a": "Yeast is made of tiny living cells. With sugar as food, they give out gas that fills the balloon. Without food, little gas is made."
+    },
+    {
+      "q": "The salt crystal grew. Why is it not alive?",
+      "a": "It grew only because salt came out of the water and stuck on; it does not use food, breathe, respond or make young ones. Growing alone is not enough to be living."
+    },
+    {
+      "q": "Sort these into natural and human-made: river, chair, clouds, mobile phone, rocks, road.",
+      "a": "Natural: river, clouds, rocks. Human-made: chair, mobile phone, road."
+    }
   ]
 }

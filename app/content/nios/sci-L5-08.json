@@ -6,7 +6,7 @@
   "n": 8,
   "title": "Soil and Crops",
   "source": "NIOS Open Basic Education, Environmental Studies Level B, Lesson 8 (lesson pages 123–136)",
-  "summary": "Soil is priceless: its fertile top layer, rich in humus, is the farmer's wealth. Your child tests soil themselves, learns the four soil types in the book (clay, sandy, alluvial and acidic) and which crops suit each, and follows a crop from start to finish: preparing the field at the right moisture, sowing on time, treating seeds, weeding and hoeing, irrigating, feeding the soil with compost and fertiliser after a soil test, protecting the crop, and harvesting and sorting. They learn the three crop seasons (rabi, kharif and zaid), sow their own seed bed as the book asks, start a compost, and weigh debates about the Green Revolution and organic farming, alongside the farmers' proverbs of Ghagh.",
+  "summary": "The book explains why we need food (energy, growth and repair, and protection from disease), the five components of food and what each does, the diseases caused by missing nutrients, why water matters and how to make it safe, and the rules for clean food. It uses a one-week food diary, a balanced thali, a starch test, a grease-spot test, home ORS, an alum test and a bottle filter.",
   "goals": [
     "By the end your child can explain why topsoil and humus matter, and separate a soil sample into its parts with a jar test.",
     "By the end your child can describe clay, sandy, alluvial and acidic soil, test which holds water best, and match crops to soils.",
@@ -16,18 +16,54 @@
     "By the end your child can run a germination test, record how many seeds sprout, and suggest reasons for differences."
   ],
   "words": [
-    ["topsoil", "the upper, darkest layer of soil, richest in humus and plant food; the book calls it the farmer's wealth"],
-    ["humus", "dark, rotted plant and animal matter in soil that makes it soft, fertile and able to hold water"],
-    ["clay soil", "heavy soil of very fine particles that holds water a long time but lets little air in"],
-    ["sandy soil", "light soil with large particles and big gaps that drains quickly and dries out fast"],
-    ["alluvial soil", "soil laid down by rivers, between sandy and clay, good for most crops; also, a mixed soil like this is called loam"],
-    ["acidic soil", "soil made sour when heavy rain washes calcium and magnesium deep down; lime is added to correct it"],
-    ["tilling / ploughing", "breaking and turning the soil to loosen it, let air in and remove weeds"],
-    ["germination", "a seed waking up and sprouting its first root and shoot"],
-    ["weeding and hoeing", "removing unwanted plants and loosening the soil around crops"],
-    ["irrigation", "giving water to crops by canals, wells, pipes or drips instead of waiting for rain"],
-    ["compost / fertiliser", "compost is manure made from rotted plant waste and dung; fertiliser here means factory-made plant food such as urea"],
-    ["rabi / kharif / zaid", "winter crops / monsoon crops / short summer crops grown between rabi and kharif"]
+    [
+      "topsoil",
+      "the upper, darkest layer of soil, richest in humus and plant food; the book calls it the farmer's wealth"
+    ],
+    [
+      "humus",
+      "dark, rotted plant and animal matter in soil that makes it soft, fertile and able to hold water"
+    ],
+    [
+      "clay soil",
+      "heavy soil of very fine particles that holds water a long time but lets little air in"
+    ],
+    [
+      "sandy soil",
+      "light soil with large particles and big gaps that drains quickly and dries out fast"
+    ],
+    [
+      "alluvial soil",
+      "soil laid down by rivers, between sandy and clay, good for most crops; also, a mixed soil like this is called loam"
+    ],
+    [
+      "acidic soil",
+      "soil made sour when heavy rain washes calcium and magnesium deep down; lime is added to correct it"
+    ],
+    [
+      "tilling / ploughing",
+      "breaking and turning the soil to loosen it, let air in and remove weeds"
+    ],
+    [
+      "germination",
+      "a seed waking up and sprouting its first root and shoot"
+    ],
+    [
+      "weeding and hoeing",
+      "removing unwanted plants and loosening the soil around crops"
+    ],
+    [
+      "irrigation",
+      "giving water to crops by canals, wells, pipes or drips instead of waiting for rain"
+    ],
+    [
+      "compost / fertiliser",
+      "compost is manure made from rotted plant waste and dung; fertiliser here means factory-made plant food such as urea"
+    ],
+    [
+      "rabi / kharif / zaid",
+      "winter crops / monsoon crops / short summer crops grown between rabi and kharif"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -68,8 +104,82 @@
           "do": "Do 'Let's see, what you have learnt 8.1' aloud. I: the top layer of soil. II: clay soil holds water the most. III: sandy soil gives the best groundnut. IV: by mixing in lime (the book also says gypsum). Ask your child to point to which of this morning's three handfuls matches each soil."
         }
       ],
-      "need": ["Lesson pages 123–125", "small handfuls of garden soil, sand and clay", "a tall clear jar or bottle with lid", "water and a pinch of salt", "a ruler"],
-      "prep": [{"task": "Collect garden soil, sand and some clay (pond edge, riverbank or potter's shop)", "when": "2 days before"}]
+      "need": [
+        "Lesson pages 123–125",
+        "small handfuls of garden soil, sand and clay",
+        "a tall clear jar or bottle with lid",
+        "water and a pinch of salt",
+        "a ruler"
+      ],
+      "prep": [
+        {
+          "task": "Collect garden soil, sand and some clay (pond edge, riverbank or potter's shop)",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 100–102",
+      "book": "The book gives three reasons we need food: energy, growth and repair, and protection from diseases.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What happens to a scooter when the petrol runs out? Is there anything that is the petrol for your body? When you are fast asleep, does your body still need energy?\"",
+          "why": "Your child links food to energy and learns that even sleeping uses energy, because the heart beats and the lungs breathe all night.",
+          "good": "\"The scooter stops. Food. Yes, my heart is still working.\"",
+          "next": "Ask them to put a hand on their chest and feel their heart."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How does food give energy? Why do children need more nutritious food than grown-ups? When you scrape your knee, what does food do?\"",
+          "why": "Your child learns that food is burnt in the body with the oxygen we breathe in, that growing bodies need more, and that food helps make new skin.",
+          "good": "\"Food is burnt with the help of oxygen. Children are growing fast. It helps make new skin.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Growth mark and repair hunt",
+          "mins": 8,
+          "need": "A door frame, a ruler, a pencil",
+          "why": "Your child sees growth and repair in their own body and learns that food built every centimetre of them.",
+          "steps": [
+            "Stand your child against a door frame with heels, back and head touching it. Put a ruler flat on their head, mark the height with today's date and measure it.",
+            "Compare with an older photo or a baby outfit if you have one.",
+            "Hunt for repair on the body: a healed scratch, a scab, new nails after cutting, a new tooth coming.",
+            "Ask: \"What did your body use to make the new skin, nail or tooth?\" Food: mostly protein and minerals."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child records everything they eat for a week so they can later check whether the week was balanced."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Did this food come from a plant or an animal? What does a cow eat, and what does a plant use as its food?\"",
+          "when": "Go through the food diary entries one by one.",
+          "why": "Your child learns that all food comes from living beings, and that plants make their own food in their leaves from sunlight, air and water.",
+          "good": "\"Roti is from the wheat plant, milk from a cow, egg from a hen. A cow eats grass. A plant makes its own food.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If your body is rebuilt from your food, are you the same person you were a year ago?\"",
+          "why": "Your red blood cells last about four months and the lining of your gut a few days, yet you remember last year. Your child thinks about what stays the same when the body is always being rebuilt.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there one best diet for everyone?\"",
+          "why": "Very different traditional diets have kept people healthy, and scientists still argue about whether general rules or personal plans are best.",
+          "next": "Do not give an answer. Ask what your family's elders ate.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 2,
@@ -111,8 +221,82 @@
           "ref": "e3"
         }
       ],
-      "need": ["Lesson pages 126–127 and 135", "the Day 1 jar and a ruler", "3 plastic bottles cut into funnels, cotton wool, 3 cups", "sand, garden soil, clay", "a measuring cup and water", "a timer", "a garden bed or large tray of soil and some compost", "10 seeds each of wheat, peas, maize, sunflower, watermelon (and rice paddy if available)", "6 labels"],
-      "prep": [{"task": "Buy seeds (a seed shop or kirana: wheat grains, dried peas, maize kernels, sunflower and watermelon seeds)", "when": "2 days before"}]
+      "need": [
+        "Lesson pages 126–127 and 135",
+        "the Day 1 jar and a ruler",
+        "3 plastic bottles cut into funnels, cotton wool, 3 cups",
+        "sand, garden soil, clay",
+        "a measuring cup and water",
+        "a timer",
+        "a garden bed or large tray of soil and some compost",
+        "10 seeds each of wheat, peas, maize, sunflower, watermelon (and rice paddy if available)",
+        "6 labels"
+      ],
+      "prep": [
+        {
+          "task": "Buy seeds (a seed shop or kirana: wheat grains, dried peas, maize kernels, sunflower and watermelon seeds)",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 102–104",
+      "book": "The book names the five components of food and lists foods that give carbohydrates and fats.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Five components on five fingers",
+          "mins": 7,
+          "why": "Your child learns the five components of food and what each does.",
+          "steps": [
+            "Teach one finger each: carbohydrates, fats, proteins, minerals, vitamins.",
+            "Ask: \"Why do we need food?\" For energy, for growth and repair, and for protection from disease.",
+            "Match: carbohydrates and fats give energy, proteins help growth and repair, minerals and vitamins protect from disease and make the body strong."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which foods give carbohydrates? What do they turn into in the body? Which foods give fats? What else does fat do besides give energy?\"",
+          "why": "Your child learns where energy foods come from and that extra fat is stored under the skin and helps keep us warm.",
+          "good": "\"Wheat, rice, potato, sugar. They turn into glucose. Ghee, oil, groundnut. Fat keeps us warm.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child finds which foods carry starch and sees that sugar is a carbohydrate that is not starch."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child finds which foods carry fat by the see-through spot they leave on paper."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which result surprised you?\"",
+          "when": "After the grease-spot test.",
+          "why": "Your child compares their guesses with the results and learns from what they got wrong.",
+          "good": "Many children are surprised by the biscuit and the groundnut."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some foods are good and some foods are bad. Is that true?\"",
+          "why": "Nutrition scientists look at the whole diet, not one food. A laddoo at Deepavali does no harm in a balanced diet, and a diet of only spinach would miss protein and energy. Calling foods bad can also make children feel ashamed of what their family can afford.",
+          "next": "Do not give an answer. Ask for one food and its good and not-so-good side.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Fat does not mix with water. Your body uses fat to build the thin skin around every cell. So some of the fat you eat becomes the skin of your cells. What else in your body is made from your food?\"",
+          "why": "Your child learns that food does not only give energy: it also becomes the body itself.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 3,
@@ -160,8 +344,82 @@
           "ref": "v1"
         }
       ],
-      "need": ["Lesson pages 127–129", "the seed bed", "a spade or trowel", "a bucket or old pot with holes punched in the bottom", "kitchen peels, dry leaves, a handful of garden soil", "water"],
-      "prep": [{"task": "Save vegetable and fruit peels for a day (no oil, dairy or meat) and collect dry leaves", "when": "night before"}]
+      "need": [
+        "Lesson pages 127–129",
+        "the seed bed",
+        "a spade or trowel",
+        "a bucket or old pot with holes punched in the bottom",
+        "kitchen peels, dry leaves, a handful of garden soil",
+        "water"
+      ],
+      "prep": [
+        {
+          "task": "Save vegetable and fruit peels for a day (no oil, dairy or meat) and collect dry leaves",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 104",
+      "book": "The book lists foods that give proteins, minerals and vitamins, and explains what a balanced food is.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which foods give proteins, and what do proteins do? Do we need minerals in big amounts or small? Which foods give vitamins?\"",
+          "why": "Your child learns the body-builders and protectors, and where our skin makes vitamin D from sunlight.",
+          "good": "\"Milk, paneer, dal, eggs, fish help us grow and repair. Small amounts of minerals. Lemon, papaya, mango and green leaves have vitamins. Sunlight too.\"",
+          "next": "The book leaves out fibre from grains, fruit and vegetables: it keeps the gut working."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Kitchen sort into five groups",
+          "mins": 10,
+          "need": "Five labelled sheets and 12–15 kitchen items",
+          "why": "Your child sorts real foods by what they give most of and learns that most foods have several components.",
+          "steps": [
+            "Make five sheets: Carbohydrates, Fats, Proteins, Minerals, Vitamins.",
+            "Your child collects items such as atta, rice, poha, gur, oil, ghee, groundnuts, moong dal, rajma, milk, eggs, iodised salt, a lemon, a carrot, palak, a banana.",
+            "They put each one in the group it gives most of and say why. When they say \"milk could go in three places!\", praise it."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is a balanced food? The book says milk lacks iron and vitamin C. What could you add to a glass of milk to fill the gap?\"",
+          "why": "Your child learns that a balanced meal has all five components in the right amounts, and practises fixing a gap.",
+          "good": "\"A guava or an orange for vitamin C, and green vegetables or gur for iron.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child plans a balanced lunch from foods your family really eats."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Eijkman found the right clue but gave the wrong explanation at first. What experiment could tell apart 'white rice has a poison' from 'white rice is missing something'?\"",
+          "why": "In the 1890s Christiaan Eijkman saw that chickens fed polished white rice became ill and recovered with unpolished rice. His colleague Gerrit Grijns argued that the outer layer holds something the body needs. Your child learns how to tell two explanations apart and that Grijns is often forgotten.",
+          "next": "Show white rice next to brown or hand-pounded rice. The outer layer has B vitamins, minerals and fibre. The book says it has vitamin A, which is not right.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who decides what a healthy plate looks like, and could they be wrong?\"",
+          "why": "The food pyramids of the 1990s told people to eat 6 to 11 servings of grain a day, and the advice later changed. Your child learns that food advice can change as evidence grows.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Grandparents in many places ate ragi, jowar and bajra. Why did many families stop, and why are some now starting again?\"",
+          "why": "The United Nations called 2023 the International Year of Millets after India asked for it. Your child learns that food habits change with prices, taste and knowledge.",
+          "next": "Ask an elder in your family what they used to eat.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -202,8 +460,72 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Lesson pages 128–130", "a fertiliser bag or its photo (optional)", "neem leaves (optional)", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Lesson pages 128–130",
+        "a fertiliser bag or its photo (optional)",
+        "neem leaves (optional)",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 104–106",
+      "book": "The book describes what happens when children do not get enough food or nutrients: marasmus, anaemia, weak bones, weak eyes, bleeding gums and goitre.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is marasmus? What causes anaemia, and what can we eat? What do we need for strong bones, healthy eyes and healthy gums? What causes goitre?\"",
+          "why": "Your child links each missing nutrient to a disease and to foods that prevent it.",
+          "good": "\"Marasmus: too little food overall. Anaemia: too little iron, so eat green vegetables, gur, black chana, eggs. Bones: calcium and vitamin D, milk, curd and sunlight. Eyes: vitamin A, carrot and mango. Gums: vitamin C, amla and lemon. Goitre: too little iodine.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Salt packet and nutrition labels",
+          "mins": 7,
+          "need": "A salt packet, a milk or biscuit packet",
+          "why": "Your child learns why salt has iodine and how to read a nutrition label.",
+          "steps": [
+            "Find the word \"iodised\" on the salt packet.",
+            "Ask: \"Why did the government want all cooking salt to have iodine?\" Every family buys salt, so everyone gets a little iodine every day and does not get goitre.",
+            "On a milk or biscuit packet, find the Nutrition information box and read protein, carbohydrate, fat and any vitamin or mineral named.",
+            "Tell them a national survey (NFHS-5, 2019–21) found that more than half of Indian women and most young children had anaemia, so iron-rich food matters in every home."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Lind's lemons: a fair test",
+          "mins": 9,
+          "need": "6 pairs of toys or spoons, 6 treatment slips",
+          "why": "Your child sees why a fair test changes only one thing.",
+          "steps": [
+            "Line up 6 pairs of toys or spoons as sailors.",
+            "Give each pair a treatment slip: cider, vinegar, sea water, a spice paste, dilute acid, oranges and lemons.",
+            "Ask: \"Why did Lind give all the sailors the same food otherwise?\" So only the treatment was different."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"James Lind had only two sailors in each group. Would you trust the result more with 2 sailors or with 200? Why?\"",
+          "why": "In 1747 James Lind, a ship's doctor, gave six pairs of sailors with scurvy six different treatments, and the pair given oranges and lemons got better fastest. Your child learns that more people tested gives a stronger result.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The vitamins are said to be found by a few famous men. Who else helped?\"",
+          "why": "Gerrit Grijns first said clearly that a missing nutrient caused the illness. Lucy Wills, working in Bombay from 1928, found a cure for anaemia in pregnant women that led to folate. Kamala Sohonie, the first Indian woman to earn a PhD in science, studied the food value of neera. Your child learns that many people make a discovery and not all are remembered.",
+          "next": "Ask who else might have been left out of a story you know.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -238,8 +560,75 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Lesson pages 130–132", "the seed bed and a notebook", "a large sheet of paper, a plate to trace a circle, colours", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "Lesson pages 130–132",
+        "the seed bed and a notebook",
+        "a large sheet of paper, a plate to trace a circle, colours",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 107–108",
+      "book": "The book explains why water is part of our food, how to make ORS, and five ways to make dirty water safe: alum, filters, chlorine, boiling and purifiers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does the body need water to move food around? What happens in vomiting and diarrhoea? Which diseases come from dirty water?\"",
+          "why": "Your child learns that food is digested in dissolved form, that diarrhoea loses a lot of water, and that dirty water carries disease.",
+          "good": "\"Everything moves dissolved in water. The body loses a lot of water. Jaundice, typhoid, cholera and diarrhoea.\"",
+          "next": "Stir a spoon of sugar into a glass of water and ask where it went. It dissolved and spread through the water."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child makes a safe home drink for diarrhoea and learns why the amounts must be measured exactly."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why measure exactly and not use a fistful?\"",
+          "when": "While making ORS.",
+          "why": "Your child learns that too much salt can harm a sick child, and the right mix helps the gut take in water fastest.",
+          "next": "Tell them packets of ORS from a chemist are even better, and a child with diarrhoea should still see a doctor."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child sees that alum clumps fine mud so it sinks, and learns that clear water can still carry germs."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child builds a small filter and sees which layer catches big bits and which catches finer ones."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which methods kill germs? Which only remove mud? Is clear water always safe?\"",
+          "why": "Your child learns that chlorine, boiling and proper purifiers kill germs, while alum and cloth or sand filters only remove mud.",
+          "good": "\"Chlorine, boiling and purifiers kill germs. Alum and filters only remove mud. No, clear water can still carry germs.\"",
+          "next": "The book says boil for ten minutes. Health agencies say even one minute at a full rolling boil kills the germs, so boil well."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How much water does each person really need in a day?\"",
+          "why": "It depends on size, the weather, food and activity, and scientists still disagree about the best advice for healthy people. Your child learns that the rule of eight glasses for everyone is not based on strong evidence.",
+          "next": "Do not give an answer. Say that drinking when thirsty, and more in hot weather, is a good guide.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Many people in India do not have safe drinking water. What would it take for everyone to have it?\"",
+          "why": "Your child thinks about wells, pipes, filters, money and who decides.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -273,8 +662,80 @@
           "ref": "a2"
         }
       ],
-      "need": ["Lesson pages 132–135", "worksheet ws3", "the seed bed, soil jar, water-test bottles, compost pot and crop calendar"],
-      "prep": []
+      "need": [
+        "Lesson pages 132–135",
+        "worksheet ws3",
+        "the seed bed, soil jar, water-test bottles, compost pot and crop calendar"
+      ],
+      "prep": [],
+      "pages": "Pages 108–110",
+      "book": "The book gives rules for clean food and for handwashing, and asks questions on the whole food lesson.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is it better to eat smaller meals through the day than one huge one? Why should we not talk with food in our mouth?\"",
+          "why": "Your child learns that a huge meal is hard to digest, and that talking with food in the mouth can make it go down the windpipe and make us choke.",
+          "good": "\"A huge meal is hard to digest. Food could go down the wrong way and make us choke.\"",
+          "next": "Ask them to say the seven clean-food rules on their fingers: clean kitchen, wash dal and rice, wash vegetables before cutting, cover food, avoid stale food, wash hands before cooking and serving, and wash hands before eating."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Pretend germs handwash",
+          "mins": 9,
+          "need": "Oil, glitter or turmeric, soap",
+          "why": "Your child sees why soap works better than water alone.",
+          "steps": [
+            "Rub a little oil on your child's hands and sprinkle on glitter, turmeric or atta as pretend germs.",
+            "Rinse with plain water for 5 seconds. Ask: \"Are the germs gone?\" Most stay.",
+            "Wash with soap for 20 seconds: palms, backs, between the fingers, thumbs, fingertips and nails, and wrists.",
+            "Ask: \"Why does soap work better than water alone?\" Soap grabs on to oil and dirt and lets water wash them away."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How much sugar is in a drink?",
+          "mins": 9,
+          "need": "A cola or packaged juice bottle, a plate, a teaspoon",
+          "why": "Your child sees how much sugar is in a packaged drink.",
+          "steps": [
+            "Find the word \"sugars\" on the label and read the grams per serving or bottle.",
+            "Count out that many grams as teaspoons of sugar on a plate. One teaspoon is about 4 grams.",
+            "Ask: \"How many teaspoons are in one bottle?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"One scientist says fat is the problem and another says sugar. What kind of study would you need to find out? Why might it matter who paid for a study?\"",
+          "why": "In the 1960s and 70s Ancel Keys argued that saturated fat causes heart disease, and John Yudkin argued that sugar was a bigger danger. In 2016 researchers found that a sugar industry group had paid scientists in the 1960s to play down sugar's role. Today most scientists think the kind of fat matters, and added sugar matters too.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do adverts and labels make some foods look so tempting? Who earns money when you buy a packet, and who when you buy a bunch of methi?\"",
+          "why": "Your child learns to ask who gains from the way a food is sold.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is breakfast the most important meal of the day?\"",
+          "why": "Many children who eat breakfast pay attention better, and school meal schemes help hungry children. But in studies of adults, skipping breakfast has not clearly made people less healthy, and the saying was spread partly by companies selling cereal.",
+          "next": "Do not give an answer. Ask what matters most: breakfast, or the whole day's food.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -284,20 +745,118 @@
       "title": "Soils and growing a crop",
       "day": 4,
       "sections": [
-        ["A. Soil", [
-          {"t": "fill", "p": "The rotted plant and animal matter that makes soil soft and fertile is called ____.", "a": ["humus"]},
-          {"t": "fill", "p": "The top layer of soil is called the farmer's ____.", "a": ["wealth"]},
-          {"t": "match", "p": "Match each soil to its description.", "pairs": [["Clay soil", "Fine particles, holds water a long time"], ["Sandy soil", "Large particles, water drains fast"], ["Alluvial soil", "Laid by rivers, good for most crops"], ["Acidic soil", "Sour soil, corrected by adding lime"]]},
-          {"t": "mcq", "p": "Which soil is best for groundnut and watermelon?", "opts": ["Clay", "Sandy", "Acidic", "Rocky"], "a": 1}
-        ]],
-        ["B. Steps of farming", [
-          {"t": "table", "p": "Put the jobs of growing a crop in order and write why each matters.", "cols": ["Step", "Why it matters"], "rows": 7, "prefill": ["Preparing the field", "Sowing on time", "Seed treatment", "Weeding and hoeing", "Irrigation", "Manure and fertiliser", "Harvesting and sorting"]},
-          {"t": "mcq", "p": "When is a field ready to plough?", "opts": ["When it is flooded", "When it is bone dry", "When a squeezed lump holds together but crumbles when pressed", "Only in winter"], "a": 2}
-        ]],
-        ["C. Feeding and protecting", [
-          {"t": "write", "p": "Why should a farmer test the soil before adding fertiliser?", "lines": 2},
-          {"t": "sort", "p": "Sort into organic manure and chemical fertiliser.", "items": ["Vermicompost", "Urea", "Cow-dung manure", "DAP", "Neem cake", "Green manure"], "cats": ["Organic manure", "Chemical fertiliser"]}
-        ]]
+        [
+          "A. Soil",
+          [
+            {
+              "t": "fill",
+              "p": "The rotted plant and animal matter that makes soil soft and fertile is called ____.",
+              "a": [
+                "humus"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The top layer of soil is called the farmer's ____.",
+              "a": [
+                "wealth"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each soil to its description.",
+              "pairs": [
+                [
+                  "Clay soil",
+                  "Fine particles, holds water a long time"
+                ],
+                [
+                  "Sandy soil",
+                  "Large particles, water drains fast"
+                ],
+                [
+                  "Alluvial soil",
+                  "Laid by rivers, good for most crops"
+                ],
+                [
+                  "Acidic soil",
+                  "Sour soil, corrected by adding lime"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which soil is best for groundnut and watermelon?",
+              "opts": [
+                "Clay",
+                "Sandy",
+                "Acidic",
+                "Rocky"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Steps of farming",
+          [
+            {
+              "t": "table",
+              "p": "Put the jobs of growing a crop in order and write why each matters.",
+              "cols": [
+                "Step",
+                "Why it matters"
+              ],
+              "rows": 7,
+              "prefill": [
+                "Preparing the field",
+                "Sowing on time",
+                "Seed treatment",
+                "Weeding and hoeing",
+                "Irrigation",
+                "Manure and fertiliser",
+                "Harvesting and sorting"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "When is a field ready to plough?",
+              "opts": [
+                "When it is flooded",
+                "When it is bone dry",
+                "When a squeezed lump holds together but crumbles when pressed",
+                "Only in winter"
+              ],
+              "a": 2
+            }
+          ]
+        ],
+        [
+          "C. Feeding and protecting",
+          [
+            {
+              "t": "write",
+              "p": "Why should a farmer test the soil before adding fertiliser?",
+              "lines": 2
+            },
+            {
+              "t": "sort",
+              "p": "Sort into organic manure and chemical fertiliser.",
+              "items": [
+                "Vermicompost",
+                "Urea",
+                "Cow-dung manure",
+                "DAP",
+                "Neem cake",
+                "Green manure"
+              ],
+              "cats": [
+                "Organic manure",
+                "Chemical fertiliser"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -306,18 +865,90 @@
       "title": "Seasons and your tests",
       "day": 5,
       "sections": [
-        ["A. Seasons", [
-          {"t": "sort", "p": "Sort these crops by season.", "items": ["Wheat", "Rice", "Watermelon", "Gram", "Cotton", "Cucumber", "Mustard", "Maize", "Bhindi"], "cats": ["Rabi", "Kharif", "Zaid"]},
-          {"t": "write", "p": "Why is wheat sown in winter and not in the monsoon? Use the temperatures it needs to sprout, grow and ripen.", "lines": 3}
-        ]],
-        ["B. Your experiments", [
-          {"t": "table", "p": "Water-holding test results.", "cols": ["Soil", "Water poured (ml)", "Water through in 5 min (ml)", "Water held (ml)"], "rows": 3, "prefill": ["Sand", "Garden soil", "Clay"]},
-          {"t": "table", "p": "Seed bed germination.", "cols": ["Crop", "Season it belongs to", "Seeds up out of 10", "My reason"], "rows": 5, "prefill": ["Wheat", "Peas", "Maize", "Sunflower", "Watermelon"]}
-        ]],
-        ["C. Apply it", [
-          {"t": "write", "p": "A farmer in Meghalaya, where it rains a lot, finds crops grow poorly. Which soil problem might she have, and what could she add?", "lines": 2},
-          {"t": "write", "p": "A farmer harvests his wheat two weeks late. What will he lose, and why?", "lines": 2}
-        ]]
+        [
+          "A. Seasons",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these crops by season.",
+              "items": [
+                "Wheat",
+                "Rice",
+                "Watermelon",
+                "Gram",
+                "Cotton",
+                "Cucumber",
+                "Mustard",
+                "Maize",
+                "Bhindi"
+              ],
+              "cats": [
+                "Rabi",
+                "Kharif",
+                "Zaid"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why is wheat sown in winter and not in the monsoon? Use the temperatures it needs to sprout, grow and ripen.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Your experiments",
+          [
+            {
+              "t": "table",
+              "p": "Water-holding test results.",
+              "cols": [
+                "Soil",
+                "Water poured (ml)",
+                "Water through in 5 min (ml)",
+                "Water held (ml)"
+              ],
+              "rows": 3,
+              "prefill": [
+                "Sand",
+                "Garden soil",
+                "Clay"
+              ]
+            },
+            {
+              "t": "table",
+              "p": "Seed bed germination.",
+              "cols": [
+                "Crop",
+                "Season it belongs to",
+                "Seeds up out of 10",
+                "My reason"
+              ],
+              "rows": 5,
+              "prefill": [
+                "Wheat",
+                "Peas",
+                "Maize",
+                "Sunflower",
+                "Watermelon"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Apply it",
+          [
+            {
+              "t": "write",
+              "p": "A farmer in Meghalaya, where it rains a lot, finds crops grow poorly. Which soil problem might she have, and what could she add?",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "A farmer harvests his wheat two weeks late. What will he lose, and why?",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -326,17 +957,52 @@
       "title": "Thinking like a soil scientist",
       "day": 6,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "Clay holds the most water, so why isn't pure clay the best soil for most crops? Use the words 'air' and 'roots'.", "lines": 3},
-          {"t": "mcq", "p": "A farmer keeps flooding his field even when the crop doesn't need it. Which is a likely result?", "opts": ["Bigger harvest every time", "Roots get too little air and may rot, and water and fertiliser are wasted", "The soil becomes sandy", "Weeds disappear"], "a": 1}
-        ]],
-        ["B. Weigh the evidence", [
-          {"t": "write", "p": "The Green Revolution fed crores of people but used lots of water and fertiliser. Write one gain and one cost, and suggest one way to keep the gain while reducing the cost.", "lines": 4},
-          {"t": "write", "p": "Studies show organic farms often give smaller harvests but healthier soil. If you were India's farm minister, would you ask all farmers to go organic at once? Give reasons. What could happen if every farm switched at once and harvests fell?", "lines": 5}
-        ]],
-        ["C. Design a test", [
-          {"t": "write", "p": "Design a fair test to find out whether compost helps methi seeds grow taller. Say what you will change, what you will keep the same, how many seeds, and what you will measure.", "lines": 4}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Clay holds the most water, so why isn't pure clay the best soil for most crops? Use the words 'air' and 'roots'.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "A farmer keeps flooding his field even when the crop doesn't need it. Which is a likely result?",
+              "opts": [
+                "Bigger harvest every time",
+                "Roots get too little air and may rot, and water and fertiliser are wasted",
+                "The soil becomes sandy",
+                "Weeds disappear"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Weigh the evidence",
+          [
+            {
+              "t": "write",
+              "p": "The Green Revolution fed crores of people but used lots of water and fertiliser. Write one gain and one cost, and suggest one way to keep the gain while reducing the cost.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Studies show organic farms often give smaller harvests but healthier soil. If you were India's farm minister, would you ask all farmers to go organic at once? Give reasons. What could happen if every farm switched at once and harvests fell?",
+              "lines": 5
+            }
+          ]
+        ],
+        [
+          "C. Design a test",
+          [
+            {
+              "t": "write",
+              "p": "Design a fair test to find out whether compost helps methi seeds grow taller. Say what you will change, what you will keep the same, how many seeds, and what you will measure.",
+              "lines": 4
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -346,7 +1012,14 @@
       "title": "The jar test: what is soil made of?",
       "day": 1,
       "question": "If we mix soil with water and let it settle, what parts will separate out, and in what order?",
-      "need": ["a tall clear jar or bottle with a lid", "garden soil (enough to fill one-third of the jar)", "water", "a pinch of salt (helps clay settle)", "a ruler", "a marker"],
+      "need": [
+        "a tall clear jar or bottle with a lid",
+        "garden soil (enough to fill one-third of the jar)",
+        "water",
+        "a pinch of salt (helps clay settle)",
+        "a ruler",
+        "a marker"
+      ],
       "steps": [
         "Fill the jar one-third with garden soil, breaking up lumps and removing stones.",
         "Add water until the jar is nearly full. Add a pinch of salt.",
@@ -365,7 +1038,15 @@
       "title": "Which soil holds water best?",
       "day": 2,
       "question": "If we pour the same amount of water on sand, garden soil and clay, which lets most water through and which holds most?",
-      "need": ["3 plastic bottles, tops cut off and turned upside down as funnels", "cotton wool or a piece of cloth for each neck", "3 cups or glasses to stand them in", "equal cups of sand, garden soil and crumbled dry clay", "a measuring cup", "water", "a timer"],
+      "need": [
+        "3 plastic bottles, tops cut off and turned upside down as funnels",
+        "cotton wool or a piece of cloth for each neck",
+        "3 cups or glasses to stand them in",
+        "equal cups of sand, garden soil and crumbled dry clay",
+        "a measuring cup",
+        "water",
+        "a timer"
+      ],
       "steps": [
         "Plug the neck of each funnel loosely with cotton wool and stand each in a cup.",
         "Put one cup of sand in funnel 1, garden soil in funnel 2, clay in funnel 3. Label them.",
@@ -385,7 +1066,14 @@
       "title": "The seed bed: which crops grow in this season? (Book's 'Come, let's do')",
       "day": 2,
       "question": "If we sow 10 seeds each of six crops at the same time, how many of each will sprout and grow well, and why?",
-      "need": ["a garden bed about 1 m by 1 m or a large tray or crate of soil", "compost", "10 seeds each of wheat, peas, maize, sunflower, watermelon, and rice paddy if available", "6 labels or ice-cream sticks", "a watering can or a bottle with holes in the cap", "a notebook"],
+      "need": [
+        "a garden bed about 1 m by 1 m or a large tray or crate of soil",
+        "compost",
+        "10 seeds each of wheat, peas, maize, sunflower, watermelon, and rice paddy if available",
+        "6 labels or ice-cream sticks",
+        "a watering can or a bottle with holes in the cap",
+        "a notebook"
+      ],
       "steps": [
         "Prepare the bed: break clods, remove stones and weeds, mix in compost, and check moisture with the ball test.",
         "Make six straight rows. Sow 10 seeds of one crop in each row, at a depth about twice the size of the seed, and label the row.",
@@ -407,7 +1095,10 @@
       "title": "The moisture-ball ('oat') test",
       "day": 2,
       "mins": 5,
-      "need": ["3 lumps of garden soil", "water"],
+      "need": [
+        "3 lumps of garden soil",
+        "water"
+      ],
       "steps": [
         "Soak one lump with water, dampen the second lightly, and leave the third dry.",
         "Squeeze each in your fist, then open your hand.",
@@ -422,7 +1113,15 @@
       "title": "Make a compost pot",
       "day": 3,
       "mins": 14,
-      "need": ["an old bucket or large pot with holes punched in the bottom and sides", "a tray to stand it on", "vegetable and fruit peels (no oil, dairy or meat)", "dry leaves or shredded newspaper", "2 handfuls of garden soil", "water", "a stick for stirring"],
+      "need": [
+        "an old bucket or large pot with holes punched in the bottom and sides",
+        "a tray to stand it on",
+        "vegetable and fruit peels (no oil, dairy or meat)",
+        "dry leaves or shredded newspaper",
+        "2 handfuls of garden soil",
+        "water",
+        "a stick for stirring"
+      ],
       "steps": [
         "Put a layer of dry leaves at the bottom.",
         "Add a layer of peels, then a handful of garden soil.",
@@ -438,7 +1137,11 @@
       "title": "Crop calendar wheel",
       "day": 5,
       "mins": 13,
-      "need": ["a large sheet of paper", "a big plate to trace a circle", "blue, green and yellow colours"],
+      "need": [
+        "a large sheet of paper",
+        "a big plate to trace a circle",
+        "blue, green and yellow colours"
+      ],
       "steps": [
         "Draw a big circle and divide it into 12 months like a clock, starting with January at the top.",
         "Colour the rabi band (October to April) blue, the kharif band (June to November) green, and the zaid band (March to June) yellow, in three rings so overlaps show.",
@@ -492,13 +1195,37 @@
     }
   ],
   "check": [
-    {"q": "What is humus, and why is the top layer of soil called the farmer's wealth?", "a": "Humus is rotted plant and animal matter that makes soil soft, fertile and able to hold water. The top layer has the most humus and plant food, so crops depend on it."},
-    {"q": "How are sandy soil and clay soil different, and which kind of crop suits each?", "a": "Sandy soil has big grains with big gaps, so water drains away fast; it suits crops like groundnut and watermelon that do not like wet roots. Clay soil has tiny grains and holds water; it suits crops like rice that need a lot of water."},
-    {"q": "In your water test, which soil held the most water and which the least? Why?", "a": "Clay held the most because its tiny particles have tiny gaps; sand held the least because its big particles have big gaps."},
-    {"q": "List the main jobs of growing a crop in order.", "a": "Prepare the field (plough at the right moisture), sow on time, treat seeds, weed and hoe, irrigate, add compost or fertiliser, protect the crop, harvest on time, then sort, dry and store."},
-    {"q": "Why should soil be tested before adding fertiliser?", "a": "To know which nutrients are missing, so the right amount is added; too much fertiliser wastes money, harms crops and soil, and pollutes water."},
-    {"q": "Name three kinds of organic manure.", "a": "Cow-dung manure, compost (nadep), vermicompost, neem cake (oil-cake compost), green manure."},
-    {"q": "What are rabi, kharif and zaid crops? Give two examples of each with their sowing months.", "a": "Rabi: sown in winter (October–December), e.g. wheat, gram, mustard, peas. Kharif: sown with the monsoon (June–August), e.g. rice, maize, cotton, jowar. Zaid: sown in March–April between the two, e.g. watermelon, cucumber, sunflower."},
-    {"q": "Why should a farmer not plough a field that is too wet, and why does timing matter in farming?", "a": "A field that is too wet turns to sticky lumps when ploughed; it will not hold seed well or let it sprout. Sowing, weeding, watering and harvesting must all be done at the right time, or the crop is lost to weather, weeds or pests."}
+    {
+      "q": "What is humus, and why is the top layer of soil called the farmer's wealth?",
+      "a": "Humus is rotted plant and animal matter that makes soil soft, fertile and able to hold water. The top layer has the most humus and plant food, so crops depend on it."
+    },
+    {
+      "q": "How are sandy soil and clay soil different, and which kind of crop suits each?",
+      "a": "Sandy soil has big grains with big gaps, so water drains away fast; it suits crops like groundnut and watermelon that do not like wet roots. Clay soil has tiny grains and holds water; it suits crops like rice that need a lot of water."
+    },
+    {
+      "q": "In your water test, which soil held the most water and which the least? Why?",
+      "a": "Clay held the most because its tiny particles have tiny gaps; sand held the least because its big particles have big gaps."
+    },
+    {
+      "q": "List the main jobs of growing a crop in order.",
+      "a": "Prepare the field (plough at the right moisture), sow on time, treat seeds, weed and hoe, irrigate, add compost or fertiliser, protect the crop, harvest on time, then sort, dry and store."
+    },
+    {
+      "q": "Why should soil be tested before adding fertiliser?",
+      "a": "To know which nutrients are missing, so the right amount is added; too much fertiliser wastes money, harms crops and soil, and pollutes water."
+    },
+    {
+      "q": "Name three kinds of organic manure.",
+      "a": "Cow-dung manure, compost (nadep), vermicompost, neem cake (oil-cake compost), green manure."
+    },
+    {
+      "q": "What are rabi, kharif and zaid crops? Give two examples of each with their sowing months.",
+      "a": "Rabi: sown in winter (October–December), e.g. wheat, gram, mustard, peas. Kharif: sown with the monsoon (June–August), e.g. rice, maize, cotton, jowar. Zaid: sown in March–April between the two, e.g. watermelon, cucumber, sunflower."
+    },
+    {
+      "q": "Why should a farmer not plough a field that is too wet, and why does timing matter in farming?",
+      "a": "A field that is too wet turns to sticky lumps when ploughed; it will not hold seed well or let it sprout. Sowing, weeding, watering and harvesting must all be done at the right time, or the crop is lost to weather, weeds or pests."
+    }
   ]
 }

@@ -6,7 +6,7 @@
   "n": 5,
   "title": "Forces and magnetism",
   "source": "Cambridge Primary Science Learner's Book 5 (2nd edition), Unit 5 'Forces and magnetism' (contents pages 110–141; the printed page numbers in this copy run 104–135): 5.1 Gravity, normal forces and applied forces (printed pages 104–107), 5.2 Gravity and satellites (pages 108–112), 5.3 Friction, air resistance, water resistance and upthrust (pages 112–117), 5.4 Multiple forces (pages 118–122), 5.5 Magnets and magnetic materials (pages 123–127), 5.6 Magnetic force (pages 128–132), Project: How people use forces in my area (page 133), Check your progress (pages 134–135)",
-  "summary": "Your child learns to name the forces acting on everyday things (gravity, normal force, applied force, friction, air resistance, water resistance, upthrust and thrust) and to draw force diagrams with arrows showing direction and size. They whirl a 'moon' on a string to see how gravity keeps satellites in orbit, test friction on a ramp, race clay shapes through water, time parachutes, fly paper aeroplanes, sort metals with a magnet and measure the strength of magnets using repeated readings and a mean. Along the way they meet ISRO's founder, a rocket pioneer the newspapers mocked, and the open question of how birds sense the Earth's magnetism.",
+  "summary": "The book teaches the forces that act on everyday things: gravity, normal force, applied force, friction, air resistance, water resistance, upthrust and thrust, and how to draw force diagrams with arrows. It then covers satellites, forces together, magnets and magnetic materials, and the strength of magnets. Children whirl a moon on a string, test friction on a ramp, race shapes through water, time parachutes, fly paper aeroplanes, sort metals with a magnet and compare magnets with fair tests, repeated readings and a mean.",
   "goals": [
     "By the end your child can name gravity, normal force, applied force, friction, air resistance, water resistance, upthrust and thrust, and give an everyday example of each.",
     "By the end your child can draw a force diagram with labelled arrows that show the name, direction and relative size of each force, for objects at rest and moving.",
@@ -16,18 +16,54 @@
     "By the end your child can show that magnetic forces act over a distance and compare the strength of magnets with a fair test and a bar graph."
   ],
   "words": [
-    ["force", "a push or a pull; forces can start things moving, stop them, speed them up, slow them down or change their shape; measured in newtons (N)"],
-    ["gravity", "the pulling force that attracts all objects towards each other; on Earth it pulls everything towards the centre of the Earth"],
-    ["normal force", "the supporting push of a surface on an object resting on it, like a table pushing up on a book"],
-    ["applied force", "a push or pull applied to an object by a person, an animal or a machine"],
-    ["force diagram", "a drawing that shows each force on an object as an arrow pointing in its direction; a bigger force gets a longer arrow"],
-    ["satellite", "a body in space that orbits a larger body; the Moon is a natural satellite of the Earth, and INSAT is an artificial one"],
-    ["friction", "the force between two surfaces that slide or try to slide past each other; it acts against the movement"],
-    ["air resistance / water resistance", "kinds of friction that slow things moving through air or water; together they are called drag"],
-    ["upthrust", "the upward push of water (or air) on an object in it, which makes things float"],
-    ["thrust", "the forward force that pushes something along, like pedalling a cycle or a jet engine"],
-    ["magnetic material", "a material attracted to a magnet, such as iron, steel, nickel and cobalt; it does not have its own magnetic field"],
-    ["alloy", "a mixture of metals, such as steel (mostly iron), stainless steel (steel with chromium) and brass (copper and zinc)"]
+    [
+      "force",
+      "a push or a pull; forces can start things moving, stop them, speed them up, slow them down or change their shape; measured in newtons (N)"
+    ],
+    [
+      "gravity",
+      "the pulling force that attracts all objects towards each other; on Earth it pulls everything towards the centre of the Earth"
+    ],
+    [
+      "normal force",
+      "the supporting push of a surface on an object resting on it, like a table pushing up on a book"
+    ],
+    [
+      "applied force",
+      "a push or pull applied to an object by a person, an animal or a machine"
+    ],
+    [
+      "force diagram",
+      "a drawing that shows each force on an object as an arrow pointing in its direction; a bigger force gets a longer arrow"
+    ],
+    [
+      "satellite",
+      "a body in space that orbits a larger body; the Moon is a natural satellite of the Earth, and INSAT is an artificial one"
+    ],
+    [
+      "friction",
+      "the force between two surfaces that slide or try to slide past each other; it acts against the movement"
+    ],
+    [
+      "air resistance / water resistance",
+      "kinds of friction that slow things moving through air or water; together they are called drag"
+    ],
+    [
+      "upthrust",
+      "the upward push of water (or air) on an object in it, which makes things float"
+    ],
+    [
+      "thrust",
+      "the forward force that pushes something along, like pedalling a cycle or a jet engine"
+    ],
+    [
+      "magnetic material",
+      "a material attracted to a magnet, such as iron, steel, nickel and cobalt; it does not have its own magnetic field"
+    ],
+    [
+      "alloy",
+      "a mixture of metals, such as steel (mostly iron), stainless steel (steel with chromium) and brass (copper and zinc)"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -67,8 +103,80 @@
           "do": "Do Think like a scientist on page 106. 1: We show forces as arrows. 2: The arrow points in the direction of the force. 3: The length of the arrow shows the size of the force. 4: In the drawing of the person on a chair, arrow A is gravity pulling the person down and arrow B is the normal force of the chair pushing up. 5: 'When you stand still, why don't you sink into the ground?' Your child draws themselves standing, with a down arrow labelled gravity and an equal up arrow labelled normal force, and writes: 'The ground pushes up on me with a normal force as big as the pull of gravity.' Ask: 'What happens if you stand on soft mud or wet sand?' (You sink a little until the ground can push back hard enough.)"
         }
       ],
-      "need": ["the unit opener and pages 105–106", "a soft ball", "a 30 cm plastic ruler or cardboard strip, books", "a small katori, coins or marbles", "a spring balance or luggage scale if you have one", "notebook"],
-      "prep": []
+      "need": [
+        "the unit opener and pages 105–106",
+        "a soft ball",
+        "a 30 cm plastic ruler or cardboard strip, books",
+        "a small katori, coins or marbles",
+        "a spring balance or luggage scale if you have one",
+        "notebook"
+      ],
+      "prep": [],
+      "pages": "Pages 104–106",
+      "book": "Children spot the pushes and pulls in a game, meet gravity and the normal force, and draw their first force diagrams.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Push or pull?",
+          "mins": 7,
+          "why": "Your child notices the forces in a simple game and starts to ask what causes each one.",
+          "steps": [
+            "Play 30 seconds of catch with a soft ball, or bat a few balls in the compound.",
+            "Your child names every push and pull: \"I pushed the ball when I threw it\", \"it fell down\", \"my hands pulled it in\", \"it rolled and slowed down\".",
+            "Ask: \"Why did the ball come back down after I threw it up? Why did the rolling ball stop?\"",
+            "Write the list. You will name all these forces this week."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is gravity a push or a pull? How do we measure a force?\"",
+          "why": "Your child learns that gravity is a pull and that forces are measured with a forcemeter or spring balance in newtons.",
+          "good": "\"A pull, like a mango falling from the tree. A spring balance measures it.\"",
+          "next": "Show a spring balance at a vegetable cart, or a luggage scale if you have one."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "See the normal force",
+          "mins": 12,
+          "why": "Your child sees that a table or a bridge pushes back up on whatever sits on it.",
+          "steps": [
+            "Lay a thin plastic ruler or cardboard strip between two piles of books.",
+            "Put a small steel katori on the middle. The ruler bends a little and stops.",
+            "Add coins or marbles one at a time. The ruler bends more and pushes up harder.",
+            "Ask: \"Where is the normal force? Why does it get bigger?\"",
+            "Press a hand on a table and feel it push back. Even a hard table bends a tiny amount."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw a force diagram",
+          "mins": 9,
+          "why": "Your child learns that arrows show forces: the arrow points in the direction of the force and its length shows its size.",
+          "steps": [
+            "Draw a book on a table as a rectangle with a down arrow labelled \"gravity\" and an equal up arrow labelled \"normal force\".",
+            "Draw yourself standing with the same two arrows. Write: \"The ground pushes up on me with a normal force as big as the pull of gravity.\"",
+            "Ask: \"What happens if you stand on soft mud or wet sand?\" (You sink a little until the ground can push back hard enough.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If gravity pulls you down all the time, why don't you fall through the floor?\"",
+          "why": "Your child learns that forces come in matching pairs when something is still, so a pull down and a push up can be equal.",
+          "good": "\"The floor pushes up as hard as gravity pulls down.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Without gravity, what would happen to a ball you kick? What would happen to us?\"",
+          "why": "Your child sees that gravity holds everything to the Earth, and a kicked ball would fly off forever without it.",
+          "good": "\"We would float away, and the ball would keep going.\""
+        }
+      ]
     },
     {
       "n": 2,
@@ -101,8 +209,67 @@
           "do": "Use the forcemeter (or a real spring balance or luggage scale) to compare forces: the pull needed to lift a steel tumbler; the pull needed to drag the same tumbler slowly across the table on its side (hook the cup string to it); the pull to drag it across a towel. Your child records each in a table. Ask: 'Which needed the biggest pull? Why do you think dragging over the towel was harder?' Tell them that this hidden force will be our topic on Day 5: friction."
         }
       ],
-      "need": ["Learner's Book pages 106–107", "a paper or plastic cup, string, a long rubber band", "a pencil, tape, a tall box or shelf, a paper strip", "10 one-rupee coins", "small objects to weigh: eraser, keys, apple, steel tumbler", "a towel"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 106–107",
+        "a paper or plastic cup, string, a long rubber band",
+        "a pencil, tape, a tall box or shelf, a paper strip",
+        "10 one-rupee coins",
+        "small objects to weigh: eraser, keys, apple, steel tumbler",
+        "a towel"
+      ],
+      "prep": [],
+      "pages": "Pages 106–107",
+      "book": "Children identify applied pushes and pulls in daily life and measure them.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name five applied forces at home.\"",
+          "why": "Your child learns that an applied force is a push or pull from a person, a machine or a machine part.",
+          "good": "Rolling a chapati, pulling a bucket from a tank, pushing a trolley, squeezing toothpaste, lifting a school bag, opening the fridge."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is rolling dough with a belan a push or a pull?\"",
+          "why": "Your child sees that many everyday actions are both a push and a pull.",
+          "good": "\"Both, as the belan goes back and forth.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do you use an applied force to get up off your chair?\"",
+          "why": "Your child describes a force they use all the time.",
+          "good": "\"I push down on the seat or floor with my hands and legs and the floor pushes back.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child builds a simple tool to measure forces and learns that real forcemeters use a spring and are marked in newtons.",
+          "need": "A 100 g apple pulls down with about 1 newton."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Weigh and pull",
+          "mins": 10,
+          "why": "Your child compares the pull needed to lift and to drag the same object, which points to a hidden force.",
+          "steps": [
+            "Use the forcemeter to measure the pull to lift a steel tumbler.",
+            "Measure the pull to drag the same tumbler slowly across a table on its side.",
+            "Measure the pull to drag it across a towel. Record each in a table.",
+            "Ask: \"Which needed the biggest pull? Why was dragging over the towel harder?\" This hidden force is friction."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think we measure forces in newtons?\"",
+          "why": "Your child learns that the newton is named after Isaac Newton, who wrote down the laws of motion, and that units are agreed so that people everywhere can compare measurements.",
+          "next": "Do not give an answer straight away. Ask why it would be a problem if every country measured differently."
+        }
+      ]
     },
     {
       "n": 3,
@@ -142,8 +309,62 @@
           "ref": "v1"
         }
       ],
-      "need": ["Learner's Book pages 108–110", "a soft ball or rolled-up sock", "1 metre of strong string", "a clear open space and a cushion"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 108–110",
+        "a soft ball or rolled-up sock",
+        "1 metre of strong string",
+        "a clear open space and a cushion"
+      ],
+      "prep": [],
+      "pages": "Pages 108–110",
+      "book": "Children learn that gravity depends on size and distance, how gravity keeps the Moon in orbit, and model it with a ball on a string.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is a satellite? Why is the Moon a natural satellite?\"",
+          "why": "Your child learns that a satellite is an object that orbits a bigger one, and that the Moon is one that nobody made.",
+          "good": "\"The Moon orbits the Earth and nobody made it.\"",
+          "next": "Tell them Indian weather satellites photograph cyclones over the Bay of Bengal, so people on the Odisha and Andhra coasts are warned days ahead."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which pulls harder: the Earth on the Moon or the Moon on the Earth? Why?\"",
+          "why": "Your child learns that every object pulls on every other object, and that the larger one pulls harder.",
+          "good": "\"The Earth pulls harder because it is much bigger, about 80 times heavier.\"",
+          "next": "Say the Moon's gravity pulls on the sea and causes tides at Mumbai and Chennai twice a day."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child feels a string pulling a ball in a circle, which is what gravity does to the Moon.",
+          "need": "Do it outside or in a clear room."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does the diagram of the Earth and Moon not show?\"",
+          "why": "Your child learns that every model leaves something out, here the real sizes and distances.",
+          "good": "\"The Moon is about 30 Earth-widths away, and much smaller.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Vikram Sarabhai started India's space programme in the 1960s. The first rocket was launched in 1963 from Thumba, a fishing village near Thiruvananthapuram, with a local church as the office. Some people say money for space should be spent on food and schools instead. Sarabhai said satellites help with exactly those things. What evidence would help you decide who is right?\"",
+          "why": "Sarabhai believed a poor country needed satellites for weather forecasts, communication, mapping and education, not for prestige. Your child thinks about how to weigh costs and benefits, and sees that both sides of the argument are real.",
+          "next": "Do not give an answer. Ask what they would want to measure.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If gravity pulls the Moon in all the time, why doesn't the Moon crash into the Earth?\"",
+          "why": "Your child learns that the Moon is moving sideways as it falls, so it keeps missing, and that without gravity it would fly off in a straight line.",
+          "good": "\"It is moving sideways, so it keeps going round.\""
+        }
+      ]
     },
     {
       "n": 4,
@@ -183,8 +404,65 @@
           "do": "Ask the reflection question at the bottom of page 111: 'Have I changed any ideas I used to have about satellites?' Many children used to think satellites float because there is no gravity in space. Ask: 'Is there gravity up where the satellites are?' (Yes, nearly as strong as on the ground; they stay up only because they move sideways so fast.) Your child ticks the 'Look what I can do' list on page 112."
         }
       ],
-      "need": ["Learner's Book pages 110–112", "4 m of string, a drinking straw, 2 chairs", "long balloons, sticky tape", "a measuring tape"],
-      "prep": [{"task": "Buy a packet of long balloons", "when": "2 days before"}]
+      "need": [
+        "Learner's Book pages 110–112",
+        "4 m of string, a drinking straw, 2 chairs",
+        "long balloons, sticky tape",
+        "a measuring tape"
+      ],
+      "prep": [
+        {
+          "task": "Buy a packet of long balloons",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 110–112",
+      "book": "Children learn what artificial satellites do and how rockets launch them, and test thrust with a balloon rocket.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do artificial satellites do for us?\"",
+          "why": "Your child learns real uses: weather pictures, TV signals, GPS, and photos of forest fires, floods, glaciers and crops. India's INSAT and Cartosat satellites do many of these.",
+          "good": "Weather, TV, GPS, tracking storms, watching crops and floods."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child sees thrust, a forward push that comes from throwing air or gas backwards."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is there gravity up where the satellites are?\"",
+          "why": "Your child corrects the common idea that there is no gravity in space.",
+          "good": "\"Yes, nearly as strong as on the ground. They stay up because they move sideways so fast.\"",
+          "next": "Ask: \"Have I changed any ideas I used to have about satellites?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How does a cyclone photo from a satellite help people?\"",
+          "why": "Your child links satellites to people's safety by seeing that scientists can track a storm and warn people to move.",
+          "good": "\"They can see where the storm is going and warn people.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In 1920 a famous newspaper said Robert Goddard's rockets could never work in empty space because they would have nothing to push against. Did the balloon push against the air in the room, or against the air coming out of itself? What experiment could Goddard have shown them?\"",
+          "why": "Robert Goddard, a physics professor in the USA, worked out that rockets could reach space, and in 1926 launched the first liquid-fuelled rocket. The newspaper was sure it was right but had done no experiment. Your child sees that a rocket pushes against its own exhaust.",
+          "next": "Do not give an answer. Ask how they could test a balloon in a place with no air.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When a newspaper or a famous person says something is impossible, how should we decide?\"",
+          "why": "Your child learns to ask for evidence, not just trust someone who sounds sure.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -217,8 +495,71 @@
           "do": "Make two lists with your child. Friction we NEED: shoes gripping the floor, cycle brakes, matchsticks lighting, writing with a pencil, holding a glass, tyres on a wet road. Friction we DON'T want: a squeaky door (oil it), rubbing parts of a cycle chain (oil it), a heavy almirah that won't slide (put it on a cloth or rollers), shoes wearing out. Ask: 'Why do people sprinkle sand on a slippery wet road, and why do carrom players sprinkle powder on the board?' (Sand increases friction; powder reduces it.)"
         }
       ],
-      "need": ["Learner's Book pages 112–113", "a flat board or tray, 3 books", "a toy car", "a measuring tape", "4 floor surfaces: tiles, bedsheet, doormat or carpet, newspaper", "a drop of oil or soap"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 112–113",
+        "a flat board or tray, 3 books",
+        "a toy car",
+        "a measuring tape",
+        "4 floor surfaces: tiles, bedsheet, doormat or carpet, newspaper",
+        "a drop of oil or soap"
+      ],
+      "prep": [],
+      "pages": "Pages 112–114",
+      "book": "Children learn what friction is and which way it acts, and test how different surfaces change friction on a ramp.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do cycle brakes squeal? Why do new chappals have patterns underneath?\"",
+          "why": "Your child links friction to everyday things, gripping and slowing.",
+          "good": "\"The patterns help the chappal grip the floor.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Rub palms, then add oil",
+          "mins": 6,
+          "why": "Your child feels friction as heat and sees that oil or soap reduces it.",
+          "steps": [
+            "Rub your palms together fast. They get warm.",
+            "Rub them again with a drop of oil or soap. They slide easily.",
+            "Ask: \"Why?\" Say: friction is the force between two surfaces trying to slide past each other, and it always acts opposite to the way the object is moving."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child runs a fair test of how surfaces change friction and draws the friction arrow on a force diagram."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Friction we need and friction we don't",
+          "mins": 8,
+          "why": "Your child sorts everyday friction into useful and annoying, and learns how people increase or reduce it.",
+          "steps": [
+            "Make a list of friction we need: shoes gripping the floor, cycle brakes, matchsticks lighting, writing with a pencil, holding a glass, tyres on a wet road.",
+            "Make a list we don't want: a squeaky door, a cycle chain, a heavy almirah that won't slide, shoes wearing out.",
+            "Ask: \"Why do people sprinkle sand on a slippery wet road, and why do carrom players sprinkle powder on the board?\" (Sand adds friction. Powder reduces it.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A rolling ball stops by itself. Does that mean things naturally stop moving?\"",
+          "why": "Your child learns that things stop because friction and air resistance slow them down, not because stopping is natural. An old idea held that moving things need a push all the time, and this is a good example of why careful testing matters.",
+          "good": "\"Something is slowing it, like friction.\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is water resistance a kind of friction?\"",
+          "why": "Your child learns that air resistance and water resistance are kinds of friction, together called drag.",
+          "good": "\"Yes, water rubs against the swimmer or boat.\""
+        }
+      ]
     },
     {
       "n": 6,
@@ -257,8 +598,68 @@
           "do": "Show your child a photo of the Vande Bharat train's pointed nose, a racing kayak or a kingfisher diving into a pond. Ask: 'What do these shapes have in common, and why?' (They are pointed and smooth to cut through air or water with less drag.)"
         }
       ],
-      "need": ["Learner's Book page 114", "a bucket of water, an empty plastic bottle with lid", "the rubber-band forcemeter, a stone", "a tall clear bottle or jar of water", "plasticine or a ball of atta dough", "a stopwatch, a spoon tied to a stick"],
-      "prep": []
+      "need": [
+        "Learner's Book page 114",
+        "a bucket of water, an empty plastic bottle with lid",
+        "the rubber-band forcemeter, a stone",
+        "a tall clear bottle or jar of water",
+        "plasticine or a ball of atta dough",
+        "a stopwatch, a spoon tied to a stick"
+      ],
+      "prep": [],
+      "pages": "Page 114",
+      "book": "Children feel upthrust, identify the forces on a boat, and test which shape moves fastest through water.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Feel the upthrust",
+          "mins": 8,
+          "why": "Your child feels water pushing up on an object and sees that this makes things seem lighter.",
+          "steps": [
+            "Fill a bucket with water.",
+            "Your child pushes an empty closed plastic bottle straight down and feels it push back, then lets go and watches it shoot up.",
+            "Hang a stone or a katori of sand from the rubber-band forcemeter. Read the pull in air, then lower it into the water and read again.",
+            "Ask: \"Why does it pull less in water?\" (Upthrust.) This is why a heavy bucket feels lighter while still under water in a well."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Three forces on a boat",
+          "mins": 8,
+          "why": "Your child draws the forces on a floating boat and learns that a steady float has gravity and upthrust equal.",
+          "steps": [
+            "Draw a boat with three arrows: up (upthrust), down (gravity, the same length because it floats steadily), and backwards (water resistance, opposite to its movement).",
+            "Ask: \"Why do fish move so fast?\" (Their streamlined shape and smooth slimy skin reduce drag.)",
+            "Ask: \"Why do swimming caps fit tight and smooth?\" (Water slides over with less drag.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child tests which shape moves fastest through water, using repeated times and a mean."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Streamlined in India",
+          "mins": 3,
+          "why": "Your child sees that the same pointed, smooth shape appears in many places for the same reason.",
+          "steps": [
+            "Show a photo of the Vande Bharat train's pointed nose, a racing kayak or a kingfisher diving into a pond.",
+            "Ask: \"What do these shapes have in common, and why?\" (Pointed and smooth to cut through air or water with less drag.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People copy the shapes of animals to make fast boats, trains and swimsuits. What else could we learn from other living beings?\"",
+          "why": "Your child sees that people learn from the design of other living beings, such as the kingfisher beak that inspired train noses, and that nature has been testing shapes for a very long time.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 7,
@@ -292,8 +693,71 @@
           "ref": "v3"
         }
       ],
-      "need": ["Learner's Book pages 115–117", "a thin plastic bag, scissors, a ruler, sticky tape", "thread (16 pieces of 25 cm)", "2 identical small weights (plastic toys or plasticine)", "a chair (adult holds it), a stopwatch", "paper, a steel spoon and a plastic spoon"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 115–117",
+        "a thin plastic bag, scissors, a ruler, sticky tape",
+        "thread (16 pieces of 25 cm)",
+        "2 identical small weights (plastic toys or plasticine)",
+        "a chair (adult holds it), a stopwatch",
+        "paper, a steel spoon and a plastic spoon"
+      ],
+      "prep": [],
+      "pages": "Pages 115–117",
+      "book": "Children learn how air resistance slows falling objects and compare two parachutes with repeated readings.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Flat paper or crumpled ball?",
+          "mins": 6,
+          "why": "Your child sees that surface area changes how fast something falls through air.",
+          "steps": [
+            "Drop a flat sheet of paper and a crumpled ball of the same paper at the same moment.",
+            "Ask: \"Which lands first? Why?\" (The flat sheet catches more air, so it has more air resistance.)",
+            "Say: a parachute is very light with a very big surface area, so the person lands slowly."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e5",
+          "why": "Your child runs a fair test with repeated drops and takes a mean to compare two parachutes."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What forces act on a falling parachute? Draw them.\"",
+          "why": "Your child draws a force diagram with a long down arrow for gravity and an up arrow for air resistance.",
+          "good": "\"Gravity down, air resistance up, almost equal once it is falling steadily.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How could you make a parachute fall more slowly?\"",
+          "why": "Your child applies the idea to a new design.",
+          "good": "\"Make it bigger, use lighter material, or add a small hole in the top so it falls steadily.\""
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Heavy or light: drop two spoons",
+          "mins": 6,
+          "why": "For nearly 2,000 years people followed Aristotle's idea in Greece that heavier things fall faster, which matches what we see with a stone and a feather. Your child tests it for themselves, as Galileo in Italy argued by reasoning and by rolling balls down slopes.",
+          "steps": [
+            "Drop a steel spoon and a plastic spoon of similar shape together from the same height.",
+            "Ask: \"Which landed first?\" (They land together.)",
+            "Say: without air resistance all objects would fall at the same rate. An astronaut on the Moon dropped a hammer and a feather and they landed together."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Aristotle's idea seemed to fit everyday life. Why can an idea that looks right still be wrong? What did people need to do to find out?\"",
+          "why": "Your child learns that seeing is not enough: feathers fall slowly because of the air, not because they are light. Careful tests change old ideas.",
+          "next": "Do not give an answer. The story that Galileo dropped balls from the Leaning Tower of Pisa may not be true.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 8,
@@ -326,8 +790,64 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Learner's Book pages 118–120", "your child's cycle and helmet", "a ball", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 118–120",
+        "your child's cycle and helmet",
+        "a ball",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 118–119",
+      "book": "Children learn that several forces act on an object at once, identify the forces on a rolling ball and a cyclist, and check their core understanding.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name that force: one that pushes up, one that drags you back in water, one that wears down tyres, one that pulls you to the Earth's centre, and two that slow a car on an expressway.\"",
+          "why": "Your child names forces from their descriptions.",
+          "good": "Upthrust or normal force, water resistance, friction, gravity, and air resistance and friction."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When you stop pedalling, which forces win? What happens?\"",
+          "why": "Your child learns that the strongest force causes the change, and that friction and air resistance slow a cyclist who stops pushing.",
+          "good": "\"Friction and air resistance win, so I slow down.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Forces when you cycle",
+          "mins": 15,
+          "why": "Your child feels air resistance and finds the forces on a cyclist in real life.",
+          "steps": [
+            "With the helmet on, ride your own cycle in the compound.",
+            "Ask: \"What are the forces? Gravity, normal force, friction, air resistance and thrust from the pedals.\"",
+            "Ride once sitting upright and once crouched low on a windy day and feel the difference.",
+            "Ask: \"Why is cycling into the wind hard?\" (Air resistance is much bigger.)",
+            "Draw a ball rolling with four arrows: applied force (only while the hand touches it), gravity (down), normal force (up), friction and air resistance (backwards)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do racing cyclists crouch low, wear tight smooth clothes and ride in a line close behind each other?\"",
+          "why": "Your child links shape and position to air resistance.",
+          "good": "\"To cut through the air with less air resistance.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Whether a ball keeps rolling depends on all the forces together, not just one. Where else do many forces act at once?\"",
+          "why": "Your child learns that the strongest force changes the shape, position or speed of an object, and looks for examples around them.",
+          "good": "A ceiling fan, a pot on a windowsill, a crow gliding."
+        }
+      ]
     },
     {
       "n": 9,
@@ -360,8 +880,76 @@
           "do": "Tick the 'Look what I can do' list on page 122. Then a quick quiz: point to things around you and ask your child to name every force: the ceiling fan (gravity, the hook's pull up, the motor's applied force, air resistance on the blades); a flower pot on the windowsill (gravity, normal force); a crow gliding (gravity, lift, air resistance)."
         }
       ],
-      "need": ["Learner's Book pages 120–122", "several sheets of A4 paper", "paper clips", "a measuring tape", "a long corridor or open space"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 120–122",
+        "several sheets of A4 paper",
+        "paper clips",
+        "a measuring tape",
+        "a long corridor or open space"
+      ],
+      "prep": [],
+      "pages": "Pages 120–122",
+      "book": "Children make and test a paper aeroplane, identify the four forces of flight and improve the design.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw the four forces of flight",
+          "mins": 5,
+          "why": "Your child learns that to fly, a plane needs thrust and lift to beat drag and gravity.",
+          "steps": [
+            "Sketch a simple aeroplane.",
+            "Draw four arrows: lift (up), gravity or weight (down), thrust (forward), drag or air resistance (backwards).",
+            "Say: an aeroplane uses its wings and engines to lift it and thrust it forward."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e6",
+          "why": "Your child makes and tests a paper aeroplane and names the forces acting on it."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Improve the design, one change at a time",
+          "mins": 13,
+          "why": "Your child practises a fair test by changing only one thing and comparing the mean of three throws.",
+          "steps": [
+            "Pick one change: bigger wings, wing tips folded up slightly, a paper clip on the nose, or lighter paper.",
+            "Throw three times from the same line and measure each distance. Compare the mean with the first design.",
+            "Write a conclusion: \"An aeroplane flies when its thrust is bigger than air resistance and its lift is as big as gravity.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why did your plane crash in the end?\"",
+          "why": "Your child explains that thrust ran out, air resistance slowed it, the wings made less lift and gravity won.",
+          "good": "\"Thrust ran out, so it slowed, lost lift and gravity won.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name every force on a ceiling fan, a flower pot on the windowsill, and a crow gliding.\"",
+          "why": "Your child applies force names to real objects, some still and some moving.",
+          "good": "Fan: gravity, the hook's pull up, the motor's applied force and air resistance. Pot: gravity and normal force. Crow: gravity, lift and air resistance."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A bird has no engine to give it thrust except its own muscles. How do you think a bird like a kite or a vulture can stay up for hours without flapping?\"",
+          "why": "Your child thinks about how living beings use air and wing shape to make lift, and sees that people learned flight from them.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do paper planes with a small weight on the nose often fly better?\"",
+          "why": "A small nose weight moves the balance point forward so the plane flies nose-first and steady instead of flipping. Your child connects a small change to its effect on forces.",
+          "good": "\"It makes it fly straighter.\""
+        }
+      ]
     },
     {
       "n": 10,
@@ -394,8 +982,78 @@
           "do": "Answer questions 1–6 on page 125. 1: How well did results match predictions? 2: Pattern: things made of iron or ordinary steel are magnetic; aluminium, copper, brass, gold and silver are not. Surprise: many stainless-steel kitchen utensils do NOT stick, or only weakly, while some coins and spoons do. Explain: there are different kinds of stainless steel; the kind with nickel added, common for kitchen vessels, is mostly non-magnetic. 3: Conclusion: 'Iron, steel, nickel and cobalt are magnetic; most other metals are not.' 4: Fair because we used the same magnet and the same pole and tested each object the same way. 5: Types of enquiry: classifying and fair testing. 6: Two magnetic objects (say two nails) held together do not attract each other, because neither is a magnet."
         }
       ],
-      "need": ["Learner's Book pages 123–125", "2 bar magnets (stationery shop) or strong fridge magnets", "10–12 objects: iron nail, safety pin, paper clip, stainless-steel spoon and tumbler, brass diya, copper wire, aluminium foil, coins, cast-iron tawa, steel wool", "notebook with the page 125 table"],
-      "prep": [{"task": "Buy a pair of bar magnets and gather metal objects from the kitchen and toolbox", "when": "2 days before"}]
+      "need": [
+        "Learner's Book pages 123–125",
+        "2 bar magnets (stationery shop) or strong fridge magnets",
+        "10–12 objects: iron nail, safety pin, paper clip, stainless-steel spoon and tumbler, brass diya, copper wire, aluminium foil, coins, cast-iron tawa, steel wool",
+        "notebook with the page 125 table"
+      ],
+      "prep": [
+        {
+          "task": "Buy a pair of bar magnets and gather metal objects from the kitchen and toolbox",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 123–125",
+      "book": "Children revise magnetic poles, learn which metals and alloys are magnetic, and test real objects from the house in a fair test.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Poles: push and pull",
+          "mins": 7,
+          "why": "Your child feels that like poles push apart and unlike poles pull together.",
+          "steps": [
+            "Use two bar magnets, or two fridge magnets.",
+            "Let your child bring them close in different ways and feel the push and the pull.",
+            "Say: like poles repel, unlike poles attract.",
+            "Ask: \"Which of these is magnetic: wood, iron, glass, plastic or copper?\" (Only iron.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is an alloy? What is steel made of?\"",
+          "why": "Your child learns that an alloy is a mixture of metals: steel is mainly iron, stainless steel has chromium mixed in so it does not rust, and brass is copper and zinc.",
+          "good": "\"A mix of metals. Steel is mostly iron.\"",
+          "next": "Brass is used for door handles, ornaments and many puja lamps and lotas."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e7",
+          "why": "Your child predicts and tests which household objects stick to a magnet."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Many stainless-steel kitchen vessels don't stick to a magnet. Why not?\"",
+          "why": "Your child learns that there are different kinds of stainless steel, and the kind with nickel, common for kitchen vessels, is mostly non-magnetic, so \"contains iron\" does not always mean \"sticks to a magnet\".",
+          "good": "\"There are different kinds of stainless steel.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Two nails held together don't attract each other. Why not?\"",
+          "why": "Your child learns that a magnetic material is pulled by a magnet but is not a magnet itself.",
+          "good": "\"Neither is a magnet.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Gold and silver are not magnetic. Does that mean a magnet can tell real gold from fake?\"",
+          "why": "Your child learns that a magnet test can show what a metal is not, but cannot prove a metal is gold, so one test is rarely enough.",
+          "next": "Do not give an answer too fast. Ask what other tests could help.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is testing better than guessing when it comes to which metals stick?\"",
+          "why": "Your child sees that stainless steel surprised them, and that careful testing can overturn a sensible guess.",
+          "good": "\"Because some things surprised us.\""
+        }
+      ]
     },
     {
       "n": 11,
@@ -436,8 +1094,73 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Learner's Book pages 126–127", "a bar magnet, paper, iron filings (or black magnetic sand)", "a steel sewing needle, a pin", "a cork, leaf or thermocol piece, a bowl of water", "a phone with a compass app", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 126–127",
+        "a bar magnet, paper, iron filings (or black magnetic sand)",
+        "a steel sewing needle, a pin",
+        "a cork, leaf or thermocol piece, a bowl of water",
+        "a phone with a compass app",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 126–127",
+      "book": "Children learn the difference between a magnet and a magnetic material, see how magnets sort scrap, and make a compass.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the difference between a magnet and a magnetic material?\"",
+          "why": "Your child learns that a magnet has an area around it where its force acts, and a magnetic material does not, so it cannot attract another magnetic material.",
+          "good": "\"A magnet has a force around it and can attract or repel. A magnetic material is only pulled.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "See the invisible area",
+          "mins": 7,
+          "why": "Your child sees the pattern of a magnet's invisible force.",
+          "steps": [
+            "Lay a sheet of paper over a bar magnet.",
+            "Sprinkle iron filings, or fine black dust collected by dragging a magnet in a plastic bag through sand or soil.",
+            "Tap the paper gently and watch the pattern of lines appear."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How could you sort a pile of steel and aluminium cans?\"",
+          "why": "Your child applies what they know to a real job.",
+          "good": "\"Pass a strong magnet over them. The steel cans stick and the aluminium ones stay.\"",
+          "next": "Indian kabadiwalas and scrapyards use exactly this."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child magnetises a needle and sees that it turns to point north and south."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Experiments show that some migrating birds use the Earth's magnetism like your floating needle, but scientists still argue about how they sense it. If you wanted to find out whether a bird senses magnetism with its eyes, what experiment could you design without harming the bird?\"",
+          "why": "In the late 1960s and 1970s Wolfgang and Roswitha Wiltschko in Germany found that caged robins tried to fly in the right direction, and changed direction when the magnetic field around the cage was changed. Where the sense is located is still debated. Thousands of birds, such as bar-headed geese and many ducks, fly into India each winter.",
+          "next": "Do not give an answer. Ask what they would need to keep the same.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Earth itself is like a giant magnet. Who might have noticed that first, and how?\"",
+          "why": "Your child sees that sailors used compasses for about a thousand years before anyone could explain why they worked.",
+          "good": "\"Sailors noticed that the needle always pointed the same way.\"",
+          "open": true
+        }
+      ]
     },
     {
       "n": 12,
@@ -471,8 +1194,65 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Learner's Book pages 128–132", "2 different magnets (bar, horseshoe or fridge magnet)", "a 30 cm plastic or wooden ruler, tape", "a steel paper clip without plastic coating", "2 threads and a pencil", "squared paper"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 128–132",
+        "2 different magnets (bar, horseshoe or fridge magnet)",
+        "a 30 cm plastic or wooden ruler, tape",
+        "a steel paper clip without plastic coating",
+        "2 threads and a pencil",
+        "squared paper"
+      ],
+      "prep": [],
+      "pages": "Pages 128–132",
+      "book": "Children see that magnetic forces act over a distance, and test the strength of magnets with three readings, a mean and a bar graph.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Force over a distance",
+          "mins": 6,
+          "why": "Your child sees that a magnet's force acts without touching.",
+          "steps": [
+            "Hang two magnets from threads tied to a pencil, with unlike poles facing.",
+            "Bring them closer until one swings towards the other.",
+            "Say: the stronger the magnets, the bigger the area and the further the force acts. The Maglev train floats above its track on powerful magnets."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e8",
+          "why": "Your child compares the strength of magnets with a fair test, repeated readings and a bar graph."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we use a plastic ruler and not a steel ruler?\"",
+          "why": "Your child learns that a steel ruler would be attracted by the magnet and spoil the test.",
+          "good": "\"The steel ruler would be pulled and spoil the result.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why take three readings and use the mean?\"",
+          "why": "Your child learns that repeating gives more reliable results and shows up mistakes.",
+          "good": "\"The readings are never exactly the same, so the mean is more reliable.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did we change, measure and keep the same in the magnet test?\"",
+          "why": "Your child names the independent, dependent and control variables.",
+          "good": "\"Changed: the magnet and pole. Measured: the distance. Kept the same: the paper clip, ruler and speed.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If one magnet picks up a paper clip from further away than another, what can we say about its magnetic area?\"",
+          "why": "Your child links distance to the size of the invisible area around the magnet.",
+          "good": "\"The stronger magnet has a bigger magnetic area.\""
+        }
+      ]
     },
     {
       "n": 13,
@@ -499,8 +1279,67 @@
           "do": "Back home, your child draws a simple force diagram of the machine they saw, with labelled arrows: applied force from the motor or person, friction, gravity, normal force. They arrange their notes, drawings or printed photos and the diagram on one A4 sheet and give it a heading, for example 'Forces in Sharma ji's Atta Chakki'. Ask: 'Which forces does the worker want to be big, and which small?'"
         }
       ],
-      "need": ["Learner's Book page 133", "a questionnaire, pencil and notebook", "a phone camera (ask permission)", "an A4 sheet, glue, coloured pens"],
-      "prep": [{"task": "Ask a local shopkeeper, miller, mechanic or farmer if your child may visit and ask questions", "when": "1 week before"}]
+      "need": [
+        "Learner's Book page 133",
+        "a questionnaire, pencil and notebook",
+        "a phone camera (ask permission)",
+        "an A4 sheet, glue, coloured pens"
+      ],
+      "prep": [
+        {
+          "task": "Ask a local shopkeeper, miller, mechanic or farmer if your child may visit and ask questions",
+          "when": "1 week before"
+        }
+      ],
+      "pages": "Page 133",
+      "book": "Children visit a local workplace that uses machines, interview someone about the forces involved and present it with a force diagram.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Plan the visit and the questions",
+          "mins": 7,
+          "why": "Your child prepares good questions and learns to ask people about their work with respect.",
+          "steps": [
+            "Choose a nearby business that uses a machine: an atta chakki, a cycle repair shop, a tailor with a sewing machine, a kabadiwala with a magnet, a sugarcane juice machine, a farm pump, a lift in your building or the auto-rickshaw stand.",
+            "Ask permission beforehand.",
+            "Your child writes questions: What machines do you use? How do they work? What slows it down? How do you overcome the friction? Which part wears out fastest?"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child talks to a working person and spots real forces in a real workplace.",
+          "need": "A grown-up goes with your child. Ask permission before taking photos."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Force diagram and A4 sheet",
+          "mins": 13,
+          "why": "Your child draws the forces on the machine they saw and shows what they found out.",
+          "steps": [
+            "Draw a simple force diagram of the machine with labelled arrows: applied force from the motor or person, friction, gravity, normal force.",
+            "Put the notes, drawings or photos and the diagram on one A4 sheet with a heading, for example \"Forces in Sharma ji's Atta Chakki\".",
+            "Ask: \"Which forces does the worker want to be big, and which small?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who works with machines every day and knows about friction and wear better than a textbook? What can they teach us?\"",
+          "why": "Your child sees that millers, mechanics, tailors and scrap dealers hold knowledge about forces from years of work, and that this knowledge deserves respect.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In a flour mill, friction is useful in one place and unwanted in another. Where?\"",
+          "why": "Your child sees that the same force can be wanted and unwanted: the belt must grip the wheel, but the bearings must be oiled to cut friction.",
+          "good": "\"The belt needs friction. The bearings do not.\""
+        }
+      ]
     },
     {
       "n": 14,
@@ -533,8 +1372,70 @@
           "do": "Your child is the teacher. Using the moon on a string, the parachutes, the paper aeroplane, the floating compass and the bar graph, they teach you in 7 minutes: the names of the forces with an example of each, how to draw a force diagram, why the Moon does not fly away or fall down, and the difference between a magnet and a magnetic material. Then they present the project sheet. Ask two 'student' questions: 'Why does a big parachute fall slowly?' and 'Will a magnet pick up a brass diya?'"
         }
       ],
-      "need": ["Learner's Book pages 134–135", "worksheet ws3", "the models and results from the unit", "the project sheet"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 134–135",
+        "worksheet ws3",
+        "the models and results from the unit",
+        "the project sheet"
+      ],
+      "prep": [],
+      "pages": "Pages 134–135",
+      "book": "Children review the unit with Check your progress and teach forces and magnets back.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A submarine floats steadily. What forces act on it? When it moves forward, what changes?\"",
+          "why": "Your child names the four forces: upthrust, gravity, thrust and water resistance, and sees that gravity and upthrust are equal at rest.",
+          "good": "\"Upthrust up, gravity down, thrust forward from the propeller, water resistance back.\"",
+          "next": "Ask why it is long, smooth and pointed. (It is streamlined, so it has less water resistance.)"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Will a magnet pick up a brass diya? Why or why not?\"",
+          "why": "Your child applies what they learned about magnetic materials to an object they have not tested.",
+          "good": "\"No. Brass is an alloy of copper and zinc, and neither is magnetic.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does a big parachute fall slowly?\"",
+          "why": "Your child explains a result with the idea of air resistance.",
+          "good": "\"A big surface catches more air, so there is more air resistance.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 14,
+          "why": "Teaching shows your child what they understand and what to look at again.",
+          "steps": [
+            "Using the moon on a string, the parachutes, the paper aeroplane, the floating compass and the bar graph, your child teaches you in 7 minutes: the names of the forces with an example of each, how to draw a force diagram, why the Moon does not fly away or fall down, and the difference between a magnet and a magnetic material.",
+            "Then they present the project sheet.",
+            "Ask two student questions: \"Why does a big parachute fall slowly?\" and \"Will a magnet pick up a brass diya?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Astronauts on the International Space Station float. Does that mean there is no gravity there?\"",
+          "why": "Your child learns that the station is falling towards the Earth all the time and so is everything inside it, so they float relative to it.",
+          "good": "\"The station and everything in it are falling together.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which story in this chapter surprised you most: Sarabhai's rocket from a village church, Goddard being mocked, Aristotle being wrong, or birds feeling magnetism? Why?\"",
+          "why": "Your child recalls the people behind the science, many of whom were doubted, and how new ideas came from asking questions.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -544,21 +1445,107 @@
       "title": "Naming and drawing forces",
       "day": 8,
       "sections": [
-        ["A. Which force?", [
-          {"t": "match", "p": "Match each force to its description.", "pairs": [["Gravity", "Pulls everything towards the centre of the Earth"], ["Normal force", "A surface pushing up on an object resting on it"], ["Friction", "Acts between surfaces sliding past each other"], ["Upthrust", "Water pushing up on a floating boat"], ["Air resistance", "Slows a parachute as it falls"], ["Thrust", "Pushes a cycle forwards when you pedal"]]},
-          {"t": "mcq", "p": "Friction always acts:", "opts": ["In the same direction as the movement", "Opposite to the direction of movement", "Upwards", "Only in water"], "a": 1},
-          {"t": "fill", "p": "Forces are measured in ____.", "a": ["newtons", "newton", "N"]}
-        ]],
-        ["B. Force diagrams", [
-          {"t": "draw", "p": "Draw a force diagram of a steel lota resting on a table. Label both forces."},
-          {"t": "draw", "p": "Draw a force diagram of a parachute falling. Label both forces."},
-          {"t": "write", "p": "In a force diagram, what do the direction and the length of an arrow show?", "lines": 2}
-        ]],
-        ["C. Satellites", [
-          {"t": "fill", "p": "The Moon is a ____ satellite of the Earth.", "a": ["natural"]},
-          {"t": "mcq", "p": "What keeps a satellite in orbit around the Earth?", "opts": ["There is no gravity in space", "Gravity pulls it towards the Earth while it keeps moving sideways fast", "Its solar panels hold it up", "Air pushes it up"], "a": 1},
-          {"t": "write", "p": "Give two ways artificial satellites help people in India.", "lines": 2}
-        ]]
+        [
+          "A. Which force?",
+          [
+            {
+              "t": "match",
+              "p": "Match each force to its description.",
+              "pairs": [
+                [
+                  "Gravity",
+                  "Pulls everything towards the centre of the Earth"
+                ],
+                [
+                  "Normal force",
+                  "A surface pushing up on an object resting on it"
+                ],
+                [
+                  "Friction",
+                  "Acts between surfaces sliding past each other"
+                ],
+                [
+                  "Upthrust",
+                  "Water pushing up on a floating boat"
+                ],
+                [
+                  "Air resistance",
+                  "Slows a parachute as it falls"
+                ],
+                [
+                  "Thrust",
+                  "Pushes a cycle forwards when you pedal"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Friction always acts:",
+              "opts": [
+                "In the same direction as the movement",
+                "Opposite to the direction of movement",
+                "Upwards",
+                "Only in water"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Forces are measured in ____.",
+              "a": [
+                "newtons",
+                "newton",
+                "N"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Force diagrams",
+          [
+            {
+              "t": "draw",
+              "p": "Draw a force diagram of a steel lota resting on a table. Label both forces."
+            },
+            {
+              "t": "draw",
+              "p": "Draw a force diagram of a parachute falling. Label both forces."
+            },
+            {
+              "t": "write",
+              "p": "In a force diagram, what do the direction and the length of an arrow show?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Satellites",
+          [
+            {
+              "t": "fill",
+              "p": "The Moon is a ____ satellite of the Earth.",
+              "a": [
+                "natural"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "What keeps a satellite in orbit around the Earth?",
+              "opts": [
+                "There is no gravity in space",
+                "Gravity pulls it towards the Earth while it keeps moving sideways fast",
+                "Its solar panels hold it up",
+                "Air pushes it up"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Give two ways artificial satellites help people in India.",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -567,20 +1554,94 @@
       "title": "Forces and magnets in new places",
       "day": 11,
       "sections": [
-        ["A. Forces in action", [
-          {"t": "write", "p": "Priya pushes a heavy almirah across the floor but it will not move. Then she puts an old bedsheet under it and it slides. Explain why, using the word friction.", "lines": 3},
-          {"t": "draw", "p": "Draw a fishing boat moving on the sea with four labelled forces."},
-          {"t": "mcq", "p": "Which shape of clay would sink fastest through water?", "opts": ["A flat pancake", "A pointed torpedo", "A cube with a hole", "A wide bowl"], "a": 1}
-        ]],
-        ["B. Magnetic or not?", [
-          {"t": "sort", "p": "Sort these objects.", "items": ["Iron nail", "Brass diya", "Copper wire", "Steel safety pin", "Aluminium foil", "Gold ring", "Cast-iron tawa", "Plastic comb"], "cats": ["Magnetic", "Not magnetic"]},
-          {"t": "write", "p": "Ravi says, 'All metals stick to magnets.' Is he right? Give two examples as evidence.", "lines": 2},
-          {"t": "write", "p": "How could a recycling centre use a magnet to sort steel and aluminium cans?", "lines": 2}
-        ]],
-        ["C. Magnet strength results", [
-          {"t": "table", "p": "Copy your magnet results.", "cols": ["Magnet and pole", "Reading 1 (mm)", "Reading 2 (mm)", "Reading 3 (mm)", "Mean (mm)"], "rows": 4, "prefill": ["Magnet 1 N", "Magnet 1 S", "Magnet 2 N", "Magnet 2 S"]},
-          {"t": "fill", "p": "Readings of 24 mm, 27 mm and 30 mm have a mean of ____ mm.", "a": ["27"]}
-        ]]
+        [
+          "A. Forces in action",
+          [
+            {
+              "t": "write",
+              "p": "Priya pushes a heavy almirah across the floor but it will not move. Then she puts an old bedsheet under it and it slides. Explain why, using the word friction.",
+              "lines": 3
+            },
+            {
+              "t": "draw",
+              "p": "Draw a fishing boat moving on the sea with four labelled forces."
+            },
+            {
+              "t": "mcq",
+              "p": "Which shape of clay would sink fastest through water?",
+              "opts": [
+                "A flat pancake",
+                "A pointed torpedo",
+                "A cube with a hole",
+                "A wide bowl"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Magnetic or not?",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these objects.",
+              "items": [
+                "Iron nail",
+                "Brass diya",
+                "Copper wire",
+                "Steel safety pin",
+                "Aluminium foil",
+                "Gold ring",
+                "Cast-iron tawa",
+                "Plastic comb"
+              ],
+              "cats": [
+                "Magnetic",
+                "Not magnetic"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Ravi says, 'All metals stick to magnets.' Is he right? Give two examples as evidence.",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "How could a recycling centre use a magnet to sort steel and aluminium cans?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "C. Magnet strength results",
+          [
+            {
+              "t": "table",
+              "p": "Copy your magnet results.",
+              "cols": [
+                "Magnet and pole",
+                "Reading 1 (mm)",
+                "Reading 2 (mm)",
+                "Reading 3 (mm)",
+                "Mean (mm)"
+              ],
+              "rows": 4,
+              "prefill": [
+                "Magnet 1 N",
+                "Magnet 1 S",
+                "Magnet 2 N",
+                "Magnet 2 S"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Readings of 24 mm, 27 mm and 30 mm have a mean of ____ mm.",
+              "a": [
+                "27"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -589,19 +1650,61 @@
       "title": "Thinking about forces",
       "day": 14,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "Astronauts float inside the International Space Station, although gravity up there is nearly as strong as on the ground. How can that be?", "lines": 4},
-          {"t": "write", "p": "A skydiver jumps from a plane and falls faster and faster, then reaches a steady speed even before opening the parachute. Explain using two forces.", "lines": 4},
-          {"t": "mcq", "p": "On the Moon there is no air. If you dropped a feather and a hammer together, they would:", "opts": ["Not fall at all", "Land at the same time", "The hammer would land first", "The feather would land first"], "a": 1}
-        ]],
-        ["B. Design it", [
-          {"t": "write", "p": "Design a fair test to find out whether a cycle tyre grips better on a dry or a wet road surface (you can use a toy car and a tile). List what you change, measure and keep the same.", "lines": 5},
-          {"t": "draw", "p": "Design a parachute to drop a medicine packet safely from a drone to a village cut off by floods. Label how it creates air resistance."}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "In 1920 a newspaper said rockets could not work in space because there is no air to push against. Use your balloon rocket to explain why they were wrong.", "lines": 4},
-          {"t": "write", "p": "Some scientists think birds sense magnetism with special chemicals in their eyes; others looked for tiny iron crystals in their beaks. What kind of experiment could help decide?", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Astronauts float inside the International Space Station, although gravity up there is nearly as strong as on the ground. How can that be?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "A skydiver jumps from a plane and falls faster and faster, then reaches a steady speed even before opening the parachute. Explain using two forces.",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "On the Moon there is no air. If you dropped a feather and a hammer together, they would:",
+              "opts": [
+                "Not fall at all",
+                "Land at the same time",
+                "The hammer would land first",
+                "The feather would land first"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Design it",
+          [
+            {
+              "t": "write",
+              "p": "Design a fair test to find out whether a cycle tyre grips better on a dry or a wet road surface (you can use a toy car and a tile). List what you change, measure and keep the same.",
+              "lines": 5
+            },
+            {
+              "t": "draw",
+              "p": "Design a parachute to drop a medicine packet safely from a drone to a village cut off by floods. Label how it creates air resistance."
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "In 1920 a newspaper said rockets could not work in space because there is no air to push against. Use your balloon rocket to explain why they were wrong.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Some scientists think birds sense magnetism with special chemicals in their eyes; others looked for tiny iron crystals in their beaks. What kind of experiment could help decide?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -611,7 +1714,12 @@
       "title": "A moon on a string",
       "day": 3,
       "question": "How can a pull towards the centre keep something moving in a circle?",
-      "need": ["a small soft ball or a tightly rolled sock", "1 metre of strong string", "an open space", "a cushion as a target"],
+      "need": [
+        "a small soft ball or a tightly rolled sock",
+        "1 metre of strong string",
+        "an open space",
+        "a cushion as a target"
+      ],
       "steps": [
         "Tie the ball firmly to one end of the string.",
         "Stand in a clear space. Your child holds the free end and whirls the ball in a steady horizontal circle above their head.",
@@ -631,7 +1739,14 @@
       "title": "Balloon rocket",
       "day": 4,
       "question": "What pushes a rocket forwards?",
-      "need": ["4 m of string", "a drinking straw", "2 chairs or door handles", "long balloons", "sticky tape", "a measuring tape"],
+      "need": [
+        "4 m of string",
+        "a drinking straw",
+        "2 chairs or door handles",
+        "long balloons",
+        "sticky tape",
+        "a measuring tape"
+      ],
       "steps": [
         "Thread the string through the straw and tie it tightly between two chairs.",
         "Blow up a balloon fully and hold the neck closed. Do not tie it.",
@@ -651,7 +1766,13 @@
       "title": "Friction ramp test",
       "day": 5,
       "question": "Which surface has the most friction?",
-      "need": ["a flat board or tray", "3 books", "a toy car", "a measuring tape", "4 surfaces: tiles, bedsheet, doormat or carpet, newspaper"],
+      "need": [
+        "a flat board or tray",
+        "3 books",
+        "a toy car",
+        "a measuring tape",
+        "4 surfaces: tiles, bedsheet, doormat or carpet, newspaper"
+      ],
       "steps": [
         "Make a ramp: one end of the board on 3 books. Mark a start line near the top.",
         "Put the first surface flat on the floor at the bottom of the ramp.",
@@ -671,7 +1792,13 @@
       "title": "Shape race through water",
       "day": 6,
       "question": "Which shape moves fastest through water?",
-      "need": ["a tall clear bottle (2 litres, top cut off) full of water", "plasticine or atta dough", "the rubber-band forcemeter or a kitchen scale", "a stopwatch", "a spoon tied to a stick"],
+      "need": [
+        "a tall clear bottle (2 litres, top cut off) full of water",
+        "plasticine or atta dough",
+        "the rubber-band forcemeter or a kitchen scale",
+        "a stopwatch",
+        "a spoon tied to a stick"
+      ],
       "steps": [
         "Divide the plasticine into three equal pieces and check they weigh the same.",
         "Shape them into a ball, a flat pancake and a pointed torpedo.",
@@ -691,7 +1818,15 @@
       "title": "Compare two parachutes (Think like a scientist, pages 115–117)",
       "day": 7,
       "question": "Does a larger parachute fall more slowly than a smaller one?",
-      "need": ["a thin plastic bag", "scissors, ruler", "16 pieces of thread, each 25 cm", "sticky tape", "2 identical small weights", "a chair (an adult holds it)", "a stopwatch"],
+      "need": [
+        "a thin plastic bag",
+        "scissors, ruler",
+        "16 pieces of thread, each 25 cm",
+        "sticky tape",
+        "2 identical small weights",
+        "a chair (an adult holds it)",
+        "a stopwatch"
+      ],
       "steps": [
         "Cut two squares from the plastic: 10 × 10 cm and 20 × 20 cm.",
         "Trim the corners of each to make an eight-sided shape.",
@@ -713,7 +1848,12 @@
       "title": "Make and test a paper aeroplane (Think like a scientist, pages 120–121)",
       "day": 9,
       "question": "What forces act on a paper aeroplane, and which changes make it fly further?",
-      "need": ["A4 paper", "paper clips", "a measuring tape", "a long corridor or open space"],
+      "need": [
+        "A4 paper",
+        "paper clips",
+        "a measuring tape",
+        "a long corridor or open space"
+      ],
       "steps": [
         "Fold the aeroplane following steps 1–6 on page 120.",
         "Mark a throwing line. Throw it the same way three times and measure each distance.",
@@ -733,7 +1873,11 @@
       "title": "Test metals and alloys (Think like a scientist, page 125)",
       "day": 10,
       "question": "Which metals and alloys in our home are magnetic?",
-      "need": ["a bar magnet", "10–12 metal objects: iron nail, safety pin, steel paper clip, stainless-steel spoon and tumbler, brass diya, copper wire, aluminium foil, coins, cast-iron tawa, steel wool, gold or silver jewellery if available", "a results table"],
+      "need": [
+        "a bar magnet",
+        "10–12 metal objects: iron nail, safety pin, steel paper clip, stainless-steel spoon and tumbler, brass diya, copper wire, aluminium foil, coins, cast-iron tawa, steel wool, gold or silver jewellery if available",
+        "a results table"
+      ],
       "steps": [
         "List each object and the metal or alloy it is made from.",
         "Write a prediction for each: magnetic or not.",
@@ -753,7 +1897,14 @@
       "title": "Test the strength of magnets (Think like a scientist, pages 130–132)",
       "day": 12,
       "question": "Do different magnets, and their north and south poles, have different strengths?",
-      "need": ["2 different magnets", "a 30 cm plastic or wooden ruler", "a steel paper clip without plastic coating", "tape", "a results table", "squared paper"],
+      "need": [
+        "2 different magnets",
+        "a 30 cm plastic or wooden ruler",
+        "a steel paper clip without plastic coating",
+        "tape",
+        "a results table",
+        "squared paper"
+      ],
       "steps": [
         "Draw the results table from page 130.",
         "Tape the ruler to the table. Place the paper clip at the 0 end.",
@@ -777,7 +1928,15 @@
       "title": "Rubber-band forcemeter",
       "day": 2,
       "mins": 20,
-      "need": ["a paper or plastic cup", "string", "a long rubber band", "a pencil and tape", "a tall box or shelf edge", "a strip of paper", "10 one-rupee coins"],
+      "need": [
+        "a paper or plastic cup",
+        "string",
+        "a long rubber band",
+        "a pencil and tape",
+        "a tall box or shelf edge",
+        "a strip of paper",
+        "10 one-rupee coins"
+      ],
       "steps": [
         "Make two holes near the rim of the cup and tie a string handle.",
         "Hang the cup from the rubber band; tie the top of the band to a pencil taped across a tall box.",
@@ -793,7 +1952,14 @@
       "title": "Floating needle compass",
       "day": 11,
       "mins": 15,
-      "need": ["a steel sewing needle", "a bar magnet", "a pin", "a small cork, leaf or thermocol piece", "a bowl of water", "a phone compass app"],
+      "need": [
+        "a steel sewing needle",
+        "a bar magnet",
+        "a pin",
+        "a small cork, leaf or thermocol piece",
+        "a bowl of water",
+        "a phone compass app"
+      ],
       "steps": [
         "Stroke the needle 30 times from eye to point with one pole of the magnet, always the same way, lifting the magnet clear after each stroke.",
         "Test it by picking up a pin.",
@@ -809,7 +1975,12 @@
       "title": "Forces in my area visit (Project, page 133)",
       "day": 13,
       "mins": 25,
-      "need": ["a questionnaire", "pencil and notebook", "a phone camera (with permission)", "an A4 sheet"],
+      "need": [
+        "a questionnaire",
+        "pencil and notebook",
+        "a phone camera (with permission)",
+        "an A4 sheet"
+      ],
       "steps": [
         "Choose a workplace with a machine: atta chakki, cycle shop, tailor, scrap dealer, juice machine, farm pump, building lift.",
         "Ask permission to visit in advance.",
@@ -864,13 +2035,37 @@
     }
   ],
   "check": [
-    {"q": "A book rests on a table. Which two forces act on it and how would you draw them?", "a": "Gravity pulling it down and the normal force of the table pushing it up; two arrows of equal length pointing in opposite directions."},
-    {"q": "What is an applied force? Give two examples from home.", "a": "A push or pull by a person, animal or machine on an object; for example rolling a chapati, pushing a trolley, pulling a door, pedalling a cycle."},
-    {"q": "Why doesn't the Moon fly off into space or crash into the Earth?", "a": "The Earth's gravity pulls it towards the Earth's centre while it keeps moving sideways, so its path bends into an orbit."},
-    {"q": "What is friction and which way does it act? Give one useful and one unwanted example.", "a": "The force between surfaces sliding past each other; it acts opposite to the movement. Useful: brakes or shoes gripping. Unwanted: a squeaky hinge or a worn-out cycle chain."},
-    {"q": "Why does a large parachute fall more slowly than a small one?", "a": "Its larger surface catches more air, so there is more air resistance pushing up against gravity."},
-    {"q": "Name the forces on a boat moving through water.", "a": "Gravity (down), upthrust (up), thrust from the engine or oars (forward), and water resistance (backwards)."},
-    {"q": "Which metals are magnetic? Is a brass diya magnetic?", "a": "Iron, nickel, cobalt and most ordinary steel. Brass is copper and zinc, so a brass diya is not magnetic."},
-    {"q": "What is the difference between a magnet and a magnetic material?", "a": "A magnet has an area around it where magnetic force acts, so it can attract or repel other magnets and attract magnetic materials; a magnetic material is only attracted to a magnet and cannot attract another magnetic material."}
+    {
+      "q": "A book rests on a table. Which two forces act on it and how would you draw them?",
+      "a": "Gravity pulling it down and the normal force of the table pushing it up; two arrows of equal length pointing in opposite directions."
+    },
+    {
+      "q": "What is an applied force? Give two examples from home.",
+      "a": "A push or pull by a person, animal or machine on an object; for example rolling a chapati, pushing a trolley, pulling a door, pedalling a cycle."
+    },
+    {
+      "q": "Why doesn't the Moon fly off into space or crash into the Earth?",
+      "a": "The Earth's gravity pulls it towards the Earth's centre while it keeps moving sideways, so its path bends into an orbit."
+    },
+    {
+      "q": "What is friction and which way does it act? Give one useful and one unwanted example.",
+      "a": "The force between surfaces sliding past each other; it acts opposite to the movement. Useful: brakes or shoes gripping. Unwanted: a squeaky hinge or a worn-out cycle chain."
+    },
+    {
+      "q": "Why does a large parachute fall more slowly than a small one?",
+      "a": "Its larger surface catches more air, so there is more air resistance pushing up against gravity."
+    },
+    {
+      "q": "Name the forces on a boat moving through water.",
+      "a": "Gravity (down), upthrust (up), thrust from the engine or oars (forward), and water resistance (backwards)."
+    },
+    {
+      "q": "Which metals are magnetic? Is a brass diya magnetic?",
+      "a": "Iron, nickel, cobalt and most ordinary steel. Brass is copper and zinc, so a brass diya is not magnetic."
+    },
+    {
+      "q": "What is the difference between a magnet and a magnetic material?",
+      "a": "A magnet has an area around it where magnetic force acts, so it can attract or repel other magnets and attract magnetic materials; a magnetic material is only attracted to a magnet and cannot attract another magnetic material."
+    }
   ]
 }

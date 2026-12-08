@@ -6,7 +6,7 @@
   "n": 8,
   "title": "Clothes — How Things are Made",
   "source": "NCERT Our Wondrous World, Class 5, Unit 4 'Things Around Us', Chapter 8 (pages 131–144), Reprint 2026-27",
-  "summary": "Starting with nature's weavers, the baya weaver and the tailorbird, your child learns how cloth is made: fibres are twisted (spun) into thread, and threads are crossed over and under (woven) into fabric. They weave a paper mat and a small cardboard-loom bookmark, spin a cotton thread on a pencil, compare natural fibres (cotton, linen, wool, silk, jute, bamboo) with synthetic ones (nylon, polyester), follow the life cycle of the silk moth, stitch a running stitch, make a leaf plate, and discover India's handloom and embroidery traditions and our habit of reusing old cloth.",
+  "summary": "The chapter shows how nature weaves, stitches and glues, and how people turn fibres into cloth. The child weaves a paper mat, makes a cardboard loom, spins thread, tests fabrics, learns about natural and synthetic fibres, makes a leaf plate and dyes, and learns running stitch. It also looks at India's weaving and embroidery traditions and reusing cloth.",
   "goals": [
     "By the end your child can explain weaving (two sets of threads crossing over and under each other) and spinning (twisting fibres into a thread), and show both with their own hands.",
     "By the end your child can sort fabrics into natural fibres (cotton, linen, wool, silk, jute, bamboo) and synthetic fibres (nylon, polyester), say where each natural fibre comes from, and test them for water soaking.",
@@ -115,6 +115,61 @@
           "task": "Cut 12 paper strips (6 of each colour), about 2 cm by 20 cm, or let your child cut them in the lesson",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 131–133",
+      "book": "The book shows nature's weavers such as the baya, and asks the child to weave a paper mat.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Pinch the cloth of your shirt. Where did this cloth come from, before the shop and before the factory?\"",
+          "why": "Your child starts to trace cloth back to its first source, which is the idea of the whole chapter.",
+          "good": "\"From a cotton plant\", or any guess.",
+          "next": "Show a jute bag, a chatai and a cane basket and ask what each came from."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What things at home are woven from natural material?\"",
+          "why": "Your child finds woven things around them and sees how common weaving is.",
+          "good": "A chatai, a jute bag, a cane chair seat, a bamboo basket, a cloth.",
+          "next": "Walk around the home for four minutes and list them."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child weaves paper strips over and under, which shows how cloth is built."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Weaving words",
+          "mins": 4,
+          "why": "Your child learns the weavers' words for what they just did.",
+          "steps": [
+            "Hold up the finished mat.",
+            "Ask your child to point to the strips that go up and down and those that go across.",
+            "Teach: the threads stretched tight up and down on a loom are the warp, and the threads woven across are the weft."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A young baya weaves a rough nest and an older one weaves a fine nest. Is weaving something a baya knows, or something a baya learns?\"",
+          "why": "Your child thinks about whether skill is born or learned, using their own first attempts at weaving. Scientists have not yet followed wild bayas closely enough to say.",
+          "good": "\"Both. They know a little and get better by practising.\"",
+          "next": "Do not give an answer. Ask what they knew before they wove their first mat.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A woven cloth has no glue and no knots. So what holds millions of threads together?\"",
+          "why": "Your child sees that the crossing of threads and the friction between them holds the cloth, so a pulled thread can undo it.",
+          "good": "\"The threads hold each other where they cross.\"",
+          "next": "Pull one thread from an old handkerchief and feel where it resists."
+        }
       ]
     },
     {
@@ -159,6 +214,66 @@
         {
           "task": "Collect wool or thick thread in two colours and a stiff piece of cardboard for the loom",
           "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 134–135, 143",
+      "book": "The book looks at cloth under a magnifier and tells how India has woven cloth by hand for thousands of years.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Zoom in on cloth",
+          "mins": 10,
+          "need": "A magnifying glass or phone camera zoom, and four fabrics.",
+          "why": "Your child sees that all cloth is made of crossed threads, and that different cloth has different patterns.",
+          "steps": [
+            "Look at four fabrics: a cotton shirt, a gunny bag, a knitted sweater, and a silk or synthetic cloth.",
+            "Draw what you see for each.",
+            "Ask: \"Which one is woven and which is knitted? How can you tell?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child sets up a small loom and starts weaving a bookmark, which gives them a feel for how a weaver works."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Which weaving is from our state?",
+          "mins": 7,
+          "why": "Your child discovers the weaving or stitching tradition of their own area.",
+          "steps": [
+            "Ask your child to guess, then call a grandparent or look at a saree or dupatta in the cupboard.",
+            "Find a name, such as Kanjeevaram, Patola, Banarasi, Pochampally, Ikat, Chanderi.",
+            "Write it down and who told you."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is handloom cloth, and how is it different from cloth made by a machine?\"",
+          "why": "Your child learns that handloom cloth is woven by hand on a loom, and that it takes much longer than machine-made cloth.",
+          "good": "\"Handloom is made by a person on a loom.\"",
+          "next": "Read about Kanjeevaram sarees in the Do you know box."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A machine weaves a sari in hours and a person takes two weeks. Both are cloth. What is different?\"",
+          "why": "Your child thinks about the cloth, the price, who earns from it, and what is lost if nobody remembers how to make it by hand.",
+          "good": "\"The person puts skill and time into it, and the machine is faster.\"",
+          "next": "Do not give an answer. Ask who gains and who loses.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How many living beings and people had a hand in the shirt you are wearing?\"",
+          "why": "Your child counts the cotton plant, the soil, the farmer, spinner, weaver, dyer, tailor and seller, and sees how many people they depend on.",
+          "good": "A long list, starting with the plant and the farmer.",
+          "next": "Ask which of them they have ever thanked."
         }
       ]
     },
@@ -207,7 +322,71 @@
         "2 small plastic bags or paper cups, 2 paper clips, about 20 one-rupee coins",
         "the cardboard loom from Day 2"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 135–136",
+      "book": "The book shows spinning with a pencil, and tells how Gandhi ji used the charkha and khadi.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Spin with a pencil",
+          "mins": 10,
+          "need": "Cotton wool and a pencil.",
+          "why": "Your child feels how twisting turns soft fluff into a strong thread.",
+          "steps": [
+            "Pull a thin strand from a ball of cotton wool.",
+            "Twist it slowly between finger and thumb while pulling, and feel it get stronger.",
+            "Tie the strand to a pencil and spin the pencil to twist more."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child tests whether a twisted thread holds more weight than a loose one."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"About a hundred years ago most cloth sold in India was made in British mills from Indian cotton. What happened to Indian spinners and weavers?\"",
+          "why": "Your child learns that many spinners and weavers lost their work, and that Gandhi ji asked people to spin and wear khadi to bring back work and pride.",
+          "good": "\"They lost their jobs, so Gandhi ji asked people to spin their own thread.\"",
+          "next": "Ask them why a spinning wheel became a symbol."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "The 8,000-year-old cotton thread",
+          "mins": 10,
+          "why": "Your child learns that India's cotton story goes back thousands of years, and how a scientist could know it even though cloth rots away.",
+          "steps": [
+            "Read the fun fact on page 135: India was the first country to grow cotton for clothes.",
+            "Ask: \"How could anyone know that, if cloth rots?\"",
+            "Tell the story: at Mehrgarh, an ancient farming village in Balochistan in the wider Indus region, a French team led by Christophe Moulherat in 2002 studied a very old bead. A cotton thread had been kept inside it, preserved by the metal of the bead.",
+            "Ask: \"What would you want to check before you trusted this?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Loom rows",
+          "mins": 6,
+          "why": "Your child practises the weaving rhythm and learns how an even edge is made.",
+          "steps": [
+            "Weave six more rows on the cardboard loom, going the opposite way each row.",
+            "Do not pull the weft too tight at the edges, or the bookmark gets thin in the middle.",
+            "Ask which part of the loom is the warp."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A cotton fibre is only a few centimetres long, but a thread can be many metres. How can short pieces make something long?\"",
+          "why": "Twisting wraps short fibres around each other so they grip, and your child sees how a long thing can be made of short parts.",
+          "good": "\"By twisting them together.\"",
+          "next": "Pull a loose strand and a twisted one to feel the difference."
+        }
+      ]
     },
     {
       "n": 4,
@@ -258,6 +437,57 @@
         {
           "task": "Cut small squares from old cloth: cotton, wool, silk, polyester and jute (a tailor will often give scraps free)",
           "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 136–137",
+      "book": "The book names the natural fibres from plants and animals and shows the life cycle of the silk moth.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Natural fibres: from plants and animals",
+          "mins": 8,
+          "why": "Your child sorts fibres by where they come from.",
+          "steps": [
+            "Look at the pictures on page 136: bamboo, cotton, linen, wool and silk.",
+            "Draw two columns: From plants, and From animals.",
+            "Fill them: cotton (fluff around seeds), linen (stem of the flax plant), bamboo, jute; wool (sheep), silk (a moth's cocoon)."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child tests which fabrics soak up water, and finds out why cotton is good for hot weather."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Tell me the stages of the silk moth's life, from egg to moth.\"",
+          "why": "Your child learns the life cycle: egg, caterpillar (silkworm), cocoon, moth.",
+          "good": "Egg, caterpillar, cocoon, moth.",
+          "next": "Say that the silkworm is a caterpillar and not a worm."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Can silk be made without harm?",
+          "mins": 9,
+          "why": "Your child learns that in ordinary silk-making the moth inside the cocoon dies, and that some people make silk in other ways.",
+          "steps": [
+            "Tell the story: in ordinary silk-making, cocoons are put in hot water or steam before the moth comes out, so one long thread can be unwound. The insect inside dies.",
+            "Kusuma Rajaiah, a handloom officer in Andhra Pradesh, developed 'ahimsa' silk in the early 2000s: the moth comes out first and the broken cocoons are spun into yarn. In Assam, eri silk has long been made in a similar way.",
+            "Ahimsa silk lets the moth live but costs more and gives less silk. Ask: \"How would you decide whether it is the better choice? What would you want to know about the silk farmers and the moths?\" Do not give an answer."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a natural fibre always better for the Earth than a synthetic one?\"",
+          "why": "Cotton, wool and jute rot back into soil, but growing cotton uses a lot of water, and synthetic fibres come from petrol and last for centuries. Your child sees that both have costs.",
+          "good": "\"Not always. It depends.\"",
+          "next": "Do not give an answer. Ask what we should look at.",
+          "open": true
         }
       ]
     },
@@ -310,6 +540,57 @@
           "task": "Write the five Fibre Detective clue cards",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 137–138",
+      "book": "The book explains synthetic fibres such as nylon and polyester, and asks the child to read the labels of their clothes.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child reads clothing labels and finds how much of what they wear is natural or synthetic."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fibre Detective",
+          "mins": 10,
+          "why": "Your child names fabrics by feel and by a water drop, and uses clues to work out what they are.",
+          "steps": [
+            "Put the fabric squares in envelopes or behind your back.",
+            "Read one clue at a time, such as \"I soak up water fast and come from a fluffy seed\" (cotton).",
+            "Your child feels the fabric, may try a water-drop test, and names the fibre."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is safer to wear while cooking at the gas stove or lighting diyas: cotton or polyester? Why?\"",
+          "why": "If synthetic cloth catches fire, it melts into hot, sticky drops that stick to skin and cause bad burns. Your child learns a real safety rule for the kitchen and festivals.",
+          "good": "\"Cotton, because polyester melts and sticks.\"",
+          "next": "Check what the family wears while cooking."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Tiny plastic threads in the sea",
+          "mins": 9,
+          "why": "Your child hears how a scientist found tiny plastic fibres from clothes on beaches around the world.",
+          "steps": [
+            "Tell the story: in 2011 the ecologist Mark Browne collected sand from 18 beaches on six continents and found tiny plastic pieces in all of them, mostly polyester and acrylic fibres, the same materials as many clothes.",
+            "He also showed that washing one synthetic garment could release more than 1,900 fibres in a wash. They are too small for most water treatment plants to catch.",
+            "Ask: \"We know the fibres are everywhere but are not sure how much harm they do. Should we wait for proof of harm, or act now? Why?\" Do not give an answer."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How much harm do tiny plastic fibres do to sea animals and to people?\"",
+          "why": "The fibres have been found in water, salt, fish and air, but measuring what they do inside a living body over many years is slow work, so nobody knows yet.",
+          "good": "\"Nobody knows for sure yet.\"",
+          "next": "Ask what they could do to wash less.",
+          "open": true
+        }
       ]
     },
     {
@@ -355,6 +636,55 @@
         {
           "task": "Save the dry outer skins of 4–5 onions and collect broad leaves (or ask a temple or flower seller for banana leaf pieces)",
           "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 138–139",
+      "book": "The book shows the tailorbird sewing a leaf nest, and asks the child to make a leaf plate.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How does the tailorbird sew a nest?\"",
+          "why": "Your child learns that the tiny bird makes holes in the edges of a big leaf with her beak and pulls plant fibres or spider silk through, like a tailor.",
+          "good": "\"She pokes holes in a leaf and sews it with fibres.\"",
+          "next": "Ask what in her nest matches a needle and thread."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child makes a leaf plate stitched with twigs, as people do for a pattal, and sees how joining works."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child dyes cloth with turmeric and onion skins and sees how natural colours stick to cotton."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Rank these from most natural to least natural: a leaf plate pinned with twigs, a khadi kurta dyed with indigo, a polyester football jersey, a cotton T-shirt with factory dyes.\"",
+          "why": "Your child learns that 'natural' is a matter of degree, and gives reasons.",
+          "good": "Any ranking with a reason.",
+          "next": "There is room for argument. Praise a good reason.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In ikat, the pattern is dyed into loose threads before any cloth exists. Is the pattern in the thread or in the cloth?\"",
+          "why": "Your child thinks about where a pattern lives: it starts in the threads and only appears when they are woven.",
+          "good": "\"In both. It is in the thread, but you only see it in the cloth.\"",
+          "next": "Do not give an answer. Ask what had to happen first."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People have dyed cloth with plants like indigo and turmeric for thousands of years. Who first discovered these colours?\"",
+          "why": "Your child sees that many everyday skills came from ordinary people whose names we do not know, such as dyers and weavers.",
+          "good": "\"Dyers and weavers, whose names we do not know.\"",
+          "next": "Ask which colours at home are natural."
         }
       ]
     },
@@ -403,6 +733,53 @@
           "task": "Get leftover cloth scraps from a tailor's shop and thread a needle for practice",
           "when": "2 days before"
         }
+      ],
+      "pages": "Pages 139–141",
+      "book": "The book teaches the running stitch and joining cloth, with needle safety rules.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Have you seen someone stitching at home or nearby? What were they making or fixing?\"",
+          "why": "Your child sees how stitching is part of daily life.",
+          "good": "A tailor making a blouse, Nani darning a sock, Amma sewing a button, a cobbler.",
+          "next": "Ask what tools they used."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child learns the running stitch and joins two pieces of cloth, with needle safety rules."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child sees what happens when one thread breaks, and learns why stitches hold."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A sweater can be unravelled into a ball of wool and knitted again, and no wool is lost. Is the sweater gone, or is it still there in the wool?\"",
+          "why": "Your child thinks about whether a thing is its material or the way the material is arranged.",
+          "good": "\"The wool is still there, but the sweater is gone.\"",
+          "next": "Do not give an answer. Ask whether it could be both.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think tailors, weavers and cobblers are often paid so little for such skilled work?\"",
+          "why": "Your child considers who is valued in society, and that skilled hand work is often unfairly treated.",
+          "good": "\"Because their work is not respected enough.\"",
+          "next": "Ask what they could do to show respect.",
+          "open": true
+        }
       ]
     },
     {
@@ -450,7 +827,59 @@
         "the cardboard loom and scissors",
         "Worksheets ws2 and ws3"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 141–142",
+      "book": "The book shows eight embroideries of India and how families reuse old clothes and make quilts.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Embroideries of India",
+          "mins": 10,
+          "why": "Your child learns about India's embroidery traditions by looking at the pictures.",
+          "steps": [
+            "Look at the eight embroideries on pages 141–142 and find where each is from, such as Chikankari (Lucknow), Phulkari (Punjab), Kantha (West Bengal, Odisha, Tripura), Gota (Rajasthan).",
+            "Find one on a real cloth at home.",
+            "Ask: \"What do the patterns show?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do we do with old clothes at home? Which ones become something else?\"",
+          "why": "Your child sees that reusing is an old habit in India: hand-me-downs, quilts, dusters and bags.",
+          "good": "Hand-me-downs, quilts (kantha, godhadi), dusters, bags, floor mops.",
+          "next": "Find one thing at home made from old cloth."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Handloom weavers are fewer than they were thirty years ago. Will handloom die out, or can it survive?\"",
+          "why": "Some people think machines are faster and cheaper, and handloom will die out. Others say people still value handwoven cloth. Your child sees two real sides.",
+          "good": "Reasons on both sides.",
+          "next": "Do not give an answer. Ask what they could do to help.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Many embroideries began as women's work in homes, using scraps and thread. Why is their art called craft and not art?\"",
+          "why": "Your child sees how work done by women and by village communities has often been valued less than work in galleries.",
+          "good": "\"Because people have valued it less.\"",
+          "next": "Ask who made the best cloth they know.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 9,
@@ -492,6 +921,64 @@
         {
           "task": "Arrange a short visit to a tailor's shop or handloom store, or a video call with the tailor",
           "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 143–144",
+      "book": "The chapter ends with a cloth-scrap table, a visit to a tailor or handloom store, an exhibition and a task to teach it back.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Cloth-scrap table",
+          "mins": 12,
+          "why": "Your child compares cloths by feel and look, and uses the words from the chapter.",
+          "steps": [
+            "Use the fabric squares and any tailor scraps.",
+            "Copy the table: piece number, how it feels, shiny or not, thick or thin, stretchy or not.",
+            "Ask which are natural and which are synthetic."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Visit a tailor or handloom store",
+          "mins": 8,
+          "why": "Your child learns from a real maker how cloth is cut and joined, and sees the tools used for it.",
+          "steps": [
+            "Visit a local tailor's shop or a handloom or khadi store, or call on video.",
+            "Your child lists the tools and materials they see.",
+            "Ask the tailor one question and thank them."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Exhibition and teach it back",
+          "mins": 15,
+          "why": "Your child shows what they made and explains it.",
+          "steps": [
+            "Lay out everything made this week: paper mat, spun cotton, loom bookmark, dyed strips, leaf plate, stitched cloth.",
+            "Your child writes a label for each.",
+            "They explain two of them to the family."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When did people first wear clothes?\"",
+          "why": "The oldest cloth has rotted away. The DNA of body lice suggests at least 83,000 years ago and perhaps 170,000. Your child sees how scientists find clues when the thing itself is gone.",
+          "good": "\"A very long time ago, but nobody knows exactly.\"",
+          "next": "Do not give an answer. Ask what other clues might exist.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which is better: cloth made in one afternoon by a machine, or cloth that takes two weeks by hand? Who decides?\"",
+          "why": "Your child weighs cost, time and craft, and sees that the question includes the person who makes the cloth.",
+          "good": "Reasons for both.",
+          "next": "Do not give an answer.",
+          "open": true
         }
       ]
     }
