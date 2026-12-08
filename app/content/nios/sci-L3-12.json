@@ -122,7 +122,7 @@
           "q": "\"Name someone in our family or among our friends who lives in another city or country. How do we keep in touch? Name a food we eat that first came from another country.\"",
           "why": "Your child sees how connected their own family is to the wider world.",
           "good": "Video calls, WhatsApp, phone. Tomato, potato, chilli and maize all first came from the Americas, centuries ago.",
-          "next": "Ask: \"What Indian thing do people in other countries love?\" (Tea, basmati rice, yoga, cricket, films.)"
+          "next": "Ask: \"What Indian thing do people in other countries love?\" (Tea, basmati rice, yoga, films.)"
         },
         {
           "k": "ask",
@@ -260,7 +260,7 @@
           "why": "Your child learns who fought for girls' schooling, and thinks about when a tradition is unfair.",
           "steps": [
             "Tell the story: Savitribai Phule (1831–1897) learned to read and write from her husband, the reformer Jyotirao Phule, at a time when most girls, and almost all girls from \"lower\" castes, were kept out of school.",
-            "In 1848, in Pune, the couple opened one of the first schools for girls run by Indians, and Savitribai became its teacher. On her way, people threw mud and dung at her, so she carried a spare sari to change into at school. They later opened more schools, including for children of castes then treated as untouchable.",
+            "In 1848, in Pune, the couple opened one of the first schools for girls run by Indians, and Savitribai became its teacher. The story is told that people threw mud and dung at her on her way, so she carried a spare sari to change into at school. They later opened more schools, including for children of castes then treated as untouchable.",
             "Ask: \"Why do you think people were so angry about girls learning to read?\"",
             "Ask: \"The people who threw dung thought they were protecting their traditions. How can we tell when a tradition is unfair?\" Do not give an answer.",
             "Your child draws Savitribai walking to school with her spare sari."
@@ -403,7 +403,7 @@
           "q": "\"Only rich people pay tax. Is that true?\"",
           "why": "Your child corrects a common mistake: GST is in the price of most things, so a poor family buying soap or oil pays tax too.",
           "good": "No. Rich people pay income tax, but GST is in what almost everyone buys.",
-          "next": "Ask: \"What is the fairest way to collect tax?\" GST charges everyone the same rate, so it takes a bigger share of a poor family's money. People disagree on how to balance it with income tax.",
+          "next": "Ask: \"What is the fairest way to collect tax?\" GST on an item is the same for every buyer, so it takes a bigger share of a poor family's money. People disagree on how to balance it with income tax.",
           "open": true
         }
       ]

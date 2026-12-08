@@ -471,7 +471,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"How long did it take you to make 10 cm of thread? Why were British machine-made clothes so cheap?\"",
-          "why": "Your child links the effort of hand spinning to the machines in Manchester, which spun thousands of times faster, and sees why Indian spinners and weavers lost their work.",
+          "why": "Your child links the effort of hand spinning to the machines in Manchester, which spun far faster, and sees why Indian spinners and weavers lost their work.",
           "good": "Machines spun far faster than a hand. Cheap cloth ruined the Indian spinners and weavers.",
           "next": "Ask: \"If you bought only khadi, who would the money go to?\"",
           "open": true
@@ -651,7 +651,7 @@
           "q": "\"Subhash Chandra Bose chose to fight with an army, and Gandhiji with non-violence. Both are honoured today. Why?\"",
           "why": "Your child learns that many people with different methods worked for one goal.",
           "good": "Both wanted freedom and gave their lives to it.",
-          "next": "Say: on 8 August 1942 in Bombay, Gandhiji gave the call \"Do or die\". Aruna Asaf Ali raised the Congress flag at Gowalia Tank maidan. Bose led the Azad Hind Fauj from 1943, with the slogan \"Delhi chalo\" and a women's regiment named after Rani Lakshmibai, led by Captain Lakshmi Sahgal."
+          "next": "Say: on 8 August 1942 in Bombay, Gandhiji gave the call \"Do or die\". The next day, 9 August, Aruna Asaf Ali raised the Congress flag at Gowalia Tank maidan. Bose led the Azad Hind Fauj from 1943, with the slogan \"Delhi chalo\" and a women's regiment named after Rani Lakshmibai, led by Captain Lakshmi Sahgal."
         },
         {
           "k": "ask",

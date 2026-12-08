@@ -239,9 +239,9 @@
         {
           "k": "ask",
           "tag": "stick",
-          "q": "\"The emblem has four lions. How many can you see from one side? Which animals are on the base, and in which directions?\"",
+          "q": "\"The emblem has four lions. How many can you see from one side? Which animals are on the base, and what is between them?\"",
           "why": "Your child looks closely at a picture and works out what is hidden: four lions stand back to back, so only three show.",
-          "good": "Three lions are visible. Elephant in the east, bull in the west, lion in the north, horse in the south, with wheels between them.",
+          "good": "Three lions are visible. Elephant, horse, bull and lion, with a wheel between each pair.",
           "next": "Show a coin and point to the base."
         },
         {
@@ -271,9 +271,9 @@
           "tag": "deep",
           "title": "The story of the ₹ symbol",
           "mins": 10,
-          "why": "Your child learns that a young design teacher won an open competition, and that a symbol is a design with a reason behind every line.",
+          "why": "Your child learns that a young designer won an open competition, and that a symbol is a design with a reason behind every line.",
           "steps": [
-            "Tell the story: in 2010 the government held an open competition for a rupee symbol. D. Udaya Kumar, then a young design teacher, won, and his design was adopted on 15 July 2010.",
+            "Tell the story: in 2010 the government held an open competition for a rupee symbol. D. Udaya Kumar, a young designer, won, and his design was adopted on 15 July 2010.",
             "It joins the Devanagari letter ra and the Roman letter R. The two lines at the top look like the flag and an equals sign.",
             "Your child practises writing ₹, then designs a symbol for their family or school and explains what each part stands for, as with the flag colours."
           ]
@@ -614,7 +614,7 @@
           "mins": 8,
           "why": "Your child learns to weigh a newspaper's claim against what the writer said himself, and sees that evidence can come from the song's own words.",
           "steps": [
-            "Tell the story: Tagore, the first Asian to win the Nobel Prize for Literature (1913), wrote Bharoto Bhagyo Bidhata. Its first verse became our anthem. It was first sung on 27 December 1911 at the Congress session in Calcutta, the same week King George V visited India.",
+            "Tell the story: Tagore, the first Asian to win the Nobel Prize for Literature (1913), wrote Bharoto Bhagyo Bidhata. Its first verse became our anthem. It was first sung on 27 December 1911 at the Congress session in Calcutta, the same winter King George V was visiting India.",
             "Some English newspapers then reported that it praised the King, and some people still repeat this.",
             "Tagore wrote in a letter in 1937 that the giver of India's destiny in his song could never be a king.",
             "Ask: \"A newspaper said one thing and Tagore said another. Whose word should count for more? What other evidence, like the full words of the song, could help decide?\" The song names the land, its rivers and its people."
