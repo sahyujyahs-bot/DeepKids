@@ -49,6 +49,14 @@ const { chromium } = require("playwright");
           await p
             .click(`[data-way="${board === "unschool" ? "unschool" : "deep"}"]`)
             .catch(() => errs.push("no way button " + board));
+        if (board === "unschool") {
+          // one interest from each of the three sets, as Unschooling asks
+          await p.click('[data-obint]:not([aria-pressed="true"])');
+          for (const c of [1, 2]) {
+            await p.click(`[data-obcat="${c}"]`);
+            await p.click('[data-obint]:not([aria-pressed="true"])');
+          }
+        }
         for (let i = 0; i < 8; i++) {
           await p.evaluate(() => {
             for (let i = 0; i < 12; i++) {
