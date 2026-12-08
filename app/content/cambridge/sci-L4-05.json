@@ -6,7 +6,7 @@
   "n": 5,
   "title": "Light",
   "source": "Cambridge Primary Science Learner's Book 4 (2nd edition, 2021), Unit 5 'Light' (pages 96–123)",
-  "summary": "Your child discovers that we see objects that are not light sources because light from a source reflects off them into our eyes, proves that light travels in straight lines called rays and draws ray diagrams, and tests how well different surfaces reflect light. They then move out into space: the Sun as our star and light source, the eight planets, moons, asteroids and comets, how the Earth's spin on its axis causes day and night, and how shadow lengths change through the day because of the Sun's apparent movement, ending with research into an astronomer such as Aryabhata or Galileo.",
+  "summary": "The book teaches that we see things because light from a source bounces off them into our eyes, that light travels in straight lines, and how to draw ray diagrams. It then tests which surfaces reflect best, introduces the Sun, planets, moons, asteroids and comets, explains day and night, and has children measure shadows through the day. Activities include a coin-in-a-box test, a periscope, a globe and torch, and a shadow stick.",
   "goals": [
     "By the end your child can explain, with a ray diagram, how we see an object that is not a light source: light travels from the source to the object and reflects off it into our eyes.",
     "By the end your child can give evidence that light travels in straight lines and draw ray diagrams with arriving and reflected rays and arrowheads.",
@@ -16,20 +16,62 @@
     "By the end your child can measure shadow lengths through the day, describe the pattern (long in the morning and evening, shortest around midday, changing direction) and explain why repeated measurements are more reliable."
   ],
   "words": [
-    ["source of light", "something that gives out its own light, like the Sun, a bulb, a diya flame or a firefly"],
-    ["reflect", "when light bounces off a surface; we see most things because light reflects off them into our eyes"],
-    ["absorb", "when a surface takes in light and does not bounce it back"],
-    ["ray", "a narrow beam of light travelling in a straight line"],
-    ["ray diagram", "a drawing with straight lines and arrowheads that shows the path light travels"],
-    ["proof", "scientific evidence that shows something is true"],
-    ["image", "the picture of something you see in a mirror or shiny surface"],
-    ["solar system", "the Sun and everything that orbits it: eight planets, their moons, asteroids and comets"],
-    ["orbit", "to travel round and round another body in space; the Earth orbits the Sun once a year"],
-    ["asteroid", "a rocky lump much smaller than a planet that orbits the Sun, mostly between Mars and Jupiter"],
-    ["comet", "a lump of ice and dust in a long orbit round the Sun that grows a glowing tail when it comes near the Sun"],
-    ["axis", "an imaginary line through the Earth from the North Pole to the South Pole that the Earth spins around"],
-    ["anticlockwise", "turning the opposite way to the hands of a clock; seen from above the North Pole, the Earth spins anticlockwise"],
-    ["apparent movement", "the way the Sun seems to move across the sky, although it is really the Earth that is spinning"]
+    [
+      "source of light",
+      "something that gives out its own light, like the Sun, a bulb, a diya flame or a firefly"
+    ],
+    [
+      "reflect",
+      "when light bounces off a surface; we see most things because light reflects off them into our eyes"
+    ],
+    [
+      "absorb",
+      "when a surface takes in light and does not bounce it back"
+    ],
+    [
+      "ray",
+      "a narrow beam of light travelling in a straight line"
+    ],
+    [
+      "ray diagram",
+      "a drawing with straight lines and arrowheads that shows the path light travels"
+    ],
+    [
+      "proof",
+      "scientific evidence that shows something is true"
+    ],
+    [
+      "image",
+      "the picture of something you see in a mirror or shiny surface"
+    ],
+    [
+      "solar system",
+      "the Sun and everything that orbits it: eight planets, their moons, asteroids and comets"
+    ],
+    [
+      "orbit",
+      "to travel round and round another body in space; the Earth orbits the Sun once a year"
+    ],
+    [
+      "asteroid",
+      "a rocky lump much smaller than a planet that orbits the Sun, mostly between Mars and Jupiter"
+    ],
+    [
+      "comet",
+      "a lump of ice and dust in a long orbit round the Sun that grows a glowing tail when it comes near the Sun"
+    ],
+    [
+      "axis",
+      "an imaginary line through the Earth from the North Pole to the South Pole that the Earth spins around"
+    ],
+    [
+      "anticlockwise",
+      "turning the opposite way to the hands of a clock; seen from above the North Pole, the Earth spins anticlockwise"
+    ],
+    [
+      "apparent movement",
+      "the way the Sun seems to move across the sky, although it is really the Earth that is spinning"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -71,8 +113,62 @@
           "do": "Do the 'How am I doing?' table on page 98: how well can I make a prediction, test a prediction, make a conclusion? Your child rates each Very well, Quite well or I need help. Then compare with their warm-up idea from the dark room: did they change their mind?"
         }
       ],
-      "need": ["Learner's Book pages 96–98", "a shoe box with a lid", "a craft knife (adult only)", "a torch", "a ₹5 coin", "a room you can make dark", "a steel spoon"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 96–98",
+        "a shoe box with a lid",
+        "a craft knife (adult only)",
+        "a torch",
+        "a ₹5 coin",
+        "a room you can make dark",
+        "a steel spoon"
+      ],
+      "prep": [],
+      "pages": "Pages 96–98",
+      "book": "The book asks where light comes from and how we see things that do not shine, with a coin-in-a-box investigation.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The dark room",
+          "mins": 6,
+          "need": "A room you can make fully dark, a steel spoon",
+          "why": "Your child discovers that seeing needs light, and wonders how light helps us see something that does not make its own light.",
+          "steps": [
+            "In a fully dark room, hold up the spoon. Ask: \"Can you see it?\" (No.)",
+            "Switch the light on. Ask: \"Did the spoon start shining?\" (No.)",
+            "Ask: \"How does light help you see a spoon that makes no light?\" Write their idea down to check later."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name eight things that make their own light. Is the Moon one? Is a mirror?\"",
+          "why": "Your child separates things that make light (the Sun, stars, a diya, a candle, a tubelight, a torch, a firefly, lightning) from things that only reflect it, such as the Moon and a mirror.",
+          "good": "\"No, the Moon and a mirror only reflect light.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child finds out for themselves that we see an object only when light bounces off it into our eyes. An adult cuts the holes."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Some people used to think our eyes send out rays to touch things. Which result in our coin box is hard to explain if that were true?\"",
+          "why": "For many centuries thinkers including Euclid and Ptolemy taught that we see because our eyes send out rays. Around 1011 to 1021, Ibn al-Haytham, working in Cairo, used experiments with dark rooms, small holes and lamps to show that light comes from sources, reflects off objects, and enters the eye. Your child learns that an old idea was replaced by testing.",
+          "good": "\"With the torch hole covered we could not see the coin, even with our eyes open.\"",
+          "next": "Ask: \"What simple test could decide between the two ideas?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Have you changed your mind since the dark room? How well can you predict, test and write a conclusion?\"",
+          "why": "Your child looks back at their own idea and sees how their thinking changed.",
+          "good": "\"Yes. Light has to come from somewhere and bounce into my eyes.\""
+        }
+      ]
     },
     {
       "n": 2,
@@ -112,8 +208,60 @@
           "do": "Your child writes in the notebook: 'Proof that light travels in straight lines: 1 ... 2 ...' using today's two experiments, and draws a sunbeam coming through a window gap like the photo on page 99."
         }
       ],
-      "need": ["Learner's Book pages 98–100", "about 1 metre of bendy plastic pipe or a paper tube", "a torch", "3 postcards or card pieces, a pencil, clay or clips", "a candle and matches (adult) or a second torch"],
-      "prep": [{"task": "Find a length of bendy plastic pipe (old hose or drain pipe) and three postcards", "when": "2 days before"}]
+      "need": [
+        "Learner's Book pages 98–100",
+        "about 1 metre of bendy plastic pipe or a paper tube",
+        "a torch",
+        "3 postcards or card pieces, a pencil, clay or clips",
+        "a candle and matches (adult) or a second torch"
+      ],
+      "prep": [
+        {
+          "task": "Find a length of bendy plastic pipe (old hose or drain pipe) and three postcards",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 98–100",
+      "book": "The book uses a picture of a car to explain seeing, then proves with a bendy tube that light travels in straight lines.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How can the person see the car? How could they see it at night?\"",
+          "why": "Your child practises saying the full path: light travels from the Sun to the car, reflects off the car, and goes into the person's eyes. At night they would need street lamps, the car's lights or a torch.",
+          "good": "\"Light goes from the source to the car, then into their eyes.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you hide behind the door, I can hear you but not see you. What does that tell us about light and sound?\"",
+          "why": "Your child learns that sound can go round corners but light does not, because light travels in straight lines.",
+          "good": "\"Light goes straight and cannot bend round the door.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child proves, with evidence, that light travels in straight lines."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child makes a second proof: light passes through three cards only if all holes are in a straight line."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "One-line proof",
+          "mins": 4,
+          "why": "Your child writes down evidence for an idea, as a scientist does.",
+          "steps": [
+            "Write: \"Proof that light travels in straight lines: 1 ... 2 ...\" using both tests.",
+            "Draw a sunbeam coming through a gap in a window."
+          ]
+        }
+      ]
     },
     {
       "n": 3,
@@ -145,8 +293,60 @@
           "do": "Do the 'How am I doing?' table on page 102 (identify arriving and reflected rays; draw a ray diagram). Then read the 'Look what I can do!' list and tick. Ask your child to explain, in their own words: 'Why can't you see round a corner, but you can hear round one?' (Light travels in straight lines; it does not bend round the wall.)"
         }
       ],
-      "need": ["Learner's Book pages 101–102", "a torch and a little talcum powder", "ruler, pencil and 4 cards"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 101–102",
+        "a torch and a little talcum powder",
+        "ruler, pencil and 4 cards"
+      ],
+      "prep": [],
+      "pages": "Pages 101–102",
+      "book": "The book teaches rays, arriving and reflected rays, and how to draw ray diagrams.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "See a ray",
+          "mins": 6,
+          "need": "Torch, talcum powder or kettle steam",
+          "why": "Your child sees a ray of light as a straight line.",
+          "steps": [
+            "In a dim room, shine the torch through a cloud of talcum powder sprinkled in the air. Keep any steam at a safe distance.",
+            "The beam shows up as a straight line."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw how I see you",
+          "mins": 15,
+          "need": "Paper, ruler",
+          "why": "Your child practises a ray diagram with arriving and reflected rays and correct arrowheads.",
+          "steps": [
+            "Draw how they see you sitting next to them: a light source such as a window or tubelight, an arriving ray to you, and a reflected ray from you to their eye.",
+            "Use a ruler. Arrowheads point away from the source, never from the eye."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Ray diagram cards",
+          "mins": 12,
+          "why": "Practice with different situations makes the idea stick, and shows the common mistake of drawing rays leaving the eye.",
+          "steps": [
+            "Write four cards: \"Dadi reading the newspaper by the tubelight\", \"You seeing a cricket ball in sunlight\", \"A cat seeing a mouse under a street lamp\", \"You seeing a star at night\".",
+            "Your child draws a ray diagram for each and says which ray is arriving and which is reflected.",
+            "The star has only one ray, because a star is a source of light.",
+            "If they draw arrows from the eye, ask: \"Does light come out of your eye?\" and redraw."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why can't you see round a corner, but you can hear round one?\"",
+          "why": "Your child uses the idea that light travels in straight lines to explain an everyday difference between seeing and hearing.",
+          "good": "\"Light goes in straight lines and does not bend round the wall.\""
+        }
+      ]
     },
     {
       "n": 4,
@@ -185,8 +385,63 @@
           "do": "Your child writes AMBULANCE in mirror writing (reversed) on paper, then checks it in the mirror. Ask: 'Why do you think ambulances in India have this reversed word on the front?' (So a driver ahead sees it the right way round in the rear-view mirror and moves aside.)"
         }
       ],
-      "need": ["Learner's Book pages 103–104", "a mirror", "2 juice or milk cartons and 2 small mirrors", "scissors or craft knife (adult), tape and clay", "paper and pen"],
-      "prep": [{"task": "Wash and dry two juice or milk cartons and buy two small flat mirrors", "when": "2 days before"}]
+      "need": [
+        "Learner's Book pages 103–104",
+        "a mirror",
+        "2 juice or milk cartons and 2 small mirrors",
+        "scissors or craft knife (adult), tape and clay",
+        "paper and pen"
+      ],
+      "prep": [
+        {
+          "task": "Wash and dry two juice or milk cartons and buy two small flat mirrors",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 103–104",
+      "book": "The book explains why mirrors reflect light so well and how people use them.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why can't we see things in a completely dark room? How can you see the person next to you?\"",
+          "why": "Your child links seeing to light from a source bouncing off things into the eyes.",
+          "good": "\"No light to bounce off them. Light from a source bounces off the person into my eyes.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Look in a mirror",
+          "mins": 7,
+          "need": "A mirror, paper, pen",
+          "why": "Your child sees that a mirror's image reverses left and right.",
+          "steps": [
+            "Stand in front of the mirror. Raise your right hand. Ask: \"Which hand does your image raise?\"",
+            "Write their name and hold it up to the mirror. The letters look reversed.",
+            "Ask: \"Where are mirrors at home, and what are they for?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How does the mirror on a bike let the rider see what is behind? How does a dentist's mirror help? How does a mirror in a shop corner help the manager?\"",
+          "why": "Your child follows light's path through a mirror, and sees that mirrors help us see where we cannot look directly. In the ghats, curved mirrors on sharp turns of hill roads let drivers see vehicles coming round the bend.",
+          "good": "\"Light from the bike behind hits the mirror and bounces into my eyes.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child builds a periscope and sees that mirrors can change the direction of light, so we can see over a wall."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do ambulances in India have the word AMBULANCE written backwards on the front?\"",
+          "why": "Your child writes the word in mirror writing and sees that a driver ahead reads it the right way round in the rear-view mirror and can move aside.",
+          "good": "\"So drivers read it correctly in their mirror.\""
+        }
+      ]
     },
     {
       "n": 5,
@@ -220,8 +475,60 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Learner's Book pages 105–107", "a mirror, new and old steel plates, aluminium foil, a CD or shiny spoon, wooden board, towel, white paper, black chart paper, a bowl of water", "a magnifying glass", "Worksheet ws1"],
-      "prep": [{"task": "Print or copy Worksheet ws1 and gather the surfaces", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 105–107",
+        "a mirror, new and old steel plates, aluminium foil, a CD or shiny spoon, wooden board, towel, white paper, black chart paper, a bowl of water",
+        "a magnifying glass",
+        "Worksheet ws1"
+      ],
+      "prep": [
+        {
+          "task": "Print or copy Worksheet ws1 and gather the surfaces",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 105–107",
+      "book": "The book explains that some surfaces absorb light, and has children rank how well different surfaces reflect.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Look closely at paper and cloth",
+          "mins": 5,
+          "need": "Magnifying glass, paper, cloth",
+          "why": "Your child sees that surfaces that look smooth have tiny bumps that scatter or absorb light.",
+          "steps": [
+            "Look at a sheet of paper and a piece of cloth with the magnifying glass.",
+            "Ask: \"Why can you see yourself in a mirror but not in paper?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child ranks at least eight surfaces by how well they reflect, and finds the pattern that smooth shiny surfaces reflect best."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What pattern did you find? Why was crumpled foil worse than smooth foil, though it is the same material?\"",
+          "why": "Your child learns that a surface's smoothness matters, not only the material. Bumps send light in many directions, so no clear image forms.",
+          "good": "\"The smoother and shinier, the better it reflects.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"White paper looks bright but gives no image. Black paper looks dark. What is each doing with the light?\"",
+          "why": "White paper scatters a lot of light in every direction, so it looks bright but gives no image. Black paper absorbs most of the light. Your child learns that bright and shiny are different things.",
+          "next": "Let them guess first, then test with a torch in a dark room."
+        }
+      ]
     },
     {
       "n": 6,
@@ -260,8 +567,59 @@
           "do": "Your child draws a ray diagram showing how they see the Moon at night: Sun → arriving ray → Moon → reflected ray → Earth → their eye. Ask: 'Which is the source, which is the object?'"
         }
       ],
-      "need": ["Learner's Book pages 108–109", "a lamp or yellow cloth for the Sun", "a torch and an orange or ball on a stick", "a calendar with Purnima and Amavasya marked", "notebook for a Moon diary"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 108–109",
+        "a lamp or yellow cloth for the Sun",
+        "a torch and an orange or ball on a stick",
+        "a calendar with Purnima and Amavasya marked",
+        "notebook for a Moon diary"
+      ],
+      "prep": [],
+      "pages": "Pages 108–109",
+      "book": "The book shows that the Sun is a star and a source of light, and that the planets and Moon reflect its light.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the difference between a star and a planet?\"",
+          "why": "Your child learns that a star makes its own light and heat, while a planet does not: it orbits a star and reflects its light.",
+          "good": "\"A star makes light. A planet reflects the light of its star.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The Moon has no light of its own. Why does it shine at night?\"",
+          "why": "Your child applies the idea of reflection to the sky: sunlight bounces off the Moon into our eyes.",
+          "good": "\"It reflects sunlight.\"",
+          "next": "Ask them to draw the rays: Sun to Moon to the eye."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child acts out the Moon going round the Earth and the Earth going round the Sun, and sees that only the side facing the Sun is lit."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Start a Moon diary",
+          "mins": 10,
+          "need": "Notebook",
+          "why": "Your child sees the Moon's shape change over weeks and learns that we see different amounts of its lit half.",
+          "steps": [
+            "Each clear night for two weeks, draw the Moon's shape and write the date.",
+            "Look at a calendar with Purnima (full moon) and Amavasya (new moon) marked. Many festivals follow the Moon: Diwali falls on an Amavasya and Raksha Bandhan on a Purnima.",
+            "Never look at the Sun directly."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we have a leap year with 29 February every four years?\"",
+          "why": "The Earth takes 365¼ days to go round the Sun. Four quarter-days add up to one extra day. Your child links the calendar to the movement of the Earth.",
+          "good": "\"Four extra quarters make one day.\""
+        }
+      ]
     },
     {
       "n": 7,
@@ -295,8 +653,49 @@
           "ref": "v2"
         }
       ],
-      "need": ["Learner's Book pages 110–111", "a football or big ball", "8 labelled paper slips and a peppercorn", "a long path or lane (about 80 big steps)"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 110–111",
+        "a football or big ball",
+        "8 labelled paper slips and a peppercorn",
+        "a long path or lane (about 80 big steps)"
+      ],
+      "prep": [],
+      "pages": "Pages 110–111",
+      "book": "The book names the eight planets and explains why planets farther from the Sun take longer to orbit.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Remember the planets in order",
+          "mins": 8,
+          "why": "Your child learns the order of the eight planets from the Sun, with a sentence they invent.",
+          "steps": [
+            "Say the order: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+            "Use \"My Very Educated Mother Just Served Us Noodles\", or invent a new sentence, such as \"My Very Energetic Mausi Just Sold Ugly Nimbus\"."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"One planet takes 88 Earth days to go round the Sun and another takes 29.5 Earth years. Which one is closer to the Sun?\"",
+          "why": "Your child learns that planets nearer the Sun have smaller orbits and take less time. The 88-day one is Mercury and the 29.5-year one is Saturn.",
+          "good": "\"The 88-day one, because its orbit is smaller.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child walks a scale model of the solar system and feels how far apart the outer planets are."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Pluto was called the ninth planet for 76 years. Now it is not. Should it be a planet? What rule would you use?\"",
+          "why": "Clyde Tombaugh found Pluto in 1930. Then astronomers found many other icy bodies beyond Neptune, including Eris, about the same size. In 2006 the International Astronomical Union said a planet must orbit the Sun, be round, and have cleared its path. Pluto has not, so it is a dwarf planet. Some scientists, such as Alan Stern, disagree. Pluto did not change, only the rule did.",
+          "next": "Hold a family vote. Each person gives one reason. Do not give an answer."
+        }
+      ]
     },
     {
       "n": 8,
@@ -334,8 +733,54 @@
           "do": "Read the 'Look what I can do!' list on page 112 and ask your child to prove each: point to the Sun on the page 110 diagram; name all eight planets in order; say what stars, planets, asteroids and comets are; show the orbit drawing; say one thing they found from research. Tick them. Check the Moon diary from Day 6."
         }
       ],
-      "need": ["Learner's Book pages 110–112", "a reference book or a trusted website (with an adult)", "notebook, compass or round lid for drawing circles", "the Moon diary"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 110–112",
+        "a reference book or a trusted website (with an adult)",
+        "notebook, compass or round lid for drawing circles",
+        "the Moon diary"
+      ],
+      "prep": [],
+      "pages": "Pages 111–112",
+      "book": "The book covers asteroids, moons and comets, and asks children to find out what else is in the solar system.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is an asteroid? What is a moon? Why is half of Titania dark in the photo?\"",
+          "why": "Your child learns that asteroids are rocky bodies that orbit the Sun, mostly between Mars and Jupiter, and a moon orbits a planet or even an asteroid. Only the half facing the Sun is lit.",
+          "good": "\"Only the half facing the Sun is lit.\"",
+          "next": "Draw Titania going round Uranus on a dotted path with an arrow."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does a comet have a tail? Which way does the tail point?\"",
+          "why": "Your child learns that a comet is a lump of ice and dirt. Near the Sun, heat turns some of the ice to gas, which streams away with dust and glows. The tail points away from the Sun.",
+          "good": "\"The Sun melts it. The tail points away from the Sun.\"",
+          "next": "Halley's comet comes back about every 76 years. It is due around 2061. Ask: \"How old will you be?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Look up the solar system",
+          "mins": 15,
+          "need": "A trusted website such as NASA's, or a reference book",
+          "why": "Your child learns to find facts that keep changing, and to write down the date they found them.",
+          "steps": [
+            "How many moons does Saturn have? Write the number and the date you found it.",
+            "Which is Saturn's largest moon? (Titan.)",
+            "Which is the biggest asteroid? (Ceres, now also called a dwarf planet.)",
+            "Draw a ray diagram of the Sun's rays going to Earth."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"India has sent spacecraft to the Moon, Mars and the Sun. Which ones do you know?\"",
+          "why": "Your child learns that Indian scientists explore the solar system. Chandrayaan-3 landed near the Moon's south pole in August 2023, Mangalyaan reached Mars orbit in 2014, and Aditya-L1, launched in 2023, studies the Sun.",
+          "next": "Find the three on a picture of the solar system."
+        }
+      ]
     },
     {
       "n": 9,
@@ -375,8 +820,65 @@
           "do": "Your child copies and completes Question 1 on page 115: 'The Earth spins on its axis once every 24 hours. This movement causes day and night.' Then they write a second sentence: 'The Sun only seems to move across the sky because ...'"
         }
       ],
-      "need": ["Learner's Book pages 113–115", "a globe, or an orange or ball with a knitting needle or pencil through it", "a torch", "a small sticker or tape", "a room you can darken"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 113–115",
+        "a globe, or an orange or ball with a knitting needle or pencil through it",
+        "a torch",
+        "a small sticker or tape",
+        "a room you can darken"
+      ],
+      "prep": [],
+      "pages": "Pages 113–115",
+      "book": "The book explains that the tilted Earth spins once every 24 hours, which causes day and night.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The Sun seems to move across the sky. Does it really move? Why does the platform seem to move backwards when your train leaves the station?\"",
+          "why": "Your child learns that when we move smoothly, still things seem to move the other way, which helps explain why the Sun seems to move.",
+          "good": "\"The train moves and the platform seems to go backwards.\"",
+          "next": "Let them argue about the Sun first."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e5",
+          "why": "Your child uses a globe and torch to see how the spinning Earth makes day, night, sunrise and sunset."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which part of India sees sunrise first, the east or the west?\"",
+          "why": "Your child applies the model: the east turns into the light first, so Arunachal Pradesh sees the Sun well before Gujarat.",
+          "good": "\"The east.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"At the equator the Earth's surface moves at about 1,670 km/h. Why can't we feel it?\"",
+          "why": "Your child learns that everything moves together, smoothly, so we do not feel the speed.",
+          "good": "\"Everything moves with us.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Aryabhata said the Earth spins. Varahamihira said birds could not find their nests again if it did. How would you answer?\"",
+          "why": "Aryabhata (476 to about 550 CE) wrote the Aryabhatiya in 499 CE near Pataliputra (today's Patna). He said the Earth spins and the stars only seem to move, like trees on a bank seem to move backwards to a person in a boat. He also explained eclipses without demons. Birds, air and everything on Earth spin with it, like a fly in a moving train, which does not hit the back wall.",
+          "next": "Ask: \"What is the same about the boat, the train and the Earth?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Finish the sentences",
+          "mins": 4,
+          "why": "Your child writes the explanation in their own words.",
+          "steps": [
+            "Complete: \"The Earth spins on its axis once every 24 hours. This causes day and night.\"",
+            "Write: \"The Sun only seems to move across the sky because ...\""
+          ]
+        }
+      ]
     },
     {
       "n": 10,
@@ -415,8 +917,81 @@
           "do": "Check the weather forecast for a sunny day in the next few days. Find a flat, sunny spot that gets sun from 9:00 to 15:00 (terrace, courtyard or garden) and agree on who will mark the shadow every hour. Keep the Moon diary going."
         }
       ],
-      "need": ["Learner's Book page 115", "colour pencils", "a phone with world clock (optional)", "a torch or diya and an orange or ball", "Worksheet ws2"],
-      "prep": [{"task": "Print or copy Worksheet ws2", "when": "night before"}]
+      "need": [
+        "Learner's Book page 115",
+        "colour pencils",
+        "a phone with world clock (optional)",
+        "a torch or diya and an orange or ball",
+        "Worksheet ws2"
+      ],
+      "prep": [
+        {
+          "task": "Print or copy Worksheet ws2",
+          "when": "night before"
+        }
+      ],
+      "pages": "Page 115",
+      "book": "The book asks questions about the day and night diagram, time differences and a faster spin.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Colour the day and night diagram",
+          "mins": 7,
+          "need": "Paper, yellow and black colours",
+          "why": "Your child shows day and night, sunrise and sunset, and the direction of spin in a drawing.",
+          "steps": [
+            "Draw the Earth with the Sun's rays arriving from one side.",
+            "Colour the half facing the rays yellow (day) and the other half black (night).",
+            "Mark sunrise and sunset on the line between, and draw the direction of spin."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Ali in Malaysia wants to phone Farouk in Spain. Why should he not phone at lunchtime in Malaysia?\"",
+          "why": "Your child learns why time differs around the world: when it is lunchtime in Malaysia it is very early morning in Spain, before sunrise.",
+          "good": "\"The Earth spins, so when it is day in one place it is night in another.\"",
+          "next": "If you have family in the USA, UK or the Gulf, check their time on a phone. India uses one time, Indian Standard Time, across the whole country."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"What if the Earth spun once every 10 hours? What would our days be like?\"",
+          "why": "Your child uses the idea of spin to imagine a very different world: day and night would each last about 5 hours, and there would be more than two sunrises in 24 hours.",
+          "next": "Let them imagine routines for school, meals and sleep."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Explain it to someone younger",
+          "mins": 10,
+          "need": "A diya or torch, a ladoo or orange with a toothpick",
+          "why": "Explaining to someone else shows whether your child understands day and night.",
+          "steps": [
+            "Your child explains to a younger cousin or neighbour. They show the spin, say \"day\" and \"night\", and explain why the Sun seems to move.",
+            "Give one star for something clear and one wish for something to improve."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Get ready for shadow day",
+          "mins": 3,
+          "why": "Your child plans an investigation ahead.",
+          "steps": [
+            "Check the forecast for a sunny day.",
+            "Find a flat, sunny spot that gets sun from 9:00 to 15:00.",
+            "Agree who will mark the shadow every hour. Keep the Moon diary going."
+          ]
+        }
+      ]
     },
     {
       "n": 11,
@@ -455,8 +1030,68 @@
           "do": "Read the bullet on page 118 about the Sun appearing to move. Ask your child to write: 'The Sun seems to move from the east in the morning to the west in the evening. This is its apparent movement. Really, the Earth is spinning on its axis.' Remind them of the Day 9 globe and sticker."
         }
       ],
-      "need": ["Learner's Book pages 116–118", "a sunny day", "a 20 cm stick or pencil and a lump of clay", "a large sheet of white paper", "4 stones, chalk, a marker pen and a ruler", "a torch and a pencil"],
-      "prep": [{"task": "Check the forecast and plan this day for a sunny day when someone is home to mark the shadow every hour from 09:00 to 15:00", "when": "2 days before"}]
+      "need": [
+        "Learner's Book pages 116–118",
+        "a sunny day",
+        "a 20 cm stick or pencil and a lump of clay",
+        "a large sheet of white paper",
+        "4 stones, chalk, a marker pen and a ruler",
+        "a torch and a pencil"
+      ],
+      "prep": [
+        {
+          "task": "Check the forecast and plan this day for a sunny day when someone is home to mark the shadow every hour from 09:00 to 15:00",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 116–118",
+      "book": "The book looks at shadows and sets up a shadow stick investigation through the day.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does a shadow form at all? Use the words straight lines.\"",
+          "why": "Your child links shadows to light travelling in straight lines: an object blocks the light, leaving a dark area behind where no light reaches.",
+          "good": "\"Light goes straight and cannot bend round the object.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Torch and pencil",
+          "mins": 7,
+          "need": "Torch, pencil",
+          "why": "Your child sees that a high light makes a short shadow and a low light makes a long one.",
+          "steps": [
+            "Stand a pencil on the table. Shine the torch from high above, then from low at the side.",
+            "Ask: \"Why is a shadow short at midday and long in the late afternoon?\" (The Sun is high at midday and low late in the day, because the Earth spins.)"
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e6",
+          "why": "Your child marks the tip of a shadow each hour and sees how its length and direction change. Never look at the Sun."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In Bengaluru, Chennai, Hyderabad and Mumbai, there are two days a year when the Sun is overhead at noon and a stick has almost no shadow. Why can't this happen in Delhi or Srinagar?\"",
+          "why": "Your child learns about Zero Shadow Day. Delhi and Srinagar are north of the Tropic of Cancer, so the Sun is never exactly overhead there. In Bengaluru it happens in late April and mid-August.",
+          "good": "\"They are too far north.\"",
+          "next": "Ask: \"Where is the Sun in the sky when the shadow is shortest?\" (At its highest.)"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Write the apparent movement",
+          "mins": 5,
+          "why": "Your child states the difference between how things seem and how they are.",
+          "steps": [
+            "Write: \"The Sun seems to move from the east in the morning to the west in the evening. This is its apparent movement. Really, the Earth is spinning on its axis.\"",
+            "Remind them of the globe and the sticker on India: the sticker moved, not the torch."
+          ]
+        }
+      ]
     },
     {
       "n": 12,
@@ -489,8 +1124,58 @@
           "do": "Go outside in the late afternoon. Play shadow tag: you are 'out' if someone steps on your shadow. Then stand still while your child measures your shadow with a measuring tape and compare with your real height. Ask: 'Would this game be harder or easier at midday? Why?' (Harder, because shadows are short when the Sun is high.) Do the reflection questions on page 119: what did you learn, what was easy, what was difficult?"
         }
       ],
-      "need": ["Learner's Book pages 118–119", "yesterday's shadow paper", "a ruler, marker, a fresh sheet of paper, the stick and clay", "a measuring tape"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 118–119",
+        "yesterday's shadow paper",
+        "a ruler, marker, a fresh sheet of paper, the stick and clay",
+        "a measuring tape"
+      ],
+      "prep": [],
+      "pages": "Page 119",
+      "book": "The book has children measure the shadow lines, find patterns, and repeat for reliable results.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Measure the shadow lines",
+          "mins": 12,
+          "need": "Yesterday's paper, ruler",
+          "why": "Your child turns marks into measurements and compares them with their prediction.",
+          "steps": [
+            "Join each dot to the hole where the stick stood.",
+            "Measure each line in centimetres. Make a table: Time, Shadow length (cm), Direction.",
+            "Ask: \"Did your 12:00 and 15:00 predictions come true?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What pattern do you see in the length of the shadow, and in the direction it points?\"",
+          "why": "Your child describes patterns: shadows get shorter until about midday, then longer; they always point away from the Sun and swing round from west to east.",
+          "good": "\"Short at midday, long in the morning and evening. It always points away from the Sun.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why should we repeat the shadow test on another day?\"",
+          "why": "Your child learns that results that agree on two days can be trusted more, and that a second day fills in any time clouds hid the Sun.",
+          "good": "\"To check we get the same results.\"",
+          "next": "Set up the test again on a fresh sheet, in the same place and at the same times."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Shadow tag",
+          "mins": 10,
+          "need": "Measuring tape",
+          "why": "Your child plays and also compares shadow length with height at different times of day.",
+          "steps": [
+            "In the late afternoon, play shadow tag: you are out if someone steps on your shadow.",
+            "Stand still. Your child measures your shadow and compares it with your height.",
+            "Ask: \"Would the game be harder or easier at midday?\" (Harder, because shadows are short.)"
+          ]
+        }
+      ]
     },
     {
       "n": 13,
@@ -524,8 +1209,58 @@
           "do": "Your child gives the presentation to the family. Each listener asks one question. Then ask: 'How are the stories of Aryabhata (Voice v3) and Galileo alike?' (Both had ideas that others resisted until the evidence was clear.)"
         }
       ],
-      "need": ["Learner's Book page 120", "library books or a trusted website (with an adult)", "paper and colour pens", "the Moon diary and the second shadow paper"],
-      "prep": []
+      "need": [
+        "Learner's Book page 120",
+        "library books or a trusted website (with an adult)",
+        "paper and colour pens",
+        "the Moon diary and the second shadow paper"
+      ],
+      "prep": [],
+      "pages": "Page 120",
+      "book": "The book tells how scientists came to understand the solar system, and has children research an astronomer.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The book says people once thought the Earth was flat. Is that true?\"",
+          "why": "Greek thinkers had shown the Earth is round more than 2,300 years ago, for example from its round shadow on the Moon in an eclipse. Even Ptolemy wrote that the Earth is a sphere. His mistake was putting the Earth at the centre.",
+          "good": "\"Some people knew it was round long ago.\"",
+          "next": "Ask: \"What changed most between Ptolemy and Galileo?\" (What is at the centre, and the telescope.)"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Aryabhata said the Earth spins, but Varahamihira and Brahmagupta argued against him. Who was right? Why might they have disagreed?\"",
+          "why": "Aryabhata (born 476 CE) came before Brahmagupta (born 598 CE). Both Varahamihira and Brahmagupta argued against his idea of a spinning Earth. Your child learns that good thinkers can disagree, and that evidence must settle it.",
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Galileo's evidence came from a telescope. Why might some people refuse to look through a new instrument? How can scientists check a new tool is telling the truth?\"",
+          "why": "Nicolaus Copernicus (1473–1543, Poland) argued in 1543 that the Sun is at the centre. In 1610 Galileo Galilei (1564–1642, Italy) saw four moons orbit Jupiter and saw Venus go through phases like our Moon, which can only happen if Venus orbits the Sun.",
+          "next": "Link to the Moon diary: Galileo saw Venus change shape in the same way."
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a4",
+          "why": "Your child researches one astronomer, such as Aryabhata, Brahmagupta, Varahamihira, Copernicus, Galileo, Meghnad Saha or Subrahmanyan Chandrasekhar, and learns how people found out about space."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Present it",
+          "mins": 5,
+          "why": "Your child explains what they learned in a short talk.",
+          "steps": [
+            "Your child gives the 2-minute talk. Each listener asks one question.",
+            "Ask: \"How are the stories of Aryabhata and Galileo alike?\" (Both had ideas that others resisted until the evidence was clear.)"
+          ]
+        }
+      ]
     },
     {
       "n": 14,
@@ -558,8 +1293,60 @@
           "do": "Your child is the teacher. Using the coin box, the periscope, the globe and torch, the shadow papers and the Moon diary, they teach you in 6 minutes: how we see things; how we know light travels in straight lines; which surfaces reflect best; the planets in order; why we have day and night; and why shadows change during the day. Ask two 'student' questions: 'If the Moon makes no light, why is it so bright?' and 'Why is your shadow long when you walk to the park at 6 in the evening?'"
         }
       ],
-      "need": ["Learner's Book pages 121–123", "Worksheet ws3", "the coin box, periscope, globe, torch, shadow papers and Moon diary"],
-      "prep": [{"task": "Print or copy Worksheet ws3", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 121–123",
+        "Worksheet ws3",
+        "the coin box, periscope, globe, torch, shadow papers and Moon diary"
+      ],
+      "prep": [
+        {
+          "task": "Print or copy Worksheet ws3",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 121–123",
+      "book": "The book ends with Check your progress questions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Rachel is looking at her cat. Draw the light path from the source to the cat and then to her eye.\"",
+          "why": "Your child checks they can draw arriving and reflected rays with correct arrowheads.",
+          "good": "\"Source to cat, then cat to Rachel's eye.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"At first the people in the tunnel could not see the light at the end. Then they could. Why?\"",
+          "why": "Your child uses straight-line light: the light at the end could not reach them while the tunnel curved, and could once the end was in a straight line with their eyes.",
+          "good": "\"Light travels in straight lines.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 12,
+          "need": "Coin box, periscope, globe and torch, shadow papers, Moon diary",
+          "why": "Teaching the chapter shows what your child really understands.",
+          "steps": [
+            "Your child teaches you in 6 minutes: how we see; how we know light goes straight; which surfaces reflect best; the planets in order; day and night; why shadows change.",
+            "Ask: \"If the Moon makes no light, why is it so bright?\" and \"Why is your shadow long when you walk to the park at 6 in the evening?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "open": true,
+          "q": "\"Ibn al-Haytham, Aryabhata, Galileo: each changed an idea about light or the sky. Whose idea was hardest for people to accept? Why?\"",
+          "why": "Your child looks back at people from Cairo, India and Italy who used careful observation and tests to change what people believed.",
+          "next": "Do not give an answer. Let them pick and give a reason."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -569,21 +1356,97 @@
       "title": "Seeing, rays and reflection",
       "day": 5,
       "sections": [
-        ["A. Sources and seeing", [
-          {"t": "sort", "p": "Sort these.", "items": ["Sun", "Moon", "Diya flame", "Mirror", "Firefly", "Steel plate", "Tubelight", "Book"], "cats": ["Source of light", "Not a source of light"]},
-          {"t": "fill", "p": "We see an object when light ____ off it into our eyes.", "a": ["reflects", "bounces"]},
-          {"t": "mcq", "p": "In the coin box, why could you not see the coin with the torch hole covered?", "opts": ["The coin was too small", "No light reached the coin to reflect into your eyes", "Your eyes were closed", "The box was too big"], "a": 1}
-        ]],
-        ["B. Rays", [
-          {"t": "fill", "p": "Light travels in ____ lines.", "a": ["straight"]},
-          {"t": "draw", "p": "Draw a ray diagram to show how you see a cup on a table lit by a lamp. Label the arriving ray and the reflected ray. Use a ruler and arrowheads."},
-          {"t": "write", "p": "You look at a candle through a straight tube, then through a bent tube. What do you see each time, and what does that tell you about how light travels?", "lines": 3}
-        ]],
-        ["C. Reflection", [
-          {"t": "mcq", "p": "Which surface reflects light best?", "opts": ["Wooden board", "Cotton towel", "Smooth mirror", "Crumpled paper"], "a": 2},
-          {"t": "fill", "p": "A surface that takes in light and does not reflect it is said to ____ light.", "a": ["absorb"]},
-          {"t": "write", "p": "How does a mirror on a sharp hill-road bend help drivers?", "lines": 2}
-        ]]
+        [
+          "A. Sources and seeing",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these.",
+              "items": [
+                "Sun",
+                "Moon",
+                "Diya flame",
+                "Mirror",
+                "Firefly",
+                "Steel plate",
+                "Tubelight",
+                "Book"
+              ],
+              "cats": [
+                "Source of light",
+                "Not a source of light"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "We see an object when light ____ off it into our eyes.",
+              "a": [
+                "reflects",
+                "bounces"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "In the coin box, why could you not see the coin with the torch hole covered?",
+              "opts": [
+                "The coin was too small",
+                "No light reached the coin to reflect into your eyes",
+                "Your eyes were closed",
+                "The box was too big"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Rays",
+          [
+            {
+              "t": "fill",
+              "p": "Light travels in ____ lines.",
+              "a": [
+                "straight"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw a ray diagram to show how you see a cup on a table lit by a lamp. Label the arriving ray and the reflected ray. Use a ruler and arrowheads."
+            },
+            {
+              "t": "write",
+              "p": "You look at a candle through a straight tube, then through a bent tube. What do you see each time, and what does that tell you about how light travels?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Reflection",
+          [
+            {
+              "t": "mcq",
+              "p": "Which surface reflects light best?",
+              "opts": [
+                "Wooden board",
+                "Cotton towel",
+                "Smooth mirror",
+                "Crumpled paper"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "A surface that takes in light and does not reflect it is said to ____ light.",
+              "a": [
+                "absorb"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "How does a mirror on a sharp hill-road bend help drivers?",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -592,20 +1455,86 @@
       "title": "Light and space: new cases",
       "day": 10,
       "sections": [
-        ["A. Light puzzles", [
-          {"t": "write", "p": "Kavya says 'A cat can see in total darkness.' Using what you know about how we see, is she right? What does a cat actually need?", "lines": 3},
-          {"t": "mcq", "p": "Smooth aluminium foil reflects well but crumpled foil does not. This shows that reflection depends on:", "opts": ["The colour of the material", "How smooth the surface is", "How heavy it is", "How old it is"], "a": 1},
-          {"t": "draw", "p": "Draw a ray diagram showing how a periscope lets you see over a wall. Show both mirrors."}
-        ]],
-        ["B. Solar system", [
-          {"t": "table", "p": "Fill in the table.", "cols": ["Body", "Makes its own light? (yes/no)", "What it orbits"], "rows": 5, "prefill": ["Sun", "Earth", "Moon", "Asteroid", "Comet"]},
-          {"t": "mcq", "p": "Mars is further from the Sun than Earth. Its year is:", "opts": ["Shorter than an Earth year", "Longer than an Earth year", "Exactly one Earth year", "It has no year"], "a": 1}
-        ]],
-        ["C. Day and night", [
-          {"t": "write", "p": "When it is 8 pm in Mumbai, your cousin in London is having an afternoon snack. Explain why, using the spinning Earth.", "lines": 3},
-          {"t": "fill", "p": "The Earth spins once on its ____ every 24 hours.", "a": ["axis"]},
-          {"t": "write", "p": "If the Earth stopped spinning but still orbited the Sun, what would happen to day and night in India?", "lines": 3}
-        ]]
+        [
+          "A. Light puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Kavya says 'A cat can see in total darkness.' Using what you know about how we see, is she right? What does a cat actually need?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Smooth aluminium foil reflects well but crumpled foil does not. This shows that reflection depends on:",
+              "opts": [
+                "The colour of the material",
+                "How smooth the surface is",
+                "How heavy it is",
+                "How old it is"
+              ],
+              "a": 1
+            },
+            {
+              "t": "draw",
+              "p": "Draw a ray diagram showing how a periscope lets you see over a wall. Show both mirrors."
+            }
+          ]
+        ],
+        [
+          "B. Solar system",
+          [
+            {
+              "t": "table",
+              "p": "Fill in the table.",
+              "cols": [
+                "Body",
+                "Makes its own light? (yes/no)",
+                "What it orbits"
+              ],
+              "rows": 5,
+              "prefill": [
+                "Sun",
+                "Earth",
+                "Moon",
+                "Asteroid",
+                "Comet"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Mars is further from the Sun than Earth. Its year is:",
+              "opts": [
+                "Shorter than an Earth year",
+                "Longer than an Earth year",
+                "Exactly one Earth year",
+                "It has no year"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Day and night",
+          [
+            {
+              "t": "write",
+              "p": "When it is 8 pm in Mumbai, your cousin in London is having an afternoon snack. Explain why, using the spinning Earth.",
+              "lines": 3
+            },
+            {
+              "t": "fill",
+              "p": "The Earth spins once on its ____ every 24 hours.",
+              "a": [
+                "axis"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "If the Earth stopped spinning but still orbited the Sun, what would happen to day and night in India?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -614,19 +1543,73 @@
       "title": "Light and space puzzles, and comparing ideas",
       "day": 14,
       "sections": [
-        ["A. Shadow puzzles", [
-          {"t": "table", "p": "Predict the shadow length of a 20 cm stick.", "cols": ["Time", "Sun high or low?", "Predicted shadow (short, medium, long)"], "rows": 4, "prefill": ["08:00", "12:00", "15:00", "17:30"]},
-          {"t": "write", "p": "On Zero Shadow Day in Bengaluru, a stick has almost no shadow at noon. Where must the Sun be? Why does this never happen in Delhi?", "lines": 3},
-          {"t": "mcq", "p": "In the morning your shadow points west. Where is the Sun?", "opts": ["In the west", "In the east", "Directly overhead", "In the north"], "a": 1}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if light could bend round corners like sound? Name two things that would be different in daily life.", "lines": 3},
-          {"t": "write", "p": "What if the Moon gave out its own light? Would we still see Purnima and Amavasya? Explain.", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Aryabhata said the Earth spins; Brahmagupta and Varahamihira disagreed. Galileo said the Earth goes round the Sun; many people disagreed. What kind of evidence finally settled these arguments?", "lines": 4},
-          {"t": "write", "p": "Pluto was called a planet for 76 years and then reclassified as a dwarf planet. Is it a problem for science that names and groups change? Explain.", "lines": 3}
-        ]]
+        [
+          "A. Shadow puzzles",
+          [
+            {
+              "t": "table",
+              "p": "Predict the shadow length of a 20 cm stick.",
+              "cols": [
+                "Time",
+                "Sun high or low?",
+                "Predicted shadow (short, medium, long)"
+              ],
+              "rows": 4,
+              "prefill": [
+                "08:00",
+                "12:00",
+                "15:00",
+                "17:30"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "On Zero Shadow Day in Bengaluru, a stick has almost no shadow at noon. Where must the Sun be? Why does this never happen in Delhi?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "In the morning your shadow points west. Where is the Sun?",
+              "opts": [
+                "In the west",
+                "In the east",
+                "Directly overhead",
+                "In the north"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if light could bend round corners like sound? Name two things that would be different in daily life.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if the Moon gave out its own light? Would we still see Purnima and Amavasya? Explain.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Aryabhata said the Earth spins; Brahmagupta and Varahamihira disagreed. Galileo said the Earth goes round the Sun; many people disagreed. What kind of evidence finally settled these arguments?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Pluto was called a planet for 76 years and then reclassified as a dwarf planet. Is it a problem for science that names and groups change? Explain.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -636,7 +1619,12 @@
       "title": "The coin in the box (Book 'Think like a scientist', page 97)",
       "day": 1,
       "question": "How do we see things that are not sources of light?",
-      "need": ["a shoe box with a lid", "a craft knife (adult only)", "a torch", "a coin"],
+      "need": [
+        "a shoe box with a lid",
+        "a craft knife (adult only)",
+        "a torch",
+        "a coin"
+      ],
       "steps": [
         "The adult cuts two holes in the lid: one to fit the torch head and one to look through.",
         "Put the coin in the bottom of the box and close the lid.",
@@ -655,7 +1643,10 @@
       "title": "The bendy tube (Book 'Think like a scientist', page 100)",
       "day": 2,
       "question": "Can light travel round a bend?",
-      "need": ["about 1 metre of bendy plastic pipe or a paper tube", "a torch"],
+      "need": [
+        "about 1 metre of bendy plastic pipe or a paper tube",
+        "a torch"
+      ],
       "steps": [
         "Hold the pipe straight. Predict whether your partner will see the light at the far end.",
         "Shine the torch into one end while your partner looks at the other end from a short distance.",
@@ -674,7 +1665,12 @@
       "title": "Three cards in a line",
       "day": 2,
       "question": "Does light need a straight path to reach our eyes?",
-      "need": ["3 postcards or card pieces", "a pencil to punch holes", "clay or clips to stand the cards", "a torch, or a candle and matches (adult)"],
+      "need": [
+        "3 postcards or card pieces",
+        "a pencil to punch holes",
+        "clay or clips to stand the cards",
+        "a torch, or a candle and matches (adult)"
+      ],
       "steps": [
         "Stack the three cards and punch one hole through all of them in the same place.",
         "Stand the cards upright about 15 cm apart with the holes in a straight line.",
@@ -693,7 +1689,17 @@
       "title": "Reflection scores (Book 'Think like a scientist', page 106)",
       "day": 5,
       "question": "How well do different surfaces reflect light?",
-      "need": ["a mirror", "new and old steel plates", "aluminium foil, smooth and crumpled", "a CD or shiny spoon", "a wooden board", "a cotton towel", "white paper", "black chart paper", "a bowl of water"],
+      "need": [
+        "a mirror",
+        "new and old steel plates",
+        "aluminium foil, smooth and crumpled",
+        "a CD or shiny spoon",
+        "a wooden board",
+        "a cotton towel",
+        "white paper",
+        "black chart paper",
+        "a bowl of water"
+      ],
       "steps": [
         "Lay out at least eight surfaces in good light.",
         "List them in the order you predict, best reflector first.",
@@ -713,7 +1719,12 @@
       "title": "Globe and torch: day and night (Book 'Think like a scientist', page 114)",
       "day": 9,
       "question": "How does the Earth's spinning cause day and night?",
-      "need": ["a globe, or an orange or ball with a knitting needle or pencil as an axis", "a torch", "a small sticker", "a darkened room"],
+      "need": [
+        "a globe, or an orange or ball with a knitting needle or pencil as an axis",
+        "a torch",
+        "a small sticker",
+        "a darkened room"
+      ],
       "steps": [
         "Shine the torch (the Sun) on the globe from about 1 metre away.",
         "Look at which part of the globe is lit. Can the whole globe be lit at once?",
@@ -732,7 +1743,15 @@
       "title": "Shadow stick through the day (Book 'Think like a scientist', pages 117–118)",
       "day": 11,
       "question": "How do the length and direction of a shadow change during the day?",
-      "need": ["a sunny day", "a 20 cm stick and a lump of clay", "a large sheet of white paper", "4 stones", "chalk", "a marker pen", "a ruler"],
+      "need": [
+        "a sunny day",
+        "a 20 cm stick and a lump of clay",
+        "a large sheet of white paper",
+        "4 stones",
+        "chalk",
+        "a marker pen",
+        "a ruler"
+      ],
       "steps": [
         "At 09:00 stand the stick upright in clay in the middle of the paper in full sun. Weigh the paper down with stones and chalk round its corners.",
         "Mark the tip of the shadow with a dot and write the time.",
@@ -754,7 +1773,12 @@
       "title": "Carton periscope",
       "day": 4,
       "mins": 20,
-      "need": ["2 clean juice or milk cartons (or one long one)", "2 small flat mirrors about 5 cm wide", "scissors or craft knife (adult)", "tape and clay"],
+      "need": [
+        "2 clean juice or milk cartons (or one long one)",
+        "2 small flat mirrors about 5 cm wide",
+        "scissors or craft knife (adult)",
+        "tape and clay"
+      ],
       "steps": [
         "Join the cartons end to end with tape to make a tall box.",
         "The adult cuts a square window near the top on the front and near the bottom on the back (or the same side).",
@@ -770,7 +1794,12 @@
       "title": "Sun, Earth and Moon dance",
       "day": 6,
       "mins": 15,
-      "need": ["open space", "a lamp or yellow cloth for the Sun", "3 people (or 2 and a chair as the Sun)", "a torch and an orange or ball on a stick"],
+      "need": [
+        "open space",
+        "a lamp or yellow cloth for the Sun",
+        "3 people (or 2 and a chair as the Sun)",
+        "a torch and an orange or ball on a stick"
+      ],
       "steps": [
         "The Sun stands still in the middle.",
         "The Earth walks a big slow circle round the Sun.",
@@ -785,7 +1814,12 @@
       "title": "Solar system walk",
       "day": 7,
       "mins": 17,
-      "need": ["a football or big ball for the Sun", "8 labelled paper slips", "a peppercorn for Earth", "a long lane or path"],
+      "need": [
+        "a football or big ball for the Sun",
+        "8 labelled paper slips",
+        "a peppercorn for Earth",
+        "a long lane or path"
+      ],
       "steps": [
         "Put the ball at the start as the Sun.",
         "Walk big steps and drop slips: Mercury 1, Venus 2, Earth 2.5, Mars 4, Jupiter 13, Saturn 24, Uranus 49, Neptune 77.",
@@ -800,7 +1834,10 @@
       "title": "Astronomer research (Book project, page 120)",
       "day": 13,
       "mins": 20,
-      "need": ["library books or a trusted website (with an adult)", "paper and colour pens"],
+      "need": [
+        "library books or a trusted website (with an adult)",
+        "paper and colour pens"
+      ],
       "steps": [
         "Choose an astronomer (Aryabhata, Brahmagupta, Varahamihira, Ptolemy, Copernicus, Galileo or another).",
         "Find: name, dates, nationality, discoveries, equipment used, how they changed ideas.",
@@ -854,12 +1891,33 @@
     }
   ],
   "check": [
-    {"q": "How do we see an object that is not a source of light? Draw or describe a ray diagram.", "a": "Light travels from a source, such as the Sun or a bulb, to the object, reflects off it and travels into our eyes. Ray diagram: a straight arrow from the source to the object (arriving ray) and a straight arrow from the object to the eye (reflected ray)."},
-    {"q": "What evidence shows that light travels in straight lines?", "a": "Light comes through a straight tube but not a bent one; light passes through holes in three cards only when they are in a straight line; sunbeams and projector beams look straight; shadows form because light can't bend round objects."},
-    {"q": "Which surfaces reflect light best, and why?", "a": "Smooth, shiny surfaces such as mirrors, polished steel and smooth foil, because they bounce light back in an orderly way and make an image. Rough or dull surfaces like wood, paper and cloth scatter or absorb the light."},
-    {"q": "Name the eight planets in order from the Sun. What is the difference between a star and a planet?", "a": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. A star, like the Sun, makes its own light; a planet does not, it orbits a star and reflects its light."},
-    {"q": "What are an asteroid, a moon and a comet?", "a": "An asteroid is a rocky body smaller than a planet orbiting the Sun, mostly between Mars and Jupiter. A moon orbits a planet or an asteroid. A comet is a lump of ice and dirt in a long orbit round the Sun that grows a tail near the Sun."},
-    {"q": "What causes day and night, and why does the Sun seem to move across the sky?", "a": "The Earth spins on its tilted axis once every 24 hours. The half facing the Sun has day and the other half has night. As the Earth spins from west to east, the Sun appears to move from east to west; this is its apparent movement."},
-    {"q": "How does a shadow change from morning to evening? Why?", "a": "It is long in the morning, gets shorter until it is shortest around midday, then gets longer again in the afternoon, and it swings from pointing west to pointing east. This is because the Earth's spin makes the Sun appear to rise, climb high and sink, and the shadow always points away from the Sun."}
+    {
+      "q": "How do we see an object that is not a source of light? Draw or describe a ray diagram.",
+      "a": "Light travels from a source, such as the Sun or a bulb, to the object, reflects off it and travels into our eyes. Ray diagram: a straight arrow from the source to the object (arriving ray) and a straight arrow from the object to the eye (reflected ray)."
+    },
+    {
+      "q": "What evidence shows that light travels in straight lines?",
+      "a": "Light comes through a straight tube but not a bent one; light passes through holes in three cards only when they are in a straight line; sunbeams and projector beams look straight; shadows form because light can't bend round objects."
+    },
+    {
+      "q": "Which surfaces reflect light best, and why?",
+      "a": "Smooth, shiny surfaces such as mirrors, polished steel and smooth foil, because they bounce light back in an orderly way and make an image. Rough or dull surfaces like wood, paper and cloth scatter or absorb the light."
+    },
+    {
+      "q": "Name the eight planets in order from the Sun. What is the difference between a star and a planet?",
+      "a": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune. A star, like the Sun, makes its own light; a planet does not, it orbits a star and reflects its light."
+    },
+    {
+      "q": "What are an asteroid, a moon and a comet?",
+      "a": "An asteroid is a rocky body smaller than a planet orbiting the Sun, mostly between Mars and Jupiter. A moon orbits a planet or an asteroid. A comet is a lump of ice and dirt in a long orbit round the Sun that grows a tail near the Sun."
+    },
+    {
+      "q": "What causes day and night, and why does the Sun seem to move across the sky?",
+      "a": "The Earth spins on its tilted axis once every 24 hours. The half facing the Sun has day and the other half has night. As the Earth spins from west to east, the Sun appears to move from east to west; this is its apparent movement."
+    },
+    {
+      "q": "How does a shadow change from morning to evening? Why?",
+      "a": "It is long in the morning, gets shorter until it is shortest around midday, then gets longer again in the afternoon, and it swings from pointing west to pointing east. This is because the Earth's spin makes the Sun appear to rise, climb high and sink, and the shadow always points away from the Sun."
+    }
   ]
 }

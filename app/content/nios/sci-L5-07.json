@@ -6,7 +6,7 @@
   "n": 7,
   "title": "Life of Plants and Animals",
   "source": "NIOS Open Basic Education, Environmental Studies Level B, Lesson 7 (lesson pages 112–122)",
-  "summary": "Plants and animals depend on each other: green plants make food by photosynthesis and keep oxygen and carbon dioxide in balance; they give animals shelter; and animals pollinate flowers and carry seeds far away. Your child learns food chains and food webs (the book calls them 'food traps'), herbivores, carnivores, omnivores, scavengers and decomposers, how nature stays balanced and what happens when people upset it by hunting or cutting forests, and how communities like the Bishnois and the Chipko women, and laws, national parks and sanctuaries, protect forests and wildlife.",
+  "summary": "The book names five basic needs: air, water, food, clothing and shelter, and says we cannot live without the first three. It explains oxygen and carbon dioxide, why the body is two-thirds water, how food gives energy, why cotton cools and wool warms, and what makes a good house. It uses a needs-or-wants sort, a family water diary, a lime-water test, a warm-bottle test and a house survey.",
   "goals": [
     "By the end your child can explain photosynthesis (what goes in, what comes out, and why light is needed) and how plants and animals together keep the air's oxygen and carbon dioxide balanced.",
     "By the end your child can describe three ways animals help plants (pollination, carrying seeds, enriching soil) and two ways plants help animals (food, shelter).",
@@ -120,6 +120,71 @@
           "task": "Buy a 10 ml syringe (no needle) from a chemist and fresh spinach",
           "when": "night before"
         }
+      ],
+      "pages": "Page 92",
+      "book": "The book names the five basic needs: air, water, food, clothes and a house, and says we cannot survive without air, water and food.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Imagine you will live on an empty island for one month and can take only five things. What will you take? Would you die without each one, or would life just be less fun?\"",
+          "why": "Your child sorts what they truly need from what they like, using their own list.",
+          "next": "Write the list without comment. If they are stuck, ask: \"What do you do every minute without thinking?\" The answer is breathe."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child practises telling a need from a want and giving a reason for each."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of the five things on your island list were needs?\"",
+          "when": "After the sort.",
+          "why": "Your child looks back at their own list with a new idea of what a need is.",
+          "good": "\"Water and food were needs. The toy was a want.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Basic needs treasure hunt",
+          "mins": 8,
+          "why": "Your child finds each basic need in your own home and says how it helps us live.",
+          "steps": [
+            "Give your child 5 minutes to walk around the house and bring back, or point to, one thing for each need: something that gives us air (an open window, a fan, a plant), something that holds drinking water (a matka or bottle), some food, a piece of clothing, and one part of the house that protects us.",
+            "For each, ask: \"How does this help us live?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child counts the family's water use for a day and finds out how much water the family really uses."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do we breathe all the time but eat only a few times a day?\"",
+          "why": "Your child learns that the body can last weeks without food but only minutes without air, so air is the need we have soonest.",
+          "good": "\"The body uses up air faster than food.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A sweater is a need in Shimla and a want in Chennai. Is anything a need everywhere, for everyone?\"",
+          "why": "Your child learns that some needs depend on the place, while air and water are needed by every living being.",
+          "next": "Do not give an answer. Ask if any person or place does not need air or water.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is sleep a basic need, like food and water?\"",
+          "why": "Every animal studied so far sleeps or rests, but scientists still argue about everything sleep does for the body.",
+          "next": "Do not give an answer. Say that scientists have not settled it.",
+          "open": true
+        }
       ]
     },
     {
@@ -174,6 +239,74 @@
           "task": "Find a weedy patch or vacant plot nearby for the sock walk",
           "when": "morning"
         }
+      ],
+      "pages": "Page 93",
+      "book": "The book explains that we breathe in air for oxygen and breathe out carbon dioxide, and that blood carries oxygen round the body.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Will you breathe faster, slower or the same after running up and down the stairs?\"",
+          "why": "Your child makes a guess before a fair test.",
+          "next": "Write the guess, then do the breath count."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child counts their breaths at rest and after exercise and finds out why the body needs more air when working hard."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the special gas in air that we need? What gas do we breathe out? What carries oxygen to your toes?\"",
+          "why": "Your child follows the path of air from the nose to the lungs and the blood.",
+          "good": "\"Oxygen, or pran vayu. Carbon dioxide. Blood.\"",
+          "next": "If they think we breathe out no air, say our out-breath is still mostly air, just with less oxygen and more carbon dioxide."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child sees that their own breath makes lime water turn milky, which shows it holds carbon dioxide."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fresh air check at home",
+          "mins": 8,
+          "need": "A strip of tissue or a thread",
+          "why": "Your child learns that a home needs fresh air to come in and stale air to go out.",
+          "steps": [
+            "Go room by room. In each, ask: \"Where can fresh air come in? Where can stale air go out?\" Look for windows, doors, vents, an exhaust fan or a jaali.",
+            "Hold a strip of tissue near a slightly open window to watch it flutter.",
+            "Your child draws a quick map of the house and marks each window and vent with an arrow.",
+            "Ask: \"Which room has the least fresh air? What could we do about it?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Priestley and Lavoisier saw the same experiments but explained them differently. What kind of measurement helped decide who was right? Can a famous scientist be wrong about his own discovery?\"",
+          "why": "In 1774 Joseph Priestley made a gas that made a candle blaze and a mouse live longer, but he explained it with an idea called phlogiston. Antoine Lavoisier weighed carefully and showed it was a gas of its own, which he named oxygen. Your child learns that careful measuring can settle an argument and that even a famous scientist can be wrong.",
+          "next": "Tell them Priestley also found that a sprig of mint could refresh air that a candle had used up.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A cool room with the air conditioner on and the windows shut: does it have fresh air?\"",
+          "why": "Most home air conditioners cool the same room air again and again, so carbon dioxide from everyone's breath builds up. Your child learns that cool does not mean fresh.",
+          "good": "\"No, the same air goes round. Opening a window brings in fresh air.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The water you breathe out is already leaving you with every breath. Where do you think your breath goes after it leaves you?\"",
+          "why": "Your child learns that air goes in and out of living beings all the time, and that plants take in the carbon dioxide we breathe out.",
+          "next": "Do not give an answer. Link to the book's line about planting more trees.",
+          "open": true
+        }
       ]
     },
     {
@@ -224,6 +357,78 @@
         {
           "task": "Write 12 cards: sun, grass, grain, leaves, grasshopper, caterpillar, mouse, rabbit, frog, snake, sparrow, eagle",
           "when": "night before"
+        }
+      ],
+      "pages": "Pages 93–94",
+      "book": "The book says two-thirds of the body is water, explains what water does inside us, and warns that still water breeds mosquitoes.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does water do inside the body? Who else needs water?\"",
+          "why": "Your child learns that water makes blood able to flow and carries wastes out as urine and sweat, and that animals and plants need it too.",
+          "good": "\"Blood is mostly water so it can flow. It carries wastes out.\"",
+          "next": "A child of 8 usually needs about 6 to 8 glasses a day, more on hot days or after playing. The book says 8 to 10."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "How much of you is water?",
+          "mins": 6,
+          "need": "A 1-litre bottle and a marker",
+          "why": "Your child pictures what two-thirds means by filling a bottle.",
+          "steps": [
+            "Divide the bottle into 3 equal parts with two marks and fill it to the second mark.",
+            "Say: \"If you were this bottle, this much of you would be water.\"",
+            "If you have a bathroom scale, weigh your child. About two-thirds of that number is the kilograms of water in their body.",
+            "Ask: \"Then why don't we slosh when we walk?\" The water is held in tiny cells and in the blood."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which use took the most water in our diary? Which use do we truly need to stay alive?\"",
+          "when": "After adding up the family water diary.",
+          "why": "Your child compares the family's real water use with the amount they guessed, and sees which uses are needs and which could be saved.",
+          "good": "\"Bathing or washing clothes took the most. Drinking is the one we must have.\"",
+          "next": "Choose two ways the family can save water this week and write them on the diary."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Still-water patrol",
+          "mins": 9,
+          "why": "Your child learns where mosquitoes breed and how to stop them.",
+          "steps": [
+            "Walk around the house, balcony, roof and yard looking for still water: the cooler tray, flower-pot saucers, an old tyre, coconut shells, an uncovered bucket, a blocked drain.",
+            "Your child counts each one found. Empty or cover what is safe to touch. An adult handles the cooler water and drains.",
+            "Say: \"Mosquitoes lay eggs on still water, and in about a week the eggs become new mosquitoes. Some spread dengue and malaria.\"",
+            "Check that the drinking water is kept covered and the matka or filter tap is clean."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"John Snow could not see the cholera germ. What evidence did he use instead? Would a map alone convince you?\"",
+          "why": "In 1854 John Snow, a London doctor, marked deaths on a map and found they clustered around one water pump, while most doctors blamed bad air. Officials removed the pump handle on his advice. Your child learns that patterns in evidence can find a cause before the germ is seen.",
+          "next": "Draw a quick map: a cross for the pump and dots for sick houses. Ask what the map tells them.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Many people in the world do not have safe drinking water. What would it take for everyone to have it?\"",
+          "why": "Your child thinks about wells, pipes, filters, money and who decides, and sees that clean water is a shared problem.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The water you drank this morning is already leaving you through your skin and breath. Is the water inside you part of you, or just passing through?\"",
+          "why": "Your child learns that the body never stops losing water, which is why we need it every day.",
+          "next": "Try this: put a clear plastic bag over a dry hand for a few minutes and watch it turn misty.",
+          "open": true
         }
       ]
     },
@@ -280,7 +485,75 @@
         "paper and pencil",
         "worksheet ws1"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 94–95",
+      "book": "The book says food gives energy for physical and mental work, and gives rules for cooking and eating clean food.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Think of a day you missed breakfast. How did you feel?\"",
+          "why": "Your child links hunger to how they feel and think.",
+          "good": "\"Tired, cranky, could not think.\"",
+          "next": "The book says: \"You cannot worship God on an empty stomach\", which means it is hard to do anything well when you are hungry."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"We do two kinds of work. What are they? Where does the energy for both come from?\"",
+          "why": "Your child learns that food gives the energy for physical work, like running, and mental work, like thinking.",
+          "good": "\"Physical work and mental work. From food.\"",
+          "next": "Say that the body also needs oxygen from air to get the energy out of food, a little like a fire needs wood and air."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "My energy day",
+          "mins": 8,
+          "need": "Paper and pencils",
+          "why": "Your child links what they ate to when they had energy.",
+          "steps": [
+            "Draw a long line across a page for yesterday, from waking to bedtime.",
+            "Above the line, draw every meal and snack. Below the line, draw what they did.",
+            "Ask: \"When did you have the most energy? Did it come after a meal?\"",
+            "Mark one physical job and one mental job."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Clean-cooking helper",
+          "mins": 9,
+          "why": "Your child practises clean food habits in a real job.",
+          "steps": [
+            "Wash hands with soap for 20 seconds, singing \"Happy Birthday\" twice.",
+            "Wash vegetables such as tomatoes, potatoes or palak in a bowl of water before cutting.",
+            "Ask: \"Why wash before cutting and not after?\" Cutting first spreads dirt and germs onto the cut pieces.",
+            "Check the kitchen: is any food stale, smelly or mouldy? Is cooked food covered? An adult throws out what is spoiled."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How much water does each person really need in a day?\"",
+          "why": "The amount depends on the heat, the person and the food they eat, and doctors still argue about exact numbers. Your child learns that the rule of 8 glasses for everyone is not based on strong evidence.",
+          "next": "Do not give an answer. Say that rice, fruit, curd and rasam give water too.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Ants need food just as we do. When ants come for our sugar, whose food is it?\"",
+          "why": "Your child thinks about who made, bought and needs the sugar, and sees that other living beings have needs like ours.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -327,7 +600,66 @@
         "a phone with a plant identification app (optional)",
         "worksheet ws2"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 95–96",
+      "book": "The book explains why we wear clothes and describes cotton, wool and polyester.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"After 30 minutes, which bottle will be warmest, and which will be coolest?\"",
+          "when": "With three bottles: one wrapped in wool, one in thin cotton, one bare.",
+          "why": "Your child makes a guess before a fair test.",
+          "next": "Write the guesses and the time."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child tests whether wool really keeps things warm and learns that it only stops heat escaping."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why are cotton clothes good in summer? How does wool keep us warm? Does a sweater make heat?\"",
+          "why": "Your child learns that air passes through cotton so we feel cooler, and that air trapped between wool fibres stops body heat escaping.",
+          "good": "\"No, a sweater traps air that keeps our own body heat in.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Wardrobe fabric hunt",
+          "mins": 9,
+          "why": "Your child learns to read fabric labels and to match a fabric to a season.",
+          "steps": [
+            "Find the small label inside the collar or seam of 6 to 8 clothes and read what each is made of: cotton, wool, silk, polyester or a mix.",
+            "Sort them into piles.",
+            "Scrunch a cotton handkerchief and a polyester one in the fist for 30 seconds. Ask which one stayed wrinkled. It is usually cotton.",
+            "Ask which they would wear for a cricket match in May and which in a Delhi winter, and why."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which of your clothes keep off the sun, and which keep you warm? Why do people in Rajasthan cover their heads in the heat?\"",
+          "why": "Your child learns that clothes can protect us from the sun as well as the cold, and that families in different places choose clothes to suit their weather.",
+          "next": "Do not give an answer. Ask about clothes people wear in Leh, Kerala and Delhi.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A black cloth and a white cloth in the same sunshine get to different temperatures. Does that mean black clothes always make you hotter?\"",
+          "why": "A black cloth takes in more light and gets hotter. But when scientists tested loose black and white robes on people in the desert, moving air carried the extra heat away before it reached the skin, so the person inside gained about the same heat.",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -375,7 +707,65 @@
         "worksheets ws2 and ws3",
         "chart paper and colours for slogans"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 96–97",
+      "book": "The book describes how houses developed from caves, why houses differ from place to place, and what makes a good house.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where did the first people live? What do houses protect us from?\"",
+          "why": "Your child learns that people lived in caves and on platforms in trees, and that houses protect us from rain, heat, cold, storms and animals.",
+          "good": "\"In caves, then in trees. Rain, heat, cold and wild animals.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child sees why houses in snowy places have sloping roofs, and why roofs in rainy places slope too."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Snow is heavy. What could happen to a flat roof after many days of snow? What about rain in Kerala or Assam: what roofs do you see there?\"",
+          "when": "After the roof model.",
+          "why": "Your child connects the model to real houses.",
+          "good": "\"A flat roof could leak or break. Sloping roofs let rain run off.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Our house survey",
+          "mins": 9,
+          "need": "A clipboard and paper",
+          "why": "Your child checks their own home against the five marks of a good house.",
+          "steps": [
+            "Walk around your home and answer yes, no or partly: 1. Is the house airy, with fresh air and light in most rooms? 2. Is there a drain that carries used water away? 3. Does the kitchen have a window, chimney or exhaust fan so smoke goes out? 4. Is the house clean? 5. Is garbage kept in a covered bin and given to the garbage collector?",
+            "Ask: \"Why is kitchen smoke harmful?\" It hurts the eyes and lungs."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Laurie Baker said a wall with a hollow gap keeps a room cooler. How could you test that with two cardboard boxes and a sunny window?\"",
+          "why": "Laurie Baker came to India in 1945 and built cheap, cool houses in Kerala from local brick, with jaali walls for air and light and a hollow gap inside the wall. Your child learns to turn an idea into a fair test.",
+          "next": "Ask: \"How is a hollow wall like a woollen sweater?\" Both trap air, which slows heat moving through.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A pigeon, an ant and you all need a home. Is a home a thing, or a safe place?\"",
+          "why": "Your child learns that every living being needs shelter, and that a home is about safety, not only walls.",
+          "next": "Do not give an answer. Think of a pigeon's calm ledge behind a water tank.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [

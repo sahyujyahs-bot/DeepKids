@@ -6,7 +6,7 @@
   "n": 1,
   "title": "India's Cultural and Natural Heritage: Its Conservation and Honour",
   "source": "NIOS Open Basic Education, Environmental Studies Level B, Lesson 1 (lesson pages 1–19)",
-  "summary": "Your child learns what culture is (the seen and unseen ways of living we inherit), how it is learnt, added to, changed and varied across India, and how heritage is the part we receive and must protect, from the Qutub Minar and Sanchi Stupa to the Golden Temple and the work of Aryabhata. The second half turns to natural heritage: India's forests, wildlife, rivers, coasts and minerals, why they matter and how both kinds of heritage are being damaged and can be saved.",
+  "summary": "The book teaches what culture is (the seen and unseen ways of living we inherit), how it is learnt, grows and changes, and how the part we must protect is called heritage, with famous monuments from across India. It then turns to natural heritage: forests, wildlife, rivers, coasts and minerals, and how to look after them. It uses reading aloud, \"Let's see\" questions, a revision list and an exercise.",
   "goals": [
     "By the end your child can explain culture as a way of living we inherit, and sort examples into its physical (seen) and non-physical (unseen) parts.",
     "By the end your child can give the four general characteristics of culture from the book (learnt, accumulated, changing, diverse) with an example of each from their own family.",
@@ -16,18 +16,54 @@
     "By the end your child can say why both cultural and natural heritage must be conserved, and what an ordinary citizen can do."
   ],
   "words": [
-    ["culture", "the way of living a group of people share and pass on: food, clothes, language, festivals, beliefs, art and knowledge"],
-    ["physical culture", "the parts of culture you can see and touch, such as clothes, food, pots and buildings"],
-    ["non-physical culture", "the parts of culture you cannot see, such as ideas, ideals, feelings and beliefs"],
-    ["heritage", "what we have received from our forefathers and want to keep for those who come after us; also called legacy"],
-    ["legacy", "something handed down from earlier generations"],
-    ["monument", "an old building or structure kept because it is important to history or culture"],
-    ["archaeology", "the study of the past through the things people left behind, such as buildings, tools and pots; the Archaeological Survey of India looks after many monuments"],
-    ["UNESCO World Heritage Site", "a place chosen by UNESCO, a United Nations body, as so important that it belongs to the whole world's heritage"],
-    ["natural heritage", "the gifts of nature in a country: forests, animals, rivers, mountains, seas, deserts and minerals"],
-    ["national park", "a protected area where wild animals and plants live safely and hunting and tree-cutting are not allowed"],
-    ["mineral", "a useful substance dug out of the earth, such as iron ore, coal or bauxite"],
-    ["conserve", "to protect something and use it carefully so that it is not damaged or used up"]
+    [
+      "culture",
+      "the way of living a group of people share and pass on: food, clothes, language, festivals, beliefs, art and knowledge"
+    ],
+    [
+      "physical culture",
+      "the parts of culture you can see and touch, such as clothes, food, pots and buildings"
+    ],
+    [
+      "non-physical culture",
+      "the parts of culture you cannot see, such as ideas, ideals, feelings and beliefs"
+    ],
+    [
+      "heritage",
+      "what we have received from our forefathers and want to keep for those who come after us; also called legacy"
+    ],
+    [
+      "legacy",
+      "something handed down from earlier generations"
+    ],
+    [
+      "monument",
+      "an old building or structure kept because it is important to history or culture"
+    ],
+    [
+      "archaeology",
+      "the study of the past through the things people left behind, such as buildings, tools and pots; the Archaeological Survey of India looks after many monuments"
+    ],
+    [
+      "UNESCO World Heritage Site",
+      "a place chosen by UNESCO, a United Nations body, as so important that it belongs to the whole world's heritage"
+    ],
+    [
+      "natural heritage",
+      "the gifts of nature in a country: forests, animals, rivers, mountains, seas, deserts and minerals"
+    ],
+    [
+      "national park",
+      "a protected area where wild animals and plants live safely and hunting and tree-cutting are not allowed"
+    ],
+    [
+      "mineral",
+      "a useful substance dug out of the earth, such as iron ore, coal or bauxite"
+    ],
+    [
+      "conserve",
+      "to protect something and use it carefully so that it is not damaged or used up"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -68,8 +104,78 @@
           "do": "Ask your child to finish these sentences aloud: 'Culture is…' (a way of living we got from our forefathers). 'The physical part of culture includes…' (clothes, food, household things). 'The non-physical part includes…' (ideas, ideals, feelings and beliefs). If they mix up physical and non-physical, hold up a spoon (physical) and then ask them to 'hold up' respect for elders (they can't: non-physical)."
         }
       ],
-      "need": ["Lesson pages 1–2", "16 paper slips and a pen", "an A4 sheet", "crayons"],
-      "prep": [{"task": "Write the 16 slips for Activity a1", "when": "morning"}]
+      "need": [
+        "Lesson pages 1–2",
+        "16 paper slips and a pen",
+        "an A4 sheet",
+        "crayons"
+      ],
+      "prep": [
+        {
+          "task": "Write the 16 slips for Activity a1",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 1–2",
+      "book": "Explains that culture is a way of living handed down from our forefathers, with a physical and a non-physical side.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Culture hunt in the kitchen",
+          "mins": 8,
+          "why": "Your child finds that everyday things at home, from the tawa to the puja thali, carry the family's culture and were learnt from older people.",
+          "steps": [
+            "Walk into the kitchen and where clothes are kept. Ask your child to find five things that would tell a visitor from another country something about your family, such as a tawa, an idli steamer, a jar of achaar, a steel tiffin, a sari or kurta, a rangoli stencil or a calendar with festival dates.",
+            "For each, ask: \"Did we invent this, or did we get it from someone older?\" (\"We learnt it from Nani or Dadi.\")",
+            "Say: \"All of these are part of our culture.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does legacy mean? Can you give one example of music, architecture, science and craft from India?\"",
+          "why": "Your child learns that culture is something handed down, and that it includes art, music, buildings, science and crafts.",
+          "good": "Something handed down to us. For example a Carnatic song or bhajan, a temple, mosque or the Red Fort, the zero or Ayurveda, a Madhubani painting.",
+          "next": "If stuck on philosophy, say: \"big ideas about how to live, like ahimsa, non-violence.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child sorts examples into the seen (physical) and unseen (non-physical) parts of culture, and finds that some things, like a festival, have both."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Your family's culture card",
+          "mins": 10,
+          "need": "An A4 sheet folded in half",
+          "why": "Your child names what is physical and what is non-physical in their own family's culture and explains each in their own words.",
+          "steps": [
+            "On the left under \"Physical\", your child draws three things from your home: a dish, a piece of clothing and an object used in worship or at a festival.",
+            "On the right under \"Non-physical\", they write three things your family believes or values, such as \"We touch elders' feet to show respect\", \"We do not waste food\", \"Guests are like God (atithi devo bhava)\".",
+            "Ask them to explain each one. Keep the card to add to it later."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which pile would disappear if nobody remembered it?\"",
+          "why": "Your child sees that unseen things such as beliefs and respect live only in people's minds, so each generation must keep them alive.",
+          "good": "The non-physical pile.",
+          "next": "Hold up a spoon, then ask them to hold up respect for elders. They cannot, because it is non-physical."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is culture only about old things? Does a culture belong to one family, or to everyone who shares it?\"",
+          "why": "Your child thinks about culture as something living and shared, which people keep adding to.",
+          "good": "Any answer with a reason is good, such as \"my school's songs are culture too\".",
+          "next": "Do not give an answer.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 2,
@@ -108,8 +214,90 @@
           "do": "On yesterday's culture card, your child adds one sentence at the bottom: 'One thing that has changed in my family's culture is… One thing that has stayed the same is…' Read it aloud together."
         }
       ],
-      "need": ["Lesson pages 2–4", "a grandparent or older relative (in person or by phone)", "the culture card from Day 1", "a notebook"],
-      "prep": [{"task": "Ask a grandparent or older relative to keep 15 minutes free for a phone or video call", "when": "2 days before"}]
+      "need": [
+        "Lesson pages 2–4",
+        "a grandparent or older relative (in person or by phone)",
+        "the culture card from Day 1",
+        "a notebook"
+      ],
+      "prep": [
+        {
+          "task": "Ask a grandparent or older relative to keep 15 minutes free for a phone or video call",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 2–4",
+      "book": "Gives four general features of culture: learnt, accumulated, changing and diverse, and explains why culture matters.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who taught you how we celebrate Diwali, Eid, Christmas, Pongal or Lohri? Do we live as a joint family or a nuclear family? What about when Dadaji was small?\"",
+          "why": "Your child links the first two features, culture is learnt and culture is added to, to what they know in their own family.",
+          "good": "Someone in the family taught them. Many families were joint and are now nuclear, and clothes have changed from lehenga and odhni to salwar suits and trousers.",
+          "next": "Say that these features are learnt, accumulated, changing and diverse: L-A-C-D."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"People in Kashmir wear a pheran and carry a kangri against the cold. Why would a kangri be useless in Kerala?\"",
+          "why": "Your child sees why culture differs from place to place: it grows from how people live in their own land and weather.",
+          "good": "Kerala is hot and humid. The kangri is a small clay pot of hot coals kept under the pheran.",
+          "next": "Ask: \"What do people in Kerala wear, and why?\" (Saris, lungi or mundu, which suit the warm weather.)"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child learns from an older person in the family how culture is learnt, added to and changed, all at once."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which things stayed the same in all three columns? Which changed?\"",
+          "why": "Your child reads their own table to see what stays and what changes in a culture.",
+          "good": "Any real examples from the interview, such as food, festivals, games or how people talk to elders.",
+          "next": "Add one sentence to the culture card: \"One thing that has changed in my family's culture is... One thing that has stayed the same is...\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a baby grew up all alone with nobody to teach her, would she know any language, food or festivals?\"",
+          "why": "Your child understands that culture is not born in us, it is passed between people, and all of it is learnt.",
+          "good": "No. She would have to learn everything from others.",
+          "next": "Say: the book says humans make culture and culture makes a human. Ask: \"What does that mean?\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Apart from fear of being punished, what other reasons are there not to lie or steal?\"",
+          "why": "Your child learns that good behaviour has reasons beyond fear: it hurts other people and breaks trust.",
+          "good": "It hurts other people, people stop trusting you, it is unfair.",
+          "next": "Ask: \"Do all cultures say lying is wrong? Why do you think so?\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How can we tell when a custom is worth keeping and when it should change?\"",
+          "why": "Culture changes, and your child learns that people decide which customs to keep, which makes them part of the change.",
+          "good": "A custom that is kind and fair is worth keeping. One that hurts someone should be questioned.",
+          "next": "Do not give an answer. Think of one custom that has changed in your family.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Book check 1.1",
+          "mins": 7,
+          "why": "Your child fills in the blanks from the book and names two features of culture with examples from the interview, to show they have learnt them.",
+          "steps": [
+            "Do \"Let's see, what you have learnt 1.1\" aloud. Answers: legacy from our forefathers; traditions; non-physical; transferred; human.",
+            "Ask for any two general features of culture, each with an example from the interview. If they remember only one, give the hint L-A-C-D (learnt, accumulated, changing, diverse)."
+          ]
+        }
+      ]
     },
     {
       "n": 3,
@@ -149,8 +337,75 @@
           "do": "Ask quickly: 'The film songs you like this year: culture or heritage?' (Culture now; it might become heritage if people keep it for generations.) 'The Ramayana?' (Heritage.) 'The zero and decimal place value used all over the world?' (Heritage of Indian mathematics.) 'The way your family makes dal?' (Both: a living culture handed down to you.)"
         }
       ],
-      "need": ["Lesson pages 4–6", "an outline map of India (printed or traced)", "a school atlas or phone map", "colour pencils", "a swivel chair if you have one"],
-      "prep": [{"task": "Print or trace an outline map of India", "when": "night before"}]
+      "need": [
+        "Lesson pages 4–6",
+        "an outline map of India (printed or traced)",
+        "a school atlas or phone map",
+        "colour pencils",
+        "a swivel chair if you have one"
+      ],
+      "prep": [
+        {
+          "task": "Print or trace an outline map of India",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 4–6",
+      "book": "Explains the difference between culture and heritage, and lists many heritage places and ideas, including the work of Aryabhata.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of these heritage places are places of worship, and of which faiths?\"",
+          "why": "Your child sees Hindu, Muslim, Sikh, Jain, Buddhist and Christian places on one list, and learns that all are part of India's heritage.",
+          "good": "Temples, the Dargah of Nizamuddin Auliya, the Golden Temple and Gurdwara Sis Ganj, the Dilwara Jain temples, Sanchi Stupa, the church of St Francis Xavier in Goa.",
+          "next": "Read the book's long list of places together first."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The book says changes keep happening in culture but not in heritage. Why can't heritage change?\"",
+          "why": "Your child learns the difference between culture, which is lived and changing, and heritage, which is what was handed down to us and which we can only protect or lose.",
+          "good": "It is what was already given to us.",
+          "next": "Say: \"Any culture we inherit from our forefathers is called cultural heritage.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child marks the heritage places on a map of India and learns which city and state each is in."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The film songs you like this year: culture or heritage? The Ramayana? The zero and decimal place value? The way our family makes dal?\"",
+          "why": "Your child learns to tell culture from heritage with examples they know.",
+          "good": "Songs: culture now, which may become heritage if kept for generations. Ramayana: heritage. Zero and place value: heritage of Indian mathematics. Dal: both.",
+          "next": "Do \"Let's see 1.2\" aloud and ask them to point to each place on the map."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which part of India has the most dots on your map? Is that because there is more heritage there, or because the book picked more from there?\"",
+          "why": "Your child learns to question where a list comes from, and that a book's choices are not the whole picture.",
+          "good": "Both are possible. The book picked what it picked.",
+          "next": "Ask them to add one heritage place from their own state that the book left out.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Heritage in ideas: Aryabhata",
+          "mins": 12,
+          "why": "Your child learns that the Earth spins and why eclipses happen from an Indian thinker over 1,500 years ago, and that a good idea can be right long before everyone agrees.",
+          "steps": [
+            "Read the book's line: Aryabhata, Varahamihira and Bhaskaracharya contributed to India's mathematics, astronomy and astrology. Say: astronomy is the science of the sun, moon, stars and planets, tested by measuring. Astrology is a belief that planets shape our lives, which has not held up when tested, so it is not counted as science.",
+            "Tell the story: Aryabhata (476 CE to about 550 CE) lived near Pataliputra (today's Patna). In his book the Aryabhatiya, written at 23 in 499 CE, he said the Earth spins on its axis, and that the stars only seem to move across the sky because of this, as trees seem to move backwards to a person on a moving boat. He also explained that eclipses are caused by the shadows of the Earth and the Moon, not by a demon swallowing the Sun or Moon, and gave a very good value for pi.",
+            "Your child sits on a swivel chair, or turns slowly on the spot, looking at the room. Ask: \"Does the room seem to move the other way?\" (Yes.)",
+            "Ask: \"Standing on the ground, how could you tell whether the sky is turning or the Earth is spinning? What evidence would change your mind?\""
+          ]
+        }
+      ]
     },
     {
       "n": 4,
@@ -192,8 +447,71 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Lesson pages 6–10", "2 glasses", "white vinegar", "2 pieces of white chalk (or marble chips)", "the heritage map from Day 3"],
-      "prep": [{"task": "Buy a small bottle of white vinegar if you do not have one", "when": "night before"}]
+      "need": [
+        "Lesson pages 6–10",
+        "2 glasses",
+        "white vinegar",
+        "2 pieces of white chalk (or marble chips)",
+        "the heritage map from Day 3"
+      ],
+      "prep": [
+        {
+          "task": "Buy a small bottle of white vinegar if you do not have one",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 6–10",
+      "book": "Describes famous monuments, says how they get damaged and who protects them, and asks review questions.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees why polluted air harms marble: acid eats calcium carbonate, which is what marble and chalk are made of."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who built the Taj Mahal, the Qutub Minar, the Bada Imambara and Jantar Mantar? In which city is each?\"",
+          "why": "Your child links each famous monument to its builder and its place.",
+          "good": "The Taj Mahal: Shah Jahan, for Mumtaz Mahal, in Agra. The Qutub Minar: begun by Qutubuddin Aibak around 1199, in Delhi. The Bada Imambara: Nawab Asaf-ud-Daula, in Lucknow. Jantar Mantar: Raja Jai Singh II of Jaipur, in Delhi.",
+          "next": "Add: Ajanta's paintings were painted on cave walls and are about 1,500 years old. The Pallava kings cut the Mahabalipuram rathas from single rocks about 1,300 years ago. The Indus Valley cities of Harappa and Mohenjo-daro are about 4,500 years old. India now has more than 40 World Heritage Sites, more than the 20 in the book."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How do monuments get damaged? Who looks after them?\"",
+          "why": "Your child learns the causes of damage and that citizens share the job of protecting them.",
+          "good": "Weather, pollution, people writing on walls, breaking things and living in them. The Archaeological Survey of India looks after them, and every citizen must help.",
+          "next": "Do \"Let's see 1.3\" aloud and the first two sections of the core worksheet."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is it fair to close a factory that gives people jobs, in order to protect a monument? What else could be done?\"",
+          "why": "Your child weighs jobs against heritage. There are good reasons on both sides, and the Supreme Court chose a middle way.",
+          "good": "Moving the factory, using cleaner fuel as the court ordered, or giving workers new jobs.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Saving the Taj: M.C. Mehta",
+          "mins": 10,
+          "why": "Your child learns that one lawyer can change a whole region's rules, and thinks about how to test a claim about the cause of damage.",
+          "steps": [
+            "Tell the story: in 1984 the environmental lawyer M.C. Mehta asked the Supreme Court to protect the Taj Mahal, saying smoke from foundries, factories and a nearby oil refinery was yellowing the marble.",
+            "In 1996 the court agreed. It ordered factories in a large protected area around the Taj to switch to cleaner natural gas or move away.",
+            "Some people said the Taj was only yellowing with age. Ask: \"What test or measurement would show whether pollution or age is to blame?\""
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "n": 5,
@@ -233,8 +551,95 @@
           "do": "Ask: 'Where would you go to see a lion in the wild?' (Gir, Gujarat.) 'Which animal has one horn and lives in Assam's swamps?' (Rhinoceros.) 'Name a tree of the desert and one of the Himalaya.' (Babool or date palm; deodar or pine.) 'Name two national parks from the book.' (Corbett, Kaziranga, Dudhwa, Kanha.) 'What is our national bird?' (Peacock.)"
         }
       ],
-      "need": ["Lesson pages 10–13", "2 trays or cut milk cartons", "soil", "a clump of grass with roots or a piece of lawn", "a brick or thick book", "2 bowls", "a mug of water", "the heritage map"],
-      "prep": [{"task": "Dig up a clump of grass with its roots and soil (from a weedy patch, not a park lawn)", "when": "morning"}]
+      "need": [
+        "Lesson pages 10–13",
+        "2 trays or cut milk cartons",
+        "soil",
+        "a clump of grass with roots or a piece of lawn",
+        "a brick or thick book",
+        "2 bowls",
+        "a mug of water",
+        "the heritage map"
+      ],
+      "prep": [
+        {
+          "task": "Dig up a clump of grass with its roots and soil (from a weedy patch, not a park lawn)",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 10–13",
+      "book": "Describes India's forests, the trees of each region and its wildlife.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What do we get from forests? What do forests do for the land and for animals?\"",
+          "why": "Your child learns that forests give us things and also help bring rain, hold the soil and give animals homes.",
+          "good": "Wood, herbs, rubber, lac and silk. They help bring rain, stop soil washing away, enrich the soil and give animals homes.",
+          "next": "Say that the book's 23% forest is old. Recent government surveys put forest cover at about 21 to 22%, and about 25% if trees outside forests are counted."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name a tree of the Himalaya, the Terai, the plains, the desert and the coast. Why do desert trees have thick bark and small or spiny leaves?\"",
+          "why": "Your child links each region's trees to the weather there.",
+          "good": "Deodar or pine; sal, teak or bamboo; banyan, peepal or neem; date palm, babool or keekar; coconut or areca. To lose less water in the heat.",
+          "next": "Read the book's trees for each region first."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child sees that plant roots hold soil together, which is why forests protect land from being washed away."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where would you go to see a lion in the wild? Which animal with one horn lives in Assam's swamps? Name a Himalayan animal.\"",
+          "why": "Your child learns where some well-known animals live and marks them on the map.",
+          "good": "The Gir forest, Gujarat. The one-horned rhinoceros, in Assam and West Bengal. The snow leopard, musk deer or yak. Also the hangul, Kashmir's red deer, and elephants in Assam, Kerala and Karnataka.",
+          "next": "Add: the book's number of national parks is old. India now has more than 100."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why are Asiatic lions found in only one forest in all of India? What could go wrong if all of them live in one place?\"",
+          "why": "Your child learns why a species with one home is at risk: one disease or fire could harm all of them at once.",
+          "good": "A disease or fire could harm all of them. That is why scientists want a second home for them.",
+          "next": "Ask: \"Do the lions have a say in where they live?\"",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Salim Ali, the birdman of India",
+          "mins": 8,
+          "why": "Your child learns how one careful watcher helped ordinary people know birds, and tries watching the way a scientist does.",
+          "steps": [
+            "Tell the story: Salim Ali (1896–1987) of Mumbai spent his life travelling across India studying birds: where they live, what they eat and how they nest. His The Book of Indian Birds (1941) helped ordinary people identify birds. With S. Dillon Ripley he wrote a ten-volume handbook of the birds of India and Pakistan. He argued that wild places must be protected for birds to survive.",
+            "Stand at a window or balcony for 3 minutes. Count and name every bird you can see or hear (crow, myna, pigeon, sparrow, koel, bulbul, parrot, kite).",
+            "Ask: \"If you did this every day for a year, what could you find out that one day could not tell you?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Keeping all people and their animals out of a forest or park is always the best way to protect it. Do you agree?\"",
+          "why": "Your child hears two sides. Fewer people means less cutting and hunting. Yet at Keoladeo, the wetland grew over with grass once the buffaloes were sent out, and many forest people protect their forests well, as the women of Chipko did.",
+          "good": "Reasons on both sides are good.",
+          "next": "Do not give an answer. Ask: \"Is there a way for the birds, the buffaloes and the people to all share the park?\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A cow eats the top of the grass and it grows back from the bottom. Has the grass been harmed, or has it shared some leaf with the cow?\"",
+          "why": "Your child learns that grasses keep their growing point low, so they can be eaten and grow back, which is different from plants that grow from the tip.",
+          "good": "Either answer with a reason is good. The grass keeps its growing point.",
+          "next": "Try cutting coriander and see where it grows back from.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -273,8 +678,86 @@
           "do": "Do the fill-ins from 'Let's see, what you have learnt 1.4' aloud: silk; thick and rough; musk; Arunachal Pradesh; kerosene. Then ask the short questions: two desert trees (date palm, babool); cedar and pine (Himalaya); three grassland animals (deer, tiger, lion); where coal is found (Jharkhand, Odisha, Chhattisgarh, Madhya Pradesh); where petroleum is found (Mumbai offshore, Assam, Gujarat). Also discuss the book's two questions on Ganga and Yamuna pollution (sewage and factory waste) and forest cutting (more people need land, wood and homes)."
         }
       ],
-      "need": ["Lesson pages 13–15", "a school atlas with a map scale", "thread and a ruler", "blue and brown pencils", "the heritage map"],
-      "prep": []
+      "need": [
+        "Lesson pages 13–15",
+        "a school atlas with a map scale",
+        "thread and a ruler",
+        "blue and brown pencils",
+        "the heritage map"
+      ],
+      "prep": [],
+      "pages": "Pages 13–15",
+      "book": "Describes India's rivers and seas, and coal, petroleum and iron, and asks review questions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which rivers start in the Himalaya, and which are in the south? Why are the Himalayan rivers full of water even in summer?\"",
+          "why": "Your child learns where India's big rivers begin and that snow and glaciers feed the northern rivers all year.",
+          "good": "Ganga, Yamuna, Sutlej, Ravi, Chenab, Beas and Brahmaputra. Narmada, Tapti, Krishna and Kaveri are in the south. Melting snow and glaciers.",
+          "next": "On a map, trace the Himalaya in brown and the rivers in blue, and label the Bay of Bengal, the Arabian Sea and the Indian Ocean."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child measures India's coastline two ways and sees that a more detailed measurement gives a longer number."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are coal, petroleum and iron used for? Where in India are they found?\"",
+          "why": "Your child learns where the minerals come from and what we use them for.",
+          "good": "Coal for electricity and melting iron ore: Jharkhand, Odisha, Chhattisgarh, Madhya Pradesh, Maharashtra. Petroleum for petrol, diesel and kerosene: off Mumbai, Assam, Gujarat. Iron for machines, buildings and bridges.",
+          "next": "Add: India imports most of the petroleum it uses. Ores come out impure and are refined in factories."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Mineral hunt at home",
+          "mins": 10,
+          "why": "Your child sees how many everyday things come from minerals and fuels from the earth, and thinks of ways to use fewer of them.",
+          "steps": [
+            "Your child lists ten things at home made from minerals or fuels: iron or steel (kadhai, almirah, gate), aluminium from bauxite (cooker, foil), copper (wires, a lota), glass from sand, the LPG cylinder, plastic buckets from petroleum, cement from limestone, and electricity, much of which still comes from coal.",
+            "Ask: \"Which of these could we use less of, or reuse, to conserve minerals?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Did India's coast grow when it was measured again? Why did the number change?\"",
+          "why": "Your child learns that a measurement depends on how closely we look: a more detailed measurement follows more bends and so gets longer.",
+          "good": "No. The book says about 7,000 km, and a detailed remeasurement completed in 2024 gave about 11,000 km.",
+          "next": "Ask: \"Where else might a number change when we look more closely?\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If coal is made from ancient forests, why can't we just make more?\"",
+          "why": "Your child learns that coal forms over millions of years but we use it far faster, so it cannot be renewed in our time.",
+          "good": "It takes millions of years to form, and we use it much faster than it forms.",
+          "next": "Ask: \"If something grows back, can we take it for ever? How would we know how much is too much?\"",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who should decide how much water or forest a village can take: experts and governments, or the village itself?\"",
+          "why": "Your child hears both views. Governments can pass laws and run research. Yet Van Panchayats have managed forests in Uttarakhand for nearly a hundred years, and sacred groves and village ponds were protected by communities for centuries.",
+          "good": "Reasons on both sides are good.",
+          "next": "Do not give an answer.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Ganga and Yamuna are polluted and forests are being cut. Why? What could we do about it?\"",
+          "why": "Your child looks at the cause of pollution and forest loss, sewage, factory waste and more people needing land, wood and homes, and thinks of one thing they can do.",
+          "good": "Sewage and factory waste. More people need land, wood and homes. Any real action is a good answer.",
+          "next": "Do the book's check 1.4 fill-ins and short questions aloud."
+        }
+      ]
     },
     {
       "n": 7,
@@ -321,8 +804,76 @@
           "do": "Your child is the teacher and you are the student. Using the heritage map, the culture card and the chalk from the vinegar test, they teach you in five minutes: what culture is and its two aspects; three monuments, where they are and why they are damaged; and three parts of natural heritage. Ask two 'student' questions: 'Why does the Taj turn yellow?' and 'Why should I care about a forest I will never visit?'"
         }
       ],
-      "need": ["Lesson pages 15–17", "worksheets ws2 and ws3", "the heritage map and culture card", "a picture of an Indus seal (optional)"],
-      "prep": []
+      "need": [
+        "Lesson pages 15–17",
+        "worksheets ws2 and ws3",
+        "the heritage map and culture card",
+        "a picture of an Indus seal (optional)"
+      ],
+      "prep": [],
+      "pages": "Whole lesson",
+      "book": "Revises the whole lesson with a list of key points and an exercise.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Culture has two aspects. What are they? Culture is learnt and obtained. What else is it?\"",
+          "why": "Your child finishes the book's revision sentences from memory, which shows what they have understood.",
+          "good": "Physical and non-physical. Changing.",
+          "next": "Correct the book's old number: there are now more than 100 national parks, not 55."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"True or false? Pongal is celebrated all over India. The Golden Temple is in Delhi. The government has done nothing to protect wildlife.\"",
+          "why": "Your child corrects common mistakes from the book's true and false exercise.",
+          "good": "False: Pongal is mainly a Tamil Nadu festival. False: the Golden Temple is in Amritsar. False: the government has made national parks and wildlife laws.",
+          "next": "If missed, find the page and read it together."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If someone found only very short labels in our house, like salt, sugar and Om, could they work out our whole language? What would they need to find?\"",
+          "why": "Your child learns why the Indus script, with its short rows of signs on seals, is so hard to read.",
+          "good": "No. They would need longer writing, or a text in two languages.",
+          "next": "Show a picture of an Indus seal if you can.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "The Indus script debate",
+          "mins": 12,
+          "why": "Your child learns that some questions about our own past are still open, and that experts disagree on whether the Indus signs are writing at all.",
+          "steps": [
+            "Tell the story: the Indus Valley people left thousands of small seals and objects with rows of signs, about 4,500 years old.",
+            "Most scholars, including Iravatham Mahadevan in India and Asko Parpola in Finland, who each spent decades studying the signs, think they are the writing of a real language. In 2004, Steve Farmer, Richard Sproat and Michael Witzel argued that they may not be writing at all.",
+            "Ask: \"Why is it so hard to read? What would help?\" Do not give an answer. Scientists still argue."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "deep",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 7,
+          "why": "Your child explains what they learnt to someone else, which shows what they really understand.",
+          "steps": [
+            "Your child is the teacher and you are the student. Using the heritage map, the culture card and the chalk from the vinegar test, they teach you for five minutes: what culture is and its two aspects; three monuments, where they are and why they are damaged; and three parts of natural heritage.",
+            "Ask two student questions: \"Why does the Taj turn yellow?\" and \"Why should I care about a forest I will never visit?\"",
+            "Agree on one real promise to protect heritage, such as \"I will never write on a monument wall\" or \"I will carry my own water bottle on trips\", and write it on the culture card."
+          ]
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -332,21 +883,128 @@
       "title": "Culture and heritage",
       "day": 4,
       "sections": [
-        ["A. What is culture?", [
-          {"t": "fill", "p": "Culture is a way of living which we got as a legacy from our ____.", "a": ["forefathers", "ancestors"]},
-          {"t": "fill", "p": "Culture has two aspects: physical and ____.", "a": ["non-physical", "non physical"]},
-          {"t": "sort", "p": "Sort these into the two aspects of culture.", "items": ["Sari", "Respect for elders", "Idli steamer", "Belief in non-violence", "Rangoli", "Love of music", "Brass lamp", "Honesty"], "cats": ["Physical", "Non-physical"]},
-          {"t": "mcq", "p": "Earlier, many families lived as joint families; now many live as nuclear families. This shows that culture:", "opts": ["never changes", "keeps changing", "is the same everywhere", "is only about food"], "a": 1}
-        ]],
-        ["B. Heritage places", [
-          {"t": "match", "p": "Match each monument to its city.", "pairs": [["Taj Mahal", "Agra"], ["Charminar", "Hyderabad"], ["Golden Temple", "Amritsar"], ["Hawa Mahal", "Jaipur"], ["Bada Imambara", "Lucknow"], ["Gateway of India", "Mumbai"]]},
-          {"t": "mcq", "p": "An old stone stupa has carvings that show how people lived 2,000 years ago. Why is it worth protecting?", "opts": ["It is only a heap of stones", "It tells us about the people and ideas of long ago", "Old things are always ugly", "Only its builder can visit it"], "a": 1},
-          {"t": "fill", "p": "Old temples, forts, songs and crafts that come to us from people of the past, and that we must look after, are called our ____.", "a": ["heritage", "cultural heritage"]}
-        ]],
-        ["C. Protecting heritage", [
-          {"t": "write", "p": "Write three ways monuments get damaged, and one thing you can do to help.", "lines": 4},
-          {"t": "fill", "p": "The government department that looks after monuments is the department of ____.", "a": ["Archaeology", "archaeology"]}
-        ]]
+        [
+          "A. What is culture?",
+          [
+            {
+              "t": "fill",
+              "p": "Culture is a way of living which we got as a legacy from our ____.",
+              "a": [
+                "forefathers",
+                "ancestors"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "Culture has two aspects: physical and ____.",
+              "a": [
+                "non-physical",
+                "non physical"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort these into the two aspects of culture.",
+              "items": [
+                "Sari",
+                "Respect for elders",
+                "Idli steamer",
+                "Belief in non-violence",
+                "Rangoli",
+                "Love of music",
+                "Brass lamp",
+                "Honesty"
+              ],
+              "cats": [
+                "Physical",
+                "Non-physical"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Earlier, many families lived as joint families; now many live as nuclear families. This shows that culture:",
+              "opts": [
+                "never changes",
+                "keeps changing",
+                "is the same everywhere",
+                "is only about food"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Heritage places",
+          [
+            {
+              "t": "match",
+              "p": "Match each monument to its city.",
+              "pairs": [
+                [
+                  "Taj Mahal",
+                  "Agra"
+                ],
+                [
+                  "Charminar",
+                  "Hyderabad"
+                ],
+                [
+                  "Golden Temple",
+                  "Amritsar"
+                ],
+                [
+                  "Hawa Mahal",
+                  "Jaipur"
+                ],
+                [
+                  "Bada Imambara",
+                  "Lucknow"
+                ],
+                [
+                  "Gateway of India",
+                  "Mumbai"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "An old stone stupa has carvings that show how people lived 2,000 years ago. Why is it worth protecting?",
+              "opts": [
+                "It is only a heap of stones",
+                "It tells us about the people and ideas of long ago",
+                "Old things are always ugly",
+                "Only its builder can visit it"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Old temples, forts, songs and crafts that come to us from people of the past, and that we must look after, are called our ____.",
+              "a": [
+                "heritage",
+                "cultural heritage"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Protecting heritage",
+          [
+            {
+              "t": "write",
+              "p": "Write three ways monuments get damaged, and one thing you can do to help.",
+              "lines": 4
+            },
+            {
+              "t": "fill",
+              "p": "The government department that looks after monuments is the department of ____.",
+              "a": [
+                "Archaeology",
+                "archaeology"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -355,20 +1013,117 @@
       "title": "Using what you know",
       "day": 7,
       "sections": [
-        ["A. Culture in new places", [
-          {"t": "write", "p": "A family moves from Srinagar to Kochi. Which two things in their way of living might change, and why?", "lines": 3},
-          {"t": "mcq", "p": "Your cousin learns to make Dadi's rasam, then adds a little extra tamarind of her own. Which characteristic of culture does this show best?", "opts": ["Culture is accumulated: each generation adds something", "Culture is only physical", "Culture cannot be learnt", "Culture is the same in every family"], "a": 0},
-          {"t": "write", "p": "Name one thing in your home that is heritage (handed down) and one that is new culture from your own time.", "lines": 2}
-        ]],
-        ["B. Natural heritage", [
-          {"t": "match", "p": "Match each region to a tree that grows there.", "pairs": [["Himalaya", "Deodar and pine"], ["Terai", "Sal and teak"], ["Desert", "Babool and date palm"], ["Seashore", "Coconut and areca"], ["Plains", "Neem and banyan"]]},
-          {"t": "sort", "p": "Sort these animals by where they are mainly found in India.", "items": ["Snow leopard", "Asiatic lion", "One-horned rhinoceros", "Yak", "Musk deer", "Asian elephant"], "cats": ["Himalaya", "Gujarat (Gir)", "Assam and the north-east", "Forests of Kerala, Karnataka and Assam"]},
-          {"t": "table", "p": "Fill the table for three minerals or fuels.", "cols": ["Mineral or fuel", "One use", "One state where it is found"], "rows": 3, "prefill": ["Coal", "Petroleum", "Iron ore"]}
-        ]],
-        ["C. Reasons", [
-          {"t": "write", "p": "Your soil-tray test: why did the bare tray send muddier water into the bowl? What does this tell us about cutting forests on hills?", "lines": 3},
-          {"t": "mcq", "p": "Why does the marble of the Taj Mahal need protection from smoke and polluted air?", "opts": ["Smoke makes marble heavier", "Acids and soot in polluted air eat away and stain marble", "Marble melts in sunlight", "Smoke makes marble grow"], "a": 1}
-        ]]
+        [
+          "A. Culture in new places",
+          [
+            {
+              "t": "write",
+              "p": "A family moves from Srinagar to Kochi. Which two things in their way of living might change, and why?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Your cousin learns to make Dadi's rasam, then adds a little extra tamarind of her own. Which characteristic of culture does this show best?",
+              "opts": [
+                "Culture is accumulated: each generation adds something",
+                "Culture is only physical",
+                "Culture cannot be learnt",
+                "Culture is the same in every family"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Name one thing in your home that is heritage (handed down) and one that is new culture from your own time.",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "B. Natural heritage",
+          [
+            {
+              "t": "match",
+              "p": "Match each region to a tree that grows there.",
+              "pairs": [
+                [
+                  "Himalaya",
+                  "Deodar and pine"
+                ],
+                [
+                  "Terai",
+                  "Sal and teak"
+                ],
+                [
+                  "Desert",
+                  "Babool and date palm"
+                ],
+                [
+                  "Seashore",
+                  "Coconut and areca"
+                ],
+                [
+                  "Plains",
+                  "Neem and banyan"
+                ]
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort these animals by where they are mainly found in India.",
+              "items": [
+                "Snow leopard",
+                "Asiatic lion",
+                "One-horned rhinoceros",
+                "Yak",
+                "Musk deer",
+                "Asian elephant"
+              ],
+              "cats": [
+                "Himalaya",
+                "Gujarat (Gir)",
+                "Assam and the north-east",
+                "Forests of Kerala, Karnataka and Assam"
+              ]
+            },
+            {
+              "t": "table",
+              "p": "Fill the table for three minerals or fuels.",
+              "cols": [
+                "Mineral or fuel",
+                "One use",
+                "One state where it is found"
+              ],
+              "rows": 3,
+              "prefill": [
+                "Coal",
+                "Petroleum",
+                "Iron ore"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Reasons",
+          [
+            {
+              "t": "write",
+              "p": "Your soil-tray test: why did the bare tray send muddier water into the bowl? What does this tell us about cutting forests on hills?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Why does the marble of the Taj Mahal need protection from smoke and polluted air?",
+              "opts": [
+                "Smoke makes marble heavier",
+                "Acids and soot in polluted air eat away and stain marble",
+                "Marble melts in sunlight",
+                "Smoke makes marble grow"
+              ],
+              "a": 1
+            }
+          ]
+        ]
       ]
     },
     {
@@ -377,18 +1132,57 @@
       "title": "Think like a heritage detective",
       "day": 7,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "The book says India's coast is about 7,000 km long, but a newer survey says about 11,000 km. Both teams measured the same coast. Explain how both can be honest.", "lines": 3},
-          {"t": "write", "p": "The lions of India all live in and around one forest in Gujarat. Give one reason this is risky and one reason moving some lions elsewhere could be hard.", "lines": 3}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if nobody wrote down or taught Aryabhata's ideas? What would we have lost, and how do ideas survive for 1,500 years?", "lines": 3},
-          {"t": "mcq", "p": "Scholars still cannot read the Indus script. Which would help MOST to decipher it?", "opts": ["Finding a long inscription with the same text written in a language we can read", "Painting the seals in bright colours", "Counting how many seals are in museums", "Guessing what each sign looks like"], "a": 0}
-        ]],
-        ["C. Weighing views", [
-          {"t": "write", "p": "A factory near a monument gives jobs to 500 people but its smoke damages the monument. Write what the factory owner, a worker, and a heritage lover might each say. Then write what you would decide and why.", "lines": 6},
-          {"t": "write", "p": "My promise to protect our cultural or natural heritage is:", "lines": 2}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "The book says India's coast is about 7,000 km long, but a newer survey says about 11,000 km. Both teams measured the same coast. Explain how both can be honest.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "The lions of India all live in and around one forest in Gujarat. Give one reason this is risky and one reason moving some lions elsewhere could be hard.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if nobody wrote down or taught Aryabhata's ideas? What would we have lost, and how do ideas survive for 1,500 years?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "Scholars still cannot read the Indus script. Which would help MOST to decipher it?",
+              "opts": [
+                "Finding a long inscription with the same text written in a language we can read",
+                "Painting the seals in bright colours",
+                "Counting how many seals are in museums",
+                "Guessing what each sign looks like"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "C. Weighing views",
+          [
+            {
+              "t": "write",
+              "p": "A factory near a monument gives jobs to 500 people but its smoke damages the monument. Write what the factory owner, a worker, and a heritage lover might each say. Then write what you would decide and why.",
+              "lines": 6
+            },
+            {
+              "t": "write",
+              "p": "My promise to protect our cultural or natural heritage is:",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -398,7 +1192,13 @@
       "title": "Why does polluted air harm marble?",
       "day": 4,
       "question": "What happens to chalk (which is made of the same stuff as marble) when it sits in an acid, compared with plain water?",
-      "need": ["2 clear glasses", "white vinegar (half a glass)", "plain water (half a glass)", "2 equal pieces of white chalk, or 2 small marble chips from a stone or tile shop", "labels"],
+      "need": [
+        "2 clear glasses",
+        "white vinegar (half a glass)",
+        "plain water (half a glass)",
+        "2 equal pieces of white chalk, or 2 small marble chips from a stone or tile shop",
+        "labels"
+      ],
       "steps": [
         "Label one glass 'Water' and one 'Vinegar (acid)'. Fill each half full.",
         "Look closely at the two pieces of chalk and draw them. If you have a kitchen scale, weigh them.",
@@ -417,7 +1217,15 @@
       "title": "Do plants and roots stop soil washing away?",
       "day": 5,
       "question": "When rain falls on a slope, does soil covered with plants lose less soil than bare soil?",
-      "need": ["2 trays or milk cartons cut open lengthwise (same size)", "garden soil", "a clump of grass or weeds with roots and soil, enough to cover one tray", "a brick or thick book to tilt the trays", "2 bowls or cut bottles", "a mug or watering can", "water"],
+      "need": [
+        "2 trays or milk cartons cut open lengthwise (same size)",
+        "garden soil",
+        "a clump of grass or weeds with roots and soil, enough to cover one tray",
+        "a brick or thick book to tilt the trays",
+        "2 bowls or cut bottles",
+        "a mug or watering can",
+        "water"
+      ],
       "steps": [
         "Fill one tray with loose bare soil, pressed down lightly.",
         "Fill the second tray with soil and press the grass clumps firmly on top so the roots are in the soil and the top is covered.",
@@ -438,7 +1246,10 @@
       "title": "Seen and unseen culture sort",
       "day": 1,
       "mins": 12,
-      "need": ["16 paper slips", "a pen"],
+      "need": [
+        "16 paper slips",
+        "a pen"
+      ],
       "steps": [
         "Write one item on each slip: sari, dhoti, idli, roti, steel tiffin, diya, temple or mosque or church building, tabla, respect for elders, belief in God, the idea of non-violence (ahimsa), joy of a festival, our language, a lullaby Nani sang, honesty, a wedding.",
         "Make two headings on the floor: 'Physical (seen)' and 'Non-physical (unseen)'.",
@@ -453,7 +1264,10 @@
       "title": "Three-generation interview",
       "day": 2,
       "mins": 15,
-      "need": ["a grandparent or older relative", "a notebook with a 4-column table drawn: Question, Grandparent's time, Parent's time, My time"],
+      "need": [
+        "a grandparent or older relative",
+        "a notebook with a 4-column table drawn: Question, Grandparent's time, Parent's time, My time"
+      ],
       "steps": [
         "Your child asks: What did you eat for breakfast as a child?",
         "What did you wear to school, and how did you get there?",
@@ -471,7 +1285,11 @@
       "title": "Heritage map of India",
       "day": 3,
       "mins": 15,
-      "need": ["an outline map of India", "a school atlas or phone map", "colour pencils"],
+      "need": [
+        "an outline map of India",
+        "a school atlas or phone map",
+        "colour pencils"
+      ],
       "steps": [
         "Mark and label 12–14 heritage sites from the book with a dot and a tiny drawing: Taj Mahal, Qutub Minar, Red Fort, Golden Temple, Dilwara temples, Hawa Mahal, Sanchi Stupa, Ajanta caves, Gateway of India, St Francis Xavier church, Mysore Palace, Charminar, Mahabalipuram, Kanyakumari, Puri.",
         "Colour the dot by type: places of worship in orange, palaces and forts in red, others in green.",
@@ -485,7 +1303,12 @@
       "title": "Measure India's coastline",
       "day": 6,
       "mins": 12,
-      "need": ["a school atlas map of India with a scale bar", "a ruler", "a long thread", "a pencil"],
+      "need": [
+        "a school atlas map of India with a scale bar",
+        "a ruler",
+        "a long thread",
+        "a pencil"
+      ],
       "steps": [
         "Find the scale bar on the map (for example 1 cm = 200 km) and write it down.",
         "Measure 1: draw 5–6 straight ruler lines along the coast from the Gujarat–Pakistan border round Kanyakumari to the Bangladesh border. Add up the centimetres and change to km using the scale.",
@@ -539,13 +1362,37 @@
     }
   ],
   "check": [
-    {"q": "What is culture? Give one physical and one non-physical example.", "a": "Culture is a way of living we have received from our forefathers. Physical: clothes, food, pots, buildings. Non-physical: ideas, ideals, feelings and beliefs, such as respect for elders."},
-    {"q": "How does culture change from one generation to the next? Give an example from your own family.", "a": "Culture is learnt from the people around us. Each generation keeps some of it and adds or changes something, like a new dish or a festival done a new way. So culture keeps growing and changing, and it is different from family to family."},
-    {"q": "What is the difference between culture and heritage?", "a": "Culture is our whole way of living and keeps changing; heritage is what we have received from our forefathers, such as monuments, scriptures and knowledge, which we must protect and pass on."},
-    {"q": "Why do we protect old buildings like the Taj Mahal and the Charminar? Name two things that can harm them.", "a": "They show how people built, lived and believed long ago, and they belong to everyone, including people not yet born. Polluted air and acid rain, soot, scratching and writing on walls, and neglect can all harm them."},
-    {"q": "Give three ways monuments get damaged and say who looks after them.", "a": "Weather and age, air pollution (acids and soot), and careless people writing on walls, breaking things or living in them. The Archaeological Survey of India (department of archaeology) looks after them, but every citizen must help."},
-    {"q": "Why did the chalk fizz in vinegar, and what does it teach us about the Taj Mahal?", "a": "Chalk and marble are calcium carbonate, which acids eat away, giving off carbon dioxide bubbles. Polluted air makes rain slightly acidic and leaves soot, so it slowly harms and stains marble."},
-    {"q": "Name three things forests give us and two things they do for the land.", "a": "Wood, herbs, rubber, lac, silk, food and homes for animals. They help bring rainfall, stop soil erosion and make the soil richer."},
-    {"q": "Where in India are coal and petroleum found, and why should we use them carefully?", "a": "Coal: Jharkhand, Odisha, Chhattisgarh, Madhya Pradesh and other states. Petroleum: off Mumbai, Assam, Gujarat. They took millions of years to form and will run out, and India has to import most of its petroleum."}
+    {
+      "q": "What is culture? Give one physical and one non-physical example.",
+      "a": "Culture is a way of living we have received from our forefathers. Physical: clothes, food, pots, buildings. Non-physical: ideas, ideals, feelings and beliefs, such as respect for elders."
+    },
+    {
+      "q": "How does culture change from one generation to the next? Give an example from your own family.",
+      "a": "Culture is learnt from the people around us. Each generation keeps some of it and adds or changes something, like a new dish or a festival done a new way. So culture keeps growing and changing, and it is different from family to family."
+    },
+    {
+      "q": "What is the difference between culture and heritage?",
+      "a": "Culture is our whole way of living and keeps changing; heritage is what we have received from our forefathers, such as monuments, scriptures and knowledge, which we must protect and pass on."
+    },
+    {
+      "q": "Why do we protect old buildings like the Taj Mahal and the Charminar? Name two things that can harm them.",
+      "a": "They show how people built, lived and believed long ago, and they belong to everyone, including people not yet born. Polluted air and acid rain, soot, scratching and writing on walls, and neglect can all harm them."
+    },
+    {
+      "q": "Give three ways monuments get damaged and say who looks after them.",
+      "a": "Weather and age, air pollution (acids and soot), and careless people writing on walls, breaking things or living in them. The Archaeological Survey of India (department of archaeology) looks after them, but every citizen must help."
+    },
+    {
+      "q": "Why did the chalk fizz in vinegar, and what does it teach us about the Taj Mahal?",
+      "a": "Chalk and marble are calcium carbonate, which acids eat away, giving off carbon dioxide bubbles. Polluted air makes rain slightly acidic and leaves soot, so it slowly harms and stains marble."
+    },
+    {
+      "q": "Name three things forests give us and two things they do for the land.",
+      "a": "Wood, herbs, rubber, lac, silk, food and homes for animals. They help bring rainfall, stop soil erosion and make the soil richer."
+    },
+    {
+      "q": "Where in India are coal and petroleum found, and why should we use them carefully?",
+      "a": "Coal: Jharkhand, Odisha, Chhattisgarh, Madhya Pradesh and other states. Petroleum: off Mumbai, Assam, Gujarat. They took millions of years to form and will run out, and India has to import most of its petroleum."
+    }
   ]
 }

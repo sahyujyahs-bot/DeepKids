@@ -6,7 +6,7 @@
   "n": 13,
   "title": "Internal Organs of the Human Body",
   "source": "NIOS Open Basic Education, Environmental Studies Level B, Lesson 13 (lesson pages 190–205)",
-  "summary": "Our body is like a machine with many hidden parts. Your child explores the skeleton, joints and muscles, follows food through the digestive system, air through the lungs, blood through the heart, waste through the kidneys, and learns how the brain controls almost everything. The lesson ends with the reproductive organs, taught with correct names and a calm, age-appropriate parent note. Home models (a vinegar bone, a bottle lung, a funnel stethoscope, a kidney filter and a life-size body map) make each organ real, and the stories of Sushruta, William Harvey and the doctors who drank their own germs show how we came to know what is inside us.",
+  "summary": "The book teaches what the skeleton, muscles, digestive system, lungs, heart, kidneys and brain do, and then the reproductive organs with their correct names. It uses pictures with questions after each section. At home the family makes a life-size body map, a bone softened in vinegar, a bottle lung, a funnel stethoscope and a model kidney filter.",
   "goals": [
     "By the end your child can explain what the skeleton does, name its main parts, and tell movable joints from fixed ones.",
     "By the end your child can explain how muscles move bones and tell voluntary from involuntary muscles with examples.",
@@ -16,18 +16,54 @@
     "By the end your child can name the main male and female reproductive organs correctly, say in simple words how a baby starts from an egg and a sperm, and knows the family's body-safety rules."
   ],
   "words": [
-    ["organ", "a part of the body that does a special job, such as the heart, lungs, stomach, kidneys or brain"],
-    ["skeleton", "the frame of 206 bones (in an adult) that gives the body shape and strength and protects soft organs"],
-    ["joint", "a place where two bones meet; movable joints like the knee and elbow bend, fixed joints like those in the skull do not move"],
-    ["voluntary muscle", "a muscle we move when we choose to, like the muscles of the arms, legs and fingers"],
-    ["involuntary muscle", "a muscle that works on its own without our choosing, like the heart and the muscles of the stomach and intestines"],
-    ["digestion", "breaking food down into tiny pieces and simple substances small enough to pass into the blood"],
-    ["saliva", "the watery juice made in the mouth that softens food and begins digesting starch"],
-    ["small intestine", "a long, narrow, coiled tube, about 6–7 metres in an adult, where most food is digested and taken into the blood"],
-    ["alveoli", "millions of tiny air sacs in the lungs, wrapped in fine blood vessels, where oxygen enters the blood and carbon dioxide leaves it"],
-    ["atrium and ventricle", "the heart's chambers: two upper atria receive blood and two lower ventricles pump it out"],
-    ["kidney", "one of two bean-shaped organs near the back of the waist that filter waste and extra water from the blood to make urine"],
-    ["reproductive organs", "the body parts that make it possible to have babies: in males the testes and penis, in females the ovaries, fallopian tubes, uterus and vagina"]
+    [
+      "organ",
+      "a part of the body that does a special job, such as the heart, lungs, stomach, kidneys or brain"
+    ],
+    [
+      "skeleton",
+      "the frame of 206 bones (in an adult) that gives the body shape and strength and protects soft organs"
+    ],
+    [
+      "joint",
+      "a place where two bones meet; movable joints like the knee and elbow bend, fixed joints like those in the skull do not move"
+    ],
+    [
+      "voluntary muscle",
+      "a muscle we move when we choose to, like the muscles of the arms, legs and fingers"
+    ],
+    [
+      "involuntary muscle",
+      "a muscle that works on its own without our choosing, like the heart and the muscles of the stomach and intestines"
+    ],
+    [
+      "digestion",
+      "breaking food down into tiny pieces and simple substances small enough to pass into the blood"
+    ],
+    [
+      "saliva",
+      "the watery juice made in the mouth that softens food and begins digesting starch"
+    ],
+    [
+      "small intestine",
+      "a long, narrow, coiled tube, about 6–7 metres in an adult, where most food is digested and taken into the blood"
+    ],
+    [
+      "alveoli",
+      "millions of tiny air sacs in the lungs, wrapped in fine blood vessels, where oxygen enters the blood and carbon dioxide leaves it"
+    ],
+    [
+      "atrium and ventricle",
+      "the heart's chambers: two upper atria receive blood and two lower ventricles pump it out"
+    ],
+    [
+      "kidney",
+      "one of two bean-shaped organs near the back of the waist that filter waste and extra water from the blood to make urine"
+    ],
+    [
+      "reproductive organs",
+      "the body parts that make it possible to have babies: in males the testes and penis, in females the ovaries, fallopian tubes, uterus and vagina"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -69,8 +105,74 @@
           "do": "Ask: 'Do you think bones are alive like skin, or dead like a stone?' Explain: 'Bones are living. They have blood vessels and cells, they grow, and when you break one, it repairs itself, which is why a plaster cast can let it heal.' Ask: 'What helps bones stay strong?' (Calcium from milk, curd, ragi and sesame; vitamin D from sunlight, as we learnt in Lesson 12; and running and jumping.) Your child writes one bone-care rule in the notebook."
         }
       ],
-      "need": ["NIOS Environmental Studies Level B, Lesson 13 (lesson pages 190–191)", "a clean cooked chicken leg bone, or a raw egg in its shell, or a stick of chalk", "a glass jar with a lid, white vinegar", "large sheets of newspaper or chart paper, tape, markers and crayons", "notebook"],
-      "prep": [{"task": "Save and scrub clean a chicken leg bone from a meal and let it dry (or keep an egg or chalk ready)", "when": "night before"}]
+      "need": [
+        "NIOS Environmental Studies Level B, Lesson 13 (lesson pages 190–191)",
+        "a clean cooked chicken leg bone, or a raw egg in its shell, or a stick of chalk",
+        "a glass jar with a lid, white vinegar",
+        "large sheets of newspaper or chart paper, tape, markers and crayons",
+        "notebook"
+      ],
+      "prep": [
+        {
+          "task": "Save and scrub clean a chicken leg bone from a meal and let it dry (or keep an egg or chalk ready)",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 190–191",
+      "book": "The book opens with the body as a machine and describes the skeleton and its jobs.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Press your knee, wrist, ribs and skull. What feels hard? What feels soft? What is working in your chest right now, even though you are not telling it to?\"",
+          "why": "Your child finds bones, muscles, the heart and the lungs on their own body before reading about them.",
+          "good": "\"Hard is bone, soft is muscle and fat. The heart and lungs are working.\"",
+          "next": "Write a list of every inside part they already know. Say: this week we will learn what each one does."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What would the body be like with no bones? What are the three jobs of the skeleton?\"",
+          "why": "Your child sees that the skeleton gives shape and strength, protects soft parts and, with muscles, lets us move.",
+          "good": "\"Floppy, like a jellyfish. Shape, protection and movement.\"",
+          "next": "An adult has 206 bones. A newborn has about 300 smaller bones and cartilage pieces, and many join as we grow."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which is the longest bone in the body? Which is the smallest, and where is it?\"",
+          "why": "Your child learns that the thigh bone (femur) is the longest and the tiny stirrup bone (stapes) in the middle ear, about the size of a grain of rice, is the smallest. They see how different bones can be.",
+          "good": "\"The thigh bone. The stirrup bone in the ear.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child finds out what bone is like without its calcium, and why children need milk, ragi and sunlight."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Drawing their own outline and bones makes the skeleton real, and the map will hold every organ they learn about this week."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Are bones alive like skin, or dead like a stone? What helps them stay strong?\"",
+          "why": "Bones are living: they have blood vessels and cells, they grow and they mend themselves after a break. Your child learns that calcium, vitamin D from sunlight, and running and jumping all help.",
+          "good": "\"Alive. Milk, ragi, sunlight and running keep them strong.\"",
+          "next": "Your child writes one bone-care rule in the notebook."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Many people say that slouching ruins the back. Studies that follow people for years have found little proof of this. What would you test to find out?\"",
+          "why": "Your child sees that a common piece of advice may not have been tested, and thinks about how to test it.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"How would you tell the difference between a habit and a cause?\""
+        }
+      ]
     },
     {
       "n": 2,
@@ -110,8 +212,81 @@
           "ref": "e1"
         }
       ],
-      "need": ["Lesson pages 191–192", "soft tape", "a pencil, a shirt with buttons, a bottle with a cap", "a water bottle", "the body map and a red crayon", "the vinegar jar"],
-      "prep": []
+      "need": [
+        "Lesson pages 191–192",
+        "soft tape",
+        "a pencil, a shirt with buttons, a bottle with a cap",
+        "a water bottle",
+        "the body map and a red crayon",
+        "the vinegar jar"
+      ],
+      "prep": [],
+      "pages": "Pages 191–192",
+      "book": "The book names the main parts of the skeleton, the joints and the two kinds of muscles.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does the skull protect? What runs inside the spine? What does the ribcage protect?\"",
+          "why": "Your child links each part of the skeleton to what it guards: the brain, the spinal cord that carries messages, and the heart and lungs.",
+          "good": "\"The brain. The spinal cord. The heart and lungs.\"",
+          "next": "The book says ten ribs are joined to the spine. In fact all 12 pairs join the spine at the back, the top ten join the breastbone at the front, and the last two are floating ribs. Your child counts their ribs from the side."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Joint test: tape the thumb",
+          "mins": 10,
+          "need": "Soft tape",
+          "why": "Your child learns what movable joints do by trying to work without one.",
+          "steps": [
+            "Your child moves the shoulder (ball-and-socket, moves all round), elbow and knee (hinge, bend one way), wrist, neck and fingers.",
+            "Tape their thumb softly to the side of their hand so it cannot move.",
+            "Ask them to pick up a pencil, button a shirt, open a bottle cap and write their name.",
+            "Ask: \"What was hard? Why?\" (The thumb lets us meet the fingers to grip.)",
+            "Remove the tape. Say: the skull bones are joined by tight zig-zag joints that do not move in grown-ups, to protect the brain."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can a muscle push? Which of your muscles work on their own, and which do you control?\"",
+          "why": "Your child learns that a muscle can only pull, by getting shorter, so muscles work in pairs. Heart, stomach and intestines work on their own (involuntary). Hands, legs, fingers and face are voluntary.",
+          "good": "\"No, it only pulls. Heart and stomach work on their own. Hands and legs we control.\"",
+          "next": "The book says muscles join bones to each other. More exactly, ligaments join bones to bones, and tendons join muscles to bones."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Feel the muscle pair",
+          "mins": 10,
+          "need": "A water bottle",
+          "why": "Your child feels that one muscle pulls to bend and the other pulls to straighten.",
+          "steps": [
+            "Your child puts their left hand on the front of the right upper arm (biceps) and bends the elbow, lifting the bottle.",
+            "Ask: \"What does the front muscle do?\" (It gets shorter, fatter and harder.)",
+            "Put the hand on the back of the arm (triceps) and straighten the arm. Ask which muscle works now. (The back one.)",
+            "Find the Achilles tendon at the back of the ankle and feel it move as they point their toes.",
+            "Add biceps and triceps in red to the body map."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Muscles can only pull. How do a jellyfish, a snail or a crab move without bones inside?\"",
+          "why": "Many animals use a shell or a body full of water instead of bones for the muscles to pull against. Your child learns that bodies find different solutions.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"What pulls against what?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name two movable joints. Where is your brain kept safe?\"",
+          "why": "Your child checks the book's questions about the skeleton, muscles and joints.",
+          "good": "\"Knee and elbow. In the skull.\"",
+          "next": "Check the vinegar jar for bubbles and write the date and a note."
+        }
+      ]
     },
     {
       "n": 3,
@@ -152,8 +327,83 @@
           "ref": "e1"
         }
       ],
-      "need": ["Lesson pages 193–194", "a small piece of plain roti or plain rice", "7 metres of string or wool and 1.5 metres in another colour", "a measuring tape", "the body map and crayons", "the vinegar jar"],
-      "prep": []
+      "need": [
+        "Lesson pages 193–194",
+        "a small piece of plain roti or plain rice",
+        "7 metres of string or wool and 1.5 metres in another colour",
+        "a measuring tape",
+        "the body map and crayons",
+        "the vinegar jar"
+      ],
+      "prep": [],
+      "pages": "Page 193",
+      "book": "The book follows food through the digestive system, from the mouth to the anus, and names the liver's job.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "The two-minute roti chew",
+          "mins": 6,
+          "need": "Plain roti or plain cooked rice",
+          "why": "Your child tastes the first step of digestion: saliva begins breaking starch into sugar in the mouth.",
+          "steps": [
+            "Your child chews a small piece slowly, without swallowing, for 1 to 2 minutes.",
+            "Ask: \"Does the taste change?\" (Many notice it becomes slightly sweet.)",
+            "Say: saliva has an enzyme that begins breaking starch into sugar. Digestion starts in the mouth.",
+            "Then they swallow."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What happens in the mouth, food pipe, stomach, small intestine and large intestine?\"",
+          "why": "Your child follows food all the way: teeth and saliva, muscles that squeeze food down, a stomach that churns with acid, a small intestine where most digestion happens and food passes into the blood through finger-like villi, and a large intestine that takes back water.",
+          "good": "\"Teeth and saliva, squeeze, churn, most digestion and food into the blood, water taken back.\"",
+          "next": "Add that the liver, the biggest gland, makes bile (stored in the gall bladder) to digest fats, and does hundreds of other jobs."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child sees how long the gut really is and how it folds to fit inside the body."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why might a long intestine be useful?\"",
+          "why": "Your child links length to more surface and more time to take in food.",
+          "good": "\"More time and more surface to take in the food.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"For many years doctors believed stomach ulcers came from stress and spicy food. Robin Warren saw curved bacteria in ulcer patients, and Barry Marshall grew them. In 1984 Marshall drank a culture of the bacteria himself and fell ill. Why would someone do that? Was one person getting sick enough evidence? What tests on many patients would make the case stronger?\"",
+          "why": "Marshall and Warren showed that bacteria, not stress, caused most ulcers, and won a Nobel Prize. Your child learns that scientists can be right against what almost everyone believes, and that one case is not enough proof by itself.",
+          "open": true,
+          "next": "Say clearly that we never test germs on ourselves. Doctors today do such tests with strict safety rules."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Our gut is full of tiny living things, the microbes. Do you think they help us or harm us, or both?\"",
+          "why": "Gut microbes help digestion, and the same kind of microbe can live quietly in the gut and make a person ill when it is in food. Your child learns that harm depends on where microbes are, how many there are, and who meets them.",
+          "open": true,
+          "next": "Do not give an answer. Say scientists are still finding out how gut microbes affect mood and health."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Let's see 13.2",
+          "mins": 8,
+          "why": "Your child checks the whole path of food and corrects false statements.",
+          "steps": [
+            "True or false: digestion is the job of the digestive system (true). A mouth has 42 teeth (false, an adult has 32). Most food is digested in the stomach (false, in the small intestine). The liver is the biggest gland (true). The stomach is like a bag (true).",
+            "Your child names the parts in order: mouth, food pipe, stomach, small intestine, large intestine, rectum, anus.",
+            "Ask: \"What is the main job of the liver?\" (Making bile, and many more.)",
+            "Check the vinegar jar and note what you see."
+          ]
+        }
+      ]
     },
     {
       "n": 4,
@@ -193,8 +443,82 @@
           "ref": "a1"
         }
       ],
-      "need": ["Lesson pages 194–195", "a 1-litre plastic bottle, scissors (parent), 2 balloons, tape", "a timer", "a cold steel plate or mirror", "the body map and crayons"],
-      "prep": [{"task": "Cut the bottom off a 1-litre plastic bottle and smooth the edge with tape", "when": "night before"}]
+      "need": [
+        "Lesson pages 194–195",
+        "a 1-litre plastic bottle, scissors (parent), 2 balloons, tape",
+        "a timer",
+        "a cold steel plate or mirror",
+        "the body map and crayons"
+      ],
+      "prep": [
+        {
+          "task": "Cut the bottom off a 1-litre plastic bottle and smooth the edge with tape",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 194–195",
+      "book": "The book traces air through the nose, windpipe and lungs, and warns about smoke.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Trace a breath of air on your own body: nose, throat, voice box, windpipe, two lungs. What happens in the tiny air sacs?\"",
+          "why": "Your child follows air to the alveoli, where oxygen passes into the blood and carbon dioxide passes out to be breathed out. The cells use oxygen to release energy from food.",
+          "good": "\"Oxygen goes into the blood and carbon dioxide comes out.\"",
+          "next": "Feel the voice box buzz when they hum, and the ridged windpipe in the front of the neck."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "A bottle lung shows that we breathe by making room in the chest, not by the lungs sucking air in."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Count your breaths",
+          "mins": 9,
+          "need": "A cold steel plate or mirror",
+          "why": "Your child sees that the body breathes faster when muscles need more oxygen.",
+          "steps": [
+            "Your child sits still for one minute while you count their breaths. One rise and fall is one breath.",
+            "They skip or jump for a minute and you count again.",
+            "Ask: \"Why do we breathe faster after exercise?\" (Muscles use more energy, need more oxygen and make more carbon dioxide.)",
+            "Your child breathes out onto a cold plate or mirror. The mist shows that breath carries water too."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What can our family do to protect our lungs?\"",
+          "why": "Tobacco smoke, dust and smoke from burning rubbish or chulhas harm the airways and alveoli, and even breathing other people's smoke harms. Your child thinks of practical ways to protect everyone.",
+          "good": "\"A smoke-free home, a fan when cooking, no burning rubbish, a mask on very polluted days.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Birds' lungs let air flow straight through, but ours mix old air with new. Insects breathe through tiny tubes and fish through gills. Why do you think animals ended up with so many ways to breathe?\"",
+          "why": "Scientists are still working out why mammals and birds have such different lungs. Your child learns that different bodies solve the same problem in different ways, and that it is not settled.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"What does a fish do that we cannot?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The air in a city like Delhi is sometimes very polluted. Who should work to make the air clean, and who is most harmed when it is not?\"",
+          "why": "Your child connects breathing to the air outside the home and to people who have little choice, like children, outdoor workers and people who cook on smoky fires.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"What could a child do?\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where does air enter? What does the windpipe divide into? Where are the alveoli?\"",
+          "why": "Your child checks the book's questions about the lungs.",
+          "good": "\"Through the nose. Into two. Inside the lungs.\"",
+          "next": "Draw the windpipe, two bronchi and two lungs on the body map. The left lung is a little smaller, to make room for the heart."
+        }
+      ]
     },
     {
       "n": 5,
@@ -235,8 +559,68 @@
           "do": "Ask the four questions in 'Let's see, what you have learnt 13.4' aloud: four chambers; impure blood comes to the right side; the heart sends it to the lungs; a healthy heart beats about 60–80 times a minute."
         }
       ],
-      "need": ["Lesson pages 196–197", "a small kitchen funnel and about 50 cm of rubber or plastic tube (or a paper tube)", "a timer", "Worksheet ws1", "the body map, red and blue crayons"],
-      "prep": []
+      "need": [
+        "Lesson pages 196–197",
+        "a small kitchen funnel and about 50 cm of rubber or plastic tube (or a paper tube)",
+        "a timer",
+        "Worksheet ws1",
+        "the body map, red and blue crayons"
+      ],
+      "prep": [],
+      "pages": "Page 196",
+      "book": "The book describes the heart's four chambers and how blood goes to the lungs and round the body.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Make a fist. Your heart is about this size. Where is it? How many chambers does it have?\"",
+          "why": "Your child learns the heart is in the ribcage between the lungs, a little to the left of the middle, and has four chambers: two atria on top and two ventricles below.",
+          "good": "\"Between the lungs, a bit left. Four chambers.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why must the left and right sides of the heart never mix?\"",
+          "why": "Your child follows the path of blood: low-oxygen blood comes into the right side and goes to the lungs, then oxygen-rich blood returns to the left side and goes out to the body. Keeping them apart keeps the oxygen-rich blood pure.",
+          "good": "\"So blood with oxygen does not mix with blood without it.\"",
+          "next": "Add that valves in the heart are one-way doors, and their closing makes the lub-dub sound."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child listens to a heartbeat and sees how the pulse speeds up with exercise and slows with rest."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"For about 1,400 years many doctors followed Galen, who taught that blood is made fresh in the liver and soaks into the body. In the 1200s Ibn al-Nafis in Cairo wrote that there were no holes in the heart wall and that blood goes through the lungs. In 1628 William Harvey showed blood goes round and round. If the heart beats about 70 times a minute, could the liver really make that much new blood every day?\"",
+          "why": "Harvey's sums showed the heart pumps far more blood in an hour than a person could eat or drink. Your child learns that a calculation can be strong evidence, and that an Arab physician saw part of this long before Harvey.",
+          "good": "\"No, it would be far too much.\"",
+          "next": "Ask: \"Why is a calculation like that strong evidence against Galen's idea?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Does a bigger animal's heart beat faster or slower than ours? Why do you think?\"",
+          "why": "Your child wonders about hearts of other animals, such as the small, fast hearts of mice and the slow hearts of elephants, and links size and speed.",
+          "open": true,
+          "next": "Do not give an answer. Say you can look it up together."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How many chambers does the heart have? Where does impure blood arrive? How often does a healthy adult's heart beat in a minute?\"",
+          "why": "Your child checks the book's questions about the heart.",
+          "good": "\"Four. The right side. About 60 to 80 times.\"",
+          "next": "Draw the heart between the lungs on the body map, with a red arrow to the body and a blue arrow coming back."
+        }
+      ]
     },
     {
       "n": 6,
@@ -277,8 +661,81 @@
           "ref": "a1"
         }
       ],
-      "need": ["Lesson pages 197–198", "2 glasses, water, salt, sand or soil, a few dried leaves or rice grains, a coffee filter or clean handkerchief, a clean spoon", "a 30 cm ruler", "the vinegar jar", "the body map and crayons"],
-      "prep": []
+      "need": [
+        "Lesson pages 197–198",
+        "2 glasses, water, salt, sand or soil, a few dried leaves or rice grains, a coffee filter or clean handkerchief, a clean spoon",
+        "a 30 cm ruler",
+        "the vinegar jar",
+        "the body map and crayons"
+      ],
+      "prep": [],
+      "pages": "Pages 197–198",
+      "book": "The book describes the kidneys and the three main parts of the brain.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Put your hands on your back just above the waist. Your two kidneys are about here, each the size of your fist. What do the kidneys do? Where does the urine go?\"",
+          "why": "Your child learns that the kidneys filter waste, extra water and salt from the blood, and urine goes down the ureters into the bladder. Each kidney has about a million tiny filters called nephrons. Drinking enough water helps the kidneys.",
+          "good": "\"They clean the blood. The urine goes to the bladder.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child sees that a simple filter stops big things but lets salt through, and that a real kidney is cleverer."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which part of the brain keeps your balance? Which controls heartbeat and breathing? Which thinks, speaks and remembers?\"",
+          "why": "Your child learns the three main parts: the cerebellum for balance and smooth movement, the brain stem for automatic work like breathing and heartbeat, and the cerebrum for thinking, feeling and remembering.",
+          "good": "\"Cerebellum, brain stem, cerebrum.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Ruler-drop reaction test",
+          "mins": 8,
+          "need": "A 30 cm ruler",
+          "why": "Your child feels how fast a message travels from the eyes to the brain to the hand.",
+          "steps": [
+            "Hold the ruler hanging down. Your child holds thumb and finger open around the 0 mark without touching.",
+            "Drop it without warning. They catch it. Read the mark where they caught it.",
+            "Do 5 tries. See if they get faster.",
+            "Ask: \"What path did the message take?\" (Eyes see, brain decides, message goes down the spinal cord and nerves to the hand.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Sushruta Samhita is an ancient Indian book of surgery. It describes over a hundred tools, and a way to rebuild a damaged nose with skin from the cheek. It says a surgeon must study the inside of a dead body. Why would a surgeon need to see inside a real body, not just read about it? Some of the book's ideas modern doctors agree with and some they do not. How can we use an old book wisely?\"",
+          "why": "Historians think Sushruta's book was written over several centuries, and its oldest parts are more than 2,000 years old. Your child learns that Indian doctors did surgery and careful study, and that we keep what has been tested and question the rest.",
+          "open": true,
+          "next": "Do not give an answer. Let your child say how to tell which ideas have been tested."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A kidney keeps almost all the water and sugar and lets out only what the body does not need. How does a kidney know what to keep?\"",
+          "why": "The kidney is a sieve plus a careful sorting machine, and your child sees that living parts do more than simple filtering.",
+          "open": true,
+          "next": "Do not give an answer. Say scientists are still studying the details."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Take out the vinegar bone",
+          "mins": 9,
+          "why": "Your child finishes the bone test and sees what bone is without calcium.",
+          "steps": [
+            "Take the bone (or egg) out of the vinegar with a spoon and rinse it.",
+            "Your child gently bends it. It should be rubbery, and maybe tie in a loose knot.",
+            "Ask: \"What did the vinegar take away?\" (The calcium.) \"What is left?\" (The soft, stretchy part, mostly a protein called collagen.)",
+            "Add kidneys, bladder and brain to the body map."
+          ]
+        }
+      ]
     },
     {
       "n": 7,
@@ -317,8 +774,72 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Lesson pages 199–201", "notebook", "Worksheet ws2"],
-      "prep": [{"task": "Read lesson pages 199–201 yourself first and decide how much detail you are comfortable giving; keep answers calm and correct", "when": "night before"}]
+      "need": [
+        "Lesson pages 199–201",
+        "notebook",
+        "Worksheet ws2"
+      ],
+      "prep": [
+        {
+          "task": "Read lesson pages 199–201 yourself first and decide how much detail you are comfortable giving; keep answers calm and correct",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 199–201",
+      "book": "The book names the male and female reproductive organs and explains how a baby begins.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Every living thing makes young ones. Why is that needed? Where do puppies, chicks and mango seedlings come from?\"",
+          "why": "Your child sees that living beings make young ones of their own kind so that their kind does not die out, and that this is true of people too.",
+          "good": "\"So the kind does not die out. From parents of their own kind.\"",
+          "next": "Use the real names for body parts (penis, testes, vagina, uterus, ovaries) in a matter-of-fact voice, as you would say kidney. If they ask for more than you want to say, say you will tell them more when they are a bit older."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which cell comes from the mother, and which from the father? Where does the baby grow?\"",
+          "why": "A baby starts when one sperm from the father joins one egg from the mother in a fallopian tube. This is called fertilisation. The fertilised egg moves to the uterus, sticks to its wall and grows for about nine months. Your child gets a correct, calm picture.",
+          "good": "\"The egg from the mother, the sperm from the father. In the uterus.\"",
+          "next": "Say that testes make sperm and ovaries hold many tiny egg cells."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does a girl's body have a monthly cycle? Is it dirty or an illness?\"",
+          "why": "Usually between about 9 and 15 years old, the lining of the uterus thickens each month and, if no baby starts, comes out as a little blood over a few days. This is normal and healthy. Telling both boys and girls means no one is teased.",
+          "good": "\"It is normal and healthy, not dirty and not an illness.\"",
+          "next": "Say boys' bodies change too, for example their voices get deeper. Girls use pads or other period products and wash their hands. Remind them girls need extra iron."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Our body-safety rules",
+          "mins": 8,
+          "why": "Your child knows what to do and say if anyone touches them in a way that is not right, and that it is never their fault.",
+          "steps": [
+            "Write the rule together: \"My body belongs to me. The parts covered by my underwear are private. No one should touch them, look at them or take photos of them, except a parent helping me wash or a doctor checking me with a parent present.\"",
+            "Add: \"If anyone does, or asks me to touch theirs, or tells me to keep it secret, I say NO, get away, and tell a trusted adult, even if I know the person. It is never my fault.\"",
+            "Your child names three trusted adults.",
+            "Tell them CHILDLINE 1098 is free to call at any time.",
+            "Ask: \"What is the difference between a surprise and a secret?\" (A surprise is told soon and makes people happy. A secret that makes you feel bad should be told.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Families come in many kinds: a mother and father, one parent, grandparents raising a child, an adopted child. What makes a family?\"",
+          "why": "Your child learns that a new person starts from an egg and a sperm, and that a family is made by the people who care for the child, in many ways.",
+          "open": true,
+          "next": "Do not give an answer. Let your child describe the families they know."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
     },
     {
       "n": 8,
@@ -358,8 +879,72 @@
           "do": "Your child is a doctor giving a 'tour of the body' to the family, using the body map, the rubbery bone, the bottle lung and the stethoscope. In 5–7 minutes they must follow a bite of roti from mouth to anus, a breath of air from nose to alveoli, and a drop of blood from the right side of the heart to the lungs and round the body, and say what the kidneys and brain do. The 'patients' ask: 'Why do I breathe faster when I run?' and 'Why does a bone need calcium?'. End by asking your child to choose one health habit from the week for the family: for example, drink enough water, play outside every day, or keep the home smoke-free."
         }
       ],
-      "need": ["Lesson pages 201–205", "the body map, the rubbery bone, the bottle lung and the stethoscope", "Worksheet ws3"],
-      "prep": []
+      "need": [
+        "Lesson pages 201–205",
+        "the body map, the rubbery bone, the bottle lung and the stethoscope",
+        "Worksheet ws3"
+      ],
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book gives a revision page, exercises and an answer key with some slips.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Let's Revise and the exercise match",
+          "mins": 7,
+          "why": "Your child ties each organ to its job and finds the book's errors.",
+          "steps": [
+            "Read 'Let's Revise' on page 201 together. After each point your child points to that organ on the body map.",
+            "Match: heart with sending blood; lungs with breathing; head (brain) with thinking; kidney with removing waste; skeleton with shape and structure; digestion with digesting food.",
+            "The book's answer key has slips: bile is formed in the liver (it prints 'lever'), and air passes through the larynx to the trachea (it prints 'cardia')."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Finish the body map",
+          "mins": 6,
+          "why": "Your child brings every organ together on one map, so they can see how they fit in one body.",
+          "steps": [
+            "Check the map has the skeleton, a muscle pair, the digestive tract with liver, windpipe and lungs, heart with arrows, kidneys and bladder, brain with spinal cord.",
+            "Each organ gets a label and one line about its job.",
+            "Stick it on a wall."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "deep",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do I breathe faster when I run? Why does a bone need calcium?\"",
+          "why": "Your child answers like a doctor: muscles need more oxygen when we run, and calcium makes bones hard.",
+          "good": "\"Muscles use more oxygen and make more carbon dioxide. Calcium makes bones hard.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Tour of the body",
+          "mins": 14,
+          "why": "Your child shows they understand by explaining it as the doctor, and picks one habit for the whole family.",
+          "steps": [
+            "Your child is the doctor. In 5 to 7 minutes they follow a bite of roti from mouth to anus, a breath of air from nose to alveoli, and a drop of blood from the right side of the heart to the lungs and round the body, and say what the kidneys and brain do.",
+            "They use the body map, the rubbery bone, the bottle lung and the stethoscope.",
+            "Finish by choosing one health habit for the family: for example, drink enough water, play outside every day, or keep the home smoke-free."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"People once believed the body was made fresh each time, or that stress caused ulcers. Which idea about the body do you think we might find wrong in the future?\"",
+          "why": "Your child learns that the story of the body keeps changing as people test and correct each other, including doctors who were not believed at first.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"How would we find out?\""
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -369,25 +954,114 @@
       "title": "Bones, digestion, lungs and heart",
       "day": 5,
       "sections": [
-        ["A. Bones and muscles", [
-          {"t": "fill", "p": "An adult human has ____ bones.", "a": ["206"]},
-          {"t": "fill", "p": "The place where two bones meet is called a ____.", "a": ["joint"]},
-          {"t": "sort", "p": "Sort these muscles.", "items": ["Arm muscle", "Heart muscle", "Leg muscle", "Stomach muscle", "Finger muscle", "Intestine muscle"], "cats": ["Voluntary", "Involuntary"]},
-          {"t": "match", "p": "Match the bone to what it protects.", "pairs": [
-            ["Skull", "Brain"],
-            ["Ribcage", "Heart and lungs"],
-            ["Spine", "Spinal cord"],
-            ["Hip bones", "Uterus and bladder"]
-          ]}
-        ]],
-        ["B. Food, air and blood", [
-          {"t": "write", "p": "Write the parts of the digestive system in order, starting with the mouth.", "lines": 2},
-          {"t": "mcq", "p": "Most food is digested in the:", "opts": ["Mouth", "Stomach", "Small intestine", "Large intestine"], "a": 2},
-          {"t": "fill", "p": "Bile is made in the ____.", "a": ["liver"]},
-          {"t": "mcq", "p": "Oxygen enters the blood in the:", "opts": ["Nose", "Trachea", "Alveoli", "Stomach"], "a": 2},
-          {"t": "fill", "p": "The heart has ____ chambers.", "a": ["four", "4"]},
-          {"t": "draw", "p": "Draw the path of air from the nose to the lungs and label: nose, larynx, trachea, bronchi, lungs."}
-        ]]
+        [
+          "A. Bones and muscles",
+          [
+            {
+              "t": "fill",
+              "p": "An adult human has ____ bones.",
+              "a": [
+                "206"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The place where two bones meet is called a ____.",
+              "a": [
+                "joint"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort these muscles.",
+              "items": [
+                "Arm muscle",
+                "Heart muscle",
+                "Leg muscle",
+                "Stomach muscle",
+                "Finger muscle",
+                "Intestine muscle"
+              ],
+              "cats": [
+                "Voluntary",
+                "Involuntary"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match the bone to what it protects.",
+              "pairs": [
+                [
+                  "Skull",
+                  "Brain"
+                ],
+                [
+                  "Ribcage",
+                  "Heart and lungs"
+                ],
+                [
+                  "Spine",
+                  "Spinal cord"
+                ],
+                [
+                  "Hip bones",
+                  "Uterus and bladder"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Food, air and blood",
+          [
+            {
+              "t": "write",
+              "p": "Write the parts of the digestive system in order, starting with the mouth.",
+              "lines": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Most food is digested in the:",
+              "opts": [
+                "Mouth",
+                "Stomach",
+                "Small intestine",
+                "Large intestine"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "Bile is made in the ____.",
+              "a": [
+                "liver"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Oxygen enters the blood in the:",
+              "opts": [
+                "Nose",
+                "Trachea",
+                "Alveoli",
+                "Stomach"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "The heart has ____ chambers.",
+              "a": [
+                "four",
+                "4"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw the path of air from the nose to the lungs and label: nose, larynx, trachea, bronchi, lungs."
+            }
+          ]
+        ]
       ]
     },
     {
@@ -396,24 +1070,81 @@
       "title": "All the organs at work",
       "day": 7,
       "sections": [
-        ["A. Which organ?", [
-          {"t": "match", "p": "Match each organ to its job.", "pairs": [
-            ["Kidney", "Filters waste from blood to make urine"],
-            ["Bladder", "Stores urine"],
-            ["Brain stem", "Controls heartbeat and breathing"],
-            ["Cerebellum", "Controls balance and smooth movement"],
-            ["Ovary", "Holds egg cells"],
-            ["Uterus", "Where a baby grows"],
-            ["Testes", "Make sperm"]
-          ]},
-          {"t": "mcq", "p": "The tube that carries urine from the kidney to the bladder is the:", "opts": ["Trachea", "Ureter", "Food pipe", "Bronchus"], "a": 1}
-        ]],
-        ["B. Apply it", [
-          {"t": "write", "p": "Kabir runs a race. Explain what happens to his breathing and heartbeat, and why.", "lines": 3},
-          {"t": "write", "p": "Ammi says 'Drink water, it helps your kidneys.' Explain why.", "lines": 2},
-          {"t": "write", "p": "Our ruler-drop test got faster with practice. Which part of the body got better, and how might it have done so?", "lines": 3},
-          {"t": "write", "p": "Your vinegar bone became bendy. What does this tell you about why children need calcium?", "lines": 2}
-        ]]
+        [
+          "A. Which organ?",
+          [
+            {
+              "t": "match",
+              "p": "Match each organ to its job.",
+              "pairs": [
+                [
+                  "Kidney",
+                  "Filters waste from blood to make urine"
+                ],
+                [
+                  "Bladder",
+                  "Stores urine"
+                ],
+                [
+                  "Brain stem",
+                  "Controls heartbeat and breathing"
+                ],
+                [
+                  "Cerebellum",
+                  "Controls balance and smooth movement"
+                ],
+                [
+                  "Ovary",
+                  "Holds egg cells"
+                ],
+                [
+                  "Uterus",
+                  "Where a baby grows"
+                ],
+                [
+                  "Testes",
+                  "Make sperm"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "The tube that carries urine from the kidney to the bladder is the:",
+              "opts": [
+                "Trachea",
+                "Ureter",
+                "Food pipe",
+                "Bronchus"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Apply it",
+          [
+            {
+              "t": "write",
+              "p": "Kabir runs a race. Explain what happens to his breathing and heartbeat, and why.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Ammi says 'Drink water, it helps your kidneys.' Explain why.",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "Our ruler-drop test got faster with practice. Which part of the body got better, and how might it have done so?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Your vinegar bone became bendy. What does this tell you about why children need calcium?",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -422,17 +1153,57 @@
       "title": "Thinking like a doctor",
       "day": 8,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "Why must blood from the left and right sides of the heart never mix? What would happen to the body if it did?", "lines": 3},
-          {"t": "write", "p": "Our sieve kept back sand but let salt through. A real kidney gets rid of extra salt but keeps sugar in the blood. How might the kidney be different from a simple sieve?", "lines": 4},
-          {"t": "write", "p": "The small intestine is about 6–7 metres long and full of finger-like villi. Why would a short, smooth tube be worse at taking in food?", "lines": 3},
-          {"t": "mcq", "p": "You eat a meal and then stand on your head. Does the food still go down to your stomach?", "opts": ["No, it falls back to the mouth", "Yes, because the muscles of the food pipe squeeze it along", "Only if you drink water", "Only liquid food does"], "a": 1}
-        ]],
-        ["B. Weighing the voices", [
-          {"t": "write", "p": "Doctors once thought tummy sores were caused by stress and spicy food. Two doctors thought germs caused them, and were laughed at. What evidence could convince other doctors that germs were the cause?", "lines": 3},
-          {"t": "write", "p": "Doctors followed Galen for over a thousand years. Why do you think nobody checked his ideas for so long?", "lines": 3},
-          {"t": "write", "p": "Sushruta said surgeons must study real bodies. Is it better to learn from books or from looking? Give one reason for each.", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Why must blood from the left and right sides of the heart never mix? What would happen to the body if it did?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Our sieve kept back sand but let salt through. A real kidney gets rid of extra salt but keeps sugar in the blood. How might the kidney be different from a simple sieve?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "The small intestine is about 6–7 metres long and full of finger-like villi. Why would a short, smooth tube be worse at taking in food?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "You eat a meal and then stand on your head. Does the food still go down to your stomach?",
+              "opts": [
+                "No, it falls back to the mouth",
+                "Yes, because the muscles of the food pipe squeeze it along",
+                "Only if you drink water",
+                "Only liquid food does"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Weighing the voices",
+          [
+            {
+              "t": "write",
+              "p": "Doctors once thought tummy sores were caused by stress and spicy food. Two doctors thought germs caused them, and were laughed at. What evidence could convince other doctors that germs were the cause?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Doctors followed Galen for over a thousand years. Why do you think nobody checked his ideas for so long?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Sushruta said surgeons must study real bodies. Is it better to learn from books or from looking? Give one reason for each.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -442,7 +1213,12 @@
       "title": "The rubber bone",
       "day": 1,
       "question": "What makes bones hard?",
-      "need": ["a clean cooked chicken leg bone (or a raw egg in its shell, or a stick of white chalk for vegetarian families)", "a glass jar with a lid or plate", "white vinegar to cover it", "a spoon and water for rinsing"],
+      "need": [
+        "a clean cooked chicken leg bone (or a raw egg in its shell, or a stick of white chalk for vegetarian families)",
+        "a glass jar with a lid or plate",
+        "white vinegar to cover it",
+        "a spoon and water for rinsing"
+      ],
       "steps": [
         "Scrub all meat off the bone and let it dry. Try to bend it gently: it is stiff.",
         "Put it in the jar and cover it completely with vinegar. Cover the jar.",
@@ -461,7 +1237,12 @@
       "title": "Bottle and balloon lung",
       "day": 4,
       "question": "How does the diaphragm make air go in and out of the lungs?",
-      "need": ["a 1-litre plastic bottle with the bottom cut off (parent cuts it)", "2 balloons", "tape", "scissors (parent)"],
+      "need": [
+        "a 1-litre plastic bottle with the bottom cut off (parent cuts it)",
+        "2 balloons",
+        "tape",
+        "scissors (parent)"
+      ],
       "steps": [
         "Push one balloon into the bottle through the neck and stretch its mouth over the rim of the neck.",
         "Knot the second balloon, cut off its top half, and stretch the knotted part over the open bottom of the bottle.",
@@ -480,7 +1261,11 @@
       "title": "Funnel stethoscope and pulse count",
       "day": 5,
       "question": "How fast does the heart beat, and what changes it?",
-      "need": ["a small kitchen funnel", "about 50 cm of rubber or plastic tube (or a rolled paper tube)", "a timer or clock with seconds"],
+      "need": [
+        "a small kitchen funnel",
+        "about 50 cm of rubber or plastic tube (or a rolled paper tube)",
+        "a timer or clock with seconds"
+      ],
       "steps": [
         "Push the funnel into one end of the tube.",
         "Hold the open end near the ear (never inside it) and place the funnel on the chest a little left of the middle in a quiet room.",
@@ -500,7 +1285,15 @@
       "title": "A model kidney filter",
       "day": 6,
       "question": "Can a simple filter clean blood the way a kidney does?",
-      "need": ["2 glasses", "water", "a spoon of salt", "a spoon of sand or soil", "a few dried leaves or rice grains", "a coffee filter or a folded clean handkerchief", "a clean spoon"],
+      "need": [
+        "2 glasses",
+        "water",
+        "a spoon of salt",
+        "a spoon of sand or soil",
+        "a few dried leaves or rice grains",
+        "a coffee filter or a folded clean handkerchief",
+        "a clean spoon"
+      ],
       "steps": [
         "Mix water, salt, sand and the leaves or rice in one glass. This is the 'dirty blood'.",
         "Taste one drop of salty water from a clean spoon before adding the sand.",
@@ -521,7 +1314,13 @@
       "title": "Life-size body map",
       "day": 1,
       "mins": 15,
-      "need": ["large sheets of newspaper or chart paper taped together", "tape", "a thick marker", "crayons in several colours", "the pictures in Lesson 13"],
+      "need": [
+        "large sheets of newspaper or chart paper taped together",
+        "tape",
+        "a thick marker",
+        "crayons in several colours",
+        "the pictures in Lesson 13"
+      ],
       "steps": [
         "Your child lies on the paper on their back; trace round the body.",
         "Day 1: draw and label the skeleton (skull, spine, ribs, shoulder and hip bones, arm and leg bones).",
@@ -537,7 +1336,12 @@
       "title": "How long is the gut?",
       "day": 3,
       "mins": 10,
-      "need": ["about 7 metres of string or wool", "1.5 metres of string in another colour", "a measuring tape", "the body map"],
+      "need": [
+        "about 7 metres of string or wool",
+        "1.5 metres of string in another colour",
+        "a measuring tape",
+        "the body map"
+      ],
       "steps": [
         "Measure 6–7 metres of string for an adult small intestine and 1.5 metres for the large intestine.",
         "Stretch them out along a corridor or terrace and walk their length.",
@@ -580,13 +1384,37 @@
     }
   ],
   "check": [
-    {"q": "What are the three main jobs of the skeleton?", "a": "It gives the body shape and strength, protects soft organs (skull protects the brain, ribs protect the heart and lungs), and with muscles lets us move."},
-    {"q": "What is the difference between voluntary and involuntary muscles?", "a": "Voluntary muscles move when we choose, like arm and leg muscles. Involuntary muscles work on their own, like the heart and the muscles of the stomach and intestines."},
-    {"q": "Trace a piece of food through the digestive system.", "a": "Mouth (chewed, mixed with saliva), food pipe, stomach (churned with acid juices), small intestine (most digestion; food taken into the blood), large intestine (water taken back), rectum, anus (waste leaves as faeces). The liver makes bile to help digest fat."},
-    {"q": "Where does oxygen enter the blood, and what gas leaves it?", "a": "In the alveoli, the tiny air sacs in the lungs; carbon dioxide leaves the blood and is breathed out."},
-    {"q": "Describe the path of blood through the heart.", "a": "Oxygen-poor blood from the body enters the right side and is pumped to the lungs; oxygen-rich blood returns to the left side and is pumped to the whole body. The four chambers are two atria and two ventricles."},
-    {"q": "What do the kidneys do?", "a": "They filter waste, extra water and salts from the blood through about a million tiny filters, making urine, which goes down the ureters to the bladder."},
-    {"q": "Name the three parts of the brain the book describes and what each controls.", "a": "A small part (cerebellum) controls muscles, balance and movement; the lowest part (brain stem) controls automatic work like heartbeat and breathing; the largest part (cerebrum) handles thinking, speaking, senses and memory."},
-    {"q": "How does a baby begin?", "a": "One sperm from the father joins one egg from the mother in her fallopian tube (fertilisation); the fertilised egg sticks to the wall of the uterus and grows for about nine months."}
+    {
+      "q": "What are the three main jobs of the skeleton?",
+      "a": "It gives the body shape and strength, protects soft organs (skull protects the brain, ribs protect the heart and lungs), and with muscles lets us move."
+    },
+    {
+      "q": "What is the difference between voluntary and involuntary muscles?",
+      "a": "Voluntary muscles move when we choose, like arm and leg muscles. Involuntary muscles work on their own, like the heart and the muscles of the stomach and intestines."
+    },
+    {
+      "q": "Trace a piece of food through the digestive system.",
+      "a": "Mouth (chewed, mixed with saliva), food pipe, stomach (churned with acid juices), small intestine (most digestion; food taken into the blood), large intestine (water taken back), rectum, anus (waste leaves as faeces). The liver makes bile to help digest fat."
+    },
+    {
+      "q": "Where does oxygen enter the blood, and what gas leaves it?",
+      "a": "In the alveoli, the tiny air sacs in the lungs; carbon dioxide leaves the blood and is breathed out."
+    },
+    {
+      "q": "Describe the path of blood through the heart.",
+      "a": "Oxygen-poor blood from the body enters the right side and is pumped to the lungs; oxygen-rich blood returns to the left side and is pumped to the whole body. The four chambers are two atria and two ventricles."
+    },
+    {
+      "q": "What do the kidneys do?",
+      "a": "They filter waste, extra water and salts from the blood through about a million tiny filters, making urine, which goes down the ureters to the bladder."
+    },
+    {
+      "q": "Name the three parts of the brain the book describes and what each controls.",
+      "a": "A small part (cerebellum) controls muscles, balance and movement; the lowest part (brain stem) controls automatic work like heartbeat and breathing; the largest part (cerebrum) handles thinking, speaking, senses and memory."
+    },
+    {
+      "q": "How does a baby begin?",
+      "a": "One sperm from the father joins one egg from the mother in her fallopian tube (fertilisation); the fertilised egg sticks to the wall of the uterus and grows for about nine months."
+    }
   ]
 }

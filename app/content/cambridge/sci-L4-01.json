@@ -6,7 +6,7 @@
   "n": 1,
   "title": "Living things",
   "source": "Cambridge Primary Science Learner's Book 4 (2nd edition, 2021), Unit 1 'Living things' (pages 2–30)",
-  "summary": "Your child finds out what a skeleton is made of, names the main bones, and learns the four jobs of the skeleton: protecting organs, giving shape and support, letting us move and growing with us. They discover that muscles move bones by contracting and relaxing in pairs, why moving every day keeps us healthy, how animals with and without backbones differ (including exoskeletons and identification keys), and how medicines and vaccinations fight and prevent infectious diseases caused by germs.",
+  "summary": "The book teaches the human skeleton, its four jobs, how muscles work in pairs to move bones, and why movement keeps us healthy. It then sorts animals with and without backbones, uses identification keys, and covers taking medicines safely, germs, vaccinations and an earthworm farming project. Activities include a model skeleton, a card arm, bone measuring and a minibeast hunt.",
   "goals": [
     "By the end your child can point to and name the skull, jaw, spine, rib cage, upper and lower arm bones, hip and thigh and lower leg bones on their own body, and say what a skeleton is made of.",
     "By the end your child can explain the four jobs of the skeleton (protect organs, give shape and support, allow movement, grow with us) with an example of each.",
@@ -16,20 +16,62 @@
     "By the end your child can explain what an infectious disease is, list rules for taking medicines safely, and describe how vaccinations prevent disease, including the true stories of Jenner and Haffkine."
   ],
   "words": [
-    ["skeleton", "the strong frame of bones inside our body that holds us up and protects us; an adult has 206 bones"],
-    ["skull", "the bones of the head; they form a hard box around the brain"],
-    ["spine", "the backbone: a chain of small bones (vertebrae) down the middle of the back that holds us up and protects the spinal cord"],
-    ["rib cage", "the curved rib bones joined to the spine and the breastbone, making a cage around the heart and lungs"],
-    ["organ", "a body part inside us with an important job, such as the heart, lungs, brain or stomach"],
-    ["muscle", "a body part joined to bones that pulls on them to make us move"],
-    ["contract", "when a muscle gets shorter and fatter and pulls on the bone it is joined to"],
-    ["relax", "when a muscle stops pulling, gets longer and thinner and rests"],
-    ["vertebrate", "an animal with a backbone and a skeleton inside its body: fish, amphibians, reptiles, birds and mammals"],
-    ["invertebrate", "an animal without a backbone, such as an earthworm, spider, ant or crab"],
-    ["exoskeleton", "a hard covering on the outside of some invertebrates' bodies, like a cockroach's or crab's shell, that protects and supports them"],
-    ["identification key", "a set of yes/no questions that leads you step by step to the name or group of a living thing"],
-    ["infectious disease", "an illness caused by tiny living things called germs that get into the body and can spread to others, such as flu, measles and malaria"],
-    ["vaccination", "a medicine, usually an injection or drops, that trains the body to fight a germ before it ever meets it, so we do not get ill"]
+    [
+      "skeleton",
+      "the strong frame of bones inside our body that holds us up and protects us; an adult has 206 bones"
+    ],
+    [
+      "skull",
+      "the bones of the head; they form a hard box around the brain"
+    ],
+    [
+      "spine",
+      "the backbone: a chain of small bones (vertebrae) down the middle of the back that holds us up and protects the spinal cord"
+    ],
+    [
+      "rib cage",
+      "the curved rib bones joined to the spine and the breastbone, making a cage around the heart and lungs"
+    ],
+    [
+      "organ",
+      "a body part inside us with an important job, such as the heart, lungs, brain or stomach"
+    ],
+    [
+      "muscle",
+      "a body part joined to bones that pulls on them to make us move"
+    ],
+    [
+      "contract",
+      "when a muscle gets shorter and fatter and pulls on the bone it is joined to"
+    ],
+    [
+      "relax",
+      "when a muscle stops pulling, gets longer and thinner and rests"
+    ],
+    [
+      "vertebrate",
+      "an animal with a backbone and a skeleton inside its body: fish, amphibians, reptiles, birds and mammals"
+    ],
+    [
+      "invertebrate",
+      "an animal without a backbone, such as an earthworm, spider, ant or crab"
+    ],
+    [
+      "exoskeleton",
+      "a hard covering on the outside of some invertebrates' bodies, like a cockroach's or crab's shell, that protects and supports them"
+    ],
+    [
+      "identification key",
+      "a set of yes/no questions that leads you step by step to the name or group of a living thing"
+    ],
+    [
+      "infectious disease",
+      "an illness caused by tiny living things called germs that get into the body and can spread to others, such as flu, measles and malaria"
+    ],
+    [
+      "vaccination",
+      "a medicine, usually an injection or drops, that trains the body to fight a germ before it ever meets it, so we do not get ill"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -76,8 +118,66 @@
           "do": "Ask: 'How do we know what a dinosaur looked like if nobody ever saw one alive?' (From their skeletons and fossil bones dug out of rocks.) Tell them that dinosaur bones and eggs have been found in India too, for example at Balasinor in Gujarat and in the Narmada valley. Ask: 'If someone found your skeleton a million years from now, what could they tell about you?' (How tall you were, that you walked on two legs, how old you were from your teeth and bones.) End by writing 'A skeleton is ...' in the notebook and letting your child finish the sentence."
         }
       ],
-      "need": ["Learner's Book pages 2–4", "a dupatta or cloth bag and a steel tumbler", "a cleaned cooked chicken leg bone, or a whole raw egg", "2 glass jars", "white vinegar (sirka), about 1 cup", "science notebook and pencil"],
-      "prep": [{"task": "Save and scrub a cooked chicken leg bone (or keep a raw egg ready) and buy a bottle of white vinegar", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 2–4",
+        "a dupatta or cloth bag and a steel tumbler",
+        "a cleaned cooked chicken leg bone, or a whole raw egg",
+        "2 glass jars",
+        "white vinegar (sirka), about 1 cup",
+        "science notebook and pencil"
+      ],
+      "prep": [
+        {
+          "task": "Save and scrub a cooked chicken leg bone (or keep a raw egg ready) and buy a bottle of white vinegar",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 2–4",
+      "book": "The book introduces the skeleton with a picture, names the main bones, and asks your child to find them on their own body.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What holds you up? Why don't you flop on the floor like this dupatta?\"",
+          "when": "After trying to make an empty dupatta stand up, then with a steel tumbler inside.",
+          "why": "Your child sees that something hard inside gives a body its shape, and links it to their own bones.",
+          "good": "\"My bones, my skeleton.\"",
+          "next": "If they say skin or muscles, ask them to pinch their cheek and press their shin and say which could hold them up."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Find your bones",
+          "mins": 8,
+          "why": "Your child learns the names and places of the main bones by feeling them.",
+          "steps": [
+            "Find the skull, jaw, spine, ribs, hip, thigh bone and lower leg bones on your own body and press each one.",
+            "Feel the lower arm from elbow to wrist and turn the palm up and down. There are two bones there.",
+            "Ask: \"Can you feel your jaw move when you chew? Can you count your ribs by pressing gently along your side?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A newborn baby has about 300 bones but an adult has 206. Where did the others go?\"",
+          "why": "Your child learns that some bones join together as we grow, so the skeleton changes through life.",
+          "good": "\"They joined together.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child starts a test of what makes bones hard, and guesses what vinegar will do."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How do we know what a dinosaur looked like if nobody ever saw one alive? If someone found your skeleton a million years from now, what could they tell about you?\"",
+          "why": "Your child learns that skeletons and fossils tell stories. Dinosaur bones and eggs have been found in India, at Balasinor in Gujarat and in the Narmada valley.",
+          "good": "How tall you were, that you walked on two legs, how old you were.",
+          "next": "Write \"A skeleton is ...\" in the notebook and let them finish it."
+        }
+      ]
     },
     {
       "n": 2,
@@ -118,8 +218,62 @@
           "ref": "v1"
         }
       ],
-      "need": ["Learner's Book pages 3–5", "black chart paper", "8–10 drinking straws or ear-bud sticks", "a handful of macaroni or shell pasta", "a bottle cap or paper plate", "glue, scissors, white paper and a pen for labels"],
-      "prep": [{"task": "Collect straws, pasta and black chart paper for the model skeleton", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 3–5",
+        "black chart paper",
+        "8–10 drinking straws or ear-bud sticks",
+        "a handful of macaroni or shell pasta",
+        "a bottle cap or paper plate",
+        "glue, scissors, white paper and a pen for labels"
+      ],
+      "prep": [
+        {
+          "task": "Collect straws, pasta and black chart paper for the model skeleton",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 4–5",
+      "book": "The book asks why bones are hard and light, and has your child build a model skeleton and compare it with the real thing.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why are bones different sizes and shapes?\"",
+          "why": "Your child learns that each bone's shape suits its job: the skull is a box for the brain, ribs curve into a cage, leg bones are long and thick to carry weight, and finger bones are small for holding a pencil.",
+          "good": "Each bone has a different job."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Bones are not very heavy. How does that help animals?\"",
+          "why": "Your child learns that light bones let animals run, and let birds fly, without carrying too much weight.",
+          "good": "\"They can move easily and birds can fly.\"",
+          "next": "If stuck, ask them to imagine running with steel rods for legs."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child builds a model skeleton and plans where each bone goes."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How is your model the same as a real skeleton? How is it different? How could you make it better?\"",
+          "why": "Your child learns that scientists use models to understand things they cannot easily see, and always say what the model gets wrong. A model is flat, not to scale, has far fewer than 206 bones and cannot move or grow.",
+          "open": true,
+          "good": "Same: same bones in the same places. Different: flat, no joints, cannot move.",
+          "next": "Add joints, more ribs or the two lower-leg bones, or make the elbow bend with a split pin."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The ancient Indian surgeon Sushruta counted about 300 bones, and today's books say 206. If you wanted to settle who is right, what rules would you need to agree on first before counting?\"",
+          "why": "Sushruta counted teeth, cartilage and some joined bones separately, and a baby really does have about 300 bones before some join. Your child learns that two counts can both be right when they use different rules.",
+          "open": true,
+          "next": "Do not give an answer. Ask them what they would count as one bone."
+        }
+      ]
     },
     {
       "n": 3,
@@ -159,8 +313,55 @@
           "do": "Call out an organ and your child must touch the bone that guards it and name it: 'Brain!' (skull), 'Heart!' (rib cage), 'Lungs!' (rib cage), 'Spinal cord, the cable of nerves down your back!' (spine). Then call out a job and they say which bones do it: 'Holding you up when you stand' (spine, hip, leg bones), 'Chewing' (jaw). Finish by asking: 'A jellyfish and an earthworm have no bones. How do they keep their shape?' Let them guess; tell them you will find out on Day 9."
         }
       ],
-      "need": ["Learner's Book pages 6–7", "3 sheets of A4 paper and sticky tape", "6–10 notebooks or thin books of the same size", "the vinegar jars from Day 1"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 6–7",
+        "3 sheets of A4 paper and sticky tape",
+        "6–10 notebooks or thin books of the same size",
+        "the vinegar jars from Day 1"
+      ],
+      "prep": [],
+      "pages": "Pages 6–7",
+      "book": "The book gives the four jobs of the skeleton: protect, give shape and support, allow movement and help us grow.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which bone guards the brain? The heart and lungs? The spinal cord?\"",
+          "when": "Play this as a game: call an organ and they touch the bone that guards it.",
+          "why": "Your child links bones to the organs they protect: the skull guards the brain, the rib cage the heart and lungs, and the spine the spinal cord.",
+          "good": "Skull, rib cage, spine.",
+          "next": "Then call out a job, such as holding you up (spine, hip, leg bones) or chewing (jaw)."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Can you squash your own arm? Why not?\"",
+          "why": "Your child feels that bones give shape and support, because the bone is inside the arm.",
+          "good": "\"The bone inside is hard.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child finds that a rolled tube of paper holds far more than flat or folded paper, which is why long bones are hollow tubes."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Has the bone in vinegar changed colour? Is the eggshell thinner?\"",
+          "when": "Check the jars from the bendy bone test, and add vinegar if the level has dropped.",
+          "why": "Your child observes slow change over days, draws it and dates it.",
+          "next": "Gently poke the bone or shell with a spoon while still in the vinegar."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A jellyfish and an earthworm have no bones. How do they keep their shape?\"",
+          "why": "Your child thinks about living beings that manage without a skeleton, so the human skeleton is not the only way to live.",
+          "open": true,
+          "next": "Come back to this when you learn about invertebrates."
+        }
+      ]
     },
     {
       "n": 4,
@@ -198,8 +399,52 @@
           "do": "Read the 'How am I doing?' questions on page 8: 'How well can I measure the length of bones? How well can I record data in a table?' Your child answers 'Very well', 'Quite well' or 'I need help' for each. Then read the 'Look what I can do!' list on page 8 aloud and tick the ones they can now do. If they said 'I need help' with measuring, measure two pencils together right now, starting from the 0 mark."
         }
       ],
-      "need": ["Learner's Book pages 7–8", "a cloth tailor's measuring tape", "notebook, pencil and ruler", "family members to measure if available"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 7–8",
+        "a cloth tailor's measuring tape",
+        "notebook, pencil and ruler",
+        "family members to measure if available"
+      ],
+      "prep": [],
+      "pages": "Pages 7–8",
+      "book": "The book has your child measure bones in centimetres, record a table and see why standard units matter.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Measure bone lengths",
+          "mins": 18,
+          "need": "A cloth tape",
+          "why": "Your child measures bones with a standard unit and records results in a table, so anyone can check them.",
+          "steps": [
+            "Find the ends of each bone by feeling the bumps: upper arm from shoulder point to elbow, lower arm from elbow to the wrist knob, upper leg from the hip bump to the knee, lower leg from knee to ankle.",
+            "Draw a table with columns Bone, Me, Partner, and add other family members such as a grandparent or younger cousin.",
+            "Measure to the nearest centimetre. Read the cm side of the tape, not inches."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"We measured the same table in hand-spans and got different numbers. Why?\"",
+          "why": "Your child learns that hands are different sizes, so hand-spans give different answers. Centimetres are the same everywhere, so anyone can check our results. That is why they are called standard units.",
+          "good": "\"Our hands are different sizes.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Whose bones are longer? Predict how long a teenager's bones would be.\"",
+          "why": "Your child uses the table to predict. A teenager's bones are between a child's and an adult's, because a skeleton grows until the late teens or early twenties.",
+          "good": "\"Between the child and the adult.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Your bones are growing right now. How could we prove it? What does a growing skeleton need from food?\"",
+          "why": "Your child plans a way to show growth over time, such as measuring again in six months or marking height on the door frame. Bones need calcium from milk, curd, paneer, ragi and green leafy vegetables, and vitamin D from sunlight.",
+          "open": true,
+          "next": "Mark their height on the door frame with today's date."
+        }
+      ]
     },
     {
       "n": 5,
@@ -239,8 +484,57 @@
           "ref": "e1"
         }
       ],
-      "need": ["Learner's Book pages 9–11", "a heavy book or a 1-litre bottle of water", "the vinegar jars from Day 1", "a spoon and soap for handwashing"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 9–11",
+        "a heavy book or a 1-litre bottle of water",
+        "the vinegar jars from Day 1",
+        "a spoon and soap for handwashing"
+      ],
+      "prep": [],
+      "pages": "Pages 9–11",
+      "book": "The book explains that muscles pull on bones by contracting and relaxing in pairs.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Try to bend your arm in the middle of the upper arm bone. Where does your arm bend instead?\"",
+          "why": "Your child learns that arms bend at the elbow, a joint where two bones meet.",
+          "good": "\"At the elbow.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child feels the front and back arm muscles take turns when lifting a weight, and learns that muscles work in pairs."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When a muscle contracts, does it get longer or shorter? What does its partner do?\"",
+          "why": "Your child learns that a contracting muscle gets shorter and fatter and pulls, and its partner relaxes. Muscles can only pull, never push, so they work in pairs.",
+          "good": "\"Shorter and fatter. The other one relaxes.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is the heart not joined to any bone?\"",
+          "why": "Your child learns that the heart is a special muscle that squeezes itself to pump blood about 70 to 100 times a minute all our life, without us thinking. It does not move a bone.",
+          "good": "\"It does not move a bone. It pumps blood.\"",
+          "next": "Let them feel their heartbeat on the left of the chest."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Finish the bendy bone test",
+          "mins": 12,
+          "why": "Your child sees that vinegar dissolves the hard mineral and leaves the bendy part, so bones need calcium to stay hard.",
+          "steps": [
+            "Take the bone or egg out of the vinegar, rinse it and try to bend it. The bone bends like rubber and the egg has lost its shell.",
+            "Compare with the one from the water jar, which is still hard.",
+            "Ask: \"What did the vinegar take away? Which foods help keep your bones hard?\" Wash hands afterwards."
+          ]
+        }
+      ]
     },
     {
       "n": 6,
@@ -273,8 +567,53 @@
           "do": "Ask your child to find three other joints on their body that work like the card elbow, bending one way only (knee, finger joints, toe joints). Then find one that moves in many directions (shoulder and hip, which are ball-and-socket joints). Ask: 'Could the card model show a shoulder? What would you need?' (A ball in a cup, like a marble in a bottle cap.)"
         }
       ],
-      "need": ["Learner's Book page 12", "a piece of thick card (cereal box)", "2 rubber bands, one longer than the other", "a split pin (paper fastener)", "stapler, scissors and a ruler", "a small ball of atta dough or modelling clay"],
-      "prep": [{"task": "Buy split pins (paper fasteners) from a stationery shop and find two rubber bands of different lengths", "when": "2 days before"}]
+      "need": [
+        "Learner's Book page 12",
+        "a piece of thick card (cereal box)",
+        "2 rubber bands, one longer than the other",
+        "a split pin (paper fastener)",
+        "stapler, scissors and a ruler",
+        "a small ball of atta dough or modelling clay"
+      ],
+      "prep": [
+        {
+          "task": "Buy split pins (paper fasteners) from a stationery shop and find two rubber bands of different lengths",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Page 12",
+      "book": "The book has your child build a card arm with two rubber bands, and asks how it is like and unlike real muscles.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Lift a glass of water to your mouth. Which upper-arm muscle contracts? Now push yourself up from the floor. Which one now?\"",
+          "why": "Your child practises seeing that the front muscle lifts and the back muscle pushes down, and that the other one relaxes each time.",
+          "good": "Front (biceps) to lift, back (triceps) to push up."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child makes a model arm with two bones, an elbow and two rubber bands that act like muscles."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How is your card arm the same as your real arm? How is it different?\"",
+          "why": "Your child learns that the model has two bones, a joint and two pullers, but real muscles shorten by themselves when the brain sends a signal, get fatter as they contract, and heal and grow.",
+          "open": true,
+          "good": "Same: two bones, a joint, two pullers. Different: bands are stretched by hand."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which other joints bend one way only, like the elbow? Which move in many directions?\"",
+          "why": "Your child learns that knees and finger joints bend one way, while the shoulder and hip are ball-and-socket joints that move in many directions.",
+          "good": "One way: knee, fingers. Many ways: shoulder, hip.",
+          "next": "Show a ball in a cup, like a marble in a bottle cap."
+        }
+      ]
     },
     {
       "n": 7,
@@ -314,8 +653,59 @@
           "do": "Ask the reflection questions on page 13: 'How can I use what I have learnt to be healthier? Did I learn anything that I can share with other people?' Help your child choose one fact to tell a grandparent or friend today (for example, 'Moving every day makes your bones stronger, not just your muscles'). Read the 'Look what I can do!' list on page 14 and tick what they can do."
         }
       ],
-      "need": ["Learner's Book pages 13–14", "a skipping rope (optional)", "Worksheet ws1", "notebook, pencil and ruler"],
-      "prep": [{"task": "Print or copy Worksheet ws1", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 13–14",
+        "a skipping rope (optional)",
+        "Worksheet ws1",
+        "notebook, pencil and ruler"
+      ],
+      "prep": [
+        {
+          "task": "Print or copy Worksheet ws1",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 13–14",
+      "book": "The book explains how movement keeps the body and mind healthy.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Move and notice",
+          "mins": 8,
+          "why": "Your child notices what exercise does to their own body.",
+          "steps": [
+            "Do 1 minute each of skipping, langdi or kho-kho running, and 10 slow squats.",
+            "After each, ask: \"What do you notice in your body?\" The heart and breathing get faster and they feel warm.",
+            "Ask which muscles and bones they used most."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child records how they spend a day and picks two ways to move more every day."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Think of five ways to move more. Which two will you do every day this week?\"",
+          "why": "Your child plans real habits, such as walking to the shop, taking the stairs, helping hang washing, dancing or Surya Namaskar.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Moving every day makes your bones stronger, not just your muscles. What else does moving do for you?\"",
+          "why": "Your child learns that movement helps the heart and lungs, stretching, thinking and mood.",
+          "next": "Choose one fact to tell a grandparent or friend today."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
     },
     {
       "n": 8,
@@ -353,8 +743,59 @@
           "do": "Your child adds vertebrate, mammal, bird, reptile, amphibian and fish to the word list in the notebook, each with one body-covering clue and one Indian example animal they have seen themselves (in the house, the street, the zoo or on TV)."
         }
       ],
-      "need": ["Learner's Book pages 15–17", "20 small paper slips and a pen", "prawns, a crab shell or fish bones if available (optional)"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 15–17",
+        "20 small paper slips and a pen",
+        "prawns, a crab shell or fish bones if available (optional)"
+      ],
+      "prep": [],
+      "pages": "Pages 15–17",
+      "book": "The book introduces vertebrates and their five groups.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is a dolphin not a fish?\"",
+          "why": "Your child uses features rather than where an animal lives. A dolphin has no scales, breathes air with lungs and feeds its baby milk, so it is a mammal.",
+          "good": "\"It breathes air and feeds milk.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Vertebrate sorting cards",
+          "mins": 15,
+          "need": "20 paper slips",
+          "why": "Your child sorts familiar and surprising animals into the five groups using body clues.",
+          "steps": [
+            "Write 20 animals on slips: rohu, shark, seahorse, frog, toad, caecilian, cobra, gecko, Olive Ridley turtle, gharial, peacock, sparrow, kingfisher, penguin, bat, elephant, Gangetic dolphin, blackbuck, human, pangolin.",
+            "Sort into Fish, Amphibians, Reptiles, Birds and Mammals, saying the clue for each: scales and fins, wet skin, dry scales, feathers, hair.",
+            "Keep the cards for next time."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A bat flies but is a mammal. A penguin swims and is a bird. A pangolin has scales but is a mammal. How can you tell?\"",
+          "why": "Your child learns that what an animal does is not how we group it. A bat has fur and feeds milk. A penguin has feathers. A pangolin's scales are made of the same stuff as our nails and it feeds milk to its young.",
+          "good": "\"By their body features, not what they do.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A snake has no legs. How does it still have a skeleton? What would happen to a cow with no backbone?\"",
+          "why": "Your child learns that a snake has a very long backbone with hundreds of vertebrae and ribs, and that a backbone holds an animal up.",
+          "good": "\"A long backbone. The cow would sag.\"",
+          "next": "Run a finger down your spine and feel each bump, one vertebra."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Does a crab have a skeleton? Why or why not?\"",
+          "why": "Your child makes a reasoned guess, to be answered in the next part.",
+          "open": true,
+          "next": "Accept any reasoned answer. If you have a crab or prawn at home, feel the hard shell."
+        }
+      ]
     },
     {
       "n": 9,
@@ -393,8 +834,59 @@
           "do": "Read the 'Look what I can do!' list on page 21 and tick. Then add the 20 animal cards from Day 8 plus earthworm, snail, crab, ant and spider into two big piles: vertebrates and invertebrates. Tell them: about 19 out of every 20 kinds of animals on Earth are invertebrates, mostly insects."
         }
       ],
-      "need": ["Learner's Book pages 17–21", "a magnifying glass or phone camera", "notebook and coloured pencils", "green, yellow and red paper squares", "the animal cards from Day 8"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 17–21",
+        "a magnifying glass or phone camera",
+        "notebook and coloured pencils",
+        "green, yellow and red paper squares",
+        "the animal cards from Day 8"
+      ],
+      "prep": [],
+      "pages": "Pages 17–21",
+      "book": "The book covers animals without backbones, exoskeletons, and identification keys.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of these are vertebrates and which invertebrates: crocodile, goat, eagle, frog, crab, beetle, spider, earthworm? Which invertebrates have an exoskeleton?\"",
+          "why": "Your child sorts animals and learns that invertebrates have no backbone, and some, like crabs, beetles and spiders, have a hard outer skeleton.",
+          "good": "Vertebrates: crocodile, goat, eagle, frog. Invertebrates: crab, beetle, spider, earthworm. Exoskeleton: crab, beetle, spider.",
+          "next": "Answer the crab question: yes, it has a skeleton, on the outside."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"An exoskeleton cannot grow. How do you think an animal with one is able to grow?\"",
+          "why": "Your child learns that the animal moults: it grows a new soft skin underneath, splits and climbs out of the old shell, and swells up before the new one hardens. A snake also sheds its skin as it grows, though it is a vertebrate.",
+          "open": true,
+          "next": "Look for a cicada or cockroach moult, or a snake's shed skin."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Use a key",
+          "mins": 12,
+          "why": "Your child learns to name animals by following yes/no questions.",
+          "steps": [
+            "Look at the book's key on page 19. Walk through it with a panda: \"Does it have fur? Yes: mammal.\" Then try a pigeon, frog and lizard.",
+            "Follow the key on page 20 to name each animal a to g, saying each question and answer aloud."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child finds small animals outdoors, sorts them by body type and makes a yes/no key of their own."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"About 19 out of every 20 kinds of animals on Earth are invertebrates, mostly insects. Why do we so often talk about animals with backbones?\"",
+          "why": "Your child questions a human-centred view. We are vertebrates ourselves, so we notice animals like us, but most animals are small invertebrates.",
+          "open": true,
+          "next": "Do not give an answer. Ask what they think would be lost if insects disappeared."
+        }
+      ]
     },
     {
       "n": 10,
@@ -433,8 +925,61 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Learner's Book pages 22–25", "your family medicine box (handled by the adult)", "Worksheet ws2", "A4 paper and colour pens for the information sheet"],
-      "prep": [{"task": "Print or copy Worksheet ws2; check the medicine box and set aside any expired medicines to return to a chemist", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 22–25",
+        "your family medicine box (handled by the adult)",
+        "Worksheet ws2",
+        "A4 paper and colour pens for the information sheet"
+      ],
+      "prep": [
+        {
+          "task": "Print or copy Worksheet ws2; check the medicine box and set aside any expired medicines to return to a chemist",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 22–25",
+      "book": "The book teaches how to take medicines safely and the different ways medicines enter the body.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is an adult giving the medicine to the girl?\"",
+          "why": "Your child learns that adults know the right dose and check the label, and that medicines can harm children if taken wrongly.",
+          "good": "\"Adults know the right amount and check the label.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Read a medicine strip",
+          "mins": 7,
+          "need": "A medicine box, with you holding it",
+          "why": "Your child learns what safety information is on a medicine.",
+          "steps": [
+            "Find the medicine name, dose, expiry date (Exp.), the words \"Keep out of reach of children\" and the batch number.",
+            "Ask: \"Why is there an expiry date?\" After it, the medicine may not work or may be harmful."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Arun's friend says: take your friend's medicine for the same illness. Right or wrong?\"",
+          "why": "Your child learns that doses depend on age and weight, the illness may be different and you may be allergic.",
+          "good": "\"Wrong.\"",
+          "next": "Also ask: \"If you forgot your morning dose, should you take more at lunch?\" (Wrong, ask the doctor or chemist.) \"If told to take it with food, should you?\" (Right.)"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What if you did not take all the medicine the doctor gave you? Could a cream treat a sore throat? Why do hospital patients get a drip?\"",
+          "why": "Your child learns that stopping early may let the illness come back and, with antibiotics, the strongest germs can survive. A cream works only where it is put on, and a drip puts medicine straight into the blood for someone too ill to swallow.",
+          "good": "\"The illness might come back. A cream cannot reach the throat.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
     },
     {
       "n": 11,
@@ -474,8 +1019,60 @@
           "do": "Look at any garden or balcony plant for leaves with brown, yellow or white spots or powdery patches. Ask: 'Could this be an infectious disease in the plant? How could you find out?' (Watch whether the spots spread to other leaves or other plants; ask a gardener or nursery.) Remind them of leaf blast in rice from page 26: rice is a main food in India, so farmers and scientists work hard to stop it."
         }
       ],
-      "need": ["Learner's Book pages 26–27", "1 teaspoon cooking oil", "a pinch of haldi (turmeric)", "soap and a towel", "a steel plate", "the information sheet from Day 10"],
-      "prep": []
+      "need": [
+        "Learner's Book pages 26–27",
+        "1 teaspoon cooking oil",
+        "a pinch of haldi (turmeric)",
+        "soap and a towel",
+        "a steel plate",
+        "the information sheet from Day 10"
+      ],
+      "prep": [],
+      "pages": "Pages 26–27",
+      "book": "The book explains infectious diseases caused by germs in people, animals and plants.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is an infectious disease? Why does the farmer wear gloves? How can she stop her chickens getting bird flu?\"",
+          "why": "Your child learns that tiny living things called germs get into the body and cause illness. A farmer wears gloves to stop germs spreading, and can vaccinate birds, keep sick birds apart and keep the shed clean.",
+          "good": "Germs make you ill and can spread. Gloves stop spread."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e4",
+          "why": "Your child sees that soap, not just water, lifts away oily dirt and germs from hands."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Semmelweis showed that washing hands saved mothers' lives, but doctors did not believe him. Why not? Is good evidence enough without knowing why?\"",
+          "why": "In 1847 in Vienna, Ignaz Semmelweis saw that many more new mothers died in the ward run by doctors who came straight from cutting up dead bodies. When he made them wash with a chlorine solution, deaths fell from about 1 in 10 to around 1 in 100. Nobody yet knew about germs, and doctors did not like being told they were causing harm.",
+          "open": true,
+          "next": "Do not give an answer. Ask what they would have done as a doctor then."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Write a germ-stopping rule sheet",
+          "mins": 8,
+          "need": "Paper and colours",
+          "why": "Your child turns what they have learned into rules that the family can follow.",
+          "steps": [
+            "Finish the medicine safety sheet, then add \"How to stop germs spreading\" with at least four rules.",
+            "Include washing hands with soap before eating and after the toilet, covering coughs with the elbow, not sharing water bottles when ill, not letting water collect so mosquitoes cannot breed, and getting vaccinated.",
+            "Stick it near the wash basin."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Look at a leaf with brown or white spots. Could this be an infectious disease in the plant? How could you find out?\"",
+          "why": "Your child learns that plants get infectious diseases too, such as leaf blast in rice, a main food in India. They could watch whether the spots spread to other leaves, or ask a gardener.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 12,
@@ -515,8 +1112,52 @@
           "do": "Answer the 'Vaccinations today' questions together. India has a Universal Immunisation Programme that gives free vaccines to children at government health centres and anganwadis. Diseases include tuberculosis, polio, measles, rubella, diphtheria, whooping cough, tetanus and hepatitis B. Ways of giving: injections, drops in the mouth (polio). Changes since Jenner: needles instead of scratching, vaccines kept cold in fridges carried even to villages, many more diseases covered. Tell them: India was declared free of polio by the World Health Organization in 2014 after years of Pulse Polio drives, and smallpox has been wiped out from the whole world. Your child writes three sentences of findings to 'share with the class' (with you or a grandparent)."
         }
       ],
-      "need": ["Learner's Book pages 25–26", "your child's vaccination card", "notebook and pencil"],
-      "prep": [{"task": "Find your child's vaccination card or health record", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 25–26",
+        "your child's vaccination card",
+        "notebook and pencil"
+      ],
+      "prep": [
+        {
+          "task": "Find your child's vaccination card or health record",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 25–26",
+      "book": "The book asks your child to research the first vaccinations and vaccinations today.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which vaccines are on your own vaccination card? Why do babies get so many?\"",
+          "when": "Take out the Mother and Child Protection card or paediatrician's record.",
+          "why": "Your child learns that a baby's body is new to germs, so vaccines protect them before they meet dangerous ones. BCG at birth, polio drops and MR at about 9 months are examples.",
+          "good": "\"So the body is ready before meeting dangerous germs.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is there a vaccination programme for children where we live? Which diseases does it cover and how are the vaccines given?\"",
+          "why": "Your child learns that India's Universal Immunisation Programme gives free vaccines at government health centres and anganwadis against tuberculosis, polio, measles, rubella, diphtheria, whooping cough, tetanus and hepatitis B.",
+          "next": "India was declared polio-free by the World Health Organization in 2014, and smallpox has been wiped out from the whole world."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The milkmaids noticed that people who caught cowpox did not get smallpox, long before Jenner. Why was noticing the pattern not enough? What did Jenner do that turned the idea into evidence?\"",
+          "why": "For centuries people in India and elsewhere protected themselves by variolation, and trained inoculators were doing it in Bengal in 1767. In 1796 Edward Jenner tested the milkmaids' idea on a boy, James Phipps, and later showed he did not catch smallpox. The word vaccine comes from vacca, Latin for cow.",
+          "open": true,
+          "next": "Do not give an answer. Ask why testing on a boy was brave and risky. Today vaccines are tested in careful stages on adult volunteers with their permission."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Haffkine tested his vaccines on himself first. Does testing on one person prove a vaccine is safe for everyone? What more would you need?\"",
+          "why": "Waldemar Haffkine made a cholera vaccine and a plague vaccine and tested both on himself before vaccinating thousands of people in India. His institute in Mumbai still carries his name. Your child thinks about why more people, over time, are needed to be sure.",
+          "open": true,
+          "next": "Do not give an answer. Let them say what else they would want to know."
+        }
+      ]
     },
     {
       "n": 13,
@@ -549,8 +1190,58 @@
           "do": "Ask the reflection questions on page 28: 'What role did I have in this project? Am I happy with the work I did? What could I do differently next time?' Instead of a PowerPoint, your child makes a one-page poster of their findings with photos or drawings, to show the family at dinner."
         }
       ],
-      "need": ["Learner's Book page 28", "a nearby nursery, Krishi Vigyan Kendra or gardener to visit or call", "a 2-litre plastic bottle, soil, sand, dry leaves and vegetable peels", "3–4 earthworms", "black paper and tape", "phone camera"],
-      "prep": [{"task": "Phone a plant nursery, society gardener or relative who makes vermicompost and fix a time to visit or call", "when": "1 week before"}]
+      "need": [
+        "Learner's Book page 28",
+        "a nearby nursery, Krishi Vigyan Kendra or gardener to visit or call",
+        "a 2-litre plastic bottle, soil, sand, dry leaves and vegetable peels",
+        "3–4 earthworms",
+        "black paper and tape",
+        "phone camera"
+      ],
+      "prep": [
+        {
+          "task": "Phone a plant nursery, society gardener or relative who makes vermicompost and fix a time to visit or call",
+          "when": "1 week before"
+        }
+      ],
+      "pages": "Page 28",
+      "book": "The book has a project on earthworm farming, with questions to ask a worm farmer.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is an earthworm a vertebrate? Does it have an exoskeleton?\"",
+          "why": "Your child applies what they know to a new animal. The earthworm has no backbone and a soft body.",
+          "good": "\"Invertebrate, soft body, no exoskeleton.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a5",
+          "why": "Your child interviews someone who makes vermicompost and learns how earthworms turn waste into food for plants."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Set up a worm bottle",
+          "mins": 14,
+          "need": "2-litre bottle (adult cuts the top), damp soil, sand, dry leaves, vegetable peels, 3 or 4 earthworms, black paper",
+          "why": "Your child watches earthworms at work and learns why they avoid light.",
+          "steps": [
+            "Layer damp soil, a layer of sand, more soil, then dry leaves and a few peels. Gently add the worms with a spoon.",
+            "Wrap black paper round the bottle and keep it in a cool, shady corner, damp but not wet.",
+            "Ask: \"Why wrap it in black paper?\" Worms live in dark soil and move away from light.",
+            "Check after 1 week: the layers will be mixed by their tunnels. Release the worms into the garden after two weeks."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The worms eat peels and leave castings that help plants grow. Who is doing the work here, the farmer or the worms?\"",
+          "why": "Your child thinks about the worms as living beings who do real work in the soil, and not as tools. Vermicompost ('vermi' means worm) is made by many Indian farmers, nurseries and housing societies.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 14,
@@ -583,8 +1274,67 @@
           "do": "Your child is the teacher and you are the student. In 6 minutes, using the model skeleton, the card arm, the animal cards and the medicine safety sheet, they must teach you: the main bones and the four jobs of the skeleton; how muscle pairs move a bone; vertebrates versus invertebrates; and how to take medicine safely and how vaccinations work. Ask two 'student' questions such as 'Why can't a crab grow bigger without moulting?' and 'If my friend has the same cough, can I take her syrup?' End by checking the worm bottle and the door-frame height mark, and set a calendar reminder to measure height again in 3 months."
         }
       ],
-      "need": ["Learner's Book pages 29–30", "Worksheet ws3", "the model skeleton, card arm, animal cards and safety sheet from earlier days"],
-      "prep": [{"task": "Print or copy Worksheet ws3", "when": "night before"}]
+      "need": [
+        "Learner's Book pages 29–30",
+        "Worksheet ws3",
+        "the model skeleton, card arm, animal cards and safety sheet from earlier days"
+      ],
+      "prep": [
+        {
+          "task": "Print or copy Worksheet ws3",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 29–30",
+      "book": "The book ends with Check your progress questions on words, muscles, a rabbit skeleton, a bar chart and true or false.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which muscle contracts and which relaxes when you lift your lower arm?\"",
+          "why": "Your child explains the muscle pair in their own words.",
+          "good": "\"The front one contracts, gets shorter and pulls. The other relaxes.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Here is a rabbit skeleton. What does the skull do? The spine? The rib cage? The leg bones?\"",
+          "why": "Your child uses the four jobs of the skeleton on a new animal.",
+          "good": "Skull protects the brain, spine supports, ribs protect heart and lungs, leg bones let it hop."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why can't a crab grow bigger without moulting? If my friend has the same cough, can I take her syrup?\"",
+          "why": "Your child answers in the role of a teacher. A crab's shell cannot grow, and someone else's medicine may be the wrong dose or wrong for you.",
+          "good": "\"The shell does not grow, so it has to come out of it. No, the dose and illness may be different.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 12,
+          "need": "The model skeleton, card arm, animal cards and medicine safety sheet",
+          "why": "Teaching someone else is the best way to make ideas stay.",
+          "steps": [
+            "Your child is the teacher and you are the student for about 6 minutes.",
+            "They teach the main bones and the four jobs, how muscle pairs move a bone, vertebrates and invertebrates, how to take medicine safely, and how vaccinations work.",
+            "Set a reminder to measure height again in 3 months."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which of these scientists would you most like to meet: Sushruta, Jenner, Haffkine or Semmelweis? What would you ask them?\"",
+          "why": "Your child thinks about how people across the world, including India, found out how our bodies and diseases work.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -594,23 +1344,122 @@
       "title": "Bones, jobs and muscles",
       "day": 7,
       "sections": [
-        ["A. Name the bones", [
-          {"t": "draw", "p": "Draw a simple human skeleton. Label: skull, jaw, rib cage, spine, upper arm bone, lower arm bones, hip, thigh bone, lower leg bones."},
-          {"t": "fill", "p": "An adult human skeleton has ____ bones.", "a": ["206"]},
-          {"t": "fill", "p": "The longest bone in the body is the ____ bone.", "a": ["thigh", "femur"]}
-        ]],
-        ["B. Jobs of the skeleton", [
-          {"t": "match", "p": "Match each bone or set of bones to the organ it protects.", "pairs": [["Skull", "Brain"], ["Rib cage", "Heart and lungs"], ["Spine", "Spinal cord"]]},
-          {"t": "sort", "p": "Is this a job of the skeleton? Sort them.", "items": ["Protects organs", "Gives the body shape", "Lets us move", "Grows as we grow", "Digests food", "Pumps blood"], "cats": ["Job of the skeleton", "Not a job of the skeleton"]},
-          {"t": "mcq", "p": "Why are hand-lengths not a good way to measure bones?", "opts": ["Hands are too small", "Everyone's hand is a different size, so results can't be compared", "Bones are too hard", "It takes too long"], "a": 1}
-        ]],
-        ["C. Muscles and movement", [
-          {"t": "fill", "p": "When a muscle gets shorter and pulls on a bone, we say it ____.", "a": ["contracts", "contract"]},
-          {"t": "fill", "p": "When a muscle gets longer and rests, we say it ____.", "a": ["relaxes", "relax"]},
-          {"t": "mcq", "p": "When you lift a glass of water to your mouth, what does the muscle at the front of your upper arm do?", "opts": ["It relaxes", "It contracts and pulls", "It pushes the bone", "Nothing"], "a": 1},
-          {"t": "write", "p": "Why must muscles work in pairs?", "lines": 2},
-          {"t": "write", "p": "Write three ways that moving every day helps your body.", "lines": 3}
-        ]]
+        [
+          "A. Name the bones",
+          [
+            {
+              "t": "draw",
+              "p": "Draw a simple human skeleton. Label: skull, jaw, rib cage, spine, upper arm bone, lower arm bones, hip, thigh bone, lower leg bones."
+            },
+            {
+              "t": "fill",
+              "p": "An adult human skeleton has ____ bones.",
+              "a": [
+                "206"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The longest bone in the body is the ____ bone.",
+              "a": [
+                "thigh",
+                "femur"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Jobs of the skeleton",
+          [
+            {
+              "t": "match",
+              "p": "Match each bone or set of bones to the organ it protects.",
+              "pairs": [
+                [
+                  "Skull",
+                  "Brain"
+                ],
+                [
+                  "Rib cage",
+                  "Heart and lungs"
+                ],
+                [
+                  "Spine",
+                  "Spinal cord"
+                ]
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Is this a job of the skeleton? Sort them.",
+              "items": [
+                "Protects organs",
+                "Gives the body shape",
+                "Lets us move",
+                "Grows as we grow",
+                "Digests food",
+                "Pumps blood"
+              ],
+              "cats": [
+                "Job of the skeleton",
+                "Not a job of the skeleton"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why are hand-lengths not a good way to measure bones?",
+              "opts": [
+                "Hands are too small",
+                "Everyone's hand is a different size, so results can't be compared",
+                "Bones are too hard",
+                "It takes too long"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Muscles and movement",
+          [
+            {
+              "t": "fill",
+              "p": "When a muscle gets shorter and pulls on a bone, we say it ____.",
+              "a": [
+                "contracts",
+                "contract"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "When a muscle gets longer and rests, we say it ____.",
+              "a": [
+                "relaxes",
+                "relax"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "When you lift a glass of water to your mouth, what does the muscle at the front of your upper arm do?",
+              "opts": [
+                "It relaxes",
+                "It contracts and pulls",
+                "It pushes the bone",
+                "Nothing"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Why must muscles work in pairs?",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "Write three ways that moving every day helps your body.",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -619,20 +1468,126 @@
       "title": "Animals, medicines and measuring",
       "day": 10,
       "sections": [
-        ["A. Sort the animals", [
-          {"t": "sort", "p": "Sort these animals.", "items": ["Rohu fish", "Cobra", "Peacock", "Bat", "Frog", "Cockroach", "Earthworm", "Crab", "Gharial", "Snail", "Spider", "Elephant"], "cats": ["Vertebrate", "Invertebrate with exoskeleton", "Invertebrate with soft body"]},
-          {"t": "mcq", "p": "A pangolin is covered in hard scales, has hair on its belly and feeds its babies milk. Which group is it in?", "opts": ["Reptile", "Fish", "Mammal", "Amphibian"], "a": 2},
-          {"t": "write", "p": "A cockroach's shell cannot grow. Explain how a young cockroach becomes an adult.", "lines": 3}
-        ]],
-        ["B. Medicine problems", [
-          {"t": "mcq", "p": "Riya's little brother has the same cough she had last week. What should the family do with Riya's leftover syrup?", "opts": ["Give it to him, same illness", "Give him half", "Ask the doctor; his dose and illness may be different", "Mix it with honey and give it"], "a": 2},
-          {"t": "mcq", "p": "Arjun forgot his morning tablet. What is the safest thing to do?", "opts": ["Take two at lunch", "Ask the doctor or chemist what to do", "Skip the rest of the course", "Take a different medicine"], "a": 1},
-          {"t": "match", "p": "Match the problem to the way the medicine is usually taken.", "pairs": [["Asthma", "Inhaler"], ["Mosquito bite itching", "Cream"], ["Very ill in hospital, cannot swallow", "Drip"], ["Preventing measles", "Vaccination injection"]]}
-        ]],
-        ["C. Bone data", [
-          {"t": "table", "p": "Fill in the bone lengths you measured on Day 4.", "cols": ["Bone", "Me (cm)", "Adult (cm)", "Difference (cm)"], "rows": 4, "prefill": ["Upper arm", "Lower arm", "Upper leg", "Lower leg"]},
-          {"t": "write", "p": "Look at your table. Which bone grew the most between your age and the adult's? How could you check that your measurements were correct?", "lines": 3}
-        ]]
+        [
+          "A. Sort the animals",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these animals.",
+              "items": [
+                "Rohu fish",
+                "Cobra",
+                "Peacock",
+                "Bat",
+                "Frog",
+                "Cockroach",
+                "Earthworm",
+                "Crab",
+                "Gharial",
+                "Snail",
+                "Spider",
+                "Elephant"
+              ],
+              "cats": [
+                "Vertebrate",
+                "Invertebrate with exoskeleton",
+                "Invertebrate with soft body"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A pangolin is covered in hard scales, has hair on its belly and feeds its babies milk. Which group is it in?",
+              "opts": [
+                "Reptile",
+                "Fish",
+                "Mammal",
+                "Amphibian"
+              ],
+              "a": 2
+            },
+            {
+              "t": "write",
+              "p": "A cockroach's shell cannot grow. Explain how a young cockroach becomes an adult.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Medicine problems",
+          [
+            {
+              "t": "mcq",
+              "p": "Riya's little brother has the same cough she had last week. What should the family do with Riya's leftover syrup?",
+              "opts": [
+                "Give it to him, same illness",
+                "Give him half",
+                "Ask the doctor; his dose and illness may be different",
+                "Mix it with honey and give it"
+              ],
+              "a": 2
+            },
+            {
+              "t": "mcq",
+              "p": "Arjun forgot his morning tablet. What is the safest thing to do?",
+              "opts": [
+                "Take two at lunch",
+                "Ask the doctor or chemist what to do",
+                "Skip the rest of the course",
+                "Take a different medicine"
+              ],
+              "a": 1
+            },
+            {
+              "t": "match",
+              "p": "Match the problem to the way the medicine is usually taken.",
+              "pairs": [
+                [
+                  "Asthma",
+                  "Inhaler"
+                ],
+                [
+                  "Mosquito bite itching",
+                  "Cream"
+                ],
+                [
+                  "Very ill in hospital, cannot swallow",
+                  "Drip"
+                ],
+                [
+                  "Preventing measles",
+                  "Vaccination injection"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Bone data",
+          [
+            {
+              "t": "table",
+              "p": "Fill in the bone lengths you measured on Day 4.",
+              "cols": [
+                "Bone",
+                "Me (cm)",
+                "Adult (cm)",
+                "Difference (cm)"
+              ],
+              "rows": 4,
+              "prefill": [
+                "Upper arm",
+                "Lower arm",
+                "Upper leg",
+                "Lower leg"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Look at your table. Which bone grew the most between your age and the adult's? How could you check that your measurements were correct?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -641,20 +1596,66 @@
       "title": "Think like a scientist",
       "day": 14,
       "sections": [
-        ["A. What if?", [
-          {"t": "write", "p": "What if your bones were made of rubber, like the bone from the vinegar jar? Describe three things that would go wrong.", "lines": 4},
-          {"t": "write", "p": "What if muscles could push as well as pull? Would we still need muscles in pairs? Explain.", "lines": 3},
-          {"t": "mcq", "p": "An elephant's leg bones are much thicker for their length than a deer's. The best reason is:", "opts": ["Elephants are older", "Thicker bones hold up much more weight", "Elephants eat more calcium", "Deer bones are hollow and elephants' are not"], "a": 1}
-        ]],
-        ["B. Make a key", [
-          {"t": "draw", "p": "Make a yes/no identification key that separates these five animals: sparrow, cobra, frog, ant, earthworm. Start with: 'Does it have a backbone?'"},
-          {"t": "write", "p": "A student says 'All animals with a hard outside are invertebrates.' Think of a tortoise. Is the student right? Explain.", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Sushruta counted about 300 bones; modern books say 206. Give two reasons why careful people could get different numbers.", "lines": 3},
-          {"t": "write", "p": "Semmelweis had numbers showing handwashing saved mothers, but most doctors did not believe him. Jenner's paper was also turned down at first. Why do you think scientists are slow to accept new ideas? Is that good or bad?", "lines": 4},
-          {"t": "write", "p": "Haffkine was blamed when 19 people died, but later cleared. What does this story teach about checking evidence before blaming someone?", "lines": 3}
-        ]]
+        [
+          "A. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if your bones were made of rubber, like the bone from the vinegar jar? Describe three things that would go wrong.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "What if muscles could push as well as pull? Would we still need muscles in pairs? Explain.",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "An elephant's leg bones are much thicker for their length than a deer's. The best reason is:",
+              "opts": [
+                "Elephants are older",
+                "Thicker bones hold up much more weight",
+                "Elephants eat more calcium",
+                "Deer bones are hollow and elephants' are not"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Make a key",
+          [
+            {
+              "t": "draw",
+              "p": "Make a yes/no identification key that separates these five animals: sparrow, cobra, frog, ant, earthworm. Start with: 'Does it have a backbone?'"
+            },
+            {
+              "t": "write",
+              "p": "A student says 'All animals with a hard outside are invertebrates.' Think of a tortoise. Is the student right? Explain.",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Sushruta counted about 300 bones; modern books say 206. Give two reasons why careful people could get different numbers.",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Semmelweis had numbers showing handwashing saved mothers, but most doctors did not believe him. Jenner's paper was also turned down at first. Why do you think scientists are slow to accept new ideas? Is that good or bad?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Haffkine was blamed when 19 people died, but later cleared. What does this story teach about checking evidence before blaming someone?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -664,7 +1665,14 @@
       "title": "The bendy bone (what makes bones hard?)",
       "day": 1,
       "question": "What part of a bone makes it hard, and what is left if we take that part away?",
-      "need": ["a cleaned cooked chicken leg bone, or a whole raw egg (vegetarian option)", "a second bone or egg for comparison", "2 glass jars with lids", "white vinegar (sirka), about 1 cup", "water", "a spoon"],
+      "need": [
+        "a cleaned cooked chicken leg bone, or a whole raw egg (vegetarian option)",
+        "a second bone or egg for comparison",
+        "2 glass jars with lids",
+        "white vinegar (sirka), about 1 cup",
+        "water",
+        "a spoon"
+      ],
       "steps": [
         "Try to bend the bone with your hands. Note that it is hard and stiff.",
         "Put one bone (or egg) in a jar and cover it completely with vinegar. Put the other in a jar of plain water.",
@@ -683,7 +1691,11 @@
       "title": "Why are long bones tubes?",
       "day": 3,
       "question": "Which shape of paper column holds up the most weight: flat, folded or rolled into a tube?",
-      "need": ["3 sheets of A4 paper", "sticky tape", "6–10 notebooks of the same size"],
+      "need": [
+        "3 sheets of A4 paper",
+        "sticky tape",
+        "6–10 notebooks of the same size"
+      ],
       "steps": [
         "Leave one sheet flat, fold one into a zig-zag fan, and roll one into a tube about 3 cm across, taped closed.",
         "Stand each one upright on the table.",
@@ -701,7 +1713,10 @@
       "title": "Feel muscles working in pairs (Book activity, page 11)",
       "day": 5,
       "question": "What happens to the muscles at the front and back of the upper arm when we lift and lower something?",
-      "need": ["a heavy book or 1-litre water bottle", "a table edge"],
+      "need": [
+        "a heavy book or 1-litre water bottle",
+        "a table edge"
+      ],
       "steps": [
         "Look at the pictures of arm muscles on page 10.",
         "Hold the weight in one hand with the arm straight down. Put the other hand on the front of the upper arm.",
@@ -720,7 +1735,14 @@
       "title": "Haldi germs: does soap really matter?",
       "day": 11,
       "question": "How do germs spread from hands, and does washing with soap remove more than water alone?",
-      "need": ["1 teaspoon cooking oil", "a pinch of haldi (turmeric)", "soap", "a steel plate", "a door handle", "a towel"],
+      "need": [
+        "1 teaspoon cooking oil",
+        "a pinch of haldi (turmeric)",
+        "soap",
+        "a steel plate",
+        "a door handle",
+        "a towel"
+      ],
       "steps": [
         "Rub oil and haldi over both of your child's hands. The yellow stands for germs.",
         "Your child shakes hands with you, then touches a door handle and a steel plate. Look where the yellow has gone.",
@@ -741,7 +1763,13 @@
       "title": "Model skeleton (Book 'Think like a scientist', page 4)",
       "day": 2,
       "mins": 20,
-      "need": ["black chart paper", "drinking straws or ear-bud sticks", "macaroni or shell pasta", "a bottle cap or paper plate", "glue, scissors, white paper and a pen"],
+      "need": [
+        "black chart paper",
+        "drinking straws or ear-bud sticks",
+        "macaroni or shell pasta",
+        "a bottle cap or paper plate",
+        "glue, scissors, white paper and a pen"
+      ],
       "steps": [
         "Look at the human skeleton on page 3. Notice the sizes and shapes of the bones and how they are arranged.",
         "Plan which material is which bone: bottle cap or plate for the skull, a small curved piece for the jaw, pasta for the spine and ribs, straws for arm and leg bones (two for each lower arm and lower leg).",
@@ -756,7 +1784,14 @@
       "title": "Card arm with muscle bands (Book 'Think like a scientist', page 12)",
       "day": 6,
       "mins": 25,
-      "need": ["thick card", "2 rubber bands of different lengths", "a split pin", "stapler and staples", "scissors and a ruler", "atta dough or modelling clay"],
+      "need": [
+        "thick card",
+        "2 rubber bands of different lengths",
+        "a split pin",
+        "stapler and staples",
+        "scissors and a ruler",
+        "atta dough or modelling clay"
+      ],
       "steps": [
         "Cut two equal strips of card about 20 cm long.",
         "The adult makes a hole 5 cm from one end of each strip, pushing the scissors point into a ball of dough behind the card.",
@@ -772,7 +1807,10 @@
       "title": "My movement diary",
       "day": 7,
       "mins": 10,
-      "need": ["notebook, pencil and ruler", "a clock or phone"],
+      "need": [
+        "notebook, pencil and ruler",
+        "a clock or phone"
+      ],
       "steps": [
         "Draw a table with columns: Activity, Hours, Moving a lot? (yes/no).",
         "Fill it in for yesterday, from waking up to bedtime.",
@@ -787,7 +1825,10 @@
       "title": "Minibeast hunt and my own key",
       "day": 9,
       "mins": 14,
-      "need": ["a magnifying glass or phone camera", "notebook and coloured pencils"],
+      "need": [
+        "a magnifying glass or phone camera",
+        "notebook and coloured pencils"
+      ],
       "steps": [
         "Search under leaves, in pots, near walls and under stones (put stones back exactly as they were).",
         "Look and photograph only; do not touch with bare hands.",
@@ -802,7 +1843,12 @@
       "title": "Earthworm farming project (Book project, page 28)",
       "day": 13,
       "mins": 20,
-      "need": ["a vermicompost maker to visit or call (nursery, Krishi Vigyan Kendra, society garden or relative)", "notebook", "phone camera", "a small bag of vermicompost (if no visit is possible)"],
+      "need": [
+        "a vermicompost maker to visit or call (nursery, Krishi Vigyan Kendra, society garden or relative)",
+        "notebook",
+        "phone camera",
+        "a small bag of vermicompost (if no visit is possible)"
+      ],
       "steps": [
         "Fix a time to visit or call.",
         "Ask the seven questions on page 28 and one of your own.",
@@ -856,13 +1902,37 @@
     }
   ],
   "check": [
-    {"q": "Name five bones in your body and point to each one.", "a": "Any five of: skull, jaw, spine, rib cage, upper arm bone, lower arm bones, hip, thigh bone, lower leg bones, pointed to correctly."},
-    {"q": "What are the four main jobs of the skeleton?", "a": "It protects organs (skull protects the brain, rib cage protects heart and lungs), gives the body shape and support, lets us move because muscles are joined to bones, and grows as we grow."},
-    {"q": "Why is it better to measure bones in centimetres than in hand-lengths?", "a": "Centimetres are a standard unit and are the same for everyone; hand sizes differ, so two people measuring the same bone in hand-lengths would get different answers."},
-    {"q": "Explain what your arm muscles do when you lift a book and then put your arm down.", "a": "To lift, the front muscle contracts (gets shorter and fatter and pulls the lower arm up) while the back muscle relaxes. To lower or straighten, the back muscle contracts and the front one relaxes. Muscles only pull, so they work in pairs."},
-    {"q": "What is the difference between a vertebrate and an invertebrate? Give two examples of each.", "a": "A vertebrate has a backbone and a skeleton inside its body (for example cow, sparrow, frog, cobra, rohu). An invertebrate has no backbone (for example earthworm, ant, spider, snail, crab)."},
-    {"q": "What is an exoskeleton, and how does an animal with one grow?", "a": "A hard covering on the outside of some invertebrates, like a cockroach or crab, that protects and supports the body. It cannot grow, so the animal moults: it sheds the old one and a new, bigger one hardens."},
-    {"q": "What is an infectious disease? Name one in people and one in plants or animals.", "a": "An illness caused by tiny living things called germs that get into the body and can spread. People: flu, measles or malaria. Plants: leaf blast in rice. Animals: bird flu."},
-    {"q": "Give three rules for taking medicine safely, and say how a vaccination helps.", "a": "Only take medicine given by a doctor, nurse or trusted adult; follow the instructions on how much and how often; never take someone else's medicine; never take extra to make up a missed dose; check the expiry date. A vaccination trains the body to fight a germ before it meets it, so we do not get ill."}
+    {
+      "q": "Name five bones in your body and point to each one.",
+      "a": "Any five of: skull, jaw, spine, rib cage, upper arm bone, lower arm bones, hip, thigh bone, lower leg bones, pointed to correctly."
+    },
+    {
+      "q": "What are the four main jobs of the skeleton?",
+      "a": "It protects organs (skull protects the brain, rib cage protects heart and lungs), gives the body shape and support, lets us move because muscles are joined to bones, and grows as we grow."
+    },
+    {
+      "q": "Why is it better to measure bones in centimetres than in hand-lengths?",
+      "a": "Centimetres are a standard unit and are the same for everyone; hand sizes differ, so two people measuring the same bone in hand-lengths would get different answers."
+    },
+    {
+      "q": "Explain what your arm muscles do when you lift a book and then put your arm down.",
+      "a": "To lift, the front muscle contracts (gets shorter and fatter and pulls the lower arm up) while the back muscle relaxes. To lower or straighten, the back muscle contracts and the front one relaxes. Muscles only pull, so they work in pairs."
+    },
+    {
+      "q": "What is the difference between a vertebrate and an invertebrate? Give two examples of each.",
+      "a": "A vertebrate has a backbone and a skeleton inside its body (for example cow, sparrow, frog, cobra, rohu). An invertebrate has no backbone (for example earthworm, ant, spider, snail, crab)."
+    },
+    {
+      "q": "What is an exoskeleton, and how does an animal with one grow?",
+      "a": "A hard covering on the outside of some invertebrates, like a cockroach or crab, that protects and supports the body. It cannot grow, so the animal moults: it sheds the old one and a new, bigger one hardens."
+    },
+    {
+      "q": "What is an infectious disease? Name one in people and one in plants or animals.",
+      "a": "An illness caused by tiny living things called germs that get into the body and can spread. People: flu, measles or malaria. Plants: leaf blast in rice. Animals: bird flu."
+    },
+    {
+      "q": "Give three rules for taking medicine safely, and say how a vaccination helps.",
+      "a": "Only take medicine given by a doctor, nurse or trusted adult; follow the instructions on how much and how often; never take someone else's medicine; never take extra to make up a missed dose; check the expiry date. A vaccination trains the body to fight a germ before it meets it, so we do not get ill."
+    }
   ]
 }

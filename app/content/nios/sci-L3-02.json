@@ -258,7 +258,8 @@
           "mins": 4,
           "why": "Your child matches work to the person who does it.",
           "steps": [
-            "Draw lines: tools to blacksmith, stitching to tailor, grains to farmer, jewellery to goldsmith, shoes to shoemaker, cleaning to cleaner, wooden things to carpenter."
+            "Draw lines: tools to blacksmith, stitching to tailor, grains to farmer, jewellery to goldsmith, shoes to shoemaker, cleaning to cleaner, wooden things to carpenter.",
+            "Ask: \"What would happen to the village if one of these workers stopped?\""
           ]
         },
         {
@@ -703,9 +704,10 @@
           "tag": "stick",
           "title": "Check the page 28 questions",
           "mins": 4,
-          "why": "Your child checks what they remember.",
+          "why": "Your child checks that they remember how Sonia's village grew by working together.",
           "steps": [
-            "Ask the 2.3 questions on page 28 aloud. The answers are: school and the adult education centre; cross, tick, tick, cross."
+            "Ask the 2.3 questions on page 28 aloud.",
+            "The answers are: school and the adult education centre; cross, tick, tick, cross."
           ]
         },
         {
