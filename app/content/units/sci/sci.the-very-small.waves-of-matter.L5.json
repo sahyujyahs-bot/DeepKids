@@ -375,8 +375,16 @@
     "Everett's idea was largely ignored, and he left university physics. The name 'many worlds' came from Bryce DeWitt in the 1970s.",
     "No test proposed so far could show that the other branches exist."
    ],
-   "perspectives": [],
-   "one_view": "This card describes one explanation among several. The other views are the cards before and after it.",
+   "perspectives": [
+    {
+     "who": "Supporters of many worlds, such as the physicist David Deutsch",
+     "explanation": "They say it is the plainest reading, because it needs only Schrödinger's equation and no extra rule for measurement. They take the other branches to be as real as ours."
+    },
+    {
+     "who": "Critics, including many physicists who prefer other views",
+     "explanation": "They say that no one can visit or test the other branches, and that it is hard to say what 'chance' means if every outcome happens. For them these are reasons to look elsewhere."
+    }
+   ],
    "art": "A single road that forks into two at a detector, with the same small figure walking down each fork and looking at a different reading.",
    "context": "This card gives the second explanation: keep only Schrödinger's equation and accept branching."
   },
@@ -390,8 +398,16 @@
     "Bohm had been forced out of his post in the USA for political reasons and did this work in Brazil.",
     "John Bell found the gap again in the 1960s and asked why the pilot-wave picture was not taught to students."
    ],
-   "perspectives": [],
-   "one_view": "This card describes one explanation among several. The other views are the cards before and after it.",
+   "perspectives": [
+    {
+     "who": "Supporters, such as David Bohm and John Bell",
+     "explanation": "They say this view keeps a world of definite things with definite paths, and explains dots and stripes with one picture. Bell thought it should be taught more."
+    },
+    {
+     "who": "Critics, including many physicists who use the standard theory",
+     "explanation": "They say the guiding wave must link far-apart places with no delay, and nobody has detected that wave apart from the dots. The extra pieces seem too much for the same predictions."
+    }
+   ],
    "art": "A two-slit wall with a broad wave passing through both slits and a single dot riding the wave through one slit along a curving track to the screen.",
    "context": "This card gives the third explanation, and the history of how a faulty proof kept it out of view."
   },
@@ -404,8 +420,16 @@
     "Collapse theories predict that matter should give off a very faint glow of radiation as its waves shrink. Experiments are looking for that glow.",
     "They also predict that stripes must fail above some size, which the molecule experiments in Vienna are testing step by step."
    ],
-   "perspectives": [],
-   "one_view": "This card describes one explanation among several. It is the only one of the four that makes different predictions from the standard theory.",
+   "perspectives": [
+    {
+     "who": "Giancarlo Ghirardi, Alberto Rimini and Tullio Weber, who proposed the first version",
+     "explanation": "They added a very small chance that a wave function shrinks to one place by itself. It is almost never noticed for one electron and happens fast for a large object."
+    },
+    {
+     "who": "Roger Penrose, who linked collapse to gravity",
+     "explanation": "He suggested that the shrinking of the wave is caused by gravity, so that bigger things collapse faster. This version has also been tested, and some simple forms have been ruled out."
+    }
+   ],
    "art": "A wide wave that suddenly shrinks to a narrow spike, with a clock beside an electron showing 'millions of years' and a clock beside a cat showing 'almost at once'.",
    "context": "This card gives the fourth explanation, which is the one experiments may be able to confirm or rule out."
   }
@@ -726,6 +750,2326 @@
    "neutrino",
    "voltage",
    "energy"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Photon",
+   "meaning": "One packet of light: the smallest amount of light that can be taken in or given out. Science has no agreed picture of a photon beyond this.",
+   "example": "A camera made for very faint light shows single dots, and each dot is one photon.",
+   "art": "A faint picture made of a few separate bright dots."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A very small piece of an atom, with an electric charge. All electrons are alike.",
+   "example": "The current in a wire is electrons moving along it.",
+   "art": "A tiny dot with a ring around it inside a drawn atom."
+  },
+  {
+   "term": "Slit",
+   "meaning": "A long, very narrow gap.",
+   "example": "A slit in a card can be as thin as a pencil line.",
+   "art": "A card with two thin slits cut in it."
+  },
+  {
+   "term": "Interference",
+   "meaning": "The adding of waves where they cross. Crest on crest makes a bigger crest, and crest on trough cancels.",
+   "example": "Two sets of ripples in a tray make lines where the water jumps and lines where it stays calm.",
+   "art": "Two sets of rings in a tray with busy and calm lines."
+  },
+  {
+   "term": "Stripes (interference pattern)",
+   "meaning": "A fixed pattern of bright and dark bands made where two waves add and cancel.",
+   "example": "Light through two slits makes stripes on a wall.",
+   "art": "A wall with alternate bright and dark vertical stripes."
+  },
+  {
+   "term": "Planck's constant",
+   "meaning": "A very small fixed number, written h, that links the wavelength of a particle to its mass and speed. It also sets the size of a step of light energy.",
+   "example": "Because h is so small, the wave of a cricket ball is far too small to notice.",
+   "art": "A tiny h written beside a cricket ball."
+  },
+  {
+   "term": "Wavelength",
+   "meaning": "The distance from one crest of a wave to the next.",
+   "example": "A wave on a rope with crests one arm's length apart has a wavelength of one arm's length.",
+   "art": "A wave drawn with two crests and the gap between them marked."
+  },
+  {
+   "term": "Matter wave",
+   "meaning": "The wave that belongs to a moving particle of matter, such as an electron. De Broglie guessed it in 1924. Its wavelength is Planck's constant divided by the particle's mass multiplied by its speed.",
+   "example": "A slow electron has a wavelength about the size of the spacing between atoms in a crystal.",
+   "art": "An electron drawn with a wave beside it."
+  },
+  {
+   "term": "Nanometre",
+   "meaning": "One billionth of a metre. A hair is about a hundred thousand nanometres wide.",
+   "example": "The spacing between atoms in a crystal is a fraction of a nanometre.",
+   "art": "A hair beside a very tiny ruler marked in nanometres."
+  },
+  {
+   "term": "Volt",
+   "meaning": "A unit that tells how strongly electricity pushes electrons. A phone battery is a few volts.",
+   "example": "A torch battery of 1.5 volts pushes much less than a car battery of 12 volts.",
+   "art": "A battery with a number marked on it."
+  },
+  {
+   "term": "Voltage",
+   "meaning": "How many volts push on the electrons in a wire or a device.",
+   "example": "A phone charger changes the voltage from the socket to a few volts for the phone.",
+   "art": "A battery with the word volts beside it."
+  },
+  {
+   "term": "Crystal",
+   "meaning": "A solid whose atoms sit in tidy rows, over and over.",
+   "example": "A grain of salt is a small crystal. Its atoms sit in neat rows.",
+   "art": "A grain of salt with its atoms drawn in neat rows."
+  },
+  {
+   "term": "Diffraction",
+   "meaning": "The spreading of a wave into the space behind a gap or an edge. A narrower gap spreads a wave more.",
+   "example": "You hear a person talk in the next room because sound spreads through the doorway.",
+   "art": "Sound rings spreading from a doorway."
+  },
+  {
+   "term": "Neutron",
+   "meaning": "A particle with no electric charge, found in the nucleus of most atoms. It is about 1,800 times heavier than an electron.",
+   "example": "A neutron beam can show how atoms are arranged inside a crystal.",
+   "art": "A grey dot inside a nucleus beside coloured dots."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A small group of atoms joined together.",
+   "example": "A water molecule is two hydrogen atoms joined to one oxygen atom.",
+   "art": "Three small circles joined in a V shape."
+  },
+  {
+   "term": "Detector",
+   "meaning": "Anything that picks up a trace of a particle, such as a camera chip, a screen or a stray air molecule.",
+   "example": "A phone camera is a detector for light.",
+   "art": "A small box with a window that clicks when something lands."
+  },
+  {
+   "term": "Observer (in physics)",
+   "meaning": "Anything that records a result, such as a detector or a camera. In physics, an observer does not have to be a person.",
+   "example": "A detector running in an empty room is an observer.",
+   "art": "A camera recording a slit with no one in the room."
+  },
+  {
+   "term": "Decoherence",
+   "meaning": "What happens when a small thing is touched by air, light or heat, so that the stripes it could make are washed out. It explains why large things show no stripes.",
+   "example": "A cricket ball in the air is touched by air and light all the time, so it shows no stripes.",
+   "art": "A ball surrounded by arrows from air molecules and light."
+  },
+  {
+   "term": "Wave function",
+   "meaning": "The wave that belongs to a particle in the sums of quantum physics. Its height at a place gives the chance of finding the particle there. Physicists disagree about what it is.",
+   "example": "The wave function of an electron near two slits is spread out, though the electron lands in one spot.",
+   "art": "A hill-shaped wave drawn over a screen."
+  },
+  {
+   "term": "Schrödinger's equation",
+   "meaning": "The rule that tells how a wave function spreads and changes as time passes.",
+   "example": "It is used to work out the shape of atoms and the colours of light they give out.",
+   "art": "An equation in a box beside a wave."
+  },
+  {
+   "term": "Nucleus",
+   "meaning": "The tiny centre of an atom, where nearly all its mass is. It is about a lakh times narrower than the whole atom.",
+   "example": "The nucleus of a hydrogen atom is a single proton.",
+   "art": "An atom drawn with a very small dot in the middle."
+  },
+  {
+   "term": "Born's rule",
+   "meaning": "The rule that the chance of finding a particle at a place is the square of the height of its wave function there.",
+   "example": "If a wave is twice as tall at A as at B, the particle is four times as likely to be found at A.",
+   "art": "A tall and a short wave bump with chance bars below."
+  },
+  {
+   "term": "Chance (probability)",
+   "meaning": "A number that says how likely something is, from 0 for never to 1 for always.",
+   "example": "A fair coin has a chance of one half of landing heads.",
+   "art": "A coin in the air and the number one half beside it."
+  },
+  {
+   "term": "Superposition",
+   "meaning": "In the sums, a wave function that is the sum of parts, such as one part through each slit. Physicists disagree about what it corresponds to in the world.",
+   "example": "A rope can carry two bumps at once and show their sum. A superposition is a sum of waves in the same way.",
+   "art": "Two wave parts added into one wave."
+  },
+  {
+   "term": "Momentum",
+   "meaning": "How hard it is to stop a moving thing: its mass multiplied by its velocity.",
+   "example": "A rolling cricket ball has more momentum than a marble moving at the same speed.",
+   "art": "A cricket ball and a marble rolling at the same speed."
+  },
+  {
+   "term": "Velocity",
+   "meaning": "Speed together with direction.",
+   "example": "A car going 40 kilometres an hour north has a different velocity from one going 40 kilometres an hour east.",
+   "art": "Two arrows of the same length pointing different ways."
+  },
+  {
+   "term": "Uncertainty principle",
+   "meaning": "The rule that a particle's position and momentum cannot both be sharp. The more sharply one is fixed, the more spread out the other is.",
+   "example": "Squeezing the gap in the pencil test makes the streak wider, which shows the same trade-off.",
+   "art": "A narrow gap with a wide streak and a wide gap with a narrow streak."
+  },
+  {
+   "term": "Tunnelling",
+   "meaning": "When a particle is found on the far side of a barrier that it has too little energy to climb. Its wave fades inside the barrier and some of it remains beyond.",
+   "example": "Some hydrogen nuclei in the Sun join by tunnelling through the push between them.",
+   "art": "A wave fading as it enters a thin wall and a smaller wave on the far side."
+  },
+  {
+   "term": "Barrier",
+   "meaning": "Something that a particle has too little energy to get over, such as an electric push.",
+   "example": "A hill is a barrier for a rolling marble that has too little speed.",
+   "art": "A marble rolling at a hill."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A particle with a positive electric charge, found in the nucleus of every atom.",
+   "example": "A hydrogen atom has one proton.",
+   "art": "A plus sign inside a nucleus."
+  },
+  {
+   "term": "Helium",
+   "meaning": "A light gas made when hydrogen nuclei join. It is what fills party balloons that float.",
+   "example": "The Sun turns hydrogen into helium and gives out light.",
+   "art": "A floating balloon with the word helium on it."
+  },
+  {
+   "term": "Radioactive",
+   "meaning": "Giving out tiny pieces or light from an atom's nucleus as it changes, at a time that nobody can predict for one atom.",
+   "example": "A few kinds of rock and some smoke alarms hold radioactive atoms.",
+   "art": "An atom giving out a small arrow."
+  },
+  {
+   "term": "Enzyme",
+   "meaning": "A molecule inside a living cell that helps a chemical change happen quickly.",
+   "example": "An enzyme in your spit starts to break down a bite of rice.",
+   "art": "An enzyme drawn as a shape fitting a smaller molecule."
+  },
+  {
+   "term": "DNA",
+   "meaning": "The long molecule in living cells that carries the instructions for building and running a body.",
+   "example": "Every cell of a mango tree holds DNA with the instructions for making a mango tree.",
+   "art": "A twisted ladder shape inside a cell."
+  },
+  {
+   "term": "Measurement problem",
+   "meaning": "The puzzle of when the many possibilities of the wave function become one result. The theory does not say what counts as a measurement.",
+   "example": "Physicists use the theory every day and still do not agree on how to answer this puzzle.",
+   "art": "A wave with many bumps and one dot below it, with a question mark."
+  },
+  {
+   "term": "Interpretation",
+   "meaning": "One way of explaining what quantum theory means. Different interpretations give the same predictions for every test so far.",
+   "example": "Copenhagen, many worlds, pilot wave and objective collapse are four interpretations.",
+   "art": "Four signposts pointing different ways from one road."
+  },
+  {
+   "term": "Copenhagen view",
+   "meaning": "The view that the wave function is a tool for working out the odds of what instruments will show, and not a picture of the particle.",
+   "example": "It is the view most often given in textbooks.",
+   "art": "A book with a wave on its page."
+  },
+  {
+   "term": "Many worlds",
+   "meaning": "The view that the wave function is real and always follows Schrödinger's equation, so that every outcome occurs, each in its own branch.",
+   "example": "When a coin is tossed, one branch has heads and another has tails.",
+   "art": "A road splitting into two branches."
+  },
+  {
+   "term": "Pilot wave",
+   "meaning": "The view that every particle has an exact position all the time, and a real wave guides it.",
+   "example": "A surfer carried by a wave is a picture of a particle carried by a pilot wave.",
+   "art": "A dot riding on a wave."
+  },
+  {
+   "term": "Collapse",
+   "meaning": "In some views, the sudden change of a wave function from many possibilities to one result.",
+   "example": "In objective collapse views, a wave function sometimes shrinks to one place by itself.",
+   "art": "A wide wave shrinking to a narrow peak."
+  },
+  {
+   "term": "Hidden cause (hidden variable)",
+   "meaning": "Something that would fix the result of a test but that we cannot see.",
+   "example": "In the pilot-wave view, the exact position of each particle is a hidden cause.",
+   "art": "A box with a question mark and a dot hidden inside."
+  },
+  {
+   "term": "Radiation",
+   "meaning": "Energy that travels out from something, such as light, heat or the pieces given out by a radioactive atom.",
+   "example": "The heat you feel from the Sun is radiation. So is the light from a torch.",
+   "art": "Wavy lines spreading out from the Sun."
+  },
+  {
+   "term": "Neutrino",
+   "meaning": "A very light, uncharged particle that passes through nearly everything. The Sun gives out vast numbers of them, which pass through your body without a trace.",
+   "example": "Billions of neutrinos from the Sun pass through your thumbnail each second.",
+   "art": "Many thin arrows passing through a child's hand."
+  },
+  {
+   "term": "Energy",
+   "meaning": "What lets things move, glow, heat up or change. Scientists use the word every day, and they have no one final definition of it.",
+   "example": "A rolling marble has energy. When it hits a still marble, some of its energy goes into the second one.",
+   "art": "A rolling marble about to hit a still marble."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull between things that have mass, which keeps us on the ground. Science has no final picture of what gravity is, only very good sums that tell what it does.",
+   "example": "A dropped cricket ball falls to the ground because of gravity.",
+   "art": "A ball falling towards the ground with an arrow."
+  },
+  {
+   "term": "Ultraviolet",
+   "meaning": "Light that our eyes cannot see, with a shorter wavelength than violet.",
+   "example": "Sunscreen is made to take in ultraviolet light.",
+   "art": "A rainbow with a dark band beyond the violet end."
+  },
+  {
+   "term": "Quantum physics",
+   "meaning": "The science of the very small: atoms, light and electrons. Its sums work very well. Scientists still argue about what the sums mean.",
+   "example": "The sums of quantum physics help to design the chip in every phone.",
+   "art": "A phone chip with a tiny dot of light on it."
+  },
+  {
+   "term": "Reflection",
+   "meaning": "Light or sound bouncing back off a surface.",
+   "example": "You see your face in a steel plate because light reflects off it.",
+   "art": "A face in a polished steel plate."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Squeeze the gap: does the streak of light grow narrower or wider?",
+   "mins": 35,
+   "days": 1,
+   "question": "You look at a small far lamp through a very narrow gap. When you narrow the gap, does the streak of light grow narrower or wider?",
+   "predict": "Before you look, guess. When the gap gets narrower, will the streak get narrower, get wider or stay the same? Say why you think so.",
+   "fair_test": "The lamp, the dark room, the distance to the lamp and the distance of the pencils from your eye stay the same. Only the gap changes, in three stages. You look three times at each stage, because your eye and hand move a little each time. This is a test with light, used as a model of what electron waves do. Nobody here is testing electrons.",
+   "results_table": [
+    "Gap stage",
+    "Gap size (paper sheets, about 0.1 millimetre each)",
+    "How wide is the streak? (in lamp-widths)",
+    "Is the streak brighter or fainter?"
+   ],
+   "materials": [
+    {
+     "item": "2 pencils with smooth, straight sides, or 2 strips of stiff card",
+     "qty": 2
+    },
+    {
+     "item": "a phone with a torch, to use as the lamp",
+     "qty": 1
+    },
+    {
+     "item": "kitchen foil, about 5 centimetres square, and a pin",
+     "qty": 1
+    },
+    {
+     "item": "sticky tape and 2 rubber bands",
+     "qty": 1
+    },
+    {
+     "item": "a few sheets of thin paper, such as copy paper, cut into strips about 1 centimetre by 3 centimetres",
+     "qty": 1
+    },
+    {
+     "item": "a dark room or corridor where you can stand at least 3 metres from the lamp",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for drawings",
+     "qty": 1
+    }
+   ],
+   "safety": "A grown-up pricks the pinhole, because pins are sharp. Never look at the Sun this way, even through a narrow gap. Do not stare at the lamp for more than a few seconds at a time.",
+   "record": "Draw the lamp as a dot for each stage. Draw the streak you see next to it. Write how many lamp-widths wide it is. Then write one sentence each for what you think, what you saw and why. Write also what this test cannot tell you.",
+   "context": "In this experiment you look at a far lamp through a gap between two pencils and make the gap narrower in three stages. You find out how the streak of light changes, which is the same trade-off that sits behind the uncertainty principle.",
+   "setup": [
+    {
+     "art": "A phone torch with foil taped over it, with a tiny hole in the middle, propped on a shelf at the far end of a dark corridor.",
+     "caption": "1. Make a pinhole lamp and put it far away in a dark room."
+    },
+    {
+     "art": "Two pencils side by side with a stack of thin paper strips between them at each end, held by rubber bands.",
+     "caption": "2. Make the gap: paper strips between two pencils."
+    },
+    {
+     "art": "A child with the pencils held up close to one eye and a streak of light drawn running sideways across the gap.",
+     "caption": "3. Look at the lamp through the gap, close to your eye."
+    },
+    {
+     "art": "Three small drawings of a lamp dot and a streak, short for a wide gap, longer for a middle gap and longest for a narrow gap.",
+     "caption": "4. Draw the streak for each gap."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "A grown-up cuts a square of foil about 5 centimetres wide and pricks one small hole in the middle with a pin. Tape the foil over the phone torch so that only the pinhole lets light out. Put the phone on a shelf at one end of a dark room or corridor, with the torch facing you.",
+     "say": "A big lamp would blur the streak. Why do you think we want the lamp as small as a pin's head?",
+     "kid": "A grown-up makes the pinhole. Tape the foil over the torch. Turn off other lights.",
+     "adult": true,
+     "parent": "You need at least 3 metres between the lamp and your eyes. If the lamp is too dim to see, use a slightly bigger hole. If you have no dark corridor, use a street lamp seen from a window at night with the room dark behind you."
+    },
+    {
+     "id": "s2",
+     "mins": 6,
+     "do": "Lay two pencils side by side. Put a stack of 10 paper strips between them at each end, so that the pencils are kept apart by about 1 millimetre. Wrap a rubber band round each end to hold them. The gap between the pencils is stage 1. Make stage 2 with 3 strips at each end, and stage 3 with 1 strip at each end. If you have no paper strips, hold the pencils between your fingers and squeeze.",
+     "say": "Each sheet of paper is about a tenth of a millimetre thick. How wide is stage 1, stage 2 and stage 3?",
+     "kid": "Make three gaps with paper strips: 10, then 3, then 1 at each end.",
+     "adult": false,
+     "parent": "Paper thickness varies, so the numbers are only about right. If the pencils bend and the gap is uneven, tape two strips of stiff card to a book with a gap between them instead."
+    },
+    {
+     "id": "s3",
+     "mins": 4,
+     "do": "Stand at least 3 metres from the lamp. Look at the lamp with no pencils and draw it as a dot. Then guess what each stage will show, and write your guesses.",
+     "say": "Will a narrower gap give a narrower streak or a wider one? Why do you think so?",
+     "kid": "Look at the lamp. Draw it as a dot. Write your guess.",
+     "adult": false,
+     "parent": "Do not tell your child the answer. The lamp should be a tiny bright dot."
+    },
+    {
+     "id": "s4",
+     "mins": 12,
+     "do": "Hold the pencils upright, side by side, a few centimetres from one eye, with the gap running up and down. Look at the lamp through the stage 1 gap. A streak of light should run sideways, across the gap. Draw its width as the number of lamp-widths. Look three times at stage 1, then do stages 2 and 3 in the same way. Record whether the streak is brighter or fainter.",
+     "say": "What happens to the streak as the gap gets narrower? Is it longer or shorter?",
+     "kid": "Look through stage 1, 2 and 3. Draw the streak each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happened to the streak as the gap got narrower?",
+       "good": [
+        "It spread wider across the gap.",
+        "A narrow gap made a wide streak."
+       ]
+      },
+      {
+       "q": "What happened to the brightness?",
+       "good": [
+        "It got fainter, because less light got through.",
+        "The wider streak was spread over more room."
+       ]
+      }
+     ],
+     "parent": "You should see the streak spread sideways, across the gap, and widen as the gap narrows. It should also get fainter. If you see nothing, make the room darker or squeeze the gap narrower. The lines may show a little colour. Write exactly what you see."
+    },
+    {
+     "id": "s5",
+     "mins": 5,
+     "do": "Fill in the table. Then write three sentences: what you thought, what you saw and why you think it happened. Write what the test cannot tell you.",
+     "say": "A narrow gap made a wide streak. What does that tell you about fixing where light goes through?",
+     "kid": "Fill in the table. Write what you thought, what you saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Does this test show anything about electrons?",
+       "good": [
+        "No. It is a test with light, used as a model.",
+        "Electron waves follow the same kind of rule, but the test does not show that."
+       ]
+      }
+     ],
+     "parent": "Fixing where the light passes makes its direction less definite. The same rule holds for waves of any kind, including an electron's wave. This test is with light and is a model of electron waves, not a test of electrons. Do not say that it proves anything about electrons.",
+     "think": "If you could fix where an electron passes exactly, what would happen to the direction of its motion?"
+    },
+    {
+     "id": "s6",
+     "mins": 2,
+     "do": "Put the pencils and the phone away. Never look at the Sun this way.",
+     "say": "What is the one thing you want to remember from this test?",
+     "kid": "Put everything away. Say one thing you learned.",
+     "adult": false,
+     "parent": "Keep the foil lamp for the challenge, if you do it."
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Dice and dots: a pattern that appears only after many throws",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you throw a die and a coin to decide where each dot lands on a strip of paper. After a few throws you see nothing, and after many throws you see stripes. It is a model of how single electrons build a stripe pattern.",
+   "materials": [
+    {
+     "item": "a die, from a ludo set or any game",
+     "qty": 1
+    },
+    {
+     "item": "a coin",
+     "qty": 1
+    },
+    {
+     "item": "a long strip of paper, about 30 centimetres wide, with 9 columns marked",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    }
+   ],
+   "safety": "Dice and coins are small and can be swallowed. Keep them away from children under 5.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Draw the strip, make the rule table, throw 10 times, then 50 more, and look at how the pattern grows."
+    }
+   ],
+   "record": "After 10 throws, draw how the dots look. After 60 throws, draw them again. Write which columns stayed empty.",
+   "setup": [
+    {
+     "art": "A paper strip with nine columns numbered 1 to 9 and a die and a coin beside it.",
+     "caption": "1. Draw nine columns and number them 1 to 9."
+    },
+    {
+     "art": "A table of twelve rules, written as die and coin pairs, with arrows to columns 1, 3, 5, 7 and 9.",
+     "caption": "2. Write the rule table."
+    },
+    {
+     "art": "A hand throwing a die and a coin together, and a pencil making a dot above one column.",
+     "caption": "3. Throw the die and the coin. Make one dot."
+    },
+    {
+     "art": "A strip with 10 scattered dots, next to a strip with 60 dots gathered into stripes.",
+     "caption": "4. Compare 10 dots with 60 dots."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Draw a strip of paper with 9 columns, each about 3 centimetres wide, and number them 1 to 9. Write this rule table. Die 1 with heads: column 1. Die 1 with tails, and die 2 with either: column 3. Die 3 and die 4 with either: column 5. Die 5 with either, and die 6 with heads: column 7. Die 6 with tails: column 9. No rule leads to column 2, 4, 6 or 8.",
+     "say": "The table is like the wave: it tells you where a dot is likely to land. Which column do you think will get the most dots?",
+     "kid": "Draw nine columns. Write the rule table.",
+     "adult": false,
+     "parent": "Count the rules: column 1 has 1 rule, column 3 has 3, column 5 has 4, column 7 has 3 and column 9 has 1. That is 12 rules for the 12 ways a die and a coin can land together. Column 5 should get the most dots, and columns 2, 4, 6 and 8 none."
+    },
+    {
+     "id": "a1s2",
+     "mins": 6,
+     "do": "Throw the die and the coin together 10 times. After each throw, use the table to find the column, and make one dot above it. Do not look at the pattern until you have finished 10. Then look at where the dots landed.",
+     "say": "Each dot lands alone, like one electron. Can you see stripes yet?",
+     "kid": "Throw the die and the coin. Make a dot. Do this 10 times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "After 10 dots, can you see a pattern?",
+       "good": [
+        "Not clearly. The dots look scattered.",
+        "Maybe a few columns have more dots, but it is hard to tell."
+       ]
+      }
+     ],
+     "parent": "After a few dots the pattern is hard to see. That is the point. Early electron dots look random too."
+    },
+    {
+     "id": "a1s3",
+     "mins": 9,
+     "do": "Throw 50 more times, making a dot each time. Stack the dots neatly in their columns. Look again after each 10 throws.",
+     "say": "Keep going. What is the pattern turning into? Which columns stay empty?",
+     "kid": "Throw 50 more times. Make a dot each time. Look at the columns.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What pattern do the dots make now?",
+       "good": [
+        "Stripes: columns 1, 3, 5, 7 and 9 with dots, and empty columns between them.",
+        "Column 5 has the most dots."
+       ]
+      },
+      {
+       "q": "Could you say where the next single dot will land?",
+       "good": [
+        "No. We can say which column is most likely, but not which one.",
+        "Only the pattern of many dots is clear."
+       ]
+      }
+     ],
+     "parent": "You should see column 5 tallest, columns 3 and 7 lower, and columns 1 and 9 lowest. The exact numbers will differ each time. The table gives the chances, and each throw is one dot. For real electrons, Born's rule gives the chances from the height of the wave function."
+    },
+    {
+     "id": "a1s4",
+     "mins": 4,
+     "do": "Write one thing the game shows and one thing it does not. Real electrons have no table, no die and no coin.",
+     "say": "The game shows dots building stripes. What does it not show about real electrons?",
+     "kid": "Write one thing the game shows and one thing it does not.",
+     "adult": false,
+     "parent": "The game does not show where the stripes come from, or what an electron does between the start and the landing. Nobody agrees on that. It only shows that single dots can build up a stripe pattern.",
+     "think": "In the game, a rule table decided where dots were likely to land. What do you think decides it for a real electron?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "A short bump or a steady wave: where is it, and how long is it?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you make a short bump and a steady wave on a rope. A short bump is easy to place but has no single wavelength. A steady wave has a clear wavelength but is not in one place.",
+   "materials": [
+    {
+     "item": "a long cotton rope or thick cotton string, about 3 metres",
+     "qty": 1
+    },
+    {
+     "item": "a second person to hold one end, or a chair leg or door handle to tie the end to",
+     "qty": 1
+    },
+    {
+     "item": "a slinky as a backup",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "Flick the rope gently and keep it away from faces. Do not tie the rope round a neck or a hand.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Make a short bump, then a steady wave. Say for each where it is and what its wavelength is."
+    }
+   ],
+   "record": "Draw the rope for the bump and for the steady wave. Write for each: can I say where it is? Can I say its wavelength?",
+   "setup": [
+    {
+     "art": "A rope held tight between a child and a chair leg, with a single bump running along it.",
+     "caption": "1. Make a single short bump."
+    },
+    {
+     "art": "The same rope shaken steadily into a long regular wave with crests marked.",
+     "caption": "2. Make a long steady wave."
+    },
+    {
+     "art": "A table with two rows, bump and steady wave, and two columns, place and wavelength.",
+     "caption": "3. Fill in a table."
+    },
+    {
+     "art": "A drawing of both the bump and the wave.",
+     "caption": "4. Draw both."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 6,
+     "do": "Tie one end of the rope to a chair leg or door handle, or ask a friend to hold it. Stand about 3 metres away, with the rope off the floor and a little slack. Flick your hand once, up and down, to make one short bump. Watch it run. Try 5 times. Each time, point to where the bump is as it runs.",
+     "say": "Can you point to where the bump is? Can you say the distance from one crest to the next?",
+     "kid": "Flick the rope once. Point to the bump as it runs.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Can you say where the bump is, and what is its wavelength?",
+       "good": [
+        "I can point to where it is. A single bump has no crest-to-crest distance.",
+        "Its place is clear but its wavelength is not."
+       ]
+      }
+     ],
+     "parent": "The bump should run the length of the rope in about a second. If it dies out, pull the rope tighter. If the rope is tied to a chair, the bump may bounce back flipped. That is fine."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "Now shake the rope up and down steadily, about twice each second, so that a regular wave builds up along the rope. Look at the crests. Measure with your arm, or with a ruler, the distance from one crest to the next. Try for about 10 seconds.",
+     "say": "Can you say the distance from one crest to the next? Can you point to where this wave is?",
+     "kid": "Shake the rope steadily. Look at the crests. Say the distance between crests.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Can you say its wavelength, and where it is?",
+       "good": [
+        "I can say its wavelength. The wave fills the whole rope, so it is not in one place.",
+        "A steady wave has a clear wavelength and no single place."
+       ]
+      }
+     ],
+     "parent": "You should see a regular wave with several crests along the rope. If the pattern is irregular, shake more slowly and evenly. If you have a slinky, a steady wave along it shows crests clearly."
+    },
+    {
+     "id": "a2s3",
+     "mins": 6,
+     "do": "Fill in a small table. For the bump and for the steady wave, write if you can say where it is, and if you can say its wavelength. Then talk about how this is like a particle that has a wave.",
+     "say": "A short bump has a place but no wavelength. A steady wave has a wavelength but no place. What would you need to give a particle both?",
+     "kid": "Fill in the table. Talk about what it means.",
+     "adult": false,
+     "parent": "This is the idea behind the uncertainty principle. A short wave is a mixture of many wavelengths, and a wave with one exact wavelength is long. For a particle, wavelength sets momentum, so place and momentum cannot both be sharp. This is a property of waves, not clumsy measuring.",
+     "think": "Can any wave be both short and have one exact wavelength?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "The wavelength ladder: why a cricket ball shows no stripes",
+   "mins": 15,
+   "days": 1,
+   "context": "In this paper activity you use de Broglie's rule to work out which of five movers has the longest wavelength. You see why electrons make stripes and cricket balls do not.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a phone calculator",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Use the rule 'wavelength = h divided by mass times speed' with pretend numbers. Find the longest and the shortest wavelength."
+    }
+   ],
+   "record": "Write your table of pretend wavelengths and the order from longest to shortest. Write one sentence about why a cricket ball shows no stripes.",
+   "setup": [
+    {
+     "art": "A paper with five movers listed in a column: electron, dust speck, marble, cricket ball, bus.",
+     "caption": "1. List five movers."
+    },
+    {
+     "art": "A pencil writing 'wavelength = 12 divided by (mass times speed)' with a calculator beside it.",
+     "caption": "2. Write the rule with pretend numbers."
+    },
+    {
+     "art": "A table with mass, speed and wavelength columns filled in.",
+     "caption": "3. Work out each wavelength."
+    },
+    {
+     "art": "A ladder drawn from longest to shortest wavelength.",
+     "caption": "4. Draw the ladder."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 4,
+     "do": "Write this rule. The wavelength is 12 divided by the mass multiplied by the speed. The numbers are pretend, but the pattern is real. Write these four movers, all with speed 2. An electron has mass 1. A dust speck has mass 100. A marble has mass 1,000. A cricket ball has mass 100,000.",
+     "say": "A heavier thing has more mass. What do you think happens to its wavelength?",
+     "kid": "Write the rule. Write the four movers with their pretend numbers.",
+     "adult": false,
+     "parent": "The real numbers are far more extreme. An electron's wavelength is about the spacing between atoms. A cricket ball's is far too small to measure. The pretend numbers show the pattern only."
+    },
+    {
+     "id": "a3s2",
+     "mins": 6,
+     "do": "Work out each wavelength with the calculator. For the electron, 1 × 2 = 2, and 12 ÷ 2 = 6. For the dust speck, 100 × 2 = 200 and 12 ÷ 200 = 0.06. Do the marble and the cricket ball in the same way. Write the order from longest to shortest.",
+     "say": "Which mover has the longest wavelength and which has the shortest? What happens as the mass grows?",
+     "kid": "Work out the four wavelengths. Write the order.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happens to the wavelength as the mass grows?",
+       "good": [
+        "It gets much smaller.",
+        "A hundred times the mass gives a hundredth of the wavelength."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s3",
+     "mins": 5,
+     "do": "Write one sentence: why does a cricket ball show no stripes, even though it has a wavelength? Then add: what else might wash out the stripes?",
+     "say": "A cricket ball has a wavelength, but it is tiny. What else would wash out the stripes?",
+     "kid": "Write why a cricket ball shows no stripes.",
+     "adult": false,
+     "parent": "There is a second reason. Air and light keep touching a cricket ball, and each touch is like a detector, which removes the stripes. This is called decoherence. Nobody knows if there is a size at which the stripes must stop.",
+     "think": "If a wavelength is tiny, can anything detect stripes that small? What would you need?"
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Four explanations: a card game of strengths and difficulties",
+   "mins": 25,
+   "players": [
+    "alone",
+    "with a parent",
+    "with friends"
+   ],
+   "context": "This is a card game in which each card is a strength or a difficulty of one of four explanations of quantum theory. You name the explanation it belongs to. No explanation is marked right, because physicists still disagree.",
+   "setup": [
+    {
+     "art": "Four labels on a table: Copenhagen, many worlds, pilot wave and objective collapse, each with space below.",
+     "caption": "1. Write four labels on paper and put them in a row."
+    },
+    {
+     "art": "24 cards cut out from a printed sheet, shuffled into one pile with the statement side up.",
+     "caption": "2. Cut out the cards and shuffle them."
+    },
+    {
+     "art": "A player reading a card, saying one of the four names, then turning the card over.",
+     "caption": "3. Read the card, say the name, then turn it over."
+    },
+    {
+     "art": "Kept cards placed under the right label.",
+     "caption": "4. Place a kept card under its label."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 cards. The answer is on the back of each card.",
+     "items": [
+      {
+       "f": "The wave function is a tool for working out the odds of what instruments will show, and not a picture of the particle.",
+       "b": "Copenhagen view. Strength: it matches every experiment and is simple to use."
+      },
+      {
+       "f": "It matches every experiment done so far and is the simplest to use in textbooks.",
+       "b": "Copenhagen view. Strength: it is the working view of most physicists."
+      },
+      {
+       "f": "It does not say what counts as a measurement.",
+       "b": "Copenhagen view. Difficulty: the gap between the smooth rule and the one result has no clear line."
+      },
+      {
+       "f": "It splits the world into a quantum part and a measuring part, with no clear line between them.",
+       "b": "Copenhagen view. Difficulty: where does the measuring part begin?"
+      },
+      {
+       "f": "Schrödinger and Einstein both thought this view left the theory unfinished.",
+       "b": "Copenhagen view. Difficulty: two of the creators of the theory did not accept it as the last word."
+      },
+      {
+       "f": "It says that asking what the electron does between the start and the landing may not have an answer.",
+       "b": "Copenhagen view. A consequence: the question may not have an answer in this view."
+      },
+      {
+       "f": "It says no jump ever happens. The wave function always follows Schrödinger's equation.",
+       "b": "Many worlds. Strength: only one rule is needed."
+      },
+      {
+       "f": "It needs no special rule for measurement.",
+       "b": "Many worlds. Strength: the gap in the other views does not arise."
+      },
+      {
+       "f": "It says a measurement splits the world into branches, one for each outcome.",
+       "b": "Many worlds. This is what the view says about measurement."
+      },
+      {
+       "f": "It finds it hard to say what 'chance' means when every outcome occurs.",
+       "b": "Many worlds. Difficulty: how can one outcome be more likely when all happen?"
+      },
+      {
+       "f": "It cannot yet be tested against the other views.",
+       "b": "Many worlds. Difficulty: it gives the same predictions as the others."
+      },
+      {
+       "f": "It says that other branches exist that we can never visit.",
+       "b": "Many worlds. Difficulty: for many people that is a very large claim."
+      },
+      {
+       "f": "Each particle always has an exact position, guided by a real wave.",
+       "b": "Pilot wave. This is what the view says."
+      },
+      {
+       "f": "It explains the stripes and the dots with one picture, and each electron has one path.",
+       "b": "Pilot wave. Strength: both dots and stripes are explained together."
+      },
+      {
+       "f": "It brings back the idea that every particle has a path.",
+       "b": "Pilot wave. Strength: a world of definite things is kept."
+      },
+      {
+       "f": "The guiding wave must link far-apart places with no delay.",
+       "b": "Pilot wave. Difficulty: it needs instant links across any distance."
+      },
+      {
+       "f": "The guiding wave has never been detected apart from the dots.",
+       "b": "Pilot wave. Difficulty: no test has shown the wave alone."
+      },
+      {
+       "f": "Few physicists use it, though John Bell thought it should be taught.",
+       "b": "Pilot wave. A historical note: it is a minority view."
+      },
+      {
+       "f": "It changes Schrödinger's equation, so that a wave function now and then shrinks to one place by itself.",
+       "b": "Objective collapse. This is what the view says."
+      },
+      {
+       "f": "It says big things collapse fastest, so a cat is never in two states.",
+       "b": "Objective collapse. Strength: it solves the cat puzzle by a rule."
+      },
+      {
+       "f": "It makes a new prediction that could be tested.",
+       "b": "Objective collapse. Strength: it can be checked with experiments."
+      },
+      {
+       "f": "Tests so far have not found the extra effect.",
+       "b": "Objective collapse. Difficulty: no sign of the new effect yet."
+      },
+      {
+       "f": "Nobody knows why the equation should change.",
+       "b": "Objective collapse. Difficulty: the change has no known reason."
+      },
+      {
+       "f": "It must be tuned so that the effect is tiny for a single electron and very fast for a large object.",
+       "b": "Objective collapse. Difficulty: the numbers have to be chosen carefully."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a row for each player, with columns for cards kept in the first pass, cards kept in the tricky pile and total",
+     "items": [
+      "Player name, then cards kept in the first pass.",
+      "Cards kept from the tricky pile.",
+      "Total cards kept."
+     ]
+    }
+   ],
+   "rules": [
+    "There are four explanations of what quantum theory means: the Copenhagen view, many worlds, pilot wave and objective collapse. Each of the 24 cards belongs to one of them.",
+    "Write the four names on paper and put them in a row. Shuffle the cards into one pile with the statement side up. The answer is on the back.",
+    "On your turn, take the top card and read it aloud. Say which of the four names it belongs to. Then say why.",
+    "Turn the card over. If your answer is right, keep the card and put it under its name. If it is wrong, put it in the tricky pile.",
+    "Play goes round the table until the draw pile is empty. With 2 players each gets 12 turns, with 3 players 8 turns and with 4 players 6 turns.",
+    "Then shuffle the tricky pile and play it once more, in turn. A right answer keeps the card. A wrong answer puts the card out of the game for good.",
+    "The player with the most kept cards wins. If you are tied, read all the cards under one name and talk about whether that view is the one you prefer.",
+    "Playing alone or as a team, the goal is to keep at least 20 of the 24 cards.",
+    "At the end, each player says which explanation they find most convincing and which difficulty bothers them most. There is no right answer, because physicists disagree."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 cards and shuffle them. Write the four names on paper. Read the four short summaries together in the explanation cards if you need to.",
+     "say": "Four explanations, one theory. Each card is one thing that one explanation says. Which explanation does it belong to?",
+     "kid": "Cut out the cards. Write the four names. Read the rules.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 10. Keep the cards in an envelope. Do not read the backs."
+    },
+    {
+     "id": "g1s2",
+     "mins": 10,
+     "do": "Play the first pass. Take turns to read a card, say a name and a reason, and turn the card over. Keep the right ones and put the others in the tricky pile.",
+     "say": "Read the card. Which explanation does it describe? How do you know?",
+     "kid": "Read the card. Say the name. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What clue helped you tell the explanations apart?",
+       "good": [
+        "Many worlds talks about branches and no jump.",
+        "Pilot wave talks about a real particle with a path, and collapse talks about a change to the equation."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 6,
+     "do": "Shuffle the tricky pile and play each card once more, in turn. Keep a right answer. Put a wrong answer out of the game.",
+     "say": "Think about the words on the card. Does it talk about a jump, a branch, a guide or a tool?",
+     "kid": "Play the tricky cards once more.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which cards were hardest to place?",
+       "good": [
+        "The ones that gave a difficulty without naming the view.",
+        "The ones that could belong to more than one view."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s4",
+     "mins": 4,
+     "do": "Count the kept cards and find the winner. Then each player says which explanation they find most convincing, and which difficulty bothers them most.",
+     "say": "Which explanation do you find most convincing? Which difficulty bothers you most?",
+     "kid": "Count your cards. Say which explanation you like.",
+     "adult": false,
+     "think": "If all four explanations give the same predictions, how could anyone choose between them?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Four questions for four people: what happens when nobody looks?",
+   "days": 5,
+   "mins": 75,
+   "context": "In this project you spend five days learning about the four explanations of quantum theory, and asking four people what they think. You see how many views there can be about one puzzle.",
+   "materials": [
+    {
+     "item": "a notebook or stapled sheets of paper",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "four people to ask, such as a friend, a neighbour, a grown-up or a teacher",
+     "qty": 4
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Write the puzzle in your own words. Read the Copenhagen view in the lesson and write what you like and dislike about it."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "Read the many-worlds view. Write what you like and dislike about it. Then ask your first person what they think happens when nobody looks, and write their answer."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Read the pilot-wave view. Write what you like and dislike. Ask your second person and write the answer."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Read the objective-collapse view. Write what you like and dislike. Ask your third and fourth people and write their answers."
+    },
+    {
+     "day": 5,
+     "mins": 15,
+     "what": "Make a poster of the four explanations, with a strength and a difficulty for each, and a corner for your own question. Say which you find most convincing and why."
+    }
+   ],
+   "record": "Keep one notebook page for each day. Write what you read, what you liked and disliked, and what each person said. On day 5, make the poster.",
+   "setup": [
+    {
+     "art": "A notebook page with the puzzle written at the top and a first view below it.",
+     "caption": "1. Day 1: write the puzzle and the first view."
+    },
+    {
+     "art": "A child asking a friend a question, with the friend's answer written in the notebook.",
+     "caption": "2. Days 2 to 4: read a view and ask a person."
+    },
+    {
+     "art": "A notebook page with four boxes for the four explanations.",
+     "caption": "3. Day 4: fill in four boxes."
+    },
+    {
+     "art": "A poster with four labelled boxes and a question mark in the corner.",
+     "caption": "4. Day 5: make the poster."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Write the puzzle in your own words on the first page: 'A single electron lands as one dot, but many dots make stripes. What happened between the start and the landing?' Read the Copenhagen view in the lesson. Write what you like about it and what bothers you.",
+     "say": "What puzzle are we trying to solve? What does the first view say?",
+     "kid": "Write the puzzle in your own words. Read the first view. Write what you like and dislike.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does the Copenhagen view say the wave function is?",
+       "good": [
+        "A tool to work out the odds of what instruments will show.",
+        "Not a picture of the particle."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s2",
+     "mins": 15,
+     "do": "Read the many-worlds view in the lesson. Write what you like and what bothers you. Then ask a person you know: 'When nobody is looking at an electron, what do you think it is doing?' Write what they say, word for word.",
+     "say": "What do you think the person will say? Will it be like one of the four views?",
+     "kid": "Read the second view. Ask one person your question. Write what they say.",
+     "adult": false,
+     "parent": "Be kind about the answers. There is no wrong answer, because even physicists disagree. Do not correct the person."
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "Read the pilot-wave view. Write what you like and dislike. Ask a second person the same question, and write their answer.",
+     "say": "Is the second person's answer like the first one, or different?",
+     "kid": "Read the third view. Ask a second person. Write what they say.",
+     "adult": false
+    },
+    {
+     "id": "p1s4",
+     "mins": 15,
+     "do": "Read the objective-collapse view. Write what you like and dislike. Ask a third and a fourth person, and write what each says. Then look at all four answers and see if they match any of the four views.",
+     "say": "Which of the four people's answers is closest to which view?",
+     "kid": "Read the fourth view. Ask two more people. Write what they say.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did any person say something that no view has said?",
+       "good": [
+        "Answers vary. A new idea is worth writing down.",
+        "Many answers will be close to one of the four views."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s5",
+     "mins": 15,
+     "do": "Make a poster. Draw four boxes, one for each explanation, with one strength and one difficulty in each. In a corner, write your own question. Under the poster, write which you find most convincing and why, and what would change your mind.",
+     "say": "Which explanation do you find most convincing? What would change your mind?",
+     "kid": "Make a poster of the four explanations. Write which you like best and why.",
+     "adult": false,
+     "think": "If all four explanations make the same predictions, how could the argument ever be settled?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A steady, adjustable slit: narrow the gap in small, repeatable steps",
+   "mins": 35,
+   "context": "This is a design problem. A hand-held gap wobbles and is hard to set twice. You design an adjustable slit that stays steady, so that you can narrow it in small, repeatable stages and watch the streak widen.",
+   "problem": "Make a slit from things at home. You must be able to set its width in small steps and set it the same way again. It must stay steady while you look through it. There is more than one good answer.",
+   "constraints": [
+    "Use only things you find at home. No blades. A grown-up may cut with scissors.",
+    "The slit must be held steady about a hand-span from your eye, or less.",
+    "You must be able to say how wide the gap is, even roughly, in sheets of paper or in marks on a ruler.",
+    "Test each design with the pinhole lamp at least 3 metres away, three times, and compare the streak at the widest and the narrowest setting."
+   ],
+   "materials": [
+    "the pinhole lamp from the main experiment",
+    "2 pencils or strips of stiff card",
+    "paper strips, rubber bands, tape and paper clips",
+    "a small piece of cardboard and scissors for a grown-up",
+    "a ruler",
+    "paper and a pencil"
+   ],
+   "safety": "A grown-up cuts the card, because scissors are sharp. Never look at the Sun this way. Do not stare at the lamp for more than a few seconds at a time.",
+   "setup": [
+    {
+     "art": "Two pencils with paper strips between their ends and rubber bands round them.",
+     "caption": "1. Try the usual design: pencils and paper strips."
+    },
+    {
+     "art": "Two pieces of card sliding over each other on a book, with a ruler beside them showing the gap.",
+     "caption": "2. Try a sliding design with two cards."
+    },
+    {
+     "art": "A cardboard frame with a screw-like folding flap controlling a gap.",
+     "caption": "3. Try a surprising design of your own."
+    },
+    {
+     "art": "A table showing three designs and how steady each was.",
+     "caption": "4. Compare your designs."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 7,
+     "do": "Make the usual design. Put paper strips between the ends of two pencils, and wrap a rubber band round each end. Look at the lamp through the gap three times. Write how steady the gap was and how well you could set it again.",
+     "say": "How wide is your gap? How steady is it? Does the gap change if you breathe?",
+     "kid": "Make a pencil and paper-strip slit. Look at the lamp three times.",
+     "adult": false,
+     "parent": "Pencils bend slightly, so the gap may not be even. If the gap is uneven, try pushing the pencils closer at one end."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 12,
+     "do": "Try a sliding design. Cut two pieces of card, each about 8 centimetres square. Fix one card flat on a book with tape. Slide the other card over it, so that the two straight edges make a gap. Hold a ruler beside the gap. Try the slit at three gap sizes, and look at the lamp three times each.",
+     "say": "A sliding card lets you move the gap a little at a time. Do you think it will be steadier than pencils?",
+     "kid": "Make a sliding slit with two cards and a ruler. Look at the lamp at three settings.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Which design was steadier, pencils or sliding cards?",
+       "good": [
+        "Answers vary. The sliding cards are often steadier because they rest on the book.",
+        "Pencils are quick to make but wobble more."
+       ]
+      }
+     ],
+     "parent": "A grown-up cuts the cards, because scissors are sharp. Make sure the card edges are straight, or the gap will be uneven."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try a surprising idea. Make a design of your own. You could fold a card and use its edges. You could use two bent paper clips. You could stretch a hair across a frame. Look at the lamp through it and draw the streak.",
+     "say": "What would make a steadier slit? What could go wrong with your idea?",
+     "kid": "Make your own slit design. Look at the lamp. Draw the streak.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What was the weak point of your own design?",
+       "good": [
+        "Answers vary. Many wobble, or are hard to set the same way twice.",
+        "A good design is steady and easy to set."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s4",
+     "mins": 6,
+     "do": "Rank your designs by how steady they were and by how well you could set and reset them. Write the weak point of each. For each, say what the streak did as the gap narrowed.",
+     "say": "Which design would you give to a friend? What is its weak point?",
+     "kid": "Rank your designs. Write the weak point of each.",
+     "adult": false,
+     "think": "Does a better slit change what the streak does, or only how well you can see it?"
+    }
+   ],
+   "general": [
+    "Use two pencils with paper strips between their ends and rubber bands to hold them. Add or remove strips to change the gap.",
+    "Rest the pencils or cards on a book so that your hands do not shake.",
+    "Mark the gap sizes on a ruler or count the sheets of paper, so that you can set the same gap again."
+   ],
+   "creative": [
+    "Slide two pieces of card over each other on a book, like a window shutter, and read the gap from a ruler beside them.",
+    "Fold a card to make a V-shaped opening. The gap is wider at the top and narrower at the bottom, so you can look through different heights.",
+    "Fix two straight edges to a book with a clip at one end. Put a thin paper strip at the other end, and move the strip to change the gap."
+   ],
+   "your_turn": "Design a slit that is not like any of these, and say how it works. What would you need to do to make the gap a thousand times narrower? What would you expect to see?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Dots, stripes and chances (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know what electrons do at two slits, what a wavelength is and what the wave of possibilities tells you.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Electrons are sent one at a time at two slits. What does each electron do when it arrives?",
+     "opts": [
+      "Lands as two dots",
+      "Lands as one dot",
+      "Lands as a smear across the screen"
+     ],
+     "a": 2,
+     "why": "Each electron is detected at one point. Many dots then build the stripes.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Close one slit in the electron test and the stripes stay the same.",
+     "a": false,
+     "why": "False. The stripes need both slits open. With one slit, the stripes go.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Every moving particle has a ____, and a heavy, fast one has a very small one.",
+     "a": [
+      "wavelength"
+     ],
+     "why": "De Broglie's rule gives a wavelength to every moving particle. It shrinks as the mass and speed grow.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from the longest wavelength to the shortest, at the same speed.",
+     "a": [
+      "An electron",
+      "A dust speck",
+      "A marble",
+      "A cricket ball"
+     ],
+     "why": "The lighter the thing, the longer its wavelength. The cricket ball's is far too small to detect.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each term to its meaning.",
+     "pairs": [
+      [
+       "wave function",
+       "the wave that belongs to a particle"
+      ],
+      [
+       "Born's rule",
+       "the chance comes from the height of the wave"
+      ],
+      [
+       "superposition",
+       "a wave made of two or more parts added up"
+      ],
+      [
+       "measurement problem",
+       "when does one result appear?"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each term names a piece of the sums or an open puzzle. The measurement problem is still open.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A particle's wave is tall at place A and nearly flat at place B. What does that say?",
+     "opts": [
+      "The particle is certainly at A",
+      "The particle is much more likely to be found at A",
+      "The particle is at B"
+     ],
+     "a": 1,
+     "why": "The wave gives chances and not certainties. A tall wave means a high chance, not a sure thing.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each sound by what is sharp about it.",
+     "cats": [
+      "Time sharp, note blurry",
+      "Note sharp, time spread out"
+     ],
+     "items": [
+      [
+       "a single tap on a table",
+       "Time sharp, note blurry"
+      ],
+      [
+       "a long steady hum",
+       "Note sharp, time spread out"
+      ],
+      [
+       "a short click",
+       "Time sharp, note blurry"
+      ],
+      [
+       "a long whistle",
+       "Note sharp, time spread out"
+      ],
+      [
+       "a drum hit",
+       "Time sharp, note blurry"
+      ]
+     ],
+     "a": "as given",
+     "why": "A short sound has a clear time but a mixture of notes. A long sound has a clear note but no single time. This is how waves behave.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A friend says the uncertainty principle is about clumsy measuring. What would you say to them?",
+     "lines": 3,
+     "a": "A strong answer says a short wave is a mixture of many wavelengths, and a wave with one exact wavelength must be long. A particle's wavelength sets its momentum, so position and momentum cannot both be sharp. It is not about clumsy tools.",
+     "why": "It comes from how waves work, so a better instrument would not remove it.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw the streak of light you see through a wide gap and through a very narrow gap.",
+     "a": "A short narrow streak for the wide gap, and a long wide streak for the narrow gap.",
+     "why": "A narrower gap spreads the light more, so the streak is wider.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "What happens between the start and the landing of one electron?",
+     "views": [
+      {
+       "who": "The Copenhagen view",
+       "says": "The wave function is a tool to work out odds. Asking what happens in between may not have an answer."
+      },
+      {
+       "who": "The pilot-wave view",
+       "says": "The electron is a real particle with an exact path, guided by a real wave through both slits."
+      }
+     ],
+     "ask": "Which seems more sensible to you? What would you ask the other?",
+     "a": "Answers vary. A strong answer notices that both fit all experiments so far, and each has a difficulty.",
+     "why": "Neither is marked right, because physicists still disagree.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A particle of mass 1 has a wavelength of 8 units. What is the wavelength if the mass is 4, at the same speed?",
+     "a": "2",
+     "why": "The wavelength is divided by the mass. 8 ÷ 4 = 2.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Schrödinger described his cat to show that a cat really is both alive and dead.",
+     "a": false,
+     "why": "False. He told the story to show how absurd it is to apply superposition to a large thing. Physicists still disagree about what superposition means.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these uses tunnelling?",
+     "opts": [
+      "A phone's flash memory and the Sun's core",
+      "A cricket ball hitting a wall",
+      "A kettle boiling"
+     ],
+     "a": 0,
+     "why": "Tunnelling matters in the Sun, where hydrogen nuclei join, and in memory chips. A cricket ball is far too big to tunnel in any way we can notice.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "The wave function gives the ____ of finding a particle at each place.",
+     "a": [
+      "chance",
+      "probability",
+      "odds"
+     ],
+     "why": "It gives chances, not certainties.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "What is true of the four explanations of quantum theory?",
+     "opts": [
+      "One has been proved by experiments",
+      "Three have been proved wrong",
+      "They agree on experiments and differ on the meaning"
+     ],
+     "a": 2,
+     "why": "All four give the same predictions so far. They differ in what they say the theory means.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Chances, trade-offs and barriers (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to use the wave idea in new cases, to work out chances, and to weigh different explanations.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Why do the stripes in the electron test need both slits open?",
+     "opts": [
+      "Stripes need waves from both slits to cross",
+      "Each electron needs a bigger hole",
+      "Electrons need to go faster"
+     ],
+     "a": 0,
+     "why": "Stripes come from waves adding and cancelling. One slit gives only one fan of waves.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Large molecules have been seen to make stripes in a two-slit test.",
+     "a": true,
+     "why": "True. Whole atoms and molecules of about 2,000 atoms have made stripes. Nobody has found a size at which this must stop.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A wavelength is found by dividing a fixed number by the mass multiplied by the ____.",
+     "a": [
+      "speed",
+      "velocity"
+     ],
+     "why": "De Broglie's rule: wavelength is Planck's constant divided by mass times speed.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "An electron's wave is 3 units tall at A and 1 unit tall at B. How many times more likely is it found at A?",
+     "opts": [
+      "3 times",
+      "6 times",
+      "9 times"
+     ],
+     "a": 2,
+     "why": "The chance is the square of the height. 3 × 3 = 9 and 1 × 1 = 1, so the chance at A is 9 times as big.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each place by whether tunnelling matters.",
+     "cats": [
+      "Tunnelling matters",
+      "Tunnelling does not matter"
+     ],
+     "items": [
+      [
+       "the core of the Sun",
+       "Tunnelling matters"
+      ],
+      [
+       "a cricket ball thrown at a wall",
+       "Tunnelling does not matter"
+      ],
+      [
+       "a phone's flash memory",
+       "Tunnelling matters"
+      ],
+      [
+       "a bicycle going up a hill",
+       "Tunnelling does not matter"
+      ],
+      [
+       "some chemical steps in living cells",
+       "Tunnelling matters"
+      ]
+     ],
+     "a": "as given",
+     "why": "Tunnelling matters for very small things, such as electrons and hydrogen nuclei. Large things such as balls and bicycles have waves far too short for it to matter.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these in order for a particle meeting a thin barrier.",
+     "a": [
+      "The wave arrives at the barrier",
+      "The wave fades inside the barrier",
+      "Some wave remains on the far side",
+      "The particle may be detected beyond"
+     ],
+     "why": "The wave does not stop dead. It fades inside the barrier, and if the barrier is thin, some wave remains beyond.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Schrödinger described a cat as a criticism. What was he criticising?",
+     "lines": 3,
+     "a": "A strong answer says he was showing that applying superposition to big things gives an absurd result, and so the standard reading of the theory must be incomplete.",
+     "why": "He wanted to show how strange it is to apply the theory to something as large as a cat.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Which explanation changes Schrödinger's equation?",
+     "opts": [
+      "Many worlds",
+      "Objective collapse",
+      "Copenhagen"
+     ],
+     "a": 1,
+     "why": "Collapse theories add an extra effect that sometimes shrinks the wave to one place. Many worlds keeps the equation as it is.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "What should we do about the measurement problem?",
+     "views": [
+      {
+       "who": "A physicist who says 'use the sums'",
+       "says": "The sums work, so we should use them and not worry about what they mean."
+      },
+      {
+       "who": "A physicist who says 'keep asking'",
+       "says": "Not knowing what the theory means is a sign it is unfinished, so we should keep asking and testing."
+      }
+     ],
+     "ask": "Which attitude would you take? What are the dangers of each?",
+     "a": "Answers vary. A strong answer sees that the first is practical and the second may lead to new discoveries.",
+     "why": "Both attitudes are held by good physicists. Neither is marked right.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a detector at one slit and show what happens to the stripes.",
+     "a": "A wall with two slits, a small box at one slit labelled detector, and a pattern of two plain bands on the screen instead of stripes.",
+     "why": "Anything that records which slit the particle used removes the stripes.",
+     "outcome": 7
+    },
+    {
+     "t": "count",
+     "p": "Squeezing a gap to half its width makes the spread about twice as wide. A gap of 1 millimetre gives a streak 3 centimetres wide. How wide are the streaks for 0.5 millimetre and for 0.25 millimetre?",
+     "a": "6 cm and 12 cm",
+     "why": "Half the gap doubles the spread: 3 × 2 = 6. Half again doubles it again: 6 × 2 = 12 centimetres.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "If you measured an electron's position perfectly, you could still know its motion perfectly.",
+     "a": false,
+     "why": "False. The sharper the position, the more spread out the momentum.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A detector runs in an empty room and records which slit. What happens to the stripes?",
+     "opts": [
+      "They vanish",
+      "They stay",
+      "They get brighter"
+     ],
+     "a": 0,
+     "why": "A record of the route removes the stripes. No person has to look.",
+     "outcome": 7
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? A detector, an air molecule, a person's wish, a stray photon.",
+     "a": "A person's wish, because it leaves no record of the route. The others can pick up a trace.",
+     "why": "Anything that records the route removes the stripes. A wish records nothing.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Pick one of the four explanations. Say what you like about it and what bothers you.",
+     "lines": 3,
+     "a": "Answers vary. A good answer names a real strength and a real difficulty of the explanation chosen.",
+     "why": "No explanation is marked right, so a good answer is honest about both sides.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Waves, chances and what we do not know (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet gives you trickier questions about gaps, chances and meaning, and some questions with more than one good answer.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Two friends squeeze a gap. A says the streak will narrow. B says it will widen. Who is right?",
+     "opts": [
+      "A, because less light gets through",
+      "B, because a narrower gap spreads waves more",
+      "Neither, the streak stays the same"
+     ],
+     "a": 1,
+     "why": "A narrower gap spreads the waves out more. Less light gets through, but the streak is wider.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A wave with one exact wavelength must be long.",
+     "a": true,
+     "why": "True. A short wave is a mixture of many wavelengths.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Use a rope to explain why a short bump has no single wavelength.",
+     "lines": 3,
+     "a": "A strong answer says a short bump has a clear place but no crest-to-crest distance. A steady wave has a clear wavelength but spreads along the whole rope. A short wave is a mixture of many wavelengths.",
+     "why": "The rope shows the trade-off between place and wavelength, which is behind the uncertainty principle.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a thicker wall make tunnelling much rarer?",
+     "opts": [
+      "The wave fades more the farther it goes inside",
+      "Thick walls reflect waves",
+      "Particles get tired"
+     ],
+     "a": 0,
+     "why": "The wave fades as it goes into the barrier, so a thicker barrier leaves very little on the far side.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each explanation to its main difficulty.",
+     "pairs": [
+      [
+       "Copenhagen view",
+       "does not say what counts as a measurement"
+      ],
+      [
+       "many worlds",
+       "hard to say what chance means when everything happens"
+      ],
+      [
+       "pilot wave",
+       "needs a wave that links far-apart places at once"
+      ],
+      [
+       "objective collapse",
+       "tests have not found the extra effect"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each explanation has a strength and a difficulty. No explanation is free from difficulty.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A wave function is 2 units tall at A, 1 unit at B and 3 units at C. The chances are the squares of the heights. What fraction of the total chance is at C?",
+     "a": "9/14",
+     "why": "The squares are 4, 1 and 9, which add to 14. The chance at C is 9 out of 14.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Why does 'observer' mean something different in physics from daily speech? Give an example of an observer that is not a person.",
+     "lines": 3,
+     "a": "A strong answer says in physics an observer is anything that records the result, such as a detector, a camera or a stray air molecule. A person is not needed.",
+     "why": "The stripes vanish when any trace of the route is made, whether or not anyone looks.",
+     "outcome": 7
+    },
+    {
+     "t": "perspective",
+     "p": "Does quantum physics tell us what the world is like when nobody looks?",
+     "views": [
+      {
+       "who": "A physicist who says it does not tell us",
+       "says": "The sums tell us what we will see. Asking about the world when nobody looks may have no answer."
+      },
+      {
+       "who": "A physicist who says it must tell us",
+       "says": "A good theory should say what is there. The pilot wave and many worlds each give an answer."
+      }
+     ],
+     "ask": "What would you want from a theory? Is it fair to ask about the world when nobody looks?",
+     "a": "Answers vary. A strong answer sees that experiments cannot yet choose between these views.",
+     "why": "Both views are held by serious physicists. No test so far separates them.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A friend says the cat is 'both alive and dead' as a fact. What is the best reply?",
+     "opts": [
+      "Yes, this is proved",
+      "Cats are too big for physics",
+      "Schrödinger told the story to show how strange that reading is"
+     ],
+     "a": 2,
+     "why": "He meant it as a criticism. Physicists still disagree about what superposition means.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "The more narrowly a particle's position is fixed, the wider the spread in its ____.",
+     "a": [
+      "momentum"
+     ],
+     "why": "That is the uncertainty principle. Position and momentum cannot both be sharp.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A neutron is much heavier than an electron. At the same speed, how does its wavelength compare?",
+     "opts": [
+      "Longer",
+      "Shorter",
+      "The same"
+     ],
+     "a": 1,
+     "why": "The heavier the particle, the shorter its wavelength at the same speed.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw a graph of the chance of finding an electron across a screen, in a two-slit test. Label a bright stripe and an empty place.",
+     "a": "A line that rises and falls in several humps, with a hump labelled bright stripe and a flat low place labelled empty.",
+     "why": "The chances follow the wave pattern, with high chances at the bright stripes and near zero between.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Imagine you are Schrödinger. Write two sentences to a friend about why you made the cat story.",
+     "lines": 3,
+     "a": "A good answer says he wanted to show that superposition applied to large things gives an absurd result, and that the standard reading needs more thought.",
+     "why": "The story was a criticism of a reading of the theory, not a claim about cats.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Experiments so far can tell the four explanations apart.",
+     "a": false,
+     "why": "False. All four give the same predictions for every test so far.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Write one question about the quantum world that nobody can answer yet, and say how someone might test it.",
+     "lines": 3,
+     "a": "A good answer names a real open question, such as what the wave function is, and suggests the kind of test that might help.",
+     "why": "Open questions mark the edge of what we know and often lead to new tests.",
+     "outcome": 7
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Electrons are sent one at a time at two slits. After thousands of dots, what pattern forms?",
+   "opts": [
+    "Stripes",
+    "Two heaps",
+    "No pattern at all"
+   ],
+   "a": 0,
+   "why": "Single dots build up stripes, the mark of waves from two slits adding and cancelling.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "What is surprising in the one-at-a-time electron test?",
+   "opts": [
+    "Electrons are too slow to see",
+    "Each lands as one dot, yet the dots build stripes",
+    "Electrons vanish at the slits"
+   ],
+   "a": 1,
+   "why": "A dot is ball-like and stripes are wave-like. Both come from one test.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A particle's mass doubles, and its speed stays the same. What happens to its wavelength?",
+   "opts": [
+    "It doubles",
+    "It stays the same",
+    "It halves"
+   ],
+   "a": 2,
+   "why": "The wavelength is divided by mass times speed, so doubling the mass halves it.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why do we never see a cricket ball make stripes?",
+   "opts": [
+    "Its wavelength is far too small to detect",
+    "Large things can never be waves",
+    "A cricket ball moves too slowly"
+   ],
+   "a": 0,
+   "why": "The ball's wavelength is tiny, and air and light keep touching it. Both wash the stripes out.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "What does the wave function tell you?",
+   "opts": [
+    "Exactly where the particle will be",
+    "The chance of finding a particle at each place",
+    "How heavy the particle is"
+   ],
+   "a": 1,
+   "why": "It gives chances, not certainties.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A particle's wave is twice as tall at A as at B. How much more likely is it found at A?",
+   "opts": [
+    "Twice",
+    "The same",
+    "Four times"
+   ],
+   "a": 2,
+   "why": "The chance is the square of the height, and 2 × 2 = 4.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A friend says uncertainty comes from disturbing the electron when we measure. What is a better reply?",
+   "opts": [
+    "A short wave has no single wavelength, so it is built into waves",
+    "It is only clumsy instruments",
+    "It only happens in the dark"
+   ],
+   "a": 0,
+   "why": "Uncertainty comes from the wave nature of particles, so better tools would not remove it.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "In the pencil-gap test, you squeeze the gap narrower. What does the streak do?",
+   "opts": [
+    "Gets narrower",
+    "Gets wider",
+    "Stays the same"
+   ],
+   "a": 1,
+   "why": "A narrower gap spreads waves more, so the streak is wider.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why do hydrogen nuclei in the Sun join together?",
+   "opts": [
+    "They are squeezed until they melt",
+    "Fire burns inside the Sun",
+    "They sometimes tunnel through the push between them"
+   ],
+   "a": 2,
+   "why": "Heat alone is not enough to push them together. Tunnelling lets some through.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A particle is found beyond a wall that it had too little energy to climb. What is the best description?",
+   "opts": [
+    "Its wave leaked through the thin wall",
+    "It jumped over using hidden energy",
+    "The wall had a hole"
+   ],
+   "a": 0,
+   "why": "The wave fades inside the wall, and if the wall is thin, some of it remains beyond.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why did Schrödinger describe a cat that depends on one atom's decay?",
+   "opts": [
+    "To prove that cats can be two things at once",
+    "To show that the theory gives an absurd result for big things",
+    "To train cats"
+   ],
+   "a": 1,
+   "why": "He meant the story as a criticism.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which view says no jump ever happens and every outcome occurs?",
+   "opts": [
+    "Copenhagen view",
+    "Pilot wave",
+    "Many worlds"
+   ],
+   "a": 2,
+   "why": "Many worlds keeps the wave function real and lets each outcome happen in its own branch.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which view says a real particle with an exact position is guided by a real wave?",
+   "opts": [
+    "Pilot wave",
+    "Many worlds",
+    "Objective collapse"
+   ],
+   "a": 0,
+   "why": "That is the pilot-wave view of de Broglie and Bohm.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "In physics, what does 'observer' mean?",
+   "opts": [
+    "Only a person who looks",
+    "Anything that records the result, such as a detector",
+    "Only a scientist"
+   ],
+   "a": 1,
+   "why": "A detector, a camera or a stray air molecule can record the route and remove the stripes.",
+   "outcome": 7
+  },
+  {
+   "t": "truefalse",
+   "p": "The experiments show that a person's thoughts decide where an electron lands.",
+   "a": false,
+   "why": "False. The same thing happens when a detector runs in an empty room. No test has shown thoughts changing the pattern.",
+   "outcome": 7
+  }
+ ],
+ "spotted": [
+  {
+   "text": "At dusk, look at a far street lamp through the gap between two fingers held close to your eye. Notice the thin dark lines in the gap, and see them spread as you squeeze the gap narrower. Never do this with the Sun.",
+   "art": "A child holding two fingers close to one eye and looking at a far street lamp at dusk."
+  },
+  {
+   "text": "Clap once, then hum one long note, and listen to both. Notice that the clap has a clear moment but no clear note, and the hum has a clear note but no clear moment. Waves of every kind trade one against the other.",
+   "art": "A clap drawn as a short burst of lines and a hum drawn as a long steady wave."
+  },
+  {
+   "text": "Feel the heat of sunlight on the back of your hand. Notice that the Sun shines because hydrogen nuclei in its core sometimes tunnel through the push between them. That heat began there.",
+   "art": "A hand in sunlight with a small drawing of two nuclei joining inside the Sun."
+  },
+  {
+   "text": "Look at a USB pen drive or a memory card. Notice that it has no moving parts. It stores data by letting electrons tunnel through very thin walls and stay trapped.",
+   "art": "A USB pen drive beside a drawing of an electron slipping through a thin wall."
+  },
+  {
+   "text": "Look at a photo of a virus in a school book or a newspaper. Notice that it was taken with an electron microscope. Electrons have very short wavelengths, so they can show things far too small for light.",
+   "art": "A grey picture of a round virus with small spikes, labelled electron microscope."
+  },
+  {
+   "text": "Take a photo in a dim room and zoom in. Notice the grain. The picture builds up from separate dots of light, a little like electrons building stripes one dot at a time.",
+   "art": "A dim photo zoomed in to show separate grains."
+  }
+ ],
+ "applications": [
+  "Electron microscopes use the wave side of electrons. An electron's wavelength is far shorter than light's. So an electron microscope can show things far too small for an ordinary microscope, such as a single virus.",
+  "A phone's memory chip and a USB pen drive store information by letting electrons tunnel through very thin walls. This is how your photos stay saved when the phone is off.",
+  "The Sun shines because hydrogen nuclei in its core join by tunnelling. Without tunnelling, the Sun's heat alone would not be enough, and the Sun would not give light as it does.",
+  "Neutron beams show how atoms are arranged inside a crystal, as electron beams do. Scientists in India use neutron beams, for example at the Dhruva reactor in Mumbai, to study materials.",
+  "A scanning tunnelling microscope uses tunnelling to feel single atoms on a surface. The tunnelling current changes sharply with the gap, which lets it map atoms.",
+  "Urbasi Sinha and her team at the Raman Research Institute in Bengaluru tested a rule of quantum theory with three slits. They checked how closely the sums fit the real patterns."
+ ],
+ "ask_kids": [
+  "When nobody is looking at an electron, what do you think it is doing? Is that a fair question to ask?",
+  "If an electron goes through two slits at once, is it one thing or two things? What do you think?",
+  "Why can we notice the waves of an electron but not the waves of a cricket ball?",
+  "A friend says quantum physics proves that thoughts change what is real. What would you ask the friend?",
+  "Which of the four explanations would you most like to be true? Is that a good way to choose?",
+  "What would you do if you were a scientist and the best theory in the world works but nobody can say what it means?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the electron stand outside the two slits and look puzzled?",
+   "a": "Everybody kept asking which slit it used, and it said, 'Can I answer after I land?'"
+  },
+  {
+   "j": "What did the cricket ball say to the electron?",
+   "a": "'I would love to make stripes, but my wavelength is far too small for anyone to notice. Be well!'"
+  },
+  {
+   "j": "Why did Schrödinger's cat stay calm?",
+   "a": "Because it was only a story, and nobody had actually put a cat in the box."
+  },
+  {
+   "j": "Why did the particle try to climb the hill?",
+   "a": "It did not need to. It decided to tunnel through, but only once in a while."
+  },
+  {
+   "j": "Why was the wave function always so calm about chances?",
+   "a": "It never promised anything. It only said, 'Probably, but do not blame me.'"
+  },
+  {
+   "j": "What do you call a physicist who says 'I do not know what it means' about her own theory?",
+   "a": "An honest one."
+  },
+  {
+   "j": "Why did the pilot wave get a job at the dock?",
+   "a": "It was good at guiding the boats to the right place."
+  },
+  {
+   "j": "Why did the many-worlds physicist never get lost?",
+   "a": "In some branch, she always took the right turn."
+  },
+  {
+   "j": "Why did the uncertainty principle never win at hide and seek?",
+   "a": "The harder it tried to hide in one place, the more it showed up everywhere."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "De Broglie's rule says wavelength is a fixed number divided by the mass times the speed. With a pretend fixed number of 12, find the wavelength of a mover with mass 2 and speed 3. Then find it when the mass is 4 and the speed is 3. What do you notice?",
+   "answer": "2, and then 1. Doubling the mass halves the wavelength.",
+   "explain": "2 × 3 = 6 and 12 ÷ 6 = 2. 4 × 3 = 12 and 12 ÷ 12 = 1. The mass doubled and the wavelength halved.",
+   "math_unit": "math.algebra.formulas.L5",
+   "context": "This problem uses de Broglie's rule with pretend numbers to see how mass changes wavelength.",
+   "why_maths": "The rule shows why heavy things have tiny wavelengths: the bigger the mass and speed, the smaller the wavelength."
+  },
+  {
+   "problem": "A wave has heights 1, 2 and 3 at three places. The chances are the squares of the heights. Find each chance and the total. Then say how many of 140 dots you would expect at each place.",
+   "answer": "The squares are 1, 4 and 9, and the total is 14. Out of 140 dots, about 10, 40 and 90.",
+   "explain": "1 × 1 = 1, 2 × 2 = 4 and 3 × 3 = 9. 1 + 4 + 9 = 14. 140 ÷ 14 = 10 dots for each part of the chance, so 10, 40 and 90.",
+   "math_unit": "math.probability.probability-as-number.L5",
+   "how": "a1",
+   "context": "This problem uses Born's rule with simple heights to share out dots.",
+   "why_maths": "Born's rule turns the height of a wave into a chance. The sum of all the chances makes the whole."
+  },
+  {
+   "problem": "Squeezing a gap to half its width makes the streak about twice as wide. A gap of 1 millimetre gives a streak 3 centimetres wide. Make a table for gaps of 1, 0.5, 0.25 and 0.1 millimetres. What is the rule that links gap and streak?",
+   "answer": "3, 6, 12 and 30 centimetres. The streak width times the gap is always 3.",
+   "explain": "3 × 2 = 6 and 6 × 2 = 12. A gap of 0.1 millimetre is 10 times narrower than 1 millimetre, so the streak is 10 times wider: 30 centimetres. Gap × streak = 3 each time.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "how": "e1",
+   "context": "This problem works out how the width of the streak changes as the gap narrows.",
+   "why_maths": "When one thing halves and another doubles, the two are linked by a fixed product. This is the pattern behind the uncertainty principle."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.the-very-small.L5",
+  "title": "Why the Very Small Is Strange",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "The double-slit experiment with single electrons",
+   "channel": "",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To watch single electrons build stripes one dot at a time, the central puzzle of this lesson.",
+   "check": "No video id yet. A parent should search for this title and preview the video before a child watches."
+  },
+  {
+   "title": "Heisenberg's uncertainty principle explained",
+   "channel": "",
+   "mins": 9,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the trade-off between position and momentum as a property of waves.",
+   "check": "No video id yet. A parent should search for this title and preview the video before a child watches."
+  },
+  {
+   "title": "Quantum tunnelling and why the Sun shines",
+   "channel": "",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a wave leaks through a barrier and what it has to do with the Sun and your phone.",
+   "check": "No video id yet. A parent should search for this title and preview the video before a child watches."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-dice",
+   "item": "A die",
+   "kind": "material",
+   "why": "For the dice and dots activity. A die from a ludo or snakes and ladders set costs about ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=dice+pair+set",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Use 12 paper slips marked with the column numbers in the rule table, and draw one from a bowl."
+  },
+  {
+   "id": "b-rope",
+   "item": "A cotton rope or thick cotton string, about 3 metres long",
+   "kind": "tool",
+   "why": "For the rope waves. A cotton clothes-line rope costs about ₹40 to ₹120 at a hardware shop.",
+   "url": "https://www.amazon.in/s?k=cotton+rope+5+metre",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Use a long strip of cloth rolled up, or an old washing line."
+  },
+  {
+   "id": "b-slinky",
+   "item": "A slinky spring toy (optional)",
+   "kind": "material",
+   "why": "A backup for the rope. A slinky shows steady waves very clearly, and costs about ₹100 to ₹250.",
+   "url": "https://www.amazon.in/s?k=slinky+spring+toy",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Skip it if you have a rope. A friend or a library may lend one."
+  },
+  {
+   "id": "b-led-torch",
+   "item": "A small keychain LED torch (optional)",
+   "kind": "tool",
+   "why": "A backup lamp for the pencil-gap test. Put foil with a pinhole over it. About ₹30 to ₹100.",
+   "url": "https://www.amazon.in/s?k=keychain+led+torch",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Use a phone torch. Skip buying this if your phone has a torch."
+  },
+  {
+   "id": "b-card",
+   "item": "A pack of stiff card or an empty cereal box",
+   "kind": "material",
+   "why": "For the sliding slit in the challenge and the card strips for the pencil gap. A pack of card costs about ₹20 to ₹60.",
+   "url": "https://www.amazon.in/s?k=stiff+card+sheets",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Use an empty cereal box or the back of an old notebook."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing of the game cards, score sheet and worksheets",
+   "kind": "printing",
+   "why": "A print shop charges about ₹2 to ₹5 a page. The 24 cards fit on 2 or 3 pages. The worksheets take about 6 more pages.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4+ream",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the cards by hand onto small pieces of paper, with the statement on the front and the answer on the back."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What did de Broglie guess about moving particles?",
+   "a": "That every moving particle has a wavelength."
+  },
+  {
+   "q": "Is a cricket ball's wavelength large or tiny?",
+   "a": "Tiny, far too small to detect."
+  },
+  {
+   "q": "Name the rule that turns the height of a wave into a chance.",
+   "a": "Born's rule."
+  },
+  {
+   "q": "What happens to the streak as you squeeze a gap narrower?",
+   "a": "It gets wider."
+  },
+  {
+   "q": "Name one place where tunnelling matters.",
+   "a": "The core of the Sun, or a phone's memory chip."
+  },
+  {
+   "q": "Can you name two of the four explanations of what quantum theory means?",
+   "a": "For example, Copenhagen view, many worlds, pilot wave and objective collapse."
+  }
+ ],
+ "warm": {
+  "words": [
+   "WAVE",
+   "SLIT",
+   "CHANCE",
+   "DOTS",
+   "STRIPES"
+  ],
+  "quiz": [
+   [
+    "Electrons landing one at a time can build a stripe pattern.",
+    true,
+    "Each lands as a dot, and many dots form stripes."
+   ],
+   [
+    "A cricket ball has no wavelength at all.",
+    false,
+    "It has one, but it is far too small to detect."
+   ],
+   [
+    "The wave function gives the exact place of a particle.",
+    false,
+    "It gives the chance of finding it at each place."
+   ],
+   [
+    "A narrower gap makes a narrower streak.",
+    false,
+    "A narrower gap spreads waves more, so the streak is wider."
+   ],
+   [
+    "A detector can remove the stripes even if nobody looks at it.",
+    true,
+    "Any record of the route removes the stripes."
+   ],
+   [
+    "Tunnelling is how some particles get through a thin barrier they could not climb.",
+    true,
+    "Their wave leaks through."
+   ],
+   [
+    "All four explanations of quantum theory give different predictions.",
+    false,
+    "They give the same predictions so far."
+   ],
+   [
+    "Schrödinger told the cat story to show how odd a reading of the theory is.",
+    true,
+    "It was a criticism, not a pet story."
+   ],
+   [
+    "Uncertainty happens only because our instruments are poor.",
+    false,
+    "It comes from the wave nature of particles."
+   ],
+   [
+    "Physicists agree on what the wave function is.",
+    false,
+    "They agree on how to use it. What it is remains debated."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Copenhagen",
+     "Many worlds",
+     "Pilot wave",
+     "Fibonacci"
+    ],
+    "Fibonacci",
+    "The first three are explanations of quantum theory."
+   ],
+   [
+    [
+     "Electron",
+     "Neutron",
+     "Photon",
+     "Cricket"
+    ],
+    "Cricket",
+    "The first three are tiny particles."
+   ],
+   [
+    [
+     "Crest",
+     "Trough",
+     "Wavelength",
+     "Barrier"
+    ],
+    "Barrier",
+    "The first three are parts of a wave. A barrier is something a particle meets."
+   ],
+   [
+    [
+     "Dot",
+     "Stripe",
+     "Chance",
+     "Marble"
+    ],
+    "Marble",
+    "The first three are words for what we see or compute in the two-slit test."
+   ],
+   [
+    [
+     "Born",
+     "de Broglie",
+     "Schrödinger",
+     "Newton"
+    ],
+    "Newton",
+    "The first three worked on matter waves. Newton lived much earlier."
+   ]
+  ]
+ },
+ "cards_mins": 30,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "a1",
+   "story",
+   "a2",
+   "a3",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }
