@@ -7989,6 +7989,15 @@ select.inp {
 .cp .fximg.broken {
   background: color-mix(in srgb, var(--c, var(--sky)) 22%, var(--surface));
 }
+.cp .fxhd {
+  min-width: 0;
+}
+.cp .fxtiles {
+  flex-wrap: wrap;
+}
+.cp .fxtiles span {
+  min-width: 0;
+}
 .cp .fxtitle {
   padding-top: 12px;
 }
