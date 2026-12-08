@@ -672,7 +672,7 @@
           "tag": "deep",
           "q": "\"The snake boats (chundan vallam) of Kerala are very long boats rowed by dozens of people. Who rows these boats? Who builds them? How are these skills passed on?\"",
           "open": true,
-          "why": "Your child thinks about the people whose skills are in the boats. Sources trace the snake boat to the 14th century, so the technique is about 650 years old. Such skills are often learned by working alongside someone, not from books, and the people who hold them often go unnamed.",
+          "why": "Your child thinks about the people whose skills are in the boats. The snake boat is old, and some sources trace it back to a war boat of the 13th century. Such skills are often learned by working alongside someone, not from books, and the people who hold them often go unnamed.",
           "good": "Any answer with a reason.",
           "next": "Do not give an answer. Ask what they learn from watching someone and not from a book."
         }
@@ -818,7 +818,7 @@
           "q": "\"Punjab Mail today runs with 24 coaches and each carries 72 people. How many in all? Check by splitting.\"",
           "why": "Your child multiplies and checks: 24 × 70 = 1680 and 24 × 2 = 48, so 1728.",
           "good": "1728.",
-          "next": "The book says its first journey, in 1912, was between Mumbai and Peshawar, with 6 coaches, and 96 passengers shared equally in 3 coaches is 32 each."
+          "next": "Another sum: 96 passengers shared equally in 3 coaches is 32 each."
         },
         {
           "k": "do",
@@ -864,7 +864,7 @@
         {
           "k": "ask",
           "tag": "deep",
-          "q": "\"The first Punjab Mail ran in 1912. Who built the railways, and who worked on them? Whose names do we know?\"",
+          "q": "\"The Punjab Mail has run for more than a hundred years. Who built the railways, and who worked on them? Whose names do we know?\"",
           "open": true,
           "why": "Your child thinks about the many workers who laid the tracks and kept trains running, whose names are rarely in books. Railways were also built under British rule, for the goods and travel of those who ruled.",
           "good": "Any answer with a reason.",

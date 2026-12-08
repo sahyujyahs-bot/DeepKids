@@ -658,7 +658,7 @@
           "tag": "deep",
           "ref": "v2",
           "q": "\"Why does Christmas always fall on 25 December, but Holi and Eid move every year?\"",
-          "why": "Christmas follows the Sun's calendar. Holi falls on a full moon, Diwali on a new moon, and Eid-ul-Fitr starts when the thin new Moon is seen. The Moon goes from new to full and back in about 29 and a half days, which does not fit our months. Aryabhata, in 499 CE, explained that the Moon shines with the Sun's light and that eclipses happen because of shadows, not because a demon swallows them.",
+          "why": "Christmas follows the Sun's calendar. Holi falls on a full moon, Diwali on a new moon, and Eid-ul-Fitr starts when the thin new Moon is seen. The Moon goes from new to full and back in about 29 and a half days, which does not fit our months. Aryabhata, in a book he wrote in 499 CE, explained that the Moon shines with the Sun's light and that eclipses happen because of shadows, not because a demon swallows them.",
           "next": "Ask: \"When you stand still the Sun seems to move. How could you tell whether the sky turns or the Earth spins?\"",
           "open": true
         },

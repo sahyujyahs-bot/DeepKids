@@ -397,7 +397,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Why does a leopard have spots and a squirrel have stripes? How could skin make a pattern by itself?\"",
-          "why": "In 1952 Alan Turing, a mathematician in England, showed that two chemicals spreading through growing skin at different speeds can make evenly spaced spots or stripes on their own. Experiments agreed with him about 40 years later.",
+          "why": "In 1952 Alan Turing, a mathematician in England, showed that two chemicals spreading through growing skin at different speeds can make evenly spaced spots or stripes on their own.",
           "good": "Any idea. Nobody draws the spots.",
           "next": "Ask why scientists wanted tests on real animals as well as mathematics."
         },

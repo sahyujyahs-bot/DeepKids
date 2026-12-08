@@ -549,7 +549,7 @@
           "tag": "deep",
           "q": "\"Pi never ends, and its decimals never settle into a pattern. How could we ever know a number that goes on forever? What does it mean to say we know it to 11 places?\"",
           "open": true,
-          "why": "Madhava of Sangamagrama in Kerala (about 1340 to about 1425) and the mathematicians of the Kerala school found ways to compute pi as an endless sum of fractions. The value 3.14159265359, correct to 11 places, is credited to Madhava. Your child sees that Indian mathematicians went far with decimals.",
+          "why": "Madhava of Sangamagrama in Kerala (about 1340 to about 1425) and the mathematicians of the Kerala school found ways to compute pi as an endless sum of fractions. The value 3.14159265359, correct to about 11 places, is credited to Madhava. Your child sees that Indian mathematicians went far with decimals.",
           "next": "Do not give an answer. Let them write 3.14159265359 and read it aloud."
         }
       ]

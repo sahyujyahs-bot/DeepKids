@@ -542,7 +542,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Could you write 3/4 as a sum of two unit fractions? If you had to share 3 rotis among 4 children using only halves and fourths, how would you cut them?\"",
-          "why": "Ahmes, an Egyptian scribe, copied the Rhind papyrus about 1650 BCE, in which almost every fraction is written as a sum of unit fractions, which have 1 on top, such as 1/2 + 1/4 for 3/4. Your child sees that there can be more than one way to share, and why unit fractions are easy to share equally.",
+          "why": "Ahmes, an Egyptian scribe, copied the Rhind papyrus about 1650 to 1550 BCE (sources differ), in which almost every fraction is written as a sum of unit fractions, which have 1 on top, such as 1/2 + 1/4 for 3/4. Your child sees that there can be more than one way to share, and why unit fractions are easy to share equally.",
           "good": "\"1/2 + 1/4.\"",
           "next": "Ask if there is more than one way to cut the rotis. Historians do not know why the scribes wrote this way."
         },
