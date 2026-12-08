@@ -6468,8 +6468,7 @@ header.top #backTop {
 }
 .thero p {
   display: flex;
-  flex-wrap: nowrap;
-  overflow: hidden;
+  flex-wrap: wrap;
   font: 700 var(--fs-3) / 1.5 var(--body);
   color: var(--ink);
   margin-top: 4px;
@@ -7776,21 +7775,36 @@ select.inp {
 }
 .lvrow {
   display: grid;
-  grid-template-columns: 28px 104px minmax(0, 1fr);
+  grid-template-columns: 28px minmax(0, 1fr) auto;
   align-items: center;
   gap: 8px;
   padding: 8px 0;
   border-bottom: 1px solid var(--line);
 }
 .lvrow .row {
+  grid-column: 1 / -1;
+  grid-row: 2;
   flex-wrap: nowrap;
   gap: 4px;
 }
 .lvrow .chip {
   flex: 1 1 0;
   min-width: 0;
-  padding-inline: 0;
+  flex-direction: column;
+  gap: 0;
+  height: auto;
+  padding: 4px 0;
   justify-content: center;
+  line-height: 1.2;
+}
+.lvrow .chip small,
+.obcard .chip small {
+  font-weight: 500;
+  font-size: var(--fs-2);
+}
+.lvrow > .xs {
+  grid-column: 3;
+  grid-row: 1;
 }
 /* sign-up: subjects and classes stand out as the one thing to check */
 .obcard {
@@ -7805,6 +7819,28 @@ select.inp {
 }
 .obct {
   font-size: var(--fs-6);
+}
+.obset {
+  display: grid;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+}
+.obsethead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 4px 0;
+  text-align: left;
+  font: 600 var(--fs-4) var(--body);
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+.obgrp {
+  margin-top: 4px;
 }
 .subjtick {
   display: grid;
@@ -8247,9 +8283,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 <dialog class="sheet" id="sheet" aria-labelledby="sheetTitle"><div class="shead"><div class="wrap"><button class="iconbtn" id="sheetClose" aria-label="Close"></button><h3 id="sheetTitle"></h3><span id="sheetExtra"></span></div></div><div class="sbody"><div class="wrap" id="sheetBody"></div></div></dialog>
 <dialog class="mini" id="pick"><div class="col"><h2 class="fs6">What did you explore?</h2><p class="sm muted">It counts toward the syllabus, and the plan moves around it.</p><div id="pickList" class="col"></div><div class="row" style="justify-content:flex-end"><button class="btn line sm" id="pickClose">Cancel</button></div></div></dialog>
 
-<script>window.DK_BUILD="4540003ed859d0055e";window.DK_APPV="4540003ed8";window.DK_DATAV="59d0c7c69e";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=4540003ed859d0055e"></script>
+<script>window.DK_BUILD="683e9f081359d0055e";window.DK_APPV="683e9f0813";window.DK_DATAV="59d0c7c69e";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=683e9f081359d0055e"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=4540003ed859d0055e"></script>
+<script src="/platform.js?v=683e9f081359d0055e"></script>
 </body>
 </html>

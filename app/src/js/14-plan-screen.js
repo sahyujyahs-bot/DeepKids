@@ -147,19 +147,24 @@ function stateCtl(ty, u, id) {
 const planFold = (title, note, html) =>
   `<details class="card planfold"><summary><span><b>${title}</b><span class="xs muted">${note}</span></span>${icon("next")}</summary>${html}</details>`;
 // which track the family chose, and the way to change it
-function trackCard() {
+// the family's track in a few words: Unschooling, DeepKids, Waldorf, or the board chosen
+const trackName = () => {
   const b = S.board;
-  return `<section class="sec"><div class="sech"><h3>Your track</h3></div><div class="card"><b>${
-    S.unschool
-      ? "Unschooling, with DeepKids units"
-      : b === "combined" || b === "waldorf"
+  return S.unschool
+    ? "Unschooling"
+    : b === "combined"
+      ? "DeepKids track"
+      : b === "waldorf"
         ? BOARDN[b]
         : "Board track · " +
           (boardsOn()
             .map((x) => BOARDN[x])
             .filter(Boolean)
-            .join(", ") || BOARDN[b])
-  }</b><p class="xs muted">${TRACK_SAY[S.unschool ? "unschool" : b === "combined" || b === "waldorf" ? b : "board"]}</p>${bandNote(boardsOn())}<button class="btn soft sm self-start" data-act="redo">Change track or subjects</button></div></section>`;
+            .join(", ") || BOARDN[b]);
+};
+function trackCard() {
+  const b = S.board;
+  return `<section class="sec"><div class="sech"><h3>Your track</h3></div><div class="card"><b>${trackName()}</b><p class="xs muted">${TRACK_SAY[S.unschool ? "unschool" : b === "combined" || b === "waldorf" ? b : "board"]}</p>${bandNote(boardsOn())}<button class="btn soft sm self-start" data-act="redo">Change track or subjects</button></div></section>`;
 }
 function subjCard() {
   return `<section class="sec"><div class="sech"><h3>Subjects</h3><span class="xs muted">Tap to add or leave out</span></div><div class="row chips">${visSubj(
