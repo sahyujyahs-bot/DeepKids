@@ -620,7 +620,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"What is a debt? What is a fortune?\"",
-          "why": "Your child links negative numbers to money owed and money owned. Brahmagupta, born in 598 CE in Bhinmal, Rajasthan, wrote in 628 CE one of the first books with rules for zero, debts and fortunes. He said a debt taken from zero is a fortune, and a fortune taken from zero is a debt. His rule for dividing zero by zero is not accepted today.",
+          "why": "Your child links negative numbers to money owed and money owned. Brahmagupta, born in 598 CE, probably in or near Bhinmal, Rajasthan, wrote in 628 CE one of the first books with rules for zero, debts and fortunes. He said a debt taken from zero is a fortune, and a fortune taken from zero is a debt. His rule for dividing zero by zero is not accepted today.",
           "good": "\"A debt is money you owe. A fortune is money you have.\"",
           "next": "Write his rules with signs: debt is negative."
         },
