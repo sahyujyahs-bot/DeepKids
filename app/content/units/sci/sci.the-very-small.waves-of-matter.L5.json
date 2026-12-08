@@ -1,0 +1,731 @@
+{
+ "id": "sci.the-very-small.waves-of-matter.L5",
+ "title": "Particles that behave like waves",
+ "level": 5,
+ "summary": {
+  "text": "Send electrons one at a time at a wall with two slits, and each lands as a single dot. Yet after thousands of dots, a pattern of stripes appears that only a wave passing through both slits could make. What went through the slits? In this lesson you follow matter waves from de Broglie's guess to Schrödinger's equation and his cat, the uncertainty principle and tunnelling through walls. You also meet the rival explanations of what it all means, and see why physicists who use this theory every day still do not agree on that.",
+  "art": "A screen behind a wall with two slits, covered in thousands of small dots that have gathered into bright and dark stripes."
+ },
+ "intro": {
+  "hook": "Hold two pencils side by side, almost touching, close to one eye, and look through the gap at a small lamp far away. Now squeeze the gap narrower. Does the streak of light you see get narrower too, or wider?",
+  "text": "Most people guess narrower. A narrower gate should let through a narrower beam. With waves it goes the other way: the tighter you squeeze a wave, the more it spreads. This one fact about waves turns out to rule the smallest pieces of matter. Electrons, atoms and even large molecules have a wave side. Today you will follow the evidence for that, see what it explains about atoms, the Sun and your phone, and reach the place where physics has good sums and no agreed meaning.",
+  "art": "A child holding two pencils close to one eye with a narrow gap between them, looking at a small distant lamp that appears as a sideways streak with dark lines in it."
+ },
+ "outcomes": [
+  "I can describe the two-slit experiment with single electrons and say what is surprising about it.",
+  "I can explain de Broglie's idea that every moving particle has a wavelength, and say why a cricket ball's is too small to notice.",
+  "I can say what the wave of possibilities tells us: the chance of finding a particle at each place, not where it will be.",
+  "I can explain the uncertainty principle as a property of waves, and say why it is not about clumsy measuring.",
+  "I can explain tunnelling and give two places where it matters: the Sun and a phone's memory.",
+  "I can tell what Schrödinger meant by his cat.",
+  "I can describe four explanations of what quantum theory means, with a strength and a difficulty of each.",
+  "I can say what 'observer' means in physics, and what quantum physics does not show."
+ ],
+ "explanations": [
+  {
+   "concept": "Light sent one photon at a time through two slits lands as dots, and the dots build stripes",
+   "status": "defined",
+   "definition": "In a two-slit experiment, each photon is detected at one point. Over many photons, the points form bright and dark stripes, the mark of waves from two slits adding and cancelling.",
+   "description": "Thomas Young showed about 1801 that light passing through two close slits makes bright and dark stripes. The stripes come from waves adding and cancelling. Later, light was found to arrive in whole packets called photons. Put the two facts together. Make the light so faint that only one photon is on its way at a time. A sensitive camera shows each photon landing as one dot, in one place. The first dots look scattered. After thousands, the dots have gathered into the same stripes. No photon lands in a dark stripe. Yet each photon travelled alone, with no other photon to cancel against.",
+   "examples": [
+    "Close one slit and the stripes vanish, leaving one broad band. Photons now land in places that were dark before.",
+    "So opening a second slit stops photons from reaching certain places. Opening a second door does not usually keep people out of part of a room."
+   ],
+   "perspectives": [],
+   "one_view": "This result has been recorded many times and is not disputed. The dispute is over what it means, and it runs through the rest of this lesson.",
+   "art": "Three panels of one screen behind two slits: about twenty scattered dots, a few hundred dots, and thousands of dots forming clear stripes.",
+   "context": "This card sets up the puzzle with light before the lesson turns to matter: single dots that build a wave pattern."
+  },
+  {
+   "concept": "De Broglie's guess, 1924: if light waves come in packets, perhaps matter particles come with waves",
+   "status": "defined",
+   "definition": "De Broglie proposed that every moving particle has a wavelength, equal to Planck's constant divided by the particle's mass multiplied by its speed.",
+   "description": "By 1924 physicists accepted that light, long known as a wave, also acts as packets. Louis de Broglie, a student in Paris from an old noble family, asked the reverse question. Could electrons, long known as particles, also act as waves? In his doctoral thesis he proposed that every moving particle has a wavelength. To find it, divide Planck's constant by the particle's mass multiplied by its speed. Planck's constant is the very small number that sets the size of energy steps. His examiners were unsure what to make of the thesis. One of them, Paul Langevin, sent a copy to Albert Einstein. Einstein wrote back that de Broglie had lifted a corner of the great veil.",
+   "examples": [
+    "Heavier or faster means a shorter wavelength. Lighter or slower means a longer one.",
+    "De Broglie had first studied history, and worked with radio during the First World War before turning to physics.",
+    "He received the Nobel Prize in 1929, only five years after his thesis."
+   ],
+   "perspectives": [],
+   "one_view": "De Broglie's rule for the wavelength has been confirmed for electrons, neutrons, atoms and molecules. What the wave is remains debated, as later cards show.",
+   "art": "A balance with a photon on one side labelled 'wave that acts as a packet' and an electron on the other labelled 'particle that acts as a wave?', and a young man writing between them.",
+   "context": "This card gives the idea of matter waves and the rule for their wavelength."
+  },
+  {
+   "concept": "The numbers: an electron's wavelength is the size of an atom, and a cricket ball's is beyond measuring",
+   "status": "defined",
+   "definition": "A slow electron has a wavelength of about a tenth of a nanometre, close to the spacing of atoms in a crystal. Everyday objects have wavelengths far too small to detect.",
+   "description": "Put numbers into de Broglie's rule. An electron is very light. Speed one up with 100 volts and it moves at about 6,000 kilometres per second. Its wavelength is then about 0.12 nanometre. A nanometre is a millionth of a millimetre. Atoms in a crystal sit about 0.2 to 0.4 nanometre apart. So a crystal's rows of atoms are the right size of grid to show an electron's waves. Now take a cricket ball of 160 grams bowled at 140 kilometres per hour. Its wavelength comes out at about 10⁻³⁴ metre. That is a decimal point, 33 zeros and then a 1. No slit could ever be that narrow.",
+   "examples": [
+    "An electron microscope uses electron waves, which are thousands of times shorter than light waves, to show things as small as single atoms. Ernst Ruska built the first one in Berlin in the early 1930s.",
+    "A dust grain drifting in still air has a wavelength far smaller than an atom's nucleus."
+   ],
+   "perspectives": [],
+   "one_view": "These wavelengths follow from de Broglie's rule and measured masses, and electron microscopes confirm them daily.",
+   "art": "A scale bar showing an atom, with an electron's wave drawn about the same size beside it, and a cricket ball with a wave so fine it is drawn as a solid line and labelled 10⁻³⁴ metre.",
+   "context": "This card shows with numbers why matter waves matter for electrons and never show for everyday things."
+  },
+  {
+   "concept": "1927: electrons bounce off a crystal in a wave pattern",
+   "status": "defined",
+   "definition": "A beam of electrons sent at a crystal comes off strongly in some directions and weakly in others, as X-ray waves do. This is electron diffraction.",
+   "description": "A guess needs a test. Waves hitting a regular grid come off strongly only in certain directions, where the waves from each row add up. X-rays do this with crystals. In 1927 Clinton Davisson and Lester Germer in New York aimed electrons at a crystal of nickel. The electrons came off strongly at just the angles de Broglie's wavelength predicted. The same year George Thomson, in Aberdeen in Scotland, shot electrons through very thin metal films and photographed rings, as X-ray waves make. Thirty years earlier his father, J. J. Thomson, had shown that the electron is a particle. Father and son each received a Nobel Prize, for results that seemed to contradict each other.",
+   "examples": [
+    "The spreading of waves by a regular grid is called diffraction. A far lamp seen through fine cloth shows it with light.",
+    "Today beams of neutrons are bounced off crystals to find where the atoms sit. This is done at research reactors, including Dhruva in Mumbai."
+   ],
+   "perspectives": [],
+   "one_view": "Electron diffraction is a standard laboratory method and is not disputed.",
+   "art": "A beam of electrons striking rows of atoms in a crystal and leaving in a few strong directions, with a photographic plate beside it showing rings.",
+   "context": "This card gives the first proof that electrons have a wave side."
+  },
+  {
+   "concept": "One electron at a time through two slits: each lands as a dot, and the dots build stripes",
+   "status": "defined",
+   "definition": "Electrons sent singly through two slits are each detected at one point, and the points accumulate into interference stripes.",
+   "description": "Perhaps the wave pattern comes from crowds of electrons jostling each other. To check, send them one by one. Claus Jönsson in Germany made a two-slit pattern with electrons in 1961. In 1974 Pier Giorgio Merli, Gian Franco Missiroli and Giulio Pozzi in Bologna did it with single electrons. In 1989 Akira Tonomura's team in Japan filmed it clearly. Electrons left so rarely that there was almost never more than one on its way. Each made one bright dot on the detector. Over about half an hour, tens of thousands of dots built up stripes. So the pattern is not made by a crowd. Each lone electron lands according to it.",
+   "examples": [
+    "The Bologna team's work was little known for years, and many books credit only the later experiment.",
+    "After the first hundred dots, nobody could guess that stripes were coming."
+   ],
+   "perspectives": [],
+   "one_view": "The single-electron build-up has been filmed and repeated. All physicists accept what was seen.",
+   "art": "A film strip of four frames from the same detector: 10 dots, 200 dots, 6,000 dots and finally clear stripes.",
+   "context": "This card shows the central experiment of the lesson: single electrons that each obey a wave pattern."
+  },
+  {
+   "concept": "Atoms and large molecules do it too, and nobody has found an upper limit",
+   "status": "defined",
+   "definition": "Interference has been observed for neutrons, whole atoms and molecules of about 2,000 atoms. Standard theory sets no limit on size.",
+   "description": "Is this only a peculiarity of electrons? Experimenters went up in size. Neutrons, which are about 1,800 times heavier than electrons, make wave patterns. So do whole atoms. In 1999 Markus Arndt and Anton Zeilinger's team in Vienna sent molecules of 60 carbon atoms, shaped like a football, through a fine grid. They got stripes. In 2019 the Vienna group did it with molecules of about 2,000 atoms. Each step is harder, because a bigger thing has a shorter wavelength and is disturbed more easily. So far the stripes have appeared every time the test could be done. Whether they would appear for a virus or a grain of dust, nobody knows.",
+   "examples": [
+    "A molecule of 2,000 atoms is still thousands of times lighter than the smallest bacterium.",
+    "The football-shaped molecules were hot and gave off a little heat as they flew. The stripes survived unless that heat revealed their path."
+   ],
+   "perspectives": [
+    {
+     "who": "Most physicists",
+     "explanation": "The theory has no size limit. Large things fail to show stripes only because they cannot be kept undisturbed."
+    },
+    {
+     "who": "Physicists who propose 'collapse' theories, such as Giancarlo Ghirardi and Roger Penrose",
+     "explanation": "They expect a real limit set by nature, above which wave behaviour stops. Experiments with larger objects are the way to find out."
+    }
+   ],
+   "art": "A staircase of objects by size: electron, neutron, atom, football molecule, 2,000-atom molecule, each with small stripes beneath, and beyond them a virus and a dust grain with question marks.",
+   "context": "This card shows that matter waves are a general rule, and marks the edge of what has been tested."
+  },
+  {
+   "concept": "Find out which slit, and the stripes vanish. No mind is needed for that",
+   "status": "defined",
+   "definition": "If anything records which slit a particle passed through, the interference stripes do not form. In physics, 'observing' means such a record being made, by any object.",
+   "description": "Physicists tried to watch which slit each electron uses. Whenever a detector at the slits could tell, the stripes disappeared and two plain bands were left. This is often told as 'the electron behaves differently when someone looks'. The experiments show something more ordinary. The stripes go when any trace of the route is left anywhere. A single photon bouncing off the electron is enough. An air molecule is enough. It makes no difference whether a person ever reads the record. In physics the word 'observer' means anything that takes away such a trace. Quantum physics does not show that thoughts create reality. It does not support any claim about healing.",
+   "examples": [
+    "Experiments are done in a space emptied of air and shielded from stray light, so that nothing records the route by accident.",
+    "A cricket ball is hit by an enormous number of air molecules and photons every second, each recording where it is. This is a main reason big things show no stripes."
+   ],
+   "perspectives": [
+    {
+     "who": "Dieter Zeh from 1970, and Wojciech Zurek in the 1980s",
+     "explanation": "They worked out how the surroundings of an object carry away the record of its route, and called this decoherence. It explains quantitatively why large things lose their wave behaviour so fast."
+    },
+    {
+     "who": "Eugene Wigner, in 1961",
+     "explanation": "Wigner suggested that only a conscious mind completes a measurement. He dropped the idea in the 1970s after learning of decoherence. A small number of writers still hold it, and no experiment supports it."
+    }
+   ],
+   "art": "A two-slit wall with a tiny photon bouncing off an electron at one slit, two plain bands on the screen, and a laboratory with nobody in it.",
+   "context": "This card says what 'observing' means in these experiments and corrects a widespread myth."
+  },
+  {
+   "concept": "Schrödinger's equation, 1926: a rule for how the wave moves and changes",
+   "status": "defined",
+   "definition": "Schrödinger's equation tells how the wave belonging to a particle spreads and changes in time. The wave is called the wave function.",
+   "description": "If matter has waves, there should be a rule for how the waves move, as there is for sound. In the winter of 1925, on a holiday in the Swiss mountains, the Austrian physicist Erwin Schrödinger found one. It is now called Schrödinger's equation. The wave it describes is called the wave function. His first test was the hydrogen atom. The equation allowed the electron's wave to settle only into certain patterns round the nucleus, each with a fixed energy. The gaps between those energies matched the colours of light that hydrogen gives out. Nobody has found a case where the equation fails. But the equation does not say what the wave function is.",
+   "examples": [
+    "A veena string held at both ends can vibrate only in certain patterns, each with its own note. An electron's wave held by a nucleus is restricted in a similar way.",
+    "Chemists use this equation to work out how atoms join into molecules."
+   ],
+   "perspectives": [
+    {
+     "who": "Erwin Schrödinger, in 1926",
+     "explanation": "He hoped the wave was the electron itself, spread out like a small cloud of charge. The difficulty is that the cloud spreads wide, while the electron is always detected at one point."
+    },
+    {
+     "who": "Max Born, in 1926",
+     "explanation": "Born said the wave is not the electron. It tells the chance of finding the electron at each place. This became the standard reading, and the next card explains it."
+    }
+   ],
+   "art": "A veena string showing its first three vibration patterns, beside a nucleus with an electron wave drawn in three allowed patterns round it.",
+   "context": "This card introduces the equation at the centre of quantum theory and the wave function it describes."
+  },
+  {
+   "concept": "Born's rule: the wave gives chances, not certainties",
+   "status": "defined",
+   "definition": "The chance of detecting a particle at a place is given by the square of the height of its wave function there. This is Born's rule.",
+   "description": "Max Born, in Göttingen in Germany, saw how to connect the smooth wave to the single dots. Where the wave is tall, the electron is likely to be detected. Where the wave is zero, it never is. The exact rule uses the square of the wave's height. So the theory predicts chances. Send one electron, and nobody can say where its dot will fall. Send a lakh, and the pattern of dots is certain. This was new in physics. Earlier theories used chance only when details were unknown, as with a tossed coin. Here the theory has no further details to offer. Einstein objected. He wrote to Born that God does not play dice.",
+   "examples": [
+    "In 2010 Urbasi Sinha and colleagues tested Born's rule with three slits. They found that the rule holds to within about one part in a hundred. She now leads a laboratory at the Raman Research Institute in Bengaluru.",
+    "A weather forecast of '70 percent chance of rain' hides details about the air that nobody measured. Born's rule, on the standard view, hides nothing."
+   ],
+   "perspectives": [
+    {
+     "who": "Max Born, Werner Heisenberg and most physicists since",
+     "explanation": "Chance is built into nature at this level. There is no hidden fact that decides where each dot falls."
+    },
+    {
+     "who": "Albert Einstein and Erwin Schrödinger",
+     "explanation": "A theory that gives only chances is incomplete. A deeper theory should say what each particle does. They did not doubt that the sums work."
+    }
+   ],
+   "art": "A wavy line above a screen, tall in some places and flat in others, with many dots on the screen under the tall parts and none under the flat parts.",
+   "context": "This card explains what the wave function is used for: it gives the odds for each place a particle may be found."
+  },
+  {
+   "concept": "Superposition: what 'in two places at once' does and does not mean",
+   "status": "debated",
+   "definition": "In the sums, the wave function of a particle can be a sum of parts, for example one part through each slit. This sum is called a superposition. Physicists disagree about what it corresponds to in the world.",
+   "description": "People often say an electron 'goes through both slits at once' or 'is in two places at once'. Here is what is actually found. An electron is never detected in two places. Half an electron is never found at each slit. But the stripes cannot be explained if each electron simply went through one slit or the other. In the sums, the wave function is one part through the left slit added to one part through the right. This adding is called superposition. When the electron is detected, one dot appears. What the superposition is before that moment is exactly where the explanations part ways. The sums are agreed. Their meaning is not.",
+   "examples": [
+    "Richard Feynman, in his Lectures on Physics, volume 3, chapter 1, wrote that it is not true that the electrons go either through one hole or through the other.",
+    "A coin spinning on a table is not a superposition. The coin has a definite position at each instant that we could film."
+   ],
+   "perspectives": [
+    {
+     "who": "Followers of Niels Bohr",
+     "explanation": "A superposition is a statement about what tests would show, not a description of an electron smeared over two places. Asking where the electron 'really' is before detection goes beyond what physics can say."
+    },
+    {
+     "who": "Followers of Hugh Everett",
+     "explanation": "The superposition is real and never ends. Both parts carry on, and each leads to its own outcome."
+    },
+    {
+     "who": "Nagarjuna, in the Mulamadhyamakakarika, verse 18.8, about the 2nd century CE",
+     "explanation": "This Buddhist philosopher of South India listed four ways to speak of anything: it is, it is not, it both is and is not, it neither is nor is not. He was writing about the nature of all things, not about electrons, and he predicted nothing in physics. Some modern readers find his refusal of 'either this or that' a helpful way to think about such cases."
+    }
+   ],
+   "art": "A two-slit wall with a faint wave passing through both slits and, on the screen, one single sharp dot, with a small label 'sum of two parts' over the wave.",
+   "context": "This card replaces a loose popular saying with what is measured, and marks where agreement ends."
+  },
+  {
+   "concept": "Heisenberg's uncertainty principle, 1927: position and motion cannot both be sharp",
+   "status": "defined",
+   "definition": "The more narrowly a particle's position is fixed, the wider the spread in its momentum, which is its mass multiplied by its velocity, and the reverse. The product of the two spreads cannot be smaller than a limit set by Planck's constant.",
+   "description": "In 1927 Werner Heisenberg found a limit inside the theory. The more exactly a particle's position is fixed, the more spread out its speed and direction must be. The more exactly its motion is fixed, the more spread out its position. The limit is set by Planck's constant, so it is tiny for big things. Hold an electron within the width of an atom, about 0.1 nanometre. Its speed then becomes uncertain by several hundred kilometres per second. Fix a cricket ball's position to within a millimetre. Its speed becomes uncertain by about 3 × 10⁻³¹ metre per second. At that speed it would take far longer than the age of the universe to cross one atom.",
+   "examples": [
+    "The limit is why an electron in an atom cannot be drawn as a dot on a neat track, the way a planet can.",
+    "The mathematician Earle Kennard gave the first exact proof of the limit in 1927."
+   ],
+   "perspectives": [],
+   "one_view": "The uncertainty relation is a proven result of the theory and has been confirmed by experiment. Why it holds is the subject of the next card.",
+   "art": "Two pictures of the same electron: in one it is a small sharp dot with arrows of many lengths and directions, in the other it is a wide blur with one clear arrow.",
+   "context": "This card states the uncertainty principle with numbers for an electron and for a cricket ball."
+  },
+  {
+   "concept": "Uncertainty is a property of all waves, not clumsiness in measuring",
+   "status": "defined",
+   "definition": "A wave that is short in space is a mixture of many wavelengths. A wave with one exact wavelength must be long. Since a particle's wavelength fixes its momentum, position and momentum cannot both be sharp.",
+   "description": "The usual story is that we disturb a particle by looking at it. That is not the root. The limit comes from what a wave is. Tap a mridangam once. The tap happens at a sharp moment, but its pitch is hard to name. Hold a long note on a nadaswaram. The pitch is clear, but the note has no single moment. A short wave is always a mixture of many wavelengths. A wave of one pure wavelength is always long. For a particle, wavelength sets momentum. So a wave squeezed into a small place holds many momenta. You can see this with light. Squeeze the gap between two pencils, and the light spreads wider.",
+   "examples": [
+    "A sound engineer cannot make a click that is both very short and of one pure pitch.",
+    "Sea waves entering a narrow harbour mouth fan out more widely than waves entering a broad one."
+   ],
+   "perspectives": [
+    {
+     "who": "Werner Heisenberg, in his first paper of 1927",
+     "explanation": "He explained the limit by an imagined microscope: to see an electron you must bounce light off it, and the light kicks it. Niels Bohr told him this was not the heart of the matter, and Heisenberg added a note saying so."
+    },
+    {
+     "who": "Masanao Ozawa in 2003, and experimenters in Vienna and Toronto in 2012",
+     "explanation": "They showed that the disturbance caused by a measurement follows a separate rule, and can be smaller than Heisenberg's microscope argument suggests. The spread that belongs to the wave itself is untouched by this."
+    }
+   ],
+   "art": "A short sharp wave pulse labelled 'clear place, many wavelengths' above a long even wave labelled 'clear wavelength, no single place', with a mridangam beside the first and a nadaswaram beside the second.",
+   "context": "This card gives the real reason for the uncertainty principle and corrects the common 'we disturb it by looking' story."
+  },
+  {
+   "concept": "Uncertainty is part of why atoms do not collapse",
+   "status": "defined",
+   "definition": "Confining an electron closer to the nucleus forces its motion to become more energetic. The balance between this and the electric attraction sets the size of an atom.",
+   "description": "An electron is attracted to the nucleus at the centre of an atom. Why does it not fall in? The older physics had no answer. Wave rules give one. To sit on the nucleus, the electron's wave would have to be squeezed into a space about a lakh times narrower than the atom. By the uncertainty principle, its motion would then be enormously energetic. The attraction pulls the wave inward, and the cost of squeezing pushes it outward. They balance at about 0.1 nanometre, which is the size of an atom. This is a simplified account. A second rule, that no two electrons can share one state, is also needed to explain why solid things hold up.",
+   "examples": [
+    "The floor under you, the chair and your own bones keep their size because of this balance in every atom.",
+    "In 1967 Freeman Dyson and Andrew Lenard proved that matter would not be stable without the second rule as well."
+   ],
+   "perspectives": [],
+   "one_view": "The size of the hydrogen atom worked out from these rules matches measurement closely, and the account is standard.",
+   "art": "A nucleus with an electron wave drawn at its natural size, an inward arrow labelled 'attraction' and an outward arrow labelled 'cost of squeezing', and a faint, tightly squeezed wave crossed out at the centre.",
+   "context": "This card shows the uncertainty principle doing useful work: it helps to hold every atom open."
+  },
+  {
+   "concept": "Tunnelling: a matter wave leaks through a wall the particle has too little energy to climb",
+   "status": "defined",
+   "definition": "A particle's wave does not stop dead at a barrier. It fades inside the barrier, and if the barrier is thin, some wave remains on the far side, so the particle is sometimes detected there.",
+   "description": "Roll a marble at a hump. If the marble has too little energy to reach the top, it rolls back, every time. A wave behaves differently at a barrier. It does not stop dead at the edge. It fades away inside, quickly but not instantly. If the barrier is thin enough, a little of the wave is left on the far side. Born's rule then says there is a small chance of finding the particle there. This is called tunnelling. Nothing is dug and no hole is left. In 1928 George Gamow, and separately Ronald Gurney and Edward Condon, used it to explain how some particles leave a nucleus whose pull should have held them in.",
+   "examples": [
+    "The chance falls very steeply as the wall gets thicker or the particle heavier. This is why people and marbles are never seen to tunnel.",
+    "Light does something similar: it can cross a very thin gap of air between two blocks of glass where it would otherwise be fully reflected."
+   ],
+   "perspectives": [],
+   "one_view": "Tunnelling is measured in many kinds of experiment and used in working devices.",
+   "art": "A hump with a marble rolling back from it on one side and, below, a wave meeting a thin wall, fading inside it and continuing much smaller beyond.",
+   "context": "This card explains tunnelling as plain wave behaviour, before the next cards show where it matters."
+  },
+  {
+   "concept": "The Sun shines because of tunnelling",
+   "status": "defined",
+   "definition": "In the Sun's core, hydrogen nuclei join by tunnelling through the electric repulsion between them, which their heat energy alone could not overcome.",
+   "description": "The Sun gets its energy by joining the nuclei of hydrogen atoms, called protons, into helium. Protons all carry positive charge, so they repel each other strongly. The centre of the Sun is at about 15 million degrees Celsius. That sounds hot, but by the older physics it is not nearly hot enough. The protons would need to be far hotter to get close enough to join. In 1929 Robert Atkinson and Fritz Houtermans saw the answer in Gamow's work. The protons do not need to climb over the barrier of repulsion. Now and then one tunnels through. It is rare for any one proton, and the Sun has enough of them to shine for billions of years.",
+   "examples": [
+    "Four years earlier, in 1925, Cecilia Payne had shown that the Sun is made mostly of hydrogen. A senior astronomer persuaded her to call her own result unlikely, and later confirmed it himself.",
+    "Every leaf, every meal and every breeze on Earth is powered by sunlight, and so depends on tunnelling."
+   ],
+   "perspectives": [],
+   "one_view": "That the Sun is powered by joining nuclei helped by tunnelling is confirmed, among other ways, by particles called neutrinos that arrive from its core.",
+   "art": "Two protons approaching each other with a hill of repulsion between them, one proton's wave passing through the hill, and the Sun shining behind.",
+   "context": "This card shows that a strange-sounding quantum effect is the reason there is daylight."
+  },
+  {
+   "concept": "Tunnelling at work in a phone, a microscope and living cells",
+   "status": "defined",
+   "definition": "Engineers use electron tunnelling to store data and to image single atoms. In living cells, some chemical steps are found to involve the tunnelling of electrons and of hydrogen nuclei.",
+   "description": "The memory in a phone or a pen drive stores each bit as electrons held on a tiny island, sealed inside a thin layer that electricity cannot normally cross. To write or erase, a voltage makes the electrons tunnel through the layer. In 1957 Leo Esaki in Japan built the first electronic part that worked by tunnelling. In 1981 Gerd Binnig and Heinrich Rohrer in Switzerland built a microscope that holds a fine needle just above a surface and measures the electrons that tunnel across. It can show single atoms. Living cells use tunnelling too. In 1989 Judith Klinman's group found hydrogen tunnelling in an enzyme, one of the protein molecules that speed up a cell's chemistry.",
+   "examples": [
+    "In the tunnelling microscope, moving the needle away by the width of one atom cuts the flow of electrons about tenfold, which is what makes it so sensitive.",
+    "Electrons also tunnel between molecules in the steps by which cells take energy from food.",
+    "Whether tunnelling plays a part in the sense of smell, or in changes to DNA, the long molecules that carry a cell's instructions, is still being studied."
+   ],
+   "perspectives": [],
+   "one_view": "Tunnelling in memory chips and microscopes is engineering fact. Its part in some enzymes is established, and its wider role in biology is still being worked out.",
+   "art": "Three small pictures: a memory cell with electrons passing through a thin layer onto an island, a needle tip above a row of atoms with electrons crossing the gap, and an enzyme with a hydrogen nucleus passing through a barrier.",
+   "context": "This card shows where tunnelling is used by engineers and by living cells."
+  },
+  {
+   "concept": "Schrödinger's cat, 1935: an objection, not a description of a cat",
+   "status": "defined",
+   "definition": "Schrödinger imagined a cat whose life depends on one atom's decay to show that applying superposition to large things gives an absurd result. He meant it as a criticism of the theory's standard reading.",
+   "description": "By 1935 Schrödinger was unhappy with how his own equation was being read. He wrote a thought experiment to show why. A cat sits in a closed box with one radioactive atom, a detector and a flask of poison. If the atom decays, the detector breaks the flask. After an hour the atom's wave function is a sum of 'decayed' and 'not decayed'. Follow the equation, and the whole box becomes a sum of two parts. In one the cat is alive, and in the other she is dead. Schrödinger called this ridiculous. His point was that the theory does not say where superposition stops. No cat was ever put in such a box.",
+   "examples": [
+    "Einstein wrote to Schrödinger with a similar case: a keg of gunpowder that is 'exploded and not exploded'. Both men thought the theory was missing something.",
+    "On the standard account today, the detector, the air and the cat herself record the atom's state almost instantly, so no test could ever show the two parts interfering."
+   ],
+   "perspectives": [
+    {
+     "who": "Erwin Schrödinger",
+     "explanation": "A blurred state is acceptable for an atom. A cat that is a sum of alive and dead is not. So something in the standard reading must be wrong or incomplete."
+    },
+    {
+     "who": "Eugene Wigner, in 1961",
+     "explanation": "He put a human friend in the place of the cat. The friend looks and knows the result, while for the physicist outside the room the sums still hold both. Whose account is right? This sharper version is still argued over."
+    }
+   ],
+   "art": "A closed box drawn in cut-away with a cat, a small detector and a flask, and above the box Schrödinger at a desk writing, with a thought bubble holding a large question mark.",
+   "context": "This card tells what the famous cat was for: Schrödinger used her to argue that the theory was unfinished."
+  },
+  {
+   "concept": "The measurement problem: when do many possibilities become one result?",
+   "status": "debated",
+   "definition": "The theory uses two rules: the wave function changes smoothly by Schrödinger's equation, and on measurement one result appears by Born's rule. It does not define 'measurement'. This gap is called the measurement problem.",
+   "description": "The theory as taught has two rules. Left alone, a wave function spreads smoothly, following Schrödinger's equation. When a measurement is made, one result appears, with odds from Born's rule. The theory never says what counts as a measurement. A detector is made of atoms, and atoms follow the first rule. So when does the second rule take over, and why? Decoherence explains why we never see stripes for cats. Most physicists agree that it does not explain why one result happens and not another. This is the measurement problem. Richard Feynman said in a lecture in 1964 that he could safely say nobody understands quantum mechanics.",
+   "examples": [
+    "The theory predicts some quantities correctly to more than ten decimal places. Its users still cannot agree on what a measurement is.",
+    "Surveys of physicists, including a large one in 2025, have found no explanation that a majority supports."
+   ],
+   "perspectives": [
+    {
+     "who": "Physicists who think there is no problem",
+     "explanation": "The theory is a tool for predicting what instruments will show, and it does that perfectly. Asking what happens 'really' is asking physics for something it never promised."
+    },
+    {
+     "who": "John Bell, the physicist from Northern Ireland, in an essay of 1990",
+     "explanation": "Bell argued that a basic theory should not need the word 'measurement' at all. Was the world waiting for a qualified measurer before anything could happen, he asked. For him the gap was a real fault to be repaired."
+    }
+   ],
+   "art": "A smooth spreading wave on the left, a single dot on the right, and between them a closed curtain with a question mark on it.",
+   "context": "This card names the open problem at the heart of quantum theory, which the next four cards try in different ways to answer."
+  },
+  {
+   "concept": "Explanation 1, the Copenhagen view: the wave function is a tool for prediction",
+   "status": "debated",
+   "definition": "On the Copenhagen view, the wave function is not a picture of the particle. It is the means by which we calculate the odds of what our instruments will show.",
+   "description": "The oldest answer came from Niels Bohr in Copenhagen and Werner Heisenberg in the 1920s. Physics, they said, is about what we can say of nature from experiments. Instruments are big, and must be described in everyday terms. The wave function is our tool for working out the odds of what the instruments will show. It is not a picture of the electron. When a result comes in, we update the wave function, as you update a guess when news arrives. Nothing physical needs to jump. The strength of this view is that it adds nothing to the sums. Its difficulty is that it never says where the line between 'quantum thing' and 'instrument' lies.",
+   "examples": [
+    "The physicist David Mermin summed up the working attitude of many colleagues as 'shut up and calculate'.",
+    "Bohr and Heisenberg did not fully agree with each other, so 'Copenhagen' covers a family of views."
+   ],
+   "perspectives": [
+    {
+     "who": "Christopher Fuchs and Rüdiger Schack, from about 2002",
+     "explanation": "In their version, called QBism, a wave function records one person's own betting odds about what they will experience next. Different people may rightly use different wave functions."
+    },
+    {
+     "who": "Carlo Rovelli, in 1996",
+     "explanation": "In his relational view, a particle has properties only in relation to something else that it interacts with. There is no view from nowhere, so there is no single account of 'what really happened' for everyone."
+    }
+   ],
+   "art": "A physicist at a table of dials and meters with a notebook of odds, and a blank space where the electron would be drawn.",
+   "context": "This card gives the first and most taught explanation, with its strength and its weak point."
+  },
+  {
+   "concept": "Explanation 2, many worlds: no jump ever happens, and every outcome occurs",
+   "status": "debated",
+   "definition": "On the many-worlds view, the wave function is real and always follows Schrödinger's equation. A measurement splits the world into branches, one for each outcome.",
+   "description": "In 1957 Hugh Everett, a student at Princeton in the USA, proposed dropping the second rule entirely. The wave function is real, and it always follows Schrödinger's equation. When an electron in a sum of 'left' and 'right' meets a detector, the detector goes into a sum as well. So does the person reading it. There are now two branches, each with a person who saw one result. The branches cannot affect each other afterwards. The strength of this view is its economy: one rule and nothing added. Its difficulties are two. It asks us to accept a vast number of unseen branches. And if every outcome happens, it is hard to say what a '70 percent chance' means.",
+   "examples": [
+    "Everett's idea was largely ignored, and he left university physics. The name 'many worlds' came from Bryce DeWitt in the 1970s.",
+    "No test proposed so far could show that the other branches exist."
+   ],
+   "perspectives": [],
+   "one_view": "This card describes one explanation among several. The other views are the cards before and after it.",
+   "art": "A single road that forks into two at a detector, with the same small figure walking down each fork and looking at a different reading.",
+   "context": "This card gives the second explanation: keep only Schrödinger's equation and accept branching."
+  },
+  {
+   "concept": "Explanation 3, the pilot wave: a real particle guided by a real wave",
+   "status": "debated",
+   "definition": "On the pilot-wave view, each particle always has a definite position, and a real wave guides its motion. The wave passes through both slits, and the particle through one.",
+   "description": "De Broglie himself offered a third answer in 1927, and David Bohm rebuilt it in 1952. Each electron is a real particle with a definite position at all times. It is guided by a real wave. In the two-slit experiment the wave goes through both slits, and the particle goes through one and is steered into the stripes. The odds come only from not knowing exactly where each particle started. This gives every prediction of the standard theory. Its difficulty is that the guiding wave links distant particles instantly. For years it was dismissed because John von Neumann had published a proof in 1932 that no such theory could work. The proof had a gap.",
+   "examples": [
+    "In 1935 the mathematician and philosopher Grete Hermann showed that von Neumann's proof assumed what it set out to prove. Her paper was ignored for about thirty years.",
+    "Bohm had been forced out of his post in the USA for political reasons and did this work in Brazil.",
+    "John Bell found the gap again in the 1960s and asked why the pilot-wave picture was not taught to students."
+   ],
+   "perspectives": [],
+   "one_view": "This card describes one explanation among several. The other views are the cards before and after it.",
+   "art": "A two-slit wall with a broad wave passing through both slits and a single dot riding the wave through one slit along a curving track to the screen.",
+   "context": "This card gives the third explanation, and the history of how a faulty proof kept it out of view."
+  },
+  {
+   "concept": "Explanation 4, objective collapse: the wave really does jump, and big things jump fastest",
+   "status": "debated",
+   "definition": "Collapse theories change Schrödinger's equation slightly, so that a wave function now and then shrinks to one place by itself. The effect is negligible for one particle and very fast for a large object.",
+   "description": "A fourth answer changes the theory itself. In 1986 the Italian physicists Giancarlo Ghirardi, Alberto Rimini and Tullio Weber added a small term to Schrödinger's equation. Each particle's wave very rarely shrinks to one place, for no outside cause. For one electron this might happen once in many millions of years, so nothing changes in ordinary experiments. But a cat holds an enormous number of particles tied together, so the cat's wave shrinks almost at once. Roger Penrose has suggested that gravity triggers the shrinking. The strength of this view is that it can be tested, because it predicts slightly different results. A test under the Gran Sasso mountain in Italy in 2020 ruled out the simplest gravity version. Others remain.",
+   "examples": [
+    "Collapse theories predict that matter should give off a very faint glow of radiation as its waves shrink. Experiments are looking for that glow.",
+    "They also predict that stripes must fail above some size, which the molecule experiments in Vienna are testing step by step."
+   ],
+   "perspectives": [],
+   "one_view": "This card describes one explanation among several. It is the only one of the four that makes different predictions from the standard theory.",
+   "art": "A wide wave that suddenly shrinks to a narrow spike, with a clock beside an electron showing 'millions of years' and a clock beside a cat showing 'almost at once'.",
+   "context": "This card gives the fourth explanation, which is the one experiments may be able to confirm or rule out."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "No explanation in which particles carry fixed hidden answers, and nothing influences anything faster than light, can match experiment.",
+   "evidence": "John Bell proved in 1964 that such explanations give different numbers from quantum theory for pairs of linked particles. Tests by John Clauser and Stuart Freedman in 1972, by Alain Aspect's team in 1982 and by several groups in 2015 all sided with quantum theory. Clauser, Aspect and Anton Zeilinger shared the Nobel Prize in 2022."
+  },
+  {
+   "text": "Checking an unstable quantum system again and again can slow down its change.",
+   "evidence": "Baidyanath Misra and E. C. George Sudarshan predicted this in 1977 and named it the quantum Zeno effect. In 1990 Wayne Itano and colleagues in the USA confirmed it with trapped atoms, using pulses of light as the 'checks'. No person watching was involved."
+  },
+  {
+   "text": "Chance in quantum events is not explained by any hidden detail found so far.",
+   "evidence": "Devices that make random numbers from single photons at a half-silvered mirror have passed every statistical test for patterns. The Bell tests rule out the most natural kinds of hidden detail."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "A conscious mind is what turns quantum possibilities into one result.",
+   "who": "Suggested by John von Neumann's analysis of 1932 and argued by Eugene Wigner in 1961. Wigner later gave it up",
+   "for": "The theory never says where the chain of measuring devices ends, and the mind of the person reading the result is the last link.",
+   "against": "Results are the same whether or not anyone looks at the record. Decoherence shows that any surroundings act as a measurer. There is no evidence that minds do anything a detector does not.",
+   "status": "minority",
+   "context": "This is the source of the popular idea that 'observation creates reality'. It was a serious proposal, and nearly all physicists now reject it."
+  },
+  {
+   "claim": "Hidden causes fix every result in advance, including which measurement the experimenter will choose to make.",
+   "who": "Gerard 't Hooft and Sabine Hossenfelder, among others. The idea is called superdeterminism",
+   "for": "It would restore strict cause and effect and avoid any faster-than-light link, by denying that the settings of an experiment are chosen freely.",
+   "against": "It requires that particles and far-away choices be linked in an extremely precise way from the distant past. Most physicists find this harder to accept than the puzzle it removes.",
+   "status": "minority",
+   "context": "This is a small but active research idea. It is here to show which assumption one must give up to keep hidden causes."
+  },
+  {
+   "claim": "Quantum physics proves that thoughts shape reality, or explains healing by the mind.",
+   "who": "Many popular books, courses and advertisements",
+   "for": "Words such as 'observer', 'uncertainty' and 'energy' sound as if they refer to people's minds and feelings.",
+   "against": "In physics these words have exact meanings that do not involve minds. No experiment shows thoughts changing a quantum result, and quantum effects in a warm body are lost within a tiny fraction of a second.",
+   "status": "rejected",
+   "context": "This claim is widespread and is used to sell things. It is here so that a family can recognise it."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Opening a second slit stops electrons from landing in places they could reach before. How can adding a way through take away a place to arrive?",
+   "kind": "deep",
+   "hint": "Think about what two waves can do to each other that two marbles cannot."
+  },
+  {
+   "q": "Nobody can say where the next dot will fall, yet the pattern of a lakh dots is certain. Is the single dot without a cause, or is its cause hidden?",
+   "kind": "deep",
+   "hint": "Ask what kind of evidence could tell 'no cause' from 'a cause nobody has found', and what Bell's result adds."
+  },
+  {
+   "q": "A mridangam tap has a clear moment and no clear pitch. Is that a fact about drums, about ears, or about what 'pitch' means?",
+   "kind": "deep",
+   "hint": "Try to say what 'the pitch at one instant' would be, and how many wave crests you need to count to know it."
+  },
+  {
+   "q": "Four explanations predict the same results in every experiment done so far. Is choosing between them still a question for science?",
+   "kind": "big",
+   "hint": "Think about what each explanation suggests testing next, and whether that differs."
+  },
+  {
+   "q": "Schrödinger's own equation led to a conclusion he called ridiculous. When a good theory says something absurd, should we distrust the theory or our sense of what is absurd?",
+   "kind": "big",
+   "hint": "Recall other ideas that once sounded absurd, such as the Earth moving, and some that sounded absurd and were."
+  },
+  {
+   "q": "Von Neumann's proof stood for thirty years, though Grete Hermann had found its fault in three. Why might a correct objection go unheard?",
+   "kind": "big",
+   "hint": "Think about who she was, who he was, and where each of them published."
+  },
+  {
+   "q": "If a particle has no exact position until something records it, what was true about it before?",
+   "kind": "deep",
+   "hint": "Compare the question with 'what number is on a die while it is still in the air?' and decide if the two are alike."
+  },
+  {
+   "q": "Engineers build phone memories that depend on tunnelling without settling what a wave function is. Does understanding matter if the thing works?",
+   "kind": "big",
+   "hint": "Ask what might be missed, or never invented, by someone who only knows that it works."
+  },
+  {
+   "q": "The word 'observer' in physics means any object that keeps a record. Why do you think so many people prefer to believe it means a mind?",
+   "kind": "big",
+   "hint": "Think about what people hope is true about themselves and the world."
+  }
+ ],
+ "story": {
+  "title": "The Proof Nobody Checked",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A true story, with the scenes and spoken words imagined. Grete Hermann (1901 to 1984) studied mathematics with Emmy Noether in Göttingen, went to Leipzig in 1934 to discuss quantum theory with Werner Heisenberg's group, and in 1935 published an essay showing that John von Neumann's 1932 proof against hidden causes was circular. Her argument was overlooked until John Bell made the same point in the 1960s. She took part in the resistance to the Nazi government, left Germany in 1936 and returned after the war to train teachers. The table-tennis table in Heisenberg's institute is real. The conversations here are invented to carry what she argued.",
+  "text": [
+   "In the spring of 1934 a woman of thirty-three got off the train in Leipzig with one suitcase and one question. Her name was Grete Hermann. She had learned mathematics from Emmy Noether, the finest algebraist alive, and philosophy from a teacher who held that every event has a cause. Nothing simply happens.",
+   "That was the trouble. The physicists in Leipzig were saying that some things simply happen.",
+   "She found them in the basement of the physics institute, playing table tennis. Werner Heisenberg, thirty-two years old and already famous, was winning. He put down his bat and shook her hand.",
+   "'You have come to tell us we are wrong,' he said.",
+   "'I have come to find out,' said Grete. 'Tell me about the electron and the screen.'",
+   "So he told her. An electron is sent towards a screen. It makes one dot. The next electron, sent in exactly the same way, makes a dot somewhere else. The theory gives the odds for each place, and the odds are always right. But it gives no reason why this electron landed here and that one there.",
+   "'No reason that you have found,' said Grete.",
+   "'No reason at all,' said a young man by the wall. This was Carl Friedrich von Weizsäcker, who was twenty-one. 'It has been proved. Von Neumann proved it two years ago, in his book. No hidden cause can ever be added to the theory. It is mathematics. It is finished.'",
+   "Grete Hermann knew something about proofs. With Emmy Noether you did not say 'it has been proved'. You opened the proof and read every line, and at every line you asked: what is being assumed here?",
+   "She borrowed the book.",
+   "For weeks she went through it. Von Neumann was perhaps the quickest mathematician in the world, and the proof was long. But she found the line. To show that hidden causes were impossible, he had assumed a rule about how the hidden values must add together. The rule was true of averages over many electrons. Nothing forced it to be true of one electron's hidden values. And if you looked closely, the rule already said, in other words, that there were no such hidden values.",
+   "'He has assumed the thing he set out to prove,' she told them. 'The proof goes in a circle. It shows nothing.'",
+   "'Then you believe there are hidden causes,' said Weizsäcker.",
+   "'I did not say that. I say nobody has proved there are none. Those are different statements. You have a theory that cannot predict the single dot. That is a fact about your theory. You have turned it into a fact about the world, and for that step you leaned on a proof you had not checked.'",
+   "Heisenberg was quiet for a while. Then he said, 'And if there were a hidden cause, what would it be like?'",
+   "'I do not know,' said Grete. 'Perhaps there is none. Perhaps the dot has a cause that can only be traced backwards, after it has fallen, and never forwards. I want only to keep the door from being locked by a key that does not fit.'",
+   "She wrote it all down, and in 1935 it was printed, in a small philosophy journal that physicists did not read. Nobody answered. Von Neumann's proof went on being quoted in lecture halls for thirty years.",
+   "Grete Hermann had other work by then. She was writing and organising against the Nazi government, in secret, and in 1936 she had to leave Germany. She did not go back to physics.",
+   "In the 1960s a physicist from Belfast named John Bell read von Neumann's proof, asked what was being assumed, and found the same circle. Then he went a step further than anyone had. He showed that a hidden cause is possible, but only of a strange kind: it would have to join far-apart things instantly. Experiments since then agree with him.",
+   "So the door Grete Hermann kept unlocked did not open onto the tidy world of causes that her teacher had hoped for. It opened onto something nobody had imagined. She lived until 1984, long enough to hear that she had been right about the proof.",
+   "Why did this electron land here? It is still the question."
+  ],
+  "epiphany": "A theory that cannot predict a single event has not thereby shown that the event has no cause. 'We cannot find one' and 'there is none' are different claims, and for thirty years physics treated them as the same on the strength of a proof with a circle in it.",
+  "ask": [
+   "Grete Hermann said she did not claim there are hidden causes, only that nobody had proved there are none. Why does that difference matter?",
+   "Why do you think a room full of clever people trusted a proof without checking it?",
+   "Can you think of something you believe because 'it has been proved', without knowing what the proof assumes?"
+  ],
+  "art": [
+   "A woman with a suitcase stepping off a train at a 1930s station, holding a book under one arm.",
+   "A basement room with a table-tennis table, two men pausing their game, and the woman standing with an open book, one finger on a line of the page.",
+   "A closed door with a large old key lying beside it that plainly does not fit the lock, and light showing under the door."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "After J. J. Thomson's experiments of 1897, everyone took the electron to be a tiny charged particle and nothing more. It fitted the evidence: electrons could be counted, steered and weighed. In 1924 Louis de Broglie proposed that electrons also have a wavelength, and few took notice. At the Bell laboratories in New York, Clinton Davisson and Lester Germer had been bouncing electrons off nickel for other reasons. In 1925 a bottle of liquid air burst beside their apparatus. Air rushed in and the hot nickel target was spoiled. To clean it they baked it for a long time. Without their knowing, the baking turned many small nickel crystals into a few large ones. When they resumed, the electrons came off in strong peaks at particular angles. In 1926 Davisson went to a meeting in England, heard physicists discussing de Broglie's waves, and understood his own results. Careful measurements in 1927 matched de Broglie's rule. The same year, George Thomson and his student Alexander Reid in Aberdeen saw wave rings from electrons shot through thin films.",
+  "who": "J. J. Thomson, Louis de Broglie, Clinton Davisson, Lester Germer, George Thomson, Alexander Reid",
+  "when": "1897 to 1927",
+  "wrong_idea": "People held that an electron is a tiny particle and only that. It was believable because every experiment before 1927 had counted, weighed or steered electrons. An accident with a nickel crystal, read in the light of de Broglie's idea, showed their wave side."
+ },
+ "roots": {
+  "context": "You have followed matter waves from the two slits to the uncertainty principle and the rival explanations. Now we ask what this tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "You looked at a far lamp through the gap between two pencils. When you squeezed the gap, the streak of light grew wider. Fixing more tightly where the light passed made its direction less definite. An electron's wave follows the same rule, so its position and its motion are never both sharp. No experiment has found both sharp together, and the wave rules say none can.",
+   "habit": "We assume that every thing carries a complete list of exact properties at all times, such as 'where it is' and 'how it is moving', whether or not anything asks. That assumption comes from cricket balls and buses, where the blur is too small to notice.",
+   "evidence": "In the pencil-gap test a narrower gap should give a wider streak. For electrons, holding one within an atom's width makes its speed uncertain by several hundred kilometres per second."
+  },
+  "three": {
+   "who_am_i": "Every atom of your body keeps its size because position and motion cannot both be sharp for the electrons inside. You are held open, atom by atom, by this limit. What looks like a lack of definiteness at the bottom is what gives you a body at all.",
+   "what_is_life": "The sunlight that feeds every leaf exists because protons tunnel, and cells use tunnelling in their own chemistry. Life does not sit on top of a tidy clockwork. Living beings are built from, and make use of, a world that deals in possibilities.",
+   "what_is_this_world": "At the smallest scale, the world does not offer ready-made answers to every question we can ask of it. A sharp answer about position comes with a blurred answer about motion. The properties we see seem to arise in meetings between things, and are not all carried by each thing alone."
+  },
+  "thread": "The physics of this lesson is as well tested as any in science, and its meaning is open. That combination is rare and worth sitting with. One reading is that properties such as position are not possessed by a particle alone but come about when it meets something else. If that is right, the picture of a world made of separate things, each complete by itself, fails at the root. Consciousness is the ground from which particles, waves and those who measure them arise, and what looks like separate things meeting is that one ground in relation to itself. Quantum physics does not prove this, and 'observer' in physics means a detector, not a mind. The parallel is real, and it is a parallel.",
+  "teachings": [
+   {
+    "source": "Nagarjuna, Mulamadhyamakakarika, chapter 15, 'Examination of own-nature', about the 2nd century CE",
+    "teaching": "Nagarjuna argues that nothing has a nature that belongs to it alone, apart from causes and conditions. A nature that depended on nothing, he says, could never arise or change.",
+    "link": "Nagarjuna reasoned about all things and did no experiments. The lesson offers a narrow case that can be measured: an electron's position is not a fixed fact that it carries apart from what it meets. Whether that amounts to what he meant is for the reader to weigh."
+   },
+   {
+    "source": "Kena Upanishad 2.3",
+    "teaching": "The verse says that the one who thinks they have understood it has not, and that it is understood by those who know they have not grasped it.",
+    "link": "The verse concerns the ground of awareness, not physics. Yet the people who know quantum theory best are the ones who say most plainly that they do not understand it, and that honesty has kept the question alive."
+   },
+   {
+    "source": "Werner Heisenberg, 'Physics and Philosophy', 1958",
+    "teaching": "Heisenberg wrote that what we observe is not nature in itself, but nature exposed to our method of questioning.",
+    "link": "This is a founder of the theory saying, in his own words, what the pencil gap shows: the answer depends on what the test asks."
+   }
+  ],
+  "science": [
+   {
+    "text": "The uncertainty relation between position and momentum is a proven feature of quantum theory and has been confirmed by experiment.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether particles have definite properties when nothing records them is not agreed. Bell's theorem and its tests show that if they do, distant things must be linked instantly.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "David Bohm and John Bell, on the pilot-wave view",
+   "view": "They held that every particle has an exact position at every moment and follows an exact track. The blur is in our knowledge of where it started, not in the world. On this view the world is made of definite things after all, joined by a wave that links them across any distance. It fits every experiment so far."
+  },
+  "practice": {
+   "title": "The tap and the long note",
+   "mins": 3,
+   "say": "Sit comfortably. Tap the table once with one finger and listen. Ask yourself: when did it happen? That is easy. What note was it? That is hard. Now hum one steady note for a whole slow breath out. What note is it? That is easy. When exactly is the note? There is no single moment. Do each once more. Then sit for five quiet breaths and notice that you did not need both answers at once for either sound to be complete.",
+   "kid": "Tap the table once. When was it? What note was it? Now hum one long note. What note is it? When is it? Sit for five breaths. Did either sound need both answers?"
+  },
+  "ask": [
+   "If a property appears only when two things meet, who does the property belong to?",
+   "Is there a question about you that has no answer until somebody asks it?",
+   "Can you be comfortable using something you do not fully understand? Should you be?"
+  ],
+  "art": "Two pencils held close together with a narrow gap, and beyond them a far lamp seen as a wide streak, drawn beside a second pair with a wide gap and a narrow streak."
+ },
+ "open_questions": [
+  {
+   "q": "What is the wave function: a real thing in the world, a record of what someone knows, or something else?",
+   "why_open": "Every explanation answers differently, and all of them give the same predictions in experiments done so far. Collapse theories are the exception, and tests of them are under way."
+  },
+  {
+   "q": "What counts as a measurement, and why does one result appear?",
+   "why_open": "The standard theory uses the word without defining it. Decoherence explains why large things show no wave behaviour, but most physicists agree that it does not explain why one particular outcome occurs."
+  },
+  {
+   "q": "Is there a size above which things can no longer show interference?",
+   "why_open": "Standard theory says no. Collapse theories say yes. Interference has been seen for molecules of about 2,000 atoms, and experiments with larger objects are being built."
+  },
+  {
+   "q": "Is chance built into nature, or is there a deeper cause for each single event?",
+   "why_open": "Bell tests rule out hidden causes that act only locally. A pilot wave that links distant things is still possible, and so is chance with no cause. No experiment yet separates them."
+  },
+  {
+   "q": "How does quantum theory fit with gravity?",
+   "why_open": "Quantum theory and Einstein's theory of gravity each pass every test in their own range, and they have not been joined. Nobody knows what happens to space and time at the smallest scales."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "The founder's request for deep lessons on quantum physics that give every interpretation fairly, say where science runs out and sell no mysticism as science"
+  ],
+  "science": [
+   "L. de Broglie, 'Recherches sur la théorie des quanta', doctoral thesis, Paris (1924)",
+   "C. Davisson and L. Germer, Physical Review 30 (1927), and G. P. Thomson and A. Reid, Nature 119 (1927)",
+   "E. Schrödinger, 'Quantisierung als Eigenwertproblem', Annalen der Physik (1926), and 'Die gegenwärtige Situation in der Quantenmechanik', Naturwissenschaften 23 (1935)",
+   "M. Born, 'Zur Quantenmechanik der Stoßvorgänge', Zeitschrift für Physik 37 (1926)",
+   "W. Heisenberg, Zeitschrift für Physik 43 (1927), and 'Physics and Philosophy' (1958)",
+   "P. G. Merli, G. F. Missiroli and G. Pozzi, American Journal of Physics 44 (1976), and A. Tonomura and others, American Journal of Physics 57 (1989)",
+   "M. Arndt and others, Nature 401 (1999), and Y. Y. Fein and others, Nature Physics 15 (2019)",
+   "U. Sinha and others, 'Ruling out multi-order interference in quantum mechanics', Science 329 (2010)",
+   "G. Hermann, 'Die naturphilosophischen Grundlagen der Quantenmechanik' (1935), and J. S. Bell, Reviews of Modern Physics 38 (1966)",
+   "J. S. Bell, 'On the Einstein Podolsky Rosen paradox', Physics 1 (1964), and 'Against measurement', Physics World (1990)",
+   "H. Everett, Reviews of Modern Physics 29 (1957). D. Bohm, Physical Review 85 (1952). G. C. Ghirardi, A. Rimini and T. Weber, Physical Review D 34 (1986)",
+   "B. Misra and E. C. G. Sudarshan, 'The Zeno's paradox in quantum theory', Journal of Mathematical Physics 18 (1977)",
+   "Y. Cha, C. J. Murray and J. P. Klinman, 'Hydrogen tunneling in enzyme reactions', Science 243 (1989)",
+   "R. P. Feynman, 'The Feynman Lectures on Physics', volume 3, chapter 1, and 'The Character of Physical Law' (1965)"
+  ]
+ },
+ "playtest": {
+  "note": "Written on paper only: nothing here has been tried at a table. The main investigation needs a dark room or evening, a small bright lamp at least 3 metres away (a phone torch at the end of a corridor) and two pencils with smooth straight sides. The gap must be very narrow, well under a millimetre, held close to the eye: the later helper should say 'you should see the streak spread sideways, across the gap, and widen as you squeeze', give two strips of card taped to leave a slit as a backup, and warn never to look at the Sun this way. It is a test with light, used as a model of what electron waves do: say so plainly. An extra paper activity would help the Born's rule card: a dice-and-dots game in which each throw places one dot and a striped pattern appears only after many throws. All the electron, molecule and tunnelling material is for reading only. No lasers, no mains electricity, no glass. The pointers to other lessons are few and by title or plain description.",
+  "main_investigation": "Squeeze the gap: look at a small far lamp through the gap between two pencils, predict what happens to the streak of light as the gap is narrowed, then narrow it in three stages, draw the streak each time and record whether it grows narrower or wider.",
+  "verify": [
+   "De Broglie's 1924 thesis, Langevin sending it to Einstein, and Einstein's 'corner of the great veil' remark. De Broglie's early study of history and wartime radio work. Nobel Prize 1929.",
+   "Electron at 100 volts: about 6,000 km per second and wavelength about 0.12 nanometre. Atom spacing in crystals 0.2 to 0.4 nanometre. Cricket ball wavelength about 10⁻³⁴ metre.",
+   "Ruska's first electron microscope, early 1930s, Berlin.",
+   "Davisson and Germer 1927 in New York, the 1925 liquid-air accident and the 1926 meeting in England. George Thomson and Alexander Reid in Aberdeen, 1927. Nobel Prizes of J. J. and G. P. Thomson.",
+   "Neutron scattering at the Dhruva reactor, Mumbai.",
+   "Jönsson 1961. Merli, Missiroli and Pozzi 1974 in Bologna. Tonomura 1989: tens of thousands of electrons over about half an hour.",
+   "Neutron about 1,800 times heavier than an electron. C60 in 1999. About 2,000 atoms in 2019. Heat given off by the molecules and its effect on the stripes.",
+   "Zeh 1970 and Zurek on decoherence. Wigner's 1961 proposal and his change of mind in the 1970s.",
+   "Schrödinger's winter holiday of 1925 (Arosa) and the hydrogen result.",
+   "Born's rule 1926, Einstein's 'dice' letter to Born of December 1926.",
+   "Urbasi Sinha's 2010 three-slit test: bound of about one part in a hundred. Her laboratory at the Raman Research Institute, Bengaluru.",
+   "Feynman Lectures volume 3, chapter 1: the statement about electrons not going through one hole or the other.",
+   "Nagarjuna, Mulamadhyamakakarika 18.8 (the four alternatives) and chapter 15 (own-nature).",
+   "Uncertainty numbers: electron within 0.1 nanometre gives several hundred km per second. Cricket ball within 1 mm gives about 3 × 10⁻³¹ metre per second.",
+   "Kennard's 1927 proof. Heisenberg's microscope and Bohr's criticism. Ozawa 2003 and the 2012 experiments in Vienna and Toronto.",
+   "Nucleus about a lakh times narrower than the atom. Dyson and Lenard 1967.",
+   "Gamow 1928, Gurney and Condon 1928. Light crossing a thin air gap between glass blocks.",
+   "Sun's core about 15 million degrees Celsius. Atkinson and Houtermans 1929. Neutrinos from the Sun's core.",
+   "Cecilia Payne's 1925 thesis and Henry Norris Russell's part.",
+   "Flash memory writes and erases by tunnelling. Esaki 1957. Binnig and Rohrer 1981, and the tenfold change per atom width.",
+   "Klinman's 1989 enzyme result. Electron tunnelling in cell respiration. Smell and DNA proposals as unsettled.",
+   "Schrödinger's 1935 cat paper and the word 'ridiculous'. Einstein's gunpowder letter. Wigner's friend, 1961.",
+   "Feynman's 1964 'nobody understands quantum mechanics' remark.",
+   "Surveys of physicists on interpretations, including one in 2025, finding no majority view.",
+   "Bell's 1990 essay 'Against measurement'. Mermin's 'shut up and calculate'.",
+   "QBism (Fuchs and Schack, about 2002). Rovelli's relational view, 1996.",
+   "Everett 1957, his leaving academic physics, DeWitt's naming of 'many worlds'.",
+   "De Broglie 1927, Bohm 1952 and his move to Brazil. Von Neumann's 1932 proof. Bell's remark about teaching the pilot wave.",
+   "Grete Hermann: dates 1901 to 1984, study with Emmy Noether, Leipzig 1934, essay of 1935, resistance work, leaving Germany in 1936, later teacher training, and that she learned before her death that her criticism was recognised. Weizsäcker's age (21 or 22 in 1934). The table-tennis table in Heisenberg's institute.",
+   "Ghirardi, Rimini and Weber 1986. Penrose's gravity proposal. The Gran Sasso test of 2020.",
+   "Bell 1964. Freedman and Clauser 1972. Aspect 1982. Loophole-free tests 2015. Nobel Prize 2022.",
+   "Misra and Sudarshan 1977. Itano and colleagues 1990.",
+   "Superdeterminism: 't Hooft and Hossenfelder.",
+   "Kena Upanishad 2.3 and Heisenberg's sentence in 'Physics and Philosophy' (1958): check each against the source."
+  ],
+  "flashcard_words": [
+   "photon",
+   "electron",
+   "slit",
+   "interference",
+   "stripes (interference pattern)",
+   "Planck's constant",
+   "wavelength",
+   "matter wave",
+   "nanometre",
+   "volt",
+   "crystal",
+   "diffraction",
+   "neutron",
+   "molecule",
+   "detector",
+   "observer (in physics)",
+   "decoherence",
+   "wave function",
+   "Schrödinger's equation",
+   "nucleus",
+   "Born's rule",
+   "chance (probability)",
+   "superposition",
+   "momentum",
+   "velocity",
+   "uncertainty principle",
+   "tunnelling",
+   "barrier",
+   "proton",
+   "helium",
+   "radioactive",
+   "enzyme",
+   "DNA",
+   "measurement problem",
+   "interpretation",
+   "Copenhagen view",
+   "many worlds",
+   "pilot wave",
+   "collapse",
+   "hidden cause (hidden variable)",
+   "neutrino",
+   "voltage",
+   "energy"
+  ]
+ }
+}

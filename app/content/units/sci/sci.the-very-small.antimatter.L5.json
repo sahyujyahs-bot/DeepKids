@@ -1,0 +1,725 @@
+{
+ "id": "sci.the-very-small.antimatter.L5",
+ "title": "Antimatter: the opposite twin of every particle, and why any matter is left at all",
+ "level": 5,
+ "summary": {
+  "text": "A banana on the kitchen shelf gives off a particle of antimatter about once every hour or two. Within a moment that particle meets an electron, and both vanish in a flash of light too faint to notice. Every kind of particle has such an opposite twin, and the young universe should have made matter and antimatter in equal amounts. If it had, they would have wiped each other out, and there would be no stars, no bananas and no you. In this lesson you learn what antimatter is, how hospitals use it, and why its near absence is one of the biggest unsolved puzzles in science.",
+  "art": "A banana on a steel shelf with one tiny dot leaving it, meeting another tiny dot, and two small rays of light flying off in opposite directions."
+ },
+ "intro": {
+  "hook": "Take 5 steps forward and 5 steps back. Where are you? Now take 6 steps forward and 5 steps back. What is left over?",
+  "text": "Five forward and five back cancel, and you are where you began. Six and five leave you one step ahead. Matter and antimatter cancel in a similar way. A particle and its opposite twin can meet and leave nothing behind but light. Physicists have strong evidence that the early universe was a place of almost perfectly matched forward and back steps. Everything you can see is the one step left over. Today you find out what the twin particles are, how they were found, and why nobody can yet explain the leftover.",
+  "art": "A child on a line of floor tiles with footprints going forward and back, and one footprint left over ahead of the start."
+ },
+ "outcomes": [
+  "I can say what an antiparticle is: a twin with the same mass and the opposite electric charge.",
+  "I can describe what happens when a particle meets its twin: both vanish and their mass becomes the energy of light.",
+  "I can explain that light with enough energy can turn into a particle and its twin, and that the total charge stays the same.",
+  "I can tell how the positron was predicted by Paul Dirac and found by Carl Anderson.",
+  "I can explain how a PET scan in a hospital uses positrons.",
+  "I can say what experiments at CERN have measured about antihydrogen, including that it falls downward.",
+  "I can state the open puzzle: the universe has far more matter than antimatter, and nobody knows why.",
+  "I can separate what is true about antimatter from film stories about bombs and anti-gravity."
+ ],
+ "explanations": [
+  {
+   "concept": "Every kind of particle has an opposite twin with the same mass and the opposite charge",
+   "status": "defined",
+   "definition": "An antiparticle is a particle with the same mass as its partner and the opposite electric charge. Matter made of antiparticles is called antimatter.",
+   "description": "Rub a balloon on dry hair and it pulls the hair towards it. That pull comes from electric charge, a property of the tiny particles in every material. Charge comes in two kinds, called positive and negative. The electron, a light particle found in every atom, has a charge of minus 1. In 1932 a particle was found with exactly the electron's mass and a charge of plus 1. It is called the positron. The positron is the electron's antiparticle. The proton, a heavy particle in the centre of every atom, has a charge of plus 1. Its twin, the antiproton, has the same mass and a charge of minus 1. Every kind of particle that has been checked has such a twin.",
+   "examples": [
+    "Electron: charge minus 1. Positron: charge plus 1. Their masses are equal as closely as anyone can measure.",
+    "Proton: charge plus 1. Antiproton: charge minus 1. An experiment at CERN called BASE has compared the two and found them matched to a few parts in a hundred billion.",
+    "A positron and an antiproton can join to make an atom of antihydrogen, the twin of the simplest ordinary atom."
+   ],
+   "perspectives": [],
+   "one_view": "The existence of antiparticles and their matching masses are measured and agreed.",
+   "art": "Two columns of small balls facing each other like reflections: an electron marked minus opposite a positron marked plus, and a proton marked plus opposite an antiproton marked minus.",
+   "context": "This card says what an antiparticle is, with the electron and the proton as examples."
+  },
+  {
+   "concept": "What is flipped in the twin and what stays the same",
+   "status": "defined",
+   "definition": "An antiparticle has the same mass and lifetime as its particle. Its electric charge and a few other number-labels have the opposite sign.",
+   "description": "The twin is not a ghost and not a shadow. A positron is as real and as solid as an electron. Its mass is the same. If the particle lasts a certain time before breaking up, the twin lasts the same time. What is flipped is the sign of the charge, and the signs of a few other labels that physicists use to keep count of particles. So what about a particle with no charge? The neutron has zero charge, and it still has a twin. A neutron is made of three smaller particles called quarks, which do have charges. The antineutron is made of the three opposite quarks. A photon, the packet of light, has nothing to flip. A photon is its own twin.",
+   "examples": [
+    "A neutron holds quarks with charges of plus two-thirds, minus one-third and minus one-third, which add to zero. An antineutron holds minus two-thirds, plus one-third and plus one-third, which also add to zero.",
+    "The word 'anti' does not mean bad or harmful. It only marks the flipped signs."
+   ],
+   "perspectives": [],
+   "one_view": "Which properties are flipped is fixed by the mathematics of the theory and confirmed by measurement.",
+   "art": "A neutron and an antineutron drawn as circles each holding three small quarks, with the fractions written on each quark and '= 0' under both.",
+   "context": "This card explains exactly how a twin differs from its particle, and covers particles with no charge."
+  },
+  {
+   "concept": "Antimatter was first found on paper: Paul Dirac's equation had one answer too many",
+   "status": "defined",
+   "definition": "In 1928 Paul Dirac wrote an equation for the electron that also had a second solution, describing a particle of the same mass and opposite charge.",
+   "description": "What number, multiplied by itself, makes 4? Two is one answer. Minus two is another. The sum has two answers, and you cannot throw one away just because you did not expect it. In 1928 the English physicist Paul Dirac wrote an equation to describe an electron moving at very high speed. It matched every measurement. It also had a second solution, like the minus two. The second solution described something with the electron's mass and a positive charge. At first Dirac guessed this might be the proton. Others showed that it could not be, because the proton is about 1,836 times heavier. In 1931 Dirac wrote that the solution must be a new particle that nobody had seen, an 'anti-electron'.",
+   "examples": [
+    "Dirac was a very quiet man who trusted the beauty of an equation as a guide. He shared the Nobel Prize in Physics in 1933.",
+    "The same equation also explained why the electron acts as a tiny magnet, which nobody had been able to explain before."
+   ],
+   "perspectives": [
+    {
+     "who": "Paul Dirac",
+     "explanation": "Dirac later said that his equation had been smarter than he was. It had told him the truth, and he had been too timid at first to believe it."
+    },
+    {
+     "who": "Wolfgang Pauli and other physicists in 1930",
+     "explanation": "Several leading physicists thought the extra solution was a fault that showed the equation was wrong. A sum that predicts an unseen particle looked like a mistake until the particle was found."
+    }
+   ],
+   "art": "A blackboard showing a square-root sum with two arrows, plus 2 and minus 2, and below it an equation with two arrows, one to an electron and one to a shadowy 'anti-electron' with a question mark.",
+   "context": "This card tells how antimatter was predicted from mathematics before anyone saw it."
+  },
+  {
+   "concept": "Carl Anderson's photograph of 1932: a track that curved the wrong way",
+   "status": "defined",
+   "definition": "The positron was discovered in 1932, when Carl Anderson photographed the trail of a particle as light as an electron that bent in a magnet the way a positive charge bends.",
+   "description": "Carl Anderson, a young physicist in California, was studying cosmic rays. These are fast particles that rain down on Earth from space. He used a cloud chamber, a box of damp gas in which a passing charged particle leaves a thin line of mist. He put the box in a strong magnet. A magnet bends the path of a moving charge, and it bends positive and negative charges in opposite directions. In August 1932 one photograph showed a thin track bending the positive way. A lead plate across the box showed which way the particle was travelling. It was far too light to be a proton. It was Dirac's anti-electron. Anderson named it the positron, and he received a Nobel Prize in 1936.",
+   "examples": [
+    "In 1933 Patrick Blackett and Giuseppe Occhialini in England photographed electrons and positrons appearing together in pairs.",
+    "In 1930 the Chinese physicist Chung-Yao Chao, working in the same building as Anderson, had measured extra radiation that we now know came from positrons meeting electrons. His finding was not understood at the time, and he received little credit."
+   ],
+   "perspectives": [
+    {
+     "who": "Carl Anderson",
+     "explanation": "Anderson said he had not been looking for Dirac's particle and had not read the prediction closely. He found the track first and the meaning afterwards."
+    },
+    {
+     "who": "Historians of physics who have studied Chung-Yao Chao's 1930 papers",
+     "explanation": "They argue that Chao's measurement was the first sign of the positron and that he deserved a share of the honour. The Nobel committee's own later accounts admit the oversight."
+    }
+   ],
+   "art": "A round photograph of a cloud chamber with a grey bar across the middle and one thin curved line crossing it, curving more tightly above the bar than below.",
+   "context": "This card tells how the first antiparticle was actually seen."
+  },
+  {
+   "concept": "When a particle meets its twin, both vanish and light flies out",
+   "status": "defined",
+   "definition": "Annihilation is the meeting of a particle and its antiparticle, in which both disappear and their mass becomes energy, mostly carried away by photons.",
+   "description": "A positron let loose in ordinary material slows down within about a millimetre and meets an electron. Then both are gone. In their place, two photons fly off in exactly opposite directions. A photon is a packet of light. These two are gamma rays, a kind of light with far more energy than the light we see. Each one carries more than 2 lakh times the energy of a photon of green light. Nothing has been destroyed in the sense of lost. The electric charges, plus 1 and minus 1, added up to zero before, and light has zero charge. The energy stored in the two masses is now the energy of the two photons. This meeting is called annihilation, from a Latin word for 'nothing'.",
+   "examples": [
+    "For a tiny moment before they vanish, an electron and a positron can circle each other like a small atom, called positronium. It lasts less than a millionth of a second.",
+    "A proton meeting an antiproton makes a spray of lighter particles, which soon break up and end as light and other light particles."
+   ],
+   "perspectives": [],
+   "one_view": "Annihilation and the energy of its gamma rays are measured every day in hospitals and laboratories.",
+   "art": "An electron and a positron drawn approaching each other, then a small star-burst, then two wavy arrows leaving in exactly opposite directions.",
+   "context": "This card explains what happens when matter and antimatter meet."
+  },
+  {
+   "concept": "The flash obeys Einstein's rule that mass is stored energy",
+   "status": "defined",
+   "definition": "Einstein's rule says the energy stored in a mass equals the mass multiplied by the speed of light, multiplied by the speed of light again. In annihilation, all of that stored energy is released.",
+   "description": "In 1905 Albert Einstein showed that mass is a very dense store of energy. The amount is the mass multiplied by the speed of light, and then by the speed of light again. Light travels at about 30 crore metres per second, so the answer is huge. Burning coal releases less than a billionth of the energy stored in its mass. Annihilation releases all of it. If 1 gram of antimatter met 1 gram of matter, the energy would be about what 40,000 homes use in a year, if each used 100 units of electricity a month. Science has no final account of what energy is. The physicist Richard Feynman wrote that we have no knowledge of what energy is. We know only that a number we calculate stays the same through every change.",
+   "examples": [
+    "The Sun turns about 40 lakh tonnes of its mass into light every second by joining small nuclei, and it has done so for about 460 crore years.",
+    "A paper clip weighs about 1 gram. The energy stored in that mass, if it could all be released, would match a large bomb. No known process on Earth releases it, because there is no paper clip of antimatter to meet it."
+   ],
+   "perspectives": [
+    {
+     "who": "Richard Feynman, in his Lectures on Physics, volume 1, chapter 4",
+     "explanation": "Energy is a number that does not change when nature goes through its changes. Feynman stressed that this is an abstract rule about a number and that physics does not say what energy is made of."
+    },
+    {
+     "who": "Engineers who build reactors and scanners",
+     "explanation": "For practical work, energy is whatever can be made to heat, move or light something, and the amount can be measured to many decimal places. They need no deeper account to use it."
+    }
+   ],
+   "art": "A balance with one gram of matter and one gram of antimatter on the pans, and beside it a small town of 40,000 lit houses under a calendar showing one year.",
+   "context": "This card connects the flash of annihilation to the rule that mass is stored energy, and says where science has no final definition."
+  },
+  {
+   "concept": "The reverse also happens: light can turn into a particle and its twin",
+   "status": "defined",
+   "definition": "Pair creation is the turning of a high-energy photon into a particle and its antiparticle. The total electric charge is zero before and after.",
+   "description": "If matter and antimatter can become light, can light become matter and antimatter? Yes. A gamma ray with enough energy, passing close to the centre of an atom, can vanish. In its place appear an electron and a positron. This is called pair creation. The photon needs at least as much energy as is stored in the two masses. The pair always appears together. Light has zero charge, and minus 1 and plus 1 add to zero, so the charge count is unchanged. Nobody has ever seen an electron made alone. This is how antimatter is made in laboratories: energy is packed into a small space, and particles and their twins come out in equal numbers.",
+   "examples": [
+    "In Blackett and Occhialini's cloud chamber photographs of 1933, pairs of tracks start from one point and curl in opposite directions.",
+    "In the first second of the universe, the heat was so great that pairs were being made and destroyed everywhere, all the time."
+   ],
+   "perspectives": [
+    {
+     "who": "Irène Joliot-Curie and Frédéric Joliot, in Paris in 1933",
+     "explanation": "They photographed pairs appearing from gamma rays and measured the energy needed. Earlier they had seen positron tracks and taken them for electrons going backwards, and so missed the discovery."
+    }
+   ],
+   "art": "A wavy arrow arriving near a small nucleus and splitting into two spiral tracks curling in opposite directions, one marked minus and one marked plus.",
+   "context": "This card shows that light and matter can turn into each other in both directions, always keeping the charge count."
+  },
+  {
+   "concept": "Antimatter is around you: in bananas, in thunderstorms and in rays from space",
+   "status": "defined",
+   "definition": "Small amounts of antimatter are made naturally all the time, by certain unstable atoms, by lightning storms and by cosmic rays.",
+   "description": "Antimatter is rare, and it is not only in laboratories. Bananas, coconut water and potatoes are rich in potassium. A tiny share of all potassium atoms are of an unstable kind called potassium-40. Once in a long while, one of these atoms changes and throws out a positron. A banana gives off about one positron every hour or two. Your own body holds much more potassium than a banana does, and gives off a few thousand positrons a day. Each meets an electron almost at once. The flashes are far too weak to do harm. High above, cosmic rays hitting the air make showers of particles that include positrons. In 2011 a NASA satellite found that thunderstorms also throw beams of positrons out into space.",
+   "examples": [
+    "The monsoon clouds over Kerala and the pre-monsoon storms of Bengal are the kind of tall thunderclouds in which such flashes have been detected.",
+    "A detector called AMS, fixed to the International Space Station since 2011, has counted crores of positrons arriving from space."
+   ],
+   "perspectives": [],
+   "one_view": "These natural sources of positrons are measured. How many positrons in cosmic rays come from an unknown source is a separate, open question.",
+   "art": "A banana, a tender coconut and a thundercloud above them, each with a small plus-marked dot leaving it.",
+   "context": "This card shows that antimatter is a natural, everyday thing in tiny amounts."
+  },
+  {
+   "concept": "A PET scan uses positrons to show which cells in the body are most active",
+   "status": "defined",
+   "definition": "In a PET scan, a person is given a substance that gives off positrons. Detectors pick up the pairs of gamma rays from annihilation and a computer maps where they came from.",
+   "description": "Doctors in many large Indian hospitals use antimatter every working day. PET stands for positron emission tomography. The patient is given a small injection of a sugar with an unstable atom, fluorine-18, attached. The sugar travels in the blood. Cells that are working hardest take up the most sugar. Each fluorine-18 atom in time gives off a positron. The positron meets an electron within about a millimetre, and two gamma rays fly out in opposite directions. A ring of detectors around the patient catches both. The spot where they began lies on the line between the two detectors. From lakhs of such lines, a computer draws a map of where the cells are busiest. Doctors use the map to find some cancers and to study the heart and brain.",
+   "examples": [
+    "Half of any amount of fluorine-18 is gone in about 110 minutes. So it is made the same morning in a machine called a cyclotron, in or near the hospital.",
+    "The dose is small, and the fluorine-18 is nearly all gone from the body within a day."
+   ],
+   "perspectives": [],
+   "one_view": "How a PET scanner works is established engineering.",
+   "art": "A person lying inside a ring of detectors, with one small spot inside the body sending two straight lines out to opposite sides of the ring.",
+   "context": "This card shows a real use of antimatter in hospitals, including in India."
+  },
+  {
+   "concept": "At CERN, physicists build whole atoms of antimatter and hold them in magnetic traps",
+   "status": "defined",
+   "definition": "Antihydrogen is an atom made of one antiproton and one positron. It has been made at CERN since 1995 and held in traps since 2010.",
+   "description": "CERN is a large physics laboratory on the border of Switzerland and France. A machine there fires fast protons into a block of metal. The crash makes many new particles, and a few of them are antiprotons. A second machine slows the antiprotons down. Then they are mixed with positrons, and some join into atoms of antihydrogen. The first nine such atoms were made in 1995 and lasted for a tiny fraction of a second. The hard part is keeping them. An anti-atom that touches the wall of any container meets ordinary atoms and vanishes. So the atoms are held in mid-space by magnets, in a pipe pumped almost empty, at about half a degree above the lowest possible temperature. In 2011 a team called ALPHA held antihydrogen atoms for more than 16 minutes.",
+   "examples": [
+    "The antiproton was first made in 1955 at Berkeley in California, by Owen Chamberlain, Emilio Segrè, Clyde Wiegand and Thomas Ypsilantis.",
+    "Nuclei of antihelium, with two antiprotons and two antineutrons, were made in 2011 in a collider in the United States."
+   ],
+   "perspectives": [],
+   "one_view": "The making and trapping of antihydrogen is reported by several separate teams and agreed.",
+   "art": "A long metal pipe with rings of magnets around it and a small cloud of dots floating in the middle, not touching the walls.",
+   "context": "This card tells how whole atoms of antimatter are made and kept."
+  },
+  {
+   "concept": "Antihydrogen gives off the same colours of light as hydrogen",
+   "status": "defined",
+   "definition": "Measurements of the light absorbed by antihydrogen match those of hydrogen to about two parts in a trillion.",
+   "description": "Every kind of atom takes in and gives out light of its own exact colours. These colours are like a fingerprint. Hydrogen's fingerprint has been measured more exactly than almost anything in science. So here is a sharp test. Does antihydrogen have the same fingerprint? The theory says it must. In 2016, and more exactly in 2018, the ALPHA team at CERN shone laser light on trapped antihydrogen and found the colour at which it responds. It matched hydrogen's to about two parts in a trillion. So in this respect an anti-atom is a perfect twin. A star made of antimatter would shine with the same light as our Sun, and no telescope could tell them apart by colour alone.",
+   "examples": [
+    "Two parts in a trillion is like measuring the distance from the Earth to the Sun and being right to within the width of a hand.",
+    "Physicists keep testing more finely. Any difference at all, however small, would be a clue to why the universe kept matter."
+   ],
+   "perspectives": [],
+   "one_view": "The measurement is published and has not been disputed. Finer tests are under way.",
+   "art": "Two identical bar-code-like strips of coloured lines, one labelled hydrogen and one labelled antihydrogen.",
+   "context": "This card asks if an anti-atom behaves exactly like an atom, using its light as the test."
+  },
+  {
+   "concept": "Antimatter falls down, not up",
+   "status": "defined",
+   "definition": "In 2023 the ALPHA-g experiment at CERN found that antihydrogen atoms released from a trap fall downward, as ordinary atoms do.",
+   "description": "Because antimatter has opposite charge, some people wondered if gravity might push it upward. Einstein's theory of gravity says no. In that theory everything falls the same way, whatever it is made of. Nobody had checked directly, because the pull of gravity on one atom is extremely weak. In 2023 the ALPHA-g team built a tall, upright trap. They held antihydrogen in it, then slowly opened the top and the bottom together and counted where the atoms came out. About four atoms in five left through the bottom. That is what ordinary hydrogen would do in the same trap. So antimatter is not anti-gravity. The test was not yet fine enough to say that antimatter falls at exactly the same rate. It showed clearly that antimatter does not fall up.",
+   "examples": [
+    "Stories in which antimatter floats or lifts spaceships have no support from this measurement.",
+    "Two other teams at CERN, called GBAR and AEgIS, are building different tests of the same question."
+   ],
+   "perspectives": [
+    {
+     "who": "Most physicists before the test",
+     "explanation": "They expected a normal fall, because other, indirect measurements already pointed that way. They still wanted the direct test, since an expected answer is not a measured one."
+    },
+    {
+     "who": "A few theorists, such as Massimo Villata and Dragan Hajdukovic",
+     "explanation": "They had proposed that matter and antimatter repel each other by gravity, which might explain some puzzles about the universe. The 2023 result goes against this."
+    }
+   ],
+   "art": "A tall upright tube with a cloud of dots in the middle, a few dots leaving from the top and many more leaving from the bottom.",
+   "context": "This card answers the question of whether gravity acts on antimatter in the usual direction."
+  },
+  {
+   "concept": "The great puzzle: the universe should have made equal amounts, and almost nothing should be left",
+   "status": "idea",
+   "definition": "The matter-antimatter puzzle is the unexplained fact that the universe contains matter and almost no antimatter, although every known way of making particles makes both in equal numbers.",
+   "description": "Every time energy turns into particles in a laboratory, a twin is made for each one. The young, hot universe made particles in the same way. So it should have made matter and antimatter in equal amounts. As the universe cooled, the pairs should have met and vanished, leaving only light. That is very nearly what happened. Space is filled with a faint glow of old light, and it holds more than a billion photons for every particle of matter. Each of those photons is a trace of pairs that met. But the wipe-out was not complete. For about every billion pairs, one extra particle of matter was left with no twin. Every galaxy, every neem tree and every person is made from those leftovers. Why was there an extra one in a billion? Nobody knows.",
+   "examples": [
+    "Put 30 black beans and 31 white beans in a bowl, and take them out one black and one white together. One white bean is left. The universe did this with about a billion pairs for each leftover.",
+    "Had the amounts been exactly equal, the universe today would hold light and almost nothing else."
+   ],
+   "perspectives": [
+    {
+     "who": "Andrei Sakharov, in Moscow in 1967",
+     "explanation": "The universe began with equal amounts, and some process in the first moments tipped the balance. He listed three things such a process would need. This is the most widely held approach."
+    },
+    {
+     "who": "A smaller group of cosmologists",
+     "explanation": "Perhaps the universe simply began with a little more matter, and there is nothing to explain. Most physicists find this unsatisfying, because a very fast early stretching of space, which the evidence supports, would have thinned any starting excess to nothing."
+    }
+   ],
+   "art": "A huge crowd of paired dots, black with white, fading into a glow, and one single dot left standing with a small galaxy drawn inside it.",
+   "context": "This card states the biggest open question about antimatter."
+  },
+  {
+   "concept": "Could far-off galaxies be made of antimatter? Astronomers have looked",
+   "status": "defined",
+   "definition": "Searches of the sky have found no sign of large regions made of antimatter anywhere in the universe we can see.",
+   "description": "Perhaps the antimatter is not missing. Perhaps it went somewhere else, and some distant galaxies are made of anti-atoms. Their light would look the same as ours. But there is a way to check. Space between galaxies is not quite empty. It holds thin gas. Where a region of matter bordered a region of antimatter, the gases would meet and annihilate. The border would glow with gamma rays of a known energy. Telescopes in orbit have mapped the gamma rays of the whole sky and found no such glowing borders. The AMS detector on the space station also looks for nuclei of antihelium drifting in from space, which would be very hard to explain without anti-stars. So far, no confirmed case has been announced.",
+   "examples": [
+    "In 2021, a team searching ten years of gamma-ray data listed 14 points in the sky that might be anti-stars. None has been confirmed, and ordinary sources could explain them.",
+    "If any part of the universe is antimatter, it lies beyond the part we can see."
+   ],
+   "perspectives": [
+    {
+     "who": "Most astronomers",
+     "explanation": "The lack of border glow means the visible universe is matter throughout, to a very high degree."
+    },
+    {
+     "who": "The team of Simon Dupourqué, in 2021",
+     "explanation": "A small number of anti-stars inside our own galaxy cannot be ruled out yet. They gave an upper limit, and they did not claim a discovery."
+    }
+   ],
+   "art": "A map of the sky with two coloured regions and a bright seam drawn between them, crossed out, beside a second map with no seam.",
+   "context": "This card deals with the natural guess that the missing antimatter is simply far away."
+  },
+  {
+   "concept": "A first clue: Chien-Shiung Wu showed that nature can tell left from right",
+   "status": "defined",
+   "definition": "In 1957 Chien-Shiung Wu's experiment showed that one of nature's forces, the weak force, acts differently on a process and on its mirror image.",
+   "description": "Physicists had long believed that nature's laws have no preference between a thing and its mirror image. It seemed too obvious to test. In 1956 two theorists, Tsung-Dao Lee and Chen-Ning Yang, pointed out that for one force nobody had checked. This force, called the weak force, makes some unstable atoms change into others. Chien-Shiung Wu, a physicist at Columbia University, did the test. With a team in Washington she cooled atoms of cobalt-60 to within a hundredth of a degree of the lowest possible temperature, and lined up their centres with a magnet. If mirror images were equal, electrons would fly out equally both ways. They did not. More flew out one way. Lee and Yang received the Nobel Prize in 1957. Wu, who had done the experiment, did not.",
+   "examples": [
+    "The mirror rule that Wu's test broke is called parity. The result was confirmed within days by a second team at Columbia.",
+    "Wu received the first Wolf Prize in Physics in 1978. Many physicists have said she should have shared the Nobel Prize."
+   ],
+   "perspectives": [
+    {
+     "who": "Wolfgang Pauli, in a letter of January 1957",
+     "explanation": "Before the result came, Pauli wrote that he did not believe the Lord was a weak left-hander, and offered to bet a large sum. When he heard the result he admitted his shock."
+    },
+    {
+     "who": "Physicists and historians who have reviewed the 1957 Nobel Prize",
+     "explanation": "The prize went to the idea and left out the proof. Wu's experiment was her design and was very hard to do, and her omission is now widely seen as unjust."
+    }
+   ],
+   "art": "A woman scientist beside a tall cold flask, and a diagram of an atom with more arrows leaving downward than upward, shown beside its mirror image with the arrows reversed.",
+   "context": "This card tells the first discovery that nature is not perfectly even-handed, and credits the scientist who made it."
+  },
+  {
+   "concept": "A second clue: matter and antimatter do not behave quite alike, though the difference found is far too small",
+   "status": "idea",
+   "definition": "CP violation is a small measured difference between the behaviour of some particles and that of their antiparticles. The known amount is much too small to explain the leftover matter.",
+   "description": "After Wu's result, physicists hoped a deeper balance still held. Swap left for right and also swap matter for antimatter, and nature's laws should look the same. In 1964 James Cronin and Val Fitch tested this with particles called kaons. About two times in a thousand, the kaons did something the balance forbids. So nature does treat matter and antimatter a little differently. Physicists call this CP violation. In 1973 Makoto Kobayashi and Toshihide Maskawa showed how it could arise if there were three families of quarks, and all three were later found. But when the sums are done, this known difference could leave over far less matter than we see. It falls short by a factor of many crores. Some other difference must exist, and it has not been found.",
+   "examples": [
+    "Sakharov's three needs were: a process that can change the count of matter particles, a difference between matter and antimatter, and a universe that is cooling too fast to even things out again.",
+    "Experiments in Japan and the United States are now firing beams of neutrinos and antineutrinos through the Earth to see if these very light particles behave differently from their twins."
+   ],
+   "perspectives": [
+    {
+     "who": "Masataka Fukugita and Tsutomu Yanagida, in 1986",
+     "explanation": "The extra matter may have come from neutrinos. If heavy partner neutrinos existed in the early universe and broke up unevenly, they could have tipped the balance. This is untested so far."
+    },
+    {
+     "who": "Physicists searching at the Large Hadron Collider",
+     "explanation": "The imbalance may have arisen when the Higgs field switched on, if there are heavier particles still unknown. The collider has found none of these so far."
+    }
+   ],
+   "art": "A see-saw with a ball marked 'matter' and a ball marked 'antimatter', tilted by a hair's width, and a ruler showing the tilt needed is much larger than the tilt measured.",
+   "context": "This card explains the known difference between matter and antimatter, and why the difference found is not enough to solve the puzzle."
+  },
+  {
+   "concept": "Could a particle be its own twin? For the neutrino, nobody knows",
+   "status": "idea",
+   "definition": "A Majorana particle is a particle that is its own antiparticle. The photon is one. It is not known if the neutrino is one.",
+   "description": "A photon is its own twin. Could a particle of matter be its own twin too? A particle with electric charge cannot, because the twin must have the opposite charge. The neutrino has no charge. Neutrinos are very light particles that pass through the Earth almost untouched. In 1937 the Italian physicist Ettore Majorana wrote equations for a particle of matter that is its own twin. To this day nobody knows if the neutrino is such a particle. Experiments deep underground are watching for a very rare change in certain atoms that can happen only if it is. None has seen it yet. The answer matters for the great puzzle. If the neutrino is its own twin, the line between matter and antimatter is not as firm as it looks.",
+   "examples": [
+    "The underground detectors use tonnes of very pure material and wait for years. The change they seek would happen in one atom less than once in a trillion trillion years.",
+    "An underground laboratory for neutrino studies has been proposed in the Theni hills of Tamil Nadu. It has not been built."
+   ],
+   "perspectives": [
+    {
+     "who": "Ettore Majorana, in 1937",
+     "explanation": "Nothing in the mathematics forces a neutral particle of matter to have a separate twin. Nature may have used the simpler option."
+    },
+    {
+     "who": "Paul Dirac's picture, used in most textbooks",
+     "explanation": "The neutrino and antineutrino are separate, like the electron and positron. Every measurement so far fits this picture too."
+    }
+   ],
+   "art": "A particle looking into a mirror and seeing exactly itself, beside an electron looking into a mirror and seeing a positron.",
+   "context": "This card asks if every particle of matter must have a separate twin, which is not yet known."
+  },
+  {
+   "concept": "Antimatter bombs and antimatter engines belong to films, and the numbers show why",
+   "status": "defined",
+   "definition": "Antimatter cannot serve as a fuel or a weapon, because making it takes far more energy than it gives back and only extremely small amounts can be made or stored.",
+   "description": "In films, a small jar of antimatter can destroy a city or drive a starship. The sums for the energy are right. Everything else is wrong. Antimatter is not dug up. It must be made, and making it costs far more energy than it returns. For each antiproton CERN catches, about a million protons are fired. All the antimatter CERN has ever made, if it met matter at once, would light one electric bulb for a few minutes. To collect a single gram at today's rate would take longer than the age of the Earth. And there is nowhere to keep it. The traps hold a few atoms, in a magnet the size of a room. So antimatter is a tool for asking questions about nature, and for scanning patients.",
+   "examples": [
+    "Engineers have studied antimatter rockets on paper, because no fuel packs more energy into a gram. The studies all end at the same wall: there is no way to make the fuel.",
+    "In 2024, CERN tested moving trapped particles in a lorry across its own site, as a step towards carrying antiprotons to other laboratories."
+   ],
+   "perspectives": [],
+   "one_view": "The amounts made and the energy costs are published by CERN, and no physicist disputes them.",
+   "art": "A film poster of a glowing jar on one side, and on the other a room-sized magnet with an arrow pointing to an empty-looking spot labelled 'a few atoms'.",
+   "context": "This card sets the film stories about antimatter beside the real amounts."
+  },
+  {
+   "concept": "What is an antiparticle? Three pictures that give the same answers",
+   "status": "debated",
+   "definition": "Physicists have described the antiparticle as a hole in a sea of hidden electrons, as a particle running backward in time, and as an opposite ripple in a field. All three give the same predictions.",
+   "description": "The measurements are settled. The picture behind them is not. Dirac first imagined that empty space is a full sea of hidden electrons, and that a positron is a missing electron, a hole. A bubble in water is such a hole, and a bubble moves as if it were a thing. Later Ernst Stueckelberg and Richard Feynman showed that the sums treat a positron exactly like an electron travelling backward in time. Today most physicists use a third picture. Space is filled with fields, and a particle is a small ripple in a field. The electron and the positron are the two kinds of ripple that the same field can carry. Each picture gives the same numbers. Science cannot yet say what a particle is, or which picture, if any, is how things are.",
+   "examples": [
+    "When a seat in a full cinema row is empty and people shift along one by one, the empty seat seems to travel the other way.",
+    "The lesson on the particle zoo explains the picture of fields and ripples."
+   ],
+   "perspectives": [
+    {
+     "who": "Paul Dirac, in 1930",
+     "explanation": "The sea of hidden electrons is real and fills everything, and we notice only the gaps. Few physicists accept the sea today, because it cannot work for particles such as photons."
+    },
+    {
+     "who": "Richard Feynman, in 1949, building on Ernst Stueckelberg's work of 1941",
+     "explanation": "Drawing a positron as an electron moving backward in time makes the sums much simpler. Feynman used it as a method and did not claim that anything really travels into the past."
+    },
+    {
+     "who": "Quantum field theory, the standard account since the 1950s",
+     "explanation": "Particles and antiparticles are both ripples in fields. Many physicists take the fields as the real things. Philosophers of physics point out that nobody can say what a field is made of either."
+    }
+   ],
+   "art": "Three small panels: a row of seats with one empty seat, a wavy line with an arrow pointing backward along a clock, and a sheet with one bump upward and one dip downward.",
+   "context": "This card shows that even the question 'what is an antiparticle?' has several answers, and says where science runs out."
+  },
+  {
+   "concept": "Opposites that arise together: an old idea, and how it differs from antimatter",
+   "status": "idea",
+   "definition": "Several old traditions taught that opposites come into being together and depend on each other. These teachings are about how we think and live, and they did not describe particles.",
+   "description": "Long before physics, thinkers noticed that opposites come as pairs. The Tao Te Ching, a Chinese text of about the 4th century BCE, says in chapter 2 that being and non-being give rise to each other, as long and short measure each other. In chapter 42 it says that the ten thousand things carry yin on their backs and hold yang in their arms. Does this mean ancient China knew about antimatter? No. The authors were writing about how to see the world and how to act in it. They knew nothing of electric charge, and they predicted no positron. What we can say honestly is narrower. People in many places and times found that a thing and its opposite are best understood together. Pair creation is one measured case where a thing and its opposite must also be made together.",
+   "examples": [
+    "Yin and yang are not enemies in the Chinese texts. Each holds the seed of the other, and a healthy whole needs both.",
+    "A matter particle and its twin are not enemies either. They are two forms that one packet of energy can take."
+   ],
+   "perspectives": [
+    {
+     "who": "The Tao Te Ching, chapters 2 and 42, traditionally linked with Laozi",
+     "explanation": "Opposites produce each other and complete each other. Harmony comes from holding both."
+    },
+    {
+     "who": "Historians of science such as Joseph Needham, who studied Chinese science for decades",
+     "explanation": "Old ideas of paired opposites shaped how people looked at nature, and that deserves respect. They were not physical theories, and nothing in them could have been tested with a cloud chamber."
+    }
+   ],
+   "art": "A yin and yang sign on the left and a pair of spiral cloud-chamber tracks on the right, with a dotted line between them marked 'alike in shape, different in kind'.",
+   "context": "This card gives an ancient view of opposites, with its exact source, and says honestly how it differs from the physics."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "A heavier twin of the electron, called the muon, has its own antiparticle, and both are made in the air above us all the time.",
+   "evidence": "Cosmic rays striking the upper air make muons and antimuons. About one passes through each square centimetre of the ground every minute. Simple detectors in school laboratories can count them."
+  },
+  {
+   "text": "Positrons can be used to find tiny gaps and flaws inside metals and plastics.",
+   "evidence": "A positron inside a solid lives slightly longer if it settles in a gap where there are fewer electrons. Engineers time the gamma rays to map flaws only a few atoms wide, for example in materials for reactors."
+  },
+  {
+   "text": "The charge count never changes: in every reaction ever measured, the total electric charge before equals the total after.",
+   "evidence": "This has been tested in millions of particle collisions and in searches for an electron vanishing alone. No exception has been found. It is why particles are always made with their twins."
+  },
+  {
+   "text": "Antiprotons can last a very long time if kept away from matter.",
+   "evidence": "The BASE team at CERN has stored antiprotons in a magnetic trap for more than a year. From this they conclude that an antiproton, like a proton, does not break up by itself over any time yet measured."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "The extra matter came from heavy neutrinos that broke up unevenly in the first moments of the universe.",
+   "who": "Masataka Fukugita and Tsutomu Yanagida, in 1986",
+   "for": "Neutrinos are now known to have a small mass, which the idea needs. It would also explain why that mass is so small.",
+   "against": "The heavy neutrinos would be far too heavy for any collider to make. The idea needs the neutrino to be its own twin, which is not yet shown.",
+   "status": "debated",
+   "context": "This is one of the leading guesses for where the leftover matter came from. It is called leptogenesis."
+  },
+  {
+   "claim": "There are stars and perhaps whole regions made of antimatter that we have not yet recognised.",
+   "who": "A few astrophysicists, including the team of Simon Dupourqué in 2021",
+   "for": "Light from an anti-star looks the same as light from a star. A handful of possible signals of antihelium have been mentioned by the AMS team, though not published as discoveries.",
+   "against": "No glow has been found where matter and antimatter regions would meet. The possible signals are few and could be faults in the detector.",
+   "status": "minority",
+   "context": "This view keeps alive the simplest idea, that the antimatter is elsewhere. Most astronomers think the evidence is against it."
+  },
+  {
+   "claim": "Matter and antimatter push each other apart by gravity.",
+   "who": "Massimo Villata, Dragan Hajdukovic and a few others",
+   "for": "It would separate matter from antimatter in the early universe and might explain the speeding-up of the universe's growth without a new kind of energy.",
+   "against": "The ALPHA-g experiment of 2023 found antihydrogen falling downward. Earlier indirect tests pointed the same way.",
+   "status": "rejected",
+   "context": "This idea is here because it was a serious, testable proposal, and a direct test went against it."
+  },
+  {
+   "claim": "There is nothing to explain: the universe happened to begin with a little more matter.",
+   "who": "A minority of cosmologists",
+   "for": "No law says the starting amounts had to be equal. Every explanation offered so far needs physics that has not been found.",
+   "against": "The evidence for a very fast early stretching of space suggests any starting excess would have been thinned away. Saying 'it just was so' also ends the search before it is done.",
+   "status": "minority",
+   "context": "This view matters because it asks which facts about the universe need a reason at all."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A photon becomes an electron and a positron, and later they become photons again. Is the electron a lasting thing, or one form that energy takes for a while?",
+   "kind": "deep",
+   "hint": "Think about a wave on the sea and the water. Which one would you say 'exists'?"
+  },
+  {
+   "q": "If every star and every living being is made from one leftover particle in a billion, is the universe mostly about what is here, or about what cancelled?",
+   "kind": "deep",
+   "hint": "Consider which tells you more about a shop: the cash left in the drawer, or the day's whole list of sales and payments."
+  },
+  {
+   "q": "Beings made of antimatter would call their own kind 'matter' and ours 'anti'. Is there any way they could tell us which kind they are, using only a radio message?",
+   "kind": "deep",
+   "hint": "A word like 'positive' would not help. Think about what Wu's experiment and the kaon experiment found."
+  },
+  {
+   "q": "Dirac trusted an equation's unexpected answer before any evidence existed. When is it wise to believe mathematics ahead of experiment, and when is it foolish?",
+   "kind": "big",
+   "hint": "Look for one case where it worked and one where a beautiful idea turned out wrong."
+  },
+  {
+   "q": "Everyone believed nature treats left and right alike, and nobody tested it for one force until 1956. What do you believe today only because it seems too obvious to check?",
+   "kind": "big",
+   "hint": "Try listing three things you are sure of, and ask how you came to be sure of each."
+  },
+  {
+   "q": "Chien-Shiung Wu did the experiment and others received the prize. Who decides whose work counts in science, and how could it be made fairer?",
+   "kind": "big",
+   "hint": "Think about who sits on prize committees, and whose names appear first on reports."
+  },
+  {
+   "q": "Is 'the universe just began with a bit more matter' a real answer, or a way of giving up? How would you tell the difference?",
+   "kind": "deep",
+   "hint": "Ask what you would expect to find if there were a reason, and what you would expect if there were none."
+  },
+  {
+   "q": "The total electric charge of a pair is zero, and the pair came from light with zero charge. Could everything in the universe add up to zero in this way?",
+   "kind": "big",
+   "hint": "List the things you would have to add up, and notice which ones you do not know how to count."
+  }
+ ],
+ "story": {
+  "title": "The Kolam That Passed the Mirror and the Snail That Did Not",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "The lane in Thanjavur, Meenakshi, Shabnam and Arokiasamy are made up. The account of Chien-Shiung Wu is real: her birth near Shanghai in 1912, her father's school for girls, the cancelled sea voyage of 1956, the cobalt experiment in Washington and the prize of 1957. Most snail shells do coil to the right. Nobody knows what the snail makes of it.",
+  "text": [
+   "It was the month of Margazhi, and still dark, and the front steps of every house on the lane were wet. Meenakshi, who was nine, pinched rice flour between her finger and thumb and let it run out in a thin white line. Dot, loop, dot, loop. When the kolam was done she sat back on her heels.",
+   "Shabnam, who lived next door and studied physics at the college, came out with a steel plate in her hand. 'Want to see a trick?' She stood the shiny plate on its edge beside the kolam. 'Look in the plate. Is the mirror kolam different from yours?'",
+   "Meenakshi looked from one to the other. Loop for loop, they were the same. 'No. Same.'",
+   "'Then your kolam passes the mirror test. Now draw me a snail shell.'",
+   "Meenakshi drew a spiral, winding outward to the right. Shabnam moved the plate. In the steel, the spiral wound outward to the left.",
+   "'That one fails,' said Meenakshi. 'The mirror snail turns the other way.'",
+   "'For a very long time,' said Shabnam, 'every physicist was sure that nature's rules are like your kolam. Do any experiment. Then build its mirror image and do that. You must get the mirror result. Nature has no favourite hand. It seemed so plainly true that nobody checked all of it.'",
+   "Arokiasamy, who sold tea from a cycle at the corner, had stopped to listen. 'Why check what is plain?' he said. 'My left hand and my right hand pour the same tea.'",
+   "'That is what they all said,' said Shabnam. 'Then in 1956 two men, Lee and Yang, went through the old experiments. For three of nature's forces, the mirror rule had been tested. For the fourth, a weak one that makes some atoms change into others, nobody had ever looked. So they went to the best experimenter they knew. Her name was Chien-Shiung Wu.'",
+   "'A woman?' said Meenakshi.",
+   "'Born in 1912 near Shanghai, in China. Her father started a school for girls so that she and others could study. She crossed the ocean to learn physics and became so careful that people said, if Wu did the experiment, it is right. That winter she had tickets for a sea voyage, her first trip home in twenty years. She gave up her ticket and stayed in the laboratory.'",
+   "'What did she do there?'",
+   "'She took atoms of cobalt that throw out electrons. She cooled them until they were almost perfectly still, colder than anything on this Earth outside a laboratory. With a magnet she made them all point the same way, like tops spinning in one direction. If nature has no favourite hand, the electrons must come out equally up and down.'",
+   "'And?'",
+   "'More came out one way. Every time. The world in the mirror is not the same as this world. One of the cleverest physicists alive had offered to bet a great deal of money that she would find nothing. Nature is a snail, Meenakshi, not a kolam. A little.'",
+   "Arokiasamy poured tea into a steel tumbler. 'A little,' he said. 'So what? A little more this way than that. Who is hurt?'",
+   "Shabnam smiled. 'It may be why you are here to ask. When the universe was new, it made two kinds of everything, matter and its opposite, in equal amounts. Equal amounts cancel. All of it should have turned to light. Something tipped the count, by about one part in a billion, and that one part is the Earth and the tea and us. Wu showed that nature can tip. Nobody has found a tip that is big enough.'",
+   "'And she got the big prize,' said Meenakshi.",
+   "'The two men got it. She did not.'",
+   "Meenakshi frowned at that for a while. Then she pointed. On the damp wall beside the step, a real snail was making their slow way upward, leaving a silver line. Their shell wound outward to the right.",
+   "'Do they all turn that way?'",
+   "'Nearly all snails of that kind do.'",
+   "Meenakshi held the steel plate beside the wall. In the plate, a left-turning snail climbed a mirror wall. She looked at the two snails for a long time. One was on the lane. One had never been anywhere. If the whole world could have gone either way, she wondered, what chose?"
+  ],
+  "epiphany": "A rule can be believed by everyone because it looks too obvious to test. Wu tested it, and found that nature has a slight lean. A lean of that kind, though a larger one than any yet found, may be the reason anything exists.",
+  "ask": [
+   "Why do you think nobody had tested the mirror rule for the weak force before 1956?",
+   "Arokiasamy asked 'a little, so what?' How would you answer him in your own words?",
+   "The snail on the wall coils to the right and the snail in the plate coils to the left. What would have to be different for the mirror snail to be the real one?"
+  ],
+  "art": [
+   "A girl drawing a white kolam on a wet stone step at dawn, with a steel plate standing on edge showing the kolam's reflection.",
+   "A woman scientist in a 1950s laboratory beside a tall metal flask wrapped in frost.",
+   "A snail climbing a damp wall with a silver trail, and a steel plate beside it showing the same snail with the shell coiling the other way."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "Until the 1920s, physicists held that matter comes in one kind only, and that particles are never made or unmade. It fitted everything in chemistry: atoms are rearranged and never appear from nothing. In 1928 Paul Dirac's equation for the electron gave an unwanted second solution, and in 1931 he said it meant a new particle. In 1930 Chung-Yao Chao had already measured an odd extra radiation that nobody could explain. In 1932 Carl Anderson photographed a positive particle as light as an electron. In 1933 Patrick Blackett and Giuseppe Occhialini, and Irène Joliot-Curie and Frédéric Joliot, photographed light turning into pairs. The old idea was finished: particles can be made and unmade, always with a twin. The antiproton followed in 1955. In 1957 Chien-Shiung Wu found that nature tells left from right, and in 1964 James Cronin and Val Fitch found that it tells matter from antimatter, very slightly. Antihydrogen was made in 1995 and seen to fall downward in 2023.",
+  "who": "Paul Dirac, Chung-Yao Chao, Carl Anderson, Patrick Blackett, Giuseppe Occhialini, Irène Joliot-Curie, Frédéric Joliot, Owen Chamberlain, Emilio Segrè, Chien-Shiung Wu, Tsung-Dao Lee, Chen-Ning Yang, James Cronin, Val Fitch, Andrei Sakharov, the ALPHA team at CERN",
+  "when": "1928 to 2023",
+  "wrong_idea": "Matter comes in one kind, and its particles can be neither made nor destroyed. It was believable because in every chemical change the same atoms are found before and after."
+ },
+ "roots": {
+  "context": "You have learnt that every particle has a twin and that the universe kept only a tiny leftover of matter. Now we ask what that leftover tells us about ourselves and about what the world is.",
+  "deep_truth": {
+   "truth": "In the bean test, thirty pairs left the bowl and one bean stayed. The young universe did the same with about a billion pairs for each particle that stayed. The pairs became light, and that light still fills the whole sky as a faint glow. Every star, every tree and you are built from the particles that stayed. So all the matter we call 'everything' is the small remainder of a far larger sum.",
+   "habit": "We think of the matter around us as the main contents of the universe, and of light as something that merely shines on it. The count shows that matter is the rare leftover, and that the light is the record of nearly all that ever was.",
+   "evidence": "Particles are always made in pairs with their twins, and pairs that meet become photons. The old glow of the sky holds more than a billion photons for every particle of matter. In the bean test, what stayed in the bowl depended only on the difference between the two counts."
+  },
+  "three": {
+   "who_am_i": "The particles in your body are survivors of a meeting that turned nearly everything into light. You are made of what was left when the rest cancelled. Knowing this, 'I am made of matter' becomes a longer story than it sounded.",
+   "what_is_life": "Life needs atoms, and atoms exist only because the early count was uneven by one part in a billion. Every living being, from a snail to a banyan, stands on that same small difference. All of us share one beginning in the leftover.",
+   "what_is_this_world": "A particle and its twin have charges that add up to zero, and they come from light, which has zero charge. The world keeps its accounts exactly. What it shows us is a small difference standing on a balance."
+  },
+  "thread": "Take a particle and its twin together, and their charges sum to nothing. They arise together from light and go back to light together. So the solid things of the world are one half of pairs whose other half is missing. This fits an old picture in which the many things come out of a balance and never leave it. Before anything there is infinite potential that adds up to zero, and from that balance come the one and then the many. Physics confirms the pairs and the exact count of charge. It has not shown that everything in the universe sums to zero, and many physicists would not go further than the charge.",
+  "teachings": [
+   {
+    "source": "Isha Upanishad, the opening invocation ('Purnam adah, purnam idam')",
+    "teaching": "That is whole, and this is whole. From the whole, the whole comes forth. When the whole is taken from the whole, the whole still remains.",
+    "link": "The verse speaks of the ground of all things, and not of electrons. The lesson's science has one small measured case with a like shape. A pair comes out of light and returns to light, and the total charge is zero before, during and after."
+   },
+   {
+    "source": "Tao Te Ching, chapter 42",
+    "teaching": "The Tao gives birth to one, one gives birth to two, two gives birth to three, and three gives birth to the ten thousand things. The ten thousand things carry yin and hold yang, and blend them to make harmony.",
+    "link": "The text is about living in balance, and it predicted no particle. It does share one observation with pair creation: when something comes forth from what is undivided, it comes as two that belong together."
+   },
+   {
+    "source": "Rig Veda 10.129, the Nasadiya Sukta, verse 1",
+    "teaching": "At that time there was neither what is not, nor what is. There was no air and no sky beyond. What covered it, and where?",
+    "link": "The hymn asks about a state before the split into 'is' and 'is not', and ends without an answer. Physics also describes an early state before matter was sorted from antimatter, and also has no answer yet for how the sorting came out uneven."
+   }
+  ],
+  "science": [
+   {
+    "text": "Total electric charge is the same before and after every change that has ever been measured, and particles are made only in pairs with their twins.",
+    "status": "settled"
+   },
+   {
+    "text": "Edward Tryon proposed in 1973 that the positive energy of all matter and the negative energy of gravity might add up to zero for the whole universe.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "The Charvaka thinkers of ancient India, and many physicists today",
+   "view": "The Charvakas held that only matter exists and that nothing lies behind it. A physicist of the same mind would say that the leftover matter is a fact about early particle reactions, to be explained by a better theory, and that it carries no message about balance or wholeness. Charge adds to zero because of a rule in the equations, and reading more into it is poetry and not physics."
+  },
+  "practice": {
+   "title": "Breathing out, breathing in, and the pause",
+   "mins": 3,
+   "say": "Sit comfortably and rest your hands. Breathe in slowly while I count to four. Breathe out slowly while I count to four. In and out are opposites, and you need both. Now do it again, and this time notice the small still moment after the out-breath, before the next in-breath begins. Do this five times. Each time, in that still moment, think: everything I can see is what was left over. Then open your eyes and look at one thing in the room as a leftover from the beginning of the universe.",
+   "kid": "Breathe in for four counts. Breathe out for four counts. Notice the small pause before the next breath. Do it five times. In each pause, think: everything I see is what was left over. Then look at one thing near you that way."
+  },
+  "ask": [
+   "In the bean test, did the order in which you took out the pairs change what was left? What does that tell you about the universe's leftover?",
+   "If almost everything turned into light, is the light less important than the matter, or more?",
+   "A particle and its twin add up to zero charge. What other things in your day come in pairs that cancel?"
+  ],
+  "art": "A night sky filled with a faint even glow, and in front of it one small galaxy, a tree and a child drawn inside the outline of a single tiny dot."
+ },
+ "open_questions": [
+  {
+   "q": "Why did the early universe end up with more matter than antimatter?",
+   "why_open": "Every known process makes equal amounts. The one measured difference between matter and antimatter is far too small to account for what is left. New particles or new behaviour of neutrinos may be involved, and none has been found."
+  },
+  {
+   "q": "Is the neutrino its own antiparticle?",
+   "why_open": "The mathematics allows it. Underground experiments have watched for years for the rare atomic change that would prove it, and have not seen it."
+  },
+  {
+   "q": "Does antimatter fall at exactly the same rate as matter?",
+   "why_open": "The 2023 test showed that antihydrogen falls downward, with an uncertainty of about one part in five. Finer tests are being built to compare the two rates closely."
+  },
+  {
+   "q": "Is there any difference at all between an atom and its anti-atom, other than the flipped signs?",
+   "why_open": "A deep rule of present theory says there is none. Measurements agree to parts in a trillion, and physicists keep looking because even a tiny difference would overturn that rule."
+  },
+  {
+   "q": "Where do the extra positrons in cosmic rays come from?",
+   "why_open": "The AMS detector counts more high-energy positrons than simple collisions in space should make. Spinning dead stars called pulsars may be the source, or the break-up of dark matter. The data do not yet decide."
+  },
+  {
+   "q": "What is a particle, such that it can be made from light and unmade into light?",
+   "why_open": "The best account calls particles ripples in fields, and nobody can say what a field is beyond the mathematics that describes it."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "Founder's notes on the very small and her brief for the quantum physics lessons"
+  ],
+  "science": [
+   "P. A. M. Dirac, 'The Quantum Theory of the Electron', Proceedings of the Royal Society A 117, 610 (1928)",
+   "P. A. M. Dirac, 'Quantised Singularities in the Electromagnetic Field', Proceedings of the Royal Society A 133, 60 (1931)",
+   "C. D. Anderson, 'The Positive Electron', Physical Review 43, 491 (1933)",
+   "P. M. S. Blackett and G. P. S. Occhialini, 'Some Photographs of the Tracks of Penetrating Radiation', Proceedings of the Royal Society A 139, 699 (1933)",
+   "C. S. Wu, E. Ambler, R. W. Hayward, D. D. Hoppes and R. P. Hudson, 'Experimental Test of Parity Conservation in Beta Decay', Physical Review 105, 1413 (1957)",
+   "J. H. Christenson, J. W. Cronin, V. L. Fitch and R. Turlay, 'Evidence for the 2π Decay of the K₂⁰ Meson', Physical Review Letters 13, 138 (1964)",
+   "A. D. Sakharov, 'Violation of CP invariance, C asymmetry, and baryon asymmetry of the universe', JETP Letters 5, 24 (1967)",
+   "M. Kobayashi and T. Maskawa, 'CP-Violation in the Renormalizable Theory of Weak Interaction', Progress of Theoretical Physics 49, 652 (1973)",
+   "M. Fukugita and T. Yanagida, 'Baryogenesis without grand unification', Physics Letters B 174, 45 (1986)",
+   "ALPHA Collaboration, 'Confinement of antihydrogen for 1,000 seconds', Nature Physics 7, 558 (2011)",
+   "ALPHA Collaboration, 'Characterization of the 1S–2S transition in antihydrogen', Nature 557, 71 (2018)",
+   "ALPHA Collaboration, 'Observation of the effect of gravity on the motion of antimatter', Nature 621, 716 (2023)",
+   "S. Dupourqué, L. Tibaldo and P. von Ballmoos, 'Constraints on the antistar fraction in the Solar System neighborhood from the 10-year Fermi Large Area Telescope gamma-ray source catalog', Physical Review D 103, 083016 (2021)",
+   "R. P. Feynman, R. B. Leighton and M. Sands, 'The Feynman Lectures on Physics', volume 1, chapter 4",
+   "E. P. Tryon, 'Is the Universe a Vacuum Fluctuation?', Nature 246, 396 (1973)",
+   "CERN, public pages on antimatter and on the Antiproton Decelerator, home.cern"
+  ]
+ },
+ "playtest": {
+  "note": "Only the deep fields are written here. The main investigation uses two colours of dried beans or pulses and a bowl, and its result is arithmetic that always works: what is left equals the difference between the two counts, whatever the order of removal. The link from beans to the universe is a comparison and is stated as one. Nothing in the lesson needs a lab, mains electricity or any radioactive source. The banana and the body are mentioned as natural sources of positrons, and the text says the flashes are far too weak to do harm. The PET card describes a hospital scan plainly and without alarm. Facts written from memory are listed below, and no question should rest on them.",
+  "main_investigation": "The One Left Over: put unequal handfuls of two colours of beans in a bowl, guess what will remain, then take them out one of each colour together. Repeat with different handfuls and a different order of removal, and find the rule for what is left.",
+  "verify": [
+   "A banana gives off about one positron every hour or two, and a human body a few thousand a day, from potassium-40.",
+   "BASE at CERN: proton and antiproton matched to a few parts in a hundred billion (2022), and antiprotons stored for more than a year.",
+   "Dirac first guessed the second solution was the proton (1930) and predicted the anti-electron in 1931. Dirac's remark that his equation was smarter than he was.",
+   "Pauli and others at first saw the extra solution as a fault.",
+   "Anderson's photograph of August 1932, the lead plate, and the Nobel Prize of 1936. Anderson's own account that he had not been looking for Dirac's particle.",
+   "Chung-Yao Chao's 1930 measurements at Caltech and the later acknowledgement that he was overlooked.",
+   "Irène Joliot-Curie and Frédéric Joliot saw positron tracks before Anderson and misread them, and photographed pair creation in 1933.",
+   "Each annihilation gamma ray carries more than 2 lakh times the energy of a green photon (511,000 electronvolts against about 2.3).",
+   "A positron travels about a millimetre in the body before meeting an electron.",
+   "Positronium lasts less than a millionth of a second.",
+   "One gram of antimatter with one gram of matter: about 1.8 × 10¹⁴ joules, about what 40,000 homes use in a year at 100 units a month.",
+   "The Sun turns about 40 lakh tonnes of mass into light each second. Burning coal releases less than a billionth of its mass-energy.",
+   "Fermi satellite, 2011: positrons from thunderstorms. Whether such flashes have been recorded over Kerala or Bengal specifically (the text says only 'the kind of thunderclouds').",
+   "AMS on the space station since 2011.",
+   "Half-life of fluorine-18 is about 110 minutes. PET scanners and medical cyclotrons in large Indian hospitals.",
+   "First nine antihydrogen atoms at CERN in 1995. Trapped in 2010, held more than 16 minutes in 2011, at about half a degree above the lowest possible temperature.",
+   "Antiproton made in 1955 at Berkeley by Chamberlain, Segrè, Wiegand and Ypsilantis. Antihelium nuclei made in 2011.",
+   "Antihydrogen's colour matched hydrogen's to about two parts in a trillion (2018).",
+   "ALPHA-g 2023: about four atoms in five left through the bottom. Uncertainty of about one part in five.",
+   "Villata and Hajdukovic as proposers of gravitational repulsion. GBAR and AEgIS as further tests.",
+   "More than a billion photons of the old glow for every particle of matter, and about one extra matter particle per billion pairs.",
+   "Dupourqué and others 2021: 14 candidate anti-stars.",
+   "Wu's experiment: cobalt-60, within a hundredth of a degree of the lowest temperature, done in Washington at the National Bureau of Standards. Lee and Yang's Nobel Prize of 1957. Wu's Wolf Prize of 1978.",
+   "Pauli's 'weak left-hander' letter of January 1957 and his offer of a bet.",
+   "Wu born in 1912 near Shanghai. Her father founded a school for girls. She gave up a sea voyage in 1956, which would have been her first trip home in about twenty years.",
+   "Cronin and Fitch 1964: about two kaon decays in a thousand. Kobayashi and Maskawa 1973.",
+   "The known matter-antimatter difference is too small by a factor of many crores.",
+   "Majorana 1937. The proposed neutrino laboratory in the Theni hills, Tamil Nadu, has not been built.",
+   "CERN's statement that all the antimatter it has made would light a bulb for a few minutes. About a million protons fired per antiproton caught. A gram would take longer than the age of the Earth.",
+   "CERN's 2024 test of moving trapped particles by lorry.",
+   "Stueckelberg 1941 and Feynman 1949 on the backward-in-time picture.",
+   "Tao Te Ching chapters 2 and 42 (wording), and the date of about the 4th century BCE.",
+   "Isha Upanishad invocation and Rig Veda 10.129 verse 1 (wording).",
+   "Tryon 1973. Most snail shells coil to the right.",
+   "Muons reach the ground at about one per square centimetre per minute."
+  ],
+  "flashcard_words": [
+   "electric charge",
+   "electron",
+   "proton",
+   "neutron",
+   "quark",
+   "antiparticle",
+   "antimatter",
+   "positron",
+   "antiproton",
+   "antihydrogen",
+   "photon",
+   "gamma ray",
+   "annihilation",
+   "pair creation",
+   "mass",
+   "energy",
+   "cosmic rays",
+   "cloud chamber",
+   "potassium-40",
+   "PET scan",
+   "cyclotron",
+   "magnetic trap",
+   "CERN",
+   "gravity",
+   "mirror image (parity)",
+   "weak force",
+   "kaon",
+   "neutrino",
+   "Majorana particle",
+   "field",
+   "leftover (asymmetry)"
+  ]
+ }
+}
