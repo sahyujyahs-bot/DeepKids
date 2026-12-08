@@ -1,0 +1,95 @@
+# Web-check changes and what is still unchecked
+
+## Changes (with source)
+- r0.txt: cambridge/math-L1-01.json | day 1 and day 11 | was: Written Indian numerals with a sign for zero found in books from about the 600s CE | now: found in writings from about the 800s CE (Gwalior inscription); Brahmagupta rules for zero in 628 CE | source: https://www.ox.ac.uk/news/2017-09-14-earliest-recorded-use-zero-centuries-older-first-thought
+- r0b.txt: cambridge/math-L3-01.json | day 5 | was: Ahmes, a scribe of Egypt about 1550 BCE | now: about 1650 BCE | source: https://www.wikipedia.org/wiki/Rhind_papyrus
+- r0b.txt: cambridge/math-L1-04.json | day 5 | was: scientists found newly hatched chicks | now: young chicks | source: https://www.sciencenews.org/article/chicks-do-arithmetic
+- r1.txt: cambridge/math-L5-05.json | day 7 | was: born in 598 CE in Bhinmal | now: born in 598 CE, probably in or near Bhinmal | source: https://www.britannica.com/biography/Brahmagupta
+- r10.txt: nios/sci-L3-05.json | day 2 | was: banned by the Wildlife (Protection) Act of 1972 | now: banned under the Act of 1972, as amended in 1991 | source: https://www.downtoearth.org.in/environment/bird-trappers-make-good-zoo-keepers-14887
+- r10.txt: nios/sci-L3-10.json | day 4 | was: Earth age about 4.5 billion years in 1956 | now: about 4.55 billion years | source: https://physicstoday.aip.org/news/clair-patterson
+- r10.txt: nios/sci-L3-11.json | day 4 | was: RTI asking when hockey was declared national game | now: asking for the order that declared a national game | source: https://www.thehindubusinessline.com/news/sports/no-game-or-sport-is-national-game-sports-min/article20478321.ece
+- r11.txt: nios/sci-L3-12.json | day 2 | was: Savitribai Phule, India's first woman teacher | now: ...one of India's first women teachers | source: https://www.britannica.com/biography/Savitribai-Phule
+- r11.txt: nios/sci-L5-02.json | day 2 | was: Warli uses circles, triangles and lines | now: circles, triangles and squares | source: https://nationalcraftsmuseum.nic.in/artifacts-detail/32162
+- r11.txt: nios/sci-L5-02.json | day 6 | was: in 1564 Akbar abolished the jizya | now: Akbar abolished the jizya ... around 1564 by most accounts | source: https://nrfarooqi.com/the-enigma-of-jodha-bai-unraveling-a-mughal-mystery
+- r11.txt: nios/sci-L5-03.json | day 5 | was: It comes into force after the next census | now: The reservation will apply only after the next census and redrawing | source: https://prsindia.org/billtrack/the-constitution-one-hundred-twenty-eighth-amendment-bill-2023
+- r11.txt: nios/sci-L5-04.json | day 2 | was: Jhansi, 1854 | now: Jhansi, 1853-54 | source: https://www.britannica.com/topic/doctrine-of-lapse
+- r11.txt: nios/sci-L5-04.json | day 3 | was: In 1909 Savarkar wrote a book | now: Savarkar wrote a book, published in 1909 | source: https://archive.org/details/the-indian-war-of-independence-1857-vinayak-damodar-savarkar
+- r11.txt: nios/sci-L5-04.json | day 5 | was: 22 policemen died | now: 22 or 23 policemen died | source: https://www.britannica.com/event/Chauri-Chaura
+- r11.txt: nios/sci-L5-01.json | day 4 | was: Ajanta paintings about 1,500 years old | now: painted over several centuries, best-known about 1,500 years old | source: https://asi.nic.in/pages/WorldHeritageAjantaCaves
+- r12.txt: nios/sci-L5-08.json | day 3 | was: "Albert and Gabrielle Howard worked in India from 1905" | now: "Albert Howard, later with Gabrielle Howard, worked in India from 1905" | source: https://en.wikipedia.org/wiki/Albert_Howard
+- r12.txt: nios/sci-L5-08.json | day 3 | was: Ghagh's sayings, such as "Khad pade to khet, nahi to kooda ret", also praise manure. | now: sentence removed (no source found) | source: https://www.rekhtadictionary.com/meaning-of-khaat-pade-to-khet-nahiin-to-ret-kaa-ret
+- r12.txt: nios/sci-L5-08.json | day 4 | was: "soils lost humus" | now: "soil health suffered" | source: https://ageconsearch.umn.edu/record/297732/files/ijae-363.pdf
+- r12.txt: nios/sci-L5-07.json | day 5 | was: "Chipko took inspiration partly from the Bishnoi story." | now: "Chipko is often linked to the earlier Bishnoi story." | source: https://en.wikipedia.org/wiki/Khejarli_massacre
+- r12.txt: nios/sci-L5-12.json | day 2 | was: "showed it came from diet" | now: "suggested it came from diet" | source: https://pmc.ncbi.nlm.nih.gov/articles/PMC3717488
+- r12.txt: nios/sci-L5-13.json | day 5 | was: "Ibn al-Nafis in Cairo wrote" | now: "Ibn al-Nafis wrote" | source: https://journals.physiology.org/doi/full/10.1152/japplphysiol.91171.2008
+- r12.txt: nios/sci-L5-13.json | day 6 | was: "oldest parts are more than 2,000 years old" | now: "oldest parts may be about 2,000 years old" | source: https://historiamedica.org/sources/sushruta-samhita
+- r2.txt: cambridge/sci-L2-04.json | day 9 | was: "the first fingerprint sorting system in the world" | now: "one of the first fingerprint sorting systems in the world" | source: https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol55_1_2020__Art07.pdf ; https://www.ojp.gov/pdffiles1/nij/225320.pdf (Vucetich in Argentina used fingerprints from 1891)
+- r2.txt: cambridge/sci-L2-04.json | day 9 | was: "the first of its kind in the world" (Kolkata bureau 1897) | now: "one of the first fingerprint bureaus in the world" | source: same as above
+- r2.txt: cambridge/sci-L2-02.json | day 3 | was: "A church building nearby became an office" | now: "A church and the bishop's house nearby became a workshop and an office" | source: https://thebetterindia.com/74283/first-rocket-india-thumba-vikram-sarabhai-abdul-kalam
+- r3b.txt: cambridge/sci-L3-06.json | day 7 | was: Hooke found that a spring stretches in proportion to the pull | now: Hooke published the rule that a spring stretches in proportion to the pull | source: https://en.wikipedia.org/wiki/Hooke%27s_law
+- r3b.txt: cambridge/sci-L4-04.json | day 3 | was: inner core estimates from about 5000 C to 6000 C | now: from about 4000 C to 6000 C | source: https://www.science.org/content/article/earth-s-core-may-be-far-cooler-scientists-thought
+- r3b.txt: cambridge/sci-L5-04.json | day 4 | was: For a hundred years doctors said | now: For a long time doctors said | source: https://www.nobelprize.org/prizes/medicine/2005/press-release/
+- r4.txt: cambridge/sci-L5-06.json | day 6 | was: bird-ringing from the 1960s | now: from the late 1950s | source: https://www.bnhs.org/time-line
+- r4.txt: ncert/math-L2-01.json | day 5 | was: in use in India by about 500 CE | now: by about 600 CE | source: https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_numerals
+- r4.txt: ncert/math-L3-03.json | day 1 | was: wrote numbers this way by about 500 CE | now: by about 600 CE | source: https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_numerals
+- r4b.txt: cambridge/sci-L5-04.json | day 8 | was: "Some doctors blamed badly digested food, bad water, hard work or damp." | now: "Lind thought scurvy came from the body rotting, and that acids might cure it." | source: https://pmc.ncbi.nlm.nih.gov/articles/PMC6399651/
+- r4b.txt: cambridge/sci-L5-04.json | day 8 | was: "Only in the 1930s did scientists find ... vitamin C" | now: "Only in the twentieth century did scientists identify ... vitamin C" | source: https://www.bbc.com/news/uk-england-37320399
+- r4b.txt: cambridge/sci-L5-06.json | day 3 | was: Aristarchus "around 250 BCE" | now: "who lived about 310 to 230 BCE" | source: https://www.britannica.com/biography/Aristarchus-of-Samos
+- r4b.txt: ncert/math-L1-12.json | day 6 | was: "a designer from Tamil Nadu" | now: "a designer who studied at IIT Bombay" | source: https://acr.iitbombay.org/awards/mr-udaya-kumar
+- r4b.txt: ncert/math-L2-01.json | day 8 | was: Ishango "about 20,000 years old" | now: "about 20,000 to 25,000 years old" | source: https://www.iocd.org/v2_PDF/IOCD-IshangoBrochure2015bp.pdf
+- r4b.txt: ncert/math-L3-01.json | day 2 | was: Ishango "about 20,000 years old" | now: "about 20,000 to 25,000 years old" | source: https://www.iocd.org/v2_PDF/IOCD-IshangoBrochure2015bp.pdf
+- r4b.txt: ncert/math-L2-05.json | day 1 | was: Sutras dated "about 200 BCE to 400 CE" | now: "several centuries BCE to about 400 CE" | source: https://iep.utm.edu/yoga/
+- r4b.txt: ncert/math-L2-06.json | day 11 | was: Lilavati "bees, lotuses and peacocks" | now: "bees, lotuses and a pilgrim's money" | source: https://dn790005.ca.archive.org/0/items/lilavati00bhas/lilavati00bhas.pdf
+- r4b.txt: ncert/math-L2-09.json | day 5 | was: falcons respond to "changing day length and the weather, not to a calendar" | now: "Scientists are still studying what tells the birds when to set off. Winds and weather seem to matter, but the question is not settled." | source: https://onlinelibrary.wiley.com/doi/full/10.1111/ibi.70103
+- r5b.txt: math-L4-07.json | day 1 | was: 79 km from Shillong | now: about 80 km from Shillong | source: sources give 76-90 km (https://meghalayatourism.in/explore/destinations/by-region/khasi-hills/mawlynnong/)
+- r5b.txt: math-L4-04.json | day 5 | was: Dienes ... made these blocks | now: popularised these blocks | source: https://en.wikipedia.org/wiki/Base_ten_blocks (Stern described them in 1949)
+- r5b.txt: math-L4-06.json | day 7 | was: from about 2500 BCE | now: from the Indus civilisation (about 2600 to 1900 BCE) | source: https://www.harappa.com/content/bricks-and-urbanism-indus-valley-rise-and-decline (Lothal bricks after 2200 BCE)
+- r6.txt: ncert/math-L4-08.json | day 7 | was: India adopted metric system late 1950s | now: India passed a law for the metric system in 1956, in use over following years | source: https://nehruarchive.in/documents/metric-system-in-india-16-september-1955-zgond
+- r6.txt: ncert/math-L4-13.json | day 7 | was: boat-making technique about 800 years old | now: sources trace snake boat to 14th century, about 650 years | source: https://encyclocraftsapr.com/chundan-vallam-the-snake-boats-of-kerala
+- r6b.txt: NOT CHECKED | textbook data (tiger/leopard counts, Kaziranga visitors, peak heights, Chilika/Goa prices): from the book, not web facts | left
+- r6b.txt: ncert/math-L4-13.json | day 7 | was: boat technique about 650 years old (14th century) | now: snake boat is old, some sources trace it to a 13th-century war boat | source: https://en.wikipedia.org/wiki/Vallam_kali
+- r6b.txt: ncert/math-L4-13.json | day 9 | was: first journey 1912 Mumbai-Peshawar with 6 coaches | now: removed; kept "96 passengers in 3 coaches is 32 each" | source: https://en.wikipedia.org/wiki/Punjab_Mail
+- r6b.txt: ncert/math-L4-13.json | day 9 | was: "The first Punjab Mail ran in 1912." (question) | now: "has run for more than a hundred years." | source: https://en.wikipedia.org/wiki/Punjab_Mail
+- r6b.txt: ncert/math-L5-02.json | day 6 | was: about 1650 BCE | now: about 1650 to 1550 BCE (sources differ) | source: https://en.wikipedia.org/wiki/Rhind_Mathematical_Papyrus
+- r6b.txt: ncert/math-L5-03.json | day 2 | was: many historians think 360 from sixties | now: some historians think | source: https://www.historytoday.com/archive/history-matters/why-circle-has-360-degrees
+- r7.txt: NOT CHECKED (web search limit of 200 per turn was used up) | Moon new to full about 29.5 days; Holi full moon, Diwali new moon, Eid by sighting; Nightingale wrote on India sanitation; Aravind 1976 with 11 beds; J.C. Bose 1895 Kolkata bell; Hardin 1968 and Ostrom; Descartes 1596-1650; Lilavati contents; Noether 1882-1935; Samrat Yantra detail. Left unchanged.
+- r7.txt: ncert/math-L5-15.json | day 6 | was: first woman elected ... in 1858 | now: in 1858 (some sources say 1859) | source: https://mathshistory.st-andrews.ac.uk/Biographies/Nightingale/
+- r7.txt: ncert/sci-L3-03.json | day 6 | was: Aryabhata, in 499 CE, explained | now: Aryabhata, in a book he wrote in 499 CE, explained | source: https://www.britannica.com/EBchecked/topic/37461/Aryabhata-I
+- r7.txt: ncert/sci-L3-08.json | day 1 | was: about 2,000 years old, listed | now: about 2,000 years old (scholars differ on its date), listed | source: https://en.wikipedia.org/wiki/Charaka_Samhita
+- r7.txt: ncert/sci-L3-11.json | day 4 | was: ...Experiments agreed with him about 40 years later. | now: sentence removed | source: https://www.news.pitt.edu/node/29427
+- r8.txt: INCOMPLETE: the shared web-search budget ran out after 30 searches. Items 11 (eating-pace part), 23 (tsunami part) and 27-53 were NOT checked, and are listed at the end.
+- r8.txt: ncert/sci-L4-09.json | day 6 | was: over a million people were moved before cyclones Phailin (2013) and Fani (2019) | now: close to a million people were moved before cyclone Phailin (2013) and more than a million before cyclone Fani (2019) | source: https://www.worldbank.org/en/news/feature/2013/10/17/india-cyclone-phailin-destruction-preparation
+- r8.txt: NOT CHECKED (search budget used up), worklist indexes 0-based:
+- r8.txt: - 11 (eating pace claim), 23 (2004 tsunami studies disagree)
+- r8.txt: - 25 Chipko 1974, Reni, Gaura Devi, Bhatt, Bahuguna
+- r8.txt: - 27 and 31 Aryabhata 499 CE age 23, boat; Copernicus 1543
+- r8.txt: - 28 Jantar Mantars (five sites, early 1700s, Samrat Yantra about 27 m)
+- r8.txt: - 29 moon illusion, Ptolemy, Ibn al-Haytham
+- r8.txt: - 30 Chandrayaan-1 / NASA instrument water, 2008-09
+- r8.txt: - 32 Palissy 1580, Perrault 1674; 33 Alwar johads from 1985, Arvari; 34 K.L. Rao 1972, NWDA; 35 Kaibab; 36 same as 34
+- r8.txt: - 37 dilution; 38 Schindler 1973 Lake 226; 40 Leeuwenhoek 1670s; 41 Billing and Sherman 1998, 36 countries
+- r8.txt: - 43 Metchnikoff 1907; 44 Jadav Payeng 1979; 46 1968 bystander and 2020 films; 47 rat/chocolate
+- r8.txt: - 48 Gir lions 674 in 2020, Supreme Court 2013, Chellam; 49 lion national animal until early 1970s
+- r8.txt: - 50 Robert May, Tilman; 51 Myers 1988, 25 hotspots 2000; 52 Silent Valley, Kunthipuzha, KSSP, Sugathakumari; 53 Mayer 1840 Java
+- r9.txt: app/content/ncert/sci-L5-07.json | day 4 | was: breathed far more smoke than city streets, and that this caused pneumonia | now: breathed a great deal of smoke, later studies linked it to pneumonia and lung disease | source: https://pmc.ncbi.nlm.nih.gov/articles/PMC27217
+- r9.txt: app/content/ncert/sci-L5-07.json | day 7 | was: burned out in a few thousand years | now: burned out far too quickly | source: https://www.aip.org/library/kelvin-wenner-and-the-ages-of-the-sun-and-the-earth
+- r9.txt: app/content/ncert/sci-L5-07.json | day 7 | was: His sums were right | now: His sums were careful | source: https://arxiv.org/pdf/1609.02834
+- r9.txt: app/content/ncert/sci-L5-08.json | day 4 | was: eri silk has long been made in a similar way | now: is often made | source: https://en.wikipedia.org/wiki/Ahimsa_silk
+- r9.txt: app/content/ncert/sci-L5-08.json | day 4 | was: lets the moth live | now: lets the moth come out of the cocoon | source: https://en.wikipedia.org/wiki/Ahimsa_silk
+- r9.txt: app/content/ncert/sci-L5-10.json | day 6 | was: amateur scientist and a campaigner for women's rights | now: an American amateur scientist | source: https://www.climate.gov/news-features/features/happy-200th-birthday-eunice-foote-hidden-climate-science-pioneer
+- r9.txt: app/content/nios/math-L3-01.json | day 5 | was: The oldest known written zero in India... | now: Some historians say the oldest... | source: https://journals.library.ualberta.ca/hssa/index.php/hssa/article/view/22
+- r9.txt: app/content/nios/math-L5-04.json | day 6 | was: correct to 11 places | now: correct to about 11 places | source: https://en.wikipedia.org/wiki/Madhava_series
+- r9.txt: app/content/nios/sci-L3-01.json | day 4 | was: learnt to read after marriage, taught by her husband; mud and dung | now: learnt to read and write after marriage, with her husband's help; dung and stones | source: https://en.wikipedia.org/wiki/Savitribai_Phule
+
+## Not searched (budget ran out)
+
+
+## Claims the helpers did not get to search (the shared search budget ran out); still from memory
+- cambridge/math-L3-07 day 7: chess began in India as chaturanga. cambridge/math-L2-13 day 5: freezing and boiling points at sea level. cambridge/math-L3-03 day 3: ancient timekeeping with sun, shadows, water and stars.
+- ncert/math-L4-04 day 10: heights of Mullayanagiri (1930 m), Kalsubai (1646 m), Bailadila (1276 m). ncert/math-L4-07 day 8: Bhaskara II born 1114 CE.
+- ncert/sci-L4-09 (rest of its list): Charaka "eat neither too fast nor too slow" (search found nothing), 2004 tsunami studies, Chipko, Aryabhata and Copernicus, Jantar Mantars, moon illusion, Chandrayaan-1, Palissy and Perrault, Alwar johads, K.L. Rao, Kaibab, Schindler, Leeuwenhoek, Billing and Sherman, Metchnikoff, Jadav Payeng, bystander studies, Gir lions, May and Tilman, Myers, Silent Valley, Mayer.
+- ncert/math-L5-15 and sci-L3: moon 29.5-day cycle and festivals, Aravind Eye Hospital 1976 (11 beds), J.C. Bose 1895 bell experiment, Hardin 1968, Ostrom, Descartes and Noether dates, Lilavati contents.
+- ncert/sci-L5-08 day 6: indigo and turmeric dyeing for thousands of years. nios/math-L3-06: quintal and kilolitre definitions. nios/math-L3-07: kolam drawn mostly by women.
+- nios/sci-L5 (list 12): Jallianwala Bagh, Independence Day 15 August 1947, "India's own cheetahs are gone", nuclear waste line.
+- Also not re-searched: Sun-centred idea took "more than a hundred years" to be accepted; Lind's cider pair "improved a little".
+Numbers copied straight from the textbooks (tiger counts, peak heights, prices) were not checked.
