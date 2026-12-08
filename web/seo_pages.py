@@ -5,10 +5,11 @@ Every class and age page is filled from the real lessons at that class (their su
 two pages share their body. Called by web/build_web.py after curriculum_pages.build.
 """
 import json, os
-from unit_pages import SITE, esc, slug, cut, page
+from unit_pages import ROOT, SITE, esc, slug, cut, page
 from curriculum_pages import load, covers, hub_path, CLASSES
 
 GUIDE = '/homeschooling-in-india/'
+DEEP = '/deep-learning-for-kids/'
 ages = {c: c + 5 for c in CLASSES}            # the age a child usually is when they start the class
 class_path = lambda c: f'/homeschooling-class-{c}-india/'
 age_path = lambda a: f'/homeschooling-age-{a}-india/'
@@ -71,7 +72,7 @@ def class_age_links(current_class=None, current_age=None):
     return ('<section class="levels"><h2>Homeschooling by class and by age</h2>'
             + ''.join(f'<a href="{class_path(c)}">Homeschooling Class {c} in India</a>' for c in CLASSES if c != current_class)
             + ''.join(f'<a href="{age_path(a)}">Homeschooling {an(a)} {a} year old in India</a>' for a in AGES if a != current_age)
-            + f'<a href="{GUIDE}">Homeschooling in India: the guide</a></section>')
+            + f'<a href="{GUIDE}">Homeschooling in India: the guide</a><a href="{DEEP}">Deep learning for kids: tips for parents</a></section>')
 
 def class_page(c, by_class, plan):
     a = ages[c]
@@ -139,15 +140,57 @@ def guide_page(by_class, plan):
              f'<a class="classcard" href="{class_path(c)}"><span class="num">{c}</span><span><b>Homeschooling Class {c}</b><br><span class="note">About age {ages[c]} · {sum(len(us) for us in by_class[c].values())} lessons ready</span></span></a>' for c in CLASSES) + '</div></section>',
          '<section><h2>Or start by age</h2><div class="levels">' + ''.join(f'<a href="{age_path(a)}">Homeschooling {an(a)} {a} year old</a>' for a in AGES) + '</div></section>',
          faq_block(GUIDE_FAQ), cta(),
-         f'<section class="levels"><h2>More to read</h2><a href="/homeschool-science-curriculum-india/">Homeschool science curriculum for India</a><a href="/printables/">Free printable worksheets</a><a href="/learn/howandwhy/">How and why: questions children ask</a><a href="/faq">Common questions</a></section>']
+         f'<section class="levels"><h2>More to read</h2><a href="/homeschool-science-curriculum-india/">Homeschool science curriculum for India</a><a href="/printables/">Free printable worksheets</a><a href="/learn/howandwhy/">How and why: questions children ask</a><a href="{DEEP}">Deep learning for kids: tips for parents</a><a href="/faq">Common questions</a></section>']
     ld = ld_for(title, desc, GUIDE, GUIDE_FAQ, [('Home', '/'), ('Homeschooling in India', GUIDE)])
     keys = 'homeschooling in india, how to homeschool in india, homeschooling india curriculum, homeschool india NCERT, homeschool india NIOS, homeschooling india cambridge, is homeschooling legal in india, homeschooling for beginners india'
     return page(title, desc, GUIDE, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', keywords=keys, body_class='wide')
 
+DEEP_FAQ = [
+    ('What does deep learning mean for kids?', 'Learning something so that a child understands why it is so, can explain it in their own words, and can use it in a new place. It is the opposite of memorising for a test and forgetting. It has nothing to do with the computer idea called deep learning.'),
+    ('Is this the same as deep learning in AI?', 'No. Deep learning in AI is a way of training computers. Here it means deep understanding in a child.'),
+    ('What age can children learn deeply?', 'Any age. A three year old wondering why the moon follows the car is learning deeply. These tips work from preschool up, and the examples below are lessons for ages 6 to 10.'),
+    ('How long should a deep learning session be?', 'Short. Twenty to forty minutes of real attention beats two hours of drifting. Stop while the child still wants more, and come back to it tomorrow.'),
+    ('Do we need special materials?', 'No. Most of the experiments use things already at home: paper, foil, water, torches, paints.'),
+]
+
+def unit(uid):
+    return json.load(open(os.path.join(ROOT, 'app', 'units', uid + '.json')))
+
+def deep_page():
+    air, col1, col4, day, float4 = (unit(x) for x in ('sci.air.air-around-us.L1', 'sci.light.colour.L1', 'sci.light.colour.L4', 'sci.day-night-seasons.day-and-night.L3', 'sci.states.floating-and-sinking.L4'))
+    link = lambda u: f'<a href="/learn/{slug(u["id"])}/">{esc(u["title"].split(":")[0])} (Class {u["level"]})</a>'
+    q = lambda u, i=0: esc(u['big_questions'][i]['q'])
+    tips = [
+        ('Start with a question, not an answer', f'A child who is handed an answer has nothing left to think about. A child who is handed a good question has a reason to look. In our lesson {link(air)}, the first question is: &ldquo;{q(air)}&rdquo; Nothing needs explaining yet. The child just starts wondering.'),
+        ('Let their hands try it before you explain', f'Do first, then talk. In {link(col1)}, children mix three paints and see green appear from yellow and blue: &ldquo;{esc(col1["experiments"][0]["title"])}&rdquo;. The explanation lands because the child has already seen it happen.'),
+        ('Ask for a guess before the test', f'A guess makes the child care about the result, and a wrong guess teaches the most. In {link(day)}, the experiment &ldquo;{esc(day["experiments"][0]["title"])}&rdquo; starts with: &ldquo;Before you start, guess. Which sticker will come into the light first when you turn the ball, Dong in the east or Bhuj in the west? Why do you think so?&rdquo;'),
+        ('Let a question stay open for a while', f'You do not have to settle everything at once. {link(float4)} asks: &ldquo;{q(float4)}&rdquo; Letting a child sit with a puzzle for a day, and come back to it, builds patience and real thinking.'),
+        ('Show more than one way of seeing it', f'People have explained the same world in different ways. In {link(air)}, air is met through the science of today and through ideas from Vedic and Indian traditions and from the Vaisheshika school of India. In {link(col1)}, painters and Isaac Newton each have their say. Seeing several views helps a child understand each one better, and ask which fits the evidence.'),
+        ('Come back to the same idea, a little deeper', f'Understanding grows by returning. Colour is met at Class 1 as {link(col1)} and again at Class 4 as {link(col4)}, where a child asks: &ldquo;{q(col4)}&rdquo; The same idea, now with more behind it. This is how our curriculum is built: every topic climbs from Class 1 to Class 5.'),
+        ('Ask them to teach it back', 'After a lesson, ask your child to explain it to someone: a grandparent, a younger child, a toy. Gaps show up quickly and kindly, and the child sees what they do not know yet. Listen without correcting the first time.'),
+        ('Keep it short, and stop while they want more', 'Twenty to forty minutes of full attention is plenty. End on a question you will come back to tomorrow. A child who leaves a session curious will start the next one curious.'),
+    ]
+    title = 'Deep Learning for Kids: 8 Tips for Parents (Ages 3 to 10)'
+    desc = cut('Deep learning for kids, in plain words: 8 tips that help a child understand, not just memorise. Questions, hands-on tries, many views, and coming back to ideas. With real lessons as examples.', 158)
+    b = ['<p class="crumbs"><a href="/">Home</a> › Deep learning for kids</p>',
+         '<header class="chero"><p class="eyebrow">Tips for parents</p><h1>Deep learning for kids: 8 tips for parents</h1>'
+         '<p class="lead">Deep learning here means a child understanding something so well they can explain it in their own words and use it somewhere new. It is not the computer kind. These eight tips work at home, with no special materials, and each comes with a real lesson from DeepKids Gurukul as an example.</p></header>',
+         '<section><ol class="tips">' + ''.join(f'<li><h2>{esc(h)}</h2><p>{t}</p></li>' for h, t in tips) + '</ol></section>',
+         '<section><h2>Why we built DeepKids Gurukul this way</h2><p>Every lesson in DeepKids Gurukul has a story, big questions, hands-on experiments and activities, and different views side by side. Nothing is held back for being too hard: ideas are told truthfully at every age, and met again, deeper, as your child grows.</p>'
+         f'<p>Start here: <a href="{GUIDE}">Homeschooling in India: how to start</a> · <a href="/learn/howandwhy/">How and why: questions children ask</a> · <a href="/printables/">free printable worksheets</a></p></section>',
+         faq_block(DEEP_FAQ), cta(), class_age_links()]
+    ld = json.dumps({'@context': 'https://schema.org', '@graph': [
+        {'@type': 'Article', 'headline': title, 'description': desc, 'url': SITE + DEEP, 'inLanguage': 'en-IN', 'author': {'@type': 'Organization', 'name': 'DeepKids'}, 'publisher': {'@type': 'Organization', 'name': 'DeepKids', 'url': 'https://www.deepkids.in/'}},
+        {'@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q_, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q_, a in DEEP_FAQ]},
+        {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': SITE + '/'}, {'@type': 'ListItem', 'position': 2, 'name': 'Deep learning for kids', 'item': SITE + DEEP}]}]},
+        ensure_ascii=False).replace('</', '<\\/')
+    keys = 'deep learning for kids, deep learning tips for parents, deep learning tips for kids, deep learning tips for toddlers, deep learning tips for preschoolers, deep learning tips for elementary students, how to help a child learn deeply'
+    return page(title, desc, DEEP, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', keywords=keys, body_class='mid')
+
 def build(pub):
     """Write the guide and the class and age pages. Returns the page paths, for the sitemap."""
     by_class, plan, _ = load()
-    docs = [(GUIDE, guide_page(by_class, plan))]
+    docs = [(GUIDE, guide_page(by_class, plan)), (DEEP, deep_page())]
     docs += [class_page(c, by_class, plan) for c in CLASSES]
     docs += [age_page(a, by_class, plan) for a in AGES]
     for path, doc in docs:
