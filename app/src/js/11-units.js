@@ -1195,10 +1195,12 @@ function fxLearn(u) {
         .replace(/^(?:explain|say|tell|describe|show) (why|how|what|which|where|when|who) /i, "$1 ")
         .replace(/^./, (c) => c.toUpperCase()),
     );
-  return L.length
+  return fxLearnList(L);
+}
+const fxLearnList = (L) =>
+  L.length
     ? `<section class="fxlearn"><h2>What you will learn</h2><ul>${L.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></section>`
     : "";
-}
 // the card at the top of every unit: how much of it to do (a family can fold it away, and it stays one tap away)
 function fxHowTo(u, SL, TR) {
   if (fxSt().way) return `<p class="fxsm"><button class="link xs" data-fx="way">How to use this unit</button></p>`;
