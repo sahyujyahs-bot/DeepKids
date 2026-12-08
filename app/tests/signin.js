@@ -84,7 +84,7 @@ const { chromium } = require("playwright");
   const uw = await p.evaluate(
     "({ w: document.querySelectorAll('.uw').length, cal: !!document.querySelector('.calhead, .tt'), units: document.querySelectorAll('.uw-unit').length, joke: !!document.querySelector('.uw-joke'), prep: !!document.querySelector('.uw-prep') })",
   );
-  if (uw.cal || uw.w < 6 || uw.units < 3 || !uw.joke || !uw.prep)
+  if (uw.cal || uw.w < 6 || uw.units !== 2 || !uw.joke || !uw.prep)
     bad.push("Unschooling Today is wrong: " + JSON.stringify(uw));
   // Plan settings shows the interests with a box to add more, and what the family tells the Planner feeds the topics too
   const feed = await p.evaluate(`(() => {

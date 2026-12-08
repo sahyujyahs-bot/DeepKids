@@ -612,7 +612,7 @@ function grouped(list, empty, rowFn) {
   return by
     .map(
       ([t, l]) =>
-        `<section class="sec"><div class="sech"><h3 class="fs5">${WORK_TYPES[t][1]} ${WORK_TYPES[t][0]}</h3><span class="pill">${l.length}</span></div><div class="col" style="gap:8px">${l.map(rowFn).join("")}</div></section>`,
+        `<section class="sec"><div class="sech"><h3 class="fs5">${WORK_TYPES[t][1]} ${workName(t)}</h3><span class="pill">${l.length}</span></div><div class="col" style="gap:8px">${l.map(rowFn).join("")}</div></section>`,
     )
     .join("");
 }
@@ -659,11 +659,13 @@ function newView() {
   );
 }
 // the kinds of work (Lessons, Projects…) as tabs, each with how many are in the list, and the subject filter under them
+// Unschooling families have topics, not lessons
+const workName = (k) => (S.unschool && k === "les" ? "Topics" : WORK_TYPES[k][0]);
 const workTabs = (t, count) =>
   `<div class="seg qtypes">${Object.entries(WORK_TYPES)
     .map(
-      ([k, [n, ic]]) =>
-        `<button aria-pressed="${k === t}" data-act="tqt" data-t="${k}">${ic} ${n}${count(k) == null ? "" : ` <small>${count(k)}</small>`}</button>`,
+      ([k, [, ic]]) =>
+        `<button aria-pressed="${k === t}" data-act="tqt" data-t="${k}">${ic} ${workName(k)}${count(k) == null ? "" : ` <small>${count(k)}</small>`}</button>`,
     )
     .join("")}</div>`;
 // what comes next in a kind of work: what you queued, then what the planned units hold, in plan order
@@ -706,7 +708,7 @@ function finishView() {
     ? `<div class="col" style="gap:8px">${L.map((x) => taskRow(x, x.state === "going" ? "" : queueExtra(x))).join("")}</div>`
     : Q
       ? ""
-      : `<p class="note">Nothing to finish in ${WORK_TYPES[t][0].toLowerCase()}${qfOf() === "all" ? "" : " for " + SUBJ[qfOf()]}.</p>`;
+      : `<p class="note">Nothing to finish in ${workName(t).toLowerCase()}${qfOf() === "all" ? "" : " for " + SUBJ[qfOf()]}.</p>`;
   return h + `</section>`;
 }
 function queuesView() {
@@ -720,7 +722,7 @@ function queuesView() {
       subjChips() +
       (L.length
         ? `<div class="col" style="gap:8px">${L.map((x) => taskRow(x, queueExtra(x))).join("")}</div>`
-        : `<p class="note">No ${WORK_TYPES[t][0].toLowerCase()} coming up${qfOf() === "all" ? "" : " in " + SUBJ[qfOf()]}.</p>`) +
+        : `<p class="note">No ${workName(t).toLowerCase()} coming up${qfOf() === "all" ? "" : " in " + SUBJ[qfOf()]}.</p>`) +
       `</section>`
     );
   }

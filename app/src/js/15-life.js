@@ -20,6 +20,15 @@ const SKILLCAT = {
 const lifeSt = () => (S.moments = S.moments || []);
 // the child's interests ("dinosaurs", "stitching"): kept apart from the calendar, each linked to topics
 const intSt = () => (S.interests = S.interests || []);
+// what a family searches for becomes an interest, with its units: any track, from Today or the Library
+function searchInterest(q) {
+  q = (q || "").trim().slice(0, 40);
+  if (q.length < 3 || intSt().some((x) => x.t.toLowerCase() === q.toLowerCase())) return;
+  if (!lifeGuess(q).links.length && !topicHits(q).length) return;
+  addInterest(q);
+  save();
+  toast(`“${q}” is now one of ${S.child || "their"} interests`, 3500);
+}
 // the interests as chips to remove, with a box to add one: on Unschooling's Today and in Plan settings
 const intBox = () =>
   `<div class="intbox"><span class="eyebrow">What ${esc(S.child || "they")} is curious about</span><span class="row chips">${intSt()

@@ -753,6 +753,7 @@ function findTopic(q) {
   ui.fq = q;
   render();
   noteGap(q);
+  searchInterest(q);
 }
 // lessons the family asked for that are now ready (shown on Today until they are opened or put away)
 async function loadReady() {
@@ -1214,6 +1215,7 @@ Object.assign(ACT, {
     sfx("tap");
     render();
     noteGap(ui.libq);
+    searchInterest(ui.libq);
   },
   tsearch(b, e, a, k) {
     ui.libq = b.dataset.q;

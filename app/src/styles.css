@@ -8256,6 +8256,8 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   text-align: left;
   overflow: hidden;
   border: 0;
+  border-left: 6px solid var(--c, transparent);
+  background: color-mix(in srgb, var(--c, var(--surface)) 11%, var(--surface));
 }
 .uw b {
   font: 700 var(--fs-5) / 1.2 var(--body);
@@ -8282,28 +8284,19 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   gap: 4px;
   padding: 12px 14px 14px;
 }
-.uw-go {
-  background: color-mix(in srgb, var(--sun) 18%, var(--surface));
-}
-.uw-game {
-  background: color-mix(in srgb, var(--aqua) 14%, var(--surface));
+.uw-more,
+.uw-int {
+  background: var(--sunk);
+  box-shadow: none;
 }
 .uw-joke {
   padding: 0;
   background: none;
   box-shadow: none;
+  border-left: 0;
 }
 .uw-joke .joke {
   width: 100%;
-}
-.uw-new {
-  background: color-mix(in srgb, var(--sky) 14%, var(--surface));
-}
-.uw-plan,
-.uw-more,
-.uw-int {
-  background: var(--sunk);
-  box-shadow: none;
 }
 .uw-paper {
   padding: 0;
@@ -8315,6 +8308,16 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   display: grid;
   gap: 12px;
 }
-.uw-prep {
-  background: color-mix(in srgb, var(--aqua) 12%, var(--surface));
+.uwtools {
+  align-items: center;
+  margin-top: 12px;
+}
+.uwopen {
+  display: grid;
+  width: 100%;
+  text-align: left;
+}
+.uwno {
+  justify-self: end;
+  padding: 0 14px 10px;
 }
