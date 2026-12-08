@@ -134,7 +134,7 @@ const uwLvl = (id) => `Level ${id.split(".L")[1]}`;
 function uwUnit({ id, why }, i) {
   const u = DATA.units[id],
     gist = u.summary?.text || "";
-  return `<div class="uw uw-unit ${subjClass(id.split(".")[0])} ${["shape0", "shape1", "shape2"][i % 3]}"><button class="plain uwopen" data-act="fxopen" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt="" loading="lazy"><span class="uwb"><span class="eyebrow">${why ? "Because of " + esc(why) : esc(u.topic)}</span><b>${esc(u.title)}</b>${i % 2 ? `<span class="sm muted">${esc(gist.slice(0, 110))}${gist.length > 110 ? "…" : ""}</span>` : ""}<span class="xs muted">${uwLvl(id)} · ${esc(u.topic)}</span></span></button><button class="link xs uwno" data-act="uwno" data-u="${esc(id)}">Not for me</button></div>`;
+  return `<div class="uw uw-unit ${subjClass(id.split(".")[0])} ${["shape0", "shape1", "shape2"][i % 3]}"><button class="plain uwopen" data-act="fxopen" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt="" loading="lazy"><span class="uwb"><span class="eyebrow">${esc(why || u.topic)}</span><b>${esc(u.title)}</b>${i % 2 ? `<span class="sm muted">${esc(gist.slice(0, 110))}${gist.length > 110 ? "…" : ""}</span>` : ""}<span class="xs muted">${uwLvl(id)} · ${esc(u.topic)}</span></span></button><button class="link xs uwno" data-act="uwno" data-u="${esc(id)}">Not for me</button></div>`;
 }
 // what was started and is not finished: one widget, to the list
 const uwGoingIds = () =>
@@ -151,9 +151,9 @@ function uwFinish() {
     : "";
 }
 // a game from one of today's units: opens the unit
-function uwGame(picks) {
+function uwGame(picks, day = dayNo) {
   const u = picks.map((p) => DATA.units[p.id]).find((x) => x.games?.length),
-    g = u?.games[uwSeed(dayNo) % u.games.length];
+    g = u?.games[uwSeed(day) % u.games.length];
   return g
     ? `<button class="uw uw-game k-games" data-act="fxopen" data-u="${esc(u.id)}"><span class="eyebrow">Game${g.mins ? " · " + g.mins + " min" : ""}</span><b>${esc(g.t)}</b><span class="xs muted">${g.pl ? esc(g.pl) + " · " : ""}from ${esc(u.title)}</span></button>`
     : "";
@@ -230,45 +230,67 @@ const uwQueue = () =>
     .map((u, i) => uwUnit({ id: u.c.unit }, i))
     .join("")}</div></section>`;
 const uwPrepLeft = (L) => L.filter((p) => !S.prep[p.id]).length;
-function uwPrepCard() {
-  const a = uwPrep(dayNo),
-    b = uwPrep(dayNo + 1),
+const uwDayName = (off) => (off === 0 ? "today" : off === 1 ? "tomorrow" : shortDate(addDays(today, off)));
+function uwPrepCard(off = 0) {
+  const a = uwPrep(dayNo + off),
+    b = uwPrep(dayNo + off + 1),
     n = uwPrepLeft(a),
     m = uwPrepLeft(b);
-  return `<button class="uw uw-prep k-prep" data-act="uwprep"><span class="eyebrow">Parent prep</span><b>${n ? n + " thing" + (n > 1 ? "s" : "") + " to get ready for today" : "Today is ready"}</b><span class="xs muted">${m ? m + " for tomorrow" : "Nothing for tomorrow yet"} · See the list</span></button>`;
+  return `<button class="uw uw-prep k-prep" data-act="uwprep" data-d="${off}"><span class="eyebrow">Parent prep</span><b>${n ? n + " thing" + (n > 1 ? "s" : "") + " to get ready for " + uwDayName(off) : "Ready for " + uwDayName(off)}</b><span class="xs muted">${m ? m + " for " + uwDayName(off + 1) : "Nothing for " + uwDayName(off + 1) + " yet"} · See the list</span></button>`;
+}
+// one list of what to get, with a tick for each; gathering and buying are each said once
+function uwPrepGroup(title, L) {
+  return L.length
+    ? `<p class="xs"><b>${title}</b></p><div class="col" style="gap:0">${L.map((p) => `<div class="taskrow ${S.prep[p.id] ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Ready: ${esc(p.task)}">${icon("check")}</button><div><b>${esc(p.task.replace(/^(Gather|Get): /, ""))}</b><p class="xs muted">${esc(p.unit)}</p></div></div>`).join("")}</div>`
+    : "";
 }
 function uwPrepView() {
   setSheetTitle("Parent prep");
-  const part = (title, L) =>
-    `<section class="card r-you tint"><div class="sech"><h3>${title}</h3><span class="pill">${L.length - uwPrepLeft(L)} of ${L.length}</span></div>${
-      L.length
-        ? `<div class="col" style="gap:0">${L.map((p) => `<div class="taskrow ${S.prep[p.id] ? "done" : ""}"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Ready: ${esc(p.task)}">${icon("check")}</button><div><b>${esc(p.task)}</b><p class="xs muted">${esc(p.unit)} · ${esc(p.where)}</p></div></div>`).join("")}</div>`
-        : `<p class="note">Nothing to get ready.</p>`
-    }</section>`;
-  return part("For today's units", uwPrep(dayNo)) + part("For tomorrow's units", uwPrep(dayNo + 1));
+  const off = ui.sheet?.d || 0,
+    part = (o) => {
+      const L = uwPrep(dayNo + o);
+      return `<details class="sec fxfold"><summary><b>${o === 0 ? "Today" : o === 1 ? "Tomorrow" : shortDate(addDays(today, o))}</b> <span class="xs muted">${L.length ? L.length - uwPrepLeft(L) + " of " + L.length + " ready" : "nothing to get"}</span></summary>${
+        L.length
+          ? uwPrepGroup(
+              "Gather these items",
+              L.filter((p) => p.kind === "act"),
+            ) +
+            uwPrepGroup(
+              "Get these",
+              L.filter((p) => p.kind === "buy"),
+            )
+          : `<p class="note">Nothing to get ready.</p>`
+      }</details>`;
+    };
+  return part(off) + part(off + 1);
 }
-const uwInterests = () => `<div class="uw uw-int">${intBox()}</div>`;
+// the interests live in a bar above the menu; it opens the list to change
+const uwIntView = () => {
+  setSheetTitle("Interests");
+  return intBox();
+};
+const uwIntBar = () =>
+  `<button class="uwbar" data-act="uwint"><b>${esc(S.child || "Their")} interests</b><span class="pill">${intSt().length}</span><span class="uwbarbtn">See and add ${icon("next")}</span></button>`;
 // the board's widgets in the order they are shown: a joke and a game, parent prep, what is going, two interests, a paper, the plan's extras, something new
-function uwWidgets(picks) {
+function uwWidgets(picks, day = dayNo) {
+  const now = day === dayNo;
   return [
-    ...dayJokes(1).map((j, i) => `<div class="uw uw-joke k-warm">${jokeCard(j, i)}</div>`),
-    uwGame(picks),
-    uwPrepCard(),
-    uwFinish(),
+    ...(now ? dayJokes(1) : []).map((j, i) => `<div class="uw uw-joke k-warm">${jokeCard(j, i)}</div>`),
+    uwGame(picks, day),
+    uwPrepCard(day - dayNo),
+    now && uwFinish(),
     ...picks.map((p, i) => uwUnit(p, i)),
-    uwPaper(),
-    ...uwPlan(),
-    uwNew(),
-    uwInterests(),
-    `<button class="uw uw-more" data-act="moresheet">${icon("grid")}<b>More for today</b><span class="xs muted">quiz, photos, your reading</span></button>`,
+    now && uwPaper(),
+    ...(now ? uwPlan() : []),
+    uwNew(day),
+    now &&
+      `<button class="uw uw-more" data-act="moresheet">${icon("grid")}<b>More for today</b><span class="xs muted">quiz, photos, your reading</span></button>`,
   ].filter(Boolean);
 }
-// Plan, for Unschooling: the same widgets as one list, one under another, with tomorrow's units after them
+// Plan, for Unschooling: what is planned for one day as a list, with arrows to the days either side
 function uwPlanList() {
-  return `<section class="sec"><div class="sech"><h3>Planned for today</h3></div><div class="uwlist">${uwWidgets(uwDay(dayNo)).join("")}</div></section>
-   <section class="sec"><div class="sech"><h3>Coming tomorrow</h3></div><div class="uwlist">${uwDay(dayNo + 1)
-     .map(uwUnit)
-     .join("")}${uwNew(dayNo + 1)}${uwPrepCard()}</div></section>`;
+  const off = Math.max(0, Math.min(13, ui.uwday || 0));
+  return `<section class="sec"><div class="row uwdays"><button class="btn soft sm" data-act="uwday" data-d="-1" aria-label="The day before" ${off ? "" : "disabled"}>${icon("back")}</button><h3>${off ? shortDate(addDays(today, off)) : "Today"}</h3><button class="btn soft sm" data-act="uwday" data-d="1" aria-label="The day after" ${off < 13 ? "" : "disabled"}>${icon("next")}</button></div><div class="uwlist">${uwWidgets(uwDay(dayNo + off), dayNo + off).join("")}</div></section>`;
 }
 function unschoolToday() {
   ui.uxFirst = ui.uxFirst ?? !uxSt().seen;
@@ -280,12 +302,21 @@ function unschoolToday() {
     ui.uxFirst && !ui.shuf
       ? `<section class="sec"><h2 class="uwhi">The best matches for ${esc(S.child || "your child")}'s interests</h2><p class="sm muted">Start anywhere. Tomorrow brings something different.</p></section>`
       : ""
-  }<div class="row uwtools"><button class="btn soft sm" data-act="uwshuffle">${icon("shuffle")}Shuffle</button><span class="xs muted">Something different, except what you have started</span></div><div class="uwall">${[0, 1].map((c) => `<div class="uwcol">${W.filter((_, i) => i % 2 === c).join("")}</div>`).join("")}</div>`;
+  }<div class="row uwtools"><button class="btn soft sm" data-act="uwshuffle">${icon("shuffle")}Shuffle</button><span class="xs muted">Something different, except what you have started</span></div><div class="uwall">${[0, 1].map((c) => `<div class="uwcol">${W.filter((_, i) => i % 2 === c).join("")}</div>`).join("")}</div>${uwIntBar()}`;
 }
 Object.assign(ACT, {
-  uwprep() {
+  uwprep(b) {
     sfx("flip");
-    openSheet({ mode: "uwprep" });
+    openSheet({ mode: "uwprep", d: +b.dataset.d || 0 });
+  },
+  uwint() {
+    sfx("flip");
+    openSheet({ mode: "uwint" });
+  },
+  uwday(b) {
+    ui.uwday = Math.max(0, Math.min(13, (ui.uwday || 0) + +b.dataset.d));
+    sfx("flip");
+    render();
   },
   uwshuffle() {
     ui.shuf = (ui.shuf || 0) + 1;

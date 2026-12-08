@@ -374,7 +374,11 @@ const { chromium } = require("playwright");
   );
   await p.click('.findrow [data-act="fnow"]');
   await p.waitForTimeout(400);
-  check("Do it now opens the unit", await p.evaluate(() => document.getElementById("sheet").open), "");
+  check(
+    "Do it now opens the unit",
+    await p.evaluate(() => document.getElementById("sheet").open || !!document.getElementById("fxDlg")?.open),
+    "",
+  );
   await p.evaluate(() => {
     document.getElementById("sheet").open && document.getElementById("sheet").close();
     const u =
