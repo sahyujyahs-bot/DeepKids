@@ -948,7 +948,8 @@
     },
     {
      "item": "a ruler of 30 cm or a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a folded towel for the floor under the bottle",
@@ -1171,7 +1172,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a phone with a free sound meter app and a free tuner app",
@@ -1339,7 +1341,8 @@
     },
     {
      "item": "a ruler or measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "sticky tape or chalk to mark where the phones go",
@@ -1612,7 +1615,8 @@
     },
     {
      "item": "a measuring tape or a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "squared paper, or plain paper and a ruler",
@@ -1774,7 +1778,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "schedule": [
@@ -1865,7 +1870,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "safety": "A stretched rubber band can snap. Hold it away from faces, and do not stretch it past 30 centimetres.",
@@ -2142,7 +2148,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a phone with a free tuner app, if you have one",

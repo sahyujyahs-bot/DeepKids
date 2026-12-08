@@ -705,7 +705,8 @@
     },
     {
      "item": "graph paper or squared paper",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-graph-paper"
     }
    ],
    "safety": "Use a low, firm step with nothing slippery on it, and keep a grown-up beside the child. Stop at once if the child feels dizzy, has pain in the chest or cannot catch their breath. A child with a heart or breathing condition should ask the doctor first.",
@@ -1414,7 +1415,8 @@
     },
     {
      "item": "graph paper or squared paper",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-graph-paper"
     },
     {
      "item": "coloured pencils in two colours",

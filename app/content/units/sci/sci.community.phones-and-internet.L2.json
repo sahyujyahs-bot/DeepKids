@@ -1245,15 +1245,18 @@
    "materials": [
     {
      "item": "2 paper or plastic cups, or 2 clean empty curd cups",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-cups"
     },
     {
      "item": "about 4 metres of cotton string or kite thread",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-string"
     },
     {
      "item": "2 buttons or 2 short sticks, to stop the string slipping out",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-buttons"
     },
     {
      "item": "a pencil with a sharp point, for an adult to make the holes",
@@ -1720,7 +1723,8 @@
     },
     {
      "item": "a clock or a kitchen timer, and a book or paper for drawing",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-timer"
     },
     {
      "item": "a window with a far view, such as a tree or a tower",

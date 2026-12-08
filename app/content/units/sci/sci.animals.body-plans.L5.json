@@ -788,7 +788,8 @@
     },
     {
      "item": "a hand mirror",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-mirror"
     }
    ],
    "safety": "Bend the wrist only gently, and stop if it is uncomfortable. Nobody presses hard on another person's wrist. Ask each person before you test them, and let anyone say no.",
@@ -1124,7 +1125,8 @@
    "materials": [
     {
      "item": "a hand mirror, or a wall mirror in good light",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-mirror"
     },
     {
      "item": "an ice cube in a tumbler",
@@ -1594,7 +1596,8 @@
    "materials": [
     {
      "item": "a large sheet of paper, such as chart paper or the back of a calendar page",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "a pencil and two colour pencils",
@@ -1732,7 +1735,8 @@
     },
     {
      "item": "a ruler or a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     }
    ],
    "safety": "A grown-up helps with cutting cardboard. Broomsticks have sharp ends, so tape over the tips and keep them away from eyes.",

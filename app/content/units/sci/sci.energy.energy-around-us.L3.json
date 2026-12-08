@@ -709,7 +709,8 @@
     },
     {
      "item": "a 30 cm ruler to measure the craters, and a measuring tape with sticky tape to fix it upright to a wall or door frame",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a tea strainer, a spoon and old newspaper",
@@ -1417,7 +1418,10 @@
    "materials": [
     "books, dominoes or playing cards to stand on their edges",
     "a ruler or a strip of card to make a ramp",
-    "a marble or a toy car",
+    {
+     "item": "a marble or a toy car",
+     "buy": "b-a-small-toy-car-with-free-ro"
+    },
     "a steel spoon and a steel tumbler",
     "thread and tape"
    ],
@@ -1499,8 +1503,14 @@
    ],
    "materials": [
     "a marble and a steel plate",
-    "a ruler or measuring tape",
-    "cloths, a folded towel, cotton wool, a sponge, a pillow cover, a bowl of rice or rava"
+    {
+     "item": "a ruler or measuring tape",
+     "buy": "b-a-measuring-tape-of-3-metres"
+    },
+    {
+     "item": "cloths, a folded towel, cotton wool, a sponge, a pillow cover, a bowl of rice or rava",
+     "buy": "b-cotton-wool"
+    }
    ],
    "general": [
     "A folded towel squashes as the marble lands.",

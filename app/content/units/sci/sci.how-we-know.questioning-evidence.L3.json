@@ -987,7 +987,8 @@
    "materials": [
     {
      "item": "a piece of string about 2 metres long, or a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     }
    ],
    "schedule": [
@@ -1508,9 +1509,15 @@
     "Nobody climbs on a chair or a stool to measure."
    ],
    "materials": [
-    "a strip of paper about 2.5 metres long (stick newspaper sheets together), or masking tape",
+    {
+     "item": "a strip of paper about 2.5 metres long (stick newspaper sheets together), or masking tape",
+     "buy": "b-paper-masking-tape"
+    },
     "sticky tape",
-    "a measuring tape or a ruler",
+    {
+     "item": "a measuring tape or a ruler",
+     "buy": "b-a-measuring-tape-of-3-metres"
+    },
     "a pencil",
     "a notebook"
    ],

@@ -1181,7 +1181,8 @@
    "materials": [
     {
      "item": "a clear plastic bottle of 1 litre or more, with the label removed (the cap is not needed)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-bottle"
     },
     {
      "item": "a plain torch with a flat front (not a phone, because of the water)",
@@ -1197,7 +1198,8 @@
     },
     {
      "item": "a nail, a compass point or a sharp pin for a grown-up",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-nail"
     },
     {
      "item": "sticky tape",
@@ -1521,7 +1523,8 @@
     },
     {
      "item": "a torch",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-torch"
     }
    ],
    "schedule": [
@@ -1607,11 +1610,13 @@
     },
     {
      "item": "two coloured pencils, such as orange and blue",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-pencils"
     },
     {
      "item": "a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pencils"
     },
     {
      "item": "a map of India, in a book or on a phone",

@@ -1162,7 +1162,8 @@
     },
     {
      "item": "a kitchen or room thermometer that reads from 0 to 100 degrees Celsius (optional, and the test also works by touch)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-thermo"
     },
     {
      "item": "a tray or deep plate to stand both tumblers on",
@@ -1178,7 +1179,8 @@
     },
     {
      "item": "backup only: citric acid crystals (nimbu ka sat), 2 level teaspoons, and a tumbler of tap water",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-citric"
     }
    ],
    "safety": "In an emergency call 112. Wear spectacles or other eye cover and keep your face back from the fizzing liquid. Vinegar and citric acid sting the eyes. If any splashes in, rinse with plenty of running water and tell a grown-up. Do not taste or drink anything. Pour the mixtures down the sink afterwards and wash the spoons.",
@@ -1333,15 +1335,18 @@
    "materials": [
     {
      "item": "a kitchen or room thermometer that reads from 0 to 100 degrees Celsius",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-thermo"
     },
     {
      "item": "clear plastic cups that hold at least 250 millilitres",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-cups"
     },
     {
      "item": "citric acid crystals (nimbu ka sat), 3 level teaspoons in all for one round",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-citric"
     },
     {
      "item": "baking soda, 3.5 level teaspoons in all for one round",
@@ -1353,7 +1358,8 @@
     },
     {
      "item": "a measuring spoon set, or a teaspoon and a butter knife to level it",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-spoons"
     },
     {
      "item": "a tray, a steel spoon and a clock",
@@ -1498,7 +1504,8 @@
     },
     {
      "item": "a thermometer (optional, and the test also works by touch)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-thermo"
     },
     {
      "item": "paper and a pencil",
@@ -1609,7 +1616,8 @@
     },
     {
      "item": "a marble or a small ball",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-marble"
     },
     {
      "item": "3 hump makers of different thickness: a strip of paper tape, a pencil and a thick marker pen",
@@ -1887,7 +1895,8 @@
     },
     {
      "item": "clear plastic cups",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-cups"
     },
     {
      "item": "kitchen tissue, 4 pieces, folded in half",
@@ -2059,7 +2068,10 @@
     "a piece of cardboard",
     "citric acid, 3 level teaspoons",
     "baking soda, 4 level teaspoons",
-    "a thermometer (optional)",
+    {
+     "item": "a thermometer (optional)",
+     "buy": "b-thermo"
+    },
     "paper and a pencil"
    ],
    "setup": [

@@ -813,7 +813,8 @@
     },
     {
      "item": "a measuring tape or a 30 cm ruler, or a grown-up's foot to measure in foot-lengths",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "paper and a pencil for the results table",
@@ -1305,7 +1306,8 @@
    "materials": [
     {
      "item": "a mirror",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-hand-mirror"
     },
     {
      "item": "a slice of cucumber or apple, about as thick as a finger",

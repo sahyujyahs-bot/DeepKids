@@ -840,7 +840,8 @@
     },
     {
      "item": "a coffee filter or a clean thin cotton cloth, and a funnel or a tea strainer",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-funnel"
     },
     {
      "item": "2 tall clear glasses or small narrow jars",
@@ -1412,7 +1413,8 @@
     },
     {
      "item": "atta dough (colour it with turmeric, beetroot juice, spinach paste or a few drops of food colour) or modelling clay from a stationery shop, in five colours",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-modelling-clay-or-plasticine"
     },
     {
      "item": "dry lentils or sesame seeds for ribosomes",

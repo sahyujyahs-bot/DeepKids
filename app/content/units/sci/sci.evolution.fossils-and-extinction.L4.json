@@ -1270,7 +1270,8 @@
    "materials": [
     {
      "item": "a soft kitchen foam sponge, the kind without a rough scrubbing layer",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-sponge"
     },
     {
      "item": "kitchen scissors, for the grown-up to use",
@@ -1302,7 +1303,8 @@
     },
     {
      "item": "a magnifying glass, if you have one (optional)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lens"
     },
     {
      "item": "a kitchen scale that shows grams (optional)",
@@ -1710,7 +1712,8 @@
     },
     {
      "item": "a magnifying glass, if you have one (optional)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lens"
     }
    ],
    "schedule": [
@@ -2174,7 +2177,10 @@
     "Use a fresh biscuit for each test, and do not eat any of the test biscuits."
    ],
    "materials": [
-    "3 plain biscuits, such as Marie or Parle-G",
+    {
+     "item": "3 plain biscuits, such as Marie or Parle-G",
+     "buy": "b-biscuits"
+    },
     "old newspaper, torn in strips",
     "an old cotton cloth, torn in strips",
     "3 tablespoons of atta and water for paste",

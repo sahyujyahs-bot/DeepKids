@@ -821,7 +821,8 @@
     },
     {
      "item": "a wooden skewer or thin stick about 30 centimetres long",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-wooden-skewers"
     },
     {
      "item": "thread, two big paper clips straightened into hooks, and a pencil or ruler to hang the balance from",
@@ -829,7 +830,8 @@
     },
     {
      "item": "a small ball of modelling clay or sticky tape, for fine balancing",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-modelling-clay-fire"
     },
     {
      "item": "a steel tray or thali to catch sparks, and a bowl of water",
@@ -1381,7 +1383,8 @@
     },
     {
      "item": "100 millilitres of white vinegar, about half a cup",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-white-vinegar"
     },
     {
      "item": "a tea-light candle (or a short candle stub stuck down with a drop of wax) standing in the bottom of a deep steel katori or a bowl with tall sides",
@@ -1519,7 +1522,10 @@
    ],
    "materials": [
     "a glass jar, about 500 millilitres to 1 litre, with a wide mouth",
-    "a tea-light candle",
+    {
+     "item": "a tea-light candle",
+     "buy": "b-tealight"
+    },
     "kitchen foil, card and tape",
     "scissors and a pencil",
     "a stopwatch on a phone",

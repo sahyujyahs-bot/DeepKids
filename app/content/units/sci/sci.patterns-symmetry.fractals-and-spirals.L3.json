@@ -761,7 +761,8 @@
     },
     {
      "item": "a sketch pen or a few strips of masking tape or paper and glue",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a notebook and pencil",
@@ -1453,7 +1454,10 @@
    "materials": [
     "a paper clock face about 20 cm across, with 60 minute marks (draw round a plate; copy the 12 hour marks and 4 small marks between each from a wall clock)",
     "30 small dried beans, such as chana or moong",
-    "a ruler"
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    }
    ],
    "general": [
     "A turn of 15 minutes is a quarter of a circle. The beans line up in 4 straight spokes.",

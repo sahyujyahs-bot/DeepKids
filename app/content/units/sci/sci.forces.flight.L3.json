@@ -1248,7 +1248,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "scissors",
@@ -1265,7 +1266,8 @@
     },
     {
      "item": "a strip of tape to mark 2 metres on a wall or door",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a measuring tape, or a door: most doors are about 2 metres high",
@@ -1441,7 +1443,8 @@
     },
     {
      "item": "a postcard or a piece of card about the size of your palm",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-postcards-or-plain-cards"
     }
    ],
    "safety": "A grown-up switches the fan on and off. Fingers stay well outside the fan's guard, at least an arm's length from it.",
@@ -2231,8 +2234,14 @@
    "materials": [
     "half a sheet of A4 paper",
     "tape and scissors",
-    "one paper clip",
-    "a phone stopwatch and a measuring tape"
+    {
+     "item": "one paper clip",
+     "buy": "b-clips"
+    },
+    {
+     "item": "a phone stopwatch and a measuring tape",
+     "buy": "b-tape"
+    }
    ],
    "general": [
     "A spinner with long wings, like a mahogany seed.",
@@ -2308,9 +2317,15 @@
    ],
    "materials": [
     "A4 paper",
-    "tape",
+    {
+     "item": "tape",
+     "buy": "b-tape"
+    },
     "a 1-rupee coin",
-    "a measuring tape"
+    {
+     "item": "a measuring tape",
+     "buy": "b-tape"
+    }
    ],
    "general": [
     "Tape the coin near the nose, so the balance point is a little forward.",

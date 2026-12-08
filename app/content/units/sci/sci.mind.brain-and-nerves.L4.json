@@ -1030,7 +1030,8 @@
    "materials": [
     {
      "item": "a flat 30 centimetre ruler marked in centimetres, plastic or wooden (or a strip of card marked in centimetres)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "a partner to drop the ruler, a grown-up or another child",
@@ -1466,7 +1467,8 @@
     },
     {
      "item": "coloured pencils or crayons",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pencils"
     }
    ],
    "schedule": [

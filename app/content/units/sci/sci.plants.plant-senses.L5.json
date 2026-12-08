@@ -819,7 +819,8 @@
     },
     {
      "item": "a postcard or a piece of thin card",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-postcards-or-plain-cards"
     },
     {
      "item": "a ruler marked in centimetres",
@@ -1047,7 +1048,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "short pieces of coloured thread",
@@ -1206,7 +1208,8 @@
     },
     {
      "item": "a ruler or a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a notebook and a pencil",
@@ -1403,7 +1406,8 @@
    "materials": [
     {
      "item": "a 30 centimetre ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a watch or phone that shows seconds",
@@ -1878,7 +1882,10 @@
     "a cup with a young moong shoot 3 to 8 centimetres tall",
     "a phone torch or a small torch",
     "a sheet of white paper and sticky tape",
-    "a ruler or a measuring tape",
+    {
+     "item": "a ruler or a measuring tape",
+     "buy": "b-a-measuring-tape-of-3-metres"
+    },
     "a drinking straw or a thin stick about 30 centimetres long",
     "a pin, some thread and a paper clip",
     "books to make two small piles"

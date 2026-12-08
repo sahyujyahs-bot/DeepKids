@@ -1701,7 +1701,8 @@
     },
     {
      "item": "a kitchen or room thermometer, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-thermometer--for-water-or-"
     },
     {
      "item": "extra, only with a grown-up: a diya on a steel plate, and matches",
@@ -2537,7 +2538,10 @@
    ],
    "materials": [
     "paper and coloured pencils",
-    "a glow stick or glow paint, for a model",
+    {
+     "item": "a glow stick or glow paint, for a model",
+     "buy": "b-glowpaint"
+    },
     "clay or card, if you want to build it"
    ],
    "general": [
@@ -2623,7 +2627,10 @@
     "a strip of paper for a path, on the floor",
     "2 or 3 small torches",
     "paper cups, foil or card to make shades",
-    "a few glow-in-the-dark stars or glow sticks, for 'fireflies'"
+    {
+     "item": "a few glow-in-the-dark stars or glow sticks, for 'fireflies'",
+     "buy": "b-stars"
+    }
    ],
    "general": [
     "Use shades so lights point down at the path only.",

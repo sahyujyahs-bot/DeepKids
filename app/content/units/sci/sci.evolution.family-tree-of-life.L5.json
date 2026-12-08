@@ -1582,7 +1582,8 @@
     },
     {
      "item": "a sheet of plain paper turned sideways, a 30-centimetre ruler and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "safety": "A grown-up does the cutting. Wash hands after touching the cut chilli, and keep fingers away from the eyes.",
@@ -1668,7 +1669,8 @@
     },
     {
      "item": "a ruler or measuring tape, a pencil and colour pencils",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a phone or computer with a grown-up, for the TimeTree website",

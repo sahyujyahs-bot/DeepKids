@@ -2206,7 +2206,8 @@
    "materials": [
     {
      "item": "a big sheet of chart paper, or newspapers taped together",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "crayons or markers",
@@ -2396,7 +2397,8 @@
     },
     {
      "item": "a measuring jug or a 1-litre bottle",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-jug-or-syringe--"
     }
    ],
    "safety": "Only a grown-up heats the nail and makes the hole. Hold the hot nail with pliers or a thick cloth.",
@@ -2498,9 +2500,15 @@
     "Measure how far drops travel on newspaper, with a ruler or measuring tape."
    ],
    "materials": [
-    "a plant spray bottle, or a washed empty cleaner spray bottle, filled with clean water and a few drops of dark food colour or ink. Do not use turmeric, which blocks the nozzle.",
+    {
+     "item": "a plant spray bottle, or a washed empty cleaner spray bottle, filled with clean water and a few drops of dark food colour or ink. Do not use turmeric, which blocks the nozzle.",
+     "buy": "b-spray"
+    },
     "old newspaper or plain paper: two big sheets laid end to end for each test, so you need a fresh pair for each cover",
-    "a ruler or measuring tape",
+    {
+     "item": "a ruler or measuring tape",
+     "buy": "b-a-measuring-tape-of-3-metres"
+    },
     "things to test as covers: a hand, an elbow in a sleeve, a hanky, a tissue, a cloth mask"
    ],
    "general": [

@@ -1070,7 +1070,8 @@
     },
     {
      "item": "white cups",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-cups"
     },
     {
      "item": "a lemon",
@@ -1366,7 +1367,8 @@
    "materials": [
     {
      "item": "a calculator",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-calc"
     },
     {
      "item": "paper and a pencil",
@@ -1447,11 +1449,13 @@
     },
     {
      "item": "coloured pencils in four colours",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-pencils"
     },
     {
      "item": "a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pencils"
     }
    ],
    "schedule": [
@@ -1528,7 +1532,8 @@
     },
     {
      "item": "coloured pencils in three colours",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-pencils"
     }
    ],
    "schedule": [
@@ -1814,7 +1819,8 @@
     },
     {
      "item": "coloured pencils",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pencils"
     }
    ],
    "setup": [

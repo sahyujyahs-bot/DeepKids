@@ -1551,7 +1551,8 @@
     },
     {
      "item": "clear plastic, such as a thin carry bag or cling film, to cover a window cut in the lid",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-plastic"
     },
     {
      "item": "a strip of tissue paper or thin paper about 2 cm wide and 10 cm long",
@@ -1559,11 +1560,13 @@
     },
     {
      "item": "sticky tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a table fan, or a folded newspaper to use as a hand fan",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-fan"
     },
     {
      "item": "a ruler or tape",
@@ -1687,7 +1690,8 @@
     },
     {
      "item": "a torch, or a phone torch",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-torch"
     },
     {
      "item": "a plain wall or a sheet of paper as a screen",
@@ -1787,7 +1791,8 @@
     },
     {
      "item": "crayons or pencils",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-crayons"
     }
    ],
    "schedule": [
@@ -1865,7 +1870,8 @@
     },
     {
      "item": "crayons or pencils",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-crayons"
     }
    ],
    "schedule": [
@@ -2010,7 +2016,8 @@
     },
     {
      "item": "paper tape or a few small sticky notes",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a pencil",
@@ -2018,7 +2025,8 @@
     },
     {
      "item": "a torch (for a cloudy day)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-torch"
     },
     {
      "item": "a notebook or sheet of paper",
@@ -2124,7 +2132,10 @@
    ],
    "materials": [
     "a box or a shoe box and cardboard pieces",
-    "sticky tape and clay",
+    {
+     "item": "sticky tape and clay",
+     "buy": "b-tape"
+    },
     "a paper child, about 5 centimetres tall, cut from paper",
     "a tray or a plate",
     "a steel bowl of water and a steel spoon, or a cup",

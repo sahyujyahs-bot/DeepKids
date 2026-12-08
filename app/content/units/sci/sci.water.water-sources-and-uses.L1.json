@@ -811,7 +811,8 @@
     },
     {
      "item": "a dry cloth or kitchen tissue",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-a-roll-of-kitchen-tissue"
     },
     {
      "item": "water",

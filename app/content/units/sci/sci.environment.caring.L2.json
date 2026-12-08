@@ -1241,7 +1241,8 @@
     },
     {
      "item": "chart paper and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "a piece of card, for the sign",

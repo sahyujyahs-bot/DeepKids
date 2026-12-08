@@ -1697,7 +1697,10 @@
     "Don't put tape where it may peel paint, and ask before marking the floor."
    ],
    "materials": [
-    "paper, newspaper or old chart paper",
+    {
+     "item": "paper, newspaper or old chart paper",
+     "buy": "b-chart-paper-or-card--a-few-s"
+    },
     "a pencil or crayon",
     "small pieces of tape",
     "a clock or phone timer",

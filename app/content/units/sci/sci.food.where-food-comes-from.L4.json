@@ -1228,7 +1228,8 @@
     },
     {
      "item": "a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-notebook"
     }
    ],
    "record": "Fill in the table after each meal for seven days. On day 7, add up the spoons for each reason and for the whole week. Then write one sentence each for what I think, what I saw and why. Name one change that could cut the biggest reason.",
@@ -1392,7 +1393,8 @@
    "materials": [
     {
      "item": "whole green moong (sabut moong), about 1 tablespoon",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-grains"
     },
     {
      "item": "whole wheat grains, about 1 tablespoon (sabut gehun)",
@@ -1400,7 +1402,8 @@
     },
     {
      "item": "white rice, about 1 tablespoon",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-grains"
     },
     {
      "item": "3 small bowls for soaking",
@@ -1412,7 +1415,8 @@
     },
     {
      "item": "kitchen tissue or a clean cotton cloth",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tissue"
     },
     {
      "item": "a marker or pencil and paper labels",
@@ -1641,7 +1645,8 @@
    "materials": [
     {
      "item": "a sheet of paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "coloured pencils or pens",
@@ -1732,7 +1737,8 @@
    "materials": [
     {
      "item": "a plain sheet of paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "a pencil and coloured pencils",
@@ -1819,11 +1825,13 @@
    "materials": [
     {
      "item": "a sheet of paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-notebook"
     },
     {
      "item": "one grown-up who cooks, or a book or a video of a recipe for leftovers",
@@ -1904,7 +1912,8 @@
    "materials": [
     {
      "item": "4 sheets of paper joined into one long strip, or a roll of paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "coloured pencils",
@@ -2051,7 +2060,10 @@
    "materials": [
     "a cup of rice or dal for each bag",
     "paper, newspaper, cloth, a plastic bag",
-    "thread and a needle, or tape, rubber bands, clips",
+    {
+     "item": "thread and a needle, or tape, rubber bands, clips",
+     "buy": "b-thread"
+    },
     "a teaspoon",
     "a tray to catch spills",
     "a pencil and paper to record"

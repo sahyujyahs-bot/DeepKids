@@ -727,7 +727,8 @@
     },
     {
      "item": "3 spoons or ice-cream sticks for stirring",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     },
     {
      "item": "a large steel plate or a plastic sheet",
@@ -735,7 +736,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a clock or phone timer",
@@ -1082,7 +1084,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a permanent marker pen",
@@ -1483,7 +1486,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a notebook",
@@ -1575,7 +1579,10 @@
     "Drop every ball from the same height, 30 cm, and measure the bounce with a ruler."
    ],
    "materials": [
-    "white PVA glue",
+    {
+     "item": "white PVA glue",
+     "buy": "b-glue"
+    },
     "borax water, mixed by a grown-up",
     "small cups, spoons",
     "a steel plate",
@@ -1644,7 +1651,10 @@
     "one washed, empty milk packet",
     "scissors",
     "a one-litre plastic bottle full of water",
-    "a ruler"
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    }
    ],
    "general": [
     "Cut the packet into long thin strips and twist them together.",

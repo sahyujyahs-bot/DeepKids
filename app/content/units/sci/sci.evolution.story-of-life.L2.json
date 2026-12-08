@@ -348,11 +348,13 @@
    "materials": [
     {
      "item": "baking soda (also called cooking soda or meetha soda)",
-     "qty": "2 teaspoons"
+     "qty": "2 teaspoons",
+     "buy": "b-baking-soda"
     },
     {
      "item": "citric acid crystals, sold in grocery shops as nimbu sat or lemon salt. If you have none, use 4 teaspoons of fruit salt from a chemist, which already holds both powders.",
-     "qty": "2 teaspoons"
+     "qty": "2 teaspoons",
+     "buy": "b-citric"
     },
     {
      "item": "4 small steel katoris or bowls, dry",
@@ -372,7 +374,8 @@
     },
     {
      "item": "salt",
-     "qty": "1 level teaspoon"
+     "qty": "1 level teaspoon",
+     "buy": "b-citric"
     },
     {
      "item": "4 paper slips and a pencil, to label the bowls",
@@ -803,7 +806,8 @@
     },
     {
      "item": "a magnifying glass, or a phone camera that can zoom in, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     }
    ],
    "schedule": [
@@ -1209,7 +1213,10 @@
     "The packet must fizz in the end."
    ],
    "materials": [
-    "baking soda and citric acid",
+    {
+     "item": "baking soda and citric acid",
+     "buy": "b-baking-soda"
+    },
     "tissue paper or a paper napkin",
     "newspaper or plain paper",
     "thread",

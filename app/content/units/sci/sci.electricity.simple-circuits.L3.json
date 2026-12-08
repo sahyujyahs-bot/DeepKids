@@ -932,7 +932,8 @@
     },
     {
      "item": "11 things to test: a steel spoon, a coin, a plain steel paper clip, a plastic-coated paper clip, a strip of aluminium foil, a steel key, a wooden ice-cream stick, a plastic ruler, a rubber band or eraser, a sheet of paper, a glass bangle",
-     "qty": 11
+     "qty": 11,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     },
     {
      "item": "a pencil sharpened at both ends, or a piece of thick pencil lead (the 12th thing to test)",
@@ -1972,8 +1973,14 @@
     "The path must have at least three bends."
    ],
    "materials": [
-    "an AA cell in a holder and a bulb in a holder",
-    "two wires",
+    {
+     "item": "an AA cell in a holder and a bulb in a holder",
+     "buy": "b-kit"
+    },
+    {
+     "item": "two wires",
+     "buy": "b-kit"
+    },
     "a strip of thick cardboard about 30 cm long",
     "aluminium foil and cello tape",
     "a plain steel paper clip, opened into a small loop on a stick"
@@ -2047,8 +2054,14 @@
     "It must work 10 times in a row."
    ],
    "materials": [
-    "an AA cell in a holder and a bulb in a holder",
-    "two wires",
+    {
+     "item": "an AA cell in a holder and a bulb in a holder",
+     "buy": "b-kit"
+    },
+    {
+     "item": "two wires",
+     "buy": "b-kit"
+    },
     "two pieces of cardboard about 15 cm square",
     "aluminium foil and cello tape",
     "a kitchen sponge or a folded piece of thick cloth, with a hole cut in the middle"

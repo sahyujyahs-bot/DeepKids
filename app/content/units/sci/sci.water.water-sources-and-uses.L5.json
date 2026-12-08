@@ -946,7 +946,8 @@
     },
     {
      "item": "a teaspoon and a tablespoon",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-spoons"
     },
     {
      "item": "small katoris, labelled START, ICE and LEFT OVER",
@@ -1158,7 +1159,8 @@
     },
     {
      "item": "a ruler marked in millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "tumblers of 200 ml, labelled PLAIN, SEA and VERY SALTY",
@@ -1355,7 +1357,8 @@
     },
     {
      "item": "a ruler marked in millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a clock, a notebook and a pencil",
@@ -1644,7 +1647,8 @@
     },
     {
      "item": "a ruler marked in millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a freezer",
@@ -1793,7 +1797,8 @@
     },
     {
      "item": "food colour or ink, 3 drops. Strong tea also works",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-food-colour"
     },
     {
      "item": "drinking straws",
@@ -2110,7 +2115,8 @@
     },
     {
      "item": "a measuring tape, or a long string and a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a calculator, or paper and a grown-up to check the sums",

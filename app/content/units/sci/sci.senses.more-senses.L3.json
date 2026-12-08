@@ -1679,8 +1679,14 @@
    ],
    "materials": [
     "paper and pencils",
-    "a small hand mirror",
-    "cardboard, cloth, cotton wool and cello tape",
+    {
+     "item": "a small hand mirror",
+     "buy": "b-a-small-hand-mirror"
+    },
+    {
+     "item": "cardboard, cloth, cotton wool and cello tape",
+     "buy": "b-cotton-wool"
+    },
     "old chappals or slippers to look at"
    ],
    "general": [
@@ -1742,7 +1748,10 @@
    "materials": [
     "a small round steel box or a plastic lid",
     "a marble, a bead or a dried chana",
-    "paper, cello tape, cotton wool",
+    {
+     "item": "paper, cello tape, cotton wool",
+     "buy": "b-cotton-wool"
+    },
     "small bells, or bits of foil, or four small heaps of different things"
    ],
    "general": [

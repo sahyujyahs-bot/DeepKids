@@ -910,11 +910,13 @@
    "materials": [
     {
      "item": "two pieces of paper or sticky notes, stuck on a wall about 1.5 metres apart at eye height, and a spot 2 metres away from the wall to stand on",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-sticky-notes"
     },
     {
      "item": "a measuring tape or a long ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a notebook and pencil",
@@ -1470,7 +1472,8 @@
     },
     {
      "item": "an ice-cream stick or a pencil with a flat end, to press wedge marks",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     }
    ],
    "schedule": [
@@ -1526,7 +1529,8 @@
     },
     {
      "item": "small pieces of masking tape or paper stickers, and a pen",
-     "qty": 10
+     "qty": 10,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a chair or a mark on the floor, so you always stand in the same place",
@@ -1627,7 +1631,10 @@
     "The three final rounds must all be within 10 seconds of 3 minutes."
    ],
    "materials": [
-    "two or three plastic cups",
+    {
+     "item": "two or three plastic cups",
+     "buy": "b-cups"
+    },
     "coins and cello tape",
     "a drawing pin and a pen refill",
     "a big steel vessel or bucket of water",

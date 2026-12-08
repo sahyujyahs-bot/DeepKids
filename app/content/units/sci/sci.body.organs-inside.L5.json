@@ -895,7 +895,8 @@
     },
     {
      "item": "squared paper or a page from a maths notebook, for the line graph",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-graph-paper"
     }
    ],
    "safety": "Use a low, firm step with nothing slippery on it, and keep a grown-up beside the child. Stop counting as soon as you need air, and never push on until you feel dizzy. Stop the step-ups at once if there is chest pain or wheezing. A child with asthma or a heart condition should do gentle marching on the spot and ask their doctor first.",
@@ -1906,7 +1907,10 @@
     "thread, about 30 centimetres",
     "10 rajma beans",
     "10 small balls of crumpled paper, each about the size of a bean",
-    "a cardboard tube, or a tube rolled from old chart paper"
+    {
+     "item": "a cardboard tube, or a tube rolled from old chart paper",
+     "buy": "b-chart-paper-or-card--a-few-s"
+    }
    ],
    "general": [
     "A flap on a tape hinge covers the way to the lung cup. Pull a thread to close it for each bean, as the epiglottis does.",

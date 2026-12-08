@@ -1456,7 +1456,8 @@
     },
     {
      "item": "a piece of mishri or kalkandu (sugar candy)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-mishri"
     },
     {
      "item": "a hand lens or a phone camera with zoom",
@@ -1528,7 +1529,8 @@
     },
     {
      "item": "1 cup of garden soil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-soil"
     },
     {
      "item": "half a cup of sand",
@@ -1751,7 +1753,8 @@
    "materials": [
     {
      "item": "a dry kitchen sponge",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-sponge"
     },
     {
      "item": "a glazed ceramic tile or a steel plate",
@@ -1891,7 +1894,8 @@
    "materials": [
     {
      "item": "an old egg tray or a small box",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-egg"
     },
     {
      "item": "paper labels and a pencil",
@@ -1899,7 +1903,8 @@
     },
     {
      "item": "a hand lens",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lens"
     }
    ],
    "schedule": [
@@ -1962,7 +1967,8 @@
    "materials": [
     {
      "item": "about 5 metres of string, ribbon, or paper strips taped end to end",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart"
     },
     {
      "item": "a metre ruler or a tape measure",
@@ -2082,7 +2088,10 @@
    ],
    "materials": [
     "a mix of 1 cup of soil or mud, half a cup of sand and a quarter cup of small pebbles or gravel, in a bowl",
-    "a tea strainer, a colander or a sieve, 3 bowls and a cup",
+    {
+     "item": "a tea strainer, a colander or a sieve, 3 bowls and a cup",
+     "buy": "b-strainers"
+    },
     "a jug of water and a spoon",
     "paper and a pencil"
    ],

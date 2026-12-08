@@ -700,7 +700,8 @@
     },
     {
      "item": "a measuring tape or a long ruler, and a strip of paper about 110 cm long, or two sheets of newspaper taped end to end",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "sticky tape",
@@ -905,7 +906,8 @@
     },
     {
      "item": "a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     }
    ],
    "safety": "Pick up the marble after each try. A marble on the floor can make someone slip, and small children may put it in their mouth.",
@@ -1062,7 +1064,8 @@
     },
     {
      "item": "a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a coin or a small eraser, to mark where the back heel lands",
@@ -1408,7 +1411,8 @@
    "materials": [
     {
      "item": "3 or 4 small balloons filled with water",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-balloons--a-packet"
     }
    ],
    "safety": "Do this in the bathroom or on a balcony. Pick up every bit of burst balloon, because small children can choke on balloon pieces.",
@@ -1642,7 +1646,10 @@
    "materials": [
     "a ball",
     "a steel vessel or a bucket",
-    "an old cloth, a balloon cut open, or a plastic bag",
+    {
+     "item": "an old cloth, a balloon cut open, or a plastic bag",
+     "buy": "b-balloons--a-packet"
+    },
     "rubber bands and string",
     "the paper ruler from the bounce test"
    ],
@@ -1718,7 +1725,10 @@
     "a tray or plate of dry rava, atta or sand, at least 3 cm deep",
     "a full 500 ml water bottle, as the weight",
     "cardboard, bottle caps, a steel katori, plastic lids",
-    "a ruler"
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    }
    ],
    "general": [
     "Stand the bottle straight on the rava and see how deep it sinks.",

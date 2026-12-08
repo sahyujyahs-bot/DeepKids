@@ -370,11 +370,13 @@
     },
     {
      "item": "a small kitchen funnel, or a cone rolled from a sheet of paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-funnel"
     },
     {
      "item": "water, with a few drops of turmeric water or food colour so it is easy to see (optional)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-food-colour"
     },
     {
      "item": "two or three ice cubes from the freezer, and a steel spoon",

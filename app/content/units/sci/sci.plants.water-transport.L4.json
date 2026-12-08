@@ -1386,7 +1386,8 @@
    "materials": [
     {
      "item": "40 whole green moong seeds (sabut moong), soaked in plain water for 6 to 8 hours and drained",
-     "qty": 40
+     "qty": 40,
+     "buy": "b-whole-seeds-for-sprouting--m"
     },
     {
      "item": "4 steel katoris or small plates, with 4 flat plates or saucers to cover them",
@@ -1411,7 +1412,8 @@
     },
     {
      "item": "a marker and paper labels or tape, a ruler in millimetres, a pencil and your notebook",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a magnifying glass, if you have one",
@@ -1668,11 +1670,13 @@
     },
     {
      "item": "tape and a marker, a ruler in millimetres, a ceiling fan or table fan, a spare bottle if you want a fourth 'no sprig' check",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a kitchen scale that reads to 1 gram, if you have one, for a second way to measure",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-kitchen-or-weighing-scale"
     }
    ],
    "safety": "Keep fingers out of the fan and keep the bottles well away from the edge of the table and from plugs and sockets; wipe up any spilt water or oil. A grown-up cuts the stems. Plastic bags are not toys: keep them away from small children's faces. Switch the fan off when you leave the room and at night.",
@@ -2186,7 +2190,8 @@
     },
     {
      "item": "a ruler in millimetres and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a big table or a clear patch of floor, about 1 metre long",

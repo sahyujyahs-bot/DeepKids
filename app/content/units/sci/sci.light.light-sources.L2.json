@@ -445,7 +445,8 @@
     },
     {
      "item": "a sheet of black chart paper, or black paper cut from a magazine",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "glue or tape",
@@ -1146,7 +1147,8 @@
    "materials": [
     {
      "item": "a sheet of white chart paper, or a white paper plate",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "a steel plate or bowl, to draw round",
@@ -1265,7 +1267,10 @@
     "a torch",
     "a big box or a pile of books",
     "a picture",
-    "a mirror",
+    {
+     "item": "a mirror",
+     "buy": "b-a-small-hand-mirror"
+    },
     "white paper",
     "kitchen foil",
     "a steel plate"

@@ -1339,7 +1339,8 @@
     },
     {
      "item": "a measuring tape, or a school scale used again and again",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "9 paper labels and tape, or clothes pegs",

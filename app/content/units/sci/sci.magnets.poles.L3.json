@@ -447,7 +447,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a strip of paper or tape and a pen, to label the poles",
@@ -623,7 +624,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a pair of scissors (a grown-up cuts)",
@@ -826,7 +828,8 @@
     },
     {
      "item": "a steel bolt, a big iron nail, or a steel spoon, about as long as a magnet",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-iron-nails-or-iron-filings"
     },
     {
      "item": "2 sheets of newspaper and some tape",
@@ -1319,7 +1322,10 @@
     "It must stay for at least 10 seconds."
    ],
    "materials": [
-    "2 bar magnets or ring magnets",
+    {
+     "item": "2 bar magnets or ring magnets",
+     "buy": "b-magnets"
+    },
     "pencils, straws, a clear plastic bottle or glass",
     "tape, thread, clay or dough"
    ],

@@ -1966,7 +1966,8 @@
     },
     {
      "item": "a kitchen scale, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-kitchen-or-weighing-scale"
     }
    ],
    "safety": "A grown-up pokes the holes in the cups. Wash your hands after touching soil. Do not eat seedlings from a cup that has mould.",

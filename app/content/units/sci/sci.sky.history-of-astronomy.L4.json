@@ -1060,7 +1060,8 @@
     },
     {
      "item": "masking tape, to mark the floor",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a dark room in the evening, with the curtains shut",
@@ -1435,7 +1436,8 @@
     },
     {
      "item": "a sheet of plain paper, A3, taped on the card",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "2 drawing pins or thumb tacks",
@@ -1921,7 +1923,8 @@
     },
     {
      "item": "masking tape, a pencil and a sheet of paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     }
    ],
    "safety": "Keep the book stacks low enough to stay steady, and tape the ruler down so that it cannot slip. Keep fingers clear of the turntable's edge. The nut or washer is a small part, so keep it away from children under five. If you use a swivel chair, a grown-up holds it and turns it slowly.",
@@ -2040,7 +2043,10 @@
    "materials": [
     "a straight stick or pencil about 20 centimetres tall, pushed into a ball of clay (use one 30 to 40 centimetres tall from April to August, when the noon Sun is high)",
     "a large sheet of paper or card, taped down in a sunny place",
-    "masking tape, a pencil and a ruler",
+    {
+     "item": "masking tape, a pencil and a ruler",
+     "buy": "b-paper-masking-tape"
+    },
     "a watch or phone, to measure the 15 minutes only"
    ],
    "general": [

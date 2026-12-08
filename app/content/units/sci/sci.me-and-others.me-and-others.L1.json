@@ -940,7 +940,8 @@
     },
     {
      "item": "a small hand mirror, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-hand-mirror"
     }
    ],
    "schedule": [

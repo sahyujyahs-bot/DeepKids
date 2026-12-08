@@ -1083,7 +1083,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "paper and a pencil",
@@ -1535,7 +1536,10 @@
     "towels, a woollen shawl or a blanket",
     "a cardboard box or a lunch box",
     "an oven with a light, if you have one",
-    "a thermometer, if you have one"
+    {
+     "item": "a thermometer, if you have one",
+     "buy": "b-a-thermometer--for-water-or-"
+    }
    ],
    "general": [
     "Wrap the pot in a thick towel, then put it in a box. Put a bottle of warm water beside it.",

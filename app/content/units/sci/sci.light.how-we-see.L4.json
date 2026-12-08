@@ -1392,11 +1392,13 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a plain wall or a white card to catch the spot of light, in a room you can make dim",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-postcards-or-plain-cards"
     },
     {
      "item": "a bendy drinking straw and a straight stiff straw (or a rolled paper tube)",
@@ -1794,7 +1796,8 @@
     },
     {
      "item": "a sheet of white card about the size of a postcard",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-postcards-or-plain-cards"
     },
     {
      "item": "a book or a lump of clay to hold the card upright",
@@ -1802,7 +1805,8 @@
     },
     {
      "item": "a ruler or a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a room with a window that does not show the Sun, with the curtains drawn on the other windows, or a bright lamp across the room",
@@ -2184,7 +2188,8 @@
     },
     {
      "item": "a ruler or a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "at least two family members of different ages, such as a child, a parent and a grandparent",
@@ -2310,7 +2315,8 @@
    "materials": [
     {
      "item": "a 30 centimetre ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a friend or family member who can stand still for a minute, holding upright a pole exactly 60 centimetres tall (a stick, a rolled newspaper or a broom handle cut to size, measured with the ruler)",
@@ -2464,7 +2470,8 @@
     },
     {
      "item": "a small notepad of at least 15 pages, or 15 sticky notes stuck in a pile",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-sticky-notes"
     },
     {
      "item": "a pen for the flip book",
@@ -2599,7 +2606,10 @@
     "Change only one thing between two signs, so that you know what made the difference."
    ],
    "materials": [
-    "chart paper or A4 sheets, plain white and yellow if possible",
+    {
+     "item": "chart paper or A4 sheets, plain white and yellow if possible",
+     "buy": "b-chart-paper-or-card--a-few-s"
+    },
     "thick felt pens in black, red, green, blue and yellow",
     "a ruler, to draw straight letters",
     "a corridor, a terrace or a lane at least 10 metres long",

@@ -329,7 +329,8 @@
     },
     {
      "item": "soil from a potted plant, enough to fill the cup, or wet cotton wool if you have no soil",
-     "qty": "2 handfuls"
+     "qty": "2 handfuls",
+     "buy": "b-cotton-wool"
     },
     {
      "item": "a steel vessel, a bucket or a box, big enough to turn upside down over the cup",
@@ -568,7 +569,8 @@
     },
     {
      "item": "kitchen paper, tissue or a thin cotton cloth",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-a-roll-of-kitchen-tissue"
     },
     {
      "item": "water",
@@ -1315,7 +1317,10 @@
    ],
    "materials": [
     "a cup of young moong shoots, grown in the dark as in the window test (start at least 5 days ahead). If you have grown two cups, keep the second one to leave with no help",
-    "white paper or card",
+    {
+     "item": "white paper or card",
+     "buy": "b-chart-paper-or-card--a-few-s"
+    },
     "kitchen foil, if you have some",
     "a steel plate",
     "a small cardboard box",

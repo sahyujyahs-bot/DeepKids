@@ -596,7 +596,8 @@
     },
     {
      "item": "4 soft things: a slice of banana, a piece of ripe tomato, a piece of idli or soft bread, and a wet ball of cotton wool",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "a steel plate or a flat lid, to press with",

@@ -1230,7 +1230,8 @@
     },
     {
      "item": "a lemon, or 2 teaspoons of vinegar",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-vinegar"
     },
     {
      "item": "small steel tumblers or glasses",
@@ -1832,7 +1833,8 @@
     },
     {
      "item": "squared paper for graphs",
-     "qty": "2 sheets"
+     "qty": "2 sheets",
+     "buy": "b-graph-paper"
     }
    ],
    "schedule": [
@@ -1939,7 +1941,10 @@
    ],
    "materials": [
     "paper and a pencil",
-    "a ruler",
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    },
     "colour pencils"
    ],
    "general": [

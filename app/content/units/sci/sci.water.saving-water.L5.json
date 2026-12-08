@@ -1444,7 +1444,8 @@
     },
     {
      "item": "a watch or phone timer that shows seconds",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-timer"
     },
     {
      "item": "a notebook and pencil",
@@ -1699,7 +1700,8 @@
    "materials": [
     {
      "item": "6 clear plastic cups or the cut bottoms of bottles (rinse and reuse a cup once its water has been looked at)",
-     "qty": 6
+     "qty": 6,
+     "buy": "b-cups"
     },
     {
      "item": "2 tablespoons of soil",
@@ -1707,11 +1709,13 @@
     },
     {
      "item": "a few drops of red or green food colour",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-colour"
     },
     {
      "item": "an old thin cotton cloth, about 30 centimetres square, washed",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cloth"
     },
     {
      "item": "a rubber band",
@@ -1727,7 +1731,8 @@
     },
     {
      "item": "a timer",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-timer"
     }
    ],
    "safety": "Do not taste or drink any water in this test, even after it looks clear. Wash your hands with soap after touching the soil.",
@@ -1847,11 +1852,13 @@
    "materials": [
     {
      "item": "a bucket or a large jug with litre marks",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-jug"
     },
     {
      "item": "a watch or timer",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-timer"
     },
     {
      "item": "a plant or another use for the water",
@@ -2039,7 +2046,8 @@
    "materials": [
     {
      "item": "a plastic tub or a big steel vessel",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tub"
     },
     {
      "item": "5 or 6 small books or blocks in different sizes",
@@ -2235,7 +2243,8 @@
    "materials": [
     {
      "item": "a few drops of food colour",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-colour"
     },
     {
      "item": "a dry paper towel or a sheet of newspaper",
@@ -2336,7 +2345,8 @@
     },
     {
      "item": "a 1 litre bottle or jug with litre marks",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-jug"
     },
     {
      "item": "a notebook",
@@ -2470,7 +2480,10 @@
     "card, a plastic bag, foil or a folded strip of card for the gutter",
     "a 1 litre bottle for the tank, with the top cut off by a grown-up to make a funnel",
     "a piece of old cloth and a rubber band for a filter",
-    "a measuring jug or a tumbler",
+    {
+     "item": "a measuring jug or a tumbler",
+     "buy": "b-jug"
+    },
     "a small bottle with five holes in its cap for rain",
     "torn bits of leaf or paper",
     "a tray or a bathroom floor to work over"

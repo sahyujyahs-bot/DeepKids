@@ -1729,7 +1729,8 @@
     },
     {
      "item": "two crayons or pens of different colours",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-crayons"
     },
     {
      "item": "a second sheet of paper for the results table",
@@ -2128,7 +2129,8 @@
    "materials": [
     {
      "item": "a big sheet of paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "a pencil and two crayons",
@@ -2210,7 +2212,8 @@
     },
     {
      "item": "sticker stars, or a pen to draw stars",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-stars"
     }
    ],
    "schedule": [
@@ -2338,8 +2341,14 @@
    ],
    "materials": [
     "paper and a pencil or crayons",
-    "about 3 metres of string or thread",
-    "2 paper cups or small plastic cups",
+    {
+     "item": "about 3 metres of string or thread",
+     "buy": "b-string"
+    },
+    {
+     "item": "2 paper cups or small plastic cups",
+     "buy": "b-cups"
+    },
     "a pencil with a sharp tip, for a grown-up to make holes in the cups"
    ],
    "setup": [

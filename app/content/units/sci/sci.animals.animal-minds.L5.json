@@ -1092,7 +1092,8 @@
     },
     {
      "item": "a measuring tape, or count ten of the child's foot lengths",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "the results table, drawn on paper, and a pencil",
@@ -1524,7 +1525,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "record": "Keep the table of six findings and four signs, with your ticks. Under it, write which finding you think is the strongest evidence and why.",

@@ -977,7 +977,8 @@
     },
     {
      "item": "a ball of wool or string",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-wool"
     },
     {
      "item": "scissors, for the grown-up",
@@ -1247,7 +1248,8 @@
    "materials": [
     {
      "item": "a ball of wool or string (or a real string of flowers)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-wool"
     },
     {
      "item": "scissors, for the grown-up",
@@ -1389,7 +1391,8 @@
     },
     {
      "item": "a ball of wool or string",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-wool"
     },
     {
      "item": "scissors, for the grown-up",
@@ -2040,7 +2043,10 @@
     "You must be sure of your answer, and able to show someone why."
    ],
    "materials": [
-    "a ball of wool or string",
+    {
+     "item": "a ball of wool or string",
+     "buy": "b-wool"
+    },
     "old newspaper and tape",
     "scissors, for the grown-up",
     "a table (or a big box or a chair) and a doorway",

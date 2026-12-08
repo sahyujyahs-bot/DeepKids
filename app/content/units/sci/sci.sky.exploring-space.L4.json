@@ -974,7 +974,8 @@
     },
     {
      "item": "a second marble (or a small ball of clay) for the two-marble race, a measuring tape, a pencil and masking tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     }
    ],
    "safety": "Keep marbles away from children under five, who might put them in their mouths. Wipe up any water that drips on the floor, so nobody slips. Pick up stray marbles at once, because stepping on one can make you fall. Haldi stains cloth, so keep the saucer off carpets.",
@@ -1160,7 +1161,8 @@
     },
     {
      "item": "two chairs, a measuring tape, a clothes peg (or a partner pinching the neck with fingers) and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     }
    ],
    "safety": "Children under eight should blow up balloons only with a grown-up near. Pick up a burst balloon and throw it away at once, because small pieces can choke a child. Skip this test if anyone at home is allergic to latex. Keep the string at knee height so nobody trips on it.",
@@ -1337,7 +1339,8 @@
     },
     {
      "item": "modelling clay or rubber bands, to hold the lenses upright on the stick",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clay"
     },
     {
      "item": "a faraway wall of bricks, tiles or windows, at least 50 metres away, seen from a window or a terrace",
@@ -1345,7 +1348,8 @@
     },
     {
      "item": "a measuring tape, paper and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     }
    ],
    "safety": "Never point the lenses at the Sun, and never look at the Sun through them. Sunlight through a lens can burn eyes and start a fire. Put the lenses away in a drawer when you finish. Go on a terrace or balcony only with a grown-up.",
@@ -1499,7 +1503,8 @@
     },
     {
      "item": "a 1 metre ruler for the circles, and a tape measure of 4 metres or more (or a string marked at 3.84 metres with the ruler) for the Moon",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a marker or crayons in 4 colours",
@@ -1507,7 +1512,8 @@
     },
     {
      "item": "masking tape and small stickers",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     }
    ],
    "schedule": [
@@ -1613,7 +1619,8 @@
     },
     {
      "item": "two buttons or two short pieces of ice-cream stick, to stop the string slipping through",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     }
    ],
    "safety": "A grown-up makes the holes with a sharp pencil tip or a skewer, pressing the cup onto thick cardboard and pushing away from their hands. Plastic cups with sharp edges should be trimmed or taped. Never use matches as stoppers.",
@@ -1828,7 +1835,8 @@
     },
     {
      "item": "a ruler marked in millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "scissors, a pencil and tape",
@@ -1931,7 +1939,8 @@
     },
     {
      "item": "a measuring tape and a clear space about 6 metres long",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     }
    ],
    "safety": "A grown-up helps with the scissors. Never aim a straw rocket at a face, and keep away from windows and glass. Test in a cleared space. The child only blows into the straw and never sucks in through it, because the rocket or the clay could be breathed in. Keep the clay away from children under five.",
@@ -2060,7 +2069,10 @@
     "paper cups and a paper plate",
     "straws and ice cream sticks",
     "rubber bands and string",
-    "cotton wool, tissue paper or old newspaper",
+    {
+     "item": "cotton wool, tissue paper or old newspaper",
+     "buy": "b-cotton-wool"
+    },
     "a plastic bag, for a parachute",
     "5 coins of the same kind",
     "cello tape and scissors",

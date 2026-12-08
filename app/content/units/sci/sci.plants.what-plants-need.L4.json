@@ -2129,7 +2129,8 @@
     },
     {
      "item": "2 clear glass jars or tall glasses, each holding about 300 millilitres",
-     "qty": 8
+     "qty": 8,
+     "buy": "b-jars"
     },
     {
      "item": "10 fresh cuttings of mint (pudina), coleus or tomato, each about 10 centimetres long, cut just below a joint, with the lower leaves removed",

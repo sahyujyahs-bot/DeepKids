@@ -1955,7 +1955,8 @@
     },
     {
      "item": "a little petroleum jelly or any clear hair oil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-jelly"
     },
     {
      "item": "a zip bag",
@@ -1971,7 +1972,8 @@
     },
     {
      "item": "a hand lens or a phone camera, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lens"
     },
     {
      "item": "sticky tape or blu-tack",
@@ -2097,8 +2099,14 @@
    "safety": "Foil and shiny lids can bounce strong sunlight. Never look at the reflection, and never point it at a person, an animal or a window. Do not eat the butter or chocolate after it has been in the cooker. A curved foil bowl can focus sunlight hot enough to burn skin or paper, so a grown-up must be there if you try one.",
    "materials": [
     "a cardboard box such as a shoe box or pizza box",
-    "aluminium foil",
-    "black paper",
+    {
+     "item": "aluminium foil",
+     "buy": "b-foil"
+    },
+    {
+     "item": "black paper",
+     "buy": "b-black-paper"
+    },
     "a small steel katori",
     "a clear plastic bag or a sheet of clear plastic",
     "newspaper",

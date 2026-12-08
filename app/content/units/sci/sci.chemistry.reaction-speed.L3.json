@@ -482,7 +482,8 @@
     },
     {
      "item": "white vinegar, the kind sold for cooking",
-     "qty": "about 6 tablespoons"
+     "qty": "about 6 tablespoons",
+     "buy": "b-vinegar"
     },
     {
      "item": "2 clear glasses, the same size",
@@ -695,11 +696,13 @@
    "materials": [
     {
      "item": "half a teaspoon of baking soda",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-baking-soda"
     },
     {
      "item": "half a lemon, or 2 tablespoons of vinegar",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-vinegar"
     },
     {
      "item": "something rusty from the home: an old key, a nail, a hook, or the balcony grill",
@@ -862,11 +865,13 @@
     },
     {
      "item": "dishwashing liquid, a big squirt, and a few drops of food colour if you have them",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-food-colour"
     },
     {
      "item": "an empty clear plastic bottle, about half a litre, standing in a tray or a big steel plate, and a funnel or a rolled sheet of paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-funnel"
     }
    ],
    "safety": "A grown-up opens the bottle and pours the hydrogen peroxide. Use the 3% kind from a chemist's shop. If the label says 6% or '20 volume', mix it half and half with water first. Keep it away from eyes and mouth, and never drink it. If it splashes on skin, wash with plenty of water. Wash hands and cups afterwards, and put the bottle away where small children cannot reach it. The foam is only soap, water, oxygen and yeast. Touch the foam only when a grown-up says so, and wash hands afterwards.",
@@ -1209,7 +1214,10 @@
     "Measure the foam with a ruler after exactly one minute."
    ],
    "materials": [
-    "hydrogen peroxide, 3%",
+    {
+     "item": "hydrogen peroxide, 3%",
+     "buy": "b-perox"
+    },
     "a raw potato",
     "a grater, a knife for a grown-up, a mortar and pestle or a steel tumbler for crushing",
     "clear cups, dishwashing liquid, a ruler and a timer"
@@ -1292,7 +1300,10 @@
    ],
    "materials": [
     "2 cards painted with turmeric paste",
-    "foil, coloured plastic, butter paper, cloth, cardboard",
+    {
+     "item": "foil, coloured plastic, butter paper, cloth, cardboard",
+     "buy": "b-butter-paper-or-tracing-pape"
+    },
     "tape and scissors"
    ],
    "general": [

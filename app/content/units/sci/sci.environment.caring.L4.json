@@ -1095,7 +1095,8 @@
    "materials": [
     {
      "item": "a fresh bunch of coriander, mint or palak with firm leaves",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-herb"
     },
     {
      "item": "a tumbler",
@@ -1809,11 +1810,13 @@
     },
     {
      "item": "potting soil or compost to fill it three-quarters",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-soil"
     },
     {
      "item": "12 methi (fenugreek) seeds from the kitchen",
-     "qty": 12
+     "qty": 12,
+     "buy": "b-methi"
     },
     {
      "item": "dry leaves, shredded newspaper or husk for a mulch layer",

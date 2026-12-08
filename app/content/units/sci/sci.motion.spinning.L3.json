@@ -1328,7 +1328,8 @@
     },
     {
      "item": "a ruler or measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a small piece of tape, or a marker",
@@ -1604,7 +1605,10 @@
     "coins, washers or clay",
     "cello tape",
     "a steel plate",
-    "a stopwatch"
+    {
+     "item": "a stopwatch",
+     "buy": "b-a-digital-stopwatch--optiona"
+    }
    ],
    "general": [
     "Put the weight near the edge, and spread it evenly all round.",

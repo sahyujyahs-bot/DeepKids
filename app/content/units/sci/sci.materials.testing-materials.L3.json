@@ -2270,7 +2270,8 @@
    "materials": [
     {
      "item": "toilet paper, a paper napkin, a facial tissue and a kitchen towel (enough for 3 strips of each)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-roll-of-kitchen-tissue"
     },
     {
      "item": "scissors and a ruler",
@@ -2651,11 +2652,13 @@
     },
     {
      "item": "a few drops of food colouring or ink, to colour the water. No colour? Use plain water: the wet part of each strip looks darker",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-food-colour"
     },
     {
      "item": "a long stick, broom handle or ruler, and two piles of books of the same height, one on each side of the tray",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "clothes pegs or paper clips",
@@ -2825,7 +2828,8 @@
    "materials": [
     {
      "item": "a sheet of paper, a pencil and 8 small slips of paper or sticky notes",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-sticky-notes"
     }
    ],
    "schedule": [
@@ -3173,7 +3177,8 @@
    "materials": [
     {
      "item": "things to squash: a kitchen sponge, a piece of packing foam, a pad of cotton wool, a slice of bread and a folded cloth",
-     "qty": 5
+     "qty": 5,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "a square of cardboard, a little bigger than the sponge",

@@ -1709,7 +1709,10 @@
     "You must judge each liquid by looking from the side and scoring how easy the marble is to see, out of five."
    ],
    "materials": [
-    "a clear glass marble",
+    {
+     "item": "a clear glass marble",
+     "buy": "b-marbles"
+    },
     "5 small clear jars or glasses of the same size, about 150 millilitres (water, thin syrup, thick syrup, oil and honey)",
     "sugar, water, cooking oil and honey",
     "a spoon, a measuring cup and a kettle or pan for a grown-up to warm water",

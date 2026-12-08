@@ -1528,11 +1528,13 @@
     },
     {
      "item": "a kitchen scale that shows grams, or a neighbour's or a kirana shop's scale",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-scale"
     },
     {
      "item": "a ruler marked in millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a flat, smooth plate or tray, with no rim in the middle",
@@ -1548,7 +1550,8 @@
     },
     {
      "item": "graph paper, or plain paper with a grid drawn on it, a pencil and the results table",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-graph"
     }
    ],
    "safety": "Do not eat the foods in this test. Flour dust can make you sneeze, so pour slowly and keep your face away. Leave out any food that your child is allergic to, and use another dry food from the kitchen. Wash your hands after the test. Keep small grains and seeds away from the mouths and noses of little brothers and sisters. A grown-up should help anyone under six.",
@@ -1702,7 +1705,8 @@
    "materials": [
     {
      "item": "20 pieces of toor dal and 20 pieces of chana dal",
-     "qty": 40
+     "qty": 40,
+     "buy": "b-dal"
     },
     {
      "item": "a tray",
@@ -1867,7 +1871,8 @@
    "materials": [
     {
      "item": "10 things: a cotton wool ball, a kitchen sponge, a folded towel, a lump of stiff atta dough, not sticky, or modelling clay, a rubber eraser, an empty plastic bottle with the cap on, a candle, a wooden spoon, a steel katori and a ceramic cup",
-     "qty": 10
+     "qty": 10,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "5 voters, such as parents, brothers, sisters or neighbours, and your child can be one. With fewer people, 3 voters is enough",
@@ -2012,7 +2017,8 @@
     },
     {
      "item": "a magnifying glass, or your phone camera zoomed in on the base of each thing",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lens"
     },
     {
      "item": "a sheet of paper and a pencil",
@@ -2020,7 +2026,8 @@
     },
     {
      "item": "8 to 10 small sticky notes or slips of paper",
-     "qty": 8
+     "qty": 8,
+     "buy": "b-sticky-notes"
     }
    ],
    "safety": "Wash the plastic things before you handle them. Do not cut or break the plastic. Use only clean, empty food and drink containers. Never use anything that held bleach, toilet cleaner, pesticide or other chemicals. Keep small caps away from little children.",
@@ -2558,7 +2565,10 @@
     "2 straight rulers, or 2 pencils or chopsticks of the same kind",
     "a few books to prop one end of the rails",
     "2 bowls, and a tray",
-    "20 toor dal and 20 chana dal",
+    {
+     "item": "20 toor dal and 20 chana dal",
+     "buy": "b-dal"
+    },
     "tape and a pencil"
    ],
    "general": [

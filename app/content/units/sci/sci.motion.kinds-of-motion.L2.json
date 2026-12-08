@@ -1184,7 +1184,8 @@
     },
     {
      "item": "cotton wool or a folded tissue",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "water",

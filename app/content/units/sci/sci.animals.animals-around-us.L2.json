@@ -1105,7 +1105,8 @@
     },
     {
      "item": "a phone with a camera, or a magnifying glass",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     }
    ],
    "schedule": [
@@ -1196,7 +1197,8 @@
    "materials": [
     {
      "item": "a phone with a camera, or a magnifying glass",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     },
     {
      "item": "a feather, if you have found one on the balcony or a walk",

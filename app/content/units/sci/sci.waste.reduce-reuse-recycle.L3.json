@@ -1832,7 +1832,8 @@
     },
     {
      "item": "ice-cream sticks for stirring, and a sheet of paper for testing",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     }
    ],
    "safety": "Only a grown-up handles the hot water and the hot bowls. The melted wax is hot enough to burn. Let it cool fully before touching. Never melt crayons directly on a flame, because wax can catch fire.",

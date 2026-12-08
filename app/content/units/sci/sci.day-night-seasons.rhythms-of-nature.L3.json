@@ -931,7 +931,8 @@
     },
     {
      "item": "a sheet of paper, to make a leaf position card",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "a small plate under each cup, to catch water",

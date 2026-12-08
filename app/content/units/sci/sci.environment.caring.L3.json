@@ -677,7 +677,8 @@
     },
     {
      "item": "cotton wool, enough for a layer about 1 cm thick in each box. No cotton? Use a folded cotton hanky or soil from a potted plant.",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "whole green moong seeds, soaked in water overnight",
@@ -694,7 +695,8 @@
     },
     {
      "item": "a kitchen weighing scale, if you have one (optional)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-kitchen-or-weighing-scale"
     }
    ],
    "safety": "If white or grey fuzzy mould grows, do not open the box near your face. Throw the cotton and seeds in the wet waste at the end, and wash the boxes and your hands.",
@@ -898,7 +900,8 @@
     },
     {
      "item": "cotton wool or a folded cotton cloth for each cup",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "30 whole green moong seeds, not soaked",
@@ -1253,7 +1256,8 @@
     },
     {
      "item": "a magnifying glass, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     }
    ],
    "safety": "Look, do not touch. Keep away from wasps' nests, bees and stray dogs. Wash hands after looking in corners.",

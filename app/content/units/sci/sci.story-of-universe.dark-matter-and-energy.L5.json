@@ -985,11 +985,13 @@
    "materials": [
     {
      "item": "a 30 centimetre ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "a flat-sided pencil, or a round pencil taped down to the table",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pencil"
     },
     {
      "item": "10 coins of one kind only, such as 2-rupee coins of the same design",
@@ -1527,7 +1529,8 @@
    "materials": [
     {
      "item": "a sheet of squared paper or graph paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-graph"
     },
     {
      "item": "a pencil, a ruler and two coloured pencils",
@@ -1644,7 +1647,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     }
    ],
    "schedule": [
@@ -1845,11 +1849,13 @@
    "materials": [
     {
      "item": "a fridge magnet or a small strong magnet",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-magnet"
     },
     {
      "item": "2 paper clips",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-clips"
     },
     {
      "item": "about 40 sheets of paper",
@@ -2003,9 +2009,18 @@
    ],
    "materials": [
     "a stiff cardboard sheet about 30 by 40 centimetres, resting on two books",
-    "a strong fridge magnet and tape",
-    "2 or 3 paper clips and 30 centimetres of thread",
-    "a small compass, or a phone with a compass",
+    {
+     "item": "a strong fridge magnet and tape",
+     "buy": "b-magnet"
+    },
+    {
+     "item": "2 or 3 paper clips and 30 centimetres of thread",
+     "buy": "b-clips"
+    },
+    {
+     "item": "a small compass, or a phone with a compass",
+     "buy": "b-compass"
+    },
     "paper, a pencil and a ruler",
     "a helper to hide the magnet"
    ],

@@ -1128,7 +1128,8 @@
     },
     {
      "item": "a measuring tape or a 30 cm ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "8 paper labels, tape and a pen",
@@ -1588,7 +1589,10 @@
     "Both glasses get the same amount of tap water and stand side by side."
    ],
    "materials": [
-    "2 plain iron nails",
+    {
+     "item": "2 plain iron nails",
+     "buy": "b-nails"
+    },
     "2 glasses of tap water",
     "coatings to try: cooking oil, ghee, coconut oil, candle wax, nail polish, petroleum jelly, crayon"
    ],

@@ -2830,7 +2830,10 @@
     "Anyone in the village, even a child, must be able to do your check."
    ],
    "materials": [
-    "a measuring jug with millilitre marks",
+    {
+     "item": "a measuring jug with millilitre marks",
+     "buy": "b-jug"
+    },
     "empty plastic bottles of 500 millilitres and 1 litre",
     "a kitchen scale, a hanging spring balance or a forcemeter to check",
     "a marker pen"

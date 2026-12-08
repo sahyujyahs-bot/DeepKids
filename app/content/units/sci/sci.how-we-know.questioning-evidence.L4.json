@@ -1401,7 +1401,8 @@
     },
     {
      "item": "16 small clean paper cups, four for each of 4 tasters (two cups in each round)",
-     "qty": 16
+     "qty": 16,
+     "buy": "b-cups"
     },
     {
      "item": "a coin",
@@ -1521,7 +1522,8 @@
    "materials": [
     {
      "item": "squared paper or graph paper",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-graph"
     },
     {
      "item": "a ruler and a pencil",

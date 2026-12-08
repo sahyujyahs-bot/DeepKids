@@ -562,7 +562,8 @@
     },
     {
      "item": "a ruler and a marker pen, or a pencil to make small scratch marks on paper tape beside the ladle",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a phone timer or a clock with a seconds hand",

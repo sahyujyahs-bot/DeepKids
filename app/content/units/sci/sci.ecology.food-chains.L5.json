@@ -1261,7 +1261,8 @@
     },
     {
      "item": "a clock or phone timer, a pencil and squared paper for the graph",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-graph"
     }
    ],
    "schedule": [
@@ -1662,7 +1663,8 @@
    "materials": [
     {
      "item": "a sheet of squared or graph paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-graph"
     },
     {
      "item": "a ruler, a pencil and two colour pencils",
@@ -2205,7 +2207,10 @@
     "4 sheets of newspaper",
     "sticky tape",
     "thread",
-    "a ruler",
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    },
     "a flower pot of soil, or a dabba filled with rice",
     "a medium potato or onion"
    ],

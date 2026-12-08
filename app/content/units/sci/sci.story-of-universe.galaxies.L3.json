@@ -1064,7 +1064,8 @@
    "materials": [
     {
      "item": "a large sheet of dark chart paper, or the floor outside your door",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "white chalk, or rice flour or kolam powder",

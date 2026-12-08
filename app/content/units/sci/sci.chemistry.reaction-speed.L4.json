@@ -1254,11 +1254,13 @@
     },
     {
      "item": "3 level teaspoons of baking soda",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-baking-soda"
     },
     {
      "item": "1 fresh lime or lemon, squeezed, with the seeds taken out, to give at least 6 teaspoons of juice. Lime strength varies, so squeeze all the juice together and use it from one bowl. If you have no lime, use 6 teaspoons of ordinary white vinegar instead, which has a steady strength",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-vinegar"
     },
     {
      "item": "a teaspoon, water, and 3 small cups to mix in",

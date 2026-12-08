@@ -2161,19 +2161,23 @@
     },
     {
      "item": "a clear plastic drinking straw",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-straws"
     },
     {
      "item": "modelling clay or play dough, a lump about the size of a walnut",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clay"
     },
     {
      "item": "food colouring, or a spoon of turmeric",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-colour"
     },
     {
      "item": "sticky tape and a marker pen",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a ruler",
@@ -2574,7 +2578,8 @@
     },
     {
      "item": "sticky tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a ruler",
@@ -2790,7 +2795,10 @@
     "three strips of stiff cardboard, each about 6 centimetres wide and 25 centimetres long, cut from a carton by a grown-up",
     "four or more thick books, to make two stacks of the same height",
     "three or four pencils",
-    "sticky tape",
+    {
+     "item": "sticky tape",
+     "buy": "b-tape"
+    },
     "a toy car or a small rolling toy",
     "a ruler"
    ],

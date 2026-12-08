@@ -1202,7 +1202,8 @@
    "materials": [
     {
      "item": "2 sheets of plain paper",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-paper"
     },
     {
      "item": "a pencil and an eraser",
@@ -1210,7 +1211,8 @@
     },
     {
      "item": "coloured pencils (optional)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "a ruler",
@@ -1366,11 +1368,13 @@
    "materials": [
     {
      "item": "2 sheets of plain paper",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-paper"
     },
     {
      "item": "a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "a little glue or tape",
@@ -1447,7 +1451,8 @@
    "materials": [
     {
      "item": "thick card or an old cereal box, cut into strips about 1.5 centimetres wide",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-card"
     },
     {
      "item": "3 paper fasteners (brass split pins), or wool for knots",
@@ -1620,7 +1625,8 @@
     },
     {
      "item": "a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "an animal picture book or photos on a phone",
@@ -1702,11 +1708,13 @@
     },
     {
      "item": "a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "coloured pencils (optional)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "an animal and plant picture book, or photos on a phone",
@@ -1848,7 +1856,10 @@
    ],
    "materials": [
     "2 or 3 sheets of plain paper, or the back of old wrapping paper",
-    "a pencil and coloured pencils",
+    {
+     "item": "a pencil and coloured pencils",
+     "buy": "b-paper"
+    },
     "a ruler",
     "a piece of string or wool, about a metre"
    ],

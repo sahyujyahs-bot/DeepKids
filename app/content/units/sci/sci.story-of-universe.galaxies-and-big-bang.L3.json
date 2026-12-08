@@ -519,7 +519,8 @@
    "materials": [
     {
      "item": "a round balloon, light-coloured if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-balloons"
     },
     {
      "item": "6 stick-on bindis, of different colours or sizes so you can tell them apart (or small dots of paper stuck on with a tiny piece of cellotape)",
@@ -531,7 +532,8 @@
     },
     {
      "item": "a 30 cm ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a cloth peg or a hair clip, to hold the balloon's neck shut",
@@ -844,7 +846,8 @@
    "materials": [
     {
      "item": "the Webb telescope's First Deep Field picture (find it on the Webb telescope website), printed on one page, or on a phone or computer screen with a sheet of butter paper laid over it",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-butter-paper-or-tracing-pape"
     },
     {
      "item": "a grain of rice or rava",

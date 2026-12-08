@@ -1933,7 +1933,8 @@
     },
     {
      "item": "small pebbles or gravel (from a plant shop or a building site), clean sand (plant shops sell both), and soil from a plant pot",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clean-sand--a-small-bag"
     },
     {
      "item": "a drinking straw, and a 10 ml syringe without a needle (any chemist sells one for a few rupees)",

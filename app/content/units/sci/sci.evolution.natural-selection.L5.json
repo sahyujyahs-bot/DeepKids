@@ -1537,7 +1537,8 @@
     },
     {
      "item": "five cards or a chart paper, for the talk",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     }
    ],
    "schedule": [

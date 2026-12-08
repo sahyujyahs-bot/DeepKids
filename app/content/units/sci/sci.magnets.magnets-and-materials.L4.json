@@ -1005,7 +1005,8 @@
     },
     {
      "item": "modelling clay or a ball of atta dough, to balance the rafts",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clay"
     },
     {
      "item": "a 30 cm ruler, laid across the top of the tub",
@@ -1194,7 +1195,8 @@
     },
     {
      "item": "a 30 cm ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a sheet of paper behind, and a pencil",
@@ -2151,7 +2153,8 @@
    "materials": [
     {
      "item": "2 or 3 small toy cars or matchbox-sized cardboard boxes on bottle-cap wheels, to be the engine and the carriages",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-a-small-toy-car-with-free-ro"
     },
     {
      "item": "2 small magnets, ceramic discs or neodymium, taped inside the engine",
@@ -2165,7 +2168,8 @@
     },
     {
      "item": "modelling clay, to balance the weights",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clay"
     },
     {
      "item": "tape, a smooth table and a ruler",
@@ -2288,7 +2292,10 @@
     "a magnet with a flat face",
     "steel things: a nail, a bolt, a spoon, a tin sheet and paper clips",
     "thread, a small plastic cup and rice",
-    "a kitchen scale or a tablespoon",
+    {
+     "item": "a kitchen scale or a tablespoon",
+     "buy": "b-scale"
+    },
     "a table edge and tape"
    ],
    "general": [
@@ -2390,7 +2397,10 @@
     "two sheets of cardboard and tape",
     "a small flat magnet, or a piece of bendy fridge magnet",
     "steel things: paper clips, a washer or a piece of tin",
-    "a ruler",
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    },
     "scissors, used by a grown-up"
    ],
    "general": [

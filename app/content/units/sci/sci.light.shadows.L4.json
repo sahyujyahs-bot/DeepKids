@@ -963,11 +963,13 @@
     },
     {
      "item": "a phone torch or a small single-bulb torch",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-torch"
     },
     {
      "item": "a ruler or measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "books to make a stand for the torch",
@@ -979,7 +981,8 @@
     },
     {
      "item": "sticky tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tapes"
     },
     {
      "item": "a helper",
@@ -1149,7 +1152,8 @@
     },
     {
      "item": "a phone torch or a small torch",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-torch"
     },
     {
      "item": "a steel plate",
@@ -1259,7 +1263,8 @@
    "materials": [
     {
      "item": "a torch or phone torch",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-torch"
     },
     {
      "item": "a bedsheet or a large sheet of paper",
@@ -1354,15 +1359,18 @@
     },
     {
      "item": "an ice-cream stick or a straw",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-sticks"
     },
     {
      "item": "sticky tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tapes"
     },
     {
      "item": "a torch",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-torch"
     }
    ],
    "safety": "A grown-up stays nearby while a child uses scissors.",
@@ -1440,7 +1448,8 @@
    "materials": [
     {
      "item": "a torch or phone torch",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-torch"
     },
     {
      "item": "an orange for the Earth",
@@ -1548,11 +1557,13 @@
     },
     {
      "item": "sticky tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tapes"
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a watch or a phone clock",
@@ -1658,10 +1669,22 @@
    ],
    "materials": [
     "a piece of card standing upright, for the wall",
-    "thin card for the ledge",
-    "sticky tape",
-    "a ruler",
-    "a phone torch",
+    {
+     "item": "thin card for the ledge",
+     "buy": "b-card"
+    },
+    {
+     "item": "sticky tape",
+     "buy": "b-tapes"
+    },
+    {
+     "item": "a ruler",
+     "buy": "b-tape"
+    },
+    {
+     "item": "a phone torch",
+     "buy": "b-torch"
+    },
     "a pencil"
    ],
    "setup": [

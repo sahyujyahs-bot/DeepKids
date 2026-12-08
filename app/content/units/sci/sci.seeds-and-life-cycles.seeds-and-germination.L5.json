@@ -1771,7 +1771,8 @@
    "materials": [
     {
      "item": "kabuli chana (the big pale kind), whole and uncooked",
-     "qty": 8
+     "qty": 8,
+     "buy": "b-kabuli-chana"
     },
     {
      "item": "a bowl of water, a steel plate with a lid and a piece of cotton cloth",
@@ -1938,7 +1939,8 @@
     },
     {
      "item": "squared paper or a notebook page for a line graph",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-graph-paper"
     }
    ],
    "safety": "The seeds in the damp jar are likely to grow mould. A grown-up opens that jar, near an open window. Do not smell it closely. Wash hands after every test. A child with asthma or a dust allergy should watch from a distance. Throw all the seeds away at the end.",
@@ -2150,7 +2152,10 @@
     "a teaspoon, to measure the meltwater",
     "newspaper, an old towel or a woollen cap",
     "a steel dabba or a plastic box with a lid",
-    "cotton wool, dry sand or dry soil in a pot, if you have some",
+    {
+     "item": "cotton wool, dry sand or dry soil in a pot, if you have some",
+     "buy": "b-cotton-wool-seeds"
+    },
     "a clock"
    ],
    "general": [

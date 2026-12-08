@@ -1869,7 +1869,8 @@
     },
     {
      "item": "a measuring jug or a 1-litre bottle",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-jug-or-syringe--"
     },
     {
      "item": "a clock",

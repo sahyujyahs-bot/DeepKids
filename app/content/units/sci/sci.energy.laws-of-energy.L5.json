@@ -1179,7 +1179,8 @@
     },
     {
      "item": "a plastic box with a lid, about 15 centimetres wide, or two steel plates held rim to rim with a rubber band",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-box"
     },
     {
      "item": "paper and pencil for the table and tallies",
@@ -1335,7 +1336,8 @@
    "materials": [
     {
      "item": "a digital kitchen thermometer that reads from 0 to 100 degrees Celsius",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-thermo"
     },
     {
      "item": "2 steel tumblers and one larger steel bowl",
@@ -1469,7 +1471,8 @@
     },
     {
      "item": "food colouring or ink, a few drops",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-colour"
     },
     {
      "item": "cold and warm water from the tap, enough to fill two tumblers",
@@ -1565,7 +1568,8 @@
     },
     {
      "item": "2 pieces of thin cotton cloth, such as a handkerchief",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-cloth"
     },
     {
      "item": "a bowl of water to wet one cloth",
@@ -1577,7 +1581,8 @@
     },
     {
      "item": "a digital thermometer, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-thermo"
     }
    ],
    "schedule": [
@@ -1648,7 +1653,8 @@
    "materials": [
     {
      "item": "a digital kitchen thermometer",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-thermo"
     },
     {
      "item": "a steel tumbler",
@@ -1896,11 +1902,13 @@
     },
     {
      "item": "a piece of thin cotton cloth, big enough to cover a bowl and hang into the tray",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cloth"
     },
     {
      "item": "a digital thermometer, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-thermo"
     },
     {
      "item": "paper and pencil for a daily diary",
@@ -2038,7 +2046,10 @@
    ],
    "materials": [
     "a steel tumbler or cup, and ice cubes from the freezer",
-    "a digital thermometer, if you have one",
+    {
+     "item": "a digital thermometer, if you have one",
+     "buy": "b-thermo"
+    },
     "cloth, newspaper, aluminium foil, plastic bags and cardboard",
     "a clock or phone timer, paper and pencil"
    ],

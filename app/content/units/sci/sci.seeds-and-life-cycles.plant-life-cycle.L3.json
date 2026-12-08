@@ -2381,7 +2381,8 @@
     },
     {
      "item": "baking soda, also called meetha soda: a small pinch for each glass",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-baking-soda"
     },
     {
      "item": "washing-up liquid: one tiny drop for each glass",
@@ -3202,7 +3203,10 @@
     "a flower with lots of loose yellow pollen, such as a hibiscus, a lily, a sunflower or a pumpkin flower",
     "a sheet of dark paper",
     "things to test: a cotton bud, a soft paintbrush, a feather, a fingertip, a woollen thread, a pipe cleaner or a bit of fluffy cloth",
-    "a magnifying glass, if you have one"
+    {
+     "item": "a magnifying glass, if you have one",
+     "buy": "b-lens"
+    }
    ],
    "general": [
     "A soft paintbrush or a cotton bud, which gardeners use.",

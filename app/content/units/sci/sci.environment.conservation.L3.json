@@ -503,7 +503,8 @@
     },
     {
      "item": "an ice-cream stick or a strip of card, and a pen, for labels",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     }
    ],
    "safety": "A grown-up makes the holes in the tub with a heated skewer or the tip of a pair of scissors. Mind the hot metal.",
@@ -1375,15 +1376,18 @@
     },
     {
      "item": "a ruler with millimetres, or a paper strip marked in millimetres and taped to the bottle",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a few small stones or marbles to keep the bottle from tipping",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-marbles--a-few"
     },
     {
      "item": "a measuring tape, to measure the balcony",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     }
    ],
    "safety": "A grown-up cuts the bottle. Put the gauge where a child can reach it safely, never on a ledge or parapet.",
@@ -1731,7 +1735,10 @@
    ],
    "materials": [
     "the bare tub from the Bare Tub Test, refilled with soil",
-    "dry leaves, coir from a coconut, old cloth, ice-cream sticks, small stones",
+    {
+     "item": "dry leaves, coir from a coconut, old cloth, ice-cream sticks, small stones",
+     "buy": "b-wooden-ice-cream-sticks--a-p"
+    },
     "2 bowls and the rain bottle"
    ],
    "general": [

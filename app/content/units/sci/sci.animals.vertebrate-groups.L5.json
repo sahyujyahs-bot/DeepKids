@@ -1633,7 +1633,8 @@
     },
     {
      "item": "a measuring tape or a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "paper for 11 small flags, and colour pencils",
@@ -1744,7 +1745,10 @@
     "rubber bands and sticky tape",
     "scissors",
     "a 200 gram packet of salt, dal or tea",
-    "a ruler"
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    }
    ],
    "general": [
     "Cut three strips of cardboard for an upper bone, a lower part and a hand, and join them with tape hinges.",

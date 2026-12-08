@@ -753,7 +753,8 @@
     },
     {
      "item": "about 150 millilitres of vinegar (a small cup of it)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-vinegar"
     },
     {
      "item": "red cabbage water: 3 big red cabbage leaves blended with 2 cups of hot water (or chopped small and soaked in hot water for 15 minutes) and strained. A grown-up pours the hot water. No red cabbage? Soak a handful of butterfly pea flowers (sangu poo) in hot water.",
@@ -922,7 +923,8 @@
     },
     {
      "item": "a small bottle of dark food colour (red or blue works well), or half a cup of strong tea, cooled",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-food-colour"
     },
     {
      "item": "a teaspoon (any kitchen teaspoon is fine if you use the same one all the time), a jug with 1 litre of plain water and a cup for rinsing the spoon",
@@ -1057,7 +1059,8 @@
     },
     {
      "item": "half a cup of red cabbage water (made as in the Antacid Showdown), and about 8 teaspoons of vinegar",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-vinegar"
     },
     {
      "item": "2 clear glasses, a teaspoon and a glass of plain cabbage water to compare",
@@ -1165,7 +1168,8 @@
     },
     {
      "item": "8 clear cups with 2 tablespoons of each liquid: lemon juice, vinegar, buttermilk, tomato juice (a ripe tomato crushed and strained), milk, tap water, cooking soda water (a quarter teaspoon in a cup of water) and soapy water (a little bar soap or liquid soap in water)",
-     "qty": 8
+     "qty": 8,
+     "buy": "b-vinegar"
     },
     {
      "item": "a pencil, a sheet of paper for the table, and a kitchen towel to wipe the strips",
@@ -1522,7 +1526,10 @@
    ],
    "materials": [
     "pieces of clean eggshell about the size of a one-rupee coin (or a seashell, or a plain white antacid tablet with a grown-up)",
-    "vinegar and small cups",
+    {
+     "item": "vinegar and small cups",
+     "buy": "b-vinegar"
+    },
     "petroleum jelly, cooking oil, flour paste, a candle for wax, aloe gel, or the slime from a cut okra or soaked isabgol",
     "a pinch of cooking soda",
     "a clock and a pencil"

@@ -940,7 +940,8 @@
     },
     {
      "item": "whole green moong, or any third seed that looks different",
-     "qty": "about 36"
+     "qty": "about 36",
+     "buy": "b-whole-seeds-for-sprouting--m"
     },
     {
      "item": "a die",
@@ -1163,7 +1164,8 @@
    "materials": [
     {
      "item": "dark paper, such as a brown paper bag or black chart paper",
-     "qty": "1 sheet"
+     "qty": "1 sheet",
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "a dark cloth, such as a towel, a bedsheet or a dupatta",

@@ -1494,7 +1494,8 @@
    "materials": [
     {
      "item": "a clear plastic ruler, the see-through kind from a school geometry box, or a clear plastic box lid",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clear-ruler"
     },
     {
      "item": "a page of newspaper with small print",
@@ -1805,7 +1806,8 @@
     },
     {
      "item": "a clear plastic ruler or a clear plastic bag, and a spoon of water",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clear-ruler"
     }
    ],
    "schedule": [
@@ -2165,7 +2167,8 @@
     },
     {
      "item": "a clear glass marble, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-glass-marble"
     }
    ],
    "safety": "Use a plastic bottle, not glass. Never leave a water bottle or marble lying in strong sunshine on paper or cloth. It can focus sunlight and start a fire.",

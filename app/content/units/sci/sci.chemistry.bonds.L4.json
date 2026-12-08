@@ -1312,7 +1312,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a tray, or a large book laid flat",
@@ -1629,7 +1630,8 @@
     },
     {
      "item": "lemon juice and vinegar. If you have no vinegar, use the water from soaked tamarind.",
-     "qty": "1 teaspoon of each"
+     "qty": "1 teaspoon of each",
+     "buy": "b-vinegar"
     },
     {
      "item": "drinking water, a tablespoon, a teaspoon and a clean dry cloth",

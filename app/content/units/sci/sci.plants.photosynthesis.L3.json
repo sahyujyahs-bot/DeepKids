@@ -1693,7 +1693,8 @@
     },
     {
      "item": "baking soda, a quarter of a teaspoon",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-baking-soda"
     },
     {
      "item": "one drop of washing-up liquid",
@@ -2103,7 +2104,8 @@
     },
     {
      "item": "a tall clear glass of water, with a pinch of baking soda stirred in",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-baking-soda"
     },
     {
      "item": "a paper clip, to weigh the plant down",
@@ -2972,7 +2974,10 @@
    ],
    "materials": [
     "paper, pencils and colour pencils",
-    "a shoebox, cling film, a torch and cotton wool for a model, if you like",
+    {
+     "item": "a shoebox, cling film, a torch and cotton wool for a model, if you like",
+     "buy": "b-cotton-wool"
+    },
     "a seed packet, to choose crops"
    ],
    "general": [
@@ -3060,7 +3065,10 @@
     "Time each try with a clock."
    ],
    "materials": [
-    "the things from The Rising Leaf Discs: spinach, a syringe, baking soda, washing-up liquid, cups",
+    {
+     "item": "the things from The Rising Leaf Discs: spinach, a syringe, baking soda, washing-up liquid, cups",
+     "buy": "b-baking-soda"
+    },
     "a desk lamp, warm water, and other kinds of leaves"
    ],
    "general": [

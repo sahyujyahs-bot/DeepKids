@@ -1250,11 +1250,13 @@
     },
     {
      "item": "an ice-cream stick or a dry twig, to turn it over",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     },
     {
      "item": "a magnifying glass, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     },
     {
      "item": "a notebook and pencil, and soap for washing hands afterwards",
@@ -1671,7 +1673,8 @@
     },
     {
      "item": "strips of paper about 1 centimetre wide and 25 centimetres long, a pencil and a ruler",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a large spoon for lifting the eggs",
@@ -1803,7 +1806,10 @@
    "materials": [
     "two cucumbers, salt and a teaspoon",
     "small steel boxes or bowls with lids",
-    "a 10 millilitre medicine measuring cup",
+    {
+     "item": "a 10 millilitre medicine measuring cup",
+     "buy": "b-cup"
+    },
     "a knife and board, for a grown-up",
     "optional: curd, grated coconut, soaked moong dal, roasted gram powder, a small twist of paper"
    ],

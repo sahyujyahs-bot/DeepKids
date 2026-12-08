@@ -1189,7 +1189,8 @@
    "materials": [
     {
      "item": "5 sheets of plain printer or notebook paper, about the same thickness",
-     "qty": 5
+     "qty": 5,
+     "buy": "b-paper"
     },
     {
      "item": "a round lid or small bowl about 16 centimetres across, to draw round",
@@ -1209,7 +1210,8 @@
     },
     {
      "item": "a measuring tape or a metre ruler, and a bit of tape to mark a wall or door frame",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a grown-up who can reach up to about 2 metres",
@@ -1349,7 +1351,8 @@
    "materials": [
     {
      "item": "a kitchen scale that reads in grams (or a bathroom scale, with a stack of books of at least 3 kilograms)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-scale"
     },
     {
      "item": "3 thick books or notebooks of different weights",
@@ -1465,11 +1468,13 @@
    "materials": [
     {
      "item": "a fridge magnet or any small magnet that sticks to the fridge",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-magnet"
     },
     {
      "item": "a steel paper clip (it should stick to a magnet)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clips"
     },
     {
      "item": "cardboard from a cereal or biscuit box, cut into 20 squares about 5 centimetres each",
@@ -1676,7 +1681,8 @@
    "materials": [
     {
      "item": "an empty thread reel, a tape roll or a plastic bangle, that turns freely",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-thread"
     },
     {
      "item": "a round pencil or a thin steel rod that fits the reel",
@@ -2379,7 +2385,8 @@
    "materials": [
     {
      "item": "3 tablespoons of whole moong seeds",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-moong"
     },
     {
      "item": "a clear plastic cup or a small clear jar",
@@ -2645,7 +2652,10 @@
     "scissors and sticky tape",
     "a coin",
     "a phone stopwatch",
-    "a measuring tape and tape to mark 2 metres on a wall",
+    {
+     "item": "a measuring tape and tape to mark 2 metres on a wall",
+     "buy": "b-tape"
+    },
     "paper and a pencil"
    ],
    "setup": [
@@ -2744,7 +2754,10 @@
     "Test each boat twice."
    ],
    "materials": [
-    "kitchen foil, about 3 squares of 20 by 20 centimetres",
+    {
+     "item": "kitchen foil, about 3 squares of 20 by 20 centimetres",
+     "buy": "b-foil"
+    },
     "a basin or bucket of water",
     "50 or more identical coins",
     "a towel",

@@ -680,7 +680,8 @@
    "materials": [
     {
      "item": "2 sheets of 1 centimetre squared paper (graph paper from a stationery shop, a few rupees a sheet) for each child. If your squares are 5 millimetres, colour every second line first to make 1 centimetre boxes",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-squared"
     },
     {
      "item": "a sharp pencil and an eraser",
@@ -877,7 +878,8 @@
     },
     {
      "item": "12 small paper tags or sticky notes, numbered 0 to 11, for each stem. If they fall off in damp weather, tie paper tags loosely to the leaf stalks with thread",
-     "qty": 12
+     "qty": 12,
+     "buy": "b-tags"
     },
     {
      "item": "a length of thread, about 1 metre",
@@ -1045,7 +1047,8 @@
     },
     {
      "item": "a compass from the geometry box (best), or a set square with a 60 degree corner, or a protractor",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-setsquare"
     },
     {
      "item": "an eraser",
@@ -1633,7 +1636,8 @@
    "materials": [
     {
      "item": "coloured paper or thin card, in two colours (old gift wrap or magazine pages work too), 2 to 4 sheets of A4 in all",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "a ruler and a pencil",

@@ -1333,7 +1333,8 @@
    "materials": [
     {
      "item": "a small ball of atta dough or modelling clay, the size of a pea",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-modelling-clay-or-plasticine"
     },
     {
      "item": "a toothpick, or a thin stick from a broom, about 10 cm long",
@@ -1858,7 +1859,8 @@
     },
     {
      "item": "a big sheet of chart paper and colour pencils",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     }
    ],
    "schedule": [
@@ -1961,7 +1963,10 @@
     "two bowls, one full of water and one empty",
     "an empty squeezy bottle, like a shampoo or sauce bottle",
     "straws, a plastic tube, tape",
-    "a balloon, a medicine dropper or a medicine syringe without a needle, if you have them",
+    {
+     "item": "a balloon, a medicine dropper or a medicine syringe without a needle, if you have them",
+     "buy": "b-a-dropper"
+    },
     "a towel for spills"
    ],
    "general": [
@@ -2049,7 +2054,10 @@
    ],
    "materials": [
     "paper and card for tubes",
-    "kitchen funnels of different sizes",
+    {
+     "item": "kitchen funnels of different sizes",
+     "buy": "b-a-small-funnel"
+    },
     "plastic tube or a hose piece",
     "paper cups and plastic cups",
     "tape and scissors"

@@ -958,7 +958,8 @@
    "materials": [
     {
      "item": "2 identical clear plastic tumblers, narrow ones about 6 to 7 centimetres across are best",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-tumblers"
     },
     {
      "item": "water",
@@ -970,7 +971,8 @@
     },
     {
      "item": "1 clear plastic bag",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-bags"
     },
     {
      "item": "a rubber band or string",
@@ -1344,7 +1346,8 @@
     },
     {
      "item": "a pencil and coloured pens",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pens"
     }
    ],
    "schedule": [
@@ -1418,11 +1421,13 @@
    "materials": [
     {
      "item": "squared paper",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-squared"
     },
     {
      "item": "coloured pens or pencils in four colours",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-pens"
     },
     {
      "item": "a ruler",
@@ -1519,7 +1524,8 @@
     },
     {
      "item": "coloured pens",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pens"
     }
    ],
    "schedule": [
@@ -1709,7 +1715,10 @@
    ],
    "materials": [
     "8 or more leafy stems standing in a tumbler of water with a spoon of oil on top, as in the Leaking World Test",
-    "a clear plastic bag, a clear plastic bottle that a grown-up has cut in half, and a clear plastic sheet",
+    {
+     "item": "a clear plastic bag, a clear plastic bottle that a grown-up has cut in half, and a clear plastic sheet",
+     "buy": "b-bags"
+    },
     "a small cup, a spoon, tape, string and a rubber band",
     "a bright windowsill",
     "paper and a pencil"

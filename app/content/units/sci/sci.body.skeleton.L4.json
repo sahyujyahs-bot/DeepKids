@@ -797,11 +797,13 @@
    "materials": [
     {
      "item": "a 30 centimetre ruler, wooden or stiff plastic. This is the forearm",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a second ruler or a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a thin rubber band",
@@ -1010,7 +1012,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a freezer with a flat shelf",
@@ -1282,7 +1285,8 @@
     },
     {
      "item": "a measuring tape or a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "three or more people of different heights",
@@ -1783,7 +1787,10 @@
     "a long piece of strong string, about 60 centimetres",
     "sticky tape",
     "two coins",
-    "a ruler",
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    },
     "a pencil to make holes",
     "a rubber band"
    ],

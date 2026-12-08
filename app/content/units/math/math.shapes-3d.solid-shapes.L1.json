@@ -786,7 +786,8 @@
     },
     {
      "item": "a dice",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-dice"
     },
     {
      "item": "a paper cone. A party cap or an ice-cream cone will also do",

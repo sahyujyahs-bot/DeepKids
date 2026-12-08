@@ -1134,7 +1134,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a pencil and paper",
@@ -1641,7 +1642,8 @@
     },
     {
      "item": "a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     }
    ],
    "safety": "Build on the floor, away from the stove and lamps. Don't climb on the hut.",
@@ -1735,7 +1737,10 @@
     "10 sheets of newspaper",
     "1 metre of cello tape",
     "a table fan",
-    "a measuring tape"
+    {
+     "item": "a measuring tape",
+     "buy": "b-a-measuring-tape-of-3-metres"
+    }
    ],
    "general": [
     "Roll the newspaper into sticks and tape them into a tower of triangles.",
@@ -1805,7 +1810,10 @@
    "materials": [
     "a large tray or a plastic tub",
     "a jug of water",
-    "paper cups, ice-cream sticks, pencils, card, straws and tape",
+    {
+     "item": "paper cups, ice-cream sticks, pencils, card, straws and tape",
+     "buy": "b-wooden-ice-cream-sticks--a-p"
+    },
     "a small square of tissue paper"
    ],
    "general": [

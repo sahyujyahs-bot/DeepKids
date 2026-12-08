@@ -1086,7 +1086,8 @@
    "materials": [
     {
      "item": "squared paper, or plain paper and a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "a pencil and 2 colours of pencil",
@@ -1248,7 +1249,8 @@
     },
     {
      "item": "2 level teaspoons of dry yeast, one for each bottle",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-yeast"
     },
     {
      "item": "1 level teaspoon of sugar",
@@ -1391,11 +1393,13 @@
     },
     {
      "item": "3 clear plastic zip bags, or 3 clear plastic boxes with tight lids",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-zip"
     },
     {
      "item": "strong tape to seal each bag shut all round",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a marker to label each bag",
@@ -1621,7 +1625,8 @@
    "materials": [
     {
      "item": "a piece of clear plastic wrap or a clear plastic folder",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-wrap"
     },
     {
      "item": "a small cup of water and a spoon or a dropper",
@@ -1979,11 +1984,17 @@
     "Try at least two designs and compare them."
    ],
    "materials": [
-    "a piece of clear plastic wrap or a clear folder",
+    {
+     "item": "a piece of clear plastic wrap or a clear folder",
+     "buy": "b-wrap"
+    },
     "a small cup of water and a spoon or dropper",
     "cardboard, with a grown-up to cut a hole about 1 centimetre wide",
     "a clear plastic bottle cap, or a clear glass marble, if you have one",
-    "a ruler with millimetre marks and a page of newspaper print",
+    {
+     "item": "a ruler with millimetre marks and a page of newspaper print",
+     "buy": "b-ruler"
+    },
     "tape or a rubber band"
    ],
    "setup": [

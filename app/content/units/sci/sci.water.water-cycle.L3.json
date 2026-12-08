@@ -1734,7 +1734,8 @@
    "materials": [
     {
      "item": "a clear glass jar, as big as a jam jar or bigger",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-jar"
     },
     {
      "item": "hot water from a kettle or a pan, left to cool for 2 minutes, about 3 fingers deep in the jar",
@@ -2005,7 +2006,8 @@
     },
     {
      "item": "a few drops of food colour, or a pinch of turmeric",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-food-colour"
     },
     {
      "item": "a pinch of salt",
@@ -2347,7 +2349,8 @@
    "materials": [
     {
      "item": "a torch or phone light",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-torch"
     },
     {
      "item": "a small dark cloth or a piece of black paper",
@@ -2602,7 +2605,8 @@
     },
     {
      "item": "a piece of string or wool, and some sticky notes, in two colours if you have them",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-sticky-notes"
     }
    ],
    "safety": "Only a grown-up holds the plate near the steam. Steam burns. Children watch from at least an arm's length away.",
@@ -2903,7 +2907,10 @@
    "materials": [
     "3 or 4 small steel bowls of the same size",
     "a teaspoon",
-    "things from home: a lid, a plate, cling film, a cloth, leaves, a few drops of cooking oil, a narrow bottle"
+    {
+     "item": "things from home: a lid, a plate, cling film, a cloth, leaves, a few drops of cooking oil, a narrow bottle",
+     "buy": "b-clingfilm"
+    }
    ],
    "general": [
     "Cover the water with a lid or cling film, so the vapour can't escape.",
@@ -2989,7 +2996,10 @@
     "Test it with 'fog' from a spray bottle in front of a fan."
    ],
    "materials": [
-    "a spray bottle that makes a fine mist",
+    {
+     "item": "a spray bottle that makes a fine mist",
+     "buy": "b-spray"
+    },
     "a table fan",
     "things to make a net: an old onion or fruit net bag, an old mosquito net, a tea strainer, a piece of cloth, a comb, string",
     "a tray or a bowl to catch the drips",

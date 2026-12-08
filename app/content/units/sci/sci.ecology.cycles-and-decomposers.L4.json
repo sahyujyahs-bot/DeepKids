@@ -802,7 +802,8 @@
     },
     {
      "item": "3 pieces of kitchen tissue",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-a-roll-of-kitchen-tissue"
     },
     {
      "item": "a knife and a grater, and a chopping board (a grown-up cuts)",

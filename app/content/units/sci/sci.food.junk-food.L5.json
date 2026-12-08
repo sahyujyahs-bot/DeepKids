@@ -1174,7 +1174,8 @@
    "materials": [
     {
      "item": "clear plastic glasses or steel katoris",
-     "qty": 5
+     "qty": 5,
+     "buy": "b-glasses"
     },
     {
      "item": "water, 200 millilitres for each cup",
@@ -1598,7 +1599,8 @@
     },
     {
      "item": "a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pencils"
     }
    ],
    "schedule": [
@@ -1706,7 +1708,8 @@
     },
     {
      "item": "coloured pencils or pens",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pencils"
     },
     {
      "item": "a clock or phone timer",
@@ -1805,7 +1808,8 @@
    "materials": [
     {
      "item": "ready-to-eat ingredients such as roasted chana, groundnuts, puffed rice, coconut pieces, chaat masala and lemon",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chana"
     },
     {
      "item": "a bowl and a spoon",
@@ -1817,7 +1821,8 @@
     },
     {
      "item": "a small kitchen scale or a cup for measuring",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-scale"
     }
    ],
    "setup": [

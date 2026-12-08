@@ -800,7 +800,8 @@
     },
     {
      "item": "a clock, a notebook and a pencil, and a magnifying glass if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     },
     {
      "item": "a damp cloth, for cleaning up at the end",
@@ -1341,7 +1342,8 @@
    "materials": [
     {
      "item": "a chart paper or a large sheet, and sketch pens",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "a torch",

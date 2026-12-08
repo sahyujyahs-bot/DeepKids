@@ -1881,7 +1881,8 @@
     },
     {
      "item": "a 30 centimetre ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a pencil and the results table",
@@ -2293,11 +2294,13 @@
    "materials": [
     {
      "item": "flat pieces of paper towel, cotton cloth, newspaper, printer paper, butter paper and a plastic carry bag",
-     "qty": 6
+     "qty": 6,
+     "buy": "b-butter-paper-or-tracing-pape"
     },
     {
      "item": "a dropper, or a spoon with a small tip",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-dropper"
     },
     {
      "item": "a cup of water",
@@ -2502,7 +2505,8 @@
     },
     {
      "item": "15 sheets of butter paper or tracing paper",
-     "qty": 15
+     "qty": 15,
+     "buy": "b-butter-paper-or-tracing-pape"
     },
     {
      "item": "10 sheets of tissue paper",
@@ -2701,7 +2705,8 @@
     },
     {
      "item": "a room thermometer, if you have one. A fever thermometer will not work, because it only reads near body temperature.",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-thermometer--for-water-or-"
     }
    ],
    "safety": "Keep the small things away from babies and toddlers.",
@@ -2906,7 +2911,8 @@
     },
     {
      "item": "a magnifying glass, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     },
     {
      "item": "paper labels and a pencil",
@@ -3470,7 +3476,10 @@
     "You may not taste anything."
    ],
    "materials": [
-    "three samples in paper bags, such as aluminium foil, butter paper and a piece of thin plastic",
+    {
+     "item": "three samples in paper bags, such as aluminium foil, butter paper and a piece of thin plastic",
+     "buy": "b-butter-paper-or-tracing-pape"
+    },
     "a cup of water, a torch, a fridge magnet, a spoon",
     "paper and a pencil"
    ],
@@ -3558,7 +3567,10 @@
    ],
    "materials": [
     "a cardboard frame with a square hole about 20 centimetres wide, as a model window",
-    "butter paper, tissue paper, thin cotton, a plastic sheet, newspaper, a sheet of foil",
+    {
+     "item": "butter paper, tissue paper, thin cotton, a plastic sheet, newspaper, a sheet of foil",
+     "buy": "b-butter-paper-or-tracing-pape"
+    },
     "scissors, sticky tape, a torch, a pencil",
     "someone to stand on the other side"
    ],

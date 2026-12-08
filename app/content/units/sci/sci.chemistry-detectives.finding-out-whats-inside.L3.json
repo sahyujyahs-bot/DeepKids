@@ -1340,7 +1340,8 @@
     },
     {
      "item": "a magnifying glass, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     },
     {
      "item": "an old steel spoon you do not mind blackening, a cloth to hold it, and a gas stove, used only by a grown-up",
@@ -1507,7 +1508,8 @@
     },
     {
      "item": "a big sheet of paper and glue",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-blot"
     }
    ],
    "safety": "A grown-up helps with the scissors.",

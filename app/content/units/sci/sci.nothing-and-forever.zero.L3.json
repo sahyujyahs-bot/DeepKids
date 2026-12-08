@@ -775,7 +775,8 @@
     },
     {
      "item": "a second ruler or a tailor's measuring tape, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a pencil and notebook for the table",
@@ -1574,7 +1575,10 @@
    ],
    "materials": [
     "a shoebox lid or a piece of cardboard",
-    "4 pencils, straws or ice-cream sticks",
+    {
+     "item": "4 pencils, straws or ice-cream sticks",
+     "buy": "b-wooden-ice-cream-sticks--a-p"
+    },
     "about 12 beads, bangles, buttons or rings cut from a straw",
     "sticky tape or a lump of atta dough"
    ],

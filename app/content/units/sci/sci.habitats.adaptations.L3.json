@@ -1733,7 +1733,10 @@
     "Test it beside a plain flat wet towel, under the fan. Every 15 minutes, press a dry tissue on each towel to see whether it is still wet."
    ],
    "materials": [
-    "2 paper towels of the same size",
+    {
+     "item": "2 paper towels of the same size",
+     "buy": "b-towels"
+    },
     "a bowl of water",
     "2 plates",
     "a piece of milk-packet plastic or cling film",

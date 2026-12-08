@@ -2480,7 +2480,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "safety": "Keep magnets away from phones, bank cards and very young children, who might swallow small ones.",
@@ -3022,7 +3023,10 @@
     "You may use anything from home, except a grown-up's hands."
    ],
    "materials": [
-    "a ping-pong ball",
+    {
+     "item": "a ping-pong ball",
+     "buy": "b-pingpong"
+    },
     "a cup",
     "straws, a fan, a magazine to wave, a magnet, a balloon, string, tape, books"
    ],

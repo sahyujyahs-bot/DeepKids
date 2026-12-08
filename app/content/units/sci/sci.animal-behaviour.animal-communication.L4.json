@@ -919,7 +919,8 @@
     },
     {
      "item": "a ruler or measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a pencil and a notebook page for the results",

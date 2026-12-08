@@ -1038,7 +1038,8 @@
    "materials": [
     {
      "item": "four coloured pencils",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-pencils"
     },
     {
      "item": "paper",
@@ -1046,7 +1047,8 @@
     },
     {
      "item": "a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pencils"
     }
    ],
    "schedule": [
@@ -1139,7 +1141,8 @@
     },
     {
      "item": "coloured paper clips, beads or small paper squares in 6 colours, one colour for each amino acid",
-     "qty": 6
+     "qty": 6,
+     "buy": "b-beads"
     },
     {
      "item": "a string or a long strip of card to thread them on",
@@ -1147,7 +1150,8 @@
     },
     {
      "item": "a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pencils"
     }
    ],
    "schedule": [
@@ -1335,11 +1339,13 @@
    "materials": [
     {
      "item": "a torch that runs on cells",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-torch"
     },
     {
      "item": "a coil made by winding a pipe cleaner or thin wire round a pencil and sliding it off",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-wire"
     },
     {
      "item": "a straight pencil",
@@ -1446,7 +1452,8 @@
    "materials": [
     {
      "item": "a money plant, tulsi, coleus or other cutting, two pieces of the same stem with at least two leaves each",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-cutting"
     },
     {
      "item": "two clear jars or cut plastic bottles, filled with water",
@@ -2911,7 +2918,8 @@
     },
     {
      "item": "coloured pencils or crayons in 4 colours: red, blue, green and yellow",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-pencils"
     },
     {
      "item": "a ruler",
@@ -2923,7 +2931,8 @@
     },
     {
      "item": "sticky tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a timer on a phone",

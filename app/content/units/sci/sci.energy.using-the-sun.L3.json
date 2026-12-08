@@ -947,7 +947,8 @@
    "materials": [
     {
      "item": "2 identical steel tumblers or small steel bowls, 7 to 10 centimetres tall",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-steel-tumblers"
     },
     {
      "item": "a cardboard box about 30 centimetres long and 12 to 15 centimetres deep, taller than the tumblers, such as a shoebox",
@@ -955,11 +956,13 @@
     },
     {
      "item": "matt black paper or black chart paper, 4 sheets",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-black-paper"
     },
     {
      "item": "a clear plastic sheet or the glass of an old photo frame, 2 centimetres larger than the box opening all round",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clear-sheet"
     },
     {
      "item": "spare card for the flap, the size of the box opening",
@@ -967,11 +970,13 @@
     },
     {
      "item": "aluminium foil, enough to cover the flap",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-foil"
     },
     {
      "item": "clear tape and a glue stick",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape-glue"
     },
     {
      "item": "a ruler or a stick to prop the flap",
@@ -979,7 +984,8 @@
     },
     {
      "item": "a kitchen thermometer that reads above 80 degrees Celsius (or use the touch test)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-thermometer"
     },
     {
      "item": "a measuring jug or a cup marked in millilitres, and a jug of tap water",
@@ -1157,7 +1163,8 @@
    "materials": [
     {
      "item": "2 clear plastic tumblers or clear plastic jars",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-clear-tumblers"
     },
     {
      "item": "fridge-cold water, about 600 millilitres in all",
@@ -1169,7 +1176,8 @@
     },
     {
      "item": "food colour in two colours, or two colours of washable ink",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-food-colour"
     },
     {
      "item": "2 small cups and a teaspoon",
@@ -1296,7 +1304,8 @@
    "materials": [
     {
      "item": "a sheet of black chart paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-black-paper"
     },
     {
      "item": "a sheet of white paper of the same size",
@@ -1304,7 +1313,8 @@
     },
     {
      "item": "a sheet of aluminium foil of the same size, shiny side up",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-foil"
     },
     {
      "item": "a flat board or tray to lay them on",
@@ -1599,7 +1609,8 @@
    "materials": [
     {
      "item": "a pocket calculator with no battery, or a solar toy, a solar garden light or a small solar fan",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-solar-calculator"
     },
     {
      "item": "a sheet of card or a strip of thick paper",
@@ -1688,7 +1699,8 @@
    "materials": [
     {
      "item": "a sheet of thin paper, such as tracing paper, baking paper or photocopy paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tracing-paper"
     },
     {
      "item": "a ruler and a pencil",
@@ -1775,11 +1787,13 @@
     },
     {
      "item": "a second box of the same size, with a clear sheet, black paper and a foil flap",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clear-sheet"
     },
     {
      "item": "2 identical steel tumblers wrapped in the same black paper",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-steel-tumblers"
     },
     {
      "item": "white paper, for one day's test",
@@ -1791,11 +1805,13 @@
     },
     {
      "item": "a kitchen thermometer that reads above 80 degrees Celsius",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-thermometer"
     },
     {
      "item": "clear tape, glue and a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape-glue"
     },
     {
      "item": "a pencil, a ruler and squared paper for the graph",
@@ -1981,11 +1997,13 @@
    "materials": [
     {
      "item": "3 or more identical steel tumblers",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-steel-tumblers"
     },
     {
      "item": "a kitchen thermometer",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-thermometer"
     },
     {
      "item": "a thick towel, an old woollen sweater or a cushion",
@@ -1997,7 +2015,8 @@
     },
     {
      "item": "bubble wrap, aluminium foil, dry rice, straw or old cloth",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-foil"
     },
     {
      "item": "a phone or a watch",
@@ -2115,7 +2134,8 @@
    "materials": [
     {
      "item": "3 clear 1 litre plastic bottles",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-bottles"
     },
     {
      "item": "black paper or black cloth, a black plastic bag",
@@ -2123,7 +2143,8 @@
     },
     {
      "item": "aluminium foil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-foil"
     },
     {
      "item": "a clear plastic bag or a clear plastic sheet",
@@ -2135,7 +2156,8 @@
     },
     {
      "item": "a kitchen thermometer",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-thermometer"
     },
     {
      "item": "a measuring jug and tap water",

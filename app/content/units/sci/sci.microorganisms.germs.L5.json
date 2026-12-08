@@ -1738,7 +1738,8 @@
    "materials": [
     {
      "item": "a card or a sheet of paper cut to the size of a postcard",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-postcards-or-plain-cards"
     },
     {
      "item": "a pen and a pencil",

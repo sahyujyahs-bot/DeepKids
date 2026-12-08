@@ -1082,7 +1082,8 @@
     },
     {
      "item": "a ruler or a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     }
    ],
    "safety": "The clang of the plate is loud. The person who watches the grains covers both ears with their hands. Never strike the plate close to anyone's head.",

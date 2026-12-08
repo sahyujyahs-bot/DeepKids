@@ -602,7 +602,8 @@
     },
     {
      "item": "a drop of food colour or a pinch of haldi, if you like",
-     "qty": "a pinch"
+     "qty": "a pinch",
+     "buy": "b-food-colour"
     }
    ],
    "schedule": [

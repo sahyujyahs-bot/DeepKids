@@ -984,7 +984,8 @@
     },
     {
      "item": "a smooth, flat card, such as a postcard, a playing card or a piece of a plastic folder, bigger than the glass opening",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-postcards-or-plain-cards"
     },
     {
      "item": "a big basin or a sink",
@@ -1422,7 +1423,8 @@
     },
     {
      "item": "a balloon, cut open so it makes a flat sheet",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-balloons--a-packet"
     },
     {
      "item": "a rubber band",
@@ -1557,7 +1559,10 @@
    "materials": [
     "a bucket of water on a table or a stool",
     "an empty bucket on the floor beside it",
-    "a clear plastic tube or an aquarium pipe about 1 metre long",
+    {
+     "item": "a clear plastic tube or an aquarium pipe about 1 metre long",
+     "buy": "b-tube"
+    },
     "a towel for spills",
     "a marker pen"
    ],

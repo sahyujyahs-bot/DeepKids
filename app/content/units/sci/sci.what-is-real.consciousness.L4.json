@@ -1087,7 +1087,8 @@
    "materials": [
     {
      "item": "3 bowls of the same size, big enough for a hand",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-bowls"
     },
     {
      "item": "cold water from the fridge, or tap water with a few ice cubes",
@@ -1251,11 +1252,13 @@
    "materials": [
     {
      "item": "a cloth or kitchen glove stuffed with cotton wool or crumpled paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-glove"
     },
     {
      "item": "two soft paintbrushes or two soft brushes of the same size",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-brushes"
     },
     {
      "item": "a book or a folded sheet of cardboard to use as a screen",
@@ -1263,7 +1266,8 @@
     },
     {
      "item": "a table, with a long sleeve or a cloth to cover the wrist of the glove",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-glove"
     },
     {
      "item": "a clock or phone timer",
@@ -1503,7 +1507,8 @@
     },
     {
      "item": "4 safe objects of different feel, such as a steel spoon, a scrap of cotton cloth, a small piece of sandpaper and a dry leaf",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-sandpaper"
     },
     {
      "item": "paper and a pencil to keep score",
@@ -1680,7 +1685,8 @@
    "materials": [
     {
      "item": "3 bowls of the same size",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-bowls"
     },
     {
      "item": "a clock or phone timer",

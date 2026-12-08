@@ -290,7 +290,8 @@
     },
     {
      "item": "small paper stickers or masking tape, and a pen, to number the cells",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "paper and a pencil for the results table",
@@ -1228,7 +1229,10 @@
     "a clear plastic water bottle filled with water",
     "a steel plate or tumbler",
     "a white paper or a white wall",
-    "a thin white cloth or a sheet of butter paper"
+    {
+     "item": "a thin white cloth or a sheet of butter paper",
+     "buy": "b-butter-paper-or-tracing-pape"
+    }
    ],
    "general": [
     "An emergency lamp has a battery that is charged from the wall before the power cut.",

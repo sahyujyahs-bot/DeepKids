@@ -784,11 +784,13 @@
     },
     {
      "item": "a 30-centimetre ruler, taped upright behind the band",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a measuring jug marked in millilitres (about Rs 40 at a kitchen shop), and a jug of water",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-jug-or-syringe--"
     },
     {
      "item": "a tray to catch spills, a notebook and a pencil",
@@ -1109,15 +1111,18 @@
     },
     {
      "item": "1 teaspoon of baking soda for the bottle and 2 teaspoons for the cup, from the kitchen",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-baking-soda"
     },
     {
      "item": "2 tablespoons of white vinegar for the bottle and 100 millilitres for the cup (ordinary kitchen vinegar from a kirana, about Rs 30 to 50 a bottle)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-vinegar"
     },
     {
      "item": "a small square of tissue paper, a tall steel tumbler of at least 400 millilitres for the open test, a plate to stand it on so that foam does not reach the scale, a kitchen sink, a notebook and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-roll-of-kitchen-tissue"
     }
    ],
    "safety": "Baking soda and vinegar are kitchen ingredients, but vinegar stings the eyes, so keep your face away. A grown-up does the closed bottle part. Use only a strong fizzy-drink bottle, and only 1 teaspoon of baking soda in it, because the gas makes pressure. Swirl the bottle gently and do not shake it hard. Wear glasses, point the cap away from every face and open it slowly over the sink. The bowl of water for melting the ice should be warm, not hot. Never use a glass jar or a thin bag for the fizz. Keep the scale dry.",
@@ -1266,7 +1271,8 @@
    "materials": [
     {
      "item": "a straight 30-centimetre ruler or a thin stick, and strong thread",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "two small cups or steel katoris, each hung from a loop of thread, and sticky tape",
@@ -1278,7 +1284,8 @@
     },
     {
      "item": "a measuring jug marked in millilitres (about Rs 40 at a kitchen shop), and a jug of water",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-jug-or-syringe--"
     },
     {
      "item": "a tomato or a lemon, and a kitchen scale to check the answer",
@@ -1421,7 +1428,8 @@
     },
     {
      "item": "a measuring cup marked in millilitres, a jug of water, and a 500-millilitre bottle",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-jug-or-syringe--"
     },
     {
      "item": "a notebook and a pencil",
@@ -1512,7 +1520,8 @@
    "materials": [
     {
      "item": "a long measuring tape, or a long piece of string and a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a calculator, a notebook and a pencil",
@@ -1630,7 +1639,8 @@
     },
     {
      "item": "rice, salt or fine sand, flour, and cotton wool or small pieces of foam, to fill the jars",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "the balance from Build a Balance (use a stiff wooden stick if the ruler bends, and hang each jar in a polythene bag from the loops), or your hands",
@@ -1748,7 +1758,8 @@
     },
     {
      "item": "8 moong seeds, or any quick-sprouting seeds such as fenugreek, soaked overnight",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-whole-seeds-for-sprouting--m"
     },
     {
      "item": "a kitchen scale in grams",

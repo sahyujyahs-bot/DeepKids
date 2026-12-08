@@ -1823,7 +1823,8 @@
     },
     {
      "item": "a 1 litre plastic bottle, and a watering can or the rain-maker bottle with a holed cap",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-can"
     },
     {
      "item": "chalk or masking tape",
@@ -2033,7 +2034,8 @@
     },
     {
      "item": "a handful each of small gravel and sand",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-sand"
     },
     {
      "item": "a jug of water with a pinch of soil and a crushed leaf stirred in",
@@ -2124,7 +2126,8 @@
    "materials": [
     {
      "item": "a deep plastic tub or a bucket cut open on one side by a grown-up",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tub"
     },
     {
      "item": "5 small books, boxes or blocks of the same height to make steps",
@@ -2369,7 +2372,8 @@
    "materials": [
     {
      "item": "a measuring tape, or a piece of string and a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "paper, pencil and a calculator",

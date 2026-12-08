@@ -949,7 +949,8 @@
     },
     {
      "item": "a 30-centimetre ruler or a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a damp cloth and a dry cloth",

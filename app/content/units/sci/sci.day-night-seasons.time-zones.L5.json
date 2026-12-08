@@ -1664,7 +1664,8 @@
    "materials": [
     {
      "item": "a globe, an atlas or a drawing of the world",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-globe"
     },
     {
      "item": "paper slips for voting",
@@ -2024,7 +2025,10 @@
    ],
    "materials": [
     "two paper plates, one smaller than the other, or card circles",
-    "a brass paper fastener",
+    {
+     "item": "a brass paper fastener",
+     "buy": "b-plates"
+    },
     "a pencil and a ruler",
     "coloured pencils",
     "scissors for the grown-up"

@@ -1074,7 +1074,8 @@
     },
     {
      "item": "100 dried beans such as rajma, chana or moong, or paper squares",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-beans"
     },
     {
      "item": "paper and a pencil for the results table",
@@ -1243,11 +1244,13 @@
     },
     {
      "item": "black paper or black cloth, and sticky tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-black-paper"
     },
     {
      "item": "kitchen foil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-foil"
     },
     {
      "item": "a thermometer, or a clean finger",
@@ -1442,7 +1445,8 @@
    "materials": [
     {
      "item": "a 3 metre string, a ball of wool or a strip of paper tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a tape measure or a ruler",
@@ -1450,7 +1454,8 @@
     },
     {
      "item": "sticky notes or small paper flags",
-     "qty": 8
+     "qty": 8,
+     "buy": "b-notes"
     },
     {
      "item": "a fine-pointed pencil",
@@ -1749,7 +1754,8 @@
    "materials": [
     {
      "item": "2 steel pans of the same size, and one lid that fits",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-lid"
     },
     {
      "item": "a two-burner gas stove",
@@ -2001,7 +2007,10 @@
    "materials": [
     "2 lidded steel containers or two steel bowls with plates for lids",
     "a cardboard box with a lid, large enough for one container with 5 centimetres of space around it",
-    "old newspaper, an old towel or a cloth, and kitchen foil",
+    {
+     "item": "old newspaper, an old towel or a cloth, and kitchen foil",
+     "buy": "b-foil"
+    },
     "a thermometer, or a clean spoon to test warmth with the back of the wrist",
     "hot water from a kettle, poured by an adult",
     "paper and a pencil to record the temperatures"

@@ -3065,7 +3065,10 @@
     "It must not be slippery when wet."
    ],
    "materials": [
-    "a measuring tape or ruler",
+    {
+     "item": "a measuring tape or ruler",
+     "buy": "b-a-measuring-tape-of-3-metres"
+    },
     "paper and a pencil",
     "a toy car and books, for a model"
    ],

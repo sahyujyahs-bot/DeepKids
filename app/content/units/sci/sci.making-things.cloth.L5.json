@@ -1264,7 +1264,8 @@
     },
     {
      "item": "scissors, a ball pen, a ruler marked in millimetres and a steel plate",
-     "qty": "1 of each"
+     "qty": "1 of each",
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "safety": "A grown-up helps with the cutting. Hold the lid on with one hand while shaking, and shake over a sink or a bucket.",
@@ -1505,7 +1506,8 @@
     },
     {
      "item": "a cotton lamp wick, or a pinch of cotton wool",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "knitting wool, or any thick yarn",
@@ -1513,7 +1515,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a phone camera, or a hand lens",
@@ -2287,7 +2290,10 @@
    ],
    "materials": [
     "a dupatta, a thorthu or thin towel, or a small bedsheet",
-    "a mirror",
+    {
+     "item": "a mirror",
+     "buy": "b-a-small-hand-mirror"
+    },
     "a clear floor to jump on"
    ],
    "general": [

@@ -799,7 +799,8 @@
     },
     {
      "item": "a mirror (a hand mirror, or the bathroom mirror)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-hand-mirror"
     },
     {
      "item": "a torch, or the torch on a phone",

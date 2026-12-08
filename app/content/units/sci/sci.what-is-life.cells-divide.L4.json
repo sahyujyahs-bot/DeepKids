@@ -743,7 +743,8 @@
     },
     {
      "item": "kitchen tissue or a clean cotton cloth, cut to fit the plates",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-a-roll-of-kitchen-tissue"
     },
     {
      "item": "a small pair of scissors (a grown-up cuts)",
@@ -752,7 +753,8 @@
     },
     {
      "item": "a ruler marked in millimetres, and a piece of thread for bending roots",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a pen and sticky labels or paper marked A and B",
@@ -971,11 +973,13 @@
     },
     {
      "item": "a ruler marked in millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a plate, kitchen tissue and a lid",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-roll-of-kitchen-tissue"
     },
     {
      "item": "a magnifying glass, if you have one",
@@ -984,7 +988,8 @@
     },
     {
      "item": "a card or paper with a ruler line drawn on it, marked at 1, 3, 5, 7, 9 and 11 millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "schedule": [
@@ -1600,7 +1605,10 @@
    "materials": [
     "moong sprouts with tiny roots",
     "plates, katoris, a glass jar or a tumbler",
-    "kitchen tissue, a cotton cloth or a sponge",
+    {
+     "item": "kitchen tissue, a cotton cloth or a sponge",
+     "buy": "b-a-roll-of-kitchen-tissue"
+    },
     "a steel lunch box or a cardboard box",
     "a spray bottle or a spoon for water",
     "a ruler and thread"

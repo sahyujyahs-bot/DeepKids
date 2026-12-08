@@ -996,7 +996,8 @@
     },
     {
      "item": "a pencil or a thin stick, such as an ice-cream stick or a skewer with the point cut off",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     },
     {
      "item": "a tablespoon, to pour the same amount of water each time",
@@ -1711,7 +1712,8 @@
     },
     {
      "item": "clean sand, from a building site or a nursery, washed in water three times",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clean-sand--a-small-bag"
     },
     {
      "item": "dark pot soil mixed with compost or vermicompost",
@@ -1830,7 +1832,10 @@
     "two books",
     "a steel tumbler of water and a second tumbler, or a watering can",
     "a bucket or a bowl at the low end to catch the water",
-    "things to try: dry leaves, ice-cream sticks, cotton cloth, small stones, grass from a pot, a sprouted moong mat"
+    {
+     "item": "things to try: dry leaves, ice-cream sticks, cotton cloth, small stones, grass from a pot, a sprouted moong mat",
+     "buy": "b-wooden-ice-cream-sticks--a-p"
+    }
    ],
    "general": [
     "Cover the soil with dry leaves or straw, called mulch, so raindrops do not hit bare soil.",

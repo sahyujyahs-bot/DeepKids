@@ -1518,7 +1518,8 @@
     },
     {
      "item": "cotton wool or folded tissue paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "water, a spoon and a little cooking oil",
@@ -1526,7 +1527,8 @@
     },
     {
      "item": "4 steel plates or lids to cover cups 1 to 4, and a clear plastic bag or clear lid for cup 5",
-     "qty": 5
+     "qty": 5,
+     "buy": "b-cups"
     },
     {
      "item": "stickers or slips of paper and a pen for labels",
@@ -1770,7 +1772,8 @@
     },
     {
      "item": "cotton wool to plug the top of each flask loosely",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "a pan and a stove, used only by a grown-up",
@@ -2718,7 +2721,10 @@
     "water and a bowl",
     "a cloth, a strainer, cups, cotton or a tiffin",
     "a clock",
-    "a ruler"
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    }
    ],
    "general": [
     "Soak the seeds for about 8 to 12 hours. Then drain them, so they have water and air.",

@@ -906,7 +906,8 @@
     },
     {
      "item": "something to measure with: a measuring tape, or floor tiles to count, or heel-to-toe steps",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a pencil and a notebook page for the results",

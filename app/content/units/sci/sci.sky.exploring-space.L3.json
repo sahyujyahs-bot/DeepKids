@@ -952,7 +952,8 @@
     },
     {
      "item": "a piece of card, about the size of a postcard, from an old box or greeting card",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-postcards-or-plain-cards"
     },
     {
      "item": "a second piece of card with a hole about 1 cm wide cut in the middle",
@@ -1183,7 +1184,8 @@
     },
     {
      "item": "a measuring tape, or a long piece of string and a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     }
    ],
    "schedule": [
@@ -1561,7 +1563,8 @@
     },
     {
      "item": "4 straws or ice-cream sticks, for the lander's legs",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     },
     {
      "item": "6 bottle caps or buttons, for the rover's wheels",
@@ -1725,7 +1728,10 @@
     "paper and pencils",
     "a cardboard box or plastic container",
     "foil, cello tape and glue",
-    "a balloon, to stand for the air inside"
+    {
+     "item": "a balloon, to stand for the air inside",
+     "buy": "b-balloons--a-packet"
+    }
    ],
    "general": [
     "Build a sealed dome or cylinder, with a small room called an airlock between two doors, so only one door opens at a time.",

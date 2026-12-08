@@ -1041,7 +1041,8 @@
    "materials": [
     {
      "item": "a toy lorry or car on wheels, with a flat place to carry a load",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lorry"
     },
     {
      "item": "a load of half a kilogram, such as a packet of dal or sugar, taped onto the toy",
@@ -1049,7 +1050,8 @@
     },
     {
      "item": "a strong rubber band, about 5 millimetres wide, or two thin bands side by side",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-bands"
     },
     {
      "item": "a thread about 40 centimetres long",
@@ -1462,7 +1464,8 @@
     },
     {
      "item": "white glue, such as Fevicol",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-glue"
     },
     {
      "item": "a pencil and a ruler",
@@ -2088,7 +2091,8 @@
    "materials": [
     {
      "item": "a shallow clay dish, a flowerpot saucer or an old steel plate",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-dish"
     },
     {
      "item": "a few small stones, so bees and small birds can stand safely",
@@ -2440,7 +2444,8 @@
     },
     {
      "item": "white glue",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-glue"
     },
     {
      "item": "sticky tape",

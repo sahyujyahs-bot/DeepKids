@@ -1071,7 +1071,8 @@
     },
     {
      "item": "a page of notebook paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-squared"
     },
     {
      "item": "pencils, to lay across the tumblers",
@@ -1079,7 +1080,8 @@
     },
     {
      "item": "a ruler with millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "scissors, for a grown-up or older child to use",
@@ -1087,7 +1089,8 @@
     },
     {
      "item": "sticky tape or masking tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape-masking"
     },
     {
      "item": "a pinch of haldi (turmeric powder), or a drop of ink",
@@ -1312,7 +1315,8 @@
     },
     {
      "item": "a measuring tape or a ruler with centimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "paper chits, small squares of paper, marked 1 to 15 or with the three surface names five times each",
@@ -1434,7 +1438,8 @@
     },
     {
      "item": "paper, a pencil and squared paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-squared"
     }
    ],
    "schedule": [
@@ -1525,7 +1530,8 @@
     },
     {
      "item": "a ruler with millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "paper and a pencil",
@@ -1610,11 +1616,13 @@
     },
     {
      "item": "a measuring tape or a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "masking tape or chalk for a throwing line",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape-masking"
     },
     {
      "item": "a clear corridor, hall or terrace at least 5 metres long",
@@ -1707,11 +1715,13 @@
     },
     {
      "item": "methi seeds, ten",
-     "qty": 10
+     "qty": 10,
+     "buy": "b-seeds"
     },
     {
      "item": "mustard seeds, ten",
-     "qty": 10
+     "qty": 10,
+     "buy": "b-seeds"
     },
     {
      "item": "flat steel plates or shallow dishes, one for each kind of seed",
@@ -1731,7 +1741,8 @@
     },
     {
      "item": "masking tape and a pen for labels",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape-masking"
     },
     {
      "item": "three paper chits marked 1, 2 and 3, to choose the shelf",
@@ -1884,10 +1895,16 @@
    "materials": [
     "three tall tumblers of the same size, with a pencil across each",
     "three strips of newspaper 2 centimetres wide, taped to the pencils",
-    "a ruler with millimetres",
+    {
+     "item": "a ruler with millimetres",
+     "buy": "b-ruler"
+    },
     "a pinch of haldi or a drop of ink",
     "a phone with a camera and a stopwatch",
-    "a clear plastic sheet from a packet or a file cover, and a marker pen",
+    {
+     "item": "a clear plastic sheet from a packet or a file cover, and a marker pen",
+     "buy": "b-plastic"
+    },
     "paper and a pencil"
    ],
    "setup": [

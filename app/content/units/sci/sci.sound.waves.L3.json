@@ -1292,7 +1292,8 @@
     },
     {
      "item": "paper, a pencil, and a ruler or measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     }
    ],
    "schedule": [
@@ -1448,7 +1449,8 @@
     },
     {
      "item": "a ruler or measuring tape and a phone stopwatch",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     }
    ],
    "safety": "A grown-up cuts the cardboard strips if you use them.",

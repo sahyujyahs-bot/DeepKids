@@ -1571,7 +1571,8 @@
     },
     {
      "item": "a ruler marked in millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a marker pen and 3 paper labels",
@@ -1733,7 +1734,8 @@
     },
     {
      "item": "about 2 cups of white vinegar",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-vinegar"
     },
     {
      "item": "a piece of string about 30 centimetres long and a ruler",
@@ -2694,7 +2696,10 @@
     "A grown-up cuts the bottle, and smooths the edge with tape. Keep sand and small grains away from small children's mouths."
    ],
    "materials": [
-    "a clean plastic bottle cut in half by a grown-up to make a funnel",
+    {
+     "item": "a clean plastic bottle cut in half by a grown-up to make a funnel",
+     "buy": "b-a-small-funnel"
+    },
     "a tea strainer, muslin, a clean cotton cloth, a paper towel and a coffee filter or tissue",
     "a tumbler of water with a teaspoon of salt dissolved in it",
     "a pinch of rice, a pinch of sago (sabudana) and a pinch of sand",

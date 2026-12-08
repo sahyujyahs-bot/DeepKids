@@ -794,7 +794,8 @@
    "materials": [
     {
      "item": "2 tablespoons of flour, such as atta, maida or rice flour",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-flour"
     },
     {
      "item": "2 clean steel tumblers, marked A and B",
@@ -802,7 +803,8 @@
     },
     {
      "item": "a dark cloth or a sheet of black or dark paper, big enough for six hand prints",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-dark"
     },
     {
      "item": "a damp cloth and a dry clean cloth",
@@ -976,11 +978,13 @@
     },
     {
      "item": "a sink with a tap, and a soap bar or liquid soap",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-soap"
     },
     {
      "item": "2 sheets of black or dark paper",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-dark"
     },
     {
      "item": "a clean towel and a phone or clock that shows seconds",
@@ -1100,7 +1104,8 @@
    "materials": [
     {
      "item": "a small spray bottle or plant mister, filled with water and a pinch of turmeric",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-spray"
     },
     {
      "item": "3 sheets of white paper",
@@ -1265,7 +1270,8 @@
    "materials": [
     {
      "item": "strips of old newspaper or coloured paper, about 20",
-     "qty": 20
+     "qty": 20,
+     "buy": "b-paper"
     },
     {
      "item": "glue or paper tape",
@@ -1745,7 +1751,10 @@
     "The dirty water must go into a bucket or a bowl, and not onto the floor."
    ],
    "materials": [
-    "a one-litre measuring jug or a bottle",
+    {
+     "item": "a one-litre measuring jug or a bottle",
+     "buy": "b-bottle"
+    },
     "a mug, a plastic bottle with a cap and a bowl or bucket",
     "a bar of soap on a string, and a clean towel",
     "string, paper tape and a pencil",

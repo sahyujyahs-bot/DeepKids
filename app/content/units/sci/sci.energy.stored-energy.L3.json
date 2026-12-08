@@ -1548,10 +1548,16 @@
    ],
    "materials": [
     "the roll-back jar from the experiment",
-    "extra rubber bands, thick and thin",
+    {
+     "item": "extra rubber bands, thick and thin",
+     "buy": "b-bands"
+    },
     "different weights: a padlock, a nut, a stack of coins",
     "a wider and a narrower jar, if you have them",
-    "a tailor's tape"
+    {
+     "item": "a tailor's tape",
+     "buy": "b-tape"
+    }
    ],
    "general": [
     "Use two bands side by side instead of one, so the twist stores more energy.",
@@ -1624,9 +1630,15 @@
    ],
    "materials": [
     "a marble",
-    "cardboard tubes from kitchen rolls or toilet rolls, cut in half lengthwise",
+    {
+     "item": "cardboard tubes from kitchen rolls or toilet rolls, cut in half lengthwise",
+     "buy": "b-a-roll-of-kitchen-tissue"
+    },
     "strips of thick card folded into channels",
-    "masking tape, which peels off without marking",
+    {
+     "item": "masking tape, which peels off without marking",
+     "buy": "b-paper-masking-tape"
+    },
     "a phone stopwatch"
    ],
    "general": [

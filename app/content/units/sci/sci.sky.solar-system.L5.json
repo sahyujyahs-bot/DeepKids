@@ -571,7 +571,8 @@
    "materials": [
     {
      "item": "atta (wheat flour), 1 cup, with about 5 tablespoons of water, to make a stiff dough. Modelling clay also works",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-modelling-clay-or-plasticine"
     },
     {
      "item": "a long pencil, at least 15 cm, unsharpened or blunt. A chopstick also works",
@@ -791,7 +792,8 @@
     },
     {
      "item": "a ruler marked in centimetres and millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a butter knife",
@@ -1508,7 +1510,8 @@
     },
     {
      "item": "a ruler marked in millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "paper and a pencil",
@@ -2129,7 +2132,10 @@
     "dough, coins, steel nuts or washers",
     "a stick, chopstick or pencil, and a ruler",
     "thread and sticky tape",
-    "a kitchen scale, if you have one"
+    {
+     "item": "a kitchen scale, if you have one",
+     "buy": "b-a-kitchen-or-weighing-scale"
+    }
    ],
    "general": [
     "Use a longer stick, so the balance point is far from the heavy ball.",

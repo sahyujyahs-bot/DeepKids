@@ -1306,7 +1306,8 @@
    "materials": [
     {
      "item": "10 tamarind seeds, or 10 dried beans, or 10 buttons of one kind",
-     "qty": 10
+     "qty": 10,
+     "buy": "b-seeds"
     },
     {
      "item": "a clean mat or a patch of floor",
@@ -1447,7 +1448,8 @@
    "materials": [
     {
      "item": "10 tamarind seeds or dried beans",
-     "qty": 10
+     "qty": 10,
+     "buy": "b-seeds"
     },
     {
      "item": "a small bowl",
@@ -1607,7 +1609,8 @@
    "materials": [
     {
      "item": "paper masking tape, or chalk if you play outside",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a flat marker, such as a folded cloth or a bottle cap",
@@ -1692,7 +1695,8 @@
    "materials": [
     {
      "item": "a balloon, or a soft ball made of rolled newspaper in a sock",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-balloons"
     }
    ],
    "schedule": [
@@ -2254,7 +2258,8 @@
    "materials": [
     {
      "item": "10 seeds or dried beans",
-     "qty": 10
+     "qty": 10,
+     "buy": "b-seeds"
     },
     {
      "item": "a small bowl and a sheet of paper",
@@ -2427,7 +2432,10 @@
     "books or boxes for walls",
     "cushions or folded blankets",
     "a small soft ball or a ball of scrunched paper",
-    "masking tape"
+    {
+     "item": "masking tape",
+     "buy": "b-tape"
+    }
    ],
    "general": [
     "Make a square wall of books on a rug.",

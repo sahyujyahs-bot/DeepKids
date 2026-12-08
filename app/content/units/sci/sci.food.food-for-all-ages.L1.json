@@ -925,7 +925,8 @@
    "materials": [
     {
      "item": "a ripe banana",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-banana"
     },
     {
      "item": "a plate and a spoon",
@@ -933,7 +934,8 @@
     },
     {
      "item": "a doll or a soft toy as the pretend baby",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-toy"
     },
     {
      "item": "a tissue and paper for notes",
@@ -1014,7 +1016,8 @@
    "materials": [
     {
      "item": "a small mirror",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-mirror"
     },
     {
      "item": "paper, a pencil and crayons",
@@ -1171,7 +1174,8 @@
    "materials": [
     {
      "item": "a drinking straw",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-straws"
     },
     {
      "item": "a small piece of atta dough or clay, never eaten",
@@ -1266,7 +1270,8 @@
    "materials": [
     {
      "item": "a soft toy or a doll",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-toy"
     },
     {
      "item": "a spoon and a small katori, empty or with pretend food",
@@ -1468,7 +1473,10 @@
    ],
    "materials": [
     "a spoon, a katori and a plate",
-    "cooled curd rice, soaked poha or ripe banana to try, or paper pretend food",
+    {
+     "item": "cooled curd rice, soaked poha or ripe banana to try, or paper pretend food",
+     "buy": "b-banana"
+    },
     "a cloth strip, rubber bands, paper tape and a lump of clay or dough, never eaten",
     "a damp kitchen cloth",
     "paper and a pencil"

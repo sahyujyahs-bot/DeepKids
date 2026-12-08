@@ -1821,7 +1821,8 @@
     },
     {
      "item": "a marker pen and a ruler with millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "schedule": [
@@ -2517,7 +2518,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "safety": "Use cool tea or coloured water, never hot.",

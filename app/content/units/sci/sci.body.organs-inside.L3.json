@@ -2627,7 +2627,10 @@
    ],
    "materials": [
     "raw eggs. No eggs at home? Use a very ripe tomato, and look for splits and soft squashed spots.",
-    "paper, cotton wool, cloth, a plastic cup, rubber bands and tape",
+    {
+     "item": "paper, cotton wool, cloth, a plastic cup, rubber bands and tape",
+     "buy": "b-cotton-wool"
+    },
     "a tray or newspaper on the floor"
    ],
    "general": [

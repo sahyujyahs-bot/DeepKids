@@ -1468,7 +1468,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "three to five people who agree to try",
@@ -2082,7 +2083,10 @@
    "safety": "A grown-up cuts any paper with the scissors, if you want to make a frame.",
    "materials": [
     "white paper and a black pen",
-    "a ruler",
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    },
     "ten people who agree to look",
     "paper and a pencil for tallies"
    ],

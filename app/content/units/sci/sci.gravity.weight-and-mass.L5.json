@@ -805,7 +805,8 @@
     },
     {
      "item": "a 30 centimetre ruler with millimetre marks",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a kitchen scale in grams, to check one book (it is not needed if the books are about the same)",
@@ -1995,7 +1996,8 @@
    "materials": [
     {
      "item": "a measuring tape or a long piece of string and a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a calculator",

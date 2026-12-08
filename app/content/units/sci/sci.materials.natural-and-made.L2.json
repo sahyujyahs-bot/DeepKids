@@ -777,7 +777,8 @@
     },
     {
      "item": "a magnifying glass, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     }
    ],
    "schedule": [
@@ -1268,7 +1269,10 @@
    "materials": [
     "a shoebox or a carton with a lid",
     "a small toy",
-    "butter paper, a clear plastic packet, a sheet of white paper, a few drops of cooking oil, a thin white cloth",
+    {
+     "item": "butter paper, a clear plastic packet, a sheet of white paper, a few drops of cooking oil, a thin white cloth",
+     "buy": "b-butter-paper-or-tracing-pape"
+    },
     "scissors, sticky tape",
     "a torch"
    ],

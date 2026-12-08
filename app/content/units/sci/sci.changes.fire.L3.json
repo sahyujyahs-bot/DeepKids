@@ -1135,7 +1135,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a bowl of water, kept nearby",
@@ -1670,7 +1671,8 @@
    "materials": [
     {
      "item": "a large sheet of paper or chart paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "sketch pens or crayons",
@@ -1749,7 +1751,10 @@
     "A grown-up lights the diya and stays with it."
    ],
    "materials": [
-    "a clay or steel diya with oil and a wick",
+    {
+     "item": "a clay or steel diya with oil and a wick",
+     "buy": "b-diya"
+    },
     "a steel plate",
     "an empty glass jar, a steel tumbler, aluminium foil",
     "a table fan",
@@ -1824,9 +1829,15 @@
     "No real fire is used in this challenge."
    ],
    "materials": [
-    "chart paper",
+    {
+     "item": "chart paper",
+     "buy": "b-chart-paper-or-card--a-few-s"
+    },
     "sketch pens",
-    "a ruler"
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    }
    ],
    "general": [
     "Light crackers only outdoors, in an open space, far from parked vehicles and dry leaves, with a bucket of water and a bucket of sand kept ready.",

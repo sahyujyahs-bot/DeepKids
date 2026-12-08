@@ -935,11 +935,13 @@
     },
     {
      "item": "dark paper such as brown or black chart paper, or newspaper coloured in thickly with a dark sketch pen",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-chart"
     },
     {
      "item": "a dark cloth or bedsheet, or a sheet of black chart paper, about 60 centimetres across",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cloth"
     },
     {
      "item": "scissors with rounded tips",
@@ -959,7 +961,8 @@
     },
     {
      "item": "a calculator",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-calc"
     },
     {
      "item": "paper and a pencil for the results table",
@@ -1214,7 +1217,8 @@
    "materials": [
     {
      "item": "a calculator",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-calc"
     },
     {
      "item": "squared paper or plain paper and a pencil",
@@ -1403,7 +1407,8 @@
     },
     {
      "item": "a die",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-die"
     },
     {
      "item": "a bowl",
@@ -1491,7 +1496,8 @@
     },
     {
      "item": "coloured pencils for a bar graph",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pencils"
     },
     {
      "item": "a ruler (only if you choose the leaf backup)",

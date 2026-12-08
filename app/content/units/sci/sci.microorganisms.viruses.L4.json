@@ -1057,7 +1057,8 @@
    "materials": [
     {
      "item": "a steel tea strainer with a fine mesh",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-strainer"
     },
     {
      "item": "2 layers of cotton cloth, each about 20 cm square, from an old dupatta or T-shirt",
@@ -1065,7 +1066,8 @@
     },
     {
      "item": "3 paper coffee filters, or 3 sheets of kitchen tissue folded into cones",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-filter"
     },
     {
      "item": "a tablespoon of rava, a tablespoon of atta and a cup of cold strong tea",
@@ -1204,7 +1206,8 @@
     },
     {
      "item": "liquid washing-up soap, 3 drops, or a pinch of grated bar soap",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-soap"
     },
     {
      "item": "water, about 2 cups",
@@ -1307,7 +1310,8 @@
     },
     {
      "item": "a metre stick or a measuring tape, and chalk or paper slips to mark lengths",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a pencil and paper",

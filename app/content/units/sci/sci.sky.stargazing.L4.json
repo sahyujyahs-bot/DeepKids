@@ -766,7 +766,8 @@
    "materials": [
     {
      "item": "a long piece of masking tape, about 1.5 metres, to stick on a wall",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a marker pen",
@@ -778,11 +779,13 @@
     },
     {
      "item": "a string about 1.2 metres long and a ruler or tape measure",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a bare wall with a clear 3 metre space in front of it, and a second piece of masking tape for the floor",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a grown-up helper (or, with 2 to 4 children, a second child), and a notebook for the results",
@@ -1123,7 +1126,8 @@
     },
     {
      "item": "a piece of stiff card or cardboard about the size of a postcard",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-postcards-or-plain-cards"
     },
     {
      "item": "a place at home with a clear view to the north, such as a balcony, terrace or window",
@@ -1296,7 +1300,8 @@
     },
     {
      "item": "masking tape, to fix the cards on the walls",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a room about 3 metres across with clear floor, and a string about 1 metre long to mark the ring you walk on (hold one end at the foot of the lamp and mark the string's other end on the floor at 12 spots with small pieces of tape)",
@@ -1438,7 +1443,8 @@
     },
     {
      "item": "5 drinking straws, 5 small squares of stiff card about 4 centimetres across, and modelling clay or tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-modelling-clay-or-plasticine"
     },
     {
      "item": "a string about 40 centimetres long, a marker pen (on a shiny football it may smudge, so use small paper stickers or bits of tape for marks) and a ruler",
@@ -1834,7 +1840,10 @@
    "materials": [
     "a flat board or a hard book, and 2 sheets of paper (tape two sheets together if the drawing is long)",
     "a ruler, a pencil and a drawing pin or a small piece of clay",
-    "a measuring tape or a long string with knots every metre",
+    {
+     "item": "a measuring tape or a long string with knots every metre",
+     "buy": "b-a-measuring-tape-of-3-metres"
+    },
     "a shoe or a cone to mark each end of the baseline",
     "a friend or a grown-up to stand at the other end; with one child and no helper, use a cone, shoe or tall stick as the marker at B"
    ],

@@ -709,7 +709,8 @@
     },
     {
      "item": "masking tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a phone with a stopwatch",
@@ -874,11 +875,13 @@
     },
     {
      "item": "masking tape or chalk, to make a drop mark and a straight line 3 metres long",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "about 10 sticky notes or small squares of paper (number each one), and a pencil",
-     "qty": 10
+     "qty": 10,
+     "buy": "b-sticky-notes"
     },
     {
      "item": "a tape measure or a ruler",
@@ -1039,7 +1042,8 @@
     },
     {
      "item": "a 30 centimetre ruler, 2 toothpicks, masking tape and a spoon (with 2 to 4 children: one drops, one holds the ruler, one measures, one writes; swap each height)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "the results table and a pencil",
@@ -1363,7 +1367,8 @@
     },
     {
      "item": "masking tape, and a table edge or a door frame to hang the string from",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a phone with a stopwatch, and a ruler (with 2 to 4 children: one swings, one counts out loud, one times 20 seconds, one writes; swap each try)",
@@ -1473,11 +1478,13 @@
     },
     {
      "item": "a tape measure of 2 metres (or a tailor's tape of 1.5 metres, or a ruler and masking tape marked every 20 centimetres)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "masking tape for marking the wall",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a plain wall, well lit",
@@ -1604,12 +1611,21 @@
     "You get three tries at each cup position."
    ],
    "materials": [
-    "a marble or a small steel ball",
-    "a 30 centimetre plastic ruler with a groove down the middle, or a strip of stiff card from a cereal box folded into a V channel about 30 centimetres long (thin A4 paper works but wobbles)",
+    {
+     "item": "a marble or a small steel ball",
+     "buy": "b-balls"
+    },
+    {
+     "item": "a 30 centimetre plastic ruler with a groove down the middle, or a strip of stiff card from a cereal box folded into a V channel about 30 centimetres long (thin A4 paper works but wobbles)",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    },
     "3 or 4 books to hold the top of the ramp",
     "a table edge and a clear floor",
     "a plastic cup or a katori (a wide one is easier)",
-    "masking tape, a pencil, sticky notes, a tape measure and a pinch of flour or atta to dust the landing patch"
+    {
+     "item": "masking tape, a pencil, sticky notes, a tape measure and a pinch of flour or atta to dust the landing patch",
+     "buy": "b-sticky-notes"
+    }
    ],
    "general": [
     "Roll the marble from three marks, 10, 20 and 30 centimetres up the ramp. Measure where it lands each time. Pick the mark whose landing is closest to the cup.",

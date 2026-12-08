@@ -966,7 +966,8 @@
     },
     {
      "item": "a ruler marked in millimetres, 30 centimetres long",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a pencil and an eraser",
@@ -1883,7 +1884,8 @@
     },
     {
      "item": "chart paper or a plain sheet, and colour pencils",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     }
    ],
    "schedule": [
@@ -1986,7 +1988,10 @@
     "thin cardboard from a cereal or biscuit box",
     "scissors and a pencil",
     "paper, sticky tape and paper clips",
-    "a ruler"
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    }
    ],
    "general": [
     "Make a small paper cap that fits over the tip of the virus key, so that the tip no longer fits the lock. This is how an antibody works.",

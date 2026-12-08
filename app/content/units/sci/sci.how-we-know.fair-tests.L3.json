@@ -1464,7 +1464,8 @@
     },
     {
      "item": "6 labels: cider, vinegar, sea water, oranges and lemons, a spicy paste, dilute acid",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-vinegar"
     },
     {
      "item": "a notebook",
@@ -1622,10 +1623,16 @@
     "It must give the same kind of result if you do it again."
    ],
    "materials": [
-    "two toy cars",
+    {
+     "item": "two toy cars",
+     "buy": "b-a-small-toy-car-with-free-ro"
+    },
     "a tray or a flat board",
     "a few books",
-    "a ruler or measuring tape",
+    {
+     "item": "a ruler or measuring tape",
+     "buy": "b-a-measuring-tape-of-3-metres"
+    },
     "a notebook"
    ],
    "general": [

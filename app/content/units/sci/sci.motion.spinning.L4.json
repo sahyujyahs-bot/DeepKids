@@ -801,7 +801,8 @@
     },
     {
      "item": "a piece of coloured tape (or a pen mark) and a ruler or measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a phone or watch with a stopwatch, and a helper to time and count the turns",
@@ -1657,7 +1658,8 @@
     },
     {
      "item": "3 pieces of tape in different colours (or 3 pen marks), and a ruler or measuring tape",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a phone or watch with a stopwatch, and a helper to count turns",

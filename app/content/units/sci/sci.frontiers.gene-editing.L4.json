@@ -1052,11 +1052,13 @@
    "materials": [
     {
      "item": "two sheets of squared paper, to draw 6 rows of 40 squares on each",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-grid"
     },
     {
      "item": "a die, or four paper chits marked A, T, G and C in a bowl",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-dice"
     },
     {
      "item": "a pencil and a ruler",
@@ -1190,7 +1192,8 @@
    "materials": [
     {
      "item": "a strip of 100 random letters written in 5 rows of 20, from a die roll",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-dice"
     },
     {
      "item": "4 sheets of paper for copies",
@@ -1307,7 +1310,8 @@
     },
     {
      "item": "a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-notebook"
     },
     {
      "item": "five sheets of paper labelled Nature did it, Chose parents, Scrambled with radiation, Added a gene, and Edited letters",
@@ -1392,7 +1396,8 @@
     },
     {
      "item": "a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-notebook"
     },
     {
      "item": "a clock for one-minute talks",
@@ -1481,11 +1486,13 @@
     },
     {
      "item": "scissors, used by a grown-up",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-scissors"
     },
     {
      "item": "paper tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-scissors"
     },
     {
      "item": "a pencil",
@@ -1574,7 +1581,8 @@
    "materials": [
     {
      "item": "a piece of cabbage, cauliflower, broccoli and knol-khol, from the kitchen or a market",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-veg"
     },
     {
      "item": "paper and coloured pencils",
@@ -1661,7 +1669,8 @@
    "materials": [
     {
      "item": "a notebook and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-notebook"
     },
     {
      "item": "a grown-up to go to the market with you",

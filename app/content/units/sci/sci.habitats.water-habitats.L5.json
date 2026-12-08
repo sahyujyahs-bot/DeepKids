@@ -2140,7 +2140,10 @@
     "tap water and a tablespoon",
     "2 or 3 drinking straws",
     "a very small bottle or a pen cap, some thread and a little clay or atta dough",
-    "a medicine dropper or a syringe without a needle, if you have one",
+    {
+     "item": "a medicine dropper or a syringe without a needle, if you have one",
+     "buy": "b-dropper"
+    },
     "a white plate and a teaspoon"
    ],
    "general": [

@@ -1667,9 +1667,15 @@
     "It must show at least the cost, the start and end dates, and who to complain to."
    ],
    "materials": [
-    "chart paper or the back of an old calendar",
+    {
+     "item": "chart paper or the back of an old calendar",
+     "buy": "b-chart-paper-or-card--a-few-s"
+    },
     "crayons or sketch pens",
-    "a ruler"
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    }
    ],
    "general": [
     "Paint the work's details on a wall at the site. Many government work sites do this.",
@@ -1738,7 +1744,10 @@
    "materials": [
     "paper and pencil",
     "an ink pad or a little turmeric paste for thumbprints",
-    "a ruler"
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    }
    ],
    "general": [
     "Each worker puts their thumbprint against their name every day.",

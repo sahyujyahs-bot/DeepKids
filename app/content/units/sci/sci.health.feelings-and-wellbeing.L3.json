@@ -808,7 +808,8 @@
     },
     {
      "item": "a mirror",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-hand-mirror"
     }
    ],
    "schedule": [
@@ -872,7 +873,8 @@
    "materials": [
     {
      "item": "a strip of paper about 30 cm long, coloured like a thermometer from green at the bottom to red at the top",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-thermometer--for-water-or-"
     },
     {
      "item": "a clothes peg",

@@ -1215,7 +1215,10 @@
    "materials": [
     "a paper doll cut from newspaper",
     "a spray bottle with water",
-    "home things to test: a plastic bag, a steel bowl, a leaf, newspaper, cardboard, foil, ice-cream sticks, tape"
+    {
+     "item": "home things to test: a plastic bag, a steel bowl, a leaf, newspaper, cardboard, foil, ice-cream sticks, tape",
+     "buy": "b-wooden-ice-cream-sticks--a-p"
+    }
    ],
    "general": [
     "An umbrella: a cover held up on a stick.",

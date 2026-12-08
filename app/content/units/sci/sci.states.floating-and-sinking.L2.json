@@ -844,7 +844,8 @@
     },
     {
      "item": "a magnifying glass, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     }
    ],
    "schedule": [
@@ -1297,7 +1298,10 @@
     "a one-rupee coin",
     "a bucket of water",
     "sticky tape and a rubber band",
-    "things that float: a lemon, a piece of thermocol, wooden ice-cream sticks",
+    {
+     "item": "things that float: a lemon, a piece of thermocol, wooden ice-cream sticks",
+     "buy": "b-wooden-ice-cream-sticks--a-p"
+    },
     "a small steel katori"
    ],
    "general": [

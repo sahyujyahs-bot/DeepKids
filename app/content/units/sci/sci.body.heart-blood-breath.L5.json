@@ -1052,7 +1052,8 @@
     },
     {
      "item": "cotton wool, a ball about the size of a lemon",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton"
     },
     {
      "item": "a steel tumbler to catch water, and a jug of water",
@@ -1060,7 +1061,8 @@
     },
     {
      "item": "a measuring tape or a ruler, and chalk",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a place that can get wet: a bathroom, a balcony or a terrace",
@@ -1224,7 +1226,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a notebook and a pencil",
@@ -1562,7 +1565,8 @@
     },
     {
      "item": "a medicine dropper, an ink filler or a syringe without a needle. A second straw, used with a finger over the top, also works",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-dropper"
     },
     {
      "item": "a small cup of dark water, such as strong black tea, and a tumbler of clean water",
@@ -1641,7 +1645,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a clock or phone that shows seconds",
@@ -1725,7 +1730,8 @@
     },
     {
      "item": "a large sheet of chart paper and colour pencils",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "a hand lens, if you have one",
@@ -1930,7 +1936,10 @@
     "paper and a pencil for the plan",
     "three containers of different shapes that each hold 1 litre: a bottle, a pot and a wide basin or tray",
     "a jug that measures 1 litre",
-    "a ruler",
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    },
     "newspaper"
    ],
    "general": [

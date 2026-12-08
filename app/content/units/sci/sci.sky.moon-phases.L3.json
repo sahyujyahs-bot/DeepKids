@@ -1727,7 +1727,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a table in a dark room",
@@ -2660,7 +2661,10 @@
    ],
    "materials": [
     "a torch",
-    "one or two small mirrors",
+    {
+     "item": "one or two small mirrors",
+     "buy": "b-a-small-hand-mirror"
+    },
     "a big pot, bucket or box as the Moon",
     "a small toy as the rover",
     "a helper"

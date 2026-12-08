@@ -335,7 +335,8 @@
     },
     {
      "item": "black chart paper, or any black cloth, enough to cover the lid and line the inside",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "a strip of white paper",
@@ -485,11 +486,13 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a kitchen scale (only if you have one)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-kitchen-or-weighing-scale"
     },
     {
      "item": "a marble, or a big grape or a gooseberry (amla or nellikai)",

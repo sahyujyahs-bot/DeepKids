@@ -1325,7 +1325,8 @@
     },
     {
      "item": "a steel lid or a small steel plate, a lump of modelling clay and a long steel nail or a metal skewer",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-modelling-clay-or-plasticine"
     },
     {
      "item": "kitchen tongs, for holding the tin",
@@ -1349,7 +1350,8 @@
     },
     {
      "item": "a kitchen scale, if you have one, to weigh 10 nuts together",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-kitchen-or-weighing-scale"
     }
    ],
    "safety": "A grown-up lights the nut and holds the hot tin. The nut burns with a real flame and spits a little oil. Work on a steel tray, away from curtains, with a bowl of water and a wet cloth close by. Tie back long hair and loose dupattas. Switch off the fan, because moving air blows the flame about. Open a window, because the smoke smells strong. Keep young children a full arm's length back. Never eat a nut that has been burned. Do not leave a burning nut alone. A burned nut stays hot for a minute, so let it cool before touching.",
@@ -1740,7 +1742,8 @@
     },
     {
      "item": "a square of mosquito net or window net, or a tea strainer, to sit inside the funnel",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-funnel"
     },
     {
      "item": "2 cups of leaf litter, compost or moist soil from the bottom of a potted plant",
@@ -1756,7 +1759,8 @@
     },
     {
      "item": "a magnifying glass, and a white plate or sheet of paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lens"
     }
    ],
    "safety": "A grown-up cuts the bottle. The bulb gets hot, so keep it 15 centimetres above the soil (10 for an LED) and away from the plastic. Do not touch it. Stay in the room while it is on. Centipedes can bite, so lift nothing with your fingers. Use a spoon or paper strip. Wash your hands after touching soil or compost. Do not touch any animals with your bare hands.",

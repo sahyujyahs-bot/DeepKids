@@ -389,7 +389,8 @@
     },
     {
      "item": "a wooden spoon, or an ice-cream stick",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     },
     {
      "item": "a pencil",
@@ -1299,7 +1300,10 @@
     "The toy must stay dry."
    ],
    "materials": [
-    "ice-cream sticks or old pencils",
+    {
+     "item": "ice-cream sticks or old pencils",
+     "buy": "b-wooden-ice-cream-sticks--a-p"
+    },
     "plastic bottle caps",
     "an empty plastic bottle with its cap on",
     "sticky tape or rubber bands",

@@ -294,11 +294,13 @@
     },
     {
      "item": "2 balls of cotton wool, or a small rolled-up piece of old cloth",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "a big spoon, and a sheet of paper rolled into a funnel",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-funnel"
     },
     {
      "item": "4 small pieces of paper, a pencil and tape, for labels",

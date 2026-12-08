@@ -1247,7 +1247,8 @@
     },
     {
      "item": "a strip of cello tape or masking tape, and a pen",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a clock",

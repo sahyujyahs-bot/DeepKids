@@ -594,11 +594,13 @@
     },
     {
      "item": "1 pencil, or a wooden chopstick or ice-cream stick if the neck is wide",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     },
     {
      "item": "a paper cone made from a sheet of newspaper, or a funnel",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-funnel"
     },
     {
      "item": "a steel tray or a big plate to catch spilled rice",

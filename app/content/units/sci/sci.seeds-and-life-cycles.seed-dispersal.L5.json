@@ -1449,7 +1449,8 @@
     },
     {
      "item": "ball of cotton wool or a cotton wick, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "tumbler of water and a steel plate",

@@ -1302,7 +1302,8 @@
     },
     {
      "item": "a ruler with millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a ceiling fan or a table fan, and a clock",
@@ -1612,7 +1613,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "record": "Keep the map with its dots and names. Write one sentence on what these places have in common.",
@@ -2063,7 +2065,10 @@
     "A village square cannot be used. Forest squares cost nothing."
    ],
    "materials": [
-    "graph paper or a ruler and plain paper",
+    {
+     "item": "graph paper or a ruler and plain paper",
+     "buy": "b-graph"
+    },
     "a pencil",
     "a colour pencil"
    ],

@@ -2035,7 +2035,8 @@
     },
     {
      "item": "kitchen things to choose from: salt, sugar or jaggery, lemon juice or vinegar, oil, the sun, the fridge",
-     "qty": "as chosen"
+     "qty": "as chosen",
+     "buy": "b-vinegar"
     },
     {
      "item": "a tablespoon, a teaspoon, labels and a pen",

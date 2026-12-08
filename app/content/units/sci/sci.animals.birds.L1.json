@@ -788,7 +788,8 @@
     },
     {
      "item": "a magnifying glass, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     }
    ],
    "safety": "A feather found outside can carry germs. Use a craft feather, or ask a grown-up to wash a found feather in soapy water and dry it. Wash your hands afterwards.",

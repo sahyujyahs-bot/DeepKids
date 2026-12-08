@@ -2164,7 +2164,8 @@
    "materials": [
     {
      "item": "squared paper, such as a page of a maths notebook or graph paper",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-grid"
     },
     {
      "item": "a phone torch or a small torch",
@@ -2311,7 +2312,8 @@
    "materials": [
     {
      "item": "clear plastic cups of the same size",
-     "qty": 5
+     "qty": 5,
+     "buy": "b-cups"
     },
     {
      "item": "a spoon (a tablespoon or a big spoon)",
@@ -2407,7 +2409,8 @@
    "materials": [
     {
      "item": "a plant mister or a spray bottle of water",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-mister"
     },
     {
      "item": "a tray or a baking sheet",
@@ -2641,7 +2644,8 @@
    "materials": [
     {
      "item": "a notebook or squared paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-grid"
     },
     {
      "item": "a phone or a computer to read the weather, or the day's newspaper",

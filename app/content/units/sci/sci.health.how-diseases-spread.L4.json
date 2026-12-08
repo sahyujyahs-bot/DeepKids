@@ -1201,11 +1201,13 @@
    "materials": [
     {
      "item": "a clean spray bottle that has never held a cleaning chemical, about a quarter full of water (or an old toothbrush for flicking)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-spray"
     },
     {
      "item": "a few drops of food colour, or a pinch of turmeric, to colour the water",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-colour"
     },
     {
      "item": "18 pieces of plain or newspaper paper, each about 15 cm square, and a pencil",
@@ -1618,7 +1620,8 @@
     },
     {
      "item": "food colour or a pinch of kumkum",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-colour"
     },
     {
      "item": "a spoon for stirring",

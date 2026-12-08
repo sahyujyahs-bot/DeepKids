@@ -1216,7 +1216,8 @@
     },
     {
      "item": "paper tape or chalk, to mark an X on the floor and a line 2 metres up a wall or door frame",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a phone stopwatch, a notebook and a pencil",
@@ -1396,7 +1397,8 @@
     },
     {
      "item": "a strip of paper tape and a pencil, to mark the water level",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a towel, a notebook and a pencil",
@@ -1996,7 +1998,8 @@
     },
     {
      "item": "paper tape or chalk for an X on the floor and a line 2 metres up a wall",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a phone stopwatch, a notebook and a pencil",
@@ -2104,7 +2107,10 @@
     "Time each shape 3 times and use the mean."
    ],
    "materials": [
-    "stiff atta dough or modelling clay",
+    {
+     "item": "stiff atta dough or modelling clay",
+     "buy": "b-clay"
+    },
     "a bucket filled with water to about 25 centimetres deep",
     "a ruler and a blunt knife",
     "a phone stopwatch",
@@ -2192,7 +2198,10 @@
     "Drop each shape 3 times and use the mean."
    ],
    "materials": [
-    "stiff atta dough or modelling clay",
+    {
+     "item": "stiff atta dough or modelling clay",
+     "buy": "b-clay"
+    },
     "a wide steel bowl or vessel, nearly full of water",
     "four or five sheets of dry newspaper to spread under the bowl",
     "a ruler and a pencil",
