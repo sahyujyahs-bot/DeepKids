@@ -7328,15 +7328,24 @@ header.top #backTop {
 }
 @media (min-width: 900px) {
   /* a unit sits in the page area: the side bar and the logo stay where they are, the page under it is put away */
-  .fxdlg {
+  .fxdlg,
+  dialog.sheet.pagewide {
     inset: var(--topbar) 0 auto var(--rail);
+    width: auto;
+    max-width: none;
     height: calc(100dvh - var(--topbar));
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
     border-top: 1.5px solid var(--rule);
   }
-  body:has(.fxdlg[open]) main {
+  dialog.sheet.pagewide::backdrop {
+    background: transparent;
+  }
+  body:has(.fxdlg[open], dialog.sheet.pagewide[open]) main {
     visibility: hidden;
   }
-  body:has(.fxdlg[open]) header.top {
+  body:has(.fxdlg[open], dialog.sheet.pagewide[open]) header.top {
     position: fixed;
     inset: 0 0 auto var(--rail);
   }
@@ -7971,6 +7980,8 @@ select.inp {
 /* A board-track chapter: one page in the unit design (picture and title, what you will learn, then every part with its
    questions and activities, then the extras) instead of tabs */
 .cp {
+  max-width: 900px;
+  margin: 0 auto;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 20px;

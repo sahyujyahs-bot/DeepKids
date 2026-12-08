@@ -229,7 +229,7 @@ function renderSheetBody(top) {
     (m === "player"
       ? " colored " + subjClass(ui.sheet.s)
       : m === "chapter" || m === "ws"
-        ? " " + subjClass(unitBy(ui.sheet.k)?.subj || "")
+        ? " " + subjClass(unitBy(ui.sheet.k)?.subj || "") + (m === "chapter" ? " pagewide" : "")
         : "");
   const V = {
     more: moreView,
