@@ -1183,36 +1183,6 @@ function wsSinglePage(ws, u) {
    <div class="wfoot"><span>DeepKids · made for learning at home</span><span>About ${ws.mins || 20} minutes</span></div></div>
    ${keys ? `<div class="wpg wkey"><div class="whd"><div style="flex:1"><div class="wtag">For the grown-up</div><h1>Answers: ${esc(ws.title)}</h1></div></div>${keys}${ws.tip ? `<p class="wintro"><b>Tip:</b> ${esc(ws.tip)}</p>` : ""}</div>` : ""}</body></html>`;
 }
-/* a chapter's own worksheet (sections of questions) as a page to print, with the answers on the last page */
-function wsPackPage(w, u) {
-  let n = 0;
-  const key = [],
-    q = (it) => {
-      n++;
-      const p = `<p><b>${n}.</b> ${esc(it.p)}</p>`;
-      if (it.t === "mcq") {
-        key.push(`${n}. ${esc(it.opts[it.a])}`);
-        return p + `<ul>${it.opts.map((o) => `<li>○ ${esc(o)}</li>`).join("")}</ul>`;
-      }
-      if (it.t === "fill") {
-        key.push(`${n}. ${esc([].concat(it.a).join(" / "))}`);
-        return p;
-      }
-      if (it.t === "sort")
-        return `${p}<p>${it.items.map(esc).join(" · ")}</p><div class="cols">${it.cats.map((c) => `<div><b>${esc(c)}</b></div>`).join("")}</div>`;
-      if (it.t === "match") {
-        const R = it.pairs.map((x) => x[1]);
-        key.push(`${n}. ${it.pairs.map((x) => `${esc(x[0])} → ${esc(x[1])}`).join("; ")}`);
-        return `${p}<table>${it.pairs.map((x, i) => `<tr><td>${esc(x[0])}</td><td>${esc(R[(i + 1) % R.length])}</td></tr>`).join("")}</table>`;
-      }
-      if (it.t === "table")
-        return `${p}<table class="grid"><tr>${it.cols.map((c) => `<th>${esc(c)}</th>`).join("")}</tr>${Array.from({ length: it.rows }, (_, i) => `<tr>${it.cols.map((_c, j) => `<td>${j ? "" : esc(it.prefill?.[i] || "")}</td>`).join("")}</tr>`).join("")}</table>`;
-      if (it.t === "draw") return `${p}<div class="box"></div>`;
-      return p + `<div class="line"></div>`.repeat(it.lines || 3);
-    },
-    body = w.sections.map(([t, L]) => `<h2>${esc(t)}</h2>${L.map(q).join("")}`).join("");
-  return `<!doctype html><html><head><meta charset="utf-8"><title>${esc(w.title)} · DeepKids worksheet</title><style>@page{size:A4;margin:14mm}body{font:15px/1.5 "Trebuchet MS",system-ui,sans-serif;color:#2b2340}h1{margin:0}h2{margin:18px 0 4px;font-size:17px}p{margin:8px 0 2px}ul{list-style:none;margin:2px 0;padding-left:18px}.name{margin:6px 0 10px}.line{border-bottom:1.5px solid #999;height:28px}.box{border:2px dashed #aaa;height:150px;margin:6px 0}.cols{display:flex;gap:12px}.cols div{flex:1;min-height:90px;border:2px solid #2b2340;border-radius:8px;padding:6px}table{width:100%;border-collapse:collapse}td,th{border:1px solid #888;padding:8px;text-align:left}.key{break-before:page}</style></head><body><h1>${esc(w.title)}</h1><p class="name">${esc(u.title)} · Name: ______________ Date: __________</p>${body}${key.length ? `<div class="key"><h1>Answers</h1>${key.map((x) => `<p>${x}</p>`).join("")}</div>` : ""}</body></html>`;
-}
 function wsPage(ws, u) {
   return ws.pages ? wsBook(ws, u) : wsSinglePage(ws, u);
 }
@@ -1626,14 +1596,6 @@ Object.assign(ACT, {
     if (w) {
       sfx("ok");
       printDoc(wsPage(w, u));
-    }
-  },
-  wspackprint(b, e, a, k) {
-    const u = unitByK(k),
-      [, w] = u ? pkFind(u, b.dataset.w) : [];
-    if (w) {
-      sfx("ok");
-      printDoc(wsPackPage(w, u));
     }
   },
   wssave(b, e, a, k) {

@@ -20,7 +20,7 @@ const { chromium } = require("playwright");
     }
     await ctx.close();
   }
-  for (const board of ["combined", "ncert", "cambridge", "nios", "waldorf"])
+  for (const board of ["combined", "ncert", "cambridge", "nios", "unschool"])
     for (const age of [6, 8, 10]) {
       const ctx = await b.newContext({ viewport: { width: 400, height: 860 } }),
         p = await ctx.newPage(),
@@ -45,7 +45,10 @@ const { chromium } = require("playwright");
             await p.click('[data-obb="ncert"]');
             await p.waitForTimeout(100);
           }
-        } else await p.click(`[data-b="${board}"]`).catch(() => errs.push("no board chip " + board));
+        } else
+          await p
+            .click(`[data-way="${board === "unschool" ? "unschool" : "deep"}"]`)
+            .catch(() => errs.push("no way button " + board));
         for (let i = 0; i < 8; i++) {
           await p.evaluate(() => {
             for (let i = 0; i < 12; i++) {

@@ -53,6 +53,7 @@ function onAct(e) {
     if (t.dataset.b) {
       const was = d.board;
       d.board = t.dataset.b;
+      d.unschool = t.dataset.way === "unschool";
       if (d.board === "none") d.plus = true;
       if (d.board === "waldorf") {
         d.mode = "books";

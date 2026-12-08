@@ -52,7 +52,6 @@ const ui = {
   pv: "week",
   dump: {},
   ctab: {},
-  cpf: {},
   qi: {},
   wsec: {},
   game: "word",
