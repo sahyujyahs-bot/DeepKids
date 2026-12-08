@@ -1917,7 +1917,8 @@
     3
    ],
    "subtopic_levels": [
-    "sci.the-very-small.atoms.L3"
+    "sci.the-very-small.atoms.L3",
+    "sci.the-very-small.balls-and-ripples.L3"
    ],
    "chapters": []
   },
@@ -2816,7 +2817,8 @@
    "subtopic_levels": [
     "sci.the-very-small.inside-the-atom.L4",
     "sci.the-very-small.molecules.L4",
-    "sci.the-very-small.nucleus.L4"
+    "sci.the-very-small.nucleus.L4",
+    "sci.the-very-small.light-wave-or-packet.L4"
    ],
    "chapters": []
   },
@@ -35021,6 +35023,48 @@
     3
    ],
    "covers": "A switch opens or closes a circuit; a working circuit with a battery, bulb and wire; making a switch from clips, foil or paper; materials that carry current and ones that stop it; switches in a home and why they are on the live side (said simply); no wall sockets or mains for any activity; hands off sockets; emergency 112.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.the-very-small.balls-and-ripples.L3",
+   "subject": "sci",
+   "topic": "the-very-small",
+   "topic_name": "The very small",
+   "strand": "The Deep End",
+   "topic_level": "sci.the-very-small.L3",
+   "subtopic": "balls-and-ripples",
+   "name": "Balls and ripples: two ways things travel",
+   "level": 3,
+   "classes": [
+    3
+   ],
+   "covers": "A ball goes along one path and can be counted; a ripple spreads out, two ripples crossing add up or cancel into patterns (water tray, rope, sound); why tiny things such as light and electrons sometimes act like one and sometimes like the other, told as a puzzle, with no equations; gentle first step to the quantum units.",
+   "chapters": [],
+   "verify": [],
+   "prerequisites": [],
+   "go_deep": [],
+   "go_wide": [],
+   "maths": []
+  },
+  {
+   "id": "sci.the-very-small.light-wave-or-packet.L4",
+   "subject": "sci",
+   "topic": "the-very-small",
+   "topic_name": "The very small",
+   "strand": "The Deep End",
+   "topic_level": "sci.the-very-small.L4",
+   "subtopic": "light-wave-or-packet",
+   "name": "Is light a ripple or a shower of packets?",
+   "level": 4,
+   "classes": [
+    4
+   ],
+   "covers": "The evidence that light spreads like a wave (shadow edges, colours, two sets of ripples crossing) and the evidence that it comes in packets (a phone camera or solar cell counting light, the glow star needing blue not red); how scientists argued for centuries; why the answer is 'both, and neither exactly'; gentle step to the quantum units.",
    "chapters": [],
    "verify": [],
    "prerequisites": [],
