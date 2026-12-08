@@ -126,7 +126,7 @@ function obKeepName() {
 // the whole set-up is one small form: who is learning and how, with subjects and levels already chosen for the age
 const TRACK_SAY = {
   combined:
-    "590+ science concepts today and 1,000+ on the way, each told across five levels, with more subjects coming in the same breadth and depth. We cover every concept any board covers, and go well beyond. We don't decide what kids should learn: they do. Every concept comes with stories, printable games, activities, experiments, worksheets, curated videos and open-ended questions that make you think, told truthfully with every side of the debate. Parents shape their own learning path from all this, and it flexes with your days and moods.",
+    "Kids are not limited to a set of topics decided by boards. You pick and choose what to learn. 1,000+ science concepts, each told across five levels, with more subjects coming in the same breadth and depth. We cover every concept any board covers, and go well beyond. Every day is planned and delivered in a structured way, and you keep the flexibility to change the plan any time. Every concept comes with stories, printable games, activities, experiments, worksheets, curated videos and open-ended questions that make you think, with multiple perspectives.",
   board:
     "Follow your chosen board and its books, with add-on content for every chapter: other ways to see it, deep thinking questions, activities, worksheets, experiments and curated videos that help the books stick and go a little deeper. Want learning that draws on all the boards together? Choose the DeepKids track.",
   unschool:
