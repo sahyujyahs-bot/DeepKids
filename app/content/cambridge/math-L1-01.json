@@ -130,7 +130,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Which numbers do you see every day? Could we have used other signs? What would stay the same?\"",
-          "why": "Our digits 0 to 9, and the idea that where a digit stands tells its value, grew out of the number system used in India. Written Indian numerals with a sign for zero are found in books from about the 600s CE, such as Brahmagupta's of 628 CE. Your child learns that the numbers they use came from people's work.",
+          "why": "Our digits 0 to 9, and the idea that where a digit stands tells its value, grew out of the number system used in India. Indian numerals with a sign for zero are found in writings from about the 800s CE, such as a temple inscription at Gwalior, and Brahmagupta wrote rules for zero in a book of 628 CE. Your child learns that the numbers they use came from people's work.",
           "good": "\"The amount stays the same, only the sign changes.\"",
           "next": "Tell them in your own words that people in India built the number signs we use today.",
           "open": true
@@ -844,7 +844,7 @@
           "k": "ask",
           "tag": "deep",
           "q": "\"Our numbers came from India. Could people have used other signs? What would stay the same?\"",
-          "why": "Our digits 0 to 9 and the idea that a digit's place tells its value grew out of the number system used in India. Written Indian numerals with a sign for zero are found in books from about the 600s CE, such as Brahmagupta's of 628 CE. Your child learns the numbers they write have a story.",
+          "why": "Our digits 0 to 9 and the idea that a digit's place tells its value grew out of the number system used in India. Indian numerals with a sign for zero are found in writings from about the 800s CE, such as a temple inscription at Gwalior, and Brahmagupta wrote rules for zero in a book of 628 CE. Your child learns the numbers they write have a story.",
           "next": "Do not give an answer. Ask: \"What would you have used for zero?\"",
           "open": true
         }
@@ -1523,7 +1523,7 @@
     {
       "id": "v1",
       "who": "The people of India, who built the number signs we use",
-      "idea": "Our digits 0 to 9 and the idea that where a digit stands tells its value grew out of the number system used in India. Written Indian numerals with a sign for zero are found in books from about the 600s CE, such as Brahmagupta's of 628 CE.",
+      "idea": "Our digits 0 to 9 and the idea that where a digit stands tells its value grew out of the number system used in India. Indian numerals with a sign for zero are found in writings from about the 800s CE, such as a temple inscription at Gwalior, and Brahmagupta wrote rules for zero in a book of 628 CE.",
       "then": "Mathematicians in the Arab world such as al-Khwarizmi (about 780 to 850) wrote about the Indian way of counting and it spread to Europe, where people called the digits 'Arabic numbers'. Many people at first kept using Roman numerals.",
       "now": "The digits are used all over the world. Other peoples had other number signs: the Romans wrote I, V, X; the Maya counted in twenties.",
       "status": "accepted",
