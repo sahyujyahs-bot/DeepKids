@@ -272,8 +272,13 @@
   function keepLessonLink(){try{const q=new URLSearchParams(location.search),u=q.get("unit");if(!u)return;
     if(/^[a-z0-9.-]{3,80}$/i.test(u))localStorage.setItem("dk-from-unit",u);
     q.delete("unit");history.replaceState(null,"",location.pathname+(q.size?"?"+q:"")+location.hash)}catch(e){}}
+  // the start page links here as /?board=ncert&way=book&class=3: keep the choices on this device (the Google sign-in drops the address) so set-up begins with them
+  function keepStartChoice(){try{const q=new URLSearchParams(location.search),b=q.get("board"),w=q.get("way"),c=q.get("class");
+    if(b===null&&w===null&&c===null)return;
+    if(/^(ncert|cambridge|nios|none)$/.test(b)&&/^(book|deep|unschool)$/.test(w)&&/^[1-5]$/.test(c))localStorage.setItem("dk-start",JSON.stringify({board:b,way:w,cls:+c}));
+    q.delete("board");q.delete("way");q.delete("class");history.replaceState(null,"",location.pathname+(q.size?"?"+q:"")+location.hash)}catch(e){}}
   async function boot(){
-    keepLessonLink();
+    keepLessonLink();keepStartChoice();
     // the content is the big download: start it now, while signing in happens. Its version changes only when the
     // lessons change, so after the first visit it comes from the phone's cache
     const v="?v="+(window.DK_DATAV||window.DK_BUILD||""),getJSON=u=>fetch(u+v).then(r=>{if(!r.ok)throw new Error("load data");return r.json()});

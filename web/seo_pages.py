@@ -8,7 +8,8 @@ import json, os
 from unit_pages import ROOT, SITE, esc, slug, cut, page
 from curriculum_pages import load, covers, hub_path, CLASSES
 
-GUIDE = '/homeschooling-in-india/'
+GUIDE = '/homeschooling-in-india/'          # the start page: choose, then open the app
+GUIDE_PAGE = '/homeschooling-guide/'        # the long read: law, boards, a day
 DEEP = '/deep-learning-for-kids/'
 ages = {c: c + 5 for c in CLASSES}            # the age a child usually is when they start the class
 class_path = lambda c: f'/homeschooling-class-{c}-india/'
@@ -72,7 +73,7 @@ def class_age_links(current_class=None, current_age=None):
     return ('<section class="levels"><h2>Homeschooling by class and by age</h2>'
             + ''.join(f'<a href="{class_path(c)}">Homeschooling Class {c} in India</a>' for c in CLASSES if c != current_class)
             + ''.join(f'<a href="{age_path(a)}">Homeschooling {an(a)} {a} year old in India</a>' for a in AGES if a != current_age)
-            + f'<a href="{GUIDE}">Homeschooling in India: the guide</a><a href="{DEEP}">Deep learning for kids: tips for parents</a></section>')
+            + f'<a href="{GUIDE}">Homeschooling in India: start here</a><a href="{GUIDE_PAGE}">How to homeschool in India: the guide</a><a href="{DEEP}">Deep learning for kids: tips for parents</a></section>')
 
 def class_page(c, by_class, plan):
     a = ages[c]
@@ -126,12 +127,55 @@ def age_page(a, by_class, plan):
     keys = f'homeschooling {a} year old india, homeschool {a} year old, homeschooling age {a}, what to teach {an(a)} {a} year old, class {c} homeschool'
     return path, page(title, desc, path, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', keywords=keys, body_class='wide')
 
+BOARDS = [('ncert', 'NCERT / CBSE', 'The national textbooks, used in CBSE schools.'),
+          ('cambridge', 'Cambridge', 'Cambridge Primary books and exams.'),
+          ('nios', 'NIOS', 'Open schooling, with its own books, exams and certificates.'),
+          ('none', 'Not sure yet', 'Start without a board. You can add one later.')]
+WAYS = [('book', 'By the book', 'Structured. Follow your board\'s textbooks, chapter by chapter, with deeper questions and activities alongside.'),
+        ('deep', 'Deep and structured', 'Structured, but not tied to one book. Learn each idea deeply, from many sources. Our own curriculum, no textbook needed.'),
+        ('unschool', 'Unschooling, guided', 'Not structured. Follow your child\'s curiosity, and we suggest what to try next.')]
+START_JS = """<script>(function(){var s={board:"",way:"",cls:""},steps=[].slice.call(document.querySelectorAll(".start .step")),
+go=document.getElementById("startGo"),sum=document.getElementById("startSum"),names={};
+[].forEach.call(document.querySelectorAll(".start .pick button"),function(b){names[b.dataset.k+b.dataset.v]=b.dataset.n});
+function show(n){steps.forEach(function(e,i){e.hidden=i>n})}
+function pick(b){var k=b.dataset.k,v=b.dataset.v;s[k]=v;
+[].forEach.call(b.parentNode.children,function(x){x.setAttribute("aria-pressed",x===b)});
+if(k==="board"){var bk=document.querySelector('.start [data-k="way"][data-v="book"]');bk.disabled=v==="none";
+if(v==="none"&&s.way==="book"){s.way="";[].forEach.call(bk.parentNode.children,function(x){x.setAttribute("aria-pressed","false")})}}
+var n=!s.board?0:!s.way?1:!s.cls?2:3;show(n);
+if(n===3){sum.textContent=[names["board"+s.board],names["way"+s.way],"Class "+s.cls].join(" \u00b7 ");
+go.href="/?board="+s.board+"&way="+s.way+"&class="+s.cls}
+var t=steps[Math.min(n,3)];if(t&&t.scrollIntoView)t.scrollIntoView({behavior:"smooth",block:"start"})}
+document.querySelector(".start").addEventListener("click",function(e){var b=e.target.closest(".pick button");if(b&&!b.disabled)pick(b)});
+show(0)})();</script>"""
+
+def start_page():
+    title = 'Homeschooling in India: Start Here, Step by Step'
+    desc = cut("So you've decided to homeschool in India. Choose your board (NCERT, Cambridge, NIOS), how you want to learn, and your child's class, and get a plan. Free for the first week.", 158)
+    btn = lambda k, v, n, d: f'<button type="button" aria-pressed="false" data-k="{k}" data-v="{v}" data-n="{esc(n)}"><b>{esc(n)}</b><span>{esc(d)}</span></button>'
+    b = [f'<div class="start"><header class="chero"><p class="eyebrow">Homeschooling in India</p><h1>So you\'ve decided to homeschool. Now what?</h1>'
+         '<p class="lead">Three quick choices, then we set up your plan.</p></header>',
+         '<section class="step"><h2>1. Choose your board</h2><div class="pick">' + ''.join(btn('board', k, n, d) for k, n, d in BOARDS) + '</div></section>',
+         '<section class="step" hidden><h2>2. Choose how you will learn</h2><div class="pick">' + ''.join(btn('way', k, n, d) for k, n, d in WAYS) + '</div></section>',
+         '<section class="step" hidden><h2>3. Which class is your child in?</h2><div class="pick classes">' + ''.join(btn('cls', str(c), f'Class {c}', f'About age {ages[c]}') for c in CLASSES) + '</div></section>',
+         '<section class="step go" hidden><h2>Your start</h2><p class="sum" id="startSum"></p>'
+         '<ul class="pts"><li>Your first week planned, day by day.</li><li>A lesson, an activity and a worksheet ready for each day.</li><li>Free for the first week.</li></ul>'
+         '<a class="btn" id="startGo" href="/">Build my plan</a></section></div>',
+         f'<p class="note startmore">Want to read first? <a href="{GUIDE_PAGE}">How to homeschool in India: the guide</a> · '
+         + ' · '.join(f'<a href="{class_path(c)}">Class {c}</a>' for c in CLASSES) + '</p>', START_JS]
+    ld = json.dumps({'@context': 'https://schema.org', '@graph': [
+        {'@type': 'WebPage', 'name': title, 'description': desc, 'url': SITE + GUIDE, 'inLanguage': 'en-IN', 'isPartOf': {'@type': 'WebSite', 'name': 'DeepKids Gurukul', 'url': SITE + '/'}},
+        {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': SITE + '/'}, {'@type': 'ListItem', 'position': 2, 'name': 'Homeschooling in India', 'item': SITE + GUIDE}]}]},
+        ensure_ascii=False).replace('</', '<\\/')
+    keys = 'homeschooling in india, homeschooling india, how to start homeschooling in india, homeschool india NCERT, homeschool india NIOS, homeschool india cambridge, unschooling india'
+    return page(title, desc, GUIDE, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', keywords=keys, body_class='mid')
+
 def guide_page(by_class, plan):
-    title = 'Homeschooling in India: How to Start, NCERT, NIOS, Cambridge, Classes 1 to 5'
+    title = 'How to Homeschool in India: The Guide (Law, NCERT, NIOS, Cambridge)'
     desc = cut('Homeschooling in India: is it allowed, which board to follow (NCERT, NIOS, Cambridge), how to plan a day, and where to start by age (6 to 10) or class (1 to 5). Free for a week.', 158)
     n = sum(len(us) for c in CLASSES for us in by_class[c].values())
-    b = [f'<p class="crumbs"><a href="/">Home</a> › Homeschooling in India</p>',
-         '<header class="chero"><p class="eyebrow">A guide for Indian families</p><h1>Homeschooling in India: how to start</h1>'
+    b = [f'<p class="crumbs"><a href="/">Home</a> › <a href="{GUIDE}">Homeschooling in India</a> › Guide</p>',
+         '<header class="chero"><p class="eyebrow">A guide for Indian families</p><h1>How to homeschool in India</h1>'
          f'<p class="lead">Homeschooling is a growing choice for Indian families. This guide covers the questions parents ask first: what the law says, which board to follow, how a day looks, and where to start for your child\'s age or class. DeepKids Gurukul has {n} ready science lessons for Classes 1 to 5.</p></header>',
          '<section><h2>1. Know where you stand</h2><p>Indian law does not name homeschooling, and states and courts have taken different positions. Read what applies in your state and join a local homeschooling group. Many families also enrol the child with NIOS, so there is a board record.</p></section>',
          '<section><h2>2. Choose how you will follow a board, or not</h2><ul class="pts"><li><b>NCERT at home</b>: use the textbooks and follow the chapters in order.</li><li><b>NIOS</b>: open schooling with its own books and exams, accepted for admissions and jobs.</li><li><b>Cambridge</b>: prepare at home and sit exams through a registered exam centre.</li><li><b>DeepKids track</b>: a curriculum led by topics and big questions, with a plan for every day. Each topic lists the NCERT, Cambridge and NIOS chapters it covers.</li></ul></section>',
@@ -141,9 +185,9 @@ def guide_page(by_class, plan):
          '<section><h2>Or start by age</h2><div class="levels">' + ''.join(f'<a href="{age_path(a)}">Homeschooling {an(a)} {a} year old</a>' for a in AGES) + '</div></section>',
          faq_block(GUIDE_FAQ), cta(),
          f'<section class="levels"><h2>More to read</h2><a href="/homeschool-science-curriculum-india/">Homeschool science curriculum for India</a><a href="/printables/">Free printable worksheets</a><a href="/learn/howandwhy/">How and why: questions children ask</a><a href="{DEEP}">Deep learning for kids: tips for parents</a><a href="/faq">Common questions</a></section>']
-    ld = ld_for(title, desc, GUIDE, GUIDE_FAQ, [('Home', '/'), ('Homeschooling in India', GUIDE)])
+    ld = ld_for(title, desc, GUIDE_PAGE, GUIDE_FAQ, [('Home', '/'), ('Homeschooling in India', GUIDE), ('Guide', GUIDE_PAGE)])
     keys = 'homeschooling in india, how to homeschool in india, homeschooling india curriculum, homeschool india NCERT, homeschool india NIOS, homeschooling india cambridge, is homeschooling legal in india, homeschooling for beginners india'
-    return page(title, desc, GUIDE, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', keywords=keys, body_class='wide')
+    return page(title, desc, GUIDE_PAGE, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', keywords=keys, body_class='wide')
 
 DEEP_FAQ = [
     ('What does deep learning mean for kids?', 'Learning something so that a child understands why it is so, can explain it in their own words, and can use it in a new place. It is the opposite of memorising for a test and forgetting. It has nothing to do with the computer idea called deep learning.'),
@@ -177,7 +221,7 @@ def deep_page():
          '<p class="lead">Deep learning here means a child understanding something so well they can explain it in their own words and use it somewhere new. It is not the computer kind. These eight tips work at home, with no special materials, and each comes with a real lesson from DeepKids Gurukul as an example.</p></header>',
          '<section><ol class="tips">' + ''.join(f'<li><h2>{esc(h)}</h2><p>{t}</p></li>' for h, t in tips) + '</ol></section>',
          '<section><h2>Why we built DeepKids Gurukul this way</h2><p>Every lesson in DeepKids Gurukul has a story, big questions, hands-on experiments and activities, and different views side by side. Nothing is held back for being too hard: ideas are told truthfully at every age, and met again, deeper, as your child grows.</p>'
-         f'<p>Start here: <a href="{GUIDE}">Homeschooling in India: how to start</a> · <a href="/learn/howandwhy/">How and why: questions children ask</a> · <a href="/printables/">free printable worksheets</a></p></section>',
+         f'<p>Start here: <a href="{GUIDE}">Homeschooling in India: start here</a> · <a href="{GUIDE_PAGE}">the guide</a> · <a href="/learn/howandwhy/">How and why: questions children ask</a> · <a href="/printables/">free printable worksheets</a></p></section>',
          faq_block(DEEP_FAQ), cta(), class_age_links()]
     ld = json.dumps({'@context': 'https://schema.org', '@graph': [
         {'@type': 'Article', 'headline': title, 'description': desc, 'url': SITE + DEEP, 'inLanguage': 'en-IN', 'author': {'@type': 'Organization', 'name': 'DeepKids'}, 'publisher': {'@type': 'Organization', 'name': 'DeepKids', 'url': 'https://www.deepkids.in/'}},
@@ -190,7 +234,7 @@ def deep_page():
 def build(pub):
     """Write the guide and the class and age pages. Returns the page paths, for the sitemap."""
     by_class, plan, _ = load()
-    docs = [(GUIDE, guide_page(by_class, plan)), (DEEP, deep_page())]
+    docs = [(GUIDE, start_page()), (GUIDE_PAGE, guide_page(by_class, plan)), (DEEP, deep_page())]
     docs += [class_page(c, by_class, plan) for c in CLASSES]
     docs += [age_page(a, by_class, plan) for a in AGES]
     for path, doc in docs:
