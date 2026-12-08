@@ -935,7 +935,8 @@
    "materials": [
     {
      "item": "50 grams of raw rice, weighed on a kitchen scale",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-kitchen-scale"
     },
     {
      "item": "150 millilitres of water, measured in a measuring cup",
@@ -1083,7 +1084,8 @@
     },
     {
      "item": "a magnifying glass, if the print is small",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     }
    ],
    "record": "Fill in a table with one row for each packet: the food, the energy in 100 grams, the grams of sugar in 100 grams, the first three ingredients, the servings in the pack and the energy in the whole pack.",

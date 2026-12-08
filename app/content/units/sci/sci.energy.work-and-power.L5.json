@@ -1373,7 +1373,8 @@
     },
     {
      "item": "a hard round ball such as a whole supari (areca nut) or a steel ball bearing",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ball"
     },
     {
      "item": "a ruler with millimetres, and a toothpick or a pencil",
@@ -2004,8 +2005,14 @@
    ],
    "materials": [
     "a full one-litre plastic bottle with a string loop",
-    "a stout rubber band",
-    "a flat board or tray about 60 to 100 centimetres long",
+    {
+     "item": "a stout rubber band",
+     "buy": "b-bands"
+    },
+    {
+     "item": "a flat board or tray about 60 to 100 centimetres long",
+     "buy": "b-board"
+    },
     "books to prop up the board",
     "a ruler and a table",
     "a stout plank or stick and a brick or thick book for a lever",

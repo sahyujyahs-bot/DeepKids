@@ -440,7 +440,8 @@
    "materials": [
     {
      "item": "a bathroom weighing scale, digital or with a dial (if your home has one)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-kitchen-or-weighing-scale"
     },
     {
      "item": "paper and a pencil",

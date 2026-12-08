@@ -842,7 +842,8 @@
    "materials": [
     {
      "item": "about 3 metres of strong thin string, such as nylon cord, parcel string or cotton twine (more if your beam is high). Do not use kite manja: it is glass-coated and cuts",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-string"
     },
     {
      "item": "2 empty thread reels, or 2 round plastic bangles",
@@ -850,7 +851,8 @@
     },
     {
      "item": "about 3 metres of strong thin string, such as nylon cord",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-string"
     },
     {
      "item": "a fairly thick rubber band, the kind that ties a newspaper or vegetable bundle, that stretches about 6 to 12 centimetres when the full bottle hangs from it (typical; bands differ)",

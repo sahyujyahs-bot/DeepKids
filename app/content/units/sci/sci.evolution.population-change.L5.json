@@ -867,7 +867,8 @@
     },
     {
      "item": "a permanent marker or a dark sketch pen, to colour 40 of the beans",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-marker"
     },
     {
      "item": "a steel tumbler",

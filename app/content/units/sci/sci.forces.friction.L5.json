@@ -1806,7 +1806,10 @@
     "a doormat or a sponge",
     "a large tray or steel plate",
     "about two cups of uncooked rice or dal, washed afterwards for cooking",
-    "a measuring tape"
+    {
+     "item": "a measuring tape",
+     "buy": "b-tape"
+    }
    ],
    "general": [
     "Fold a towel in four, so the marble rolls on a thick, soft surface.",

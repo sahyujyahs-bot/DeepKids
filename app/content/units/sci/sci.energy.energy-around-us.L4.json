@@ -1457,7 +1457,10 @@
     "Every rung needs a real thing, with a number you worked out or looked up, and where you got it."
    ],
    "materials": [
-    "a long strip of paper, or sticky notes on a wall",
+    {
+     "item": "a long strip of paper, or sticky notes on a wall",
+     "buy": "b-sticky-notes"
+    },
     "pencils and colours",
     "a calculator",
     "your results from the stairs, the lifts and the bill"

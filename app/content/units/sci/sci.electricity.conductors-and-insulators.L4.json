@@ -867,7 +867,8 @@
     },
     {
      "item": "a dry ice-cream stick or wooden spoon, and a thick slice of raw tomato or potato",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     },
     {
      "item": "a strip of newspaper, and a spoonful of salt water in a saucer",
@@ -1332,7 +1333,10 @@
    ],
    "materials": [
     "the LED tester from the Water Test",
-    "a torch bulb in a holder",
+    {
+     "item": "a torch bulb in a holder",
+     "buy": "b-bulbs"
+    },
     "kitchen foil, card and sticky tape",
     "2 clothes pegs",
     "a plastic mug or small bucket, and tap water",

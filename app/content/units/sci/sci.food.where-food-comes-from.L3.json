@@ -1765,7 +1765,8 @@
     },
     {
      "item": "a spoon, masking tape and a pen for labels",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a warm corner of the kitchen, and the fridge",
@@ -2817,7 +2818,8 @@
    "materials": [
     {
      "item": "methi seeds or whole moong from the kitchen",
-     "qty": "2 tablespoons"
+     "qty": "2 tablespoons",
+     "buy": "b-whole-seeds-for-sprouting--m"
     },
     {
      "item": "2 shallow trays or old containers with small holes poked in the bottom",

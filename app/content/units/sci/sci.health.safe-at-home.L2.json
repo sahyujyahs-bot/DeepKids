@@ -2044,7 +2044,10 @@
     "a strip of stiff card from a box",
     "a ruler or wooden spoon for a handle",
     "more card and paper",
-    "tape",
+    {
+     "item": "tape",
+     "buy": "b-tape"
+    },
     "scissors for a grown-up"
    ],
    "general": [
@@ -2134,7 +2137,10 @@
     "a heavy bag of rice or lentils",
     "two light bags of cotton or paper",
     "card for a wider base",
-    "tape",
+    {
+     "item": "tape",
+     "buy": "b-tape"
+    },
     "a wall or a big book to lean on"
    ],
    "general": [

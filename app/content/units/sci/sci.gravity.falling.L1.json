@@ -775,7 +775,8 @@
     },
     {
      "item": "a ball of cotton wool",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "a feather, or a flower petal or a dry leaf if you have no feather",
@@ -783,7 +784,8 @@
     },
     {
      "item": "a balloon, blown up and tied by a grown-up",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-balloons--a-packet"
     },
     {
      "item": "a pinch of rice",
@@ -1424,11 +1426,13 @@
    "materials": [
     {
      "item": "4 to 6 empty tubes from toilet rolls or kitchen rolls, or newspaper rolled into tubes",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-roll-of-kitchen-tissue"
     },
     {
      "item": "masking tape or sticky tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a marble, a small ball or a round bead",

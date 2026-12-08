@@ -2089,11 +2089,13 @@
    "materials": [
     {
      "item": "AA cells of 1.5 volts (fresh ones), and a spare",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-cells"
     },
     {
      "item": "a 1.5 volt torch bulb in a holder, or a 3 volt LED with two cells",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-bulb"
     },
     {
      "item": "kitchen foil, folded into strips about 1 centimetre wide",
@@ -2101,7 +2103,8 @@
     },
     {
      "item": "split pins (paper fasteners)",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-pins"
     },
     {
      "item": "paper clips",
@@ -2113,7 +2116,8 @@
     },
     {
      "item": "sticky tape or masking tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a ruler and a pencil",
@@ -2269,7 +2273,8 @@
    "materials": [
     {
      "item": "a working loop of a fresh AA cell, a 1.5 volt bulb and foil strips",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cells"
     },
     {
      "item": "a steel spoon",
@@ -2724,7 +2729,8 @@
     },
     {
      "item": "a fresh AA cell and a 1.5 volt bulb in a holder",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-bulb"
     },
     {
      "item": "a cardboard box or a shoebox with a flap lid, to be the cupboard",
@@ -2848,11 +2854,17 @@
     "Every foil joint must be pressed down firmly with tape."
    ],
    "materials": [
-    "a fresh AA cell and a 1.5 volt bulb in a holder",
+    {
+     "item": "a fresh AA cell and a 1.5 volt bulb in a holder",
+     "buy": "b-bulb"
+    },
     "kitchen foil",
     "two pieces of stiff card each about 15 by 15 centimetres",
     "a piece of card or thin foam about 15 by 15 centimetres with holes cut in it, as a spacer",
-    "sticky tape",
+    {
+     "item": "sticky tape",
+     "buy": "b-tape"
+    },
     "a pencil and a ruler"
    ],
    "setup": [

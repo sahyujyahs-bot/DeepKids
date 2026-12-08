@@ -1143,7 +1143,8 @@
     },
     {
      "item": "8 sheets of kitchen paper towel, folded to fit the cups, or a layer of cotton wool",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "40 whole green moong seeds, from one packet",
@@ -1615,7 +1616,8 @@
     },
     {
      "item": "2 drops of blue food colour (optional)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-food-colour"
     },
     {
      "item": "a tray to stand the tub on",
@@ -1854,7 +1856,8 @@
     },
     {
      "item": "a magnifying glass (optional)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lens"
     },
     {
      "item": "a photo of a tiger's side or a drawing of stripes, if you can print one (optional)",

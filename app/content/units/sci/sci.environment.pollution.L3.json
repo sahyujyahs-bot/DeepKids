@@ -722,7 +722,8 @@
     },
     {
      "item": "6 small balls of white cotton wool, or 6 small squares cut from an old white cotton cloth",
-     "qty": 6
+     "qty": 6,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "a small bowl of clean water",
@@ -832,7 +833,8 @@
     },
     {
      "item": "a piece of old cotton cloth or a ball of cotton wool, to plug the neck",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "2 cups of soil from a potted plant or a bag of potting soil",

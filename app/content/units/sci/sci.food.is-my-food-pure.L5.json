@@ -1446,15 +1446,18 @@
    "materials": [
     {
      "item": "2 teaspoons of sugar for each of 2 cups, and a quarter teaspoon of white chalk crushed to a fine powder",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chalk"
     },
     {
      "item": "1 teaspoon of dry tea leaves for each of 2 cups, and a few drops of red, green or blue food colouring",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-colour"
     },
     {
      "item": "1 teaspoon of turmeric powder for each of 2 cups, and a pinch of yellow food colouring powder or a drop of liquid yellow colouring",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-colour"
     },
     {
      "item": "4 tablespoons of fresh milk for each of 3 cups, and 3 tablespoons of water",
@@ -1694,11 +1697,13 @@
    "materials": [
     {
      "item": "6 strips of coffee filter paper or kitchen paper towel, each 2.5 centimetres wide and 12 centimetres long",
-     "qty": 6
+     "qty": 6,
+     "buy": "b-paper"
     },
     {
      "item": "green food colouring, a washable black felt pen and a washable brown felt pen",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-pens"
     },
     {
      "item": "3 clear plastic tumblers, each with 1 centimetre of plain water",
@@ -1813,7 +1818,8 @@
     },
     {
      "item": "optional: a small magnet and a pinch of iron filings",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-magnet"
     }
    ],
    "schedule": [
@@ -1896,7 +1902,8 @@
    "materials": [
     {
      "item": "2 small clean plastic bottles with lids, about 200 millilitres each",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-bottles"
     },
     {
      "item": "4 tablespoons of fresh milk",
@@ -1987,7 +1994,8 @@
    "materials": [
     {
      "item": "a bottle of tincture of iodine from a medical shop and a clean earbud or toothpick",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-iodine"
     },
     {
      "item": "a slice of potato, a slice of bread, a pinch of sugar and a spoon of cooked rice",
@@ -2155,7 +2163,8 @@
     },
     {
      "item": "a clean thin cloth or a muslin square",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-muslin"
     },
     {
      "item": "a steel bowl",

@@ -1223,7 +1223,8 @@
    "materials": [
     {
      "item": "a page from a squared maths notebook, or plain paper and a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-squared"
     },
     {
      "item": "a pencil and one colour pencil",
@@ -1578,7 +1579,8 @@
    "materials": [
     {
      "item": "a page from a squared maths notebook",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-squared"
     },
     {
      "item": "a pencil and two colour pencils",
@@ -1661,7 +1663,8 @@
    "materials": [
     {
      "item": "whole green moong seeds",
-     "qty": 60
+     "qty": 60,
+     "buy": "b-moong"
     },
     {
      "item": "small steel plates or bowls",

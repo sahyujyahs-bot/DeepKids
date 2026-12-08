@@ -926,11 +926,13 @@
    "materials": [
     {
      "item": "one sheet of plain white paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "a teaspoon of turmeric powder",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-turmeric"
     },
     {
      "item": "half a cup of warm tap water, never hot",
@@ -946,7 +948,8 @@
     },
     {
      "item": "a tin or a box with a lid, for the dark box",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tins"
     },
     {
      "item": "a second tin with a lid, a small damp cloth and a saucer, for the damp tin",
@@ -1119,7 +1122,8 @@
    "materials": [
     {
      "item": "a measuring jug with millilitre marks, or an empty drink bottle with its volume printed on it",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-jug"
     },
     {
      "item": "a steel teaspoon, a small chai spoon, a dessert spoon and a tablespoon",
@@ -1298,11 +1302,13 @@
    "materials": [
     {
      "item": "a plastic cup or a small bottle",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cups"
     },
     {
      "item": "a tray",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cups"
     },
     {
      "item": "water",
@@ -1314,7 +1320,8 @@
     },
     {
      "item": "a cloth",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cloth"
     },
     {
      "item": "a grown-up to make a small hole with a pin or a nail",
@@ -1572,7 +1579,8 @@
    "materials": [
     {
      "item": "a handful of fresh curry leaves, mint or tulsi leaves",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-leaves"
     },
     {
      "item": "two plates or two bamboo trays",
@@ -1703,7 +1711,10 @@
    ],
    "materials": [
     "ice cubes from a freezer, made in one tray",
-    "3 or 4 containers such as a steel tin, a plastic box, a cardboard box and a steel tumbler",
+    {
+     "item": "3 or 4 containers such as a steel tin, a plastic box, a cardboard box and a steel tumbler",
+     "buy": "b-tins"
+    },
     "old cloth, newspaper, a towel and a sheet of foil",
     "a clock or phone for timing",
     "a tray to catch water",

@@ -978,11 +978,13 @@
    "materials": [
     {
      "item": "a sheet of paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "a pencil and some crayons",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-colour"
     }
    ],
    "schedule": [
@@ -1525,7 +1527,8 @@
     },
     {
      "item": "crayons or colour pencils",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-colour"
     },
     {
      "item": "sticky tape or a magnet for the fridge",

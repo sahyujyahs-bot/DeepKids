@@ -1239,11 +1239,13 @@
     },
     {
      "item": "a small ball of atta dough, clay or plasticine, to seal round the straw",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-modelling-clay-or-plasticine"
     },
     {
      "item": "water with two drops of food colour or a pinch of haldi",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-food-colour"
     },
     {
      "item": "two big bowls: one of hot water mixed by a grown-up, one of ice water",
@@ -1517,7 +1519,10 @@
    ],
    "materials": [
     "two steel tumblers and a davara or a wide steel bowl",
-    "a laboratory thermometer that reads from about minus 10 to 110 °C, or a digital kitchen probe thermometer. A fever thermometer will not work, because it reads only from about 32 to 42 °C.",
+    {
+     "item": "a laboratory thermometer that reads from about minus 10 to 110 °C, or a digital kitchen probe thermometer. A fever thermometer will not work, because it reads only from about 32 to 42 °C.",
+     "buy": "b-therm"
+    },
     "a plate, a spoon, a hand fan or a sheet of card",
     "a timer"
    ],
@@ -1594,7 +1599,10 @@
    ],
    "materials": [
     "the straw thermometer",
-    "a laboratory thermometer that reads from about minus 10 to 110 °C, or a digital kitchen probe thermometer. A fever thermometer will not work, because it reads only from about 32 to 42 °C.",
+    {
+     "item": "a laboratory thermometer that reads from about minus 10 to 110 °C, or a digital kitchen probe thermometer. A fever thermometer will not work, because it reads only from about 32 to 42 °C.",
+     "buy": "b-therm"
+    },
     "bowls of water at three different temperatures, and a fourth bowl for the test, mixed by a grown-up",
     "a strip of paper, cello tape and a pencil"
    ],

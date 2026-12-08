@@ -1154,7 +1154,8 @@
     },
     {
      "item": "a magnifying glass, or a phone camera that can zoom",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     }
    ],
    "safety": "Once the bags are sealed, never open them again. Do not smell or taste anything from them. On the last day, throw the sealed bags into the dustbin. A child who has asthma or a mould allergy watches, and a grown-up handles the bags. Wash your hands after touching the bags.",
@@ -1497,7 +1498,8 @@
     },
     {
      "item": "a magnifying glass, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     }
    ],
    "safety": "Look, and do not taste. Do not sniff anything that has mould on it, because the spores can irritate the nose and chest. Wash your hands at the end.",
@@ -1926,7 +1928,8 @@
     },
     {
      "item": "a katori for measuring, or a kitchen scale",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-kitchen-or-weighing-scale"
     },
     {
      "item": "a notebook, a ruler and colour pencils for the bar chart",

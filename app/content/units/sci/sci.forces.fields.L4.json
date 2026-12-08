@@ -971,11 +971,13 @@
    "materials": [
     {
      "item": "a steel paper clip that a magnet picks up (test it first)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clips"
     },
     {
      "item": "a fridge magnet or any other magnet",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-magnets"
     },
     {
      "item": "thread about 30 centimetres long",
@@ -1311,7 +1313,8 @@
    "materials": [
     {
      "item": "20 empty matchboxes or dominoes, or small cards",
-     "qty": 20
+     "qty": 20,
+     "buy": "b-dominoes"
     },
     {
      "item": "a phone stopwatch or a phone video",
@@ -1396,7 +1399,8 @@
     },
     {
      "item": "squared paper stuck on a wall",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-grid"
     },
     {
      "item": "a ruler",
@@ -1581,8 +1585,14 @@
     "It must reset in five seconds."
    ],
    "materials": [
-    "a magnet",
-    "a steel clip or a steel washer",
+    {
+     "item": "a magnet",
+     "buy": "b-magnets"
+    },
+    {
+     "item": "a steel clip or a steel washer",
+     "buy": "b-clips"
+    },
     "thread or tape",
     "a small cardboard box or a drawer",
     "a steel spoon or tin lid to clatter on",

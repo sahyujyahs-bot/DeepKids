@@ -1244,7 +1244,8 @@
     },
     {
      "item": "a 30 centimetre ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "paper and a pencil, for the results table",
@@ -1252,7 +1253,8 @@
     },
     {
      "item": "a mat, folded blanket or dari to sit on",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-mat"
     }
    ],
    "safety": "Stretch only to a mild tug. A sharp pinch or a burn means stop and ease off. Never bounce. If your child has an injury, skip the stretch and just do the notice-and-count parts.",
@@ -1489,7 +1491,8 @@
     },
     {
      "item": "a mat, blanket or dari to lie on",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-mat"
     }
    ],
    "schedule": [
@@ -1575,7 +1578,8 @@
    "materials": [
     {
      "item": "a mat, folded blanket or dari",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-mat"
     },
     {
      "item": "a clear wall to stand near",
@@ -1923,7 +1927,8 @@
     },
     {
      "item": "a rubber eraser and a 30 centimetre ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "a clear wall to sit by",
@@ -2040,9 +2045,15 @@
    ],
    "materials": [
     "a clean 1 litre plastic bottle",
-    "2 balloons",
+    {
+     "item": "2 balloons",
+     "buy": "b-balloons"
+    },
     "a rubber band",
-    "tape",
+    {
+     "item": "tape",
+     "buy": "b-tape"
+    },
     "scissors, for a grown-up only"
    ],
    "general": [

@@ -853,7 +853,8 @@
     },
     {
      "item": "six hiding places at home, such as under a cushion, in a shoe, in a tin, behind a curtain, in a bucket and in a bag",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-items"
     },
     {
      "item": "paper for the results table",
@@ -1047,7 +1048,8 @@
     },
     {
      "item": "a pencil and crayons",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-crayons"
     }
    ],
    "schedule": [
@@ -1122,7 +1124,8 @@
    "materials": [
     {
      "item": "a small card or a piece of paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-card"
     },
     {
      "item": "a pencil or a pen",
@@ -1202,7 +1205,8 @@
     },
     {
      "item": "a pencil and crayons",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-crayons"
     }
    ],
    "schedule": [
@@ -1305,7 +1309,10 @@
     "The plan must work even if the first grown-up is busy."
    ],
    "materials": [
-    "paper and a pencil",
+    {
+     "item": "paper and a pencil",
+     "buy": "b-crayons"
+    },
     "your trusted hand picture from the activity",
     "a harmless pretend note, such as 'There is an elephant in the kitchen'"
    ],

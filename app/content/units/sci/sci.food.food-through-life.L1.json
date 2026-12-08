@@ -1073,7 +1073,8 @@
     },
     {
      "item": "a plain biscuit, a piece the size of a fingernail",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-plain-biscuits"
     },
     {
      "item": "a fresh raw carrot, one thin slice cut by a grown-up",
@@ -1390,7 +1391,8 @@
     },
     {
      "item": "crayons or colour pencils",
-     "qty": "a few"
+     "qty": "a few",
+     "buy": "b-crayons"
     },
     {
      "item": "a grandparent, an older relative, a neighbour or a teacher to ask, in person, by phone or on a video call",
@@ -1736,7 +1738,8 @@
     },
     {
      "item": "a strip of masking tape or paper tape, 40 centimetres long, stuck on the door frame, or a plain wall",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-masking-tape"
     },
     {
      "item": "a flat hard-cover book to lay on the head",
@@ -1832,11 +1835,13 @@
    "materials": [
     {
      "item": "a notebook or four folded sheets of paper, stapled",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-notebook"
     },
     {
      "item": "crayons or a pencil",
-     "qty": "a few"
+     "qty": "a few",
+     "buy": "b-crayons"
     },
     {
      "item": "a picture book or a phone with pictures of baby animals, for days when nothing is seen outside",

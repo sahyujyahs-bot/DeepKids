@@ -938,11 +938,13 @@
     },
     {
      "item": "a long straight stick about 1 metre long, such as a broom handle or curtain rod, two heavy chairs, masking tape and a soft cushion",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a 30 centimetre ruler, squared paper and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "safety": "Stand to the side and keep your face away from the band, in case it snaps. Never go past the 3 packet load. Stop if the band looks thin and pale. Keep the packets over a soft cushion, so that they do not land on feet. The thread under load can snap: keep faces and fingers away from the line, and hang the bottle over the cushion.",
@@ -1105,7 +1107,8 @@
     },
     {
      "item": "a 30 centimetre plastic ruler, a round pencil and masking tape, for the balance",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "about 40 centimetres of thread and a small paper cup or a bottle cap, as the pan",
@@ -1118,7 +1121,8 @@
     },
     {
      "item": "400 grains of dry rice, such as basmati, a plate, and (if you can borrow one) a kitchen scale that shows grams. With no scale, use the typical 0.02 grams a grain, or ask a jeweller or kirana shop to weigh 300 grains",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-scale"
     },
     {
      "item": "two wide bowls (one for plain water, one for soapy water), each with about 500 millilitres of water at room temperature, and 3 or 4 books and a few sheets of paper to stand a bowl on",
@@ -1416,7 +1420,8 @@
     },
     {
      "item": "a 30 centimetre ruler, squared paper and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a second person who can read a ruler (a parent, a brother, a sister or a friend). Two or three more readers are welcome, but are not needed",
@@ -1651,7 +1656,8 @@
     },
     {
      "item": "a kitchen scale that shows grams, if you can borrow one. Without it, use the typical weight of a paper clip, about 0.5 grams",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-scale"
     },
     {
      "item": "paper and a pencil",

@@ -779,7 +779,8 @@
    "materials": [
     {
      "item": "15 glass marbles, or 15 small steel nuts",
-     "qty": 15
+     "qty": 15,
+     "buy": "b-marbles--a-few"
     },
     {
      "item": "2 bowls, one with water in it",

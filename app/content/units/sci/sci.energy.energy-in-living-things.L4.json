@@ -1303,7 +1303,8 @@
    "materials": [
     {
      "item": "whole green moong, about 3 tablespoons, from one packet",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-moong"
     },
     {
      "item": "3 shallow steel plates or plastic boxes of the same size",
@@ -1311,7 +1312,8 @@
     },
     {
      "item": "kitchen paper, muslin or a cotton cloth, cut to line each plate",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-paper"
     },
     {
      "item": "a ruler with millimetres, or a strip of paper and a ruler",
@@ -1633,7 +1635,8 @@
     },
     {
      "item": "2 teaspoons of dry yeast (about one small sachet, from a bakery or a grocery shop)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-yeast"
     },
     {
      "item": "2 teaspoons of sugar",
@@ -2016,7 +2019,8 @@
     },
     {
      "item": "a sheet of black paper, or a strip of aluminium foil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-black"
     },
     {
      "item": "2 paper clips and a pencil",
@@ -2133,7 +2137,10 @@
    "materials": [
     "a cardboard box, a steel dabba with a lid, or a cupboard shelf",
     "black paper or an old dark cloth, tape",
-    "a small torch that runs on a battery, or a phone torch",
+    {
+     "item": "a small torch that runs on a battery, or a phone torch",
+     "buy": "b-torch"
+    },
     "a plate with sprouting seeds, or a tissue paper to stand for them",
     "scissors for the grown-up",
     "a dark room or a dark evening"

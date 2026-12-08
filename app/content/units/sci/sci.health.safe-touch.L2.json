@@ -854,7 +854,8 @@
    "materials": [
     {
      "item": "two pencils, with the unsharpened rubber ends used as touchers",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pencils"
     },
     {
      "item": "a ruler, to set the ends 1 centimetre apart",
@@ -977,7 +978,8 @@
    "materials": [
     {
      "item": "a soft feather, or a thin strip of tissue paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-feather"
     },
     {
      "item": "paper and a pencil, for the table",
@@ -1148,7 +1150,8 @@
     },
     {
      "item": "a pencil and crayons",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-crayons"
     }
    ],
    "schedule": [
@@ -1293,7 +1296,8 @@
    "materials": [
     {
      "item": "a small card or a piece of paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-card"
     },
     {
      "item": "a pencil or a pen",
@@ -1371,7 +1375,8 @@
     },
     {
      "item": "crayons or a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-crayons"
     }
    ],
    "schedule": [
@@ -1448,11 +1453,13 @@
    "materials": [
     {
      "item": "a big sheet of paper or chart paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-crayons"
     },
     {
      "item": "crayons or colour pencils",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-crayons"
     },
     {
      "item": "your trusted hand picture and your help card, if you made them",
@@ -1539,8 +1546,14 @@
     "The child is never blamed if they cannot say the words."
    ],
    "materials": [
-    "paper and a pencil",
-    "crayons",
+    {
+     "item": "paper and a pencil",
+     "buy": "b-crayons"
+    },
+    {
+     "item": "crayons",
+     "buy": "b-crayons"
+    },
     "a trusted grown-up, as a partner"
    ],
    "general": [

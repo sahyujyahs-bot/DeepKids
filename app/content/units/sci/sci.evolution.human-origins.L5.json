@@ -827,7 +827,8 @@
    "materials": [
     {
      "item": "squared paper from a maths notebook, or plain paper with a grid you rule yourself",
-     "qty": "2 pages"
+     "qty": "2 pages",
+     "buy": "b-squares"
     },
     {
      "item": "a red sketch pen or colour pencil",
@@ -1217,7 +1218,8 @@
    "materials": [
     {
      "item": "a mirror",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-hand-mirror"
     },
     {
      "item": "paper and a pencil",
@@ -1514,7 +1516,8 @@
     },
     {
      "item": "fruit salt, such as ENO. Or mix half a teaspoon of baking soda with half a teaspoon of citric acid crystals for each tumbler",
-     "qty": "3 half teaspoons"
+     "qty": "3 half teaspoons",
+     "buy": "b-fizz"
     },
     {
      "item": "water from the fridge, water at room temperature, and warm water",
@@ -1737,7 +1740,8 @@
    "materials": [
     {
      "item": "a large sheet of chart paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "sketch pens or colour pencils",

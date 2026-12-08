@@ -811,7 +811,8 @@
    "materials": [
     {
      "item": "sheets of stiff paper, such as old calendar pages, chart paper or magazine covers",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "a small plate or a vessel lid about 18 centimetres across, to draw round",
@@ -1191,7 +1192,8 @@
    "materials": [
     {
      "item": "a mirror",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-hand-mirror"
     },
     {
      "item": "a notebook page and a pencil",
@@ -1648,7 +1650,8 @@
    "materials": [
     {
      "item": "sheets of plain paper, or one sheet of chart paper",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "pencils and colour pens",
@@ -1754,7 +1757,10 @@
     "a tray or a wide vessel with uncooked rice 3 centimetres deep",
     "8 thin sticks, such as broom sticks, toothpicks or used matchsticks",
     "sticky tape or thread",
-    "a ruler"
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    }
    ],
    "general": [
     "Tape sticks to the trunk so that they slope outwards into the rice, like stilts.",
@@ -1854,10 +1860,16 @@
     "2 sheets of paper",
     "scissors and sticky tape",
     "a steel tumbler or a bottle as the trunk",
-    "half a cup of dry rava and a teaspoon",
+    {
+     "item": "half a cup of dry rava and a teaspoon",
+     "buy": "b-rava"
+    },
     "a large plate or tray",
     "a phone torch",
-    "a ruler"
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    }
    ],
    "general": [
     "Make one cone that is steep but as wide at the bottom as the paper allows.",

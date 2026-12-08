@@ -1478,7 +1478,8 @@
     },
     {
      "item": "a teaspoon or a dropper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-dropper"
     }
    ],
    "safety": "Choose a plant that is not thorny or poisonous, such as a hibiscus, guava or tulsi plant. Take the bag off after one hour. Leaves trapped in a bag in hot sun can get too hot and wilt.",

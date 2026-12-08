@@ -1209,11 +1209,13 @@
    "materials": [
     {
      "item": "a stiff board about 30 by 20 centimetres, such as a plastic chopping board, or a hardback book inside a clean plastic bag",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-board"
     },
     {
      "item": "an old thick cotton cloth, such as a hand towel or an old cotton sari folded into 3 layers, about 40 by 30 centimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cloth"
     },
     {
      "item": "2 clips or rubber bands to hold the cloth at the top of the board",
@@ -1221,7 +1223,8 @@
     },
     {
      "item": "a baking tray or a deep steel plate to catch the water",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tray"
     },
     {
      "item": "books to make stacks of 3, 8 and 15 centimetres high",
@@ -1229,7 +1232,8 @@
     },
     {
      "item": "a tablespoon",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-spoons"
     },
     {
      "item": "a small steel cup or glass for pouring",
@@ -1395,7 +1399,8 @@
    "materials": [
     {
      "item": "paper and coloured pencils",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pencils"
     },
     {
      "item": "a plate or a picture of today's meal",
@@ -1532,7 +1537,8 @@
    "materials": [
     {
      "item": "chart paper or old newspaper cut into strips 3 centimetres wide",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-chart"
     },
     {
      "item": "a ruler, a pencil and tape",
@@ -1596,11 +1602,13 @@
    "materials": [
     {
      "item": "a big sheet of paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart"
     },
     {
      "item": "a ruler and coloured pencils",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pencils"
     }
    ],
    "schedule": [
@@ -1668,11 +1676,13 @@
    "materials": [
     {
      "item": "a big sheet of paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart"
     },
     {
      "item": "coloured pencils",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pencils"
     },
     {
      "item": "a ruler",
@@ -1744,7 +1754,8 @@
    "materials": [
     {
      "item": "a sheet of paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart"
     },
     {
      "item": "a plate or a bowl to trace a circle",
@@ -1752,7 +1763,8 @@
     },
     {
      "item": "coloured pencils",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pencils"
     }
    ],
    "schedule": [
@@ -1875,11 +1887,13 @@
    "materials": [
     {
      "item": "a baking tray or a deep tray",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tray"
     },
     {
      "item": "2 cups of damp soil or damp sand",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-soil"
     },
     {
      "item": "2 books to prop up one end of the tray",
@@ -1961,7 +1975,8 @@
     },
     {
      "item": "a pencil and coloured pencils",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pencils"
     },
     {
      "item": "a sheet of paper with a large hand-drawn outline of India, or a printed map",
@@ -2108,7 +2123,10 @@
     "Keep every try the same, and change only your design."
    ],
    "materials": [
-    "a board 30 by 20 centimetres, a clean plastic bag, tape",
+    {
+     "item": "a board 30 by 20 centimetres, a clean plastic bag, tape",
+     "buy": "b-board"
+    },
     "paper, card, foil or an empty plastic bottle for a gutter",
     "a small cup, a tablespoon, a jug of water",
     "books for the roof's tilt, a baking tray and a dry towel"

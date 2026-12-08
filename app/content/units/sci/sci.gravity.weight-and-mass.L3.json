@@ -1179,7 +1179,8 @@
     },
     {
      "item": "a kitchen scale, or packets with the mass printed on them (a 100 gram soap, a 500 gram dal packet, a 1 kilogram rice packet)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-kitchen-or-weighing-scale"
     },
     {
      "item": "rice or dal, about 1 kilogram, and a thin plastic bag with handles",
@@ -2258,7 +2259,8 @@
     },
     {
      "item": "kitchen paper or cotton wool, and water",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "4 to 6 seeds that sprout fast, like moong or chana, soaked overnight",
@@ -2387,7 +2389,10 @@
     "Test it here on Earth, but explain why it would also work in space."
    ],
    "materials": [
-    "a 30 cm ruler",
+    {
+     "item": "a 30 cm ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    },
     "tape",
     "a few things to compare, like an eraser, a ₹5 coin, a small stone and a bunch of keys",
     "a table edge",

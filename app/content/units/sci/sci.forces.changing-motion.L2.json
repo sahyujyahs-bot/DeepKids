@@ -340,7 +340,8 @@
     },
     {
      "item": "a big sheet of newspaper or chart paper, taped flat on a smooth floor",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "3 or 4 steel tumblers or small heavy books, to hold the wall up",
@@ -1273,7 +1274,8 @@
     },
     {
      "item": "ice-cream sticks, to stack as a base",
-     "qty": 6
+     "qty": 6,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     },
     {
      "item": "rubber bands",
@@ -1285,7 +1287,8 @@
     },
     {
      "item": "a measuring tape or a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a table",
@@ -1293,7 +1296,8 @@
     },
     {
      "item": "chart paper and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     }
    ],
    "safety": "Shoot only at an empty floor or a wall. Never aim at a person, an animal or a face. Keep fingers out of the rubber bands when they are stretched.",

@@ -1166,7 +1166,8 @@
    "materials": [
     {
      "item": "a tape measure, or a long string and a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a piece of string 65 cm long, with a knot at each end",
@@ -1178,7 +1179,8 @@
     },
     {
      "item": "masking tape or a few sticky notes",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-sticky-notes"
     },
     {
      "item": "a notebook page and a pencil",
@@ -1772,7 +1774,8 @@
    "materials": [
     {
      "item": "a large sheet of paper or chart paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "a pencil and a pen for each person",
@@ -1905,7 +1908,10 @@
     "a notebook about 1.5 cm thick for the step",
     "a ruler and a pencil",
     "tape or sticky tack",
-    "a small toy car"
+    {
+     "item": "a small toy car",
+     "buy": "b-a-small-toy-car-with-free-ro"
+    }
    ],
    "general": [
     "A straight ramp that runs sideways along the front of the step. It is 18 cm long and 12 cm deep.",

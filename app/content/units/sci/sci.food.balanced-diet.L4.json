@@ -681,7 +681,8 @@
     },
     {
      "item": "a long spoon, a plate, a ruler marked in millimetres, a timer and the results table",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "safety": "A grown-up does all the cooking, because the pan, the boiling water and the steam are hot. A grown-up lifts the bags out with a long spoon. Children stand back from the stove. They press a seed, on a plate or between thumb and finger, only after the seed has cooled for a minute. Do not eat raw sprouts if anyone at home is very young, old or ill. Wash sprouts well and cook them. This test cooks them well, so it is safe to taste at the end. Skip tasting if anyone has a pulse allergy.",
@@ -1436,7 +1437,8 @@
     },
     {
      "item": "the packet of ragi flour, to read the label",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ragi"
     }
    ],
    "safety": "A grown-up works the stove. The porridge is hot and can spit when it bubbles, so stand back and use a long spoon. Let it cool for a few minutes before tasting.",

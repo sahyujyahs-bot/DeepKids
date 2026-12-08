@@ -919,7 +919,8 @@
     },
     {
      "item": "a bowl that holds about 2 litres, and a measuring jug that holds 1 litre",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-jug-or-syringe--"
     },
     {
      "item": "12 ice cubes from the same tray, and a plate to stand them on. If they are very small, use 16 and put 8 in each.",
@@ -1215,7 +1216,8 @@
     },
     {
      "item": "a small round balloon, stretched a few times by blowing it up and letting the air out",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-balloons--a-packet"
     },
     {
      "item": "a soft string or a tape measure, and a ruler",

@@ -1935,7 +1935,8 @@
     },
     {
      "item": "a funnel or a paper cone, a marker, a piece of string and a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-funnel"
     }
    ],
    "schedule": [
@@ -2279,11 +2280,13 @@
    "materials": [
     {
      "item": "about 30 paper clips, ideally in three colours (or strips of coloured paper made into a paper chain)",
-     "qty": 30
+     "qty": 30,
+     "buy": "b-clips"
     },
     {
      "item": "a piece of thin card, like a cereal box, with a slot cut in it just wide enough for one paper clip",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clips"
     },
     {
      "item": "a small ball of wool or cotton thread, for fibre",
@@ -2910,7 +2913,10 @@
    ],
    "materials": [
     "paper and pencil",
-    "a kitchen scale, if you have one"
+    {
+     "item": "a kitchen scale, if you have one",
+     "buy": "b-a-kitchen-or-weighing-scale"
+    }
    ],
    "general": [
     "Theplas or khakhra, which stay good for days.",

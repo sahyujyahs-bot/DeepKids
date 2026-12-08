@@ -1290,7 +1290,8 @@
     },
     {
      "item": "white vinegar, if you have it (skip this cup if not)",
-     "qty": "1 tablespoon"
+     "qty": "1 tablespoon",
+     "buy": "b-vinegar"
     },
     {
      "item": "tamarind water: a lemon-sized ball of tamarind soaked in 4 tablespoons of hot water for 10 minutes and squeezed",
@@ -1521,7 +1522,8 @@
     },
     {
      "item": "a kitchen scale that reads to 1 gram, if you have one (optional)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-kitchen-or-weighing-scale"
     }
    ],
    "safety": "A grown-up cuts the slices with the knife. Do not eat the slices after drying, because they have sat out for days and can grow mould.",

@@ -953,7 +953,8 @@
     },
     {
      "item": "a long straight stick about 1 metre long (a mop stick, bamboo pole or curtain rod), two heavy chairs, masking tape and a soft cushion. No stick? Tie the top band to a window grill bar or a strong hook instead.",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a strong carrier or cloth bag with handles, to hang from the bands (double a thin polythene bag so it cannot tear)",
@@ -965,7 +966,8 @@
     },
     {
      "item": "a phone or clock that shows seconds, and a 30 centimetre ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "paper and a pencil",
@@ -1135,7 +1137,8 @@
     },
     {
      "item": "a 30 centimetre ruler, and a helper to read it (a phone video of the bag beside the ruler also works)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a phone with a free metronome app, or the phone stopwatch and a helper to call the time (see the steps)",
@@ -1275,7 +1278,8 @@
     },
     {
      "item": "a hook, nail, window grill or door handle to hang things from, and a 30 centimetre ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "squared paper, a pencil and a calculator or paper for dividing",
@@ -1801,7 +1805,8 @@
     },
     {
      "item": "a heavy book, masking tape and a table with a flat edge",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "modelling clay or plasticine, in 3 lumps of 20, 40 and 80 grams, and 2 mystery lumps between 30 and 70 grams (a small pack is about Rs 20 to 40). Keep the lumps in a polythene bag between the days. No kitchen scale? Ask a kirana, jeweller or medical shop to weigh the lumps; digital ones read to 1 gram.",
@@ -1964,7 +1969,10 @@
     "a small cardboard box with a lid, about the size of a shoebox",
     "a pile of coins of the same size, at least 10",
     "rubber bands, paper cups, a piece of sponge, cloth, newspaper and cardboard",
-    "masking tape and scissors",
+    {
+     "item": "masking tape and scissors",
+     "buy": "b-paper-masking-tape"
+    },
     "a ruler, and a soft mat or folded blanket under the drop"
    ],
    "safety": "Drop the box over a soft mat or folded blanket. Keep your feet out of the way of the box. A grown-up cuts the cardboard if scissors are needed.",

@@ -707,11 +707,13 @@
     },
     {
      "item": "a sturdy rubber band, about 8 to 10 centimetres long when lying flat (the kind that ties a bundle of notes), and a spare; use two side by side if one is too stiff",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-bands"
     },
     {
      "item": "a marker pen, a ruler and masking tape or sticky tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a smooth, clean, dry floor or table, at least 1 metre long",
@@ -869,7 +871,8 @@
     },
     {
      "item": "a long piece of plain cotton thread or thin string, about 1 metre",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-string"
     },
     {
      "item": "a small plastic bottle of about 200 millilitres, full of water, with the cap on",
@@ -877,11 +880,13 @@
     },
     {
      "item": "a very small plastic bag or paper cup, and about 150 paper clips (a box of 100 costs a few rupees at a stationery shop; small coins also work, counted by number)",
-     "qty": 150
+     "qty": 150,
+     "buy": "b-clips"
     },
     {
      "item": "masking tape, a heavy book and a cushion",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a table with an edge, and the results table",
@@ -1431,7 +1436,10 @@
     "a bottle of 500 millilitres full of water, with the cap on",
     "about 1 metre of cotton string or thicker twine (thin sewing thread may snap or cut the fingers)",
     "pencils, spoons, tumblers or other posts",
-    "masking tape and a heavy book to fix the post to the table",
+    {
+     "item": "masking tape and a heavy book to fix the post to the table",
+     "buy": "b-paper-masking-tape"
+    },
     "a cushion for the floor",
     "paper and a pencil"
    ],

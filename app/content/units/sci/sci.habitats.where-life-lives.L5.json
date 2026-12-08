@@ -939,7 +939,8 @@
     },
     {
      "item": "ruler marked in millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "folded newspaper or a thin towel, wide enough to cover two sheets side by side",
@@ -1184,7 +1185,8 @@
     },
     {
      "item": "ruler or measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "tablespoon",
@@ -1417,7 +1419,8 @@
     },
     {
      "item": "thin paper to trace through, such as butter paper or a page from a thin notebook",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-butter-paper-or-tracing-pape"
     },
     {
      "item": "pencil, two colour pencils and scissors",
@@ -1527,7 +1530,8 @@
     },
     {
      "item": "stiff atta dough or modelling clay, about two handfuls",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-modelling-clay-or-plasticine"
     },
     {
      "item": "water and a small cup for taking water out",
@@ -1535,7 +1539,8 @@
     },
     {
      "item": "ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "record": "Take two photos of the tray, one with high water and one with low water. Point to the mainland, the two islands, the shallow channel and the deep channel, and say which island joined. Or draw the tray from the side twice and label it.",
@@ -1616,7 +1621,8 @@
     },
     {
      "item": "ruler marked in millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "notebook",

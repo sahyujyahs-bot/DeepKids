@@ -2347,7 +2347,8 @@
     },
     {
      "item": "cotton wool, the kind used for diya wicks or first aid: two equal tufts, each about the size of a lime",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "a strip of paper with lines drawn across it",

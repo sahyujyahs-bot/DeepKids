@@ -743,7 +743,8 @@
     },
     {
      "item": "a ruler or measuring tape, a pen, and scissors",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a phone stopwatch, or a clock that shows seconds",
@@ -924,7 +925,8 @@
     },
     {
      "item": "a ruler or measuring tape and a pen",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a phone stopwatch, or a clock that shows seconds",
@@ -1056,7 +1058,8 @@
     },
     {
      "item": "a ruler with millimetre marks, and a measuring tape if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a grain of rice, a coin and a peppercorn",
@@ -1498,7 +1501,10 @@
     "2 rubber bands that fit round it",
     "a pen that writes on the peel",
     "a peppercorn or a small bead",
-    "a ruler",
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    },
     "9 coins or buttons as tokens",
     "a notebook and a pencil"
    ],
