@@ -6,7 +6,7 @@
   "n": 6,
   "title": "Our Community and Public Administration",
   "source": "NIOS Open Basic Education, Environmental Studies Level B, Lesson 6 (lesson pages 94–109)",
-  "summary": "India is a democracy: government of the people, by the people and for the people, resting on every adult's vote. Your child learns how the Constitution divides power between the legislature (Parliament: Lok Sabha and Rajya Sabha), the executive (President, Prime Minister, ministers and officials) and the judiciary (the Supreme Court and other courts); how power is shared between the Centre and the states; and how villages (gram sabha, gram panchayat, block and district panchayats) and towns (councils, municipalities and corporations) govern themselves. They run family votes and a mock gram sabha, play a shared-resource game, and find out who their own representatives are.",
+  "summary": "The book uses a classroom story to explain what the Sun, Moon, stars, planets and satellites are, how the spinning Earth makes day and night, and how the Earth's yearly trip round the Sun gives the seasons. It uses a shadow stick, a scale walk, a ball and lamp, a globe and torch, and night-sky watching. The book makes two slips: it says the Earth spins east to west, and it says seasons come from distance to the Sun.",
   "goals": [
     "By the end your child can explain what democracy means, why every vote matters, and who can vote in India and how.",
     "By the end your child can name the three organs of government and say what each does, with an example from real life.",
@@ -16,18 +16,54 @@
     "By the end your child can name the local body that runs their own town or village, find their ward or panchayat and their representatives, and suggest how a citizen can get a local problem solved."
   ],
   "words": [
-    ["democracy", "government of the people, by the people, for the people, where citizens choose their rulers by voting"],
-    ["constitution", "the basic book of rules for how a country is governed; India's came into force on 26 January 1950"],
-    ["franchise", "the right to vote"],
-    ["legislature", "the body that makes laws; at the Centre it is Parliament (Lok Sabha and Rajya Sabha)"],
-    ["executive", "the part of government that carries out laws and runs the country: the President, Prime Minister, ministers and officials"],
-    ["judiciary", "the courts, which settle disputes, explain the laws and protect the Constitution and citizens' rights"],
-    ["coalition", "a government formed by several parties together when no single party has a majority"],
-    ["federal", "a system where power is shared between a central government and state governments"],
-    ["local self-government", "local people running their own village or town through elected bodies such as panchayats and municipalities"],
-    ["gram sabha", "the meeting of all adult voters of a village panchayat area"],
-    ["ward", "one part of a town or city that elects one member to the local council"],
-    ["quorum", "the smallest number of members who must be present for a meeting's decisions to count"]
+    [
+      "democracy",
+      "government of the people, by the people, for the people, where citizens choose their rulers by voting"
+    ],
+    [
+      "constitution",
+      "the basic book of rules for how a country is governed; India's came into force on 26 January 1950"
+    ],
+    [
+      "franchise",
+      "the right to vote"
+    ],
+    [
+      "legislature",
+      "the body that makes laws; at the Centre it is Parliament (Lok Sabha and Rajya Sabha)"
+    ],
+    [
+      "executive",
+      "the part of government that carries out laws and runs the country: the President, Prime Minister, ministers and officials"
+    ],
+    [
+      "judiciary",
+      "the courts, which settle disputes, explain the laws and protect the Constitution and citizens' rights"
+    ],
+    [
+      "coalition",
+      "a government formed by several parties together when no single party has a majority"
+    ],
+    [
+      "federal",
+      "a system where power is shared between a central government and state governments"
+    ],
+    [
+      "local self-government",
+      "local people running their own village or town through elected bodies such as panchayats and municipalities"
+    ],
+    [
+      "gram sabha",
+      "the meeting of all adult voters of a village panchayat area"
+    ],
+    [
+      "ward",
+      "one part of a town or city that elects one member to the local council"
+    ],
+    [
+      "quorum",
+      "the smallest number of members who must be present for a meeting's decisions to count"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -69,8 +105,85 @@
           "do": "Read the paragraph on states and single citizenship. Ask: 'If your cousin moves from Bihar to Karnataka, does she need a new citizenship?' (No; we are all citizens of India, with the same rights in every state.) Then ask your child to repeat the meaning of democracy in their own words."
         }
       ],
-      "need": ["Lesson pages 94–95", "paper slips for voting", "a box or bowl as a ballot box", "a party symbol on a poster or online (optional)"],
-      "prep": []
+      "need": [
+        "Lesson pages 94–95",
+        "paper slips for voting",
+        "a box or bowl as a ballot box",
+        "a party symbol on a poster or online (optional)"
+      ],
+      "prep": [],
+      "pages": "Pages 81–83",
+      "book": "The book opens a classroom story in which children share old tales about the Sun, Moon and stars, and the teacher says the Earth does not stand on anything.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where does the Sun go at night? Why does the Moon change shape? What are stars made of?\"",
+          "when": "Before you teach anything. Write the answers down without correcting.",
+          "why": "Your child says what they think now, so they can see later how their ideas changed with evidence.",
+          "next": "Keep the answers. Read them back at the end and let your child correct each one."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sun-shadow clock",
+          "mins": 10,
+          "need": "A stick, a pot of soil or bottle of sand, a big sheet of paper, a phone compass",
+          "why": "Your child sees from a shadow that the Sun seems to cross the sky because the Earth turns. Never look straight at the Sun.",
+          "steps": [
+            "In a sunny spot, stand the stick upright in the pot on the paper. Mark north with the compass.",
+            "Before 10 am, mark the tip of the shadow, write the time and measure its length.",
+            "Mark it again at about 12 noon and at about 3 pm, then join the three dots.",
+            "A shadow always points away from the light. In the morning the Sun looks low in the east and the shadow points west; at noon it is shortest; in the afternoon it points east. The Earth spins west to east, so the Sun seems to move east to west. The Jantar Mantar in Jaipur, built by Maharaja Sawai Jai Singh II, has a giant one."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Will the shadow be longer or shorter at noon, and which way will it point? And at 3 pm?\"",
+          "why": "Your child guesses before testing, which is how a fair test starts.",
+          "next": "Write the guesses and check them against the marks."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When was the shadow shortest? Which way did it point in the morning and in the afternoon?\"",
+          "when": "After marking the shadow at noon and 3 pm.",
+          "why": "Your child reads the pattern from their own marks.",
+          "good": "\"Shortest near noon. West in the morning, east in the afternoon.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think people made up stories about the Sun, the Moon and the stars?\"",
+          "why": "Long ago people had no telescopes or spacecraft, so stories explained the sky and comforted children. Your child learns that a story about grandparents watching from the sky is about love, and it is a different kind of thing from a test.",
+          "good": "\"They did not have a way to find out.\"",
+          "next": "Tell them the Earth does not stand on anything: it moves through space."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Buffon thought the Earth broke off from the Sun after a comet hit it. The book says something like this too. Why do you think good scientists keep checking, even old ideas in books?\"",
+          "why": "Georges-Louis Leclerc, Comte de Buffon, suggested this in 1749, and later evidence showed it was wrong. Today scientists think the Sun and planets formed together about four and a half billion years ago from a spinning cloud of gas and dust. Your child learns that even books can carry old ideas.",
+          "next": "Say that good scientists check.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is the Sun moving across the sky, or is something else moving?\"",
+          "why": "Seeming to move is not the same as moving. Your child starts to question what they see.",
+          "next": "Keep the answer open for now. The globe and torch will test it later."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"You are moving at nearly 1,500 kilometres an hour right now, and you notice nothing. What else might be true that you do not notice?\"",
+          "why": "Your child learns that we cannot always feel what is true, so we need tests.",
+          "next": "Do not give an answer. Think of air pressing on you, blood moving in you, and starlight reaching your eyes.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 2,
@@ -109,8 +222,67 @@
           "do": "Quick quiz: 'Elected directly by people?' (Lok.) 'Elected by MLAs?' (Rajya.) 'Five-year term for the whole house?' (Lok.) 'Never dissolved?' (Rajya.) 'Has 12 nominated members?' (Rajya.) 'The party with a majority here forms the government?' (Lok.)"
         }
       ],
-      "need": ["Lesson pages 95–96", "54 beans or buttons", "chart paper and sketch pens", "phone or newspaper to look up current office-holders"],
-      "prep": []
+      "need": [
+        "Lesson pages 95–96",
+        "54 beans or buttons",
+        "chart paper and sketch pens",
+        "phone or newspaper to look up current office-holders"
+      ],
+      "prep": [],
+      "pages": "Pages 83–84",
+      "book": "The book explains what a star, a planet and a satellite are, and shows the planets in order from the Sun.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the Sun made of? Why is the Sun called a star? Why is the Earth called a planet?\"",
+          "why": "Your child learns that the Sun is a huge ball of very hot glowing gas that shines with its own light, and that the Earth goes round the Sun and only reflects its light.",
+          "good": "\"The Sun makes its own light. The Earth goes round it.\"",
+          "next": "The book says the Sun is fire and gases. Fire needs air, so say the Sun shines because deep inside it hydrogen is squeezed into helium, which gives out heat and light."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Planet order sentence",
+          "mins": 5,
+          "why": "Your child remembers the eight planets in order from the Sun.",
+          "steps": [
+            "Teach: \"My Very Educated Mother Just Served Us Noodles\": Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.",
+            "Your child says it three times, then writes the planets in order.",
+            "Add one fact each: Mercury is closest, Venus is hottest, Earth is where life is known, Mars looks red, Jupiter is biggest, Saturn has rings, Uranus is tipped on its side, Neptune is farthest and windy."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child feels how far apart the planets are, and how crowded the four rocky planets are near the Sun."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which planets are close together and which are very far apart? Why does it take years to send a spacecraft to Neptune?\"",
+          "when": "After the scale walk.",
+          "why": "Your child uses their walk to explain why distances in space are so large.",
+          "good": "\"The four rocky planets are close to the Sun and the four giants are spread far out. Neptune is very far.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Pluto was called the ninth planet, then a dwarf planet. Which rule for a planet do you think is best, and would Pluto pass your rule?\"",
+          "why": "In 2006 the International Astronomical Union voted that a planet must go round the Sun, be round, and have cleared its path of other objects. Pluto shares its path with many icy bodies, so it was named a dwarf planet. Some planetary scientists still disagree, and your child learns that scientists can agree on what Pluto is like but not on the name.",
+          "next": "Do not give an answer. Let your child argue a side. On the walk, Pluto would be about 40 steps from the Sun.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Earth spins from west to east, but the book says east to west. How would you check which way it spins?\"",
+          "why": "Your child learns that books can have slips and that they can use a model to check.",
+          "next": "Save the answer for the globe and torch test later.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 3,
@@ -150,8 +322,70 @@
           "ref": "ws1"
         }
       ],
-      "need": ["Lesson pages 96–98", "the government chart", "worksheet ws1"],
-      "prep": []
+      "need": [
+        "Lesson pages 96–98",
+        "the government chart",
+        "worksheet ws1"
+      ],
+      "prep": [],
+      "pages": "Pages 84–85",
+      "book": "The book explains satellites, the Moon, and why the Moon changes shape through Shukla Paksha and Krishna Paksha.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is a satellite? How many natural satellites does the Earth have?\"",
+          "why": "Your child learns that a satellite is a body that goes round a planet, and the Earth has one natural satellite, the Moon.",
+          "good": "\"A body that goes round a planet. The Moon.\"",
+          "next": "Tell them India also launches artificial satellites for weather forecasts, and that Chandrayaan-3 landed near the Moon's south pole in August 2023."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Ball and lamp Moon phases",
+          "mins": 12,
+          "need": "A lamp or phone torch, a ball or orange on a pencil, a dark room",
+          "why": "Your child sees why the Moon seems to change shape.",
+          "steps": [
+            "Darken a room and put a lamp without a shade on one side. This is the Sun.",
+            "Your child holds the ball on a pencil at arm's length, a little above their head. Their head is the Earth.",
+            "They turn slowly to the left and watch the lit part of the ball change: dark (Amavasya), a thin crescent, half, nearly full, full (Poornima) when the lamp is behind them, then shrinking.",
+            "Ask: \"Does the ball ever stop being half-lit by the lamp?\" No: half the Moon is always lit by the Sun, and we see different amounts of it.",
+            "Ask: \"From Amavasya to Poornima, which Paksha is it?\" It is Shukla Paksha. The other way is Krishna Paksha."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Does the Moon make its own light? Why do we see only part of the Moon on most nights?\"",
+          "why": "Your child uses the model to explain that the Moon only reflects sunlight and that we see only part of the lit half.",
+          "good": "\"No, it reflects sunlight. We see only part of its lit half.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Name a festival on Poornima and one on Amavasya.\"",
+          "why": "Your child links the Moon's phases to festivals at home.",
+          "good": "Holi or Guru Nanak Jayanti on Poornima, and Deepawali on Amavasya.",
+          "next": "The cycle from Amavasya to Poornima is about 15 days and the full cycle is about 29 and a half days."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In January 1610 Galileo saw four small points of light near Jupiter that moved from night to night. Some people refused to look through his telescope. Why might someone refuse to look at evidence? What would you do if what you saw went against what everyone told you?\"",
+          "why": "Galileo Galilei made his own telescope and found they were moons going round Jupiter, proof that not everything goes round the Earth. Your child learns that looking at evidence takes courage.",
+          "next": "If you have binoculars, look at Jupiter on a clear night. Held steady on a wall, they can show its biggest moons as tiny dots.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is Chanda Mama really angry if you do not drink milk?\"",
+          "why": "Your child separates a loving family story from a fact: the Moon is a rocky ball with no feelings.",
+          "good": "\"No, the Moon has no feelings.\"",
+          "next": "Say that drinking milk is still good for you."
+        }
+      ]
     },
     {
       "n": 4,
@@ -185,8 +419,80 @@
           "ref": "v2"
         }
       ],
-      "need": ["Lesson pages 98–100", "a notebook for minutes", "pretend money (paper notes)", "family members or neighbours"],
-      "prep": [{"task": "Ask family members (and a neighbour, if possible) to attend a 15-minute mock gram sabha", "when": "morning"}]
+      "need": [
+        "Lesson pages 98–100",
+        "a notebook for minutes",
+        "pretend money (paper notes)",
+        "family members or neighbours"
+      ],
+      "prep": [
+        {
+          "task": "Ask family members (and a neighbour, if possible) to attend a 15-minute mock gram sabha",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 85 and 91",
+      "book": "The book describes stars, constellations, the Saptarishi and the Milky Way, and asks the child to watch the night sky.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If many stars are bigger than the Sun, why do they look so small?\"",
+          "why": "Your child learns that very far things look small and faint.",
+          "good": "\"They are extremely far away.\"",
+          "next": "The Sun looks biggest only because it is the closest star."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is a constellation? What is the group of seven stars near the Pole Star?\"",
+          "why": "Your child learns that a constellation is a pattern people see in a group of stars, and that the Saptarishi is called Ursa Major, or the Great Bear, in English.",
+          "good": "\"A pattern of stars. The Saptarishi.\"",
+          "next": "They were not really seven rishis: the stars are at different distances and only look close from Earth."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Near torch, far torch",
+          "mins": 10,
+          "need": "Two identical torches, a long dark room or the outdoors after dusk",
+          "why": "Your child sees that distance changes how big and bright a light looks, so we cannot tell a star's real size by looking.",
+          "steps": [
+            "Ask first: \"Two torches are exactly the same. If one is near and one is far, will they look the same?\"",
+            "Hold one torch 2 steps from your child and have another person hold an identical one 15 or 20 steps away. Your child compares size and brightness and draws them.",
+            "Now put a very bright torch far away and a dim one near. Ask: \"Can you tell which torch is really brighter just by looking?\" Not without knowing how far away each is."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child finds the Saptarishi and the Pole Star in the real sky and draws what they see."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the Milky Way?\"",
+          "why": "Your child learns that it is our galaxy, with billions of stars so far away that their light blurs into a white band.",
+          "good": "\"Akash Ganga, a band of very many stars.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Meghnad Saha learnt about stars only from their light, without ever going near one. How can light from something so far away tell us what it is made of and how hot it is?\"",
+          "why": "Meghnad Saha was born into a poor family near Dhaka. In 1920 he worked out an equation that lets astronomers read a star's temperature from its light. Your child learns that a clever idea can tell us about things we can never touch.",
+          "next": "Show a candle or a gas flame, with an adult: the blue part is hotter than the yellow. Bluish-white stars are hottest and reddish stars are cooler.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The Sun you see at sunset left the Sun 8 minutes ago. Do we ever see things exactly as they are, right now?\"",
+          "why": "Light takes time to travel, so we see the past. Your child learns that the stars they see left long ago.",
+          "next": "Do not give an answer. Ask what about sound and thunder.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -234,8 +540,85 @@
           "ref": "v4"
         }
       ],
-      "need": ["Lesson pages 100–102", "a bowl and about 60 beans or chickpeas", "3–4 players", "the government chart"],
-      "prep": []
+      "need": [
+        "Lesson pages 100–102",
+        "a bowl and about 60 beans or chickpeas",
+        "3–4 players",
+        "the government chart"
+      ],
+      "prep": [],
+      "pages": "Pages 86–87",
+      "book": "The book explains day and night as the spinning of the Earth, and tells how the days of the week got their names.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which way must the Earth spin so that the Sun rises in the east for India?\"",
+          "why": "Your child guesses before testing, then sees from the globe that the Earth spins west to east.",
+          "next": "Write the guess down."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child makes day, night and sunrise with a globe and torch."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Does the Sun really rise and set? How long does the Earth take to spin once?\"",
+          "why": "Your child learns that the Sun stays in place and the Earth turns once in about 24 hours.",
+          "good": "\"No, the Earth turns. About 24 hours.\"",
+          "next": "The book on page 81 says day and night happen because the Earth goes round the Sun. It is really because the Earth spins, as the book says on page 87."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When it is day in India, where is it night? Why do our relatives in America call at the time we are going to sleep?\"",
+          "why": "Your child uses the globe to see that different places face the Sun at different times.",
+          "good": "\"On the other side of the Earth, like the USA.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Weekdays named after the sky",
+          "mins": 5,
+          "why": "Your child learns that old names for the days come from the seven moving lights people could see.",
+          "steps": [
+            "Make a table: Ravivar is the Sun, Somvar the Moon, Mangalvar Mars, Budhvar Mercury, Guruvar Jupiter, Shukravar Venus, Shanivar Saturn.",
+            "Explain that people long ago named the days after the Sun, Moon and five planets they could see with their eyes.",
+            "Ask: \"Why are Uranus and Neptune not in the week?\" They cannot be seen without a telescope."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Would you change your answer now to 'Where does the Sun go at night?' What showed you?\"",
+          "why": "Your child changes their mind because of evidence, which is what scientists do.",
+          "good": "\"The Sun doesn't go anywhere. Our side of the Earth turns away from it. The globe and torch showed me.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Aryabhata wrote in 499 CE that the Earth turns, with the example of a man in a moving boat. Most people around him disagreed. When is it right to believe something before it is proved?\"",
+          "why": "Aryabhata said the Earth spins more than a thousand years before Copernicus. Your child learns that a good argument can be right before it is proved, and that good ideas from India were often argued against.",
+          "next": "Do not give an answer. Ask whether the boat example was a proof or a good argument.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Somewhere on the Earth it is always sunrise. Is there ever a moment when the whole world is asleep?\"",
+          "why": "Your child uses the spinning ball to see that day and night are always happening at once.",
+          "next": "Spin a ball slowly under a torch and look for any moment with no place on the day-night line.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -270,8 +653,87 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Lesson pages 102–104", "a voter ID card, or a municipal tax or electricity bill", "phone or computer", "paper or email for the letter", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "Lesson pages 102–104",
+        "a voter ID card, or a municipal tax or electricity bill",
+        "phone or computer",
+        "paper or email for the letter",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 87–89",
+      "book": "The book explains the seasons as the Earth going round the Sun, and lists India's six traditional seasons. Its reason, that summer comes when the Earth is nearest the Sun, is wrong.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The book says summer comes when the Earth is nearest the Sun. But the Earth is nearest the Sun in early January. Is it summer in India in January? And in Australia?\"",
+          "why": "Your child tests the book's claim against facts they know and finds it cannot be right.",
+          "good": "\"No, it is winter in India and summer in Australia.\"",
+          "next": "Tell them the real reason is the tilt of the Earth's axis, and let them test it."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If distance caused seasons, would both halves of the world have summer at the same time?\"",
+          "why": "Your child uses logic to show that distance cannot be the cause.",
+          "good": "\"Yes, but they do not.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child finds that slanting light spreads over more space and warms less, which is why a tilted Earth has seasons."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "India's six seasons",
+          "mins": 7,
+          "why": "Your child learns the traditional seasons and links them to what they see outside.",
+          "steps": [
+            "Make a ring of six: Vasant (spring, mid-March to mid-May, Holi), Grishma (summer, mid-May to mid-July), Varsha (monsoon, mid-July to mid-September), Sharad (mid-September to mid-November, Dussehra and Deepawali), Hemant (mid-November to mid-January), Shishir (winter, mid-January to mid-March, Makara Sankranti).",
+            "Say that months differ across India: Kerala's monsoon arrives in early June, Rajasthan's much later.",
+            "Ask: \"Which season is it now? What clue do you see outside: clothes, fruits, festivals?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How long does the Earth take to go round the Sun, and why do we add a day in a leap year?\"",
+          "why": "Your child learns that a year is about 365 and a quarter days, so a day is added every four years.",
+          "good": "\"About 365 days, a quarter day extra.\""
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"It is winter in Srinagar and summer in Sydney at the same moment. So what season is the Earth in?\"",
+          "why": "Your child learns that a season belongs to a place and to the lean of the Earth, so no single season covers the whole Earth.",
+          "next": "Do not give an answer. Think about the tilted Earth going round the Sun.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some people count three seasons, some four and some six. Who is right?\"",
+          "why": "Seasons are a way people choose to split the year. The six ritus fit North India well, the weather department's four fit India's rainfall, and three may fit Chennai or Kochi better.",
+          "next": "Do not give an answer. Ask whether more than one good way can cut the same year into parts.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Should a festival stay on its old star date, or move to stay with the season it once marked?\"",
+          "why": "Many Indian festivals are set by the stars, and the calendar slowly drifts away from the seasons. Your child sees that a tradition and a fact can pull in different directions.",
+          "next": "Do not give an answer. Ask what would be gained and lost by moving it.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 7,
@@ -305,8 +767,74 @@
           "ref": "a2"
         }
       ],
-      "need": ["Lesson pages 104–107", "worksheets ws2 and ws3", "the government chart", "the bean Lok Sabha", "a copy of the letter"],
-      "prep": []
+      "need": [
+        "Lesson pages 104–107",
+        "worksheets ws2 and ws3",
+        "the government chart",
+        "the bean Lok Sabha",
+        "a copy of the letter"
+      ],
+      "prep": [],
+      "pages": "Pages 89–91",
+      "book": "The book revises with Let's Revise and Practice questions, and ends with Let's do and learn.",
+      "items": [
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 12,
+          "need": "Globe and torch, ball and lamp, shadow paper, night-sky drawing",
+          "why": "Your child teaches you, which shows what they know and where they are unsure.",
+          "steps": [
+            "Your child is the teacher. Using the globe and torch, the ball and lamp, the shadow paper and the night-sky drawing, they teach you in 5 minutes: star, planet and satellite; the eight planets; day and night; phases of the Moon; and the real reason for seasons.",
+            "Ask two student questions: \"Does the Earth stand on a cow's horns?\" and \"Is it summer because we are close to the Sun?\"",
+            "Read your child's first answers aloud and let them correct each one."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"On which days are day and night equal? Which is the longest day, and which is the shortest?\"",
+          "why": "Your child links the tilt of the Earth to the length of day through the year.",
+          "good": "Equal around 21 March and 23 September, longest around 21 June, shortest around 21–22 December."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is it true that the Moon shines with its own light, and that a body that goes round the Sun is called a satellite?\"",
+          "why": "Your child corrects false statements using what they learned: both are wrong.",
+          "good": "\"No: the Moon reflects light, and a body that goes round the Sun is a planet.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The book is not always right, as with the spin direction and the seasons. How would you decide whether to trust a book, a teacher or a model you made yourself?\"",
+          "why": "Your child practises weighing evidence from different sources.",
+          "next": "Do not give an answer. Praise reasons that use their own tests.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Streetlights make cities safer for people, and they confuse turtles, birds and insects. Who should the night belong to?\"",
+          "why": "Owls, bats, moths and many frogs live their busiest lives at night. Your child thinks about whose world we change when we light up the night.",
+          "next": "Do not give an answer. Look at the insects around a street lamp tonight.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do people in India have one clock time when the Sun rises about an hour earlier in Guwahati than in Mumbai? Is noon a fact about the Sun, or an agreement between people?\"",
+          "why": "Noon by the Sun is about 11:23 in Guwahati and about 12:38 in Mumbai, but all Indian clocks agree on one time. Some people in the north-east say India should have two time zones, and others prefer one for simplicity.",
+          "next": "Do not give an answer. Ask who gains and who loses with each choice.",
+          "open": true
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -316,21 +844,125 @@
       "title": "How India is governed",
       "day": 3,
       "sections": [
-        ["A. Democracy and voting", [
-          {"t": "fill", "p": "Democracy is government of the people, by the people and ____ the people.", "a": ["for"]},
-          {"t": "fill", "p": "In India, every citizen aged ____ or above whose name is on the voters' list can vote.", "a": ["18", "eighteen"]},
-          {"t": "mcq", "p": "Why does a country need a constitution?", "opts": ["It sets the rules for how the country is run and protects people's rights", "It lists all the cities", "It tells people what to eat", "It chooses the cricket team"], "a": 0}
-        ]],
-        ["B. Three organs", [
-          {"t": "match", "p": "Match each organ to its job.", "pairs": [["Legislature", "Makes laws"], ["Executive", "Carries out laws and runs the country"], ["Judiciary", "Explains laws and protects the Constitution"]]},
-          {"t": "sort", "p": "Sort these into the organ they belong to.", "items": ["Lok Sabha", "Rajya Sabha", "Prime Minister", "District collector", "Supreme Court", "High Court"], "cats": ["Legislature", "Executive", "Judiciary"]}
-        ]],
-        ["C. Parliament and states", [
-          {"t": "match", "p": "Match each to its term.", "pairs": [["Lok Sabha", "5 years"], ["Rajya Sabha member", "6 years"], ["Governor (usually)", "5 years"]]},
-          {"t": "mcq", "p": "Rajya Sabha members are elected by the state assemblies. Why might this be a good idea?", "opts": ["The voters choose nobody", "Each state gets a voice in making the country's laws", "It makes voting faster", "It lets the Supreme Court decide"], "a": 1},
-          {"t": "fill", "p": "In a state, the head of the government who leads the ministers is the Chief ____.", "a": ["Minister"]},
-          {"t": "fill", "p": "If no party has a majority, several parties may form a ____ government.", "a": ["coalition"]}
-        ]]
+        [
+          "A. Democracy and voting",
+          [
+            {
+              "t": "fill",
+              "p": "Democracy is government of the people, by the people and ____ the people.",
+              "a": [
+                "for"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "In India, every citizen aged ____ or above whose name is on the voters' list can vote.",
+              "a": [
+                "18",
+                "eighteen"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why does a country need a constitution?",
+              "opts": [
+                "It sets the rules for how the country is run and protects people's rights",
+                "It lists all the cities",
+                "It tells people what to eat",
+                "It chooses the cricket team"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Three organs",
+          [
+            {
+              "t": "match",
+              "p": "Match each organ to its job.",
+              "pairs": [
+                [
+                  "Legislature",
+                  "Makes laws"
+                ],
+                [
+                  "Executive",
+                  "Carries out laws and runs the country"
+                ],
+                [
+                  "Judiciary",
+                  "Explains laws and protects the Constitution"
+                ]
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort these into the organ they belong to.",
+              "items": [
+                "Lok Sabha",
+                "Rajya Sabha",
+                "Prime Minister",
+                "District collector",
+                "Supreme Court",
+                "High Court"
+              ],
+              "cats": [
+                "Legislature",
+                "Executive",
+                "Judiciary"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Parliament and states",
+          [
+            {
+              "t": "match",
+              "p": "Match each to its term.",
+              "pairs": [
+                [
+                  "Lok Sabha",
+                  "5 years"
+                ],
+                [
+                  "Rajya Sabha member",
+                  "6 years"
+                ],
+                [
+                  "Governor (usually)",
+                  "5 years"
+                ]
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Rajya Sabha members are elected by the state assemblies. Why might this be a good idea?",
+              "opts": [
+                "The voters choose nobody",
+                "Each state gets a voice in making the country's laws",
+                "It makes voting faster",
+                "It lets the Supreme Court decide"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "In a state, the head of the government who leads the ministers is the Chief ____.",
+              "a": [
+                "Minister"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "If no party has a majority, several parties may form a ____ government.",
+              "a": [
+                "coalition"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -339,18 +971,81 @@
       "title": "Local government in action",
       "day": 6,
       "sections": [
-        ["A. Who does what?", [
-          {"t": "sort", "p": "Who would you contact first for each problem?", "items": ["A broken streetlight in a city", "A village hand-pump not working", "A new national law on the internet", "Police not taking a complaint", "Registering a baby's birth in a village", "Garbage not collected in a town"], "cats": ["Municipality or councillor", "Gram panchayat", "Parliament or MP", "State government"]},
-          {"t": "mcq", "p": "A gram sabha has 600 members. With a quorum of 10%, at least how many must attend for its decisions to count?", "opts": ["6", "60", "100", "300"], "a": 1}
-        ]],
-        ["B. Numbers", [
-          {"t": "write", "p": "The Lok Sabha has 543 elected seats. Party P wins 240 and Party Q wins 60 who agree to support P. Can they form a government? Show your working.", "lines": 3},
-          {"t": "table", "p": "Fill in your own representatives.", "cols": ["Level", "Body", "Name of my representative"], "rows": 4, "prefill": ["Local (ward or panchayat)", "State", "Centre (Lok Sabha)", "Head of state government"]}
-        ]],
-        ["C. Explain", [
-          {"t": "write", "p": "Five friends vote on a picnic place. No place gets more than half the votes. They drop the least-liked place and vote again. Could the winner change? What does this tell you about voting rules?", "lines": 3},
-          {"t": "write", "p": "In the pasture game, what happened without rules, and what changed with rules? Which panchayat duty is like this game?", "lines": 3}
-        ]]
+        [
+          "A. Who does what?",
+          [
+            {
+              "t": "sort",
+              "p": "Who would you contact first for each problem?",
+              "items": [
+                "A broken streetlight in a city",
+                "A village hand-pump not working",
+                "A new national law on the internet",
+                "Police not taking a complaint",
+                "Registering a baby's birth in a village",
+                "Garbage not collected in a town"
+              ],
+              "cats": [
+                "Municipality or councillor",
+                "Gram panchayat",
+                "Parliament or MP",
+                "State government"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "A gram sabha has 600 members. With a quorum of 10%, at least how many must attend for its decisions to count?",
+              "opts": [
+                "6",
+                "60",
+                "100",
+                "300"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Numbers",
+          [
+            {
+              "t": "write",
+              "p": "The Lok Sabha has 543 elected seats. Party P wins 240 and Party Q wins 60 who agree to support P. Can they form a government? Show your working.",
+              "lines": 3
+            },
+            {
+              "t": "table",
+              "p": "Fill in your own representatives.",
+              "cols": [
+                "Level",
+                "Body",
+                "Name of my representative"
+              ],
+              "rows": 4,
+              "prefill": [
+                "Local (ward or panchayat)",
+                "State",
+                "Centre (Lok Sabha)",
+                "Head of state government"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Explain",
+          [
+            {
+              "t": "write",
+              "p": "Five friends vote on a picnic place. No place gets more than half the votes. They drop the least-liked place and vote again. Could the winner change? What does this tell you about voting rules?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "In the pasture game, what happened without rules, and what changed with rules? Which panchayat duty is like this game?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     },
     {
@@ -359,17 +1054,52 @@
       "title": "Thinking about democracy",
       "day": 7,
       "sections": [
-        ["A. Different views", [
-          {"t": "write", "p": "Gandhiji wanted villages to govern themselves; Dr Ambedkar worried that powerful groups in a village could treat others unfairly. Write one point for each, and say how the reservation of panchayat seats tries to answer Ambedkar's worry.", "lines": 5},
-          {"t": "write", "p": "In 1951 some people said India's adults could not vote wisely because most could not read. Using the lesson, write how India answered this, and whether you think they were right.", "lines": 4}
-        ]],
-        ["B. Puzzles", [
-          {"t": "mcq", "p": "In a ward election, A gets 400 votes, B gets 350 and C gets 300. A wins. Which is true?", "opts": ["A won more than half of all votes", "A won, though most voters chose someone else", "B should win", "There was no winner"], "a": 1},
-          {"t": "write", "p": "Why do you think the Constitution says the President is elected but acts on the advice of the Prime Minister and cabinet? What could go wrong if the President could do anything alone?", "lines": 3}
-        ]],
-        ["C. Your view", [
-          {"t": "write", "p": "Should the voting age be lowered to 16? Give one argument for and one against, then your view.", "lines": 4}
-        ]]
+        [
+          "A. Different views",
+          [
+            {
+              "t": "write",
+              "p": "Gandhiji wanted villages to govern themselves; Dr Ambedkar worried that powerful groups in a village could treat others unfairly. Write one point for each, and say how the reservation of panchayat seats tries to answer Ambedkar's worry.",
+              "lines": 5
+            },
+            {
+              "t": "write",
+              "p": "In 1951 some people said India's adults could not vote wisely because most could not read. Using the lesson, write how India answered this, and whether you think they were right.",
+              "lines": 4
+            }
+          ]
+        ],
+        [
+          "B. Puzzles",
+          [
+            {
+              "t": "mcq",
+              "p": "In a ward election, A gets 400 votes, B gets 350 and C gets 300. A wins. Which is true?",
+              "opts": [
+                "A won more than half of all votes",
+                "A won, though most voters chose someone else",
+                "B should win",
+                "There was no winner"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Why do you think the Constitution says the President is elected but acts on the advice of the Prime Minister and cabinet? What could go wrong if the President could do anything alone?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Your view",
+          [
+            {
+              "t": "write",
+              "p": "Should the voting age be lowered to 16? Give one argument for and one against, then your view.",
+              "lines": 4
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -379,7 +1109,12 @@
       "title": "Does the voting rule change the winner?",
       "day": 1,
       "question": "With the same voters and the same choices, can different voting rules give different winners?",
-      "need": ["paper slips", "a box or bowl (ballot box)", "at least 5 voters (family, neighbours, or let soft toys 'vote' using cards you pre-write)", "a pencil and paper"],
+      "need": [
+        "paper slips",
+        "a box or bowl (ballot box)",
+        "at least 5 voters (family, neighbours, or let soft toys 'vote' using cards you pre-write)",
+        "a pencil and paper"
+      ],
       "steps": [
         "Agree on 3 or 4 choices for Sunday dinner, for example dosa, rajma-chawal, pulao, pav bhaji.",
         "Round 1, 'most votes wins': each voter secretly writes one choice and drops it in the box. Your child counts aloud and records the votes.",
@@ -398,7 +1133,12 @@
       "title": "The village pasture game",
       "day": 5,
       "question": "When a shared resource (a pasture, a pond, a forest) belongs to everyone, does it get used up? Do rules made by the users themselves help?",
-      "need": ["a bowl", "about 60 beans, chickpeas or buttons", "3–4 players", "paper to record"],
+      "need": [
+        "a bowl",
+        "about 60 beans, chickpeas or buttons",
+        "3–4 players",
+        "paper to record"
+      ],
       "steps": [
         "Put 20 beans in the bowl: this is the village pasture. Each bean is grass for one cow for a season.",
         "Rules of nature: after each round, the grass left in the bowl grows back: add as many beans as are left (it doubles), up to a maximum of 20.",
@@ -419,7 +1159,12 @@
       "title": "Mock gram sabha",
       "day": 4,
       "mins": 17,
-      "need": ["family members (and a neighbour's family if possible)", "a notebook for minutes", "₹500 of paper 'money'", "a written agenda"],
+      "need": [
+        "family members (and a neighbour's family if possible)",
+        "a notebook for minutes",
+        "₹500 of paper 'money'",
+        "a written agenda"
+      ],
       "steps": [
         "Your child is sarpanch; another person is secretary (writes minutes).",
         "Count members present. Is the quorum met? (Agree it must be at least half, since your group is small.)",
@@ -435,7 +1180,11 @@
       "title": "From the Constitution to our street: government chart",
       "day": 2,
       "mins": 14,
-      "need": ["large chart paper", "sketch pens", "phone or newspaper to look up names"],
+      "need": [
+        "large chart paper",
+        "sketch pens",
+        "phone or newspaper to look up names"
+      ],
       "steps": [
         "Draw a tree with 'The Constitution' as the trunk.",
         "Day 2: legislature branch: Lok Sabha and Rajya Sabha, with numbers and terms; your state's Vidhan Sabha.",
@@ -450,7 +1199,10 @@
       "title": "Who represents us?",
       "day": 6,
       "mins": 14,
-      "need": ["a family voter ID card, property tax or electricity bill", "the State Election Commission or municipal website, or an elder or neighbour"],
+      "need": [
+        "a family voter ID card, property tax or electricity bill",
+        "the State Election Commission or municipal website, or an elder or neighbour"
+      ],
       "steps": [
         "Find your polling station and assembly and Lok Sabha constituency (printed on or linked from the voter ID).",
         "Find your ward or panchayat name and number.",
@@ -465,7 +1217,11 @@
       "title": "Letter to our councillor or sarpanch",
       "day": 6,
       "mins": 11,
-      "need": ["a photo of a local problem", "paper or email", "the representative's contact from Activity a3"],
+      "need": [
+        "a photo of a local problem",
+        "paper or email",
+        "the representative's contact from Activity a3"
+      ],
       "steps": [
         "Choose one real local problem from the Day 1 walk.",
         "Write: Dear (name), I live in (ward or village). The (problem) at (exact place) has been (broken or blocked) since (date).",
@@ -519,13 +1275,37 @@
     }
   ],
   "check": [
-    {"q": "What is democracy, and who can vote in India?", "a": "Government of the people, by the people, for the people. Every Indian citizen aged 18 or over whose name is on the voters' list."},
-    {"q": "Name the three organs of government and what each does.", "a": "Legislature makes laws; executive carries them out and runs the administration; judiciary explains laws, settles disputes and protects the Constitution and rights."},
-    {"q": "Why does India have two houses of Parliament, one elected directly by voters and one elected by the state assemblies?", "a": "The Lok Sabha speaks for the voters directly, and the government is formed from it. The Rajya Sabha gives the states a voice, and because it is never dissolved, it keeps steady and takes a second careful look at laws."},
-    {"q": "How does someone become Prime Minister, and what is a coalition government?", "a": "The leader of the party or group with a majority (at least 272 of 543) in the Lok Sabha becomes Prime Minister. When no party has a majority, several parties join to form a coalition government."},
-    {"q": "Who is the head of a state's government, and who represents the President in a state?", "a": "The Chief Minister heads the state government; the Governor, appointed by the President, is the constitutional head of the state."},
-    {"q": "What is a gram sabha, and when must it meet?", "a": "The meeting of all adult voters of a panchayat area; it must meet at least four times a year, on 26 January, 1 May, 15 August and 2 October."},
-    {"q": "Name the three levels of panchayat and three duties of a village panchayat.", "a": "Gram panchayat (village), panchayat samiti (block), zila parishad (district). Duties: clean drinking water, street lights and cleanliness, registering births and deaths, pensions, fair price shops, tree planting, pastures."},
-    {"q": "Which bodies run towns and cities, and how do they get money?", "a": "Nagar panchayats or town councils, municipal councils and municipal corporations (headed by a Mayor). They collect taxes and fees, such as property tax, and get grants from the state government."}
+    {
+      "q": "What is democracy, and who can vote in India?",
+      "a": "Government of the people, by the people, for the people. Every Indian citizen aged 18 or over whose name is on the voters' list."
+    },
+    {
+      "q": "Name the three organs of government and what each does.",
+      "a": "Legislature makes laws; executive carries them out and runs the administration; judiciary explains laws, settles disputes and protects the Constitution and rights."
+    },
+    {
+      "q": "Why does India have two houses of Parliament, one elected directly by voters and one elected by the state assemblies?",
+      "a": "The Lok Sabha speaks for the voters directly, and the government is formed from it. The Rajya Sabha gives the states a voice, and because it is never dissolved, it keeps steady and takes a second careful look at laws."
+    },
+    {
+      "q": "How does someone become Prime Minister, and what is a coalition government?",
+      "a": "The leader of the party or group with a majority (at least 272 of 543) in the Lok Sabha becomes Prime Minister. When no party has a majority, several parties join to form a coalition government."
+    },
+    {
+      "q": "Who is the head of a state's government, and who represents the President in a state?",
+      "a": "The Chief Minister heads the state government; the Governor, appointed by the President, is the constitutional head of the state."
+    },
+    {
+      "q": "What is a gram sabha, and when must it meet?",
+      "a": "The meeting of all adult voters of a panchayat area; it must meet at least four times a year, on 26 January, 1 May, 15 August and 2 October."
+    },
+    {
+      "q": "Name the three levels of panchayat and three duties of a village panchayat.",
+      "a": "Gram panchayat (village), panchayat samiti (block), zila parishad (district). Duties: clean drinking water, street lights and cleanliness, registering births and deaths, pensions, fair price shops, tree planting, pastures."
+    },
+    {
+      "q": "Which bodies run towns and cities, and how do they get money?",
+      "a": "Nagar panchayats or town councils, municipal councils and municipal corporations (headed by a Mayor). They collect taxes and fees, such as property tax, and get grants from the state government."
+    }
   ]
 }

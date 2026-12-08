@@ -6,7 +6,7 @@
   "n": 2,
   "title": "Our Social Environment",
   "source": "NIOS Open Basic Education, Environmental Studies Level A (A 102), Lesson 2 (pages 15–32), 2016",
-  "summary": "No one can meet all their needs alone: the farmer needs the blacksmith's tools, and we all need the farmer's grain. Your child meets the neighbourhood's workers and sees how their work has changed, then finds out what hospitals, schools, post offices, banks, police, courts, municipalities and panchayats do, and how Sonia's village grew by working together.",
+  "summary": "The book shows that no one can meet all their needs alone, then looks at neighbourhood workers and how their work has changed. It explains what hospitals, schools, post offices, banks, police, courts, municipalities and panchayats do, and how Sonia's village grew by working together. It uses pictures, lists, a postcard, a bank chart and a map of services.",
   "goals": [
     "By the end your child can name at least eight neighbourhood professions and say what each person does and who depends on them.",
     "By the end your child can give two reasons why professions have changed over time (machines, new skills, freedom to choose, more people) with a 'before and now' example.",
@@ -16,18 +16,54 @@
     "By the end your child can explain how Dr B.R. Ambedkar and Elinor Ostrom challenged ideas most people held in their time."
   ],
   "words": [
-    ["profession", "the work a person does to earn a living, such as tailoring, farming or teaching"],
-    ["livelihood", "the way a person earns the money or food they need to live"],
-    ["ancestral", "coming from one's grandparents and great-grandparents, like a craft handed down"],
-    ["depend", "to need someone or something; the farmer depends on the blacksmith for a plough"],
-    ["public service", "a service set up for everyone in the community, like a school, hospital or post office"],
-    ["interest", "extra money a bank pays you for keeping your money with it, or that you pay when you borrow"],
-    ["FIR", "First Information Report: the written complaint about a crime that police write down at a police station"],
-    ["court", "a place where a judge listens to both sides and decides a dispute or a crime case by the law"],
-    ["Constitution", "the main rule book of India that every law and every government must follow; it came into force on 26 January 1950"],
-    ["municipality", "the local government of a town or city that looks after water, roads, cleaning, parks and birth certificates"],
-    ["gram panchayat", "the elected local government of a village that plans its roads, water, schools and cleanliness"],
-    ["cooperation", "working together to reach a goal that helps everyone"]
+    [
+      "profession",
+      "the work a person does to earn a living, such as tailoring, farming or teaching"
+    ],
+    [
+      "livelihood",
+      "the way a person earns the money or food they need to live"
+    ],
+    [
+      "ancestral",
+      "coming from one's grandparents and great-grandparents, like a craft handed down"
+    ],
+    [
+      "depend",
+      "to need someone or something; the farmer depends on the blacksmith for a plough"
+    ],
+    [
+      "public service",
+      "a service set up for everyone in the community, like a school, hospital or post office"
+    ],
+    [
+      "interest",
+      "extra money a bank pays you for keeping your money with it, or that you pay when you borrow"
+    ],
+    [
+      "FIR",
+      "First Information Report: the written complaint about a crime that police write down at a police station"
+    ],
+    [
+      "court",
+      "a place where a judge listens to both sides and decides a dispute or a crime case by the law"
+    ],
+    [
+      "Constitution",
+      "the main rule book of India that every law and every government must follow; it came into force on 26 January 1950"
+    ],
+    [
+      "municipality",
+      "the local government of a town or city that looks after water, roads, cleaning, parks and birth certificates"
+    ],
+    [
+      "gram panchayat",
+      "the elected local government of a village that plans its roads, water, schools and cleanliness"
+    ],
+    [
+      "cooperation",
+      "working together to reach a goal that helps everyone"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -62,8 +98,74 @@
           "do": "Do questions I and II of 'Let's see what you have learnt 2.1' on pages 19–20. For I, your child writes five jobs done in the neighbourhood and what the person is called, following the book's example 'Dyeing clothes: Dyer (Rangrez)'. Use the list from the warm-up. For II, ask: 'What jobs do women in our neighbourhood do?' The book's example is midwives helping at births. Other good answers: teacher, Anganwadi worker, tailor, shopkeeper, domestic worker, doctor, nurse, vegetable seller, ASHA health worker."
         }
       ],
-      "need": ["NIOS EVS Level A book, pages 15–17 and 19–20", "notebook, pencil and crayons", "a little money for a small purchase or ironing", "one or two neighbourhood workers to visit"],
-      "prep": [{"task": "Decide which nearby worker you will visit and, if possible, ask them the day before whether your child may ask three questions", "when": "night before"}]
+      "need": [
+        "NIOS EVS Level A book, pages 15–17 and 19–20",
+        "notebook, pencil and crayons",
+        "a little money for a small purchase or ironing",
+        "one or two neighbourhood workers to visit"
+      ],
+      "prep": [
+        {
+          "task": "Decide which nearby worker you will visit and, if possible, ask them the day before whether your child may ask three questions",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 15–20",
+      "book": "The book describes the workers of a village and a town, with pictures of their tools, and asks what each one does.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "From toothbrush to dinner",
+          "mins": 6,
+          "need": "a steel tumbler or a cotton kurta, if they get stuck",
+          "why": "Your child sees how many people's work they used in one day, including people they never meet.",
+          "steps": [
+            "Ask your child to think back over yesterday and list every person whose work they used: \"Who brought the milk? Who grew the rice? Who stitched your uniform? Who made your chappals? Who collected the garbage?\"",
+            "Write each one down. If stuck, pick up an object and ask: \"Who made this? Who sold it to us?\"",
+            "Count the list. Usually it is more than 15 people."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does a village need a potter, a blacksmith, a weaver and a barber if most people are farmers?\"",
+          "why": "Your child learns that no one can do all the work alone, so each person's work matters to everyone else.",
+          "good": "\"No one can do all the work by themselves.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child meets a real worker near home and learns what they do, who taught them, and what tool they use most."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Five jobs and what the worker is called",
+          "mins": 8,
+          "why": "Your child practises naming jobs and the people who do them, including jobs done by women.",
+          "steps": [
+            "Your child writes five jobs done in the neighbourhood and what the person is called, like the book's \"Dyeing clothes: Dyer (Rangrez)\". Use the list from the first activity.",
+            "Ask: \"What jobs do women in our neighbourhood do?\" Examples: teacher, Anganwadi worker, tailor, shopkeeper, domestic worker, doctor, nurse, vegetable seller, ASHA health worker, midwife."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Did the worker learn the work from their father or mother, or somewhere else?\"",
+          "why": "Your child notices how people come to their work. Some learn it at home and some learn it elsewhere, and this leads to a bigger question about who should decide a person's work.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Who works in our lane that we hardly ever notice? Why do we not notice them?\"",
+          "why": "Your child learns that work done out of sight, like collecting garbage, still keeps the neighbourhood going.",
+          "open": true,
+          "next": "Ask how they could thank that person by name."
+        }
+      ]
     },
     {
       "n": 2,
@@ -103,8 +205,86 @@
           "do": "Read section 2.3 on page 19 aloud: without Morari's tawa no roti, without Chamanlal's pots no cool water in summer, without Hari Ram's chappals boils on our feet. Then do question III of 'Let's see what you have learnt 2.1' on page 20 by drawing lines: tools to blacksmith, stitching to tailor, grains to farmer, jewellery to goldsmith, shoes to shoemaker, cleaning to cleaner, wooden things to carpenter. Ask question IV: 'Why must we respect every profession?' Good answer: 'Because we all depend on each other and life would be hard without any one of them; no work is small or big.' Ask: 'How should we speak to the person who collects our garbage?' (Politely, by name, saying thank you.)"
         }
       ],
-      "need": ["NIOS EVS book pages 17–20", "old newspapers, glue stick and scissors", "a phone or clock with a timer", "at least one other family member"],
-      "prep": [{"task": "Make one sample newspaper bag so you can show the four steps", "when": "morning"}]
+      "need": [
+        "NIOS EVS book pages 17–20",
+        "old newspapers, glue stick and scissors",
+        "a phone or clock with a timer",
+        "at least one other family member"
+      ],
+      "prep": [
+        {
+          "task": "Make one sample newspaper bag so you can show the four steps",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 17–20",
+      "book": "The book shows before-and-now pictures of crafts and gives reasons why professions have changed.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How is Rahman's work different from his father Anwar's? What new things does Sobran make?\"",
+          "why": "Your child sees how a craft changes when people learn new skills.",
+          "good": "Rahman stitches new designs he learns from books. Sobran makes purses, bags and belts as well as shoes."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Before and now pictures",
+          "mins": 8,
+          "why": "Your child compares old and new ways of doing the same job and sees what changed.",
+          "steps": [
+            "Look at the pairs on pages 17 and 18: shoes by hand and purses too; leaf plates by hand and by machine; oxen and plough and tractor; charkha and cloth mill; mehendi and beauty parlour.",
+            "For each pair ask: \"Which is faster? Which needs more skill of the hands? Which needs electricity or diesel?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why has work changed? Can you match one reason to one person on page 17?\"",
+          "why": "Your child learns the reasons: more people so not everyone can do the same work, people go out of the village to work, young people want more income, anyone may choose any work and learn new skills, and machines do better work in less time.",
+          "good": "\"Ravikaran moved to the city to work.\" \"Rahman learns from books.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child tests whether a team doing one step each is faster than each person working alone."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw lines: tool and worker",
+          "mins": 4,
+          "why": "Your child matches work to the person who does it.",
+          "steps": [
+            "Draw lines: tools to blacksmith, stitching to tailor, grains to farmer, jewellery to goldsmith, shoes to shoemaker, cleaning to cleaner, wooden things to carpenter."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Without Morari's tawa there is no roti. Without Chamanlal's pots there is no cool water in summer. Why must we respect every profession?\"",
+          "why": "Your child understands that we all depend on each other and no work is small or big.",
+          "good": "\"Because we all depend on each other, and life would be hard without any one of them.\"",
+          "next": "Ask: \"How should we speak to the person who collects our garbage?\" Politely, by name, saying thank you."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In the team round, who had the most boring job? Would you like to do only gluing every day for a year?\"",
+          "why": "Adam Smith, in 1776, described a pin workshop where the work was split into about eighteen small steps, so ten workers made about 48,000 pins a day, far more than one person alone. He also worried that doing one tiny step all day could be dull. Your child thinks about the trade-off between making more and enjoying the work.",
+          "open": true,
+          "next": "Do not give an answer. Compare the craftsperson who does the whole job and feels proud with the factory worker doing one step faster."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is it better to make more things or to enjoy your work? Can you think of a way to get both?\"",
+          "why": "Your child looks for a fair way to share work that is fast and also good for the worker.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 3,
@@ -144,8 +324,78 @@
           "ref": "ws1"
         }
       ],
-      "need": ["NIOS EVS book pages 20–22", "card paper and a pen for the emergency card", "a postcard or envelope and stamp", "a relative's postal address with PIN code", "worksheet ws1"],
-      "prep": [{"task": "Buy a postcard (or an envelope and stamp) and get a relative's full postal address with PIN code", "when": "2 days before"}]
+      "need": [
+        "NIOS EVS book pages 20–22",
+        "card paper and a pen for the emergency card",
+        "a postcard or envelope and stamp",
+        "a relative's postal address with PIN code",
+        "worksheet ws1"
+      ],
+      "prep": [
+        {
+          "task": "Buy a postcard (or an envelope and stamp) and get a relative's full postal address with PIN code",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 20–22",
+      "book": "The book explains that public services are for everyone, and describes what hospitals and schools give.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who gets treated first in a hospital: the person who came first or the person who is most hurt?\"",
+          "why": "Your child learns that emergency cases come first. A government hospital also gives many things free, such as treatment and food in general wards, many tests, life-saving medicines, vaccination for children and ambulance for poor patients.",
+          "good": "\"The person most hurt.\"",
+          "next": "Ask: \"Where did you get your vaccines?\" Look at the vaccination card if you have it."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Emergency numbers card",
+          "mins": 7,
+          "why": "Your child knows who to call in an emergency and can say clearly what has happened.",
+          "steps": [
+            "Write on a card: 112 (single emergency number for police, fire and ambulance across India), 108 (ambulance in most states), 101 (fire), 1098 (Childline, for any child who needs help), a parent's and a neighbour's mobile number, and your home address.",
+            "Practise a pretend call. Your child says slowly: \"My name is ___. My Dadi has fallen and is not waking up. Our address is ___.\"",
+            "Say: \"Only call for a real emergency, because someone else may need the ambulance.\"",
+            "Stick the card near the door or in the school bag."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The law says a school cannot test a child before admission. Why do you think that is?\"",
+          "why": "Your child learns about the Right to Education Act of 2009: every child from 6 to 14 can study free up to Class 8 in a government school, with free books, uniform and mid-day meal. Private schools must keep 25 per cent of entry seats for children from poor families.",
+          "good": "\"So no child is turned away for being slow, poor or from a home where no one could teach them.\"",
+          "next": "Ask: \"Who in the village must make sure every child joins school?\" The Village Education Committee, Gram Pradhan and Headmaster."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child writes a postcard, guesses how many days it will take, and then finds out."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A girl in a wheelchair cannot get into a building with steps. Is she disabled, or is the building?\"",
+          "why": "Your child learns that what a person can do depends partly on the world that meets them: steps, signs, rules and how people treat them. After a ramp is built, the same girl can go in.",
+          "open": true,
+          "next": "Do not give an answer. Ask what changed and what did not when a ramp was built."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there any step near us that stops a wheelchair or a pram? What would you do about it?\"",
+          "why": "Your child looks for barriers in their own lane and thinks about what a public service should do for everyone.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 4,
@@ -186,8 +436,87 @@
           "ref": "ws1"
         }
       ],
-      "need": ["NIOS EVS book pages 22–23, 31", "the postcard from Day 3", "a bank passbook or a bank's interest-rate list", "notebook and pencil", "worksheet ws1 section C"],
-      "prep": [{"task": "Check the post office's opening hours, and note your bank's current savings and fixed deposit interest rates", "when": "morning"}]
+      "need": [
+        "NIOS EVS book pages 22–23, 31",
+        "the postcard from Day 3",
+        "a bank passbook or a bank's interest-rate list",
+        "notebook and pencil",
+        "worksheet ws1 section C"
+      ],
+      "prep": [
+        {
+          "task": "Check the post office's opening hours, and note your bank's current savings and fixed deposit interest rates",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 22–23, and page 31",
+      "book": "The book explains what the post office and the bank do for people.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Before the post office, who carried messages? What else does the post office do besides letters?\"",
+          "why": "Your child learns that the post office also handles money orders, parcels, savings accounts and small savings schemes, and that MGNREGA wages can be paid into post office accounts.",
+          "good": "A barber or a messenger carried messages. Today also money orders, parcels, savings accounts.",
+          "next": "Tell them India has about one and a half lakh post offices, most of them in villages."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Post the card and look around",
+          "mins": 12,
+          "why": "Your child sees how a letter starts its journey and where the post office does its work.",
+          "steps": [
+            "Walk to the nearest post office or red post box and post the card.",
+            "Show the PIN code on the postcard. PIN means Postal Index Number. The first digit tells the region of India and the six digits lead to one post office.",
+            "At the post office, look for the stamp counter, the savings counter and the sorting bags. Your child notes three things.",
+            "If staff are free, ask how long an ordinary letter takes. Note the answer next to your child's guess. Write today's date on the calendar as \"posted\"."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where did people keep money before banks? What does a bank do?\"",
+          "why": "Your child learns that a bank keeps money safe, pays interest on deposits, lets you withdraw when needed, keeps jewellery in lockers and gives loans.",
+          "good": "Buried under the ground, which is unsafe from thieves, rats and damp.",
+          "next": "Say: \"If you keep ₹100 in the bank for a year and it gives 4 per cent interest, you get ₹4 extra. The bank can pay you because it lends your money to someone else, like a farmer, who pays back a little more.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child works out how much extra they would earn on ₹500 in a savings account and in a fixed deposit."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does the fixed deposit pay more interest?\"",
+          "why": "Your child learns that a promise not to take money out lets the bank lend it for longer and more safely.",
+          "good": "\"You promise not to take the money out for a fixed time.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In two sentences, why is it better to keep savings in a bank or post office than buried in a tin?\"",
+          "why": "Your child ties the lesson together by giving their own reasons.",
+          "good": "Safe from thieves, rats and damp, and it earns interest."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The bank pays you interest because it lends your money to someone else. Who should the bank lend to? A big company or a small farmer? Who decides?\"",
+          "why": "Your child begins to think about how money moves in a community and who gets help.",
+          "open": true,
+          "next": "Do not give an answer. Ask what could go wrong with each choice."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A letter goes through many hands before it reaches the door. Who are they? What happens if one of them stops?\"",
+          "why": "Your child sees the post as a long chain of people, each doing one step, and how each depends on the others.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -234,8 +563,83 @@
           "ref": "ws2"
         }
       ],
-      "need": ["NIOS EVS book pages 17, 19, 23–25", "a toy or cycle for the court game", "notebook and pencil", "worksheet ws2"],
-      "prep": []
+      "need": [
+        "NIOS EVS book pages 17, 19, 23–25",
+        "a toy or cycle for the court game",
+        "notebook and pencil",
+        "worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 23–25",
+      "book": "The book explains what police, courts, the municipality and the gram panchayat do.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Has Nanaji called yet?\"",
+          "why": "Your child checks the postcard test and counts the days it took.",
+          "next": "If it has not arrived, write \"not yet\" on the calendar and check again tomorrow."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is an FIR? If a panchayat cannot settle a dispute, where do people go?\"",
+          "why": "Your child learns that an FIR is the written complaint about a crime that police record at a police station, and that a court settles what a panchayat cannot.",
+          "good": "FIR is the First Information Report. People go to a court."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Draw the court ladder",
+          "mins": 4,
+          "why": "Your child learns how courts are ordered and that anyone can get help.",
+          "steps": [
+            "Draw a ladder: District Court at the bottom, High Court in the middle, Supreme Court in New Delhi at the top. Write \"final decision\" next to the top.",
+            "Ask: \"What if someone has no money to fight a case?\" The judge can waive the fee or give a free lawyer. Every court has a Legal Aid Cell."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Our family court",
+          "mins": 10,
+          "why": "Your child learns why rules must be written before a case, so the decision is fair.",
+          "steps": [
+            "A sibling or toy says: \"Rohan took my cycle without asking and scratched it.\" Your child is the judge. Two family members speak for each side.",
+            "Rules: each side speaks once without interruption. The judge asks one question to each. The judge decides by a rule written before the game: \"Ask before you borrow. If you damage something, you help fix it.\"",
+            "Ask the judge: \"Why did we write the rule before the case?\" Good answer: \"So the decision is fair and not about who the judge likes.\"",
+            "Say: \"India's Constitution is the rule book written before all cases, and courts check that laws follow it.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Who gave you your birth certificate? Name four things a gram panchayat does.\"",
+          "why": "Your child learns that the municipality or panchayat registers births and deaths, and that a gram panchayat looks after roads, water from wells and ponds, cleanliness, tree planting, vaccination of people and animals, primary schools and MGNREGA job cards.",
+          "good": "Village roads, water, cleanliness, tree planting.",
+          "next": "Read the last paragraph on page 25 together: we must cooperate with public service workers and never fight with doctors or nurses."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Page 17 says these crafts come to people from their ancestors. Page 19 says everybody is free to choose any profession. When is learning your family's craft a good thing, and when would it be unfair? What should decide the work a person does?\"",
+          "why": "Dr B. R. Ambedkar was born into a Dalit family treated as \"untouchable\". As a boy he was made to sit apart and could not drink from the common tap. He earned doctorates at Columbia University and the London School of Economics. In 1936 he argued that caste fixed people's work by birth, not by interest and ability. He chaired the Drafting Committee of India's Constitution, which ended untouchability and gives every citizen the right to choose their work. Your child thinks about a fair way to choose work.",
+          "open": true,
+          "next": "Listen fully before you share your own view."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some say some jobs are high and some are low. Do you agree? What happens to a street if nobody clears the drain?\"",
+          "why": "Your child examines the idea of high and low work. Every job needs skill and the neighbourhood cannot do without any one of them.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -270,8 +674,78 @@
           "ref": "ws2"
         }
       ],
-      "need": ["NIOS EVS book pages 27–28, 31", "chart paper, sketch pens", "a phone map (optional)", "worksheet ws2 section C"],
-      "prep": []
+      "need": [
+        "NIOS EVS book pages 27–28, 31",
+        "chart paper, sketch pens",
+        "a phone map (optional)",
+        "worksheet ws2 section C"
+      ],
+      "prep": [],
+      "pages": "Pages 27–28, and page 31",
+      "book": "The book tells how Sonia's village grew healthy and prosperous by working together.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What facilities does Sonia's village have? Why have diseases gone down?\"",
+          "why": "Your child learns that cleanliness protects health: dirty water and open waste breed germs and mosquitoes.",
+          "good": "A primary school, a health and delivery centre, cemented drains, hand pumps, clean ponds with fish, a toilet in every house, brick streets, an adult education centre. Cleanliness."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did people do when the hand pump broke? Why did the government and volunteer groups help this village?\"",
+          "why": "Your child learns that the village repaired it together, and that help came because others saw the village's unity and responsible behaviour.",
+          "good": "\"They repaired it together instead of waiting.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Check the page 28 questions",
+          "mins": 4,
+          "why": "Your child checks what they remember.",
+          "steps": [
+            "Ask the 2.3 questions on page 28 aloud. The answers are: school and the adult education centre; cross, tick, tick, cross."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child draws a map of the public services around your home and thinks about which would matter most in an emergency."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What could make a postcard slower?\"",
+          "why": "Your child checks the postcard test and gives reasons from what they learnt about the post.",
+          "good": "A far-away town, a wrong or missing PIN code, a holiday, a small village post office that receives mail only a few days a week."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Which shared things do we have in our colony or village? What rules keep them nice?\"",
+          "why": "Many people believed that anything everyone shares, like a pond or a forest, will be spoiled because each person takes too much. Elinor Ostrom studied real villages, including farmers sharing canals in Nepal, and found that many communities make their own fair rules and look after shared things for hundreds of years. Your child links this to their own park, water tank or courtyard.",
+          "good": "A park, a water tank, a temple courtyard, a lift, a pond.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Sonia's village fixed its own hand pump. What would you need to see in a real village or our colony to believe that people can look after a shared thing without being forced?\"",
+          "why": "Your child asks what evidence they would need. Some people, like Garrett Hardin in 1968, thought shared things are always ruined unless a government or owner controls them. Others, like Ostrom, found communities that did fine without that.",
+          "open": true,
+          "next": "Do not give an answer. Let them argue both sides."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Should public services like hospitals and schools be run by the government or by private companies? What would be good and bad about each?\"",
+          "why": "Your child hears that people disagree about this and thinks about who gets served under each way.",
+          "open": true,
+          "next": "Do not give an answer. Ask who might be left out in each case."
+        }
+      ]
     },
     {
       "n": 7,
@@ -304,8 +778,66 @@
           "do": "Your child is now the teacher. Using the worker drawing, the paper bags, the emergency card and the services map, they teach you (or a grandparent) in 5 minutes: why we depend on each other, how work has changed, what four public services do, and how Sonia's village grew. Ask two 'student' questions: 'Why was the team faster at paper bags?' and 'Where can a poor person get a free lawyer?' End by choosing one way your family will help a public service this month, such as putting garbage in the municipal van on time or thanking the postman by name."
         }
       ],
-      "need": ["NIOS EVS book pages 28–31", "worksheet ws3", "the worker drawing, paper bags, emergency card and map from this week"],
-      "prep": []
+      "need": [
+        "NIOS EVS book pages 28–31",
+        "worksheet ws3",
+        "the worker drawing, paper bags, emergency card and map from this week"
+      ],
+      "prep": [],
+      "pages": "Pages 28–31",
+      "book": "The book ends with eight points to revise and Exercises 3, 4, 6 and 7.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Revise with an example from this week",
+          "mins": 10,
+          "why": "Your child ties each main idea to something real from their week, so it stays with them.",
+          "steps": [
+            "Read the eight points on page 28 and ask your child for one example of each from this week.",
+            "Do the Exercises on pages 29 to 31 aloud.",
+            "Exercise 3: tick, tick, cross, tick, tick, cross. Exercise 6: hospital, money order, court, jewellery, police station. Exercise 7: nurse, doctor, judge, Legal Aid Cell, municipality (or panchayat).",
+            "For Exercise 4, good answers are the government hospital, the government school and the Legal Aid Cell in a court."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Lesson check",
+          "mins": 8,
+          "why": "Your child shows what they remember without the book.",
+          "steps": [
+            "Ask the 8 check questions aloud, one at a time. Tick the ones answered well.",
+            "For a missed answer, look at the right pages for one minute, then ask again in different words."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 12,
+          "need": "the worker drawing, paper bags, emergency card, services map",
+          "why": "Your child understands an idea best when they can teach it.",
+          "steps": [
+            "Your child is the teacher. In 5 minutes they teach: why we depend on each other, how work has changed, what four public services do, and how Sonia's village grew.",
+            "Ask two student questions: \"Why was the team faster at paper bags?\" and \"Where can a poor person get a free lawyer?\"",
+            "Choose one way your family will help a public service this month, such as putting garbage in the municipal van on time or thanking the postman by name."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"When a house help cooks, she is paid. When a grandmother cooks the same meal for her own family, she is not. Is it the same work? Who should look after a baby or a sick or old person?\"",
+          "why": "Your child thinks about care work that is mostly unpaid. Economists do not agree on how to count or pay for it.",
+          "open": true,
+          "next": "Do not give an answer. Ask how it is shared in your home now, and whether everyone would call that fair."
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -315,20 +847,118 @@
       "title": "Workers and services",
       "day": 3,
       "sections": [
-        ["A. Who does this work?", [
-          {"t": "match", "p": "Match the work to the person.", "pairs": [["Makes earthen pots", "Potter"], ["Makes iron tools like the tawa", "Blacksmith"], ["Weaves cloth on a loom", "Weaver"], ["Makes and mends shoes", "Cobbler"], ["Makes things of wood", "Carpenter"], ["Roasts corn and chana", "Bhadbhuja"]]},
-          {"t": "fill", "p": "The main profession in our villages is ____.", "a": ["agriculture", "farming"]},
-          {"t": "mcq", "p": "Why do we need to respect every profession?", "opts": ["Because some jobs pay more", "Because we all depend on each other and no work is small or big", "Because the book says so", "Because workers are our relatives"], "a": 1}
-        ]],
-        ["B. Hospital and school", [
-          {"t": "mcq", "p": "In a hospital, who is treated first?", "opts": ["Whoever comes first", "The richest patient", "Emergency cases", "Children only"], "a": 2},
-          {"t": "fill", "p": "Children aged 6 to 14 can study ____ up to Class 8 in a government school.", "a": ["free", "for free"]},
-          {"t": "fill", "p": "The single emergency number for police, fire and ambulance in India is ____.", "a": ["112"]}
-        ]],
-        ["C. Post office and bank", [
-          {"t": "sort", "p": "Sort each service into where you would get it.", "items": ["Send a parcel", "Send a money order", "Keep jewellery in a locker", "Get a loan for farming", "Speed post", "Earn interest on savings"], "cats": ["Post office", "Bank", "Both"]},
-          {"t": "write", "p": "Why is it safer to keep money in a bank than buried under the ground?", "lines": 2}
-        ]]
+        [
+          "A. Who does this work?",
+          [
+            {
+              "t": "match",
+              "p": "Match the work to the person.",
+              "pairs": [
+                [
+                  "Makes earthen pots",
+                  "Potter"
+                ],
+                [
+                  "Makes iron tools like the tawa",
+                  "Blacksmith"
+                ],
+                [
+                  "Weaves cloth on a loom",
+                  "Weaver"
+                ],
+                [
+                  "Makes and mends shoes",
+                  "Cobbler"
+                ],
+                [
+                  "Makes things of wood",
+                  "Carpenter"
+                ],
+                [
+                  "Roasts corn and chana",
+                  "Bhadbhuja"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The main profession in our villages is ____.",
+              "a": [
+                "agriculture",
+                "farming"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Why do we need to respect every profession?",
+              "opts": [
+                "Because some jobs pay more",
+                "Because we all depend on each other and no work is small or big",
+                "Because the book says so",
+                "Because workers are our relatives"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Hospital and school",
+          [
+            {
+              "t": "mcq",
+              "p": "In a hospital, who is treated first?",
+              "opts": [
+                "Whoever comes first",
+                "The richest patient",
+                "Emergency cases",
+                "Children only"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "Children aged 6 to 14 can study ____ up to Class 8 in a government school.",
+              "a": [
+                "free",
+                "for free"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "The single emergency number for police, fire and ambulance in India is ____.",
+              "a": [
+                "112"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Post office and bank",
+          [
+            {
+              "t": "sort",
+              "p": "Sort each service into where you would get it.",
+              "items": [
+                "Send a parcel",
+                "Send a money order",
+                "Keep jewellery in a locker",
+                "Get a loan for farming",
+                "Speed post",
+                "Earn interest on savings"
+              ],
+              "cats": [
+                "Post office",
+                "Bank",
+                "Both"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Why is it safer to keep money in a bank than buried under the ground?",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -337,20 +967,102 @@
       "title": "Who do we go to?",
       "day": 5,
       "sections": [
-        ["A. Where should they go?", [
-          {"t": "mcq", "p": "Meena's bicycle was stolen from outside the market. Where should her father go first?", "opts": ["The post office", "The police station, to lodge an FIR", "The bank", "The Supreme Court"], "a": 1},
-          {"t": "mcq", "p": "Two farmers in a village quarrel about a boundary. The panchayat could not settle it. Where do they go next?", "opts": ["A court", "A hospital", "A school", "The municipality"], "a": 0},
-          {"t": "mcq", "p": "Ramesh needs a birth certificate for his new baby girl in Indore city. Where does he go?", "opts": ["The bank", "The municipal corporation", "The High Court", "The post office"], "a": 1},
-          {"t": "write", "p": "Salma's family has no money to pay a lawyer, but someone has cheated them. What help can they get, and where?", "lines": 2}
-        ]],
-        ["B. Before and now", [
-          {"t": "table", "p": "Write how each kind of work was done before and how it is done now.", "cols": ["Work", "Before", "Now", "Why it changed"], "rows": 4, "prefill": ["Ploughing", "Making cloth", "Sending a message", "Keeping money safe"]},
-          {"t": "write", "p": "In our paper-bag test, how many bags did you make alone and as a team? Why was there a difference?", "lines": 3}
-        ]],
-        ["C. Working together", [
-          {"t": "write", "p": "The hand pump in your lane is broken. Write three things the neighbours could do together.", "lines": 3},
-          {"t": "sort", "p": "Is this helping or hindering a public service?", "items": ["Shouting at a nurse", "Putting garbage in the municipal van", "Writing the PIN code on a letter", "Breaking a park bench", "Waiting your turn at the bank", "Calling 112 as a joke"], "cats": ["Helping", "Hindering"]}
-        ]]
+        [
+          "A. Where should they go?",
+          [
+            {
+              "t": "mcq",
+              "p": "Meena's bicycle was stolen from outside the market. Where should her father go first?",
+              "opts": [
+                "The post office",
+                "The police station, to lodge an FIR",
+                "The bank",
+                "The Supreme Court"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Two farmers in a village quarrel about a boundary. The panchayat could not settle it. Where do they go next?",
+              "opts": [
+                "A court",
+                "A hospital",
+                "A school",
+                "The municipality"
+              ],
+              "a": 0
+            },
+            {
+              "t": "mcq",
+              "p": "Ramesh needs a birth certificate for his new baby girl in Indore city. Where does he go?",
+              "opts": [
+                "The bank",
+                "The municipal corporation",
+                "The High Court",
+                "The post office"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Salma's family has no money to pay a lawyer, but someone has cheated them. What help can they get, and where?",
+              "lines": 2
+            }
+          ]
+        ],
+        [
+          "B. Before and now",
+          [
+            {
+              "t": "table",
+              "p": "Write how each kind of work was done before and how it is done now.",
+              "cols": [
+                "Work",
+                "Before",
+                "Now",
+                "Why it changed"
+              ],
+              "rows": 4,
+              "prefill": [
+                "Ploughing",
+                "Making cloth",
+                "Sending a message",
+                "Keeping money safe"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "In our paper-bag test, how many bags did you make alone and as a team? Why was there a difference?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Working together",
+          [
+            {
+              "t": "write",
+              "p": "The hand pump in your lane is broken. Write three things the neighbours could do together.",
+              "lines": 3
+            },
+            {
+              "t": "sort",
+              "p": "Is this helping or hindering a public service?",
+              "items": [
+                "Shouting at a nurse",
+                "Putting garbage in the municipal van",
+                "Writing the PIN code on a letter",
+                "Breaking a park bench",
+                "Waiting your turn at the bank",
+                "Calling 112 as a joke"
+              ],
+              "cats": [
+                "Helping",
+                "Hindering"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -359,19 +1071,65 @@
       "title": "Society puzzles",
       "day": 7,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "fill", "p": "A bank pays 5 per cent interest a year. If you keep ₹200 for one year, you get ₹____ extra.", "a": ["10", "₹10"]},
-          {"t": "write", "p": "A farmer needs a plough. The blacksmith who makes it needs grain to eat. The tailor needs both. Draw arrows or write who depends on whom, and find a chain where the first person depends on the last.", "lines": 4},
-          {"t": "mcq", "p": "Why does the Supreme Court's decision have to be final?", "opts": ["Because it is in Delhi", "Because a dispute must end somewhere, so people can move on", "Because judges are never wrong", "Because it is the oldest court"], "a": 1}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if every family in a village had to make its own pots, shoes, cloth, tools and grain? How would their days be different?", "lines": 3},
-          {"t": "write", "p": "What if there were no post office and no phones? How would you send news to Nani in another city?", "lines": 3}
-        ]],
-        ["C. Comparing views", [
-          {"t": "write", "p": "Adam Smith said dividing work into steps makes more things faster, but he also worried workers could get bored. Do you agree with both? Use our paper-bag test.", "lines": 4},
-          {"t": "write", "p": "Some people say a shared pond will always be spoiled. Elinor Ostrom found villages that kept theirs clean for centuries. What rules would you make for a shared park in your colony?", "lines": 4}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "fill",
+              "p": "A bank pays 5 per cent interest a year. If you keep ₹200 for one year, you get ₹____ extra.",
+              "a": [
+                "10",
+                "₹10"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A farmer needs a plough. The blacksmith who makes it needs grain to eat. The tailor needs both. Draw arrows or write who depends on whom, and find a chain where the first person depends on the last.",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "Why does the Supreme Court's decision have to be final?",
+              "opts": [
+                "Because it is in Delhi",
+                "Because a dispute must end somewhere, so people can move on",
+                "Because judges are never wrong",
+                "Because it is the oldest court"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if every family in a village had to make its own pots, shoes, cloth, tools and grain? How would their days be different?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "What if there were no post office and no phones? How would you send news to Nani in another city?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing views",
+          [
+            {
+              "t": "write",
+              "p": "Adam Smith said dividing work into steps makes more things faster, but he also worried workers could get bored. Do you agree with both? Use our paper-bag test.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Some people say a shared pond will always be spoiled. Elinor Ostrom found villages that kept theirs clean for centuries. What rules would you make for a shared park in your colony?",
+              "lines": 4
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -381,7 +1139,12 @@
       "title": "Alone or in steps? The paper-bag test",
       "day": 2,
       "question": "Do people make more things when each person does the whole job, or when the work is divided into steps?",
-      "need": ["old newspapers cut into rectangles about 30 cm × 20 cm", "glue sticks", "a timer", "2 to 4 people"],
+      "need": [
+        "old newspapers cut into rectangles about 30 cm × 20 cm",
+        "glue sticks",
+        "a timer",
+        "2 to 4 people"
+      ],
       "steps": [
         "Show everyone how to make a bag in four steps: fold the sheet in half, glue the open side, fold up the bottom 5 cm, glue the bottom shut.",
         "Round 1: each person makes bags on their own for 5 minutes. Count the finished bags.",
@@ -400,7 +1163,12 @@
       "title": "How fast is the post?",
       "day": 3,
       "question": "How many days does an ordinary postcard take to reach a relative in another town?",
-      "need": ["a postcard, or an envelope with a stamp", "a relative's full address with PIN code", "a calendar", "a relative willing to phone when it arrives"],
+      "need": [
+        "a postcard, or an envelope with a stamp",
+        "a relative's full address with PIN code",
+        "a calendar",
+        "a relative willing to phone when it arrives"
+      ],
       "steps": [
         "Write the postcard with today's date and a request to phone when it arrives.",
         "Write the address clearly with the PIN code.",
@@ -422,7 +1190,10 @@
       "title": "Meet a neighbourhood worker",
       "day": 1,
       "mins": 17,
-      "need": ["notebook and crayons", "a little money for a small purchase or ironing"],
+      "need": [
+        "notebook and crayons",
+        "a little money for a small purchase or ironing"
+      ],
       "steps": [
         "Choose one or two workers near home: presswala, tailor, cobbler, vegetable seller or shopkeeper.",
         "Practise three polite questions on the way: What is your work called? Who taught you? What tool do you use most?",
@@ -438,7 +1209,10 @@
       "title": "Savings and interest chart (Let's do and learn ii, page 31)",
       "day": 4,
       "mins": 10,
-      "need": ["a bank passbook or a bank's interest-rate list", "notebook, ruler and pencil"],
+      "need": [
+        "a bank passbook or a bank's interest-rate list",
+        "notebook, ruler and pencil"
+      ],
       "steps": [
         "Find two kinds of account, for example a savings account and a fixed deposit, and their yearly interest rates.",
         "Draw a table: Account, Interest rate, Extra on ₹500 in one year, Can I take money out any day?",
@@ -454,7 +1228,11 @@
       "title": "Map of public services near us (Let's do and learn i, page 31)",
       "day": 6,
       "mins": 15,
-      "need": ["chart paper", "sketch pens", "a phone map (optional)"],
+      "need": [
+        "chart paper",
+        "sketch pens",
+        "a phone map (optional)"
+      ],
       "steps": [
         "Draw your home in the middle of the chart paper.",
         "Mark nearby public services with symbols: school, Anganwadi, health centre, post office, bank, police station, ration shop, ward office or panchayat, park, bus stop.",
@@ -499,13 +1277,37 @@
     }
   ],
   "check": [
-    {"q": "Name four neighbourhood professions and what each person makes or does.", "a": "For example: potter makes earthen pots; blacksmith makes iron tools like the tawa; weaver weaves cloth; cobbler makes and mends shoes; carpenter makes wooden things; barber cuts hair; washerman washes clothes."},
-    {"q": "Give two reasons why professions have changed over time.", "a": "New machines do work faster; people learn new skills through training; everybody is free to choose their work; families grew so not all could do the same work; people go out of the village for better income."},
-    {"q": "Why do we say no work is small or big?", "a": "Because everyone depends on others for their needs: the farmer needs the blacksmith's tools, everyone needs the farmer's grain. Life would be hard without any one of them, so every worker deserves respect."},
-    {"q": "Why was our team faster in the paper-bag test?", "a": "Each person did one step again and again, got quicker at it, and did not waste time switching tasks. This is called the division of labour."},
-    {"q": "What does a government hospital give for free?", "a": "Treatment and food in general wards, many tests, life-saving medicines, children's vaccines, and an ambulance for poor patients. Emergency cases are treated first."},
-    {"q": "What does a bank do, and what is interest?", "a": "A bank keeps money safe, lets you take it out when needed, keeps valuables in lockers and gives loans. Interest is the extra money the bank pays you for keeping your money there (or that you pay when you borrow)."},
-    {"q": "Where do you lodge an FIR, and where does a poor person get a free lawyer?", "a": "An FIR is lodged at a police station. A poor person gets free legal help from the Legal Aid Cell in a court, and the judge can waive the fee."},
-    {"q": "How can the people of a village or colony work together to make it a better place? Give three examples.", "a": "They can keep homes and lanes clean, repair a broken hand pump together, give their time to build or mend streets, and decide things together in the panchayat. When people work together, the government and other groups are also more willing to help."}
+    {
+      "q": "Name four neighbourhood professions and what each person makes or does.",
+      "a": "For example: potter makes earthen pots; blacksmith makes iron tools like the tawa; weaver weaves cloth; cobbler makes and mends shoes; carpenter makes wooden things; barber cuts hair; washerman washes clothes."
+    },
+    {
+      "q": "Give two reasons why professions have changed over time.",
+      "a": "New machines do work faster; people learn new skills through training; everybody is free to choose their work; families grew so not all could do the same work; people go out of the village for better income."
+    },
+    {
+      "q": "Why do we say no work is small or big?",
+      "a": "Because everyone depends on others for their needs: the farmer needs the blacksmith's tools, everyone needs the farmer's grain. Life would be hard without any one of them, so every worker deserves respect."
+    },
+    {
+      "q": "Why was our team faster in the paper-bag test?",
+      "a": "Each person did one step again and again, got quicker at it, and did not waste time switching tasks. This is called the division of labour."
+    },
+    {
+      "q": "What does a government hospital give for free?",
+      "a": "Treatment and food in general wards, many tests, life-saving medicines, children's vaccines, and an ambulance for poor patients. Emergency cases are treated first."
+    },
+    {
+      "q": "What does a bank do, and what is interest?",
+      "a": "A bank keeps money safe, lets you take it out when needed, keeps valuables in lockers and gives loans. Interest is the extra money the bank pays you for keeping your money there (or that you pay when you borrow)."
+    },
+    {
+      "q": "Where do you lodge an FIR, and where does a poor person get a free lawyer?",
+      "a": "An FIR is lodged at a police station. A poor person gets free legal help from the Legal Aid Cell in a court, and the judge can waive the fee."
+    },
+    {
+      "q": "How can the people of a village or colony work together to make it a better place? Give three examples.",
+      "a": "They can keep homes and lanes clean, repair a broken hand pump together, give their time to build or mend streets, and decide things together in the panchayat. When people work together, the government and other groups are also more willing to help."
+    }
   ]
 }

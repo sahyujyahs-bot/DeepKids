@@ -6,7 +6,7 @@
   "n": 2,
   "title": "Looking after ourselves",
   "source": "Cambridge Primary Science Learner's Book 3 (Board and Cross, 1st edition, 2014), Unit 2 'Looking after ourselves' (pages 16–25)",
-  "summary": "Your child learns to sort the foods in an Indian kitchen into the book's five food groups (carbohydrate, fruit and vegetables, protein, dairy, fat and sugar) and what each does for the body, and uses the food triangle to judge a balanced, varied diet. They find out why water matters, read sugar on drink labels, test what a sugary drink does to egg shell, and measure how exercise changes their heartbeat and breathing, finishing with why sleep matters.",
+  "summary": "The book teaches the five food groups and what each does, the food triangle for a balanced diet, why water matters, and what too much fat, sugar and salt do. It also covers exercise and sleep. Children sort foods, taste fruit and vegetables, read drink labels, test eggshells in sugary drinks, and measure heartbeat and breathing before and after exercise.",
   "goals": [
     "By the end your child can sort everyday Indian foods into carbohydrate, fruit and vegetables, protein, dairy, and fat and sugar, and say what each group does for the body.",
     "By the end your child can use the food triangle to explain a healthy, varied diet and plan a balanced thali.",
@@ -16,18 +16,54 @@
     "By the end your child can say why children need exercise and about 10–12 hours of sleep, and plan a healthy day."
   ],
   "words": [
-    ["carbohydrate", "the food group that gives you energy, such as rice, roti, idli, poha, bread and potatoes"],
-    ["protein", "the food group that helps you grow and repair your body, such as dal, rajma, chana, eggs, fish, chicken and paneer"],
-    ["dairy", "foods made from milk, such as milk, curd (dahi), paneer and cheese; they help make strong bones and teeth"],
-    ["fat", "an oily food group found in ghee, oil, butter and fried snacks; we need a little, but too much is bad for the heart"],
-    ["energy", "what your body needs to move, think, grow and keep warm; food gives us energy"],
-    ["diet", "all the food and drink a person usually has"],
-    ["nutrition", "everything your body gets from food that it needs to grow, work and stay healthy"],
-    ["dehydrated", "when your body does not have enough water; you feel tired, thirsty and may get a headache"],
-    ["salt", "a white crystal we add to food for taste; a little is needed, but too much is bad for the heart"],
-    ["exercise", "lots of movement, such as running, skipping, cycling, playing and walking, that makes your heart, bones and muscles strong"],
-    ["record", "to write down or draw what you find out, for example in a table"],
-    ["pulse", "the beat of your heart that you can feel on your wrist or neck"]
+    [
+      "carbohydrate",
+      "the food group that gives you energy, such as rice, roti, idli, poha, bread and potatoes"
+    ],
+    [
+      "protein",
+      "the food group that helps you grow and repair your body, such as dal, rajma, chana, eggs, fish, chicken and paneer"
+    ],
+    [
+      "dairy",
+      "foods made from milk, such as milk, curd (dahi), paneer and cheese; they help make strong bones and teeth"
+    ],
+    [
+      "fat",
+      "an oily food group found in ghee, oil, butter and fried snacks; we need a little, but too much is bad for the heart"
+    ],
+    [
+      "energy",
+      "what your body needs to move, think, grow and keep warm; food gives us energy"
+    ],
+    [
+      "diet",
+      "all the food and drink a person usually has"
+    ],
+    [
+      "nutrition",
+      "everything your body gets from food that it needs to grow, work and stay healthy"
+    ],
+    [
+      "dehydrated",
+      "when your body does not have enough water; you feel tired, thirsty and may get a headache"
+    ],
+    [
+      "salt",
+      "a white crystal we add to food for taste; a little is needed, but too much is bad for the heart"
+    ],
+    [
+      "exercise",
+      "lots of movement, such as running, skipping, cycling, playing and walking, that makes your heart, bones and muscles strong"
+    ],
+    [
+      "record",
+      "to write down or draw what you find out, for example in a table"
+    ],
+    [
+      "pulse",
+      "the beat of your heart that you can feel on your wrist or neck"
+    ]
   ],
   "day_mins": 40,
   "days": [
@@ -78,6 +114,57 @@
         {
           "task": "Keep aside some empty food packets with nutrition labels (biscuits, dal, chips, milk, juice)",
           "when": "1 week before"
+        }
+      ],
+      "pages": "Pages 16–17",
+      "book": "Introduces the five food groups and what each does for the body.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What did you eat and drink yesterday? Why do we eat? What would happen if we ate only jalebis every day?\"",
+          "why": "Your child links food to their own day and sees that we eat to grow, to have energy and to stay healthy.",
+          "good": "\"We would not grow well and our teeth would go bad.\"",
+          "next": "Write the list. You will sort it later."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child sorts real foods from the kitchen into the five groups and says what each group does."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Read the label on a packet",
+          "mins": 7,
+          "need": "A biscuit packet and a dal packet",
+          "why": "Your child learns to find the grams of carbohydrate, protein, fat and sugar on a food label and compare two foods.",
+          "steps": [
+            "Find the 'Nutrition information' box on each packet.",
+            "Point to carbohydrate, protein, fat and sugar and the grams per 100 g.",
+            "Ask: \"Which has more protein, the dal or the biscuit? Which has more sugar?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Sort yesterday's food",
+          "mins": 3,
+          "why": "Your child uses the food groups on their own meals and sees which group they ate most and least.",
+          "steps": [
+            "Go back to the list from the first question.",
+            "Write the first letter of the food group next to each item: C, FV, P, D, FS.",
+            "Ask: \"Which group did you eat most of? Which least?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a samosa one food group or more than one?\"",
+          "why": "Most real foods belong to more than one group: a samosa has carbohydrate from potato and flour, and fat from frying. Your child learns that groups are a way of thinking, and not always a clean box.",
+          "open": true,
+          "next": "Try idli, rajma chawal, or paneer paratha."
         }
       ]
     },
@@ -130,6 +217,55 @@
           "task": "Crack an egg for cooking, rinse the two halves of the shell, and keep them; buy a small bottle of cola",
           "when": "morning"
         }
+      ],
+      "pages": "Pages 17, 20",
+      "book": "Asks what Bimla should eat, and sets up the eggshell and sugary drink test.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Quick food group game",
+          "mins": 4,
+          "why": "Your child practises sorting foods into groups by name, quickly.",
+          "steps": [
+            "Call out foods and your child shouts the group: idli, rajma, dahi, mango, samosa, gulab jamun, fish curry, lassi.",
+            "Swap: your child calls out foods for you."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Bimla's friend says: 'Eat chocolate, sugar gives you energy.' Is this good advice, or partly right?\"",
+          "why": "Your child tests advice instead of just accepting it. Sugar does give energy, but too much is bad for teeth and health.",
+          "good": "\"Partly right, but too much sugar is bad.\"",
+          "next": "Do the same for 'Drink milk, it makes you strong' and 'Eat food that tastes good'."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which food group should you eat least? Which helps you grow? What is a healthy snack?\"",
+          "why": "Your child answers from what they learned: fat and sugar least, protein helps you grow, and fruit or vegetables make a good snack.",
+          "good": "Fat and sugar; protein; a guava, banana or cucumber."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child starts a seven-day test of what sugary and fizzy drinks do to an eggshell, which is like a tooth."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child records everything they eat and drink for two days, so they can look at it honestly later."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why must we be honest in a diary?\"",
+          "why": "Your child learns that results are only useful if they are true, even when they are not what we hoped.",
+          "good": "\"Otherwise we can't learn anything.\""
+        }
       ]
     },
     {
@@ -176,7 +312,62 @@
         "the food diary and Day 1 list",
         "a steel thali and katoris, or paper and coloured pencils"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 18",
+      "book": "Shows the food triangle and a balanced diet.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Does your food triangle look like the book's? Which layer has too many ticks? Which has too few?\"",
+          "why": "Your child compares their own eating with the balanced diet. Many children eat lots of carbohydrate and too few vegetables.",
+          "good": "Names a layer and a change to make.",
+          "next": "Agree on one change together."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "My diary against the triangle",
+          "mins": 10,
+          "need": "The food diary and paper",
+          "why": "Your child sees their own eating on a triangle, which makes the balance easy to see.",
+          "steps": [
+            "Draw a big triangle with the same five layers as the book.",
+            "Put one tick in the right layer for each thing eaten.",
+            "Ask: \"Which layer has too many ticks? Which too few?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Plan a balanced thali",
+          "mins": 10,
+          "need": "A steel thali or a circle drawn on paper",
+          "why": "Your child plans a lunch with something from every group and the right amounts.",
+          "steps": [
+            "Plan one lunch: a large share of rice or roti, plenty of sabzi and salad, one katori of dal or a piece of fish or egg, a katori of dahi, and a little ghee or a small sweet.",
+            "Draw it and label each item with its group.",
+            "If you can, cook it that day."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Dr Gopalan measured foods in a laboratory instead of trusting what people said about them. Why are measurements better than opinions when we want to know what a food gives us?\"",
+          "when": "Tell them: Dr C. Gopalan, an Indian nutrition scientist who led the National Institute of Nutrition in Hyderabad, measured what is in hundreds of Indian foods, from rices and millets to green leaves. His book 'Nutritive Value of Indian Foods' is still used by doctors and dietitians.",
+          "why": "Your child sees that numbers measured by careful people tell us more than what we hear. Indian foods were studied by an Indian scientist, so families could know what their own food gives them.",
+          "open": true,
+          "next": "Show a page of numbers on a food packet: scientists in a lab worked these out."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why do you think the foods of other places in India, like ragi or millets, were left out of the usual pictures of a 'healthy diet'?\"",
+          "why": "Your child thinks about whose food is shown as normal. Millets and ragi are rich in nutrients, and have fed families in India for a long time.",
+          "open": true,
+          "next": "Do not give an answer."
+        }
+      ]
     },
     {
       "n": 4,
@@ -227,6 +418,45 @@
           "task": "Buy 6–8 fruits and vegetables, including at least 2 your child has never tasted or usually refuses",
           "when": "night before"
         }
+      ],
+      "pages": "Pages 18–19",
+      "book": "Reads Sam's kiwi story and tastes fruit and vegetables.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why did Sam not want to try the kiwi? Was it good that he tasted it?\"",
+          "why": "Your child learns that a food can look strange and still taste good. Eating many fruits and vegetables gives the body many things it needs: vitamins, minerals and fibre.",
+          "good": "\"It was hairy, but it was nice inside.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child predicts and then tastes new fruit and vegetables, and records whether they liked them."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is it good to try a food many times?\"",
+          "why": "Children often need to taste a new food several times before they like it. Your child learns this is normal.",
+          "good": "\"Because I might like it later.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Lind tested only two sailors per treatment. Would you trust the result more if he had tested two hundred? Why do bigger tests give stronger evidence?\"",
+          "when": "Tell the story: in 1747, ship's doctor James Lind gave twelve sailors with scurvy six different treatments, two sailors each. The pair who got oranges and lemons got better fastest. Ask them to guess which worked before you tell them. Amla is one of the Indian foods rich in the same vitamin.",
+          "why": "Your child learns that a careful comparison showed which food cured a deadly illness, and that more people tested gives stronger evidence.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Sailors suffered for years before anyone tested. Why do you think it took so long?\"",
+          "why": "Your child thinks about why a simple test was not done earlier, and why people often keep believing what they have always believed.",
+          "open": true
+        }
       ]
     },
     {
@@ -272,7 +502,64 @@
         "10 raisins, a glass of water, a plate",
         "a steel water bottle, a glass, tape, a small card"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 19",
+      "book": "Explains that water is part of a healthy diet and what dehydration is.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"When have you felt very thirsty? What did your body feel like?\"",
+          "why": "Your child links being dehydrated to their own life: tiredness, a headache, a dry mouth.",
+          "good": "After playing cricket in the heat."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Raisin and water",
+          "mins": 10,
+          "need": "10 raisins, a glass of water, a plate",
+          "why": "Your child sees how a dried-up raisin plumps with water, and understands why bodies need water.",
+          "steps": [
+            "Put 5 raisins in a glass of water and 5 on a dry plate.",
+            "Ask: \"What will happen to the raisins in water?\"",
+            "Look after 30 minutes and before bed.",
+            "Say: a raisin is a grape that has lost almost all its water."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Water tracker",
+          "mins": 8,
+          "need": "A water bottle, tape, a card with 8 boxes",
+          "why": "Your child learns how much water they drink and when they need more.",
+          "steps": [
+            "Find how many glasses fill the bottle.",
+            "Colour a box each time they finish a glass today and tomorrow.",
+            "Ask: \"When should you drink more than usual?\" (Hot weather, playing, fever, loose motions.)"
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What makes people dehydrated? Why do we need to eat lots of fruit and vegetables?\"",
+          "why": "Your child answers from what they learned: not drinking enough, sweating, or illness; and fruit and vegetables give vitamins, minerals, fibre and water.",
+          "good": "Not drinking enough, sweating a lot, illness."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Not everyone has clean water to drink. How would that change a person's life?\"",
+          "why": "Your child thinks about how something we take for granted is hard for many families. In many places people walk far to bring water.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 6,
@@ -323,6 +610,54 @@
           "task": "Collect drink packets and bottles with nutrition labels, or take clear photos of labels at a shop",
           "when": "2 days before"
         }
+      ],
+      "pages": "Page 20",
+      "book": "Reads drink labels to find which drinks have the most sugar.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which drinks do you think are healthy and which are unhealthy? Write your guess.\"",
+          "why": "Your child makes a prediction before looking at the labels, and later checks it.",
+          "next": "Write the drinks in the order they predict."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a4",
+          "why": "Your child reads the real sugar numbers on drink labels and compares them with their guess."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "See the sugar",
+          "mins": 7,
+          "need": "Sugar, a teaspoon, a small bowl, a drink pack",
+          "why": "Your child turns grams of sugar into spoonfuls they can see, which makes the amount real.",
+          "steps": [
+            "One level teaspoon of sugar is about 4 g.",
+            "For the drink with the most sugar, divide the grams by 4 to get teaspoons (for example 27 g is about 7 teaspoons).",
+            "Measure that many spoons into a bowl next to the pack.",
+            "Do the same for plain water (zero) and buttermilk.",
+            "Ask: \"Would you eat this bowl of sugar with a spoon?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What could you drink instead of a sugary drink?\"",
+          "why": "Your child plans a better choice they can really use, such as water, buttermilk, lassi without sugar or nimbu pani with little sugar.",
+          "good": "Water, chaas, nimbu pani."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If a company that sells sugar pays for a study about sugar, does that make the study wrong? What would you check to decide if you can trust it?\"",
+          "when": "Tell them: in 1972 British scientist John Yudkin wrote a book warning that sugar was dangerous to health. Many scientists blamed fat instead, and his warnings were ignored for years. Later it came out that the sugar industry had paid for a research review that made sugar look less harmful.",
+          "why": "Your child learns to ask who paid for a study. This does not mean it is wrong, but it is a reason to check it more carefully. Scientists still talk about how much each cause matters.",
+          "open": true,
+          "next": "Do not give an answer. Let them list what they would check."
+        }
       ]
     },
     {
@@ -370,7 +705,46 @@
         "small pieces of samosa or pakora, chips, roti, peanut, apple, paneer, biscuit",
         "optional: another half egg shell, a cup of orange or mosambi juice"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Page 21",
+      "book": "Explains what too much fat, sugar and salt do, and tests foods for fat.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does too much fat, sugar and salt do to our body?\"",
+          "why": "Your child learns that fat and salt are bad for the heart in large amounts and sugar is bad for teeth. Your body can also store extra food as fat.",
+          "good": "\"Fat and salt hurt the heart. Sugar hurts the teeth.\"",
+          "next": "Remind them to brush teeth after breakfast and before bed."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child finds out which foods contain fat by looking at the see-through spot left on paper."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"How could we find out if fruit juice is good for teeth?\"",
+          "when": "Plan an investigation with the eggshell test: add a fourth shell in orange or mosambi juice, with everything else the same as before.",
+          "why": "Your child plans a fair test by changing one thing only and comparing with water and the other cups.",
+          "good": "\"Put a shell in juice and compare it with water. Keep everything else the same.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Some people have too much food and some do not have enough. Why do you think that happens?\"",
+          "why": "The book shows both. Your child thinks about food being shared unfairly, and not only about what each person chooses.",
+          "open": true,
+          "next": "Do not give an answer."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
     },
     {
       "n": 8,
@@ -409,7 +783,52 @@
         "space to jump or skip, a skipping rope if you have one",
         "notebook with a results table"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 22–23",
+      "book": "Looks at exercise and measures heartbeat, breathing and skin before and after exercise.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of these is exercise: running, jumping, reading, sleeping, skipping, playing football?\"",
+          "why": "Your child learns what counts as exercise: anything that makes the body work hard.",
+          "good": "Running, jumping, skipping and football."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e3",
+          "why": "Your child measures their own pulse, breathing and skin before and after exercise and sees what exercise does."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does the heart beat faster when you exercise?\"",
+          "why": "Your child learns that working muscles need more oxygen and food, so the heart pumps more blood and you breathe faster.",
+          "good": "\"The muscles need more oxygen.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If you skipped for 5 minutes instead of 2, what would happen to your heartbeat, breathing and skin?\"",
+          "why": "Your child makes a prediction from what they found: higher rates, sweating and thirst.",
+          "good": "\"They would go up more, and I would be hot and thirsty.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Astronauts have to exercise in space. Why would their bodies need it even when floating?\"",
+          "why": "In space there is little pull to work against, so muscles and bones weaken without exercise. Your child sees that bodies need to be used to stay strong.",
+          "open": true
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"What games did your grandparents play that were also exercise?\"",
+          "why": "Your child links exercise to games from their own culture, such as kabaddi, kho-kho, gilli-danda or skipping, and sees that exercise is play.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 9,
@@ -449,7 +868,48 @@
         "toothbrushes and toothpaste",
         "paper and coloured pencils for the bedtime chart"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 20–23",
+      "book": "Shows the eggshell results, and explains why sleep matters.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child takes out the eggshells after seven days and explains what sugary and fizzy drinks did to them."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is a good time to go to bed?\"",
+          "why": "Your child works it out: school children need 10 to 12 hours of sleep, so count back from the time they must wake up.",
+          "good": "\"If I wake at 6:30, I should be asleep by 8:30.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "My bedtime routine",
+          "mins": 7,
+          "why": "Your child makes a simple chart so bedtime becomes a habit.",
+          "steps": [
+            "Draw a small picture for each step: dinner, no screens for an hour before bed, brush teeth, a story, lights out.",
+            "Stick it near the bed.",
+            "For 5 nights, colour a star when they keep to the lights-out time and write the wake-up time."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why does light from a phone or TV make it harder to fall asleep?\"",
+          "why": "Your child learns that bright screens can tell the body it is still day. Scientists are still finding out exactly how much this matters.",
+          "open": true
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        }
+      ]
     },
     {
       "n": 10,
@@ -486,7 +946,49 @@
         "a thali, a drink label, the egg shells and the pulse table from this unit",
         "squared paper for the bar chart"
       ],
-      "prep": []
+      "prep": [],
+      "pages": "Pages 24–25 and whole chapter",
+      "book": "Asks the book's progress questions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which food group keeps bones and teeth strong? Which gives energy? Which helps you grow? Which should you not eat too much of?\"",
+          "why": "Your child checks they can match each food group to what it does.",
+          "good": "Dairy; carbohydrate; protein; fat and sugar."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is fruit juice good for your teeth? How do you know?\"",
+          "why": "Your child uses their own eggshell test as evidence.",
+          "good": "\"Not very good. Our shell in juice changed.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 13,
+          "need": "A thali with katoris, a drink label, the eggshells, the pulse table",
+          "why": "Teaching someone else shows what your child really understands.",
+          "steps": [
+            "Your child teaches for 5 minutes: the five food groups, the food triangle, why water matters, what too much sugar, fat and salt do, what exercise does, and why sleep matters.",
+            "You ask two student questions."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "title": "Our healthy week",
+          "mins": 5,
+          "why": "Your child shares knowledge with the family by making promises that everyone can keep together.",
+          "steps": [
+            "Write three family promises on a paper on the fridge: one for food, one for exercise, one for sleep.",
+            "For example: fruit instead of biscuits after school, play outside for an hour, lights out by 8:45.",
+            "Your child decides how to tick them off each day."
+          ]
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -496,26 +998,118 @@
       "title": "Food groups and a healthy diet",
       "day": 5,
       "sections": [
-        ["A. Food groups", [
-          {"t": "sort", "p": "Sort these foods into their main food group.", "items": ["rice", "roti", "moong dal", "egg", "milk", "dahi", "guava", "palak", "jalebi", "ghee", "fish", "potato"], "cats": ["Carbohydrate", "Protein", "Dairy", "Fruit and vegetables", "Fat and sugar"]},
-          {"t": "match", "p": "Match each food group to what it does.", "pairs": [
-            ["Carbohydrate", "Gives you energy"],
-            ["Protein", "Helps you to grow"],
-            ["Dairy", "Keeps your bones and teeth strong"],
-            ["Fruit and vegetables", "Keeps your body healthy"],
-            ["Fat and sugar", "Do not eat too much of this"]
-          ]}
-        ]],
-        ["B. The food triangle", [
-          {"t": "mcq", "p": "In the food triangle, which group should we eat the least of?", "opts": ["Carbohydrates", "Fruit and vegetables", "Fat and sugar", "Dairy"], "a": 2},
-          {"t": "fill", "p": "A healthy diet needs to be ____, with food from different groups.", "a": ["varied", "balanced"]},
-          {"t": "draw", "p": "Draw a healthy thali with something from every food group. Label each item with its group."}
-        ]],
-        ["C. Water", [
-          {"t": "fill", "p": "When your body does not have enough water you are ____.", "a": ["dehydrated"]},
-          {"t": "mcq", "p": "Which is a sign of being dehydrated?", "opts": ["Feeling tired and getting a headache", "Growing taller", "Feeling very full", "Having strong teeth"], "a": 0},
-          {"t": "write", "p": "Write two times when you should drink more water than usual.", "lines": 2}
-        ]]
+        [
+          "A. Food groups",
+          [
+            {
+              "t": "sort",
+              "p": "Sort these foods into their main food group.",
+              "items": [
+                "rice",
+                "roti",
+                "moong dal",
+                "egg",
+                "milk",
+                "dahi",
+                "guava",
+                "palak",
+                "jalebi",
+                "ghee",
+                "fish",
+                "potato"
+              ],
+              "cats": [
+                "Carbohydrate",
+                "Protein",
+                "Dairy",
+                "Fruit and vegetables",
+                "Fat and sugar"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each food group to what it does.",
+              "pairs": [
+                [
+                  "Carbohydrate",
+                  "Gives you energy"
+                ],
+                [
+                  "Protein",
+                  "Helps you to grow"
+                ],
+                [
+                  "Dairy",
+                  "Keeps your bones and teeth strong"
+                ],
+                [
+                  "Fruit and vegetables",
+                  "Keeps your body healthy"
+                ],
+                [
+                  "Fat and sugar",
+                  "Do not eat too much of this"
+                ]
+              ]
+            }
+          ]
+        ],
+        [
+          "B. The food triangle",
+          [
+            {
+              "t": "mcq",
+              "p": "In the food triangle, which group should we eat the least of?",
+              "opts": [
+                "Carbohydrates",
+                "Fruit and vegetables",
+                "Fat and sugar",
+                "Dairy"
+              ],
+              "a": 2
+            },
+            {
+              "t": "fill",
+              "p": "A healthy diet needs to be ____, with food from different groups.",
+              "a": [
+                "varied",
+                "balanced"
+              ]
+            },
+            {
+              "t": "draw",
+              "p": "Draw a healthy thali with something from every food group. Label each item with its group."
+            }
+          ]
+        ],
+        [
+          "C. Water",
+          [
+            {
+              "t": "fill",
+              "p": "When your body does not have enough water you are ____.",
+              "a": [
+                "dehydrated"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is a sign of being dehydrated?",
+              "opts": [
+                "Feeling tired and getting a headache",
+                "Growing taller",
+                "Feeling very full",
+                "Having strong teeth"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Write two times when you should drink more water than usual.",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -524,19 +1118,82 @@
       "title": "Healthy choices in new places",
       "day": 7,
       "sections": [
-        ["A. Fix the meal", [
-          {"t": "write", "p": "Kabir's lunch box today: a packet of chips, two cream biscuits and a cola. Which food groups are missing? Suggest a healthier lunch box using Indian foods.", "lines": 4},
-          {"t": "mcq", "p": "Ananya is vegetarian. Which of these gives her the most protein?", "opts": ["A bowl of rajma", "A bowl of rice", "A cucumber", "A glass of orange juice"], "a": 0},
-          {"t": "write", "p": "Dadi says ghee is made from milk, so it is dairy. Is she right? Which group would you put ghee in, and why?", "lines": 3}
-        ]],
-        ["B. Read the label", [
-          {"t": "table", "p": "Use the labels you read on Day 6. Write each drink and its sugar per 100 ml, then put them in order from most to least.", "cols": ["Drink", "Sugar per 100 ml (g)", "Order (1 = most)"], "rows": 5},
-          {"t": "fill", "p": "One teaspoon of sugar is about 4 g. A drink with 20 g of sugar has about ____ teaspoons.", "a": ["5", "five"]}
-        ]],
-        ["C. Fat, salt and sugar", [
-          {"t": "sort", "p": "Which is the main worry in each food if you eat too much?", "items": ["gulab jamun", "salted chips", "pickle (achaar)", "fried pakoras", "toffee", "butter"], "cats": ["Too much sugar", "Too much salt", "Too much fat"]},
-          {"t": "write", "p": "In the paper spot test, why did we also rub a drop of water on one square?", "lines": 2}
-        ]]
+        [
+          "A. Fix the meal",
+          [
+            {
+              "t": "write",
+              "p": "Kabir's lunch box today: a packet of chips, two cream biscuits and a cola. Which food groups are missing? Suggest a healthier lunch box using Indian foods.",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "Ananya is vegetarian. Which of these gives her the most protein?",
+              "opts": [
+                "A bowl of rajma",
+                "A bowl of rice",
+                "A cucumber",
+                "A glass of orange juice"
+              ],
+              "a": 0
+            },
+            {
+              "t": "write",
+              "p": "Dadi says ghee is made from milk, so it is dairy. Is she right? Which group would you put ghee in, and why?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. Read the label",
+          [
+            {
+              "t": "table",
+              "p": "Use the labels you read on Day 6. Write each drink and its sugar per 100 ml, then put them in order from most to least.",
+              "cols": [
+                "Drink",
+                "Sugar per 100 ml (g)",
+                "Order (1 = most)"
+              ],
+              "rows": 5
+            },
+            {
+              "t": "fill",
+              "p": "One teaspoon of sugar is about 4 g. A drink with 20 g of sugar has about ____ teaspoons.",
+              "a": [
+                "5",
+                "five"
+              ]
+            }
+          ]
+        ],
+        [
+          "C. Fat, salt and sugar",
+          [
+            {
+              "t": "sort",
+              "p": "Which is the main worry in each food if you eat too much?",
+              "items": [
+                "gulab jamun",
+                "salted chips",
+                "pickle (achaar)",
+                "fried pakoras",
+                "toffee",
+                "butter"
+              ],
+              "cats": [
+                "Too much sugar",
+                "Too much salt",
+                "Too much fat"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "In the paper spot test, why did we also rub a drop of water on one square?",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -545,24 +1202,80 @@
       "title": "Puzzles, tests and scientists",
       "day": 9,
       "sections": [
-        ["A. The egg shell puzzle", [
-          {"t": "write", "p": "The shell in cola was damaged but the shell in sugar water was not. So does sugar harm teeth or not? Explain carefully, using what happens in your mouth.", "lines": 4},
-          {"t": "write", "p": "Riya did the egg shell test but used a thick shell in water and a thin, cracked shell in cola. Is her test fair? What should she change?", "lines": 3}
-        ]],
-        ["B. What if?", [
-          {"t": "write", "p": "What if a child ate only rice, every meal, for a month? What might happen to their body? Which groups would they be missing?", "lines": 3},
-          {"t": "mcq", "p": "After 2 minutes of skipping, Aarav's pulse is 140 beats a minute. After 3 minutes of rest it should be:", "opts": ["Higher, about 180", "Going back down towards his resting pulse", "Zero", "Exactly the same, 140"], "a": 1},
-          {"t": "write", "p": "Why do astronauts in space need to exercise for about two hours every day even though they are floating?", "lines": 3}
-        ]],
-        ["C. Comparing scientists", [
-          {"t": "match", "p": "Match each scientist to what they did.", "pairs": [
-            ["James Lind (1747)", "Compared six treatments for scurvy on twelve sailors"],
-            ["C. Gopalan", "Measured the nutrition in hundreds of Indian foods"],
-            ["John Yudkin (1972)", "Warned that sugar was harmful to health"]
-          ]},
-          {"t": "write", "p": "Lind found that citrus fruit worked, but the British Navy took about 50 years to give sailors lemon juice. Why do you think good evidence can take so long to be used?", "lines": 3},
-          {"t": "write", "p": "A research review in the 1960s was paid for by a sugar industry group. Why might that make you want to check its findings more carefully?", "lines": 3}
-        ]]
+        [
+          "A. The egg shell puzzle",
+          [
+            {
+              "t": "write",
+              "p": "The shell in cola was damaged but the shell in sugar water was not. So does sugar harm teeth or not? Explain carefully, using what happens in your mouth.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Riya did the egg shell test but used a thick shell in water and a thin, cracked shell in cola. Is her test fair? What should she change?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "B. What if?",
+          [
+            {
+              "t": "write",
+              "p": "What if a child ate only rice, every meal, for a month? What might happen to their body? Which groups would they be missing?",
+              "lines": 3
+            },
+            {
+              "t": "mcq",
+              "p": "After 2 minutes of skipping, Aarav's pulse is 140 beats a minute. After 3 minutes of rest it should be:",
+              "opts": [
+                "Higher, about 180",
+                "Going back down towards his resting pulse",
+                "Zero",
+                "Exactly the same, 140"
+              ],
+              "a": 1
+            },
+            {
+              "t": "write",
+              "p": "Why do astronauts in space need to exercise for about two hours every day even though they are floating?",
+              "lines": 3
+            }
+          ]
+        ],
+        [
+          "C. Comparing scientists",
+          [
+            {
+              "t": "match",
+              "p": "Match each scientist to what they did.",
+              "pairs": [
+                [
+                  "James Lind (1747)",
+                  "Compared six treatments for scurvy on twelve sailors"
+                ],
+                [
+                  "C. Gopalan",
+                  "Measured the nutrition in hundreds of Indian foods"
+                ],
+                [
+                  "John Yudkin (1972)",
+                  "Warned that sugar was harmful to health"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Lind found that citrus fruit worked, but the British Navy took about 50 years to give sailors lemon juice. Why do you think good evidence can take so long to be used?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "A research review in the 1960s was paid for by a sugar industry group. Why might that make you want to check its findings more carefully?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -572,7 +1285,15 @@
       "title": "What does sugar do to teeth? The egg shell test (Activity 2.3b)",
       "day": 2,
       "question": "What happens to egg shell (which is made of a material like our teeth) when it sits in a sugary drink for seven days?",
-      "need": ["the shell of 1–2 eggs, rinsed, in halves", "3 clear plastic cups", "a small bottle of cola", "water", "4 teaspoons of sugar", "labels", "a spoon and tissue"],
+      "need": [
+        "the shell of 1–2 eggs, rinsed, in halves",
+        "3 clear plastic cups",
+        "a small bottle of cola",
+        "water",
+        "4 teaspoons of sugar",
+        "labels",
+        "a spoon and tissue"
+      ],
       "steps": [
         "Rinse the egg shell halves and choose pieces of a similar size and thickness.",
         "Label three cups: 'Water', 'Cola', 'Sugar water'.",
@@ -592,7 +1313,12 @@
       "title": "The paper spot test for fat",
       "day": 7,
       "question": "Which of our everyday foods contain fat, and which contain a lot?",
-      "need": ["a brown paper bag or plain paper cut into 8 squares", "a marker", "small pieces of samosa or pakora, potato chip, roti, peanut, apple, paneer, biscuit", "a few drops of water"],
+      "need": [
+        "a brown paper bag or plain paper cut into 8 squares",
+        "a marker",
+        "small pieces of samosa or pakora, potato chip, roti, peanut, apple, paneer, biscuit",
+        "a few drops of water"
+      ],
       "steps": [
         "Write a food name on each paper square.",
         "Rub each food firmly on its own square for about 10 seconds. Put a drop of water on the last square.",
@@ -611,7 +1337,12 @@
       "title": "What happens when we exercise? (Activity 2.4)",
       "day": 8,
       "question": "How do our heartbeat, breathing and skin change when we exercise, and what happens when we rest again?",
-      "need": ["a phone stopwatch or clock with a seconds hand", "space to exercise", "a skipping rope (optional)", "a results table"],
+      "need": [
+        "a phone stopwatch or clock with a seconds hand",
+        "space to exercise",
+        "a skipping rope (optional)",
+        "a results table"
+      ],
       "steps": [
         "Make a table with three rows (At rest, Straight after exercise, After 3 minutes rest) and three columns (Heartbeats per minute, Breaths per minute, Skin cool or warm).",
         "Sit quietly for 3 minutes.",
@@ -634,7 +1365,10 @@
       "title": "Sorting food into food groups (Activity 2.1)",
       "day": 1,
       "mins": 15,
-      "need": ["5 sheets of paper with group names", "about 20 real foods or empty packets from the kitchen"],
+      "need": [
+        "5 sheets of paper with group names",
+        "about 20 real foods or empty packets from the kitchen"
+      ],
       "steps": [
         "Write Carbohydrate, Fruit and vegetables, Protein, Dairy, Fat and sugar on five sheets and lay them on the floor.",
         "Your child collects about 20 foods or packets from the kitchen.",
@@ -649,7 +1383,10 @@
       "title": "Two-day food diary",
       "day": 2,
       "mins": 8,
-      "need": ["notebook", "pencil"],
+      "need": [
+        "notebook",
+        "pencil"
+      ],
       "steps": [
         "Draw a table: Meal or snack, What I ate or drank, Food group(s), Glasses of water.",
         "Fill in every meal, snack and drink for two days, honestly.",
@@ -663,7 +1400,11 @@
       "title": "Tasting fruit and vegetables (Activity 2.2)",
       "day": 4,
       "mins": 20,
-      "need": ["6–8 fruits and vegetables cut into small pieces", "spoons", "a results table copied from page 19"],
+      "need": [
+        "6–8 fruits and vegetables cut into small pieces",
+        "spoons",
+        "a results table copied from page 19"
+      ],
       "steps": [
         "Copy the table from page 19: Fruit/Vegetable, Prediction (Will you like it?), Result (How did it taste? Did you like it?).",
         "For each food, write the prediction before tasting.",
@@ -678,7 +1419,11 @@
       "title": "Which drinks have the most sugar? (Activity 2.3a)",
       "day": 6,
       "mins": 18,
-      "need": ["5–7 drink packets or bottles, or photos of their labels", "notebook", "a calculator or paper for sums"],
+      "need": [
+        "5–7 drink packets or bottles, or photos of their labels",
+        "notebook",
+        "a calculator or paper for sums"
+      ],
       "steps": [
         "Write the drinks in the order you predict, from most sugar to least.",
         "Find 'Total sugars' per 100 ml on each label.",
@@ -722,12 +1467,33 @@
     }
   ],
   "check": [
-    {"q": "Name the five food groups and give an Indian food for each.", "a": "Carbohydrate (rice, roti), fruit and vegetables (guava, palak), protein (dal, egg, fish), dairy (milk, dahi), fat and sugar (ghee, jalebi)."},
-    {"q": "Which food group helps you grow, and which gives you energy?", "a": "Protein helps you grow; carbohydrate gives you energy."},
-    {"q": "What does the food triangle show? Which group is at the top?", "a": "How much of each food group to eat; carbohydrates at the wide bottom (eat most), fat and sugar at the tiny top (eat least)."},
-    {"q": "What does dehydrated mean and how does it feel?", "a": "Not having enough water in the body; you feel tired, thirsty and may get a headache. We can only live a few days without water."},
-    {"q": "What happened to the egg shell in cola, and what does it tell us about teeth?", "a": "It was stained and damaged by the acid in the cola. Teeth are made of a similar material; sugary, acidic drinks and the acid germs make from sugar damage teeth, so we brush and cut down on sugar."},
-    {"q": "What happens to your heartbeat and breathing when you exercise, and why?", "a": "Both get faster, because working muscles need more oxygen and food, so the heart pumps blood faster and you breathe faster."},
-    {"q": "How many hours of sleep do most school children need, and why?", "a": "About 10–12 hours, because the body grows and repairs itself and the brain rests and sorts out what was learnt."}
+    {
+      "q": "Name the five food groups and give an Indian food for each.",
+      "a": "Carbohydrate (rice, roti), fruit and vegetables (guava, palak), protein (dal, egg, fish), dairy (milk, dahi), fat and sugar (ghee, jalebi)."
+    },
+    {
+      "q": "Which food group helps you grow, and which gives you energy?",
+      "a": "Protein helps you grow; carbohydrate gives you energy."
+    },
+    {
+      "q": "What does the food triangle show? Which group is at the top?",
+      "a": "How much of each food group to eat; carbohydrates at the wide bottom (eat most), fat and sugar at the tiny top (eat least)."
+    },
+    {
+      "q": "What does dehydrated mean and how does it feel?",
+      "a": "Not having enough water in the body; you feel tired, thirsty and may get a headache. We can only live a few days without water."
+    },
+    {
+      "q": "What happened to the egg shell in cola, and what does it tell us about teeth?",
+      "a": "It was stained and damaged by the acid in the cola. Teeth are made of a similar material; sugary, acidic drinks and the acid germs make from sugar damage teeth, so we brush and cut down on sugar."
+    },
+    {
+      "q": "What happens to your heartbeat and breathing when you exercise, and why?",
+      "a": "Both get faster, because working muscles need more oxygen and food, so the heart pumps blood faster and you breathe faster."
+    },
+    {
+      "q": "How many hours of sleep do most school children need, and why?",
+      "a": "About 10–12 hours, because the body grows and repairs itself and the brain rests and sorts out what was learnt."
+    }
   ]
 }

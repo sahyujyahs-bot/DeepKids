@@ -1,956 +1,1408 @@
 {
- "key": "nios|math|5|3",
- "board": "nios",
- "subj": "math",
- "level": 5,
- "n": 3,
- "title": "Fractions",
- "source": "NIOS Open Basic Education, Mathematics Level B, Lesson 3 Fractions (pages 52 to 87)",
- "summary": "Your child starts with halves of a roti and learns to read, write and draw fractions, find equal fractions, reduce to the lowest form, compare and order fractions, and switch between mixed and improper fractions. They then add, subtract, multiply and divide fractions, using paper strips, measuring cups and a family recipe. The big ideas: a fraction always tells a part of something, the same part can have many names, and people chose the way we write fractions.",
- "goals": [
-  "By the end your child can read, write and draw fractions, and name the numerator and the denominator.",
-  "By the end your child can find equal fractions and write a fraction in its lowest form.",
-  "By the end your child can compare and order fractions with the same or different bottom numbers.",
-  "By the end your child can change between mixed and improper fractions.",
-  "By the end your child can add and subtract fractions, including those with different bottom numbers.",
-  "By the end your child can multiply fractions and divide by a fraction, and use them in daily-life problems."
- ],
- "words": [
-  [
-   "fraction",
-   "a part of a whole thing or of a group of things"
+  "key": "nios|math|5|3",
+  "board": "nios",
+  "subj": "math",
+  "level": 5,
+  "n": 3,
+  "title": "Fractions",
+  "source": "NIOS Open Basic Education, Mathematics Level B, Lesson 3 Fractions (pages 52 to 87)",
+  "summary": "The book starts with halves of a roti and teaches reading, writing and drawing fractions, equal fractions, the lowest form, comparing and ordering. It then teaches mixed and improper fractions, and adding, subtracting, multiplying and dividing fractions. It uses pictures, number lines and daily-life problems.",
+  "goals": [
+    "By the end your child can read, write and draw fractions, and name the numerator and the denominator.",
+    "By the end your child can find equal fractions and write a fraction in its lowest form.",
+    "By the end your child can compare and order fractions with the same or different bottom numbers.",
+    "By the end your child can change between mixed and improper fractions.",
+    "By the end your child can add and subtract fractions, including those with different bottom numbers.",
+    "By the end your child can multiply fractions and divide by a fraction, and use them in daily-life problems."
   ],
-  [
-   "numerator",
-   "the top number: how many parts we are talking about"
-  ],
-  [
-   "denominator",
-   "the bottom number: how many equal parts make the whole"
-  ],
-  [
-   "equal fractions",
-   "different fractions that stand for the same amount, like 1/2 and 2/4"
-  ],
-  [
-   "lowest form",
-   "a fraction that cannot be made simpler because no number but 1 divides both top and bottom"
-  ],
-  [
-   "proper fraction",
-   "a fraction with the top smaller than the bottom"
-  ],
-  [
-   "improper fraction",
-   "a fraction with the top the same as or bigger than the bottom"
-  ],
-  [
-   "mixed fraction",
-   "a whole number and a proper fraction together, like 1 2/3"
-  ],
-  [
-   "reciprocal",
-   "a fraction turned upside down; 3/4 has reciprocal 4/3"
-  ]
- ],
- "day_mins": 45,
- "days": [
-  {
-   "n": 1,
-   "title": "Sharing a roti: what is a fraction?",
-   "goal": "Meet halves, thirds, quarters and the words numerator and denominator by cutting and sharing real food, then read pages 52 to 54.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "One roti, two children",
-     "mins": 7,
-     "do": "Give your child a paper roti (a circle of paper) and say 'Two children want to share this roti fairly. Cut it.' Let them fold and cut. Ask 'Is each piece the same size? What do we call each piece?' Good answer: 'A half.' Now cut a second circle into two pieces, one big and one small. Ask 'Is each of these a half?' Good answer: 'No, the pieces must be equal.' Say 'Halves must be equal. That is the rule we start with today.'"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 52 to 54: one half, one third, three fourths",
-     "mins": 12,
-     "do": "Read pages 52 to 54 with your child. Look at the circles that show 1/2, 1/4, 1/3, 2/3 and 3/4 coloured in. Read the 'Attention' boxes aloud: the number above the line is the numerator, the number below is the denominator. Ask 'What does the bottom number tell us? And the top?' Good answers: 'The bottom tells how many equal parts the whole is cut into. The top tells how many of them we are talking about.' Ask 'Why is 4/4 one whole?' Good answer: 'All four parts together make the whole.'"
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: fractions in the kitchen (Activity a1)",
-     "mins": 18,
-     "do": "Do Activity a1 in the kitchen with a measuring cup set and rice or water. Your child fills the half-cup, the quarter-cup and the third-cup, and finds how many small cups fill a bigger one. Ask 'How many quarter-cups fill a half-cup? Why?'",
-     "ref": "a1"
-    },
-    {
-     "kind": "do",
-     "title": "Book 3.1, first part (page 54)",
-     "mins": 8,
-     "do": "Do question I of 'Let us see what you have learnt 3.1' on page 54. Your child draws their own shapes and shades 3/8, 3/7, 4/5 and 5/8, not copying the book. Check that the parts are equal. Ask 'How do you know you drew 8 equal parts?' If stuck, suggest drawing a row of 8 equal boxes with a ruler."
-    }
-   ],
-   "need": [
-    "Textbook pages 52 to 54",
-    "2 paper circles (paper rotis), scissors",
-    "measuring cups: 1/2, 1/4 and 1/3 cup",
-    "rice or water",
-    "pencil and ruler"
-   ],
-   "prep": [
-    {
-     "task": "Find the set of measuring cups and a bowl of rice",
-     "when": "morning"
-    }
-   ]
-  },
-  {
-   "n": 2,
-   "title": "Fractions of a thing and of a group",
-   "goal": "See a fraction on a picture, on a line and as part of a group of things.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Half of twelve",
-     "mins": 6,
-     "do": "Put 12 beans on the table. Ask 'What is half of these beans? What is one quarter of them? What is one third?' Let your child share them out. Good answers: 6, 3 and 4. Ask 'How did you decide how many in each pile?' Good answer: 'I made 2 (or 4 or 3) equal piles.'"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 54 to 55: a fraction of a group, and on a line",
-     "mins": 12,
-     "do": "Read page 54: 'A fraction is a part of a thing or a group of things'. Then look at the number line from 0 to 1 on page 55. Draw your own: a line from 0 to 1, marked in halves, and another line marked in thirds. Ask 'Where is 1/2? Where is 2/3?' Ask 'How is 1/2 on the line like 1/2 of a roti?' Good answer: 'It is half of the way from 0 to 1.'"
-    },
-    {
-     "kind": "do",
-     "title": "Fractions of groups",
-     "mins": 15,
-     "do": "Use 12 beans. Ask your child to show 2/3 of them (8), 3/4 of them (9) and 5/6 of them (10). After each, ask 'How did you do it?' Good answer: 'First share into equal piles, then take the number of piles.' Then ask the reverse: 'If 3/4 of a bunch of bananas is 9 bananas, how many bananas in the whole bunch?' (12.) Say it is fine to use beans."
-    },
-    {
-     "kind": "do",
-     "title": "Book 3.1, second part (page 55)",
-     "mins": 12,
-     "do": "Look at the pictures in part II on page 55. Your child writes the fraction for each coloured part. Ask them to check that all parts are equal before writing. The key is 1/2, 2/5, 8/9, 3/8, 3/8, 1/2, 4/7, 3/8; use it only if your book's pictures match. Then ask them to draw a picture of their own for 5/9 and a picture of 9/9."
-    }
-   ],
-   "need": [
-    "Textbook pages 54 to 55",
-    "12 beans",
-    "paper, pencil and ruler"
-   ]
-  },
-  {
-   "n": 3,
-   "title": "Equal fractions: same part, different names",
-   "goal": "Discover that 1/2, 2/4 and 4/8 are the same part, and learn to find missing numbers and the lowest form.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Same amount, different names",
-     "mins": 5,
-     "do": "Ask 'Would you rather have half a roti or two quarters of the same roti?' Listen for 'the same'. Ask 'How can two different fractions be the same?' Good answer: 'The pieces are different sizes but we have the same total amount.'"
-    },
-    {
-     "kind": "exp",
-     "title": "Fraction strips (Experiment e1)",
-     "mins": 15,
-     "do": "Do Experiment e1. Your child folds three paper strips into halves, quarters and eighths, and lines them up. Ask 'What lines up with 1/2? With 3/4?' Let them find all the equal pairs, write them down, and look for a pattern before you show them the rule.",
-     "ref": "e1"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 55 to 58: equal and lowest-form fractions",
-     "mins": 15,
-     "do": "Read pages 55 to 58. Look at 1/2 = 2/4 = 4/8 and the rule: multiplying the numerator and denominator by the same number (not 0) does not change the value. Work 1/5 = ?/15 together: 15 is 3 times 5, so the missing number is 3 × 1 = 3. Then 3/5 = 15/?: the 15 is 5 times 3, so the missing denominator is 5 × 5 = 25. Then page 58: 24/36 divided by 12 on top and bottom gives 2/3, which has no number but 1 dividing both. Ask 'Why can we divide as well as multiply?' Good answer: 'Because it is just going back along the same path to a bigger piece.'"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 1 (core)",
-     "mins": 10,
-     "do": "Give your child Worksheet 1 and let them do it alone. Go through it afterwards. For any wrong answer, ask 'Show me with your paper strips.'",
-     "ref": "ws1"
-    }
-   ],
-   "need": [
-    "Textbook pages 55 to 58",
-    "3 paper strips of the same length, pencil and ruler",
-    "Worksheet 1"
-   ],
-   "prep": [
-    {
-     "task": "Cut three equal strips of paper, about 30 cm long and 4 cm wide",
-     "when": "morning"
-    }
-   ]
-  },
-  {
-   "n": 4,
-   "title": "Comparing and ordering fractions",
-   "goal": "Say which fraction is bigger and put fractions in order, with and without drawings.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Which piece is bigger?",
-     "mins": 6,
-     "do": "Hold up two paper rotis. Cut one into 5 equal pieces and the other into 11 equal pieces. Ask 'If you can have 2 pieces, which roti do you pick?' Good answer: 'The one cut in 5, the pieces are bigger.' Ask 'Why does cutting into more pieces make each piece smaller?' Good answer: 'The same roti is shared by more.'"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 58 to 61: like fractions, comparing, order",
-     "mins": 15,
-     "do": "Read pages 58 to 61. Two rules: with the same bottom number, the bigger top number is the bigger fraction (5/7 > 3/7). With the same top number, the smaller bottom number is the bigger fraction (2/5 > 2/11). Ask your child to compare 3/4 and 3/8 and say why, with a paper strip. Ask 'Which is bigger, 3/4 or 5/8?' If they do not know, say 'Make the bottoms the same: 3/4 = 6/8, so 6/8 is more than 5/8.' Read the ordering example on page 60: 1/8, 2/8, 3/8 ... 7/8."
-    },
-    {
-     "kind": "do",
-     "title": "Book 3.3 and the Practice (pages 61 to 63)",
-     "mins": 17,
-     "do": "Do question 1 of 3.3 aloud: 4/5 > 3/5; 7/9 > 5/9; 3/4 = 9/12; 2/5 > 2/8. Then question 6 (i): order 1/4, 1/8, 1/3, 1/6 from greatest to least: 1/3, 1/4, 1/6, 1/8. Then question 7 (a) 5/6 against 11/12: 10/12 < 11/12. Ask 'How can we compare when both the top and the bottom are different?' Listen for 'make the bottoms the same first'."
-    },
-    {
-     "kind": "think",
-     "title": "Is bigger bottom, bigger fraction?",
-     "mins": 7,
-     "do": "Ask your child 'Everyone says 8 is bigger than 4. But 1/8 is smaller than 1/4. Is that strange?' Let them argue. Say 'The bottom number counts how many pieces; more pieces means each piece is smaller. This is something many children find odd at first, and many grown-ups do too.'"
-    }
-   ],
-   "need": [
-    "Textbook pages 58 to 63",
-    "2 paper circles, scissors",
-    "paper strips from Day 3"
-   ]
-  },
-  {
-   "n": 5,
-   "title": "Proper, improper and mixed fractions, and how fractions were written",
-   "goal": "Say what an improper fraction is, switch between mixed and improper, and learn how Indians wrote fractions.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Five quarter-rotis",
-     "mins": 6,
-     "do": "Give your child 5 quarter-pieces of paper roti (cut from circles). Ask 'How many whole rotis can you make? What is left?' Good answer: '1 whole and 1 quarter.' Say 'We can write this as 5/4, or as 1 and 1/4. Today we learn both ways.'"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 63 to 65: proper, improper, mixed",
-     "mins": 15,
-     "do": "Read pages 63 to 65. Proper: top smaller than bottom (3/5). Improper: top the same as or bigger than the bottom (5/3, 4/4). Mixed: a whole number and a fraction (1 2/3). Work 5/3: divide 5 by 3 to get 1 remainder 2, so 5/3 = 1 2/3. Then go back: 3 1/4 = (3 × 4 + 1)/4 = 13/4. Ask 'Why multiply the whole number by the bottom?' Good answer: 'Each whole is made of 4 quarters, so 3 wholes are 12 quarters; plus 1 more.'"
-    },
-    {
-     "kind": "do",
-     "title": "Book 3.4 (pages 65 to 66)",
-     "mins": 12,
-     "do": "Do question 2 of 'Let us see what you have learnt 3.4': 11/2 = 5 1/2; 10/3 = 3 1/3; 17/3 = 5 2/3. Then question 3 your own examples: 2 5/7 = 19/7 and 3 2/5 = 17/5. For question 1, say true or false aloud: 'In a proper fraction the top is bigger' (false); 'An improper fraction has top bigger than or equal to the bottom' (true). Ask your child to give their own example each time."
-    },
-    {
-     "kind": "talk",
-     "title": "How to write a fraction (Voice v1)",
-     "mins": 12,
-     "do": "Read the Voice v1 card. Ask 'We write 3/4 with a line between. What if there were no line?' Let your child write 3 over 4 without the bar and see that it still reads. Discuss the card's question.",
-     "ref": "v1"
-    }
-   ],
-   "need": [
-    "Textbook pages 63 to 66",
-    "5 paper quarter-circles",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 6,
-   "title": "Adding fractions, and halves that never end",
-   "goal": "Add fractions with the same bottom number and with different bottom numbers.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Half and a quarter",
-     "mins": 5,
-     "do": "Fold a paper strip into 4 equal parts. Ask 'If I eat 2 parts and then 1 part, how much have I eaten?' Good answer: '3 quarters, 3/4.' Ask 'What happened to the bottom number?' Good answer: 'It stayed 4.' Say 'We add the pieces, not the sizes of the pieces.'"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 66 to 68: adding fractions",
-     "mins": 15,
-     "do": "Read pages 66 to 68. Same denominators: 3/5 + 1/5 = 4/5 (add the tops, keep the bottom). Different denominators: 1/2 + 1/3: 'we can add only equal parts', so change both to sixths: 3/6 + 2/6 = 5/6. Then 2/3 + 1/5 = 10/15 + 3/15 = 13/15. Ask 'Why is 1/2 + 1/3 not 2/5?' Good answer: 'Because the pieces are different sizes, we cannot count them together.' Draw it on a paper strip."
-    },
-    {
-     "kind": "do",
-     "title": "Book 3.5 (page 68)",
-     "mins": 12,
-     "do": "Do items (a), (b), (d), (e), (g), (h) and (i) of question 1 aloud, with the answers written in the notebook: (a) 7/5 = 1 2/5; (b) 13/7 = 1 6/7; (d) 6; (e) 1; (g) 51/35 = 1 16/35; (h) 1; (i) 37/30 = 1 7/30. Ask 'Can an answer be more than 1? When?' Listen for 'when the pieces add to more than a whole'."
-    },
-    {
-     "kind": "act",
-     "title": "Everyone does maths: halving paper (Activity a2)",
-     "mins": 13,
-     "do": "Do Activity a2: your child folds a paper in half over and over and adds 1/2 + 1/4 + 1/8 + 1/16, and sees how close it gets to 1. Then tell them how single-celled bacteria split in two. Ask 'Will the pieces ever add up to more than the whole paper?'",
-     "ref": "a2"
-    }
-   ],
-   "need": [
-    "Textbook pages 66 to 68",
-    "a sheet of paper, pencil"
-   ]
-  },
-  {
-   "n": 7,
-   "title": "Subtracting fractions",
-   "goal": "Take away fractions with the same and different bottom numbers.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Who ate more?",
-     "mins": 5,
-     "do": "Say 'Ramesh ate 5/8 of a chocolate and Rakesh ate 3/8. Who ate more, and how much more?' Let your child answer. Good answer: 'Ramesh, by 2/8, which is 1/4.' Ask 'Why can we just subtract the tops?' Good answer: 'The pieces are the same size.'"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 69 to 71: subtracting fractions",
-     "mins": 15,
-     "do": "Read pages 69 to 71. Same denominators: 5/8 − 3/8 = 2/8. Different: 2/3 − 3/5: change to fifteenths, 10/15 − 9/15 = 1/15. Then 5/6 − 2/3 = 5/6 − 4/6 = 1/6. Then 4 − 3/8: write 4 as 32/8, so 29/8 = 3 5/8. Ask 'Why is a whole number also a fraction?' Good answer: 'Because 4 is 4 over 1, and also 32/8.'"
-    },
-    {
-     "kind": "do",
-     "title": "Your own subtractions",
-     "mins": 12,
-     "do": "Ask your child to solve: 7/8 − 3/8 (4/8 = 1/2); 3/4 − 1/6 (9/12 − 2/12 = 7/12); 2 1/2 − 1 1/3 (5/2 − 4/3 = 15/6 − 8/6 = 7/6 = 1 1/6); 1 − 2/7 (5/7). After each, ask them to add back to check: 5/7 + 2/7 = 1. Say 'Subtracting and adding back is the check, just as with whole numbers.'"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 2 (stretch)",
-     "mins": 13,
-     "do": "Give your child Worksheet 2. They may use paper strips if they want. Ask for their reason in the written item.",
-     "ref": "ws2"
-    }
-   ],
-   "need": [
-    "Textbook pages 69 to 72",
-    "paper strips from Day 3",
-    "Worksheet 2"
-   ]
-  },
-  {
-   "n": 8,
-   "title": "Fractions of fractions: multiplying",
-   "goal": "See multiplying fractions as 'a part of a part', and scale a recipe.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "Half of a quarter",
-     "mins": 5,
-     "do": "Fold a paper in 4 equal parts; colour one part. Say 'This is 1/4. Now fold that part in half. How much of the whole paper is the half-quarter?' Good answer: '1/8.' Ask 'What is 1/2 of 1/4?' 1/8. Say 'Of means multiply: 1/2 × 1/4 = 1/8.'"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 72 to 75: multiplying fractions",
-     "mins": 14,
-     "do": "Read pages 72 to 75. The picture on page 73 divides a field into 3 vertical and 4 horizontal rectangles to make 12 equal parts: 1/3 × 1/4 = 1/12. The rule: tops times tops, bottoms times bottoms. Work 2/5 × 3/7 = 6/35. Then mixed: 2 1/5 × 3 1/7 = 11/5 × 22/7 = 242/35 = 6 32/35. Then page 75: three fractions 1/2 × 2/3 × 2/3 = 4/18 = 2/9 in lowest form. Ask 'Is the answer bigger or smaller than each of the starting fractions?' Good answer: 'Smaller, because we are taking a part of a part.'"
-    },
-    {
-     "kind": "act",
-     "title": "Maths in life: scale a recipe (Activity a3)",
-     "mins": 16,
-     "do": "Do Activity a3: your child scales a payasam or rice recipe up by 3/2 using measuring cups. They multiply fractions and then measure to check. Ask 'Does the answer make sense? Is it more than the original?'",
-     "ref": "a3"
-    },
-    {
-     "kind": "do",
-     "title": "Book 3.7 and 3.8 (pages 74 to 75)",
-     "mins": 10,
-     "do": "Do items 2 (i) 1/4 × 1/5 = 1/20; (ii) 1/11 × 1/9 = 1/99; (iii) 2/5 × 3/7 = 6/35 from 3.7. Then 3.8 question 1 (a) 3/4 × 4/6 × 2/3 = 24/72 = 1/3 and (c) 1/5 × 1/9 × 1/7 = 1/315. Ask your child to put each answer in lowest form and say what they divided by."
-    }
-   ],
-   "need": [
-    "Textbook pages 72 to 75",
-    "a sheet of paper",
-    "measuring cups, rice, milk or water",
-    "pencil"
-   ],
-   "prep": [
-    {
-     "task": "Choose a small family recipe (payasam or kheer) and put the measuring cups on the table",
-     "when": "night before"
-    }
-   ]
-  },
-  {
-   "n": 9,
-   "title": "Dividing fractions, and fractions in an ancient papyrus",
-   "goal": "Divide by a fraction, and use fractions to solve everyday problems.",
-   "steps": [
-    {
-     "kind": "warmup",
-     "title": "How many halves?",
-     "mins": 5,
-     "do": "Put 3 paper rotis on the table. Ask 'If I cut each in half, how many halves do we have?' Good answer: 6. Say 'So 3 ÷ 1/2 = 6.' Ask 'Why is the answer bigger than 3?' Good answer: 'Because the pieces are small, you get more of them.'"
-    },
-    {
-     "kind": "read",
-     "title": "Pages 75 to 77: division of fractions",
-     "mins": 14,
-     "do": "Read pages 75 to 77. Dividing by a fraction is the same as multiplying by its reciprocal (the fraction turned upside down): 3/4 ÷ 1/4 = 3/4 × 4/1 = 3. Show with a picture: 3 quarter pieces contain three one-quarters. Then 1/3 ÷ 2 = 1/3 × 1/2 = 1/6. Then 18 ÷ 3/4 = 18 × 4/3 = 24: the book's rope problem on page 78. Ask 'Why does dividing by 3/4 give more?' Good answer: 'Because each piece is smaller than a whole.'"
-    },
-    {
-     "kind": "do",
-     "title": "Book 3.12 (page 78) and 3.9 (page 77)",
-     "mins": 14,
-     "do": "Do the two daily-life problems on page 78 aloud: Savita's rope (18 m, pieces of 3/4 m: 24 pieces) and Radha's exercise (3/4 hour a day: 15 hours take 20 days, 30 hours take 40 days). Then 2 1/2 ÷ 1/4 = 10 yourself. Ask 'How many days, if she does 3/4 of an hour? How can you check that 24 pieces of 3/4 m make 18 m?' (24 × 3/4 = 18.)"
-    },
-    {
-     "kind": "talk",
-     "title": "The Rhind papyrus (Voice v2)",
-     "mins": 12,
-     "do": "Read the Voice v2 card aloud. Ask 'Why would you split 2 loaves among 5 people as sums of fractions with 1 on top?' Let your child try: 2/5 = 1/3 + 1/15. Check it together: 5/15 + 1/15 = 6/15 = 2/5. Discuss the card's question.",
-     "ref": "v2"
-    }
-   ],
-   "need": [
-    "Textbook pages 75 to 78",
-    "3 paper rotis, scissors",
-    "paper and pencil"
-   ]
-  },
-  {
-   "n": 10,
-   "title": "Review and teach it back",
-   "goal": "Review all of fractions and show you can teach it.",
-   "steps": [
-    {
-     "kind": "review",
-     "title": "Quick-fire",
-     "mins": 6,
-     "do": "Ask quick questions: 'What does the bottom number tell us? Is 3/6 the same as 1/2? Which is more, 3/5 or 3/8? Turn 7/2 into a mixed number. What is 1/2 + 1/4? What is 1/2 of 1/2?' Praise any method. If wrong, ask 'Show me with paper.'"
-    },
-    {
-     "kind": "ws",
-     "title": "Worksheet 3 (challenge)",
-     "mins": 14,
-     "do": "Give your child Worksheet 3. Let them explain every written answer aloud before writing. For the 'big pizza, small pizza' question, say there is no one answer; what matters is the reason.",
-     "ref": "ws3"
-    },
-    {
-     "kind": "check",
-     "title": "Check questions",
-     "mins": 10,
-     "do": "Ask the check questions aloud. Let your child use paper strips. If an answer is wrong, ask 'Show me.'"
-    },
-    {
-     "kind": "think",
-     "title": "Teach it back",
-     "mins": 15,
-     "do": "Ask your child to teach a soft toy: 'What is a fraction? Why must the parts be equal? What does it mean that 1/2 = 2/4? How do you add 1/2 and 1/3?' Then ask the big question: 'Is a half always the same amount? Is half of a small chapati the same as half of a big one?' Listen. Say 'A fraction always tells a part of something. Half is the same fraction, but it is not the same amount unless the wholes are the same size.'"
-    }
-   ],
-   "need": [
-    "Textbook pages 52 to 87",
-    "paper strips, soft toy"
-   ]
-  }
- ],
- "worksheets": [
-  {
-   "id": "ws1",
-   "tier": "core",
-   "title": "Meaning, equal fractions, lowest form",
-   "day": 3,
-   "sections": [
+  "words": [
     [
-     "A. What is a fraction?",
-     [
-      {
-       "t": "mcq",
-       "p": "In the fraction 3/8, the denominator is:",
-       "opts": [
-        "3",
-        "8",
-        "11",
-        "5"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "A roti is cut into 4 equal parts and 3 are eaten. The fraction eaten is ____/4",
-       "a": [
-        "3"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which shows a roti cut into halves?",
-       "opts": [
-        "Two equal pieces",
-        "Two pieces, one bigger",
-        "Three equal pieces",
-        "Four pieces"
-       ],
-       "a": 0
-      },
-      {
-       "t": "fill",
-       "p": "1/4 of 12 beans is ____ beans",
-       "a": [
-        "3"
-       ]
-      }
-     ]
+      "fraction",
+      "a part of a whole thing or of a group of things"
     ],
     [
-     "B. Equal fractions",
-     [
-      {
-       "t": "fill",
-       "p": "1/2 = ____/8",
-       "a": [
-        "4"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "2/3 = ____/27",
-       "a": [
-        "18"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "3/5 = 15/____",
-       "a": [
-        "25"
-       ]
-      },
-      {
-       "t": "match",
-       "p": "Match each fraction to an equal one.",
-       "pairs": [
+      "numerator",
+      "the top number: how many parts we are talking about"
+    ],
+    [
+      "denominator",
+      "the bottom number: how many equal parts make the whole"
+    ],
+    [
+      "equal fractions",
+      "different fractions that stand for the same amount, like 1/2 and 2/4"
+    ],
+    [
+      "lowest form",
+      "a fraction that cannot be made simpler because no number but 1 divides both top and bottom"
+    ],
+    [
+      "proper fraction",
+      "a fraction with the top smaller than the bottom"
+    ],
+    [
+      "improper fraction",
+      "a fraction with the top the same as or bigger than the bottom"
+    ],
+    [
+      "mixed fraction",
+      "a whole number and a proper fraction together, like 1 2/3"
+    ],
+    [
+      "reciprocal",
+      "a fraction turned upside down; 3/4 has reciprocal 4/3"
+    ]
+  ],
+  "day_mins": 45,
+  "days": [
+    {
+      "n": 1,
+      "title": "Sharing a roti: what is a fraction?",
+      "goal": "Meet halves, thirds, quarters and the words numerator and denominator by cutting and sharing real food, then read pages 52 to 54.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "One roti, two children",
+          "mins": 7,
+          "do": "Give your child a paper roti (a circle of paper) and say 'Two children want to share this roti fairly. Cut it.' Let them fold and cut. Ask 'Is each piece the same size? What do we call each piece?' Good answer: 'A half.' Now cut a second circle into two pieces, one big and one small. Ask 'Is each of these a half?' Good answer: 'No, the pieces must be equal.' Say 'Halves must be equal. That is the rule we start with today.'"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 52 to 54: one half, one third, three fourths",
+          "mins": 12,
+          "do": "Read pages 52 to 54 with your child. Look at the circles that show 1/2, 1/4, 1/3, 2/3 and 3/4 coloured in. Read the 'Attention' boxes aloud: the number above the line is the numerator, the number below is the denominator. Ask 'What does the bottom number tell us? And the top?' Good answers: 'The bottom tells how many equal parts the whole is cut into. The top tells how many of them we are talking about.' Ask 'Why is 4/4 one whole?' Good answer: 'All four parts together make the whole.'"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: fractions in the kitchen (Activity a1)",
+          "mins": 18,
+          "do": "Do Activity a1 in the kitchen with a measuring cup set and rice or water. Your child fills the half-cup, the quarter-cup and the third-cup, and finds how many small cups fill a bigger one. Ask 'How many quarter-cups fill a half-cup? Why?'",
+          "ref": "a1"
+        },
+        {
+          "kind": "do",
+          "title": "Book 3.1, first part (page 54)",
+          "mins": 8,
+          "do": "Do question I of 'Let us see what you have learnt 3.1' on page 54. Your child draws their own shapes and shades 3/8, 3/7, 4/5 and 5/8, not copying the book. Check that the parts are equal. Ask 'How do you know you drew 8 equal parts?' If stuck, suggest drawing a row of 8 equal boxes with a ruler."
+        }
+      ],
+      "need": [
+        "Textbook pages 52 to 54",
+        "2 paper circles (paper rotis), scissors",
+        "measuring cups: 1/2, 1/4 and 1/3 cup",
+        "rice or water",
+        "pencil and ruler"
+      ],
+      "prep": [
+        {
+          "task": "Find the set of measuring cups and a bowl of rice",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 52–54",
+      "book": "The book shows halves, thirds and quarters on circles, and names the numerator and denominator.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Share a paper roti",
+          "mins": 7,
+          "need": "Two paper circles, scissors",
+          "why": "Your child learns that the parts of a fraction must be equal.",
+          "steps": [
+            "Say: \"Two children want to share this roti fairly. Cut it.\"",
+            "Ask: \"Is each piece the same size? What do we call each piece?\" A half.",
+            "Cut a second circle into one big and one small piece. Ask: \"Is each of these a half?\" No, the pieces must be equal."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"In 3/4, what does the bottom number tell us? And the top?\"",
+          "why": "Your child learns the meaning of denominator and numerator.",
+          "good": "\"The bottom tells how many equal parts the whole is cut into. The top tells how many of them we are talking about.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is 4/4 one whole?\"",
+          "why": "Your child sees that all the parts together make the whole.",
+          "good": "\"All four parts together make the whole.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child fills real measuring cups to see how fractions of a cup fit into bigger ones."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Draw your own shape and shade 3/8. How do you know you drew 8 equal parts?\"",
+          "why": "Your child checks that parts are equal when drawing a fraction.",
+          "next": "If stuck, suggest drawing a row of 8 equal boxes with a ruler. Then try 3/7, 4/5 and 5/8."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Fractions of a thing and of a group",
+      "goal": "See a fraction on a picture, on a line and as part of a group of things.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Half of twelve",
+          "mins": 6,
+          "do": "Put 12 beans on the table. Ask 'What is half of these beans? What is one quarter of them? What is one third?' Let your child share them out. Good answers: 6, 3 and 4. Ask 'How did you decide how many in each pile?' Good answer: 'I made 2 (or 4 or 3) equal piles.'"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 54 to 55: a fraction of a group, and on a line",
+          "mins": 12,
+          "do": "Read page 54: 'A fraction is a part of a thing or a group of things'. Then look at the number line from 0 to 1 on page 55. Draw your own: a line from 0 to 1, marked in halves, and another line marked in thirds. Ask 'Where is 1/2? Where is 2/3?' Ask 'How is 1/2 on the line like 1/2 of a roti?' Good answer: 'It is half of the way from 0 to 1.'"
+        },
+        {
+          "kind": "do",
+          "title": "Fractions of groups",
+          "mins": 15,
+          "do": "Use 12 beans. Ask your child to show 2/3 of them (8), 3/4 of them (9) and 5/6 of them (10). After each, ask 'How did you do it?' Good answer: 'First share into equal piles, then take the number of piles.' Then ask the reverse: 'If 3/4 of a bunch of bananas is 9 bananas, how many bananas in the whole bunch?' (12.) Say it is fine to use beans."
+        },
+        {
+          "kind": "do",
+          "title": "Book 3.1, second part (page 55)",
+          "mins": 12,
+          "do": "Look at the pictures in part II on page 55. Your child writes the fraction for each coloured part. Ask them to check that all parts are equal before writing. The key is 1/2, 2/5, 8/9, 3/8, 3/8, 1/2, 4/7, 3/8; use it only if your book's pictures match. Then ask them to draw a picture of their own for 5/9 and a picture of 9/9."
+        }
+      ],
+      "need": [
+        "Textbook pages 54 to 55",
+        "12 beans",
+        "paper, pencil and ruler"
+      ],
+      "pages": "Pages 54–55",
+      "book": "The book shows a fraction as a part of a group and on a number line.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Here are 12 beans. What is half of them? A quarter? A third?\"",
+          "why": "Your child finds a fraction of a group by sharing it into equal piles.",
+          "good": "\"6, 3 and 4. I made 2 (or 4 or 3) equal piles.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Fractions of a group",
+          "mins": 15,
+          "need": "12 beans",
+          "why": "Your child learns that to find a fraction of a group, you share into equal piles and then take the number of piles.",
+          "steps": [
+            "Ask your child to show 2/3 of the beans (8), 3/4 (9) and 5/6 (10).",
+            "After each, ask: \"How did you do it?\"",
+            "Then ask: \"If 3/4 of a bunch of bananas is 9 bananas, how many in the whole bunch?\" 12."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Draw a line from 0 to 1 marked in halves, and another marked in thirds. Where is 1/2? Where is 2/3?\"",
+          "why": "Your child learns that a fraction is also a point on a number line.",
+          "good": "\"1/2 is halfway from 0 to 1.\"",
+          "next": "Ask how 1/2 on the line is like half of a roti."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Draw a picture of 5/9 and a picture of 9/9.\"",
+          "why": "Your child shows that 9/9 is a whole and 5/9 is part of one.",
+          "good": "\"9/9 is all nine parts, the whole thing.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a fraction a part of something, or a number on its own?\"",
+          "open": true,
+          "why": "A fraction can be a part of a thing or group, and also a place on a number line. Your child sees that the same idea can have more than one meaning.",
+          "next": "Do not give an answer. Let them point to both on their drawings."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Equal fractions: same part, different names",
+      "goal": "Discover that 1/2, 2/4 and 4/8 are the same part, and learn to find missing numbers and the lowest form.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Same amount, different names",
+          "mins": 5,
+          "do": "Ask 'Would you rather have half a roti or two quarters of the same roti?' Listen for 'the same'. Ask 'How can two different fractions be the same?' Good answer: 'The pieces are different sizes but we have the same total amount.'"
+        },
+        {
+          "kind": "exp",
+          "title": "Fraction strips (Experiment e1)",
+          "mins": 15,
+          "do": "Do Experiment e1. Your child folds three paper strips into halves, quarters and eighths, and lines them up. Ask 'What lines up with 1/2? With 3/4?' Let them find all the equal pairs, write them down, and look for a pattern before you show them the rule.",
+          "ref": "e1"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 55 to 58: equal and lowest-form fractions",
+          "mins": 15,
+          "do": "Read pages 55 to 58. Look at 1/2 = 2/4 = 4/8 and the rule: multiplying the numerator and denominator by the same number (not 0) does not change the value. Work 1/5 = ?/15 together: 15 is 3 times 5, so the missing number is 3 × 1 = 3. Then 3/5 = 15/?: the 15 is 5 times 3, so the missing denominator is 5 × 5 = 25. Then page 58: 24/36 divided by 12 on top and bottom gives 2/3, which has no number but 1 dividing both. Ask 'Why can we divide as well as multiply?' Good answer: 'Because it is just going back along the same path to a bigger piece.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 1 (core)",
+          "mins": 10,
+          "do": "Give your child Worksheet 1 and let them do it alone. Go through it afterwards. For any wrong answer, ask 'Show me with your paper strips.'",
+          "ref": "ws1"
+        }
+      ],
+      "need": [
+        "Textbook pages 55 to 58",
+        "3 paper strips of the same length, pencil and ruler",
+        "Worksheet 1"
+      ],
+      "prep": [
+        {
+          "task": "Cut three equal strips of paper, about 30 cm long and 4 cm wide",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 55–58",
+      "book": "The book shows equal fractions, finding the missing number and the lowest form.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Would you rather have half a roti or two quarters of the same roti? How can two different fractions be the same?\"",
+          "why": "Your child learns that equal fractions are the same amount cut into different pieces.",
+          "good": "\"The pieces are different sizes but we have the same total amount.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child folds strips and finds equal fractions by seeing which ones line up."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"1/5 = ?/15. What is the missing number? Now 3/5 = 15/?\"",
+          "why": "Your child learns that multiplying the top and bottom by the same number keeps the fraction equal.",
+          "good": "\"15 is 3 times 5, so the missing number is 3 × 1 = 3.\" \"The missing bottom is 25.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Write 24/36 in its lowest form. Why can we divide as well as multiply?\"",
+          "why": "Your child learns that dividing the top and bottom by the same number goes back to a simpler name for the same amount.",
+          "good": "\"Divide by 12 to get 2/3. It is just going back along the same path to a bigger piece.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"One amount has many names. Where else does one thing have many names?\"",
+          "open": true,
+          "why": "1/2, 2/4 and 4/8 are the same amount with different names. Your child connects this to everyday life, such as one person being a daughter, sister and friend.",
+          "next": "Do not give an answer. Let them think of their own."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Comparing and ordering fractions",
+      "goal": "Say which fraction is bigger and put fractions in order, with and without drawings.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Which piece is bigger?",
+          "mins": 6,
+          "do": "Hold up two paper rotis. Cut one into 5 equal pieces and the other into 11 equal pieces. Ask 'If you can have 2 pieces, which roti do you pick?' Good answer: 'The one cut in 5, the pieces are bigger.' Ask 'Why does cutting into more pieces make each piece smaller?' Good answer: 'The same roti is shared by more.'"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 58 to 61: like fractions, comparing, order",
+          "mins": 15,
+          "do": "Read pages 58 to 61. Two rules: with the same bottom number, the bigger top number is the bigger fraction (5/7 > 3/7). With the same top number, the smaller bottom number is the bigger fraction (2/5 > 2/11). Ask your child to compare 3/4 and 3/8 and say why, with a paper strip. Ask 'Which is bigger, 3/4 or 5/8?' If they do not know, say 'Make the bottoms the same: 3/4 = 6/8, so 6/8 is more than 5/8.' Read the ordering example on page 60: 1/8, 2/8, 3/8 ... 7/8."
+        },
+        {
+          "kind": "do",
+          "title": "Book 3.3 and the Practice (pages 61 to 63)",
+          "mins": 17,
+          "do": "Do question 1 of 3.3 aloud: 4/5 > 3/5; 7/9 > 5/9; 3/4 = 9/12; 2/5 > 2/8. Then question 6 (i): order 1/4, 1/8, 1/3, 1/6 from greatest to least: 1/3, 1/4, 1/6, 1/8. Then question 7 (a) 5/6 against 11/12: 10/12 < 11/12. Ask 'How can we compare when both the top and the bottom are different?' Listen for 'make the bottoms the same first'."
+        },
+        {
+          "kind": "think",
+          "title": "Is bigger bottom, bigger fraction?",
+          "mins": 7,
+          "do": "Ask your child 'Everyone says 8 is bigger than 4. But 1/8 is smaller than 1/4. Is that strange?' Let them argue. Say 'The bottom number counts how many pieces; more pieces means each piece is smaller. This is something many children find odd at first, and many grown-ups do too.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 58 to 63",
+        "2 paper circles, scissors",
+        "paper strips from Day 3"
+      ],
+      "pages": "Pages 58–63",
+      "book": "The book teaches comparing and ordering fractions, with the rules for like fractions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"One roti is cut into 5 equal pieces and another into 11. If you can have 2 pieces, which roti do you pick? Why?\"",
+          "why": "Your child sees that cutting into more pieces makes each piece smaller.",
+          "good": "\"The one cut in 5, the pieces are bigger. The same roti is shared by more.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is bigger, 3/4 or 3/8? Which is bigger, 5/7 or 3/7?\"",
+          "why": "Your child learns that with the same bottom, the bigger top is bigger, and with the same top, the smaller bottom is bigger.",
+          "next": "Use a paper strip to show it."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which is bigger, 3/4 or 5/8? How can we compare when both the top and the bottom are different?\"",
+          "why": "Your child learns to make the bottoms the same first.",
+          "good": "\"Make the bottoms the same: 3/4 = 6/8, so 3/4 is more than 5/8.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Order the fractions",
+          "mins": 10,
+          "need": "Paper",
+          "why": "Your child practises putting fractions in order.",
+          "steps": [
+            "Ask your child to put 1/4, 1/8, 1/3, 1/6 from greatest to least: 1/3, 1/4, 1/6, 1/8.",
+            "Then ask: 5/6 or 11/12? 5/6 = 10/12, so 11/12 is bigger."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Everyone says 8 is bigger than 4. But 1/8 is smaller than 1/4. Is that strange?\"",
+          "open": true,
+          "why": "The bottom number counts how many pieces, so more pieces means each piece is smaller. Many children find this odd at first, and so do many grown-ups.",
+          "next": "Do not give an answer. Let them argue first."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title": "Proper, improper and mixed fractions, and how fractions were written",
+      "goal": "Say what an improper fraction is, switch between mixed and improper, and learn how Indians wrote fractions.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Five quarter-rotis",
+          "mins": 6,
+          "do": "Give your child 5 quarter-pieces of paper roti (cut from circles). Ask 'How many whole rotis can you make? What is left?' Good answer: '1 whole and 1 quarter.' Say 'We can write this as 5/4, or as 1 and 1/4. Today we learn both ways.'"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 63 to 65: proper, improper, mixed",
+          "mins": 15,
+          "do": "Read pages 63 to 65. Proper: top smaller than bottom (3/5). Improper: top the same as or bigger than the bottom (5/3, 4/4). Mixed: a whole number and a fraction (1 2/3). Work 5/3: divide 5 by 3 to get 1 remainder 2, so 5/3 = 1 2/3. Then go back: 3 1/4 = (3 × 4 + 1)/4 = 13/4. Ask 'Why multiply the whole number by the bottom?' Good answer: 'Each whole is made of 4 quarters, so 3 wholes are 12 quarters; plus 1 more.'"
+        },
+        {
+          "kind": "do",
+          "title": "Book 3.4 (pages 65 to 66)",
+          "mins": 12,
+          "do": "Do question 2 of 'Let us see what you have learnt 3.4': 11/2 = 5 1/2; 10/3 = 3 1/3; 17/3 = 5 2/3. Then question 3 your own examples: 2 5/7 = 19/7 and 3 2/5 = 17/5. For question 1, say true or false aloud: 'In a proper fraction the top is bigger' (false); 'An improper fraction has top bigger than or equal to the bottom' (true). Ask your child to give their own example each time."
+        },
+        {
+          "kind": "talk",
+          "title": "How to write a fraction (Voice v1)",
+          "mins": 12,
+          "do": "Read the Voice v1 card. Ask 'We write 3/4 with a line between. What if there were no line?' Let your child write 3 over 4 without the bar and see that it still reads. Discuss the card's question.",
+          "ref": "v1"
+        }
+      ],
+      "need": [
+        "Textbook pages 63 to 66",
+        "5 paper quarter-circles",
+        "paper and pencil"
+      ],
+      "pages": "Pages 63–66",
+      "book": "The book teaches proper, improper and mixed fractions, and changing between them.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Here are 5 quarter-pieces of roti. How many whole rotis can you make? What is left?\"",
+          "why": "Your child sees that 5/4 is the same as 1 whole and 1/4.",
+          "good": "\"1 whole and 1 quarter.\"",
+          "next": "Say we can write this as 5/4 or as 1 and 1/4."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Turn 5/3 into a mixed fraction. Now turn 3 1/4 into an improper fraction. Why multiply the whole number by the bottom?\"",
+          "why": "Your child learns to change between mixed and improper fractions with a reason.",
+          "good": "\"5/3 = 1 2/3.\" \"3 1/4 = 13/4. Each whole is 4 quarters, so 3 wholes are 12 quarters, plus 1.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "True or false",
+          "mins": 12,
+          "why": "Your child practises the words proper, improper and mixed with their own examples.",
+          "steps": [
+            "Ask: \"In a proper fraction the top is bigger. True or false?\" False.",
+            "Ask: \"An improper fraction has the top bigger than or equal to the bottom. True or false?\" True.",
+            "Ask for an example each time.",
+            "Then change 11/2 (5 1/2), 10/3 (3 1/3), 17/3 (5 2/3), 2 5/7 (19/7) and 3 2/5 (17/5)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"We write 3/4 with a line between. What if there were no line? What would be harder to read? Why might a bar help when there are many fractions in a sum?\"",
+          "open": true,
+          "why": "In India, fractions were written with the top number above the bottom, without a line, as in the Bakhshali manuscript. The line was added later by scholars in the Arab world, such as the Moroccan mathematician al-Hassar around the 12th century. Your child sees that our way of writing fractions came from many places.",
+          "next": "Do not give an answer. Let them write 3 over 4 without a bar and see that it still reads."
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title": "Adding fractions, and halves that never end",
+      "goal": "Add fractions with the same bottom number and with different bottom numbers.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Half and a quarter",
+          "mins": 5,
+          "do": "Fold a paper strip into 4 equal parts. Ask 'If I eat 2 parts and then 1 part, how much have I eaten?' Good answer: '3 quarters, 3/4.' Ask 'What happened to the bottom number?' Good answer: 'It stayed 4.' Say 'We add the pieces, not the sizes of the pieces.'"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 66 to 68: adding fractions",
+          "mins": 15,
+          "do": "Read pages 66 to 68. Same denominators: 3/5 + 1/5 = 4/5 (add the tops, keep the bottom). Different denominators: 1/2 + 1/3: 'we can add only equal parts', so change both to sixths: 3/6 + 2/6 = 5/6. Then 2/3 + 1/5 = 10/15 + 3/15 = 13/15. Ask 'Why is 1/2 + 1/3 not 2/5?' Good answer: 'Because the pieces are different sizes, we cannot count them together.' Draw it on a paper strip."
+        },
+        {
+          "kind": "do",
+          "title": "Book 3.5 (page 68)",
+          "mins": 12,
+          "do": "Do items (a), (b), (d), (e), (g), (h) and (i) of question 1 aloud, with the answers written in the notebook: (a) 7/5 = 1 2/5; (b) 13/7 = 1 6/7; (d) 6; (e) 1; (g) 51/35 = 1 16/35; (h) 1; (i) 37/30 = 1 7/30. Ask 'Can an answer be more than 1? When?' Listen for 'when the pieces add to more than a whole'."
+        },
+        {
+          "kind": "act",
+          "title": "Everyone does maths: halving paper (Activity a2)",
+          "mins": 13,
+          "do": "Do Activity a2: your child folds a paper in half over and over and adds 1/2 + 1/4 + 1/8 + 1/16, and sees how close it gets to 1. Then tell them how single-celled bacteria split in two. Ask 'Will the pieces ever add up to more than the whole paper?'",
+          "ref": "a2"
+        }
+      ],
+      "need": [
+        "Textbook pages 66 to 68",
+        "a sheet of paper, pencil"
+      ],
+      "pages": "Pages 66–68",
+      "book": "The book teaches adding fractions with the same and different bottom numbers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"A strip has 4 equal parts. I eat 2 parts and then 1 part. How much have I eaten? What happened to the bottom number?\"",
+          "why": "Your child learns that we add the number of pieces, and the size of the pieces stays the same.",
+          "good": "\"3/4. The bottom stayed 4.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why is 1/2 + 1/3 not 2/5?\"",
+          "why": "Your child learns that you can only add equal-sized pieces.",
+          "good": "\"The pieces are different sizes, so we cannot count them together.\"",
+          "next": "Change both to sixths: 3/6 + 2/6 = 5/6. Draw it on a paper strip."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Add fractions",
+          "mins": 12,
+          "need": "Paper",
+          "why": "Your child practises adding with the same and different bottoms.",
+          "steps": [
+            "Ask: 3/5 + 1/5 (4/5).",
+            "Ask: 2/3 + 1/5 (10/15 + 3/15 = 13/15).",
+            "Ask: 3/5 + 4/5 (7/5 = 1 2/5). Ask: \"Can an answer be more than 1? When?\""
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "deep",
+          "ref": "a2",
+          "why": "Your child folds paper again and again and sees how halves keep adding up toward a whole."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Will the pieces 1/2 + 1/4 + 1/8 + 1/16 ever add up to more than the whole paper?\"",
+          "open": true,
+          "why": "Single-celled bacteria split in two again and again, and halving is an idea that appears in living things. Your child explores a sum that gets closer and closer to 1.",
+          "next": "Do not give an answer. Let them fold and see."
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "title": "Subtracting fractions",
+      "goal": "Take away fractions with the same and different bottom numbers.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Who ate more?",
+          "mins": 5,
+          "do": "Say 'Ramesh ate 5/8 of a chocolate and Rakesh ate 3/8. Who ate more, and how much more?' Let your child answer. Good answer: 'Ramesh, by 2/8, which is 1/4.' Ask 'Why can we just subtract the tops?' Good answer: 'The pieces are the same size.'"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 69 to 71: subtracting fractions",
+          "mins": 15,
+          "do": "Read pages 69 to 71. Same denominators: 5/8 − 3/8 = 2/8. Different: 2/3 − 3/5: change to fifteenths, 10/15 − 9/15 = 1/15. Then 5/6 − 2/3 = 5/6 − 4/6 = 1/6. Then 4 − 3/8: write 4 as 32/8, so 29/8 = 3 5/8. Ask 'Why is a whole number also a fraction?' Good answer: 'Because 4 is 4 over 1, and also 32/8.'"
+        },
+        {
+          "kind": "do",
+          "title": "Your own subtractions",
+          "mins": 12,
+          "do": "Ask your child to solve: 7/8 − 3/8 (4/8 = 1/2); 3/4 − 1/6 (9/12 − 2/12 = 7/12); 2 1/2 − 1 1/3 (5/2 − 4/3 = 15/6 − 8/6 = 7/6 = 1 1/6); 1 − 2/7 (5/7). After each, ask them to add back to check: 5/7 + 2/7 = 1. Say 'Subtracting and adding back is the check, just as with whole numbers.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 2 (stretch)",
+          "mins": 13,
+          "do": "Give your child Worksheet 2. They may use paper strips if they want. Ask for their reason in the written item.",
+          "ref": "ws2"
+        }
+      ],
+      "need": [
+        "Textbook pages 69 to 72",
+        "paper strips from Day 3",
+        "Worksheet 2"
+      ],
+      "pages": "Pages 69–71",
+      "book": "The book teaches subtracting fractions with the same and different bottom numbers.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Ramesh ate 5/8 of a chocolate and Rakesh ate 3/8. Who ate more, and how much more?\"",
+          "why": "Your child subtracts fractions with the same bottom and sees why the tops can just be subtracted.",
+          "good": "\"Ramesh, by 2/8, which is 1/4. The pieces are the same size.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 2/3 − 3/5? Why do we change both to fifteenths first?\"",
+          "why": "Your child learns that you can only subtract equal-sized pieces.",
+          "good": "\"10/15 − 9/15 = 1/15.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 4 − 3/8? Why is a whole number also a fraction?\"",
+          "why": "Your child learns to write a whole number as a fraction.",
+          "good": "\"4 is 32/8, so 29/8 = 3 5/8. Because 4 is 4 over 1, and also 32/8.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Subtract and add back",
+          "mins": 12,
+          "need": "Paper",
+          "why": "Your child checks each subtraction by adding back.",
+          "steps": [
+            "Ask: 7/8 − 3/8 (4/8 = 1/2).",
+            "Ask: 3/4 − 1/6 (9/12 − 2/12 = 7/12).",
+            "Ask: 2 1/2 − 1 1/3 (1 1/6).",
+            "Ask: 1 − 2/7 (5/7). Check: 5/7 + 2/7 = 1."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is there a fraction between 1/2 and 3/4? Is there one between that and 3/4?\"",
+          "open": true,
+          "why": "Between any two fractions there is always another fraction, which is different from whole numbers. Your child learns that fractions have no 'next one'.",
+          "next": "Do not give an answer. Let them look for more."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Fractions of fractions: multiplying",
+      "goal": "See multiplying fractions as 'a part of a part', and scale a recipe.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "Half of a quarter",
+          "mins": 5,
+          "do": "Fold a paper in 4 equal parts; colour one part. Say 'This is 1/4. Now fold that part in half. How much of the whole paper is the half-quarter?' Good answer: '1/8.' Ask 'What is 1/2 of 1/4?' 1/8. Say 'Of means multiply: 1/2 × 1/4 = 1/8.'"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 72 to 75: multiplying fractions",
+          "mins": 14,
+          "do": "Read pages 72 to 75. The picture on page 73 divides a field into 3 vertical and 4 horizontal rectangles to make 12 equal parts: 1/3 × 1/4 = 1/12. The rule: tops times tops, bottoms times bottoms. Work 2/5 × 3/7 = 6/35. Then mixed: 2 1/5 × 3 1/7 = 11/5 × 22/7 = 242/35 = 6 32/35. Then page 75: three fractions 1/2 × 2/3 × 2/3 = 4/18 = 2/9 in lowest form. Ask 'Is the answer bigger or smaller than each of the starting fractions?' Good answer: 'Smaller, because we are taking a part of a part.'"
+        },
+        {
+          "kind": "act",
+          "title": "Maths in life: scale a recipe (Activity a3)",
+          "mins": 16,
+          "do": "Do Activity a3: your child scales a payasam or rice recipe up by 3/2 using measuring cups. They multiply fractions and then measure to check. Ask 'Does the answer make sense? Is it more than the original?'",
+          "ref": "a3"
+        },
+        {
+          "kind": "do",
+          "title": "Book 3.7 and 3.8 (pages 74 to 75)",
+          "mins": 10,
+          "do": "Do items 2 (i) 1/4 × 1/5 = 1/20; (ii) 1/11 × 1/9 = 1/99; (iii) 2/5 × 3/7 = 6/35 from 3.7. Then 3.8 question 1 (a) 3/4 × 4/6 × 2/3 = 24/72 = 1/3 and (c) 1/5 × 1/9 × 1/7 = 1/315. Ask your child to put each answer in lowest form and say what they divided by."
+        }
+      ],
+      "need": [
+        "Textbook pages 72 to 75",
+        "a sheet of paper",
+        "measuring cups, rice, milk or water",
+        "pencil"
+      ],
+      "prep": [
+        {
+          "task": "Choose a small family recipe (payasam or kheer) and put the measuring cups on the table",
+          "when": "night before"
+        }
+      ],
+      "pages": "Pages 72–75",
+      "book": "The book teaches multiplying fractions, as a part of a part.",
+      "items": [
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Half of a quarter",
+          "mins": 5,
+          "need": "Paper",
+          "why": "Your child sees that multiplying fractions means taking a part of a part.",
+          "steps": [
+            "Fold a paper in 4 equal parts and colour one.",
+            "Fold that part in half. Ask: \"How much of the whole paper is the half-quarter?\" 1/8.",
+            "Say: \"Of means multiply: 1/2 × 1/4 = 1/8.\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is 2/5 × 3/7? Is the answer bigger or smaller than each starting fraction? Why?\"",
+          "why": "Your child learns that multiplying fractions gives a smaller answer because it is a part of a part.",
+          "good": "\"6/35. Smaller, because we are taking a part of a part.\"",
+          "next": "Say the rule: tops times tops, bottoms times bottoms."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a3",
+          "why": "Your child scales a recipe with fractions and tastes whether the answer makes sense."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Multiply and simplify",
+          "mins": 10,
+          "need": "Paper",
+          "why": "Your child practises multiplying and puts each answer in lowest form.",
+          "steps": [
+            "Ask: 1/4 × 1/5 (1/20), 1/11 × 1/9 (1/99), 2 1/5 × 3 1/7 (6 32/35).",
+            "Then 3/4 × 4/6 × 2/3 = 24/72 = 1/3.",
+            "Ask what they divided by to get the lowest form."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"A field is cut into 3 strips one way and 4 the other. How many equal parts? What is 1/3 of 1/4?\"",
+          "why": "Cutting a field into a grid shows that 1/3 × 1/4 = 1/12. Your child sees multiplication of fractions as an area, which is how farmers and builders have thought about land.",
+          "good": "\"12 equal parts. 1/12.\"",
+          "next": "Draw the grid on paper."
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "title": "Dividing fractions, and fractions in an ancient papyrus",
+      "goal": "Divide by a fraction, and use fractions to solve everyday problems.",
+      "steps": [
+        {
+          "kind": "warmup",
+          "title": "How many halves?",
+          "mins": 5,
+          "do": "Put 3 paper rotis on the table. Ask 'If I cut each in half, how many halves do we have?' Good answer: 6. Say 'So 3 ÷ 1/2 = 6.' Ask 'Why is the answer bigger than 3?' Good answer: 'Because the pieces are small, you get more of them.'"
+        },
+        {
+          "kind": "read",
+          "title": "Pages 75 to 77: division of fractions",
+          "mins": 14,
+          "do": "Read pages 75 to 77. Dividing by a fraction is the same as multiplying by its reciprocal (the fraction turned upside down): 3/4 ÷ 1/4 = 3/4 × 4/1 = 3. Show with a picture: 3 quarter pieces contain three one-quarters. Then 1/3 ÷ 2 = 1/3 × 1/2 = 1/6. Then 18 ÷ 3/4 = 18 × 4/3 = 24: the book's rope problem on page 78. Ask 'Why does dividing by 3/4 give more?' Good answer: 'Because each piece is smaller than a whole.'"
+        },
+        {
+          "kind": "do",
+          "title": "Book 3.12 (page 78) and 3.9 (page 77)",
+          "mins": 14,
+          "do": "Do the two daily-life problems on page 78 aloud: Savita's rope (18 m, pieces of 3/4 m: 24 pieces) and Radha's exercise (3/4 hour a day: 15 hours take 20 days, 30 hours take 40 days). Then 2 1/2 ÷ 1/4 = 10 yourself. Ask 'How many days, if she does 3/4 of an hour? How can you check that 24 pieces of 3/4 m make 18 m?' (24 × 3/4 = 18.)"
+        },
+        {
+          "kind": "talk",
+          "title": "The Rhind papyrus (Voice v2)",
+          "mins": 12,
+          "do": "Read the Voice v2 card aloud. Ask 'Why would you split 2 loaves among 5 people as sums of fractions with 1 on top?' Let your child try: 2/5 = 1/3 + 1/15. Check it together: 5/15 + 1/15 = 6/15 = 2/5. Discuss the card's question.",
+          "ref": "v2"
+        }
+      ],
+      "need": [
+        "Textbook pages 75 to 78",
+        "3 paper rotis, scissors",
+        "paper and pencil"
+      ],
+      "pages": "Pages 75–78",
+      "book": "The book teaches dividing by a fraction and uses daily-life problems.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"3 rotis are each cut in half. How many halves? Why is the answer bigger than 3?\"",
+          "why": "Your child sees that dividing by a fraction gives more pieces, because the pieces are small.",
+          "good": "\"6. The pieces are small, so you get more of them.\"",
+          "next": "Say: 3 ÷ 1/2 = 6."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Savita has a rope 18 m long and cuts it into pieces 3/4 m long. How many pieces? How can you check?\"",
+          "why": "Your child learns to divide by a fraction by multiplying by the fraction turned upside down.",
+          "good": "\"18 × 4/3 = 24 pieces. Check: 24 × 3/4 = 18.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Divide fractions",
+          "mins": 14,
+          "need": "Paper",
+          "why": "Your child practises dividing by fractions and checking.",
+          "steps": [
+            "Ask: 3/4 ÷ 1/4 (3), 1/3 ÷ 2 (1/6), 2 1/2 ÷ 1/4 (10).",
+            "Ask: \"Radha does 3/4 hour of exercise a day. How many days for 15 hours?\" 20. For 30 hours? 40."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Share 3 loaves among 4 people so that no one gets a piece smaller than 1/4. How would you cut? Is there more than one way?\"",
+          "open": true,
+          "why": "Ahmes was a scribe in Egypt who copied the Rhind papyrus around 1550 BCE. It shows how to share loaves by writing each share as fractions with 1 on top. Your child sees that people long ago solved sharing puzzles.",
+          "next": "Do not give an answer. Let them try more than one way."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Can you share 2 loaves among 5 people as 1/3 + 1/15 each? Check it.\"",
+          "why": "The Rhind papyrus has a table of 2 divided by the odd numbers from 3 to 101. Your child checks that 5/15 + 1/15 = 6/15 = 2/5.",
+          "good": "\"Yes, it adds to 2/5.\""
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "title": "Review and teach it back",
+      "goal": "Review all of fractions and show you can teach it.",
+      "steps": [
+        {
+          "kind": "review",
+          "title": "Quick-fire",
+          "mins": 6,
+          "do": "Ask quick questions: 'What does the bottom number tell us? Is 3/6 the same as 1/2? Which is more, 3/5 or 3/8? Turn 7/2 into a mixed number. What is 1/2 + 1/4? What is 1/2 of 1/2?' Praise any method. If wrong, ask 'Show me with paper.'"
+        },
+        {
+          "kind": "ws",
+          "title": "Worksheet 3 (challenge)",
+          "mins": 14,
+          "do": "Give your child Worksheet 3. Let them explain every written answer aloud before writing. For the 'big pizza, small pizza' question, say there is no one answer; what matters is the reason.",
+          "ref": "ws3"
+        },
+        {
+          "kind": "check",
+          "title": "Check questions",
+          "mins": 10,
+          "do": "Ask the check questions aloud. Let your child use paper strips. If an answer is wrong, ask 'Show me.'"
+        },
+        {
+          "kind": "think",
+          "title": "Teach it back",
+          "mins": 15,
+          "do": "Ask your child to teach a soft toy: 'What is a fraction? Why must the parts be equal? What does it mean that 1/2 = 2/4? How do you add 1/2 and 1/3?' Then ask the big question: 'Is a half always the same amount? Is half of a small chapati the same as half of a big one?' Listen. Say 'A fraction always tells a part of something. Half is the same fraction, but it is not the same amount unless the wholes are the same size.'"
+        }
+      ],
+      "need": [
+        "Textbook pages 52 to 87",
+        "paper strips, soft toy"
+      ],
+      "pages": "Whole chapter",
+      "book": "The book has exercises on all of fractions.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Is 3/6 the same as 1/2? Which is more, 3/5 or 3/8? Turn 7/2 into a mixed number. What is 1/2 + 1/4? What is 1/2 of 1/2?\"",
+          "why": "Your child recalls the key ideas quickly.",
+          "good": "\"Yes. 3/5. 3 1/2. 3/4. 1/4.\"",
+          "next": "If an answer is wrong, ask them to show you with paper."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws3"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back",
+          "mins": 15,
+          "why": "Explaining to someone else shows what your child really understands.",
+          "steps": [
+            "Ask your child to teach a soft toy what a fraction is.",
+            "Then why the parts must be equal, what 1/2 = 2/4 means, and how to add 1/2 and 1/3."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Is a half always the same amount? Is half of a small chapati the same as half of a big one?\"",
+          "open": true,
+          "why": "A fraction always tells a part of something. Half is the same fraction, but it is not the same amount unless the wholes are the same size.",
+          "next": "Do not give an answer. Let them think of other halves."
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "id": "ws1",
+      "tier": "core",
+      "title": "Meaning, equal fractions, lowest form",
+      "day": 3,
+      "sections": [
         [
-         "1/2",
-         "4/8"
+          "A. What is a fraction?",
+          [
+            {
+              "t": "mcq",
+              "p": "In the fraction 3/8, the denominator is:",
+              "opts": [
+                "3",
+                "8",
+                "11",
+                "5"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "A roti is cut into 4 equal parts and 3 are eaten. The fraction eaten is ____/4",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which shows a roti cut into halves?",
+              "opts": [
+                "Two equal pieces",
+                "Two pieces, one bigger",
+                "Three equal pieces",
+                "Four pieces"
+              ],
+              "a": 0
+            },
+            {
+              "t": "fill",
+              "p": "1/4 of 12 beans is ____ beans",
+              "a": [
+                "3"
+              ]
+            }
+          ]
         ],
         [
-         "1/3",
-         "6/18"
+          "B. Equal fractions",
+          [
+            {
+              "t": "fill",
+              "p": "1/2 = ____/8",
+              "a": [
+                "4"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "2/3 = ____/27",
+              "a": [
+                "18"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "3/5 = 15/____",
+              "a": [
+                "25"
+              ]
+            },
+            {
+              "t": "match",
+              "p": "Match each fraction to an equal one.",
+              "pairs": [
+                [
+                  "1/2",
+                  "4/8"
+                ],
+                [
+                  "1/3",
+                  "6/18"
+                ],
+                [
+                  "2/5",
+                  "6/15"
+                ],
+                [
+                  "3/4",
+                  "9/12"
+                ]
+              ]
+            }
+          ]
         ],
         [
-         "2/5",
-         "6/15"
-        ],
-        [
-         "3/4",
-         "9/12"
+          "C. Lowest form",
+          [
+            {
+              "t": "fill",
+              "p": "24/36 in its lowest form is ____/3",
+              "a": [
+                "2"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "The lowest form of 45/55 is:",
+              "opts": [
+                "9/11",
+                "3/4",
+                "5/6",
+                "15/11"
+              ],
+              "a": 0
+            },
+            {
+              "t": "sort",
+              "p": "Sort each fraction.",
+              "items": [
+                "2/3",
+                "4/6",
+                "5/11",
+                "6/9",
+                "7/8",
+                "10/15"
+              ],
+              "cats": [
+                "Already in lowest form",
+                "Can be made simpler"
+              ]
+            }
+          ]
         ]
-       ]
-      }
-     ]
-    ],
-    [
-     "C. Lowest form",
-     [
-      {
-       "t": "fill",
-       "p": "24/36 in its lowest form is ____/3",
-       "a": [
-        "2"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "The lowest form of 45/55 is:",
-       "opts": [
-        "9/11",
-        "3/4",
-        "5/6",
-        "15/11"
-       ],
-       "a": 0
-      },
-      {
-       "t": "sort",
-       "p": "Sort each fraction.",
-       "items": [
-        "2/3",
-        "4/6",
-        "5/11",
-        "6/9",
-        "7/8",
-        "10/15"
-       ],
-       "cats": [
-        "Already in lowest form",
-        "Can be made simpler"
-       ]
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws2",
-   "tier": "stretch",
-   "title": "Compare, mixed numbers, add and take away",
-   "day": 7,
-   "sections": [
-    [
-     "A. Compare and order",
-     [
-      {
-       "t": "mcq",
-       "p": "Which is greater?",
-       "opts": [
-        "5/6",
-        "11/12",
-        "They are equal",
-        "Cannot tell"
-       ],
-       "a": 1
-      },
-      {
-       "t": "fill",
-       "p": "Write 1/4, 1/8, 1/3, 1/6 from smallest to greatest: ____, ____, ____, ____",
-       "a": [
-        "1/8",
-        "1/6",
-        "1/4",
-        "1/3"
-       ]
-      },
-      {
-       "t": "sort",
-       "p": "Compare each fraction with one half.",
-       "items": [
-        "3/8",
-        "5/9",
-        "4/8",
-        "7/10",
-        "2/5",
-        "6/12"
-       ],
-       "cats": [
-        "Less than 1/2",
-        "Equal to 1/2",
-        "More than 1/2"
-       ]
-      }
-     ]
-    ],
-    [
-     "B. Mixed fractions",
-     [
-      {
-       "t": "fill",
-       "p": "17/3 = ____ 2/3",
-       "a": [
-        "5"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "3 1/4 = ____/4",
-       "a": [
-        "13"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Which of these is an improper fraction?",
-       "opts": [
-        "3/5",
-        "5/3",
-        "1/2",
-        "4/7"
-       ],
-       "a": 1
-      }
-     ]
-    ],
-    [
-     "C. Add and take away",
-     [
-      {
-       "t": "fill",
-       "p": "1/2 + 1/3 = ____/6",
-       "a": [
-        "5"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "2/3 + 1/5 = ____/15",
-       "a": [
-        "13"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "2/3 − 3/5 = ____/15",
-       "a": [
-        "1"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "4 − 3/8 = ____/8",
-       "a": [
-        "29"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "A child says 1/2 + 1/3 = 2/5, because 1 + 1 = 2 and 2 + 3 = 5. What is wrong? Show it with a picture or with sixths.",
-       "lines": 3
-      }
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "ws3",
-   "tier": "challenge",
-   "title": "Of, divide and think",
-   "day": 10,
-   "sections": [
-    [
-     "A. Multiply and divide",
-     [
-      {
-       "t": "fill",
-       "p": "1/2 of 1/4 = 1/____",
-       "a": [
-        "8"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "2/5 × 3/7 = ____/35",
-       "a": [
-        "6"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "2 1/5 × 3 1/7 = ____ (improper fraction)",
-       "a": [
-        "242/35",
-        "6 32/35"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "18 ÷ 3/4 = ____",
-       "a": [
-        "24"
-       ]
-      },
-      {
-       "t": "fill",
-       "p": "3/4 ÷ 1/4 = ____",
-       "a": [
-        "3"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "Dividing a number by 1/2 is the same as:",
-       "opts": [
-        "Multiplying it by 2",
-        "Dividing it by 2",
-        "Adding 2",
-        "Subtracting 2"
-       ],
-       "a": 0
-      }
-     ]
-    ],
-    [
-     "B. Problems and reasons",
-     [
-      {
-       "t": "fill",
-       "p": "Radha exercises 3/4 of an hour a day. She needs ____ days for 15 hours.",
-       "a": [
-        "20"
-       ]
-      },
-      {
-       "t": "mcq",
-       "p": "What is 1/2 of 1/2 of 1/2?",
-       "opts": [
-        "1/2",
-        "1/4",
-        "1/6",
-        "1/8"
-       ],
-       "a": 3
-      },
-      {
-       "t": "write",
-       "p": "A child says: 'I have 1/4 of a big pizza and my friend has 1/2 of a small pizza, so I have less.' Can the child be wrong? Explain what a fraction depends on.",
-       "lines": 3
-      },
-      {
-       "t": "table",
-       "p": "Scale the recipe by 3/2 (from 4 people to 6).",
-       "cols": [
-        "Ingredient",
-        "For 4 people",
-        "For 6 people"
-       ],
-       "rows": 3,
-       "prefill": [
-        "Rice",
-        "Milk",
-        "Sugar"
-       ]
-      },
-      {
-       "t": "write",
-       "p": "Everyone does maths: 1/2 + 1/4 + 1/8 + 1/16 and so on. Will the total ever be more than 1? What do you think and why?",
-       "lines": 4
-      }
-     ]
-    ]
-   ]
-  }
- ],
- "experiments": [
-  {
-   "id": "e1",
-   "title": "Fraction strips",
-   "day": 3,
-   "question": "How can different fractions be the same amount?",
-   "need": [
-    "3 paper strips of the same length",
-    "pencil and ruler",
-    "coloured pencils"
-   ],
-   "steps": [
-    "Take three strips of the same length. Leave the first as 1 whole.",
-    "Fold the second in half and open it; draw the crease; write 1/2 on each part.",
-    "Fold the third in half, then half again, and again, to make 8 equal parts. Write 1/8 on each part.",
-    "Line up the strips one below the other. What fraction of the 8-part strip lines up exactly with the half? With three quarters?",
-    "Write all the equal pairs you find: for example 1/2 = 4/8.",
-    "Look at your pairs. What happened to the top and bottom numbers each time?"
-   ],
-   "predict": "Ask 'Will 1/2 and 4/8 line up exactly? Which other parts will?' Write the guess.",
-   "observe": "1/2 lines up with 2/4 and 4/8; 3/4 lines up with 6/8; 1/4 lines up with 2/8. Each time the top and bottom were multiplied by the same number.",
-   "why": "A fraction names a part of a whole, and the same part can be cut into smaller equal pieces. When the pieces are halved, there are twice as many, so the top and bottom both double; the amount stays the same. This is why multiplying (or dividing) the top and bottom by the same number gives an equal fraction.",
-   "safety": "Scissors only if you cut paper; be careful.",
-   "time": "15 minutes"
-  }
- ],
- "activities": [
-  {
-   "id": "a1",
-   "title": "Maths in life: fractions in the kitchen",
-   "day": 1,
-   "mins": 18,
-   "need": [
-    "measuring cups: 1/2, 1/4 and 1/3 (or equivalents)",
-    "rice or water",
-    "a bowl",
-    "pencil"
-   ],
-   "steps": [
-    "Ask your child to fill the half cup with rice and pour it into the bowl.",
-    "Ask: 'How many quarter cups fill a half cup?' Let them measure to find out: 2. Write 1/2 = 2/4.",
-    "Now with a third-cup and a sixth-cup if you have one, or by estimating: 'How many 1/4 cups fill 1 whole cup? How many 1/3 cups?' (4 and 3.)",
-    "Make 3/4 cup in two different ways: three quarter-cups, or one half-cup and one quarter-cup. Write 3/4 = 1/2 + 1/4.",
-    "Read a family recipe aloud; underline every fraction and say what it means."
-   ],
-   "outcome": "A table of kitchen fractions found by measuring, and a first feeling for equal and added fractions."
-  },
-  {
-   "id": "a2",
-   "title": "Everyone does maths: halving paper and splitting cells",
-   "day": 6,
-   "mins": 13,
-   "need": [
-    "a sheet of paper (A4)",
-    "scissors",
-    "pencil"
-   ],
-   "steps": [
-    "Fold the paper in half and open it. Shade one half and write 1/2.",
-    "Fold the unshaded half in half again. Shade one part. How much of the whole is that? Write 1/4.",
-    "Keep going: shade 1/8, then 1/16. Write all the shaded fractions: 1/2 + 1/4 + 1/8 + 1/16.",
-    "Add them with your child: 8/16 + 4/16 + 2/16 + 1/16 = 15/16. How much is left unshaded? 1/16.",
-    "Ask: can you keep halving forever? Will the shaded part ever go beyond the whole sheet? (No. The total gets closer and closer to 1.)",
-    "Tell: many bacteria multiply by splitting into two cells of about the same size, and in ideal lab conditions the germ E. coli can split about every 20 minutes. Halving and doubling are everywhere in living things.",
-    "Ask: 'Why do you think living things use halving rather than splitting in three or five?'"
-   ],
-   "outcome": "A paper of shaded halves adding to 15/16 and the idea of halving that never quite reaches the end."
-  },
-  {
-   "id": "a3",
-   "title": "Maths in life: scale a recipe",
-   "day": 8,
-   "mins": 16,
-   "need": [
-    "a simple recipe with fractions (payasam, kheer or sweet rice)",
-    "measuring cups",
-    "pencil and paper"
-   ],
-   "steps": [
-    "Write the recipe for 4 people, for example 3/4 cup rice, 2 cups milk, 1/2 cup sugar.",
-    "To make it for 6 people, we multiply each quantity by 3/2. Your child works out each: 3/4 × 3/2 = 9/8 = 1 1/8 cups of rice; 2 × 3/2 = 3 cups of milk; 1/2 × 3/2 = 3/4 cup of sugar.",
-    "Check by measuring: can you make 1 1/8 cups from your measuring cups? (One cup and a half of a quarter cup.)",
-    "Ask: 'What if the recipe must feed 2 people? What do we multiply by?' (1/2.)",
-    "If you wish, make the recipe and share it with the family."
-   ],
-   "outcome": "A recipe scaled by fractions, with real measurements, and a reason to multiply fractions."
-  }
- ],
- "voices": [
-  {
-   "id": "v1",
-   "who": "Indian mathematicians such as the writers of the Bakhshali manuscript, and the Arab scholar al-Hassar (about the 12th century)",
-   "idea": "In India fractions were written with the top number above the bottom number, without a line between them, as in the Bakhshali manuscript and in later Indian texts. The line between them was added later, by scholars in the Arab world; the Moroccan mathematician al-Hassar used it around the 12th century.",
-   "then": "The bar spread to Europe through books such as Fibonacci's Liber Abaci in 1202, which helped bring Indian-Arabic numbers and fractions to Europe. Many scribes found the line helpful because it kept the top and bottom apart in a long line of writing.",
-   "now": "We now write 3/4 with a bar everywhere in the world. The bar is a sign people agreed to use, and it could have been written another way.",
-   "status": "accepted",
-   "ask": "We could have written 3 over 4 with no line. What would be harder to read? Why might a bar help when there are many fractions in a sum?",
-   "day": 5
-  },
-  {
-   "id": "v2",
-   "who": "Ahmes, a scribe in Egypt (about 1550 BCE)",
-   "idea": "The Rhind papyrus, copied by the scribe Ahmes around 1550 BCE from an older text, is one of the oldest maths documents we have. It shows how to split loaves of bread among people by writing the share as a sum of fractions with 1 on top, such as 1/3 + 1/15 = 2/5. It includes a table of 2 divided by the odd numbers from 3 to 101.",
-   "then": "People in ancient Egypt used these unit fractions for centuries, even though they are harder to add than our fractions. Later, Greek, Indian and Arab scholars developed other ways of writing fractions.",
-   "now": "Mathematicians still study Egyptian fractions today. There are easy questions about them that nobody has solved yet.",
-   "status": "accepted",
-   "ask": "Share 3 loaves among 4 people in a way that no one gets a piece smaller than 1/4. How would you cut? Is there more than one way?",
-   "day": 9
-  }
- ],
- "check": [
-  {
-   "q": "What do the top and bottom numbers of a fraction tell us?",
-   "a": "The bottom (denominator) tells how many equal parts the whole is cut into, and the top (numerator) tells how many of those parts we are talking about."
-  },
-  {
-   "q": "Why must the parts be equal?",
-   "a": "Because a fraction names a size; unequal pieces would not each be a half or a quarter."
-  },
-  {
-   "q": "Write three fractions equal to 1/2 and say how you found them.",
-   "a": "2/4, 3/6, 4/8, and so on: multiply the top and the bottom by the same number."
-  },
-  {
-   "q": "Which is greater, 2/5 or 2/11, and why?",
-   "a": "2/5, because with the same top number, fewer pieces means bigger pieces."
-  },
-  {
-   "q": "Change 17/3 to a mixed fraction and 3 1/4 to an improper fraction.",
-   "a": "17/3 = 5 2/3 and 3 1/4 = 13/4."
-  },
-  {
-   "q": "What is 1/2 + 1/3, and why can we not just add the tops and the bottoms?",
-   "a": "5/6. The pieces are different sizes; we must change them to equal sixths first."
-  },
-  {
-   "q": "What is 1/2 of 1/4, and how many 3/4 m pieces can we cut from an 18 m rope?",
-   "a": "1/8, and 24 pieces (18 ÷ 3/4 = 24)."
-  },
-  {
-   "q": "Why does dividing by a fraction like 1/2 give more, not less?",
-   "a": "Because the pieces are smaller than a whole, so more of them fit in."
-  }
- ]
+      ]
+    },
+    {
+      "id": "ws2",
+      "tier": "stretch",
+      "title": "Compare, mixed numbers, add and take away",
+      "day": 7,
+      "sections": [
+        [
+          "A. Compare and order",
+          [
+            {
+              "t": "mcq",
+              "p": "Which is greater?",
+              "opts": [
+                "5/6",
+                "11/12",
+                "They are equal",
+                "Cannot tell"
+              ],
+              "a": 1
+            },
+            {
+              "t": "fill",
+              "p": "Write 1/4, 1/8, 1/3, 1/6 from smallest to greatest: ____, ____, ____, ____",
+              "a": [
+                "1/8",
+                "1/6",
+                "1/4",
+                "1/3"
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Compare each fraction with one half.",
+              "items": [
+                "3/8",
+                "5/9",
+                "4/8",
+                "7/10",
+                "2/5",
+                "6/12"
+              ],
+              "cats": [
+                "Less than 1/2",
+                "Equal to 1/2",
+                "More than 1/2"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Mixed fractions",
+          [
+            {
+              "t": "fill",
+              "p": "17/3 = ____ 2/3",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "3 1/4 = ____/4",
+              "a": [
+                "13"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which of these is an improper fraction?",
+              "opts": [
+                "3/5",
+                "5/3",
+                "1/2",
+                "4/7"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "C. Add and take away",
+          [
+            {
+              "t": "fill",
+              "p": "1/2 + 1/3 = ____/6",
+              "a": [
+                "5"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "2/3 + 1/5 = ____/15",
+              "a": [
+                "13"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "2/3 − 3/5 = ____/15",
+              "a": [
+                "1"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "4 − 3/8 = ____/8",
+              "a": [
+                "29"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "A child says 1/2 + 1/3 = 2/5, because 1 + 1 = 2 and 2 + 3 = 5. What is wrong? Show it with a picture or with sixths.",
+              "lines": 3
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "ws3",
+      "tier": "challenge",
+      "title": "Of, divide and think",
+      "day": 10,
+      "sections": [
+        [
+          "A. Multiply and divide",
+          [
+            {
+              "t": "fill",
+              "p": "1/2 of 1/4 = 1/____",
+              "a": [
+                "8"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "2/5 × 3/7 = ____/35",
+              "a": [
+                "6"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "2 1/5 × 3 1/7 = ____ (improper fraction)",
+              "a": [
+                "242/35",
+                "6 32/35"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "18 ÷ 3/4 = ____",
+              "a": [
+                "24"
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "3/4 ÷ 1/4 = ____",
+              "a": [
+                "3"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Dividing a number by 1/2 is the same as:",
+              "opts": [
+                "Multiplying it by 2",
+                "Dividing it by 2",
+                "Adding 2",
+                "Subtracting 2"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "B. Problems and reasons",
+          [
+            {
+              "t": "fill",
+              "p": "Radha exercises 3/4 of an hour a day. She needs ____ days for 15 hours.",
+              "a": [
+                "20"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "What is 1/2 of 1/2 of 1/2?",
+              "opts": [
+                "1/2",
+                "1/4",
+                "1/6",
+                "1/8"
+              ],
+              "a": 3
+            },
+            {
+              "t": "write",
+              "p": "A child says: 'I have 1/4 of a big pizza and my friend has 1/2 of a small pizza, so I have less.' Can the child be wrong? Explain what a fraction depends on.",
+              "lines": 3
+            },
+            {
+              "t": "table",
+              "p": "Scale the recipe by 3/2 (from 4 people to 6).",
+              "cols": [
+                "Ingredient",
+                "For 4 people",
+                "For 6 people"
+              ],
+              "rows": 3,
+              "prefill": [
+                "Rice",
+                "Milk",
+                "Sugar"
+              ]
+            },
+            {
+              "t": "write",
+              "p": "Everyone does maths: 1/2 + 1/4 + 1/8 + 1/16 and so on. Will the total ever be more than 1? What do you think and why?",
+              "lines": 4
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "id": "e1",
+      "title": "Fraction strips",
+      "day": 3,
+      "question": "How can different fractions be the same amount?",
+      "need": [
+        "3 paper strips of the same length",
+        "pencil and ruler",
+        "coloured pencils"
+      ],
+      "steps": [
+        "Take three strips of the same length. Leave the first as 1 whole.",
+        "Fold the second in half and open it; draw the crease; write 1/2 on each part.",
+        "Fold the third in half, then half again, and again, to make 8 equal parts. Write 1/8 on each part.",
+        "Line up the strips one below the other. What fraction of the 8-part strip lines up exactly with the half? With three quarters?",
+        "Write all the equal pairs you find: for example 1/2 = 4/8.",
+        "Look at your pairs. What happened to the top and bottom numbers each time?"
+      ],
+      "predict": "Ask 'Will 1/2 and 4/8 line up exactly? Which other parts will?' Write the guess.",
+      "observe": "1/2 lines up with 2/4 and 4/8; 3/4 lines up with 6/8; 1/4 lines up with 2/8. Each time the top and bottom were multiplied by the same number.",
+      "why": "A fraction names a part of a whole, and the same part can be cut into smaller equal pieces. When the pieces are halved, there are twice as many, so the top and bottom both double; the amount stays the same. This is why multiplying (or dividing) the top and bottom by the same number gives an equal fraction.",
+      "safety": "Scissors only if you cut paper; be careful.",
+      "time": "15 minutes"
+    }
+  ],
+  "activities": [
+    {
+      "id": "a1",
+      "title": "Maths in life: fractions in the kitchen",
+      "day": 1,
+      "mins": 18,
+      "need": [
+        "measuring cups: 1/2, 1/4 and 1/3 (or equivalents)",
+        "rice or water",
+        "a bowl",
+        "pencil"
+      ],
+      "steps": [
+        "Ask your child to fill the half cup with rice and pour it into the bowl.",
+        "Ask: 'How many quarter cups fill a half cup?' Let them measure to find out: 2. Write 1/2 = 2/4.",
+        "Now with a third-cup and a sixth-cup if you have one, or by estimating: 'How many 1/4 cups fill 1 whole cup? How many 1/3 cups?' (4 and 3.)",
+        "Make 3/4 cup in two different ways: three quarter-cups, or one half-cup and one quarter-cup. Write 3/4 = 1/2 + 1/4.",
+        "Read a family recipe aloud; underline every fraction and say what it means."
+      ],
+      "outcome": "A table of kitchen fractions found by measuring, and a first feeling for equal and added fractions."
+    },
+    {
+      "id": "a2",
+      "title": "Everyone does maths: halving paper and splitting cells",
+      "day": 6,
+      "mins": 13,
+      "need": [
+        "a sheet of paper (A4)",
+        "scissors",
+        "pencil"
+      ],
+      "steps": [
+        "Fold the paper in half and open it. Shade one half and write 1/2.",
+        "Fold the unshaded half in half again. Shade one part. How much of the whole is that? Write 1/4.",
+        "Keep going: shade 1/8, then 1/16. Write all the shaded fractions: 1/2 + 1/4 + 1/8 + 1/16.",
+        "Add them with your child: 8/16 + 4/16 + 2/16 + 1/16 = 15/16. How much is left unshaded? 1/16.",
+        "Ask: can you keep halving forever? Will the shaded part ever go beyond the whole sheet? (No. The total gets closer and closer to 1.)",
+        "Tell: many bacteria multiply by splitting into two cells of about the same size, and in ideal lab conditions the germ E. coli can split about every 20 minutes. Halving and doubling are everywhere in living things.",
+        "Ask: 'Why do you think living things use halving rather than splitting in three or five?'"
+      ],
+      "outcome": "A paper of shaded halves adding to 15/16 and the idea of halving that never quite reaches the end."
+    },
+    {
+      "id": "a3",
+      "title": "Maths in life: scale a recipe",
+      "day": 8,
+      "mins": 16,
+      "need": [
+        "a simple recipe with fractions (payasam, kheer or sweet rice)",
+        "measuring cups",
+        "pencil and paper"
+      ],
+      "steps": [
+        "Write the recipe for 4 people, for example 3/4 cup rice, 2 cups milk, 1/2 cup sugar.",
+        "To make it for 6 people, we multiply each quantity by 3/2. Your child works out each: 3/4 × 3/2 = 9/8 = 1 1/8 cups of rice; 2 × 3/2 = 3 cups of milk; 1/2 × 3/2 = 3/4 cup of sugar.",
+        "Check by measuring: can you make 1 1/8 cups from your measuring cups? (One cup and a half of a quarter cup.)",
+        "Ask: 'What if the recipe must feed 2 people? What do we multiply by?' (1/2.)",
+        "If you wish, make the recipe and share it with the family."
+      ],
+      "outcome": "A recipe scaled by fractions, with real measurements, and a reason to multiply fractions."
+    }
+  ],
+  "voices": [
+    {
+      "id": "v1",
+      "who": "Indian mathematicians such as the writers of the Bakhshali manuscript, and the Arab scholar al-Hassar (about the 12th century)",
+      "idea": "In India fractions were written with the top number above the bottom number, without a line between them, as in the Bakhshali manuscript and in later Indian texts. The line between them was added later, by scholars in the Arab world; the Moroccan mathematician al-Hassar used it around the 12th century.",
+      "then": "The bar spread to Europe through books such as Fibonacci's Liber Abaci in 1202, which helped bring Indian-Arabic numbers and fractions to Europe. Many scribes found the line helpful because it kept the top and bottom apart in a long line of writing.",
+      "now": "We now write 3/4 with a bar everywhere in the world. The bar is a sign people agreed to use, and it could have been written another way.",
+      "status": "accepted",
+      "ask": "We could have written 3 over 4 with no line. What would be harder to read? Why might a bar help when there are many fractions in a sum?",
+      "day": 5
+    },
+    {
+      "id": "v2",
+      "who": "Ahmes, a scribe in Egypt (about 1550 BCE)",
+      "idea": "The Rhind papyrus, copied by the scribe Ahmes around 1550 BCE from an older text, is one of the oldest maths documents we have. It shows how to split loaves of bread among people by writing the share as a sum of fractions with 1 on top, such as 1/3 + 1/15 = 2/5. It includes a table of 2 divided by the odd numbers from 3 to 101.",
+      "then": "People in ancient Egypt used these unit fractions for centuries, even though they are harder to add than our fractions. Later, Greek, Indian and Arab scholars developed other ways of writing fractions.",
+      "now": "Mathematicians still study Egyptian fractions today. There are easy questions about them that nobody has solved yet.",
+      "status": "accepted",
+      "ask": "Share 3 loaves among 4 people in a way that no one gets a piece smaller than 1/4. How would you cut? Is there more than one way?",
+      "day": 9
+    }
+  ],
+  "check": [
+    {
+      "q": "What do the top and bottom numbers of a fraction tell us?",
+      "a": "The bottom (denominator) tells how many equal parts the whole is cut into, and the top (numerator) tells how many of those parts we are talking about."
+    },
+    {
+      "q": "Why must the parts be equal?",
+      "a": "Because a fraction names a size; unequal pieces would not each be a half or a quarter."
+    },
+    {
+      "q": "Write three fractions equal to 1/2 and say how you found them.",
+      "a": "2/4, 3/6, 4/8, and so on: multiply the top and the bottom by the same number."
+    },
+    {
+      "q": "Which is greater, 2/5 or 2/11, and why?",
+      "a": "2/5, because with the same top number, fewer pieces means bigger pieces."
+    },
+    {
+      "q": "Change 17/3 to a mixed fraction and 3 1/4 to an improper fraction.",
+      "a": "17/3 = 5 2/3 and 3 1/4 = 13/4."
+    },
+    {
+      "q": "What is 1/2 + 1/3, and why can we not just add the tops and the bottoms?",
+      "a": "5/6. The pieces are different sizes; we must change them to equal sixths first."
+    },
+    {
+      "q": "What is 1/2 of 1/4, and how many 3/4 m pieces can we cut from an 18 m rope?",
+      "a": "1/8, and 24 pieces (18 ÷ 3/4 = 24)."
+    },
+    {
+      "q": "Why does dividing by a fraction like 1/2 give more, not less?",
+      "a": "Because the pieces are smaller than a whole, so more of them fit in."
+    }
+  ]
 }

@@ -6,7 +6,7 @@
   "n": 12,
   "title": "Food and Health",
   "source": "NIOS Open Basic Education, Environmental Studies Level B, Lesson 12 (lesson pages 174–187)",
-  "summary": "Food gives us energy, helps us grow and protects us from disease through its nutrients, and when a nutrient is missing for a long time the body shows it. Your child learns the deficiency diseases in the book (anaemia, kwashiorkor, marasmus, night blindness, rickets, goitre and beriberi), how to prevent them with ordinary Indian foods and iodised salt, who needs extra care with food, how to make cheap meals more nutritious, and eight ways of storing food so fungus and bacteria cannot spoil it. Mould and drying experiments make the storage science visible, and stories of the doctors who solved beriberi, kwashiorkor and goitre show how this knowledge was won.",
+  "summary": "The book teaches that food gives energy, builds the body and protects it from illness through nutrients, and that a long lack of one nutrient causes diseases such as anaemia, night blindness, rickets, goitre and beriberi. It then covers who needs extra care with food, cheap ways to make meals more nutritious, and eight ways of storing food. It uses a kitchen sort, a mould test, sprouting moong, a salt packet check and a sun-drying test.",
   "goals": [
     "By the end your child can name the main nutrients (carbohydrates, fats, proteins, vitamins, minerals) and the job of each.",
     "By the end your child can match each deficiency disease in the lesson to the missing nutrient, describe one or two signs, and name Indian foods that prevent it.",
@@ -16,18 +16,54 @@
     "By the end your child can explain how drying, cooling, salting, sugaring, oil and spices, cooking, freezing, canning and fermenting stop fungus and bacteria, using our own mould test as evidence."
   ],
   "words": [
-    ["nutrient", "a substance in food that the body needs to work, grow and stay healthy: carbohydrates, fats, proteins, vitamins, minerals (and water and fibre)"],
-    ["deficiency", "not having enough of something; a deficiency disease happens when the body lacks a nutrient for a long time"],
-    ["anaemia", "a condition in which the blood has too little haemoglobin, the iron-containing part of red blood cells that carries oxygen; it makes a person pale, weak and tired"],
-    ["malnutrition", "poor health from not getting the right food: too little food, too little of a nutrient, or the wrong balance"],
-    ["kwashiorkor", "a serious kind of malnutrition in young children, with swelling of the face, feet and legs, linked to a diet very low in protein and other nutrients"],
-    ["marasmus", "a serious kind of malnutrition from too little food of every kind, in which the child becomes extremely thin; the book calls it 'dry malnutrition'"],
-    ["night blindness", "not being able to see well in dim light, the first sign of too little vitamin A"],
-    ["rickets", "a disease in which a child's bones become soft and bend, caused by too little vitamin D (made by the skin in sunlight) and calcium"],
-    ["goitre", "a swelling in the front of the neck from the thyroid gland growing bigger, usually because of too little iodine in food"],
-    ["iodised salt", "ordinary salt with a small amount of iodine added, so that everyone gets enough iodine"],
-    ["beriberi", "a disease caused by too little vitamin B1 (thiamine), which harms nerves and the heart, causing weakness, numbness and pain in the legs; common where people ate mainly polished white rice"],
-    ["fermentation", "a process in which helpful microbes such as yeast and bacteria change food, as when milk becomes curd or rice and urad batter rises for idli"]
+    [
+      "nutrient",
+      "a substance in food that the body needs to work, grow and stay healthy: carbohydrates, fats, proteins, vitamins, minerals (and water and fibre)"
+    ],
+    [
+      "deficiency",
+      "not having enough of something; a deficiency disease happens when the body lacks a nutrient for a long time"
+    ],
+    [
+      "anaemia",
+      "a condition in which the blood has too little haemoglobin, the iron-containing part of red blood cells that carries oxygen; it makes a person pale, weak and tired"
+    ],
+    [
+      "malnutrition",
+      "poor health from not getting the right food: too little food, too little of a nutrient, or the wrong balance"
+    ],
+    [
+      "kwashiorkor",
+      "a serious kind of malnutrition in young children, with swelling of the face, feet and legs, linked to a diet very low in protein and other nutrients"
+    ],
+    [
+      "marasmus",
+      "a serious kind of malnutrition from too little food of every kind, in which the child becomes extremely thin; the book calls it 'dry malnutrition'"
+    ],
+    [
+      "night blindness",
+      "not being able to see well in dim light, the first sign of too little vitamin A"
+    ],
+    [
+      "rickets",
+      "a disease in which a child's bones become soft and bend, caused by too little vitamin D (made by the skin in sunlight) and calcium"
+    ],
+    [
+      "goitre",
+      "a swelling in the front of the neck from the thyroid gland growing bigger, usually because of too little iodine in food"
+    ],
+    [
+      "iodised salt",
+      "ordinary salt with a small amount of iodine added, so that everyone gets enough iodine"
+    ],
+    [
+      "beriberi",
+      "a disease caused by too little vitamin B1 (thiamine), which harms nerves and the heart, causing weakness, numbness and pain in the legs; common where people ate mainly polished white rice"
+    ],
+    [
+      "fermentation",
+      "a process in which helpful microbes such as yeast and bacteria change food, as when milk becomes curd or rice and urad batter rises for idli"
+    ]
   ],
   "day_mins": 45,
   "days": [
@@ -68,8 +104,81 @@
           "do": "Your child draws today's lunch or dinner thali in the notebook and labels each item energy, body-building or protective. Ask: 'Did our plate have all three? What could we add?' Good answers: 'a bowl of dal for protein', 'a slice of guava or a raw salad for vitamins'."
         }
       ],
-      "need": ["NIOS Environmental Studies Level B, Lesson 12 (lesson pages 174–175)", "small amounts of rice, atta, potato, sugar or jaggery, oil or ghee, groundnuts, dal, egg or paneer, milk, spinach or methi, carrot, orange or guava, banana, salt", "paper labels", "bread or a roti", "3 zip-bags or small dabbas, a plate, salt, water", "notebook"],
-      "prep": []
+      "need": [
+        "NIOS Environmental Studies Level B, Lesson 12 (lesson pages 174–175)",
+        "small amounts of rice, atta, potato, sugar or jaggery, oil or ghee, groundnuts, dal, egg or paneer, milk, spinach or methi, carrot, orange or guava, banana, salt",
+        "paper labels",
+        "bread or a roti",
+        "3 zip-bags or small dabbas, a plate, salt, water",
+        "notebook"
+      ],
+      "prep": [],
+      "pages": "Pages 174–175",
+      "book": "The book opens with what food does for us and the main nutrients.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we eat? Give me three reasons.\"",
+          "why": "Your child names the jobs of food in their own words: energy, growth and staying well.",
+          "good": "\"Because we are hungry, for energy to play, to grow, to stay strong.\"",
+          "next": "Say: this week we find out what each food gives us, what happens when something is missing, and how to keep food from spoiling."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If someone ate only white rice every day for a year, what might go wrong?\"",
+          "why": "Your child makes a guess about what the body needs beyond one food. They will test and correct it during the week.",
+          "open": true,
+          "next": "Write the guesses down and come back to them at the end."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which nutrients give us energy? Which help us grow? Which protect us from illness?\"",
+          "why": "Your child links each group of nutrients to its job: carbohydrates and fats for energy, proteins for growth, vitamins and minerals for protection.",
+          "good": "\"Carbohydrates and fats give energy. Proteins help us grow. Vitamins and minerals protect us.\"",
+          "next": "Add that water and fibre are needed too, and fibre in whole grains, vegetables and fruit keeps the gut working well."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Kitchen nutrient sort",
+          "mins": 12,
+          "need": "Rice, atta, potato, jaggery, oil, groundnuts, dal, egg or paneer, milk, spinach, carrot, guava, banana, salt, paper labels",
+          "why": "Your child learns by handling food which nutrient it mainly gives, and that many foods give more than one.",
+          "steps": [
+            "Make three labels: Energy food, Body-building food, Protective food.",
+            "Your child puts each food under the label for its main nutrient. Rice, atta, potato, sugar, ghee and oil are energy. Dal, egg, paneer, milk and groundnuts are body-building. Spinach, carrot, orange, guava and banana are protective.",
+            "Point out that many foods belong in more than one group. Milk has protein, fat and calcium. Groundnuts have fat and protein."
+          ]
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees what mould needs to grow, using four pieces of the same bread so the test is fair."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do we use the same bread for all four pieces?\"",
+          "why": "Your child learns that a fair test changes only one thing at a time.",
+          "good": "\"So only one thing is different in each.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "What was on my plate today?",
+          "mins": 5,
+          "why": "Your child checks their own meal against the three jobs of food and thinks of what to add.",
+          "steps": [
+            "Your child draws today's lunch or dinner thali in the notebook.",
+            "They label each item energy, body-building or protective.",
+            "Ask: \"Did our plate have all three? What could we add?\" (For example a bowl of dal, or a slice of guava or raw salad.)"
+          ]
+        }
+      ]
     },
     {
       "n": 2,
@@ -109,8 +218,61 @@
           "ref": "a1"
         }
       ],
-      "need": ["Lesson pages 175–176 and 179", "a mirror", "ragi, bajra, jaggery, spinach, chana, rajma or eggs from the kitchen", "1 cup whole green moong, a handful of whole chana (optional)", "a steel bowl, clean water, a clean muslin cloth"],
-      "prep": []
+      "need": [
+        "Lesson pages 175–176 and 179",
+        "a mirror",
+        "ragi, bajra, jaggery, spinach, chana, rajma or eggs from the kitchen",
+        "1 cup whole green moong, a handful of whole chana (optional)",
+        "a steel bowl, clean water, a clean muslin cloth"
+      ],
+      "prep": [],
+      "pages": "Pages 175–176",
+      "book": "The book describes anaemia, kwashiorkor and a second disease it wrongly calls rickets.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What are the signs of anaemia? Which foods help prevent it?\"",
+          "why": "Your child learns that red blood cells carry oxygen using iron, so too little iron makes a person tired and pale. The book says the eyes turn yellow, but in anaemia the inside of the eyelid looks pale; yellow eyes point to jaundice, a liver problem.",
+          "good": "\"Pale skin, pale gums and eyelids, tiredness. Bajra, ragi, jaggery, spinach, dals, eggs, meat and fish.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Pink check and iron hunt",
+          "mins": 9,
+          "need": "A mirror, daylight",
+          "why": "Your child learns what healthy blood looks like and where iron is in our own kitchen. Only a doctor's blood test can tell if someone has anaemia.",
+          "steps": [
+            "In daylight, both of you gently pull down the lower eyelid in a mirror. Healthy is pink or red.",
+            "Press a fingernail for 2 seconds. It turns white, then pink again.",
+            "Say: pink means blood is flowing with plenty of red cells. We cannot diagnose anaemia at home.",
+            "Hunt in the kitchen for ragi, bajra, jaggery, spinach, chana, rajma and eggs.",
+            "Tell them: vitamin C foods like lemon, amla or guava help the body take in iron, and tea with meals makes it harder."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why can a child become very sick from not having enough protein, or enough food at all?\"",
+          "why": "Your child learns that kwashiorkor (swollen face, hands and feet, growth stops) comes from too little protein, and that the disease the book calls rickets here is really marasmus, from too little food of every kind. Real rickets is a bone disease, which comes next. These illnesses come from poverty, not from anything a child did.",
+          "next": "Talk calmly. Say we never tease anyone for being thin or small. Treatment is more dal, milk, eggs and greens, at least three meals a day."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Two children in the same poor village eat nearly the same food. One swells up and one becomes very thin. What would you want to measure to find the reason?\"",
+          "why": "In the 1930s Cicely Williams, a Jamaican-born woman doctor working in the Gold Coast (now Ghana), named kwashiorkor, a Ga word, and showed it came from diet. Scientists still argue about why some children swell and others become thin. Your child learns that even a well-known illness can still have open questions.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"What else could be different, besides food?\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a1",
+          "why": "Your child watches seeds start to grow and learns that sprouting adds vitamins and makes food easier to digest."
+        }
+      ]
     },
     {
       "n": 3,
@@ -156,8 +318,82 @@
           "ref": "e1"
         }
       ],
-      "need": ["Lesson pages 176–177", "carrot, pumpkin, papaya, mango, tomato, spinach, drumstick leaves, amla, guava, lemon, milk, ragi, egg (whatever you have)", "the kitchen salt packet", "the mould test bags", "the soaked moong and a muslin cloth"],
-      "prep": []
+      "need": [
+        "Lesson pages 176–177",
+        "carrot, pumpkin, papaya, mango, tomato, spinach, drumstick leaves, amla, guava, lemon, milk, ragi, egg (whatever you have)",
+        "the kitchen salt packet",
+        "the mould test bags",
+        "the soaked moong and a muslin cloth"
+      ],
+      "prep": [],
+      "pages": "Pages 176–177",
+      "book": "The book describes night blindness, rickets, goitre and the dangers of too little iodine in pregnancy.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What is the first sign of too little vitamin A? Which foods have vitamin A?\"",
+          "why": "Your child learns that not seeing well in dim light is the first sign, and that carrots, pumpkin, papaya, mango, green leaves, milk and eggs help. Too much vitamin A is harmful, so capsules are only taken on a doctor's advice.",
+          "good": "\"Not seeing well at night. Carrot, papaya, mango and green leaves.\""
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"What does the body need for strong bones? Where does vitamin D come from?\"",
+          "why": "Your child learns that rickets, a bone disease, comes from too little calcium and vitamin D. Our skin makes vitamin D in sunlight.",
+          "good": "\"Calcium from milk, curd, ragi and sesame, and sunlight.\"",
+          "next": "Add that bleeding gums can come from too little vitamin C, found in amla, guava, lemon and oranges."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Colour plate hunt",
+          "mins": 9,
+          "need": "Whatever you have: carrot, pumpkin, papaya, mango, tomato, spinach, methi, drumstick leaves, amla, guava, lemon, milk, ragi, egg",
+          "why": "Your child learns which common foods protect eyes, gums and bones.",
+          "steps": [
+            "Your child sorts foods into four groups: Vitamin A (eyes), Vitamin C (gums and healing), Calcium (bones), More than one.",
+            "Good sort: carrot, pumpkin, papaya, mango and spinach for vitamin A; amla, guava and lemon for vitamin C; milk and ragi for calcium.",
+            "Drumstick leaves and spinach fit more than one group.",
+            "Ask: \"Which of these can we grow or buy cheaply in season?\""
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does goitre happen more in hilly areas? What is the simple way to prevent it?\"",
+          "why": "Your child learns that the thyroid gland in the neck needs iodine, and that rain and melting snow washed iodine out of hill soils over thousands of years. Iodised salt prevents goitre, and a pregnant mother who lacks iodine may have a baby whose brain does not develop fully.",
+          "good": "\"Iodine washed out of the hill soil. Use iodised salt.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Read the salt packet",
+          "mins": 6,
+          "need": "The salt packet from the kitchen",
+          "why": "Your child finds iodine on a real label and sees why salt carries it.",
+          "steps": [
+            "Your child finds the word \"iodised\" on the packet.",
+            "Ask: \"Why is iodine put in salt and not in, say, mangoes?\" (Everyone eats a little salt every day, all year, so it reaches everyone.)",
+            "Say: keep salt closed, away from heat and damp, because iodine slowly escapes. We need only a little salt."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In the 1950s Dr V. Ramalingaswami gave iodised salt to some villages in the Kangra valley and ordinary salt to others. Why did the doctors need villages with ordinary salt too? Why was that more convincing than giving everyone iodised salt?\"",
+          "why": "Goitre fell where iodised salt was used and not elsewhere. Your child learns that comparing two groups is how we find out if something really works, and that an Indian doctor led this work.",
+          "good": "\"To compare. Otherwise they could not be sure the iodine made the difference.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Why is it that people in the hills or far from the sea may need iodine added, while others do not? Whose job is it to make sure everyone gets it?\"",
+          "why": "Your child links a health problem to where people live and who decides what goes into a shared food like salt.",
+          "open": true,
+          "next": "Do not give an answer. Let your child think about who is left out when nothing is done."
+        }
+      ]
     },
     {
       "n": 4,
@@ -204,8 +440,72 @@
           "ref": "e1"
         }
       ],
-      "need": ["Lesson pages 177–179 and 186", "a spoon each of polished white rice and brown, red, unpolished or parboiled rice", "a little maida and whole wheat atta", "a white plate and a magnifying glass", "Worksheet ws1", "the mould bags and sprouts"],
-      "prep": [{"task": "Buy or borrow a small amount of brown, red or unpolished rice if you do not have any", "when": "2 days before"}]
+      "need": [
+        "Lesson pages 177–179 and 186",
+        "a spoon each of polished white rice and brown, red, unpolished or parboiled rice",
+        "a little maida and whole wheat atta",
+        "a white plate and a magnifying glass",
+        "Worksheet ws1",
+        "the mould bags and sprouts"
+      ],
+      "prep": [
+        {
+          "task": "Buy or borrow a small amount of brown, red or unpolished rice if you do not have any",
+          "when": "2 days before"
+        }
+      ],
+      "pages": "Pages 177–178",
+      "book": "The book describes beriberi and how polished rice is linked to it, with short questions to check the diseases.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Where is vitamin B1 found? Which signs show it is missing?\"",
+          "why": "Your child learns that beriberi comes from too little vitamin B1 and harms the nerves and heart. It is found in the outer layers and germ of grains, whole wheat atta, unpolished or parboiled rice, dals, groundnuts, eggs and meat. Cracked mouth corners and a sore tongue are signs of other B vitamins.",
+          "good": "\"In whole grains, unpolished rice, dals and groundnuts. Weak, numb legs.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Polished and unpolished rice side by side",
+          "mins": 9,
+          "need": "White rice, brown or red rice, a magnifying glass, maida and whole wheat atta",
+          "why": "Your child sees that polishing rubs off the outer layers, which hold much of the vitamin B1 and fibre.",
+          "steps": [
+            "Put a spoon of white rice beside a spoon of brown, red or parboiled rice on a white plate.",
+            "Look with a magnifying glass. Ask: \"What is different?\" (The unpolished grain has a brownish skin, the bran, and sometimes a small bump, the germ.)",
+            "Say: polishing makes rice white and soft, but most of the vitamin B1 is in the parts that get rubbed off.",
+            "Compare maida with whole wheat atta in the same way."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"In the 1880s a Japanese navy doctor, Takaki, changed his sailors' food and beriberi nearly disappeared. Then in Java, Eijkman saw chickens fed white rice fall ill, and recover on unpolished rice. At first many doctors thought beriberi was caused by a germ. How did these results point to something missing in food? What would you test to be sure it was something missing, not a poison in white rice?\"",
+          "why": "Takaki found a cure but did not know the reason, and Eijkman's chickens gave a clue nobody expected. Your child sees how scientists use patterns and tests to find the real cause.",
+          "open": true,
+          "next": "Let your child suggest a test. Do not give an answer."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Match each disease to what is missing: kwashiorkor, rickets, beriberi, night blindness.\"",
+          "why": "Your child checks that they can link each disease to its cause. The right pairs are kwashiorkor with protein, rickets with sunlight and vitamin D, beriberi with vitamin B, and night blindness with vitamin A.",
+          "next": "The book's answer key mixes up beriberi and night blindness. Praise your child if they noticed. Goitre and mental slowness are the two iodine problems."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws1"
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"If you check the mould test and sprouts every day, what do you notice changing? How is the sprout like the mould, and how is it different?\"",
+          "why": "Your child compares two living things that grow in the kitchen and see that both need water and warmth.",
+          "open": true
+        }
+      ]
     },
     {
       "n": 5,
@@ -245,8 +545,79 @@
           "ref": "e1"
         }
       ],
-      "need": ["Lesson pages 178–180", "the sprouted moong", "onion, tomato, cucumber, lemon, iodised salt, roasted jeera powder, coriander", "a knife and board (parent)", "paper for a recipe card", "the mould bags"],
-      "prep": [{"task": "Check the sprouts have tails at least 0.5 cm long; rinse them well", "when": "morning"}]
+      "need": [
+        "Lesson pages 178–180",
+        "the sprouted moong",
+        "onion, tomato, cucumber, lemon, iodised salt, roasted jeera powder, coriander",
+        "a knife and board (parent)",
+        "paper for a recipe card",
+        "the mould bags"
+      ],
+      "prep": [
+        {
+          "task": "Check the sprouts have tails at least 0.5 cm long; rinse them well",
+          "when": "morning"
+        }
+      ],
+      "pages": "Pages 178–180",
+      "book": "The book explains who needs extra care with food and how to make cheap food more nutritious.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why do babies over six months need more than milk? Why do teenagers, pregnant and breastfeeding mothers, and sick people need extra care with food?\"",
+          "why": "Your child learns that fast growth, a baby inside the body, or a weak body all need more energy, protein, iron and calcium. Soft foods like rice-dal khichdi start alongside breast milk.",
+          "good": "\"They are growing fast, or the baby gets everything from her food, or a weak body catches illness easily.\"",
+          "next": "If your child asks about girls' monthly periods, say simply that a little blood leaves the body, so extra iron helps make new blood."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Food for the whole family",
+          "mins": 6,
+          "why": "Your child matches each person in the family to the food they need.",
+          "steps": [
+            "Match: baby and children need milk and protein; teenage girl needs more iron; pregnant woman needs balanced food with calcium and iron; sick person needs food that gives strength and protects.",
+            "Ask: mother's milk is complete food for a baby (true). Unpolished rice has fewer vitamins (false, it has more). Wash vegetables before cutting (true). Jaggery has more iron than sugar (true, but only a small amount, so it does not replace greens and dals)."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The book says to mix cereals and pulses, sprout seeds, cook in less water and not throw away the cooking water. Why does each one help?\"",
+          "why": "Your child learns the reasons: cereals and pulses together give more complete protein, sprouting adds vitamins, and vitamins B and C dissolve in water and are lost in long cooking.",
+          "good": "\"Because vitamins wash away in water and in long heat, and sprouts make new vitamins.\"",
+          "next": "Add: wash vegetables before cutting, not after. An iron kadhai adds a little iron to food."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"The book says to soak maize in 'lime'. Is that lemon?\"",
+          "why": "Your child learns that the book means chuna (slaked lime), not lemon. Soaking maize in it, as people in Mexico have done for thousands of years, frees a B vitamin called niacin.",
+          "next": "Do not try this at home without an adult who knows how, because chuna burns skin and eyes."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "a2",
+          "why": "Your child makes a cheap, nutritious dish and plans a mixed khichdi that brings cereals and pulses together."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which nutrients are in this bowl of sprouts chaat?\"",
+          "why": "Your child names the nutrients in a dish they made.",
+          "good": "\"Protein from moong, vitamin C from lemon and tomato, fibre from everything, and iron from moong helped by the lemon.\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"Many cheap foods like ragi, bajra and dal are healthier than costly packet foods. Why do you think some families still choose the costly ones?\"",
+          "why": "Your child thinks about advertising, habit, time and what counts as good food, and sees that food choices are shaped by more than health.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"What did our grandparents eat?\""
+        }
+      ]
     },
     {
       "n": 6,
@@ -287,8 +658,75 @@
           "ref": "ws2"
         }
       ],
-      "need": ["Lesson pages 181–183", "the mould test bags", "soap and water", "a tomato or apple, a knife (parent), a kitchen scale if you have one", "2 plates, muslin cloth, a dabba", "Worksheet ws2"],
-      "prep": []
+      "need": [
+        "Lesson pages 181–183",
+        "the mould test bags",
+        "soap and water",
+        "a tomato or apple, a knife (parent), a kitchen scale if you have one",
+        "2 plates, muslin cloth, a dabba",
+        "Worksheet ws2"
+      ],
+      "prep": [],
+      "pages": "Pages 181–183",
+      "book": "The book describes eight ways of storing food so that fungus and bacteria cannot spoil it.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Mould and bacteria are tiny living things. What do they need to grow? Which of those does drying take away? And the fridge? And lots of salt?\"",
+          "why": "Your child learns the one idea behind all the methods: each takes away water, warmth or food, or keeps the microbes out. Drying takes away water, the fridge takes away warmth, salt and sugar pull water out of the microbes, and an oil layer on pickle keeps air out.",
+          "good": "\"Water, warmth and food. Drying takes away water, the fridge takes away warmth.\"",
+          "next": "Ask: \"Which does Nani use for mango pickle? For papad and vadi?\" (Salt, oil, spices and sun. Drying in the sun.)"
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e1",
+          "why": "Your child sees which condition mould liked best and links each result to a storage method."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which of the book's storage methods did each piece of bread test?\"",
+          "why": "Your child matches the result to the method: drying, refrigerating and salting.",
+          "good": "\"Dry, the fridge, and salt.\"",
+          "next": "Throw the pieces away in a sealed bag and wash hands with soap. Do not sniff the mould closely."
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Why does boiling milk keep it longer? Why should melted frozen food not be frozen again?\"",
+          "why": "Your child learns that high heat kills most bacteria, and that bacteria grow while food is thawed and refreezing does not kill them.",
+          "good": "\"Heat kills bacteria. They grow when it thaws.\"",
+          "next": "Food poisoning is illness with vomiting or diarrhoea from food spoiled by bacteria."
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The book's fermenting examples are wine and vinegar. What do we ferment at home? Why does letting some microbes grow keep others out?\"",
+          "why": "Curd, idli and dosa batter, dhokla and kanji are fermented foods. Helpful microbes grow on purpose and make food sour, which stops harmful microbes. Your child learns that microbes can be friends as well as enemies.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"Which of the home foods would you not want without microbes?\""
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"How did people long ago learn that drying, salting and pickling keep food safe? Nobody wrote it down.\"",
+          "why": "Dried fish and pickles are thousands of years old, and people found out by trying. Your child thinks about ordinary people as the first scientists.",
+          "open": true
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "ref": "e2",
+          "why": "Your child sees that sun-drying removes water, which is why dried food keeps."
+        },
+        {
+          "k": "ws",
+          "tag": "stick",
+          "ref": "ws2"
+        }
+      ]
     },
     {
       "n": 7,
@@ -328,8 +766,70 @@
           "do": "Your child is the teacher for the family. In 5–7 minutes, using the kitchen foods, the salt packet, the rice comparison and the photos or drawings of the mould and drying tests, they explain: the nutrients and their jobs; three deficiency diseases and how to prevent each; two ways to make cheap food more nutritious; and three ways to store food and why they work. The 'students' ask: 'If I feel tired, should I just take iron tablets?' (No; see a doctor and get a blood test first; too much iron or vitamin A can harm.) and 'Why don't pickles go mouldy?' (Salt, oil, spices and sun-drying keep microbes out.) End by cooking the mixed khichdi from the recipe card together."
         }
       ],
-      "need": ["Lesson pages 181–186", "the drying test slices and kitchen scale", "Worksheet ws3", "the kitchen foods, salt packet and rice samples from the week", "khichdi ingredients from the recipe card"],
-      "prep": []
+      "need": [
+        "Lesson pages 181–186",
+        "the drying test slices and kitchen scale",
+        "Worksheet ws3",
+        "the kitchen foods, salt packet and rice samples from the week",
+        "khichdi ingredients from the recipe card"
+      ],
+      "prep": [],
+      "pages": "Whole chapter",
+      "book": "The book gives a revision page and exercises, and its answer key has some slips.",
+      "items": [
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"Which dried slices are lighter and leathery? Where did the weight go? Why does that stop mould?\"",
+          "why": "Your child links drying to the weight lost as water evaporates, and sees that no water means no mould.",
+          "good": "\"The water dried in the sun. No water, no mould.\"",
+          "next": "Connect it to the book's line that drying makes things small and light, easy to store."
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Let's Revise and Let's see 12.3",
+          "mins": 6,
+          "why": "Your child checks their learning and finds a mistake in the book.",
+          "steps": [
+            "Read 'Let's Revise' on pages 183–184 together.",
+            "Fix one line: it says malnutrition causes rickets. That disease is marasmus.",
+            "Ask the three questions of 'Let's see 12.3' aloud. Removing moisture means fungus cannot grow, food does not rot, and it is light to store. The table: papad with drying, butter and milk with refrigerating, vinegar with fermenting, pickle with oil and spices."
+          ]
+        },
+        {
+          "k": "ws",
+          "tag": "deep",
+          "ref": "ws3"
+        },
+        {
+          "k": "ask",
+          "tag": "stick",
+          "q": "\"If I feel tired, should I just take iron tablets? Why don't pickles go mouldy?\"",
+          "why": "Your child learns that a doctor and a blood test come first, because too much iron or vitamin A can harm, and that salt, oil, spices and drying keep microbes out of pickle.",
+          "good": "\"No, see a doctor first. Pickles have salt, oil, spices and sun-drying.\""
+        },
+        {
+          "k": "do",
+          "tag": "stick",
+          "title": "Teach it back, then cook",
+          "mins": 15,
+          "why": "Your child shows they understand by explaining it, and then uses it by cooking.",
+          "steps": [
+            "Your child is the teacher. In 5 to 7 minutes, using the kitchen foods, the salt packet, the rice comparison and the drawings of the mould and drying tests, they explain the nutrients and their jobs, three deficiency diseases and how to prevent each, two ways to make cheap food more nutritious, and three ways to store food.",
+            "The family asks the two questions above.",
+            "Cook the mixed khichdi from the recipe card together."
+          ]
+        },
+        {
+          "k": "ask",
+          "tag": "deep",
+          "q": "\"The book's answer key mixed up beriberi and night blindness. How can we check if a book is right?\"",
+          "why": "Your child learns to check what a book says against evidence and other sources.",
+          "open": true,
+          "next": "Do not give an answer. Ask: \"What did we test ourselves this week?\""
+        }
+      ]
     }
   ],
   "worksheets": [
@@ -339,31 +839,129 @@
       "title": "Nutrients and deficiency diseases",
       "day": 4,
       "sections": [
-        ["A. Nutrients and their jobs", [
-          {"t": "match", "p": "Match each nutrient to its main job.", "pairs": [
-            ["Carbohydrates and fats", "Give energy"],
-            ["Proteins", "Help the body grow and repair"],
-            ["Vitamins and minerals", "Protect the body from disease"]
-          ]},
-          {"t": "sort", "p": "Sort these foods by their main nutrient.", "items": ["Rice", "Ghee", "Moong dal", "Egg", "Spinach", "Guava", "Potato", "Paneer", "Carrot"], "cats": ["Energy", "Body-building", "Protective"]}
-        ]],
-        ["B. Which nutrient is missing?", [
-          {"t": "match", "p": "Match each disease to its cause.", "pairs": [
-            ["Anaemia", "Too little iron"],
-            ["Kwashiorkor", "Too little protein (and other nutrients)"],
-            ["Night blindness", "Too little vitamin A"],
-            ["Rickets", "Too little vitamin D (sunlight) and calcium"],
-            ["Goitre", "Too little iodine"],
-            ["Beriberi", "Too little vitamin B1"]
-          ]},
-          {"t": "fill", "p": "To prevent goitre, always use ____ salt.", "a": ["iodised", "iodized"]},
-          {"t": "mcq", "p": "The best natural way to get vitamin D is:", "opts": ["Sitting in a dark room", "Some time in sunlight", "Eating more sugar", "Drinking cold water"], "a": 1},
-          {"t": "mcq", "p": "Which food helps prevent anaemia?", "opts": ["Ragi and spinach", "White sugar", "Tea", "Maida biscuits"], "a": 0}
-        ]],
-        ["C. Explain", [
-          {"t": "write", "p": "Why should vitamin A capsules or iron tablets be taken only on a doctor's advice?", "lines": 2},
-          {"t": "write", "p": "Write two signs of anaemia.", "lines": 2}
-        ]]
+        [
+          "A. Nutrients and their jobs",
+          [
+            {
+              "t": "match",
+              "p": "Match each nutrient to its main job.",
+              "pairs": [
+                [
+                  "Carbohydrates and fats",
+                  "Give energy"
+                ],
+                [
+                  "Proteins",
+                  "Help the body grow and repair"
+                ],
+                [
+                  "Vitamins and minerals",
+                  "Protect the body from disease"
+                ]
+              ]
+            },
+            {
+              "t": "sort",
+              "p": "Sort these foods by their main nutrient.",
+              "items": [
+                "Rice",
+                "Ghee",
+                "Moong dal",
+                "Egg",
+                "Spinach",
+                "Guava",
+                "Potato",
+                "Paneer",
+                "Carrot"
+              ],
+              "cats": [
+                "Energy",
+                "Body-building",
+                "Protective"
+              ]
+            }
+          ]
+        ],
+        [
+          "B. Which nutrient is missing?",
+          [
+            {
+              "t": "match",
+              "p": "Match each disease to its cause.",
+              "pairs": [
+                [
+                  "Anaemia",
+                  "Too little iron"
+                ],
+                [
+                  "Kwashiorkor",
+                  "Too little protein (and other nutrients)"
+                ],
+                [
+                  "Night blindness",
+                  "Too little vitamin A"
+                ],
+                [
+                  "Rickets",
+                  "Too little vitamin D (sunlight) and calcium"
+                ],
+                [
+                  "Goitre",
+                  "Too little iodine"
+                ],
+                [
+                  "Beriberi",
+                  "Too little vitamin B1"
+                ]
+              ]
+            },
+            {
+              "t": "fill",
+              "p": "To prevent goitre, always use ____ salt.",
+              "a": [
+                "iodised",
+                "iodized"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "The best natural way to get vitamin D is:",
+              "opts": [
+                "Sitting in a dark room",
+                "Some time in sunlight",
+                "Eating more sugar",
+                "Drinking cold water"
+              ],
+              "a": 1
+            },
+            {
+              "t": "mcq",
+              "p": "Which food helps prevent anaemia?",
+              "opts": [
+                "Ragi and spinach",
+                "White sugar",
+                "Tea",
+                "Maida biscuits"
+              ],
+              "a": 0
+            }
+          ]
+        ],
+        [
+          "C. Explain",
+          [
+            {
+              "t": "write",
+              "p": "Why should vitamin A capsules or iron tablets be taken only on a doctor's advice?",
+              "lines": 2
+            },
+            {
+              "t": "write",
+              "p": "Write two signs of anaemia.",
+              "lines": 2
+            }
+          ]
+        ]
       ]
     },
     {
@@ -372,23 +970,80 @@
       "title": "Planning food and storage",
       "day": 6,
       "sections": [
-        ["A. Food for each person", [
-          {"t": "write", "p": "Meena, 14, has just started her periods and feels tired. Suggest a day's meals from Indian foods that would help her, and say why.", "lines": 4},
-          {"t": "write", "p": "A family can spend only ₹60 a day on extra food. Suggest three cheap ways from the lesson to make their meals more nutritious.", "lines": 4},
-          {"t": "mcq", "p": "Rahul cuts the vegetables at 8 am, washes them under the tap, and cooks them for lunch in lots of water which he throws away. What is wrong?", "opts": ["Nothing", "Cutting early, washing after cutting and throwing away water all lose vitamins", "He should add more sugar", "He should cook them longer"], "a": 1}
-        ]],
-        ["B. Choose the storage method", [
-          {"t": "match", "p": "Match each food to the best home storage method.", "pairs": [
-            ["Raw mangoes for the year", "Pickle in salt, oil and spices"],
-            ["Amla for winter", "Murabba in sugar, or salting and drying"],
-            ["Leftover dal for tomorrow", "Cool quickly and refrigerate"],
-            ["Peas bought cheaply in winter", "Blanch and freeze"],
-            ["Papad and vadi", "Sun-drying"],
-            ["Milk", "Boil, cool and refrigerate"]
-          ]},
-          {"t": "write", "p": "In our mould test, which piece of bread had the most mould? Use the result to explain why a fridge keeps food longer.", "lines": 3},
-          {"t": "fill", "p": "Making curd from milk is an example of ____.", "a": ["fermentation", "fermenting"]}
-        ]]
+        [
+          "A. Food for each person",
+          [
+            {
+              "t": "write",
+              "p": "Meena, 14, has just started her periods and feels tired. Suggest a day's meals from Indian foods that would help her, and say why.",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "A family can spend only ₹60 a day on extra food. Suggest three cheap ways from the lesson to make their meals more nutritious.",
+              "lines": 4
+            },
+            {
+              "t": "mcq",
+              "p": "Rahul cuts the vegetables at 8 am, washes them under the tap, and cooks them for lunch in lots of water which he throws away. What is wrong?",
+              "opts": [
+                "Nothing",
+                "Cutting early, washing after cutting and throwing away water all lose vitamins",
+                "He should add more sugar",
+                "He should cook them longer"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Choose the storage method",
+          [
+            {
+              "t": "match",
+              "p": "Match each food to the best home storage method.",
+              "pairs": [
+                [
+                  "Raw mangoes for the year",
+                  "Pickle in salt, oil and spices"
+                ],
+                [
+                  "Amla for winter",
+                  "Murabba in sugar, or salting and drying"
+                ],
+                [
+                  "Leftover dal for tomorrow",
+                  "Cool quickly and refrigerate"
+                ],
+                [
+                  "Peas bought cheaply in winter",
+                  "Blanch and freeze"
+                ],
+                [
+                  "Papad and vadi",
+                  "Sun-drying"
+                ],
+                [
+                  "Milk",
+                  "Boil, cool and refrigerate"
+                ]
+              ]
+            },
+            {
+              "t": "write",
+              "p": "In our mould test, which piece of bread had the most mould? Use the result to explain why a fridge keeps food longer.",
+              "lines": 3
+            },
+            {
+              "t": "fill",
+              "p": "Making curd from milk is an example of ____.",
+              "a": [
+                "fermentation",
+                "fermenting"
+              ]
+            }
+          ]
+        ]
       ]
     },
     {
@@ -397,17 +1052,67 @@
       "title": "Thinking like a nutrition scientist",
       "day": 7,
       "sections": [
-        ["A. Puzzles", [
-          {"t": "write", "p": "Polishing rice makes it look whiter and cook faster. Why did beriberi become more common when machine-polished rice spread in Asia?", "lines": 3},
-          {"t": "write", "p": "Salt and sugar both keep food from spoiling, though one is salty and one is sweet. What do they have in common that stops microbes?", "lines": 3},
-          {"t": "table", "p": "Plan a fair test to find out whether lemon juice helps cut apple slices stay fresh longer.", "cols": ["Question", "My plan"], "rows": 4, "prefill": ["What will I change?", "What will I keep the same?", "What will I look for?", "What do I predict?"]},
-          {"t": "mcq", "p": "Which is the best evidence that iodised salt prevents goitre?", "opts": ["A salt advertisement", "Villages given iodised salt had less goitre over years than villages given ordinary salt", "Iodised salt looks whiter", "One person felt better"], "a": 1}
-        ]],
-        ["B. Weighing the voices", [
-          {"t": "write", "p": "Takaki fixed beriberi in the navy but thought the cause was too little protein. Can someone solve a problem with the wrong explanation? Why does the right explanation still matter?", "lines": 4},
-          {"t": "write", "p": "Scientists still argue about why some starving children swell (kwashiorkor) and others become thin. What could they compare to find out?", "lines": 3},
-          {"t": "write", "p": "Ramalingaswami's study compared villages for years. Why was it important to wait so long before deciding?", "lines": 3}
-        ]]
+        [
+          "A. Puzzles",
+          [
+            {
+              "t": "write",
+              "p": "Polishing rice makes it look whiter and cook faster. Why did beriberi become more common when machine-polished rice spread in Asia?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Salt and sugar both keep food from spoiling, though one is salty and one is sweet. What do they have in common that stops microbes?",
+              "lines": 3
+            },
+            {
+              "t": "table",
+              "p": "Plan a fair test to find out whether lemon juice helps cut apple slices stay fresh longer.",
+              "cols": [
+                "Question",
+                "My plan"
+              ],
+              "rows": 4,
+              "prefill": [
+                "What will I change?",
+                "What will I keep the same?",
+                "What will I look for?",
+                "What do I predict?"
+              ]
+            },
+            {
+              "t": "mcq",
+              "p": "Which is the best evidence that iodised salt prevents goitre?",
+              "opts": [
+                "A salt advertisement",
+                "Villages given iodised salt had less goitre over years than villages given ordinary salt",
+                "Iodised salt looks whiter",
+                "One person felt better"
+              ],
+              "a": 1
+            }
+          ]
+        ],
+        [
+          "B. Weighing the voices",
+          [
+            {
+              "t": "write",
+              "p": "Takaki fixed beriberi in the navy but thought the cause was too little protein. Can someone solve a problem with the wrong explanation? Why does the right explanation still matter?",
+              "lines": 4
+            },
+            {
+              "t": "write",
+              "p": "Scientists still argue about why some starving children swell (kwashiorkor) and others become thin. What could they compare to find out?",
+              "lines": 3
+            },
+            {
+              "t": "write",
+              "p": "Ramalingaswami's study compared villages for years. Why was it important to wait so long before deciding?",
+              "lines": 3
+            }
+          ]
+        ]
       ]
     }
   ],
@@ -417,7 +1122,15 @@
       "title": "The mould test",
       "day": 1,
       "question": "What does mould need to grow, and which ways of storing food stop it?",
-      "need": ["4 equal pieces of bread or one roti torn in four", "3 zip-bags or small closed dabbas", "an open plate", "a few drops of water", "a tablespoon of salt", "labels and a pen", "space on a kitchen shelf and in the fridge"],
+      "need": [
+        "4 equal pieces of bread or one roti torn in four",
+        "3 zip-bags or small closed dabbas",
+        "an open plate",
+        "a few drops of water",
+        "a tablespoon of salt",
+        "labels and a pen",
+        "space on a kitchen shelf and in the fridge"
+      ],
       "steps": [
         "Piece 1: leave it dry on an open plate on the shelf.",
         "Piece 2: sprinkle with a few drops of water and close it in a bag on the shelf (damp and warm).",
@@ -437,7 +1150,15 @@
       "title": "Sun-drying slices",
       "day": 6,
       "question": "How does drying in the sun keep food from spoiling?",
-      "need": ["a tomato or an apple", "a knife (parent)", "a kitchen scale if you have one", "2 plates", "thin muslin cloth", "a closed dabba", "a sunny spot"],
+      "need": [
+        "a tomato or an apple",
+        "a knife (parent)",
+        "a kitchen scale if you have one",
+        "2 plates",
+        "thin muslin cloth",
+        "a closed dabba",
+        "a sunny spot"
+      ],
       "steps": [
         "The parent cuts 8 thin slices of the same size.",
         "Weigh 4 slices together (or count and trace their size on paper).",
@@ -458,7 +1179,13 @@
       "title": "Sprouting moong",
       "day": 2,
       "mins": 12,
-      "need": ["1 cup whole green moong", "a handful of whole chana (optional)", "a steel bowl", "clean water", "a clean muslin cloth or a sprout-maker"],
+      "need": [
+        "1 cup whole green moong",
+        "a handful of whole chana (optional)",
+        "a steel bowl",
+        "clean water",
+        "a clean muslin cloth or a sprout-maker"
+      ],
       "steps": [
         "Wash the moong in three changes of water and remove stones.",
         "Soak it in plenty of clean water overnight.",
@@ -474,7 +1201,14 @@
       "title": "Sprouts chaat and a mixed khichdi recipe card",
       "day": 5,
       "mins": 18,
-      "need": ["the sprouted moong", "onion, tomato, cucumber", "lemon", "iodised salt, roasted jeera powder, chopped coriander", "a knife and board (parent)", "card or paper for the recipe"],
+      "need": [
+        "the sprouted moong",
+        "onion, tomato, cucumber",
+        "lemon",
+        "iodised salt, roasted jeera powder, chopped coriander",
+        "a knife and board (parent)",
+        "card or paper for the recipe"
+      ],
       "steps": [
         "Wash the vegetables before cutting them.",
         "The parent chops the onion, tomato and cucumber; the child mixes them with the sprouts.",
@@ -519,13 +1253,37 @@
     }
   ],
   "check": [
-    {"q": "Name the main nutrients and say what each does.", "a": "Carbohydrates and fats give energy; proteins help the body grow and repair; vitamins and minerals protect from disease and keep the body working. Water and fibre are also needed."},
-    {"q": "What is anaemia, and how can it be prevented?", "a": "Blood with too little haemoglobin, usually from too little iron, making a person pale, weak and tired. Eat iron foods like ragi, bajra, green leafy vegetables, dals, eggs or meat, with vitamin C foods; take iron tablets only if a doctor advises."},
-    {"q": "Which vitamin prevents night blindness, and which foods have it?", "a": "Vitamin A: green leafy vegetables, yellow and orange fruits and vegetables like carrot, papaya and mango, milk, eggs and liver."},
-    {"q": "What causes rickets and how is it prevented?", "a": "Too little vitamin D and calcium, which makes children's bones soft and bent. Some sunlight on the skin, plus milk and other calcium foods, prevents it."},
-    {"q": "Why do we use iodised salt?", "a": "Iodine prevents goitre (swelling of the thyroid in the neck) and protects babies' brains during pregnancy; everyone eats salt, so adding iodine to it reaches everyone."},
-    {"q": "What causes beriberi, and why is unpolished rice better?", "a": "Too little vitamin B1 (thiamine). Polishing removes the bran and germ where most vitamin B1 is, so unpolished or parboiled rice keeps more of it."},
-    {"q": "Give four ways to make cheap food more nutritious.", "a": "Any four: mix cereals and pulses, sprout pulses, eat unpolished grains and whole dals, eat seasonal fruit and vegetables, wash before cutting, cut just before cooking, cook in less water and do not throw it away, do not overcook, use an iron kadhai, eat dark green leafy vegetables."},
-    {"q": "How do drying, refrigerating and salting stop food from spoiling?", "a": "Mould and bacteria need water and warmth to grow. Drying removes water, the fridge takes away warmth, and lots of salt (or sugar) pulls water out of the microbes."}
+    {
+      "q": "Name the main nutrients and say what each does.",
+      "a": "Carbohydrates and fats give energy; proteins help the body grow and repair; vitamins and minerals protect from disease and keep the body working. Water and fibre are also needed."
+    },
+    {
+      "q": "What is anaemia, and how can it be prevented?",
+      "a": "Blood with too little haemoglobin, usually from too little iron, making a person pale, weak and tired. Eat iron foods like ragi, bajra, green leafy vegetables, dals, eggs or meat, with vitamin C foods; take iron tablets only if a doctor advises."
+    },
+    {
+      "q": "Which vitamin prevents night blindness, and which foods have it?",
+      "a": "Vitamin A: green leafy vegetables, yellow and orange fruits and vegetables like carrot, papaya and mango, milk, eggs and liver."
+    },
+    {
+      "q": "What causes rickets and how is it prevented?",
+      "a": "Too little vitamin D and calcium, which makes children's bones soft and bent. Some sunlight on the skin, plus milk and other calcium foods, prevents it."
+    },
+    {
+      "q": "Why do we use iodised salt?",
+      "a": "Iodine prevents goitre (swelling of the thyroid in the neck) and protects babies' brains during pregnancy; everyone eats salt, so adding iodine to it reaches everyone."
+    },
+    {
+      "q": "What causes beriberi, and why is unpolished rice better?",
+      "a": "Too little vitamin B1 (thiamine). Polishing removes the bran and germ where most vitamin B1 is, so unpolished or parboiled rice keeps more of it."
+    },
+    {
+      "q": "Give four ways to make cheap food more nutritious.",
+      "a": "Any four: mix cereals and pulses, sprout pulses, eat unpolished grains and whole dals, eat seasonal fruit and vegetables, wash before cutting, cut just before cooking, cook in less water and do not throw it away, do not overcook, use an iron kadhai, eat dark green leafy vegetables."
+    },
+    {
+      "q": "How do drying, refrigerating and salting stop food from spoiling?",
+      "a": "Mould and bacteria need water and warmth to grow. Drying removes water, the fridge takes away warmth, and lots of salt (or sugar) pulls water out of the microbes."
+    }
   ]
 }
